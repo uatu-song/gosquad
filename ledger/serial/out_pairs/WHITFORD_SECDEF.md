@@ -1,0 +1,24 @@
+# Chief John Whitford and The Secretary of Defense
+
+On record between the two themselves: 1 from Book 1's pages, 4 from Joe's rulings, 1 from Book 2's first draft. Scenes together: 0 in Book 1, 2 in Book 2's first draft. Old files: 0.
+
+## Between them on Book 1's pages
+
+- Book 1, 17:49: golf every third Thursday
+
+## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
+
+- B-0162: In it together; part of the conspiracy. Joe: "It is part of the conspiracy that they coalesce"
+- B-0222: Together at the ball beside Kain. Joe answered "I think 15" to wording put to him.
+- B-0528 (changed in part by B-0529, holding idea): They step in together when Ruth is already beaten, wanting something different from Kain. Joe: "The real gap is 24. The outline itself hedges, calling it "the moment of mercy, or delay". On the page, readers will ask why SecDef and Whitford step in when Ruth is already beaten. They could want her captured publicly,..."
+- B-0618 (changed in part by B-0620): Killing protesters is a step too far for both. Joe: "I think I got it. Kain wants to kill the protesters. That's a step too far for Whitford and SecDef who have alternate more human solutions for attaining their shared goals, and they're close to enacting it. Kain wants to..."
+
+## Book 2, first draft shots
+
+- Book 2, first draft, move 15 6: known each other a long time
+
+## Scenes they are both in, Book 2 first draft
+
+- T5.2080.040 Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony (Book 2, M15:5-5.01)
+- T5.2080.050 Tess listens at the window and does not understand what she hears (Book 2, M15:5.02-6)
+

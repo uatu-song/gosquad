@@ -1,0 +1,75 @@
+# Harding Kain and Chief John Whitford
+
+On record between the two themselves: 11 from Book 1's pages, 5 from Joe's rulings, 10 from Book 2's first draft. Scenes together: 3 in Book 1, 6 in Book 2's first draft. Old files: 15.
+
+## Between them on Book 1's pages
+
+- Book 1, 15:5: in it together
+- Book 1, 17:13: appraises him like an asset
+- Book 1, 17:69: "Your ego is showing"
+- Book 1, 17:73: together there; no words coded
+- Book 1, 17:13: RL-0063, Harding Kain's side: "a serviceable asset, but depreciating" (ch17); "a serviceable asset, but depreciating"
+- Book 1, 17:13: RL-0089, Chief John Whitford's side: appraises him "a serviceable asset, but depreciating"; "a serviceable asset, but depreciating"
+- Book 1, 17:69: RL-1517, Harding Kain's side: Kain handles the chief like staff. "“Your ego is showing, John.”"
+
+## What one learns of the other on Book 1's pages (a reader's summary, the quote is from the page)
+
+- Book 1, 17:19: Harding Kain learns: Whitford tells him about the drones. "Tech signatures. Military-grade surveillance drones detected"
+- Book 1, 17:29: Harding Kain learns: Whitford gives him the name, which he has never come across. "Kain had spent thirty years mapping federal money down to the last classified dollar, and this one had never crossed his desk."
+- Book 1, 17:49: Harding Kain learns: Whitford explains where the folder came from. "The Secretary of Defense and I golf regularly."
+- Book 1, 17:81: Harding Kain learns: Whitford hands over a second document with a vulnerabilities page. "Kain slowly read that page twice. Nothing reached his face."
+
+## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
+
+- B-0558 (changed in part by B-0619): "Whitford, I'm going to be president. you'll have a friend in the oval office." He asks for the protesters to be dealt with. Joe: "Kain gets Whitford to agree to extreme measures. "Whitford, I'm going to be president. you'll have a friend in the oval office. But these protesters. They're bad for business. We need them death with. Permanently.""
+- B-0619: Whitford agrees to crowd weapons, not killing. Joe: "Extreme measures are all the advanced crowd dispersal weapons that are real like the sonic emitter and tear gas."
+- B-0618 (changed in part by B-0620): Kain wants the protesters killed; Whitford won't go that far. Joe: "I think I got it. Kain wants to kill the protesters. That's a step too far for Whitford and SecDef who have alternate more human solutions for attaining their shared goals, and they're close to enacting it. Kain wants to..."
+- B-0617: Kain is petty about being moved around. Whitford may resent him and still needs him. Joe: "On second thought, I think Kain being petty makes more sense and is more character aligned. He may have screwed over whitford and SecDef, but they're both in deep enough in the criminality that they can't afford to burn ..."
+- B-0297 (changed in part by B-0303): The squad say the chief is in bed with Kain. Joe: "the line between vigilante team and street gang starts to blur"
+
+## Book 2, first draft shots
+
+- Book 2, first draft, PROVISIONAL move 10 4: first name
+- Book 2, first draft, debate 9: in bed with him
+- Book 2, first draft, move 12 3: first name
+- Book 2, first draft, move 13 4: first names
+- Book 2, first draft, move 15 4: beside him
+- Book 2, first draft, move 15 6: together there; no words coded
+- Book 2, first draft, move 18 8: the chief stands next to him
+- Book 2, first draft, move 19 5: half a step behind, with his coat
+- Book 2, first draft, move 19 7: he says yes anyway
+- Book 2, first draft, move 19 8: the boss and his man
+
+## Scenes they are both in, Book 1
+
+- T5.1400.030 Half past eight: Whitford tells Kain about CADENS (Book 1, 17:13-85)
+- T5.1400.040 Nine: Kain orders the trap (Book 1, 17:131-169)
+- T5.1400.060 Kain tells Whitford he will test the Heart (Book 1, 17:223-245)
+
+## Scenes they are both in, Book 2 first draft
+
+- T5.2030.020 The chief takes the hall; Ruth sees it on the screens, Tess through a window (Book 2, M10:4-5)
+- T5.2080.030 The policeman's ball: the dance, Korede among the cops, Kain takes the empty chair (Book 2, M15:1-4)
+- T5.2080.040 Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony (Book 2, M15:5-5.01)
+- T5.2080.050 Tess listens at the window and does not understand what she hears (Book 2, M15:5.02-6)
+- T5.2100.160 Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones (Book 2, M19:5)
+- T5.2110.010 Kain says the police have failed the city; his security takes the corners (Book 2, M18:8)
+
+## Old planning files. Many are out of date; no ruling of Joe's stands behind them
+
+- canon/characters/Harding_Kain.md:49: RL-0064, Harding Kain's side: owns him — the drives (ch21).
+- canon/characters/John_Whitford.md:31: RL-0090, Chief John Whitford's side: "John." Pushes back once, then folds.
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:230: RL-0751, Chief John Whitford's side: Boss/partner in TRIOMF
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:231: RL-0752, Chief John Whitford's side: Whitford is key Caledonia lieutenant
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:232: RL-0753, Chief John Whitford's side: Runs police as private army
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:233: RL-0754, Chief John Whitford's side: Whitford is true believer
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:234: RL-0755, Chief John Whitford's side: Or: Clone is perfect servant
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:235: RL-0756, Chief John Whitford's side: Relationship is superior/subordinate
+- 7_characters/profiles/Harding_Kain_Book1_Final.md:97: RL-0937, Harding Kain's side: Corrupt police chief on Kain's payroll. Helps develop Tank cops, provides police cover, sets traps for Go Squad. Reliable tool for Kain's operations.
+- 7_characters/profiles/Harding_Kain_Book1_Final.md:99: RL-0938, Harding Kain's side: Final Status: Alliance intact. Whitford remains key asset in Kain's Caledonia operations.
+- 7_characters/profiles/Harding_Kain_EXTENDED.md:232: RL-0947, Harding Kain's side: Key lieutenant in Caledonia
+- 7_characters/profiles/Harding_Kain_EXTENDED.md:233: RL-0948, Harding Kain's side: Runs police as private army
+- 7_characters/profiles/Harding_Kain_EXTENDED.md:234: RL-0949, Harding Kain's side: One of first clone successes
+- 7_characters/profiles/Harding_Kain_EXTENDED.md:235: RL-0950, Harding Kain's side: Loyal to point of fanaticism
+- 7_characters/profiles/Harding_Kain_EXTENDED.md:236: RL-0951, Harding Kain's side: Father-daughter conflict useful
+

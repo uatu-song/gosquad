@@ -11,7 +11,7 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | 300 Uses ability | 13 |
 | 320 Parkour move | 8 |
 | 330 Hand-to-hand move | 3 |
-| 500 Relationship | 54 |
+| 500 Relationship | 55 |
 | 600 Acts | 36 |
 | 610 Used | 39 |
 | 620 Knows | 4 |
@@ -161,47 +161,48 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | 510-1.1.12.500.011 | 12:91 | all knew | Ben Bukowski | T5.1140.010 |
 | 510-1.1.13.500.012 | 13:189 |  | Ahdia Bacchus | T5.1140.030 |
 | 510-1.1.14b.500.013 | 14b:71 |  | Ahdia Bacchus | T5.1130.040 |
-| 510-1.1.14b.500.014 | 14b:131 |  | Ahdia Bacchus | T5.1140.040 |
-| 510-1.1.14b.500.015 | 14b:231 |  | Ahdia Bacchus | T5.1140.040 |
-| 510-1.1.15.500.016 | 15:9 |  | Ahdia Bacchus | T5.1140.040 |
-| 510-1.1.15.500.017 | 15:21 | "It matters to them. That's enough." | Ahdia Bacchus | T5.1140.040 |
-| 510-1.1.16.500.018 | 16:103 | spent it on them | Ahdia Bacchus | T5.1260.010 |
-| 510-1.1.16.500.019 | 16:167 | easier together than before her | Ahdia Bacchus | T5.1300.010 |
-| 510-1.1.18.500.020 | 18:89 |  | Ruth Carter | T5.1500.030 |
-| 510-1.1.18.500.021 | 18:113 |  | Ruth Carter | T5.1500.040 |
-| 510-1.1.19.500.022 | 19:57 |  | Ahdia Bacchus | T5.1500.070 |
-| 510-1.1.19.500.023 | 19:113 |  | Ruth Carter | T5.1500.070 |
-| 510-1.1.22.500.024 | 22:135 | checks on them | Firas Bacchus | T5.1510.180 |
-| 510-1.1.22.500.025 | 22:157 |  | The woman in the bathrobe | T5.1510.180 |
-| 510-1.1.23.500.026 | 23:121 | thinks they're worth dying for | Ahdia Bacchus | T5.1510.230 |
-| 510-1.1.23.500.027 | 23:171 | wants them brought in | Ruth Carter | T5.1510.240 |
-| 510-1.1.23.500.028 | 23:211 | a look passes between them |  | T5.1510.250 |
-| 510-1.1.23.500.029 | 23:231 | goes with them | Ruth Carter | T5.1510.250 |
-| 510-1.1.24.500.030 | 24:79 | "They're going to die." | Ahdia Bacchus | T5.1510.270 |
-| 510-1.1.25.500.031 | 25:77 | "even without me" | Ahdia Bacchus | T5.1510.300 |
-| 510-1.1.25.500.032 | 25:81 |  | Ruth Carter | T5.1510.300 |
-| 510-1.1.25.500.033 | 25:85 |  | Ruth Carter | T5.1510.300 |
-| 510-1.1.25.500.034 | 25:91 | turn to her anyway | Ruth Carter | T5.1510.300 |
-| 510-1.1.26.500.035 | 26:195 |  | Ahdia Bacchus | T5.1510.350 |
-| 510-1.1.27.500.036 | 27:55 | saved all of them | Ahdia Bacchus | T5.1510.360 |
-| 510-1.1.28.500.037 | 28:71 |  | Ahdia Bacchus | T5.1510.370 |
-| 510-1.1.29.500.038 | 29:35 | get them out | Ahdia Bacchus | T5.1510.400 |
-| 510-1.1.29.500.039 | 29:147 | hauling | Ahdia Bacchus | T5.1510.430 |
-| 510-1.1.29.500.040 | 29:149 | came without being asked | Ahdia Bacchus | T5.1510.430 |
-| 510-1.1.29.500.041 | 29:187 |  | Ahdia Bacchus | T5.1510.440 |
-| 510-1.1.29.500.042 | 29:189 | lets them hold on | Ahdia Bacchus | T5.1510.440 |
-| 510-1.1.30.500.043 | 30:17 |  | Ahdia Bacchus | T5.1520.020 |
-| 510-1.1.30.500.044 | 30:53 |  | Ahdia Bacchus | T5.1520.030 |
-| 510-1.1.30.500.045 | 30:61 | heads Bourn off | Ahdia Bacchus | T5.1520.030 |
-| 510-1.1.30.500.046 | 30:63 | "Next time, they die." | Ahdia Bacchus | T5.1520.030 |
-| 510-1.1.30.500.047 | 30:189 | "I can't lose any of you, too." | Ruth Carter | T5.1520.040 |
-| 510-1.1.30.500.048 | 30:191 |  | Ahdia Bacchus | T5.1520.050 |
-| 510-1.1.30.500.049 | 30:285 | all talk at once | Ahdia Bacchus | T5.1520.050 |
-| 510-1.1.30.500.050 | 30:287 | thanks them | Ahdia Bacchus | T5.1520.050 |
-| 510-1.1.30.500.051 | 30:293 | "the only family I have" | Ahdia Bacchus | T5.1520.050 |
-| 510-1.1.30.500.052 | 30:305 | wait on her | Ruth Carter | T5.1520.050 |
-| 510-1.1.30.500.053 | 30:319 |  | Ruth Carter | T5.1520.050 |
-| 510-1.1.30.500.054 | 30:357 | "I got your back." | Ahdia Bacchus | T5.1520.070 |
+| 510-1.1.14b.500.014 | 14b:111 | had eyes on all three ambush sites | Director Harriet Bourn | T5.1140.040 |
+| 510-1.1.14b.500.015 | 14b:131 |  | Ahdia Bacchus | T5.1140.040 |
+| 510-1.1.14b.500.016 | 14b:231 |  | Ahdia Bacchus | T5.1140.040 |
+| 510-1.1.15.500.017 | 15:9 |  | Ahdia Bacchus | T5.1140.040 |
+| 510-1.1.15.500.018 | 15:21 | "It matters to them. That's enough." | Ahdia Bacchus | T5.1140.040 |
+| 510-1.1.16.500.019 | 16:103 | spent it on them | Ahdia Bacchus | T5.1260.010 |
+| 510-1.1.16.500.020 | 16:167 | easier together than before her | Ahdia Bacchus | T5.1300.010 |
+| 510-1.1.18.500.021 | 18:89 |  | Ruth Carter | T5.1500.030 |
+| 510-1.1.18.500.022 | 18:113 |  | Ruth Carter | T5.1500.040 |
+| 510-1.1.19.500.023 | 19:57 |  | Ahdia Bacchus | T5.1500.070 |
+| 510-1.1.19.500.024 | 19:113 |  | Ruth Carter | T5.1500.070 |
+| 510-1.1.22.500.025 | 22:135 | checks on them | Firas Bacchus | T5.1510.180 |
+| 510-1.1.22.500.026 | 22:157 |  | The woman in the bathrobe | T5.1510.180 |
+| 510-1.1.23.500.027 | 23:121 | thinks they're worth dying for | Ahdia Bacchus | T5.1510.230 |
+| 510-1.1.23.500.028 | 23:171 | wants them brought in | Ruth Carter | T5.1510.240 |
+| 510-1.1.23.500.029 | 23:211 | a look passes between them |  | T5.1510.250 |
+| 510-1.1.23.500.030 | 23:231 | goes with them | Ruth Carter | T5.1510.250 |
+| 510-1.1.24.500.031 | 24:79 | "They're going to die." | Ahdia Bacchus | T5.1510.270 |
+| 510-1.1.25.500.032 | 25:77 | "even without me" | Ahdia Bacchus | T5.1510.300 |
+| 510-1.1.25.500.033 | 25:81 |  | Ruth Carter | T5.1510.300 |
+| 510-1.1.25.500.034 | 25:85 |  | Ruth Carter | T5.1510.300 |
+| 510-1.1.25.500.035 | 25:91 | turn to her anyway | Ruth Carter | T5.1510.300 |
+| 510-1.1.26.500.036 | 26:195 |  | Ahdia Bacchus | T5.1510.350 |
+| 510-1.1.27.500.037 | 27:55 | saved all of them | Ahdia Bacchus | T5.1510.360 |
+| 510-1.1.28.500.038 | 28:71 |  | Ahdia Bacchus | T5.1510.370 |
+| 510-1.1.29.500.039 | 29:35 | get them out | Ahdia Bacchus | T5.1510.400 |
+| 510-1.1.29.500.040 | 29:147 | hauling | Ahdia Bacchus | T5.1510.430 |
+| 510-1.1.29.500.041 | 29:149 | came without being asked | Ahdia Bacchus | T5.1510.430 |
+| 510-1.1.29.500.042 | 29:187 |  | Ahdia Bacchus | T5.1510.440 |
+| 510-1.1.29.500.043 | 29:189 | lets them hold on | Ahdia Bacchus | T5.1510.440 |
+| 510-1.1.30.500.044 | 30:17 |  | Ahdia Bacchus | T5.1520.020 |
+| 510-1.1.30.500.045 | 30:53 |  | Ahdia Bacchus | T5.1520.030 |
+| 510-1.1.30.500.046 | 30:61 | heads Bourn off | Ahdia Bacchus | T5.1520.030 |
+| 510-1.1.30.500.047 | 30:63 | "Next time, they die." | Ahdia Bacchus | T5.1520.030 |
+| 510-1.1.30.500.048 | 30:189 | "I can't lose any of you, too." | Ruth Carter | T5.1520.040 |
+| 510-1.1.30.500.049 | 30:191 |  | Ahdia Bacchus | T5.1520.050 |
+| 510-1.1.30.500.050 | 30:285 | all talk at once | Ahdia Bacchus | T5.1520.050 |
+| 510-1.1.30.500.051 | 30:287 | thanks them | Ahdia Bacchus | T5.1520.050 |
+| 510-1.1.30.500.052 | 30:293 | "the only family I have" | Ahdia Bacchus | T5.1520.050 |
+| 510-1.1.30.500.053 | 30:305 | wait on her | Ruth Carter | T5.1520.050 |
+| 510-1.1.30.500.054 | 30:319 |  | Ruth Carter | T5.1520.050 |
+| 510-1.1.30.500.055 | 30:357 | "I got your back." | Ahdia Bacchus | T5.1520.070 |
 
 ## 600 Acts
 

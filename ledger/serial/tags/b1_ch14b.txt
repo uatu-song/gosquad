@@ -51,7 +51,7 @@
 105 bourn act says worth recruiting; clock when under an hour; ahdia fact solves problems with power like everyday tools
 107 ahdia,avoid theme files the feeling away
 109 playback use three feeds
-111 bridge,site,waterfront use; site fact in Little Poland; bourn know; cadens fact eyes on all three sites; ambushreplay use; clock when the ambush night
+111 bridge,site,waterfront use; site fact in Little Poland; bourn know; cadens fact eyes on all three sites; ambushreplay use; clock when the ambush night; bourn,squad bond had eyes on all three ambush sites
 113 ahdia,timepower,forceamp able; policedogs use moved; ben body moved two degrees in his leap
 115 whitford,leak act someone fed him their locations; mack know
 117 bourn act goes on
@@ -97,13 +97,13 @@
 205 bourn feel edge, then gone; bourn,ahdia bond; ahdia,avoid theme hiding in the shadows; ahdia,bodycost theme
 207 ahdia feel quiet; drone use
 209 ahdia act asks what they want
-211 bourn act sets terms; kain,whitford fact still active; secretid use
+211 bourn act sets terms; kain,whitford fact still active; secretid use; bourn,kain bond tracks him; "Kain is still out there."; bourn,whitford bond wants him watched, says he is hunting the team
 213 ahdia feel wry
 215 bourn act puts the question; ahdia,avoid theme; choice theme
 217 ahdia act asks how
-219 kain,whitford use escalating; bourn act; eighteen use
+219 kain,whitford use escalating; bourn act; eighteen use; bourn,kain bond wants eyes on him; bourn,whitford bond wants eyes on him
 221 ahdia act names it spying
-223 bourn fact cares only about the next cataclysm; cadens use "what's coming"; ahdia use
+223 bourn fact cares only about the next cataclysm; cadens use "what's coming"; ahdia use; bourn,kain bond wants him kept from more artifacts; bourn,whitford bond wants him stopped from weaponizing the police
 225 mack act asks for an answer
 227 ahdia act asks what if no
 229 bourn act states the cost; eighteen use; ahdia,nofix use; clock when eighteen months, give or take; choice theme

@@ -14,7 +14,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 300 Uses ability | 7 |
 | 330 Hand-to-hand move | 7 |
 | 400 Speaks | 110 |
-| 500 Relationship | 14 |
+| 500 Relationship | 23 |
 | 600 Acts | 104 |
 | 610 Used | 33 |
 | 620 Knows | 25 |
@@ -375,17 +375,26 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.05.500.001 | 5:30 | contempt | Ahdia Bacchus | T5.1110.030 |
 | 100-23.1.09.500.002 | 9:12 |  | Carl Tucker | T5.1130.050 |
 | 100-23.1.12.500.003 | 12:15 |  | Ruth Carter | T5.1140.010 |
-| 100-23.1.15.500.004 | 15:5 | in it together | Chief John Whitford | T5.1140.040 |
-| 100-23.1.17.500.005 | 17:7 |  | Reed, Kain's aide | T5.1400.020 |
-| 100-23.1.17.500.006 | 17:13 | appraises him like an asset | Chief John Whitford | T5.1400.030 |
-| 100-23.1.17.500.007 | 17:69 | "Your ego is showing" | Chief John Whitford | T5.1400.030 |
-| 100-23.1.17.500.008 | 17:73 |  | Chief John Whitford | T5.1400.030 |
-| 100-23.1.17.500.009 | 17:99 | kept for having answers | Reed, Kain's aide | T5.1400.010 |
-| 100-23.1.17.500.010 | 17:271 | offers partnership | The Intermediary (the woman on Kain's phone; the woman in the white coat) | T5.1400.070 |
-| 100-23.1.17.500.011 | 17:307 | deal made | The Intermediary (the woman on Kain's phone; the woman in the white coat) | T5.1400.070 |
-| 100-23.1.21.500.012 | 21:189 | keeps her hand too long | Leah Turner | T5.1510.110 |
-| 100-23.1.30.500.013 | 30:445 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) | T5.1510.470~1520.080 |
-| 100-23.1.30.500.014 | 30:447 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) | T5.1510.470~1520.080 |
+| 100-23.1.14b.500.004 | 14b:211 | tracks him; "Kain is still out there." | Director Harriet Bourn | T5.1140.040 |
+| 100-23.1.14b.500.005 | 14b:219 | wants eyes on him | Director Harriet Bourn | T5.1140.040 |
+| 100-23.1.14b.500.006 | 14b:223 | wants him kept from more artifacts | Director Harriet Bourn | T5.1140.040 |
+| 100-23.1.15.500.007 | 15:5 | in it together | Chief John Whitford | T5.1140.040 |
+| 100-23.1.17.500.008 | 17:7 |  | Reed, Kain's aide | T5.1400.020 |
+| 100-23.1.17.500.009 | 17:13 | appraises him like an asset | Chief John Whitford | T5.1400.030 |
+| 100-23.1.17.500.010 | 17:69 | "Your ego is showing" | Chief John Whitford | T5.1400.030 |
+| 100-23.1.17.500.011 | 17:73 |  | Chief John Whitford | T5.1400.030 |
+| 100-23.1.17.500.012 | 17:99 | kept for having answers | Reed, Kain's aide | T5.1400.010 |
+| 100-23.1.17.500.013 | 17:271 | offers partnership | The Intermediary (the woman on Kain's phone; the woman in the white coat) | T5.1400.070 |
+| 100-23.1.17.500.014 | 17:307 | deal made | The Intermediary (the woman on Kain's phone; the woman in the white coat) | T5.1400.070 |
+| 100-23.1.21.500.015 | 21:189 | keeps her hand too long | Leah Turner | T5.1510.110 |
+| 100-23.1.21.500.016 | 21:253 | holds him down and breaks nothing | Leah Turner | T5.1510.130 |
+| 100-23.1.21.500.017 | 21:263 | "Concerned citizens," | Victor Hernandez | T5.1510.130 |
+| 100-23.1.21.500.018 | 21:269 | pulls the last tie tight | Victor Hernandez | T5.1510.130 |
+| 100-23.1.28.500.019 | 28:41 | swings the rebar at him | Victor Hernandez | T5.1510.370 |
+| 100-23.1.28.500.020 | 28:49 | swats him aside without looking down | Victor Hernandez | T5.1510.370 |
+| 100-23.1.30.500.021 | 30:235 | her second issue | Director Harriet Bourn | T5.1520.040 |
+| 100-23.1.30.500.022 | 30:445 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) | T5.1510.470~1520.080 |
+| 100-23.1.30.500.023 | 30:447 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) | T5.1510.470~1520.080 |
 
 ## 600 Acts
 

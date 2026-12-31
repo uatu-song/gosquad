@@ -1,6 +1,6 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 24169. Things: 1488.
+Chapters coded: 31 of 31 (all). Rows: 24211. Things: 1488.
 
 ## By chapter
 
@@ -20,23 +20,23 @@ Chapters coded: 31 of 31 (all). Rows: 24169. Things: 1488.
 | 12 | 93 | 93 | 0 | 540 | 192 |
 | 13 | 123 | 123 | 0 | 634 | 313 |
 | 14a | 62 | 62 | 0 | 321 | 259 |
-| 14b | 115 | 115 | 0 | 718 | 294 |
-| 15 | 168 | 168 | 0 | 812 | 332 |
+| 14b | 115 | 115 | 0 | 729 | 294 |
+| 15 | 168 | 168 | 0 | 814 | 332 |
 | 16 | 74 | 74 | 0 | 502 | 254 |
 | 17 | 153 | 153 | 0 | 748 | 174 |
 | 18 | 84 | 84 | 0 | 462 | 156 |
 | 19 | 100 | 100 | 0 | 509 | 156 |
 | 20 | 145 | 145 | 0 | 658 | 146 |
-| 21 | 139 | 139 | 0 | 879 | 381 |
+| 21 | 139 | 139 | 0 | 892 | 381 |
 | 22 | 96 | 96 | 0 | 591 | 340 |
 | 23 | 115 | 115 | 0 | 679 | 124 |
 | 24 | 84 | 84 | 0 | 411 | 127 |
-| 25 | 49 | 49 | 0 | 283 | 123 |
+| 25 | 49 | 49 | 0 | 285 | 123 |
 | 26 | 98 | 98 | 0 | 477 | 300 |
 | 27 | 28 | 28 | 0 | 212 | 128 |
-| 28 | 85 | 85 | 0 | 343 | 103 |
+| 28 | 85 | 85 | 0 | 352 | 103 |
 | 29 | 98 | 98 | 0 | 320 | 95 |
-| 30 | 221 | 221 | 0 | 1051 | 313 |
+| 30 | 221 | 221 | 0 | 1056 | 313 |
 
 ## Whose point of view, by chapter
 
@@ -92,18 +92,18 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-9 | The old lady with the cat | 1:71 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |  |
 | 100-10 | Faraz Bacchus | 2:5 | 1 | 26 | 7 |  |  |  | 1 | 3 |  |  |  | 20 | 19 | 12 | 6 |  |  |  |  | 2 | 7 |  |
 | 100-11 | Naima Bacchus | 2:5 | 2 | 21 | 8 | 2 | 1 |  | 3 | 2 |  |  |  | 15 | 16 | 11 | 5 | 1 |  |  | 5 | 1 | 5 |  |
-| 100-12 | Ahdia Bacchus | 2:5 | 33 | 311 | 57 | 22 | 28 | 177 | 237 | 71 | 7 | 11 | 13 | 344 | 197 | 264 | 44 | 54 |  |  | 166 | 28 | 111 | 85 |
+| 100-12 | Ahdia Bacchus | 2:5 | 33 | 311 | 57 | 22 | 28 | 177 | 237 | 71 | 7 | 11 | 13 | 344 | 198 | 264 | 44 | 54 |  |  | 166 | 28 | 111 | 85 |
 | 100-13 | The Bacchus children's nanny | 2:8 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
 | 100-14 | The chosen one of the legend | 2:11 |  | 6 | 2 |  |  | 1 |  | 2 |  |  |  |  |  |  | 1 |  |  |  | 2 |  |  |  |
 | 100-15 | The person who sent the Bacchuses to Montana | 2:70 |  |  | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |
-| 100-16 | Ben Bukowski | 4:27 | 23 | 122 | 10 | 1 | 2 | 10 | 14 | 22 |  | 12 | 10 | 72 | 16 | 54 | 14 | 6 |  |  | 5 |  | 14 |  |
+| 100-16 | Ben Bukowski | 4:27 | 23 | 122 | 10 | 1 | 2 | 10 | 14 | 22 |  | 12 | 10 | 72 | 22 | 54 | 14 | 6 |  |  | 5 |  | 14 |  |
 | 100-17 | The person beaten in the park | 4:48 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
 | 100-18 | Leader of the Overlook gang | 4:54 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
-| 100-19 | Tess Whitford | 4:61 | 25 | 169 | 24 | 6 | 4 | 19 | 44 | 22 | 3 | 16 | 12 | 93 | 43 | 55 | 29 | 14 |  |  | 26 | 5 | 30 |  |
-| 100-20 | Victor Hernandez | 4:61 | 24 | 135 | 9 | 4 | 1 | 23 | 29 | 19 | 1 | 4 | 25 | 81 | 29 | 44 | 23 | 2 |  |  | 6 | 1 | 25 |  |
-| 100-21 | Leah Turner | 4:61 | 25 | 147 | 12 | 8 | 7 | 16 | 42 | 33 |  | 25 | 28 | 94 | 53 | 58 | 23 | 6 |  |  | 7 | 3 | 35 |  |
-| 100-22 | Dr. Jericho | 5:14 | 4 | 30 | 9 | 2 | 5 | 7 | 7 |  |  |  |  | 24 | 1 | 12 | 1 | 5 |  |  |  |  | 1 |  |
-| 100-23 | Harding Kain | 5:27 | 14 | 153 | 22 | 16 | 6 | 29 | 35 | 7 |  |  | 7 | 110 | 14 | 104 | 33 | 25 |  |  | 26 | 3 | 15 |  |
+| 100-19 | Tess Whitford | 4:61 | 25 | 169 | 24 | 6 | 4 | 19 | 44 | 22 | 3 | 16 | 12 | 93 | 44 | 55 | 29 | 14 |  |  | 26 | 5 | 30 |  |
+| 100-20 | Victor Hernandez | 4:61 | 24 | 135 | 9 | 4 | 1 | 23 | 29 | 19 | 1 | 4 | 25 | 81 | 39 | 44 | 23 | 2 |  |  | 6 | 1 | 25 |  |
+| 100-21 | Leah Turner | 4:61 | 25 | 147 | 12 | 8 | 7 | 16 | 42 | 33 |  | 25 | 28 | 94 | 55 | 58 | 23 | 6 |  |  | 7 | 3 | 35 |  |
+| 100-22 | Dr. Jericho | 5:14 | 4 | 30 | 9 | 2 | 5 | 7 | 7 |  |  |  |  | 24 | 4 | 12 | 1 | 5 |  |  |  |  | 1 |  |
+| 100-23 | Harding Kain | 5:27 | 14 | 153 | 22 | 16 | 6 | 29 | 35 | 7 |  |  | 7 | 110 | 23 | 104 | 33 | 25 |  |  | 26 | 3 | 15 |  |
 | 100-24 | The man with the shotgun at the trapdoor | 5:36 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |  |
 | 100-25 | The warehouse guard with the handgun | 6:41 | 2 |  |  | 2 | 1 | 1 |  |  |  |  |  | 5 |  | 4 | 4 |  |  |  |  |  |  |  |
 | 100-26 | Kain's man who knocks Ruth out | 7:30 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |  |
@@ -112,7 +112,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-29 | The guard Gloom Girl flips | 7:65 | 1 |  |  | 1 |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-30 | First guard Battlea knocks out | 7:66 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-31 | Second guard Battlea knocks out | 7:66 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-32 | Chief John Whitford | 9:11 | 3 | 24 | 5 | 2 |  |  | 8 |  |  |  |  | 35 | 10 | 21 | 8 | 6 |  |  | 4 |  | 7 |  |
+| 100-32 | Chief John Whitford | 9:11 | 3 | 24 | 5 | 2 |  |  | 8 |  |  |  |  | 35 | 13 | 21 | 8 | 6 |  |  | 4 |  | 7 |  |
 | 100-33 | Driver-side officer at the minivan stop | 9:63 | 2 |  |  |  |  | 2 |  |  |  |  | 2 | 8 |  | 11 | 1 |  |  |  | 1 |  | 1 |  |
 | 100-34 | Passenger-side officer at the minivan stop | 9:63 | 2 |  |  |  |  | 2 |  |  |  |  | 1 |  |  | 4 | 2 |  |  |  |  |  |  |  |
 | 100-35 | The minivan driver | 9:63 | 2 |  |  |  |  |  | 2 |  |  |  |  | 7 | 2 | 6 |  |  |  |  |  |  |  |  |
@@ -135,7 +135,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-52 | SWAT officer knocked through the ledge with him | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-53 | SWAT officer Crimson uppercuts | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-54 | TV news anchor | 12:13 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |  |
-| 100-55 | Director Harriet Bourn | 13:9 | 11 | 120 | 10 | 10 |  |  | 7 |  |  |  |  | 163 | 9 | 127 | 9 | 21 |  |  | 7 |  | 19 |  |
+| 100-55 | Director Harriet Bourn | 13:9 | 11 | 120 | 10 | 10 |  |  | 7 |  |  |  |  | 163 | 14 | 127 | 9 | 21 |  |  | 7 |  | 19 |  |
 | 100-56 | Colonel Bentley Mack | 13:9 | 9 | 37 | 1 | 7 | 1 |  | 7 |  | 1 |  |  | 36 | 5 | 25 | 3 | 7 |  |  | 1 |  | 11 |  |
 | 100-57 | CADENS janitor | 14a:39 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-58 | Man checking an expensive watch | 14a:67 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
@@ -146,7 +146,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-63 | Ruth's lobby guard | 14b:59 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-64 | Community center janitor | 14b:63 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-65 | The woman scratched out of Victor's wedding photo | 14b:63 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
-| 100-66 | Dr. Ryu Matsuda | 15:55 | 8 | 60 | 14 | 11 | 6 | 4 | 37 | 6 |  |  |  | 157 | 33 | 82 | 23 | 22 |  |  | 2 | 1 | 30 |  |
+| 100-66 | Dr. Ryu Matsuda | 15:55 | 8 | 60 | 14 | 11 | 6 | 4 | 37 | 6 |  |  |  | 157 | 34 | 82 | 23 | 22 |  |  | 2 | 1 | 30 |  |
 | 100-67 | Ryu's last roommate | 15:67 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-68 | The officer who aims at the kids | 16:53 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
 | 100-69 | The officer whose rifle Victor folds | 16:67 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
@@ -918,7 +918,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 110 Named | 200 Fact | 230 Body | 240 Mind | 300 Uses ability | 320 Parkour move | 330 Hand-to-hand move | 500 Relationship | 600 Acts | 610 Used | 620 Knows | 800 Theme | 860 Makes a joke |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 510-1 | The Go Squad | 1:9 | 46 | 19 | 9 | 14 | 13 | 8 | 3 | 54 | 36 | 39 | 4 | 34 | 1 |
+| 510-1 | The Go Squad | 1:9 | 46 | 19 | 9 | 14 | 13 | 8 | 3 | 55 | 36 | 39 | 4 | 34 | 1 |
 | 510-2 | Victor's non-profit | 12:83 |  | 1 |  |  |  |  |  |  |  | 1 |  |  |  |
 | 510-3 | Caledonia Roller Derby team | 12:87 | 1 |  |  |  |  |  |  |  |  | 4 |  |  |  |
 | 510-4 | Victor's consumer advocacy group | 30:153 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |

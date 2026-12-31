@@ -1,0 +1,28 @@
+# Harding Kain and Eidolon
+
+On record between the two themselves: 0 from Book 1's pages, 9 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 0 in Book 1, 0 in Book 2's first draft. Old files: 9.
+
+## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
+
+- B-0158: Kain wins only because of Eidolon's influence and other cheating. Joe: "On the election campaign, winning only because of Eidolon’s influence and other cheating measures."
+- B-0559 (changed in part by B-0560): Kain knows about him and uses the fear to drum up votes. Joe: "So Kain knows about Eidolon and he either doesn't care that the protesters and generally the whole city will be affected by Eidolon. This is to drum up votes but running on a fear campaign."
+- B-0602 (changed in part by B-0611): Kain sees him as a defective gift from Bellatrix. Joe: "It also gives the ability for him to share scenes with Kain. Kain views Eidolon as a defective gift from Bellatrix to help him get what he wants. Now the question is why Bellatrix did what she did"
+- B-0611: Not as an equal. As a thing. Nothing deeper. Joe: "This isn't that deep. I was just remarking on how Kain views him. Not as an equal. As a thing."
+- B-0612: Eidolon's body and Kain's clones presumably come from the same lab. Joe: "Bellatrix provided him to Kain--they presumably come from the same clone lab"
+- B-0652: He goes to the lab to make the thing do its job. Joe answered "1" to wording put to him.
+- B-0560 (changed in part by B-0602, open, not chosen): Joe's three open possibilities: Kain doesn't care, they work together, or they compete. Joe: "Doesn't care or is working together with Eidolon. Or, it's a case of the boss (Bellatrix) having too many chefs in the kitchen and they two of them are competing against each other a bit"
+- B-0561 (changed in part by B-0604): Both want Ahdia by proxy for Bellatrix. Joe: "Also, they both want Ahdia because Bellatrix wants Ahdia. She's the big prize for Bellatrix, and by Eidolon and Kain by proxy."
+- B-0143: Eidolon is an agent of Bellatrix and Kain. Joe: "maybe he's also part of uncovering Eidolon, who is an agent of Bellatrix and Kain"
+
+## Old planning files. Many are out of date; no ruling of Joe's stands behind them
+
+- 7_characters/arcs/Harding_Kain_Arc_Tracker.md:253: RL-0315, Harding Kain's side: Eidolon serves Bellatrix
+- 7_characters/arcs/Harding_Kain_Arc_Tracker.md:254: RL-0316, Harding Kain's side: Helps Kain through fear manipulation
+- 7_characters/arcs/Harding_Kain_Arc_Tracker.md:255: RL-0317, Harding Kain's side: They don't directly coordinate (probably)
+- 7_characters/arcs/Harding_Kain_Arc_Tracker.md:256: RL-0318, Harding Kain's side: Parallel tools for same master
+- 7_characters/profiles/Eidolon.md:103: RL-0793, Eidolon's side: Amplifying fear/anger at rallies
+- 7_characters/profiles/Eidolon.md:104: RL-0794, Eidolon's side: Making opponents' protests violent (delegitimizes resistance)
+- 7_characters/profiles/Eidolon.md:105: RL-0795, Eidolon's side: Electoral manipulation through emotional control
+- 7_characters/profiles/Eidolon.md:106: RL-0796, Eidolon's side: Book 2 effect: Evidence leak against Kain (Month 8) succeeds BUT polling goes UP
+- 7_characters/profiles/Eidolon.md:107: RL-0797, Eidolon's side: Eidolon makes evidence meaningless by amplifying tribal loyalty
+

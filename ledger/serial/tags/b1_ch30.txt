@@ -118,7 +118,7 @@ say 427 -
 229 ryu,ahdia bond; eighthlie fact told him it was in, sleeve down; ryu know
 231 ryu act
 233 bourn act "And effective."
-235 kain use; bourn act
+235 kain use; bourn act; bourn,kain bond her second issue
 237 powersingularity use; ryu feel confused
 239 bourn act
 241 ryu act was doing inventory
@@ -142,7 +142,7 @@ say 427 -
 277 instfail theme; bourn act; warrant use someone above them pulls strings
 279 bourn,lateauth act squares the sheet
 281 bourn act; ahdia look a depressed girl with time powers, in her words; seed fact there are Seed-bearers to track; ahdia,worthy theme; depressed theme
-285 duffel1 use; squad,ahdia bond all talk at once; penthouse use by the door
+285 duffel1 use; squad,ahdia bond all talk at once; penthouse use by the door; victor,ahdia bond wants to know how she got up there; tess,ahdia bond wants to know if she has eaten; ben,ahdia bond stands up and has nowhere to go with it
 287 ahdia,squad bond thanks them
 289 squad act saved her life; powersingularity use; clock when yesterday
 291 ahdia act tells them she went somewhere else; hallwaysaw use; bluefield use; squad act

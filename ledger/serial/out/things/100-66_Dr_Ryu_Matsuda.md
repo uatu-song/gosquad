@@ -13,7 +13,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 240 Mind | 37 |
 | 300 Uses ability | 6 |
 | 400 Speaks | 157 |
-| 500 Relationship | 33 |
+| 500 Relationship | 34 |
 | 600 Acts | 82 |
 | 610 Used | 23 |
 | 620 Knows | 22 |
@@ -345,33 +345,34 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-66.1.15.500.004 | 15:69 | handler | Ahdia Bacchus | T5.1140.050 |
 | 100-66.1.15.500.005 | 15:73 | shared references | Ahdia Bacchus | T5.1140.050 |
 | 100-66.1.15.500.006 | 15:75 |  | Ahdia Bacchus | T5.1140.050 |
-| 100-66.1.15.500.007 | 15:137 | he watches her | Ahdia Bacchus | T5.1140.060 |
-| 100-66.1.15.500.008 | 15:139 | promises to try | Ahdia Bacchus | T5.1140.060 |
-| 100-66.1.15.500.009 | 15:143 | "Then we make the eighteen months count." | Ahdia Bacchus | T5.1140.060 |
-| 100-66.1.15.500.010 | 15:191 | looks at him | Ahdia Bacchus | T5.1140.080 |
-| 100-66.1.15.500.011 | 15:199 | jokes | Ahdia Bacchus | T5.1140.080 |
-| 100-66.1.15.500.012 | 15:205 |  | Ahdia Bacchus | T5.1140.080 |
-| 100-66.1.15.500.013 | 15:209 | joke | Ahdia Bacchus | T5.1140.080 |
-| 100-66.1.15.500.014 | 15:241 | "I'll always be there. Sort of." | Ahdia Bacchus | T5.1140.080 |
-| 100-66.1.15.500.015 | 15:243 | asks how it feels | Ahdia Bacchus | T5.1140.080 |
-| 100-66.1.15.500.016 | 15:267 | "You look dangerous" | Ahdia Bacchus | T5.1140.080 |
-| 100-66.1.15.500.017 | 15:333 | praises her | Ahdia Bacchus | T5.1140.100 |
-| 100-66.1.15.500.018 | 15:337 |  | Ahdia Bacchus | T5.1140.100 |
-| 100-66.1.16.500.019 | 16:7 | her brain differs too | Ahdia Bacchus | T5.1200.010 |
-| 100-66.1.16.500.020 | 16:89 | had held it back for days | Ahdia Bacchus | T5.1260.010 |
-| 100-66.1.16.500.021 | 16:95 | contradicts her | Ahdia Bacchus | T5.1260.010 |
-| 100-66.1.16.500.022 | 16:119 | promises to tell her when to stop | Ahdia Bacchus | T5.1260.010 |
-| 100-66.1.16.500.023 | 16:143 | hands her tissues | Ahdia Bacchus | T5.1280.010 |
-| 100-66.1.16.500.024 | 16:149 | only documents | Ahdia Bacchus | T5.1280.010 |
-| 100-66.1.20.500.025 | 20:5 | admires her | Ruth Carter | T5.1510.010 |
-| 100-66.1.20.500.026 | 20:43 | "It's revolutionary." | Ruth Carter | T5.1510.010 |
-| 100-66.1.20.500.027 | 20:73 |  | Ruth Carter | T5.1510.010 |
-| 100-66.1.20.500.028 | 20:109 | "That's why we needed you." | Ruth Carter | T5.1510.020 |
-| 100-66.1.20.500.029 | 20:121 | believes in her | Ruth Carter | T5.1510.020 |
-| 100-66.1.24.500.030 | 24:45 |  | Ahdia Bacchus | T5.1510.270 |
-| 100-66.1.30.500.031 | 30:3 |  | Ahdia Bacchus | T5.1520.020 |
-| 100-66.1.30.500.032 | 30:13 | she drops the Dr. | Ahdia Bacchus | T5.1520.020 |
-| 100-66.1.30.500.033 | 30:229 |  | Ahdia Bacchus | T5.1520.040 |
+| 100-66.1.15.500.007 | 15:131 | "He's leaps and bounds ahead of us" | Dr. Jericho | T5.1140.060 |
+| 100-66.1.15.500.008 | 15:137 | he watches her | Ahdia Bacchus | T5.1140.060 |
+| 100-66.1.15.500.009 | 15:139 | promises to try | Ahdia Bacchus | T5.1140.060 |
+| 100-66.1.15.500.010 | 15:143 | "Then we make the eighteen months count." | Ahdia Bacchus | T5.1140.060 |
+| 100-66.1.15.500.011 | 15:191 | looks at him | Ahdia Bacchus | T5.1140.080 |
+| 100-66.1.15.500.012 | 15:199 | jokes | Ahdia Bacchus | T5.1140.080 |
+| 100-66.1.15.500.013 | 15:205 |  | Ahdia Bacchus | T5.1140.080 |
+| 100-66.1.15.500.014 | 15:209 | joke | Ahdia Bacchus | T5.1140.080 |
+| 100-66.1.15.500.015 | 15:241 | "I'll always be there. Sort of." | Ahdia Bacchus | T5.1140.080 |
+| 100-66.1.15.500.016 | 15:243 | asks how it feels | Ahdia Bacchus | T5.1140.080 |
+| 100-66.1.15.500.017 | 15:267 | "You look dangerous" | Ahdia Bacchus | T5.1140.080 |
+| 100-66.1.15.500.018 | 15:333 | praises her | Ahdia Bacchus | T5.1140.100 |
+| 100-66.1.15.500.019 | 15:337 |  | Ahdia Bacchus | T5.1140.100 |
+| 100-66.1.16.500.020 | 16:7 | her brain differs too | Ahdia Bacchus | T5.1200.010 |
+| 100-66.1.16.500.021 | 16:89 | had held it back for days | Ahdia Bacchus | T5.1260.010 |
+| 100-66.1.16.500.022 | 16:95 | contradicts her | Ahdia Bacchus | T5.1260.010 |
+| 100-66.1.16.500.023 | 16:119 | promises to tell her when to stop | Ahdia Bacchus | T5.1260.010 |
+| 100-66.1.16.500.024 | 16:143 | hands her tissues | Ahdia Bacchus | T5.1280.010 |
+| 100-66.1.16.500.025 | 16:149 | only documents | Ahdia Bacchus | T5.1280.010 |
+| 100-66.1.20.500.026 | 20:5 | admires her | Ruth Carter | T5.1510.010 |
+| 100-66.1.20.500.027 | 20:43 | "It's revolutionary." | Ruth Carter | T5.1510.010 |
+| 100-66.1.20.500.028 | 20:73 |  | Ruth Carter | T5.1510.010 |
+| 100-66.1.20.500.029 | 20:109 | "That's why we needed you." | Ruth Carter | T5.1510.020 |
+| 100-66.1.20.500.030 | 20:121 | believes in her | Ruth Carter | T5.1510.020 |
+| 100-66.1.24.500.031 | 24:45 |  | Ahdia Bacchus | T5.1510.270 |
+| 100-66.1.30.500.032 | 30:3 |  | Ahdia Bacchus | T5.1520.020 |
+| 100-66.1.30.500.033 | 30:13 | she drops the Dr. | Ahdia Bacchus | T5.1520.020 |
+| 100-66.1.30.500.034 | 30:229 |  | Ahdia Bacchus | T5.1520.040 |
 
 ## 600 Acts
 

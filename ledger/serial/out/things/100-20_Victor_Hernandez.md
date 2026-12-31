@@ -16,7 +16,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 320 Parkour move | 4 |
 | 330 Hand-to-hand move | 25 |
 | 400 Speaks | 81 |
-| 500 Relationship | 29 |
+| 500 Relationship | 39 |
 | 600 Acts | 44 |
 | 610 Used | 23 |
 | 620 Knows | 2 |
@@ -369,19 +369,29 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-20.1.21.500.014 | 21:79 |  | Leah Turner | T5.1510.070 |
 | 100-20.1.21.500.015 | 21:87 |  | Leah Turner | T5.1510.070 |
 | 100-20.1.21.500.016 | 21:109 | takes a shoe for it | Leah Turner | T5.1510.070 |
-| 100-20.1.22.500.017 | 22:113 | "Trust me" | Tess Whitford | T5.1510.170 |
-| 100-20.1.22.500.018 | 22:117 | gets her out | Tess Whitford | T5.1510.170 |
-| 100-20.1.23.500.019 | 23:119 |  | Ruth Carter | T5.1510.230 |
-| 100-20.1.23.500.020 | 23:129 |  | Ruth Carter | T5.1510.230 |
-| 100-20.1.25.500.021 | 25:17 | flirts at the end of the world | Leah Turner | T5.1510.300 |
-| 100-20.1.25.500.022 | 25:51 | accuses | Ruth Carter | T5.1510.300 |
-| 100-20.1.28.500.023 | 28:53 | runs to him | Leah Turner | T5.1510.370 |
-| 100-20.1.28.500.024 | 28:57 |  | Leah Turner | T5.1510.370 |
-| 100-20.1.29.500.025 | 29:23 | carries him | Leah Turner | T5.1510.400 |
-| 100-20.1.29.500.026 | 29:145 |  | Ruth Carter, Leah Turner | T5.1510.430 |
-| 100-20.1.30.500.027 | 30:133 | teases | Leah Turner | T5.1520.040 |
-| 100-20.1.30.500.028 | 30:167 | "It was always his." | Firas Bacchus | T5.1520.040 |
-| 100-20.1.30.500.029 | 30:315 |  | Ahdia Bacchus | T5.1520.050 |
+| 100-20.1.21.500.017 | 21:147 | going in together as catering staff | Ben Bukowski | T5.1510.080 |
+| 100-20.1.21.500.018 | 21:259 | "Don't touch it," | Ben Bukowski | T5.1510.130 |
+| 100-20.1.21.500.019 | 21:263 | "Concerned citizens,"; taking him along | Harding Kain, Dr. Jericho | T5.1510.130 |
+| 100-20.1.21.500.020 | 21:269 | pulls the last tie tight | Harding Kain | T5.1510.130 |
+| 100-20.1.22.500.021 | 22:113 | "Trust me" | Tess Whitford | T5.1510.170 |
+| 100-20.1.22.500.022 | 22:117 | gets her out | Tess Whitford | T5.1510.170 |
+| 100-20.1.23.500.023 | 23:119 |  | Ruth Carter | T5.1510.230 |
+| 100-20.1.23.500.024 | 23:129 |  | Ruth Carter | T5.1510.230 |
+| 100-20.1.25.500.025 | 25:17 | flirts at the end of the world | Leah Turner | T5.1510.300 |
+| 100-20.1.25.500.026 | 25:51 | accuses | Ruth Carter | T5.1510.300 |
+| 100-20.1.25.500.027 | 25:87 | stops the argument for her sake | Ahdia Bacchus | T5.1510.300 |
+| 100-20.1.28.500.028 | 28:41 | swings the rebar at him | Harding Kain | T5.1510.370 |
+| 100-20.1.28.500.029 | 28:49 | swats him aside without looking down | Harding Kain | T5.1510.370 |
+| 100-20.1.28.500.030 | 28:53 | runs to him | Leah Turner | T5.1510.370 |
+| 100-20.1.28.500.031 | 28:57 |  | Leah Turner | T5.1510.370 |
+| 100-20.1.28.500.032 | 28:63 | tackles him clear | Ben Bukowski | T5.1510.370 |
+| 100-20.1.28.500.033 | 28:71 | head down over him | Ben Bukowski | T5.1510.370 |
+| 100-20.1.29.500.034 | 29:23 | carries him | Leah Turner | T5.1510.400 |
+| 100-20.1.29.500.035 | 29:145 |  | Ruth Carter, Leah Turner | T5.1510.430 |
+| 100-20.1.30.500.036 | 30:133 | teases | Leah Turner | T5.1520.040 |
+| 100-20.1.30.500.037 | 30:167 | "It was always his." | Firas Bacchus | T5.1520.040 |
+| 100-20.1.30.500.038 | 30:285 | wants to know how she got up there | Ahdia Bacchus | T5.1520.050 |
+| 100-20.1.30.500.039 | 30:315 |  | Ahdia Bacchus | T5.1520.050 |
 
 ## 600 Acts
 

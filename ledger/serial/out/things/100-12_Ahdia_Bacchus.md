@@ -16,7 +16,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 320 Parkour move | 11 |
 | 330 Hand-to-hand move | 13 |
 | 400 Speaks | 344 |
-| 500 Relationship | 197 |
+| 500 Relationship | 198 |
 | 600 Acts | 264 |
 | 610 Used | 44 |
 | 620 Knows | 54 |
@@ -1295,67 +1295,68 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.25.500.134 | 25:61 | "It's not her fault" | Ruth Carter | T5.1510.300 |
 | 100-12.1.25.500.135 | 25:73 |  | Firas Bacchus | T5.1510.300 |
 | 100-12.1.25.500.136 | 25:77 | "even without me" | The Go Squad | T5.1510.300 |
-| 100-12.1.26.500.137 | 26:45 | he said she was dead inside | Firas Bacchus | T5.1510.310 |
-| 100-12.1.26.500.138 | 26:119 |  | Firas Bacchus | T5.1510.340 |
-| 100-12.1.26.500.139 | 26:125 |  | Firas Bacchus | T5.1510.340 |
-| 100-12.1.26.500.140 | 26:127 |  | Firas Bacchus | T5.1510.340 |
-| 100-12.1.26.500.141 | 26:129 |  | Firas Bacchus | T5.1510.340 |
-| 100-12.1.26.500.142 | 26:137 | apologizes | Firas Bacchus | T5.1510.340 |
-| 100-12.1.26.500.143 | 26:141 | not okay | Firas Bacchus | T5.1510.340 |
-| 100-12.1.26.500.144 | 26:165 |  | Firas Bacchus | T5.1510.340 |
-| 100-12.1.26.500.145 | 26:183 | his opinion of her | Firas Bacchus | T5.1510.340 |
-| 100-12.1.26.500.146 | 26:195 |  | The Go Squad | T5.1510.350 |
-| 100-12.1.27.500.147 | 27:55 | saved all of them | The Go Squad | T5.1510.360 |
-| 100-12.1.28.500.148 | 28:9 |  | Ruth Carter | T5.1510.370 |
-| 100-12.1.28.500.149 | 28:71 |  | The Go Squad | T5.1510.370 |
-| 100-12.1.28.500.150 | 28:85 | met underground | Colonel Bentley Mack | T5.1510.380 |
-| 100-12.1.28.500.151 | 28:119 |  | Ruth Carter | T5.1510.380 |
-| 100-12.1.28.500.152 | 28:145 |  | Ruth Carter | T5.1510.390 |
-| 100-12.1.29.500.153 | 29:15 | holds her arm | Ruth Carter | T5.1510.400 |
-| 100-12.1.29.500.154 | 29:35 | get them out | The Go Squad | T5.1510.400 |
-| 100-12.1.29.500.155 | 29:37 |  | Ruth Carter | T5.1510.400 |
-| 100-12.1.29.500.156 | 29:45 |  | Ruth Carter | T5.1510.400 |
-| 100-12.1.29.500.157 | 29:47 |  | Ruth Carter | T5.1510.400 |
-| 100-12.1.29.500.158 | 29:79 |  | Firas Bacchus | T5.1510.410 |
-| 100-12.1.29.500.159 | 29:81 | "I'm not losing you again!" | Firas Bacchus | T5.1510.410 |
-| 100-12.1.29.500.160 | 29:83 |  | Firas Bacchus | T5.1510.410 |
-| 100-12.1.29.500.161 | 29:95 |  | Firas Bacchus | T5.1510.410 |
-| 100-12.1.29.500.162 | 29:99 | "We do this together." | Firas Bacchus | T5.1510.410 |
-| 100-12.1.29.500.163 | 29:103 |  | Firas Bacchus | T5.1510.410 |
-| 100-12.1.29.500.164 | 29:119 | a door where he lives and she doesn't | Firas Bacchus | T5.1510.420 |
-| 100-12.1.29.500.165 | 29:125 | recognition both ways | Bellatrix | T5.1510.420 |
-| 100-12.1.29.500.166 | 29:145 |  | Ruth Carter | T5.1510.430 |
-| 100-12.1.29.500.167 | 29:147 | hauling | The Go Squad | T5.1510.430 |
-| 100-12.1.29.500.168 | 29:149 | came without being asked | The Go Squad | T5.1510.430 |
-| 100-12.1.29.500.169 | 29:161 |  | Firas Bacchus | T5.1510.430 |
-| 100-12.1.29.500.170 | 29:163 | "I knew you were in there somewhere." | Firas Bacchus | T5.1510.430 |
-| 100-12.1.29.500.171 | 29:165 |  | Firas Bacchus | T5.1510.430 |
-| 100-12.1.29.500.172 | 29:171 | keeps his eyes on her | Firas Bacchus | T5.1510.430 |
-| 100-12.1.29.500.173 | 29:175 |  | Firas Bacchus | T5.1510.430 |
-| 100-12.1.29.500.174 | 29:187 | never let go | Ruth Carter, The Go Squad | T5.1510.440 |
-| 100-12.1.29.500.175 | 29:189 | lets them hold on | The Go Squad | T5.1510.440 |
-| 100-12.1.29.500.176 | 29:193 | "because he decided she would be" | Firas Bacchus | T5.1510.440 |
-| 100-12.1.29.500.177 | 29:195 |  | Firas Bacchus | T5.1510.440 |
-| 100-12.1.30.500.178 | 30:3 |  | Dr. Ryu Matsuda | T5.1520.020 |
-| 100-12.1.30.500.179 | 30:13 | she drops the Dr. | Dr. Ryu Matsuda | T5.1520.020 |
-| 100-12.1.30.500.180 | 30:17 |  | The Go Squad | T5.1520.020 |
-| 100-12.1.30.500.181 | 30:29 |  | Director Harriet Bourn | T5.1520.030 |
-| 100-12.1.30.500.182 | 30:53 |  | The Go Squad | T5.1520.030 |
-| 100-12.1.30.500.183 | 30:61 | heads Bourn off | The Go Squad | T5.1520.030 |
-| 100-12.1.30.500.184 | 30:63 | "Next time, they die." | The Go Squad | T5.1520.030 |
-| 100-12.1.30.500.185 | 30:107 | a correct handshake | Director Harriet Bourn | T5.1520.030 |
-| 100-12.1.30.500.186 | 30:165 |  | Tess Whitford | T5.1520.040 |
-| 100-12.1.30.500.187 | 30:191 |  | The Go Squad | T5.1520.050 |
-| 100-12.1.30.500.188 | 30:229 |  | Dr. Ryu Matsuda | T5.1520.040 |
-| 100-12.1.30.500.189 | 30:285 | all talk at once | The Go Squad | T5.1520.050 |
-| 100-12.1.30.500.190 | 30:287 | thanks them | The Go Squad | T5.1520.050 |
-| 100-12.1.30.500.191 | 30:293 | "the only family I have" | The Go Squad, Firas Bacchus | T5.1520.050 |
-| 100-12.1.30.500.192 | 30:307 | "This doesn't work without you, boss" | Ruth Carter | T5.1520.050 |
-| 100-12.1.30.500.193 | 30:315 |  | Victor Hernandez | T5.1520.050 |
-| 100-12.1.30.500.194 | 30:341 |  | Ruth Carter | T5.1520.060 |
-| 100-12.1.30.500.195 | 30:355 | thanks her | Ruth Carter | T5.1520.070 |
-| 100-12.1.30.500.196 | 30:357 | "I got your back." | The Go Squad | T5.1520.070 |
-| 100-12.1.30.500.197 | 30:435 | acknowledged her | Bellatrix | T5.1510.470~1520.080 |
+| 100-12.1.25.500.137 | 25:87 | stops the argument for her sake | Victor Hernandez | T5.1510.300 |
+| 100-12.1.26.500.138 | 26:45 | he said she was dead inside | Firas Bacchus | T5.1510.310 |
+| 100-12.1.26.500.139 | 26:119 |  | Firas Bacchus | T5.1510.340 |
+| 100-12.1.26.500.140 | 26:125 |  | Firas Bacchus | T5.1510.340 |
+| 100-12.1.26.500.141 | 26:127 |  | Firas Bacchus | T5.1510.340 |
+| 100-12.1.26.500.142 | 26:129 |  | Firas Bacchus | T5.1510.340 |
+| 100-12.1.26.500.143 | 26:137 | apologizes | Firas Bacchus | T5.1510.340 |
+| 100-12.1.26.500.144 | 26:141 | not okay | Firas Bacchus | T5.1510.340 |
+| 100-12.1.26.500.145 | 26:165 |  | Firas Bacchus | T5.1510.340 |
+| 100-12.1.26.500.146 | 26:183 | his opinion of her | Firas Bacchus | T5.1510.340 |
+| 100-12.1.26.500.147 | 26:195 |  | The Go Squad | T5.1510.350 |
+| 100-12.1.27.500.148 | 27:55 | saved all of them | The Go Squad | T5.1510.360 |
+| 100-12.1.28.500.149 | 28:9 |  | Ruth Carter | T5.1510.370 |
+| 100-12.1.28.500.150 | 28:71 |  | The Go Squad | T5.1510.370 |
+| 100-12.1.28.500.151 | 28:85 | met underground | Colonel Bentley Mack | T5.1510.380 |
+| 100-12.1.28.500.152 | 28:119 |  | Ruth Carter | T5.1510.380 |
+| 100-12.1.28.500.153 | 28:145 |  | Ruth Carter | T5.1510.390 |
+| 100-12.1.29.500.154 | 29:15 | holds her arm | Ruth Carter | T5.1510.400 |
+| 100-12.1.29.500.155 | 29:35 | get them out | The Go Squad | T5.1510.400 |
+| 100-12.1.29.500.156 | 29:37 |  | Ruth Carter | T5.1510.400 |
+| 100-12.1.29.500.157 | 29:45 |  | Ruth Carter | T5.1510.400 |
+| 100-12.1.29.500.158 | 29:47 |  | Ruth Carter | T5.1510.400 |
+| 100-12.1.29.500.159 | 29:79 |  | Firas Bacchus | T5.1510.410 |
+| 100-12.1.29.500.160 | 29:81 | "I'm not losing you again!" | Firas Bacchus | T5.1510.410 |
+| 100-12.1.29.500.161 | 29:83 |  | Firas Bacchus | T5.1510.410 |
+| 100-12.1.29.500.162 | 29:95 |  | Firas Bacchus | T5.1510.410 |
+| 100-12.1.29.500.163 | 29:99 | "We do this together." | Firas Bacchus | T5.1510.410 |
+| 100-12.1.29.500.164 | 29:103 |  | Firas Bacchus | T5.1510.410 |
+| 100-12.1.29.500.165 | 29:119 | a door where he lives and she doesn't | Firas Bacchus | T5.1510.420 |
+| 100-12.1.29.500.166 | 29:125 | recognition both ways | Bellatrix | T5.1510.420 |
+| 100-12.1.29.500.167 | 29:145 |  | Ruth Carter | T5.1510.430 |
+| 100-12.1.29.500.168 | 29:147 | hauling | The Go Squad | T5.1510.430 |
+| 100-12.1.29.500.169 | 29:149 | came without being asked | The Go Squad | T5.1510.430 |
+| 100-12.1.29.500.170 | 29:161 |  | Firas Bacchus | T5.1510.430 |
+| 100-12.1.29.500.171 | 29:163 | "I knew you were in there somewhere." | Firas Bacchus | T5.1510.430 |
+| 100-12.1.29.500.172 | 29:165 |  | Firas Bacchus | T5.1510.430 |
+| 100-12.1.29.500.173 | 29:171 | keeps his eyes on her | Firas Bacchus | T5.1510.430 |
+| 100-12.1.29.500.174 | 29:175 |  | Firas Bacchus | T5.1510.430 |
+| 100-12.1.29.500.175 | 29:187 | never let go | Ruth Carter, The Go Squad | T5.1510.440 |
+| 100-12.1.29.500.176 | 29:189 | lets them hold on | The Go Squad | T5.1510.440 |
+| 100-12.1.29.500.177 | 29:193 | "because he decided she would be" | Firas Bacchus | T5.1510.440 |
+| 100-12.1.29.500.178 | 29:195 |  | Firas Bacchus | T5.1510.440 |
+| 100-12.1.30.500.179 | 30:3 |  | Dr. Ryu Matsuda | T5.1520.020 |
+| 100-12.1.30.500.180 | 30:13 | she drops the Dr. | Dr. Ryu Matsuda | T5.1520.020 |
+| 100-12.1.30.500.181 | 30:17 |  | The Go Squad | T5.1520.020 |
+| 100-12.1.30.500.182 | 30:29 |  | Director Harriet Bourn | T5.1520.030 |
+| 100-12.1.30.500.183 | 30:53 |  | The Go Squad | T5.1520.030 |
+| 100-12.1.30.500.184 | 30:61 | heads Bourn off | The Go Squad | T5.1520.030 |
+| 100-12.1.30.500.185 | 30:63 | "Next time, they die." | The Go Squad | T5.1520.030 |
+| 100-12.1.30.500.186 | 30:107 | a correct handshake | Director Harriet Bourn | T5.1520.030 |
+| 100-12.1.30.500.187 | 30:165 |  | Tess Whitford | T5.1520.040 |
+| 100-12.1.30.500.188 | 30:191 |  | The Go Squad | T5.1520.050 |
+| 100-12.1.30.500.189 | 30:229 |  | Dr. Ryu Matsuda | T5.1520.040 |
+| 100-12.1.30.500.190 | 30:285 | all talk at once; wants to know how she got up there; wants to know if she has eaten; stands up and has nowhere to go with it | The Go Squad, Victor Hernandez, Tess Whitford, Ben Bukowski | T5.1520.050 |
+| 100-12.1.30.500.191 | 30:287 | thanks them | The Go Squad | T5.1520.050 |
+| 100-12.1.30.500.192 | 30:293 | "the only family I have" | The Go Squad, Firas Bacchus | T5.1520.050 |
+| 100-12.1.30.500.193 | 30:307 | "This doesn't work without you, boss" | Ruth Carter | T5.1520.050 |
+| 100-12.1.30.500.194 | 30:315 |  | Victor Hernandez | T5.1520.050 |
+| 100-12.1.30.500.195 | 30:341 |  | Ruth Carter | T5.1520.060 |
+| 100-12.1.30.500.196 | 30:355 | thanks her | Ruth Carter | T5.1520.070 |
+| 100-12.1.30.500.197 | 30:357 | "I got your back." | The Go Squad | T5.1520.070 |
+| 100-12.1.30.500.198 | 30:435 | acknowledged her | Bellatrix | T5.1510.470~1520.080 |
 
 ## 600 Acts
 

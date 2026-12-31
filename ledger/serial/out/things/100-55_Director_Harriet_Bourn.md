@@ -10,7 +10,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 210 Looks | 10 |
 | 240 Mind | 7 |
 | 400 Speaks | 163 |
-| 500 Relationship | 9 |
+| 500 Relationship | 14 |
 | 600 Acts | 127 |
 | 610 Used | 9 |
 | 620 Knows | 21 |
@@ -271,13 +271,18 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|---|
 | 100-55.1.13.500.001 | 13:239 | credits her | Ahdia Bacchus | T5.1140.030 |
 | 100-55.1.14a.500.002 | 14a:15 |  | Ahdia Bacchus | T5.1140.030 |
-| 100-55.1.14b.500.003 | 14b:205 |  | Ahdia Bacchus | T5.1140.040 |
-| 100-55.1.15.500.004 | 15:27 |  | Ahdia Bacchus | T5.1140.040 |
-| 100-55.1.15.500.005 | 15:49 |  | Ahdia Bacchus | T5.1140.050 |
-| 100-55.1.15.500.006 | 15:57 |  | Dr. Ryu Matsuda | T5.1140.050 |
-| 100-55.1.19.500.007 | 19:185 | calls her brilliant | Ruth Carter | T5.1500.090 |
-| 100-55.1.30.500.008 | 30:29 |  | Ahdia Bacchus | T5.1520.030 |
-| 100-55.1.30.500.009 | 30:107 | a correct handshake | Ahdia Bacchus | T5.1520.030 |
+| 100-55.1.14b.500.003 | 14b:111 | had eyes on all three ambush sites | The Go Squad | T5.1140.040 |
+| 100-55.1.14b.500.004 | 14b:205 |  | Ahdia Bacchus | T5.1140.040 |
+| 100-55.1.14b.500.005 | 14b:211 | tracks him; "Kain is still out there."; wants him watched, says he is hunting the team | Harding Kain, Chief John Whitford | T5.1140.040 |
+| 100-55.1.14b.500.006 | 14b:219 | wants eyes on him; wants eyes on him | Harding Kain, Chief John Whitford | T5.1140.040 |
+| 100-55.1.14b.500.007 | 14b:223 | wants him kept from more artifacts; wants him stopped from weaponizing the police | Harding Kain, Chief John Whitford | T5.1140.040 |
+| 100-55.1.15.500.008 | 15:27 |  | Ahdia Bacchus | T5.1140.040 |
+| 100-55.1.15.500.009 | 15:49 |  | Ahdia Bacchus | T5.1140.050 |
+| 100-55.1.15.500.010 | 15:57 |  | Dr. Ryu Matsuda | T5.1140.050 |
+| 100-55.1.19.500.011 | 19:185 | calls her brilliant | Ruth Carter | T5.1500.090 |
+| 100-55.1.30.500.012 | 30:29 |  | Ahdia Bacchus | T5.1520.030 |
+| 100-55.1.30.500.013 | 30:107 | a correct handshake | Ahdia Bacchus | T5.1520.030 |
+| 100-55.1.30.500.014 | 30:235 | her second issue | Harding Kain | T5.1520.040 |
 
 ## 600 Acts
 

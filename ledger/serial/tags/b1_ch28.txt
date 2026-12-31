@@ -33,22 +33,22 @@ say 163 -
 35 squad act an untagged shout
 37 squad act an untagged shout
 39 kain act grabs at Leah; leah,derby use derby instinct; leah act changes direction
-41 victor,rebar use bounces; victor body shock in his shoulders; kain,kainsize able
+41 victor,rebar use bounces; victor body shock in his shoulders; kain,kainsize able; victor,kain bond swings the rebar at him
 43 victor feel desperate
 45 victor feel grief
 47 victor act
-49 kain act backhands Victor; victor body thrown thirty feet into the pharmacy; pharmacy use
+49 kain act backhands Victor; victor body thrown thirty feet into the pharmacy; pharmacy use; kain,victor bond swats him aside without looking down
 51 squad act an untagged cry
 53 leah,victor bond runs to him; leah act
 55 ruth act
 57 leah act rolls under the hand; leah body lands on her shoulder; victor body breathing; leah,victor bond
 59 victor body okay, barely
 61 victor act
-63 ben act tackles them all clear; kain act misses
+63 ben act tackles them all clear; kain act misses; ben,victor bond tackles him clear; ben,leah bond tackles her clear
 65 kain act
 67 kain fact his voice hums the glass; pharmacy use
 69 kain act gloats; fragments4 use
-71 ahdia,squad bond; ben,leah feel stricken; victor body down; ben act; mainstreet use
+71 ahdia,squad bond; ben,leah feel stricken; victor body down; ben act; mainstreet use; ben,victor bond head down over him
 73 ahdia act reaches again
 75 ahdia,timepower limit a flicker, nothing slows; seed use; ruth act runs; ahdia feel helpless; clock when an hour ago
 79 missile use hits Kain's chest; kain body struck

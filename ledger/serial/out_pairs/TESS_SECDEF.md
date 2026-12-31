@@ -1,0 +1,13 @@
+# Tess Whitford and The Secretary of Defense
+
+On record between the two themselves: 0 from Book 1's pages, 1 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 0 in Book 1, 2 in Book 2's first draft. Old files: 0.
+
+## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
+
+- B-0161: At the ball she uncovers the secretary's deal with her father. Joe: "She uncovers the secdef and her father are in cahoots during the policeman's ball"
+
+## Scenes they are both in, Book 2 first draft
+
+- T5.2080.040 Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony (Book 2, M15:5-5.01)
+- T5.2080.050 Tess listens at the window and does not understand what she hears (Book 2, M15:5.02-6)
+

@@ -70,7 +70,7 @@ say 117 leah
 139 leah feel bait
 141 tess,leah bond
 143 leah feel unamused
-147 ben,tactics able; clement fact wealthy French donor; leah,clement act cover; kainpac use donation; firas act paid from his sister's estate; ahdiadead use; clock when that morning
+147 ben,tactics able; clement fact wealthy French donor; leah,clement act cover; kainpac use donation; firas act paid from his sister's estate; ahdiadead use; clock when that morning; ben,victor bond going in together as catering staff
 149 firas act guesses the basement; mvault use
 151 tess act asks what if he isn't
 153 firas act fall back on the intel; drives use
@@ -115,22 +115,22 @@ say 117 leah
 233 kain feel cold
 235 jericho know the Heart is still unstable; heart fact temporal stability fluctuating
 237 kain act
-239 jericho body knocked out; ben act takes him down; tess feel relieved; clock when nine seconds
+239 jericho body knocked out; ben act takes him down; tess feel relieved; clock when nine seconds; ben,jericho bond knocks him out
 241 kain act shows the case; plinth use
 243 heart look red, gold, red, slower than a heartbeat; leah act draws him on; plinth use
 245 heart fact worshipped by the Amazigh, but technology; kain,powerover theme; kain,rings use; jericho fact learning to copy it
 247 tess know he wants to be the supplier; clock when eleven minutes
 249 leah act strikes
 251 kain feel surprised
-253 leah,fighting able pins him; leah,nokill theme breaks nothing; kain body wrist behind his shoulder blade; clutchcam use
+253 leah,fighting able pins him; leah,nokill theme breaks nothing; kain body wrist behind his shoulder blade; clutchcam use; leah,kain bond holds him down and breaks nothing
 255 ben,drives,jerichofiles use; workstation use; ben act; jericho_rescue use; aprons use
 257 victor feel senses the Heart; heart use
-259 ben act warns him off
+259 ben act warns him off; ben,victor bond "Don't touch it,"
 261 kain act demands who
-263 victor,zipties use; kain body bound; victor act
+263 victor,zipties use; kain body bound; victor act; victor,kain bond "Concerned citizens,"; victor,jericho bond taking him along
 265 kain act threatens
 267 leah know what he is; triomf fact Kain is its executive; leah,impunity theme
-269 victor act
+269 victor act; victor,kain bond pulls the last tie tight
 271 ben know; whitford,impunity theme; jerichofiles use; drives use
 273 mansionguards act mobilize; housecams use twelve cameras; statue use; tess know
 275 victor act

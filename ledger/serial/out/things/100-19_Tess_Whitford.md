@@ -16,7 +16,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 320 Parkour move | 16 |
 | 330 Hand-to-hand move | 12 |
 | 400 Speaks | 93 |
-| 500 Relationship | 43 |
+| 500 Relationship | 44 |
 | 600 Acts | 55 |
 | 610 Used | 29 |
 | 620 Knows | 14 |
@@ -455,6 +455,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-19.1.25.500.041 | 25:47 | "You've been lying." | Ruth Carter | T5.1510.300 |
 | 100-19.1.29.500.042 | 29:145 |  | Ben Bukowski | T5.1510.430 |
 | 100-19.1.30.500.043 | 30:165 |  | Ahdia Bacchus | T5.1520.040 |
+| 100-19.1.30.500.044 | 30:285 | wants to know if she has eaten | Ahdia Bacchus | T5.1520.050 |
 
 ## 600 Acts
 

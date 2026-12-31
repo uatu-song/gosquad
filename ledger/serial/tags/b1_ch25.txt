@@ -48,7 +48,7 @@ say 93 -
 81 ruth feel the floor tilt; ruth,squad bond; clock when four years
 83 leah,ruth bond doubts her; leah body holding her ribs
 85 ruth feel loses her voice with them; ruth,squad bond; ruth,secrets theme
-87 victor act points at Ahdia; ahdia body knees going, red teeth, light skips; ahdia feel smiles
+87 victor act points at Ahdia; ahdia body knees going, red teeth, light skips; ahdia feel smiles; victor,ahdia bond stops the argument for her sake
 89 ahdia,pushpower limit can't hold forever; ahdia body; ahdia act asks for a plan
 91 squad,ruth bond turn to her anyway; ruth,tactics able; ruth,bothand theme "a liar with a plan beat four honest people without one"
 93 pushpower fact they move while the rest stands in normal time; squad know works it out, untagged speaker; kain look fist up, like a photograph

@@ -1,0 +1,83 @@
+# Tess Whitford and Chief John Whitford
+
+On record between the two themselves: 7 from Book 1's pages, 9 from Joe's rulings, 11 from Book 2's first draft. Scenes together: 0 in Book 1, 6 in Book 2's first draft. Old files: 24.
+
+## Between them on Book 1's pages
+
+- Book 1, 12:69: together there; no words coded
+- Book 1, 12:75: doesn't speak to her father
+- Book 1, 21:17: "tell my dad I tried"
+- Book 1, 21:19: never says his name
+- Book 1, 22:35: compares him to her father
+- Book 1, 12:75: RL-1515, Tess Whitford's side: Estranged from her father, the police chief. "“I don’t even talk to my dad anymore."
+- Book 1, 21:17: RL-1516, Tess Whitford's side: Her message for him if she does not come back. "tell my dad I tried"
+
+## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
+
+- B-0203: He misses his daughter; she wants nothing to do with him. Joe: "chief whitford misses his daughter and she wants nothing to do with him--he calls her or visits her or something inviting her to the policeman's ball and she dismisses him, ignores him, thinking that is somehow affecting..."
+- B-0452: Her father is someone she is ashamed of; that is the pressure point. Joe: "Her arc has the thematic arc of her father being someone she's ashamed of. I think that's the pressure point we need to squeeze somehow"
+- B-0383 (changed in part by B-0384, holding idea): He reached out to her and she hides it. Joe: "Honestly, maybe we can use this even more. Tess is hiding something, growing suspicions. Ruth confronts her eventually. Tess confesses, her father reached out to her. "What did he want?" And then an embarrassing reveal."
+- B-0161: At the ball she uncovers that he and the Secretary of Defense are in it together. Joe: "She uncovers the secdef and her father are in cahoots during the policeman's ball"
+- B-0460: She learns he is a goon, not a boss. Joe: "Tess might get something Kain says that's out of context for her, but we can operate under the knowledge that Kain is furious about having one of his clones kidnapped. Tess learns about the Kain clones, that's pretty val..."
+- B-0121: Her Book 2 story fleshes him out. Joe: "Tess's storyline takes us to the setup of the emotional loss for when Lita is murdered. So our story arc and Lita's are tied, and it's about also fleshing out the police chief Whitford stuff."
+- B-0204 (changed in part by B-0382): She scrambles to accept his invitation without looking suspicious. Joe: "for move 20, after she, Leta, Korede discuss it, they view it as a chance to do some reconnaissance so she scrambles to accept the invite without seeming suspicious."
+- B-0457 (part of it a maybe): She spies on his meeting with Kain through her drone. Joe: "I think what needs to happen is something involving her FAERIS drone. That's actually relationship, not just a tool she has constantly trailing her. This is to set up and hint at the AI sentience plotline in later books...."
+- B-0672: He passes through the crowd looking for the squad; his daughter blends in. Joe: "2. They're not standing around, it's a hustle and bustle, mass of people, Go squad just blends in, they don't stand apart from the crowd when the cops arrive."
+
+## Said of the whole squad, so true of these two only as part of it
+
+- B-0666 (changed in part by B-0672): He walks into the march looking for them and can't find them. Joe: "Why is it even a thing? I thought it happened after leta stops the crowd of racists among them. The police arrive? Whitford among them, looking for Go Squad but can't find them because the team stripped off their gear."
+
+## Book 2, first draft shots
+
+- Book 2, first draft, PROVISIONAL move 10 5: father and daughter
+- Book 2, first draft, move 13 5: it is her father they are happy about
+- Book 2, first draft, move 14 6: her father pulled the police off
+- Book 2, first draft, Ruth and Tess confrontation 3: he reached out
+- Book 2, first draft, Ruth and Tess confrontation 5: he would love a dance
+- Book 2, first draft, dinner at Tess's 5: hidden from him
+- Book 2, first draft, dinner at Tess's 8: ignored for days, now a yes
+- Book 2, first draft, move 15 1: delighted to see her
+- Book 2, first draft, move 15 2: father and daughter
+- Book 2, first draft, move 15 6: she sees it
+- Book 2, first draft, move 15 7: a kiss on the forehead
+
+## Scenes they are both in, Book 2 first draft
+
+- T5.2030.020 The chief takes the hall; Ruth sees it on the screens, Tess through a window (Book 2, M10:4-5)
+- T5.2080.030 The policeman's ball: the dance, Korede among the cops, Kain takes the empty chair (Book 2, M15:1-4)
+- T5.2080.040 Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony (Book 2, M15:5-5.01)
+- T5.2080.050 Tess listens at the window and does not understand what she hears (Book 2, M15:5.02-6)
+- T5.2080.060 Tess is back before the song ends; she and Korede ride the bus home (Book 2, M15:6.01-7)
+- T5.2100.160 Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones (Book 2, M19:5)
+
+## The old 19-chapter Book 2 draft, since set aside
+
+- 05:403: RL-0181, Tess Whitford's side: Her father protected Webb.
+
+## Old planning files. Many are out of date; no ruling of Joe's stands behind them
+
+- canon/characters/John_Whitford.md:32: RL-0091, Chief John Whitford's side: wants him told "I tried";
+- canon/characters/John_Whitford.md:32: RL-0092, Chief John Whitford's side: the folded photo.
+- canon/characters/John_Whitford.md:32: RL-0093, Chief John Whitford's side: He never mentions her;
+- canon/characters/John_Whitford.md:32: RL-0094, Chief John Whitford's side: does not know she is Gloom Girl.
+- canon/characters/Tess_Whitford.md:50: RL-0143, Tess Whitford's side: never on the page together;
+- canon/characters/Tess_Whitford.md:50: RL-0144, Tess Whitford's side: nobody on Kain's side has "priced" her (log 2026-08-30).
+- canon/characters/Tess_Whitford.md:50: RL-0145, Tess Whitford's side: Book 2's business.
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:199: RL-0732, Chief John Whitford's side: Raised her alone after divorce
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:200: RL-0733, Chief John Whitford's side: Was good father in early years
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:201: RL-0734, Chief John Whitford's side: Grew distant as job consumed him
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:202: RL-0735, Chief John Whitford's side: If original: Loves her, losing her to ideology
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:203: RL-0736, Chief John Whitford's side: If clone: Simulates love, sees her as mission parameter
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:261: RL-0772, Chief John Whitford's side: Daughter turned traitor
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:262: RL-0773, Chief John Whitford's side: Using his own credentials against him
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:263: RL-0774, Chief John Whitford's side: Personal and professional betrayal
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:264: RL-0775, Chief John Whitford's side: Wants to save her (bring her back)
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:265: RL-0776, Chief John Whitford's side: Or: Wants to eliminate threat (if clone)
+- 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:266: RL-0777, Chief John Whitford's side: Conflict tears him apart (if original/glitching)
+- 7_characters/profiles/Tess_Whitford_EXTENDED.md:271: RL-1253, Tess Whitford's side: Was her hero growing up
+- 7_characters/profiles/Tess_Whitford_EXTENDED.md:272: RL-1254, Tess Whitford's side: Watched him become corrupted (or reveal true self)
+- 7_characters/profiles/Tess_Whitford_EXTENDED.md:273: RL-1255, Tess Whitford's side: Still loves him despite everything
+- 7_characters/profiles/Tess_Whitford_EXTENDED.md:274: RL-1256, Tess Whitford's side: Uses his credentials to undermine him
+- 7_characters/profiles/Tess_Whitford_EXTENDED.md:275: RL-1257, Tess Whitford's side: Every betrayal hurts her
+

@@ -1,0 +1,11 @@
+# Director Harriet Bourn and The Secretary of Defense
+
+On record between the two themselves: 0 from Book 1's pages, 4 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 0 in Book 1, 0 in Book 2's first draft. Old files: 0.
+
+## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
+
+- B-0157: The secretary's scene with Bourn shows the threat that the agency gets shut down. Joe: "There’s a Secretary of Defense character, also present in book 1 that needs to have an interaction with Bourn to make the threat of the agency being shut down known."
+- B-0323: The secretary could call her out for what Ahdia's injections cost. Joe: "Okay, so Ryu smuggling meds out is maybe overdoing it. Overseer would want Ahdia taken care of, because she tried recruiting her and is trying to attract her with honey. It's like a badly kept secret and it could be some..."
+- B-0591 (changed in part by B-0592): The secretary wants to get rid of CADENS, her agency. Joe: "SecDef wants to get rid of CADENS because..."
+- B-0540 (about the first draft, no longer standing): First draft: the secretary suspends her agency. Joe answered "ratify" to wording put to him.
+

@@ -1,0 +1,371 @@
+# What Joe's rulings put between two people. One line a fact: ID NAME NAME [>N] | what, in plain words. Read by pair.py.
+# >N = it happens in Book N, so it is kept apart from "as of the end of Book 2". SQUAD = said of the whole squad, shown apart.
+# The strength (holding, open, maybe, changed later) is not written here: it comes from the ruling itself. A line on a replaced ruling stops the build.
+# Reader's summaries. The ruling's own words are in the ledger; pair.py prints Joe's quote beside each.
+B-0169 LEAH VICTOR | They became a couple between Books 1 and 2; Book 1 only shows flirting.
+B-0123 LEAH VICTOR | An established romance is their line in Book 2.
+B-0153 LEAH VICTOR | The romance is not tacked on; aim for crowd-pleasing.
+B-0170 LEAH VICTOR | Fear of losing each other in an instant. Leah wants it but is too practical to commit; Victor pushes for more, caring and vulnerable.
+B-0170 LEAH VICTOR >3 | Her being put out of action later proves her right and devastates Victor.
+B-0173 LEAH VICTOR | Leah treats it as casual sex; Victor wants more.
+B-0189 LEAH VICTOR | Victor saves Leah by going through citizens, to prove to her they won't lose each other. It eats him up and can follow him into Book 3.
+B-0314 LEAH VICTOR | Leah bails Victor out of holding; first time their romance is in the open.
+B-0428 LEAH VICTOR | Why she calls Ahdia and not Victor: Ahdia's name starts with A and her hands are tied. Not a choice against him.
+B-0422 LEAH VICTOR | In the rescue he says "Sable. Crimson Sable." and kisses her long and deep.
+B-0427 LEAH VICTOR | Her answer: "That codename sucks." She says the opposite of what she feels.
+B-0424 LEAH VICTOR | Her line about the codename is a joke that covers her feelings.
+B-0425 LEAH VICTOR | He slides her visor onto her head; she sees his smile only after.
+B-0426 LEAH VICTOR | He grins: "Oh, okay Battle-Leah. Maybe I should change it to Victory Man or something."
+B-0441 LEAH VICTOR | He singles out the cop who punched Leah, threatens him and knocks him out.
+B-0444 LEAH VICTOR | Before knocking that cop out: "And they say chivalry was dead."
+B-0413 LEAH VICTOR | Victor goes in to get Leah out of detention.
+B-0675 LEAH VICTOR | Leah is there, with Ruth, when Ruth treats Victor in the street.
+B-0682 LEAH VICTOR | Their romance outcomes are to be weighted much higher than with any other combination (Book 3 dice).
+B-0126 LEAH VICTOR | Idea: these two are the ones who find out what is making people fear-driven.
+B-0172 AHDIA LEAH | Leah squats in Ahdia's penthouse at Ahdia's invitation, which feeds Leah's low self-esteem.
+B-0174 AHDIA LEAH | Basically roommates; a late-night slice-of-life scene between them.
+B-0176 AHDIA LEAH | Both love their teammates and won't let love come back to them; each mirrors the other's defense.
+B-0193 AHDIA LEAH | One of Ahdia's two one-on-one relationships in Book 2; the talk can show Ahdia keeping the squad at arm's length.
+B-0401 AHDIA LEAH | Ahdia promises to be there for everyone, Leah included. Leah then calls her from detention and gets no answer.
+B-0409 AHDIA LEAH | The arrest earns its place by showing Ahdia failing her: the promise, then the call that rings out.
+B-0447 AHDIA LEAH | Ahdia's phone rings more than once before the cops take Leah's phone.
+B-0436 AHDIA LEAH | When Leah is brought home, Ahdia can come out of her room looking exhausted.
+B-0175 AHDIA RUTH | Ahdia is clearly tied to Ruth; her ties to the others are sparse.
+B-0193 AHDIA RUTH | One of Ahdia's two one-on-one relationships in Book 2.
+B-0318 AHDIA RUTH | Ruth checks on Ahdia because she cares. Ahdia puts on a brave face, says she's fine, and lies to her.
+B-0417 AHDIA RUTH | Ruth is told Ahdia is asleep and has no choice but to believe it.
+B-0403 AHDIA RUTH | Ruth asks Ryu how their favorite patient is doing; Ruth led the CR-7 research in Book 1.
+B-0502 AHDIA RUTH | Ruth giving Leah the injection meant for herself rhymes with Firas injecting Ahdia instead of himself.
+B-0533 AHDIA SQUAD | The squad credit the unseen help at the climax to Ahdia. It is Prime's.
+B-0660 AHDIA SQUAD | At the truck their powers come back: "Ahdia, it's her, she's back!" They are joyful. Our Ahdia never got up.
+B-0659 AHDIA RUTH | Ruth goes to Ahdia's room that night to thank her, and finds her out cold in front of the island show.
+B-0013 AHDIA RUTH | Ruth is the one who finds her asleep with the Exile Island show on; that ends the secret.
+B-0069 AHDIA RUTH | Ruth is exhausted when she visits Ahdia at the end; the reason is open.
+B-0119 AHDIA RUTH | Ruth enters Ahdia's room credited by everyone and doubting herself.
+AR-0803 AHDIA RUTH | Book 2 ends with Ruth having found her and Ahdia still asleep.
+OG-0019 AHDIA RUTH >3 | Ruth tells the team Ahdia's secret.
+T-0630 AHDIA RUTH >3 | Ruth tells the team.
+AR-0815 AHDIA RUTH >3 | Telling the team is how Ruth redeems her Book 1 secrecy.
+B-0130 AHDIA SQUAD | With Ahdia out of commission the squad goes back to basics.
+B-0226 AHDIA SQUAD | Pressing a palm button signals Ahdia, who comes by drone to that person and leaves.
+OG-0018 AHDIA SQUAD | She supports the team by teleport from the MCC; the team is fully aware.
+K-0490 AHDIA SQUAD | The team think she is down and out. They are wrong.
+HL-0007 AHDIA SQUAD | The team read her withdrawal as grief for Firas.
+B-0349 AHDIA SQUAD >3 | Ahdia has explaining to do about the island and her secret campaign.
+B-0155 AHDIA RYU | Ryu is her support, for the treatments and intel on dictators.
+RL-0198 AHDIA RYU | She extorts him for treatments and intel.
+B-0239 AHDIA RYU | He has a crush on her. She ignores that she is interested too, out of anxiety about her new life.
+B-0241 AHDIA RYU | Her life is what she risks, and only Ryu takes care of it, in secret.
+B-0339 AHDIA RYU | Will they, won't they, to be fostered through to the loss of Ahdia in Book 4.
+B-0180 AHDIA RYU | Her life-force drain is a paradox that fascinates him.
+B-0181 AHDIA RYU | He diagnoses her and explains why she can't use her powers for now.
+B-0324 AHDIA RYU | She texts someone "u up?" and Ryu shows up with the CR-7.
+B-0321 AHDIA RYU | The ride talk after the treatment is the two of them flirting.
+B-0316 AHDIA RYU | He asks for a lift; she says no to HQ and takes him to the convention, then stays.
+B-0403 AHDIA RYU | He covers for her at her door: "She's... she's real sleepy."
+B-0416 AHDIA RYU | He avoids Ahdia's ringing phone instead of answering it.
+B-0415 AHDIA RYU | He covers for her by tipping the squad off about Leah anonymously.
+B-0566 AHDIA RYU | The squad joke about him as Ahdia's love interest.
+B-0642 AHDIA RYU | He knows she is not in her bed.
+B-0031 AHDIA RYU >6 | Her love story is with AR-Ryu, whose battery dies before she is back in range of Ryu.
+AR-0811 AHDIA RYU >6 | Her feelings turn out not to be for the real Ryu.
+B-0319 AHDIA BOURN | Ahdia stole CADENS gear at the end of Book 1 and thinks they'll nab her at HQ; Bourn knows and let it happen.
+B-0323 AHDIA BOURN | Bourn wants Ahdia taken care of. She tried to recruit her and is trying to attract her with honey.
+B-0294 AHDIA TESS | The two of them teleport everyone to the MCC together.
+B-0333 AHDIA TESS | Each has her own FAERIS; part of the squad arrives with Tess, the rest with Ahdia.
+B-0307 AHDIA TESS | Tess calls out Ahdia's recap: "Who are you explaining this to? We were all there."
+B-0227 AHDIA KOREDE | He does not see her during the squad's fight.
+RL-0199 AHDIA KOREDE >7 | Training partners, peers.
+B-0147 AHDIA KAIN >3 | Book 3 reveals she tried to take him and got a decoy that melted.
+B-0217 AHDIA KAIN | Her attempt to kidnap him happens at move 12, withheld until Book 3. On the page he is just suddenly escalating.
+B-0561 AHDIA KAIN | He wants her because Bellatrix wants her.
+B-0605 AHDIA KAIN | She has taken him down in Book 1 and again in Book 2 (the clone). She made herself his enemy; Bellatrix is the main reason he is after her.
+B-0561 AHDIA EIDOLON | He wants her because Bellatrix wants her.
+B-0604 AHDIA EIDOLON | He is the hook: he gets inside her and her fear makes her burn everything she has.
+B-0641 AHDIA EIDOLON | He reaches for her in her bed and she is not there.
+B-0168 AHDIA EIDOLON >3 | He is neutralized by her dictator show airing on every screen.
+B-0349 AHDIA EIDOLON >3 | Her explanation undercuts him in a climactic scene.
+B-0561 AHDIA BELLATRIX | Ahdia is the big prize for Bellatrix.
+B-0606 AHDIA BELLATRIX | In Book 1 Bellatrix nearly got Ahdia to burn her life force; in Book 2 she tries again by other means.
+B-0267 AHDIA BELLATRIX | Theory: Bellatrix reaches for Ahdia because Ahdia is the child who is like her.
+CF-0757 AHDIA BELLATRIX | Naima, Ahdia and Firas's mother, was Bellatrix's first human avatar.
+B-0028 AHDIA BELLATRIX >4 | Ahdia is stranded in The Between as Bellatrix comes through a rift.
+CF-0763 AHDIA DIANA | Diana is the first Ahdia, the one nobody stopped.
+K-0509 AHDIA DIANA | Prime acts on Ahdia's timeline and Ahdia does not know.
+PW-0004 AHDIA DIANA | Same powers, far better control.
+TM-0009 AHDIA DIANA | Diana lets Geneva die and stops our Ahdia from going back.
+B-0532 AHDIA DIANA | Everyone takes Prime's help at the climax for Ahdia's.
+B-0021 AHDIA DIANA >3 | Book 3 ends with Ahdia Prime revealed to her.
+B-0022 AHDIA DIANA >3 | Ahdia tries to time travel and Prime knocks her down.
+AR-0809 AHDIA DIANA >4 | Opens with Prime standing over her.
+AR-0814 DIANA SQUAD >4 | While Ahdia is lost, Diana is the team's Ahdia.
+CF-0764 DIANA SQUAD | She helps the Go Squad.
+B-0533 DIANA SQUAD | The squad never see her, only her work, and take it for Ahdia's.
+B-0660 DIANA SQUAD | At the truck she gives them their powers back unseen; they use them together to stop it.
+B-0660 DIANA LEAH | Leah is the only one watching through a drone, and she is blind by then, so she does not see her.
+B-0659 DIANA RUTH | Prime's unseen help is what sends Ruth to thank Ahdia.
+CF-0758 BELLATRIX DIANA | Bellatrix was Naima, her mother. Diana does not know.
+TM-0008 BELLATRIX DIANA | In the last utopia, before Diana jumps, Bellatrix shows her she was Geneva.
+K-0511 BELLATRIX DIANA | She holds back that she was also Naima.
+B-0113 BOURN RUTH | Bourn comes to Ruth through back channels for the squad's help; she can't trust anyone inside CADENS.
+B-0196 BOURN RUTH | Bourn's hope lies on Ruth, as liaison and secret investigator.
+B-0365 BOURN RUTH | Bourn asks her in person, at the Academy after training.
+B-0366 BOURN RUTH | Bourn hides from the rest of the squad and waits for Ruth alone in Firas's office.
+B-0370 BOURN RUTH | She draws Ruth in with a news broadcast about Windrow's death.
+B-0368 BOURN RUTH | Bourn asks for help and has to make her case; Ruth wonders why she should.
+B-0372 BOURN RUTH | Ruth is in the building on Bourn's word; no cover is given to staff.
+B-0377 BOURN RUTH | Bourn lets Ruth know she isn't fooled: "And tell Ms. Whitford I say hello."
+B-0477 BOURN RUTH | Bourn is off-site when Ruth is infected.
+B-0377 BOURN TESS | Bourn knows Tess is listening in on Ruth: "tell Ms. Whitford I say hello."
+B-0380 BOURN TESS | Bourn suspects Tess is the shooter; the team never does.
+B-0315 BEN BOURN | Bourn got Ben the bodyguard job at the convention.
+B-0200 BOURN JERICHO | Bourn hired him after Book 1 as an expert on cataclysms.
+B-0157 BOURN SECDEF | The secretary's scene with Bourn shows the threat that the agency gets shut down.
+B-0323 BOURN SECDEF | The secretary could call her out for what Ahdia's injections cost.
+B-0591 BOURN SECDEF | The secretary wants to get rid of CADENS, her agency.
+B-0540 BOURN SECDEF | First draft: the secretary suspends her agency.
+B-0321 BOURN RYU | She is his ride home from the convention.
+B-0323 BOURN RYU | His treating Ahdia is a badly kept secret from Bourn, who wants it to go on.
+B-0118 RUTH SQUAD | The team credits Ruth for their success; she doubts her leadership.
+B-0205 RUTH SQUAD | Ruth is forced to try to disband them for their safety.
+B-0556 RUTH SQUAD | Disbanding them is the very last thing she says before they go out to face danger.
+B-0487 RUTH SQUAD | Her realization: together they are unbeatable.
+B-0491 RUTH SQUAD | She tells them to unmask. They trust her.
+B-0362 RUTH SQUAD | She leads them to the shuttered Academy to get back to their roots.
+B-0292 RUTH TESS | In the debate Tess and Ruth side together against Ben.
+B-0301 RUTH TESS | Ruth's line about the engineer comes after Tess's zingers.
+B-0384 RUTH TESS | Ruth catches Tess hiding a phone call.
+B-0383 RUTH TESS | Ruth confronts her and Tess confesses her father reached out.
+B-0386 RUTH TESS | At the end of it Ruth works hard at her face. Tess: "Don't."
+B-0462 RUTH TESS | Tess's drone is the only way the two can talk while Ruth is inside CADENS.
+B-0512 RUTH TESS | Tess takes her drone off Ruth: "She'll be fine, we'll be right back".
+B-0478 RUTH TESS | The drone was what kept Eidolon off Ruth; without it she is exposed.
+B-0511 RUTH TESS | Tess realizes how she failed Ruth.
+B-0543 RUTH TESS | Tess realizes she is responsible for Ruth's state of mind, when the recording plays.
+B-0542 RUTH TESS | Tess says she tried to get Ruth at CADENS; the recording confirms what Ruth learned.
+B-0647 RUTH TESS | Tess owns it in front of everyone and puts her own drone over Ruth.
+B-0656 RUTH TESS | Both in the lab: Ruth has her moment with Eidolon, then Tess finds the burn sequence.
+B-0215 RUTH TESS | Some of the impulsive, costly moves in Book 2 are Ruth's, not Tess's.
+B-0403 RUTH RYU | She catches him leaving, asks after Ahdia, and notices he is cagey.
+B-0405 RUTH RYU | She tries to talk to him about his crush on Ahdia and he squirms.
+B-0479 RUTH RYU | He teleports her home from CADENS with his own drone.
+B-0472 RUTH RYU | He finds her after she is left behind at CADENS, brings her home and can't stay.
+B-0501 RUTH RYU | She may have taken CR-7 from CADENS before he took care of her.
+B-0648 RUTH RYU | His interface is what lets her get through to Eidolon.
+B-0674 RUTH RYU | The interface runs between his drone in his lab and the one with her.
+B-0501 LEAH RUTH | Ruth injects Leah instead of herself.
+B-0502 LEAH RUTH | That choice rhymes with Firas injecting Ahdia.
+B-0459 LEAH RUTH | Mending Leah may be what pushes Ruth to step up her investigation.
+B-0438 LEAH RUTH | Ruth is the medic waiting when Leah is brought out.
+B-0506 LEAH RUTH | They come back together at move 29.
+B-0507 LEAH RUTH | Leah is still limping but works well enough.
+B-0645 LEAH RUTH | Whether Ruth uses the injector is left hanging until Leah is on her feet beside her.
+B-0651 LEAH RUTH | Ruth gives Leah the drone and makes her their eyes from the MCC.
+B-0393 LEAH RUTH | Leah is with Ruth when Tess's secret call comes out.
+B-0205 RUTH VICTOR | After Victor and Leah are attacked Ruth tries to disband the squad for their safety.
+B-0549 RUTH VICTOR | He answers her doom and gloom: "Hey, jefe, we already have one gloom girl, it's the best we got."
+B-0544 RUTH VICTOR | He jokes about the vapor; she says hopelessly that it makes sense.
+B-0675 RUTH VICTOR | She could not treat him at her lowest point. When he goes down in the street she gets on her knees and does.
+B-0292 BEN RUTH | In the debate Ruth is against him.
+B-0547 BEN RUTH | Either of them could know how to deal with a vapor; he offers the soldier's drill.
+B-0546 BEN RUTH | Ruth is the likeliest to know how hazmat handles a vapor, or maybe Ben.
+B-0292 BEN TESS | In the debate Tess sides with Ruth against him.
+B-0199 BEN TESS | The line Tess overhears is what clicks for him.
+B-0166 BEN TESS | She brings back a line that sounds like nonsense; it clicks for Ben or Leah or someone.
+B-0292 BEN LEAH | In the debate she is the resident white moderate voice between the sides.
+B-0413 BEN LEAH | He makes the diversion while she is taken out of detention.
+B-0431 BEN LEAH | Nobody calls Ben about her detention.
+B-0472 BEN VICTOR | On patrol together, attacked by civilians they are trying to help; both almost die.
+B-0495 BEN VICTOR | The two are overwatch for Leta's march.
+B-0353 BEN VICTOR | First draft: Victor frees Ben the morning after the shooting.
+B-0313 BEN VICTOR | Ben does not go to the precinct for him.
+B-0302 BEN SQUAD | Ben has the most conservative views on the team.
+B-0304 BEN SQUAD | He is tired of the squad's days of protest watch.
+B-0378 LEAH TESS | The two make a plan that puts Leah in a coffee shop near the convention center.
+B-0379 LEAH TESS | The plan is shown as montage.
+B-0386 LEAH TESS | Leah gets her "revenge" by dressing Tess for the ball.
+B-0394 LEAH TESS | Leah: I'm picking the dress.
+B-0438 LEAH TESS | Tess and Victor teleport Leah out.
+B-0441 LEAH TESS | Tess and Victor fight the cops holding her.
+B-0441 TESS VICTOR | The two of them take on the cops at the arena.
+B-0464 TESS VICTOR | They teleport into the arena together.
+B-0472 TESS VICTOR | She gets her head right, saves Victor and Ben and brings them back.
+B-0472 BEN TESS | She gets her head right, saves Victor and Ben and brings them back.
+B-0643 BEN VICTOR | They leave for the vigil with Tess after the disbanding.
+B-0114 TESS SQUAD | Suspicion for the shooting is drawn to Tess (red herring); no one on the squad believes it (B-0380).
+B-0488 TESS SQUAD | Her final act is bringing the squad back together.
+B-0390 LETA TESS | A couple. Tess's father doesn't know.
+B-0391 LETA TESS | Leta laughs: "The man has more of a problem with me than his daughter moonlighting as a stripper. Men."
+B-0394 LETA TESS | Leta comes home to her; a touching intimate moment; "I have something to tell you."
+B-0396 LETA TESS | Leta does not know Tess is in the Go Squad.
+B-0449 LETA TESS | Another scene of the two, on a call or at their apartment.
+B-0496 LETA TESS | Leta tells Tess about the march ahead of time.
+B-0520 LETA TESS | Home from CADENS, Tess hears "hey hon, ready to go to the march?"
+B-0495 LETA TESS | Tess is by her side at the march.
+B-0525 LETA TESS | Infected beside Tess, Leta does not attack her; she is petrified.
+B-0121 LETA TESS | Tess's Book 2 story sets up the loss of Leta.
+B-0121 LETA TESS >3 | Leta is murdered.
+B-0382 KOREDE TESS | Korede comes to dinner; the three talk over the ball.
+B-0122 KOREDE TESS | Their storylines are tied by the policeman's ball.
+B-0148 KOREDE TESS | She is the one who pulls him out of the pile.
+B-0390 KOREDE TESS | He blurts "I'll go" and becomes her date.
+B-0395 KOREDE TESS | The squad see them off like a prom couple.
+B-0396 KOREDE TESS | He does not know Tess is in the Go Squad.
+B-0525 KOREDE TESS | Infected beside Tess, he does not attack her; he cries hysterically.
+B-0671 KOREDE TESS | His stream to a million people is why she starts killing cameras.
+B-0495 KOREDE TESS | Both at Leta's side at the march.
+B-0108 KOREDE TESS >3 | He finds out who Tess is when Leta dies.
+B-0089 KOREDE SQUAD | A fan with no idea who they are.
+B-0091 KOREDE SQUAD | They appear when he is alone, attacked and nearly killed.
+B-0107 KOREDE SQUAD >4 | He eventually joins, not in Book 2 and not in the book after it.
+B-0396 LETA SQUAD | She does not know who they are.
+B-0396 KOREDE SQUAD | He does not know who they are.
+B-0099 KOREDE LETA | She waits outside the bathroom: ready to go, little brother.
+B-0092 KOREDE LETA | His sister is organizing the march; that is his motive for going.
+B-0296 KOREDE LETA | He can be showing her the million views.
+B-0218 KOREDE LETA | Brother and sister, Black, of Nigerian descent.
+B-0510 KOREDE LETA | Both infected at the march.
+B-0525 KOREDE LETA | Infected together: she is petrified, he cries hysterically.
+B-0399 KOREDE LETA >3 | Her death completes his radicalization.
+B-0124 KOREDE LEAH >3 | Leah is put out of action saving him.
+B-0152 KOREDE LEAH >3 | Her biggest moment is sacrificing her body to save him.
+B-0124 LEAH LETA >3 | Leah goes down in the riot in which Leta is killed.
+B-0394 KOREDE VICTOR | Victor lends him a tux.
+B-0096 KOREDE VICTOR | They walk the march together; he talks about the Go Squad and Victor plays dumb.
+B-0098 KOREDE VICTOR | He talks one way on camera and another way to Victor.
+B-0495 LETA VICTOR | He is overwatch for the march she organizes.
+B-0495 BEN LETA | He is overwatch for the march she organizes.
+B-0526 LETA RUTH | Leta, who could not move that morning, steps in front of the crowd turning on Ruth, and they back off.
+B-0219 LETA RUTH | The same racist fear is aimed at both of them. It raises the toll of Leta's death.
+B-0665 LETA RUTH | Leta is a target of what the crowd fears on more than one count when she steps in for Ruth.
+B-0203 TESS WHITFORD | He misses his daughter; she wants nothing to do with him.
+B-0452 TESS WHITFORD | Her father is someone she is ashamed of; that is the pressure point.
+B-0383 TESS WHITFORD | He reached out to her and she hides it.
+B-0161 TESS WHITFORD | At the ball she uncovers that he and the Secretary of Defense are in it together.
+B-0460 TESS WHITFORD | She learns he is a goon, not a boss.
+B-0121 TESS WHITFORD | Her Book 2 story fleshes him out.
+B-0390 LETA WHITFORD | He does not know his daughter is with her.
+B-0391 LETA WHITFORD | He has a problem with her.
+B-0668 LETA WHITFORD | He arrives with the police right after she turns the crowd back.
+B-0204 TESS WHITFORD | She scrambles to accept his invitation without looking suspicious.
+B-0457 TESS WHITFORD | She spies on his meeting with Kain through her drone.
+B-0666 WHITFORD SQUAD | He walks into the march looking for them and can't find them.
+B-0672 VICTOR WHITFORD | Whitford passes through and Victor blends in with the crowd.
+B-0672 TESS WHITFORD | He passes through the crowd looking for the squad; his daughter blends in.
+B-0161 SECDEF TESS | At the ball she uncovers the secretary's deal with her father.
+B-0162 SECDEF WHITFORD | In it together; part of the conspiracy.
+B-0222 SECDEF WHITFORD | Together at the ball beside Kain.
+B-0528 SECDEF WHITFORD | They step in together when Ruth is already beaten, wanting something different from Kain.
+B-0618 SECDEF WHITFORD | Killing protesters is a step too far for both.
+B-0617 KAIN SECDEF | The secretary may resent him and still needs him; too deep in to burn the bridge.
+B-0595 KAIN SECDEF | Sure of guarding the country, the secretary sides with its greatest threat.
+B-0596 KAIN SECDEF | The secretary starts to see what Kain is, and moves without him.
+B-0618 KAIN SECDEF | Kain wants the protesters killed; the secretary won't go that far.
+B-0594 KAIN SECDEF | The secretary serves the sitting administration, not Kain.
+B-0628 KAIN SECDEF | What they settle at the ball is what Ben walks into at the town hall.
+B-0628 BEN KAIN | Ben walks into what Kain settled at the ball.
+B-0558 KAIN WHITFORD | "Whitford, I'm going to be president. you'll have a friend in the oval office." He asks for the protesters to be dealt with.
+B-0619 KAIN WHITFORD | Whitford agrees to crowd weapons, not killing.
+B-0618 KAIN WHITFORD | Kain wants the protesters killed; Whitford won't go that far.
+B-0617 KAIN WHITFORD | Kain is petty about being moved around. Whitford may resent him and still needs him.
+B-0460 KAIN TESS | She overhears him furious about a kidnapped clone, and learns of the clones.
+B-0516 KAIN TESS | The TRIOMF Security garage is where she learns of the clones.
+B-0199 BEN KAIN | Kain turns Ben's evidence into "conspiracy theory" and discredits him.
+B-0450 BEN KAIN | Ben takes a job with Kain's private security outfit.
+B-0152 KAIN LEAH | She helps uncover his part in the assassination.
+B-0629 KAIN LEAH | Kain calling them terrorists is why she acts.
+B-0493 KAIN RUTH | He may be the one who first dares them to unmask; she later does it.
+B-0653 KAIN RUTH | She wants the clone lab as proof; he wants the evidence burned.
+B-0656 KAIN RUTH | He appears in the lab after her moment with Eidolon and gives them the choice: the proof or the people.
+B-0183 KAIN RUTH | The Kain she faces at the climax has to be the real one.
+B-0063 KAIN SQUAD | He doesn't know the people he goes after are the Go Squad.
+MC-0025 KAIN SQUAD | The team learns he can't be killed; the public never does.
+B-0509 KAIN LETA | Her march opposes his presidency.
+B-0652 KAIN LETA | After she turns the crowd back he goes to the lab to make Eidolon do its job.
+B-0158 EIDOLON KAIN | Kain wins only because of Eidolon's influence and other cheating.
+B-0559 EIDOLON KAIN | Kain knows about him and uses the fear to drum up votes.
+B-0602 EIDOLON KAIN | Kain sees him as a defective gift from Bellatrix.
+B-0611 EIDOLON KAIN | Not as an equal. As a thing. Nothing deeper.
+B-0612 EIDOLON KAIN | Eidolon's body and Kain's clones presumably come from the same lab.
+B-0652 EIDOLON KAIN | He goes to the lab to make the thing do its job.
+B-0560 EIDOLON KAIN | Joe's three open possibilities: Kain doesn't care, they work together, or they compete.
+B-0561 EIDOLON KAIN | Both want Ahdia by proxy for Bellatrix.
+B-0140 JERICHO KAIN | Jericho has no loyalty to him.
+B-0140 BELLATRIX JERICHO | Jericho has no loyalty to her.
+B-0244 BELLATRIX KAIN | With Geneva dead he is the horse she has left.
+B-0603 BELLATRIX KAIN | Plain backing: he needs to win, so she gives him a tool.
+B-0605 BELLATRIX KAIN | She has been using him since Book 1.
+CF-0760 BELLATRIX KAIN | He is her puppet.
+MC-0024 BELLATRIX KAIN | Why she gives him the clones is open.
+B-0242 BELLATRIX EIDOLON | She tore him, a fragment of fear, out of a single whole being.
+B-0583 BELLATRIX EIDOLON | She sees him as a weapon.
+B-0597 BELLATRIX EIDOLON | She put him in a human avatar before Book 2 shows him.
+B-0603 BELLATRIX EIDOLON | She gives him away as a tool and never thinks about what he feels.
+B-0608 BELLATRIX EIDOLON | Both forces of nature, not the same; he is a mutilated piece of himself.
+B-0609 BELLATRIX EIDOLON | Both uncontrollable, on different levels of consciousness.
+B-0562 EIDOLON JERICHO | Jericho redirects him, does not control him.
+B-0475 EIDOLON JERICHO | Jericho has no fears, so Eidolon can't touch him.
+B-0144 EIDOLON JERICHO | Jericho is the one who describes him.
+B-0198 EIDOLON JERICHO | Jericho is the one who gives his name.
+B-0664 EIDOLON JERICHO | Jericho uses him to incapacitate CADENS and find Mother FAERIS (working theory).
+B-0459 JERICHO RUTH | After mending Leah she goes to him to talk about Eidolon.
+B-0461 JERICHO RUTH | She goes to him alone and he names Eidolon.
+B-0468 JERICHO RUTH | He needs a plausible reason for knowing.
+B-0474 JERICHO RUTH | He planned on affecting her the next time he saw her.
+B-0477 JERICHO RUTH | No special motive against her: she is the latest to succumb.
+B-0492 JERICHO RUTH | He tells her why unmasking would work, looks helpful, and no one can tell he is to blame.
+B-0185 JERICHO SQUAD | He helps plan the trap for Eidolon; its failure is not seen as his fault.
+B-0519 JERICHO TESS | She glimpses him doing something he did not expect her to see. It means nothing to her.
+B-0151 JERICHO TESS | His seeming help puts suspicion on her.
+B-0470 EIDOLON RUTH | He targets her once she is exposed.
+B-0476 EIDOLON RUTH | She is the latest at CADENS to succumb.
+B-0208 EIDOLON RUTH | He makes her fear leadership, to the point of disbanding the squad.
+B-0484 EIDOLON RUTH | Under him she panics.
+B-0486 EIDOLON RUTH | The fear he turns up in her is losing the people she loves.
+B-0640 EIDOLON RUTH | She frees herself, through will and Firas's memory. Nobody pulls him off her.
+B-0648 EIDOLON RUTH | She faces him, his need to be whole gets through, and he lets go of the city. He ends the book alive and changed.
+B-0656 EIDOLON RUTH | Her moment with him is private.
+B-0187 EIDOLON RUTH | He pivots the crowd on her with racist fear.
+B-0673 EIDOLON RUTH | She remembers what he did to her at CADENS.
+B-0188 EIDOLON SQUAD | None of them is immune; they should be terrified. Firas's training is what lets them function.
+B-0661 EIDOLON LEAH | She finds him from the MCC, because the drone can detect him.
+B-0517 EIDOLON TESS | The drone detects him and takes her home before he can infect her; she has the recording.
+B-0647 EIDOLON TESS | Giving up her drone leaves her open to him.
+B-0616 EIDOLON VICTOR | Victor gets in a sneak attack on him.
+B-0637 EIDOLON VICTOR | The attack is the untested vapor plan from the Academy.
+B-0644 EIDOLON VICTOR | The strike only wounds him (holding).
+B-0675 EIDOLON VICTOR | The strike finishes Victor.
+B-0544 EIDOLON VICTOR | On first seeing him: "Looks like a fart cloud."
+B-0510 EIDOLON LETA | He infects her at the march.
+B-0525 EIDOLON LETA | His fear leaves her petrified.
+B-0526 EIDOLON LETA | Later she steps in front of the crowd he turned.
+B-0510 EIDOLON KOREDE | He infects him at the march.
+B-0525 EIDOLON KOREDE | His fear leaves him crying hysterically.
+B-0565 EIDOLON RYU | Ryu builds the interface that lets him communicate.
+B-0584 EIDOLON RYU | What passes through it is communication, not language exactly.
+B-0657 EIDOLON RYU | Reaching him burns the interface and the drones out.
+B-0554 EIDOLON RYU | Ryu would be impacted by CADENS being compromised; how is open.
+B-0480 RYU TESS | Each has a drone from the same flock.
+B-0674 RYU TESS | Theirs are the two drones the team can reach; both burn out on Eidolon.
+B-0567 RYU SQUAD | They talk to him through the drones; he has locked himself in his lab.
+B-0415 LEAH RYU | He sends the anonymous tip that gets her found.
+B-0416 LEAH RYU | It is her call he does not pick up.
+B-0411 LEAH RYU | He covers to Ruth while her call goes unanswered.
+B-0638 KAIN LETA | At the night march her marchers face his followers.
+B-0143 EIDOLON KAIN | Eidolon is an agent of Bellatrix and Kain.
+B-0143 BELLATRIX EIDOLON | Eidolon is an agent of Bellatrix and Kain.
+B-0194 KOREDE TESS | He serves as her date to the ball.
+B-0297 KAIN WHITFORD | The squad say the chief is in bed with Kain.
+B-0297 AHDIA KAIN | Ahdia may be the one who jokes about how they dropped a mini black hole on him.
+B-0535 AHDIA DIANA | Nobody sees Prime; our Ahdia never got out of bed to help.
+B-0563 AHDIA EIDOLON | Joe's open idea: he holds the city ransom until she turns herself in.
+B-0582 BELLATRIX EIDOLON | The human body she gives him really messes with him.
+Y-0070 AHDIA BELLATRIX | Bellatrix came back as Geneva Windrow, a teenager a few years older than Ahdia.
+MC-0040 AHDIA BELLATRIX >4 | Bellatrix emerges from a rift while Ahdia is stranded in The Between.
+AR-0805 AHDIA KAIN >3 | She reveals she tried to take him and he melted.
+B-0256 AHDIA BELLATRIX | Bellatrix wants Ahdia, not the Hyper Seed; she wanted her to transcend.
+B-0281 AHDIA BELLATRIX | She wants Ahdia to burn away her life force using her powers.
+B-0258 BELLATRIX KAIN | She puppets him because he is a billionaire whose diamond mines drill into the earth.
+B-0252 BELLATRIX KAIN | The woman in the epilogue tells him: "She isn't done with you, Kain. Any of you."
+B-0259 JERICHO KAIN | Kain goes off playbook out of greed to learn about the Seed, which leads him to Jericho, the only expert.
+B-0277 JERICHO RYU | Ryu says Jericho is leaps and bounds ahead of CADENS and they don't know how.

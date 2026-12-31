@@ -10,7 +10,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 210 Looks | 2 |
 | 240 Mind | 8 |
 | 400 Speaks | 35 |
-| 500 Relationship | 10 |
+| 500 Relationship | 13 |
 | 600 Acts | 21 |
 | 610 Used | 8 |
 | 620 Knows | 6 |
@@ -111,14 +111,17 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|---|
 | 100-32.1.12.500.001 | 12:69 |  | Tess Whitford | T5.1140.010 |
 | 100-32.1.12.500.002 | 12:75 | doesn't speak to her father | Tess Whitford | T5.1140.010 |
-| 100-32.1.15.500.003 | 15:5 | in it together | Harding Kain | T5.1140.040 |
-| 100-32.1.17.500.004 | 17:13 | appraises him like an asset | Harding Kain | T5.1400.030 |
-| 100-32.1.17.500.005 | 17:49 | golf every third Thursday | The Secretary of Defense | T5.1400.030 |
-| 100-32.1.17.500.006 | 17:69 | "Your ego is showing" | Harding Kain | T5.1400.030 |
-| 100-32.1.17.500.007 | 17:73 |  | Harding Kain | T5.1400.030 |
-| 100-32.1.21.500.008 | 21:17 | "tell my dad I tried" | Tess Whitford | T5.1510.050 |
-| 100-32.1.21.500.009 | 21:19 | never says his name | Tess Whitford | T5.1510.050 |
-| 100-32.1.22.500.010 | 22:35 | compares him to her father | Tess Whitford | T5.1510.150 |
+| 100-32.1.14b.500.003 | 14b:211 | wants him watched, says he is hunting the team | Director Harriet Bourn | T5.1140.040 |
+| 100-32.1.14b.500.004 | 14b:219 | wants eyes on him | Director Harriet Bourn | T5.1140.040 |
+| 100-32.1.14b.500.005 | 14b:223 | wants him stopped from weaponizing the police | Director Harriet Bourn | T5.1140.040 |
+| 100-32.1.15.500.006 | 15:5 | in it together | Harding Kain | T5.1140.040 |
+| 100-32.1.17.500.007 | 17:13 | appraises him like an asset | Harding Kain | T5.1400.030 |
+| 100-32.1.17.500.008 | 17:49 | golf every third Thursday | The Secretary of Defense | T5.1400.030 |
+| 100-32.1.17.500.009 | 17:69 | "Your ego is showing" | Harding Kain | T5.1400.030 |
+| 100-32.1.17.500.010 | 17:73 |  | Harding Kain | T5.1400.030 |
+| 100-32.1.21.500.011 | 21:17 | "tell my dad I tried" | Tess Whitford | T5.1510.050 |
+| 100-32.1.21.500.012 | 21:19 | never says his name | Tess Whitford | T5.1510.050 |
+| 100-32.1.22.500.013 | 22:35 | compares him to her father | Tess Whitford | T5.1510.150 |
 
 ## 600 Acts
 

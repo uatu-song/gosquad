@@ -265,3 +265,11 @@ Left out on purpose: things that exist only as a figure of speech ("like a truck
 - Which lines count is one reader's judgment, like themes, jokes and devices. Gaps can remain.
 - Three themes (team and chosen family; depression and isolation; choosing what to do with power) were added on 2026-12-30 from a word search and memory of the read, not a separate full reread.
 - When lines are added to or cut from a chapter, run `shift.py CHAPTER FIRST_OLD_LINE DELTA` first, then code the new lines.
+
+## Looking up two people together
+
+- `pair.py NAME NAME` gives everything on record between any two people, strongest source first: Book 1's pages, Joe's rulings, Book 2's first draft, scenes they share, then old files. Later books are kept in their own part, because they are not true yet at the end of Book 2.
+- `pair.py --all` writes `out_pairs/`: `PAIRS.md` (all pairs of the Book 3 cast, with the thin and empty ones named) and one page a pair.
+- Joe's rulings are tied to pairs by hand in `tags/pairs.txt`: ruling, two names, one plain line. `SQUAD` means it was said of the whole squad; it is shown apart and never counted as a fact about two people. `>3` means it happens in Book 3.
+- After every batch of rulings, run `pair.py --all`. It stops on a replaced ruling and on any new ruling that names two of the cast and has not been read for pairs.
+- It holds what is filed. Dice weights are not in the codex.

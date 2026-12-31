@@ -15,7 +15,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 320 Parkour move | 12 |
 | 330 Hand-to-hand move | 10 |
 | 400 Speaks | 72 |
-| 500 Relationship | 16 |
+| 500 Relationship | 22 |
 | 600 Acts | 54 |
 | 610 Used | 14 |
 | 620 Knows | 6 |
@@ -310,13 +310,19 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-16.1.12.500.007 | 12:125 | sorry | Firas Bacchus | T5.1140.010 |
 | 100-16.1.12.500.008 | 12:177 | "That was cruel, man." | Firas Bacchus | T5.1140.030 |
 | 100-16.1.18.500.009 | 18:107 |  | Ruth Carter | T5.1500.040 |
-| 100-16.1.22.500.010 | 22:21 | the hand was already open | Leah Turner | T5.1510.150 |
-| 100-16.1.22.500.011 | 22:91 | picks Ben over the plinth | Tess Whitford | T5.1510.170 |
-| 100-16.1.22.500.012 | 22:125 | credits her | Tess Whitford | T5.1510.180 |
-| 100-16.1.24.500.013 | 24:165 |  | Leah Turner | T5.1510.290 |
-| 100-16.1.25.500.014 | 25:11 | grips his sleeve | Leah Turner | T5.1510.300 |
-| 100-16.1.25.500.015 | 25:79 | "We trusted you." | Ruth Carter | T5.1510.300 |
-| 100-16.1.29.500.016 | 29:145 |  | Leah Turner, Tess Whitford | T5.1510.430 |
+| 100-16.1.21.500.010 | 21:147 | going in together as catering staff | Victor Hernandez | T5.1510.080 |
+| 100-16.1.21.500.011 | 21:239 | knocks him out | Dr. Jericho | T5.1510.125 |
+| 100-16.1.21.500.012 | 21:259 | "Don't touch it," | Victor Hernandez | T5.1510.130 |
+| 100-16.1.22.500.013 | 22:21 | the hand was already open | Leah Turner | T5.1510.150 |
+| 100-16.1.22.500.014 | 22:91 | picks Ben over the plinth | Tess Whitford | T5.1510.170 |
+| 100-16.1.22.500.015 | 22:125 | credits her | Tess Whitford | T5.1510.180 |
+| 100-16.1.24.500.016 | 24:165 |  | Leah Turner | T5.1510.290 |
+| 100-16.1.25.500.017 | 25:11 | grips his sleeve | Leah Turner | T5.1510.300 |
+| 100-16.1.25.500.018 | 25:79 | "We trusted you." | Ruth Carter | T5.1510.300 |
+| 100-16.1.28.500.019 | 28:63 | tackles him clear; tackles her clear | Victor Hernandez, Leah Turner | T5.1510.370 |
+| 100-16.1.28.500.020 | 28:71 | head down over him | Victor Hernandez | T5.1510.370 |
+| 100-16.1.29.500.021 | 29:145 |  | Leah Turner, Tess Whitford | T5.1510.430 |
+| 100-16.1.30.500.022 | 30:285 | stands up and has nowhere to go with it | Ahdia Bacchus | T5.1520.050 |
 
 ## 600 Acts
 

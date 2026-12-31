@@ -12,7 +12,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 230 Body | 7 |
 | 240 Mind | 7 |
 | 400 Speaks | 24 |
-| 500 Relationship | 1 |
+| 500 Relationship | 4 |
 | 600 Acts | 12 |
 | 610 Used | 1 |
 | 620 Knows | 5 |
@@ -140,7 +140,10 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 | Code | Line | What | With | Story time |
 |---|---|---|---|---|
-| 100-22.1.23.500.001 | 23:61 | puts a jacket on him | Firas Bacchus | T5.1510.220 |
+| 100-22.1.15.500.001 | 15:131 | "He's leaps and bounds ahead of us" | Dr. Ryu Matsuda | T5.1140.060 |
+| 100-22.1.21.500.002 | 21:239 | knocks him out | Ben Bukowski | T5.1510.125 |
+| 100-22.1.21.500.003 | 21:263 | taking him along | Victor Hernandez | T5.1510.130 |
+| 100-22.1.23.500.004 | 23:61 | puts a jacket on him | Firas Bacchus | T5.1510.220 |
 
 ## 600 Acts
 

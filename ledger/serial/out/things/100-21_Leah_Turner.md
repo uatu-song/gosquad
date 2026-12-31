@@ -15,7 +15,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 320 Parkour move | 25 |
 | 330 Hand-to-hand move | 28 |
 | 400 Speaks | 94 |
-| 500 Relationship | 53 |
+| 500 Relationship | 55 |
 | 600 Acts | 58 |
 | 610 Used | 23 |
 | 620 Knows | 6 |
@@ -452,24 +452,26 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-21.1.21.500.033 | 21:135 | saves it for her | Tess Whitford | T5.1510.100 |
 | 100-21.1.21.500.034 | 21:141 |  | Tess Whitford | T5.1510.100 |
 | 100-21.1.21.500.035 | 21:189 | keeps her hand too long | Harding Kain | T5.1510.110 |
-| 100-21.1.22.500.036 | 22:19 | owes her | Tess Whitford | T5.1510.150 |
-| 100-21.1.22.500.037 | 22:21 | the hand was already open | Ben Bukowski | T5.1510.150 |
-| 100-21.1.22.500.038 | 22:67 | calls for Gale | Ruth Carter | T5.1510.150 |
-| 100-21.1.22.500.039 | 22:69 | habit of four years | Ruth Carter | T5.1510.150 |
-| 100-21.1.22.500.040 | 22:155 | poses with her | The woman in the bathrobe | T5.1510.180 |
-| 100-21.1.23.500.041 | 23:145 |  | Ruth Carter | T5.1510.230 |
-| 100-21.1.24.500.042 | 24:165 |  | Ben Bukowski | T5.1510.290 |
-| 100-21.1.25.500.043 | 25:11 | grips his sleeve | Ben Bukowski | T5.1510.300 |
-| 100-21.1.25.500.044 | 25:17 | flirts at the end of the world | Victor Hernandez | T5.1510.300 |
-| 100-21.1.25.500.045 | 25:83 | doubts her | Ruth Carter | T5.1510.300 |
-| 100-21.1.28.500.046 | 28:53 | runs to him | Victor Hernandez | T5.1510.370 |
-| 100-21.1.28.500.047 | 28:57 |  | Victor Hernandez | T5.1510.370 |
-| 100-21.1.29.500.048 | 29:23 | carries him | Victor Hernandez | T5.1510.400 |
-| 100-21.1.29.500.049 | 29:145 |  | Victor Hernandez, Ben Bukowski | T5.1510.430 |
-| 100-21.1.30.500.050 | 30:133 | teases | Victor Hernandez | T5.1520.040 |
-| 100-21.1.30.500.051 | 30:171 |  | Ruth Carter | T5.1520.040 |
-| 100-21.1.30.500.052 | 30:175 | holding them together | Ruth Carter | T5.1520.040 |
-| 100-21.1.30.500.053 | 30:177 | thanks her | Ruth Carter | T5.1520.040 |
+| 100-21.1.21.500.036 | 21:253 | holds him down and breaks nothing | Harding Kain | T5.1510.130 |
+| 100-21.1.22.500.037 | 22:19 | owes her | Tess Whitford | T5.1510.150 |
+| 100-21.1.22.500.038 | 22:21 | the hand was already open | Ben Bukowski | T5.1510.150 |
+| 100-21.1.22.500.039 | 22:67 | calls for Gale | Ruth Carter | T5.1510.150 |
+| 100-21.1.22.500.040 | 22:69 | habit of four years | Ruth Carter | T5.1510.150 |
+| 100-21.1.22.500.041 | 22:155 | poses with her | The woman in the bathrobe | T5.1510.180 |
+| 100-21.1.23.500.042 | 23:145 |  | Ruth Carter | T5.1510.230 |
+| 100-21.1.24.500.043 | 24:165 |  | Ben Bukowski | T5.1510.290 |
+| 100-21.1.25.500.044 | 25:11 | grips his sleeve | Ben Bukowski | T5.1510.300 |
+| 100-21.1.25.500.045 | 25:17 | flirts at the end of the world | Victor Hernandez | T5.1510.300 |
+| 100-21.1.25.500.046 | 25:83 | doubts her | Ruth Carter | T5.1510.300 |
+| 100-21.1.28.500.047 | 28:53 | runs to him | Victor Hernandez | T5.1510.370 |
+| 100-21.1.28.500.048 | 28:57 |  | Victor Hernandez | T5.1510.370 |
+| 100-21.1.28.500.049 | 28:63 | tackles her clear | Ben Bukowski | T5.1510.370 |
+| 100-21.1.29.500.050 | 29:23 | carries him | Victor Hernandez | T5.1510.400 |
+| 100-21.1.29.500.051 | 29:145 |  | Victor Hernandez, Ben Bukowski | T5.1510.430 |
+| 100-21.1.30.500.052 | 30:133 | teases | Victor Hernandez | T5.1520.040 |
+| 100-21.1.30.500.053 | 30:171 |  | Ruth Carter | T5.1520.040 |
+| 100-21.1.30.500.054 | 30:175 | holding them together | Ruth Carter | T5.1520.040 |
+| 100-21.1.30.500.055 | 30:177 | thanks her | Ruth Carter | T5.1520.040 |
 
 ## 600 Acts
 

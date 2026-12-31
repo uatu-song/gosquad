@@ -9923,6 +9923,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 410-23.1.14b.200.002	The construction site	Fact	14b:111	in Little Poland		T5.1140.040	T5.1130.100 (920-64), T5.1130.110 (920-66), T5.1130.115 (920-92)
 520-5.1.14b.200.006	CADENS	Fact	14b:111	eyes on all three sites		T5.1140.040	T5.1130.100 (920-64), T5.1130.110 (920-66), T5.1130.115 (920-92)
 100-55.1.14b.400.055	Director Harriet Bourn	Speaks	14b:111	We had eyes on all three ambush sites,		T5.1140.040	T5.1130.100 (920-64), T5.1130.110 (920-66), T5.1130.115 (920-92)
+100-55.1.14b.500.003	Director Harriet Bourn	Relationship	14b:111	had eyes on all three ambush sites	510-1 The Go Squad	T5.1140.040	T5.1130.100 (920-64), T5.1130.110 (920-66), T5.1130.115 (920-92)
+510-1.1.14b.500.014	The Go Squad	Relationship	14b:111	had eyes on all three ambush sites	100-55 Director Harriet Bourn	T5.1140.040	T5.1130.100 (920-64), T5.1130.110 (920-66), T5.1130.115 (920-92)
 410-24.1.14b.610.014	Frederick Douglass Bridge	Used	14b:111		410-23 The construction site, 410-29 The waterfront ambush site	T5.1140.040	T5.1130.100 (920-64), T5.1130.110 (920-66), T5.1130.115 (920-92)
 410-23.1.14b.610.009	The construction site	Used	14b:111		410-24 Frederick Douglass Bridge, 410-29 The waterfront ambush site	T5.1140.040	T5.1130.100 (920-64), T5.1130.110 (920-66), T5.1130.115 (920-92)
 410-29.1.14b.610.001	The waterfront ambush site	Used	14b:111		410-24 Frederick Douglass Bridge, 410-23 The construction site	T5.1140.040	T5.1130.100 (920-64), T5.1130.110 (920-66), T5.1130.115 (920-92)
@@ -10031,7 +10033,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-8.1.14b.650.111	Personification	Occurs	14b:129	until the chair took her weight		T5.1140.040	T5.1130.130 (920-93)
 100-12.1.14b.400.141	Ahdia Bacchus	Speaks	14b:131	I wanted them to be okay. I wanted them to think they could do this wi		T5.1140.040	T5.1130.130 (920-93)
 100-12.1.14b.500.067	Ahdia Bacchus	Relationship	14b:131		510-1 The Go Squad	T5.1140.040	T5.1130.130 (920-93)
-510-1.1.14b.500.014	The Go Squad	Relationship	14b:131		100-12 Ahdia Bacchus	T5.1140.040	T5.1130.130 (920-93)
+510-1.1.14b.500.015	The Go Squad	Relationship	14b:131		100-12 Ahdia Bacchus	T5.1140.040	T5.1130.130 (920-93)
 720-8.1.14b.610.009	Ahdia caused the squad's "powers"	Used	14b:131			T5.1140.040	T5.1130.130 (920-93)
 710-5.1.14b.635.003	Ahdia fixes things for people without being seen	Setup returns	14b:131	"I wanted them to think they could do this without me"		T5.1140.040	T5.1130.130 (920-93)
 830-4.1.14b.650.146	Irony (words or situation)	Occurs	14b:131	I wanted them to think they could do this without me		T5.1140.040	T5.1130.130 (920-93)
@@ -10349,7 +10351,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-55.1.14b.110.055	Director Harriet Bourn	Named	14b:205			T5.1140.040	T5.1140.020 (920-71)
 100-55.1.14b.240.003	Director Harriet Bourn	Mind	14b:205	edge, then gone		T5.1140.040	T5.1140.020 (920-71)
 100-55.1.14b.400.069	Director Harriet Bourn	Speaks	14b:205	Trust the organization that knew you were at critical energy expenditu		T5.1140.040	T5.1140.020 (920-71)
-100-55.1.14b.500.003	Director Harriet Bourn	Relationship	14b:205		100-12 Ahdia Bacchus	T5.1140.040	T5.1140.020 (920-71)
+100-55.1.14b.500.004	Director Harriet Bourn	Relationship	14b:205		100-12 Ahdia Bacchus	T5.1140.040	T5.1140.020 (920-71)
 100-12.1.14b.500.073	Ahdia Bacchus	Relationship	14b:205		100-55 Director Harriet Bourn	T5.1140.040	T5.1140.020 (920-71)
 750-43.1.14b.640.001	Why CADENS took Ahdia from the Academy	Pays off	14b:205	"We extracted you from that academy because if we'd waited any longer"		T5.1140.040	T5.1140.020 (920-71)
 830-4.1.14b.650.150	Irony (words or situation)	Occurs	14b:205	killed yourself helping people		T5.1140.040	T5.1140.020 (920-71)
@@ -10371,6 +10373,9 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-23.1.14b.200.004	Harding Kain	Fact	14b:211	still active	100-32 Chief John Whitford	T5.1140.040	
 100-32.1.14b.200.005	Chief John Whitford	Fact	14b:211	still active	100-23 Harding Kain	T5.1140.040	
 100-55.1.14b.400.070	Director Harriet Bourn	Speaks	14b:211	First, we want you to stop killing yourself. Second, we want you to le		T5.1140.040	
+100-55.1.14b.500.005	Director Harriet Bourn	Relationship	14b:211	tracks him; "Kain is still out there."; wants him watched, says he is hunting the team	100-23 Harding Kain, 100-32 Chief John Whitford	T5.1140.040	
+100-23.1.14b.500.004	Harding Kain	Relationship	14b:211	tracks him; "Kain is still out there."	100-55 Director Harriet Bourn	T5.1140.040	
+100-32.1.14b.500.003	Chief John Whitford	Relationship	14b:211	wants him watched, says he is hunting the team	100-55 Director Harriet Bourn	T5.1140.040	
 100-55.1.14b.600.037	Director Harriet Bourn	Acts	14b:211	sets terms		T5.1140.040	
 720-1.1.14b.610.020	The Go Squad's identities are secret	Used	14b:211			T5.1140.040	
 710-50.1.14b.630.001	Chief Whitford hunts the squad	Setup planted	14b:211	"Chief Whitford is still hunting your brother's team"		T5.1140.040	
@@ -10403,6 +10408,9 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 710-48.1.14b.110.003	Eighteen months to live	Named	14b:219			T5.1140.040	
 180-1.1.14b.120.108	THE POLICE, everything	In this class	14b:219		100-32 Chief John Whitford	T5.1140.040	
 100-55.1.14b.400.072	Director Harriet Bourn	Speaks	14b:219	Training. Research. Mission support.		T5.1140.040	
+100-55.1.14b.500.006	Director Harriet Bourn	Relationship	14b:219	wants eyes on him; wants eyes on him	100-23 Harding Kain, 100-32 Chief John Whitford	T5.1140.040	
+100-23.1.14b.500.005	Harding Kain	Relationship	14b:219	wants eyes on him	100-55 Director Harriet Bourn	T5.1140.040	
+100-32.1.14b.500.004	Chief John Whitford	Relationship	14b:219	wants eyes on him	100-55 Director Harriet Bourn	T5.1140.040	
 100-55.1.14b.600.039	Director Harriet Bourn	Acts	14b:219			T5.1140.040	
 100-23.1.14b.610.010	Harding Kain	Used	14b:219	escalating	100-32 Chief John Whitford	T5.1140.040	
 100-32.1.14b.610.003	Chief John Whitford	Used	14b:219	escalating	100-23 Harding Kain	T5.1140.040	
@@ -10421,6 +10429,9 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 180-1.1.14b.120.109	THE POLICE, everything	In this class	14b:223		100-32 Chief John Whitford, 710-50 Chief Whitford hunts the squad	T5.1140.040	
 100-55.1.14b.200.005	Director Harriet Bourn	Fact	14b:223	cares only about the next cataclysm		T5.1140.040	
 100-55.1.14b.400.073	Director Harriet Bourn	Speaks	14b:223	We want you to stop Kain from acquiring more artifacts. Stop Whitford 		T5.1140.040	
+100-55.1.14b.500.007	Director Harriet Bourn	Relationship	14b:223	wants him kept from more artifacts; wants him stopped from weaponizing the police	100-23 Harding Kain, 100-32 Chief John Whitford	T5.1140.040	
+100-23.1.14b.500.006	Harding Kain	Relationship	14b:223	wants him kept from more artifacts	100-55 Director Harriet Bourn	T5.1140.040	
+100-32.1.14b.500.005	Chief John Whitford	Relationship	14b:223	wants him stopped from weaponizing the police	100-55 Director Harriet Bourn	T5.1140.040	
 520-5.1.14b.610.005	CADENS	Used	14b:223	"what's coming"		T5.1140.040	
 100-12.1.14b.610.017	Ahdia Bacchus	Used	14b:223			T5.1140.040	
 510-1.1.14b.610.012	The Go Squad	Used	14b:223	his team		T5.1140.040	
@@ -10459,7 +10470,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.14b.200.041	Ahdia Bacchus	Fact	14b:231	lonely for years		T5.1140.040	T5.1130.130 (920-93)
 100-12.1.14b.240.160	Ahdia Bacchus	Mind	14b:231	alone		T5.1140.040	T5.1130.130 (920-93)
 100-12.1.14b.500.074	Ahdia Bacchus	Relationship	14b:231		510-1 The Go Squad	T5.1140.040	T5.1130.130 (920-93)
-510-1.1.14b.500.015	The Go Squad	Relationship	14b:231		100-12 Ahdia Bacchus	T5.1140.040	T5.1130.130 (920-93)
+510-1.1.14b.500.016	The Go Squad	Relationship	14b:231		100-12 Ahdia Bacchus	T5.1140.040	T5.1130.130 (920-93)
 420-2.1.14b.610.022	Ahdia's penthouse	Used	14b:231	remembered, thirty-four flights		T5.1140.040	T5.1130.130 (920-93)
 410-30.1.14b.610.002	The alley where Ahdia collapses	Used	14b:231	remembered		T5.1140.040	T5.1130.130 (920-93)
 420-7.1.14b.610.008	The stairwell of Ahdia's building	Used	14b:231	thirty-four flights		T5.1140.040	T5.1130.130 (920-93)
@@ -10518,8 +10529,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 730-1.1.15.200.005	How Caledonia is policed	Fact	15:5			T5.1140.040	
 190-9.1.15.240.002	The people of Caledonia	Mind	15:5	terrified		T5.1140.040	
 100-12.1.15.400.159	Ahdia Bacchus	Speaks	15:5	You've been watching Caledonia. You know what it's like down there. Po		T5.1140.040	
-100-23.1.15.500.004	Harding Kain	Relationship	15:5	in it together	100-32 Chief John Whitford	T5.1140.040	
-100-32.1.15.500.003	Chief John Whitford	Relationship	15:5	in it together	100-23 Harding Kain	T5.1140.040	
+100-23.1.15.500.007	Harding Kain	Relationship	15:5	in it together	100-32 Chief John Whitford	T5.1140.040	
+100-32.1.15.500.006	Chief John Whitford	Relationship	15:5	in it together	100-23 Harding Kain	T5.1140.040	
 100-12.1.15.620.030	Ahdia Bacchus	Knows	15:5	Caledonia's state		T5.1140.040	
 720-17.1.15.630.001	Whitford is on Kain's payroll	Setup planted	15:5	"Kain in bed with all of it"		T5.1140.040	
 830-6.1.15.650.201	Metaphor	Occurs	15:5	in bed with all of it		T5.1140.040	
@@ -10540,7 +10551,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 510-1.1.15.110.018	The Go Squad	Named	15:9			T5.1140.040	
 100-12.1.15.400.160	Ahdia Bacchus	Speaks	15:9	The Go Squad is the only thing giving them hope,		T5.1140.040	
 100-12.1.15.500.075	Ahdia Bacchus	Relationship	15:9		510-1 The Go Squad	T5.1140.040	
-510-1.1.15.500.016	The Go Squad	Relationship	15:9		100-12 Ahdia Bacchus	T5.1140.040	
+510-1.1.15.500.017	The Go Squad	Relationship	15:9		100-12 Ahdia Bacchus	T5.1140.040	
 830-2.1.15.650.151	Repetition, refrain and parallel structure	Occurs	15:9	Not some government agency		T5.1140.040	
 100-12.1.15.800.074	Ahdia Bacchus	Theme	15:9	"Real people standing up to corruption"	510-1 The Go Squad, 810-3 Hope and what sustains it, 810-1 Ordinary people choosing to act	T5.1140.040	
 510-1.1.15.800.012	The Go Squad	Theme	15:9		100-12 Ahdia Bacchus, 810-3 Hope and what sustains it	T5.1140.040	
@@ -10572,7 +10583,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-55.1.15.600.043	Director Harriet Bourn	Acts	15:19	asks if it matters		T5.1140.040	
 100-12.1.15.400.163	Ahdia Bacchus	Speaks	15:21	It matters to them. That's enough.		T5.1140.040	
 100-12.1.15.500.076	Ahdia Bacchus	Relationship	15:21	"It matters to them. That's enough."	510-1 The Go Squad	T5.1140.040	
-510-1.1.15.500.017	The Go Squad	Relationship	15:21	"It matters to them. That's enough."	100-12 Ahdia Bacchus	T5.1140.040	
+510-1.1.15.500.018	The Go Squad	Relationship	15:21	"It matters to them. That's enough."	100-12 Ahdia Bacchus	T5.1140.040	
 810-12.1.15.610.001	Worthy vs useful	Used	15:21			T5.1140.040	
 100-12.1.15.110.203	Ahdia Bacchus	Named	15:23			T5.1140.040	
 100-12.1.15.240.162	Ahdia Bacchus	Mind	15:23	braces for no		T5.1140.040	
@@ -10587,7 +10598,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.15.240.163	Ahdia Bacchus	Mind	15:27	chilled by the reason		T5.1140.040	
 100-12.1.15.400.164	Ahdia Bacchus	Speaks	15:27	So . . . yes?		T5.1140.040	
 100-12.1.15.500.077	Ahdia Bacchus	Relationship	15:27		100-55 Director Harriet Bourn	T5.1140.040	
-100-55.1.15.500.004	Director Harriet Bourn	Relationship	15:27		100-12 Ahdia Bacchus	T5.1140.040	
+100-55.1.15.500.008	Director Harriet Bourn	Relationship	15:27		100-12 Ahdia Bacchus	T5.1140.040	
 830-6.1.15.650.202	Metaphor	Occurs	15:27	hope was a stabilizing asset		T5.1140.040	
 830-2.1.15.650.152	Repetition, refrain and parallel structure	Occurs	15:27	There was no rest of it		T5.1140.040	
 830-4.1.15.650.155	Irony (words or situation)	Occurs	15:27	had agreed because hope was a stabilizing asset		T5.1140.040	
@@ -10668,7 +10679,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-55.1.15.110.068	Director Harriet Bourn	Named	15:49			T5.1140.050	
 100-55.1.15.200.008	Director Harriet Bourn	Fact	15:49	holds beliefs like spare batteries		T5.1140.050	
 100-12.1.15.500.078	Ahdia Bacchus	Relationship	15:49		100-55 Director Harriet Bourn	T5.1140.050	
-100-55.1.15.500.005	Director Harriet Bourn	Relationship	15:49		100-12 Ahdia Bacchus	T5.1140.050	
+100-55.1.15.500.009	Director Harriet Bourn	Relationship	15:49		100-12 Ahdia Bacchus	T5.1140.050	
 820-12.1.15.650.069	Deadpan and dry wit	Occurs	15:49	interchangeable and in a drawer	840-3 The narration, as a joke teller	T5.1140.050	
 820-1.1.15.650.421	All jokes	Occurs	15:49	interchangeable and in a drawer (Deadpan and dry wit)	840-3 The narration, as a joke teller	T5.1140.050	
 830-5.1.15.650.108	Simile	Occurs	15:49	like other people kept spare batteries		T5.1140.050	
@@ -10697,7 +10708,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-66.1.15.240.001	Dr. Ryu Matsuda	Mind	15:57	flustered		T5.1140.050	T5.1110.120 (920-77)
 100-66.1.15.400.002	Dr. Ryu Matsuda	Speaks	15:57	Director! I didn't—sorry, I was just—the readings from the warehouse e		T5.1140.050	T5.1110.120 (920-77)
 100-66.1.15.500.001	Dr. Ryu Matsuda	Relationship	15:57		100-55 Director Harriet Bourn	T5.1140.050	T5.1110.120 (920-77)
-100-55.1.15.500.006	Director Harriet Bourn	Relationship	15:57		100-66 Dr. Ryu Matsuda	T5.1140.050	T5.1110.120 (920-77)
+100-55.1.15.500.010	Director Harriet Bourn	Relationship	15:57		100-66 Dr. Ryu Matsuda	T5.1140.050	T5.1110.120 (920-77)
 100-66.1.15.600.002	Dr. Ryu Matsuda	Acts	15:57	rides into a filing cabinet		T5.1140.050	T5.1110.120 (920-77)
 450-1.1.15.610.043	Kain's dockside warehouse	Used	15:57			T5.1140.050	T5.1110.120 (920-77)
 350-67.1.15.610.002	Ryu's wheeled chair and stool	Used	15:57	rides it into a filing cabinet		T5.1140.050	T5.1110.120 (920-77)
@@ -10978,6 +10989,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-22.1.15.200.001	Dr. Jericho	Fact	15:131	"leaps and bounds ahead" of CADENS		T5.1140.060	T5.0020.020 (920-79), T5.1100.050 (920-44)
 100-66.1.15.240.008	Dr. Ryu Matsuda	Mind	15:131	unsure		T5.1140.060	T5.0020.020 (920-79), T5.1100.050 (920-44)
 100-66.1.15.400.020	Dr. Ryu Matsuda	Speaks	15:131	I don't know. Maybe? CADENS has been studying Temporalists for decades		T5.1140.060	T5.0020.020 (920-79), T5.1100.050 (920-44)
+100-66.1.15.500.007	Dr. Ryu Matsuda	Relationship	15:131	"He's leaps and bounds ahead of us"	100-22 Dr. Jericho	T5.1140.060	T5.0020.020 (920-79), T5.1100.050 (920-44)
+100-22.1.15.500.001	Dr. Jericho	Relationship	15:131	"He's leaps and bounds ahead of us"	100-66 Dr. Ryu Matsuda	T5.1140.060	T5.0020.020 (920-79), T5.1100.050 (920-44)
 100-1.1.15.600.061	Firas Bacchus	Acts	15:131	tried to rescue Jericho at the warehouse		T5.1140.060	T5.0020.020 (920-79), T5.1100.050 (920-44)
 450-1.1.15.610.045	Kain's dockside warehouse	Used	15:131			T5.1140.060	T5.0020.020 (920-79), T5.1100.050 (920-44)
 720-18.1.15.630.001	Jericho is ahead of CADENS	Setup planted	15:131	"we're still behind Dr. Raz Jericho" / "even we don't know how"		T5.1140.060	T5.0020.020 (920-79), T5.1100.050 (920-44)
@@ -11013,17 +11026,17 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 720-12.1.15.635.002	CADENS is watching Ahdia	Setup returns	15:135	"even you when you're using your powers"		T5.1140.060	
 720-13.1.15.635.003	CADENS was watching Kain first	Setup returns	15:135	"We can monitor the warehouse, Kain"		T5.1140.060	
 810-9.1.15.800.025	Surveillance and being watched	Theme	15:135			T5.1140.060	
-100-66.1.15.500.007	Dr. Ryu Matsuda	Relationship	15:137	he watches her	100-12 Ahdia Bacchus	T5.1140.060	
+100-66.1.15.500.008	Dr. Ryu Matsuda	Relationship	15:137	he watches her	100-12 Ahdia Bacchus	T5.1140.060	
 100-12.1.15.500.084	Ahdia Bacchus	Relationship	15:137	he watches her	100-66 Dr. Ryu Matsuda	T5.1140.060	
 830-2.1.15.650.158	Repetition, refrain and parallel structure	Occurs	15:137	She watched the threads. He watched her		T5.1140.060	
 100-66.1.15.400.022	Dr. Ryu Matsuda	Speaks	15:139	But I'm going to try. That's what all this is for—understanding the me		T5.1140.060	
-100-66.1.15.500.008	Dr. Ryu Matsuda	Relationship	15:139	promises to try	100-12 Ahdia Bacchus	T5.1140.060	
+100-66.1.15.500.009	Dr. Ryu Matsuda	Relationship	15:139	promises to try	100-12 Ahdia Bacchus	T5.1140.060	
 100-12.1.15.500.085	Ahdia Bacchus	Relationship	15:139	promises to try	100-66 Dr. Ryu Matsuda	T5.1140.060	
 100-12.1.15.400.179	Ahdia Bacchus	Speaks	15:141	And if you can't?		T5.1140.060	
 100-12.1.15.600.133	Ahdia Bacchus	Acts	15:141	asks what if he can't		T5.1140.060	
 710-48.1.15.110.007	Eighteen months to live	Named	15:143			T5.1140.060	
 100-66.1.15.400.023	Dr. Ryu Matsuda	Speaks	15:143	Then we make the eighteen months count.		T5.1140.060	
-100-66.1.15.500.009	Dr. Ryu Matsuda	Relationship	15:143	"Then we make the eighteen months count."	100-12 Ahdia Bacchus	T5.1140.060	
+100-66.1.15.500.010	Dr. Ryu Matsuda	Relationship	15:143	"Then we make the eighteen months count."	100-12 Ahdia Bacchus	T5.1140.060	
 100-12.1.15.500.086	Ahdia Bacchus	Relationship	15:143	"Then we make the eighteen months count."	100-66 Dr. Ryu Matsuda	T5.1140.060	
 710-48.1.15.610.005	Eighteen months to live	Used	15:143			T5.1140.060	
 910-1.1.15.700.223	The story clock	Time	15:143	the eighteen months		T5.1140.060	
@@ -11174,7 +11187,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 750-53.1.15.635.004	The thirty-four floors	Setup returns	15:189	"thirty-four floors instead of taking the elevator"		T5.1140.080	T5.1110.150 (920-80)
 920-80.1.15.660.002	Event: She climbs thirty-four floors and slows her own heart	Told of	15:189	line 189	100-12 Ahdia Bacchus, 100-66 Dr. Ryu Matsuda	T5.1140.080	T5.1110.150 (920-80)
 100-12.1.15.500.087	Ahdia Bacchus	Relationship	15:191	looks at him	100-66 Dr. Ryu Matsuda	T5.1140.080	
-100-66.1.15.500.010	Dr. Ryu Matsuda	Relationship	15:191	looks at him	100-12 Ahdia Bacchus	T5.1140.080	
+100-66.1.15.500.011	Dr. Ryu Matsuda	Relationship	15:191	looks at him	100-12 Ahdia Bacchus	T5.1140.080	
 220-7.1.15.610.002	HUD visor	Used	15:191	tags him		T5.1140.080	
 830-8.1.15.650.128	Personification	Occurs	15:191	The display obligingly tagged him		T5.1140.080	
 520-5.1.15.110.012	CADENS	Named	15:193			T5.1140.080	
@@ -11198,7 +11211,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.15.110.212	Ahdia Bacchus	Named	15:199			T5.1140.080	
 100-12.1.15.400.187	Ahdia Bacchus	Speaks	15:199	I'm also detecting,		T5.1140.080	
 100-12.1.15.500.088	Ahdia Bacchus	Relationship	15:199	jokes	100-66 Dr. Ryu Matsuda	T5.1140.080	
-100-66.1.15.500.011	Dr. Ryu Matsuda	Relationship	15:199	jokes	100-12 Ahdia Bacchus	T5.1140.080	
+100-66.1.15.500.012	Dr. Ryu Matsuda	Relationship	15:199	jokes	100-12 Ahdia Bacchus	T5.1140.080	
 740-78.1.15.610.001	Dragon Ball Z	Used	15:199	"over 9,000"		T5.1140.080	
 820-8.1.15.650.057	Pop-culture jokes	Occurs	15:199	It’s over 9,000	100-12 Ahdia Bacchus	T5.1140.080	
 820-5.1.15.650.050	Banter and teasing	Occurs	15:199	It’s over 9,000	100-12 Ahdia Bacchus	T5.1140.080	
@@ -11222,7 +11235,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.15.860.054	Ahdia Bacchus	Makes a joke	15:203	I contain multitudes	820-9 Wordplay and puns, 820-8 Pop-culture jokes	T5.1140.080	
 100-12.1.15.870.058	Ahdia Bacchus	Makes a pop culture reference	15:203	I contain multitudes (Walt Whitman, "Song of Myself" (not named); spoken, a joke)	740-2 Ahdia's pop culture references: spoken, a joke	T5.1140.080	
 100-66.1.15.210.004	Dr. Ryu Matsuda	Looks	15:205	like his birthday came early		T5.1140.080	
-100-66.1.15.500.012	Dr. Ryu Matsuda	Relationship	15:205		100-12 Ahdia Bacchus	T5.1140.080	
+100-66.1.15.500.013	Dr. Ryu Matsuda	Relationship	15:205		100-12 Ahdia Bacchus	T5.1140.080	
 100-12.1.15.500.089	Ahdia Bacchus	Relationship	15:205		100-66 Dr. Ryu Matsuda	T5.1140.080	
 830-5.1.15.650.115	Simile	Occurs	15:205	like a man whose birthday had arrived early		T5.1140.080	
 100-12.1.15.200.046	Ahdia Bacchus	Fact	15:207	watched anime at 4 AM, insomnia		T5.1140.080	
@@ -11237,7 +11250,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.15.860.055	Ahdia Bacchus	Makes a joke	15:207	anime at 4 AM	820-6 Self-deprecating, 820-8 Pop-culture jokes	T5.1140.080	
 100-12.1.15.870.059	Ahdia Bacchus	Makes a pop culture reference	15:207	I watched a lot of anime (Anime (genre); spoken, a joke)	740-2 Ahdia's pop culture references: spoken, a joke	T5.1140.080	
 100-66.1.15.400.036	Dr. Ryu Matsuda	Speaks	15:209	Okay, I'm raising your clearance level.		T5.1140.080	
-100-66.1.15.500.013	Dr. Ryu Matsuda	Relationship	15:209	joke	100-12 Ahdia Bacchus	T5.1140.080	
+100-66.1.15.500.014	Dr. Ryu Matsuda	Relationship	15:209	joke	100-12 Ahdia Bacchus	T5.1140.080	
 100-12.1.15.500.090	Ahdia Bacchus	Relationship	15:209	joke	100-66 Dr. Ryu Matsuda	T5.1140.080	
 820-5.1.15.650.051	Banter and teasing	Occurs	15:209	raising your clearance level	100-66 Dr. Ryu Matsuda	T5.1140.080	
 820-1.1.15.650.454	All jokes	Occurs	15:209	raising your clearance level (Banter and teasing)	100-66 Dr. Ryu Matsuda	T5.1140.080	
@@ -11338,7 +11351,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 210-5.1.15.200.003	AR-Ryu	Fact	15:241	she'll never be alone in the field		T5.1140.080	
 610-1.1.15.200.008	Time power	Fact	15:241			T5.1140.080	
 100-66.1.15.400.040	Dr. Ryu Matsuda	Speaks	15:241	Fair. But it means you'll never be alone during operations. I'll alway		T5.1140.080	
-100-66.1.15.500.014	Dr. Ryu Matsuda	Relationship	15:241	"I'll always be there. Sort of."	100-12 Ahdia Bacchus	T5.1140.080	
+100-66.1.15.500.015	Dr. Ryu Matsuda	Relationship	15:241	"I'll always be there. Sort of."	100-12 Ahdia Bacchus	T5.1140.080	
 100-12.1.15.500.091	Ahdia Bacchus	Relationship	15:241	"I'll always be there. Sort of."	100-66 Dr. Ryu Matsuda	T5.1140.080	
 220-6.1.15.610.004	The Temporalist suit	Used	15:241	hold up	220-7 HUD visor	T5.1140.080	
 220-7.1.15.610.005	HUD visor	Used	15:241	hold up	220-6 The Temporalist suit	T5.1140.080	
@@ -11349,7 +11362,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 910-1.1.15.700.226	The story clock	Time	15:241	a freeze for hours		T5.1140.080	
 100-66.1.15.860.016	Dr. Ryu Matsuda	Makes a joke	15:241	Sort of	820-6 Self-deprecating	T5.1140.080	
 100-66.1.15.400.041	Dr. Ryu Matsuda	Speaks	15:243	How does it feel?		T5.1140.080	
-100-66.1.15.500.015	Dr. Ryu Matsuda	Relationship	15:243	asks how it feels	100-12 Ahdia Bacchus	T5.1140.080	
+100-66.1.15.500.016	Dr. Ryu Matsuda	Relationship	15:243	asks how it feels	100-12 Ahdia Bacchus	T5.1140.080	
 100-12.1.15.500.092	Ahdia Bacchus	Relationship	15:243	asks how it feels	100-66 Dr. Ryu Matsuda	T5.1140.080	
 100-12.1.15.240.176	Ahdia Bacchus	Mind	15:245	wry		T5.1140.080	
 100-12.1.15.400.193	Ahdia Bacchus	Speaks	15:245	I feel like I'm either cosplaying,		T5.1140.080	
@@ -11425,7 +11438,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-66.1.15.110.016	Dr. Ryu Matsuda	Named	15:267			T5.1140.080	
 610-1.1.15.200.009	Time power	Fact	15:267			T5.1140.080	
 100-66.1.15.400.047	Dr. Ryu Matsuda	Speaks	15:267	You look dangerous,		T5.1140.080	
-100-66.1.15.500.016	Dr. Ryu Matsuda	Relationship	15:267	"You look dangerous"	100-12 Ahdia Bacchus	T5.1140.080	
+100-66.1.15.500.017	Dr. Ryu Matsuda	Relationship	15:267	"You look dangerous"	100-12 Ahdia Bacchus	T5.1140.080	
 100-12.1.15.500.093	Ahdia Bacchus	Relationship	15:267	"You look dangerous"	100-66 Dr. Ryu Matsuda	T5.1140.080	
 100-12.1.15.110.214	Ahdia Bacchus	Named	15:269			T5.1140.080	
 100-12.1.15.210.009	Ahdia Bacchus	Looks	15:269	armored, masked, capable		T5.1140.080	
@@ -11645,7 +11658,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 820-1.1.15.650.472	All jokes	Occurs	15:331	Desperately (Deadpan and dry wit)	100-12 Ahdia Bacchus	T5.1140.100	
 100-12.1.15.860.063	Ahdia Bacchus	Makes a joke	15:331	Desperately	820-12 Deadpan and dry wit	T5.1140.100	
 100-66.1.15.400.062	Dr. Ryu Matsuda	Speaks	15:333	Right. Sleep. Good. I'll—I'll let you do that.		T5.1140.100	
-100-66.1.15.500.017	Dr. Ryu Matsuda	Relationship	15:333	praises her	100-12 Ahdia Bacchus	T5.1140.100	
+100-66.1.15.500.018	Dr. Ryu Matsuda	Relationship	15:333	praises her	100-12 Ahdia Bacchus	T5.1140.100	
 100-12.1.15.500.094	Ahdia Bacchus	Relationship	15:333	praises her	100-66 Dr. Ryu Matsuda	T5.1140.100	
 710-48.1.15.610.008	Eighteen months to live	Used	15:333			T5.1140.100	
 440-5.1.15.610.005	CADENS corridors	Used	15:333			T5.1140.100	
@@ -11659,7 +11672,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.15.240.184	Ahdia Bacchus	Mind	15:335	guarded		T5.1140.100	
 100-12.1.15.400.211	Ahdia Bacchus	Speaks	15:335	You don't know how I'm handling it.		T5.1140.100	
 100-66.1.15.400.063	Dr. Ryu Matsuda	Speaks	15:337	I've been watching the surveillance footage,		T5.1140.100	
-100-66.1.15.500.018	Dr. Ryu Matsuda	Relationship	15:337		100-12 Ahdia Bacchus	T5.1140.100	
+100-66.1.15.500.019	Dr. Ryu Matsuda	Relationship	15:337		100-12 Ahdia Bacchus	T5.1140.100	
 100-12.1.15.500.095	Ahdia Bacchus	Relationship	15:337		100-66 Dr. Ryu Matsuda	T5.1140.100	
 250-12.1.15.610.009	CADENS live feeds	Used	15:337	the surveillance footage		T5.1140.100	
 100-66.1.15.620.007	Dr. Ryu Matsuda	Knows	15:337	watched her footage		T5.1140.100	
@@ -11764,7 +11777,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-66.1.16.300.005	Dr. Ryu Matsuda	Uses ability	16:7		620-12 Ryu's FAERIS handling and science	T5.1200.010	
 620-12.1.16.300.005	Ryu's FAERIS handling and science	Uses ability	16:7		100-66 Dr. Ryu Matsuda	T5.1200.010	
 100-12.1.16.500.096	Ahdia Bacchus	Relationship	16:7	her brain differs too	100-66 Dr. Ryu Matsuda	T5.1200.010	
-100-66.1.16.500.019	Dr. Ryu Matsuda	Relationship	16:7	her brain differs too	100-12 Ahdia Bacchus	T5.1200.010	
+100-66.1.16.500.020	Dr. Ryu Matsuda	Relationship	16:7	her brain differs too	100-12 Ahdia Bacchus	T5.1200.010	
 350-72.1.16.610.002	The bunker chairs	Used	16:7			T5.1200.010	
 440-2.1.16.610.013	The CADENS facility as a whole	Used	16:7			T5.1200.010	
 820-12.1.16.650.080	Deadpan and dry wit	Occurs	16:7	Ryu treated as a Tuesday	840-3 The narration, as a joke teller	T5.1200.010	
@@ -12204,7 +12217,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-66.1.16.110.027	Dr. Ryu Matsuda	Named	16:89			T5.1260.010	
 230-10.1.16.110.004	Ahdia's biometrics on Ryu's screen	Named	16:89			T5.1260.010	
 350-77.1.16.110.001	Ryu's box of tissues	Named	16:89			T5.1260.010	
-100-66.1.16.500.020	Dr. Ryu Matsuda	Relationship	16:89	had held it back for days	100-12 Ahdia Bacchus	T5.1260.010	
+100-66.1.16.500.021	Dr. Ryu Matsuda	Relationship	16:89	had held it back for days	100-12 Ahdia Bacchus	T5.1260.010	
 100-12.1.16.500.098	Ahdia Bacchus	Relationship	16:89	had held it back for days	100-66 Dr. Ryu Matsuda	T5.1260.010	
 100-66.1.16.610.015	Dr. Ryu Matsuda	Used	16:89		350-77 Ryu's box of tissues	T5.1260.010	
 350-77.1.16.610.001	Ryu's box of tissues	Used	16:89		100-66 Dr. Ryu Matsuda	T5.1260.010	
@@ -12224,7 +12237,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.16.800.090	Ahdia Bacchus	Theme	16:93	"I'm fine."	810-6 Avoidance vs action	T5.1260.010	
 810-6.1.16.800.035	Avoidance vs action	Theme	16:93	"I'm fine."	100-12 Ahdia Bacchus	T5.1260.010	
 100-66.1.16.400.070	Dr. Ryu Matsuda	Speaks	16:95	You're not.		T5.1260.010	
-100-66.1.16.500.021	Dr. Ryu Matsuda	Relationship	16:95	contradicts her	100-12 Ahdia Bacchus	T5.1260.010	
+100-66.1.16.500.022	Dr. Ryu Matsuda	Relationship	16:95	contradicts her	100-12 Ahdia Bacchus	T5.1260.010	
 100-12.1.16.500.099	Ahdia Bacchus	Relationship	16:95	contradicts her	100-66 Dr. Ryu Matsuda	T5.1260.010	
 100-12.1.16.230.070	Ahdia Bacchus	Body	16:97			T5.1260.010	
 610-1.1.16.310.028	Time power	Ability limit	16:97			T5.1260.010	
@@ -12244,7 +12257,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-66.1.16.240.017	Dr. Ryu Matsuda	Mind	16:103	grave		T5.1260.010	T5.1140.090 (920-102)
 100-66.1.16.400.072	Dr. Ryu Matsuda	Speaks	16:103	You bought yourself a year in the training room. This week you spent i		T5.1260.010	T5.1140.090 (920-102)
 100-12.1.16.500.100	Ahdia Bacchus	Relationship	16:103	spent it on them	510-1 The Go Squad	T5.1260.010	T5.1140.090 (920-102)
-510-1.1.16.500.018	The Go Squad	Relationship	16:103	spent it on them	100-12 Ahdia Bacchus	T5.1260.010	T5.1140.090 (920-102)
+510-1.1.16.500.019	The Go Squad	Relationship	16:103	spent it on them	100-12 Ahdia Bacchus	T5.1260.010	T5.1140.090 (920-102)
 440-11.1.16.610.003	CADENS training room	Used	16:103			T5.1260.010	T5.1140.090 (920-102)
 250-16.1.16.610.004	The bunker screens and consoles	Used	16:103			T5.1260.010	T5.1140.090 (920-102)
 330-11.1.16.610.005	Ryu's mission log	Used	16:103	the ledger of time bought and spent		T5.1260.010	T5.1140.090 (920-102)
@@ -12282,7 +12295,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.16.800.093	Ahdia Bacchus	Theme	16:117	"That's not an option."	810-10 Power and what it costs the body	T5.1260.010	
 810-10.1.16.800.018	Power and what it costs the body	Theme	16:117	"That's not an option."	100-12 Ahdia Bacchus	T5.1260.010	
 100-66.1.16.400.076	Dr. Ryu Matsuda	Speaks	16:119	I know.		T5.1260.010	
-100-66.1.16.500.022	Dr. Ryu Matsuda	Relationship	16:119	promises to tell her when to stop	100-12 Ahdia Bacchus	T5.1260.010	
+100-66.1.16.500.023	Dr. Ryu Matsuda	Relationship	16:119	promises to tell her when to stop	100-12 Ahdia Bacchus	T5.1260.010	
 100-12.1.16.500.101	Ahdia Bacchus	Relationship	16:119	promises to tell her when to stop	100-66 Dr. Ryu Matsuda	T5.1260.010	
 100-12.1.16.400.218	Ahdia Bacchus	Speaks	16:121	And if I don't stop?		T5.1260.010	
 100-12.1.16.600.160	Ahdia Bacchus	Acts	16:121	asks if she doesn't		T5.1260.010	
@@ -12414,7 +12427,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 350-77.1.16.110.002	Ryu's box of tissues	Named	16:143			T5.1280.010	
 440-13.1.16.110.004	The surveillance bunker	Named	16:143			T5.1280.010	
 100-12.1.16.230.071	Ahdia Bacchus	Body	16:143	nosebleed won't close, hands shake		T5.1280.010	
-100-66.1.16.500.023	Dr. Ryu Matsuda	Relationship	16:143	hands her tissues	100-12 Ahdia Bacchus	T5.1280.010	
+100-66.1.16.500.024	Dr. Ryu Matsuda	Relationship	16:143	hands her tissues	100-12 Ahdia Bacchus	T5.1280.010	
 100-12.1.16.500.103	Ahdia Bacchus	Relationship	16:143	hands her tissues	100-66 Dr. Ryu Matsuda	T5.1280.010	
 350-77.1.16.610.003	Ryu's box of tissues	Used	16:143			T5.1280.010	
 250-16.1.16.610.006	The bunker screens and consoles	Used	16:143			T5.1280.010	
@@ -12438,7 +12451,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-14.1.16.650.063	Dramatic irony (the reader knows more than a character)	Occurs	16:147	vindication-seeking behavior superseding self-preservation		T5.1280.010	
 100-12.1.16.800.094	Ahdia Bacchus	Theme	16:147	vindication over self-preservation	810-12 Worthy vs useful	T5.1280.010	
 810-12.1.16.800.020	Worthy vs useful	Theme	16:147	vindication over self-preservation	100-12 Ahdia Bacchus	T5.1280.010	
-100-66.1.16.500.024	Dr. Ryu Matsuda	Relationship	16:149	only documents	100-12 Ahdia Bacchus	T5.1280.010	
+100-66.1.16.500.025	Dr. Ryu Matsuda	Relationship	16:149	only documents	100-12 Ahdia Bacchus	T5.1280.010	
 100-12.1.16.500.104	Ahdia Bacchus	Relationship	16:149	only documents	100-66 Dr. Ryu Matsuda	T5.1280.010	
 750-63.1.16.640.002	Ryu documents it	Pays off	16:149	"He only documented"		T5.1280.010	
 830-2.1.16.650.182	Repetition, refrain and parallel structure	Occurs	16:149	She filed that under kindness		T5.1280.010	
@@ -12517,7 +12530,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.16.240.193	Ahdia Bacchus	Mind	16:167	dread		T5.1300.010	
 510-1.1.16.240.005	The Go Squad	Mind	16:167	laughing		T5.1300.010	
 100-12.1.16.500.105	Ahdia Bacchus	Relationship	16:167	easier together than before her	510-1 The Go Squad	T5.1300.010	
-510-1.1.16.500.019	The Go Squad	Relationship	16:167	easier together than before her	100-12 Ahdia Bacchus	T5.1300.010	
+510-1.1.16.500.020	The Go Squad	Relationship	16:167	easier together than before her	100-12 Ahdia Bacchus	T5.1300.010	
 250-15.1.16.610.008	FAERIS feeds of the Academy	Used	16:167			T5.1300.010	
 250-16.1.16.610.009	The bunker screens and consoles	Used	16:167			T5.1300.010	
 710-32.1.16.630.006	The bigger mission coming	Setup planted	16:167	"The dread kept its seat"		T5.1300.010	
@@ -12571,7 +12584,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-73.1.17.200.001	Reed, Kain's aide	Fact	17:7	young, expensive, useful		T5.1400.020	
 330-14.1.17.200.001	Kain's parking-structure footage	Fact	17:7	electromagnetic anomaly		T5.1400.020	
 100-73.1.17.400.001	Reed, Kain's aide	Speaks	17:7	Spectral analysis shows the same result, sir. Electromagnetic anomaly 		T5.1400.020	
-100-23.1.17.500.005	Harding Kain	Relationship	17:7		100-73 Reed, Kain's aide	T5.1400.020	
+100-23.1.17.500.008	Harding Kain	Relationship	17:7		100-73 Reed, Kain's aide	T5.1400.020	
 100-73.1.17.500.001	Reed, Kain's aide	Relationship	17:7		100-23 Harding Kain	T5.1400.020	
 100-73.1.17.600.001	Reed, Kain's aide	Acts	17:7	reports a military-grade signature		T5.1400.020	
 820-12.1.17.650.084	Deadpan and dry wit	Occurs	17:7	precisely as useful as he cost	840-3 The narration, as a joke teller	T5.1400.020	
@@ -12626,8 +12639,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 180-4.1.17.120.090	TRIOMF and what Kain runs through it, everything	In this class	17:13		100-73 Reed, Kain's aide, 720-17 Whitford is on Kain's payroll	T5.1400.030	
 100-32.1.17.210.001	Chief John Whitford	Looks	17:13	worn face, uniform		T5.1400.030	
 100-23.1.17.400.008	Harding Kain	Speaks	17:13	You look troubled, John.		T5.1400.030	
-100-23.1.17.500.006	Harding Kain	Relationship	17:13	appraises him like an asset	100-32 Chief John Whitford	T5.1400.030	
-100-32.1.17.500.004	Chief John Whitford	Relationship	17:13	appraises him like an asset	100-23 Harding Kain	T5.1400.030	
+100-23.1.17.500.009	Harding Kain	Relationship	17:13	appraises him like an asset	100-32 Chief John Whitford	T5.1400.030	
+100-32.1.17.500.007	Chief John Whitford	Relationship	17:13	appraises him like an asset	100-23 Harding Kain	T5.1400.030	
 100-32.1.17.600.002	Chief John Whitford	Acts	17:13	arrives with a folder		T5.1400.030	
 100-73.1.17.600.002	Reed, Kain's aide	Acts	17:13	leaves		T5.1400.030	
 330-15.1.17.610.001	The CLASSIFIED folder	Used	17:13			T5.1400.030	
@@ -12758,7 +12771,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 410-32.1.17.110.001	Montclair Country Club	Named	17:49			T5.1400.030	T5.1200.000~1390.000 (920-123)
 180-1.1.17.120.130	THE POLICE, everything	In this class	17:49		100-32 Chief John Whitford	T5.1400.030	T5.1200.000~1390.000 (920-123)
 100-32.1.17.400.010	Chief John Whitford	Speaks	17:49	The Secretary of Defense and I golf regularly. Montclair Country Club,		T5.1400.030	T5.1200.000~1390.000 (920-123)
-100-32.1.17.500.005	Chief John Whitford	Relationship	17:49	golf every third Thursday	100-76 The Secretary of Defense	T5.1400.030	T5.1200.000~1390.000 (920-123)
+100-32.1.17.500.008	Chief John Whitford	Relationship	17:49	golf every third Thursday	100-76 The Secretary of Defense	T5.1400.030	T5.1200.000~1390.000 (920-123)
 100-76.1.17.500.001	The Secretary of Defense	Relationship	17:49	golf every third Thursday	100-32 Chief John Whitford	T5.1400.030	T5.1200.000~1390.000 (920-123)
 410-32.1.17.610.001	Montclair Country Club	Used	17:49			T5.1400.030	T5.1200.000~1390.000 (920-123)
 820-2.1.17.650.031	Satire (police, media, politics, bureaucracy)	Occurs	17:49	Montclair Country Club	100-32 Chief John Whitford	T5.1400.030	T5.1200.000~1390.000 (920-123)
@@ -12843,8 +12856,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 180-1.1.17.120.137	THE POLICE, everything	In this class	17:69		100-32 Chief John Whitford	T5.1400.030	
 180-4.1.17.120.092	TRIOMF and what Kain runs through it, everything	In this class	17:69		450-7 The window of Kain's tower office	T5.1400.030	
 100-23.1.17.400.018	Harding Kain	Speaks	17:69	Your ego is showing, John.		T5.1400.030	
-100-23.1.17.500.007	Harding Kain	Relationship	17:69	"Your ego is showing"	100-32 Chief John Whitford	T5.1400.030	
-100-32.1.17.500.006	Chief John Whitford	Relationship	17:69	"Your ego is showing"	100-23 Harding Kain	T5.1400.030	
+100-23.1.17.500.010	Harding Kain	Relationship	17:69	"Your ego is showing"	100-32 Chief John Whitford	T5.1400.030	
+100-32.1.17.500.009	Chief John Whitford	Relationship	17:69	"Your ego is showing"	100-23 Harding Kain	T5.1400.030	
 450-7.1.17.610.002	The window of Kain's tower office	Used	17:69			T5.1400.030	
 820-12.1.17.650.087	Deadpan and dry wit	Occurs	17:69	Your ego is showing	100-23 Harding Kain	T5.1400.030	
 820-1.1.17.650.512	All jokes	Occurs	17:69	Your ego is showing (Deadpan and dry wit)	100-23 Harding Kain	T5.1400.030	
@@ -12869,8 +12882,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 180-1.1.17.120.139	THE POLICE, everything	In this class	17:73		100-32 Chief John Whitford	T5.1400.030	
 100-23.1.17.240.008	Harding Kain	Mind	17:73	shares that fear		T5.1400.030	
 100-32.1.17.240.005	Chief John Whitford	Mind	17:73	afraid		T5.1400.030	
-100-23.1.17.500.008	Harding Kain	Relationship	17:73		100-32 Chief John Whitford	T5.1400.030	
-100-32.1.17.500.007	Chief John Whitford	Relationship	17:73		100-23 Harding Kain	T5.1400.030	
+100-23.1.17.500.011	Harding Kain	Relationship	17:73		100-32 Chief John Whitford	T5.1400.030	
+100-32.1.17.500.010	Chief John Whitford	Relationship	17:73		100-23 Harding Kain	T5.1400.030	
 100-23.1.17.620.006	Harding Kain	Knows	17:73	Whitford fears obsolescence		T5.1400.030	
 830-6.1.17.650.243	Metaphor	Occurs	17:73	the market had found a way to route around him		T5.1400.030	
 830-11.1.17.650.019	Contrast (not this, that)	Occurs	17:73	Obsolescence, not ego		T5.1400.030	
@@ -12955,7 +12968,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 720-5.1.17.200.001	Why Ruth's career was buried	Fact	17:99	she challenged the chief of surgery and was sidelined		T5.1400.010	T5.0400.000~0990.000 (920-125)
 100-73.1.17.400.003	Reed, Kain's aide	Speaks	17:99	Politics, looks like. She challenged the chief of surgery over patient		T5.1400.010	T5.0400.000~0990.000 (920-125)
 100-73.1.17.500.002	Reed, Kain's aide	Relationship	17:99	kept for having answers	100-23 Harding Kain	T5.1400.010	T5.0400.000~0990.000 (920-125)
-100-23.1.17.500.009	Harding Kain	Relationship	17:99	kept for having answers	100-73 Reed, Kain's aide	T5.1400.010	T5.0400.000~0990.000 (920-125)
+100-23.1.17.500.012	Harding Kain	Relationship	17:99	kept for having answers	100-73 Reed, Kain's aide	T5.1400.010	T5.0400.000~0990.000 (920-125)
 100-77.1.17.610.001	The chief of surgery Ruth crossed	Used	17:99			T5.1400.010	T5.0400.000~0990.000 (920-125)
 720-5.1.17.630.003	Why Ruth's career was buried	Setup planted	17:99	"She challenged the chief of surgery"		T5.1400.010	T5.0400.000~0990.000 (920-125)
 830-15.1.17.650.113	Foreshadowing	Occurs	17:99	She challenged the chief of surgery		T5.1400.010	T5.0400.000~0990.000 (920-125)
@@ -13492,7 +13505,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-80.1.17.200.002	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Fact	17:271	wants the artifacts gathered and tested		T5.1400.070	
 100-80.1.17.400.006	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	17:271	I am offering partnership. You require tools to neutralize enhanced in		T5.1400.070	
 100-80.1.17.500.001	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Relationship	17:271	offers partnership	100-23 Harding Kain	T5.1400.070	
-100-23.1.17.500.010	Harding Kain	Relationship	17:271	offers partnership	100-80 The Intermediary (the woman on Kain's phone; the woman in the white coat)	T5.1400.070	
+100-23.1.17.500.013	Harding Kain	Relationship	17:271	offers partnership	100-80 The Intermediary (the woman on Kain's phone; the woman in the white coat)	T5.1400.070	
 710-13.1.17.610.001	Kain collects artifacts	Used	17:271			T5.1400.070	
 720-21.1.17.630.006	The caller works with Kain	Setup planted	17:271	"I am offering partnership"		T5.1400.070	
 100-23.1.17.400.064	Harding Kain	Speaks	17:273	What do you want in return?		T5.1400.070	
@@ -13584,7 +13597,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-15.1.17.650.124	Foreshadowing	Occurs	17:305	I know they must be kept under strain		T5.1400.070	
 100-22.1.17.110.011	Dr. Jericho	Named	17:307			T5.1400.070	
 100-23.1.17.400.070	Harding Kain	Speaks	17:307	I'll have Jericho proceed as planned,		T5.1400.070	
-100-23.1.17.500.011	Harding Kain	Relationship	17:307	deal made	100-80 The Intermediary (the woman on Kain's phone; the woman in the white coat)	T5.1400.070	
+100-23.1.17.500.014	Harding Kain	Relationship	17:307	deal made	100-80 The Intermediary (the woman on Kain's phone; the woman in the white coat)	T5.1400.070	
 100-80.1.17.500.002	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Relationship	17:307	deal made	100-23 Harding Kain	T5.1400.070	
 100-23.1.17.600.049	Harding Kain	Acts	17:307	agrees to proceed		T5.1400.070	
 320-7.1.17.110.007	The Heart of Tamois	Named	17:309			T5.1400.070	
@@ -13993,7 +14006,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-2.1.18.200.029	Ruth Carter	Fact	18:89	panic kills fastest		T5.1500.030	
 510-1.1.18.240.006	The Go Squad	Mind	18:89	steadied		T5.1500.030	
 100-2.1.18.500.064	Ruth Carter	Relationship	18:89		510-1 The Go Squad	T5.1500.030	
-510-1.1.18.500.020	The Go Squad	Relationship	18:89		100-2 Ruth Carter	T5.1500.030	
+510-1.1.18.500.021	The Go Squad	Relationship	18:89		100-2 Ruth Carter	T5.1500.030	
 830-8.1.18.650.164	Personification	Occurs	18:89	panic killed faster		T5.1500.030	
 910-1.1.18.700.294	The story clock	Time	18:89	the night so far		T5.1500.030	
 100-16.1.18.110.040	Ben Bukowski	Named	18:91			T5.1500.040	
@@ -14137,7 +14150,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 910-1.1.18.700.295	The story clock	Time	18:111	the night		T5.1500.040	
 100-2.1.18.400.152	Ruth Carter	Speaks	18:113	Everyone fall back. Get clear. I'll draw him off.		T5.1500.040	
 100-2.1.18.500.066	Ruth Carter	Relationship	18:113		510-1 The Go Squad	T5.1500.040	
-510-1.1.18.500.021	The Go Squad	Relationship	18:113		100-2 Ruth Carter	T5.1500.040	
+510-1.1.18.500.022	The Go Squad	Relationship	18:113		100-2 Ruth Carter	T5.1500.040	
 100-2.1.18.600.087	Ruth Carter	Acts	18:113	draws him off		T5.1500.040	
 100-2.1.18.610.047	Ruth Carter	Used	18:113		810-7 You don't have to fix things for others	T5.1500.040	
 810-7.1.18.610.005	You don't have to fix things for others	Used	18:113		100-2 Ruth Carter	T5.1500.040	
@@ -14563,7 +14576,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 920-144.1.19.650.001	Event: Ahdia collapses; Ruth works out that the powers were hers	Occurs	19:55	lines 55 to 117	100-2 Ruth Carter, 100-12 Ahdia Bacchus, 210-6 The FAERIS drone at the docks extraction, 100-66 Dr. Ryu Matsuda	T5.1500.070	
 100-12.1.19.400.226	Ahdia Bacchus	Speaks	19:57	Saved you . . . like I saved all of them . . .		T5.1500.070	
 100-12.1.19.500.108	Ahdia Bacchus	Relationship	19:57		510-1 The Go Squad	T5.1500.070	
-510-1.1.19.500.022	The Go Squad	Relationship	19:57		100-12 Ahdia Bacchus	T5.1500.070	
+510-1.1.19.500.023	The Go Squad	Relationship	19:57		100-12 Ahdia Bacchus	T5.1500.070	
 100-12.1.19.600.166	Ahdia Bacchus	Acts	19:57	says it aloud	720-8 Ahdia caused the squad's "powers"	T5.1500.070	
 720-8.1.19.600.001	Ahdia caused the squad's "powers"	Acts	19:57	says it aloud	100-12 Ahdia Bacchus	T5.1500.070	
 100-2.1.19.110.253	Ruth Carter	Named	19:59			T5.1500.070	
@@ -14782,7 +14795,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-2.1.19.300.045	Ruth Carter	Uses ability	19:113		620-6 Medicine	T5.1500.070	
 620-6.1.19.300.021	Medicine	Uses ability	19:113		100-2 Ruth Carter	T5.1500.070	
 100-2.1.19.500.071	Ruth Carter	Relationship	19:113		510-1 The Go Squad	T5.1500.070	
-510-1.1.19.500.023	The Go Squad	Relationship	19:113		100-2 Ruth Carter	T5.1500.070	
+510-1.1.19.500.024	The Go Squad	Relationship	19:113		100-2 Ruth Carter	T5.1500.070	
 100-2.1.19.600.102	Ruth Carter	Acts	19:113	checks on her team first		T5.1500.070	
 510-1.1.19.600.017	The Go Squad	Acts	19:113	all four clear		T5.1500.070	
 210-6.1.19.610.001	The FAERIS drone at the docks extraction	Used	19:113	shows the feeds	250-12 CADENS live feeds	T5.1500.070	
@@ -15032,7 +15045,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-2.1.19.800.024	Ruth Carter	Theme	19:183	"You knew I'd be useful."	810-12 Worthy vs useful	T5.1500.090	T5.0510.010 (920-147)
 810-12.1.19.800.029	Worthy vs useful	Theme	19:183	"You knew I'd be useful."	100-2 Ruth Carter	T5.1500.090	T5.0510.010 (920-147)
 100-55.1.19.400.103	Director Harriet Bourn	Speaks	19:185	We knew you were brilliant. And that brilliance would be needed.		T5.1500.090	T5.0510.010 (920-147)
-100-55.1.19.500.007	Director Harriet Bourn	Relationship	19:185	calls her brilliant	100-2 Ruth Carter	T5.1500.090	T5.0510.010 (920-147)
+100-55.1.19.500.011	Director Harriet Bourn	Relationship	19:185	calls her brilliant	100-2 Ruth Carter	T5.1500.090	T5.0510.010 (920-147)
 100-2.1.19.500.074	Ruth Carter	Relationship	19:185	calls her brilliant	100-55 Director Harriet Bourn	T5.1500.090	T5.0510.010 (920-147)
 830-2.1.19.650.243	Repetition, refrain and parallel structure	Occurs	19:185	We knew you were brilliant		T5.1500.090	T5.0510.010 (920-147)
 100-2.1.19.800.025	Ruth Carter	Theme	19:185		810-12 Worthy vs useful	T5.1500.090	T5.0510.010 (920-147)
@@ -15109,7 +15122,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 840-3.1.20.860.292	The narration, as a joke teller	Makes a joke	20:3	kept turning into a jog	820-3 Comic irony, 100-2 Ruth Carter	T5.1510.010	
 100-66.1.20.240.020	Dr. Ryu Matsuda	Mind	20:5	excited		T5.1510.010	T5.0500.020 (920-27)
 100-66.1.20.400.084	Dr. Ryu Matsuda	Speaks	20:5	—so the cellular regeneration protocols you published three years ago 		T5.1510.010	T5.0500.020 (920-27)
-100-66.1.20.500.025	Dr. Ryu Matsuda	Relationship	20:5	admires her	100-2 Ruth Carter	T5.1510.010	T5.0500.020 (920-27)
+100-66.1.20.500.026	Dr. Ryu Matsuda	Relationship	20:5	admires her	100-2 Ruth Carter	T5.1510.010	T5.0500.020 (920-27)
 100-2.1.20.500.075	Ruth Carter	Relationship	20:5	admires her	100-66 Dr. Ryu Matsuda	T5.1510.010	T5.0500.020 (920-27)
 100-66.1.20.620.010	Dr. Ryu Matsuda	Knows	20:5	her papers	230-4 CR-7	T5.1510.010	T5.0500.020 (920-27)
 230-4.1.20.620.002	CR-7	Knows	20:5	her papers	100-66 Dr. Ryu Matsuda	T5.1510.010	T5.0500.020 (920-27)
@@ -15229,7 +15242,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-2.1.20.600.113	Ruth Carter	Acts	20:41			T5.1510.010	T5.0500.010 (920-26)
 920-26.1.20.660.003	Event: Ruth starts developing CR-7	Told of	20:41	lines 41 to 45	100-2 Ruth Carter, 100-66 Dr. Ryu Matsuda	T5.1510.010	T5.0500.010 (920-26)
 100-66.1.20.400.091	Dr. Ryu Matsuda	Speaks	20:43	I've read your papers. It's revolutionary.		T5.1510.010	T5.0500.010 (920-26)
-100-66.1.20.500.026	Dr. Ryu Matsuda	Relationship	20:43	"It's revolutionary."	100-2 Ruth Carter	T5.1510.010	T5.0500.010 (920-26)
+100-66.1.20.500.027	Dr. Ryu Matsuda	Relationship	20:43	"It's revolutionary."	100-2 Ruth Carter	T5.1510.010	T5.0500.010 (920-26)
 100-2.1.20.500.076	Ruth Carter	Relationship	20:43	"It's revolutionary."	100-66 Dr. Ryu Matsuda	T5.1510.010	T5.0500.010 (920-26)
 100-2.1.20.200.032	Ruth Carter	Fact	20:45	built it in stolen hours		T5.1510.010	T5.0500.010 (920-26)
 230-4.1.20.200.014	CR-7	Fact	20:45	never approved		T5.1510.010	T5.0500.010 (920-26)
@@ -15309,7 +15322,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-2.1.20.800.033	Ruth Carter	Theme	20:71	"You knew I'd be useful."	810-12 Worthy vs useful	T5.1510.010	T5.0510.010 (920-147)
 810-12.1.20.800.031	Worthy vs useful	Theme	20:71	"You knew I'd be useful."	100-2 Ruth Carter	T5.1510.010	T5.0510.010 (920-147)
 100-66.1.20.400.098	Dr. Ryu Matsuda	Speaks	20:73	We knew you were brilliant. The world just hadn't figured that out yet		T5.1510.010	T5.0510.010 (920-147)
-100-66.1.20.500.027	Dr. Ryu Matsuda	Relationship	20:73		100-2 Ruth Carter	T5.1510.010	T5.0510.010 (920-147)
+100-66.1.20.500.028	Dr. Ryu Matsuda	Relationship	20:73		100-2 Ruth Carter	T5.1510.010	T5.0510.010 (920-147)
 100-2.1.20.500.077	Ruth Carter	Relationship	20:73		100-66 Dr. Ryu Matsuda	T5.1510.010	T5.0510.010 (920-147)
 830-13.1.20.650.073	Callback to an earlier page	Occurs	20:73	We knew you were brilliant		T5.1510.010	T5.0510.010 (920-147)
 830-4.1.20.650.228	Irony (words or situation)	Occurs	20:73	The world just hadn’t figured that out yet		T5.1510.010	T5.0510.010 (920-147)
@@ -15403,7 +15416,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-2.1.20.800.036	Ruth Carter	Theme	20:107	didn't tell the administrators	810-4 Secrets and their cost	T5.1510.020	T5.0500.020 (920-27)
 810-4.1.20.800.029	Secrets and their cost	Theme	20:107	didn't tell the administrators	100-2 Ruth Carter	T5.1510.020	T5.0500.020 (920-27)
 100-66.1.20.400.105	Dr. Ryu Matsuda	Speaks	20:109	That's why we needed you.		T5.1510.020	
-100-66.1.20.500.028	Dr. Ryu Matsuda	Relationship	20:109	"That's why we needed you."	100-2 Ruth Carter	T5.1510.020	
+100-66.1.20.500.029	Dr. Ryu Matsuda	Relationship	20:109	"That's why we needed you."	100-2 Ruth Carter	T5.1510.020	
 100-2.1.20.500.078	Ruth Carter	Relationship	20:109	"That's why we needed you."	100-66 Dr. Ryu Matsuda	T5.1510.020	
 100-2.1.20.110.284	Ruth Carter	Named	20:111			T5.1510.020	
 520-5.1.20.110.027	CADENS	Named	20:111			T5.1510.020	
@@ -15434,7 +15447,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-2.1.20.800.037	Ruth Carter	Theme	20:119		810-12 Worthy vs useful	T5.1510.020	
 810-12.1.20.800.033	Worthy vs useful	Theme	20:119		100-2 Ruth Carter	T5.1510.020	
 100-66.1.20.400.108	Dr. Ryu Matsuda	Speaks	20:121	I know.		T5.1510.020	
-100-66.1.20.500.029	Dr. Ryu Matsuda	Relationship	20:121	believes in her	100-2 Ruth Carter	T5.1510.020	
+100-66.1.20.500.030	Dr. Ryu Matsuda	Relationship	20:121	believes in her	100-2 Ruth Carter	T5.1510.020	
 100-2.1.20.500.080	Ruth Carter	Relationship	20:121	believes in her	100-66 Dr. Ryu Matsuda	T5.1510.020	
 350-67.1.20.610.005	Ryu's wheeled chair and stool	Used	20:121			T5.1510.020	
 100-66.1.20.110.038	Dr. Ryu Matsuda	Named	20:125			T5.1510.030	
@@ -16110,7 +16123,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-19.1.21.240.022	Tess Whitford	Mind	21:17	laugh fails		T5.1510.050	T5.0400.000~1090.000 (920-156)
 100-19.1.21.400.047	Tess Whitford	Speaks	21:17	Great plan, right? Super tactical. I'm sure nothing will go wrong.		T5.1510.050	T5.0400.000~1090.000 (920-156)
 100-19.1.21.500.024	Tess Whitford	Relationship	21:17	"tell my dad I tried"	100-32 Chief John Whitford	T5.1510.050	T5.0400.000~1090.000 (920-156)
-100-32.1.21.500.008	Chief John Whitford	Relationship	21:17	"tell my dad I tried"	100-19 Tess Whitford	T5.1510.050	T5.0400.000~1090.000 (920-156)
+100-32.1.21.500.011	Chief John Whitford	Relationship	21:17	"tell my dad I tried"	100-19 Tess Whitford	T5.1510.050	T5.0400.000~1090.000 (920-156)
 330-22.1.21.610.001	The photo in Whitford's frame	Used	21:17			T5.1510.050	T5.0400.000~1090.000 (920-156)
 710-64.1.21.630.001	The photo folded in Whitford's frame	Setup planted	21:17	"there's a photo folded inside that picture frame on his desk"		T5.1510.050	T5.0400.000~1090.000 (920-156)
 720-9.1.21.635.002	Tess is the Police Chief's daughter	Setup returns	21:17	"tell my dad I tried"		T5.1510.050	T5.0400.000~1090.000 (920-156)
@@ -16133,7 +16146,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-19.1.21.240.023	Tess Whitford	Mind	21:19	wipes her face		T5.1510.050	T5.0400.000~1090.000 (920-156)
 100-19.1.21.400.048	Tess Whitford	Speaks	21:19	Team's meeting downstairs in five. Time to find out if we're brave or 		T5.1510.050	T5.0400.000~1090.000 (920-156)
 100-19.1.21.500.025	Tess Whitford	Relationship	21:19	never says his name	100-32 Chief John Whitford	T5.1510.050	T5.0400.000~1090.000 (920-156)
-100-32.1.21.500.009	Chief John Whitford	Relationship	21:19	never says his name	100-19 Tess Whitford	T5.1510.050	T5.0400.000~1090.000 (920-156)
+100-32.1.21.500.012	Chief John Whitford	Relationship	21:19	never says his name	100-19 Tess Whitford	T5.1510.050	T5.0400.000~1090.000 (920-156)
 100-19.1.21.600.025	Tess Whitford	Acts	21:19			T5.1510.050	T5.0400.000~1090.000 (920-156)
 100-85.1.21.610.001	Tess's mother	Used	21:19			T5.1510.050	T5.0400.000~1090.000 (920-156)
 330-20.1.21.610.004	Tess's phone	Used	21:19			T5.1510.050	T5.0400.000~1090.000 (920-156)
@@ -16696,6 +16709,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-16.1.21.300.010	Ben Bukowski	Uses ability	21:147		620-7 Tactics and planning	T5.1510.080	T5.1100.050 (920-44), T5.1110.130~1510.080 (920-162)
 620-7.1.21.300.014	Tactics and planning	Uses ability	21:147		100-16 Ben Bukowski	T5.1510.080	T5.1100.050 (920-44), T5.1110.130~1510.080 (920-162)
 100-16.1.21.400.030	Ben Bukowski	Speaks	21:147	Battlea enters through the front as Sophie Clement, wealthy French don		T5.1510.080	T5.1100.050 (920-44), T5.1110.130~1510.080 (920-162)
+100-16.1.21.500.010	Ben Bukowski	Relationship	21:147	going in together as catering staff	100-20 Victor Hernandez	T5.1510.080	T5.1100.050 (920-44), T5.1110.130~1510.080 (920-162)
+100-20.1.21.500.017	Victor Hernandez	Relationship	21:147	going in together as catering staff	100-16 Ben Bukowski	T5.1510.080	T5.1100.050 (920-44), T5.1110.130~1510.080 (920-162)
 100-21.1.21.600.030	Leah Turner	Acts	21:147	cover	100-94 Sophie Clement (Leah's cover)	T5.1510.080	T5.1100.050 (920-44), T5.1110.130~1510.080 (920-162)
 100-94.1.21.600.001	Sophie Clement (Leah's cover)	Acts	21:147	cover	100-21 Leah Turner	T5.1510.080	T5.1100.050 (920-44), T5.1110.130~1510.080 (920-162)
 100-1.1.21.600.066	Firas Bacchus	Acts	21:147	paid from his sister's estate		T5.1510.080	T5.1100.050 (920-44), T5.1110.130~1510.080 (920-162)
@@ -16909,7 +16924,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-94.1.21.110.002	Sophie Clement (Leah's cover)	Named	21:189			T5.1510.110	
 100-23.1.21.210.006	Harding Kain	Looks	21:189	shirtsleeves		T5.1510.110	
 100-23.1.21.400.071	Harding Kain	Speaks	21:189	Ms. Clement,		T5.1510.110	
-100-23.1.21.500.012	Harding Kain	Relationship	21:189	keeps her hand too long	100-21 Leah Turner	T5.1510.110	
+100-23.1.21.500.015	Harding Kain	Relationship	21:189	keeps her hand too long	100-21 Leah Turner	T5.1510.110	
 100-21.1.21.500.035	Leah Turner	Relationship	21:189	keeps her hand too long	100-23 Harding Kain	T5.1510.110	
 100-23.1.21.600.050	Harding Kain	Acts	21:189	greets Leah early	100-94 Sophie Clement (Leah's cover)	T5.1510.110	
 100-94.1.21.600.002	Sophie Clement (Leah's cover)	Acts	21:189	greets Leah early	100-23 Harding Kain	T5.1510.110	
@@ -17106,6 +17121,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-19.1.21.240.025	Tess Whitford	Mind	21:239	relieved		T5.1510.125	T5.1400.060~1510.120 (920-167)
 100-16.1.21.330.002	Ben Bukowski	Hand-to-hand move	21:239	soft double thud	640-23 Knockout, method not shown	T5.1510.125	T5.1400.060~1510.120 (920-167)
 100-20.1.21.330.016	Victor Hernandez	Hand-to-hand move	21:239	soft double thud	640-23 Knockout, method not shown	T5.1510.125	T5.1400.060~1510.120 (920-167)
+100-16.1.21.500.011	Ben Bukowski	Relationship	21:239	knocks him out	100-22 Dr. Jericho	T5.1510.125	T5.1400.060~1510.120 (920-167)
+100-22.1.21.500.002	Dr. Jericho	Relationship	21:239	knocks him out	100-16 Ben Bukowski	T5.1510.125	T5.1400.060~1510.120 (920-167)
 100-16.1.21.600.027	Ben Bukowski	Acts	21:239	takes him down		T5.1510.125	T5.1400.060~1510.120 (920-167)
 830-9.1.21.650.009	Sound words	Occurs	21:239	soft double thud		T5.1510.125	T5.1400.060~1510.120 (920-167)
 640-23.1.21.650.001	Knockout, method not shown	Occurs	21:239	soft double thud	100-16 Ben Bukowski, 100-20 Victor Hernandez	T5.1510.125	T5.1400.060~1510.120 (920-167)
@@ -17170,6 +17187,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-21.1.21.330.018	Leah Turner	Hand-to-hand move	21:253	his wrist behind his shoulder blade	640-19 Arm lock	T5.1510.130	
 100-21.1.21.330.019	Leah Turner	Hand-to-hand move	21:253	her knee in his back	640-17 Pin or restraint	T5.1510.130	
 100-21.1.21.330.020	Leah Turner	Hand-to-hand move	21:253	She got him down	640-8 Throw or takedown	T5.1510.130	
+100-21.1.21.500.036	Leah Turner	Relationship	21:253	holds him down and breaks nothing	100-23 Harding Kain	T5.1510.130	
+100-23.1.21.500.016	Harding Kain	Relationship	21:253	holds him down and breaks nothing	100-21 Leah Turner	T5.1510.130	
 250-27.1.21.610.004	Pinhole camera in Leah's clutch	Used	21:253			T5.1510.130	
 350-110.1.21.610.001	The mansion office carpet	Used	21:253			T5.1510.130	
 750-70.1.21.640.001	"If he touches me"	Pays off	21:253	"She had his wrist behind his shoulder blade"		T5.1510.130	
@@ -17213,6 +17232,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-15.1.21.650.163	Foreshadowing	Occurs	21:257	it’s doing something		T5.1510.130	
 100-16.1.21.110.066	Ben Bukowski	Named	21:259			T5.1510.130	
 100-16.1.21.400.041	Ben Bukowski	Speaks	21:259	Don't touch it,		T5.1510.130	
+100-16.1.21.500.012	Ben Bukowski	Relationship	21:259	"Don't touch it,"	100-20 Victor Hernandez	T5.1510.130	
+100-20.1.21.500.018	Victor Hernandez	Relationship	21:259	"Don't touch it,"	100-16 Ben Bukowski	T5.1510.130	
 100-16.1.21.600.029	Ben Bukowski	Acts	21:259	warns him off		T5.1510.130	
 100-23.1.21.110.098	Harding Kain	Named	21:261			T5.1510.130	
 100-23.1.21.400.082	Harding Kain	Speaks	21:261	Who are you people?		T5.1510.130	
@@ -17222,6 +17243,9 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-22.1.21.110.021	Dr. Jericho	Named	21:263			T5.1510.130	
 100-23.1.21.230.004	Harding Kain	Body	21:263	bound		T5.1510.130	
 100-20.1.21.400.042	Victor Hernandez	Speaks	21:263	Concerned citizens,		T5.1510.130	
+100-20.1.21.500.019	Victor Hernandez	Relationship	21:263	"Concerned citizens,"; taking him along	100-23 Harding Kain, 100-22 Dr. Jericho	T5.1510.130	
+100-23.1.21.500.017	Harding Kain	Relationship	21:263	"Concerned citizens,"	100-20 Victor Hernandez	T5.1510.130	
+100-22.1.21.500.003	Dr. Jericho	Relationship	21:263	taking him along	100-20 Victor Hernandez	T5.1510.130	
 100-20.1.21.600.019	Victor Hernandez	Acts	21:263			T5.1510.130	
 100-20.1.21.610.012	Victor Hernandez	Used	21:263		360-8 Zip ties	T5.1510.130	
 360-8.1.21.610.004	Zip ties	Used	21:263		100-20 Victor Hernandez	T5.1510.130	
@@ -17251,6 +17275,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-21.1.21.860.030	Leah Turner	Makes a joke	21:267	TRIOMF executive, diamond heir	820-15 Sarcasm	T5.1510.130	
 100-20.1.21.110.076	Victor Hernandez	Named	21:269			T5.1510.130	
 100-20.1.21.400.043	Victor Hernandez	Speaks	21:269	Yeah, we know.		T5.1510.130	
+100-20.1.21.500.020	Victor Hernandez	Relationship	21:269	pulls the last tie tight	100-23 Harding Kain	T5.1510.130	
+100-23.1.21.500.018	Harding Kain	Relationship	21:269	pulls the last tie tight	100-20 Victor Hernandez	T5.1510.130	
 100-20.1.21.600.020	Victor Hernandez	Acts	21:269			T5.1510.130	
 750-78.1.21.630.001	Kain tied in the chair	Setup planted	21:269	"Victor pulled the last tie tight"		T5.1510.130	
 820-12.1.21.650.113	Deadpan and dry wit	Occurs	21:269	Yeah, we know	100-20 Victor Hernandez	T5.1510.130	
@@ -17464,7 +17490,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 620-4.1.22.300.026	Hand to hand fighting	Uses ability	22:19		100-21 Leah Turner	T5.1510.150	T5.1510.070 (920-158)
 100-21.1.22.330.021	Leah Turner	Hand-to-hand move	22:19	put it through the eyebrow	640-9 Strike with something in the hand	T5.1510.150	T5.1510.070 (920-158)
 100-19.1.22.500.032	Tess Whitford	Relationship	22:19	owes her	100-21 Leah Turner	T5.1510.150	T5.1510.070 (920-158)
-100-21.1.22.500.036	Leah Turner	Relationship	22:19	owes her	100-19 Tess Whitford	T5.1510.150	T5.1510.070 (920-158)
+100-21.1.22.500.037	Leah Turner	Relationship	22:19	owes her	100-19 Tess Whitford	T5.1510.150	T5.1510.070 (920-158)
 100-21.1.22.610.017	Leah Turner	Used	22:19	thrown	340-32 Leah's heels	T5.1510.150	T5.1510.070 (920-158)
 340-32.1.22.610.002	Leah's heels	Used	22:19	thrown	100-21 Leah Turner	T5.1510.150	T5.1510.070 (920-158)
 314-4.1.22.610.003	Champagne-bucket smoke grenades	Used	22:19			T5.1510.150	T5.1510.070 (920-158)
@@ -17484,8 +17510,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 313-10.1.22.110.001	The chair armrests	Named	22:21			T5.1510.150	
 510-1.1.22.300.007	The Go Squad	Uses ability	22:21		620-13 Squad formations	T5.1510.150	
 620-13.1.22.300.003	Squad formations	Uses ability	22:21		510-1 The Go Squad	T5.1510.150	
-100-21.1.22.500.037	Leah Turner	Relationship	22:21	the hand was already open	100-16 Ben Bukowski	T5.1510.150	
-100-16.1.22.500.010	Ben Bukowski	Relationship	22:21	the hand was already open	100-21 Leah Turner	T5.1510.150	
+100-21.1.22.500.038	Leah Turner	Relationship	22:21	the hand was already open	100-16 Ben Bukowski	T5.1510.150	
+100-16.1.22.500.013	Ben Bukowski	Relationship	22:21	the hand was already open	100-21 Leah Turner	T5.1510.150	
 100-21.1.22.610.018	Leah Turner	Used	22:21		313-10 The chair armrests	T5.1510.150	
 313-10.1.22.610.001	The chair armrests	Used	22:21		100-21 Leah Turner, 350-113 Kain's office chair	T5.1510.150	
 350-113.1.22.610.002	Kain's office chair	Used	22:21		313-10 The chair armrests	T5.1510.150	
@@ -17598,7 +17624,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-23.1.22.210.007	Harding Kain	Looks	22:35	chin up		T5.1510.150	
 100-23.1.22.240.025	Harding Kain	Mind	22:35	not frightened, wants to buy it		T5.1510.150	
 100-19.1.22.500.033	Tess Whitford	Relationship	22:35	compares him to her father	100-32 Chief John Whitford	T5.1510.150	
-100-32.1.22.500.010	Chief John Whitford	Relationship	22:35	compares him to her father	100-19 Tess Whitford	T5.1510.150	
+100-32.1.22.500.013	Chief John Whitford	Relationship	22:35	compares him to her father	100-19 Tess Whitford	T5.1510.150	
 250-25.1.22.610.005	The mansion house camera system	Used	22:35			T5.1510.150	
 350-113.1.22.610.003	Kain's office chair	Used	22:35		314-4 Champagne-bucket smoke grenades	T5.1510.150	
 314-4.1.22.610.007	Champagne-bucket smoke grenades	Used	22:35		350-113 Kain's office chair	T5.1510.150	
@@ -17849,13 +17875,13 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 910-1.1.22.700.388	The story clock	Time	22:65	ten seconds		T5.1510.150	
 100-2.1.22.110.312	Ruth Carter	Named	22:67			T5.1510.150	
 100-21.1.22.400.075	Leah Turner	Speaks	22:67	Gale?		T5.1510.150	
-100-21.1.22.500.038	Leah Turner	Relationship	22:67	calls for Gale	100-2 Ruth Carter	T5.1510.150	
+100-21.1.22.500.039	Leah Turner	Relationship	22:67	calls for Gale	100-2 Ruth Carter	T5.1510.150	
 100-2.1.22.500.092	Ruth Carter	Relationship	22:67	calls for Gale	100-21 Leah Turner	T5.1510.150	
 710-60.1.22.635.001	Ruth returns with CADENS	Setup returns	22:67	"Gale"		T5.1510.150	
 100-2.1.22.110.313	Ruth Carter	Named	22:69			T5.1510.150	T5.1500.070~1510.050 (920-152)
 100-21.1.22.110.107	Leah Turner	Named	22:69			T5.1510.150	T5.1500.070~1510.050 (920-152)
 410-16.1.22.110.019	The docks, Caledonia Harbor	Named	22:69			T5.1510.150	T5.1500.070~1510.050 (920-152)
-100-21.1.22.500.039	Leah Turner	Relationship	22:69	habit of four years	100-2 Ruth Carter	T5.1510.150	T5.1500.070~1510.050 (920-152)
+100-21.1.22.500.040	Leah Turner	Relationship	22:69	habit of four years	100-2 Ruth Carter	T5.1510.150	T5.1500.070~1510.050 (920-152)
 100-2.1.22.500.093	Ruth Carter	Relationship	22:69	habit of four years	100-21 Leah Turner	T5.1510.150	T5.1500.070~1510.050 (920-152)
 100-2.1.22.600.138	Ruth Carter	Acts	22:69	dark since the docks		T5.1510.150	T5.1500.070~1510.050 (920-152)
 450-17.1.22.610.019	The mansion office	Used	22:69			T5.1510.150	T5.1500.070~1510.050 (920-152)
@@ -17994,7 +18020,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 910-1.1.22.700.394	The story clock	Time	22:89	one second		T5.1510.170	T5.1510.170~1510.190 (920-174)
 100-16.1.22.110.081	Ben Bukowski	Named	22:91			T5.1510.170	
 100-19.1.22.500.034	Tess Whitford	Relationship	22:91	picks Ben over the plinth	100-16 Ben Bukowski	T5.1510.170	
-100-16.1.22.500.011	Ben Bukowski	Relationship	22:91	picks Ben over the plinth	100-19 Tess Whitford	T5.1510.170	
+100-16.1.22.500.014	Ben Bukowski	Relationship	22:91	picks Ben over the plinth	100-19 Tess Whitford	T5.1510.170	
 710-65.1.22.630.008	Kain takes the Heart	Setup planted	22:91	"She picked Ben"		T5.1510.170	
 830-2.1.22.650.296	Repetition, refrain and parallel structure	Occurs	22:91	She picked Ben		T5.1510.170	
 830-18.1.22.650.034	Cliffhanger or closing hook	Occurs	22:91	She picked Ben		T5.1510.170	
@@ -18098,7 +18124,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-20.1.22.320.002	Victor Hernandez	Parkour move	22:113	jumped them both off the sill	630-11 Dive	T5.1510.170	
 100-19.1.22.400.067	Tess Whitford	Speaks	22:113	Trust me,		T5.1510.170	
 100-19.1.22.500.035	Tess Whitford	Relationship	22:113	"Trust me"	100-20 Victor Hernandez	T5.1510.170	
-100-20.1.22.500.017	Victor Hernandez	Relationship	22:113	"Trust me"	100-19 Tess Whitford	T5.1510.170	
+100-20.1.22.500.021	Victor Hernandez	Relationship	22:113	"Trust me"	100-19 Tess Whitford	T5.1510.170	
 610-3.1.22.600.001	Tess's translocation (by FAERIS)	Acts	22:113	takes Victor off the sill		T5.1510.170	
 630-11.1.22.650.007	Dive	Occurs	22:113	jumped them both off the sill	100-19 Tess Whitford, 100-20 Victor Hernandez	T5.1510.170	
 630-1.1.22.650.095	All parkour and freerunning moves	Occurs	22:113	jumped them both off the sill	630-11 Dive, 100-19 Tess Whitford, 100-20 Victor Hernandez	T5.1510.170	
@@ -18119,7 +18145,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 840-3.1.22.860.332	The narration, as a joke teller	Makes a joke	22:115	refusing the straight line down	820-12 Deadpan and dry wit, 100-19 Tess Whitford	T5.1510.170	
 100-20.1.22.110.089	Victor Hernandez	Named	22:117			T5.1510.170	
 100-19.1.22.230.014	Tess Whitford	Body	22:117	ears ringing, mouth full of pennies		T5.1510.170	
-100-20.1.22.500.018	Victor Hernandez	Relationship	22:117	gets her out	100-19 Tess Whitford	T5.1510.170	
+100-20.1.22.500.022	Victor Hernandez	Relationship	22:117	gets her out	100-19 Tess Whitford	T5.1510.170	
 100-19.1.22.500.036	Tess Whitford	Relationship	22:117	gets her out	100-20 Victor Hernandez	T5.1510.170	
 450-22.1.22.610.004	The fountain	Used	22:117			T5.1510.170	
 830-8.1.22.650.227	Personification	Occurs	22:117	hands not willing		T5.1510.170	
@@ -18143,7 +18169,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-16.1.22.110.085	Ben Bukowski	Named	22:125			T5.1510.180	T5.1510.170 (920-172)
 100-19.1.22.110.132	Tess Whitford	Named	22:125			T5.1510.180	T5.1510.170 (920-172)
 100-16.1.22.400.047	Ben Bukowski	Speaks	22:125	Gloom Girl happened,		T5.1510.180	T5.1510.170 (920-172)
-100-16.1.22.500.012	Ben Bukowski	Relationship	22:125	credits her	100-19 Tess Whitford	T5.1510.180	T5.1510.170 (920-172)
+100-16.1.22.500.015	Ben Bukowski	Relationship	22:125	credits her	100-19 Tess Whitford	T5.1510.180	T5.1510.170 (920-172)
 100-19.1.22.500.037	Tess Whitford	Relationship	22:125	credits her	100-16 Ben Bukowski	T5.1510.180	T5.1510.170 (920-172)
 820-12.1.22.650.121	Deadpan and dry wit	Occurs	22:125	Gloom Girl happened	100-16 Ben Bukowski	T5.1510.180	T5.1510.170 (920-172)
 820-1.1.22.650.648	All jokes	Occurs	22:125	Gloom Girl happened (Deadpan and dry wit)	100-16 Ben Bukowski	T5.1510.180	T5.1510.170 (920-172)
@@ -18179,7 +18205,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-4.1.22.650.284	Irony (words or situation)	Occurs	22:133	Walking was the only way any of them ever went		T5.1510.180	
 100-1.1.22.400.100	Firas Bacchus	Speaks	22:135	Everyone alive?		T5.1510.180	
 100-1.1.22.500.099	Firas Bacchus	Relationship	22:135	checks on them	510-1 The Go Squad	T5.1510.180	
-510-1.1.22.500.024	The Go Squad	Relationship	22:135	checks on them	100-1 Firas Bacchus	T5.1510.180	
+510-1.1.22.500.025	The Go Squad	Relationship	22:135	checks on them	100-1 Firas Bacchus	T5.1510.180	
 100-16.1.22.110.086	Ben Bukowski	Named	22:137			T5.1510.180	
 100-16.1.22.400.048	Ben Bukowski	Speaks	22:137	Mostly,		T5.1510.180	
 100-16.1.22.600.034	Ben Bukowski	Acts	22:137			T5.1510.180	
@@ -18232,7 +18258,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-111.1.22.860.002	The woman in the bathrobe	Makes a joke	22:153	The thing with the guys and the	820-4 Comic understatement	T5.1510.180	T5.1300.000~1500.000 (920-160)
 100-21.1.22.110.112	Leah Turner	Named	22:155			T5.1510.180	
 340-31.1.22.220.004	Leah's red dress	Wears	22:155			T5.1510.180	
-100-21.1.22.500.040	Leah Turner	Relationship	22:155	poses with her	100-111 The woman in the bathrobe	T5.1510.180	
+100-21.1.22.500.041	Leah Turner	Relationship	22:155	poses with her	100-111 The woman in the bathrobe	T5.1510.180	
 100-111.1.22.500.001	The woman in the bathrobe	Relationship	22:155	poses with her	100-21 Leah Turner	T5.1510.180	
 330-26.1.22.610.002	The bathrobe woman's phone	Used	22:155			T5.1510.180	
 410-37.1.22.610.004	The row house alley	Used	22:155			T5.1510.180	
@@ -18242,7 +18268,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 840-3.1.22.860.336	The narration, as a joke teller	Makes a joke	22:155	did what phones do	820-12 Deadpan and dry wit, 100-19 Tess Whitford	T5.1510.180	
 100-111.1.22.400.004	The woman in the bathrobe	Speaks	22:157	Thank you,		T5.1510.180	
 100-111.1.22.500.002	The woman in the bathrobe	Relationship	22:157		510-1 The Go Squad	T5.1510.180	
-510-1.1.22.500.025	The Go Squad	Relationship	22:157		100-111 The woman in the bathrobe	T5.1510.180	
+510-1.1.22.500.026	The Go Squad	Relationship	22:157		100-111 The woman in the bathrobe	T5.1510.180	
 710-1.1.22.635.001	Squad rule: stay secret, stay hidden, never take credit	Setup returns	22:157	"We see you"		T5.1510.180	
 830-2.1.22.650.300	Repetition, refrain and parallel structure	Occurs	22:157	We see you		T5.1510.180	
 100-111.1.22.800.001	The woman in the bathrobe	Theme	22:157	"We see you."	810-3 Hope and what sustains it	T5.1510.180	
@@ -18640,7 +18666,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 620-17.1.23.300.001	Interrogation and negotiation	Uses ability	23:61		100-2 Ruth Carter	T5.1510.220	
 100-2.1.23.400.258	Ruth Carter	Speaks	23:61	Dr. Jericho,		T5.1510.220	
 100-1.1.23.500.101	Firas Bacchus	Relationship	23:61	puts a jacket on him; doesn't look long	100-22 Dr. Jericho, 100-2 Ruth Carter	T5.1510.220	
-100-22.1.23.500.001	Dr. Jericho	Relationship	23:61	puts a jacket on him	100-1 Firas Bacchus	T5.1510.220	
+100-22.1.23.500.004	Dr. Jericho	Relationship	23:61	puts a jacket on him	100-1 Firas Bacchus	T5.1510.220	
 100-2.1.23.500.095	Ruth Carter	Relationship	23:61	doesn't look long	100-1 Firas Bacchus	T5.1510.220	
 360-8.1.23.610.007	Zip ties	Used	23:61			T5.1510.220	
 720-22.1.23.610.002	Firas doesn't know Ahdia is alive	Used	23:61			T5.1510.220	
@@ -18844,7 +18870,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-20.1.23.110.101	Victor Hernandez	Named	23:119			T5.1510.230	
 100-20.1.23.400.058	Victor Hernandez	Speaks	23:119	The person enhancing you,		T5.1510.230	
 100-2.1.23.500.096	Ruth Carter	Relationship	23:119		100-20 Victor Hernandez	T5.1510.230	
-100-20.1.23.500.019	Victor Hernandez	Relationship	23:119		100-2 Ruth Carter	T5.1510.230	
+100-20.1.23.500.023	Victor Hernandez	Relationship	23:119		100-2 Ruth Carter	T5.1510.230	
 100-20.1.23.600.032	Victor Hernandez	Acts	23:119	stands and accuses		T5.1510.230	
 720-8.1.23.610.034	Ahdia caused the squad's "powers"	Used	23:119			T5.1510.230	
 710-66.1.23.610.002	Kain wants to supply god-like power	Used	23:119			T5.1510.230	
@@ -18857,7 +18883,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 840-3.1.23.860.340	The narration, as a joke teller	Makes a joke	23:119	which nobody is supposed to do	820-2 Satire (police, media, politics, bureaucracy), 100-2 Ruth Carter	T5.1510.230	
 100-2.1.23.400.266	Ruth Carter	Speaks	23:121	Someone who's been protecting you since the beginning. Someone who thi		T5.1510.230	
 100-12.1.23.500.124	Ahdia Bacchus	Relationship	23:121	thinks they're worth dying for	510-1 The Go Squad	T5.1510.230	
-510-1.1.23.500.026	The Go Squad	Relationship	23:121	thinks they're worth dying for	100-12 Ahdia Bacchus	T5.1510.230	
+510-1.1.23.500.027	The Go Squad	Relationship	23:121	thinks they're worth dying for	100-12 Ahdia Bacchus	T5.1510.230	
 830-14.1.23.650.098	Dramatic irony (the reader knows more than a character)	Occurs	23:121	Someone who’s been protecting you		T5.1510.230	
 830-2.1.23.650.313	Repetition, refrain and parallel structure	Occurs	23:121	Someone who thinks you’re worth dying for		T5.1510.230	
 910-1.1.23.700.408	The story clock	Time	23:121	since the beginning		T5.1510.230	
@@ -18882,7 +18908,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 810-9.1.23.800.041	Surveillance and being watched	Theme	23:127	"someone's been watching us"	100-19 Tess Whitford	T5.1510.230	
 100-20.1.23.110.103	Victor Hernandez	Named	23:129			T5.1510.230	
 100-20.1.23.400.060	Victor Hernandez	Speaks	23:129	That doesn't help,		T5.1510.230	
-100-20.1.23.500.020	Victor Hernandez	Relationship	23:129		100-2 Ruth Carter	T5.1510.230	
+100-20.1.23.500.024	Victor Hernandez	Relationship	23:129		100-2 Ruth Carter	T5.1510.230	
 100-2.1.23.500.097	Ruth Carter	Relationship	23:129		100-20 Victor Hernandez	T5.1510.230	
 100-20.1.23.600.033	Victor Hernandez	Acts	23:129	steps close		T5.1510.230	
 100-2.1.23.620.046	Ruth Carter	Knows	23:129	them		T5.1510.230	
@@ -18922,7 +18948,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-23.1.23.110.111	Harding Kain	Named	23:145			T5.1510.230	
 180-11.1.23.120.016	The giant (Kain changed by the Heart)	In this class	23:145		100-23 Harding Kain	T5.1510.230	
 100-21.1.23.400.082	Leah Turner	Speaks	23:145	How long do they have? If they fight Kain.		T5.1510.230	
-100-21.1.23.500.041	Leah Turner	Relationship	23:145		100-2 Ruth Carter	T5.1510.230	
+100-21.1.23.500.042	Leah Turner	Relationship	23:145		100-2 Ruth Carter	T5.1510.230	
 100-2.1.23.500.098	Ruth Carter	Relationship	23:145		100-21 Leah Turner	T5.1510.230	
 100-21.1.23.600.044	Leah Turner	Acts	23:145	won't let her look away		T5.1510.230	
 910-1.1.23.700.412	The story clock	Time	23:145	how long they have		T5.1510.230	
@@ -19012,7 +19038,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 440-21.1.23.110.001	The briefing room	Named	23:171			T5.1510.240	
 100-2.1.23.400.276	Ruth Carter	Speaks	23:171	Bring them to the briefing room,		T5.1510.240	
 100-2.1.23.500.099	Ruth Carter	Relationship	23:171	wants them brought in	510-1 The Go Squad	T5.1510.240	
-510-1.1.23.500.027	The Go Squad	Relationship	23:171	wants them brought in	100-2 Ruth Carter	T5.1510.240	
+510-1.1.23.500.028	The Go Squad	Relationship	23:171	wants them brought in	100-2 Ruth Carter	T5.1510.240	
 440-21.1.23.610.001	The briefing room	Used	23:171			T5.1510.240	
 100-55.1.23.400.111	Director Harriet Bourn	Speaks	23:173	And you?		T5.1510.240	
 100-55.1.23.600.071	Director Harriet Bourn	Acts	23:173			T5.1510.240	
@@ -19172,7 +19198,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-20.1.23.110.106	Victor Hernandez	Named	23:211			T5.1510.250	
 100-21.1.23.110.121	Leah Turner	Named	23:211			T5.1510.250	
 100-2.1.23.400.278	Ruth Carter	Speaks	23:211	We're not waiting.		T5.1510.250	
-510-1.1.23.500.028	The Go Squad	Relationship	23:211	a look passes between them		T5.1510.250	
+510-1.1.23.500.029	The Go Squad	Relationship	23:211	a look passes between them		T5.1510.250	
 100-16.1.23.600.046	Ben Bukowski	Acts	23:211			T5.1510.250	
 510-1.1.23.610.028	The Go Squad	Used	23:211		220-13 CADENS armor cases for the squad	T5.1510.250	
 220-13.1.23.610.003	CADENS armor cases for the squad	Used	23:211		510-1 The Go Squad	T5.1510.250	
@@ -19248,7 +19274,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-55.1.23.600.079	Director Harriet Bourn	Acts	23:229	calls her back		T5.1510.250	
 100-2.1.23.400.279	Ruth Carter	Speaks	23:231	I'm going with them.		T5.1510.250	
 100-2.1.23.500.100	Ruth Carter	Relationship	23:231	goes with them	510-1 The Go Squad	T5.1510.250	
-510-1.1.23.500.029	The Go Squad	Relationship	23:231	goes with them	100-2 Ruth Carter	T5.1510.250	
+510-1.1.23.500.030	The Go Squad	Relationship	23:231	goes with them	100-2 Ruth Carter	T5.1510.250	
 100-2.1.23.110.331	Ruth Carter	Named	23:233			T5.1510.250	
 100-12.1.23.110.258	Ahdia Bacchus	Named	23:233			T5.1510.250	
 100-55.1.23.110.095	Director Harriet Bourn	Named	23:233			T5.1510.250	
@@ -19445,7 +19471,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-66.1.24.220.005	Dr. Ryu Matsuda	Wears	24:45		340-23 Ryu's glasses	T5.1510.270	
 340-23.1.24.220.003	Ryu's glasses	Wears	24:45		100-66 Dr. Ryu Matsuda	T5.1510.270	
 100-66.1.24.400.123	Dr. Ryu Matsuda	Speaks	24:45	Hey, hey—		T5.1510.270	
-100-66.1.24.500.030	Dr. Ryu Matsuda	Relationship	24:45		100-12 Ahdia Bacchus	T5.1510.270	
+100-66.1.24.500.031	Dr. Ryu Matsuda	Relationship	24:45		100-12 Ahdia Bacchus	T5.1510.270	
 100-12.1.24.500.126	Ahdia Bacchus	Relationship	24:45		100-66 Dr. Ryu Matsuda	T5.1510.270	
 820-12.1.24.650.132	Deadpan and dry wit	Occurs	24:45	wearing a week without sleep	840-3 The narration, as a joke teller	T5.1510.270	
 820-1.1.24.650.678	All jokes	Occurs	24:45	wearing a week without sleep (Deadpan and dry wit)	840-3 The narration, as a joke teller	T5.1510.270	
@@ -19532,7 +19558,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.24.240.210	Ahdia Bacchus	Mind	24:79	afraid		T5.1510.270	
 100-12.1.24.400.261	Ahdia Bacchus	Speaks	24:79	They're going to die.		T5.1510.270	
 100-12.1.24.500.127	Ahdia Bacchus	Relationship	24:79	"They're going to die."	510-1 The Go Squad	T5.1510.270	
-510-1.1.24.500.030	The Go Squad	Relationship	24:79	"They're going to die."	100-12 Ahdia Bacchus	T5.1510.270	
+510-1.1.24.500.031	The Go Squad	Relationship	24:79	"They're going to die."	100-12 Ahdia Bacchus	T5.1510.270	
 100-66.1.24.240.030	Dr. Ryu Matsuda	Mind	24:81	no argument		T5.1510.270	
 440-19.1.24.610.006	Ahdia's room in medical	Used	24:81			T5.1510.270	
 830-4.1.24.650.312	Irony (words or situation)	Occurs	24:81	a room full of bad information		T5.1510.270	
@@ -19850,8 +19876,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-20.1.24.230.012	Victor Hernandez	Body	24:165	arm across his ribs		T5.1510.290	T5.1510.260 (920-185)
 100-21.1.24.230.014	Leah Turner	Body	24:165	pulled off the asphalt		T5.1510.290	T5.1510.260 (920-185)
 100-19.1.24.230.018	Tess Whitford	Body	24:165	on her knees		T5.1510.290	T5.1510.260 (920-185)
-100-16.1.24.500.013	Ben Bukowski	Relationship	24:165		100-21 Leah Turner	T5.1510.290	T5.1510.260 (920-185)
-100-21.1.24.500.042	Leah Turner	Relationship	24:165		100-16 Ben Bukowski	T5.1510.290	T5.1510.260 (920-185)
+100-16.1.24.500.016	Ben Bukowski	Relationship	24:165		100-21 Leah Turner	T5.1510.290	T5.1510.260 (920-185)
+100-21.1.24.500.043	Leah Turner	Relationship	24:165		100-16 Ben Bukowski	T5.1510.290	T5.1510.260 (920-185)
 190-36.1.24.600.001	Civilians on Main Street	Acts	24:165	run		T5.1510.290	T5.1510.260 (920-185)
 510-1.1.24.600.022	The Go Squad	Acts	24:165	stay		T5.1510.290	T5.1510.260 (920-185)
 410-40.1.24.610.006	Main Street	Used	24:165			T5.1510.290	T5.1510.260 (920-185)
@@ -19969,8 +19995,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-21.1.25.110.124	Leah Turner	Named	25:11			T5.1510.300	
 100-21.1.25.240.039	Leah Turner	Mind	25:11	panicked		T5.1510.300	
 100-21.1.25.400.083	Leah Turner	Speaks	25:11	What the hell is going on? Are we dead? We're dead, right?		T5.1510.300	
-100-21.1.25.500.043	Leah Turner	Relationship	25:11	grips his sleeve	100-16 Ben Bukowski	T5.1510.300	
-100-16.1.25.500.014	Ben Bukowski	Relationship	25:11	grips his sleeve	100-21 Leah Turner	T5.1510.300	
+100-21.1.25.500.044	Leah Turner	Relationship	25:11	grips his sleeve	100-16 Ben Bukowski	T5.1510.300	
+100-16.1.25.500.017	Ben Bukowski	Relationship	25:11	grips his sleeve	100-21 Leah Turner	T5.1510.300	
 100-16.1.25.610.014	Ben Bukowski	Used	25:11		100-21 Leah Turner	T5.1510.300	
 100-21.1.25.610.022	Leah Turner	Used	25:11		100-16 Ben Bukowski	T5.1510.300	
 820-14.1.25.650.064	Gallows humor	Occurs	25:11	We’re dead, right	100-21 Leah Turner	T5.1510.300	
@@ -19986,8 +20012,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-21.1.25.400.084	Leah Turner	Speaks	25:15	Oh yeah? How do you know?		T5.1510.300	
 100-21.1.25.600.046	Leah Turner	Acts	25:15			T5.1510.300	
 100-20.1.25.400.067	Victor Hernandez	Speaks	25:17	Because if we were dead, this would be a tropical beach and you'd be w		T5.1510.300	
-100-20.1.25.500.021	Victor Hernandez	Relationship	25:17	flirts at the end of the world	100-21 Leah Turner	T5.1510.300	
-100-21.1.25.500.044	Leah Turner	Relationship	25:17	flirts at the end of the world	100-20 Victor Hernandez	T5.1510.300	
+100-20.1.25.500.025	Victor Hernandez	Relationship	25:17	flirts at the end of the world	100-21 Leah Turner	T5.1510.300	
+100-21.1.25.500.045	Leah Turner	Relationship	25:17	flirts at the end of the world	100-20 Victor Hernandez	T5.1510.300	
 710-26.1.25.635.004	Victor and Leah	Setup returns	25:17	"you'd be wearing"		T5.1510.300	
 820-5.1.25.650.072	Banter and teasing	Occurs	25:17	you’d be wearing	100-20 Victor Hernandez	T5.1510.300	
 820-1.1.25.650.685	All jokes	Occurs	25:17	you’d be wearing (Banter and teasing)	100-20 Victor Hernandez	T5.1510.300	
@@ -20121,7 +20147,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 313-7.1.25.110.004	Crimson Sable's rebar staff	Named	25:51			T5.1510.300	
 100-20.1.25.240.025	Victor Hernandez	Mind	25:51	knuckles pale		T5.1510.300	
 100-20.1.25.400.068	Victor Hernandez	Speaks	25:51	How long?		T5.1510.300	
-100-20.1.25.500.022	Victor Hernandez	Relationship	25:51	accuses	100-2 Ruth Carter	T5.1510.300	
+100-20.1.25.500.026	Victor Hernandez	Relationship	25:51	accuses	100-2 Ruth Carter	T5.1510.300	
 100-2.1.25.500.106	Ruth Carter	Relationship	25:51	accuses	100-20 Victor Hernandez	T5.1510.300	
 100-20.1.25.610.016	Victor Hernandez	Used	25:51	leans on it	313-7 Crimson Sable's rebar staff	T5.1510.300	
 313-7.1.25.610.004	Crimson Sable's rebar staff	Used	25:51	leans on it	100-20 Victor Hernandez	T5.1510.300	
@@ -20246,7 +20272,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-6.1.25.650.359	Metaphor	Occurs	25:75	The sentence went out from under her		T5.1510.300	
 100-12.1.25.400.279	Ahdia Bacchus	Speaks	25:77	I started wanting you guys to look all enhanced and amazing because . 		T5.1510.300	
 100-12.1.25.500.136	Ahdia Bacchus	Relationship	25:77	"even without me"	510-1 The Go Squad	T5.1510.300	
-510-1.1.25.500.031	The Go Squad	Relationship	25:77	"even without me"	100-12 Ahdia Bacchus	T5.1510.300	
+510-1.1.25.500.032	The Go Squad	Relationship	25:77	"even without me"	100-12 Ahdia Bacchus	T5.1510.300	
 610-4.1.25.610.038	The Go Squad's powers, spoken of as a set	Used	25:77			T5.1510.300	
 710-5.1.25.640.001	Ahdia fixes things for people without being seen	Pays off	25:77	"even without me, you guys are"		T5.1510.300	
 820-9.1.25.650.022	Wordplay and puns	Occurs	25:77	well . . . super	100-12 Ahdia Bacchus	T5.1510.300	
@@ -20257,27 +20283,27 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.25.860.086	Ahdia Bacchus	Makes a joke	25:77	well . . . super	820-9 Wordplay and puns	T5.1510.300	
 100-16.1.25.110.108	Ben Bukowski	Named	25:79			T5.1510.300	
 100-16.1.25.400.066	Ben Bukowski	Speaks	25:79	We trusted you.		T5.1510.300	
-100-16.1.25.500.015	Ben Bukowski	Relationship	25:79	"We trusted you."	100-2 Ruth Carter	T5.1510.300	
+100-16.1.25.500.018	Ben Bukowski	Relationship	25:79	"We trusted you."	100-2 Ruth Carter	T5.1510.300	
 100-2.1.25.500.110	Ruth Carter	Relationship	25:79	"We trusted you."	100-16 Ben Bukowski	T5.1510.300	
 710-62.1.25.640.004	The team finds out Ruth lied	Pays off	25:79	"We trusted you"		T5.1510.300	
 100-2.1.25.110.350	Ruth Carter	Named	25:81			T5.1510.300	
 100-2.1.25.240.093	Ruth Carter	Mind	25:81	the floor tilt		T5.1510.300	
 100-2.1.25.400.286	Ruth Carter	Speaks	25:81	You still can—		T5.1510.300	
 100-2.1.25.500.111	Ruth Carter	Relationship	25:81		510-1 The Go Squad	T5.1510.300	
-510-1.1.25.500.032	The Go Squad	Relationship	25:81		100-2 Ruth Carter	T5.1510.300	
+510-1.1.25.500.033	The Go Squad	Relationship	25:81		100-2 Ruth Carter	T5.1510.300	
 830-6.1.25.650.360	Metaphor	Occurs	25:81	felt the floor tilt		T5.1510.300	
 910-1.1.25.700.435	The story clock	Time	25:81	four years		T5.1510.300	
 100-21.1.25.110.125	Leah Turner	Named	25:83			T5.1510.300	
 100-21.1.25.230.015	Leah Turner	Body	25:83	holding her ribs		T5.1510.300	
 100-21.1.25.400.085	Leah Turner	Speaks	25:83	Can we?		T5.1510.300	
-100-21.1.25.500.045	Leah Turner	Relationship	25:83	doubts her	100-2 Ruth Carter	T5.1510.300	
+100-21.1.25.500.046	Leah Turner	Relationship	25:83	doubts her	100-2 Ruth Carter	T5.1510.300	
 100-2.1.25.500.112	Ruth Carter	Relationship	25:83	doubts her	100-21 Leah Turner	T5.1510.300	
 710-62.1.25.635.001	The team finds out Ruth lied	Setup returns	25:83	"you've been keeping a lot of secrets"		T5.1510.300	
 100-2.1.25.110.351	Ruth Carter	Named	25:85			T5.1510.300	
 100-12.1.25.110.271	Ahdia Bacchus	Named	25:85			T5.1510.300	
 100-2.1.25.240.094	Ruth Carter	Mind	25:85	loses her voice with them		T5.1510.300	
 100-2.1.25.500.113	Ruth Carter	Relationship	25:85		510-1 The Go Squad	T5.1510.300	
-510-1.1.25.500.033	The Go Squad	Relationship	25:85		100-2 Ruth Carter	T5.1510.300	
+510-1.1.25.500.034	The Go Squad	Relationship	25:85		100-2 Ruth Carter	T5.1510.300	
 830-6.1.25.650.361	Metaphor	Occurs	25:85	the voice these people went through doors on		T5.1510.300	
 100-2.1.25.800.059	Ruth Carter	Theme	25:85		810-4 Secrets and their cost	T5.1510.300	
 810-4.1.25.800.050	Secrets and their cost	Theme	25:85		100-2 Ruth Carter	T5.1510.300	
@@ -20287,6 +20313,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.25.230.127	Ahdia Bacchus	Body	25:87	knees going, red teeth, light skips		T5.1510.300	
 100-12.1.25.240.216	Ahdia Bacchus	Mind	25:87	smiles		T5.1510.300	
 100-20.1.25.400.069	Victor Hernandez	Speaks	25:87	We don't have time for this!		T5.1510.300	
+100-20.1.25.500.027	Victor Hernandez	Relationship	25:87	stops the argument for her sake	100-12 Ahdia Bacchus	T5.1510.300	
+100-12.1.25.500.137	Ahdia Bacchus	Relationship	25:87	stops the argument for her sake	100-20 Victor Hernandez	T5.1510.300	
 100-20.1.25.600.037	Victor Hernandez	Acts	25:87	points at Ahdia		T5.1510.300	
 340-42.1.25.610.004	The hospital gown	Used	25:87	blood on it		T5.1510.300	
 830-8.1.25.650.262	Personification	Occurs	25:87	Her knees were traveling		T5.1510.300	
@@ -20303,7 +20331,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-2.1.25.110.353	Ruth Carter	Named	25:91			T5.1510.300	
 100-2.1.25.300.060	Ruth Carter	Uses ability	25:91		620-7 Tactics and planning	T5.1510.300	
 620-7.1.25.300.018	Tactics and planning	Uses ability	25:91		100-2 Ruth Carter	T5.1510.300	
-510-1.1.25.500.034	The Go Squad	Relationship	25:91	turn to her anyway	100-2 Ruth Carter	T5.1510.300	
+510-1.1.25.500.035	The Go Squad	Relationship	25:91	turn to her anyway	100-2 Ruth Carter	T5.1510.300	
 100-2.1.25.500.114	Ruth Carter	Relationship	25:91	turn to her anyway	510-1 The Go Squad	T5.1510.300	
 820-3.1.25.650.070	Comic irony	Occurs	25:91	a liar with a plan beat four honest people	840-3 The narration, as a joke teller	T5.1510.300	
 820-1.1.25.650.701	All jokes	Occurs	25:91	a liar with a plan beat four honest people (Comic irony)	840-3 The narration, as a joke teller	T5.1510.300	
@@ -20613,7 +20641,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-12.1.26.650.033	Paradox	Occurs	26:43	was warm, and it hurt worse		T5.1510.310	
 350-40.1.26.110.005	The blue foam vault	Named	26:45			T5.1510.310	T5.1140.010 (920-69)
 100-12.1.26.240.220	Ahdia Bacchus	Mind	26:45	hurt		T5.1510.310	T5.1140.010 (920-69)
-100-12.1.26.500.137	Ahdia Bacchus	Relationship	26:45	he said she was dead inside	100-1 Firas Bacchus	T5.1510.310	T5.1140.010 (920-69)
+100-12.1.26.500.138	Ahdia Bacchus	Relationship	26:45	he said she was dead inside	100-1 Firas Bacchus	T5.1510.310	T5.1140.010 (920-69)
 100-1.1.26.500.103	Firas Bacchus	Relationship	26:45	he said she was dead inside	100-12 Ahdia Bacchus	T5.1510.310	T5.1140.010 (920-69)
 100-1.1.26.610.034	Firas Bacchus	Used	26:45		720-22 Firas doesn't know Ahdia is alive	T5.1510.310	T5.1140.010 (920-69)
 720-22.1.26.610.005	Firas doesn't know Ahdia is alive	Used	26:45		100-1 Firas Bacchus	T5.1510.310	T5.1140.010 (920-69)
@@ -20950,7 +20978,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 240-15.1.26.610.003	Firas's gray sedan with the dent	Used	26:117			T5.1510.340	
 830-4.1.26.650.344	Irony (words or situation)	Occurs	26:117	whoever they were		T5.1510.340	
 100-1.1.26.110.191	Firas Bacchus	Named	26:119			T5.1510.340	
-100-12.1.26.500.138	Ahdia Bacchus	Relationship	26:119		100-1 Firas Bacchus	T5.1510.340	
+100-12.1.26.500.139	Ahdia Bacchus	Relationship	26:119		100-1 Firas Bacchus	T5.1510.340	
 100-1.1.26.500.104	Firas Bacchus	Relationship	26:119		100-12 Ahdia Bacchus	T5.1510.340	
 100-1.1.26.600.073	Firas Bacchus	Acts	26:119	was the driver		T5.1510.340	
 710-10.1.26.640.001	Firas's recovery	Pays off	26:119	"It was Firas"		T5.1510.340	
@@ -20981,7 +21009,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-8.1.26.650.276	Personification	Occurs	26:123	pavement that had stopped caring		T5.1510.340	
 830-2.1.26.650.351	Repetition, refrain and parallel structure	Occurs	26:123	He looked at the glass		T5.1510.340	
 830-2.1.26.650.352	Repetition, refrain and parallel structure	Occurs	26:123	He looked at the steam		T5.1510.340	
-100-12.1.26.500.139	Ahdia Bacchus	Relationship	26:125		100-1 Firas Bacchus	T5.1510.340	
+100-12.1.26.500.140	Ahdia Bacchus	Relationship	26:125		100-1 Firas Bacchus	T5.1510.340	
 100-1.1.26.500.105	Firas Bacchus	Relationship	26:125		100-12 Ahdia Bacchus	T5.1510.340	
 740-64.1.26.610.010	Film and TV sets, crews, casting and voiceover	Used	26:125			T5.1510.340	
 750-90.1.26.640.001	The voiceover in Ahdia's head	Pays off	26:125	"the voiceover cut out"		T5.1510.340	
@@ -20994,14 +21022,14 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.26.110.275	Ahdia Bacchus	Named	26:127			T5.1510.340	
 100-1.1.26.400.102	Firas Bacchus	Speaks	26:127	Hey, Ahdia.		T5.1510.340	
 100-1.1.26.500.106	Firas Bacchus	Relationship	26:127		100-12 Ahdia Bacchus	T5.1510.340	
-100-12.1.26.500.140	Ahdia Bacchus	Relationship	26:127		100-1 Firas Bacchus	T5.1510.340	
+100-12.1.26.500.141	Ahdia Bacchus	Relationship	26:127		100-1 Firas Bacchus	T5.1510.340	
 720-22.1.26.640.002	Firas doesn't know Ahdia is alive	Pays off	26:127	"Hey, Ahdia"		T5.1510.340	
 820-4.1.26.650.059	Comic understatement	Occurs	26:127	Hey, Ahdia	100-1 Firas Bacchus	T5.1510.340	
 820-1.1.26.650.736	All jokes	Occurs	26:127	Hey, Ahdia (Comic understatement)	100-1 Firas Bacchus	T5.1510.340	
 830-16.1.26.650.025	Understatement	Occurs	26:127	Hey, Ahdia		T5.1510.340	
 100-1.1.26.860.033	Firas Bacchus	Makes a joke	26:127	Hey, Ahdia	820-4 Comic understatement	T5.1510.340	
 100-12.1.26.400.291	Ahdia Bacchus	Speaks	26:129	Hey, little bro.		T5.1510.340	
-100-12.1.26.500.141	Ahdia Bacchus	Relationship	26:129		100-1 Firas Bacchus	T5.1510.340	
+100-12.1.26.500.142	Ahdia Bacchus	Relationship	26:129		100-1 Firas Bacchus	T5.1510.340	
 100-1.1.26.500.107	Firas Bacchus	Relationship	26:129		100-12 Ahdia Bacchus	T5.1510.340	
 820-4.1.26.650.060	Comic understatement	Occurs	26:129	Hey, little bro	100-12 Ahdia Bacchus	T5.1510.340	
 820-1.1.26.650.737	All jokes	Occurs	26:129	Hey, little bro (Comic understatement)	100-12 Ahdia Bacchus	T5.1510.340	
@@ -21028,7 +21056,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-1.1.26.240.052	Firas Bacchus	Mind	26:137	sorry		T5.1510.340	T5.1100.080 (920-22)
 100-1.1.26.400.104	Firas Bacchus	Speaks	26:137	That's not what I—		T5.1510.340	T5.1100.080 (920-22)
 100-1.1.26.500.109	Firas Bacchus	Relationship	26:137	apologizes	100-12 Ahdia Bacchus	T5.1510.340	T5.1100.080 (920-22)
-100-12.1.26.500.142	Ahdia Bacchus	Relationship	26:137	apologizes	100-1 Firas Bacchus	T5.1510.340	T5.1100.080 (920-22)
+100-12.1.26.500.143	Ahdia Bacchus	Relationship	26:137	apologizes	100-1 Firas Bacchus	T5.1510.340	T5.1100.080 (920-22)
 710-8.1.26.610.003	Who shot Firas	Used	26:137			T5.1510.340	T5.1100.080 (920-22)
 410-10.1.26.610.019	The hospital where Ruth works	Used	26:137			T5.1510.340	T5.1100.080 (920-22)
 750-15.1.26.640.001	"No hospital"	Pays off	26:137	"I should have just gone to the hospital"		T5.1510.340	T5.1100.080 (920-22)
@@ -21038,7 +21066,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 180-11.1.26.110.004	The giant (Kain changed by the Heart)	Named	26:141			T5.1510.340	T5.1140.010 (920-69)
 180-11.1.26.120.052	The giant (Kain changed by the Heart)	In this class	26:141			T5.1510.340	T5.1140.010 (920-69)
 100-12.1.26.240.224	Ahdia Bacchus	Mind	26:141	hurt		T5.1510.340	T5.1140.010 (920-69)
-100-12.1.26.500.143	Ahdia Bacchus	Relationship	26:141	not okay	100-1 Firas Bacchus	T5.1510.340	T5.1140.010 (920-69)
+100-12.1.26.500.144	Ahdia Bacchus	Relationship	26:141	not okay	100-1 Firas Bacchus	T5.1510.340	T5.1140.010 (920-69)
 100-1.1.26.500.110	Firas Bacchus	Relationship	26:141	not okay	100-12 Ahdia Bacchus	T5.1510.340	T5.1140.010 (920-69)
 100-1.1.26.600.076	Firas Bacchus	Acts	26:141	drove at a kaiju		T5.1510.340	T5.1140.010 (920-69)
 240-15.1.26.610.005	Firas's gray sedan with the dent	Used	26:141			T5.1510.340	T5.1140.010 (920-69)
@@ -21123,7 +21151,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.26.210.016	Ahdia Bacchus	Looks	26:165	smaller than he is		T5.1510.340	
 100-1.1.26.400.109	Firas Bacchus	Speaks	26:165	I'm benched. You're not.		T5.1510.340	
 100-1.1.26.500.111	Firas Bacchus	Relationship	26:165		100-12 Ahdia Bacchus	T5.1510.340	
-100-12.1.26.500.144	Ahdia Bacchus	Relationship	26:165		100-1 Firas Bacchus	T5.1510.340	
+100-12.1.26.500.145	Ahdia Bacchus	Relationship	26:165		100-1 Firas Bacchus	T5.1510.340	
 710-15.1.26.610.002	Firas is left behind	Used	26:165			T5.1510.340	
 220-1.1.26.610.010	Firas's black tactical body armor	Used	26:165			T5.1510.340	
 750-5.1.26.630.003	Firas's own armor	Setup planted	26:165	"It'll be loose. You're smaller"		T5.1510.340	
@@ -21178,7 +21206,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.26.600.221	Ahdia Bacchus	Acts	26:181			T5.1510.340	
 100-12.1.26.230.150	Ahdia Bacchus	Body	26:183	small breaths		T5.1510.340	
 100-1.1.26.500.112	Firas Bacchus	Relationship	26:183	his opinion of her	100-12 Ahdia Bacchus	T5.1510.340	
-100-12.1.26.500.145	Ahdia Bacchus	Relationship	26:183	his opinion of her	100-1 Firas Bacchus	T5.1510.340	
+100-12.1.26.500.146	Ahdia Bacchus	Relationship	26:183	his opinion of her	100-1 Firas Bacchus	T5.1510.340	
 100-1.1.26.600.082	Firas Bacchus	Acts	26:183	takes the doorway		T5.1510.340	
 410-45.1.26.610.001	The sandwich place doorway	Used	26:183			T5.1510.340	
 410-40.1.26.610.023	Main Street	Used	26:183			T5.1510.340	
@@ -21221,8 +21249,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-16.1.26.100.017	Ben Bukowski	On the page	26:195	line 195		T5.1510.350	
 100-20.1.26.100.018	Victor Hernandez	On the page	26:195	line 195		T5.1510.350	
 510-1.1.26.110.039	The Go Squad	Named	26:195			T5.1510.350	
-100-12.1.26.500.146	Ahdia Bacchus	Relationship	26:195		510-1 The Go Squad	T5.1510.350	
-510-1.1.26.500.035	The Go Squad	Relationship	26:195		100-12 Ahdia Bacchus	T5.1510.350	
+100-12.1.26.500.147	Ahdia Bacchus	Relationship	26:195		510-1 The Go Squad	T5.1510.350	
+510-1.1.26.500.036	The Go Squad	Relationship	26:195		100-12 Ahdia Bacchus	T5.1510.350	
 510-1.1.26.600.025	The Go Squad	Acts	26:195	drops off the roofs		T5.1510.350	
 240-13.1.26.610.004	The overturned bus	Used	26:195		410-42 The bank	T5.1510.350	
 410-42.1.26.610.004	The bank	Used	26:195		240-13 The overturned bus	T5.1510.350	
@@ -21609,8 +21637,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.27.220.023	Ahdia Bacchus	Wears	27:55		220-1 Firas's black tactical body armor	T5.1510.360	
 220-1.1.27.220.010	Firas's black tactical body armor	Wears	27:55		100-12 Ahdia Bacchus	T5.1510.360	
 100-12.1.27.230.156	Ahdia Bacchus	Body	27:55	bare feet on glass, swaying		T5.1510.360	
-100-12.1.27.500.147	Ahdia Bacchus	Relationship	27:55	saved all of them	510-1 The Go Squad	T5.1510.360	
-510-1.1.27.500.036	The Go Squad	Relationship	27:55	saved all of them	100-12 Ahdia Bacchus	T5.1510.360	
+100-12.1.27.500.148	Ahdia Bacchus	Relationship	27:55	saved all of them	510-1 The Go Squad	T5.1510.360	
+510-1.1.27.500.037	The Go Squad	Relationship	27:55	saved all of them	100-12 Ahdia Bacchus	T5.1510.360	
 720-8.1.27.610.039	Ahdia caused the squad's "powers"	Used	27:55			T5.1510.360	
 510-1.1.27.610.034	The Go Squad	Used	27:55			T5.1510.360	
 610-20.1.27.610.007	The Heart's light leaving people and going back into Kain	Used	27:55			T5.1510.360	
@@ -21691,7 +21719,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-2.1.28.600.175	Ruth Carter	Acts	28:7			T5.1510.370	
 100-2.1.28.110.361	Ruth Carter	Named	28:9			T5.1510.370	
 100-2.1.28.500.117	Ruth Carter	Relationship	28:9		100-12 Ahdia Bacchus	T5.1510.370	
-100-12.1.28.500.148	Ahdia Bacchus	Relationship	28:9		100-2 Ruth Carter	T5.1510.370	
+100-12.1.28.500.149	Ahdia Bacchus	Relationship	28:9		100-2 Ruth Carter	T5.1510.370	
 100-2.1.28.600.176	Ruth Carter	Acts	28:9	lifts her		T5.1510.370	
 100-2.1.28.400.292	Ruth Carter	Speaks	28:11	Now. Before he—		T5.1510.370	
 100-2.1.28.600.177	Ruth Carter	Acts	28:11			T5.1510.370	
@@ -21785,6 +21813,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-23.1.28.300.007	Harding Kain	Uses ability	28:41		610-17 Kain's growth and strength	T5.1510.370	
 610-17.1.28.300.008	Kain's growth and strength	Uses ability	28:41		100-23 Harding Kain	T5.1510.370	
 100-20.1.28.330.025	Victor Hernandez	Hand-to-hand move	28:41	rebar two-handed	640-9 Strike with something in the hand	T5.1510.370	
+100-20.1.28.500.028	Victor Hernandez	Relationship	28:41	swings the rebar at him	100-23 Harding Kain	T5.1510.370	
+100-23.1.28.500.019	Harding Kain	Relationship	28:41	swings the rebar at him	100-20 Victor Hernandez	T5.1510.370	
 100-20.1.28.610.022	Victor Hernandez	Used	28:41	bounces	313-7 Crimson Sable's rebar staff	T5.1510.370	
 313-7.1.28.610.010	Crimson Sable's rebar staff	Used	28:41	bounces	100-20 Victor Hernandez	T5.1510.370	
 750-39.1.28.635.004	Victor's rebar and the grip	Setup returns	28:41	"came in under the ankle with the rebar"		T5.1510.370	
@@ -21803,6 +21833,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 180-11.1.28.120.077	The giant (Kain changed by the Heart)	In this class	28:49		100-23 Harding Kain	T5.1510.370	
 100-20.1.28.230.015	Victor Hernandez	Body	28:49	thrown thirty feet into the pharmacy		T5.1510.370	
 100-23.1.28.330.007	Harding Kain	Hand-to-hand move	28:49	The backhand	640-3 Punch	T5.1510.370	
+100-23.1.28.500.020	Harding Kain	Relationship	28:49	swats him aside without looking down	100-20 Victor Hernandez	T5.1510.370	
+100-20.1.28.500.029	Victor Hernandez	Relationship	28:49	swats him aside without looking down	100-23 Harding Kain	T5.1510.370	
 100-23.1.28.600.086	Harding Kain	Acts	28:49	backhands Victor		T5.1510.370	
 410-43.1.28.610.005	The pharmacy on Main Street	Used	28:49			T5.1510.370	
 410-40.1.28.610.037	Main Street	Used	28:49			T5.1510.370	
@@ -21816,8 +21848,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-20.1.28.110.122	Victor Hernandez	Named	28:51			T5.1510.370	
 510-1.1.28.600.030	The Go Squad	Acts	28:51	an untagged cry		T5.1510.370	
 100-21.1.28.110.133	Leah Turner	Named	28:53			T5.1510.370	
-100-21.1.28.500.046	Leah Turner	Relationship	28:53	runs to him	100-20 Victor Hernandez	T5.1510.370	
-100-20.1.28.500.023	Victor Hernandez	Relationship	28:53	runs to him	100-21 Leah Turner	T5.1510.370	
+100-21.1.28.500.047	Leah Turner	Relationship	28:53	runs to him	100-20 Victor Hernandez	T5.1510.370	
+100-20.1.28.500.030	Victor Hernandez	Relationship	28:53	runs to him	100-21 Leah Turner	T5.1510.370	
 100-21.1.28.600.054	Leah Turner	Acts	28:53			T5.1510.370	
 710-26.1.28.635.005	Victor and Leah	Setup returns	28:53	"toward him, out into the open"		T5.1510.370	
 100-21.1.28.110.134	Leah Turner	Named	28:55			T5.1510.370	
@@ -21828,8 +21860,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-21.1.28.230.016	Leah Turner	Body	28:57	lands on her shoulder		T5.1510.370	
 100-20.1.28.230.016	Victor Hernandez	Body	28:57	breathing		T5.1510.370	
 100-21.1.28.320.024	Leah Turner	Parkour move	28:57	rolled out of it and came up running	630-5 Roll (safety roll, dive roll)	T5.1510.370	
-100-21.1.28.500.047	Leah Turner	Relationship	28:57		100-20 Victor Hernandez	T5.1510.370	
-100-20.1.28.500.024	Victor Hernandez	Relationship	28:57		100-21 Leah Turner	T5.1510.370	
+100-21.1.28.500.048	Leah Turner	Relationship	28:57		100-20 Victor Hernandez	T5.1510.370	
+100-20.1.28.500.031	Victor Hernandez	Relationship	28:57		100-21 Leah Turner	T5.1510.370	
 100-21.1.28.600.055	Leah Turner	Acts	28:57	rolls under the hand		T5.1510.370	
 710-26.1.28.635.006	Victor and Leah	Setup returns	28:57	"She had a fist in his collar"		T5.1510.370	
 630-5.1.28.650.008	Roll (safety roll, dive roll)	Occurs	28:57	rolled out of it and came up running	100-21 Leah Turner	T5.1510.370	
@@ -21843,6 +21875,9 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-23.1.28.110.141	Harding Kain	Named	28:63			T5.1510.370	
 180-11.1.28.120.078	The giant (Kain changed by the Heart)	In this class	28:63		100-23 Harding Kain	T5.1510.370	
 100-16.1.28.330.010	Ben Bukowski	Hand-to-hand move	28:63	took all three of them out of the radius	640-20 Charge, tackle or shoulder	T5.1510.370	
+100-16.1.28.500.019	Ben Bukowski	Relationship	28:63	tackles him clear; tackles her clear	100-20 Victor Hernandez, 100-21 Leah Turner	T5.1510.370	
+100-20.1.28.500.032	Victor Hernandez	Relationship	28:63	tackles him clear	100-16 Ben Bukowski	T5.1510.370	
+100-21.1.28.500.049	Leah Turner	Relationship	28:63	tackles her clear	100-16 Ben Bukowski	T5.1510.370	
 100-16.1.28.600.049	Ben Bukowski	Acts	28:63	tackles them all clear		T5.1510.370	
 100-23.1.28.600.087	Harding Kain	Acts	28:63	misses		T5.1510.370	
 610-17.1.28.610.021	Kain's growth and strength	Used	28:63			T5.1510.370	
@@ -21876,8 +21911,10 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-20.1.28.230.018	Victor Hernandez	Body	28:71	down		T5.1510.370	
 100-16.1.28.240.014	Ben Bukowski	Mind	28:71	stricken	100-21 Leah Turner	T5.1510.370	
 100-21.1.28.240.040	Leah Turner	Mind	28:71	stricken	100-16 Ben Bukowski	T5.1510.370	
-100-12.1.28.500.149	Ahdia Bacchus	Relationship	28:71		510-1 The Go Squad	T5.1510.370	
-510-1.1.28.500.037	The Go Squad	Relationship	28:71		100-12 Ahdia Bacchus	T5.1510.370	
+100-12.1.28.500.150	Ahdia Bacchus	Relationship	28:71		510-1 The Go Squad	T5.1510.370	
+510-1.1.28.500.038	The Go Squad	Relationship	28:71		100-12 Ahdia Bacchus	T5.1510.370	
+100-16.1.28.500.020	Ben Bukowski	Relationship	28:71	head down over him	100-20 Victor Hernandez	T5.1510.370	
+100-20.1.28.500.033	Victor Hernandez	Relationship	28:71	head down over him	100-16 Ben Bukowski	T5.1510.370	
 100-16.1.28.600.050	Ben Bukowski	Acts	28:71			T5.1510.370	
 410-40.1.28.610.039	Main Street	Used	28:71			T5.1510.370	
 830-6.1.28.650.393	Metaphor	Occurs	28:71	listened to the sentence land		T5.1510.370	
@@ -21926,7 +21963,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 410-40.1.28.610.043	Main Street	Used	28:83			T5.1510.380	
 100-12.1.28.110.282	Ahdia Bacchus	Named	28:85			T5.1510.380	T5.1140.040 (920-88)
 100-56.1.28.210.007	Colonel Bentley Mack	Looks	28:85	dry then, now in the street		T5.1510.380	T5.1140.040 (920-88)
-100-12.1.28.500.150	Ahdia Bacchus	Relationship	28:85	met underground	100-56 Colonel Bentley Mack	T5.1510.380	T5.1140.040 (920-88)
+100-12.1.28.500.151	Ahdia Bacchus	Relationship	28:85	met underground	100-56 Colonel Bentley Mack	T5.1510.380	T5.1140.040 (920-88)
 100-56.1.28.500.005	Colonel Bentley Mack	Relationship	28:85	met underground	100-12 Ahdia Bacchus	T5.1510.380	T5.1140.040 (920-88)
 100-56.1.28.600.014	Colonel Bentley Mack	Acts	28:85			T5.1510.380	T5.1140.040 (920-88)
 440-1.1.28.610.005	CADENS operations center	Used	28:85			T5.1510.380	T5.1140.040 (920-88)
@@ -22021,7 +22058,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-2.1.28.110.368	Ruth Carter	Named	28:119			T5.1510.380	
 100-12.1.28.110.285	Ahdia Bacchus	Named	28:119			T5.1510.380	
 100-2.1.28.500.118	Ruth Carter	Relationship	28:119		100-12 Ahdia Bacchus	T5.1510.380	
-100-12.1.28.500.151	Ahdia Bacchus	Relationship	28:119		100-2 Ruth Carter	T5.1510.380	
+100-12.1.28.500.152	Ahdia Bacchus	Relationship	28:119		100-2 Ruth Carter	T5.1510.380	
 100-2.1.28.600.182	Ruth Carter	Acts	28:119			T5.1510.380	
 100-1.1.28.110.195	Firas Bacchus	Named	28:121			T5.1510.380	T5.1510.350 (920-197)
 100-19.1.28.110.161	Tess Whitford	Named	28:121			T5.1510.380	T5.1510.350 (920-197)
@@ -22080,7 +22117,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.28.400.304	Ahdia Bacchus	Speaks	28:143	What's happening?		T5.1510.390	
 100-2.1.28.110.369	Ruth Carter	Named	28:145			T5.1510.390	
 100-2.1.28.500.120	Ruth Carter	Relationship	28:145		100-12 Ahdia Bacchus	T5.1510.390	
-100-12.1.28.500.152	Ahdia Bacchus	Relationship	28:145		100-2 Ruth Carter	T5.1510.390	
+100-12.1.28.500.153	Ahdia Bacchus	Relationship	28:145		100-2 Ruth Carter	T5.1510.390	
 100-2.1.28.400.297	Ruth Carter	Speaks	28:147	I don't know.		T5.1510.390	
 100-2.1.28.620.055	Ruth Carter	Knows	28:147	doesn't know		T5.1510.390	
 100-2.1.28.600.183	Ruth Carter	Acts	28:149			T5.1510.390	
@@ -22178,7 +22215,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-2.1.29.650.376	Repetition, refrain and parallel structure	Occurs	29:13	They gave ground like men who had practiced giving ground		T5.1510.400	
 100-2.1.29.110.371	Ruth Carter	Named	29:15			T5.1510.400	
 100-2.1.29.500.121	Ruth Carter	Relationship	29:15	holds her arm	100-12 Ahdia Bacchus	T5.1510.400	
-100-12.1.29.500.153	Ahdia Bacchus	Relationship	29:15	holds her arm	100-2 Ruth Carter	T5.1510.400	
+100-12.1.29.500.154	Ahdia Bacchus	Relationship	29:15	holds her arm	100-2 Ruth Carter	T5.1510.400	
 100-2.1.29.400.299	Ruth Carter	Speaks	29:17	We need to move. Can you—		T5.1510.400	
 100-2.1.29.600.186	Ruth Carter	Acts	29:17			T5.1510.400	
 410-42.1.29.230.003	The bank	Body	29:19	windows fly in, face off vertical		T5.1510.400	
@@ -22198,8 +22235,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 410-43.1.29.110.007	The pharmacy on Main Street	Named	29:23			T5.1510.400	
 100-20.1.29.230.019	Victor Hernandez	Body	29:23	arm over her shoulders		T5.1510.400	
 100-16.1.29.230.010	Ben Bukowski	Body	29:23	elbow against his ribs		T5.1510.400	
-100-21.1.29.500.048	Leah Turner	Relationship	29:23	carries him	100-20 Victor Hernandez	T5.1510.400	
-100-20.1.29.500.025	Victor Hernandez	Relationship	29:23	carries him	100-21 Leah Turner	T5.1510.400	
+100-21.1.29.500.050	Leah Turner	Relationship	29:23	carries him	100-20 Victor Hernandez	T5.1510.400	
+100-20.1.29.500.034	Victor Hernandez	Relationship	29:23	carries him	100-21 Leah Turner	T5.1510.400	
 100-19.1.29.600.054	Tess Whitford	Acts	29:23	by the bus		T5.1510.400	
 410-43.1.29.610.007	The pharmacy on Main Street	Used	29:23		240-13 The overturned bus	T5.1510.400	
 240-13.1.29.610.006	The overturned bus	Used	29:23		410-43 The pharmacy on Main Street	T5.1510.400	
@@ -22223,11 +22260,11 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 640-1.1.29.650.130	All hand-to-hand moves	Occurs	29:33	She shoved	640-7 Shove, 100-12 Ahdia Bacchus	T5.1510.400	
 830-2.1.29.650.379	Repetition, refrain and parallel structure	Occurs	29:33	there was nothing kind in it, no measure in it		T5.1510.400	
 100-12.1.29.400.307	Ahdia Bacchus	Speaks	29:35	Get them out! All of them!		T5.1510.400	
-100-12.1.29.500.154	Ahdia Bacchus	Relationship	29:35	get them out	510-1 The Go Squad	T5.1510.400	
-510-1.1.29.500.038	The Go Squad	Relationship	29:35	get them out	100-12 Ahdia Bacchus	T5.1510.400	
+100-12.1.29.500.155	Ahdia Bacchus	Relationship	29:35	get them out	510-1 The Go Squad	T5.1510.400	
+510-1.1.29.500.039	The Go Squad	Relationship	29:35	get them out	100-12 Ahdia Bacchus	T5.1510.400	
 100-2.1.29.400.302	Ruth Carter	Speaks	29:37	No. Don't you—		T5.1510.400	
 100-2.1.29.500.122	Ruth Carter	Relationship	29:37		100-12 Ahdia Bacchus	T5.1510.400	
-100-12.1.29.500.155	Ahdia Bacchus	Relationship	29:37		100-2 Ruth Carter	T5.1510.400	
+100-12.1.29.500.156	Ahdia Bacchus	Relationship	29:37		100-2 Ruth Carter	T5.1510.400	
 100-12.1.29.110.289	Ahdia Bacchus	Named	29:39			T5.1510.400	
 100-12.1.29.600.231	Ahdia Bacchus	Acts	29:39	walks at the crater		T5.1510.400	
 410-40.1.29.610.056	Main Street	Used	29:39			T5.1510.400	
@@ -22248,11 +22285,11 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-8.1.29.650.302	Personification	Occurs	29:43	The pull took her at the hip and turned her		T5.1510.400	
 100-2.1.29.400.304	Ruth Carter	Speaks	29:45	AHDIA!		T5.1510.400	
 100-2.1.29.500.123	Ruth Carter	Relationship	29:45		100-12 Ahdia Bacchus	T5.1510.400	
-100-12.1.29.500.156	Ahdia Bacchus	Relationship	29:45		100-2 Ruth Carter	T5.1510.400	
+100-12.1.29.500.157	Ahdia Bacchus	Relationship	29:45		100-2 Ruth Carter	T5.1510.400	
 100-2.1.29.240.095	Ruth Carter	Mind	29:47	desperate		T5.1510.400	
 100-2.1.29.400.305	Ruth Carter	Speaks	29:47	Don't you DARE do this!		T5.1510.400	
 100-2.1.29.500.124	Ruth Carter	Relationship	29:47		100-12 Ahdia Bacchus	T5.1510.400	
-100-12.1.29.500.157	Ahdia Bacchus	Relationship	29:47		100-2 Ruth Carter	T5.1510.400	
+100-12.1.29.500.158	Ahdia Bacchus	Relationship	29:47		100-2 Ruth Carter	T5.1510.400	
 100-12.1.29.220.026	Ahdia Bacchus	Wears	29:49		220-1 Firas's black tactical body armor	T5.1510.400	
 220-1.1.29.220.014	Firas's black tactical body armor	Wears	29:49		100-12 Ahdia Bacchus	T5.1510.400	
 100-12.1.29.230.163	Ahdia Bacchus	Body	29:49	bare feet on glass		T5.1510.400	
@@ -22323,19 +22360,19 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-18.1.29.650.043	Cliffhanger or closing hook	Occurs	29:77	Then there were hands over her hands		T5.1510.410	
 920-204.1.29.650.001	Event: Firas puts his hands over hers	Occurs	29:77	lines 77 to 109	100-12 Ahdia Bacchus, 100-16 Ben Bukowski, 100-21 Leah Turner, 100-2 Ruth Carter, 100-20 Victor Hernandez, 100-19 Tess Whitford, 100-1 Firas Bacchus	T5.1510.410	
 100-1.1.29.500.114	Firas Bacchus	Relationship	29:79		100-12 Ahdia Bacchus	T5.1510.410	
-100-12.1.29.500.158	Ahdia Bacchus	Relationship	29:79		100-1 Firas Bacchus	T5.1510.410	
+100-12.1.29.500.159	Ahdia Bacchus	Relationship	29:79		100-1 Firas Bacchus	T5.1510.410	
 750-95.1.29.640.001	Tess carries Firas out of the fight	Pays off	29:79	"there was one person on this street who would cross the last ten feet"		T5.1510.410	
 830-14.1.29.650.107	Dramatic irony (the reader knows more than a character)	Occurs	29:79	one person on this street		T5.1510.410	
 830-2.1.29.650.384	Repetition, refrain and parallel structure	Occurs	29:79	Warm ones, human ones		T5.1510.410	
 100-1.1.29.400.112	Firas Bacchus	Speaks	29:81	I'm not losing you again!		T5.1510.410	T5.1510.340 (920-196)
 100-1.1.29.500.115	Firas Bacchus	Relationship	29:81	"I'm not losing you again!"	100-12 Ahdia Bacchus	T5.1510.410	T5.1510.340 (920-196)
-100-12.1.29.500.159	Ahdia Bacchus	Relationship	29:81	"I'm not losing you again!"	100-1 Firas Bacchus	T5.1510.410	T5.1510.340 (920-196)
+100-12.1.29.500.160	Ahdia Bacchus	Relationship	29:81	"I'm not losing you again!"	100-1 Firas Bacchus	T5.1510.410	T5.1510.340 (920-196)
 710-19.1.29.640.003	Ahdia is believed dead	Pays off	29:81	"I'm not losing you again"		T5.1510.410	T5.1510.340 (920-196)
 830-14.1.29.650.108	Dramatic irony (the reader knows more than a character)	Occurs	29:81	I’m not losing you again		T5.1510.410	T5.1510.340 (920-196)
 920-196.1.29.670.002	Event: In the held moment Firas says he is sorry and gives her his armor	Remembered	29:81	line 81		T5.1510.410	T5.1510.340 (920-196)
 320-5.1.29.110.032	The Hyper Seed	Named	29:83			T5.1510.410	
 100-1.1.29.500.116	Firas Bacchus	Relationship	29:83		100-12 Ahdia Bacchus	T5.1510.410	
-100-12.1.29.500.160	Ahdia Bacchus	Relationship	29:83		100-1 Firas Bacchus	T5.1510.410	
+100-12.1.29.500.161	Ahdia Bacchus	Relationship	29:83		100-1 Firas Bacchus	T5.1510.410	
 100-1.1.29.600.085	Firas Bacchus	Acts	29:83			T5.1510.410	
 830-2.1.29.650.385	Repetition, refrain and parallel structure	Occurs	29:83	No Seed. No field		T5.1510.410	
 100-1.1.29.800.025	Firas Bacchus	Theme	29:83	no Seed, only skin	810-1 Ordinary people choosing to act	T5.1510.410	
@@ -22354,13 +22391,13 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.29.600.236	Ahdia Bacchus	Acts	29:93			T5.1510.410	
 100-1.1.29.110.196	Firas Bacchus	Named	29:95			T5.1510.410	
 100-12.1.29.400.311	Ahdia Bacchus	Speaks	29:95	Firas, let GO!		T5.1510.410	
-100-12.1.29.500.161	Ahdia Bacchus	Relationship	29:95		100-1 Firas Bacchus	T5.1510.410	
+100-12.1.29.500.162	Ahdia Bacchus	Relationship	29:95		100-1 Firas Bacchus	T5.1510.410	
 100-1.1.29.500.117	Firas Bacchus	Relationship	29:95		100-12 Ahdia Bacchus	T5.1510.410	
 100-1.1.29.400.113	Firas Bacchus	Speaks	29:97	No.		T5.1510.410	
 100-1.1.29.600.087	Firas Bacchus	Acts	29:97			T5.1510.410	
 100-1.1.29.400.114	Firas Bacchus	Speaks	29:99	We do this together.		T5.1510.410	
 100-1.1.29.500.118	Firas Bacchus	Relationship	29:99	"We do this together."	100-12 Ahdia Bacchus	T5.1510.410	
-100-12.1.29.500.162	Ahdia Bacchus	Relationship	29:99	"We do this together."	100-1 Firas Bacchus	T5.1510.410	
+100-12.1.29.500.163	Ahdia Bacchus	Relationship	29:99	"We do this together."	100-1 Firas Bacchus	T5.1510.410	
 750-10.1.29.635.001	"Just be there"	Setup returns	29:99	"We do this together"		T5.1510.410	
 710-15.1.29.640.003	Firas is left behind	Pays off	29:99	"We do this together"		T5.1510.410	
 810-13.1.29.800.013	Team and chosen family	Theme	29:99			T5.1510.410	
@@ -22369,7 +22406,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 710-16.1.29.635.001	Firas goes into the singularity	Setup returns	29:101	"he had decided it somewhere back before he ever touched her"		T5.1510.410	
 830-2.1.29.650.386	Repetition, refrain and parallel structure	Occurs	29:101	decided		T5.1510.410	
 440-7.1.29.110.005	CADENS medical bay	Named	29:103			T5.1510.410	T5.1510.281 (920-189)
-100-12.1.29.500.163	Ahdia Bacchus	Relationship	29:103		100-1 Firas Bacchus	T5.1510.410	T5.1510.281 (920-189)
+100-12.1.29.500.164	Ahdia Bacchus	Relationship	29:103		100-1 Firas Bacchus	T5.1510.410	T5.1510.281 (920-189)
 100-1.1.29.500.119	Firas Bacchus	Relationship	29:103		100-12 Ahdia Bacchus	T5.1510.410	T5.1510.281 (920-189)
 100-12.1.29.610.039	Ahdia Bacchus	Used	29:103	the eighth, meant for him	230-22 The eight autoinjectors	T5.1510.410	T5.1510.281 (920-189)
 230-22.1.29.610.011	The eight autoinjectors	Used	29:103	the eighth, meant for him	100-12 Ahdia Bacchus	T5.1510.410	T5.1510.281 (920-189)
@@ -22415,7 +22452,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 180-4.1.29.120.185	TRIOMF and what Kain runs through it, everything	In this class	29:119		450-1 Kain's dockside warehouse	T5.1510.420	
 470-3.1.29.200.001	The hallway of doors	Fact	29:119	the doors are lives		T5.1510.420	
 100-1.1.29.500.120	Firas Bacchus	Relationship	29:119	a door where he lives and she doesn't	100-12 Ahdia Bacchus	T5.1510.420	
-100-12.1.29.500.164	Ahdia Bacchus	Relationship	29:119	a door where he lives and she doesn't	100-1 Firas Bacchus	T5.1510.420	
+100-12.1.29.500.165	Ahdia Bacchus	Relationship	29:119	a door where he lives and she doesn't	100-1 Firas Bacchus	T5.1510.420	
 450-1.1.29.610.054	Kain's dockside warehouse	Used	29:119			T5.1510.420	
 420-2.1.29.610.027	Ahdia's penthouse	Used	29:119	behind one of the doors		T5.1510.420	
 350-15.1.29.610.009	Ahdia's couch	Used	29:119	imagined		T5.1510.420	
@@ -22446,7 +22483,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-2.1.29.650.390	Repetition, refrain and parallel structure	Occurs	29:123	It had never been anything that had to		T5.1510.420	
 180-12.1.29.120.006	Cosmic beings	In this class	29:125		195-8 Bellatrix	T5.1510.420	
 195-8.1.29.500.001	Bellatrix	Relationship	29:125	recognition both ways	100-12 Ahdia Bacchus	T5.1510.420	
-100-12.1.29.500.165	Ahdia Bacchus	Relationship	29:125	recognition both ways	195-8 Bellatrix	T5.1510.420	
+100-12.1.29.500.166	Ahdia Bacchus	Relationship	29:125	recognition both ways	195-8 Bellatrix	T5.1510.420	
 610-21.1.29.600.006	Ahdia outside her body, in the hallway of doors	Acts	29:125			T5.1510.420	
 830-2.1.29.650.391	Repetition, refrain and parallel structure	Occurs	29:125	It looked at her, and she looked back		T5.1510.420	
 180-4.1.29.120.186	TRIOMF and what Kain runs through it, everything	In this class	29:127		450-1 Kain's dockside warehouse	T5.1510.420	
@@ -22489,10 +22526,10 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-16.1.29.220.001	Ben Bukowski	Wears	29:145	braced	340-29 The squad's boots	T5.1510.430	
 340-29.1.29.220.002	The squad's boots	Wears	29:145	braced	100-16 Ben Bukowski	T5.1510.430	
 100-2.1.29.500.125	Ruth Carter	Relationship	29:145		100-12 Ahdia Bacchus, 100-20 Victor Hernandez	T5.1510.430	
-100-12.1.29.500.166	Ahdia Bacchus	Relationship	29:145		100-2 Ruth Carter	T5.1510.430	
-100-20.1.29.500.026	Victor Hernandez	Relationship	29:145		100-2 Ruth Carter, 100-21 Leah Turner	T5.1510.430	
-100-21.1.29.500.049	Leah Turner	Relationship	29:145		100-20 Victor Hernandez, 100-16 Ben Bukowski	T5.1510.430	
-100-16.1.29.500.016	Ben Bukowski	Relationship	29:145		100-21 Leah Turner, 100-19 Tess Whitford	T5.1510.430	
+100-12.1.29.500.167	Ahdia Bacchus	Relationship	29:145		100-2 Ruth Carter	T5.1510.430	
+100-20.1.29.500.035	Victor Hernandez	Relationship	29:145		100-2 Ruth Carter, 100-21 Leah Turner	T5.1510.430	
+100-21.1.29.500.051	Leah Turner	Relationship	29:145		100-20 Victor Hernandez, 100-16 Ben Bukowski	T5.1510.430	
+100-16.1.29.500.021	Ben Bukowski	Relationship	29:145		100-21 Leah Turner, 100-19 Tess Whitford	T5.1510.430	
 100-19.1.29.500.042	Tess Whitford	Relationship	29:145		100-16 Ben Bukowski	T5.1510.430	
 510-1.1.29.600.031	The Go Squad	Acts	29:145	the chain		T5.1510.430	
 240-13.1.29.610.007	The overturned bus	Used	29:145			T5.1510.430	
@@ -22501,14 +22538,14 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-2.1.29.650.393	Repetition, refrain and parallel structure	Occurs	29:145	Leah holding Victor		T5.1510.430	
 830-8.1.29.650.309	Personification	Occurs	29:145	something the roar took before it got anywhere		T5.1510.430	
 810-13.1.29.800.014	Team and chosen family	Theme	29:145			T5.1510.430	
-510-1.1.29.500.039	The Go Squad	Relationship	29:147	hauling	100-12 Ahdia Bacchus	T5.1510.430	
-100-12.1.29.500.167	Ahdia Bacchus	Relationship	29:147	hauling	510-1 The Go Squad	T5.1510.430	
+510-1.1.29.500.040	The Go Squad	Relationship	29:147	hauling	100-12 Ahdia Bacchus	T5.1510.430	
+100-12.1.29.500.168	Ahdia Bacchus	Relationship	29:147	hauling	510-1 The Go Squad	T5.1510.430	
 710-77.1.29.640.002	The squad pulls Ahdia back	Pays off	29:147	"All of them hauling"		T5.1510.430	
 750-67.1.29.640.001	"Someone should fight for you"	Pays off	29:147	"All of them hauling"		T5.1510.430	
 830-2.1.29.650.394	Repetition, refrain and parallel structure	Occurs	29:147	All of them hauling		T5.1510.430	
 810-13.1.29.800.015	Team and chosen family	Theme	29:147			T5.1510.430	
-510-1.1.29.500.040	The Go Squad	Relationship	29:149	came without being asked	100-12 Ahdia Bacchus	T5.1510.430	
-100-12.1.29.500.168	Ahdia Bacchus	Relationship	29:149	came without being asked	510-1 The Go Squad	T5.1510.430	
+510-1.1.29.500.041	The Go Squad	Relationship	29:149	came without being asked	100-12 Ahdia Bacchus	T5.1510.430	
+100-12.1.29.500.169	Ahdia Bacchus	Relationship	29:149	came without being asked	510-1 The Go Squad	T5.1510.430	
 710-42.1.29.640.001	Ruth will teach Ahdia her worth	Pays off	29:149	"nobody had asked her first"		T5.1510.430	
 710-45.1.29.640.002	"They kept showing up"	Pays off	29:149	"They had come for her, all of them"		T5.1510.430	
 830-4.1.29.650.372	Irony (words or situation)	Occurs	29:149	nobody had asked her first		T5.1510.430	
@@ -22529,18 +22566,18 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-8.1.29.650.310	Personification	Occurs	29:159	the words came in under all of it		T5.1510.430	
 100-1.1.29.400.115	Firas Bacchus	Speaks	29:161	Oh hey,		T5.1510.430	
 100-1.1.29.500.121	Firas Bacchus	Relationship	29:161		100-12 Ahdia Bacchus	T5.1510.430	
-100-12.1.29.500.169	Ahdia Bacchus	Relationship	29:161		100-1 Firas Bacchus	T5.1510.430	
+100-12.1.29.500.170	Ahdia Bacchus	Relationship	29:161		100-1 Firas Bacchus	T5.1510.430	
 830-13.1.29.650.108	Callback to an earlier page	Occurs	29:161	Oh hey		T5.1510.430	
 100-1.1.29.400.116	Firas Bacchus	Speaks	29:163	I knew you were in there somewhere.		T5.1510.430	
 100-1.1.29.500.122	Firas Bacchus	Relationship	29:163	"I knew you were in there somewhere."	100-12 Ahdia Bacchus	T5.1510.430	
-100-12.1.29.500.170	Ahdia Bacchus	Relationship	29:163	"I knew you were in there somewhere."	100-1 Firas Bacchus	T5.1510.430	
+100-12.1.29.500.171	Ahdia Bacchus	Relationship	29:163	"I knew you were in there somewhere."	100-1 Firas Bacchus	T5.1510.430	
 710-17.1.29.640.002	"Already dead inside"	Pays off	29:163	"I knew you were in there somewhere"		T5.1510.430	
 830-13.1.29.650.109	Callback to an earlier page	Occurs	29:163	I knew you were in there somewhere		T5.1510.430	
 100-12.1.29.800.154	Ahdia Bacchus	Theme	29:163		810-12 Worthy vs useful	T5.1510.430	
 810-12.1.29.800.061	Worthy vs useful	Theme	29:163		100-12 Ahdia Bacchus	T5.1510.430	
 100-1.1.29.110.200	Firas Bacchus	Named	29:165			T5.1510.430	
 100-12.1.29.400.314	Ahdia Bacchus	Speaks	29:165	Firas, please—		T5.1510.430	
-100-12.1.29.500.171	Ahdia Bacchus	Relationship	29:165		100-1 Firas Bacchus	T5.1510.430	
+100-12.1.29.500.172	Ahdia Bacchus	Relationship	29:165		100-1 Firas Bacchus	T5.1510.430	
 100-1.1.29.500.123	Firas Bacchus	Relationship	29:165		100-12 Ahdia Bacchus	T5.1510.430	
 100-1.1.29.230.068	Firas Bacchus	Body	29:167	light through the cracks		T5.1510.430	
 710-78.1.29.640.001	Her skin opens and shows light	Pays off	29:167	"The cracks went up his neck and across his jaw"		T5.1510.430	
@@ -22548,10 +22585,10 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-1.1.29.600.090	Firas Bacchus	Acts	29:169	moves with the space		T5.1510.430	
 830-12.1.29.650.044	Paradox	Occurs	29:169	his feet never left the ground so much as		T5.1510.430	
 100-1.1.29.500.124	Firas Bacchus	Relationship	29:171	keeps his eyes on her	100-12 Ahdia Bacchus	T5.1510.430	
-100-12.1.29.500.172	Ahdia Bacchus	Relationship	29:171	keeps his eyes on her	100-1 Firas Bacchus	T5.1510.430	
+100-12.1.29.500.173	Ahdia Bacchus	Relationship	29:171	keeps his eyes on her	100-1 Firas Bacchus	T5.1510.430	
 100-1.1.29.600.091	Firas Bacchus	Acts	29:173	looks back once		T5.1510.430	
 100-1.1.29.230.069	Firas Bacchus	Body	29:175	absorbed		T5.1510.430	
-100-12.1.29.500.173	Ahdia Bacchus	Relationship	29:175		100-1 Firas Bacchus	T5.1510.430	
+100-12.1.29.500.174	Ahdia Bacchus	Relationship	29:175		100-1 Firas Bacchus	T5.1510.430	
 100-1.1.29.500.125	Firas Bacchus	Relationship	29:175		100-12 Ahdia Bacchus	T5.1510.430	
 730-11.1.29.610.007	The singularity	Used	29:175			T5.1510.430	
 710-16.1.29.640.001	Firas goes into the singularity	Pays off	29:175	"everything that had ever been her brother"		T5.1510.430	
@@ -22574,27 +22611,27 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-2.1.29.110.376	Ruth Carter	Named	29:187			T5.1510.440	
 100-12.1.29.110.292	Ahdia Bacchus	Named	29:187			T5.1510.440	
 100-2.1.29.500.126	Ruth Carter	Relationship	29:187	never let go	100-12 Ahdia Bacchus	T5.1510.440	
-100-12.1.29.500.174	Ahdia Bacchus	Relationship	29:187	never let go	100-2 Ruth Carter, 510-1 The Go Squad	T5.1510.440	
-510-1.1.29.500.041	The Go Squad	Relationship	29:187		100-12 Ahdia Bacchus	T5.1510.440	
+100-12.1.29.500.175	Ahdia Bacchus	Relationship	29:187	never let go	100-2 Ruth Carter, 510-1 The Go Squad	T5.1510.440	
+510-1.1.29.500.042	The Go Squad	Relationship	29:187		100-12 Ahdia Bacchus	T5.1510.440	
 830-2.1.29.650.398	Repetition, refrain and parallel structure	Occurs	29:187	She had not let go of it once		T5.1510.440	
 830-2.1.29.650.399	Repetition, refrain and parallel structure	Occurs	29:187	into the elbows and the knees and the shaking		T5.1510.440	
 100-12.1.29.110.293	Ahdia Bacchus	Named	29:189			T5.1510.440	
-100-12.1.29.500.175	Ahdia Bacchus	Relationship	29:189	lets them hold on	510-1 The Go Squad	T5.1510.440	
-510-1.1.29.500.042	The Go Squad	Relationship	29:189	lets them hold on	100-12 Ahdia Bacchus	T5.1510.440	
+100-12.1.29.500.176	Ahdia Bacchus	Relationship	29:189	lets them hold on	510-1 The Go Squad	T5.1510.440	
+510-1.1.29.500.043	The Go Squad	Relationship	29:189	lets them hold on	100-12 Ahdia Bacchus	T5.1510.440	
 830-20.1.29.650.031	Symbol	Occurs	29:189	in the center of all of them		T5.1510.440	
 410-40.1.29.210.002	Main Street	Looks	29:191	a fading scorch, no body		T5.1510.440	
 710-16.1.29.610.001	Firas goes into the singularity	Used	29:191			T5.1510.440	
 830-2.1.29.650.400	Repetition, refrain and parallel structure	Occurs	29:191	No body. No mark		T5.1510.440	
 100-12.1.29.230.174	Ahdia Bacchus	Body	29:193	alive		T5.1510.440	
 100-1.1.29.500.126	Firas Bacchus	Relationship	29:193	"because he decided she would be"	100-12 Ahdia Bacchus	T5.1510.440	
-100-12.1.29.500.176	Ahdia Bacchus	Relationship	29:193	"because he decided she would be"	100-1 Firas Bacchus	T5.1510.440	
+100-12.1.29.500.177	Ahdia Bacchus	Relationship	29:193	"because he decided she would be"	100-1 Firas Bacchus	T5.1510.440	
 830-4.1.29.650.373	Irony (words or situation)	Occurs	29:193	alive because he decided		T5.1510.440	
 100-12.1.29.800.155	Ahdia Bacchus	Theme	29:193		810-12 Worthy vs useful	T5.1510.440	
 810-12.1.29.800.062	Worthy vs useful	Theme	29:193		100-12 Ahdia Bacchus	T5.1510.440	
 100-1.1.29.800.026	Firas Bacchus	Theme	29:193		810-7 You don't have to fix things for others	T5.1510.440	
 810-7.1.29.800.018	You don't have to fix things for others	Theme	29:193		100-1 Firas Bacchus	T5.1510.440	
 810-18.1.29.800.011	Choosing what to do with power	Theme	29:193			T5.1510.440	
-100-12.1.29.500.177	Ahdia Bacchus	Relationship	29:195		100-1 Firas Bacchus	T5.1510.440	
+100-12.1.29.500.178	Ahdia Bacchus	Relationship	29:195		100-1 Firas Bacchus	T5.1510.440	
 100-1.1.29.500.127	Firas Bacchus	Relationship	29:195		100-12 Ahdia Bacchus	T5.1510.440	
 710-75.1.29.640.001	"Later": Ahdia and Firas will talk	Pays off	29:195	"She never got to say goodbye" (the talk never comes)		T5.1510.440	
 830-18.1.29.650.044	Cliffhanger or closing hook	Occurs	29:195	She never got to say goodbye		T5.1510.440	
@@ -22612,8 +22649,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-8.1.30.650.312	Personification	Occurs	30:1	held the cold of four hundred feet of rock		T5.1520.020	
 920-208.1.30.650.001	Event: Ahdia at the command center glass with Ryu	Occurs	30:1	lines 1 to 27	100-12 Ahdia Bacchus, 100-66 Dr. Ryu Matsuda	T5.1520.020	
 100-12.1.30.850.027	Ahdia Bacchus	Holds point of view	30:1	lines 1 to 117		T5.1520.020	
-100-66.1.30.500.031	Dr. Ryu Matsuda	Relationship	30:3		100-12 Ahdia Bacchus	T5.1520.020	
-100-12.1.30.500.178	Ahdia Bacchus	Relationship	30:3		100-66 Dr. Ryu Matsuda	T5.1520.020	
+100-66.1.30.500.032	Dr. Ryu Matsuda	Relationship	30:3		100-12 Ahdia Bacchus	T5.1520.020	
+100-12.1.30.500.179	Ahdia Bacchus	Relationship	30:3		100-66 Dr. Ryu Matsuda	T5.1520.020	
 100-66.1.30.600.067	Dr. Ryu Matsuda	Acts	30:3	keeps a polite distance		T5.1520.020	
 100-66.1.30.400.138	Dr. Ryu Matsuda	Speaks	30:5	You holding up?		T5.1520.020	
 100-66.1.30.600.068	Dr. Ryu Matsuda	Acts	30:5			T5.1520.020	
@@ -22623,8 +22660,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-66.1.30.600.069	Dr. Ryu Matsuda	Acts	30:9			T5.1520.020	
 100-12.1.30.400.316	Ahdia Bacchus	Speaks	30:11	It does.		T5.1520.020	
 100-12.1.30.600.244	Ahdia Bacchus	Acts	30:11			T5.1520.020	
-100-66.1.30.500.032	Dr. Ryu Matsuda	Relationship	30:13	she drops the Dr.	100-12 Ahdia Bacchus	T5.1520.020	T5.1510.450~1520.020 (920-209)
-100-12.1.30.500.179	Ahdia Bacchus	Relationship	30:13	she drops the Dr.	100-66 Dr. Ryu Matsuda	T5.1520.020	T5.1510.450~1520.020 (920-209)
+100-66.1.30.500.033	Dr. Ryu Matsuda	Relationship	30:13	she drops the Dr.	100-12 Ahdia Bacchus	T5.1520.020	T5.1510.450~1520.020 (920-209)
+100-12.1.30.500.180	Ahdia Bacchus	Relationship	30:13	she drops the Dr.	100-66 Dr. Ryu Matsuda	T5.1520.020	T5.1510.450~1520.020 (920-209)
 100-66.1.30.610.023	Dr. Ryu Matsuda	Used	30:13	not reading it	250-13 Ryu's tablet	T5.1520.020	T5.1510.450~1520.020 (920-209)
 250-13.1.30.610.010	Ryu's tablet	Used	30:13	not reading it	100-66 Dr. Ryu Matsuda	T5.1520.020	T5.1510.450~1520.020 (920-209)
 440-4.1.30.610.004	The window over the CADENS facility	Used	30:13			T5.1520.020	T5.1510.450~1520.020 (920-209)
@@ -22638,8 +22675,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-66.1.30.600.070	Dr. Ryu Matsuda	Acts	30:15			T5.1520.020	
 720-20.1.30.610.002	The Overseer is Bourn	Used	30:15			T5.1520.020	
 100-12.1.30.400.317	Ahdia Bacchus	Speaks	30:17	How's the team?		T5.1520.020	
-100-12.1.30.500.180	Ahdia Bacchus	Relationship	30:17		510-1 The Go Squad	T5.1520.020	
-510-1.1.30.500.043	The Go Squad	Relationship	30:17		100-12 Ahdia Bacchus	T5.1520.020	
+100-12.1.30.500.181	Ahdia Bacchus	Relationship	30:17		510-1 The Go Squad	T5.1520.020	
+510-1.1.30.500.044	The Go Squad	Relationship	30:17		100-12 Ahdia Bacchus	T5.1520.020	
 320-5.1.30.110.034	The Hyper Seed	Named	30:19			T5.1520.020	
 510-1.1.30.230.008	The Go Squad	Body	30:19	clean, no degradation		T5.1520.020	
 100-66.1.30.400.141	Dr. Ryu Matsuda	Speaks	30:19	Checked out clean. No temporal anomalies, no residual Seed energy, no 		T5.1520.020	
@@ -22662,8 +22699,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-55.1.30.110.106	Director Harriet Bourn	Named	30:29			T5.1520.030	
 410-41.1.30.110.005	Downtown Caledonia	Named	30:29			T5.1520.030	
 440-22.1.30.210.001	Bourn's office	Looks	30:29	same desk, same wall		T5.1520.030	
-100-12.1.30.500.181	Ahdia Bacchus	Relationship	30:29		100-55 Director Harriet Bourn	T5.1520.030	
-100-55.1.30.500.008	Director Harriet Bourn	Relationship	30:29		100-12 Ahdia Bacchus	T5.1520.030	
+100-12.1.30.500.182	Ahdia Bacchus	Relationship	30:29		100-55 Director Harriet Bourn	T5.1520.030	
+100-55.1.30.500.012	Director Harriet Bourn	Relationship	30:29		100-12 Ahdia Bacchus	T5.1520.030	
 100-55.1.30.600.088	Director Harriet Bourn	Acts	30:29	sent her downtown alone, by Ahdia's account		T5.1520.030	
 350-127.1.30.610.001	Bourn's desk and chair	Used	30:29			T5.1520.030	
 440-22.1.30.610.001	Bourn's office	Used	30:29			T5.1520.030	
@@ -22729,8 +22766,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 610-18.1.30.635.001	Pushing and pulling at once	Setup returns	30:51	"Using opposing temporal forces"		T5.1520.030	T5.1510.400 (920-203)
 510-1.1.30.110.043	The Go Squad	Named	30:53			T5.1520.030	T5.1510.400 (920-203)
 100-12.1.30.400.322	Ahdia Bacchus	Speaks	30:53	I had the Go Squad,		T5.1520.030	T5.1510.400 (920-203)
-100-12.1.30.500.182	Ahdia Bacchus	Relationship	30:53		510-1 The Go Squad	T5.1520.030	T5.1510.400 (920-203)
-510-1.1.30.500.044	The Go Squad	Relationship	30:53		100-12 Ahdia Bacchus	T5.1520.030	T5.1510.400 (920-203)
+100-12.1.30.500.183	Ahdia Bacchus	Relationship	30:53		510-1 The Go Squad	T5.1520.030	T5.1510.400 (920-203)
+510-1.1.30.500.045	The Go Squad	Relationship	30:53		100-12 Ahdia Bacchus	T5.1520.030	T5.1510.400 (920-203)
 830-8.1.30.650.315	Personification	Occurs	30:53	The cold went through her fast and went out again		T5.1520.030	T5.1510.400 (920-203)
 100-12.1.30.400.323	Ahdia Bacchus	Speaks	30:55	They formed the chain. Pulled me back. They almost died doing it.		T5.1520.030	T5.1510.400 (920-203), T5.1510.440 (920-207)
 510-1.1.30.600.033	The Go Squad	Acts	30:55	formed the chain		T5.1520.030	T5.1510.400 (920-203), T5.1510.440 (920-207)
@@ -22750,15 +22787,15 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 510-1.1.30.800.031	The Go Squad	Theme	30:59		810-1 Ordinary people choosing to act	T5.1520.030	T5.1510.390 (920-202), T5.1510.400 (920-203)
 810-1.1.30.800.039	Ordinary people choosing to act	Theme	30:59		510-1 The Go Squad	T5.1520.030	T5.1510.390 (920-202), T5.1510.400 (920-203)
 100-12.1.30.400.324	Ahdia Bacchus	Speaks	30:61	It probably shouldn't give you ideas,		T5.1520.030	T5.1510.400 (920-203)
-100-12.1.30.500.183	Ahdia Bacchus	Relationship	30:61	heads Bourn off	510-1 The Go Squad	T5.1520.030	T5.1510.400 (920-203)
-510-1.1.30.500.045	The Go Squad	Relationship	30:61	heads Bourn off	100-12 Ahdia Bacchus	T5.1520.030	T5.1510.400 (920-203)
+100-12.1.30.500.184	Ahdia Bacchus	Relationship	30:61	heads Bourn off	510-1 The Go Squad	T5.1520.030	T5.1510.400 (920-203)
+510-1.1.30.500.046	The Go Squad	Relationship	30:61	heads Bourn off	100-12 Ahdia Bacchus	T5.1520.030	T5.1510.400 (920-203)
 820-12.1.30.650.148	Deadpan and dry wit	Occurs	30:61	shouldn’t give you ideas	100-12 Ahdia Bacchus	T5.1520.030	T5.1510.400 (920-203)
 820-1.1.30.650.763	All jokes	Occurs	30:61	shouldn’t give you ideas (Deadpan and dry wit)	100-12 Ahdia Bacchus	T5.1520.030	T5.1510.400 (920-203)
 830-6.1.30.650.409	Metaphor	Occurs	30:61	She saw where the road went and got out in front of it		T5.1520.030	T5.1510.400 (920-203)
 100-12.1.30.860.107	Ahdia Bacchus	Makes a joke	30:61	shouldn’t give you ideas	820-12 Deadpan and dry wit	T5.1520.030	T5.1510.400 (920-203)
 100-12.1.30.400.325	Ahdia Bacchus	Speaks	30:63	It just happened to work out this time. They used timing and positioni		T5.1520.030	T5.1510.400 (920-203)
-100-12.1.30.500.184	Ahdia Bacchus	Relationship	30:63	"Next time, they die."	510-1 The Go Squad	T5.1520.030	T5.1510.400 (920-203)
-510-1.1.30.500.046	The Go Squad	Relationship	30:63	"Next time, they die."	100-12 Ahdia Bacchus	T5.1520.030	T5.1510.400 (920-203)
+100-12.1.30.500.185	Ahdia Bacchus	Relationship	30:63	"Next time, they die."	510-1 The Go Squad	T5.1520.030	T5.1510.400 (920-203)
+510-1.1.30.500.047	The Go Squad	Relationship	30:63	"Next time, they die."	100-12 Ahdia Bacchus	T5.1520.030	T5.1510.400 (920-203)
 100-12.1.30.600.248	Ahdia Bacchus	Acts	30:63			T5.1520.030	T5.1510.400 (920-203)
 830-15.1.30.650.197	Foreshadowing	Occurs	30:63	Next time, they die		T5.1520.030	T5.1510.400 (920-203)
 100-55.1.30.400.134	Director Harriet Bourn	Speaks	30:65	And yet, you let them help. That took guts. Leadership. How did you kn		T5.1520.030	T5.1510.400 (920-203)
@@ -22883,8 +22920,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 720-12.1.30.635.006	CADENS is watching Ahdia	Setup returns	30:105	"no reason to monitor you anymore"		T5.1520.030	
 830-4.1.30.650.381	Irony (words or situation)	Occurs	30:105	We have no reason to monitor you anymore		T5.1520.030	
 100-55.1.30.110.113	Director Harriet Bourn	Named	30:107			T5.1520.030	
-100-12.1.30.500.185	Ahdia Bacchus	Relationship	30:107	a correct handshake	100-55 Director Harriet Bourn	T5.1520.030	
-100-55.1.30.500.009	Director Harriet Bourn	Relationship	30:107	a correct handshake	100-12 Ahdia Bacchus	T5.1520.030	
+100-12.1.30.500.186	Ahdia Bacchus	Relationship	30:107	a correct handshake	100-55 Director Harriet Bourn	T5.1520.030	
+100-55.1.30.500.013	Director Harriet Bourn	Relationship	30:107	a correct handshake	100-12 Ahdia Bacchus	T5.1520.030	
 100-12.1.30.600.254	Ahdia Bacchus	Acts	30:107			T5.1520.030	
 830-6.1.30.650.415	Metaphor	Occurs	30:107	shelved with the assets		T5.1520.030	
 100-12.1.30.800.161	Ahdia Bacchus	Theme	30:107	shelved with assets that stopped producing	810-12 Worthy vs useful	T5.1520.030	
@@ -23008,8 +23045,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-20.1.30.860.024	Victor Hernandez	Makes a joke	30:131	let us keep the suits	820-3 Comic irony	T5.1520.040	
 100-21.1.30.110.140	Leah Turner	Named	30:133			T5.1520.040	
 100-21.1.30.400.087	Leah Turner	Speaks	30:133	Lot of good it did you,		T5.1520.040	
-100-21.1.30.500.050	Leah Turner	Relationship	30:133	teases	100-20 Victor Hernandez	T5.1520.040	
-100-20.1.30.500.027	Victor Hernandez	Relationship	30:133	teases	100-21 Leah Turner	T5.1520.040	
+100-21.1.30.500.052	Leah Turner	Relationship	30:133	teases	100-20 Victor Hernandez	T5.1520.040	
+100-20.1.30.500.036	Victor Hernandez	Relationship	30:133	teases	100-21 Leah Turner	T5.1520.040	
 820-5.1.30.650.078	Banter and teasing	Occurs	30:133	Lot of good it did you	100-21 Leah Turner	T5.1520.040	
 820-15.1.30.650.068	Sarcasm	Occurs	30:133	Lot of good it did you	100-21 Leah Turner	T5.1520.040	
 820-1.1.30.650.774	All jokes	Occurs	30:133	Lot of good it did you (Banter and teasing, Sarcasm)	100-21 Leah Turner	T5.1520.040	
@@ -23121,14 +23158,14 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-19.1.30.110.166	Tess Whitford	Named	30:165			T5.1520.040	
 100-19.1.30.400.091	Tess Whitford	Speaks	30:165	And what about Ahdia?		T5.1520.040	
 100-19.1.30.500.043	Tess Whitford	Relationship	30:165		100-12 Ahdia Bacchus	T5.1520.040	
-100-12.1.30.500.186	Ahdia Bacchus	Relationship	30:165		100-19 Tess Whitford	T5.1520.040	
+100-12.1.30.500.187	Ahdia Bacchus	Relationship	30:165		100-19 Tess Whitford	T5.1520.040	
 750-99.1.30.630.001	Where Ahdia went after downtown	Setup planted	30:165	"And what about Ahdia"		T5.1520.040	
 100-1.1.30.110.201	Firas Bacchus	Named	30:167			T5.1520.040	T5.0440.010 (920-39), T5.1510.450~1520.040 (920-214)
 510-1.1.30.110.045	The Go Squad	Named	30:167			T5.1520.040	T5.0440.010 (920-39), T5.1510.450~1520.040 (920-214)
 420-2.1.30.110.009	Ahdia's penthouse	Named	30:167			T5.1520.040	T5.0440.010 (920-39), T5.1510.450~1520.040 (920-214)
 410-41.1.30.110.006	Downtown Caledonia	Named	30:167			T5.1520.040	T5.0440.010 (920-39), T5.1510.450~1520.040 (920-214)
 100-20.1.30.400.079	Victor Hernandez	Speaks	30:167	We haven't seen her since yesterday. Since downtown. Where is she? She		T5.1520.040	T5.0440.010 (920-39), T5.1510.450~1520.040 (920-214)
-100-20.1.30.500.028	Victor Hernandez	Relationship	30:167	"It was always his."	100-1 Firas Bacchus	T5.1520.040	T5.0440.010 (920-39), T5.1510.450~1520.040 (920-214)
+100-20.1.30.500.037	Victor Hernandez	Relationship	30:167	"It was always his."	100-1 Firas Bacchus	T5.1520.040	T5.0440.010 (920-39), T5.1510.450~1520.040 (920-214)
 100-1.1.30.500.128	Firas Bacchus	Relationship	30:167	"It was always his."	100-20 Victor Hernandez	T5.1520.040	T5.0440.010 (920-39), T5.1510.450~1520.040 (920-214)
 100-12.1.30.600.257	Ahdia Bacchus	Acts	30:167	sent them penthouse and bank access		T5.1520.040	T5.0440.010 (920-39), T5.1510.450~1520.040 (920-214)
 100-20.1.30.600.043	Victor Hernandez	Acts	30:167			T5.1520.040	T5.0440.010 (920-39), T5.1510.450~1520.040 (920-214)
@@ -23143,19 +23180,19 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-21.1.30.600.057	Leah Turner	Acts	30:169			T5.1520.040	
 100-2.1.30.110.382	Ruth Carter	Named	30:171			T5.1520.040	
 100-21.1.30.400.088	Leah Turner	Speaks	30:171	Ruth . . .		T5.1520.040	
-100-21.1.30.500.051	Leah Turner	Relationship	30:171		100-2 Ruth Carter	T5.1520.040	
+100-21.1.30.500.053	Leah Turner	Relationship	30:171		100-2 Ruth Carter	T5.1520.040	
 100-2.1.30.500.127	Ruth Carter	Relationship	30:171		100-21 Leah Turner	T5.1520.040	
 100-2.1.30.400.312	Ruth Carter	Speaks	30:173	What?		T5.1520.040	
 100-2.1.30.600.196	Ruth Carter	Acts	30:173			T5.1520.040	
 100-21.1.30.110.142	Leah Turner	Named	30:175			T5.1520.040	T5.1510.430 (920-206)
 100-21.1.30.400.089	Leah Turner	Speaks	30:175	You've been holding us together,		T5.1520.040	T5.1510.430 (920-206)
-100-21.1.30.500.052	Leah Turner	Relationship	30:175	holding them together	100-2 Ruth Carter	T5.1520.040	T5.1510.430 (920-206)
+100-21.1.30.500.054	Leah Turner	Relationship	30:175	holding them together	100-2 Ruth Carter	T5.1520.040	T5.1510.430 (920-206)
 100-2.1.30.500.128	Ruth Carter	Relationship	30:175	holding them together	100-21 Leah Turner	T5.1520.040	T5.1510.430 (920-206)
 920-206.1.30.660.003	Event: Firas gives her the dose and goes into the point	Told of	30:175	lines 175 to 189	100-16 Ben Bukowski, 100-21 Leah Turner, 100-2 Ruth Carter, 100-19 Tess Whitford, 100-20 Victor Hernandez	T5.1520.040	T5.1510.430 (920-206)
 810-13.1.30.800.017	Team and chosen family	Theme	30:175			T5.1520.040	T5.1510.430 (920-206)
 100-21.1.30.110.143	Leah Turner	Named	30:177			T5.1520.040	T5.1510.430 (920-206)
 100-21.1.30.400.090	Leah Turner	Speaks	30:177	You're the one who made sure we all got out. You organized the chain. 		T5.1520.040	T5.1510.430 (920-206)
-100-21.1.30.500.053	Leah Turner	Relationship	30:177	thanks her	100-2 Ruth Carter	T5.1520.040	T5.1510.430 (920-206)
+100-21.1.30.500.055	Leah Turner	Relationship	30:177	thanks her	100-2 Ruth Carter	T5.1520.040	T5.1510.430 (920-206)
 100-2.1.30.500.129	Ruth Carter	Relationship	30:177	thanks her	100-21 Leah Turner	T5.1520.040	T5.1510.430 (920-206)
 100-2.1.30.600.197	Ruth Carter	Acts	30:177	organized the chain		T5.1520.040	T5.1510.430 (920-206)
 710-77.1.30.635.002	The squad pulls Ahdia back	Setup returns	30:177	"You organized the chain"		T5.1520.040	T5.1510.430 (920-206)
@@ -23193,7 +23230,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-2.1.30.650.403	Repetition, refrain and parallel structure	Occurs	30:187	saying it was work and work she could do		T5.1520.040	T5.1510.430 (920-206)
 100-2.1.30.400.316	Ruth Carter	Speaks	30:189	That's as much of a price I'm willing to pay to keep doing this. I can		T5.1520.040	T5.1510.430 (920-206)
 100-2.1.30.500.131	Ruth Carter	Relationship	30:189	"I can't lose any of you, too."	510-1 The Go Squad	T5.1520.040	T5.1510.430 (920-206)
-510-1.1.30.500.047	The Go Squad	Relationship	30:189	"I can't lose any of you, too."	100-2 Ruth Carter	T5.1520.040	T5.1510.430 (920-206)
+510-1.1.30.500.048	The Go Squad	Relationship	30:189	"I can't lose any of you, too."	100-2 Ruth Carter	T5.1520.040	T5.1510.430 (920-206)
 750-100.1.30.630.001	"I can't lose any of you, too"	Setup planted	30:189	"I can't lose any of you, too"		T5.1520.040	T5.1510.430 (920-206)
 710-80.1.30.635.001	Whether the Go Squad goes on	Setup returns	30:189	"I can't lose any of you, too"		T5.1520.040	T5.1510.430 (920-206)
 100-2.1.30.800.064	Ruth Carter	Theme	30:189		810-7 You don't have to fix things for others	T5.1520.040	T5.1510.430 (920-206)
@@ -23202,8 +23239,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.30.100.031	Ahdia Bacchus	On the page	30:191	lines 191 to 193		T5.1520.050	
 100-12.1.30.110.298	Ahdia Bacchus	Named	30:191			T5.1520.050	
 100-12.1.30.400.336	Ahdia Bacchus	Speaks	30:191	You won't,		T5.1520.050	
-100-12.1.30.500.187	Ahdia Bacchus	Relationship	30:191		510-1 The Go Squad	T5.1520.050	
-510-1.1.30.500.048	The Go Squad	Relationship	30:191		100-12 Ahdia Bacchus	T5.1520.050	
+100-12.1.30.500.188	Ahdia Bacchus	Relationship	30:191		510-1 The Go Squad	T5.1520.050	
+510-1.1.30.500.049	The Go Squad	Relationship	30:191		100-12 Ahdia Bacchus	T5.1520.050	
 100-12.1.30.600.258	Ahdia Bacchus	Acts	30:191			T5.1520.050	
 750-99.1.30.640.001	Where Ahdia went after downtown	Pays off	30:191	"You won't"		T5.1520.050	
 750-100.1.30.640.001	"I can't lose any of you, too"	Pays off	30:191	"You won't"		T5.1520.050	
@@ -23298,8 +23335,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-55.1.30.600.114	Director Harriet Bourn	Acts	30:227			T5.1520.040	T5.1510.281 (920-189)
 730-12.1.30.610.002	Terminus-level events	Used	30:227			T5.1520.040	T5.1510.281 (920-189)
 720-26.1.30.200.001	Ahdia lied about the eighth dose	Fact	30:229	told him it was in, sleeve down		T5.1520.040	T5.1510.281 (920-189)
-100-66.1.30.500.033	Dr. Ryu Matsuda	Relationship	30:229		100-12 Ahdia Bacchus	T5.1520.040	T5.1510.281 (920-189)
-100-12.1.30.500.188	Ahdia Bacchus	Relationship	30:229		100-66 Dr. Ryu Matsuda	T5.1520.040	T5.1510.281 (920-189)
+100-66.1.30.500.034	Dr. Ryu Matsuda	Relationship	30:229		100-12 Ahdia Bacchus	T5.1520.040	T5.1510.281 (920-189)
+100-12.1.30.500.189	Ahdia Bacchus	Relationship	30:229		100-66 Dr. Ryu Matsuda	T5.1520.040	T5.1510.281 (920-189)
 230-22.1.30.610.015	The eight autoinjectors	Used	30:229			T5.1520.040	T5.1510.281 (920-189)
 410-1.1.30.610.022	Caledonia	Used	30:229			T5.1520.040	T5.1510.281 (920-189)
 440-5.1.30.610.010	CADENS corridors	Used	30:229			T5.1520.040	T5.1510.281 (920-189)
@@ -23320,6 +23357,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-23.1.30.110.148	Harding Kain	Named	30:235			T5.1520.040	
 100-55.1.30.110.119	Director Harriet Bourn	Named	30:235			T5.1520.040	
 100-55.1.30.400.154	Director Harriet Bourn	Speaks	30:235	Which brings me to the second issue. Kain.		T5.1520.040	
+100-55.1.30.500.014	Director Harriet Bourn	Relationship	30:235	her second issue	100-23 Harding Kain	T5.1520.040	
+100-23.1.30.500.021	Harding Kain	Relationship	30:235	her second issue	100-55 Director Harriet Bourn	T5.1520.040	
 100-55.1.30.600.116	Director Harriet Bourn	Acts	30:235			T5.1520.040	
 100-23.1.30.610.033	Harding Kain	Used	30:235			T5.1520.040	
 250-34.1.30.610.002	Bourn's monitor	Used	30:235			T5.1520.040	
@@ -23481,8 +23520,11 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-16.1.30.110.120	Ben Bukowski	Named	30:285			T5.1520.050	
 100-19.1.30.110.167	Tess Whitford	Named	30:285			T5.1520.050	
 100-20.1.30.110.132	Victor Hernandez	Named	30:285			T5.1520.050	
-510-1.1.30.500.049	The Go Squad	Relationship	30:285	all talk at once	100-12 Ahdia Bacchus	T5.1520.050	
-100-12.1.30.500.189	Ahdia Bacchus	Relationship	30:285	all talk at once	510-1 The Go Squad	T5.1520.050	
+510-1.1.30.500.050	The Go Squad	Relationship	30:285	all talk at once	100-12 Ahdia Bacchus	T5.1520.050	
+100-12.1.30.500.190	Ahdia Bacchus	Relationship	30:285	all talk at once; wants to know how she got up there; wants to know if she has eaten; stands up and has nowhere to go with it	510-1 The Go Squad, 100-20 Victor Hernandez, 100-19 Tess Whitford, 100-16 Ben Bukowski	T5.1520.050	
+100-20.1.30.500.038	Victor Hernandez	Relationship	30:285	wants to know how she got up there	100-12 Ahdia Bacchus	T5.1520.050	
+100-19.1.30.500.044	Tess Whitford	Relationship	30:285	wants to know if she has eaten	100-12 Ahdia Bacchus	T5.1520.050	
+100-16.1.30.500.022	Ben Bukowski	Relationship	30:285	stands up and has nowhere to go with it	100-12 Ahdia Bacchus	T5.1520.050	
 350-131.1.30.610.002	Ahdia's packed duffel	Used	30:285			T5.1520.050	
 420-2.1.30.610.031	Ahdia's penthouse	Used	30:285	by the door		T5.1520.050	
 750-101.1.30.635.001	Ahdia's packed bag	Setup returns	30:285	"The duffel stayed by the door a long while"		T5.1520.050	
@@ -23492,8 +23534,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 840-2.1.30.850.021	Narrator outside any one person, or moving between people	Holds point of view	30:285	line 285; with Ahdia		T5.1520.050	
 100-12.1.30.110.303	Ahdia Bacchus	Named	30:287			T5.1520.050	
 100-12.1.30.400.337	Ahdia Bacchus	Speaks	30:287	Guys,		T5.1520.050	
-100-12.1.30.500.190	Ahdia Bacchus	Relationship	30:287	thanks them	510-1 The Go Squad	T5.1520.050	
-510-1.1.30.500.050	The Go Squad	Relationship	30:287	thanks them	100-12 Ahdia Bacchus	T5.1520.050	
+100-12.1.30.500.191	Ahdia Bacchus	Relationship	30:287	thanks them	510-1 The Go Squad	T5.1520.050	
+510-1.1.30.500.051	The Go Squad	Relationship	30:287	thanks them	100-12 Ahdia Bacchus	T5.1520.050	
 420-2.1.30.610.032	Ahdia's penthouse	Used	30:287	the room		T5.1520.050	
 840-1.1.30.650.096	All point-of-view stretches	Occurs	30:287	Narrator outside any one person, or moving between people: lines 287 to 319; outside, nearest to Ahdia, then Ruth	840-2 Narrator outside any one person, or moving between people	T5.1520.050	
 830-6.1.30.650.428	Metaphor	Occurs	30:287	The room came off the boil		T5.1520.050	
@@ -23521,8 +23563,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 180-1.1.30.110.099	THE POLICE, everything	Named	30:293			T5.1520.050	T5.1140.010 (920-69)
 180-1.1.30.120.241	THE POLICE, everything	In this class	30:293		520-1 Caledonia Police (CCPD)	T5.1520.050	T5.1140.010 (920-69)
 100-12.1.30.400.340	Ahdia Bacchus	Speaks	30:293	Even without me helping you in the background, you guys are real, genu		T5.1520.050	T5.1140.010 (920-69)
-100-12.1.30.500.191	Ahdia Bacchus	Relationship	30:293	"the only family I have"	510-1 The Go Squad, 100-1 Firas Bacchus	T5.1520.050	T5.1140.010 (920-69)
-510-1.1.30.500.051	The Go Squad	Relationship	30:293	"the only family I have"	100-12 Ahdia Bacchus	T5.1520.050	T5.1140.010 (920-69)
+100-12.1.30.500.192	Ahdia Bacchus	Relationship	30:293	"the only family I have"	510-1 The Go Squad, 100-1 Firas Bacchus	T5.1520.050	T5.1140.010 (920-69)
+510-1.1.30.500.052	The Go Squad	Relationship	30:293	"the only family I have"	100-12 Ahdia Bacchus	T5.1520.050	T5.1140.010 (920-69)
 100-1.1.30.500.130	Firas Bacchus	Relationship	30:293		100-12 Ahdia Bacchus	T5.1520.050	T5.1140.010 (920-69)
 720-8.1.30.610.040	Ahdia caused the squad's "powers"	Used	30:293			T5.1520.050	T5.1140.010 (920-69)
 710-80.1.30.610.001	Whether the Go Squad goes on	Used	30:293			T5.1520.050	T5.1140.010 (920-69)
@@ -23570,12 +23612,12 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 510-1.1.30.800.033	The Go Squad	Theme	30:303	"Because there's no one but us"	810-1 Ordinary people choosing to act	T5.1520.050	
 810-1.1.30.800.043	Ordinary people choosing to act	Theme	30:303	"Because there's no one but us"	510-1 The Go Squad	T5.1520.050	
 100-21.1.30.110.145	Leah Turner	Named	30:305			T5.1520.050	
-510-1.1.30.500.052	The Go Squad	Relationship	30:305	wait on her	100-2 Ruth Carter	T5.1520.050	
+510-1.1.30.500.053	The Go Squad	Relationship	30:305	wait on her	100-2 Ruth Carter	T5.1520.050	
 100-2.1.30.500.132	Ruth Carter	Relationship	30:305	wait on her	510-1 The Go Squad	T5.1520.050	
 350-129.1.30.610.006	The coffee table covered in gear	Used	30:305			T5.1520.050	
 100-12.1.30.110.304	Ahdia Bacchus	Named	30:307			T5.1520.050	
 100-12.1.30.400.341	Ahdia Bacchus	Speaks	30:307	This doesn't work without you, boss,		T5.1520.050	
-100-12.1.30.500.192	Ahdia Bacchus	Relationship	30:307	"This doesn't work without you, boss"	100-2 Ruth Carter	T5.1520.050	
+100-12.1.30.500.193	Ahdia Bacchus	Relationship	30:307	"This doesn't work without you, boss"	100-2 Ruth Carter	T5.1520.050	
 100-2.1.30.500.133	Ruth Carter	Relationship	30:307	"This doesn't work without you, boss"	100-12 Ahdia Bacchus	T5.1520.050	
 100-2.1.30.110.384	Ruth Carter	Named	30:309			T5.1520.050	
 100-2.1.30.240.098	Ruth Carter	Mind	30:309	weighing it		T5.1520.050	
@@ -23608,13 +23650,13 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.30.110.305	Ahdia Bacchus	Named	30:315			T5.1520.050	
 100-20.1.30.110.134	Victor Hernandez	Named	30:315			T5.1520.050	
 100-20.1.30.230.023	Victor Hernandez	Body	30:315	one good arm		T5.1520.050	
-100-20.1.30.500.029	Victor Hernandez	Relationship	30:315		100-12 Ahdia Bacchus	T5.1520.050	
-100-12.1.30.500.193	Ahdia Bacchus	Relationship	30:315		100-20 Victor Hernandez	T5.1520.050	
+100-20.1.30.500.039	Victor Hernandez	Relationship	30:315		100-12 Ahdia Bacchus	T5.1520.050	
+100-12.1.30.500.194	Ahdia Bacchus	Relationship	30:315		100-20 Victor Hernandez	T5.1520.050	
 100-21.1.30.110.146	Leah Turner	Named	30:317			T5.1520.050	
 100-21.1.30.240.042	Leah Turner	Mind	30:317	hopeful		T5.1520.050	
 100-21.1.30.400.093	Leah Turner	Speaks	30:317	Oh, my,		T5.1520.050	
 100-2.1.30.110.387	Ruth Carter	Named	30:319			T5.1520.050	
-510-1.1.30.500.053	The Go Squad	Relationship	30:319		100-2 Ruth Carter	T5.1520.050	
+510-1.1.30.500.054	The Go Squad	Relationship	30:319		100-2 Ruth Carter	T5.1520.050	
 100-2.1.30.500.134	Ruth Carter	Relationship	30:319		510-1 The Go Squad	T5.1520.050	
 100-2.1.30.600.202	Ruth Carter	Acts	30:319			T5.1520.050	
 420-2.1.30.610.034	Ahdia's penthouse	Used	30:319	the room		T5.1520.050	
@@ -23723,7 +23765,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-12.1.30.110.307	Ahdia Bacchus	Named	30:341			T5.1520.060	T5.1520.060 (920-219)
 100-2.1.30.400.322	Ruth Carter	Speaks	30:341	You got it, Ahdia?		T5.1520.060	T5.1520.060 (920-219)
 100-2.1.30.500.136	Ruth Carter	Relationship	30:341		100-12 Ahdia Bacchus	T5.1520.060	T5.1520.060 (920-219)
-100-12.1.30.500.194	Ahdia Bacchus	Relationship	30:341		100-2 Ruth Carter	T5.1520.060	T5.1520.060 (920-219)
+100-12.1.30.500.195	Ahdia Bacchus	Relationship	30:341		100-2 Ruth Carter	T5.1520.060	T5.1520.060 (920-219)
 100-12.1.30.110.308	Ahdia Bacchus	Named	30:343			T5.1520.060	T5.1520.060 (920-219)
 100-12.1.30.400.343	Ahdia Bacchus	Speaks	30:343	Everyone's in position,		T5.1520.060	T5.1520.060 (920-219)
 100-12.1.30.600.262	Ahdia Bacchus	Acts	30:343	on comms		T5.1520.060	T5.1520.060 (920-219)
@@ -23788,15 +23830,15 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-2.1.30.320.016	Ruth Carter	Parkour move	30:355	went over the parapet	630-6 Drop	T5.1520.070	
 100-2.1.30.400.323	Ruth Carter	Speaks	30:355	Thank you,		T5.1520.070	
 100-2.1.30.500.137	Ruth Carter	Relationship	30:355	thanks her	100-12 Ahdia Bacchus	T5.1520.070	
-100-12.1.30.500.195	Ahdia Bacchus	Relationship	30:355	thanks her	100-2 Ruth Carter	T5.1520.070	
+100-12.1.30.500.196	Ahdia Bacchus	Relationship	30:355	thanks her	100-2 Ruth Carter	T5.1520.070	
 250-3.1.30.610.041	The squad's ham radios	Used	30:355			T5.1520.070	
 410-49.1.30.610.002	The corner store	Used	30:355	the roof across from it		T5.1520.070	
 750-102.1.30.640.001	The man with the bag	Pays off	30:355	"went over the parapet"		T5.1520.070	
 630-6.1.30.650.011	Drop	Occurs	30:355	went over the parapet	100-2 Ruth Carter	T5.1520.070	
 630-1.1.30.650.107	All parkour and freerunning moves	Occurs	30:355	went over the parapet	630-6 Drop, 100-2 Ruth Carter	T5.1520.070	
 100-12.1.30.400.344	Ahdia Bacchus	Speaks	30:357	Go get 'em. I got your back.		T5.1520.070	
-100-12.1.30.500.196	Ahdia Bacchus	Relationship	30:357	"I got your back."	510-1 The Go Squad	T5.1520.070	
-510-1.1.30.500.054	The Go Squad	Relationship	30:357	"I got your back."	100-12 Ahdia Bacchus	T5.1520.070	
+100-12.1.30.500.197	Ahdia Bacchus	Relationship	30:357	"I got your back."	510-1 The Go Squad	T5.1520.070	
+510-1.1.30.500.055	The Go Squad	Relationship	30:357	"I got your back."	100-12 Ahdia Bacchus	T5.1520.070	
 750-10.1.30.640.001	"Just be there"	Pays off	30:357	"I got your back"		T5.1520.070	
 840-1.1.30.650.098	All point-of-view stretches	Occurs	30:357	Ahdia Bacchus: lines 357 to 363	100-12 Ahdia Bacchus	T5.1520.070	
 820-4.1.30.650.065	Comic understatement	Occurs	30:357	Go get ’em	100-12 Ahdia Bacchus	T5.1520.070	
@@ -24103,7 +24145,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 195-8.1.30.200.001	Bellatrix	Fact	30:435	doesn't act, arranges		T5.1510.470~1520.080	T5.1510.420 (920-205)
 100-80.1.30.400.026	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	30:435	Bellatrix doesn't act. She arranges. But she acknowledged Auerbach. Th		T5.1510.470~1520.080	T5.1510.420 (920-205)
 195-8.1.30.500.002	Bellatrix	Relationship	30:435	acknowledged her	100-12 Ahdia Bacchus	T5.1510.470~1520.080	T5.1510.420 (920-205)
-100-12.1.30.500.197	Ahdia Bacchus	Relationship	30:435	acknowledged her	195-8 Bellatrix	T5.1510.470~1520.080	T5.1510.420 (920-205)
+100-12.1.30.500.198	Ahdia Bacchus	Relationship	30:435	acknowledged her	195-8 Bellatrix	T5.1510.470~1520.080	T5.1510.420 (920-205)
 710-52.1.30.610.007	Codename Auerbach	Used	30:435			T5.1510.470~1520.080	T5.1510.420 (920-205)
 100-80.1.30.620.009	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Knows	30:435			T5.1510.470~1520.080	T5.1510.420 (920-205)
 720-33.1.30.630.001	"Bellatrix doesn't act. She arranges."	Setup planted	30:435	"Bellatrix doesn't act. She arranges"		T5.1510.470~1520.080	T5.1510.420 (920-205)
@@ -24135,7 +24177,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 320-5.1.30.110.039	The Hyper Seed	Named	30:445			T5.1510.470~1520.080	T5.0600.000~1090.000 (920-96)
 100-23.1.30.240.035	Harding Kain	Mind	30:445	shut out		T5.1510.470~1520.080	T5.0600.000~1090.000 (920-96)
 100-80.1.30.400.029	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	30:445	You lost the Seed and you're still standing here. Ask yourself why.		T5.1510.470~1520.080	T5.0600.000~1090.000 (920-96)
-100-23.1.30.500.013	Harding Kain	Relationship	30:445		100-80 The Intermediary (the woman on Kain's phone; the woman in the white coat)	T5.1510.470~1520.080	T5.0600.000~1090.000 (920-96)
+100-23.1.30.500.022	Harding Kain	Relationship	30:445		100-80 The Intermediary (the woman on Kain's phone; the woman in the white coat)	T5.1510.470~1520.080	T5.0600.000~1090.000 (920-96)
 100-80.1.30.500.003	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Relationship	30:445		100-23 Harding Kain	T5.1510.470~1520.080	T5.0600.000~1090.000 (920-96)
 100-80.1.30.600.025	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	30:445	tells him he lost the Seed		T5.1510.470~1520.080	T5.0600.000~1090.000 (920-96)
 320-5.1.30.610.026	The Hyper Seed	Used	30:445	lost		T5.1510.470~1520.080	T5.0600.000~1090.000 (920-96)
@@ -24148,7 +24190,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-23.1.30.110.153	Harding Kain	Named	30:447			T5.1510.470~1520.080	
 180-4.1.30.120.206	TRIOMF and what Kain runs through it, everything	In this class	30:447		450-27 The tank room under the building	T5.1510.470~1520.080	
 100-80.1.30.400.030	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	30:447	She isn't done with you, Kain. Any of you.		T5.1510.470~1520.080	
-100-23.1.30.500.014	Harding Kain	Relationship	30:447		100-80 The Intermediary (the woman on Kain's phone; the woman in the white coat)	T5.1510.470~1520.080	
+100-23.1.30.500.023	Harding Kain	Relationship	30:447		100-80 The Intermediary (the woman on Kain's phone; the woman in the white coat)	T5.1510.470~1520.080	
 100-80.1.30.500.004	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Relationship	30:447		100-23 Harding Kain	T5.1510.470~1520.080	
 100-80.1.30.600.026	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	30:447	warns him from the door		T5.1510.470~1520.080	
 450-27.1.30.610.002	The tank room under the building	Used	30:447			T5.1510.470~1520.080	

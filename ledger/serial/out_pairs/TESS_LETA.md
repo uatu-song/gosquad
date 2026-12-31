@@ -1,0 +1,57 @@
+# Tess Whitford and Leta Owolowo
+
+On record between the two themselves: 0 from Book 1's pages, 10 from Joe's rulings, 7 from Book 2's first draft. Scenes together: 0 in Book 1, 6 in Book 2's first draft. Old files: 7.
+
+## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
+
+- B-0390: A couple. Tess's father doesn't know. Joe: ""No... I don't want... my dad doesn't know about..." points to herself and Leta. "I'll go." Korede blurts."
+- B-0391 (changed in part by B-0392): Leta laughs: "The man has more of a problem with me than his daughter moonlighting as a stripper. Men." Joe: "Leta laughs. "The man has more of a problem with me than his daughter moonlighting as a stripper. Men.""
+- B-0394 (changed in part by B-0395): Leta comes home to her; a touching intimate moment; "I have something to tell you." Joe: "Leah does say her line then. That doesn't commit Tess. Cut to her going home. Collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home, they have a touching intimate moment. "I ..."
+- B-0396: Leta does not know Tess is in the Go Squad. Joe: "maintain that Leta and Korede do not know about their Go Squad identities. Leta's motivation is to get Intel that could be useful for the protest organizing."
+- B-0449: Another scene of the two, on a call or at their apartment. Joe: "Tess needs another scene with Leta so she can be on a video call with her or they're at Leta and Tess' apartment later that night."
+- B-0496 (changed in part by B-0520): Leta tells Tess about the march ahead of time. Joe: "This march may need a SETUP, mentioned by Leta to Tess in one of their interactions."
+- B-0520 (holding idea): Home from CADENS, Tess hears "hey hon, ready to go to the march?" Joe: "so Tess gets teleported home, to Leta? Leta says hey hon, ready to go to the march? or something like that?"
+- B-0495 (changed in part by B-0509, holding idea): Tess is by her side at the march. Joe: "Let's say that Victor and Ben are serving as overwatch for another Isaiah Bennett march organized by Leta and Tess and Korede are by her side,. Does that track?"
+- B-0525: Infected beside Tess, Leta does not attack her; she is petrified. Joe: "Instead of attacking her, Leta is petrified and korede cries hysterically."
+- B-0121: Tess's Book 2 story sets up the loss of Leta. Joe: "Tess's storyline takes us to the setup of the emotional loss for when Lita is murdered. So our story arc and Lita's are tied, and it's about also fleshing out the police chief Whitford stuff."
+
+## Said of the whole squad, so true of these two only as part of it
+
+- B-0396: She does not know who they are. Joe: "maintain that Leta and Korede do not know about their Go Squad identities. Leta's motivation is to get Intel that could be useful for the protest organizing."
+
+## Book 2, first draft shots
+
+- Book 2, first draft, dinner at Tess's 2: intimate
+- Book 2, first draft, dinner at Tess's 3: she tells her
+- Book 2, first draft, dinner at Tess's 5: a couple
+- Book 2, first draft, dinner at Tess's 6: together there; no words coded
+- Book 2, first draft, move 19 13: what passes is Joe's to give
+- Book 2, first draft, move 21 1: hey hon, with none of the night told
+- Book 2, first draft, move 21 8: cannot reach her
+
+## Scenes they are both in, Book 2 first draft
+
+- T5.2070.070 Tess goes home; Leta comes in (Book 2, DN:1-3)
+- T5.2070.080 Tess, Leta and Korede talk about the ball at dinner; Korede offers to go; Tess says yes to her father (Book 2, DN:4-8)
+- T5.2100.180 Leta and Tess at the apartment (Book 2, M19:13)
+- T5.2110.030 The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front (Book 2, M21:1-4)
+- T5.2110.042 Leta is petrified and Korede cries hysterically beside Tess, who is not changed and does not know why (Book 2, M21:8-9)
+- T5.2110.050 Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta (Book 2, M21:10-11)
+
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] B-0121: Leta is murdered. Joe: "Tess's storyline takes us to the setup of the emotional loss for when Lita is murdered. So our story arc and Lita's are tied, and it's about also fleshing out the police chief Whitford stuff."
+
+## The old 19-chapter Book 2 draft, since set aside
+
+- 02:799: RL-0164, Tess Whitford's side: Girlfriends who share the apartment; Tess is rarely home when Leta gets in and lies about why.
+- 05:435: RL-0175, Tess Whitford's side: They say I love you.
+- 06:77: RL-0177, Tess Whitford's side: Years together.
+
+## Old planning files. Many are out of date; no ruling of Joe's stands behind them
+
+- 7_characters/arcs/Leta_Arc_Tracker.md:236: RL-0403, Leta Owolowo's side: Romantic relationship throughout Book 2
+- 7_characters/arcs/Leta_Arc_Tracker.md:237: RL-0404, Leta Owolowo's side: Personal stakes: Tess in constant fear for Leta's safety
+- 7_characters/arcs/Leta_Arc_Tracker.md:238: RL-0405, Leta Owolowo's side: Leta challenges Tess about Go Squad's role
+- 7_characters/arcs/Leta_Arc_Tracker.md:239: RL-0406, Leta Owolowo's side: After death: Tess carries this loss, shapes her into Books 3-4
+
