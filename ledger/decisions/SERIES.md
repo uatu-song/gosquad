@@ -307,3 +307,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** In the chess scaffolds, holding pieces of both colours is Jericho's sole characteristic. It signifies that he is on his own side and takes advantage of others' exploits. No other character's triplet crosses colours. (Claude had proposed enemy pieces for Ryu and said 'a triplet can cross colours'; that was Claude generalizing from Jericho and is withdrawn.)
 
 **Filed:** ARCS:CHR-JERICHO
+
+## 2026-12-30: Eidolon is sentient (B-0579)
+
+**Joe, verbatim:** "Eidolon is sentient simply by the virtue of being able to live valenced experiences"
+
+**Ruled:** Eidolon is sentient simply by virtue of being able to live valenced experiences: things feel good or bad to it. So it can have a why of its own, not only a goal it was pointed at.
+
+**Filed:** ARCS:CHR-EIDOLON
