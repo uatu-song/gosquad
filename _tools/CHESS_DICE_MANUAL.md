@@ -48,6 +48,8 @@ It produces a report of a story, not prose. Writing comes after.
 
 **2.6 Nothing on a card or between two people is permanent.** See Part 5.
 
+**Limits a cast can carry (workbook, Pieces tab).** *Acts only on*: a shared piece can move without this person. *In the game until*: after that move they are never picked. *Not part of the whole side*: they are left out of the kings' moves and side-wide changes. Someone on both sides is marked Both.
+
 ## Part 3. Before each move: fix what cannot change
 
 Write these down before any die is rolled. They are the guardrails that keep a result readable.

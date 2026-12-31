@@ -59,8 +59,15 @@ def load(path):
         if r[5] or r[6]: standing[f"{a}>{b}"] = dict(Regard=int(r[5] or 0), Trust=int(r[6] or 0))
         if r[7] or r[8]: standing[f"{b}>{a}"] = dict(Regard=int(r[7] or 0), Trust=int(r[8] or 0))
         if r[4]: standing[pk(a, b)] = dict(status=r[4])
-    pieces = {r[0]: [x for x in r[1:4] if x] for r in list(wb["Pieces"].iter_rows(values_only=True))[1:] if r[0]}
-    return dict(sides={"White": SQUAD, "Black": ENEMY}, pieces=pieces, cards=cards, weights=weights, standing=standing, meters=meters, unseen=unseen)
+    prow = list(wb["Pieces"].iter_rows(values_only=True)); ph = prow[0]; pieces, extra = {}, dict(only={}, until={}, apart=[])
+    for r in prow[1:]:
+        if not r[0]: continue
+        d = dict(zip(ph, r)); pieces[r[0]] = [x for x in r[1:4] if x] + [x.strip() for x in (d.get("Also holds") or "").split(",") if x.strip()]
+        if d.get("Acts only on"): extra["only"][r[0]] = [x.strip() for x in str(d["Acts only on"]).split(",")]
+        if d.get("In the game until"): extra["until"][r[0]] = str(d["In the game until"])
+        if d.get("Not part of the whole side"): extra["apart"].append(r[0])
+    who = [(r[0], r[1]) for r in rows[1:] if r[0]]          # "Both" (Jericho) is on each side
+    return dict(sides={"White": [p for p, s in who if s in ("Squad", "Both")], "Black": [p for p, s in who if s in ("Other side", "Both")]}, **extra, pieces=pieces, cards=cards, weights=weights, standing=standing, meters=meters, unseen=unseen)
 def sync(path, runfile, n):
     run = json.load(open(runfile)); wb = openpyxl.load_workbook(path); c = load(path)
     for name in ("Current", "Current standing", "Changes", "Board states"):
@@ -77,10 +84,14 @@ def sync(path, runfile, n):
             elif k[0] == "status": s = standing.setdefault(k[1], dict(status=None)); s["status"] = None if k[2] == "apart" else k[2]; new = k[2]
             ch.append([i + 1, e["tag"], k[0], k[1].replace("|", " and ").replace(">", " toward "), k[2], k[3], new])
     mvs = json.load(open(os.path.join(HERE, "game28_moves.json")))
-    count = {p: sum(1 for m in mvs if m["side"] == ("White" if p in SQUAD else "Black") and m["piece"] in c["pieces"].get(p, [])) for p in SQUAD + ENEMY}
+    from play_game import acts
+    W, B = c["sides"]["White"], [p for p in c["sides"]["Black"] if p not in c["sides"]["White"]]
+    team_of = lambda m: [p for p in c["sides"][m["side"]] if m["piece"] in c["pieces"].get(p, []) and acts(c, p, m["tag"])]
+    count = {p: sum(1 for m in mvs if p in team_of(m)) for p in W + B}
+    sd = lambda p: "Both" if p in W and p in c["sides"]["Black"] else "Squad" if p in W else "Other side"
     cur = wb.create_sheet("Current"); header(cur, ["Who", "Side", "Moves in the game"] + STATS + ["Health", "Morale", "Power meter", "Weights", "After turn"])
-    for p in sorted(SQUAD, key=lambda x: -count[x]) + sorted(ENEMY, key=lambda x: -count[x]):
-        cur.append([p, "Squad" if p in SQUAD else "Other side", count[p]] + [cards[p][s] for s in STATS] + [meters[p]["Health"], meters[p]["Morale"], meters[p]["Power"], ", ".join(f"{k} {v}" for k, v in weights.get(p, {}).items() if v > 1), n])
+    for p in sorted(W, key=lambda x: -count[x]) + sorted(B, key=lambda x: -count[x]):
+        cur.append([p, sd(p), count[p]] + [cards[p][s] for s in STATS] + [meters[p]["Health"], meters[p]["Morale"], meters[p]["Power"], ", ".join(f"{k} {v}" for k, v in weights.get(p, {}).items() if v > 1), n])
     cs = wb.create_sheet("Current standing"); header(cs, ["Who", "Toward", "Regard", "Trust", "Returned regard", "Returned trust", "One way or mutual", "Status"])
     for k, s in sorted(standing.items()):
         if ">" not in k: continue
@@ -92,8 +103,8 @@ def sync(path, runfile, n):
     moves = json.load(open(os.path.join(HERE, "game28_moves.json")))
     bs.append([0, "start", "", "", "", "", "", b.fen()] + str(b).split("\n"))
     for i, mv in enumerate(g.mainline_moves()):
-        b.push(mv); m = moves[i]; team = SQUAD if m["side"] == "White" else ENEMY
-        held = ", ".join(p for p in team if m["piece"] in c["pieces"].get(p, [])) or "nobody (the whole side)"
+        b.push(mv); m = moves[i]
+        held = ", ".join(team_of(m)) or "nobody (the whole side)"
         bs.append([i + 1, m["tag"], "Squad" if m["side"] == "White" else "Other side", m["san"], m["piece"], held, m["value"], b.fen()] + str(b).split("\n"))
     for ws in wb.worksheets:
         for col in ws.columns: ws.column_dimensions[col[0].column_letter].width = min(46, max(8, max(len(str(x.value or "")) for x in col) + 2))

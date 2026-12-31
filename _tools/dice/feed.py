@@ -6,7 +6,9 @@ import json, sys, html, os, re, chess, chess.pgn
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import book3_cast
 from play_game import level
-run = json.load(open(sys.argv[1])); fills = json.load(open(sys.argv[2])); N = int(sys.argv[3]); out = sys.argv[4]
+run = json.load(open(sys.argv[1]))
+if run.get("sides"): book3_cast.SQUAD = run["sides"]["White"]; book3_cast.ENEMY = [p for p in run["sides"]["Black"] if p not in run["sides"]["White"]]
+fills = json.load(open(sys.argv[2])); N = int(sys.argv[3]); out = sys.argv[4]
 PGN = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), "g28.pgn")
 E_ = html.escape
 WORDS = {"Skill":("done well","botched"),"Nerve":("brave","afraid"),"Insight":("understood it","missed it"),"Charisma":("people came with them","people pulled away"),
@@ -104,7 +106,9 @@ def bar(v, s):
     cls = "crit" if v <= 2 else "warn" if v <= 5 else "ok"
     return f'<span class="bar {cls}" title="{v} of 10 (started at {s})"><i style="width:{v*10}%"></i></span><span class="n">{v}</span>'
 _mv = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "game28_moves.json")))
-def nmoves(p): return sum(1 for m in _mv if m["side"] == ("White" if p in book3_cast.SQUAD else "Black") and m["piece"] in run["pieces"][p])
+from play_game import acts
+_sides = run.get("sides") or {"White": book3_cast.SQUAD, "Black": book3_cast.ENEMY}
+def nmoves(p): return sum(1 for m in _mv if p in _sides[m["side"]] and m["piece"] in run["pieces"][p] and acts(run, p, m["tag"]))
 def rows(names):
     o = []
     for p in sorted(names, key=lambda x: -nmoves(x)):
