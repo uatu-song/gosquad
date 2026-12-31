@@ -20,9 +20,9 @@ A piece's +/- is how much its moves raised or lowered its own side's chance of w
 | f1 bishop | 0 | +0.0 | Ryu, Bourn |
 | h2 pawn | 0 | +0.0 | Jericho (unassigned) |
 | d1 queen | 1 | -0.5 | Ruth, Ben, Diana |
-| g1 knight | 1 | -3.9 | Leah, Korede |
+| g1 knight | 1 | -3.9 | Leah, Leta, Korede |
 | e1 king | 4 | -10.1 | nobody |
-| g2 pawn | 2 | -11.8 | Victor, Leta, Korede |
+| g2 pawn | 2 | -11.8 | Victor, Korede |
 | f2 pawn | 2 | -13.5 | Victor, Leah, Leta |
 | h1 rook | 1 | -21.4 | Ruth, Ben, Bourn |
 | e2 pawn | 4 | -92.5 | Tess |
@@ -61,7 +61,7 @@ A person's +/- is their three pieces added up. Shared pieces count in full for e
 | Victor | g2 pawn | f2 pawn | b1 knight | -9.0 | 6 |
 | Leah | g1 knight | f2 pawn | b2 pawn | -16.4 | 4 |
 | Ryu | f1 bishop | b1 knight | d2 pawn | +16.9 | 3 |
-| Leta | f2 pawn | a2 pawn | g2 pawn | +5.4 | 8 |
+| Leta | f2 pawn | a2 pawn | g1 knight | +13.3 | 7 |
 | Korede | d2 pawn | g2 pawn | g1 knight | -15.1 | 4 |
 | Bourn | h1 rook | f1 bishop | d2 pawn | -20.8 | 2 |
 | Diana | d2 pawn | b1 knight | d1 queen | +16.4 | 4 |
@@ -113,14 +113,14 @@ The first line is what others see, the second what they do, the third what they 
 - b1 knight: Shared with Ahdia. Where she is, he is.
 - d2 pawn: One small step at 7 and no more, still standing at the end.
 
-**Leta** (+5.4)
+**Leta** (+13.3)
 - f2 pawn: Steps out in front at 2, given up at 9.
 - a2 pawn: Gets in the way, wins something at 15 and is spent for it. Shared with Tess.
-- g2 pawn: Hits back at 10, taken by the villains' flag itself at 26.
+- g1 knight: Goes out to the edge at 4, taken at 13.
 
 **Korede** (-15.1)
 - d2 pawn: One small step at 7.
-- g2 pawn: Shared with his sister.
+- g2 pawn: Hits back at 10, still out there until 26, after his sister is gone.
 - g1 knight: Shared with Leah. Goes out too far.
 
 **Bourn** (-20.8)

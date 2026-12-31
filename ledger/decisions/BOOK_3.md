@@ -601,3 +601,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Leta dies. (How Tess loses her, B-0777.) It is separate from Leah's sacrifice at move 18. Which move it falls on is not said.
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-0777
+
+## 2026-12-31: Leah saves Tess, not Korede (B-0782)
+
+**Joe, verbatim:** "Saving Tess."
+
+**Ruled:** Leah is incapacitated saving Tess, not Korede. The rest of B-0124 was not withdrawn, so the riot is still the one in which Leta is killed; that puts Leta's death at move 18 with Leah's sacrifice (Claude's reading, put to Joe, who answered only the Tess part). The word 'separate' in B-0781 was Claude's and is dropped.
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-TESS, ARCS:CHR-LETA; amends B-0124, B-0152, B-0780, B-0781
