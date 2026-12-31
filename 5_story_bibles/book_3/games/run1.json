@@ -1,0 +1,5818 @@
+{
+ "cast": {
+  "Ruth": [
+   "e2 pawn",
+   "f2 pawn",
+   "h1 rook"
+  ],
+  "Tess": [
+   "c1 bishop",
+   "d1 queen",
+   "d2 pawn"
+  ],
+  "Leah": [
+   "b1 knight",
+   "b2 pawn",
+   "f2 pawn"
+  ],
+  "Victor": [
+   "e2 pawn",
+   "g1 knight",
+   "g2 pawn"
+  ],
+  "Ben": [
+   "a1 rook",
+   "f1 bishop",
+   "h2 pawn"
+  ],
+  "Ryu": [
+   "b1 knight",
+   "e2 pawn",
+   "g1 knight"
+  ],
+  "Ahdia": [
+   "a1 rook",
+   "d2 pawn",
+   "f2 pawn"
+  ],
+  "Diana": [
+   "b2 pawn",
+   "f1 bishop",
+   "g2 pawn"
+  ],
+  "Leta": [
+   "b1 knight",
+   "c1 bishop",
+   "g2 pawn"
+  ],
+  "Korede": [
+   "a2 pawn",
+   "c1 bishop",
+   "d1 queen"
+  ],
+  "Bourn": [
+   "b1 knight",
+   "d1 queen",
+   "g2 pawn"
+  ],
+  "Kain": [
+   "a8 rook",
+   "d8 queen",
+   "h8 rook"
+  ],
+  "Whitford": [
+   "b7 pawn",
+   "d8 queen",
+   "f8 bishop"
+  ],
+  "Eidolon": [
+   "c7 pawn",
+   "e7 pawn",
+   "f7 pawn"
+  ],
+  "Bellatrix": [
+   "c7 pawn",
+   "f7 pawn",
+   "g7 pawn"
+  ],
+  "Secretary of Defense": [
+   "a8 rook",
+   "d7 pawn",
+   "e7 pawn"
+  ]
+ },
+ "cards": {
+  "Ruth": {
+   "Strength": 3,
+   "Speed": 3,
+   "Agility": 4,
+   "Durability": 3,
+   "Fighting": 3,
+   "Intelligence": 6,
+   "Wisdom": 5,
+   "Charisma": 5,
+   "Nerve": 4,
+   "Power": 2
+  },
+  "Tess": {
+   "Strength": 4,
+   "Speed": 5,
+   "Agility": 6,
+   "Durability": 4,
+   "Fighting": 6,
+   "Intelligence": 5,
+   "Wisdom": 5,
+   "Charisma": 3,
+   "Nerve": 5,
+   "Power": 4
+  },
+  "Leah": {
+   "Strength": 3,
+   "Speed": 5,
+   "Agility": 5,
+   "Durability": 4,
+   "Fighting": 4,
+   "Intelligence": 4,
+   "Wisdom": 4,
+   "Charisma": 5,
+   "Nerve": 5,
+   "Power": 3
+  },
+  "Victor": {
+   "Strength": 5,
+   "Speed": 5,
+   "Agility": 6,
+   "Durability": 5,
+   "Fighting": 6,
+   "Intelligence": 4,
+   "Wisdom": 3,
+   "Charisma": 6,
+   "Nerve": 5,
+   "Power": 3
+  },
+  "Ben": {
+   "Strength": 6,
+   "Speed": 4,
+   "Agility": 4,
+   "Durability": 6,
+   "Fighting": 5,
+   "Intelligence": 4,
+   "Wisdom": 4,
+   "Charisma": 4,
+   "Nerve": 4,
+   "Power": 3
+  },
+  "Ryu": {
+   "Strength": 3,
+   "Speed": 3,
+   "Agility": 3,
+   "Durability": 3,
+   "Fighting": 2,
+   "Intelligence": 7,
+   "Wisdom": 4,
+   "Charisma": 3,
+   "Nerve": 3,
+   "Power": 5
+  },
+  "Ahdia": {
+   "Strength": 4,
+   "Speed": 6,
+   "Agility": 6,
+   "Durability": 3,
+   "Fighting": 5,
+   "Intelligence": 5,
+   "Wisdom": 3,
+   "Charisma": 5,
+   "Nerve": 4,
+   "Power": 7
+  },
+  "Diana": {
+   "Strength": 4,
+   "Speed": 6,
+   "Agility": 6,
+   "Durability": 4,
+   "Fighting": 6,
+   "Intelligence": 6,
+   "Wisdom": 6,
+   "Charisma": 4,
+   "Nerve": 6,
+   "Power": 7
+  },
+  "Leta": {
+   "Strength": 3,
+   "Speed": 3,
+   "Agility": 3,
+   "Durability": 3,
+   "Fighting": 2,
+   "Intelligence": 5,
+   "Wisdom": 5,
+   "Charisma": 6,
+   "Nerve": 5,
+   "Power": 1
+  },
+  "Korede": {
+   "Strength": 3,
+   "Speed": 5,
+   "Agility": 5,
+   "Durability": 3,
+   "Fighting": 3,
+   "Intelligence": 4,
+   "Wisdom": 3,
+   "Charisma": 4,
+   "Nerve": 3,
+   "Power": 1
+  },
+  "Bourn": {
+   "Strength": 3,
+   "Speed": 3,
+   "Agility": 3,
+   "Durability": 3,
+   "Fighting": 3,
+   "Intelligence": 6,
+   "Wisdom": 6,
+   "Charisma": 5,
+   "Nerve": 6,
+   "Power": 4
+  },
+  "Kain": {
+   "Strength": 3,
+   "Speed": 3,
+   "Agility": 3,
+   "Durability": 3,
+   "Fighting": 2,
+   "Intelligence": 5,
+   "Wisdom": 3,
+   "Charisma": 6,
+   "Nerve": 2,
+   "Power": 4
+  },
+  "Whitford": {
+   "Strength": 4,
+   "Speed": 3,
+   "Agility": 3,
+   "Durability": 4,
+   "Fighting": 4,
+   "Intelligence": 4,
+   "Wisdom": 3,
+   "Charisma": 4,
+   "Nerve": 3,
+   "Power": 3
+  },
+  "Eidolon": {
+   "Strength": 6,
+   "Speed": 6,
+   "Agility": 5,
+   "Durability": 6,
+   "Fighting": 5,
+   "Intelligence": 4,
+   "Wisdom": 3,
+   "Charisma": 2,
+   "Nerve": 7,
+   "Power": 7
+  },
+  "Bellatrix": {
+   "Strength": 4,
+   "Speed": 4,
+   "Agility": 4,
+   "Durability": 6,
+   "Fighting": 3,
+   "Intelligence": 7,
+   "Wisdom": 2,
+   "Charisma": 3,
+   "Nerve": 6,
+   "Power": 7
+  },
+  "Secretary of Defense": {
+   "Strength": 3,
+   "Speed": 2,
+   "Agility": 2,
+   "Durability": 3,
+   "Fighting": 2,
+   "Intelligence": 5,
+   "Wisdom": 4,
+   "Charisma": 5,
+   "Nerve": 4,
+   "Power": 5
+  }
+ },
+ "log": [
+  {
+   "tag": "1",
+   "san": "e4",
+   "side": "White",
+   "piece": "e2 pawn",
+   "value": 0.6,
+   "taken": null,
+   "holders": [
+    "Ruth",
+    "Victor",
+    "Ryu"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Ruth": 6,
+    "Victor": 15,
+    "Ryu": 16
+   },
+   "owner": "Ryu",
+   "scene": [
+    "Ruth",
+    "Victor"
+   ],
+   "skill_from": "Fighting",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 7,
+     "mod": -2,
+     "weight": 2,
+     "score": -10.9
+    },
+    {
+     "factor": "Nerve",
+     "roll": 8,
+     "mod": -1,
+     "weight": 1,
+     "score": -3.4
+    },
+    {
+     "factor": "Insight",
+     "roll": 1,
+     "mod": 0,
+     "weight": 1,
+     "score": -9.4
+    },
+    {
+     "factor": "Charisma",
+     "roll": 12,
+     "mod": -1,
+     "weight": 1,
+     "score": 0.6
+    },
+    {
+     "factor": "Regard",
+     "roll": 20,
+     "mod": 0,
+     "weight": 2,
+     "score": 19.1
+    },
+    {
+     "factor": "Trust",
+     "roll": 17,
+     "mod": 0,
+     "weight": 2,
+     "score": 13.1
+    },
+    {
+     "factor": "Luck",
+     "roll": 6,
+     "mod": 0,
+     "weight": 1,
+     "score": -4.4
+    },
+    {
+     "factor": "Timing",
+     "roll": 3,
+     "mod": -1,
+     "weight": 1,
+     "score": -8.4
+    },
+    {
+     "factor": "Notice",
+     "roll": 17,
+     "mod": 0,
+     "weight": 1,
+     "score": 6.6
+    },
+    {
+     "factor": "Cost",
+     "roll": 7,
+     "mod": -1,
+     "weight": 1,
+     "score": -4.4
+    }
+   ],
+   "read": [
+    [
+     "Regard",
+     19.1,
+     "very high"
+    ],
+    [
+     "Trust",
+     13.1,
+     "very high"
+    ],
+    [
+     "Skill",
+     -10.9,
+     "very low"
+    ]
+   ],
+   "spark_checks": [
+    [
+     "Ruth",
+     13
+    ],
+    [
+     "Victor",
+     18
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "1...",
+   "san": "d5",
+   "side": "Black",
+   "piece": "d7 pawn",
+   "value": -4.5,
+   "taken": null,
+   "holders": [
+    "Secretary of Defense"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Secretary of Defense": 10
+   },
+   "owner": "Secretary of Defense",
+   "scene": [],
+   "skill_from": "Intelligence",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 2,
+     "mod": 1,
+     "weight": 1,
+     "score": -7.9
+    },
+    {
+     "factor": "Nerve",
+     "roll": 4,
+     "mod": 0,
+     "weight": 1,
+     "score": -6.9
+    },
+    {
+     "factor": "Insight",
+     "roll": 3,
+     "mod": 0,
+     "weight": 1,
+     "score": -7.9
+    },
+    {
+     "factor": "Charisma",
+     "roll": 15,
+     "mod": 1,
+     "weight": 1,
+     "score": 5.1
+    },
+    {
+     "factor": "Regard",
+     "roll": 18,
+     "mod": 0,
+     "weight": 1,
+     "score": 7.1
+    },
+    {
+     "factor": "Trust",
+     "roll": 5,
+     "mod": 0,
+     "weight": 1,
+     "score": -5.9
+    },
+    {
+     "factor": "Luck",
+     "roll": 14,
+     "mod": 0,
+     "weight": 1,
+     "score": 3.1
+    },
+    {
+     "factor": "Timing",
+     "roll": 16,
+     "mod": -2,
+     "weight": 1,
+     "score": 3.1
+    },
+    {
+     "factor": "Notice",
+     "roll": 2,
+     "mod": 0,
+     "weight": 1,
+     "score": -8.9
+    },
+    {
+     "factor": "Cost",
+     "roll": 17,
+     "mod": -1,
+     "weight": 1,
+     "score": 5.1
+    }
+   ],
+   "read": [
+    [
+     "Notice",
+     -8.9,
+     "low"
+    ],
+    [
+     "Skill",
+     -7.9,
+     "low"
+    ],
+    [
+     "Insight",
+     -7.9,
+     "low"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "2",
+   "san": "f3",
+   "side": "White",
+   "piece": "f2 pawn",
+   "value": -9.0,
+   "taken": null,
+   "holders": [
+    "Ruth",
+    "Leah",
+    "Ahdia"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Ruth": 1,
+    "Leah": 16,
+    "Ahdia": 4
+   },
+   "owner": "Leah",
+   "scene": [
+    "Ruth",
+    "Ahdia"
+   ],
+   "skill_from": "Power",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 16,
+     "mod": -1,
+     "weight": 1,
+     "score": 3.6
+    },
+    {
+     "factor": "Nerve",
+     "roll": 6,
+     "mod": 1,
+     "weight": 2,
+     "score": -7.9
+    },
+    {
+     "factor": "Insight",
+     "roll": 1,
+     "mod": 0,
+     "weight": 1,
+     "score": -10.4
+    },
+    {
+     "factor": "Charisma",
+     "roll": 9,
+     "mod": 1,
+     "weight": 1,
+     "score": -1.4
+    },
+    {
+     "factor": "Regard",
+     "roll": 14,
+     "mod": 0,
+     "weight": 1,
+     "score": 2.6
+    },
+    {
+     "factor": "Trust",
+     "roll": 15,
+     "mod": 0,
+     "weight": 2,
+     "score": 8.1
+    },
+    {
+     "factor": "Luck",
+     "roll": 11,
+     "mod": 0,
+     "weight": 1,
+     "score": -0.4
+    },
+    {
+     "factor": "Timing",
+     "roll": 14,
+     "mod": 1,
+     "weight": 1,
+     "score": 3.6
+    },
+    {
+     "factor": "Notice",
+     "roll": 4,
+     "mod": 0,
+     "weight": 1,
+     "score": -7.4
+    },
+    {
+     "factor": "Cost",
+     "roll": 5,
+     "mod": 0,
+     "weight": 3,
+     "score": -17.4
+    }
+   ],
+   "read": [
+    [
+     "Cost",
+     -17.4,
+     "very low"
+    ],
+    [
+     "Insight",
+     -10.4,
+     "very low"
+    ],
+    [
+     "Trust",
+     8.1,
+     "high"
+    ]
+   ],
+   "meter_changes": {
+    "Morale (owner and co-holders)": -1
+   },
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 9,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "2...",
+   "san": "d4",
+   "side": "Black",
+   "piece": "d7 pawn",
+   "value": 7.8,
+   "taken": null,
+   "holders": [
+    "Secretary of Defense"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Secretary of Defense": 14
+   },
+   "owner": "Secretary of Defense",
+   "scene": [],
+   "skill_from": "Agility",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 2,
+     "mod": -2,
+     "weight": 1,
+     "score": -9.7
+    },
+    {
+     "factor": "Nerve",
+     "roll": 19,
+     "mod": 0,
+     "weight": 1,
+     "score": 9.3
+    },
+    {
+     "factor": "Insight",
+     "roll": 5,
+     "mod": 0,
+     "weight": 1,
+     "score": -4.7
+    },
+    {
+     "factor": "Charisma",
+     "roll": 2,
+     "mod": 1,
+     "weight": 1,
+     "score": -6.7
+    },
+    {
+     "factor": "Regard",
+     "roll": 12,
+     "mod": 0,
+     "weight": 1,
+     "score": 2.3
+    },
+    {
+     "factor": "Trust",
+     "roll": 18,
+     "mod": 0,
+     "weight": 1,
+     "score": 8.3
+    },
+    {
+     "factor": "Luck",
+     "roll": 8,
+     "mod": 0,
+     "weight": 1,
+     "score": -1.7
+    },
+    {
+     "factor": "Timing",
+     "roll": 5,
+     "mod": -2,
+     "weight": 1,
+     "score": -6.7
+    },
+    {
+     "factor": "Notice",
+     "roll": 6,
+     "mod": 0,
+     "weight": 1,
+     "score": -3.7
+    },
+    {
+     "factor": "Cost",
+     "roll": 12,
+     "mod": -1,
+     "weight": 1,
+     "score": 1.3
+    }
+   ],
+   "read": [
+    [
+     "Skill",
+     -9.7,
+     "low"
+    ],
+    [
+     "Nerve",
+     9.3,
+     "high"
+    ],
+    [
+     "Timing",
+     -6.7,
+     "low"
+    ]
+   ],
+   "meter_changes": {
+    "Morale (owner and co-holders)": 1
+   },
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "3",
+   "san": "g3",
+   "side": "White",
+   "piece": "g2 pawn",
+   "value": -0.3,
+   "taken": null,
+   "holders": [
+    "Victor",
+    "Diana",
+    "Leta",
+    "Bourn"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Victor": 19,
+    "Diana": 11,
+    "Leta": 19,
+    "Bourn": 4
+   },
+   "owner": "Victor",
+   "scene": [
+    "Diana",
+    "Leta",
+    "Bourn"
+   ],
+   "skill_from": "Agility",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 5,
+     "mod": 2,
+     "weight": 1,
+     "score": -3.5
+    },
+    {
+     "factor": "Nerve",
+     "roll": 13,
+     "mod": 1,
+     "weight": 1,
+     "score": 3.5
+    },
+    {
+     "factor": "Insight",
+     "roll": 11,
+     "mod": -1,
+     "weight": 1,
+     "score": -0.5
+    },
+    {
+     "factor": "Charisma",
+     "roll": 4,
+     "mod": 2,
+     "weight": 2,
+     "score": -9.0
+    },
+    {
+     "factor": "Regard",
+     "roll": 7,
+     "mod": 0,
+     "weight": 2,
+     "score": -7.0
+    },
+    {
+     "factor": "Trust",
+     "roll": 16,
+     "mod": 0,
+     "weight": 1,
+     "score": 5.5
+    },
+    {
+     "factor": "Luck",
+     "roll": 19,
+     "mod": 0,
+     "weight": 1,
+     "score": 8.5
+    },
+    {
+     "factor": "Timing",
+     "roll": 9,
+     "mod": 1,
+     "weight": 1,
+     "score": -0.5
+    },
+    {
+     "factor": "Notice",
+     "roll": 16,
+     "mod": 0,
+     "weight": 1,
+     "score": 5.5
+    },
+    {
+     "factor": "Cost",
+     "roll": 9,
+     "mod": 1,
+     "weight": 1,
+     "score": -0.5
+    }
+   ],
+   "read": [
+    [
+     "Charisma",
+     -9.0,
+     "low"
+    ],
+    [
+     "Luck",
+     8.5,
+     "high"
+    ],
+    [
+     "Regard",
+     -7.0,
+     "low"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "3...",
+   "san": "e5",
+   "side": "Black",
+   "piece": "e7 pawn",
+   "value": 5.8,
+   "taken": null,
+   "holders": [
+    "Eidolon",
+    "Secretary of Defense"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Eidolon": 1,
+    "Secretary of Defense": 20
+   },
+   "owner": "Secretary of Defense",
+   "scene": [
+    "Eidolon"
+   ],
+   "skill_from": "Fighting",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 12,
+     "mod": -2,
+     "weight": 1,
+     "score": 0.1
+    },
+    {
+     "factor": "Nerve",
+     "roll": 3,
+     "mod": 0,
+     "weight": 1,
+     "score": -6.9
+    },
+    {
+     "factor": "Insight",
+     "roll": 9,
+     "mod": 0,
+     "weight": 1,
+     "score": -0.9
+    },
+    {
+     "factor": "Charisma",
+     "roll": 13,
+     "mod": 1,
+     "weight": 1,
+     "score": 4.1
+    },
+    {
+     "factor": "Regard",
+     "roll": 2,
+     "mod": 0,
+     "weight": 1,
+     "score": -7.9
+    },
+    {
+     "factor": "Trust",
+     "roll": 1,
+     "mod": 0,
+     "weight": 1,
+     "score": -8.9
+    },
+    {
+     "factor": "Luck",
+     "roll": 3,
+     "mod": 0,
+     "weight": 1,
+     "score": -6.9
+    },
+    {
+     "factor": "Timing",
+     "roll": 15,
+     "mod": -2,
+     "weight": 1,
+     "score": 3.1
+    },
+    {
+     "factor": "Notice",
+     "roll": 20,
+     "mod": 0,
+     "weight": 1,
+     "score": 10.1
+    },
+    {
+     "factor": "Cost",
+     "roll": 19,
+     "mod": -1,
+     "weight": 1,
+     "score": 8.1
+    }
+   ],
+   "read": [
+    [
+     "Notice",
+     10.1,
+     "very high"
+    ],
+    [
+     "Trust",
+     -8.9,
+     "low"
+    ],
+    [
+     "Cost",
+     8.1,
+     "high"
+    ]
+   ],
+   "meter_changes": {
+    "Morale": -1
+   },
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 9,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "4",
+   "san": "Nh3",
+   "side": "White",
+   "piece": "g1 knight",
+   "value": -3.9,
+   "taken": null,
+   "holders": [
+    "Victor",
+    "Ryu"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Victor": 5,
+    "Ryu": 10
+   },
+   "owner": "Ryu",
+   "scene": [
+    "Victor"
+   ],
+   "skill_from": "Fighting",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 10,
+     "mod": -2,
+     "weight": 2,
+     "score": -5.4
+    },
+    {
+     "factor": "Nerve",
+     "roll": 14,
+     "mod": -1,
+     "weight": 1,
+     "score": 2.1
+    },
+    {
+     "factor": "Insight",
+     "roll": 19,
+     "mod": 0,
+     "weight": 1,
+     "score": 8.1
+    },
+    {
+     "factor": "Charisma",
+     "roll": 19,
+     "mod": -1,
+     "weight": 1,
+     "score": 7.1
+    },
+    {
+     "factor": "Regard",
+     "roll": 10,
+     "mod": 0,
+     "weight": 2,
+     "score": -1.4
+    },
+    {
+     "factor": "Trust",
+     "roll": 7,
+     "mod": 0,
+     "weight": 1,
+     "score": -3.9
+    },
+    {
+     "factor": "Luck",
+     "roll": 3,
+     "mod": 0,
+     "weight": 1,
+     "score": -7.9
+    },
+    {
+     "factor": "Timing",
+     "roll": 16,
+     "mod": -1,
+     "weight": 1,
+     "score": 4.1
+    },
+    {
+     "factor": "Notice",
+     "roll": 14,
+     "mod": 0,
+     "weight": 1,
+     "score": 3.1
+    },
+    {
+     "factor": "Cost",
+     "roll": 17,
+     "mod": -1,
+     "weight": 1,
+     "score": 5.1
+    }
+   ],
+   "read": [
+    [
+     "Insight",
+     8.1,
+     "high"
+    ],
+    [
+     "Luck",
+     -7.9,
+     "low"
+    ],
+    [
+     "Charisma",
+     7.1,
+     "high"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "4...",
+   "san": "Bb4",
+   "side": "Black",
+   "piece": "f8 bishop",
+   "value": -2.0,
+   "taken": null,
+   "holders": [
+    "Whitford"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Whitford": 9
+   },
+   "owner": "Whitford",
+   "scene": [],
+   "skill_from": "Fighting",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 7,
+     "mod": 0,
+     "weight": 1,
+     "score": -3.7
+    },
+    {
+     "factor": "Nerve",
+     "roll": 9,
+     "mod": -1,
+     "weight": 1,
+     "score": -2.7
+    },
+    {
+     "factor": "Insight",
+     "roll": 15,
+     "mod": -1,
+     "weight": 1,
+     "score": 3.3
+    },
+    {
+     "factor": "Charisma",
+     "roll": 16,
+     "mod": 0,
+     "weight": 1,
+     "score": 5.3
+    },
+    {
+     "factor": "Regard",
+     "roll": 19,
+     "mod": 0,
+     "weight": 1,
+     "score": 8.3
+    },
+    {
+     "factor": "Trust",
+     "roll": 7,
+     "mod": 0,
+     "weight": 2,
+     "score": -7.2
+    },
+    {
+     "factor": "Luck",
+     "roll": 1,
+     "mod": 0,
+     "weight": 1,
+     "score": -9.7
+    },
+    {
+     "factor": "Timing",
+     "roll": 9,
+     "mod": -1,
+     "weight": 1,
+     "score": -2.7
+    },
+    {
+     "factor": "Notice",
+     "roll": 7,
+     "mod": 0,
+     "weight": 1,
+     "score": -3.7
+    },
+    {
+     "factor": "Cost",
+     "roll": 4,
+     "mod": 0,
+     "weight": 1,
+     "score": -6.7
+    }
+   ],
+   "read": [
+    [
+     "Luck",
+     -9.7,
+     "low"
+    ],
+    [
+     "Cost",
+     -6.7,
+     "low"
+    ],
+    [
+     "Skill",
+     -3.7,
+     "middling"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "5",
+   "san": "a3",
+   "side": "White",
+   "piece": "a2 pawn",
+   "value": 5.5,
+   "taken": null,
+   "holders": [
+    "Korede"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Korede": 6
+   },
+   "owner": "Korede",
+   "scene": [],
+   "skill_from": "Power",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 2,
+     "mod": -3,
+     "weight": 1,
+     "score": -11.0
+    },
+    {
+     "factor": "Nerve",
+     "roll": 17,
+     "mod": -1,
+     "weight": 1,
+     "score": 6.0
+    },
+    {
+     "factor": "Insight",
+     "roll": 12,
+     "mod": -1,
+     "weight": 1,
+     "score": 1.0
+    },
+    {
+     "factor": "Charisma",
+     "roll": 4,
+     "mod": 0,
+     "weight": 1,
+     "score": -6.0
+    },
+    {
+     "factor": "Regard",
+     "roll": 5,
+     "mod": 0,
+     "weight": 1,
+     "score": -5.0
+    },
+    {
+     "factor": "Trust",
+     "roll": 19,
+     "mod": 0,
+     "weight": 1,
+     "score": 9.0
+    },
+    {
+     "factor": "Luck",
+     "roll": 20,
+     "mod": 0,
+     "weight": 1,
+     "score": 10.0
+    },
+    {
+     "factor": "Timing",
+     "roll": 12,
+     "mod": 1,
+     "weight": 1,
+     "score": 3.0
+    },
+    {
+     "factor": "Notice",
+     "roll": 1,
+     "mod": 0,
+     "weight": 2,
+     "score": -18.5
+    },
+    {
+     "factor": "Cost",
+     "roll": 18,
+     "mod": -1,
+     "weight": 1,
+     "score": 7.0
+    }
+   ],
+   "read": [
+    [
+     "Notice",
+     -18.5,
+     "very low"
+    ],
+    [
+     "Skill",
+     -11.0,
+     "very low"
+    ],
+    [
+     "Luck",
+     10.0,
+     "very high"
+    ]
+   ],
+   "meter_changes": {
+    "Power": -1
+   },
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 9
+   }
+  },
+  {
+   "tag": "5...",
+   "san": "Ba5",
+   "side": "Black",
+   "piece": "f8 bishop",
+   "value": -0.1,
+   "taken": null,
+   "holders": [
+    "Whitford"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Whitford": 6
+   },
+   "owner": "Whitford",
+   "scene": [],
+   "skill_from": "Intelligence",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 11,
+     "mod": 0,
+     "weight": 1,
+     "score": 0.5
+    },
+    {
+     "factor": "Nerve",
+     "roll": 6,
+     "mod": -1,
+     "weight": 1,
+     "score": -5.5
+    },
+    {
+     "factor": "Insight",
+     "roll": 19,
+     "mod": -1,
+     "weight": 1,
+     "score": 7.5
+    },
+    {
+     "factor": "Charisma",
+     "roll": 7,
+     "mod": 0,
+     "weight": 1,
+     "score": -3.5
+    },
+    {
+     "factor": "Regard",
+     "roll": 8,
+     "mod": 0,
+     "weight": 1,
+     "score": -2.5
+    },
+    {
+     "factor": "Trust",
+     "roll": 13,
+     "mod": 0,
+     "weight": 2,
+     "score": 5.0
+    },
+    {
+     "factor": "Luck",
+     "roll": 11,
+     "mod": 0,
+     "weight": 1,
+     "score": 0.5
+    },
+    {
+     "factor": "Timing",
+     "roll": 3,
+     "mod": -1,
+     "weight": 1,
+     "score": -8.5
+    },
+    {
+     "factor": "Notice",
+     "roll": 10,
+     "mod": 0,
+     "weight": 1,
+     "score": -0.5
+    },
+    {
+     "factor": "Cost",
+     "roll": 4,
+     "mod": 0,
+     "weight": 1,
+     "score": -6.5
+    }
+   ],
+   "read": [
+    [
+     "Timing",
+     -8.5,
+     "low"
+    ],
+    [
+     "Insight",
+     7.5,
+     "high"
+    ],
+    [
+     "Cost",
+     -6.5,
+     "low"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "6",
+   "san": "b4",
+   "side": "White",
+   "piece": "b2 pawn",
+   "value": 1.0,
+   "taken": null,
+   "holders": [
+    "Leah",
+    "Diana"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Leah": 18,
+    "Diana": 6
+   },
+   "owner": "Leah",
+   "scene": [
+    "Diana"
+   ],
+   "skill_from": "Agility",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 17,
+     "mod": 1,
+     "weight": 1,
+     "score": 7.6
+    },
+    {
+     "factor": "Nerve",
+     "roll": 17,
+     "mod": 1,
+     "weight": 2,
+     "score": 15.1
+    },
+    {
+     "factor": "Insight",
+     "roll": 13,
+     "mod": 0,
+     "weight": 1,
+     "score": 2.6
+    },
+    {
+     "factor": "Charisma",
+     "roll": 3,
+     "mod": 1,
+     "weight": 1,
+     "score": -6.4
+    },
+    {
+     "factor": "Regard",
+     "roll": 7,
+     "mod": 0,
+     "weight": 1,
+     "score": -3.4
+    },
+    {
+     "factor": "Trust",
+     "roll": 10,
+     "mod": 0,
+     "weight": 1,
+     "score": -0.4
+    },
+    {
+     "factor": "Luck",
+     "roll": 13,
+     "mod": 0,
+     "weight": 1,
+     "score": 2.6
+    },
+    {
+     "factor": "Timing",
+     "roll": 5,
+     "mod": 1,
+     "weight": 1,
+     "score": -4.4
+    },
+    {
+     "factor": "Notice",
+     "roll": 7,
+     "mod": 0,
+     "weight": 1,
+     "score": -3.4
+    },
+    {
+     "factor": "Cost",
+     "roll": 7,
+     "mod": 0,
+     "weight": 2,
+     "score": -6.9
+    }
+   ],
+   "read": [
+    [
+     "Nerve",
+     15.1,
+     "very high"
+    ],
+    [
+     "Skill",
+     7.6,
+     "high"
+    ],
+    [
+     "Cost",
+     -6.9,
+     "low"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 9,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "6...",
+   "san": "Bb6",
+   "side": "Black",
+   "piece": "f8 bishop",
+   "value": -1.2,
+   "taken": null,
+   "holders": [
+    "Whitford"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Whitford": 9
+   },
+   "owner": "Whitford",
+   "scene": [],
+   "skill_from": "Fighting",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 14,
+     "mod": 0,
+     "weight": 1,
+     "score": 3.4
+    },
+    {
+     "factor": "Nerve",
+     "roll": 2,
+     "mod": -1,
+     "weight": 1,
+     "score": -9.6
+    },
+    {
+     "factor": "Insight",
+     "roll": 11,
+     "mod": -1,
+     "weight": 1,
+     "score": -0.6
+    },
+    {
+     "factor": "Charisma",
+     "roll": 11,
+     "mod": 0,
+     "weight": 1,
+     "score": 0.4
+    },
+    {
+     "factor": "Regard",
+     "roll": 8,
+     "mod": 0,
+     "weight": 1,
+     "score": -2.6
+    },
+    {
+     "factor": "Trust",
+     "roll": 15,
+     "mod": 0,
+     "weight": 2,
+     "score": 8.9
+    },
+    {
+     "factor": "Luck",
+     "roll": 18,
+     "mod": 0,
+     "weight": 1,
+     "score": 7.4
+    },
+    {
+     "factor": "Timing",
+     "roll": 5,
+     "mod": -1,
+     "weight": 1,
+     "score": -6.6
+    },
+    {
+     "factor": "Notice",
+     "roll": 15,
+     "mod": 0,
+     "weight": 1,
+     "score": 4.4
+    },
+    {
+     "factor": "Cost",
+     "roll": 12,
+     "mod": 0,
+     "weight": 1,
+     "score": 1.4
+    }
+   ],
+   "read": [
+    [
+     "Nerve",
+     -9.6,
+     "low"
+    ],
+    [
+     "Luck",
+     7.4,
+     "high"
+    ],
+    [
+     "Timing",
+     -6.6,
+     "low"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "7",
+   "san": "d3",
+   "side": "White",
+   "piece": "d2 pawn",
+   "value": 0.6,
+   "taken": null,
+   "holders": [
+    "Tess",
+    "Ahdia"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Tess": 12,
+    "Ahdia": 7
+   },
+   "owner": "Tess",
+   "scene": [
+    "Ahdia"
+   ],
+   "skill_from": "Intelligence",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 5,
+     "mod": 1,
+     "weight": 1,
+     "score": -4.4
+    },
+    {
+     "factor": "Nerve",
+     "roll": 7,
+     "mod": 1,
+     "weight": 1,
+     "score": -2.4
+    },
+    {
+     "factor": "Insight",
+     "roll": 2,
+     "mod": 1,
+     "weight": 2,
+     "score": -14.9
+    },
+    {
+     "factor": "Charisma",
+     "roll": 15,
+     "mod": -1,
+     "weight": 1,
+     "score": 3.6
+    },
+    {
+     "factor": "Regard",
+     "roll": 15,
+     "mod": 0,
+     "weight": 1,
+     "score": 4.6
+    },
+    {
+     "factor": "Trust",
+     "roll": 3,
+     "mod": 0,
+     "weight": 2,
+     "score": -14.9
+    },
+    {
+     "factor": "Luck",
+     "roll": 7,
+     "mod": 0,
+     "weight": 1,
+     "score": -3.4
+    },
+    {
+     "factor": "Timing",
+     "roll": 17,
+     "mod": 1,
+     "weight": 1,
+     "score": 7.6
+    },
+    {
+     "factor": "Notice",
+     "roll": 6,
+     "mod": 0,
+     "weight": 1,
+     "score": -4.4
+    },
+    {
+     "factor": "Cost",
+     "roll": 5,
+     "mod": 0,
+     "weight": 1,
+     "score": -5.4
+    }
+   ],
+   "read": [
+    [
+     "Insight",
+     -14.9,
+     "very low"
+    ],
+    [
+     "Trust",
+     -14.9,
+     "very low"
+    ],
+    [
+     "Timing",
+     7.6,
+     "high"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "7...",
+   "san": "Nc6",
+   "side": "Black",
+   "piece": "b8 knight",
+   "value": -3.6,
+   "taken": null,
+   "holders": [],
+   "taken_from": [],
+   "owner": null,
+   "note": "piece held by nobody",
+   "rolls": {
+    "Luck": 12,
+    "Timing": 14,
+    "Notice": 15
+   },
+   "read": [
+    [
+     "Luck",
+     1.1
+    ],
+    [
+     "Timing",
+     3.1
+    ],
+    [
+     "Notice",
+     4.1
+    ]
+   ]
+  },
+  {
+   "tag": "8",
+   "san": "Nd2",
+   "side": "White",
+   "piece": "b1 knight",
+   "value": 3.5,
+   "taken": null,
+   "holders": [
+    "Leah",
+    "Ryu",
+    "Leta",
+    "Bourn"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Leah": 13,
+    "Ryu": 17,
+    "Leta": 9,
+    "Bourn": 8
+   },
+   "owner": "Ryu",
+   "scene": [
+    "Leah",
+    "Leta",
+    "Bourn"
+   ],
+   "skill_from": "Power",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 17,
+     "mod": 1,
+     "weight": 2,
+     "score": 15.3
+    },
+    {
+     "factor": "Nerve",
+     "roll": 17,
+     "mod": -1,
+     "weight": 1,
+     "score": 5.8
+    },
+    {
+     "factor": "Insight",
+     "roll": 14,
+     "mod": 0,
+     "weight": 1,
+     "score": 3.8
+    },
+    {
+     "factor": "Charisma",
+     "roll": 20,
+     "mod": -1,
+     "weight": 1,
+     "score": 8.8
+    },
+    {
+     "factor": "Regard",
+     "roll": 7,
+     "mod": 0,
+     "weight": 2,
+     "score": -6.7
+    },
+    {
+     "factor": "Trust",
+     "roll": 9,
+     "mod": 0,
+     "weight": 2,
+     "score": -2.7
+    },
+    {
+     "factor": "Luck",
+     "roll": 18,
+     "mod": 0,
+     "weight": 1,
+     "score": 7.8
+    },
+    {
+     "factor": "Timing",
+     "roll": 12,
+     "mod": -1,
+     "weight": 1,
+     "score": 0.8
+    },
+    {
+     "factor": "Notice",
+     "roll": 12,
+     "mod": 0,
+     "weight": 1,
+     "score": 1.8
+    },
+    {
+     "factor": "Cost",
+     "roll": 10,
+     "mod": -1,
+     "weight": 1,
+     "score": -1.2
+    }
+   ],
+   "read": [
+    [
+     "Skill",
+     15.3,
+     "very high"
+    ],
+    [
+     "Charisma",
+     8.8,
+     "high"
+    ],
+    [
+     "Luck",
+     7.8,
+     "high"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "8...",
+   "san": "Nf6",
+   "side": "Black",
+   "piece": "g8 knight",
+   "value": -2.1,
+   "taken": null,
+   "holders": [],
+   "taken_from": [],
+   "owner": null,
+   "note": "piece held by nobody",
+   "rolls": {
+    "Luck": 10,
+    "Timing": 12,
+    "Notice": 1
+   },
+   "read": [
+    [
+     "Luck",
+     -0.7
+    ],
+    [
+     "Timing",
+     1.3
+    ],
+    [
+     "Notice",
+     -9.7
+    ]
+   ]
+  },
+  {
+   "tag": "9",
+   "san": "f4",
+   "side": "White",
+   "piece": "f2 pawn",
+   "value": -4.5,
+   "taken": null,
+   "holders": [
+    "Ruth",
+    "Leah",
+    "Ahdia"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Ruth": 9,
+    "Leah": 12,
+    "Ahdia": 16
+   },
+   "owner": "Ahdia",
+   "scene": [
+    "Ruth",
+    "Leah"
+   ],
+   "skill_from": "Agility",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 6,
+     "mod": 2,
+     "weight": 1,
+     "score": -2.9
+    },
+    {
+     "factor": "Nerve",
+     "roll": 20,
+     "mod": 0,
+     "weight": 1,
+     "score": 9.1
+    },
+    {
+     "factor": "Insight",
+     "roll": 1,
+     "mod": -1,
+     "weight": 1,
+     "score": -10.9
+    },
+    {
+     "factor": "Charisma",
+     "roll": 18,
+     "mod": 1,
+     "weight": 1,
+     "score": 8.1
+    },
+    {
+     "factor": "Regard",
+     "roll": 12,
+     "mod": 0,
+     "weight": 1,
+     "score": 1.1
+    },
+    {
+     "factor": "Trust",
+     "roll": 5,
+     "mod": 0,
+     "weight": 3,
+     "score": -16.9
+    },
+    {
+     "factor": "Luck",
+     "roll": 5,
+     "mod": 0,
+     "weight": 1,
+     "score": -5.9
+    },
+    {
+     "factor": "Timing",
+     "roll": 14,
+     "mod": 2,
+     "weight": 2,
+     "score": 10.6
+    },
+    {
+     "factor": "Notice",
+     "roll": 18,
+     "mod": 0,
+     "weight": 1,
+     "score": 7.1
+    },
+    {
+     "factor": "Cost",
+     "roll": 15,
+     "mod": -1,
+     "weight": 3,
+     "score": 10.1
+    }
+   ],
+   "read": [
+    [
+     "Trust",
+     -16.9,
+     "very low"
+    ],
+    [
+     "Insight",
+     -10.9,
+     "very low"
+    ],
+    [
+     "Timing",
+     10.6,
+     "very high"
+    ]
+   ],
+   "meter_changes": {
+    "Morale": -1
+   },
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 8,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "9...",
+   "san": "exf4",
+   "side": "Black",
+   "piece": "e7 pawn",
+   "value": 6.0,
+   "taken": "f2 pawn",
+   "holders": [
+    "Eidolon",
+    "Secretary of Defense"
+   ],
+   "taken_from": [
+    "Ruth",
+    "Leah",
+    "Ahdia"
+   ],
+   "owner_rolls": {
+    "Eidolon": 19,
+    "Secretary of Defense": 17
+   },
+   "owner": "Eidolon",
+   "scene": [
+    "Secretary of Defense",
+    "Ruth",
+    "Leah",
+    "Ahdia"
+   ],
+   "skill_from": "Power",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 14,
+     "mod": 3,
+     "weight": 1,
+     "score": 7.1
+    },
+    {
+     "factor": "Nerve",
+     "roll": 18,
+     "mod": 3,
+     "weight": 3,
+     "score": 32.1
+    },
+    {
+     "factor": "Insight",
+     "roll": 7,
+     "mod": -1,
+     "weight": 1,
+     "score": -3.9
+    },
+    {
+     "factor": "Charisma",
+     "roll": 2,
+     "mod": -2,
+     "weight": 1,
+     "score": -9.9
+    },
+    {
+     "factor": "Regard",
+     "roll": 14,
+     "mod": 0,
+     "weight": 1,
+     "score": 4.1
+    },
+    {
+     "factor": "Trust",
+     "roll": 6,
+     "mod": 0,
+     "weight": 1,
+     "score": -3.9
+    },
+    {
+     "factor": "Luck",
+     "roll": 2,
+     "mod": 0,
+     "weight": 1,
+     "score": -7.9
+    },
+    {
+     "factor": "Timing",
+     "roll": 10,
+     "mod": 2,
+     "weight": 1,
+     "score": 2.1
+    },
+    {
+     "factor": "Notice",
+     "roll": 2,
+     "mod": 0,
+     "weight": 1,
+     "score": -7.9
+    },
+    {
+     "factor": "Cost",
+     "roll": 9,
+     "mod": 2,
+     "weight": 1,
+     "score": 1.1
+    }
+   ],
+   "read": [
+    [
+     "Nerve",
+     32.1,
+     "very high"
+    ],
+    [
+     "Charisma",
+     -9.9,
+     "low"
+    ],
+    [
+     "Luck",
+     -7.9,
+     "low"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "10",
+   "san": "gxf4",
+   "side": "White",
+   "piece": "g2 pawn",
+   "value": -11.5,
+   "taken": "e7 pawn",
+   "holders": [
+    "Victor",
+    "Diana",
+    "Leta",
+    "Bourn"
+   ],
+   "taken_from": [
+    "Eidolon",
+    "Secretary of Defense"
+   ],
+   "owner_rolls": {
+    "Victor": 20,
+    "Diana": 11,
+    "Leta": 3,
+    "Bourn": 11
+   },
+   "owner": "Victor",
+   "scene": [
+    "Diana",
+    "Leta",
+    "Bourn",
+    "Eidolon",
+    "Secretary of Defense"
+   ],
+   "skill_from": "Agility",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 5,
+     "mod": 2,
+     "weight": 1,
+     "score": -4.6
+    },
+    {
+     "factor": "Nerve",
+     "roll": 3,
+     "mod": 1,
+     "weight": 1,
+     "score": -7.6
+    },
+    {
+     "factor": "Insight",
+     "roll": 19,
+     "mod": -1,
+     "weight": 1,
+     "score": 6.4
+    },
+    {
+     "factor": "Charisma",
+     "roll": 11,
+     "mod": 2,
+     "weight": 2,
+     "score": 3.9
+    },
+    {
+     "factor": "Regard",
+     "roll": 20,
+     "mod": 0,
+     "weight": 2,
+     "score": 17.9
+    },
+    {
+     "factor": "Trust",
+     "roll": 5,
+     "mod": 0,
+     "weight": 1,
+     "score": -6.6
+    },
+    {
+     "factor": "Luck",
+     "roll": 4,
+     "mod": 0,
+     "weight": 1,
+     "score": -7.6
+    },
+    {
+     "factor": "Timing",
+     "roll": 8,
+     "mod": 1,
+     "weight": 1,
+     "score": -2.6
+    },
+    {
+     "factor": "Notice",
+     "roll": 3,
+     "mod": 0,
+     "weight": 1,
+     "score": -8.6
+    },
+    {
+     "factor": "Cost",
+     "roll": 18,
+     "mod": 1,
+     "weight": 1,
+     "score": 7.4
+    }
+   ],
+   "read": [
+    [
+     "Regard",
+     17.9,
+     "very high"
+    ],
+    [
+     "Notice",
+     -8.6,
+     "low"
+    ],
+    [
+     "Nerve",
+     -7.6,
+     "low"
+    ]
+   ],
+   "spark_checks": [
+    [
+     "Diana",
+     3
+    ],
+    [
+     "Leta",
+     3
+    ],
+    [
+     "Bourn",
+     12
+    ],
+    [
+     "Eidolon",
+     4
+    ],
+    [
+     "Secretary of Defense",
+     20
+    ]
+   ],
+   "meter_changes": {
+    "Health": -1,
+    "Morale (owner and co-holders)": -1
+   },
+   "owner_meters_after": {
+    "Health": 9,
+    "Morale": 9,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "10...",
+   "san": "Bg4",
+   "side": "Black",
+   "piece": "c8 bishop",
+   "value": -0.5,
+   "taken": null,
+   "holders": [],
+   "taken_from": [],
+   "owner": null,
+   "note": "piece held by nobody",
+   "rolls": {
+    "Luck": 17,
+    "Timing": 5,
+    "Notice": 5
+   },
+   "read": [
+    [
+     "Luck",
+     6.4
+    ],
+    [
+     "Timing",
+     -5.6
+    ],
+    [
+     "Notice",
+     -5.6
+    ]
+   ]
+  },
+  {
+   "tag": "11",
+   "san": "Nf3",
+   "side": "White",
+   "piece": "b1 knight",
+   "value": 12.9,
+   "taken": null,
+   "holders": [
+    "Leah",
+    "Ryu",
+    "Leta",
+    "Bourn"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Leah": 9,
+    "Ryu": 20,
+    "Leta": 12,
+    "Bourn": 5
+   },
+   "owner": "Ryu",
+   "scene": [
+    "Leah",
+    "Leta",
+    "Bourn"
+   ],
+   "skill_from": "Power",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 10,
+     "mod": 1,
+     "weight": 2,
+     "score": 2.3
+    },
+    {
+     "factor": "Nerve",
+     "roll": 5,
+     "mod": -1,
+     "weight": 1,
+     "score": -5.2
+    },
+    {
+     "factor": "Insight",
+     "roll": 16,
+     "mod": 0,
+     "weight": 1,
+     "score": 6.8
+    },
+    {
+     "factor": "Charisma",
+     "roll": 6,
+     "mod": -1,
+     "weight": 1,
+     "score": -4.2
+    },
+    {
+     "factor": "Regard",
+     "roll": 19,
+     "mod": 0,
+     "weight": 2,
+     "score": 18.3
+    },
+    {
+     "factor": "Trust",
+     "roll": 2,
+     "mod": 0,
+     "weight": 2,
+     "score": -15.7
+    },
+    {
+     "factor": "Luck",
+     "roll": 16,
+     "mod": 0,
+     "weight": 1,
+     "score": 6.8
+    },
+    {
+     "factor": "Timing",
+     "roll": 17,
+     "mod": -1,
+     "weight": 1,
+     "score": 6.8
+    },
+    {
+     "factor": "Notice",
+     "roll": 16,
+     "mod": 0,
+     "weight": 1,
+     "score": 6.8
+    },
+    {
+     "factor": "Cost",
+     "roll": 13,
+     "mod": -1,
+     "weight": 1,
+     "score": 2.8
+    }
+   ],
+   "read": [
+    [
+     "Regard",
+     18.3,
+     "very high"
+    ],
+    [
+     "Trust",
+     -15.7,
+     "very low"
+    ],
+    [
+     "Insight",
+     6.8,
+     "high"
+    ]
+   ],
+   "meter_changes": {
+    "Morale (owner and co-holders)": 1
+   },
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "11...",
+   "san": "Qd7",
+   "side": "Black",
+   "piece": "d8 queen",
+   "value": -7.5,
+   "taken": null,
+   "holders": [
+    "Kain",
+    "Whitford"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Kain": 16,
+    "Whitford": 6
+   },
+   "owner": "Kain",
+   "scene": [
+    "Whitford"
+   ],
+   "skill_from": "Fighting",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 14,
+     "mod": -2,
+     "weight": 1,
+     "score": 0.7
+    },
+    {
+     "factor": "Nerve",
+     "roll": 16,
+     "mod": -2,
+     "weight": 2,
+     "score": 6.2
+    },
+    {
+     "factor": "Insight",
+     "roll": 16,
+     "mod": -1,
+     "weight": 1,
+     "score": 3.7
+    },
+    {
+     "factor": "Charisma",
+     "roll": 1,
+     "mod": 2,
+     "weight": 2,
+     "score": -15.8
+    },
+    {
+     "factor": "Regard",
+     "roll": 15,
+     "mod": 0,
+     "weight": 1,
+     "score": 3.7
+    },
+    {
+     "factor": "Trust",
+     "roll": 9,
+     "mod": 0,
+     "weight": 2,
+     "score": -3.8
+    },
+    {
+     "factor": "Luck",
+     "roll": 17,
+     "mod": 0,
+     "weight": 1,
+     "score": 5.7
+    },
+    {
+     "factor": "Timing",
+     "roll": 3,
+     "mod": -1,
+     "weight": 1,
+     "score": -9.3
+    },
+    {
+     "factor": "Notice",
+     "roll": 9,
+     "mod": 0,
+     "weight": 2,
+     "score": -3.8
+    },
+    {
+     "factor": "Cost",
+     "roll": 13,
+     "mod": -1,
+     "weight": 1,
+     "score": 0.7
+    }
+   ],
+   "read": [
+    [
+     "Charisma",
+     -15.8,
+     "very low"
+    ],
+    [
+     "Timing",
+     -9.3,
+     "low"
+    ],
+    [
+     "Nerve",
+     6.2,
+     "high"
+    ]
+   ],
+   "meter_changes": {
+    "Morale (owner and co-holders)": -1
+   },
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 9,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "12",
+   "san": "Rg1",
+   "side": "White",
+   "piece": "h1 rook",
+   "value": -21.4,
+   "taken": null,
+   "holders": [
+    "Ruth"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Ruth": 10
+   },
+   "owner": "Ruth",
+   "scene": [],
+   "skill_from": "Intelligence",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 1,
+     "mod": 2,
+     "weight": 1,
+     "score": -9.6
+    },
+    {
+     "factor": "Nerve",
+     "roll": 4,
+     "mod": 0,
+     "weight": 2,
+     "score": -15.1
+    },
+    {
+     "factor": "Insight",
+     "roll": 1,
+     "mod": 1,
+     "weight": 1,
+     "score": -10.6
+    },
+    {
+     "factor": "Charisma",
+     "roll": 2,
+     "mod": 1,
+     "weight": 1,
+     "score": -9.6
+    },
+    {
+     "factor": "Regard",
+     "roll": 7,
+     "mod": 0,
+     "weight": 1,
+     "score": -5.6
+    },
+    {
+     "factor": "Trust",
+     "roll": 6,
+     "mod": 0,
+     "weight": 2,
+     "score": -11.1
+    },
+    {
+     "factor": "Luck",
+     "roll": 3,
+     "mod": 0,
+     "weight": 1,
+     "score": -9.6
+    },
+    {
+     "factor": "Timing",
+     "roll": 14,
+     "mod": -1,
+     "weight": 1,
+     "score": 0.4
+    },
+    {
+     "factor": "Notice",
+     "roll": 12,
+     "mod": 0,
+     "weight": 1,
+     "score": -0.6
+    },
+    {
+     "factor": "Cost",
+     "roll": 10,
+     "mod": -1,
+     "weight": 1,
+     "score": -3.6
+    }
+   ],
+   "read": [
+    [
+     "Nerve",
+     -15.1,
+     "very low"
+    ],
+    [
+     "Insight",
+     -10.6,
+     "very low"
+    ],
+    [
+     "Skill",
+     -9.6,
+     "low"
+    ]
+   ],
+   "meter_changes": {
+    "Morale (owner and co-holders)": -1
+   },
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 6,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "12...",
+   "san": "O-O-O",
+   "side": "Black",
+   "piece": "e8 king",
+   "value": 4.7,
+   "taken": null,
+   "holders": [],
+   "taken_from": [],
+   "owner": null,
+   "note": "flag move",
+   "rolls": {
+    "Luck": 1,
+    "Timing": 6,
+    "Notice": 15
+   },
+   "read": [
+    [
+     "Luck",
+     -9.0
+    ],
+    [
+     "Timing",
+     -4.0
+    ],
+    [
+     "Notice",
+     5.0
+    ]
+   ]
+  },
+  {
+   "tag": "13",
+   "san": "a4",
+   "side": "White",
+   "piece": "a2 pawn",
+   "value": 3.0,
+   "taken": null,
+   "holders": [
+    "Korede"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Korede": 3
+   },
+   "owner": "Korede",
+   "scene": [],
+   "skill_from": "Power",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 15,
+     "mod": -3,
+     "weight": 1,
+     "score": 1.8
+    },
+    {
+     "factor": "Nerve",
+     "roll": 10,
+     "mod": -1,
+     "weight": 1,
+     "score": -1.2
+    },
+    {
+     "factor": "Insight",
+     "roll": 14,
+     "mod": -1,
+     "weight": 1,
+     "score": 2.8
+    },
+    {
+     "factor": "Charisma",
+     "roll": 2,
+     "mod": 0,
+     "weight": 1,
+     "score": -8.2
+    },
+    {
+     "factor": "Regard",
+     "roll": 1,
+     "mod": 0,
+     "weight": 1,
+     "score": -9.2
+    },
+    {
+     "factor": "Trust",
+     "roll": 8,
+     "mod": 0,
+     "weight": 1,
+     "score": -2.2
+    },
+    {
+     "factor": "Luck",
+     "roll": 10,
+     "mod": 0,
+     "weight": 1,
+     "score": -0.2
+    },
+    {
+     "factor": "Timing",
+     "roll": 15,
+     "mod": 1,
+     "weight": 1,
+     "score": 5.8
+    },
+    {
+     "factor": "Notice",
+     "roll": 16,
+     "mod": 0,
+     "weight": 2,
+     "score": 11.3
+    },
+    {
+     "factor": "Cost",
+     "roll": 5,
+     "mod": -1,
+     "weight": 1,
+     "score": -6.2
+    }
+   ],
+   "read": [
+    [
+     "Notice",
+     11.3,
+     "very high"
+    ],
+    [
+     "Cost",
+     -6.2,
+     "low"
+    ],
+    [
+     "Timing",
+     5.8,
+     "high"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 9
+   }
+  },
+  {
+   "tag": "13...",
+   "san": "Bxh3",
+   "side": "Black",
+   "piece": "c8 bishop",
+   "value": 11.3,
+   "taken": "g1 knight",
+   "holders": [],
+   "taken_from": [
+    "Victor",
+    "Ryu"
+   ],
+   "owner": null,
+   "note": "piece held by nobody",
+   "rolls": {
+    "Luck": 11,
+    "Timing": 20,
+    "Notice": 12
+   },
+   "read": [
+    [
+     "Luck",
+     1.6
+    ],
+    [
+     "Timing",
+     10.6
+    ],
+    [
+     "Notice",
+     2.6
+    ]
+   ]
+  },
+  {
+   "tag": "14",
+   "san": "a5",
+   "side": "White",
+   "piece": "a2 pawn",
+   "value": 8.8,
+   "taken": null,
+   "holders": [
+    "Korede"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Korede": 2
+   },
+   "owner": "Korede",
+   "scene": [],
+   "skill_from": "Power",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 8,
+     "mod": -3,
+     "weight": 1,
+     "score": -4.6
+    },
+    {
+     "factor": "Nerve",
+     "roll": 15,
+     "mod": -1,
+     "weight": 1,
+     "score": 4.4
+    },
+    {
+     "factor": "Insight",
+     "roll": 14,
+     "mod": -1,
+     "weight": 1,
+     "score": 3.4
+    },
+    {
+     "factor": "Charisma",
+     "roll": 6,
+     "mod": 0,
+     "weight": 1,
+     "score": -3.6
+    },
+    {
+     "factor": "Regard",
+     "roll": 1,
+     "mod": 0,
+     "weight": 1,
+     "score": -8.6
+    },
+    {
+     "factor": "Trust",
+     "roll": 1,
+     "mod": 0,
+     "weight": 1,
+     "score": -8.6
+    },
+    {
+     "factor": "Luck",
+     "roll": 2,
+     "mod": 0,
+     "weight": 1,
+     "score": -7.6
+    },
+    {
+     "factor": "Timing",
+     "roll": 20,
+     "mod": 1,
+     "weight": 1,
+     "score": 11.4
+    },
+    {
+     "factor": "Notice",
+     "roll": 17,
+     "mod": 0,
+     "weight": 2,
+     "score": 13.9
+    },
+    {
+     "factor": "Cost",
+     "roll": 6,
+     "mod": -1,
+     "weight": 1,
+     "score": -4.6
+    }
+   ],
+   "read": [
+    [
+     "Notice",
+     13.9,
+     "very high"
+    ],
+    [
+     "Timing",
+     11.4,
+     "very high"
+    ],
+    [
+     "Luck",
+     -7.6,
+     "low"
+    ]
+   ],
+   "meter_changes": {
+    "Morale (owner and co-holders)": 1
+   },
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 9
+   }
+  },
+  {
+   "tag": "14...",
+   "san": "Bxf1",
+   "side": "Black",
+   "piece": "c8 bishop",
+   "value": -13.8,
+   "taken": "f1 bishop",
+   "holders": [],
+   "taken_from": [
+    "Ben",
+    "Diana"
+   ],
+   "owner": null,
+   "note": "piece held by nobody",
+   "rolls": {
+    "Luck": 12,
+    "Timing": 17,
+    "Notice": 10
+   },
+   "read": [
+    [
+     "Luck",
+     0.1
+    ],
+    [
+     "Timing",
+     5.1
+    ],
+    [
+     "Notice",
+     -1.9
+    ]
+   ]
+  },
+  {
+   "tag": "15",
+   "san": "axb6",
+   "side": "White",
+   "piece": "a2 pawn",
+   "value": 13.4,
+   "taken": "f8 bishop",
+   "holders": [
+    "Korede"
+   ],
+   "taken_from": [
+    "Whitford"
+   ],
+   "owner_rolls": {
+    "Korede": 10
+   },
+   "owner": "Korede",
+   "scene": [
+    "Whitford"
+   ],
+   "skill_from": "Intelligence",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 1,
+     "mod": 0,
+     "weight": 1,
+     "score": -8.2
+    },
+    {
+     "factor": "Nerve",
+     "roll": 14,
+     "mod": -1,
+     "weight": 1,
+     "score": 3.8
+    },
+    {
+     "factor": "Insight",
+     "roll": 7,
+     "mod": -1,
+     "weight": 1,
+     "score": -3.2
+    },
+    {
+     "factor": "Charisma",
+     "roll": 15,
+     "mod": 0,
+     "weight": 1,
+     "score": 5.8
+    },
+    {
+     "factor": "Regard",
+     "roll": 5,
+     "mod": 0,
+     "weight": 1,
+     "score": -4.2
+    },
+    {
+     "factor": "Trust",
+     "roll": 18,
+     "mod": 0,
+     "weight": 1,
+     "score": 8.8
+    },
+    {
+     "factor": "Luck",
+     "roll": 19,
+     "mod": 0,
+     "weight": 1,
+     "score": 9.8
+    },
+    {
+     "factor": "Timing",
+     "roll": 19,
+     "mod": 1,
+     "weight": 1,
+     "score": 10.8
+    },
+    {
+     "factor": "Notice",
+     "roll": 16,
+     "mod": 0,
+     "weight": 2,
+     "score": 12.3
+    },
+    {
+     "factor": "Cost",
+     "roll": 19,
+     "mod": -1,
+     "weight": 1,
+     "score": 8.8
+    }
+   ],
+   "read": [
+    [
+     "Notice",
+     12.3,
+     "very high"
+    ],
+    [
+     "Timing",
+     10.8,
+     "very high"
+    ],
+    [
+     "Luck",
+     9.8,
+     "high"
+    ]
+   ],
+   "meter_changes": {
+    "Health": -1,
+    "Morale (owner and co-holders)": 1
+   },
+   "owner_meters_after": {
+    "Health": 9,
+    "Morale": 10,
+    "Power": 9
+   }
+  },
+  {
+   "tag": "15...",
+   "san": "cxb6",
+   "side": "Black",
+   "piece": "c7 pawn",
+   "value": 1.6,
+   "taken": "a2 pawn",
+   "holders": [
+    "Eidolon",
+    "Bellatrix"
+   ],
+   "taken_from": [
+    "Korede"
+   ],
+   "owner_rolls": {
+    "Eidolon": 13,
+    "Bellatrix": 6
+   },
+   "owner": "Eidolon",
+   "scene": [
+    "Bellatrix",
+    "Korede"
+   ],
+   "skill_from": "Fighting",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 10,
+     "mod": 1,
+     "weight": 1,
+     "score": 0.7
+    },
+    {
+     "factor": "Nerve",
+     "roll": 9,
+     "mod": 3,
+     "weight": 3,
+     "score": 4.7
+    },
+    {
+     "factor": "Insight",
+     "roll": 6,
+     "mod": -1,
+     "weight": 1,
+     "score": -5.3
+    },
+    {
+     "factor": "Charisma",
+     "roll": 4,
+     "mod": -2,
+     "weight": 1,
+     "score": -8.3
+    },
+    {
+     "factor": "Regard",
+     "roll": 9,
+     "mod": 0,
+     "weight": 1,
+     "score": -1.3
+    },
+    {
+     "factor": "Trust",
+     "roll": 19,
+     "mod": 0,
+     "weight": 1,
+     "score": 8.7
+    },
+    {
+     "factor": "Luck",
+     "roll": 3,
+     "mod": 0,
+     "weight": 1,
+     "score": -7.3
+    },
+    {
+     "factor": "Timing",
+     "roll": 8,
+     "mod": 2,
+     "weight": 1,
+     "score": -0.3
+    },
+    {
+     "factor": "Notice",
+     "roll": 15,
+     "mod": 0,
+     "weight": 1,
+     "score": 4.7
+    },
+    {
+     "factor": "Cost",
+     "roll": 7,
+     "mod": 2,
+     "weight": 1,
+     "score": -1.3
+    }
+   ],
+   "read": [
+    [
+     "Trust",
+     8.7,
+     "high"
+    ],
+    [
+     "Charisma",
+     -8.3,
+     "low"
+    ],
+    [
+     "Luck",
+     -7.3,
+     "low"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 8,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "16",
+   "san": "Kxf1",
+   "side": "White",
+   "piece": "e1 king",
+   "value": -0.4,
+   "taken": "c8 bishop",
+   "holders": [],
+   "taken_from": [],
+   "owner": null,
+   "note": "flag move",
+   "rolls": {
+    "Luck": 19,
+    "Timing": 7,
+    "Notice": 7
+   },
+   "read": [
+    [
+     "Luck",
+     8.5
+    ],
+    [
+     "Timing",
+     -3.5
+    ],
+    [
+     "Notice",
+     -3.5
+    ]
+   ]
+  },
+  {
+   "tag": "16...",
+   "san": "Qh3+",
+   "side": "Black",
+   "piece": "d8 queen",
+   "value": -3.3,
+   "taken": null,
+   "holders": [
+    "Kain",
+    "Whitford"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Kain": 17,
+    "Whitford": 19
+   },
+   "owner": "Whitford",
+   "scene": [
+    "Kain"
+   ],
+   "skill_from": "Intelligence",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 15,
+     "mod": 0,
+     "weight": 1,
+     "score": 4.2
+    },
+    {
+     "factor": "Nerve",
+     "roll": 8,
+     "mod": -1,
+     "weight": 1,
+     "score": -3.8
+    },
+    {
+     "factor": "Insight",
+     "roll": 18,
+     "mod": -1,
+     "weight": 1,
+     "score": 6.2
+    },
+    {
+     "factor": "Charisma",
+     "roll": 4,
+     "mod": 0,
+     "weight": 2,
+     "score": -13.3
+    },
+    {
+     "factor": "Regard",
+     "roll": 15,
+     "mod": 0,
+     "weight": 1,
+     "score": 4.2
+    },
+    {
+     "factor": "Trust",
+     "roll": 17,
+     "mod": 0,
+     "weight": 3,
+     "score": 19.2
+    },
+    {
+     "factor": "Luck",
+     "roll": 3,
+     "mod": 0,
+     "weight": 1,
+     "score": -7.8
+    },
+    {
+     "factor": "Timing",
+     "roll": 17,
+     "mod": -1,
+     "weight": 1,
+     "score": 5.2
+    },
+    {
+     "factor": "Notice",
+     "roll": 9,
+     "mod": 0,
+     "weight": 1,
+     "score": -1.8
+    },
+    {
+     "factor": "Cost",
+     "roll": 7,
+     "mod": 0,
+     "weight": 1,
+     "score": -3.8
+    }
+   ],
+   "read": [
+    [
+     "Trust",
+     19.2,
+     "very high"
+    ],
+    [
+     "Charisma",
+     -13.3,
+     "very low"
+    ],
+    [
+     "Luck",
+     -7.8,
+     "low"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 7,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "17",
+   "san": "Kf2",
+   "side": "White",
+   "piece": "e1 king",
+   "value": -10.6,
+   "taken": null,
+   "holders": [],
+   "taken_from": [],
+   "owner": null,
+   "note": "flag move",
+   "rolls": {
+    "Luck": 16,
+    "Timing": 5,
+    "Notice": 14
+   },
+   "read": [
+    [
+     "Luck",
+     4.4
+    ],
+    [
+     "Timing",
+     -6.6
+    ],
+    [
+     "Notice",
+     2.4
+    ]
+   ]
+  },
+  {
+   "tag": "17...",
+   "san": "Ng4+",
+   "side": "Black",
+   "piece": "g8 knight",
+   "value": 13.4,
+   "taken": null,
+   "holders": [],
+   "taken_from": [],
+   "owner": null,
+   "note": "piece held by nobody",
+   "rolls": {
+    "Luck": 3,
+    "Timing": 1,
+    "Notice": 2
+   },
+   "read": [
+    [
+     "Luck",
+     -6.2
+    ],
+    [
+     "Timing",
+     -8.2
+    ],
+    [
+     "Notice",
+     -7.2
+    ]
+   ]
+  },
+  {
+   "tag": "18",
+   "san": "Ke2",
+   "side": "White",
+   "piece": "e1 king",
+   "value": 0.1,
+   "taken": null,
+   "holders": [],
+   "taken_from": [],
+   "owner": null,
+   "note": "flag move",
+   "rolls": {
+    "Luck": 12,
+    "Timing": 12,
+    "Notice": 4
+   },
+   "read": [
+    [
+     "Luck",
+     1.5
+    ],
+    [
+     "Timing",
+     1.5
+    ],
+    [
+     "Notice",
+     -6.5
+    ]
+   ]
+  },
+  {
+   "tag": "18...",
+   "san": "Nxb4",
+   "side": "Black",
+   "piece": "b8 knight",
+   "value": -9.3,
+   "taken": "b2 pawn",
+   "holders": [],
+   "taken_from": [
+    "Leah",
+    "Diana"
+   ],
+   "owner": null,
+   "note": "piece held by nobody",
+   "rolls": {
+    "Luck": 17,
+    "Timing": 14,
+    "Notice": 17
+   },
+   "read": [
+    [
+     "Luck",
+     5.6
+    ],
+    [
+     "Timing",
+     2.6
+    ],
+    [
+     "Notice",
+     5.6
+    ]
+   ]
+  },
+  {
+   "tag": "19",
+   "san": "Rxa7",
+   "side": "White",
+   "piece": "a1 rook",
+   "value": 9.8,
+   "taken": "a7 pawn",
+   "holders": [
+    "Ben",
+    "Ahdia"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Ben": 6,
+    "Ahdia": 7
+   },
+   "owner": "Ahdia",
+   "scene": [
+    "Ben"
+   ],
+   "skill_from": "Agility",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 8,
+     "mod": 2,
+     "weight": 1,
+     "score": 0.5
+    },
+    {
+     "factor": "Nerve",
+     "roll": 17,
+     "mod": 0,
+     "weight": 1,
+     "score": 7.5
+    },
+    {
+     "factor": "Insight",
+     "roll": 3,
+     "mod": -1,
+     "weight": 1,
+     "score": -7.5
+    },
+    {
+     "factor": "Charisma",
+     "roll": 2,
+     "mod": 1,
+     "weight": 1,
+     "score": -6.5
+    },
+    {
+     "factor": "Regard",
+     "roll": 19,
+     "mod": 0,
+     "weight": 1,
+     "score": 9.5
+    },
+    {
+     "factor": "Trust",
+     "roll": 3,
+     "mod": 0,
+     "weight": 2,
+     "score": -14.0
+    },
+    {
+     "factor": "Luck",
+     "roll": 18,
+     "mod": 0,
+     "weight": 1,
+     "score": 8.5
+    },
+    {
+     "factor": "Timing",
+     "roll": 2,
+     "mod": 2,
+     "weight": 2,
+     "score": -12.0
+    },
+    {
+     "factor": "Notice",
+     "roll": 17,
+     "mod": 0,
+     "weight": 1,
+     "score": 7.5
+    },
+    {
+     "factor": "Cost",
+     "roll": 19,
+     "mod": -1,
+     "weight": 3,
+     "score": 23.5
+    }
+   ],
+   "read": [
+    [
+     "Cost",
+     23.5,
+     "very high"
+    ],
+    [
+     "Trust",
+     -14.0,
+     "very low"
+    ],
+    [
+     "Timing",
+     -12.0,
+     "very low"
+    ]
+   ],
+   "meter_changes": {
+    "Health": -2,
+    "Morale (owner and co-holders)": 1
+   },
+   "owner_meters_after": {
+    "Health": 8,
+    "Morale": 7,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "19...",
+   "san": "Kd7",
+   "side": "Black",
+   "piece": "e8 king",
+   "value": -32.0,
+   "taken": null,
+   "holders": [],
+   "taken_from": [],
+   "owner": null,
+   "note": "flag move",
+   "rolls": {
+    "Luck": 16,
+    "Timing": 14,
+    "Notice": 7
+   },
+   "read": [
+    [
+     "Luck",
+     2.3
+    ],
+    [
+     "Timing",
+     0.3
+    ],
+    [
+     "Notice",
+     -6.7
+    ]
+   ]
+  },
+  {
+   "tag": "20",
+   "san": "Rxb7+",
+   "side": "White",
+   "piece": "a1 rook",
+   "value": 29.8,
+   "taken": "b7 pawn",
+   "holders": [
+    "Ben",
+    "Ahdia"
+   ],
+   "taken_from": [
+    "Whitford"
+   ],
+   "owner_rolls": {
+    "Ben": 2,
+    "Ahdia": 13
+   },
+   "owner": "Ahdia",
+   "scene": [
+    "Ben",
+    "Whitford"
+   ],
+   "skill_from": "Intelligence",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 4,
+     "mod": 1,
+     "weight": 1,
+     "score": -2.5
+    },
+    {
+     "factor": "Nerve",
+     "roll": 11,
+     "mod": 0,
+     "weight": 1,
+     "score": 3.5
+    },
+    {
+     "factor": "Insight",
+     "roll": 18,
+     "mod": -1,
+     "weight": 1,
+     "score": 9.5
+    },
+    {
+     "factor": "Charisma",
+     "roll": 7,
+     "mod": 1,
+     "weight": 1,
+     "score": 0.5
+    },
+    {
+     "factor": "Regard",
+     "roll": 10,
+     "mod": 0,
+     "weight": 1,
+     "score": 2.5
+    },
+    {
+     "factor": "Trust",
+     "roll": 1,
+     "mod": 0,
+     "weight": 2,
+     "score": -16.0
+    },
+    {
+     "factor": "Luck",
+     "roll": 15,
+     "mod": 0,
+     "weight": 1,
+     "score": 7.5
+    },
+    {
+     "factor": "Timing",
+     "roll": 18,
+     "mod": 2,
+     "weight": 2,
+     "score": 22.0
+    },
+    {
+     "factor": "Notice",
+     "roll": 3,
+     "mod": 0,
+     "weight": 1,
+     "score": -4.5
+    },
+    {
+     "factor": "Cost",
+     "roll": 8,
+     "mod": -1,
+     "weight": 3,
+     "score": -7.5
+    }
+   ],
+   "read": [
+    [
+     "Timing",
+     22.0,
+     "very high"
+    ],
+    [
+     "Trust",
+     -16.0,
+     "very low"
+    ],
+    [
+     "Insight",
+     9.5,
+     "high"
+    ]
+   ],
+   "meter_changes": {
+    "Morale (owner and co-holders)": 2
+   },
+   "owner_meters_after": {
+    "Health": 8,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "20...",
+   "san": "Ke6",
+   "side": "Black",
+   "piece": "e8 king",
+   "value": -15.6,
+   "taken": null,
+   "holders": [],
+   "taken_from": [],
+   "owner": null,
+   "note": "flag move",
+   "rolls": {
+    "Luck": 14,
+    "Timing": 3,
+    "Notice": 4
+   },
+   "read": [
+    [
+     "Luck",
+     1.9
+    ],
+    [
+     "Timing",
+     -9.1
+    ],
+    [
+     "Notice",
+     -8.1
+    ]
+   ]
+  },
+  {
+   "tag": "21",
+   "san": "Rxb6+",
+   "side": "White",
+   "piece": "a1 rook",
+   "value": 11.1,
+   "taken": "c7 pawn",
+   "holders": [
+    "Ben",
+    "Ahdia"
+   ],
+   "taken_from": [
+    "Eidolon",
+    "Bellatrix"
+   ],
+   "owner_rolls": {
+    "Ben": 2,
+    "Ahdia": 6
+   },
+   "owner": "Ahdia",
+   "scene": [
+    "Ben",
+    "Eidolon",
+    "Bellatrix"
+   ],
+   "skill_from": "Intelligence",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 4,
+     "mod": 1,
+     "weight": 1,
+     "score": -4.4
+    },
+    {
+     "factor": "Nerve",
+     "roll": 9,
+     "mod": 0,
+     "weight": 1,
+     "score": -0.4
+    },
+    {
+     "factor": "Insight",
+     "roll": 8,
+     "mod": -1,
+     "weight": 2,
+     "score": -5.9
+    },
+    {
+     "factor": "Charisma",
+     "roll": 4,
+     "mod": 1,
+     "weight": 1,
+     "score": -4.4
+    },
+    {
+     "factor": "Regard",
+     "roll": 16,
+     "mod": 0,
+     "weight": 1,
+     "score": 6.6
+    },
+    {
+     "factor": "Trust",
+     "roll": 2,
+     "mod": 0,
+     "weight": 2,
+     "score": -15.9
+    },
+    {
+     "factor": "Luck",
+     "roll": 1,
+     "mod": 0,
+     "weight": 1,
+     "score": -8.4
+    },
+    {
+     "factor": "Timing",
+     "roll": 7,
+     "mod": 2,
+     "weight": 2,
+     "score": -1.9
+    },
+    {
+     "factor": "Notice",
+     "roll": 15,
+     "mod": 0,
+     "weight": 1,
+     "score": 5.6
+    },
+    {
+     "factor": "Cost",
+     "roll": 3,
+     "mod": -1,
+     "weight": 3,
+     "score": -24.4
+    }
+   ],
+   "read": [
+    [
+     "Cost",
+     -24.4,
+     "very low"
+    ],
+    [
+     "Trust",
+     -15.9,
+     "very low"
+    ],
+    [
+     "Luck",
+     -8.4,
+     "low"
+    ]
+   ],
+   "meter_changes": {
+    "Morale (owner and co-holders)": 1
+   },
+   "owner_meters_after": {
+    "Health": 8,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "21...",
+   "san": "Rd6",
+   "side": "Black",
+   "piece": "a8 rook",
+   "value": 0.3,
+   "taken": null,
+   "holders": [
+    "Kain",
+    "Secretary of Defense"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Kain": 16,
+    "Secretary of Defense": 1
+   },
+   "owner": "Kain",
+   "scene": [
+    "Secretary of Defense"
+   ],
+   "skill_from": "Fighting",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 4,
+     "mod": -2,
+     "weight": 1,
+     "score": -8.5
+    },
+    {
+     "factor": "Nerve",
+     "roll": 11,
+     "mod": -2,
+     "weight": 2,
+     "score": -3.0
+    },
+    {
+     "factor": "Insight",
+     "roll": 4,
+     "mod": -1,
+     "weight": 1,
+     "score": -7.5
+    },
+    {
+     "factor": "Charisma",
+     "roll": 7,
+     "mod": 2,
+     "weight": 1,
+     "score": -1.5
+    },
+    {
+     "factor": "Regard",
+     "roll": 19,
+     "mod": 0,
+     "weight": 1,
+     "score": 8.5
+    },
+    {
+     "factor": "Trust",
+     "roll": 14,
+     "mod": 0,
+     "weight": 1,
+     "score": 3.5
+    },
+    {
+     "factor": "Luck",
+     "roll": 10,
+     "mod": 0,
+     "weight": 1,
+     "score": -0.5
+    },
+    {
+     "factor": "Timing",
+     "roll": 8,
+     "mod": -1,
+     "weight": 1,
+     "score": -3.5
+    },
+    {
+     "factor": "Notice",
+     "roll": 14,
+     "mod": 0,
+     "weight": 2,
+     "score": 7.0
+    },
+    {
+     "factor": "Cost",
+     "roll": 14,
+     "mod": -1,
+     "weight": 1,
+     "score": 2.5
+    }
+   ],
+   "read": [
+    [
+     "Skill",
+     -8.5,
+     "low"
+    ],
+    [
+     "Regard",
+     8.5,
+     "high"
+    ],
+    [
+     "Insight",
+     -7.5,
+     "low"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 8,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "22",
+   "san": "Rxb4",
+   "side": "White",
+   "piece": "a1 rook",
+   "value": 2.8,
+   "taken": "b8 knight",
+   "holders": [
+    "Ben",
+    "Ahdia"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Ben": 20,
+    "Ahdia": 9
+   },
+   "owner": "Ben",
+   "scene": [
+    "Ahdia"
+   ],
+   "skill_from": "Power",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 3,
+     "mod": -1,
+     "weight": 1,
+     "score": -8.2
+    },
+    {
+     "factor": "Nerve",
+     "roll": 6,
+     "mod": 0,
+     "weight": 2,
+     "score": -8.7
+    },
+    {
+     "factor": "Insight",
+     "roll": 1,
+     "mod": 0,
+     "weight": 1,
+     "score": -9.2
+    },
+    {
+     "factor": "Charisma",
+     "roll": 14,
+     "mod": 0,
+     "weight": 1,
+     "score": 3.8
+    },
+    {
+     "factor": "Regard",
+     "roll": 11,
+     "mod": 0,
+     "weight": 1,
+     "score": 0.8
+    },
+    {
+     "factor": "Trust",
+     "roll": 20,
+     "mod": 0,
+     "weight": 2,
+     "score": 19.3
+    },
+    {
+     "factor": "Luck",
+     "roll": 9,
+     "mod": 0,
+     "weight": 1,
+     "score": -1.2
+    },
+    {
+     "factor": "Timing",
+     "roll": 17,
+     "mod": 0,
+     "weight": 1,
+     "score": 6.8
+    },
+    {
+     "factor": "Notice",
+     "roll": 10,
+     "mod": 0,
+     "weight": 1,
+     "score": -0.2
+    },
+    {
+     "factor": "Cost",
+     "roll": 8,
+     "mod": 2,
+     "weight": 1,
+     "score": -0.2
+    }
+   ],
+   "read": [
+    [
+     "Trust",
+     19.3,
+     "very high"
+    ],
+    [
+     "Insight",
+     -9.2,
+     "low"
+    ],
+    [
+     "Nerve",
+     -8.7,
+     "low"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "22...",
+   "san": "Kf6",
+   "side": "Black",
+   "piece": "e8 king",
+   "value": -2.1,
+   "taken": null,
+   "holders": [],
+   "taken_from": [],
+   "owner": null,
+   "note": "flag move",
+   "rolls": {
+    "Luck": 16,
+    "Timing": 11,
+    "Notice": 11
+   },
+   "read": [
+    [
+     "Luck",
+     5.3
+    ],
+    [
+     "Timing",
+     0.3
+    ],
+    [
+     "Notice",
+     0.3
+    ]
+   ]
+  },
+  {
+   "tag": "23",
+   "san": "e5+",
+   "side": "White",
+   "piece": "e2 pawn",
+   "value": 5.3,
+   "taken": null,
+   "holders": [
+    "Ruth",
+    "Victor",
+    "Ryu"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Ruth": 5,
+    "Victor": 14,
+    "Ryu": 11
+   },
+   "owner": "Victor",
+   "scene": [
+    "Ruth",
+    "Ryu"
+   ],
+   "skill_from": "Power",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 17,
+     "mod": -1,
+     "weight": 1,
+     "score": 6.0
+    },
+    {
+     "factor": "Nerve",
+     "roll": 16,
+     "mod": 1,
+     "weight": 1,
+     "score": 7.0
+    },
+    {
+     "factor": "Insight",
+     "roll": 14,
+     "mod": -1,
+     "weight": 1,
+     "score": 3.0
+    },
+    {
+     "factor": "Charisma",
+     "roll": 7,
+     "mod": 2,
+     "weight": 2,
+     "score": -2.5
+    },
+    {
+     "factor": "Regard",
+     "roll": 4,
+     "mod": 0,
+     "weight": 2,
+     "score": -12.5
+    },
+    {
+     "factor": "Trust",
+     "roll": 12,
+     "mod": 0,
+     "weight": 1,
+     "score": 2.0
+    },
+    {
+     "factor": "Luck",
+     "roll": 6,
+     "mod": 0,
+     "weight": 1,
+     "score": -4.0
+    },
+    {
+     "factor": "Timing",
+     "roll": 20,
+     "mod": 1,
+     "weight": 1,
+     "score": 11.0
+    },
+    {
+     "factor": "Notice",
+     "roll": 4,
+     "mod": 0,
+     "weight": 1,
+     "score": -6.0
+    },
+    {
+     "factor": "Cost",
+     "roll": 17,
+     "mod": 1,
+     "weight": 1,
+     "score": 8.0
+    }
+   ],
+   "read": [
+    [
+     "Regard",
+     -12.5,
+     "very low"
+    ],
+    [
+     "Timing",
+     11.0,
+     "very high"
+    ],
+    [
+     "Cost",
+     8.0,
+     "high"
+    ]
+   ],
+   "meter_changes": {
+    "Power": -1
+   },
+   "owner_meters_after": {
+    "Health": 9,
+    "Morale": 8,
+    "Power": 9
+   }
+  },
+  {
+   "tag": "23...",
+   "san": "Kf5",
+   "side": "Black",
+   "piece": "e8 king",
+   "value": -0.4,
+   "taken": null,
+   "holders": [],
+   "taken_from": [],
+   "owner": null,
+   "note": "flag move",
+   "rolls": {
+    "Luck": 5,
+    "Timing": 15,
+    "Notice": 2
+   },
+   "read": [
+    [
+     "Luck",
+     -5.5
+    ],
+    [
+     "Timing",
+     4.5
+    ],
+    [
+     "Notice",
+     -8.5
+    ]
+   ]
+  },
+  {
+   "tag": "24",
+   "san": "exd6",
+   "side": "White",
+   "piece": "e2 pawn",
+   "value": 0.6,
+   "taken": "a8 rook",
+   "holders": [
+    "Ruth",
+    "Victor",
+    "Ryu"
+   ],
+   "taken_from": [
+    "Kain",
+    "Secretary of Defense"
+   ],
+   "owner_rolls": {
+    "Ruth": 6,
+    "Victor": 7,
+    "Ryu": 6
+   },
+   "owner": "Victor",
+   "scene": [
+    "Ruth",
+    "Ryu",
+    "Kain",
+    "Secretary of Defense"
+   ],
+   "skill_from": "Intelligence",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 20,
+     "mod": 0,
+     "weight": 1,
+     "score": 9.6
+    },
+    {
+     "factor": "Nerve",
+     "roll": 14,
+     "mod": 1,
+     "weight": 1,
+     "score": 4.6
+    },
+    {
+     "factor": "Insight",
+     "roll": 16,
+     "mod": -1,
+     "weight": 1,
+     "score": 4.6
+    },
+    {
+     "factor": "Charisma",
+     "roll": 4,
+     "mod": 2,
+     "weight": 2,
+     "score": -8.9
+    },
+    {
+     "factor": "Regard",
+     "roll": 2,
+     "mod": 0,
+     "weight": 2,
+     "score": -16.9
+    },
+    {
+     "factor": "Trust",
+     "roll": 20,
+     "mod": 0,
+     "weight": 1,
+     "score": 9.6
+    },
+    {
+     "factor": "Luck",
+     "roll": 1,
+     "mod": 0,
+     "weight": 1,
+     "score": -9.4
+    },
+    {
+     "factor": "Timing",
+     "roll": 16,
+     "mod": 1,
+     "weight": 1,
+     "score": 6.6
+    },
+    {
+     "factor": "Notice",
+     "roll": 7,
+     "mod": 0,
+     "weight": 1,
+     "score": -3.4
+    },
+    {
+     "factor": "Cost",
+     "roll": 7,
+     "mod": 1,
+     "weight": 1,
+     "score": -2.4
+    }
+   ],
+   "read": [
+    [
+     "Regard",
+     -16.9,
+     "very low"
+    ],
+    [
+     "Skill",
+     9.6,
+     "high"
+    ],
+    [
+     "Trust",
+     9.6,
+     "high"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 9,
+    "Morale": 8,
+    "Power": 9
+   }
+  },
+  {
+   "tag": "24...",
+   "san": "Re8+",
+   "side": "Black",
+   "piece": "h8 rook",
+   "value": -0.7,
+   "taken": null,
+   "holders": [
+    "Kain"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Kain": 19
+   },
+   "owner": "Kain",
+   "scene": [],
+   "skill_from": "Agility",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 13,
+     "mod": -1,
+     "weight": 1,
+     "score": 1.4
+    },
+    {
+     "factor": "Nerve",
+     "roll": 3,
+     "mod": -2,
+     "weight": 2,
+     "score": -19.1
+    },
+    {
+     "factor": "Insight",
+     "roll": 1,
+     "mod": -1,
+     "weight": 1,
+     "score": -10.6
+    },
+    {
+     "factor": "Charisma",
+     "roll": 17,
+     "mod": 2,
+     "weight": 1,
+     "score": 8.4
+    },
+    {
+     "factor": "Regard",
+     "roll": 16,
+     "mod": 0,
+     "weight": 1,
+     "score": 5.4
+    },
+    {
+     "factor": "Trust",
+     "roll": 13,
+     "mod": 0,
+     "weight": 1,
+     "score": 2.4
+    },
+    {
+     "factor": "Luck",
+     "roll": 3,
+     "mod": 0,
+     "weight": 1,
+     "score": -7.6
+    },
+    {
+     "factor": "Timing",
+     "roll": 5,
+     "mod": -1,
+     "weight": 1,
+     "score": -6.6
+    },
+    {
+     "factor": "Notice",
+     "roll": 19,
+     "mod": 0,
+     "weight": 2,
+     "score": 16.9
+    },
+    {
+     "factor": "Cost",
+     "roll": 1,
+     "mod": -1,
+     "weight": 1,
+     "score": -10.6
+    }
+   ],
+   "read": [
+    [
+     "Nerve",
+     -19.1,
+     "very low"
+    ],
+    [
+     "Notice",
+     16.9,
+     "very high"
+    ],
+    [
+     "Insight",
+     -10.6,
+     "very low"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 6,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "25",
+   "san": "Kd2",
+   "side": "White",
+   "piece": "e1 king",
+   "value": 0.8,
+   "taken": null,
+   "holders": [],
+   "taken_from": [],
+   "owner": null,
+   "note": "flag move",
+   "rolls": {
+    "Luck": 18,
+    "Timing": 13,
+    "Notice": 3
+   },
+   "read": [
+    [
+     "Luck",
+     7.6
+    ],
+    [
+     "Timing",
+     2.6
+    ],
+    [
+     "Notice",
+     -7.4
+    ]
+   ]
+  },
+  {
+   "tag": "25...",
+   "san": "Nf2",
+   "side": "Black",
+   "piece": "g8 knight",
+   "value": -0.4,
+   "taken": null,
+   "holders": [],
+   "taken_from": [],
+   "owner": null,
+   "note": "piece held by nobody",
+   "rolls": {
+    "Luck": 4,
+    "Timing": 5,
+    "Notice": 8
+   },
+   "read": [
+    [
+     "Luck",
+     -6.5
+    ],
+    [
+     "Timing",
+     -5.5
+    ],
+    [
+     "Notice",
+     -2.5
+    ]
+   ]
+  },
+  {
+   "tag": "26",
+   "san": "Rb5+",
+   "side": "White",
+   "piece": "a1 rook",
+   "value": -0.4,
+   "taken": null,
+   "holders": [
+    "Ben",
+    "Ahdia"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Ben": 18,
+    "Ahdia": 9
+   },
+   "owner": "Ben",
+   "scene": [
+    "Ahdia"
+   ],
+   "skill_from": "Agility",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 14,
+     "mod": 0,
+     "weight": 1,
+     "score": 3.5
+    },
+    {
+     "factor": "Nerve",
+     "roll": 6,
+     "mod": 0,
+     "weight": 2,
+     "score": -9.0
+    },
+    {
+     "factor": "Insight",
+     "roll": 5,
+     "mod": 0,
+     "weight": 1,
+     "score": -5.5
+    },
+    {
+     "factor": "Charisma",
+     "roll": 16,
+     "mod": 0,
+     "weight": 1,
+     "score": 5.5
+    },
+    {
+     "factor": "Regard",
+     "roll": 11,
+     "mod": 0,
+     "weight": 1,
+     "score": 0.5
+    },
+    {
+     "factor": "Trust",
+     "roll": 5,
+     "mod": 0,
+     "weight": 2,
+     "score": -11.0
+    },
+    {
+     "factor": "Luck",
+     "roll": 11,
+     "mod": 0,
+     "weight": 1,
+     "score": 0.5
+    },
+    {
+     "factor": "Timing",
+     "roll": 15,
+     "mod": 0,
+     "weight": 1,
+     "score": 4.5
+    },
+    {
+     "factor": "Notice",
+     "roll": 14,
+     "mod": 0,
+     "weight": 1,
+     "score": 3.5
+    },
+    {
+     "factor": "Cost",
+     "roll": 16,
+     "mod": 2,
+     "weight": 1,
+     "score": 7.5
+    }
+   ],
+   "read": [
+    [
+     "Trust",
+     -11.0,
+     "very low"
+    ],
+    [
+     "Nerve",
+     -9.0,
+     "low"
+    ],
+    [
+     "Cost",
+     7.5,
+     "high"
+    ]
+   ],
+   "meter_changes": {
+    "Health": -1
+   },
+   "owner_meters_after": {
+    "Health": 9,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "26...",
+   "san": "Kxf4",
+   "side": "Black",
+   "piece": "e8 king",
+   "value": -0.0,
+   "taken": "g2 pawn",
+   "holders": [],
+   "taken_from": [
+    "Victor",
+    "Diana",
+    "Leta",
+    "Bourn"
+   ],
+   "owner": null,
+   "note": "flag move",
+   "rolls": {
+    "Luck": 11,
+    "Timing": 2,
+    "Notice": 3
+   },
+   "read": [
+    [
+     "Luck",
+     0.5
+    ],
+    [
+     "Timing",
+     -8.5
+    ],
+    [
+     "Notice",
+     -7.5
+    ]
+   ]
+  },
+  {
+   "tag": "27",
+   "san": "Qf1",
+   "side": "White",
+   "piece": "d1 queen",
+   "value": -0.5,
+   "taken": null,
+   "holders": [
+    "Tess",
+    "Korede",
+    "Bourn"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Tess": 18,
+    "Korede": 13,
+    "Bourn": 16
+   },
+   "owner": "Tess",
+   "scene": [
+    "Korede",
+    "Bourn"
+   ],
+   "skill_from": "Fighting",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 12,
+     "mod": 2,
+     "weight": 1,
+     "score": 3.4
+    },
+    {
+     "factor": "Nerve",
+     "roll": 16,
+     "mod": 1,
+     "weight": 1,
+     "score": 6.4
+    },
+    {
+     "factor": "Insight",
+     "roll": 20,
+     "mod": 1,
+     "weight": 2,
+     "score": 20.9
+    },
+    {
+     "factor": "Charisma",
+     "roll": 14,
+     "mod": -1,
+     "weight": 1,
+     "score": 2.4
+    },
+    {
+     "factor": "Regard",
+     "roll": 19,
+     "mod": 0,
+     "weight": 1,
+     "score": 8.4
+    },
+    {
+     "factor": "Trust",
+     "roll": 3,
+     "mod": 0,
+     "weight": 2,
+     "score": -15.1
+    },
+    {
+     "factor": "Luck",
+     "roll": 7,
+     "mod": 0,
+     "weight": 1,
+     "score": -3.6
+    },
+    {
+     "factor": "Timing",
+     "roll": 3,
+     "mod": 1,
+     "weight": 1,
+     "score": -6.6
+    },
+    {
+     "factor": "Notice",
+     "roll": 20,
+     "mod": 0,
+     "weight": 1,
+     "score": 9.4
+    },
+    {
+     "factor": "Cost",
+     "roll": 9,
+     "mod": 0,
+     "weight": 1,
+     "score": -1.6
+    }
+   ],
+   "read": [
+    [
+     "Insight",
+     20.9,
+     "very high"
+    ],
+    [
+     "Trust",
+     -15.1,
+     "very low"
+    ],
+    [
+     "Notice",
+     9.4,
+     "high"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 10,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "27...",
+   "san": "Qxf3",
+   "side": "Black",
+   "piece": "d8 queen",
+   "value": 0.0,
+   "taken": "b1 knight",
+   "holders": [
+    "Kain",
+    "Whitford"
+   ],
+   "taken_from": [
+    "Leah",
+    "Ryu",
+    "Leta",
+    "Bourn"
+   ],
+   "owner_rolls": {
+    "Kain": 17,
+    "Whitford": 18
+   },
+   "owner": "Whitford",
+   "scene": [
+    "Kain",
+    "Leah",
+    "Ryu",
+    "Leta",
+    "Bourn"
+   ],
+   "skill_from": "Power",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 7,
+     "mod": -1,
+     "weight": 1,
+     "score": -4.5
+    },
+    {
+     "factor": "Nerve",
+     "roll": 11,
+     "mod": -3,
+     "weight": 1,
+     "score": -2.5
+    },
+    {
+     "factor": "Insight",
+     "roll": 18,
+     "mod": -1,
+     "weight": 1,
+     "score": 6.5
+    },
+    {
+     "factor": "Charisma",
+     "roll": 13,
+     "mod": 0,
+     "weight": 2,
+     "score": 5.0
+    },
+    {
+     "factor": "Regard",
+     "roll": 5,
+     "mod": 0,
+     "weight": 1,
+     "score": -5.5
+    },
+    {
+     "factor": "Trust",
+     "roll": 14,
+     "mod": -2,
+     "weight": 3,
+     "score": 4.5
+    },
+    {
+     "factor": "Luck",
+     "roll": 3,
+     "mod": 0,
+     "weight": 1,
+     "score": -7.5
+    },
+    {
+     "factor": "Timing",
+     "roll": 16,
+     "mod": -1,
+     "weight": 1,
+     "score": 4.5
+    },
+    {
+     "factor": "Notice",
+     "roll": 11,
+     "mod": 0,
+     "weight": 1,
+     "score": 0.5
+    },
+    {
+     "factor": "Cost",
+     "roll": 3,
+     "mod": 0,
+     "weight": 1,
+     "score": -7.5
+    }
+   ],
+   "read": [
+    [
+     "Luck",
+     -7.5,
+     "low"
+    ],
+    [
+     "Cost",
+     -7.5,
+     "low"
+    ],
+    [
+     "Insight",
+     6.5,
+     "high"
+    ]
+   ],
+   "meter_changes": {},
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 4,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "28",
+   "san": "d7",
+   "side": "White",
+   "piece": "e2 pawn",
+   "value": -99.0,
+   "taken": null,
+   "holders": [
+    "Ruth",
+    "Victor",
+    "Ryu"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Ruth": 9,
+    "Victor": 7,
+    "Ryu": 16
+   },
+   "owner": "Ryu",
+   "scene": [
+    "Ruth",
+    "Victor"
+   ],
+   "skill_from": "Fighting",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 7,
+     "mod": -2,
+     "weight": 2,
+     "score": -20.9
+    },
+    {
+     "factor": "Nerve",
+     "roll": 19,
+     "mod": -1,
+     "weight": 1,
+     "score": -2.4
+    },
+    {
+     "factor": "Insight",
+     "roll": 4,
+     "mod": 0,
+     "weight": 1,
+     "score": -16.4
+    },
+    {
+     "factor": "Charisma",
+     "roll": 12,
+     "mod": -1,
+     "weight": 1,
+     "score": -9.4
+    },
+    {
+     "factor": "Regard",
+     "roll": 8,
+     "mod": 0,
+     "weight": 2,
+     "score": -14.9
+    },
+    {
+     "factor": "Trust",
+     "roll": 10,
+     "mod": 0,
+     "weight": 2,
+     "score": -10.9
+    },
+    {
+     "factor": "Luck",
+     "roll": 19,
+     "mod": 0,
+     "weight": 1,
+     "score": -1.4
+    },
+    {
+     "factor": "Timing",
+     "roll": 3,
+     "mod": -1,
+     "weight": 1,
+     "score": -18.4
+    },
+    {
+     "factor": "Notice",
+     "roll": 5,
+     "mod": 0,
+     "weight": 1,
+     "score": -15.4
+    },
+    {
+     "factor": "Cost",
+     "roll": 20,
+     "mod": -1,
+     "weight": 1,
+     "score": -1.4
+    }
+   ],
+   "read": [
+    [
+     "Skill",
+     -20.9,
+     "very low"
+    ],
+    [
+     "Timing",
+     -18.4,
+     "very low"
+    ],
+    [
+     "Insight",
+     -16.4,
+     "very low"
+    ]
+   ],
+   "meter_changes": {
+    "Morale (owner and co-holders)": -3
+   },
+   "owner_meters_after": {
+    "Health": 10,
+    "Morale": 3,
+    "Power": 10
+   }
+  },
+  {
+   "tag": "28...",
+   "san": "Qe3#",
+   "side": "Black",
+   "piece": "d8 queen",
+   "value": 100.0,
+   "taken": null,
+   "holders": [
+    "Kain",
+    "Whitford"
+   ],
+   "taken_from": [],
+   "owner_rolls": {
+    "Kain": 20,
+    "Whitford": 14
+   },
+   "owner": "Kain",
+   "scene": [
+    "Whitford"
+   ],
+   "skill_from": "Agility",
+   "factors": [
+    {
+     "factor": "Skill",
+     "roll": 8,
+     "mod": -1,
+     "weight": 1,
+     "score": 6.5
+    },
+    {
+     "factor": "Nerve",
+     "roll": 1,
+     "mod": -2,
+     "weight": 2,
+     "score": -13.0
+    },
+    {
+     "factor": "Insight",
+     "roll": 17,
+     "mod": -1,
+     "weight": 1,
+     "score": 15.5
+    },
+    {
+     "factor": "Charisma",
+     "roll": 5,
+     "mod": 2,
+     "weight": 2,
+     "score": 3.0
+    },
+    {
+     "factor": "Regard",
+     "roll": 8,
+     "mod": 0,
+     "weight": 1,
+     "score": 7.5
+    },
+    {
+     "factor": "Trust",
+     "roll": 6,
+     "mod": 0,
+     "weight": 2,
+     "score": 1.0
+    },
+    {
+     "factor": "Luck",
+     "roll": 13,
+     "mod": 0,
+     "weight": 1,
+     "score": 12.5
+    },
+    {
+     "factor": "Timing",
+     "roll": 10,
+     "mod": -1,
+     "weight": 1,
+     "score": 8.5
+    },
+    {
+     "factor": "Notice",
+     "roll": 6,
+     "mod": 0,
+     "weight": 2,
+     "score": 1.0
+    },
+    {
+     "factor": "Cost",
+     "roll": 17,
+     "mod": -1,
+     "weight": 1,
+     "score": 15.5
+    }
+   ],
+   "read": [
+    [
+     "Insight",
+     15.5,
+     "very high"
+    ],
+    [
+     "Cost",
+     15.5,
+     "very high"
+    ],
+    [
+     "Nerve",
+     -13.0,
+     "very low"
+    ]
+   ],
+   "meter_changes": {
+    "Health": -2,
+    "Morale (owner and co-holders)": 3
+   },
+   "owner_meters_after": {
+    "Health": 8,
+    "Morale": 10,
+    "Power": 10
+   }
+  }
+ ],
+ "sparks": [
+  [
+   "10",
+   "Victor",
+   "Secretary of Defense",
+   "UNCODED PAIR turned romantic (1 in 400)"
+  ]
+ ],
+ "meters": {
+  "Ruth": {
+   "Health": 10,
+   "Morale": 3,
+   "Power": 10
+  },
+  "Tess": {
+   "Health": 10,
+   "Morale": 9,
+   "Power": 10
+  },
+  "Leah": {
+   "Health": 10,
+   "Morale": 4,
+   "Power": 10
+  },
+  "Victor": {
+   "Health": 9,
+   "Morale": 2,
+   "Power": 9
+  },
+  "Ben": {
+   "Health": 9,
+   "Morale": 9,
+   "Power": 10
+  },
+  "Ryu": {
+   "Health": 10,
+   "Morale": 3,
+   "Power": 10
+  },
+  "Ahdia": {
+   "Health": 8,
+   "Morale": 9,
+   "Power": 10
+  },
+  "Diana": {
+   "Health": 10,
+   "Morale": 3,
+   "Power": 10
+  },
+  "Leta": {
+   "Health": 10,
+   "Morale": 5,
+   "Power": 10
+  },
+  "Korede": {
+   "Health": 9,
+   "Morale": 8,
+   "Power": 9
+  },
+  "Bourn": {
+   "Health": 10,
+   "Morale": 5,
+   "Power": 10
+  },
+  "Kain": {
+   "Health": 8,
+   "Morale": 10,
+   "Power": 10
+  },
+  "Whitford": {
+   "Health": 10,
+   "Morale": 8,
+   "Power": 10
+  },
+  "Eidolon": {
+   "Health": 10,
+   "Morale": 6,
+   "Power": 10
+  },
+  "Bellatrix": {
+   "Health": 10,
+   "Morale": 8,
+   "Power": 10
+  },
+  "Secretary of Defense": {
+   "Health": 10,
+   "Morale": 5,
+   "Power": 10
+  }
+ },
+ "owned": {
+  "Ryu": 5,
+  "Secretary of Defense": 3,
+  "Leah": 2,
+  "Victor": 4,
+  "Whitford": 5,
+  "Korede": 4,
+  "Tess": 2,
+  "Ahdia": 4,
+  "Eidolon": 2,
+  "Kain": 4,
+  "Ruth": 1,
+  "Ben": 2
+ },
+ "pm": {
+  "Ryu": -85.98575700606224,
+  "Secretary of Defense": 9.151577831407572,
+  "Leah": -7.978590166782411,
+  "Victor": -5.866455230024776,
+  "Whitford": -6.5785578568912655,
+  "Korede": 30.738583032534237,
+  "Tess": 0.12463897756939701,
+  "Ahdia": 46.155954537407744,
+  "Eidolon": 7.53638149533154,
+  "Kain": 92.1160585697153,
+  "Ruth": -21.410250538480064,
+  "Ben": 2.46398071941465
+ },
+ "led": {
+  "Ryu": {
+   "Regard high": 2,
+   "Trust high": 1,
+   "Skill low": 2,
+   "Insight high": 2,
+   "Luck low": 1,
+   "Charisma high": 2,
+   "Skill high": 1,
+   "Luck high": 1,
+   "Trust low": 1,
+   "Timing low": 1,
+   "Insight low": 1
+  },
+  "Secretary of Defense": {
+   "Notice low": 1,
+   "Skill low": 2,
+   "Insight low": 1,
+   "Nerve high": 1,
+   "Timing low": 1,
+   "Notice high": 1,
+   "Trust low": 1,
+   "Cost high": 1
+  },
+  "Leah": {
+   "Cost low": 2,
+   "Insight low": 1,
+   "Trust high": 1,
+   "Nerve high": 1,
+   "Skill high": 1
+  },
+  "Victor": {
+   "Charisma low": 1,
+   "Luck high": 1,
+   "Regard low": 3,
+   "Regard high": 1,
+   "Notice low": 1,
+   "Nerve low": 1,
+   "Timing high": 1,
+   "Cost high": 1,
+   "Skill high": 1,
+   "Trust high": 1
+  },
+  "Whitford": {
+   "Luck low": 3,
+   "Cost low": 3,
+   "Skill low": 1,
+   "Timing low": 2,
+   "Insight high": 2,
+   "Nerve low": 1,
+   "Luck high": 1,
+   "Trust high": 1,
+   "Charisma low": 1
+  },
+  "Korede": {
+   "Notice low": 1,
+   "Skill low": 1,
+   "Luck high": 2,
+   "Notice high": 3,
+   "Cost low": 1,
+   "Timing high": 3,
+   "Luck low": 1
+  },
+  "Tess": {
+   "Insight low": 1,
+   "Trust low": 2,
+   "Timing high": 1,
+   "Insight high": 1,
+   "Notice high": 1
+  },
+  "Ahdia": {
+   "Trust low": 4,
+   "Insight low": 1,
+   "Timing high": 2,
+   "Cost high": 1,
+   "Timing low": 1,
+   "Insight high": 1,
+   "Cost low": 1,
+   "Luck low": 1
+  },
+  "Eidolon": {
+   "Nerve high": 1,
+   "Charisma low": 2,
+   "Luck low": 2,
+   "Trust high": 1
+  },
+  "Kain": {
+   "Charisma low": 1,
+   "Timing low": 1,
+   "Nerve high": 1,
+   "Skill low": 1,
+   "Regard high": 1,
+   "Insight low": 2,
+   "Nerve low": 2,
+   "Notice high": 1,
+   "Insight high": 1,
+   "Cost high": 1
+  },
+  "Ruth": {
+   "Nerve low": 1,
+   "Insight low": 1,
+   "Skill low": 1
+  },
+  "Ben": {
+   "Trust high": 1,
+   "Insight low": 1,
+   "Nerve low": 2,
+   "Trust low": 1,
+   "Cost high": 1
+  }
+ },
+ "rel": {
+  "Ruth + Ryu": {
+   "Regard": 14.0,
+   "Trust": 12.0,
+   "scenes": 2
+  },
+  "Ryu + Victor": {
+   "Regard": -17.0,
+   "Trust": 13.5,
+   "scenes": 5
+  },
+  "Leah + Ruth": {
+   "Regard": 3.5,
+   "Trust": 9.0,
+   "scenes": 1
+  },
+  "Ahdia + Leah": {
+   "Regard": 5.0,
+   "Trust": -2.0,
+   "scenes": 2
+  },
+  "Diana + Victor": {
+   "Regard": 12.0,
+   "Trust": 0.0,
+   "scenes": 2
+  },
+  "Leta + Victor": {
+   "Regard": 12.0,
+   "Trust": 0.0,
+   "scenes": 2
+  },
+  "Bourn + Victor": {
+   "Regard": 12.0,
+   "Trust": 0.0,
+   "scenes": 2
+  },
+  "Eidolon + Secretary of Defense": {
+   "Regard": -5.0,
+   "Trust": -14.0,
+   "scenes": 2
+  },
+  "Diana + Leah": {
+   "Regard": -3.5,
+   "Trust": -0.5,
+   "scenes": 1
+  },
+  "Ahdia + Tess": {
+   "Regard": 4.5,
+   "Trust": -15.0,
+   "scenes": 1
+  },
+  "Leah + Ryu": {
+   "Regard": 10.0,
+   "Trust": -10.0,
+   "scenes": 2
+  },
+  "Leta + Ryu": {
+   "Regard": 10.0,
+   "Trust": -10.0,
+   "scenes": 2
+  },
+  "Bourn + Ryu": {
+   "Regard": 10.0,
+   "Trust": -20.0,
+   "scenes": 2
+  },
+  "Ahdia + Ruth": {
+   "Regard": 1.5,
+   "Trust": -16.5,
+   "scenes": 1
+  },
+  "Eidolon + Ruth": {
+   "Regard": 3.5,
+   "Trust": -4.5,
+   "scenes": 1
+  },
+  "Eidolon + Leah": {
+   "Regard": 3.5,
+   "Trust": -4.5,
+   "scenes": 1
+  },
+  "Ahdia + Eidolon": {
+   "Regard": 9.0,
+   "Trust": -13.0,
+   "scenes": 2
+  },
+  "Eidolon + Victor": {
+   "Regard": 19.0,
+   "Trust": -5.5,
+   "scenes": 1
+  },
+  "Secretary of Defense + Victor": {
+   "Regard": 2.0,
+   "Trust": 4.0,
+   "scenes": 2
+  },
+  "Kain + Whitford": {
+   "Regard": 1.0,
+   "Trust": 12.0,
+   "scenes": 4
+  },
+  "Korede + Whitford": {
+   "Regard": -5.5,
+   "Trust": 7.5,
+   "scenes": 1
+  },
+  "Bellatrix + Eidolon": {
+   "Regard": -1.5,
+   "Trust": 8.5,
+   "scenes": 1
+  },
+  "Eidolon + Korede": {
+   "Regard": -1.5,
+   "Trust": 8.5,
+   "scenes": 1
+  },
+  "Ahdia + Ben": {
+   "Regard": 14.5,
+   "Trust": -43.0,
+   "scenes": 5
+  },
+  "Ahdia + Whitford": {
+   "Regard": -0.5,
+   "Trust": -9.5,
+   "scenes": 1
+  },
+  "Ahdia + Bellatrix": {
+   "Regard": 5.5,
+   "Trust": -8.5,
+   "scenes": 1
+  },
+  "Kain + Secretary of Defense": {
+   "Regard": 8.5,
+   "Trust": 3.5,
+   "scenes": 1
+  },
+  "Ruth + Victor": {
+   "Regard": -30.0,
+   "Trust": 11.0,
+   "scenes": 2
+  },
+  "Kain + Victor": {
+   "Regard": -17.0,
+   "Trust": 9.5,
+   "scenes": 1
+  },
+  "Korede + Tess": {
+   "Regard": 8.5,
+   "Trust": -15.0,
+   "scenes": 1
+  },
+  "Bourn + Tess": {
+   "Regard": 8.5,
+   "Trust": -15.0,
+   "scenes": 1
+  },
+  "Leah + Whitford": {
+   "Regard": -5.5,
+   "Trust": 3.0,
+   "scenes": 1
+  },
+  "Ryu + Whitford": {
+   "Regard": -5.5,
+   "Trust": 3.0,
+   "scenes": 1
+  },
+  "Leta + Whitford": {
+   "Regard": -5.5,
+   "Trust": 3.0,
+   "scenes": 1
+  },
+  "Bourn + Whitford": {
+   "Regard": -5.5,
+   "Trust": 3.0,
+   "scenes": 1
+  }
+ }
+}
