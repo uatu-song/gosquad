@@ -361,3 +361,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In beta run move 1, Whitford is in the scene by texting Tess.
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: beta run: move 1 (B-0739)
+
+**Joe, verbatim:** "One at a time. 1. Have her acknowledge that but just needs to be alone to digest all that craziness."
+
+**Ruled:** In move 1, Tess acknowledges that being alone repeats the solo mistake she owned in Book 2, but she just needs to be alone to digest all that craziness.
+
+**Filed:** ARCS:CHR-TESS
