@@ -425,3 +425,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Strike 'feels sick at how easy he made it' from move 1, then send the move back to the board.
 
 **Filed:** ARCS:CHR-TESS; amends B-0740
+
+## 2026-12-31: beta run: move 2 (B-0756)
+
+**Joe, verbatim:** "Is that it? In this case, of course he's reacting to what Tess, ruth and what the rest of go squad did. He knows about it, and he's strategizing. This is a phone call or the start of secdef setting things in motion in response to the night before"
+
+**Ruled:** In move 2 the Secretary of Defense is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing. The move is a phone call, or the start of him setting things in motion in response.
+
+**Filed:** book-level
