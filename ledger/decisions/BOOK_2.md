@@ -2126,3 +2126,21 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** On the second pass, where a move of the first-pass draft tracks with the triplet sets, keep it and move on without asking. Bring Joe only the snags.
 
 **Filed:** book-level
+
+## 2026-12-30: Book 2 needs an overhaul for the villain problem (B-0573)
+
+**Joe, verbatim:** "Well, it still needs an overhaul because of the villain problem: I can say what each of them does and not what any of them wants. [five points on Kain, Whitford and the Secretary, Eidolon, wanting Ahdia by proxy, Jericho] So the squad spend the book reacting to events, not to a person who believes something."
+
+**Ruled:** Book 2 still needs an overhaul because of the villain problem: Joe can say what each antagonist does and not what any of them wants, so the squad spend the book reacting to events, not to a person who believes something. His points: Kain is winning; 'Bad for business, permanently' is the first want he says aloud, it is a stock one, and it cuts against the fear campaign, since a frightened march is what gets him votes. Whitford and the Secretary are known only by 'Yes, sir.'; when they go over Kain's head it is unclear what they want that he does not, so the split reads as arranged. Eidolon is the scariest thing in the book but with no want it is weather; the ransom idea is the only place a villain's want points at a person the reader cares about. Wanting Ahdia by proxy is three people borrowing a motive from someone never met in this book, and nobody on the page is actually hunting her. Jericho is the only one who feels like he has his own mind, and the reader does not know he is against them. Nothing here decides the fix.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-EIDOLON, ARCS:CHR-JERICHO, ARCS:CHR-WHITFORD
+
+Full text of Joe's message for the villain-problem ruling above (2026-12-30, 10:58 PM):
+
+> Well, it still needs an overhaul because of the villain problem: I can say what each of them does and not what any of them wants.
+> * Kain. He's winning. "Bad for business, permanently" is the first time he says a want out loud, and it's a stock one. It also cuts against the fear campaign, since a frightened march is what's getting him votes.
+> * Whitford and the Secretary. I only know them by "Yes, sir." When they go over Kain's head near the end, I can't tell what they want that he doesn't, so the split reads as arranged.
+> * Eidolon. The scariest thing in the book, but with no want it's weather. The ransom idea is the only place a villain's want points at a person I care about.
+> * Wanting Ahdia by proxy. That's three people borrowing a motive from someone I never meet in this book. And nobody on the page is actually hunting her.
+> * Jericho. The only one who feels like he has his own mind, and I don't know he's against them.
+> So the squad spend the book reacting to events, not to a person who believes something.
