@@ -15,7 +15,7 @@ On record between the two themselves: 3 lines from Book 1's pages, 2 from Joe's 
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 
-- B-0152: She helps uncover his part in the assassination. Joe: "Her biggest moment is sacrificing her body to save Korede, but I guess that’s in book 3 now if Leta is going to die in that scene."
+- B-0152 (changed in part by B-0782): She helps uncover his part in the assassination. Joe: "Her biggest moment is sacrificing her body to save Korede, but I guess that’s in book 3 now if Leta is going to die in that scene."
 - B-0629: Kain calling them terrorists is why she acts. Joe answered "file as rulings" to wording put to him.
 
 ## Said of the whole squad, so true of these two only as part of it

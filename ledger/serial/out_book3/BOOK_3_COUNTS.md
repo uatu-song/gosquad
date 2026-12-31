@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 109 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 110 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -17,17 +17,17 @@
 | 100-2 | Ruth Carter | 6 | 5 | 8 |
 | 100-12 | Ahdia Bacchus | 23 | 8 | 48 |
 | 100-16 | Ben Bukowski |  | 1 |  |
-| 100-19 | Tess Whitford | 19 | 2 | 5 |
+| 100-19 | Tess Whitford | 20 | 2 | 5 |
 | 100-20 | Victor Hernandez | 1 | 2 | 1 |
-| 100-21 | Leah Turner | 2 | 4 | 3 |
+| 100-21 | Leah Turner | 3 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 7 | 2 | 12 |
 | 100-32 | Chief John Whitford | 5 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 1 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 8 |
 | 100-76 | The Secretary of Defense | 8 |  | 1 |
-| 100-P1 | Korede Owolowo |  | 4 | 5 |
-| 100-P2 | Leta Owolowo | 2 | 7 | 4 |
+| 100-P1 | Korede Owolowo | 1 | 4 | 5 |
+| 100-P2 | Leta Owolowo | 3 | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 1 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 7 |  | 19 |
@@ -206,8 +206,9 @@
 - B-0777 (changed in part by B-0781): Tess is going to lose Leta in this book, and it is her time to fail on the big stage. Her character arc in this book is essential. Ahdia is the main character, and does more with less.
 - B-0778: In the actual run Tess holds the a1 rook, the a2 pawn and the e2 pawn: 13 moves to Ahdia's 11. Ahdia is still the main character. (Joe was confirming that this is what 'this' meant in B-0777.)
 - B-0779: In the actual run Whitford holds the queen that delivers the win to Kain. Joe's reason: it maximizes Tess's pain. (Joe was answering: does Whitford stay on the queen that wins it?)
-- B-0780: The sacrificed piece (the b2 pawn, taken on move 18) is Leah's. Leah sacrifices herself for Tess. After that she is taken off the board: incapacitated, in a coma. Whether or when she wakes is not said. SETUP and PAYOFF: the pawn's loss clears the way for Tess's rook, which moves for the first time on 19 (Claude's reading of the board).
-- B-0781: Leta dies. (How Tess loses her, B-0777.) It is separate from Leah's sacrifice at move 18. Which move it falls on is not said.
+- B-0780 (changed in part by B-0782): The sacrificed piece (the b2 pawn, taken on move 18) is Leah's. Leah sacrifices herself for Tess. After that she is taken off the board: incapacitated, in a coma. Whether or when she wakes is not said. SETUP and PAYOFF: the pawn's loss clears the way for Tess's rook, which moves for the first time on 19 (Claude's reading of the board).
+- B-0781 (changed in part by B-0782): Leta dies. (How Tess loses her, B-0777.) It is separate from Leah's sacrifice at move 18. Which move it falls on is not said.
+- B-0782: Leah is incapacitated saving Tess, not Korede. The rest of B-0124 was not withdrawn, so the riot is still the one in which Leta is killed; that puts Leta's death at move 18 with Leah's sacrifice (Claude's reading, put to Joe, who answered only the Tess part). The word 'separate' in B-0781 was Claude's and is dropped.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

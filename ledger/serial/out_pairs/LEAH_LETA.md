@@ -8,7 +8,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 ## Later books, NOT yet true at the end of Book 2
 
-- [Book 3] B-0124 (series): Leah goes down in the riot in which Leta is killed. Joe: "Leah is incapacitated in the riot that leta is killed, saving korede."
+- [Book 3] B-0124 (series, changed in part by B-0782): Leah goes down in the riot in which Leta is killed. Joe: "Leah is incapacitated in the riot that leta is killed, saving korede."
 
 ## The old 19-chapter Book 2 draft, since set aside
 

@@ -15,7 +15,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 12 from Joe's
 - B-0525: Infected beside Tess, Leta does not attack her; she is petrified. Joe: "Instead of attacking her, Leta is petrified and korede cries hysterically."
 - B-0121: Tess's Book 2 story sets up the loss of Leta. Joe: "Tess's storyline takes us to the setup of the emotional loss for when Lita is murdered. So our story arc and Lita's are tied, and it's about also fleshing out the police chief Whitford stuff."
 - B-0777 (changed in part by B-0781): Tess is going to lose Leta in Book 3. Joe: "I think this is also fine, because while Ahdia is in fact the main character, Tess is a fan favorite and it's her time to fail on the big stage. She's going to lose Leta in this book. Her character arc in this book is es..."
-- B-0781: Leta dies in Book 3; reading this as how Tess loses her is the Book 3 thread's. Joe answered "leta dies" to wording put to him.
+- B-0781 (changed in part by B-0782): Leta dies in Book 3; reading this as how Tess loses her is the Book 3 thread's. Joe answered "leta dies" to wording put to him.
 
 ## Said of the whole squad, so true of these two only as part of it
 

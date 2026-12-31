@@ -17,6 +17,6 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 4] [the squad] B-0107 (series): He eventually joins, not in Book 2 and not in the book after it. Joe: "He's not the main character. He's a developing one. He will eventually join the squad, not even in the next book."
-- [Book 3] B-0124 (series): Leah is put out of action saving him. Joe: "Leah is incapacitated in the riot that leta is killed, saving korede."
-- [Book 3] B-0152: Her biggest moment is sacrificing her body to save him. Joe: "Her biggest moment is sacrificing her body to save Korede, but I guess that’s in book 3 now if Leta is going to die in that scene."
+- [Book 3] B-0124 (series, changed in part by B-0782): Replaced by B-0782: it is Tess she saves, not Korede. The old wording had her put out of action saving him. Joe: "Leah is incapacitated in the riot that leta is killed, saving korede."
+- [Book 3] B-0152 (changed in part by B-0782): Replaced by B-0782: it is Tess she saves, not Korede. Joe: "Her biggest moment is sacrificing her body to save Korede, but I guess that’s in book 3 now if Leta is going to die in that scene."
 

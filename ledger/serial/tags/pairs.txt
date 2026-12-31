@@ -227,8 +227,8 @@ B-0218 KOREDE LETA | Brother and sister, Black, of Nigerian descent.
 B-0510 KOREDE LETA | Both infected at the march.
 B-0525 KOREDE LETA | Infected together: she is petrified, he cries hysterically.
 B-0399 KOREDE LETA >3 | Her death completes his radicalization.
-B-0124 KOREDE LEAH >3 | Leah is put out of action saving him.
-B-0152 KOREDE LEAH >3 | Her biggest moment is sacrificing her body to save him.
+B-0124 KOREDE LEAH >3 | Replaced by B-0782: it is Tess she saves, not Korede. The old wording had her put out of action saving him.
+B-0152 KOREDE LEAH >3 | Replaced by B-0782: it is Tess she saves, not Korede.
 B-0124 LEAH LETA >3 | Leah goes down in the riot in which Leta is killed.
 B-0394 KOREDE VICTOR | Victor lends him a tux.
 B-0096 KOREDE VICTOR | They walk the march together; he talks about the Go Squad and Victor plays dumb.
@@ -384,4 +384,5 @@ B-0777 LETA TESS | Tess is going to lose Leta in Book 3.
 B-0779 TESS WHITFORD | Whitford's piece delivers the win to Kain in Book 3; Joe's reason is that it maximizes Tess's pain.
 B-0779 KAIN WHITFORD | Whitford's piece delivers the win to Kain in Book 3.
 B-0780 LEAH TESS | Leah sacrifices herself for Tess at move 18 of Book 3 and is left in a coma.
+B-0782 LEAH TESS | Leah is incapacitated saving Tess, not Korede.
 B-0781 LETA TESS | Leta dies in Book 3; reading this as how Tess loses her is the Book 3 thread's.

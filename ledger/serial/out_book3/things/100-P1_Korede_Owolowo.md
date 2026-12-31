@@ -2,6 +2,12 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
+## Rulings (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-P1.3.r00.900.001 | B-0782 | Ruled | Leah is incapacitated saving Tess, not Korede. The rest of B-0124 was not withdrawn, so the riot is still the one in which Leta is killed; that puts Leta's death at move 18 with Leah's sacrifice (Claude's reading, put to Joe, who answered only the Tess part). The word 'separate' in B-0781 was Claude's and is dropped. | Leah Turner, Tess Whitford, Leta Owolowo |
+
 ## Filed elsewhere and naming Book 3 (4, not counted here)
 
 - B-0108: Korede discovers who the Go Squad are, at least who Tess is, when his sister Leta dies in Book 3. That is as far as his move toward the team goes in that book. In Book 2 he does not know.
