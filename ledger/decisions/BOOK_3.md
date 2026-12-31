@@ -713,3 +713,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe is playing move 1 (Tess at the courthouse records counter) as if it is chapter 1. So the scene stays while its notes are worked through, and it comes before Ahdia tells her secret campaign (Claude's reading). The words 'let's just play it like' make this a working choice; the ruling that the book opens with Ahdia's telling has not been withdrawn.
 
 **Filed:** book-level
+
+## 2026-12-31: Tess thinks about marrying Leta (maybe) (B-0796)
+
+**Joe, verbatim:** "maybe thread in an interiority about getting married to Leta, because that's what I initially thought when I read it."
+
+**Ruled:** MAYBE (Joe's word): move 1 threads in Tess's inner thoughts about getting married to Leta. Joe's reason: that is what Joe first thought she was at the courthouse for. Given in answer to the note that the records-office scene feels familiar.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-LETA
