@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 33 | 16 | 49 |
+| ruling only |  |  | 34 | 16 | 50 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1938,9 +1938,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-0506, B-0507, B-0640, B-0646
 - Part of it, off the page: Leah Turner, Ruth Carter, Victor Hernandez
 
-**T5.2110.196~2899.978** Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime (920-P178; somewhere between)
-- Placed by: chosen by Joe; our Ahdia never got out of bed; no beats yet
-- Rulings: B-0532, B-0533, B-0535, B-0536
+**T5.2110.196~2899.977** Kain is in the TRIOMF building all through the march (920-P204; somewhere between)
+- Placed by: moves 29 to 34; no beats yet
+- Rulings: B-0662
+- Part of it, off the page: Harding Kain
 
 **T5.2110.197~2899.9782** Tess owns what she did in front of everyone and puts her own drone over Ruth (920-P195; somewhere between)
 - Placed by: move 30, the five together again; no beats yet
@@ -1963,9 +1964,14 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: moves 33 and 34, after the unmasking and Eidolon's pivot; no beats yet
 - Rulings: B-0219, B-0526
 
+**T5.2110.206~2899.986** Leah, at the MCC with the drone, finds where the fear is coming from: under TRIOMF (920-P203; somewhere between)
+- Placed by: move 34; no beats yet
+- Rulings: B-0651, B-0661
+- Part of it, off the page: Leah Turner
+
 **T5.2110.211~2899.9921** The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns the drone out (920-P201; somewhere between)
 - Placed by: move 35; no beats yet
-- Rulings: B-0648, B-0649, B-0652, B-0656, B-0657
+- Rulings: B-0648, B-0649, B-0652, B-0656, B-0657, B-0661
 - Part of it, off the page: Ruth Carter, Eidolon
 
 **T5.2110.212~2899.9922** The lab starts to burn, and Kain tells the squad he has sent a truck full of ordnance at city hall (920-P202; somewhere between)
@@ -1977,13 +1983,13 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: after the lab; whether they catch it is not set; no beats yet
 - Rulings: B-0653, B-0654, B-0657, B-0658
 
+**T5.2110.2135~2899.9924** The squad suddenly have all their powers at the truck and stop it together; they think Ahdia is back, and it is Ahdia Prime, whom nobody sees (920-P178; somewhere between)
+- Placed by: after the run; our Ahdia never got out of bed; no beats yet
+- Rulings: B-0532, B-0533, B-0535, B-0536, B-0659, B-0660, B-0663
+
 **T5.2110.214~2899.9925** Eidolon is neutralized, and the mob remembers nothing (920-P162; somewhere between)
 - Placed by: after the unmasking, at least through the end of this book; no beats yet
 - Rulings: B-0510, B-0186, B-0639
-
-**T5.2110.220~2899.995** Kain's followers stand in front of him because he told them to (920-P192; somewhere between)
-- Placed by: the last move, 35 and 36, after Eidolon is neutralized; where it happens is open since the ending turned; no beats yet
-- Rulings: B-0621, B-0622, B-0638, B-0653
 
 ## T5.2900
 

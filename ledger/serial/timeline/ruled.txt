@@ -66,8 +66,8 @@ e r_letastepsin T5.2110.205~2899.985 span | Leta steps in front of the people tu
  b B-0219 B-0526
 e r_enemysplit T5.2110.121~2899.931 span | The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not; none of them can see how close they are to winning | move 24; no beats yet
  b B-0528 B-0529 B-0596 B-0618 B-0619 B-0620
-e r_primehelps T5.2110.196~2899.978 span | Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime | chosen by Joe; our Ahdia never got out of bed; no beats yet
- b B-0532 B-0533 B-0535 B-0536
+e r_primehelps T5.2110.2135~2899.9924 span | The squad suddenly have all their powers at the truck and stop it together; they think Ahdia is back, and it is Ahdia Prime, whom nobody sees | after the run; our Ahdia never got out of bed; no beats yet
+ b B-0532 B-0533 B-0535 B-0536 B-0659 B-0660 B-0663
 e r_primeatshooting T5.2010.061~2010.099 span | Ahdia Prime is present where Geneva is shot | no ratified beat shows her there
  b B-0536
 e r_ruthfrees T5.2110.122~2899.932 span | Ruth breaks Eidolon's hold on herself, through will and the memory of Firas, and is left with the injector in her hand | move 25; the squad do not know; no beats yet
@@ -104,12 +104,16 @@ e r_kainpetty T5.2110.124~2899.934 span | Kain throws the win away out of pettin
  b B-0617
  w kain,whitford,secdef
 e r_lab T5.2110.211~2899.9921 span | The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns the drone out | move 35; no beats yet
- b B-0648 B-0649 B-0652 B-0656 B-0657
+ b B-0648 B-0649 B-0652 B-0656 B-0657 B-0661
  w ruth,eidolon
 e r_truck T5.2110.212~2899.9922 span | The lab starts to burn, and Kain tells the squad he has sent a truck full of ordnance at city hall | move 35; no beats yet
  b B-0653 B-0656
  w kain,ruth,tess
 e r_kainchase T5.2110.213~2899.9923 span | The squad leave the proof and run across the city on foot to catch the truck, with Leah unable to see for them | after the lab; whether they catch it is not set; no beats yet
  b B-0653 B-0654 B-0657 B-0658
-e r_lastmove T5.2110.220~2899.995 span | Kain's followers stand in front of him because he told them to | the last move, 35 and 36, after Eidolon is neutralized; where it happens is open since the ending turned; no beats yet
- b B-0621 B-0622 B-0638 B-0653
+e r_leahfindslab T5.2110.206~2899.986 span | Leah, at the MCC with the drone, finds where the fear is coming from: under TRIOMF | move 34; no beats yet
+ b B-0651 B-0661
+ w leah
+e r_kaininside T5.2110.196~2899.977 span | Kain is in the TRIOMF building all through the march | moves 29 to 34; no beats yet
+ b B-0662
+ w kain

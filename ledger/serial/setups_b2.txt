@@ -254,7 +254,8 @@ R M17:5 the empty bed
 R M17:5b she's real sleepy
 R B-0472 Ahdia's door is closed
 P* T-0594 Ruth's unplanned visit is the discovery
-N The last scene of the book has no beat.
+P* B-0659 where she finds her out cold in front of the island show
+N The last scene of the book has no beat. Ruth goes to thank Ahdia after the truck, and finds her out cold in front of the island show (B-0659).
 = dictators
 J B-0523 "we have to seed the dictators going missing alongside the ongoing Webb trial"
 J B-0146 "The more casual the drops of these information the better"
@@ -297,16 +298,6 @@ P* M19:7 what they cost to grow
 P* B-0183 The Kain who is checked at Ruth's climax (move 35) has to be the actual Kain
 P B-0653 they want to prove it exists and preserve it
 N The ending has turned: the squad want the clone lab as proof and Kain burns it (B-0653). No beat.
-= kainhostages|710|Kain's human shield: people who stand in front of him because he told them to
-J B-0182 "is a mistake from the hand that controls them: either Eidolon, Kain or both"
-J B-0167 "she gets bailed out by dumb luck or an unforced error by the enemy"
-J B-0621 "it sets up the last move where Ruth can destroy the clone factory, but Kain uses civilians as a shield"
-J B-0622 "even with Eidolon neutralized, these people make their choices"
-S M15:4 like a man getting indoors out of weather
-S* B-0621 Kain wanting the protesters dead
-P* B-0184 Kain, instead of simply moving, takes the people as hostages ## B-0622: they are not hostages, they do it freely
-P* B-0621 the last move, where Ruth can destroy the clone factory, but Kain uses civilians as a shield ## B-0653: she no longer wants it destroyed
-N No beat. By then Eidolon is already neutralized, so these people are choosing it (B-0622). Since the ending turned, where they stand in front of him is open (B-0653). Kain knows about Eidolon and wants a frightened city to vote for him (B-0559); he sees Eidolon as a defective gift from Bellatrix, a thing and not an equal (B-0602, B-0611). Both want Ahdia for Bellatrix (B-0561). What Eidolon is after in Book 2 is open; Joe's idea is that he holds the city ransom until Ahdia turns herself in (B-0563).
 = ruthdoubt|710|Everyone credits Ruth, and Ruth doesn't believe it
 J B-0119 "That can be how she enters Ahdia's room at the end of the book"
 J B-0212 "she fully embodies leadership in book 3. In book 2, it's doubt, failure, and eventually perseverance"
@@ -314,7 +305,7 @@ S M9:6c she does not announce it as a decision
 S* B-0118 The team still credits her for their success, and she doubts her leadership
 P* B-0119 credited by everyone, doubting herself
 P* B-0212@3 she fully embodies leadership in Book 3
-N No beat for the doubt after the climax or for the visit.
+N No beat for the doubt after the climax or for the visit. Ruth goes to Ahdia's room to thank her (B-0659).
 = firashaunts
 J B-0130 "Firas, who haunts Ruth specifically"
 S* M9:5 She hears it and stops
@@ -707,9 +698,11 @@ N Where the reader learns it is not set.
 J LOG "book 3 ends with Ahdia Prime revealing herself as something/someone that exists"
 J B-0532 "everyone just assumes naturally that Audia finally got out of bed, which she never did"
 J B-0533 "They just see the work that she does. And Go squad think they know what they're looking at"
+J B-0660 "Leah is blind, doesn't see, and we readers never see her either"
 S* B-0535 unseen help the squad take for Ahdia
 P* B-0022@3 knocked down by herself, Ahdia Prime
-N Joe chose this over our Ahdia turning up (B-0535). No beat has it yet, and what she does is open again now that Ruth frees herself (B-0640).
+R* B-0659 Ahdia-Prime's unseen help at the climax (B-0535) is at the truck
+N Joe chose this over our Ahdia turning up (B-0535). Her help is at the truck (B-0659, B-0660). No beat has it yet.
 = bellanaima|720|Bellatrix was Naima, Ahdia and Firas's mother
 J LOG "what Bellatrix does not reveal is that she was once Naima, too, Diana's mother"
 A LOG "ok. we'll go with that"
@@ -803,6 +796,8 @@ N Joe ruled both halves; putting them together is Claude's reading. What brings 
 = enemysplit|710|The enemy fails to finish because its members want different things
 J? B-0528 "the enemy fails to finish because its members want different things"
 J? B-0528 "it would set up 27, where the enemy's own blunder leans on the piece brought up at 24"
+J B-0167 "she gets bailed out by dumb luck or an unforced error by the enemy"
+J B-0182 "is a mistake from the hand that controls them: either Eidolon, Kain or both"
 J B-0578 "this needs to be properly seeded. We're missing a villain scene or two"
 J B-0618 "Kain wants to kill the protesters. That's a step too far for Whitford and SecDef"
 J B-0617 "Kain being petty makes more sense and is more character aligned"
@@ -824,7 +819,7 @@ N Joe asked whether the enemy simply can't see the win; the identity as the reas
 J B-0536 "Ahdia Prime was present where Geneva was shot. So whether or not readers realize it, it's not Deus Ex Machina"
 S* B-0536 Ahdia-Prime was present where Geneva was shot
 P* B-0536 her unseen help at the climax
-N No ratified beat shows Prime at the shooting, and the climax has no beats.
+N Her help comes at the truck (B-0659). No ratified beat shows Prime at the shooting, and the climax has no beats.
 = ruthtells|720|What Jericho told Ruth about Eidolon, and when the squad hears it
 J B-0542 "Ruth tells them all what Jericho told her"
 J B-0542 "Ruth says, confirming what she learned from Jericho"
@@ -885,7 +880,7 @@ S* B-0623 the squad's parkour through the book
 S* B-0657 the drone carries the squad in and carries the interface
 P* B-0656 the run to catch the truck
 P* B-0657 the run to the truck is on foot
-N The chase after Kain's car is cut (B-0654). There is one run, from the lab to the truck. No beat. Whether they catch it is not set.
+N The chase after Kain's car is cut (B-0654). There is one run, from the lab to the truck, and they stop it in the nick of time (B-0660). Goons on the truck can give them a fight (B-0663). No beat.
 = montanalab|720|Montana held the lab that made the parents' human bodies (open idea)
 J? B-0613 "Montana contained their secret human avatar cloning lab"
 S 1:2:70 the person who sent us here
@@ -910,8 +905,7 @@ N Leah's line is Joe's to give. The draft's move 13 does not have it.
 = counterprotest|710|Kain's counter-protesters
 J B-0638 "counter protesters. That works very well, I think"
 S* B-0638 counter-protesters seen earlier in the book
-P* B-0638 stands in front of him by choice at 35
-N Nothing plants them yet. Since the ending turned, where they stand in front of Kain is open (B-0653).
+N They were to stand in front of Kain by choice at 35. Joe dropped that (B-0663), so what they lead to is open. Nothing plants them yet.
 = emptybed|710|Eidolon reaches for Ahdia, and her bed is empty
 J B-0641 "he reaches for our Ahdia in her bed, but twist, she ain't there"
 J B-0642 "I think it's Eidolon's"
@@ -951,4 +945,18 @@ S* B-0653 the clone the squad took at 18
 S* B-0656 Tess on the laptops (Book 1)
 P* B-0656 the choice between the proof and the people
 P* B-0653 Kain wins the election because the proof is gone
-N Joe worded the turned ending as "almost like", so parts of it are held (B-0653). No beat.
+R* B-0661 Tess already saw clones in the TRIOMF garage at 19
+N The lab is under TRIOMF (B-0661). Joe worded the turned ending as "almost like", so parts of it are held (B-0653). No beat.
+= powersback|710|The squad's powers come back at the truck, and they think it is Ahdia
+J B-0660 "they suddenly have all their powers and they say "Ahdia, it's her, she's back!""
+S* B-0660 the squad's powers depending on Ahdia
+S* B-0660 Ruth's realization that together they are unbeatable
+P* B-0660 the coordinated stop
+P* B-0660 the joy that turns when Ruth finds Ahdia out cold in front of the island show
+N No beat. It is Ahdia Prime, and nobody sees her.
+= dronefindslab|710|The drone can find Eidolon, so Leah finds the lab
+A B-0661 "yeah that fill works"
+S* M20:8a The drone turns on the spot, reading something Tess cannot see
+S* B-0661 FAERIS can detect Eidolon
+P* B-0661 from the MCC Leah finds where the fear is coming from
+N No beat. The words are Claude's; Joe accepted them.

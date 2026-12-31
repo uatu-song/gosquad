@@ -13218,18 +13218,17 @@
 "seen": []
 },
 {
-"code": "920-P178",
-"at": "T5.2110.196~2899.978",
+"code": "920-P204",
+"at": "T5.2110.196~2899.977",
 "how": "span",
-"title": "Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime",
-"why": "chosen by Joe; our Ahdia never got out of bed; no beats yet",
+"title": "Kain is in the TRIOMF building all through the march",
+"why": "moves 29 to 34; no beats yet",
 "by": [
-"B-0532",
-"B-0533",
-"B-0535",
-"B-0536"
+"B-0662"
 ],
-"part": [],
+"part": [
+"100-23"
+],
 "seen": []
 },
 {
@@ -13308,6 +13307,21 @@
 "seen": []
 },
 {
+"code": "920-P203",
+"at": "T5.2110.206~2899.986",
+"how": "span",
+"title": "Leah, at the MCC with the drone, finds where the fear is coming from: under TRIOMF",
+"why": "move 34; no beats yet",
+"by": [
+"B-0651",
+"B-0661"
+],
+"part": [
+"100-21"
+],
+"seen": []
+},
+{
 "code": "920-P201",
 "at": "T5.2110.211~2899.9921",
 "how": "span",
@@ -13318,7 +13332,8 @@
 "B-0649",
 "B-0652",
 "B-0656",
-"B-0657"
+"B-0657",
+"B-0661"
 ],
 "part": [
 "100-2",
@@ -13359,6 +13374,24 @@
 "seen": []
 },
 {
+"code": "920-P178",
+"at": "T5.2110.2135~2899.9924",
+"how": "span",
+"title": "The squad suddenly have all their powers at the truck and stop it together; they think Ahdia is back, and it is Ahdia Prime, whom nobody sees",
+"why": "after the run; our Ahdia never got out of bed; no beats yet",
+"by": [
+"B-0532",
+"B-0533",
+"B-0535",
+"B-0536",
+"B-0659",
+"B-0660",
+"B-0663"
+],
+"part": [],
+"seen": []
+},
+{
 "code": "920-P162",
 "at": "T5.2110.214~2899.9925",
 "how": "span",
@@ -13368,21 +13401,6 @@
 "B-0510",
 "B-0186",
 "B-0639"
-],
-"part": [],
-"seen": []
-},
-{
-"code": "920-P192",
-"at": "T5.2110.220~2899.995",
-"how": "span",
-"title": "Kain's followers stand in front of him because he told them to",
-"why": "the last move, 35 and 36, after Eidolon is neutralized; where it happens is open since the ending turned; no beats yet",
-"by": [
-"B-0621",
-"B-0622",
-"B-0638",
-"B-0653"
 ],
 "part": [],
 "seen": []

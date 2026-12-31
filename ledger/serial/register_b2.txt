@@ -372,7 +372,7 @@ eidolonbody|730|Eidolon's human body||a human avatar/human vessel/made body/With
 +secdef||||the secretary/The secretary
 avatarvessel|730|Interdimensional beings can only be here in an avatar body||avatar vessel/human avatars/avatar cloning
 kaincar|240|The car Kain steals (cut)||steals a car/Kain's car/car chase
-shieldpeople|190|The followers who shield Kain||people shielding Kain/civilians as a shield/brainwashed followers
+shieldpeople|190|The followers who shield Kain (dropped)||people shielding Kain/civilians as a shield/brainwashed followers
 +soundcannon||||sonic emitter
 +kainclones||||clone lab
 counterpro|190|Kain's counter-protesters||counter-protesters/COUNTER-PROTESTERS/counter protesters
@@ -383,3 +383,5 @@ clonelab|440|The clone lab, Kain's clone factory||clone lab/clone factory/in tha
 vigil|710|The vigil outside the courthouse||vigil
 +teleport||||translocate/translocates/translocating/translocation
 +webbtrial||||no-indictment/no indictment/Webb announcement/not indicted
+kainhostages|710|Kain's human shield of willing followers (dropped)||voluntary shield/shield Kain by choice/hides behind the crowd
+truckcrew|190|The driver and the goons on Kain's truck||driver of the truck/one of his drivers/goons on the truck

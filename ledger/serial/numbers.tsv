@@ -245,8 +245,9 @@
 190	P23	detainees		The people held with Leah
 190	P24	arenacops		The cops guarding the arena parking structure
 190	P25	helpers		The two marchers who get Leah's phone out
-190	P26	shieldpeople		The followers who shield Kain
+190	P26	shieldpeople		The followers who shield Kain (dropped)
 190	P27	counterpro		Kain's counter-protesters
+190	P28	truckcrew		The driver and the goons on Kain's truck
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -1210,7 +1211,7 @@
 710	P101	unmask		"Unmask": Kain's taunt, Jericho's reasoning, Ruth's order
 710	P102	genevasaint		After death Geneva is the "what if" everyone laments
 710	P103	tesshead		Tess leaves Ruth unwatched, then gets her head right
-710	P104	kainhostages		Kain's human shield: people who stand in front of him because he told them to
+710	P104	kainhostages		Kain's human shield of willing followers (dropped)
 710	P105	ruthmend		Leah's injury sends Ruth to Jericho
 710	P106	jerichoexpo		Jericho is the one who can explain Eidolon
 710	P107	ruthdoubt		Everyone credits Ruth, and Ruth doesn't believe it
@@ -1251,6 +1252,8 @@
 710	P142	interfacepays		Ryu's interface is what gets through to Eidolon
 710	P143	leaheyes		Leah can't run, so she is their eyes, and then she goes blind
 710	P144	labproof		The clone lab is proof, and the squad give it up to save people
+710	P145	dronefindslab		The drone can find Eidolon, so Leah finds the lab
+710	P146	powersback		The squad's powers come back at the truck, and they think it is Ahdia
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2118,7 +2121,7 @@
 920	P175	b_tesssaves		Event: Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta
 920	P176	r_enemysplit		Event: The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not; none of them can see how close they are to winning
 920	P177	r_outfits		Event: Ahdia brings the squad a change of clothes, and it is pajamas or something like it
-920	P178	r_primehelps		Event: Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime
+920	P178	r_primehelps		Event: The squad suddenly have all their powers at the truck and stop it together; they think Ahdia is back, and it is Ahdia Prime, whom nobody sees
 920	P179	r_primeatshooting		Event: Ahdia Prime is present where Geneva is shot
 920	P180	r_primesacrifice		Event: Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell
 920	P181	r_hitback		Event: Victor lands the vapor plan on Eidolon in a sneak attack and wounds him
@@ -2143,6 +2146,8 @@
 920	P200	r_victortaken		Event: The Secretary's and Whitford's people take Victor
 920	P201	r_lab		Event: The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns the drone out
 920	P202	r_truck		Event: The lab starts to burn, and Kain tells the squad he has sent a truck full of ordnance at city hall
+920	P203	r_leahfindslab		Event: Leah, at the MCC with the drone, finds where the fear is coming from: under TRIOMF
+920	P204	r_kaininside		Event: Kain is in the TRIOMF building all through the march
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight
