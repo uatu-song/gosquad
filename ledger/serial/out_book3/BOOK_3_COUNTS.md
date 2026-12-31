@@ -25,7 +25,7 @@
 | 100-32 | Chief John Whitford | 3 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 1 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 8 |
-| 100-76 | The Secretary of Defense | 5 |  | 1 |
+| 100-76 | The Secretary of Defense | 6 |  | 1 |
 | 100-P1 | Korede Owolowo |  | 4 | 5 |
 | 100-P2 | Leta Owolowo |  | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
