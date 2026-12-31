@@ -9,7 +9,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P2.3.r00.900.001 | B-0777, changed in part by B-0781 | Ruled | Tess is going to lose Leta in this book, and it is her time to fail on the big stage. Her character arc in this book is essential. Ahdia is the main character, and does more with less. | Tess Whitford, Ahdia Bacchus |
 | 100-P2.3.r00.900.002 | B-0781, changed in part by B-0782 | Ruled | Leta dies. (How Tess loses her, B-0777.) It is separate from Leah's sacrifice at move 18. Which move it falls on is not said. | Tess Whitford |
 | 100-P2.3.r00.900.003 | B-0782 | Ruled | Leah is incapacitated saving Tess, not Korede. The rest of B-0124 was not withdrawn, so the riot is still the one in which Leta is killed; that puts Leta's death at move 18 with Leah's sacrifice (Claude's reading, put to Joe, who answered only the Tess part). The word 'separate' in B-0781 was Claude's and is dropped. | Leah Turner, Tess Whitford, Korede Owolowo |
-| 100-P2.3.r00.900.004 | B-0783 | Ruled | Webb kills Leta, in Book 3. Same as his Dec 29 ruling B-0135, which was filed under Book 2 before her death moved to Book 3. Webb holds no chess piece as of this ruling. | Officer Webb |
+| 100-P2.3.r00.900.004 | B-0783, changed in part by B-0784 | Ruled | Webb kills Leta, in Book 3. Same as his Dec 29 ruling B-0135, which was filed under Book 2 before her death moved to Book 3. Webb holds no chess piece as of this ruling. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

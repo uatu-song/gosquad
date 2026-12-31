@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (7)
+## Rulings (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,8 +11,9 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 180-1.3.r00.900.003 | B-0737, for the Book 3 test run only, not the book | Ruled | In beta run move 1, Whitford is in the scene by texting Tess. | Chief John Whitford |
 | 180-1.3.r00.900.004 | B-0771 | Ruled | When the story does not match what the board does, find the metaphor that does work, or ask Joe. His example, for test move 2: meeting Tess's pawn can mean the Secretary is actually texting Chief Whitford, which by extension affects Tess. | Chief John Whitford |
 | 180-1.3.r00.900.005 | B-0779 | Ruled | In the actual run Whitford holds the queen that delivers the win to Kain. Joe's reason: it maximizes Tess's pain. (Joe was answering: does Whitford stay on the queen that wins it?) | Chief John Whitford |
-| 180-1.3.r00.900.006 | B-0783 | Ruled | Webb kills Leta, in Book 3. Same as his Dec 29 ruling B-0135, which was filed under Book 2 before her death moved to Book 3. Webb holds no chess piece as of this ruling. | Officer Webb, Regular police officers |
-| 180-1.3.r00.900.007 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.006 | B-0783, changed in part by B-0784 | Ruled | Webb kills Leta, in Book 3. Same as his Dec 29 ruling B-0135, which was filed under Book 2 before her death moved to Book 3. Webb holds no chess piece as of this ruling. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.007 | B-0784 | Ruled | Webb holds one chess piece in Book 3, not three. Which piece was left to Claude: the b8 knight, shared with Eidolon. It takes Leah's b2 pawn at move 18 and is taken by the a1 rook at 22. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.008 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 
