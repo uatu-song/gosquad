@@ -537,3 +537,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** When the story does not match what the board does, find the metaphor that does work, or ask Joe. His example, for test move 2: meeting Tess's pawn can mean the Secretary is actually texting Chief Whitford, which by extension affects Tess.
 
 **Filed:** book-level
+
+## 2026-12-31: Diana's first official appearance (B-0774)
+
+**Joe, verbatim:** "That's not helpful at all. I don't know what 35 million tokens means but fuck it. Also, Diana having such a presence is a choice. She won't make an official appearance until the credits scene"
+
+**Ruled:** Diana won't make an official appearance until the credits scene.
+
+**Filed:** ARCS:CHR-DIANA
