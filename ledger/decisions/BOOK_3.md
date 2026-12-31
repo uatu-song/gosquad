@@ -817,3 +817,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** A rater's note on move 2, squad, that Ahdia did it all alone, the thing Tess owned up to, is dropped. Joe: they are false equivalents. The scene does not have to connect the two.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-AHDIA
+
+## 2026-12-31: Tess defends Ahdia; Ryu is not in the room (B-0812)
+
+**Joe, verbatim:** "6. One second thought, in principle it's the same, right? I think it's murky enough to bring up but I can't imagine anyone bringing it up besides Tess to come to Ahdia's defense a little, being like, hey I did the same thing. I got Ruth hurt. Ruth probably counters that with your point about the difference. / 7. No."
+
+**Ruled:** In move 2, squad Tess comes to Ahdia's defense a little: she did the same thing, and got Ruth hurt. Ruth probably counters with the difference (Tess's was one act; Ahdia's was months of secret work). Nobody else brings it up. Ryu is not in the room. Replaces B-0811's dropping of the note.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-AHDIA, ARCS:CHR-RUTH, ARCS:CHR-RYU; amends B-0811
