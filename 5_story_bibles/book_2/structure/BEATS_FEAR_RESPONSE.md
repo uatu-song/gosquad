@@ -561,6 +561,7 @@ What it means: for the first time the squad has all of it, who is behind this an
    - "It's not an actual fart, Ben," Tess.
    - "Sorry! I'm just... spitballing."
    So they come up with a guess: since it is a vapor, they deal with it like a vapor (Joe). How is not set.
+   - What Ben offers next (Joe, B-0547; the wording is Claude's, approved as what Ben could say, not yet a line): every soldier gets drilled on gas and vapor: mask up, get upwind, get clear. Ruth is the other likely one to know how hazmat deals with a vapor (Joe, B-0546).
 9a. In the recording, for a second, a man behind glass, doing something (Joe, B-0519). Nobody in the room remarks on it.
 9b. Ben tries to sit up: so they go back out. They have it now, all of it.
 

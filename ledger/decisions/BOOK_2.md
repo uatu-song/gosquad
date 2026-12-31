@@ -1934,3 +1934,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Holding: Ruth is still the most likely person to know how hazmat would deal with a vapor. Or maybe Ben, being military (Special Forces, Joe believes). Book 1's page has Ruth as an ER doctor and Night Knight as ex-military; Special Forces is not on the Book 1 page as searched.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-BEN; amends B-0544
+
+## 2026-12-30: Move 23: Ben offers the soldier's drill for gas and vapor (B-0547)
+
+**Joe, verbatim:** ""Every soldier gets drilled on gas and vapor: mask up, get upwind, get clear." this could be what Ben offers too"
+
+**Ruled:** After his match joke, Ben can also offer what every soldier is drilled on for gas and vapor: mask up, get upwind, get clear. The wording is Claude's, picked up by Joe as what Ben could offer; not yet a written line.
+
+**Filed:** ARCS:CHR-BEN, CHAPTERS:CH-2-23; amends B-0546
