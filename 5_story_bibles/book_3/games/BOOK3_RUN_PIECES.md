@@ -1,6 +1,6 @@
 # Book 3, the actual run: pieces from the +/- numbers
 
-Dec 31 2026. Joe: "prime the actual run by assigning pieces to characters based on a list of +/- numbers." Tess's three pieces, Whitford's queen and Leah's b2 pawn are Joe's. Ruth's three were Claude's answer to his question about which pieces make her a "bad ass leader", and he said "Perfect." Joe's too is Webb having one piece only; which piece is Claude's pick. Every other match, and every one-line reading, is Claude's proposal. Nothing is rolled or played.
+Dec 31 2026. Joe: "prime the actual run by assigning pieces to characters based on a list of +/- numbers." Tess's three pieces, Whitford's queen and Leah's b2 pawn are Joe's. Ruth's three were Claude's answer when Joe asked which pieces make her a "bad ass leader", and Joe said "Perfect." Joe's too is Webb having one piece only; which piece is Claude's pick. Every other match, and every one-line reading, is Claude's proposal. Nothing is rolled or played.
 
 **Fixed by Joe:** Ahdia is the main character and does not cost the game. Tess holds the a1 rook, the a2 pawn and the pawn that costs it (-92.5), and has more moves than Ahdia, 13 to 11. Kain wins, and Whitford delivers it on the queen (+89.2). Only Jericho holds pieces from both sides, and he "can both inhabit a set of three and any unused pieces." Kings are flags.
 
