@@ -379,3 +379,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** MOTIVE: Bellatrix wants to understand parenting love; really she is struggling with a lack of emotional intelligence while burdened with cosmic abilities.
 
 **Filed:** book-level
+
+## 2026-12-30: Kain is a Trump analogy (B-0593)
+
+**Joe, verbatim:** "What American SecDef could be a useful analogous. Kain is a trump analogy, plainly speaking."
+
+**Ruled:** Kain is a Trump analogy, plainly speaking. (Internal reference for building him and those around him; Joe is looking for a real American SecDef as an analogue for the secretary, not chosen.)
+
+**Filed:** ARCS:CHR-KAIN
