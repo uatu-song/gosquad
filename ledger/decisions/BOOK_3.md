@@ -65,3 +65,363 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** All ten factors are rolled on every move (Skill, Nerve, Insight, Charisma, Romance, Trust, Luck, Timing, Notice, Cost; names are Claude's list, accepted as 'all of them'). Other factors determine how each is weighted, probably the specific characters involved. Example: Victor and Leah's romance outcomes are weighted much higher than any other combination. So every character needs to be coded to react to every other. The weights and the form of that coding are not set yet.
 
 **Filed:** book-level; amends B-0680
+
+## 2026-12-31: Idea: the king means a different thing for each character (B-0683)
+
+**Joe, verbatim:** "What if we made the king mean a different thing for each character as well? that could provide stronger character motives and how their moves are +/- to that flag"
+
+**Ruled:** IDEA, asked as a what-if, not ruled: the king (flag, B-0677) could mean a different thing for each character, to give stronger character motives, with each of their moves read as plus or minus to that flag. What each character's flag is has not been set.
+
+**Filed:** book-level; amends B-0677
+
+## 2026-12-31: Book 3 process: a plus/minus column for each character (B-0684)
+
+**Joe, verbatim:** "Basketball has a +/- stat column. I think it could help to create something similar for each character--how much each contributed or took away from the game result"
+
+**Ruled:** Like basketball's +/- stat: for each character, a figure for how much they contributed to or took away from the game's result. 'I think it could help': a tool to build, how it is calculated not set.
+
+**Filed:** book-level
+
+## 2026-12-31: Book 3 process: how plus/minus is counted (B-0685)
+
+**Joe, verbatim:** "A good score moves to zero so the difference is the + value"
+
+**Ruled:** On the plus/minus column: a good move moves the score toward zero, and the difference is the plus value. Claude's reading, used in the first build: for each move, the engine score for the mover's side after the move minus the score after that side's previous move, so answering the other side's error banks the gain and an error banks the loss.
+
+**Filed:** book-level; amends B-0684
+
+## 2026-12-31: Book 3: the last move's catastrophic minus is the story (B-0686)
+
+**Joe, verbatim:** "Dude, -32.6 is catastrophic. That's the story."
+
+**Ruled:** On the 28-move game's plus/minus: the squad's first pawn loses 32.6 on the last move (28 d7, reaching for a new queen while mate in one stands). Joe: that is catastrophic, and that is the story. Who is on that pawn is not assigned.
+
+**Filed:** book-level
+
+## 2026-12-31: Book 3 process: random triplets, then read the plus/minus (B-0687)
+
+**Joe, verbatim:** "anyone can be assigned that piece along with their two other assignments. Keep it open. We need different permutations of triplets. Create a random set of three pieces assigned to everyone, then mathematically see who lands where in the +/- column"
+
+**Ruled:** The squad's first pawn (the minus 32.6 piece) stays open: anyone can be assigned it along with their two other pieces. Different permutations of triplets are needed. Method: create a random set of three pieces for everyone, then work out mathematically where each person lands in the plus/minus column.
+
+**Filed:** book-level
+
+## 2026-12-31: Book 3: shared blame tracks with real life (B-0688)
+
+**Joe, verbatim:** "this could track with real life--nobody is fully to blame for any one thing. Are there any results that are outliers?"
+
+**Ruled:** On the random triplet results, where two or three people usually share the piece that carries the catastrophe: this could track with real life, nobody is fully to blame for any one thing. An observation ('could'), not a fixed rule.
+
+**Filed:** book-level
+
+## 2026-12-31: Book 3 process: plus/minus scale must be neutral, no award for checkmate (B-0689)
+
+**Joe, verbatim:** "I think your values might be skewing the results. Try a more neutral scaling, no awarding checkmate. They should win by margins determined by the match, not awarded 20 automatically for checkmate like it's quidditch"
+
+**Ruled:** The plus/minus values Claude chose (checkmate counted as 20) may be skewing results. Use a more neutral scaling with no award for checkmate: a side wins by margins determined by the match, not by an automatic bonus.
+
+**Filed:** book-level; amends B-0685
+
+## 2026-12-31: Book 3: the game's shape is the runner who eases up and loses at the line (B-0690)
+
+**Joe, verbatim:** "That's a very common trope. Walking the last leg of the marathon, not considering the second place runner was full steam behind and then losing at the last second."
+
+**Ruled:** Reading of the 28-move game, where the squad's side is ahead by the numbers and loses on the last move: a very common trope, walking the last leg of the marathon, not considering that the second-place runner is full steam behind, then losing at the last second. Stated as what the shape is; how the book uses it is not set.
+
+**Filed:** book-level
+
+## 2026-12-31: Book 3 process: plus/minus is scored with the ending counted (B-0691)
+
+**Joe, verbatim:** "I think with the ending counted. Tell me how a +/- is calculated"
+
+**Ruled:** The plus/minus used for the triplet draws counts the ending: the final position is scored for what it is (a zero chance for the side mated), on the neutral win-chance scale with no bonus for checkmate. 'I think': his lean, not locked.
+
+**Filed:** book-level; amends B-0689
+
+## 2026-12-31: Book 3 process: one set of calculations per move from character values, move values and dice (B-0692)
+
+**Joe, verbatim:** "yeah run it but just for data. After that, set it aside, we have to then determine how those results impact the move by move dice roll we'll also do. We just need to determine a set of calculations that happen for every move determined by character values, move values, and dice rolls."
+
+**Ruled:** The triplet draw results are data only and are set aside. Next: determine how those results feed the move-by-move dice roll. Needed: a fixed set of calculations run for every move, determined by character values, move values, and dice rolls. The calculations are not yet defined.
+
+**Filed:** book-level
+
+## 2026-12-31: Book 3 process: read each result inside the move's fixed positive or negative outcome (B-0693)
+
+**Joe, verbatim:** "Once we have that, we see how we can make sense of a given result in that it's constrained to a set positive or negative outcome"
+
+**Ruled:** Once the per-move calculation exists, the next step is working out how to make sense of a given result, given that it is constrained to a set positive or negative outcome (the board's result for the move is fixed; the rolled result has to be read inside it).
+
+**Filed:** book-level; amends B-0692
+
+## 2026-12-31: Book 3 process: character values as trading-card power levels plus D&D attributes (B-0694)
+
+**Joe, verbatim:** "Think about the old marvel and DC trading cards and their power levels sets. Like intelligence, strength, speed, agility, etc. and also include D&D style attributes"
+
+**Ruled:** For the character values in the per-move calculation: model them on the old Marvel and DC trading cards' power-level sets (intelligence, strength, speed, agility, etc.) and also include D&D-style attributes. The exact stat list and each character's numbers are not set.
+
+**Filed:** book-level; amends B-0692
+
+## 2026-12-31: Book 3 process: fix each move's non-negotiables before rolling (B-0695)
+
+**Joe, verbatim:** "Let's identify the non-negotiables for each move, like setting. the contextual things that act as constraints and guardrails so that the outcome determines as narrow a list of variable as possible so interpreting the data is both logical and limited to what a given move allows."
+
+**Ruled:** For each move, identify the non-negotiables, such as setting: the contextual things that act as constraints and guardrails, so the rolled outcome decides as narrow a list of variables as possible and interpreting the data is both logical and limited to what that move allows. The list of non-negotiables is not yet set.
+
+**Filed:** book-level; amends B-0692
+
+## 2026-12-31: Book 3 process: everyone carries a health meter and a morale meter (B-0696)
+
+**Joe, verbatim:** "Everyone should carry a health meter, a morale meter--anything else or are those two sufficient?"
+
+**Ruled:** Every character carries a health meter and a morale meter through the book. Whether further meters are needed was asked, not decided.
+
+**Filed:** book-level; amends B-0692
+
+## 2026-12-31: Book 3 process: go-ahead to test the dice calculation (B-0697)
+
+**Joe, verbatim:** "Okay. Let's test it out"
+
+**Ruled:** After the proposal of three meters (Health, Morale, Power; Heat optional) and the per-move calculation, Joe: okay, test it. Taken as a go to trial the process as proposed, not as locking its parts.
+
+**Filed:** book-level; amends B-0696
+
+## 2026-12-31: Book 3 process: a high Romance roll between two people not coded with each other counts very little (B-0698)
+
+**Joe, verbatim:** "Romance rolling high with two characters who aren't coded with each other should result in a very low impacting result. Make sense?"
+
+**Ruled:** In the per-move calculation, Romance rolling high between two characters who are not coded with each other gives a very low-impact result. It is scaled down, not struck out. The exact scale is Claude's to propose (test value: one fifth).
+
+**Filed:** book-level; amends B-0682
+
+## 2026-12-31: Book 3 process: the Romance factor becomes universal regard / favorability (B-0699)
+
+**Joe, verbatim:** "I think it would be great to make romance something more universal. Like, regard, or favorability. That way if two men or two women who aren't queer are matched, they may still favor each other very highly and not be romantic. At the same time, they shouldn't be completely barred from it, just an extremely low liklihood that they're going to kiss or make love or something."
+
+**Ruled:** The Romance factor is made more universal: regard, or favorability. Any two people can favor each other very highly without it being romantic (for example two men or two women who are not queer). Romance between such a pair is not completely barred, just extremely unlikely (a kiss, making love). Name of the factor not fixed between 'regard' and 'favorability'; the mechanism for the rare romantic result is Claude's to propose.
+
+**Filed:** book-level; amends B-0698
+
+## 2026-12-31: Book 3 process: roll the whole match through without striking results (B-0700)
+
+**Joe, verbatim:** "I think what should happen is all of these dice rolls happening for a whole match to see how it occurs. It would be too biased of me to say, "What? These two shouldn't be romantically involved" and then strike it. That could/should be influential to the end result (at least what condition everyone arrives if the end result is pre-determined)"
+
+**Ruled:** All the dice rolls should be run for a whole match to see how it plays out. Joe will not strike a result because it seems wrong to him (example: two people turning out romantically involved); that would be too biased. Such results could or should influence the end result, or at least the condition everyone arrives in if the end result is predetermined. So no flag-and-veto step during a run.
+
+**Filed:** book-level; amends B-0699
+
+## 2026-12-31: Book 3 process: rolls stay hidden; play one move at a time with Joe choosing before the door opens (B-0701)
+
+**Joe, verbatim:** "maybe keep the results hidden and just play it out one at a time for the sake of me experiencing the story as we go through each move, making choices at every move with the droll behind a mystery door."
+
+**Ruled:** A maybe: keep the dice results hidden and play the game out one move at a time, so Joe experiences the story as it goes, making a choice at every move with the roll behind a mystery door. The full trial run already made is sealed and not shown to him.
+
+**Filed:** book-level; amends B-0700
+
+## 2026-12-31: Book 3 process: all character values can change with outcomes (B-0703)
+
+**Joe, verbatim:** "Also, character attributes should be affected by outcomes, too. Like confidence (morale? but that's a condition meter) romance between two characters (which changes their coding). Meaning all values are not cemented and are subject to change based on the given outcomes"
+
+**Ruled:** Character attributes are affected by outcomes too, not only the condition meters. Examples: confidence (Joe notes morale may already cover it, but morale is a condition meter), and romance between two characters, which changes how the pair is coded. So no value is cemented: card stats, pair coding and weights are all subject to change based on the outcomes rolled.
+
+**Filed:** book-level; amends B-0694
+
+## 2026-12-31: Book 3 process: concern that a Python random number generator is not very random (B-0704)
+
+**Joe, verbatim:** "Here's also something to consider. From my experience, a python based RNG isn't very random at all."
+
+**Ruled:** Something to consider, from Joe's experience: a Python-based RNG isn't very random at all. A concern about where the dice rolls come from; no source chosen yet.
+
+**Filed:** book-level; amends B-0679
+
+## 2026-12-31: Book 3 process: go-ahead to rebuild the scoring; the dice concern is minor (B-0706)
+
+**Joe, verbatim:** "Sure, whatever, I don't really want to spend too much time on this, it's just a stated concern it's only a problem if the outcomes are constantly favorable or constantly negative"
+
+**Ruled:** Go-ahead ('Sure, whatever') to rebuild the scoring as Claude proposed: two dice added together, a bar a factor must clear to be read, weights as a small nudge. On the random-number concern: he does not want to spend much time on it; it is only a problem if outcomes come out constantly favorable or constantly negative.
+
+**Filed:** book-level; amends B-0705
+
+## 2026-12-31: Book 3 process: values must bias results in proportion (B-0707)
+
+**Joe, verbatim:** "Anyway the various other values should create results that are at least proportionally biased"
+
+**Ruled:** The various other values (cards, pair coding and the like) should create results that are at least proportionally biased: a higher value pushes results its way in proportion. Built into the second scoring: each card point moves a result one point, and each pair's standing for Regard and Trust moves the result by its size.
+
+**Filed:** book-level
+
+## 2026-12-31: Book 3 process: team chemistry / synergy is a value that changes logically (B-0708)
+
+**Joe, verbatim:** "team chemistry/synergy should be a thing that is affected logically"
+
+**Ruled:** Team chemistry or synergy should be a thing in the process, and it should be affected logically by what happens (not set arbitrarily). How it is measured and what moves it is Claude's to propose.
+
+**Filed:** book-level
+
+## 2026-12-31: Book 3 process: chemistry applies to the specific pair or group in a move, and the group's size and make-up matter (B-0709)
+
+**Joe, verbatim:** "Yeah, but it should also benefit a pair or group of a given action. For instance, if several characters are assigned a chess piece and it lands on a square, then those several characters are involved in that scene. The permutation of characters be 1 or 3 should also have an impacting influence"
+
+**Ruled:** Chemistry should also benefit the pair or group in a given action. If several characters hold a chess piece and it lands on a square, those several characters are involved in that scene. The permutation of characters, whether one or three, should also have an impacting influence on the result.
+
+**Filed:** book-level; amends B-0708
+
+## 2026-12-31: Book 3 process: order of operations within a move likely matters (B-0711)
+
+**Joe, verbatim:** "Does order of operations matter? It likely does"
+
+**Ruled:** Joe on the process: it is complex but understandable to him, so it should be for Claude; and the order of operations likely matters. The order is Claude's to set out.
+
+**Filed:** book-level; amends B-0692
+
+## 2026-12-31: Book 3 process: a beta run of the dice system (B-0715)
+
+**Joe, verbatim:** "I guess it's good enough to a do a beta run"
+
+**Ruled:** The system is good enough for a beta run.
+
+**Filed:** book-level; amends B-0700
+
+## 2026-12-31: Book 3 process: the beta run uses the real cast and plot non-negotiables, and stops once sealed (B-0716)
+
+**Joe, verbatim:** "use the actual available characters and plot non-negotiables"
+
+**Ruled:** The beta run uses the actual available characters and the plot's non-negotiables. Roll it, seal the results, and stop there. (Joe, next two messages: 'Stop at the roll seal' / 'after you seal the results'.)
+
+**Filed:** book-level; amends B-0715
+
+## 2026-12-31: Book 3 process: who delivers the win and who costs the game is decided, not drawn (B-0717)
+
+**Joe, verbatim:** "right, I think that needs to be decided. Who is the one who delivers the win, who costs the game, these things shouldn't be surprises, at least not in this version."
+
+**Ruled:** Who delivers the win and who costs the game must be decided ahead, not left to a random draw; these should not be surprises, at least in this version. Who they are is not yet named.
+
+**Filed:** book-level; amends B-0687
+
+## 2026-12-31: Book 3: Kain winning and who delivers the win to him are two different things (B-0718)
+
+**Joe, verbatim:** "Kain winning and who delivers it to him are different"
+
+**Ruled:** Kain is the one who wins. The one who delivers that win to him is someone else, not yet named.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0717
+
+## 2026-12-31: Book 3: Ahdia does not cost the game; her time rewind attempt comes after the loss (B-0719)
+
+**Joe, verbatim:** "Ahdia doesn't cost the game based on that. She tries rewinding time as a result of losing."
+
+**Ruled:** Ahdia is not the one who costs the squad the game on the strength of her ending. She tries rewinding time as a result of losing; the attempt follows the loss and does not cause it. Who costs the game is still not named.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0717
+
+## 2026-12-31: Book 3 beta run: Tess is the one who costs the game (B-0720)
+
+**Joe, verbatim:** "Let's put that on Tess for this beta test run"
+
+**Ruled:** For the beta test run only: Tess carries the move that costs the squad the game (the squad's first pawn, the catastrophic last squad move). Not a ruling for the book itself.
+
+**Filed:** ARCS:CHR-TESS; amends B-0717
+
+## 2026-12-31: Book 3 beta run: Whitford delivers the win to Kain (B-0721)
+
+**Joe, verbatim:** "Let's go with Whitford."
+
+**Ruled:** For the beta test run: Whitford is the one who delivers the win to Kain (he holds the piece that lands the final blow). Chosen over Claude's pick of Bellatrix. Beta run only.
+
+**Filed:** ARCS:CHR-WHITFORD; amends B-0718
+
+## 2026-12-31: Book 3 process: on test runs Claude fills in the blanks and shows the fill and the questions (B-0722)
+
+**Joe, verbatim:** "Okay, so this is where the variety is primarily introduced. I don't want to think too hard on a beta run, you just fill in the blanks for these test runs, just show me what you filled in and what the questions were"
+
+**Ruled:** The author's choices at each move are where the variety mainly comes in. On beta and test runs Joe does not want to think hard: Claude fills in the blanks itself and shows what it filled in and what the questions were.
+
+**Filed:** book-level; amends B-0701
+
+## 2026-12-31: dice process: main characters (B-0727)
+
+**Joe, verbatim:** "by default, make the characters with the most moves the main characters."
+
+**Ruled:** By default, the characters with the most moves in the game are the main characters.
+
+**Filed:** book-level
+
+## 2026-12-31: beta run: move 1 (B-0735)
+
+**Joe, verbatim:** "For instance, even this one case, it's not just her, it's her and Whitford."
+
+**Ruled:** Beta run move 1 is not Tess alone; it is Tess and Whitford.
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: beta run: move 1 (B-0737)
+
+**Joe, verbatim:** "Whitford is in the scene. He's texting her."
+
+**Ruled:** In beta run move 1, Whitford is in the scene by texting Tess.
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: beta run: move 1 (B-0739)
+
+**Joe, verbatim:** "One at a time. 1. Have her acknowledge that but just needs to be alone to digest all that craziness."
+
+**Ruled:** In move 1, Tess acknowledges that being alone repeats the solo mistake she owned in Book 2, but she just needs to be alone to digest all that craziness.
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: beta run: move 1 (B-0740)
+
+**Joe, verbatim:** "2. This is compelling tension. I think this is not a valid critique."
+
+**Ruled:** Tess feeling sick at how easy her father made it stays. The critique that it should be shame instead is not valid; the tension is compelling.
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: beta run: move 1 (B-0742)
+
+**Joe, verbatim:** "Then she ignores it. Flag it as potential setup"
+
+**Ruled:** In move 1 Tess ignores her father's text; she does not accept. SETUP: her ignoring his text is flagged as a potential setup for a later payoff.
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: beta run: move 1 (B-0743)
+
+**Joe, verbatim:** "Then end it with a text from Ruth that she does reply to immediately the team to meet at the penthouse now."
+
+**Ruled:** Move 1 ends with a text from Ruth telling the team to meet at the penthouse now. Tess replies to that one immediately (unlike her father's, which she ignores). This places move 1 just before Ruth tells the team.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-RUTH
+
+## 2026-12-31: beta run: move 1 (B-0744)
+
+**Joe, verbatim:** "same night, not quite morning"
+
+**Ruled:** Move 1 happens the same night Book 2 ends, not quite morning.
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: pieces: Ahdia (B-0745)
+
+**Joe, verbatim:** "Oh okay, so obviously the most moves should be assigned to Ahdia for book 3"
+
+**Ruled:** In Book 3 Ahdia is assigned the most moves in the game (she is the main character by the most-moves rule).
+
+**Filed:** ARCS:CHR-AHDIA
+
+## 2026-12-31: beta run: move 1 (B-0748)
+
+**Joe, verbatim:** "She responds to Ruth well, and immediately acts. That's not open, are you paying attention"
+
+**Ruled:** Move 1's one counted die (Charisma high) lands on Ruth's text: Tess responds to Ruth well and immediately acts.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-RUTH
+
+## 2026-12-31: beta run: move 1 (B-0749)
+
+**Joe, verbatim:** "strike it. re-eval"
+
+**Ruled:** Strike 'feels sick at how easy he made it' from move 1, then send the move back to the board.
+
+**Filed:** ARCS:CHR-TESS; amends B-0740

@@ -1,0 +1,9 @@
+You are adding required parts to ONE existing character dossier for the Go Squad series: the file named in your task.
+
+First read /mnt/project-files/dossiers/full/BUILDER_BRIEF.md in full. It gives the source ranking, the citation tags, the rules (no invention, no praise, no listing of contradictions or plot holes, never use 2_method_actor/stewards), and at its end a section "Required in every dossier". Then read the whole dossier file.
+
+Your job: for each required part in that last section, check whether the dossier already has it under its own heading in the right section. Where it is missing, go back to the sources (Book 1 at /home/user/gosquad/6_manuscript/book_1/GoSquad_Book1_v1.5.md; rulings via `cd /home/user/gosquad && python3 ledger/tools/rule.py history CHR-<CODE>` using the code the dossier already cites; /mnt/project-files/book2/FEAR_RESPONSE_STORY.md; /home/user/gosquad/5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md), find what they hold, and ADD the part with exact quotes and cites. For "Seen through whose eyes", regroup or label the existing descriptions and add any you find that are missing. For section 8, give each listed person their own ### heading if they lack one, keeping the existing text. Where the sources hold nothing, keep the heading and write "Nothing on record."
+
+Rules for editing: use the Edit tool to insert into the existing file. Do not rewrite or shorten existing material. Do not touch the final fenced json block or section 12's numbers. Edit no other file. Do not commit to git. /mnt/project-files/ is a network folder: read and write only the exact paths named, never search it. The word is "translocate", Eidolon is he/him, Bourn is she/her.
+
+Final message, under 100 words: which of the eleven parts you added, which already existed, which are "Nothing on record", and what you did not read.

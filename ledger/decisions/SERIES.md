@@ -507,3 +507,227 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** After Eidolon's fear, people do not forget how they felt; they forget specifics like facial features. It is stress induced memory distortion, not loss. So Ruth remembers CADENS and the vigil crowd remember the vigil; what nobody can hold is the squad's faces. Sharpens B-0186 and B-0510; corrects Claude's scaffold wording ('nothing from inside it stays').
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0186
+
+## 2026-12-31: The dice-on-chess process is to be written as a manual and read cold by a third party (B-0702)
+
+**Joe, verbatim:** "Write this out as a manual and give it to a third party agent to read fresh and get their take, not about the book, but about the system that can be applied universally to other stories and characters"
+
+**Ruled:** Write the process out as a manual and give it to a third-party agent to read fresh and give its take: not about the book, but about the system as something that can be applied universally to other stories and characters.
+
+**Filed:** book-level
+
+## 2026-12-31: Every dice roll runs through a checker (B-0705)
+
+**Joe, verbatim:** "okay, I guess. Let's build a parity checker of some kind, just for my peace of mind that runs for every dice roll"
+
+**Ruled:** Build a parity checker of some kind, for Joe's peace of mind, that runs for every dice roll. Built as _tools/dice/dice.py: every roll is logged the moment it is made, the log shows if any roll is later changed, removed or added, and after every roll the whole log is checked for balance (low/high, odd/even, repeats, each face).
+
+**Filed:** book-level; amends B-0704
+
+## 2026-12-31: The revised manual goes back to the same outside reader (B-0710)
+
+**Joe, verbatim:** "okay, give this to that same AI that gave their first impression to reevaluate it nowe"
+
+**Ruled:** Give the updated process to the same AI that gave the first impression, to reevaluate it now.
+
+**Filed:** book-level; amends B-0702
+
+## 2026-12-31: Chess and dice system: the four adjustments after the second outside read (B-0712)
+
+**Joe, verbatim:** "go"
+
+**Ruled:** Approved: no value pushes a roll by more than 2; standing between two people does not feed the roll that changes it; meters and card changes fire more easily; Confidence feeds Nerve and a captured piece costs its holders. Everything in a move is rolled from where things stood at its start, changes after. Then a few hundred practice games on a stand-in cast.
+
+**Filed:** book-level; amends B-0706
+
+## 2026-12-31: Chess and dice system: by the end someone should be at an extreme (B-0713)
+
+**Joe, verbatim:** "The way I interpret it is that by the end someone should end up near death or superhuman."
+
+**Ruled:** Joe's reading of how outcomes should pile up over a game: by the end, someone should end up near death or superhuman. Changes should accumulate to real extremes for someone, not stay mild.
+
+**Filed:** book-level; amends B-0703
+
+## 2026-12-31: Chess and dice system: characters can end transformed (B-0714)
+
+**Joe, verbatim:** "people ending up transformed needs to be a possibility--that's what a good story does to characters"
+
+**Ruled:** People ending up transformed must be a possibility; that is what a good story does to characters. Gains and losses follow one rule, streaks carry momentum, and a stat can pass the ordinary scale.
+
+**Filed:** book-level; amends B-0713
+
+## 2026-12-31: Chess and dice system: every beat must honor the board's own chain of cause and effect (B-0723)
+
+**Joe, verbatim:** "right. apply and restart"
+
+**Ruled:** The dice explain how one move went; they are not the causality chain a chess match inherently has. Each move's card must show which earlier move made it possible and what it sets up, and the beat has to honor both. Apply this and restart the beta feed from move 1.
+
+**Filed:** book-level; amends B-0626
+
+## 2026-12-31: Chess and dice system: separate agents play each character (B-0724)
+
+**Joe, verbatim:** "Okay cool. Let's try something else now. Added wrinkle. Instead of playing each side yourself. fire up separate agents to play each character"
+
+**Ruled:** Added wrinkle for the next try: Claude does not play each side itself. A separate agent plays each character.
+
+**Filed:** book-level; amends B-0722
+
+## 2026-12-31: Chess and dice system: how character agents are briefed and kept apart (B-0725)
+
+**Joe, verbatim:** "Each agent should be given a brief about books 1 and 2, and the respective character dossiers. Isolate them from one another until they're in the same square. Then they may interact."
+
+**Ruled:** Each character agent is given a brief about Books 1 and 2 and its own character's dossier. Agents are isolated from one another until their characters are in the same square; then they may interact.
+
+**Filed:** book-level; amends B-0724
+
+## 2026-12-31: Dossiers rebuilt in full, with attribute values in a spreadsheet the dashboard can change, and a record of every board state (B-0726)
+
+**Joe, verbatim:** "Rebuild all the dossiers, full spectrum, include character attribute values, in a spreadsheet so that the html can affect the values, but also keep a record of every board state"
+
+**Ruled:** Rebuild all the character dossiers, full spectrum. Include character attribute values. Keep the values in a spreadsheet so that the dashboard page can affect them. Also keep a record of every board state.
+
+**Filed:** book-level
+
+## 2026-12-31: dossiers: required parts (B-0728)
+
+**Joe, verbatim:** "Yea"
+
+**Ruled:** Every character dossier must carry all eleven parts found in single dossiers: descriptions filed by whose eyes; their places; signature objects; how they are staged; narration from inside them; what they do not feel; what they command; who knows about them; before Book 1 opens; wants and fears split ruled versus page; one headed relationship entry per person.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0729)
+
+**Joe, verbatim:** "Another idea, part of the process, add a quality control board, independent agents for rating specific aspects like theme, originality, character consistency and continuity etc. Processes are blocked until quality control reaches an average of seven of 10 minimum."
+
+**Ruled:** The process includes a quality control board: independent agents each rate one aspect (theme, originality, character consistency, continuity, and so on). The process is blocked until the board's average reaches at least 7 of 10.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0730)
+
+**Joe, verbatim:** "Not each beat, each move."
+
+**Ruled:** The quality control board rates each move, not each beat.
+
+**Filed:** book-level; amends B-0729
+
+## 2026-12-31: dice process: quality control board (B-0731)
+
+**Joe, verbatim:** "Had it."
+
+**Ruled:** Two more raters on the board, as Claude proposed: one for whether the move fits the board's chain, one for whether it fits the dice. (Claude read Joe's reply as 'Add it.')
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0732)
+
+**Joe, verbatim:** "we may need independent agents for some of the categories, like specific themes or specific characters to keep track of. So X number of reviewers per move, depending on what single aspect they're rating."
+
+**Ruled:** Some categories need their own independent agents, such as one per specific theme or one per specific character to keep track of. The number of reviewers per move varies; each still rates a single aspect.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0733)
+
+**Joe, verbatim:** "I guess one process to test out is send it back to the stewards to edit based on feedback."
+
+**Ruled:** A process to test: when the board blocks a move, send it back to the character agents (stewards) to edit based on the board's feedback.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: who is in a scene (B-0734)
+
+**Joe, verbatim:** "One other speed bump could be that it's a little limiting to say only the characters on the square exist in that scene. That shouldn't be the case. Context should include what other characters are present."
+
+**Ruled:** A scene is not limited to the characters on the square. The context for a move includes what other characters are present.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0736)
+
+**Joe, verbatim:** "Yeah, that's what I thought. Well, I'll just have to do a manual override when it gets below quality standards."
+
+**Ruled:** When a move stays below the quality bar, Joe does a manual override himself.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0738)
+
+**Joe, verbatim:** "Just give me the issues with the first run, and I'll go down them as if we were doing it manually to begin with. Stop adding more."
+
+**Ruled:** For the blocked move, Claude gives Joe the issues from the first run and Joe goes down them manually. No more rounds or additions.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0741)
+
+**Joe, verbatim:** "Also not valid to critique things often done in prose or polish stage"
+
+**Ruled:** The board may not critique things that are normally done at the prose or polish stage (for example tone touches such as a self-undercut). Such critiques are not valid at the move stage.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: dice stay when pieces change (B-0746)
+
+**Joe, verbatim:** "That makes no sense. The die number are the numbers. They are independent of who"
+
+**Ruled:** The dice numbers rolled for a move are the numbers. They are independent of who holds the piece. Changing who holds a piece does not call for a reroll.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: regard and trust are one-directional (B-0747)
+
+**Joe, verbatim:** "Well make it do that. That would determine their relationship being one way or mutual, not equal"
+
+**Ruled:** Regard is the character's regard for the other character in the move, and trust is their trust in that character. Each direction is kept separately, so a relationship can be one way or mutual, not forced equal.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0750)
+
+**Joe, verbatim:** "make sure the raters get my feedback so they give better more relevant feedback"
+
+**Ruled:** The raters are given Joe's feedback on earlier board notes, so their feedback is better and more relevant.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: pre-loaded run (B-0751)
+
+**Joe, verbatim:** "So, I think it would make sense to have a pre-loaded complete run and then part of the process as I go through is QC, revisions by the stewards to anything they need to change based on the recent changes."
+
+**Ruled:** The process starts from a pre-loaded complete run: every move played by the character agents in advance. Joe then goes move by move; the quality board rates each, and the agents revise anything later that recent changes require.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: pre-loaded run (B-0752)
+
+**Joe, verbatim:** "I don't want to burn that many tokens on a test run. I think in theory it works. If we do that step of preloading drafts, I want it to be the set beginning state. Maybe do a review of the process to try to predict fail states and bottle necks or just other issues"
+
+**Ruled:** No full pre-load on the test run (too many tokens); in theory it works. If the pre-loading step is used, the pre-loaded drafts are the set beginning state. Claude reviews the process to predict fail states, bottlenecks and other issues.
+
+**Filed:** book-level; amends B-0751
+
+## 2026-12-31: dice process: revisions after a change (B-0753)
+
+**Joe, verbatim:** "So take yourself out of it and automate it"
+
+**Ruled:** Telling the agents about a change and having them revise is automated; Claude is taken out of deciding who gets told.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: revisions after a change (B-0754)
+
+**Joe, verbatim:** "or create a block until they are informed and they're working on it"
+
+**Ruled:** Or: a block is in place until the affected agents have been informed of the change and are working on it.
+
+**Filed:** book-level; amends B-0753
+
+## 2026-12-31: dice process: codex after every move (B-0755)
+
+**Joe, verbatim:** "is the codex being utilized here? It should be updated after every move anyway"
+
+**Ruled:** The codex is updated after every move of the process.
+
+**Filed:** book-level

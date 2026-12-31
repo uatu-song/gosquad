@@ -1,0 +1,26 @@
+# What the author said about the board's earlier notes
+
+Every rater reads this before rating. It is the author's own response to notes the board gave before. Learn from it what he finds useful and what he does not. His words are quoted exactly. Add to this file each time he answers the board.
+
+## Standing
+
+- "Also not valid to critique things often done in prose or polish stage"
+- The board rates each move, "Not each beat, each move."
+- "it's a little limiting to say only the characters on the square exist in that scene. That shouldn't be the case. Context should include what other characters are present."
+- The dice numbers "are the numbers. They are independent of who".
+- What a die means in a move is his to read. A reading he has given is not a fault.
+
+## Move 1 (Tess; first board gave 5.7)
+
+| The board's note | What he said | What to learn |
+|---|---|---|
+| Telling nobody repeats the solo mistake she owned in Book 2, and the move does not register it. | "Have her acknowledge that but just needs to be alone to digest all that craziness." | Useful. A note that names a specific earlier event the move forgot gets acted on. |
+| Her ruled pressure point is shame at her father; the move gives guilt at being loved. | "This is compelling tension. I think this is not a valid critique." | A character feeling something other than what the record predicts is not a fault. |
+| Nothing undercuts itself, against the ruled tone. | "Also not valid to critique things often done in prose or polish stage" | Tone, jokes, wording, stock gestures, staging: not at this stage. |
+| Going through her father repeats the ball. | Asked "Is accepting necessary for the board", then: "Then she ignores it. Flag it as potential setup" | Useful. Say what the board and dice actually require and what is free to change. |
+| The move does not place itself against the book's opening. | "Then end it with a text from Ruth that she does reply to immediately the team to meet at the penthouse now." | Useful. Notes about where a move sits in the order of events get acted on. |
+| Which night it is reads two ways. | "same night, not quite morning" | Useful. Plain questions of fact are welcome. |
+| The one counted die has nowhere to land. | "She responds to Ruth well, and immediately acts." | He decides where a die lands. Ask; do not rule it out. |
+| "Feels sick" rests on no roll. | "strike it. re-eval" | Useful. A claim with no die, ruling or earlier event behind it can go. |
+
+After his answers the move was rated again and cleared at 7.2.

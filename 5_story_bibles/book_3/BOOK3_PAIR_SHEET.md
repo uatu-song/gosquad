@@ -6,6 +6,8 @@ For your correction. Nothing here is ruled.
 
 **Where each weight comes from.** RECORD means the ledger holds a page line or a ruling of yours that supports it; the support is named. PLAN means only old planning files support it. GUESS means mine, with nothing on file.
 
+**Update 9:54 AM:** the codex thread has since built a lookup for any two people, at `/mnt/project-files/codex/pairs/PAIRS.md`, one page a pair, counting page lines and rulings from every ledger. Its count for 17 people (these 16 plus the Secretary of Defense), 136 pairs: 55 with three or more facts, 21 with one or two, 60 with none. The pairs listed at the bottom of this sheet are now findable there. The counts just below are the older ones from the relationships ledger alone.
+
 **What the codex held when I pulled this** (relationships ledger, 16 people, 120 possible pairs):
 
 - 30 pairs have at least one page line or ruling.

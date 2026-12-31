@@ -1,0 +1,9087 @@
+{
+ "note": "BOOK 3 BETA RUN 4, SEALED. Values from the rebuilt dossiers via BOOK3_VALUES.xlsx; same pieces as run 3 (Tess e2 pawn, Whitford d8 queen set by Joe). Do not quote ahead of the move Joe is on.",
+ "rolls": {
+  "first": 3855,
+  "last": 5040,
+  "seal": "0b567611096c89d2"
+ },
+ "pieces": {
+  "Ruth": [
+   "c2 pawn",
+   "b2 pawn",
+   "g1 knight"
+  ],
+  "Tess": [
+   "e2 pawn",
+   "d2 pawn",
+   "h1 rook"
+  ],
+  "Leah": [
+   "g2 pawn",
+   "d1 queen",
+   "h2 pawn"
+  ],
+  "Victor": [
+   "a2 pawn",
+   "b1 knight",
+   "f2 pawn"
+  ],
+  "Ben": [
+   "f1 bishop",
+   "c1 bishop",
+   "a1 rook"
+  ],
+  "Ryu": [
+   "a1 rook",
+   "d1 queen",
+   "h1 rook"
+  ],
+  "Ahdia": [
+   "c2 pawn",
+   "b1 knight",
+   "c1 bishop"
+  ],
+  "Diana": [
+   "d2 pawn",
+   "g1 knight",
+   "f1 bishop"
+  ],
+  "Leta": [
+   "a2 pawn",
+   "f2 pawn",
+   "h2 pawn"
+  ],
+  "Korede": [
+   "g2 pawn",
+   "b2 pawn",
+   "c1 bishop"
+  ],
+  "Bourn": [
+   "f1 bishop",
+   "c2 pawn",
+   "b2 pawn"
+  ],
+  "Kain": [
+   "h7 pawn",
+   "b8 knight",
+   "c7 pawn"
+  ],
+  "Whitford": [
+   "d8 queen",
+   "f8 bishop",
+   "b7 pawn"
+  ],
+  "Eidolon": [
+   "e7 pawn",
+   "a8 rook",
+   "g8 knight"
+  ],
+  "Bellatrix": [
+   "g7 pawn",
+   "c8 bishop",
+   "f7 pawn"
+  ],
+  "Secretary of Defense": [
+   "a7 pawn",
+   "d7 pawn",
+   "h8 rook"
+  ]
+ },
+ "log": [
+  {
+   "tag": "1",
+   "san": "e4",
+   "side": "White",
+   "piece": "e2 pawn",
+   "value": 0.6,
+   "owner": "Tess",
+   "others": [],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 12,
+     "mod": 1,
+     "off": 2,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 17,
+     "mod": 0,
+     "off": 6,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 17,
+     "mod": 1,
+     "off": 7,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": true
+    },
+    {
+     "factor": "Luck",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 5,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Charisma",
+     "high"
+    ]
+   ],
+   "changes": []
+  },
+  {
+   "tag": "1...",
+   "san": "d5",
+   "side": "Black",
+   "piece": "d7 pawn",
+   "value": -4.5,
+   "owner": "Secretary of Defense",
+   "others": [],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 10,
+     "mod": 1,
+     "off": 0,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 2,
+     "mod": 0,
+     "off": -9,
+     "raw": -9,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": true
+    },
+    {
+     "factor": "Insight",
+     "dice": 19,
+     "mod": -1,
+     "off": 7,
+     "raw": 8,
+     "bar": 6,
+     "stat": "Wisdom",
+     "notable": true
+    },
+    {
+     "factor": "Charisma",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 17,
+     "mod": 0,
+     "off": 6,
+     "raw": 6,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 14,
+     "mod": 0,
+     "off": 3,
+     "raw": 3,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Nerve",
+     "very low"
+    ],
+    [
+     "Insight",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "card",
+     "Secretary of Defense",
+     "Nerve",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "2",
+   "san": "f3",
+   "side": "White",
+   "piece": "f2 pawn",
+   "value": -9.0,
+   "owner": "Leta",
+   "others": [
+    "Victor"
+   ],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 15,
+     "mod": 1,
+     "off": 5,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 10,
+     "mod": 2,
+     "off": 1,
+     "raw": -1,
+     "bar": 5,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 7,
+     "mod": 1,
+     "off": -3,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 18,
+     "mod": 2,
+     "off": 9,
+     "raw": 7,
+     "bar": 5,
+     "stat": "Charisma",
+     "notable": true
+    },
+    {
+     "factor": "Luck",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 3,
+     "mod": 0,
+     "off": -8,
+     "raw": -8,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": true
+    },
+    {
+     "factor": "Notice",
+     "dice": 5,
+     "mod": 0,
+     "off": -6,
+     "raw": -6,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Victor",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 5,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Victor",
+     "dice": 18,
+     "mod": 0,
+     "off": 7,
+     "raw": 7,
+     "bar": 7,
+     "notable": true
+    }
+   ],
+   "read": [
+    [
+     "Charisma",
+     "very high"
+    ],
+    [
+     "Timing",
+     "very low"
+    ],
+    [
+     "Trust with Victor",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "standing",
+     "Leta|Victor",
+     "Trust",
+     1
+    ],
+    [
+     "card",
+     "Leta",
+     "Charisma",
+     1
+    ],
+    [
+     "card",
+     "Leta",
+     "Speed",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "2...",
+   "san": "d4",
+   "side": "Black",
+   "piece": "d7 pawn",
+   "value": 7.8,
+   "owner": "Secretary of Defense",
+   "others": [],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 14,
+     "mod": 1,
+     "off": 4,
+     "raw": 3,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 17,
+     "mod": -1,
+     "off": 5,
+     "raw": 6,
+     "bar": 6,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [],
+   "changes": []
+  },
+  {
+   "tag": "3",
+   "san": "g3",
+   "side": "White",
+   "piece": "g2 pawn",
+   "value": -0.3,
+   "owner": "Leah",
+   "others": [
+    "Korede"
+   ],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 14,
+     "mod": 0,
+     "off": 3,
+     "raw": 3,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 11,
+     "mod": 1,
+     "off": 1,
+     "raw": 0,
+     "bar": 5,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 17,
+     "mod": 1,
+     "off": 7,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": true
+    },
+    {
+     "factor": "Luck",
+     "dice": 3,
+     "mod": 0,
+     "off": -8,
+     "raw": -8,
+     "bar": 7,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Timing",
+     "dice": 6,
+     "mod": -1,
+     "off": -6,
+     "raw": -5,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Korede",
+     "dice": 16,
+     "mod": 0,
+     "off": 5,
+     "raw": 5,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Korede",
+     "dice": 20,
+     "mod": 0,
+     "off": 9,
+     "raw": 9,
+     "bar": 7,
+     "notable": true
+    }
+   ],
+   "read": [
+    [
+     "Trust with Korede",
+     "very high"
+    ],
+    [
+     "Luck",
+     "very low"
+    ],
+    [
+     "Charisma",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "standing",
+     "Korede|Leah",
+     "Trust",
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "3...",
+   "san": "e5",
+   "side": "Black",
+   "piece": "e7 pawn",
+   "value": 5.8,
+   "owner": "Eidolon",
+   "others": [],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 5,
+     "mod": -1,
+     "off": -7,
+     "raw": -6,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": true
+    },
+    {
+     "factor": "Nerve",
+     "dice": 8,
+     "mod": -2,
+     "off": -5,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 13,
+     "mod": -2,
+     "off": 0,
+     "raw": 2,
+     "bar": 5,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 10,
+     "mod": -2,
+     "off": -3,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 12,
+     "mod": -2,
+     "off": -1,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 4,
+     "mod": 0,
+     "off": -7,
+     "raw": -7,
+     "bar": 6,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Cost",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Skill",
+     "low"
+    ],
+    [
+     "Notice",
+     "low"
+    ]
+   ],
+   "changes": []
+  },
+  {
+   "tag": "4",
+   "san": "Nh3",
+   "side": "White",
+   "piece": "g1 knight",
+   "value": -3.9,
+   "owner": "Ruth",
+   "others": [
+    "Diana"
+   ],
+   "held": true,
+   "skill_from": "Agility",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 12,
+     "mod": 2,
+     "off": 3,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Agility",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 7,
+     "mod": -1,
+     "off": -5,
+     "raw": -4,
+     "bar": 6,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 12,
+     "mod": 1,
+     "off": 2,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 5,
+     "mod": 1,
+     "off": -5,
+     "raw": -6,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 8,
+     "mod": 1,
+     "off": -2,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 18,
+     "mod": 0,
+     "off": 7,
+     "raw": 7,
+     "bar": 7,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Cost",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Notice",
+     "high"
+    ]
+   ],
+   "changes": []
+  },
+  {
+   "tag": "4...",
+   "san": "Bb4",
+   "side": "Black",
+   "piece": "f8 bishop",
+   "value": -2.0,
+   "owner": "Whitford",
+   "others": [],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 14,
+     "mod": 1,
+     "off": 4,
+     "raw": 3,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 11,
+     "mod": -1,
+     "off": -1,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 15,
+     "mod": -1,
+     "off": 3,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 12,
+     "mod": 1,
+     "off": 2,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 8,
+     "mod": -1,
+     "off": -4,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 4,
+     "mod": 0,
+     "off": -7,
+     "raw": -7,
+     "bar": 7,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Cost",
+     "dice": 19,
+     "mod": 0,
+     "off": 8,
+     "raw": 8,
+     "bar": 6,
+     "stat": null,
+     "notable": true
+    }
+   ],
+   "read": [
+    [
+     "Cost",
+     "very high"
+    ],
+    [
+     "Notice",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Whitford",
+     "Morale",
+     -3
+    ]
+   ]
+  },
+  {
+   "tag": "5",
+   "san": "a3",
+   "side": "White",
+   "piece": "a2 pawn",
+   "value": 5.5,
+   "owner": "Leta",
+   "others": [
+    "Victor"
+   ],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 1,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 10,
+     "mod": 2,
+     "off": 1,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 12,
+     "mod": 2,
+     "off": 3,
+     "raw": 1,
+     "bar": 5,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 17,
+     "mod": 1,
+     "off": 7,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": true
+    },
+    {
+     "factor": "Charisma",
+     "dice": 3,
+     "mod": 2,
+     "off": -6,
+     "raw": -8,
+     "bar": 5,
+     "stat": "Charisma",
+     "notable": true
+    },
+    {
+     "factor": "Luck",
+     "dice": 14,
+     "mod": 0,
+     "off": 3,
+     "raw": 3,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 6,
+     "mod": 0,
+     "off": -5,
+     "raw": -5,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Victor",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 5,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Victor",
+     "dice": 5,
+     "mod": 0,
+     "off": -6,
+     "raw": -6,
+     "bar": 7,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Insight",
+     "high"
+    ],
+    [
+     "Charisma",
+     "low"
+    ]
+   ],
+   "changes": []
+  },
+  {
+   "tag": "5...",
+   "san": "Ba5",
+   "side": "Black",
+   "piece": "f8 bishop",
+   "value": -0.1,
+   "owner": "Whitford",
+   "others": [],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 17,
+     "mod": 1,
+     "off": 7,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": true
+    },
+    {
+     "factor": "Nerve",
+     "dice": 11,
+     "mod": -2,
+     "off": -2,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 19,
+     "mod": -1,
+     "off": 7,
+     "raw": 8,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": true
+    },
+    {
+     "factor": "Charisma",
+     "dice": 6,
+     "mod": 1,
+     "off": -4,
+     "raw": -5,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 5,
+     "mod": 0,
+     "off": -6,
+     "raw": -6,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 9,
+     "mod": -1,
+     "off": -3,
+     "raw": -2,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 4,
+     "mod": 0,
+     "off": -7,
+     "raw": -7,
+     "bar": 6,
+     "stat": null,
+     "notable": true
+    }
+   ],
+   "read": [
+    [
+     "Skill",
+     "high"
+    ],
+    [
+     "Insight",
+     "high"
+    ],
+    [
+     "Cost",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Whitford",
+     "Power",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "6",
+   "san": "b4",
+   "side": "White",
+   "piece": "b2 pawn",
+   "value": 1.0,
+   "owner": "Korede",
+   "others": [
+    "Ruth",
+    "Bourn"
+   ],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 1,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 4,
+     "mod": 1,
+     "off": -6,
+     "raw": -7,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 9,
+     "mod": -2,
+     "off": -4,
+     "raw": -2,
+     "bar": 5,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 10,
+     "mod": -1,
+     "off": -2,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 11,
+     "mod": 1,
+     "off": 1,
+     "raw": 0,
+     "bar": 6,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 15,
+     "mod": 1,
+     "off": 5,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 14,
+     "mod": 0,
+     "off": 3,
+     "raw": 3,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Ruth",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Ruth",
+     "dice": 5,
+     "mod": -1,
+     "off": -7,
+     "raw": -6,
+     "bar": 5,
+     "notable": true
+    },
+    {
+     "factor": "Regard",
+     "with_": "Bourn",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Bourn",
+     "dice": 10,
+     "mod": -1,
+     "off": -2,
+     "raw": -1,
+     "bar": 6,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Trust with Ruth",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Korede",
+     "Morale",
+     -3
+    ],
+    [
+     "standing",
+     "Korede|Ruth",
+     "Trust",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "6...",
+   "san": "Bb6",
+   "side": "Black",
+   "piece": "f8 bishop",
+   "value": -1.2,
+   "owner": "Whitford",
+   "others": [],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 15,
+     "mod": 1,
+     "off": 5,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 11,
+     "mod": -2,
+     "off": -2,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 12,
+     "mod": -1,
+     "off": 0,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 10,
+     "mod": 1,
+     "off": 0,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 16,
+     "mod": -1,
+     "off": 4,
+     "raw": 5,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 14,
+     "mod": 0,
+     "off": 3,
+     "raw": 3,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [],
+   "changes": []
+  },
+  {
+   "tag": "7",
+   "san": "d3",
+   "side": "White",
+   "piece": "d2 pawn",
+   "value": 0.6,
+   "owner": "Tess",
+   "others": [
+    "Diana"
+   ],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 12,
+     "mod": 1,
+     "off": 2,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 6,
+     "mod": 0,
+     "off": -5,
+     "raw": -5,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 14,
+     "mod": 1,
+     "off": 4,
+     "raw": 3,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 5,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 17,
+     "mod": 0,
+     "off": 6,
+     "raw": 6,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [],
+   "changes": [
+    [
+     "meter",
+     "Tess",
+     "Morale",
+     -2
+    ]
+   ]
+  },
+  {
+   "tag": "7...",
+   "san": "Nc6",
+   "side": "Black",
+   "piece": "b8 knight",
+   "value": -3.6,
+   "owner": "Kain",
+   "others": [],
+   "held": true,
+   "skill_from": "Agility",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 9,
+     "mod": -2,
+     "off": -4,
+     "raw": -2,
+     "bar": 7,
+     "stat": "Agility",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 11,
+     "mod": 1,
+     "off": 1,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 11,
+     "mod": -2,
+     "off": -2,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 9,
+     "mod": 1,
+     "off": -1,
+     "raw": -2,
+     "bar": 6,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 9,
+     "mod": -2,
+     "off": -4,
+     "raw": -2,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 5,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [],
+   "changes": []
+  },
+  {
+   "tag": "8",
+   "san": "Nd2",
+   "side": "White",
+   "piece": "b1 knight",
+   "value": 3.5,
+   "owner": "Ahdia",
+   "others": [
+    "Victor"
+   ],
+   "held": true,
+   "skill_from": "Agility",
+   "chemistry": 2,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Agility",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 5,
+     "mod": 0,
+     "off": -6,
+     "raw": -6,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 14,
+     "mod": -1,
+     "off": 2,
+     "raw": 3,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 5,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Victor",
+     "dice": 8,
+     "mod": 1,
+     "off": -2,
+     "raw": -3,
+     "bar": 5,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Victor",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 6,
+     "notable": false
+    }
+   ],
+   "read": [],
+   "changes": []
+  },
+  {
+   "tag": "8...",
+   "san": "Nf6",
+   "side": "Black",
+   "piece": "g8 knight",
+   "value": -2.1,
+   "owner": "Eidolon",
+   "others": [],
+   "held": true,
+   "skill_from": "Agility",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 5,
+     "mod": -2,
+     "off": -8,
+     "raw": -6,
+     "bar": 7,
+     "stat": "Agility",
+     "notable": true
+    },
+    {
+     "factor": "Nerve",
+     "dice": 15,
+     "mod": -2,
+     "off": 2,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 6,
+     "mod": -2,
+     "off": -7,
+     "raw": -5,
+     "bar": 5,
+     "stat": "Wisdom",
+     "notable": true
+    },
+    {
+     "factor": "Charisma",
+     "dice": 11,
+     "mod": -2,
+     "off": -2,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 5,
+     "mod": 0,
+     "off": -6,
+     "raw": -6,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 8,
+     "mod": -2,
+     "off": -5,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Skill",
+     "very low"
+    ],
+    [
+     "Insight",
+     "low"
+    ]
+   ],
+   "changes": []
+  },
+  {
+   "tag": "9",
+   "san": "f4",
+   "side": "White",
+   "piece": "f2 pawn",
+   "value": -4.5,
+   "owner": "Victor",
+   "others": [
+    "Leta"
+   ],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 1,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 7,
+     "mod": 1,
+     "off": -3,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 9,
+     "mod": 2,
+     "off": 0,
+     "raw": -2,
+     "bar": 6,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 9,
+     "mod": 1,
+     "off": -1,
+     "raw": -2,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 13,
+     "mod": 1,
+     "off": 3,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 18,
+     "mod": 0,
+     "off": 7,
+     "raw": 7,
+     "bar": 7,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Cost",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Leta",
+     "dice": 4,
+     "mod": 0,
+     "off": -7,
+     "raw": -7,
+     "bar": 5,
+     "notable": true
+    },
+    {
+     "factor": "Trust",
+     "with_": "Leta",
+     "dice": 2,
+     "mod": 0,
+     "off": -9,
+     "raw": -9,
+     "bar": 7,
+     "notable": true
+    }
+   ],
+   "read": [
+    [
+     "Trust with Leta",
+     "very low"
+    ],
+    [
+     "Notice",
+     "high"
+    ],
+    [
+     "Regard with Leta",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "standing",
+     "Leta|Victor",
+     "Regard",
+     -1
+    ],
+    [
+     "standing",
+     "Leta|Victor",
+     "Trust",
+     -2
+    ]
+   ]
+  },
+  {
+   "tag": "9...",
+   "san": "exf4",
+   "side": "Black",
+   "piece": "e7 pawn",
+   "value": 6.0,
+   "owner": "Eidolon",
+   "others": [
+    "Victor",
+    "Leta"
+   ],
+   "held": true,
+   "skill_from": "Fighting",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 11,
+     "mod": -2,
+     "off": -2,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Fighting",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 11,
+     "mod": -2,
+     "off": -2,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 18,
+     "mod": -2,
+     "off": 5,
+     "raw": 7,
+     "bar": 5,
+     "stat": "Wisdom",
+     "notable": true
+    },
+    {
+     "factor": "Charisma",
+     "dice": 7,
+     "mod": -2,
+     "off": -6,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 6,
+     "mod": 0,
+     "off": -5,
+     "raw": -5,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 9,
+     "mod": -2,
+     "off": -4,
+     "raw": -2,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 14,
+     "mod": 0,
+     "off": 3,
+     "raw": 3,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 6,
+     "mod": 0,
+     "off": -5,
+     "raw": -5,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Victor",
+     "dice": 9,
+     "mod": -1,
+     "off": -3,
+     "raw": -2,
+     "bar": 5,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Victor",
+     "dice": 18,
+     "mod": -2,
+     "off": 5,
+     "raw": 7,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Leta",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Leta",
+     "dice": 10,
+     "mod": -1,
+     "off": -2,
+     "raw": -1,
+     "bar": 7,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Insight",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Victor",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Victor",
+     "Health",
+     -2
+    ],
+    [
+     "meter",
+     "Leta",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Leta",
+     "Health",
+     -2
+    ],
+    [
+     "standing",
+     "Eidolon|Victor",
+     "Trust",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "10",
+   "san": "gxf4",
+   "side": "White",
+   "piece": "g2 pawn",
+   "value": -11.5,
+   "owner": "Korede",
+   "others": [
+    "Leah",
+    "Eidolon"
+   ],
+   "held": true,
+   "skill_from": "Fighting",
+   "chemistry": 1,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 13,
+     "mod": -1,
+     "off": 1,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Fighting",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 9,
+     "mod": -2,
+     "off": -4,
+     "raw": -2,
+     "bar": 5,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 15,
+     "mod": -1,
+     "off": 3,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 11,
+     "mod": 1,
+     "off": 1,
+     "raw": 0,
+     "bar": 6,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 2,
+     "mod": 1,
+     "off": -8,
+     "raw": -9,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": true
+    },
+    {
+     "factor": "Notice",
+     "dice": 5,
+     "mod": 0,
+     "off": -6,
+     "raw": -6,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Leah",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Leah",
+     "dice": 3,
+     "mod": -1,
+     "off": -9,
+     "raw": -8,
+     "bar": 7,
+     "notable": true
+    },
+    {
+     "factor": "Regard",
+     "with_": "Eidolon",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Eidolon",
+     "dice": 15,
+     "mod": -2,
+     "off": 2,
+     "raw": 4,
+     "bar": 7,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Trust with Leah",
+     "very low"
+    ],
+    [
+     "Timing",
+     "very low"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Korede",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Leah",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Eidolon",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Eidolon",
+     "Health",
+     -2
+    ],
+    [
+     "standing",
+     "Korede|Leah",
+     "Trust",
+     -2
+    ],
+    [
+     "card",
+     "Korede",
+     "Speed",
+     -1
+    ],
+    [
+     "card",
+     "Korede",
+     "Confidence",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "10...",
+   "san": "Bg4",
+   "side": "Black",
+   "piece": "c8 bishop",
+   "value": -0.5,
+   "owner": "Bellatrix",
+   "others": [],
+   "held": true,
+   "skill_from": "Power",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 4,
+     "mod": 2,
+     "off": -5,
+     "raw": -7,
+     "bar": 7,
+     "stat": "Power",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 18,
+     "mod": 1,
+     "off": 8,
+     "raw": 7,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": true
+    },
+    {
+     "factor": "Insight",
+     "dice": 10,
+     "mod": -2,
+     "off": -3,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 11,
+     "mod": 2,
+     "off": 2,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 5,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Nerve",
+     "very high"
+    ]
+   ],
+   "changes": [
+    [
+     "card",
+     "Bellatrix",
+     "Nerve",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "11",
+   "san": "Nf3",
+   "side": "White",
+   "piece": "b1 knight",
+   "value": 12.9,
+   "owner": "Ahdia",
+   "others": [
+    "Victor"
+   ],
+   "held": true,
+   "skill_from": "Agility",
+   "chemistry": 2,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Agility",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 12,
+     "mod": -1,
+     "off": 0,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 6,
+     "mod": 0,
+     "off": -5,
+     "raw": -5,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 5,
+     "mod": 0,
+     "off": -6,
+     "raw": -6,
+     "bar": 5,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Regard",
+     "with_": "Victor",
+     "dice": 9,
+     "mod": 1,
+     "off": -1,
+     "raw": -2,
+     "bar": 5,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Victor",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 6,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Cost",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Ahdia",
+     "Power",
+     1
+    ],
+    [
+     "meter",
+     "Ahdia",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Victor",
+     "Morale",
+     1
+    ],
+    [
+     "card",
+     "Ahdia",
+     "Confidence",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "11...",
+   "san": "Qd7",
+   "side": "Black",
+   "piece": "d8 queen",
+   "value": -7.5,
+   "owner": "Whitford",
+   "others": [],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 14,
+     "mod": 1,
+     "off": 4,
+     "raw": 3,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 13,
+     "mod": -2,
+     "off": 0,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 8,
+     "mod": -1,
+     "off": -4,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 12,
+     "mod": 1,
+     "off": 2,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 15,
+     "mod": -1,
+     "off": 3,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 16,
+     "mod": 0,
+     "off": 5,
+     "raw": 5,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [],
+   "changes": [
+    [
+     "meter",
+     "Whitford",
+     "Morale",
+     -3
+    ]
+   ]
+  },
+  {
+   "tag": "12",
+   "san": "Rg1",
+   "side": "White",
+   "piece": "h1 rook",
+   "value": -21.4,
+   "owner": "Tess",
+   "others": [
+    "Ryu"
+   ],
+   "held": true,
+   "skill_from": "Power",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 17,
+     "mod": -1,
+     "off": 5,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Power",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 13,
+     "mod": -1,
+     "off": 1,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 11,
+     "mod": 1,
+     "off": 1,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 14,
+     "mod": 0,
+     "off": 3,
+     "raw": 3,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 5,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Ryu",
+     "dice": 14,
+     "mod": 0,
+     "off": 3,
+     "raw": 3,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Ryu",
+     "dice": 18,
+     "mod": -1,
+     "off": 6,
+     "raw": 7,
+     "bar": 6,
+     "notable": true
+    }
+   ],
+   "read": [
+    [
+     "Trust with Ryu",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Tess",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Ryu",
+     "Morale",
+     -1
+    ],
+    [
+     "standing",
+     "Ryu|Tess",
+     "Trust",
+     1
+    ],
+    [
+     "card",
+     "Tess",
+     "Confidence",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "12...",
+   "san": "O-O-O",
+   "side": "Black",
+   "piece": "e8 king",
+   "value": 4.7,
+   "owner": "Secretary of Defense",
+   "others": [],
+   "held": false,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 17,
+     "mod": 1,
+     "off": 7,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": true
+    },
+    {
+     "factor": "Nerve",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 12,
+     "mod": -1,
+     "off": 0,
+     "raw": 1,
+     "bar": 6,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 18,
+     "mod": 0,
+     "off": 7,
+     "raw": 7,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": true
+    },
+    {
+     "factor": "Luck",
+     "dice": 18,
+     "mod": 0,
+     "off": 7,
+     "raw": 7,
+     "bar": 7,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Timing",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 17,
+     "mod": 0,
+     "off": 6,
+     "raw": 6,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Skill",
+     "high"
+    ],
+    [
+     "Charisma",
+     "high"
+    ],
+    [
+     "Luck",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Secretary of Defense",
+     "Morale",
+     -3
+    ]
+   ]
+  },
+  {
+   "tag": "13",
+   "san": "a4",
+   "side": "White",
+   "piece": "a2 pawn",
+   "value": 3.0,
+   "owner": "Leta",
+   "others": [
+    "Victor"
+   ],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 5,
+     "mod": 1,
+     "off": -5,
+     "raw": -6,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 5,
+     "mod": 1,
+     "off": -5,
+     "raw": -6,
+     "bar": 5,
+     "stat": "Nerve",
+     "notable": true
+    },
+    {
+     "factor": "Insight",
+     "dice": 7,
+     "mod": 1,
+     "off": -3,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 13,
+     "mod": 2,
+     "off": 4,
+     "raw": 2,
+     "bar": 5,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 13,
+     "mod": -1,
+     "off": 1,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 6,
+     "mod": 0,
+     "off": -5,
+     "raw": -5,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Victor",
+     "dice": 18,
+     "mod": 0,
+     "off": 7,
+     "raw": 7,
+     "bar": 5,
+     "notable": true
+    },
+    {
+     "factor": "Trust",
+     "with_": "Victor",
+     "dice": 15,
+     "mod": -1,
+     "off": 3,
+     "raw": 4,
+     "bar": 7,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Regard with Victor",
+     "high"
+    ],
+    [
+     "Nerve",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "standing",
+     "Leta|Victor",
+     "Regard",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "13...",
+   "san": "Bxh3",
+   "side": "Black",
+   "piece": "c8 bishop",
+   "value": 11.3,
+   "owner": "Bellatrix",
+   "others": [
+    "Ruth",
+    "Diana"
+   ],
+   "held": true,
+   "skill_from": "Fighting",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 7,
+     "mod": -1,
+     "off": -5,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Fighting",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 10,
+     "mod": 2,
+     "off": 1,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 6,
+     "mod": -2,
+     "off": -7,
+     "raw": -5,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": true
+    },
+    {
+     "factor": "Charisma",
+     "dice": 11,
+     "mod": 2,
+     "off": 2,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 19,
+     "mod": 0,
+     "off": 8,
+     "raw": 8,
+     "bar": 5,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Cost",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Ruth",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Ruth",
+     "dice": 13,
+     "mod": -1,
+     "off": 1,
+     "raw": 2,
+     "bar": 5,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Notice",
+     "very high"
+    ],
+    [
+     "Insight",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Bellatrix",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Ruth",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Ruth",
+     "Health",
+     -2
+    ],
+    [
+     "meter",
+     "Diana",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Diana",
+     "Health",
+     -2
+    ],
+    [
+     "card",
+     "Bellatrix",
+     "Wisdom",
+     -1
+    ],
+    [
+     "card",
+     "Bellatrix",
+     "Confidence",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "14",
+   "san": "a5",
+   "side": "White",
+   "piece": "a2 pawn",
+   "value": 8.8,
+   "owner": "Victor",
+   "others": [
+    "Leta"
+   ],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 8,
+     "mod": 1,
+     "off": -2,
+     "raw": -3,
+     "bar": 6,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 3,
+     "mod": 0,
+     "off": -8,
+     "raw": -8,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": true
+    },
+    {
+     "factor": "Charisma",
+     "dice": 9,
+     "mod": 1,
+     "off": -1,
+     "raw": -2,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 14,
+     "mod": 0,
+     "off": 3,
+     "raw": 3,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Leta",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 5,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Leta",
+     "dice": 3,
+     "mod": -1,
+     "off": -9,
+     "raw": -8,
+     "bar": 7,
+     "notable": true
+    }
+   ],
+   "read": [
+    [
+     "Trust with Leta",
+     "very low"
+    ],
+    [
+     "Insight",
+     "very low"
+    ]
+   ],
+   "changes": [
+    [
+     "standing",
+     "Leta|Victor",
+     "Trust",
+     -2
+    ],
+    [
+     "card",
+     "Victor",
+     "Wisdom",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "14...",
+   "san": "Bxf1",
+   "side": "Black",
+   "piece": "c8 bishop",
+   "value": -13.8,
+   "owner": "Bellatrix",
+   "others": [
+    "Ben",
+    "Diana",
+    "Bourn"
+   ],
+   "held": true,
+   "skill_from": "Fighting",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 5,
+     "mod": -1,
+     "off": -7,
+     "raw": -6,
+     "bar": 7,
+     "stat": "Fighting",
+     "notable": true
+    },
+    {
+     "factor": "Nerve",
+     "dice": 20,
+     "mod": 2,
+     "off": 11,
+     "raw": 9,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": true
+    },
+    {
+     "factor": "Insight",
+     "dice": 8,
+     "mod": -2,
+     "off": -5,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 16,
+     "mod": 2,
+     "off": 7,
+     "raw": 5,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": true
+    },
+    {
+     "factor": "Luck",
+     "dice": 18,
+     "mod": 0,
+     "off": 7,
+     "raw": 7,
+     "bar": 7,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Timing",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 4,
+     "mod": 0,
+     "off": -7,
+     "raw": -7,
+     "bar": 5,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Cost",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Ben",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Ben",
+     "dice": 14,
+     "mod": 0,
+     "off": 3,
+     "raw": 3,
+     "bar": 6,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Bourn",
+     "dice": 18,
+     "mod": 1,
+     "off": 8,
+     "raw": 7,
+     "bar": 7,
+     "notable": true
+    },
+    {
+     "factor": "Trust",
+     "with_": "Bourn",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 6,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Nerve",
+     "very high"
+    ],
+    [
+     "Regard with Bourn",
+     "very high"
+    ],
+    [
+     "Skill",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Bellatrix",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Ben",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Ben",
+     "Health",
+     -2
+    ],
+    [
+     "meter",
+     "Diana",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Diana",
+     "Health",
+     -2
+    ],
+    [
+     "meter",
+     "Bourn",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Bourn",
+     "Health",
+     -2
+    ],
+    [
+     "standing",
+     "Bellatrix|Bourn",
+     "Regard",
+     1
+    ],
+    [
+     "card",
+     "Bellatrix",
+     "Fighting",
+     -1
+    ],
+    [
+     "card",
+     "Bellatrix",
+     "Nerve",
+     1
+    ],
+    [
+     "card",
+     "Bellatrix",
+     "Charisma",
+     1
+    ],
+    [
+     "card",
+     "Bellatrix",
+     "Confidence",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "15",
+   "san": "axb6",
+   "side": "White",
+   "piece": "a2 pawn",
+   "value": 13.4,
+   "owner": "Victor",
+   "others": [
+    "Leta",
+    "Whitford"
+   ],
+   "held": true,
+   "skill_from": "Fighting",
+   "chemistry": -1,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 7,
+     "stat": "Fighting",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 8,
+     "mod": 1,
+     "off": -2,
+     "raw": -3,
+     "bar": 6,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 3,
+     "mod": -1,
+     "off": -9,
+     "raw": -8,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": true
+    },
+    {
+     "factor": "Charisma",
+     "dice": 12,
+     "mod": 1,
+     "off": 2,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 8,
+     "mod": -1,
+     "off": -4,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Leta",
+     "dice": 17,
+     "mod": 0,
+     "off": 6,
+     "raw": 6,
+     "bar": 5,
+     "notable": true
+    },
+    {
+     "factor": "Trust",
+     "with_": "Leta",
+     "dice": 11,
+     "mod": -2,
+     "off": -2,
+     "raw": 0,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Whitford",
+     "dice": 10,
+     "mod": -1,
+     "off": -2,
+     "raw": -1,
+     "bar": 5,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Whitford",
+     "dice": 14,
+     "mod": -2,
+     "off": 1,
+     "raw": 3,
+     "bar": 7,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Insight",
+     "very low"
+    ],
+    [
+     "Regard with Leta",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Victor",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Leta",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Whitford",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Whitford",
+     "Health",
+     -2
+    ],
+    [
+     "standing",
+     "Leta|Victor",
+     "Regard",
+     1
+    ],
+    [
+     "card",
+     "Victor",
+     "Wisdom",
+     -1
+    ],
+    [
+     "card",
+     "Victor",
+     "Confidence",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "15...",
+   "san": "cxb6",
+   "side": "Black",
+   "piece": "c7 pawn",
+   "value": 1.6,
+   "owner": "Kain",
+   "others": [
+    "Victor",
+    "Leta"
+   ],
+   "held": true,
+   "skill_from": "Fighting",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 11,
+     "mod": -2,
+     "off": -2,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Fighting",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 9,
+     "mod": 1,
+     "off": -1,
+     "raw": -2,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 17,
+     "mod": -2,
+     "off": 4,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 9,
+     "mod": 1,
+     "off": -1,
+     "raw": -2,
+     "bar": 6,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 5,
+     "mod": -2,
+     "off": -8,
+     "raw": -6,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": true
+    },
+    {
+     "factor": "Notice",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 5,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Victor",
+     "dice": 15,
+     "mod": -2,
+     "off": 2,
+     "raw": 4,
+     "bar": 5,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Victor",
+     "dice": 6,
+     "mod": -2,
+     "off": -7,
+     "raw": -5,
+     "bar": 7,
+     "notable": true
+    },
+    {
+     "factor": "Regard",
+     "with_": "Leta",
+     "dice": 12,
+     "mod": -1,
+     "off": 0,
+     "raw": 1,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Leta",
+     "dice": 5,
+     "mod": -1,
+     "off": -7,
+     "raw": -6,
+     "bar": 7,
+     "notable": true
+    }
+   ],
+   "read": [
+    [
+     "Timing",
+     "very low"
+    ],
+    [
+     "Trust with Victor",
+     "low"
+    ],
+    [
+     "Trust with Leta",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Kain",
+     "Health",
+     -2
+    ],
+    [
+     "meter",
+     "Victor",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Victor",
+     "Health",
+     -2
+    ],
+    [
+     "meter",
+     "Leta",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Leta",
+     "Health",
+     -2
+    ],
+    [
+     "card",
+     "Kain",
+     "Speed",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "16",
+   "san": "Kxf1",
+   "side": "White",
+   "piece": "e1 king",
+   "value": -0.4,
+   "owner": "Ryu",
+   "others": [
+    "Bellatrix"
+   ],
+   "held": false,
+   "skill_from": "Fighting",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 11,
+     "mod": -2,
+     "off": -2,
+     "raw": 0,
+     "bar": 5,
+     "stat": "Fighting",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 8,
+     "mod": -2,
+     "off": -5,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 10,
+     "mod": -1,
+     "off": -2,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 16,
+     "mod": 0,
+     "off": 5,
+     "raw": 5,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 7,
+     "mod": -1,
+     "off": -5,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 4,
+     "mod": 0,
+     "off": -7,
+     "raw": -7,
+     "bar": 7,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Regard",
+     "with_": "Bellatrix",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Bellatrix",
+     "dice": 14,
+     "mod": -1,
+     "off": 2,
+     "raw": 3,
+     "bar": 7,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Cost",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Ryu",
+     "Power",
+     1
+    ],
+    [
+     "meter",
+     "Bellatrix",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Bellatrix",
+     "Health",
+     -2
+    ]
+   ]
+  },
+  {
+   "tag": "16...",
+   "san": "Qh3+",
+   "side": "Black",
+   "piece": "d8 queen",
+   "value": -3.3,
+   "owner": "Whitford",
+   "others": [],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 8,
+     "mod": 1,
+     "off": -2,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 16,
+     "mod": -2,
+     "off": 3,
+     "raw": 5,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 6,
+     "mod": -1,
+     "off": -6,
+     "raw": -5,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 13,
+     "mod": 1,
+     "off": 3,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 17,
+     "mod": 0,
+     "off": 6,
+     "raw": 6,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 5,
+     "mod": -1,
+     "off": -7,
+     "raw": -6,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": true
+    },
+    {
+     "factor": "Notice",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Timing",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "weight",
+     "Whitford",
+     "Regard",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "17",
+   "san": "Kf2",
+   "side": "White",
+   "piece": "e1 king",
+   "value": -10.6,
+   "owner": "Tess",
+   "others": [],
+   "held": false,
+   "skill_from": "Power",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 12,
+     "mod": -1,
+     "off": 0,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Power",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 9,
+     "mod": -2,
+     "off": -4,
+     "raw": -2,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 16,
+     "mod": 0,
+     "off": 5,
+     "raw": 5,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 14,
+     "mod": 1,
+     "off": 4,
+     "raw": 3,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 19,
+     "mod": 0,
+     "off": 8,
+     "raw": 8,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": true
+    },
+    {
+     "factor": "Notice",
+     "dice": 16,
+     "mod": 0,
+     "off": 5,
+     "raw": 5,
+     "bar": 5,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Cost",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Timing",
+     "very high"
+    ],
+    [
+     "Notice",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Tess",
+     "Morale",
+     -1
+    ],
+    [
+     "card",
+     "Tess",
+     "Speed",
+     1
+    ],
+    [
+     "card",
+     "Tess",
+     "Confidence",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "17...",
+   "san": "Ng4+",
+   "side": "Black",
+   "piece": "g8 knight",
+   "value": 13.4,
+   "owner": "Eidolon",
+   "others": [],
+   "held": true,
+   "skill_from": "Agility",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 12,
+     "mod": -2,
+     "off": -1,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Agility",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 7,
+     "mod": -2,
+     "off": -6,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 6,
+     "mod": -2,
+     "off": -7,
+     "raw": -5,
+     "bar": 5,
+     "stat": "Wisdom",
+     "notable": true
+    },
+    {
+     "factor": "Charisma",
+     "dice": 7,
+     "mod": -2,
+     "off": -6,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 16,
+     "mod": -2,
+     "off": 3,
+     "raw": 5,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 3,
+     "mod": 0,
+     "off": -8,
+     "raw": -8,
+     "bar": 7,
+     "stat": null,
+     "notable": true
+    }
+   ],
+   "read": [
+    [
+     "Cost",
+     "very low"
+    ],
+    [
+     "Insight",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Eidolon",
+     "Health",
+     1
+    ],
+    [
+     "meter",
+     "Eidolon",
+     "Morale",
+     1
+    ],
+    [
+     "card",
+     "Eidolon",
+     "Wisdom",
+     -1
+    ],
+    [
+     "card",
+     "Eidolon",
+     "Confidence",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "18",
+   "san": "Ke2",
+   "side": "White",
+   "piece": "e1 king",
+   "value": 0.1,
+   "owner": "Diana",
+   "others": [],
+   "held": false,
+   "skill_from": "Power",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 20,
+     "mod": 2,
+     "off": 11,
+     "raw": 9,
+     "bar": 7,
+     "stat": "Power",
+     "notable": true
+    },
+    {
+     "factor": "Nerve",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 12,
+     "mod": 2,
+     "off": 3,
+     "raw": 1,
+     "bar": 5,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 18,
+     "mod": 0,
+     "off": 7,
+     "raw": 7,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": true
+    },
+    {
+     "factor": "Luck",
+     "dice": 4,
+     "mod": 0,
+     "off": -7,
+     "raw": -7,
+     "bar": 7,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Timing",
+     "dice": 11,
+     "mod": -2,
+     "off": -2,
+     "raw": 0,
+     "bar": 5,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Skill",
+     "very high"
+    ],
+    [
+     "Charisma",
+     "high"
+    ],
+    [
+     "Luck",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "card",
+     "Diana",
+     "Power",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "18...",
+   "san": "Nxb4",
+   "side": "Black",
+   "piece": "b8 knight",
+   "value": -9.3,
+   "owner": "Kain",
+   "others": [
+    "Ruth",
+    "Korede",
+    "Bourn"
+   ],
+   "held": true,
+   "skill_from": "Fighting",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 13,
+     "mod": -2,
+     "off": 0,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Fighting",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 15,
+     "mod": 1,
+     "off": 5,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 7,
+     "mod": -2,
+     "off": -6,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 15,
+     "mod": 1,
+     "off": 5,
+     "raw": 4,
+     "bar": 6,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 7,
+     "mod": -2,
+     "off": -6,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 5,
+     "mod": 0,
+     "off": -6,
+     "raw": -6,
+     "bar": 5,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Regard",
+     "with_": "Ruth",
+     "dice": 12,
+     "mod": -1,
+     "off": 0,
+     "raw": 1,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Ruth",
+     "dice": 6,
+     "mod": -2,
+     "off": -7,
+     "raw": -5,
+     "bar": 5,
+     "notable": true
+    },
+    {
+     "factor": "Regard",
+     "with_": "Korede",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Korede",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Bourn",
+     "dice": 20,
+     "mod": -1,
+     "off": 8,
+     "raw": 9,
+     "bar": 7,
+     "notable": true
+    },
+    {
+     "factor": "Trust",
+     "with_": "Bourn",
+     "dice": 5,
+     "mod": -2,
+     "off": -8,
+     "raw": -6,
+     "bar": 6,
+     "notable": true
+    }
+   ],
+   "read": [
+    [
+     "Regard with Bourn",
+     "very high"
+    ],
+    [
+     "Trust with Bourn",
+     "very low"
+    ],
+    [
+     "Trust with Ruth",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Kain",
+     "Power",
+     1
+    ],
+    [
+     "meter",
+     "Ruth",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Ruth",
+     "Health",
+     -2
+    ],
+    [
+     "meter",
+     "Korede",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Korede",
+     "Health",
+     -2
+    ],
+    [
+     "meter",
+     "Bourn",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Bourn",
+     "Health",
+     -2
+    ],
+    [
+     "standing",
+     "Kain|Ruth",
+     "Trust",
+     -1
+    ],
+    [
+     "standing",
+     "Bourn|Kain",
+     "Regard",
+     2
+    ],
+    [
+     "standing",
+     "Bourn|Kain",
+     "Trust",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "19",
+   "san": "Rxa7",
+   "side": "White",
+   "piece": "a1 rook",
+   "value": 9.8,
+   "owner": "Ben",
+   "others": [
+    "Ryu",
+    "Secretary of Defense"
+   ],
+   "held": true,
+   "skill_from": "Fighting",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 14,
+     "mod": 1,
+     "off": 4,
+     "raw": 3,
+     "bar": 5,
+     "stat": "Fighting",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 12,
+     "mod": -1,
+     "off": 0,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Ryu",
+     "dice": 4,
+     "mod": 0,
+     "off": -7,
+     "raw": -7,
+     "bar": 7,
+     "notable": true
+    },
+    {
+     "factor": "Trust",
+     "with_": "Ryu",
+     "dice": 9,
+     "mod": -1,
+     "off": -3,
+     "raw": -2,
+     "bar": 6,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Secretary of Defense",
+     "dice": 19,
+     "mod": 0,
+     "off": 8,
+     "raw": 8,
+     "bar": 7,
+     "notable": true
+    },
+    {
+     "factor": "Trust",
+     "with_": "Secretary of Defense",
+     "dice": 10,
+     "mod": -1,
+     "off": -2,
+     "raw": -1,
+     "bar": 5,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Regard with Secretary of Defense",
+     "very high"
+    ],
+    [
+     "Regard with Ryu",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Secretary of Defense",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Secretary of Defense",
+     "Health",
+     -2
+    ],
+    [
+     "standing",
+     "Ben|Ryu",
+     "Regard",
+     -1
+    ],
+    [
+     "standing",
+     "Ben|Secretary of Defense",
+     "Regard",
+     2
+    ],
+    [
+     "status",
+     "Ben|Secretary of Defense",
+     "possible",
+     0
+    ]
+   ]
+  },
+  {
+   "tag": "19...",
+   "san": "Kd7",
+   "side": "Black",
+   "piece": "e8 king",
+   "value": -32.0,
+   "owner": "Kain",
+   "others": [],
+   "held": false,
+   "skill_from": "Power",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 7,
+     "mod": -1,
+     "off": -5,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Power",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 9,
+     "mod": 1,
+     "off": -1,
+     "raw": -2,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 19,
+     "mod": -2,
+     "off": 6,
+     "raw": 8,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 17,
+     "mod": 1,
+     "off": 7,
+     "raw": 6,
+     "bar": 6,
+     "stat": "Charisma",
+     "notable": true
+    },
+    {
+     "factor": "Luck",
+     "dice": 16,
+     "mod": 0,
+     "off": 5,
+     "raw": 5,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 11,
+     "mod": -2,
+     "off": -2,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 5,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Charisma",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Kain",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Whitford",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Eidolon",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Bellatrix",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Secretary of Defense",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Ruth",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Tess",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Leah",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Victor",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Ben",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Ryu",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Ahdia",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Diana",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Leta",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Korede",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Bourn",
+     "Morale",
+     1
+    ],
+    [
+     "card",
+     "Kain",
+     "Charisma",
+     1
+    ],
+    [
+     "card",
+     "Kain",
+     "Confidence",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "20",
+   "san": "Rxb7+",
+   "side": "White",
+   "piece": "a1 rook",
+   "value": 29.8,
+   "owner": "Ben",
+   "others": [
+    "Ryu",
+    "Whitford"
+   ],
+   "held": true,
+   "skill_from": "Fighting",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 10,
+     "mod": 1,
+     "off": 0,
+     "raw": -1,
+     "bar": 5,
+     "stat": "Fighting",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 12,
+     "mod": -1,
+     "off": 0,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 17,
+     "mod": 0,
+     "off": 6,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 17,
+     "mod": 0,
+     "off": 6,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 19,
+     "mod": 0,
+     "off": 8,
+     "raw": 8,
+     "bar": 7,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Regard",
+     "with_": "Ryu",
+     "dice": 6,
+     "mod": 0,
+     "off": -5,
+     "raw": -5,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Ryu",
+     "dice": 12,
+     "mod": -1,
+     "off": 0,
+     "raw": 1,
+     "bar": 6,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Whitford",
+     "dice": 14,
+     "mod": -1,
+     "off": 2,
+     "raw": 3,
+     "bar": 6,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Whitford",
+     "dice": 12,
+     "mod": -2,
+     "off": -1,
+     "raw": 1,
+     "bar": 6,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Cost",
+     "very high"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Ben",
+     "Health",
+     -4
+    ],
+    [
+     "meter",
+     "Ruth",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Tess",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Leah",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Victor",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Ben",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Ryu",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Ahdia",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Diana",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Leta",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Korede",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Bourn",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Kain",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Whitford",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Eidolon",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Bellatrix",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Secretary of Defense",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Whitford",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Whitford",
+     "Health",
+     -2
+    ],
+    [
+     "card",
+     "Ben",
+     "Confidence",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "20...",
+   "san": "Ke6",
+   "side": "Black",
+   "piece": "e8 king",
+   "value": -15.6,
+   "owner": "Eidolon",
+   "others": [],
+   "held": false,
+   "skill_from": "Power",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 8,
+     "mod": 2,
+     "off": -1,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Power",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 18,
+     "mod": -2,
+     "off": 5,
+     "raw": 7,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 17,
+     "mod": -2,
+     "off": 4,
+     "raw": 6,
+     "bar": 5,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 11,
+     "mod": -2,
+     "off": -2,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 6,
+     "mod": 0,
+     "off": -5,
+     "raw": -5,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 12,
+     "mod": -2,
+     "off": -1,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [],
+   "changes": [
+    [
+     "meter",
+     "Eidolon",
+     "Morale",
+     -1
+    ],
+    [
+     "card",
+     "Eidolon",
+     "Confidence",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "21",
+   "san": "Rxb6+",
+   "side": "White",
+   "piece": "a1 rook",
+   "value": 11.1,
+   "owner": "Ryu",
+   "others": [
+    "Ben",
+    "Kain"
+   ],
+   "held": true,
+   "skill_from": "Fighting",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 3,
+     "mod": -2,
+     "off": -10,
+     "raw": -8,
+     "bar": 5,
+     "stat": "Fighting",
+     "notable": true
+    },
+    {
+     "factor": "Nerve",
+     "dice": 9,
+     "mod": -1,
+     "off": -3,
+     "raw": -2,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 16,
+     "mod": 0,
+     "off": 5,
+     "raw": 5,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 12,
+     "mod": -1,
+     "off": 0,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 17,
+     "mod": 0,
+     "off": 6,
+     "raw": 6,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 13,
+     "mod": -1,
+     "off": 1,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Ben",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Ben",
+     "dice": 16,
+     "mod": 0,
+     "off": 5,
+     "raw": 5,
+     "bar": 6,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Kain",
+     "dice": 16,
+     "mod": 0,
+     "off": 5,
+     "raw": 5,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Kain",
+     "dice": 16,
+     "mod": 0,
+     "off": 5,
+     "raw": 5,
+     "bar": 7,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Skill",
+     "very low"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Ryu",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Ben",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Kain",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Kain",
+     "Health",
+     -2
+    ],
+    [
+     "card",
+     "Ryu",
+     "Fighting",
+     -1
+    ],
+    [
+     "card",
+     "Ryu",
+     "Confidence",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "21...",
+   "san": "Rd6",
+   "side": "Black",
+   "piece": "a8 rook",
+   "value": 0.3,
+   "owner": "Eidolon",
+   "others": [],
+   "held": true,
+   "skill_from": "Power",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 10,
+     "mod": 2,
+     "off": 1,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Power",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 8,
+     "mod": -2,
+     "off": -5,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 10,
+     "mod": -2,
+     "off": -3,
+     "raw": -1,
+     "bar": 5,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 4,
+     "mod": -2,
+     "off": -9,
+     "raw": -7,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": true
+    },
+    {
+     "factor": "Luck",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 4,
+     "mod": -2,
+     "off": -9,
+     "raw": -7,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": true
+    },
+    {
+     "factor": "Notice",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Charisma",
+     "very low"
+    ],
+    [
+     "Timing",
+     "very low"
+    ]
+   ],
+   "changes": [
+    [
+     "weight",
+     "Eidolon",
+     "Notice",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "22",
+   "san": "Rxb4",
+   "side": "White",
+   "piece": "a1 rook",
+   "value": 2.8,
+   "owner": "Ryu",
+   "others": [
+    "Ben",
+    "Kain"
+   ],
+   "held": true,
+   "skill_from": "Fighting",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 10,
+     "mod": -2,
+     "off": -3,
+     "raw": -1,
+     "bar": 5,
+     "stat": "Fighting",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 5,
+     "mod": 0,
+     "off": -6,
+     "raw": -6,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 11,
+     "mod": -1,
+     "off": -1,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 13,
+     "mod": -1,
+     "off": 1,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Ben",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Ben",
+     "dice": 17,
+     "mod": 0,
+     "off": 6,
+     "raw": 6,
+     "bar": 6,
+     "notable": true
+    },
+    {
+     "factor": "Regard",
+     "with_": "Kain",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Kain",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Trust with Ben",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Kain",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Kain",
+     "Health",
+     -2
+    ],
+    [
+     "standing",
+     "Ben|Ryu",
+     "Trust",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "22...",
+   "san": "Kf6",
+   "side": "Black",
+   "piece": "e8 king",
+   "value": -2.1,
+   "owner": "Kain",
+   "others": [],
+   "held": false,
+   "skill_from": "Power",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 14,
+     "mod": -2,
+     "off": 1,
+     "raw": 3,
+     "bar": 7,
+     "stat": "Power",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 11,
+     "mod": -2,
+     "off": -2,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 7,
+     "mod": 2,
+     "off": -2,
+     "raw": -4,
+     "bar": 6,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 4,
+     "mod": 0,
+     "off": -7,
+     "raw": -7,
+     "bar": 7,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Timing",
+     "dice": 10,
+     "mod": -2,
+     "off": -3,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 5,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Luck",
+     "low"
+    ]
+   ],
+   "changes": []
+  },
+  {
+   "tag": "23",
+   "san": "e5+",
+   "side": "White",
+   "piece": "e2 pawn",
+   "value": 5.3,
+   "owner": "Tess",
+   "others": [],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 17,
+     "mod": 1,
+     "off": 7,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": true
+    },
+    {
+     "factor": "Nerve",
+     "dice": 11,
+     "mod": -2,
+     "off": -2,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 8,
+     "mod": 1,
+     "off": -2,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 6,
+     "mod": 0,
+     "off": -5,
+     "raw": -5,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 18,
+     "mod": 1,
+     "off": 8,
+     "raw": 7,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": true
+    },
+    {
+     "factor": "Notice",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 5,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 14,
+     "mod": 0,
+     "off": 3,
+     "raw": 3,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Timing",
+     "very high"
+    ],
+    [
+     "Skill",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "card",
+     "Tess",
+     "Speed",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "23...",
+   "san": "Kf5",
+   "side": "Black",
+   "piece": "e8 king",
+   "value": -0.4,
+   "owner": "Bellatrix",
+   "others": [],
+   "held": false,
+   "skill_from": "Power",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 7,
+     "mod": 2,
+     "off": -2,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Power",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 9,
+     "mod": 1,
+     "off": -1,
+     "raw": -2,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 12,
+     "mod": -2,
+     "off": -1,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 8,
+     "mod": 2,
+     "off": -1,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 18,
+     "mod": 0,
+     "off": 7,
+     "raw": 7,
+     "bar": 7,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Timing",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 5,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Luck",
+     "high"
+    ]
+   ],
+   "changes": []
+  },
+  {
+   "tag": "24",
+   "san": "exd6",
+   "side": "White",
+   "piece": "e2 pawn",
+   "value": 0.6,
+   "owner": "Tess",
+   "others": [
+    "Eidolon"
+   ],
+   "held": true,
+   "skill_from": "Fighting",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 14,
+     "mod": 1,
+     "off": 4,
+     "raw": 3,
+     "bar": 7,
+     "stat": "Fighting",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 16,
+     "mod": -2,
+     "off": 3,
+     "raw": 5,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 17,
+     "mod": 1,
+     "off": 7,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": true
+    },
+    {
+     "factor": "Luck",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 8,
+     "mod": 2,
+     "off": -1,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 5,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Eidolon",
+     "dice": 11,
+     "mod": -1,
+     "off": -1,
+     "raw": 0,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Eidolon",
+     "dice": 20,
+     "mod": -2,
+     "off": 7,
+     "raw": 9,
+     "bar": 6,
+     "notable": true
+    }
+   ],
+   "read": [
+    [
+     "Charisma",
+     "high"
+    ],
+    [
+     "Trust with Eidolon",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Eidolon",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Eidolon",
+     "Health",
+     -2
+    ],
+    [
+     "standing",
+     "Eidolon|Tess",
+     "Trust",
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "24...",
+   "san": "Re8+",
+   "side": "Black",
+   "piece": "h8 rook",
+   "value": -0.7,
+   "owner": "Secretary of Defense",
+   "others": [],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 10,
+     "mod": 1,
+     "off": 0,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 5,
+     "mod": -1,
+     "off": -7,
+     "raw": -6,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": true
+    },
+    {
+     "factor": "Insight",
+     "dice": 4,
+     "mod": -1,
+     "off": -8,
+     "raw": -7,
+     "bar": 6,
+     "stat": "Wisdom",
+     "notable": true
+    },
+    {
+     "factor": "Charisma",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 16,
+     "mod": 0,
+     "off": 5,
+     "raw": 5,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 20,
+     "mod": 0,
+     "off": 9,
+     "raw": 9,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": true
+    },
+    {
+     "factor": "Notice",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Timing",
+     "very high"
+    ],
+    [
+     "Insight",
+     "very low"
+    ],
+    [
+     "Nerve",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "card",
+     "Secretary of Defense",
+     "Wisdom",
+     -1
+    ],
+    [
+     "card",
+     "Secretary of Defense",
+     "Speed",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "25",
+   "san": "Kd2",
+   "side": "White",
+   "piece": "e1 king",
+   "value": 0.8,
+   "owner": "Victor",
+   "others": [],
+   "held": false,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 4,
+     "mod": -1,
+     "off": -8,
+     "raw": -7,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": true
+    },
+    {
+     "factor": "Nerve",
+     "dice": 15,
+     "mod": 2,
+     "off": 6,
+     "raw": 4,
+     "bar": 6,
+     "stat": "Nerve",
+     "notable": true
+    },
+    {
+     "factor": "Insight",
+     "dice": 17,
+     "mod": -2,
+     "off": 4,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 19,
+     "mod": 1,
+     "off": 9,
+     "raw": 8,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": true
+    },
+    {
+     "factor": "Luck",
+     "dice": 7,
+     "mod": 0,
+     "off": -4,
+     "raw": -4,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 8,
+     "mod": -1,
+     "off": -4,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 16,
+     "mod": 0,
+     "off": 5,
+     "raw": 5,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Charisma",
+     "very high"
+    ],
+    [
+     "Skill",
+     "very low"
+    ],
+    [
+     "Nerve",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "card",
+     "Victor",
+     "Intelligence",
+     -1
+    ],
+    [
+     "card",
+     "Victor",
+     "Charisma",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "25...",
+   "san": "Nf2",
+   "side": "Black",
+   "piece": "g8 knight",
+   "value": -0.4,
+   "owner": "Eidolon",
+   "others": [],
+   "held": true,
+   "skill_from": "Agility",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 8,
+     "mod": -2,
+     "off": -5,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Agility",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 10,
+     "mod": -2,
+     "off": -3,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 15,
+     "mod": -2,
+     "off": 2,
+     "raw": 4,
+     "bar": 5,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 12,
+     "mod": -2,
+     "off": -1,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 18,
+     "mod": 0,
+     "off": 7,
+     "raw": 7,
+     "bar": 7,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Timing",
+     "dice": 16,
+     "mod": -2,
+     "off": 3,
+     "raw": 5,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Luck",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Eidolon",
+     "Health",
+     -3
+    ]
+   ]
+  },
+  {
+   "tag": "26",
+   "san": "Rb5+",
+   "side": "White",
+   "piece": "a1 rook",
+   "value": -0.4,
+   "owner": "Ryu",
+   "others": [
+    "Ben"
+   ],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 12,
+     "mod": 2,
+     "off": 3,
+     "raw": 1,
+     "bar": 5,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 6,
+     "mod": -1,
+     "off": -6,
+     "raw": -5,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 20,
+     "mod": 0,
+     "off": 9,
+     "raw": 9,
+     "bar": 7,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Timing",
+     "dice": 18,
+     "mod": -1,
+     "off": 6,
+     "raw": 7,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 16,
+     "mod": 0,
+     "off": 5,
+     "raw": 5,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 6,
+     "mod": 0,
+     "off": -5,
+     "raw": -5,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Ben",
+     "dice": 5,
+     "mod": 0,
+     "off": -6,
+     "raw": -6,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Ben",
+     "dice": 14,
+     "mod": 0,
+     "off": 3,
+     "raw": 3,
+     "bar": 6,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Luck",
+     "very high"
+    ]
+   ],
+   "changes": []
+  },
+  {
+   "tag": "26...",
+   "san": "Kxf4",
+   "side": "Black",
+   "piece": "e8 king",
+   "value": -0.0,
+   "owner": "Bellatrix",
+   "others": [
+    "Leah",
+    "Korede"
+   ],
+   "held": false,
+   "skill_from": "Fighting",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 10,
+     "mod": -2,
+     "off": -3,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Fighting",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 6,
+     "mod": 1,
+     "off": -4,
+     "raw": -5,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 12,
+     "mod": -2,
+     "off": -1,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 13,
+     "mod": 2,
+     "off": 4,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 5,
+     "mod": 0,
+     "off": -6,
+     "raw": -6,
+     "bar": 5,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Cost",
+     "dice": 4,
+     "mod": 0,
+     "off": -7,
+     "raw": -7,
+     "bar": 6,
+     "stat": null,
+     "notable": true
+    },
+    {
+     "factor": "Regard",
+     "with_": "Leah",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Leah",
+     "dice": 4,
+     "mod": -2,
+     "off": -9,
+     "raw": -7,
+     "bar": 7,
+     "notable": true
+    },
+    {
+     "factor": "Regard",
+     "with_": "Korede",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Korede",
+     "dice": 12,
+     "mod": -2,
+     "off": -1,
+     "raw": 1,
+     "bar": 7,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Trust with Leah",
+     "very low"
+    ],
+    [
+     "Cost",
+     "low"
+    ],
+    [
+     "Notice",
+     "low"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Bellatrix",
+     "Health",
+     1
+    ],
+    [
+     "meter",
+     "Leah",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Leah",
+     "Health",
+     -2
+    ],
+    [
+     "meter",
+     "Korede",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Korede",
+     "Health",
+     -2
+    ],
+    [
+     "standing",
+     "Bellatrix|Leah",
+     "Trust",
+     -1
+    ]
+   ]
+  },
+  {
+   "tag": "27",
+   "san": "Qf1",
+   "side": "White",
+   "piece": "d1 queen",
+   "value": -0.5,
+   "owner": "Ryu",
+   "others": [
+    "Leah"
+   ],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 17,
+     "mod": 2,
+     "off": 8,
+     "raw": 6,
+     "bar": 5,
+     "stat": "Intelligence",
+     "notable": true
+    },
+    {
+     "factor": "Nerve",
+     "dice": 17,
+     "mod": 0,
+     "off": 6,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 6,
+     "mod": 0,
+     "off": -5,
+     "raw": -5,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 19,
+     "mod": -1,
+     "off": 7,
+     "raw": 8,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": true
+    },
+    {
+     "factor": "Luck",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 17,
+     "mod": -1,
+     "off": 5,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 8,
+     "mod": 0,
+     "off": -3,
+     "raw": -3,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Leah",
+     "dice": 9,
+     "mod": 0,
+     "off": -2,
+     "raw": -2,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Leah",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 7,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Skill",
+     "very high"
+    ],
+    [
+     "Charisma",
+     "high"
+    ]
+   ],
+   "changes": [
+    [
+     "weight",
+     "Ryu",
+     "Notice",
+     -1
+    ],
+    [
+     "card",
+     "Ryu",
+     "Intelligence",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "27...",
+   "san": "Qxf3",
+   "side": "Black",
+   "piece": "d8 queen",
+   "value": 0.0,
+   "owner": "Whitford",
+   "others": [
+    "Victor",
+    "Ahdia"
+   ],
+   "held": true,
+   "skill_from": "Fighting",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 11,
+     "mod": -1,
+     "off": -1,
+     "raw": 0,
+     "bar": 7,
+     "stat": "Fighting",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 13,
+     "mod": -2,
+     "off": 0,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 18,
+     "mod": -1,
+     "off": 6,
+     "raw": 7,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 13,
+     "mod": 1,
+     "off": 3,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 10,
+     "mod": 0,
+     "off": -1,
+     "raw": -1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 7,
+     "mod": -2,
+     "off": -6,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 11,
+     "mod": 0,
+     "off": 0,
+     "raw": 0,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Victor",
+     "dice": 11,
+     "mod": -1,
+     "off": -1,
+     "raw": 0,
+     "bar": 5,
+     "notable": false
+    },
+    {
+     "factor": "Trust",
+     "with_": "Victor",
+     "dice": 15,
+     "mod": -2,
+     "off": 2,
+     "raw": 4,
+     "bar": 7,
+     "notable": false
+    },
+    {
+     "factor": "Regard",
+     "with_": "Ahdia",
+     "dice": 20,
+     "mod": -1,
+     "off": 8,
+     "raw": 9,
+     "bar": 6,
+     "notable": true
+    },
+    {
+     "factor": "Trust",
+     "with_": "Ahdia",
+     "dice": 12,
+     "mod": -2,
+     "off": -1,
+     "raw": 1,
+     "bar": 6,
+     "notable": false
+    }
+   ],
+   "read": [
+    [
+     "Regard with Ahdia",
+     "very high"
+    ]
+   ],
+   "changes": [
+    [
+     "meter",
+     "Victor",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Victor",
+     "Health",
+     -2
+    ],
+    [
+     "meter",
+     "Ahdia",
+     "Morale",
+     -2
+    ],
+    [
+     "meter",
+     "Ahdia",
+     "Health",
+     -2
+    ],
+    [
+     "standing",
+     "Ahdia|Whitford",
+     "Regard",
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "28",
+   "san": "d7",
+   "side": "White",
+   "piece": "e2 pawn",
+   "value": -99.0,
+   "owner": "Tess",
+   "others": [],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 12,
+     "mod": 1,
+     "off": 2,
+     "raw": 1,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 15,
+     "mod": -2,
+     "off": 2,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 6,
+     "mod": 1,
+     "off": -4,
+     "raw": -5,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 8,
+     "mod": 2,
+     "off": -1,
+     "raw": -3,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 12,
+     "mod": 0,
+     "off": 1,
+     "raw": 1,
+     "bar": 5,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 13,
+     "mod": 0,
+     "off": 2,
+     "raw": 2,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [],
+   "changes": [
+    [
+     "meter",
+     "Ruth",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Tess",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Leah",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Victor",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Ben",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Ryu",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Ahdia",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Diana",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Leta",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Korede",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Bourn",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Kain",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Whitford",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Eidolon",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Bellatrix",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Secretary of Defense",
+     "Morale",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "28...",
+   "san": "Qe3#",
+   "side": "Black",
+   "piece": "d8 queen",
+   "value": 100.0,
+   "owner": "Whitford",
+   "others": [],
+   "held": true,
+   "skill_from": "Intelligence",
+   "chemistry": 0,
+   "results": [
+    {
+     "factor": "Skill",
+     "dice": 15,
+     "mod": 0,
+     "off": 4,
+     "raw": 4,
+     "bar": 7,
+     "stat": "Intelligence",
+     "notable": false
+    },
+    {
+     "factor": "Nerve",
+     "dice": 7,
+     "mod": -2,
+     "off": -6,
+     "raw": -4,
+     "bar": 7,
+     "stat": "Nerve",
+     "notable": false
+    },
+    {
+     "factor": "Insight",
+     "dice": 18,
+     "mod": -1,
+     "off": 6,
+     "raw": 7,
+     "bar": 7,
+     "stat": "Wisdom",
+     "notable": false
+    },
+    {
+     "factor": "Charisma",
+     "dice": 4,
+     "mod": 1,
+     "off": -6,
+     "raw": -7,
+     "bar": 7,
+     "stat": "Charisma",
+     "notable": false
+    },
+    {
+     "factor": "Luck",
+     "dice": 16,
+     "mod": 0,
+     "off": 5,
+     "raw": 5,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Timing",
+     "dice": 17,
+     "mod": -2,
+     "off": 4,
+     "raw": 6,
+     "bar": 7,
+     "stat": "Speed",
+     "notable": false
+    },
+    {
+     "factor": "Notice",
+     "dice": 14,
+     "mod": 0,
+     "off": 3,
+     "raw": 3,
+     "bar": 7,
+     "stat": null,
+     "notable": false
+    },
+    {
+     "factor": "Cost",
+     "dice": 6,
+     "mod": 0,
+     "off": -5,
+     "raw": -5,
+     "bar": 6,
+     "stat": null,
+     "notable": false
+    }
+   ],
+   "read": [],
+   "changes": [
+    [
+     "meter",
+     "Kain",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Whitford",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Eidolon",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Bellatrix",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Secretary of Defense",
+     "Morale",
+     1
+    ],
+    [
+     "meter",
+     "Ruth",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Tess",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Leah",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Victor",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Ben",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Ryu",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Ahdia",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Diana",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Leta",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Korede",
+     "Morale",
+     -1
+    ],
+    [
+     "meter",
+     "Bourn",
+     "Morale",
+     -1
+    ],
+    [
+     "weight",
+     "Whitford",
+     "Cost",
+     -1
+    ],
+    [
+     "card",
+     "Whitford",
+     "Confidence",
+     1
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "cards": {
+   "Ruth": {
+    "Strength": 4,
+    "Speed": 5,
+    "Agility": 6,
+    "Durability": 4,
+    "Fighting": 5,
+    "Intelligence": 6,
+    "Wisdom": 5,
+    "Charisma": 5,
+    "Nerve": 5,
+    "Confidence": 3,
+    "Power": 1
+   },
+   "Tess": {
+    "Strength": 3,
+    "Speed": 6,
+    "Agility": 6,
+    "Durability": 4,
+    "Fighting": 5,
+    "Intelligence": 5,
+    "Wisdom": 4,
+    "Charisma": 5,
+    "Nerve": 5,
+    "Confidence": 1,
+    "Power": 3
+   },
+   "Leah": {
+    "Strength": 5,
+    "Speed": 3,
+    "Agility": 4,
+    "Durability": 5,
+    "Fighting": 6,
+    "Intelligence": 4,
+    "Wisdom": 4,
+    "Charisma": 5,
+    "Nerve": 6,
+    "Confidence": 3,
+    "Power": 2
+   },
+   "Victor": {
+    "Strength": 5,
+    "Speed": 5,
+    "Agility": 6,
+    "Durability": 5,
+    "Fighting": 6,
+    "Intelligence": 4,
+    "Wisdom": 2,
+    "Charisma": 6,
+    "Nerve": 6,
+    "Confidence": 6,
+    "Power": 2
+   },
+   "Ben": {
+    "Strength": 6,
+    "Speed": 5,
+    "Agility": 6,
+    "Durability": 5,
+    "Fighting": 6,
+    "Intelligence": 5,
+    "Wisdom": 3,
+    "Charisma": 4,
+    "Nerve": 6,
+    "Confidence": 5,
+    "Power": 2
+   },
+   "Ryu": {
+    "Strength": 3,
+    "Speed": 3,
+    "Agility": 3,
+    "Durability": 4,
+    "Fighting": 1,
+    "Intelligence": 7,
+    "Wisdom": 4,
+    "Charisma": 3,
+    "Nerve": 4,
+    "Confidence": 4,
+    "Power": 1
+   },
+   "Ahdia": {
+    "Strength": 3,
+    "Speed": 3,
+    "Agility": 3,
+    "Durability": 3,
+    "Fighting": 2,
+    "Intelligence": 6,
+    "Wisdom": 3,
+    "Charisma": 4,
+    "Nerve": 6,
+    "Confidence": 4,
+    "Power": 7
+   },
+   "Diana": {
+    "Strength": 3,
+    "Speed": 3,
+    "Agility": 3,
+    "Durability": 4,
+    "Fighting": 4,
+    "Intelligence": 5,
+    "Wisdom": 6,
+    "Charisma": 4,
+    "Nerve": 6,
+    "Confidence": 5,
+    "Power": 8
+   },
+   "Leta": {
+    "Strength": 4,
+    "Speed": 3,
+    "Agility": 4,
+    "Durability": 4,
+    "Fighting": 3,
+    "Intelligence": 5,
+    "Wisdom": 5,
+    "Charisma": 7,
+    "Nerve": 6,
+    "Confidence": 5,
+    "Power": 1
+   },
+   "Korede": {
+    "Strength": 3,
+    "Speed": 3,
+    "Agility": 4,
+    "Durability": 3,
+    "Fighting": 2,
+    "Intelligence": 4,
+    "Wisdom": 3,
+    "Charisma": 5,
+    "Nerve": 4,
+    "Confidence": 2,
+    "Power": 1
+   },
+   "Bourn": {
+    "Strength": 3,
+    "Speed": 3,
+    "Agility": 3,
+    "Durability": 4,
+    "Fighting": 4,
+    "Intelligence": 6,
+    "Wisdom": 4,
+    "Charisma": 5,
+    "Nerve": 6,
+    "Confidence": 5,
+    "Power": 1
+   },
+   "Kain": {
+    "Strength": 3,
+    "Speed": 1,
+    "Agility": 2,
+    "Durability": 3,
+    "Fighting": 2,
+    "Intelligence": 5,
+    "Wisdom": 2,
+    "Charisma": 6,
+    "Nerve": 5,
+    "Confidence": 4,
+    "Power": 3
+   },
+   "Whitford": {
+    "Strength": 4,
+    "Speed": 3,
+    "Agility": 3,
+    "Durability": 4,
+    "Fighting": 4,
+    "Intelligence": 5,
+    "Wisdom": 3,
+    "Charisma": 5,
+    "Nerve": 4,
+    "Confidence": 4,
+    "Power": 1
+   },
+   "Eidolon": {
+    "Strength": 4,
+    "Speed": 1,
+    "Agility": 1,
+    "Durability": 4,
+    "Fighting": 1,
+    "Intelligence": 3,
+    "Wisdom": 1,
+    "Charisma": 1,
+    "Nerve": 4,
+    "Confidence": 2,
+    "Power": 7
+   },
+   "Bellatrix": {
+    "Strength": 4,
+    "Speed": 4,
+    "Agility": 4,
+    "Durability": 3,
+    "Fighting": 2,
+    "Intelligence": 7,
+    "Wisdom": 1,
+    "Charisma": 7,
+    "Nerve": 8,
+    "Confidence": 6,
+    "Power": 7
+   },
+   "Secretary of Defense": {
+    "Strength": 4,
+    "Speed": 5,
+    "Agility": 4,
+    "Durability": 4,
+    "Fighting": 4,
+    "Intelligence": 5,
+    "Wisdom": 2,
+    "Charisma": 4,
+    "Nerve": 4,
+    "Confidence": 5,
+    "Power": 1
+   }
+  },
+  "meters": {
+   "Ruth": {
+    "Health": 4,
+    "Morale": 1,
+    "Power": 1
+   },
+   "Tess": {
+    "Health": 8,
+    "Morale": 2,
+    "Power": 1
+   },
+   "Leah": {
+    "Health": 4,
+    "Morale": 3,
+    "Power": 3
+   },
+   "Victor": {
+    "Health": 0,
+    "Morale": 2,
+    "Power": 3
+   },
+   "Ben": {
+    "Health": 0,
+    "Morale": 5,
+    "Power": 2
+   },
+   "Ryu": {
+    "Health": 8,
+    "Morale": 5,
+    "Power": 2
+   },
+   "Ahdia": {
+    "Health": 3,
+    "Morale": 4,
+    "Power": 4
+   },
+   "Diana": {
+    "Health": 3,
+    "Morale": 2,
+    "Power": 9
+   },
+   "Leta": {
+    "Health": 6,
+    "Morale": 3,
+    "Power": 0
+   },
+   "Korede": {
+    "Health": 5,
+    "Morale": 0,
+    "Power": 0
+   },
+   "Bourn": {
+    "Health": 5,
+    "Morale": 0,
+    "Power": 0
+   },
+   "Kain": {
+    "Health": 4,
+    "Morale": 5,
+    "Power": 5
+   },
+   "Whitford": {
+    "Health": 4,
+    "Morale": 2,
+    "Power": 1
+   },
+   "Eidolon": {
+    "Health": 1,
+    "Morale": 2,
+    "Power": 6
+   },
+   "Bellatrix": {
+    "Health": 9,
+    "Morale": 3,
+    "Power": 10
+   },
+   "Secretary of Defense": {
+    "Health": 8,
+    "Morale": 2,
+    "Power": 0
+   }
+  },
+  "standing": {
+   "Ruth|Tess": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": null
+   },
+   "Leah|Ruth": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": null
+   },
+   "Ruth|Victor": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": null
+   },
+   "Ben|Ruth": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": null
+   },
+   "Ruth|Ryu": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": null
+   },
+   "Ahdia|Ruth": {
+    "Regard": 5,
+    "Trust": 3,
+    "status": null
+   },
+   "Diana|Ruth": {
+    "Regard": 1,
+    "Trust": 1,
+    "status": null
+   },
+   "Leta|Ruth": {
+    "Regard": 2,
+    "Trust": 1,
+    "status": null
+   },
+   "Korede|Ruth": {
+    "Regard": 1,
+    "Trust": 0,
+    "status": null
+   },
+   "Bourn|Ruth": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": null
+   },
+   "Kain|Ruth": {
+    "Regard": -3,
+    "Trust": -5,
+    "status": null
+   },
+   "Ruth|Whitford": {
+    "Regard": -2,
+    "Trust": -3,
+    "status": null
+   },
+   "Eidolon|Ruth": {
+    "Regard": 0,
+    "Trust": -1,
+    "status": null
+   },
+   "Leah|Tess": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": null
+   },
+   "Tess|Victor": {
+    "Regard": 3,
+    "Trust": 4,
+    "status": null
+   },
+   "Ben|Tess": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": null
+   },
+   "Ryu|Tess": {
+    "Regard": 1,
+    "Trust": 1,
+    "status": null
+   },
+   "Ahdia|Tess": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": null
+   },
+   "Diana|Tess": {
+    "Regard": 1,
+    "Trust": 1,
+    "status": null
+   },
+   "Leta|Tess": {
+    "Regard": 5,
+    "Trust": 4,
+    "status": "couple"
+   },
+   "Korede|Tess": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": null
+   },
+   "Bourn|Tess": {
+    "Regard": 0,
+    "Trust": -2,
+    "status": null
+   },
+   "Kain|Tess": {
+    "Regard": -4,
+    "Trust": -4,
+    "status": null
+   },
+   "Tess|Whitford": {
+    "Regard": 0,
+    "Trust": -1,
+    "status": null
+   },
+   "Eidolon|Tess": {
+    "Regard": -2,
+    "Trust": 0,
+    "status": null
+   },
+   "Secretary of Defense|Tess": {
+    "Regard": -1,
+    "Trust": -2,
+    "status": null
+   },
+   "Leah|Victor": {
+    "Regard": 5,
+    "Trust": 4,
+    "status": "couple"
+   },
+   "Ben|Leah": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": null
+   },
+   "Ahdia|Leah": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": null
+   },
+   "Diana|Leah": {
+    "Regard": 1,
+    "Trust": 1,
+    "status": null
+   },
+   "Korede|Leah": {
+    "Regard": 1,
+    "Trust": 0,
+    "status": null
+   },
+   "Bourn|Leah": {
+    "Regard": 1,
+    "Trust": 0,
+    "status": null
+   },
+   "Kain|Leah": {
+    "Regard": -3,
+    "Trust": -4,
+    "status": null
+   },
+   "Leah|Whitford": {
+    "Regard": -1,
+    "Trust": -2,
+    "status": null
+   },
+   "Eidolon|Leah": {
+    "Regard": -1,
+    "Trust": -2,
+    "status": null
+   },
+   "Ben|Victor": {
+    "Regard": 3,
+    "Trust": 4,
+    "status": null
+   },
+   "Ahdia|Victor": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": null
+   },
+   "Diana|Victor": {
+    "Regard": 1,
+    "Trust": 1,
+    "status": null
+   },
+   "Leta|Victor": {
+    "Regard": 2,
+    "Trust": -3,
+    "status": null
+   },
+   "Korede|Victor": {
+    "Regard": 2,
+    "Trust": 1,
+    "status": null
+   },
+   "Bourn|Victor": {
+    "Regard": 1,
+    "Trust": 0,
+    "status": null
+   },
+   "Kain|Victor": {
+    "Regard": -4,
+    "Trust": -4,
+    "status": null
+   },
+   "Victor|Whitford": {
+    "Regard": -3,
+    "Trust": -3,
+    "status": null
+   },
+   "Eidolon|Victor": {
+    "Regard": -2,
+    "Trust": -1,
+    "status": null
+   },
+   "Secretary of Defense|Victor": {
+    "Regard": -1,
+    "Trust": -1,
+    "status": null
+   },
+   "Ahdia|Ben": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": null
+   },
+   "Ben|Diana": {
+    "Regard": 1,
+    "Trust": 1,
+    "status": null
+   },
+   "Ben|Korede": {
+    "Regard": 1,
+    "Trust": 0,
+    "status": null
+   },
+   "Ben|Bourn": {
+    "Regard": 2,
+    "Trust": 2,
+    "status": null
+   },
+   "Ben|Kain": {
+    "Regard": -3,
+    "Trust": -4,
+    "status": null
+   },
+   "Ben|Whitford": {
+    "Regard": -2,
+    "Trust": -2,
+    "status": null
+   },
+   "Ben|Eidolon": {
+    "Regard": -1,
+    "Trust": -1,
+    "status": null
+   },
+   "Ben|Secretary of Defense": {
+    "Regard": 1,
+    "Trust": -1,
+    "status": "possible"
+   },
+   "Ahdia|Ryu": {
+    "Regard": 4,
+    "Trust": 3,
+    "status": "possible"
+   },
+   "Bourn|Ryu": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": null
+   },
+   "Kain|Ryu": {
+    "Regard": -1,
+    "Trust": -1,
+    "status": null
+   },
+   "Ahdia|Diana": {
+    "Regard": 2,
+    "Trust": 0,
+    "status": null
+   },
+   "Ahdia|Bourn": {
+    "Regard": 1,
+    "Trust": 0,
+    "status": null
+   },
+   "Ahdia|Kain": {
+    "Regard": -3,
+    "Trust": -5,
+    "status": null
+   },
+   "Ahdia|Whitford": {
+    "Regard": 0,
+    "Trust": -2,
+    "status": null
+   },
+   "Ahdia|Bellatrix": {
+    "Regard": 2,
+    "Trust": 0,
+    "status": null
+   },
+   "Diana|Kain": {
+    "Regard": -1,
+    "Trust": -1,
+    "status": null
+   },
+   "Bellatrix|Diana": {
+    "Regard": 3,
+    "Trust": 0,
+    "status": null
+   },
+   "Korede|Leta": {
+    "Regard": 5,
+    "Trust": 4,
+    "status": null
+   },
+   "Kain|Leta": {
+    "Regard": -3,
+    "Trust": -3,
+    "status": null
+   },
+   "Leta|Whitford": {
+    "Regard": -3,
+    "Trust": -3,
+    "status": null
+   },
+   "Kain|Korede": {
+    "Regard": -1,
+    "Trust": -1,
+    "status": null
+   },
+   "Korede|Whitford": {
+    "Regard": -1,
+    "Trust": -1,
+    "status": null
+   },
+   "Bourn|Kain": {
+    "Regard": -1,
+    "Trust": -5,
+    "status": null
+   },
+   "Bourn|Whitford": {
+    "Regard": -2,
+    "Trust": -3,
+    "status": null
+   },
+   "Bellatrix|Bourn": {
+    "Regard": 3,
+    "Trust": 1,
+    "status": null
+   },
+   "Bourn|Secretary of Defense": {
+    "Regard": -2,
+    "Trust": -3,
+    "status": null
+   },
+   "Kain|Whitford": {
+    "Regard": -1,
+    "Trust": -1,
+    "status": null
+   },
+   "Eidolon|Kain": {
+    "Regard": -1,
+    "Trust": 0,
+    "status": null
+   },
+   "Bellatrix|Kain": {
+    "Regard": 0,
+    "Trust": 1,
+    "status": null
+   },
+   "Kain|Secretary of Defense": {
+    "Regard": 0,
+    "Trust": -2,
+    "status": null
+   },
+   "Secretary of Defense|Whitford": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": null
+   },
+   "Bellatrix|Eidolon": {
+    "Regard": -2,
+    "Trust": -1,
+    "status": null
+   },
+   "Bourn|Korede": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null
+   },
+   "Eidolon|Leta": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null
+   },
+   "Eidolon|Korede": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null
+   },
+   "Bellatrix|Ruth": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null
+   },
+   "Bellatrix|Ben": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null
+   },
+   "Bellatrix|Ryu": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null
+   },
+   "Ben|Ryu": {
+    "Regard": -1,
+    "Trust": 1,
+    "status": null
+   },
+   "Bellatrix|Leah": {
+    "Regard": 0,
+    "Trust": -1,
+    "status": null
+   },
+   "Bellatrix|Korede": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null
+   },
+   "Leah|Ryu": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null
+   }
+  },
+  "weights": {
+   "Ruth": {
+    "Trust": 3,
+    "Nerve": 2
+   },
+   "Tess": {
+    "Notice": 3,
+    "Trust": 2
+   },
+   "Leah": {
+    "Nerve": 3,
+    "Cost": 2
+   },
+   "Victor": {
+    "Regard": 3,
+    "Nerve": 2
+   },
+   "Ben": {
+    "Skill": 3,
+    "Trust": 2
+   },
+   "Ryu": {
+    "Skill": 3,
+    "Notice": 1
+   },
+   "Ahdia": {
+    "Cost": 3,
+    "Trust": 2
+   },
+   "Diana": {
+    "Timing": 3,
+    "Insight": 3
+   },
+   "Leta": {
+    "Charisma": 3,
+    "Nerve": 3
+   },
+   "Korede": {
+    "Nerve": 3,
+    "Charisma": 2
+   },
+   "Bourn": {
+    "Insight": 3,
+    "Trust": 2
+   },
+   "Kain": {
+    "Cost": 3,
+    "Charisma": 2
+   },
+   "Whitford": {
+    "Regard": 2,
+    "Cost": 1
+   },
+   "Eidolon": {
+    "Insight": 3,
+    "Notice": 1
+   },
+   "Bellatrix": {
+    "Notice": 3,
+    "Cost": 2
+   },
+   "Secretary of Defense": {
+    "Trust": 3,
+    "Insight": 2
+   }
+  },
+  "groups": {
+   "Leta+Victor": [
+    [
+     "2",
+     -9.0,
+     [
+      [
+       "Charisma",
+       "very high"
+      ],
+      [
+       "Timing",
+       "very low"
+      ],
+      [
+       "Trust",
+       "high"
+      ]
+     ]
+    ],
+    [
+     "5",
+     5.5,
+     [
+      [
+       "Insight",
+       "high"
+      ],
+      [
+       "Charisma",
+       "low"
+      ]
+     ]
+    ],
+    [
+     "9",
+     -4.5,
+     [
+      [
+       "Trust",
+       "very low"
+      ],
+      [
+       "Notice",
+       "high"
+      ],
+      [
+       "Regard",
+       "low"
+      ]
+     ]
+    ],
+    [
+     "13",
+     3.0,
+     [
+      [
+       "Regard",
+       "high"
+      ],
+      [
+       "Nerve",
+       "low"
+      ]
+     ]
+    ],
+    [
+     "14",
+     8.8,
+     [
+      [
+       "Trust",
+       "very low"
+      ],
+      [
+       "Insight",
+       "very low"
+      ]
+     ]
+    ],
+    [
+     "15",
+     13.4,
+     [
+      [
+       "Insight",
+       "very low"
+      ],
+      [
+       "Regard",
+       "high"
+      ]
+     ]
+    ]
+   ],
+   "Korede+Leah": [
+    [
+     "3",
+     -0.3,
+     [
+      [
+       "Trust",
+       "very high"
+      ],
+      [
+       "Luck",
+       "very low"
+      ],
+      [
+       "Charisma",
+       "high"
+      ]
+     ]
+    ],
+    [
+     "10",
+     -11.5,
+     [
+      [
+       "Trust",
+       "very low"
+      ],
+      [
+       "Timing",
+       "very low"
+      ]
+     ]
+    ]
+   ],
+   "Diana+Ruth": [
+    [
+     "4",
+     -3.9,
+     [
+      [
+       "Notice",
+       "high"
+      ]
+     ]
+    ]
+   ],
+   "Bourn+Korede+Ruth": [
+    [
+     "6",
+     1.0,
+     [
+      [
+       "Trust",
+       "low"
+      ]
+     ]
+    ]
+   ],
+   "Diana+Tess": [
+    [
+     "7",
+     0.6,
+     []
+    ]
+   ],
+   "Ahdia+Victor": [
+    [
+     "8",
+     3.5,
+     []
+    ],
+    [
+     "11",
+     12.9,
+     [
+      [
+       "Cost",
+       "low"
+      ]
+     ]
+    ]
+   ],
+   "Ryu+Tess": [
+    [
+     "12",
+     -21.4,
+     [
+      [
+       "Trust",
+       "high"
+      ]
+     ]
+    ]
+   ],
+   "Ben+Ryu": [
+    [
+     "19",
+     9.8,
+     [
+      [
+       "Regard",
+       "very high"
+      ],
+      [
+       "Regard",
+       "low"
+      ]
+     ]
+    ],
+    [
+     "20",
+     29.8,
+     [
+      [
+       "Cost",
+       "very high"
+      ]
+     ]
+    ],
+    [
+     "21",
+     11.1,
+     [
+      [
+       "Skill",
+       "very low"
+      ]
+     ]
+    ],
+    [
+     "22",
+     2.8,
+     [
+      [
+       "Trust",
+       "high"
+      ]
+     ]
+    ],
+    [
+     "26",
+     -0.4,
+     [
+      [
+       "Luck",
+       "very high"
+      ]
+     ]
+    ]
+   ],
+   "Leah+Ryu": [
+    [
+     "27",
+     -0.5,
+     [
+      [
+       "Skill",
+       "very high"
+      ],
+      [
+       "Charisma",
+       "high"
+      ]
+     ]
+    ]
+   ]
+  }
+ }
+}

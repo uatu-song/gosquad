@@ -1,0 +1,89 @@
+{
+ "_label": "Played by character agents, test only",
+ "1": {
+  "fixed": "The opening step. A thinking move, not a physical one.",
+  "from_board": "Nothing. It is the first move of the game.",
+  "beat": [
+   [
+    "The night after the truck run, in the apartment she shares with Leta, Tess sits up with a laptop while Leta sleeps.",
+    "Tess's player chose the time and place. Tess is the only holder of this piece, so she is alone in the move."
+   ],
+   [
+    "She lays out everything the squad still has, from the Book 1 payroll proof to what she heard at the ball, the garage and the lab, and sorts it into what can be shown and what is only her word. The timeline comes out clean, and every line of it runs through her father's office.",
+    "Skill and insight a little high (dice 13 and 14, each pushed +1). The player's choice to run it through her father fits your seating: Tess costs the game and Whitford delivers the win."
+   ],
+   [
+    "Her drone burned out in the link at the lab and took its garage recording with it, so the clones are only her word.",
+    "Luck low: dice 4, seven below the middle. The only result that cleared the bar."
+   ],
+   [
+    "She stops short of opening his texts. It costs her sleep and nothing else.",
+    "Nerve slightly under (dice 8). Cost light (dice 9). The board scores the move as even."
+   ]
+  ],
+  "honors_to": "She comes away believing the way to Kain is through her father, and that she will have to go and get it herself.",
+  "honors_to_why": "The board: this pawn comes within one step of the big prize at the very end and is still reaching when the game is lost. The player was told that and chose this belief to carry it.",
+  "rests_on": "Book 2: the burn sequence she could not stay to override, and the drones burning out.",
+  "rests_why": "Named by Tess's player."
+ },
+ "2": {
+  "fixed": "The other side's first step, answering the squad head-on. A thinking move.",
+  "from_board": "It answers move 1 directly: this pawn steps up to challenge the pawn Tess just advanced.",
+  "beat": [
+   [
+    "A few days after the lab burned, late in the evening in his Pentagon office, the Secretary of Defense reads the files himself and sees exactly which pages lead from the pulled police shift through Whitford's office to him.",
+    "Insight high: dice 18, seven above the middle. Time, place and target chosen by his player, who was not told what Tess did."
+   ],
+   [
+    "He signs a national-security hold over the police and federal records of the convention-hall night and the lab fire, on his own authority and without going through counsel or Kain.",
+    "A thinking move. His player was told only that the move must stand in the way of people after the truth."
+   ],
+   [
+    "He words it himself, and its list of what is covered reads as an index of what there is to hide. It lands late, after copies had already circulated, and a few clerks take note.",
+    "Skill very low: dice 2, pushed +1, eight below the middle. Timing a little low (dice 8, pushed -2). Notice a little high (dice 14), charisma a little low (dice 7)."
+   ],
+   [
+    "He believes the wall is up and stops looking for a better one.",
+    "A very low result takes a point off the stat it drew on: his intelligence drops by one."
+   ]
+  ],
+  "honors_from": "Neither player knew the other's move. Tess decided the proof runs through her father's office, and the Secretary sealed the records that run through her father's office.",
+  "honors_from_why": "The board: this pawn challenges the one Tess moved. The two agents were kept apart and landed on the same ground from the board facts and the shared Book 2 brief alone.",
+  "honors_to": "The hold sits over Whitford's office from here on.",
+  "honors_to_why": "The board: this pawn steps forward once more, never moves again, and guards the square Whitford's queen mates on at 28.",
+  "rests_on": "Book 2: he and Whitford working around Kain with their own measures, and the lab burning.",
+  "rests_why": "Named by the Secretary's player."
+ },
+ "3": {
+  "fixed": "The squad's second step. It props up the first one and leaves the squad's own flag a little more exposed. A thinking move.",
+  "from_board": "It backs up move 1: this pawn steps up to protect the pawn Tess advanced, now that it is challenged.",
+  "beat": [
+   [
+    "One evening at Victor's community center, with folding tables and a borrowed notary, Leta runs a statement night: sworn, signed accounts from people who were bussed to the arena or stood at the courthouse. She signs first.",
+    "Leta won the roll for this piece, so it is her move, and Victor shares the square. Nerve and skill a little high (dice 14 and 13). Chosen by Leta's player, who was not told moves 1 or 2."
+   ],
+   [
+    "She means to file the whole stack, names attached, with the police complaint office. Because Kain called the police failures and put TRIOMF on the corners, she takes the chief's office for a wedge against Kain.",
+    "Insight very low: dice 2, pushed +1, eight below the middle. The board scores the move slightly bad for the squad."
+   ],
+   [
+    "The honest accounts also put masked figures at the vigil when the crowd turned.",
+    "Leta's player, to fit the board: the move leaves the squad's good name more exposed. Nothing in it identifies anyone."
+   ],
+   [
+    "Victor hosts, signs his own account of being swept up at the first march, locks a copy of every statement in his office, and says only that he wouldn't count on the chief's office. He knows Whitford is Kain's man and that two of the masked figures are him and Ben, and can say neither.",
+    "Victor's player, answering Leta's words once they shared the square. Trust a little high (dice 15): he believes her read of people, not her wedge."
+   ],
+   [
+    "They work late and easily. She comes away sure he is solid, and he comes away feeling he let a friend walk toward the wrong door.",
+    "Regard with Victor high: dice 17, six above the middle; their regard goes up one. Her wisdom drops by one for the very low insight."
+   ]
+  ],
+  "honors_from": "It backs a reach for the truth with sworn paper, without Leta knowing anyone was reaching.",
+  "honors_from_why": "The board: this pawn protects the one Tess moved. Leta's player was told only that.",
+  "honors_to": "A stack of named, sworn statements that mention the masked squad is headed for Whitford's own complaint office.",
+  "honors_to_why": "The board: this move loosens the squares around the squad's flag, and the line it opens is the one Whitford's queen comes in on at 16.",
+  "rests_on": "Book 2: the arena roundup, the courthouse vigil where Victor and Ben dropped in masked, and Kain's announcement that the police had failed.",
+  "rests_why": "Named by Leta's and Victor's players."
+ }
+}
