@@ -2290,3 +2290,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Chosen by Joe from Claude's four options (option 4, worded by Claude): plain backing. Kain is the horse Bellatrix has left (B-0245 area: with Geneva dead she backs the remaining horse). He needs to win. She gives him a tool and never thinks about what the tool feels. Fits B-0583 (she sees Eidolon as a weapon) and B-0590 (her lack of emotional intelligence).
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0602
+
+## 2026-12-30: How Bellatrix uses Eidolon to get Ahdia (B-0604)
+
+**Joe, verbatim:** "Again, 4 is the most direct answer and clearest motivation"
+
+**Ruled:** Chosen by Joe from Claude's four options (option 4, worded by Claude), as the most direct answer and clearest motivation: Eidolon is the hook. He gets inside Ahdia, and her fear makes her burn everything she has. This is how Bellatrix, who wants Ahdia (B-0256 area, B-0561), uses Eidolon to get her. Kain's part in getting Ahdia is not stated here.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-AHDIA; amends B-0561
