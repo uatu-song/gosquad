@@ -769,3 +769,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The villains' half of each move is not worked in the detail the squad's half gets. It has to be continual, consistent with character and as compelling as it needs to be. Serviceable stands for now, and it is tweaked later as needed.
 
 **Filed:** book-level
+
+## 2026-12-31: Focus of move 2, squad (B-0804)
+
+**Joe, verbatim:** "Give the notes that the squad supporting Tess is the focus of this move. They're at the penthouse right? They can mention the police board because the reader side won't see that scene."
+
+**Ruled:** The squad supporting Tess is the focus of move 2, squad. They can mention her father's police board there, because the reader won't see the villains' scene where it is set up.
+
+**Filed:** ARCS:CHR-TESS
