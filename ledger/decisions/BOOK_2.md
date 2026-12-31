@@ -2490,3 +2490,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Chosen by Joe (Claude's option 1): the Webb announcement lands late, around moves 29 to 30. All day the city waits on the ruling. The crowd at move 21 is a vigil outside the courthouse, not a march; Eidolon works that waiting crowd. The news lands in the evening and the pre-planned march (B-0633) rolls at 31 straight to TRIOMF headquarters. One march only (settles B-0497). The crowd that comes at Ruth at 31 is afraid because of Webb, after Eidolon's pieces are gone at 27. Leta's 'hey hon, ready to go to the march?' (B-0520) would move to the evening; her words at 21 are open. SETUP: the day of waiting; PAYOFF: the announcement and the march.
 
 **Filed:** CHAPTERS:CH-2-21; amends B-0632
+
+## 2026-12-31: Move 27 ends the mist only; the body is found at the factory (B-0637)
+
+**Joe, verbatim:** "1"
+
+**Ruled:** Chosen by Joe (Claude's option 1): at 27 Victor's sneak attack (B-0616) is the untested vapor plan from the Academy (B-0544, B-0550) working. It ends the mist only, and the fear lifts off the city. Eidolon's body is still sitting in the lab with the clones (B-0612). The squad find him when the chase reaches the factory, and that is the showdown (B-0601). SETUP: the vapor plan at 23; PAYOFF: 27. SETUP: the still body; PAYOFF: the showdown at the factory (35 to 36). Consequence: the turn after the unmasking (B-0526, B-0545 'until Eidolon pivots') can no longer be Eidolon's doing; what it is instead is open.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-VICTOR; amends B-0616
