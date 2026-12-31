@@ -19,4 +19,5 @@ cleared 2 | T5.2910.010 | quality board 7.0; Joe has not answered on it; within 
 2.4 tess act | has not answered; the offer stands | whitford
 2.4 tess setup | the offered seat stands unanswered; the fills file says the board and the open seat are still there later | whitford
 2.5 whitford feel | believes the board bought him his daughter
-2.5 whitford bond | misreads her: she only came to the ball to spy | tess
+2.5 whitford bond | misreads why she came to the ball | tess
+2.6 tess fact | only came to the ball to spy | whitford

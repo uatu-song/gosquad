@@ -58,7 +58,7 @@ On record between the two themselves: 5 lines from Book 1's pages, 10 from Joe's
 - (not ratified) RUN move 2, sentence 3: Chief John Whitford announces the board; does not deny the seat is for his daughter when a reporter asks
 - (not ratified) RUN move 2, sentence 4: Chief John Whitford leaves her a message offering the seat
 - (not ratified) RUN move 2, sentence 4: Tess Whitford has not answered; the offer stands
-- (not ratified) RUN move 2, sentence 5: Chief John Whitford misreads her: she only came to the ball to spy
+- (not ratified) RUN move 2, sentence 5: Chief John Whitford misreads why she came to the ball
 
 ## The Book 3 test run only. NOT the book, not counted
 

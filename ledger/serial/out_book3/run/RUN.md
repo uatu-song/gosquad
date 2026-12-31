@@ -11,11 +11,13 @@ Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality boar
 2. The Secretary says the money can be found, from some other office. On Kain he says neither yes nor no.
    Known by: Whitford, Secretary of Defense.
 3. Whitford announces it. The press likes him, his officers take it as betrayal, and he doesn't deny it when a reporter asks if the seat is for his daughter.
-   Known by: not listed yet.
+   Known by: everyone (public announcement).
 4. He leaves Tess a message offering her the seat. She hasn't answered, and the offer stands.
    Known by: Whitford, Tess.
-5. He believes it bought him his daughter. She only came to the ball to spy.
-   Known by: not listed yet.
+5. He believes it bought him his daughter.
+   Known by: Whitford.
+6. She only came to the ball to spy.
+   Known by: Tess, Ruth, Leah, Victor, Ben.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
@@ -34,7 +36,8 @@ Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality boar
 | 100-19.3.p02.600.001 | Tess Whitford | Acts | has not answered; the offer stands | 100-32 Chief John Whitford |
 | 100-19.3.p02.630.001 | Tess Whitford | Setup planted | the offered seat stands unanswered; the fills file says the board and the open seat are still there later | 100-32 Chief John Whitford |
 | 100-32.3.p02.240.001 | Chief John Whitford | Mind | believes the board bought him his daughter |  |
-| 100-32.3.p02.500.003 | Chief John Whitford | Relationship | misreads her: she only came to the ball to spy | 100-19 Tess Whitford |
+| 100-32.3.p02.500.003 | Chief John Whitford | Relationship | misreads why she came to the ball | 100-19 Tess Whitford |
+| 100-19.3.p02.200.001 | Tess Whitford | Fact | only came to the ball to spy | 100-32 Chief John Whitford |
 
 ## Not coded
 

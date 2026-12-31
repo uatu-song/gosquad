@@ -37,6 +37,7 @@ for mv in clr:
         if len(b)<3 and RUN:held.append((mv,i));continue
         if len(b)<3:bad.append(f'move {mv} sentence {i} has no list of who knows it');continue
         for p in b[2]:
+            if p.startswith('everyone'):continue   # public: no row a person, and `who` counts it for all
             if p not in PEO:bad.append(f'move {mv} sentence {i}: {p} is not a name in the codex');continue
             add(PEO[p],mv,'know',i,b[0])
 W=TF[:-4]+'_wording.json';now={mv:F[mv]['beat'] and [b[0] for b in F[mv]['beat']] for mv in clr};was=json.load(open(W)) if os.path.exists(W) else {}
@@ -50,7 +51,7 @@ if 'who' in sys.argv:
     for k,b in F.items():
         if k.isdigit() and int(k)<=mv:
             for i,x in enumerate(b['beat'],1):
-                if len(x)>2 and any(PEO.get(p)==g for p in x[2]):print(f"  move {k}.{i}{'' if k in clr else ' (NOT CLEARED)'}: {x[0]}")
+                if len(x)>2 and any(PEO.get(p)==g or p.startswith('everyone') for p in x[2]):print(f"  move {k}.{i}{'' if k in clr else ' (NOT CLEARED)'}: {x[0]}")
     sys.exit()
 if bad:print('\n'.join('! '+b for b in bad));sys.exit(1)
 O='out_book3/'+DIR;os.makedirs(O,exist_ok=True);open(O+f'/{OUT}.tsv','w').write('code\tthing\tconcept\tsource\twhat\twith\n'+''.join('\t'.join(r)+'\n' for r in rows))
