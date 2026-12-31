@@ -2162,3 +2162,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** It is fine that the protagonists react to the villains' actions. The fix for the villain problem (B-0573) is that the reader is allowed to see the villains' story, so the reader can judge whether they are a menace, or have a point, or both, and so they are a real threat. Refines B-0573: the squad reacting is not the fault; the villains' side being unseen is.
 
 **Filed:** book-level; amends B-0573
+
+## 2026-12-30: Idea: Bellatrix as the enemy's chess player (B-0576)
+
+**Joe, verbatim:** "And Bellatrix is what, the actual chess player?"
+
+**Ruled:** OPEN idea of Joe's, asked as a question: in Book 2's game Bellatrix holds no piece and is the actual chess player on the enemy's side. Not ruled.
+
+**Filed:** book-level
