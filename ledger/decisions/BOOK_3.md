@@ -993,3 +993,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The first seven moves or so of Book 3, before conflict starts, are slice of life: slowing down for personal vignettes of the team. Joe: probably a good idea, and it means that when conflict does break the ice, it has to be good.
 
 **Filed:** book-level
+
+## 2026-12-31: A passed half moves on (B-0834)
+
+**Joe, verbatim:** "it passed, no? Move onto 5, put 6 on deck"
+
+**Ruled:** Move 4 stands because it passed. A half-move that passes the board moves on without waiting for Joe to clear it; Joe reads it and changes what they want. The next one is put on deck as Joe moves to each.
+
+**Filed:** book-level; amends B-0827
