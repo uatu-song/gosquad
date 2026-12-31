@@ -1121,3 +1121,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Place for move 9, squad: Leta invites them to a pool hall. (Joe's 'idk'.)
 
 **Filed:** ARCS:CHR-LETA; amends B-0848
+
+## 2026-12-31: Isaiah is Isaiah Bennett (B-0852)
+
+**Joe, verbatim:** "I meant bennett"
+
+**Ruled:** The Isaiah whose involvement in the fusion reactor is to be seeded is Isaiah Bennett. What the involvement is has still not been said.
+
+**Filed:** book-level; amends B-0849
