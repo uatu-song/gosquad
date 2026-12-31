@@ -2690,3 +2690,67 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Joe: there is no new home for the followers who shield Kain by choice (B-0622), and he is willing to drop it. The driver of the truck (B-0656) is one of Kain's people, per Claude's suggestion ('Sure, the driver'). Goons can be added on the truck for the team to have to fight. The scene at the factory where Kain hides behind the crowd (B-0183, B-0221's 35, B-0622) no longer stands.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0622
+
+## 2026-12-31: The unmasking saves them from Whitford: he arrives and cannot find them (B-0666)
+
+**Joe, verbatim:** "Why is it even a thing? I thought it happened after leta stops the crowd of racists among them. The police arrive? Whitford among them, looking for Go Squad but can't find them because the team stripped off their gear."
+
+**Ruled:** After Leta stops the crowd of racists among the marchers (34), the police arrive ('The police arrive?', Joe's question mark), Whitford among them, looking for the Go Squad. They cannot find them, because the team have stripped off their masks and gear and are people in t-shirts in a march (B-0535). This is where not being known saves them, in Joe's mind; he questions why the midday version at 24 (B-0529, worded by Claude) is a thing at all. SETUP: Kain, Whitford and the Secretary do not know who the squad are; Kain's speech against masks (12); gear off at the unmasking (32). PAYOFF: Whitford walks through the march looking for masked terrorists and passes them.
+
+**Filed:** book-level; amends B-0529
+
+## 2026-12-31: The midday 'they cannot see the win' version is cut (B-0667)
+
+**Joe, verbatim:** "midday version is cut. I don't even get why it's in there. Does it represent something from the chess?"
+
+**Ruled:** The midday version (at 24 the enemy does not finish the squad because they do not know who or where they are, B-0529) is cut. Not being known pays off once, at night, when Whitford arrives and cannot find the unmasked squad (B-0666). Why the enemy does not finish at 24 rests on the split alone: Kain wants the protesters killed and Whitford and the Secretary will not go that far (B-0528, B-0618).
+
+**Filed:** book-level; replaces B-0529
+
+## 2026-12-31: It is police with Whitford at the night march (B-0668)
+
+**Joe, verbatim:** "police with whitford. what phones"
+
+**Ruled:** At the night march, after Leta turns the crowd back, it is the police who arrive with Whitford looking for the Go Squad (B-0666), not TRIOMF Security.
+
+**Filed:** ARCS:CHR-WHITFORD; amends B-0666
+
+## 2026-12-31: No videos of the unmasking: Tess kills every camera (B-0669)
+
+**Joe, verbatim:** "no videos. Tess kills every camera"
+
+**Ruled:** There are no videos of the unmasking. Tess kills every camera before the masks come off (Claude's suggestion, taken by Joe), as the arena's cameras went to snow at 18. People forget the faces (B-0186) and no footage exists. Answers the reader's point about phones. SETUP: Tess cuts the cameras at the arena (18). PAYOFF: the unmasking at 31 to 32 leaves no record.
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: Killing the cameras before the unmasking is hedging, and that is fine (B-0670)
+
+**Joe, verbatim:** "nothing wrong with hedging there"
+
+**Ruled:** Joe, answering Claude's caution that Tess killing the cameras first could look like the squad hedging: nothing wrong with hedging there. It needs no excuse as a habit. They protect what they can and still show their faces to the march.
+
+**Filed:** ARCS:CHR-TESS; amends B-0669
+
+## 2026-12-31: Korede's stream is why Tess kills cameras (B-0671)
+
+**Joe, verbatim:** "1. agree. 2. They're not standing around, it's a hustle and bustle, mass of people, Go squad just blends in, they don't stand apart from the crowd when the cops arrive. 3. People don't forget how they felt, they forget specifics like facial features. It's stress induced memory distortion, not loss. 4. We need to be clear about the number of drones the team has access to and how they use them at the end."
+
+**Ruled:** Joe agrees with the reader's point 1: the book opens on a job Korede streams to a million people, and that stream is the cause; it is why Tess starts killing cameras. Gives Korede's stream a consequence. SETUP: Korede's million views (ch 2). PAYOFF: Tess cutting cameras at the arena (18) and before the unmasking (B-0669).
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: Why Whitford's police do not find them: the squad blend into the crowd (B-0672)
+
+**Joe, verbatim:** "1. agree. 2. They're not standing around, it's a hustle and bustle, mass of people, Go squad just blends in, they don't stand apart from the crowd when the cops arrive. 3. People don't forget how they felt, they forget specifics like facial features. It's stress induced memory distortion, not loss. 4. We need to be clear about the number of drones the team has access to and how they use them at the end."
+
+**Ruled:** When the police arrive with Whitford (B-0666, B-0668) the squad are not standing around. It is hustle and bustle, a mass of people; the Go Squad just blend in and do not stand apart from the crowd. Answers the reader's point that one of them is his daughter and another is Victor.
+
+**Filed:** ARCS:CHR-WHITFORD; amends B-0666
+
+## 2026-12-31: Drones the team can reach at the end, and how each is used (B-0674)
+
+**Joe, verbatim:** "yup"
+
+**Ruled:** Worded by Claude, approved by Joe ('yup'). The team can reach two drones: Tess's and Ryu's. Ahdia's is wherever she is, so the squad never have it. Tess's goes from Tess to Ruth (30) to Leah (34); from the command center Leah uses it to find Eidolon and send Ruth, Tess, Victor and Ben into the lab. Ryu's stays with him in his lab, where he builds the interface. The interface needs a drone at each end, his and the one in the lab with Ruth; reaching Eidolon burns out both. After the lab they have none: Leah is blind, Ryu is cut off, the squad run. Fixes the count asked for in B-0657 and B-0658 ('one drone').
+
+**Filed:** MECHANICS:MEC-FAERIS-TELEPORT; amends B-0657

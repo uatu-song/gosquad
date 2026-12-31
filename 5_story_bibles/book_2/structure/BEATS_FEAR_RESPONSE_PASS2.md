@@ -86,3 +86,32 @@ Pattern: "the squad's own actions chain well. The soft joins are all places wher
 - 20 to 21. "Agreed, still open."
 - 11 to 12. "I wouldn't count it as a problem. Kain escalating with no visible cause is the hook."
 - 12 to 13. "Smallest of the five. Kain calling them terrorists is enough of a push for Leah if she says so."
+
+## Reader's read of the clean scaffold (pasted by Joe 2026-12-31, 1:52 AM; the reader's voice, addressed to Joe; not rulings)
+
+Read of FEAR_RESPONSE_STORY.md with its cover letter.
+
+- Best run: Leah's arrest through the vigil; "each scene causes the next, and Tess borrowing the drone back for one night is the strongest link in the book."
+- Lost the thread: translocation after "no more buttons" (the drones do it; needs saying outright); the injector (never learned what it does, "yet Ruth's arc hangs on it"); "Months" (read as Ahdia's prognosis, not Leah's knee); "Don't go in there!" (speaker unclear); "Evening" (vapor plan, Kain's spite, Victor's capture and rescue go by in a few lines; "The capture also repeats the arena rescue, so I'd cut it.").
+- Drops away: who "she" is in the prologue; how Geneva was actually killed; Bourn and Jericho after the CADENS section; Korede after the vigil. "If any of these are held for Book 3, let the reader see that it's deliberate."
+- Ruth: holds from the rooftop on, barely distinct before. "The bigger problem is that her turning point happens offstage. We leave her holding the injector, then learn she gave it to Leah. That choice is the hinge of the book, so I want to be in the room." Also does not know what she says or does that makes Eidolon let go. "He wasn't some junkie or ex-con" is "a great flaw to plant: she's ranking who deserves grief. Nothing pays it off. Leta shielding her from the crowd could, but that scene needs care. The scaffold doesn't say why this crowd turns on her in particular."
+- Ending: the lab choice lands. The run half lands: "Consider having them all but win before the powers arrive." "The forgetting hurts most. Unmasking is their bravest act, and the memory wipe makes it free. Could one person remember? Leta or Korede would be my pick." The last scene works (wet slipper, empty bed, missing head of state).
+- More, please: Ahdia and Ryu; Leah and Victor.
+- "If you fix one thing first, put Ruth's injector decision on the page."
+
+## Reader's second reply on the scaffold (pasted by Joe 2026-12-31, 1:57 AM; the reader's voice; not rulings)
+
+- CR-7: "She made the cure, Firas gave his dose away, and now she takes one for herself and then gives it up. That's a complete arc, and the summary was hiding it." The treatment scene is the place to set it up: one line that Ruth made this, one that Firas gave his away.
+- Why Eidolon lets go: everyone else treats it as a weapon or a vapor; Ruth is a doctor, and it once left people calm until it was torn and caged. "She could be the first person to treat it as a patient. It also can't use her fear against her once she's stopped hiding it."
+- Why the crowd picks Ruth: she gave the order to unmask, so she is visibly in charge when the fear hits. If Eidolon only turns up what is there, "the ugliness has to be the crowd's own". Leta can defend her without listing credentials, which answers "The man was an engineer."
+- Bourn: leaving the tanks to burn may cost Bourn her best lead on Geneva; one short scene where Ruth has to tell her.
+- Korede: opens the book streaming masked heroes as a fan; at the last march he could be the one holding the camera when the masks come off.
+- The phones: "If anyone films the unmasking, people may forget the faces, but the footage won't. You'll need an answer for the phones whichever way you go."
+- Leaves the injector scene and the forgetting with Joe. Asks: what is Ruth's background, and does the book mention it before the crowd scene?
+
+## Reader's third reply, on the updated scaffold (pasted by Joe 2026-12-31, 2:10 AM; the reader's voice; not rulings)
+
+- The update fixes the earlier confusion: CR-7 reads clearly from the treatment through to Leah; "the unmasking costs them something because they believe it's permanent. I'd said the forgetting made it free, and that no longer holds."
+- Four new problems: (1) the cameras: "the way she does on every job" against a first job Korede streams to a million; could make his stream the cause. (2) Whitford walking past them: "One of the five is his daughter, and another is Victor, whom his people were holding earlier that evening... If he sees Tess and keeps walking, it could be the best moment in their story. If he doesn't see her, the reader needs to know why." (3) the forgetting rule: if nothing from inside the fear stays, Ruth shouldn't remember CADENS and the vigil crowd shouldn't remember the vigil; tie the loss to the release; need a reason the squad keep their memories. (4) where the drone is: Ruth sends it to Leah, then the squad translocate, then Ryu works through it; "drones" plural, so one burning out doesn't explain the run; say how many and who holds each.
+- "Leta must see Tess unmasked, so she learns the secret and then loses it. She also forgets standing in front of Ruth. Tess and Ruth remember both." A short scene of either with Leta afterward.
+- Asks to settle Whitford first: "Does he see her?"

@@ -483,3 +483,27 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Joe's term for what the FAERIS drones do is translocate / translocation, as in Book 1 (v1.5 copy: 'Translocation affects everyone that way'; 'Advanced surveillance and translocation technology'). Use it in beats and notes going forward in place of teleport.
 
 **Filed:** MECHANICS:MEC-FAERIS-TELEPORT
+
+## 2026-12-31: Working theory: Jericho discovers Mother FAERIS by incapacitating CADENS (B-0664)
+
+**Joe, verbatim:** "Jericho discovers Mother FAERIS by incapacitating CADENS. Just a working theory to hold"
+
+**Ruled:** Working theory to hold (Joe's words): Jericho discovers Mother FAERIS by incapacitating CADENS. In Book 2 this is what Eidolon inside CADENS at move 20 is for (Jericho redirects him, B-0562; the base afraid is play doh in his hands, B-0477); Claude's reading: so once Jericho has what he wanted, Eidolon is no longer held there, which answers the open join 20 to 21 (B-0630). SETUP: Eidolon in CADENS at 20; Tess glimpses Jericho doing something at 19. PAYOFF: Jericho's scheme built on Mother FAERIS in later books (B-0481 to B-0483).
+
+**Filed:** ARCS:CHR-JERICHO
+
+## 2026-12-31: Leta is transgender (B-0665)
+
+**Joe, verbatim:** "leta is also transgender."
+
+**Ruled:** Leta Owolowo is also transgender (with B-0218: Black, of Nigerian descent). Said by Joe when the reader asked about backgrounds for the crowd scene at 33 to 34, where Leta steps in front of the crowd for Ruth: she is a target of what the fear turns up in the crowd on that count too.
+
+**Filed:** ARCS:CHR-LETA
+
+## 2026-12-31: The forgetting is stress-induced memory distortion, not loss (B-0673)
+
+**Joe, verbatim:** "1. agree. 2. They're not standing around, it's a hustle and bustle, mass of people, Go squad just blends in, they don't stand apart from the crowd when the cops arrive. 3. People don't forget how they felt, they forget specifics like facial features. It's stress induced memory distortion, not loss. 4. We need to be clear about the number of drones the team has access to and how they use them at the end."
+
+**Ruled:** After Eidolon's fear, people do not forget how they felt; they forget specifics like facial features. It is stress induced memory distortion, not loss. So Ruth remembers CADENS and the vigil crowd remember the vigil; what nobody can hold is the squad's faces. Sharpens B-0186 and B-0510; corrects Claude's scaffold wording ('nothing from inside it stays').
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0186
