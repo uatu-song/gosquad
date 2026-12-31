@@ -345,3 +345,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** By default, the characters with the most moves in the game are the main characters.
 
 **Filed:** book-level
+
+## 2026-12-31: beta run: move 1 (B-0735)
+
+**Joe, verbatim:** "For instance, even this one case, it's not just her, it's her and Whitford."
+
+**Ruled:** Beta run move 1 is not Tess alone; it is Tess and Whitford.
+
+**Filed:** ARCS:CHR-TESS

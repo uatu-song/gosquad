@@ -627,3 +627,19 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Some categories need their own independent agents, such as one per specific theme or one per specific character to keep track of. The number of reviewers per move varies; each still rates a single aspect.
 
 **Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0733)
+
+**Joe, verbatim:** "I guess one process to test out is send it back to the stewards to edit based on feedback."
+
+**Ruled:** A process to test: when the board blocks a move, send it back to the character agents (stewards) to edit based on the board's feedback.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: who is in a scene (B-0734)
+
+**Joe, verbatim:** "One other speed bump could be that it's a little limiting to say only the characters on the square exist in that scene. That shouldn't be the case. Context should include what other characters are present."
+
+**Ruled:** A scene is not limited to the characters on the square. The context for a move includes what other characters are present.
+
+**Filed:** book-level
