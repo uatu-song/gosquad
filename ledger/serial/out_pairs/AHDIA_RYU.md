@@ -121,6 +121,13 @@ On record between the two themselves: 35 lines from Book 1's pages, 15 from Joe'
 - [Book 3] [the squad] B-0809: No one is surprised that he knew. Joe: "3. There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised / 4. She doesn't say anything because the call eventually led to the squad getting ripped off. Leah may just assume that's how it..."
 - [Book 3] B-0822: Ryu, the FAERIS wrangler, smuggled her a spare FAERIS. Joe: ""Where'd you get the spare FAERIS? We could have used one last night!" Ryu is like the FAERIS wrangler-he smuggled her one but it does little to excuse it."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 2, squad, sentence 2: Ahdia Bacchus gives him up as the one who knew; nobody is surprised
+- (not ratified) RUN move 2, squad, sentence 2: Ahdia Bacchus gives him up to the team
+- (not ratified) RUN move 2, squad, sentence 4: Dr. Ryu Matsuda smuggled her the spare FAERIS
+- (not ratified) RUN move 2, squad, sentence 4: Dr. Ryu Matsuda smuggled her the spare FAERIS; it does little to excuse it
+
 ## The old 19-chapter Book 2 draft, since set aside
 
 - 01:688: RL-0159, Ahdia Bacchus's side: He lived the freeze as himself, unable to stop her.

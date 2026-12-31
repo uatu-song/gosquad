@@ -114,6 +114,12 @@ On record between the two themselves: 7 lines from Book 1's pages, 3 from Joe's 
 - [Book 3] [the squad] B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
 - [Book 3] B-0820: After the penthouse meeting she presses him; he tells her how his unit talked about getting near a dictator, and thinks Ahdia's dictators are getting off easy. Joe: "Ruth talks to Ben after the meeting "What's on your mind, Ben?" Shrugs. She presses him. He says something like do you know how many times in the sticks we would talk about what we would do to get within two miles of Ara..."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 2, squad, sentence 12: Ruth Carter presses him afterward about what's on his mind
+- (not ratified) RUN move 2, squad, sentence 12: Ben Bukowski shrugs, then gives her the Barrett line
+- (not ratified) RUN move 2, squad, sentence 12: Ben Bukowski tells her what he didn't tell the room
+
 ## The old 19-chapter Book 2 draft, since set aside
 
 - 06:327: RL-0180, Ben Bukowski's side: Ruth texts; he answers 'Processing. Talk tomorrow?'

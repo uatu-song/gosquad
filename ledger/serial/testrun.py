@@ -62,6 +62,6 @@ for mv,(at,how) in clr.items():
     t+=[f'## Move {half(mv)}: '+('ratified' if SL[mv]=='b' else 'cleared, not ratified') if RUN else f'## Test move {half(mv)}','',f"Story time {at} ({'provisional' if RUN else 'test only'}, not on the timeline). Cleared: {how}.",'']
     for i,b in enumerate(F[mv]['beat'],1):t+=[f"{i}. {b[0]}",f"   Known by: {', '.join(b[2])}." if len(b)>2 else '   Known by: not listed yet.']
     t+=['','| Code | Who | What kind | What | With |','|---|---|---|---|---|']+[f'| {r[0]} | {r[1]} | {r[2]} | {r[4]} | {r[5]} |' for r in rows if f'{TAG} move {half(mv)},' in r[3] and not(r[2]=='Knows' and r[4] in was.get(mv,[]))]+['']
-t+=['## Not coded','']+[f'- Move {half(k)}: '+('written, not cleared yet.' if RUN else 'not cleared by the quality board.') for k in F if k.isdigit() and k not in clr]
+t+=['## Not coded','']+[f'- Move {half(k)}: '+('written, not coded yet (coded when the Book 3 thread sends it).' if RUN else 'not cleared by the quality board.') for k in F if k.isdigit() and k not in clr]
 open(O+f'/{OUT}.md','w').write('\n'.join(t)+'\n');print('actual run' if RUN else 'test run',': moves coded',[half(k) for k in clr],'rows',len(rows),*([f'no list of who knows: {[(half(a),b) for a,b in held]}'] if held else []))
 if not RUN and 'who' not in sys.argv:sys.exit(subprocess.run([sys.executable,'testrun.py','run']+[a for a in sys.argv[1:] if a=='--read']).returncode)

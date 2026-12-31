@@ -239,6 +239,11 @@ On record between the two themselves: 85 lines from Book 1's pages, 11 from Joe'
 - [Book 3] [the squad] B-0821: The team focuses on her lying. Joe: "I think it makes sense that's what the team focuses on. Does Ahdia explain how she got a camera crew up there? She's using FAERIS' field adaptive capabilities in... unconventional ways."
 - [Book 3] [the squad] B-0824 (changed in part by B-0825): They confront her about the absurdity of it; that is the focus of the penthouse meeting. Joe: "We're still on move 2 with that? The focus is the confrontation with Ahdia about the absurdity. Why is that agent doing too much?"
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 2, squad, sentence 1: Ruth Carter makes her tell the rest
+- (not ratified) RUN move 2, squad, sentence 8: Ruth Carter holds the months of "Fine" against her
+
 ## The old 19-chapter Book 2 draft, since set aside
 
 - 01:712: RL-0158, Ahdia Bacchus's side: Ahdia calls Ruth her best friend.

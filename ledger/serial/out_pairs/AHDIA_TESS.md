@@ -105,6 +105,11 @@ On record between the two themselves: 8 lines from Book 1's pages, 3 from Joe's 
 - [Book 3] [the squad] B-0823 (changed in part by B-0824): They back her by being the family she wants, not the family she has. Joe: "They are backing Tess by virtue of being the family she wants not the family she has. Also, Tess is not going to dinner, not even answering him. She wants nothing to do with him and the only thing that she does do with h..."
 - [Book 3] [the squad] B-0824 (changed in part by B-0825): They confront her about the absurdity of it; that is the focus of the penthouse meeting. Joe: "We're still on move 2 with that? The focus is the confrontation with Ahdia about the absurdity. Why is that agent doing too much?"
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 2, squad, sentence 8: Tess Whitford defends her a little: she did the same thing, and Ruth got hurt
+- (not ratified) RUN move 2, squad, sentence 8: Tess Whitford defends her a little
+
 ## The Book 3 test run only. NOT the book, not counted
 
 - B-0720 (for the Book 3 test run only, not the book): She carries the move that costs the squad the game. Joe: "Let's put that on Tess for this beta test run"

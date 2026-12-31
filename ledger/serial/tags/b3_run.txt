@@ -41,3 +41,74 @@ cleared 2 | T5.2900.014 | quality board 7.0; Joe is leaving it as written for no
 2.5 whitford feel | believes the board bought him his daughter
 2.5 whitford bond | misreads why she came to the ball | tess
 2.6 tess fact | only came to the ball to spy | whitford
+cleared 3 | T5.2910.010 | quality board 7.5, on Joe's rulings B-0804 to B-0825; Joe said "Moving on" without reading the final text, so not ratified; the morning after Book 2 ends
+3.1 penthouse on | the whole team meets here
+3.1 ruth act | tells the team what she found: Ahdia out cold in front of the missing dictators on an island | squad
+3.1 ruth act | makes her tell the rest | ahdia
+3.1 ruth pay | does not keep Ahdia's secret from the team this time | ahdia
+3.1 ahdia on | at the penthouse, confronted
+3.1 tess on | at the penthouse
+3.1 leah on | at the penthouse
+3.1 victor on | at the penthouse
+3.1 ben on | at the penthouse
+3.1 exile fact | Ruth tells the team about it
+3.2 ahdia act | makes herself the punchline; owns up to the dictators and the island | squad
+3.2 dictators fact | Ahdia took them and put them on the island
+3.2 kaindecoy pay | she tells the team she tried it on Kain, got a decoy, and it melted | kain
+3.2 ahdia act | gives him up as the one who knew; nobody is surprised | ryu
+3.2 ahdia bond | gives him up to the team | ryu
+3.3 victor act | berates her: they covered for her and worried while she put dictators on a television show | ahdia
+3.3 victor bond | berates her; sees that the lie worked because they cared about her | ahdia
+3.4 victor act | asks where she got the spare FAERIS; they could have used one last night (Joe gave the line, not the speaker) | ahdia
+3.4 sparefaeris use | films the island show | exile
+3.4 ryu act | smuggled her the spare FAERIS | ahdia
+3.4 ryu bond | smuggled her the spare FAERIS; it does little to excuse it | ahdia
+3.5 leah act | says, as settled, that Ahdia sent them to the arena for her | ahdia
+3.5 leah bond | believed Ahdia sent help for her; learns Ahdia won't claim it | ahdia
+3.5 ruth act | says the arena tip was anonymous (the speaker is not Joe's pick)
+3.5 ryutip setup | the tip was anonymous and Ahdia doesn't claim it; the caller is still not named
+3.6 squad act | asks how she did the powers at the truck if she was asleep | ahdia
+3.6 ahdia act | is confused and says it wasn't her | squad
+3.6 squad bond | none of them believe her; each trusts her one step less | ahdia
+3.6 ahdia bond | still trusts them | squad
+3.6 victor bond | takes her answer for one more lie | ahdia
+3.6 diana setup | Ahdia's true answer, that the truck wasn't her, is not believed | ahdia
+3.7 leah act | tells him to sit down, he can't stand up straight | victor
+3.7 leah bond | tells him to sit down | victor
+3.7 victor act | snaps at her in front of everyone | leah
+3.7 victor bond | snaps at her in front of everyone | leah
+3.7 victor body | can't stand up straight
+3.8 tess act | defends her a little: she did the same thing, and Ruth got hurt | ahdia
+3.8 tess bond | defends her a little | ahdia
+3.8 ruth act | counters: one bad call owned the next day, against months of "Fine" | tess
+3.8 ruth bond | tells Tess's one bad call apart from Ahdia's months | tess
+3.8 ruth bond | holds the months of "Fine" against her | ahdia
+3.9 ruth feel | thinks people that frightened keep the feeling and lose the details
+3.9 tess act | reminds them she blinded every camera | squad
+3.9 squad fact | a whole march saw their faces; nobody is sure they are in the clear, so masks stay on
+3.10 tess act | isn't going to dinner and isn't answering him | whitford
+3.10 tess bond | not answering him, on dinner or the board seat | whitford
+3.10 leah act | turns off the news about the police board | tess
+3.10 squad bond | back her by being the family she wants; nobody makes anything of the seat | tess
+3.11 victor feel | likes Leta a little less for wanting Tess at the ball, and says nothing | leta
+3.11 victor bond | likes her a little less for wanting Tess at the ball | leta
+3.12 ben feel | thinks the dictators are getting off easy | dictators
+3.12 ruth act | presses him afterward about what's on his mind | ben
+3.12 ben act | shrugs, then gives her the Barrett line | ruth
+3.12 ben bond | tells her what he didn't tell the room | ruth
+cleared 4 | T5.2920.010 | quality board 7.2; stands under B-0803, not ratified; soon after the police board is announced
+4.1 secdef act | releases the promised money as an ordinary grant from another department | whitford
+4.2 secdef act | goes around him entirely | kain
+4.2 secdef bond | goes around him entirely | kain
+4.2 secdef act | has an aide tell him about the grant | whitford
+4.3 secdef act | plants a permanent federal oversight office, with its own guards, on an empty floor of police headquarters | ccpd
+4.3 ccpd fact | a federal office with a multi-year lease sits in its headquarters; the terms never say what the office may do
+4.4 secdef act | picked the office's staff and doesn't tell him | whitford
+4.4 secdef bond | keeps from him who chose the staff | whitford
+4.5 secdef feel | thinks a grant can be cancelled but an office with people in it tends to stay
+4.5 secdef setup | the office stays inside police headquarters (the fills file: it is still there later) | ccpd
+4.6 whitford act | asks the aide what was said about Kain and who chose the staff; gets no answer and doesn't push | secdef
+4.6 whitford bond | gets no answer from his side and doesn't push | secdef
+4.6 whitford act | clears the floor and tells his command staff it is only paperwork | ccpd
+4.7 whitford feel | thinks the price is fair if Tess says yes | tess
+4.7 whitford bond | would pay the price for her yes | tess

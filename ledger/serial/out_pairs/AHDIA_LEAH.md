@@ -105,6 +105,11 @@ On record between the two themselves: 4 lines from Book 1's pages, 9 from Joe's 
 - [Book 3] [the squad] B-0821: The team focuses on her lying. Joe: "I think it makes sense that's what the team focuses on. Does Ahdia explain how she got a camera crew up there? She's using FAERIS' field adaptive capabilities in... unconventional ways."
 - [Book 3] [the squad] B-0824 (changed in part by B-0825): They confront her about the absurdity of it; that is the focus of the penthouse meeting. Joe: "We're still on move 2 with that? The focus is the confrontation with Ahdia about the absurdity. Why is that agent doing too much?"
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 2, squad, sentence 5: Leah Turner says, as settled, that Ahdia sent them to the arena for her
+- (not ratified) RUN move 2, squad, sentence 5: Leah Turner believed Ahdia sent help for her; learns Ahdia won't claim it
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/arcs/Leah_Arc_Tracker.md:507: RL-0401, Leah Turner's side: Recognizes avoidance pattern (mirror of Ahdia's freeze response)

@@ -124,6 +124,10 @@ On record between the two themselves: 12 lines from Book 1's pages, 6 from Joe's
 - [Book 3] [the squad] B-0804 (changed in part by B-0823): The squad supports her at the penthouse meeting. It was to be the focus; B-0824 makes the confrontation with Ahdia the focus. Joe: "Give the notes that the squad supporting Tess is the focus of this move. They're at the penthouse right? They can mention the police board because the reader side won't see that scene."
 - [Book 3] [the squad] B-0823 (changed in part by B-0824): They back her by being the family she wants, not the family she has. Joe: "They are backing Tess by virtue of being the family she wants not the family she has. Also, Tess is not going to dinner, not even answering him. She wants nothing to do with him and the only thing that she does do with h..."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 2, squad, sentence 10: Leah Turner turns off the news about the police board
+
 ## The Book 3 test run only. NOT the book, not counted
 
 - B-0720 (for the Book 3 test run only, not the book): She carries the move that costs the squad the game. Joe: "Let's put that on Tess for this beta test run"

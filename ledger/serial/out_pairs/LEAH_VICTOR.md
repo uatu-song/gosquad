@@ -137,6 +137,13 @@ On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe'
 
 - [Book 3] B-0170: Her being put out of action later proves her right and devastates Victor. Joe: "Leah should be the one who is skeptical about closer ties, and she's the one who gets incapacitated later, proving her right, which would devastate Victor, who's been pushing for deeper commitments, being romantic and ca..."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 2, squad, sentence 7: Leah Turner tells him to sit down, he can't stand up straight
+- (not ratified) RUN move 2, squad, sentence 7: Leah Turner tells him to sit down
+- (not ratified) RUN move 2, squad, sentence 7: Victor Hernandez snaps at her in front of everyone
+- (not ratified) RUN move 2, squad, sentence 7: Victor Hernandez snaps at her in front of everyone
+
 ## The old 19-chapter Book 2 draft, since set aside
 
 - 01:784: RL-0157, Leah Turner's side: She carries his weight; he lets her, which scares her. Hands held twice.

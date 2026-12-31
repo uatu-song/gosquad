@@ -62,3 +62,143 @@ code	thing	concept	source	what	with
 100-16.3.p01.620.002	Ben Bukowski	Knows	RUN move 1, villains, sentence 6	She only came to the ball to spy.	
 100-P2.3.p01.620.002	Leta Owolowo	Knows	RUN move 1, villains, sentence 6	She only came to the ball to spy.	
 100-P1.3.p01.620.001	Korede Owolowo	Knows	RUN move 1, villains, sentence 6	She only came to the ball to spy.	
+420-2.3.p02.100.001	Ahdia's penthouse	On the page	RUN move 2, squad, sentence 1	the whole team meets here	
+100-2.3.p02.600.002	Ruth Carter	Acts	RUN move 2, squad, sentence 1	tells the team what she found: Ahdia out cold in front of the missing dictators on an island	510-1 The Go Squad
+100-2.3.p02.600.003	Ruth Carter	Acts	RUN move 2, squad, sentence 1	makes her tell the rest	100-12 Ahdia Bacchus
+100-2.3.p02.640.001	Ruth Carter	Pays off	RUN move 2, squad, sentence 1	does not keep Ahdia's secret from the team this time	100-12 Ahdia Bacchus
+100-12.3.p02.100.001	Ahdia Bacchus	On the page	RUN move 2, squad, sentence 1	at the penthouse, confronted	
+100-19.3.p02.100.002	Tess Whitford	On the page	RUN move 2, squad, sentence 1	at the penthouse	
+100-21.3.p02.100.001	Leah Turner	On the page	RUN move 2, squad, sentence 1	at the penthouse	
+100-20.3.p02.100.001	Victor Hernandez	On the page	RUN move 2, squad, sentence 1	at the penthouse	
+100-16.3.p02.100.001	Ben Bukowski	On the page	RUN move 2, squad, sentence 1	at the penthouse	
+460-P1.3.p02.200.001	Exile Island	Fact	RUN move 2, squad, sentence 1	Ruth tells the team about it	
+100-12.3.p02.600.001	Ahdia Bacchus	Acts	RUN move 2, squad, sentence 2	makes herself the punchline; owns up to the dictators and the island	510-1 The Go Squad
+730-P3.3.p02.200.001	The disappearing dictators	Fact	RUN move 2, squad, sentence 2	Ahdia took them and put them on the island	
+710-P53.3.p02.640.001	Ahdia tries to take Kain and gets a decoy	Pays off	RUN move 2, squad, sentence 2	she tells the team she tried it on Kain, got a decoy, and it melted	100-23 Harding Kain
+100-12.3.p02.600.002	Ahdia Bacchus	Acts	RUN move 2, squad, sentence 2	gives him up as the one who knew; nobody is surprised	100-66 Dr. Ryu Matsuda
+100-12.3.p02.500.001	Ahdia Bacchus	Relationship	RUN move 2, squad, sentence 2	gives him up to the team	100-66 Dr. Ryu Matsuda
+100-20.3.p02.600.001	Victor Hernandez	Acts	RUN move 2, squad, sentence 3	berates her: they covered for her and worried while she put dictators on a television show	100-12 Ahdia Bacchus
+100-20.3.p02.500.001	Victor Hernandez	Relationship	RUN move 2, squad, sentence 3	berates her; sees that the lie worked because they cared about her	100-12 Ahdia Bacchus
+100-20.3.p02.600.002	Victor Hernandez	Acts	RUN move 2, squad, sentence 4	asks where she got the spare FAERIS; they could have used one last night (Joe gave the line, not the speaker)	100-12 Ahdia Bacchus
+210-P5.3.p02.610.001	The spare FAERIS Ryu smuggled to Ahdia	Used	RUN move 2, squad, sentence 4	films the island show	460-P1 Exile Island
+100-66.3.p02.600.001	Dr. Ryu Matsuda	Acts	RUN move 2, squad, sentence 4	smuggled her the spare FAERIS	100-12 Ahdia Bacchus
+100-66.3.p02.500.001	Dr. Ryu Matsuda	Relationship	RUN move 2, squad, sentence 4	smuggled her the spare FAERIS; it does little to excuse it	100-12 Ahdia Bacchus
+100-21.3.p02.600.001	Leah Turner	Acts	RUN move 2, squad, sentence 5	says, as settled, that Ahdia sent them to the arena for her	100-12 Ahdia Bacchus
+100-21.3.p02.500.001	Leah Turner	Relationship	RUN move 2, squad, sentence 5	believed Ahdia sent help for her; learns Ahdia won't claim it	100-12 Ahdia Bacchus
+100-2.3.p02.600.004	Ruth Carter	Acts	RUN move 2, squad, sentence 5	says the arena tip was anonymous (the speaker is not Joe's pick)	
+720-P23.3.p02.630.001	The anonymous call to the squad is Ryu	Setup planted	RUN move 2, squad, sentence 5	the tip was anonymous and Ahdia doesn't claim it; the caller is still not named	
+510-1.3.p02.600.001	The Go Squad	Acts	RUN move 2, squad, sentence 6	asks how she did the powers at the truck if she was asleep	100-12 Ahdia Bacchus
+100-12.3.p02.600.003	Ahdia Bacchus	Acts	RUN move 2, squad, sentence 6	is confused and says it wasn't her	510-1 The Go Squad
+510-1.3.p02.500.001	The Go Squad	Relationship	RUN move 2, squad, sentence 6	none of them believe her; each trusts her one step less	100-12 Ahdia Bacchus
+100-12.3.p02.500.002	Ahdia Bacchus	Relationship	RUN move 2, squad, sentence 6	still trusts them	510-1 The Go Squad
+100-20.3.p02.500.002	Victor Hernandez	Relationship	RUN move 2, squad, sentence 6	takes her answer for one more lie	100-12 Ahdia Bacchus
+100-P9.3.p02.630.001	Diana (Ahdia Prime)	Setup planted	RUN move 2, squad, sentence 6	Ahdia's true answer, that the truck wasn't her, is not believed	100-12 Ahdia Bacchus
+100-21.3.p02.600.002	Leah Turner	Acts	RUN move 2, squad, sentence 7	tells him to sit down, he can't stand up straight	100-20 Victor Hernandez
+100-21.3.p02.500.002	Leah Turner	Relationship	RUN move 2, squad, sentence 7	tells him to sit down	100-20 Victor Hernandez
+100-20.3.p02.600.003	Victor Hernandez	Acts	RUN move 2, squad, sentence 7	snaps at her in front of everyone	100-21 Leah Turner
+100-20.3.p02.500.003	Victor Hernandez	Relationship	RUN move 2, squad, sentence 7	snaps at her in front of everyone	100-21 Leah Turner
+100-20.3.p02.230.001	Victor Hernandez	Body	RUN move 2, squad, sentence 7	can't stand up straight	
+100-19.3.p02.600.004	Tess Whitford	Acts	RUN move 2, squad, sentence 8	defends her a little: she did the same thing, and Ruth got hurt	100-12 Ahdia Bacchus
+100-19.3.p02.500.005	Tess Whitford	Relationship	RUN move 2, squad, sentence 8	defends her a little	100-12 Ahdia Bacchus
+100-2.3.p02.600.005	Ruth Carter	Acts	RUN move 2, squad, sentence 8	counters: one bad call owned the next day, against months of "Fine"	100-19 Tess Whitford
+100-2.3.p02.500.001	Ruth Carter	Relationship	RUN move 2, squad, sentence 8	tells Tess's one bad call apart from Ahdia's months	100-19 Tess Whitford
+100-2.3.p02.500.002	Ruth Carter	Relationship	RUN move 2, squad, sentence 8	holds the months of "Fine" against her	100-12 Ahdia Bacchus
+100-2.3.p02.240.001	Ruth Carter	Mind	RUN move 2, squad, sentence 9	thinks people that frightened keep the feeling and lose the details	
+100-19.3.p02.600.005	Tess Whitford	Acts	RUN move 2, squad, sentence 9	reminds them she blinded every camera	510-1 The Go Squad
+510-1.3.p02.200.001	The Go Squad	Fact	RUN move 2, squad, sentence 9	a whole march saw their faces; nobody is sure they are in the clear, so masks stay on	
+100-19.3.p02.600.006	Tess Whitford	Acts	RUN move 2, squad, sentence 10	isn't going to dinner and isn't answering him	100-32 Chief John Whitford
+100-19.3.p02.500.006	Tess Whitford	Relationship	RUN move 2, squad, sentence 10	not answering him, on dinner or the board seat	100-32 Chief John Whitford
+100-21.3.p02.600.003	Leah Turner	Acts	RUN move 2, squad, sentence 10	turns off the news about the police board	100-19 Tess Whitford
+510-1.3.p02.500.002	The Go Squad	Relationship	RUN move 2, squad, sentence 10	back her by being the family she wants; nobody makes anything of the seat	100-19 Tess Whitford
+100-20.3.p02.240.001	Victor Hernandez	Mind	RUN move 2, squad, sentence 11	likes Leta a little less for wanting Tess at the ball, and says nothing	100-P2 Leta Owolowo
+100-20.3.p02.500.004	Victor Hernandez	Relationship	RUN move 2, squad, sentence 11	likes her a little less for wanting Tess at the ball	100-P2 Leta Owolowo
+100-16.3.p02.240.001	Ben Bukowski	Mind	RUN move 2, squad, sentence 12	thinks the dictators are getting off easy	730-P3 The disappearing dictators
+100-2.3.p02.600.006	Ruth Carter	Acts	RUN move 2, squad, sentence 12	presses him afterward about what's on his mind	100-16 Ben Bukowski
+100-16.3.p02.600.001	Ben Bukowski	Acts	RUN move 2, squad, sentence 12	shrugs, then gives her the Barrett line	100-2 Ruth Carter
+100-16.3.p02.500.001	Ben Bukowski	Relationship	RUN move 2, squad, sentence 12	tells her what he didn't tell the room	100-2 Ruth Carter
+100-2.3.p02.620.003	Ruth Carter	Knows	RUN move 2, squad, sentence 1	The penthouse, the morning after. Ruth tells the team what she found: she went to thank Ahdia for the truck and found her out cold, with the missing dictators on her television, on an island. Then she makes Ahdia tell the rest.	
+100-12.3.p02.620.001	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 1	The penthouse, the morning after. Ruth tells the team what she found: she went to thank Ahdia for the truck and found her out cold, with the missing dictators on her television, on an island. Then she makes Ahdia tell the rest.	
+100-19.3.p02.620.013	Tess Whitford	Knows	RUN move 2, squad, sentence 1	The penthouse, the morning after. Ruth tells the team what she found: she went to thank Ahdia for the truck and found her out cold, with the missing dictators on her television, on an island. Then she makes Ahdia tell the rest.	
+100-20.3.p02.620.003	Victor Hernandez	Knows	RUN move 2, squad, sentence 1	The penthouse, the morning after. Ruth tells the team what she found: she went to thank Ahdia for the truck and found her out cold, with the missing dictators on her television, on an island. Then she makes Ahdia tell the rest.	
+100-21.3.p02.620.003	Leah Turner	Knows	RUN move 2, squad, sentence 1	The penthouse, the morning after. Ruth tells the team what she found: she went to thank Ahdia for the truck and found her out cold, with the missing dictators on her television, on an island. Then she makes Ahdia tell the rest.	
+100-16.3.p02.620.003	Ben Bukowski	Knows	RUN move 2, squad, sentence 1	The penthouse, the morning after. Ruth tells the team what she found: she went to thank Ahdia for the truck and found her out cold, with the missing dictators on her television, on an island. Then she makes Ahdia tell the rest.	
+100-2.3.p02.620.004	Ruth Carter	Knows	RUN move 2, squad, sentence 2	Ahdia makes herself the punchline. The dictators and the island are hers, she did it while they thought she was sick in bed, and when she tried it on Kain she got a decoy, and it melted. She gives Ryu up, and nobody is surprised.	
+100-12.3.p02.620.002	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 2	Ahdia makes herself the punchline. The dictators and the island are hers, she did it while they thought she was sick in bed, and when she tried it on Kain she got a decoy, and it melted. She gives Ryu up, and nobody is surprised.	
+100-19.3.p02.620.014	Tess Whitford	Knows	RUN move 2, squad, sentence 2	Ahdia makes herself the punchline. The dictators and the island are hers, she did it while they thought she was sick in bed, and when she tried it on Kain she got a decoy, and it melted. She gives Ryu up, and nobody is surprised.	
+100-20.3.p02.620.004	Victor Hernandez	Knows	RUN move 2, squad, sentence 2	Ahdia makes herself the punchline. The dictators and the island are hers, she did it while they thought she was sick in bed, and when she tried it on Kain she got a decoy, and it melted. She gives Ryu up, and nobody is surprised.	
+100-21.3.p02.620.004	Leah Turner	Knows	RUN move 2, squad, sentence 2	Ahdia makes herself the punchline. The dictators and the island are hers, she did it while they thought she was sick in bed, and when she tried it on Kain she got a decoy, and it melted. She gives Ryu up, and nobody is surprised.	
+100-16.3.p02.620.004	Ben Bukowski	Knows	RUN move 2, squad, sentence 2	Ahdia makes herself the punchline. The dictators and the island are hers, she did it while they thought she was sick in bed, and when she tried it on Kain she got a decoy, and it melted. She gives Ryu up, and nobody is surprised.	
+100-2.3.p02.620.005	Ruth Carter	Knows	RUN move 2, squad, sentence 3	Victor berates her. They thought she was in bed, they covered for her and worried over her, and she was kidnapping dictators and putting them on a television show. He makes her hear how that sounds.	
+100-12.3.p02.620.003	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 3	Victor berates her. They thought she was in bed, they covered for her and worried over her, and she was kidnapping dictators and putting them on a television show. He makes her hear how that sounds.	
+100-19.3.p02.620.015	Tess Whitford	Knows	RUN move 2, squad, sentence 3	Victor berates her. They thought she was in bed, they covered for her and worried over her, and she was kidnapping dictators and putting them on a television show. He makes her hear how that sounds.	
+100-20.3.p02.620.005	Victor Hernandez	Knows	RUN move 2, squad, sentence 3	Victor berates her. They thought she was in bed, they covered for her and worried over her, and she was kidnapping dictators and putting them on a television show. He makes her hear how that sounds.	
+100-21.3.p02.620.005	Leah Turner	Knows	RUN move 2, squad, sentence 3	Victor berates her. They thought she was in bed, they covered for her and worried over her, and she was kidnapping dictators and putting them on a television show. He makes her hear how that sounds.	
+100-16.3.p02.620.005	Ben Bukowski	Knows	RUN move 2, squad, sentence 3	Victor berates her. They thought she was in bed, they covered for her and worried over her, and she was kidnapping dictators and putting them on a television show. He makes her hear how that sounds.	
+100-2.3.p02.620.006	Ruth Carter	Knows	RUN move 2, squad, sentence 4	The show is filmed by a FAERIS. "Where'd you get the spare FAERIS? We could have used one last night!" Ryu smuggled it to her, and that does little to excuse it.	
+100-12.3.p02.620.004	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 4	The show is filmed by a FAERIS. "Where'd you get the spare FAERIS? We could have used one last night!" Ryu smuggled it to her, and that does little to excuse it.	
+100-19.3.p02.620.016	Tess Whitford	Knows	RUN move 2, squad, sentence 4	The show is filmed by a FAERIS. "Where'd you get the spare FAERIS? We could have used one last night!" Ryu smuggled it to her, and that does little to excuse it.	
+100-20.3.p02.620.006	Victor Hernandez	Knows	RUN move 2, squad, sentence 4	The show is filmed by a FAERIS. "Where'd you get the spare FAERIS? We could have used one last night!" Ryu smuggled it to her, and that does little to excuse it.	
+100-21.3.p02.620.006	Leah Turner	Knows	RUN move 2, squad, sentence 4	The show is filmed by a FAERIS. "Where'd you get the spare FAERIS? We could have used one last night!" Ryu smuggled it to her, and that does little to excuse it.	
+100-16.3.p02.620.006	Ben Bukowski	Knows	RUN move 2, squad, sentence 4	The show is filmed by a FAERIS. "Where'd you get the spare FAERIS? We could have used one last night!" Ryu smuggled it to her, and that does little to excuse it.	
+100-2.3.p02.620.007	Ruth Carter	Knows	RUN move 2, squad, sentence 5	Leah lines the nights up and says, as settled, that Ahdia sent them to the arena for her. Ruth says that tip was anonymous. Ahdia doesn't claim it. Leah says "Oh."	
+100-12.3.p02.620.005	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 5	Leah lines the nights up and says, as settled, that Ahdia sent them to the arena for her. Ruth says that tip was anonymous. Ahdia doesn't claim it. Leah says "Oh."	
+100-19.3.p02.620.017	Tess Whitford	Knows	RUN move 2, squad, sentence 5	Leah lines the nights up and says, as settled, that Ahdia sent them to the arena for her. Ruth says that tip was anonymous. Ahdia doesn't claim it. Leah says "Oh."	
+100-20.3.p02.620.007	Victor Hernandez	Knows	RUN move 2, squad, sentence 5	Leah lines the nights up and says, as settled, that Ahdia sent them to the arena for her. Ruth says that tip was anonymous. Ahdia doesn't claim it. Leah says "Oh."	
+100-21.3.p02.620.007	Leah Turner	Knows	RUN move 2, squad, sentence 5	Leah lines the nights up and says, as settled, that Ahdia sent them to the arena for her. Ruth says that tip was anonymous. Ahdia doesn't claim it. Leah says "Oh."	
+100-16.3.p02.620.007	Ben Bukowski	Knows	RUN move 2, squad, sentence 5	Leah lines the nights up and says, as settled, that Ahdia sent them to the arena for her. Ruth says that tip was anonymous. Ahdia doesn't claim it. Leah says "Oh."	
+100-2.3.p02.620.008	Ruth Carter	Knows	RUN move 2, squad, sentence 6	So how did she do the truck, if she was asleep? She is confused and says it wasn't her. Victor takes it for one more lie, and none of them believe her. It was the true answer.	
+100-12.3.p02.620.006	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 6	So how did she do the truck, if she was asleep? She is confused and says it wasn't her. Victor takes it for one more lie, and none of them believe her. It was the true answer.	
+100-19.3.p02.620.018	Tess Whitford	Knows	RUN move 2, squad, sentence 6	So how did she do the truck, if she was asleep? She is confused and says it wasn't her. Victor takes it for one more lie, and none of them believe her. It was the true answer.	
+100-20.3.p02.620.008	Victor Hernandez	Knows	RUN move 2, squad, sentence 6	So how did she do the truck, if she was asleep? She is confused and says it wasn't her. Victor takes it for one more lie, and none of them believe her. It was the true answer.	
+100-21.3.p02.620.008	Leah Turner	Knows	RUN move 2, squad, sentence 6	So how did she do the truck, if she was asleep? She is confused and says it wasn't her. Victor takes it for one more lie, and none of them believe her. It was the true answer.	
+100-16.3.p02.620.008	Ben Bukowski	Knows	RUN move 2, squad, sentence 6	So how did she do the truck, if she was asleep? She is confused and says it wasn't her. Victor takes it for one more lie, and none of them believe her. It was the true answer.	
+100-2.3.p02.620.009	Ruth Carter	Knows	RUN move 2, squad, sentence 7	Leah tells Victor to sit down, he can't even stand up straight. He snaps at her in front of everyone.	
+100-12.3.p02.620.007	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 7	Leah tells Victor to sit down, he can't even stand up straight. He snaps at her in front of everyone.	
+100-19.3.p02.620.019	Tess Whitford	Knows	RUN move 2, squad, sentence 7	Leah tells Victor to sit down, he can't even stand up straight. He snaps at her in front of everyone.	
+100-20.3.p02.620.009	Victor Hernandez	Knows	RUN move 2, squad, sentence 7	Leah tells Victor to sit down, he can't even stand up straight. He snaps at her in front of everyone.	
+100-21.3.p02.620.009	Leah Turner	Knows	RUN move 2, squad, sentence 7	Leah tells Victor to sit down, he can't even stand up straight. He snaps at her in front of everyone.	
+100-16.3.p02.620.009	Ben Bukowski	Knows	RUN move 2, squad, sentence 7	Leah tells Victor to sit down, he can't even stand up straight. He snaps at her in front of everyone.	
+100-2.3.p02.620.010	Ruth Carter	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
+100-12.3.p02.620.008	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
+100-19.3.p02.620.020	Tess Whitford	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
+100-20.3.p02.620.010	Victor Hernandez	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
+100-21.3.p02.620.010	Leah Turner	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
+100-16.3.p02.620.010	Ben Bukowski	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
+100-2.3.p02.620.011	Ruth Carter	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
+100-12.3.p02.620.009	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
+100-19.3.p02.620.021	Tess Whitford	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
+100-20.3.p02.620.011	Victor Hernandez	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
+100-21.3.p02.620.011	Leah Turner	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
+100-16.3.p02.620.011	Ben Bukowski	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
+100-2.3.p02.620.012	Ruth Carter	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
+100-12.3.p02.620.010	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
+100-19.3.p02.620.022	Tess Whitford	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
+100-20.3.p02.620.012	Victor Hernandez	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
+100-21.3.p02.620.012	Leah Turner	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
+100-16.3.p02.620.012	Ben Bukowski	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
+100-20.3.p02.620.013	Victor Hernandez	Knows	RUN move 2, squad, sentence 11	Victor hears that Leta wanted Tess at the ball for what she'd learn. He likes Leta a little less for it, and says nothing.	
+100-2.3.p02.620.013	Ruth Carter	Knows	RUN move 2, squad, sentence 12	Ben has said nothing. Afterward Ruth asks him. "What's on your mind, Ben?" He shrugs, she presses, and he gives her the Barrett line. They're getting off easy, in his opinion.	
+100-16.3.p02.620.013	Ben Bukowski	Knows	RUN move 2, squad, sentence 12	Ben has said nothing. Afterward Ruth asks him. "What's on your mind, Ben?" He shrugs, she presses, and he gives her the Barrett line. They're getting off easy, in his opinion.	
+100-76.3.p02.600.003	The Secretary of Defense	Acts	RUN move 2, villains, sentence 1	releases the promised money as an ordinary grant from another department	100-32 Chief John Whitford
+100-76.3.p02.600.004	The Secretary of Defense	Acts	RUN move 2, villains, sentence 2	goes around him entirely	100-23 Harding Kain
+100-76.3.p02.500.001	The Secretary of Defense	Relationship	RUN move 2, villains, sentence 2	goes around him entirely	100-23 Harding Kain
+100-76.3.p02.600.005	The Secretary of Defense	Acts	RUN move 2, villains, sentence 2	has an aide tell him about the grant	100-32 Chief John Whitford
+100-76.3.p02.600.006	The Secretary of Defense	Acts	RUN move 2, villains, sentence 3	plants a permanent federal oversight office, with its own guards, on an empty floor of police headquarters	520-1 Caledonia Police (CCPD)
+520-1.3.p02.200.001	Caledonia Police (CCPD)	Fact	RUN move 2, villains, sentence 3	a federal office with a multi-year lease sits in its headquarters; the terms never say what the office may do	
+100-76.3.p02.600.007	The Secretary of Defense	Acts	RUN move 2, villains, sentence 4	picked the office's staff and doesn't tell him	100-32 Chief John Whitford
+100-76.3.p02.500.002	The Secretary of Defense	Relationship	RUN move 2, villains, sentence 4	keeps from him who chose the staff	100-32 Chief John Whitford
+100-76.3.p02.240.001	The Secretary of Defense	Mind	RUN move 2, villains, sentence 5	thinks a grant can be cancelled but an office with people in it tends to stay	
+100-76.3.p02.630.001	The Secretary of Defense	Setup planted	RUN move 2, villains, sentence 5	the office stays inside police headquarters (the fills file: it is still there later)	520-1 Caledonia Police (CCPD)
+100-32.3.p02.600.007	Chief John Whitford	Acts	RUN move 2, villains, sentence 6	asks the aide what was said about Kain and who chose the staff; gets no answer and doesn't push	100-76 The Secretary of Defense
+100-32.3.p02.500.004	Chief John Whitford	Relationship	RUN move 2, villains, sentence 6	gets no answer from his side and doesn't push	100-76 The Secretary of Defense
+100-32.3.p02.600.008	Chief John Whitford	Acts	RUN move 2, villains, sentence 6	clears the floor and tells his command staff it is only paperwork	520-1 Caledonia Police (CCPD)
+100-32.3.p02.240.002	Chief John Whitford	Mind	RUN move 2, villains, sentence 7	thinks the price is fair if Tess says yes	100-19 Tess Whitford
+100-32.3.p02.500.005	Chief John Whitford	Relationship	RUN move 2, villains, sentence 7	would pay the price for her yes	100-19 Tess Whitford
+100-76.3.p02.620.003	The Secretary of Defense	Knows	RUN move 2, villains, sentence 2	He goes around Kain entirely, and has an aide tell Whitford.	
+100-32.3.p02.620.006	Chief John Whitford	Knows	RUN move 2, villains, sentence 2	He goes around Kain entirely, and has an aide tell Whitford.	
+100-76.3.p02.620.004	The Secretary of Defense	Knows	RUN move 2, villains, sentence 3	The grant's terms put a permanent federal oversight office on an empty floor of police headquarters, with a multi-year lease and its own guards. The terms never say what the office may do.	
+100-32.3.p02.620.007	Chief John Whitford	Knows	RUN move 2, villains, sentence 3	The grant's terms put a permanent federal oversight office on an empty floor of police headquarters, with a multi-year lease and its own guards. The terms never say what the office may do.	
+100-76.3.p02.620.005	The Secretary of Defense	Knows	RUN move 2, villains, sentence 4	He picked the staff, and doesn't tell Whitford.	
+100-76.3.p02.620.006	The Secretary of Defense	Knows	RUN move 2, villains, sentence 5	He thinks a grant can be cancelled, but an office with people in it tends to stay.	
+100-32.3.p02.620.008	Chief John Whitford	Knows	RUN move 2, villains, sentence 6	Whitford asks the aide what was said about Kain and who chose the staff, and gets no answer to either. He doesn't push. He clears the floor and tells his command staff it's only the grant's paperwork.	
+100-32.3.p02.620.009	Chief John Whitford	Knows	RUN move 2, villains, sentence 7	Whitford thinks the price is fair if Tess says yes.	

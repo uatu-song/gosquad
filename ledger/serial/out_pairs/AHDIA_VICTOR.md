@@ -87,6 +87,13 @@ On record between the two themselves: 4 lines from Book 1's pages, 0 from Joe's 
 - [Book 3] [the squad] B-0824 (changed in part by B-0825): They confront her about the absurdity of it; that is the focus of the penthouse meeting. Joe: "We're still on move 2 with that? The focus is the confrontation with Ahdia about the absurdity. Why is that agent doing too much?"
 - [Book 3] B-0825: He berates her at the penthouse meeting. Joe: "He's there, he's berating Ahdia. That's all that's needed."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 2, squad, sentence 3: Victor Hernandez berates her: they covered for her and worried while she put dictators on a television show
+- (not ratified) RUN move 2, squad, sentence 3: Victor Hernandez berates her; sees that the lie worked because they cared about her
+- (not ratified) RUN move 2, squad, sentence 4: Victor Hernandez asks where she got the spare FAERIS; they could have used one last night (Joe gave the line, not the speaker)
+- (not ratified) RUN move 2, squad, sentence 6: Victor Hernandez takes her answer for one more lie
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/arcs/Victor_Arc_Tracker.md:393: RL-0571, Victor Hernandez's side: Presence without pressure

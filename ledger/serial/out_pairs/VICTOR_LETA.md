@@ -16,6 +16,10 @@ On record between the two themselves: 0 lines from Book 1's pages, 1 from Joe's 
 - T5.2110.030 The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front (Book 2, M21:1-4)
 - T5.2110.050 Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta (Book 2, M21:10-11)
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 2, squad, sentence 11: Victor Hernandez likes her a little less for wanting Tess at the ball
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/arcs/Leta_Arc_Tracker.md:248: RL-0411, Leta Owolowo's side: Organizing allies
