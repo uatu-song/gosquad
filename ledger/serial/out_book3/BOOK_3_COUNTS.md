@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 93 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 95 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -185,6 +185,8 @@
 - B-0759: The planning document may be detailed about the Secretary's move and its significance if necessary. On the reader's side of the story, keeping it mysterious is valid.
 - B-0760: Joe's agreement with the rater on note 3 covers only 'in his own name'. He did not rule that the threat itself goes. (Claude's reading: the threat stays; only the signing in his own name is wrong for him.)
 - B-0761: Joe DISAGREES with the logic that only rolls far from the middle are read (the bar). His earlier line 'by the end someone should end up near death or superhuman' was him stating where that logic leads, not agreeing with it. What replaces the bar is not yet ruled.
+- B-0762: B-0713 was misrecorded as Joe's wish. He was stating where Claude's logic leads, and he disagrees with that logic. Not his wish.
+- B-0763: Disputed by Joe: he disagrees with the logic behind reading only rolls far from the middle. The bar no longer stands as agreed; its replacement is not ruled. (Linking B-0761 to B-0706 is Claude's.)
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -272,6 +274,8 @@ About method, tone or the book as a whole.
 - B-0722: The author's choices at each move are where the variety mainly comes in. On beta and test runs Joe does not want to think hard: Claude fills in the blanks itself and shows what it filled in and what the questions were.
 - B-0727: By default, the characters with the most moves in the game are the main characters.
 - B-0761: Joe DISAGREES with the logic that only rolls far from the middle are read (the bar). His earlier line 'by the end someone should end up near death or superhuman' was him stating where that logic leads, not agreeing with it. What replaces the bar is not yet ruled.
+- B-0762: B-0713 was misrecorded as Joe's wish. He was stating where Claude's logic leads, and he disagrees with that logic. Not his wish.
+- B-0763: Disputed by Joe: he disagrees with the logic behind reading only rolls far from the middle. The bar no longer stands as agreed; its replacement is not ruled. (Linking B-0761 to B-0706 is Claude's.)
 
 ## Entries that only record beats being proposed, not counted
 
