@@ -609,3 +609,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Leah is incapacitated saving Tess, not Korede. The rest of B-0124 was not withdrawn, so the riot is still the one in which Leta is killed; that puts Leta's death at move 18 with Leah's sacrifice (Claude's reading, put to Joe, who answered only the Tess part). The word 'separate' in B-0781 was Claude's and is dropped.
 
 **Filed:** ARCS:CHR-LEAH, ARCS:CHR-TESS, ARCS:CHR-LETA; amends B-0124, B-0152, B-0780, B-0781
+
+## 2026-12-31: Webb kills Leta (B-0783)
+
+**Joe, verbatim:** "Webb kills Leta"
+
+**Ruled:** Webb kills Leta, in Book 3. Same as his Dec 29 ruling B-0135, which was filed under Book 2 before her death moved to Book 3. Webb holds no chess piece as of this ruling.
+
+**Filed:** ARCS:CHR-LETA
