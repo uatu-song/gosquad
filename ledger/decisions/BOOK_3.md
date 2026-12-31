@@ -585,3 +585,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In the actual run Whitford holds the queen that delivers the win to Kain. Joe's reason: it maximizes Tess's pain. (Joe was answering: does Whitford stay on the queen that wins it?)
 
 **Filed:** ARCS:CHR-WHITFORD, ARCS:CHR-TESS; amends B-0718
+
+## 2026-12-31: Leah sacrifices herself for Tess at move 18 (B-0780)
+
+**Joe, verbatim:** "Okay assign the sacrificed piece to Leah. She's taken off the board after that, incapacitated, put in a coma. [then, asked to confirm the name:] leta dies, Leah sacrifices herself for Tess"
+
+**Ruled:** The sacrificed piece (the b2 pawn, taken on move 18) is Leah's. Leah sacrifices herself for Tess. After that she is taken off the board: incapacitated, in a coma. Whether or when she wakes is not said. SETUP and PAYOFF: the pawn's loss clears the way for Tess's rook, which moves for the first time on 19 (Claude's reading of the board).
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-TESS
+
+## 2026-12-31: Leta dies in Book 3 (B-0781)
+
+**Joe, verbatim:** "leta dies, Leah sacrifices herself for Tess"
+
+**Ruled:** Leta dies. (How Tess loses her, B-0777.) It is separate from Leah's sacrifice at move 18. Which move it falls on is not said.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-0777
