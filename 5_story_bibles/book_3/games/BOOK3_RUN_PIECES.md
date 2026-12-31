@@ -1,0 +1,167 @@
+# Book 3, the actual run: pieces from the +/- numbers
+
+Dec 31 2026. Joe: "prime the actual run by assigning pieces to characters based on a list of +/- numbers." Every match and every one-line reading here is Claude's proposal. Nothing is rolled, played or filed as a ruling.
+
+**Fixed by Joe:** Ahdia gets the most moves and does not cost the game. Kain wins, and someone else delivers it. Only Jericho holds pieces from both sides, and he "can both inhabit a set of three and any unused pieces." Kings are flags.
+
+**Carried over from the test, where Joe set them for that run only:** Tess on the pawn that costs the game (-92.5) and Whitford on the queen that delivers the win (+89.2). These are the two biggest numbers on the board.
+
+## 1. The list
+
+A piece's +/- is how much its moves raised or lowered its own side's chance of winning (0 to 100), ending counted.
+
+| Squad piece | Moves | +/- | Held by |
+|---|---|---|---|
+| a1 rook | 5 | +53.1 | Ahdia, Ben |
+| a2 pawn | 4 | +30.7 | Ahdia, Ruth, Leta |
+| b1 knight | 2 | +16.3 | Ahdia, Victor, Ryu, Diana |
+| b2 pawn | 1 | +1.0 | Ben, Leta, Korede, Bourn |
+| d2 pawn | 1 | +0.6 | Ryu, Korede, Diana, Jericho |
+| c1 bishop | 0 | +0.0 | Jericho (unassigned) |
+| c2 pawn | 0 | +0.0 | Jericho (unassigned) |
+| f1 bishop | 0 | +0.0 | Ryu, Bourn |
+| h2 pawn | 0 | +0.0 | Jericho (unassigned) |
+| d1 queen | 1 | -0.5 | Ruth, Leah, Diana |
+| g1 knight | 1 | -3.9 | Tess, Leah, Korede |
+| e1 king | 4 | -10.1 | nobody |
+| g2 pawn | 2 | -11.8 | Tess, Victor, Leta |
+| f2 pawn | 2 | -13.5 | Victor, Leah |
+| h1 rook | 1 | -21.4 | Ruth, Ben, Bourn |
+| e2 pawn | 4 | -92.5 | Tess |
+
+| Other side's piece | Moves | +/- | Held by |
+|---|---|---|---|
+| d8 queen | 4 | +89.2 | Whitford |
+| e7 pawn | 2 | +11.8 | Secretary of Defense |
+| g8 knight | 3 | +10.9 | Eidolon, Bellatrix, Jericho |
+| d7 pawn | 2 | +3.3 | Whitford, Secretary of Defense |
+| c7 pawn | 1 | +1.6 | Whitford |
+| a8 rook | 1 | +0.3 | Kain |
+| a7 pawn | 0 | +0.0 | Jericho (unassigned) |
+| b7 pawn | 0 | +0.0 | Jericho (unassigned) |
+| f7 pawn | 0 | +0.0 | Jericho (unassigned) |
+| g7 pawn | 0 | +0.0 | Jericho (unassigned) |
+| h7 pawn | 0 | +0.0 | Jericho (unassigned) |
+| h8 rook | 1 | -0.7 | Kain, Bellatrix, Jericho |
+| c8 bishop | 3 | -3.0 | Kain, Bellatrix |
+| f8 bishop | 3 | -3.3 | Secretary of Defense, Eidolon |
+| b8 knight | 2 | -12.9 | Eidolon |
+| e8 king | 6 | -45.3 | nobody |
+
+The f1 bishop, a7 pawn and b7 pawn are taken without ever moving. The c1 bishop, c2, h2, f7, g7 and h7 pawns never move and are never taken; no one else holds those six, or the a7 and b7 pawns, so they go to Jericho.
+
+## 2. The characters
+
+A person's +/- is their three pieces added up. Shared pieces count in full for each holder.
+
+| Character | What others see | What they do | What they could become | +/- | Moves |
+|---|---|---|---|---|---|
+| Ahdia | b1 knight | a2 pawn | a1 rook | +100.1 | 11 |
+| Ruth | h1 rook | a2 pawn | d1 queen | +8.8 | 6 |
+| Tess | g1 knight | g2 pawn | e2 pawn | -108.2 | 7 |
+| Ben | h1 rook | a1 rook | b2 pawn | +32.7 | 7 |
+| Victor | g2 pawn | f2 pawn | b1 knight | -9.0 | 6 |
+| Leah | g1 knight | f2 pawn | d1 queen | -17.9 | 4 |
+| Ryu | f1 bishop | b1 knight | d2 pawn | +16.9 | 3 |
+| Leta | b2 pawn | a2 pawn | g2 pawn | +19.9 | 7 |
+| Korede | d2 pawn | b2 pawn | g1 knight | -2.3 | 3 |
+| Bourn | h1 rook | f1 bishop | b2 pawn | -20.4 | 2 |
+| Diana | d2 pawn | b1 knight | d1 queen | +16.4 | 4 |
+| Kain | a8 rook | c8 bishop | h8 rook | -3.4 | 5 |
+| Whitford | c7 pawn | d7 pawn | d8 queen | +94.1 | 7 |
+| Secretary of Defense | d7 pawn | e7 pawn | f8 bishop | +11.8 | 7 |
+| Eidolon | f8 bishop | b8 knight | g8 knight | -5.3 | 8 |
+| Bellatrix | h8 rook | c8 bishop | g8 knight | +7.2 | 7 |
+| Jericho | d2 pawn | g8 knight | h8 rook | +10.8 | 5 |
+
+Jericho also holds every piece nobody else has: c1 bishop, c2 pawn, h2 pawn, a7 pawn, b7 pawn, f7 pawn, g7 pawn, h7 pawn. They add nothing to his number.
+
+## 3. Why each one
+
+The first line is what others see, the second what they do, the third what they could become.
+
+**Ahdia** (+100.1)
+- b1 knight: Out early, holding her place near the flag. Lost at 27, one move before the end.
+- a2 pawn: Offers itself again and again, wins something at 15 and is spent for it.
+- a1 rook: Asleep until 19, then takes four in a row. The late save nobody expected.
+
+**Ruth** (+8.8)
+- h1 rook: One move, then stands where the team can find it.
+- a2 pawn: Shared with Ahdia. Ruth pays when Ahdia does.
+- d1 queen: The strongest piece on the side, home all game. Steps in at 27, one move too late.
+
+**Tess** (-108.2)
+- g1 knight: Goes out to the edge alone at 4, lost at 13.
+- g2 pawn: Hits back at 10 and is taken by the flag itself at 26.
+- e2 pawn: Reaches for everything at 28 and leaves the door open. CARRIED FROM THE TEST.
+
+**Ben** (+32.7)
+- h1 rook: Stands guard and is still standing at the end.
+- a1 rook: Holds for 18 moves, then hits hard.
+- b2 pawn: One step at 6 in plain sight, taken at 18.
+
+**Victor** (-9.0)
+- g2 pawn: Answers for the piece beside it, at 10.
+- f2 pawn: Steps out at 2, given up at 9. Shared with Leah.
+- b1 knight: Holds the middle until 27.
+
+**Leah** (-17.9)
+- g1 knight: Early out, early down.
+- f2 pawn: Shared with Victor. Given up at 9.
+- d1 queen: Stuck at home, then moves at the very end.
+
+**Ryu** (+16.9)
+- f1 bishop: Never leaves home. Taken there at 14.
+- b1 knight: Shared with Ahdia. Where she is, he is.
+- d2 pawn: One small step at 7 and no more, still standing at the end.
+
+**Leta** (+19.9)
+- b2 pawn: Steps up at 6.
+- a2 pawn: Gets in the way, wins something at 15 and is spent for it.
+- g2 pawn: Shared with Tess.
+
+**Korede** (-2.3)
+- d2 pawn: One small step at 7.
+- b2 pawn: Shared with his sister. Taken at 18.
+- g1 knight: Shared with Tess. Goes out too far.
+
+**Bourn** (-20.4)
+- h1 rook: One order at 12, then stands there.
+- f1 bishop: What CADENS has at home. Lost at 14 without moving.
+- b2 pawn: A step offered at 6, taken at 18.
+
+**Diana** (+16.4)
+- d2 pawn: One quiet step at 7 that holds things up to the end.
+- b1 knight: Shared with Ahdia. She is Ahdia.
+- d1 queen: There the whole time. Shows itself at 27.
+
+**Kain** (-3.4)
+- a8 rook: Beside his own flag from 12, taken at 24.
+- c8 bishop: Takes two in a row at 13 and 14, gone at 16.
+- h8 rook: One check at 24, then stands.
+
+**Whitford** (+94.1)
+- c7 pawn: Hits back at 15, taken at 21.
+- d7 pawn: Shared with the Secretary. Still there at the end, holding up the last blow.
+- d8 queen: Delivers the win. CARRIED FROM THE TEST.
+
+**Secretary of Defense** (+11.8)
+- d7 pawn: Steps out at 1, passes the fight at 2, never moves again.
+- e7 pawn: Takes at 9, spent at 10. Good for his side.
+- f8 bishop: Backs away three times, taken at 15.
+
+**Eidolon** (-5.3)
+- f8 bishop: Out at 4, driven back, taken at 15.
+- b8 knight: Takes at 18, taken at 22.
+- g8 knight: Gets in close at 17 and 25 and is never caught.
+
+**Bellatrix** (+7.2)
+- h8 rook: Waits until 24.
+- c8 bishop: Shared with Kain, her puppet. Takes two, gone at 16.
+- g8 knight: In close at 17 and 25, never caught.
+
+**Jericho** (+10.8)
+- d2 pawn: One harmless step on the squad's side at 7.
+- g8 knight: In close on the other side at 17 and 25, never caught.
+- h8 rook: Waits until 24, still standing at the end.
+

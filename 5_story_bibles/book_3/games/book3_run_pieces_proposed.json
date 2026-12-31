@@ -1,0 +1,87 @@
+{
+ "Ahdia": [
+  "b1 knight",
+  "a2 pawn",
+  "a1 rook"
+ ],
+ "Ruth": [
+  "h1 rook",
+  "a2 pawn",
+  "d1 queen"
+ ],
+ "Tess": [
+  "g1 knight",
+  "g2 pawn",
+  "e2 pawn"
+ ],
+ "Ben": [
+  "h1 rook",
+  "a1 rook",
+  "b2 pawn"
+ ],
+ "Victor": [
+  "g2 pawn",
+  "f2 pawn",
+  "b1 knight"
+ ],
+ "Leah": [
+  "g1 knight",
+  "f2 pawn",
+  "d1 queen"
+ ],
+ "Ryu": [
+  "f1 bishop",
+  "b1 knight",
+  "d2 pawn"
+ ],
+ "Leta": [
+  "b2 pawn",
+  "a2 pawn",
+  "g2 pawn"
+ ],
+ "Korede": [
+  "d2 pawn",
+  "b2 pawn",
+  "g1 knight"
+ ],
+ "Bourn": [
+  "h1 rook",
+  "f1 bishop",
+  "b2 pawn"
+ ],
+ "Diana": [
+  "d2 pawn",
+  "b1 knight",
+  "d1 queen"
+ ],
+ "Kain": [
+  "a8 rook",
+  "c8 bishop",
+  "h8 rook"
+ ],
+ "Whitford": [
+  "c7 pawn",
+  "d7 pawn",
+  "d8 queen"
+ ],
+ "Secretary of Defense": [
+  "d7 pawn",
+  "e7 pawn",
+  "f8 bishop"
+ ],
+ "Eidolon": [
+  "f8 bishop",
+  "b8 knight",
+  "g8 knight"
+ ],
+ "Bellatrix": [
+  "h8 rook",
+  "c8 bishop",
+  "g8 knight"
+ ],
+ "Jericho": [
+  "d2 pawn",
+  "g8 knight",
+  "h8 rook"
+ ]
+}
