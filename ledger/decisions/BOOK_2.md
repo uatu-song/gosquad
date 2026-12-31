@@ -2086,3 +2086,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ryu is to be assigned a triplet set of pieces (he has one so far, the White b-pawn, B-0216); which pieces is not yet chosen. In Joe's mind Ryu has locked himself down in his lab (his state once CADENS is compromised, B-0554). During the planning at the parkour academy (move 23) someone can say: "Does anyone know where Ahdia's [slang for love interest] is?" (speaker and the slang word not set).
 
 **Filed:** ARCS:CHR-RYU, CHAPTERS:CH-2-23
+
+## 2026-12-30: The squad reach Ryu through the FAERIS drones (B-0567)
+
+**Joe, verbatim:** "They use the FAERIS drones to communicate with Ryu. A triplet can cross colors? Are you just saying that? Crossing colors is supposed to be Jericho's sole characteristic. It's to signify he's on his own side, and takes advantage of others' exploits"
+
+**Ruled:** The squad use the FAERIS drones to communicate with Ryu (who has locked himself down in his lab, B-0566).
+
+**Filed:** ARCS:CHR-RYU, MECHANICS:MEC-FAERIS-TELEPORT
