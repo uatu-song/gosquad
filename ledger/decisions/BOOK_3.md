@@ -1145,3 +1145,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In B-0853, 'the man himself' who commissioned the hit on Isaiah Bennett is Kain, Bellatrix's stooge.
 
 **Filed:** ARCS:CHR-BEN; amends B-0853
+
+## 2026-12-31: Eidolon's three halves are thrown out (B-0856)
+
+**Joe, verbatim:** "hell yeah, and what the actual"
+
+**Ruled:** Asked whether the villains' halves at moves 5, 6 and 8 (Eidolon backing off, fasting, the fitted sheet) should be thrown out, Joe: yes. They are out of the run and to be rewritten with him as the scariest thing in the series. The dice and the board for those halves stand; only the reading changes (B-0746).
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0855
