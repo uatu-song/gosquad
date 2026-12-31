@@ -1,6 +1,6 @@
 # Ahdia Bacchus and Diana (Ahdia Prime)
 
-On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 0 in Book 1, 0 in Book 2's first draft. Old files: 4.
+On record between the two themselves: 0 lines from Book 1's pages, 7 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 0 in Book 1, 0 in Book 2's first draft. Old files: 4.
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 
@@ -10,6 +10,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 - TM-0009 (series): Diana lets Geneva die and stops our Ahdia from going back. Joe: "Diana allows Geneva to be killed and prevents Ahdia-5 from traveling back in time"
 - B-0532 (changed in part by B-0535, chosen by Joe in B-0535): Everyone takes Prime's help at the climax for Ahdia's. Joe: "Here's an alternate idea. It's not audio from this timeline. It's audio prime. And everyone just assumes naturally that Audia finally got out of bed, which she never did, or at least she never did to go help with the fin..."
 - B-0535 (changed in part by B-0659): Nobody sees Prime; our Ahdia never got out of bed to help. Joe: "I think this is the way to go. The others feel a tad gimmicky"
+- B-0791: One of Diana's three pieces in Book 3 is the piece Ahdia ends the book on; if the board has no such move it goes in as an end state. Joe: "I changed my mind. One on the square where the most squad share a move, then one shared with the piece who is in the most danger on their own, and then the piece that Ahdia ends the book on, assuming that's a move that e..."
 
 ## Said of the whole squad, so true of these two only as part of it
 
