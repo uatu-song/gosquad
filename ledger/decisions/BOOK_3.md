@@ -793,3 +793,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In move 2, squad the team asks Ahdia how the powers came back at the truck. She answers confused, and to them it seems like she is crying wolf. Trust reflects it: high from Ahdia toward them, low from them toward her. They also talk about having unmasked: Ruth, as a doctor, theorizes why they may be in the clear, and Tess reminds them she blinded all the cameras.
 
 **Filed:** ARCS:CHR-AHDIA
+
+## 2026-12-31: Ryu and the arena call at the penthouse meeting (B-0809)
+
+**Joe, verbatim:** "3. There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised / 4. She doesn't say anything because the call eventually led to the squad getting ripped off. Leah may just assume that's how it was handled, but if you can naturally bring up the fact that it was an anonymous tip, not from Ahdia directly, it should add to the pressure building in the room. But the fact is, these aren't questions. They're learning what she's been doing that whole time. The question is how was she doing the powers act on the truck the night before if she was home sleeping or in another country or on exile Island?"
+
+**Ruled:** In move 2, squad Ahdia gives Ryu up as the one who knew, and no one is surprised. Leah does not raise her unanswered arena call, because the call led to the squad being tipped off (Claude's reading of 'ripped off'); that the tip was anonymous and not from Ahdia directly may come up naturally to add pressure in the room. The team is learning what she has been doing that whole time; the one real question in the room is how she did the powers at the truck if she was asleep at home, abroad or on Exile Island.
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-RYU
