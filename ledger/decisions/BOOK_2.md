@@ -2570,3 +2570,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Chosen by Joe (Claude's option 1): at 30, with the five of them together for the first time since the disbanding, Tess owns what she did at 19 in front of everyone and puts her own FAERIS over Ruth. That is her final act, coalescing the squad back together (B-0488), and it is how she pays (B-0151): she walks into the night march with nothing keeping Eidolon off her. SETUP: taking the drone off Ruth at 19; her realization at 23 (B-0543); the drone failing to help an already infected Ruth at 24. PAYOFF: 30. Board: Tess's rook gives itself up. Ruth, who freed herself at 25, is now protected from being taken again (a drone prevents, B-0511).
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-RUTH
+
+## 2026-12-31: How Eidolon ends at the factory: they reach him (B-0648)
+
+**Joe, verbatim:** "1"
+
+**Ruled:** Chosen by Joe (Claude's option 1): at the factory (35) Eidolon is not killed. Ryu's interface (B-0565, B-0584) is what gets through to him: communication that is not language (the motif, B-0588). He is a torn thing that wants to be whole (B-0580). Ruth, who beat her own fear that day (B-0640), is the one who faces him. He lets go of the city; that is his neutralizing, and the hyperfear ends there (B-0639, B-0644). He ends the book alive and changed. SETUP: the interface; Ruth freeing herself at 25; Eidolon's wanting to be whole. PAYOFF: 35. Also holding on Claude's assumption, not objected to: after the unmasking the squad put their masks back on for the chase, since Kain is not under the fear and would remember faces.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-RUTH, ARCS:CHR-RYU
