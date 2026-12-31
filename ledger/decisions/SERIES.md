@@ -427,3 +427,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Eidolon and Bellatrix are both extradimensional beings but they are not the same. Both are forces of nature, but one is a tempest and the other is an active volcano (which is which is not stated). And one of them, Eidolon, is not even his whole self: a mutilated portion of himself, experiencing thoughts for the first time.
 
 **Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-30: Tempest and volcano: what the comparison is for (B-0609)
+
+**Joe, verbatim:** "Doesn't matter. It's just about the fact that they're uncontrollable and operate on different levels and forms of consciousness"
+
+**Ruled:** Which of Eidolon and Bellatrix is the tempest and which the volcano does not matter. The point is that they are uncontrollable and operate on different levels and forms of consciousness.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0608
