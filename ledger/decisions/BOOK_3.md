@@ -449,3 +449,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** For the Secretary of Defense and this part of the book, the less said the better. His move stays spare; the board should not ask for more to be spelled out about him here.
 
 **Filed:** book-level
+
+## 2026-12-31: the Secretary of Defense in the opening (B-0759)
+
+**Joe, verbatim:** "We can be detailed about it and its significance if necessary in the planning document, but in the reader side story, keeping it mysterious is valid"
+
+**Ruled:** The planning document may be detailed about the Secretary's move and its significance if necessary. On the reader's side of the story, keeping it mysterious is valid.
+
+**Filed:** book-level; amends B-0758
