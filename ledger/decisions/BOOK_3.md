@@ -977,3 +977,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Victor does not snap at Leah. The players' invention of him snapping at her at the penthouse, telling Korede he bit her head off, and the missed apology at the curb is out of moves 2, 3 and 4, squad.
 
 **Filed:** ARCS:CHR-VICTOR, ARCS:CHR-LEAH
+
+## 2026-12-31: Leah is at the community center all along (B-0832)
+
+**Joe, verbatim:** "Also, let's make it so sthat Leah was at the community center all along, coming with Victor from the penthouse meeting. She does community service work (idk) while she let's the boys talk. Then she's all done, ready to go, offers Korede a ride."
+
+**Ruled:** Leah was at the community center all along, having come with Victor from the penthouse meeting. She does community service work (Joe: 'idk') while she lets the boys talk in move 3, squad. Then she is all done, ready to go, and offers Korede a ride (move 4, squad). Replaces her appearing at the center in B-0826.
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-VICTOR, ARCS:CHR-KOREDE; amends B-0826
