@@ -17,3 +17,12 @@ SNAGS, brought to Joe:
 2. Moves 31, 32, 34: the enemy pawn that advances on Ruth's side and is removed by Leta's pawn has no owner; the crowd's piece is the far rook, which does other things at 33 to 35.
 3. The unmasking call (31 to 33): none of Ruth's three pieces move there. Hers move at 29, 35 and 36.
 4. Move 19: Ruth goes to Jericho, but only Tess's pawn moves; neither Ruth nor Jericho has a piece in the move.
+
+## The villains' stories from their pieces (Joe, B-0574; board tracks only, computed; the wants are Joe's to rule)
+- Kain. King: moves once, at 15, to sit beside the secretary and Whitford's rook; attacked at 12 (the police step in front) and at 35 (the crowd steps in front). Queen, his reach: out at 9; careless at 10 (missed by the squad until 14); takes Ben's knight 16, Korede's pawn 18; behind the lines 19; beside Ruth's king 21; takes the CADENS pawn 22; thrown away at 27. Has a forced win at 24 and plays the rook instead. Rook: takes Victor's bishop 28, gone 29.
+- The secretary and Whitford. Secret pawn: steps out at 3; at 7 takes Ahdia's pawn and then sits in the centre in plain sight until Tess's rook takes it at 23. Rook: does nothing until 24, the move after the secret is taken; that move replaces Kain's forced win; takes Victor's bishop at 28; taken by Ruth's rook at 29.
+- Eidolon. Dark bishop: arrives at 8 and pins Ben's knight; pushed back at 11 by Jericho's pawn; taken at 16 by Ben's knight. Knight: out at 2, still for 18 moves; 20 into the centre; checks Ruth's king at 23 and 25; takes the queen at 26; taken by Victor's bishop at 27. Pawn: one step at 13, left loose; Victor's bishop takes it at 21, which opens the way to Ruth's king. All three gone by 27.
+- Jericho. White a-pawn: 11, pushes Eidolon's bishop back; 31, steps again; taken at 33 by the crowd's rook. Black b7 and f7 pawns: never move, never touched, standing at the end, f7 beside Kain's king.
+- The shooter. Light bishop: out at 4; taken at 6 by Geneva's bishop. Geneva's bishop is then taken by a pawn with no owner, which sits on f5 until Tess's rook takes it at 30.
+- Webb and the police. Knight: out at 12 to block the queen's check on Kain; takes Leah's knight at 17; taken at 18 by Korede's pawn.
+- The crowd. Far rook: still for 32 moves; takes Jericho's pawn at 33 and Tess's pawn at 34; at 35 steps between Ruth's rook and Kain's king and cannot move.
