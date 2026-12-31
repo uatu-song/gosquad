@@ -617,3 +617,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Webb kills Leta, in Book 3. Same as his Dec 29 ruling B-0135, which was filed under Book 2 before her death moved to Book 3. Webb holds no chess piece as of this ruling.
 
 **Filed:** ARCS:CHR-LETA
+
+## 2026-12-31: Webb has one piece (B-0784)
+
+**Joe, verbatim:** "Assign him one piece, no need to give him much."
+
+**Ruled:** Webb holds one chess piece in Book 3, not three. Which piece was left to Claude: the b8 knight, shared with Eidolon. It takes Leah's b2 pawn at move 18 and is taken by the a1 rook at 22.
+
+**Filed:** book-level; amends B-0783
