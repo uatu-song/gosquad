@@ -921,3 +921,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The focus of move 2, squad is the confrontation with Ahdia about the absurdity of what she did. Backing Tess is the family being there (B-0823), not a plan. The player for Victor was doing too much; players invent as little as possible beyond what Joe has given.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-0823
+
+## 2026-12-31: Victor at the penthouse meeting (B-0825)
+
+**Joe, verbatim:** "He's there, he's berating Ahdia. That's all that's needed."
+
+**Ruled:** In move 2, squad Victor is there and he is berating Ahdia. That is all that is needed from him.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-AHDIA; amends B-0824
