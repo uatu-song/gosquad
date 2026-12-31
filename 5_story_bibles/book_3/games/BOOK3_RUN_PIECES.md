@@ -134,6 +134,7 @@ The first line is what others see, the second what they do, the third what they 
 - d2 pawn: One quiet step at 7 that holds things up to the end.
 - b1 knight: Shared with Ahdia. She is Ahdia.
 - d1 queen: There the whole time. Shows itself at 27.
+- Joe: she "won't make an official appearance until the credits scene", and "her moves can be impactful, mysterious, and add to the eventual final reveal."
 
 **Kain** (-3.4)
 - a8 rook: Beside his own flag from 12, taken at 24.
