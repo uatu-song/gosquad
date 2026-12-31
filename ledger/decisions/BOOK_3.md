@@ -569,3 +569,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Tess is going to lose Leta in this book, and it is her time to fail on the big stage. Her character arc in this book is essential. Ahdia is the main character, and does more with less.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-LETA, ARCS:CHR-AHDIA
+
+## 2026-12-31: pieces: Tess has more moves than Ahdia (B-0778)
+
+**Joe, verbatim:** "that is what I meant by this."
+
+**Ruled:** In the actual run Tess holds the a1 rook, the a2 pawn and the e2 pawn: 13 moves to Ahdia's 11. Ahdia is still the main character. (Joe was confirming that this is what 'this' meant in B-0777.)
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-AHDIA; amends B-0745, B-0776
