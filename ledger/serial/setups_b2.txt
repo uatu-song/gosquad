@@ -993,4 +993,5 @@ N Killing them first is hedging, and Joe is fine with that (B-0670). No beat for
 J B-0742 "Flag it as potential setup"
 S* B-0742@3 Tess ignores her father's text
 R B-0797@3 her father texts and she ignores it
+R B-0823@3 Tess is not going to dinner and is not even answering her father
 N Joe flagged it as a potential setup at move 1, squad, of Book 3. No payoff is named.

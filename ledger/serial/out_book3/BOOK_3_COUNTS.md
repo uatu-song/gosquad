@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 147 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 148 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -17,12 +17,12 @@
 | 100-2 | Ruth Carter | 17 | 5 | 8 |
 | 100-12 | Ahdia Bacchus | 34 | 8 | 48 |
 | 100-16 | Ben Bukowski | 6 | 1 |  |
-| 100-19 | Tess Whitford | 31 | 2 | 5 |
+| 100-19 | Tess Whitford | 32 | 2 | 5 |
 | 100-20 | Victor Hernandez | 5 | 2 | 1 |
 | 100-21 | Leah Turner | 4 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 7 | 2 | 12 |
-| 100-32 | Chief John Whitford | 6 | 1 | 1 |
+| 100-32 | Chief John Whitford | 7 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 1 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda | 3 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 8 |  | 1 |
@@ -36,7 +36,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 11 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 12 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 3 |  | 3 |
 | 180-5 | Regular police officers | 3 |  |  |
 | 180-12 | Cosmic beings | 1 |  |  |
@@ -99,7 +99,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 13 | 3 | 10 |
+| 510-1 | The Go Squad | 14 | 3 | 10 |
 
 ## 610 Abilities: powers
 
@@ -151,6 +151,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 810-13 | Team and chosen family | 1 |  |  |
 | 810-16 | What if | 2 |  | 1 |
 | 810-P2 | What makes for good leadership |  | 1 |  |
 
@@ -266,7 +267,7 @@
 - B-0800: In move 1 Tess wonders what Leta saw when she unmasked near her that night, and her father's dinner text doesn't touch what she watched him do a few hours earlier, directing the police. Both were raters' notes; Joe: they hint at the events of the previous book.
 - B-0802 (changed in part by B-0813): The thread Joe is in works one move at a time with him and runs nothing ahead while he is on a move. Replaces the part of B-0794 that had the next move started in the same thread.
 - B-0803: The villains' half of each move is not worked in the detail the squad's half gets. It has to be continual, consistent with character and as compelling as it needs to be. Serviceable stands for now, and it is tweaked later as needed.
-- B-0804 (changed in part by B-0805): The squad supporting Tess is the focus of move 2, squad. They can mention her father's police board there, because the reader won't see the villains' scene where it is set up.
+- B-0804 (changed in part by B-0823): The squad supporting Tess is the focus of move 2, squad. They can mention her father's police board there, because the reader won't see the villains' scene where it is set up.
 - B-0805: Move 2, squad is the morning after the night Book 2 ends: the whole team at the penthouse, called by Ruth's text, to talk about what she learned about Ahdia, Exile Island. Book 3 gets to it immediately. Claude's reading of 'the morning after the night after the end of book 2': the morning after that night. Claude's change to the villains' side so the police board can be mentioned: Whitford's offer of the seat reaches Tess before the meeting.
 - B-0808: In move 2, squad the team asks Ahdia how the powers came back at the truck. She answers confused, and to them it seems like she is crying wolf. Trust reflects it: high from Ahdia toward them, low from them toward her. They also talk about having unmasked: Ruth, as a doctor, theorizes why they may be in the clear, and Tess reminds them she blinded all the cameras.
 - B-0809: In move 2, squad Ahdia gives Ryu up as the one who knew, and no one is surprised. Leah does not raise her unanswered arena call, because the call led to the squad being tipped off (Claude's reading of 'ripped off'); that the tip was anonymous and not from Ahdia directly may come up naturally to add pressure in the room. The team is learning what she has been doing that whole time; the one real question in the room is how she did the powers at the truck if she was asleep at home, abroad or on Exile Island.
@@ -283,6 +284,7 @@
 - B-0820: After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording.
 - B-0821: At the penthouse meeting it makes sense that the team focuses on Ahdia's lying and not on the ethics of what she did. The island's camera crew: she is using FAERIS' field adaptive capabilities in unconventional ways. Whether she explains that in the scene is not ruled; Joe asked whether she does, and in the draft she does not.
 - B-0822: At the penthouse meeting someone asks Ahdia: "Where'd you get the spare FAERIS? We could have used one last night!" Ryu is like the FAERIS wrangler: he smuggled her one, but it does little to excuse it. Who says the line is not given.
+- B-0823: The squad backs Tess by being the family she wants, not the family she has. Tess is not going to dinner and is not even answering her father. She wants nothing to do with him; the only thing she does with him is try to gather intel, and even that she doesn't want to do. Victor's roof plan, invented by a player, is out (Claude's reading, told to Joe), as is any scheme built on her going near her father.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

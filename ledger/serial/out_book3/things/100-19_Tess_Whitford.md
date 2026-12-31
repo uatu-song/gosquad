@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (31)
+## Rulings (32)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -31,12 +31,13 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-19.3.r00.900.023 | B-0798 | Ruled | Leta is not at the apartment in move 1. She and Tess were both at the protest; Leta is an organizer, not sleeping that night but working. Tess is alone with her thoughts. | Leta Owolowo |
 | 100-19.3.r00.900.024 | B-0799 | Ruled | The very high luck in move 1 lands on something mundane, like ice cream in the freezer, and not on her father's text. |  |
 | 100-19.3.r00.900.025 | B-0800 | Ruled | In move 1 Tess wonders what Leta saw when she unmasked near her that night, and her father's dinner text doesn't touch what she watched him do a few hours earlier, directing the police. Both were raters' notes; Joe: they hint at the events of the previous book. | THE POLICE, everything, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Leta Owolowo |
-| 100-19.3.r00.900.026 | B-0804, changed in part by B-0805 | Ruled | The squad supporting Tess is the focus of move 2, squad. They can mention her father's police board there, because the reader won't see the villains' scene where it is set up. | The Go Squad, THE POLICE, everything |
+| 100-19.3.r00.900.026 | B-0804, changed in part by B-0823 | Ruled | The squad supporting Tess is the focus of move 2, squad. They can mention her father's police board there, because the reader won't see the villains' scene where it is set up. | The Go Squad, THE POLICE, everything |
 | 100-19.3.r00.900.027 | B-0805 | Ruled | Move 2, squad is the morning after the night Book 2 ends: the whole team at the penthouse, called by Ruth's text, to talk about what she learned about Ahdia, Exile Island. Book 3 gets to it immediately. Claude's reading of 'the morning after the night after the end of book 2': the morning after that night. Claude's change to the villains' side so the police board can be mentioned: Whitford's offer of the seat reaches Tess before the meeting. | Ruth Carter, Ahdia Bacchus, Ahdia's penthouse, Chief John Whitford, THE POLICE, everything, Exile Island |
 | 100-19.3.r00.900.028 | B-0808 | Ruled | In move 2, squad the team asks Ahdia how the powers came back at the truck. She answers confused, and to them it seems like she is crying wolf. Trust reflects it: high from Ahdia toward them, low from them toward her. They also talk about having unmasked: Ruth, as a doctor, theorizes why they may be in the clear, and Tess reminds them she blinded all the cameras. | Ahdia Bacchus, Ruth Carter, Ahdia's penthouse, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The truck full of ordnance |
 | 100-19.3.r00.900.029 | B-0811, changed in part by B-0812 | Ruled | A rater's note on move 2, squad, that Ahdia did it all alone, the thing Tess owned up to, is dropped. Joe: they are false equivalents. The scene does not have to connect the two. | Ahdia Bacchus |
 | 100-19.3.r00.900.030 | B-0812 | Ruled | In move 2, squad Tess comes to Ahdia's defense a little: she did the same thing, and got Ruth hurt. Ruth probably counters with the difference (Tess's was one act; Ahdia's was months of secret work). Nobody else brings it up. Ryu is not in the room. Replaces B-0811's dropping of the note. | Ahdia Bacchus, Ruth Carter, Dr. Ryu Matsuda |
-| 100-19.3.r00.900.031 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.031 | B-0823 | Ruled | The squad backs Tess by being the family she wants, not the family she has. Tess is not going to dinner and is not even answering her father. She wants nothing to do with him; the only thing she does with him is try to gather intel, and even that she doesn't want to do. Victor's roof plan, invented by a player, is out (Claude's reading, told to Joe), as is any scheme built on her going near her father. | Chief John Whitford, The Go Squad, Team and chosen family |
+| 100-19.3.r00.900.032 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 
