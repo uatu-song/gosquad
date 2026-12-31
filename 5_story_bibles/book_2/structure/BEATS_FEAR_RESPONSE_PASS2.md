@@ -136,3 +136,14 @@ Read of FEAR_RESPONSE_STORY.md with its cover letter.
 - Four ways in remain: (1) where Tess was: the squad arrive masked, so Tess is missing from Leta's side, then there in a t-shirt where the Go Squad just stood; put Leta at the front and the swarm further back. (2) the unmasking has to be watched to work; are Leta and Korede among the watchers? (3) Leta is the clear-headed one who shakes the fear off, "the worst candidate for a blurred memory". (4) Korede knows the group (they dressed him for the ball) and knows the Go Squad by sight as a fan: "a pattern he'd catch without seeing a single mask come off."
 - Earlier leak: at the vigil Tess is barefaced beside both when she leaves to pull out two masked men; their state covers it, "but it's a second data point."
 - "So with staging, it holds for Leta. I don't think it holds for Korede, and I wouldn't fight that." Suggests Korede working it out and keeping quiet.
+
+## Reader's ratings for flow and story progression (pasted by Joe 2026-12-31, 2:34 AM; the reader's voice; not rulings)
+
+Overall 7 of 10, "with an 8.5 in the middle and about a 5.5 in 'Evening.'"
+- Opening through Geneva: 7.5. Geneva's death, rewound and lost again, "is the best single sequence in the summary." Slows between, because the argument carries a lot of setup.
+- The investigation: 6.5. Leah, Ben, Ruth and Tess each chase a separate thread; the scenes "sit side by side more than they push each other. You could reorder some of them without breaking anything".
+- The ball through the vigil: 8.5. "Here every scene causes the next."
+- The Academy and Ruth alone: 8. The cliffhanger is well placed.
+- "Evening": 5.5. Vapor plan, Kain's spite, Victor's capture and rescue, Ruth's return, the ruling and Tess's apology all in one short stretch; Ruth's return is the big reveal and competes with everything around it.
+- The march to the end: 7.5. The powers returning is the soft spot.
+- Cheapest gain: cut Victor's capture so Ruth walking in with Leah is the event of that section (to 7.5); letting the investigation threads collide sooner would get to 8.
