@@ -28,7 +28,7 @@ PEO={}   # names as the played-moves file writes them
 for f in('out/NAMED_CODES.md','out_book2/NAMED_CODES_B2.md'):
     for m in re.finditer(r'\| CHR-(\S+) \| (\S+) \| (.+?) \|',open(f).read()):PEO[m[1].title()]=(m[2],m[3])
 PEO['Secretary of Defense']=NO['secdef']
-for k,ns in(('lieutenant',('Lieutenant','The lieutenant')),('sealstaffer',('Staffer','The staffer')),('dryowner',('Shop owner',)),('drycustomers',('Customers',))):
+for k,ns in(('lieutenant',('Lieutenant','The lieutenant')),('sealstaffer',('Staffer','The staffer')),('dryowner',('Shop owner',)),('drycustomers',('Customers',)),('clubdancer',('The dancer',)),('derby',('The team',)),('lockfather',('The father',)),('lockdaughter',('His daughter',))):
     if k in NO:PEO.update({x:NO[k] for x in ns})   # people with no named code, as the played-moves file writes them
 clr=collections.OrderedDict();SL={};held=[];rows=[];n=collections.Counter();bad=[]
 def half(k):   # B-0801: a move is both sides' turns. Keys in the played-moves file count halves: 1 = move 1, squad; 2 = move 1, villains

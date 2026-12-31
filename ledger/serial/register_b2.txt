@@ -396,13 +396,9 @@ stripclub|410|The strip club where Tess works||strip club
 pagesix|740|Page Six||Page Six
 chainsaw|740|Chainsaw Man||Chainsaw Man
 dryowner|100|The dry cleaner's owner who serves Webb||
-housekeeper|100|The hotel housekeeper folding a sheet on the back step||
-cabdriver|100|The cab driver folding a sheet on the hotel's back step||
 dogguard|100|The TRIOMF guard minding somebody's dog||
 drycustomers|190|The customers at the dry cleaner's||
-cabdog|195|The cab driver's old dog||
 drycleaner|410|The dry cleaner's||
-hotelstep|410|The back step of the hotel where the cabs wait||
 churchhall|410|The church hall where Leta thanks the marchers||
 poolhall|410|The pool hall||pool hall
 leahkey|330|Leah's spare key to the penthouse||
@@ -416,3 +412,8 @@ isaiahphoto|330|Isaiah Bennett's photograph from the courthouse steps||
 candlebox|330|The box of candles and Isaiah's photograph||
 docklot|410|The lot past the docks||
 courtfence|350|The fence around the courthouse square||
+clubdancer|100|The dancer Tess walks to her car||
+derbymate|100|The derby teammate who can't touch Leah||
+lockfather|100|The father who keeps checking the lock||
+lockdaughter|100|The daughter of the father who keeps checking the lock||
+fatherhammer|313|The father's hammer||

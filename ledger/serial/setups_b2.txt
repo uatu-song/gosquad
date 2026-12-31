@@ -175,6 +175,7 @@ S M16:5 faster than a crowd should
 R M19:2 What does that to people?
 R M19:6 What is the cause
 P* M19:9 It finds what is there and turns it up
+R* B-0858@3 return with a fury and be the biggest threat in the book ## Joe: necessary for the ending planned
 P* B-0168@3 neutralized by Ahdia's dictator show
 = eidoloncadens
 J B-0476 "CADENS operatives were already affected, from Ruth's observations. She just is the latest to succumb"

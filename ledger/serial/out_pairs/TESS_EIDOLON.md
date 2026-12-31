@@ -11,3 +11,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 2 from Joe's 
 
 - B-0188: None of them is immune; they should be terrified. Firas's training is what lets them function. Joe: "why are the go squad immune or resistant to Eidolon? They shouldn't be. They should be terrified"
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 5, villains, sentence 1: Eidolon with no body, closes fast on Tess's back at closing time
+- (not ratified) RUN move 5, villains, sentence 1: Tess Whitford turns round and sees a street
+

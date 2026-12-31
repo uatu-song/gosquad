@@ -209,12 +209,17 @@ cleared 9 | T5.2910.040 | passed the board (B-0834), not ratified; the same nigh
 9.6 tess bond | doesn't believe "Fine" either | ahdia
 9.7 tess act | puts her palm over the lens of a customer filming Ahdia's slippers, and asks for ID | ahdia
 9.7 tess bond | covers the lens for her | ahdia
-cleared 10 | T5.2910.045 | passed the board (B-0834), not ratified; as Tess says what she's afraid of at the club door
-10.1 eidolon feel | feels one fear, already there, get smaller
-10.1 eidolon act | doesn't turn it up; draws back a little and keeps his attention on it
-10.2 eidolon fact | can't tell whose fear it is, what it's about, or what shrank it | tess
-10.3 tess feel | the night eases a little; she puts it down to having said it out loud, and she's right
-10.3 tess fact | nobody knows he was near | eidolon
+cleared 10 | T5.2910.045 | rewritten after Joe threw out the first version (B-0856); passed the board, Joe has not read it, not ratified; closing time, the same night as Tess and Ahdia at the club door
+10.1 eidolon act | with no body, closes fast on Tess's back at closing time | tess
+10.1 tess act | turns round and sees a street | eidolon
+10.1 stripclub on | the last customers stiffen as he goes by | eidolon
+10.2 tess feel | looks at Leta's name on her phone; that is the fear, and her hand starts to shake | leta
+10.2 tess act | puts the phone and the hand in her pocket and walks a dancer to her car | clubdancer
+10.2 eidolon fact | only gets the hand; his hold goes down when she goes to work | tess
+10.3 eidolon act | drops Tess and picks the dancer | clubdancer
+10.3 clubdancer act | walks faster though she knows the steps are Tess's; locks the car and won't look at her | tess
+10.4 tess act | bolts the club door, then checks the bolt | stripclub
+10.4 eidolon on | across the street, facing the door | stripclub
 cleared 11 | T5.2910.035 | passed the board (B-0834), not ratified; the same evening, after the church hall
 11.1 leah on | driving off alone, stopped at a red light behind an idling bus | beetle
 11.1 beetle on | exhaust comes up through the rust hole
@@ -233,15 +238,19 @@ cleared 11 | T5.2910.035 | passed the board (B-0834), not ratified; the same eve
 11.6 diana act | makes the car start first try, within yards of Leah; the page doesn't show it and no other character knows | leah
 11.6 diana bond | helps her in secret | leah
 11.7 leah act | finds the phone still in her shoe and leaves it there | leahphone
-cleared 12 | T5.2920.040 | passed the board (B-0834), not ratified; a night or two after Tess and Ahdia talk at the club door
-12.1 eidolon know | feels another fear within reach that somebody put there on purpose | leah
-12.1 eidolon fact | doesn't know the fear is Leah's, from the arena | leah
-12.2 eidolon act | could turn the fear up and doesn't; goes still and stops feeding | leah
-12.2 eidolon know | in the cage he refused too, and Bellatrix waited him out until he fed | bellatrix
-12.3 eidolon feel | disgusted by whoever makes fear on purpose to use people
-12.3 eidolon fact | doesn't know the Secretary exists | secdef
-12.4 eidolon body | left hungry, and smaller than he was
-12.4 eidolon fact | nobody feels him go
+cleared 12 | T5.2920.040 | rewritten after Joe threw out the first version (B-0856); passed the board, Joe has not read it, not ratified; after Leah's evening in the Beetle, the day isn't stated
+12.1 leah on | at practice, in shoes, walking her derby team through a drill | derby
+12.1 leah body | drops and can't get a breath when the pack closes round her
+12.1 leah feel | her fear is being held down with nobody coming | eidolon
+12.1 eidolon act | turns her fear up and wants her on the floor | leah
+12.2 derbymate feel | afraid she has just wrecked Leah's knee again; pulls her hand back | leah
+12.2 eidolon act | takes the teammate too, so nobody is coming | derbymate
+12.2 eidolon fact | thinks, wrongly, that being left alone will finish her | leah
+12.3 derby act | stay where they are for more than a song, waiting for the one who's nearest | leah
+12.4 leah act | gets up in stages, alone, though he puts everything into her
+12.4 leah know | knows what this is and takes it for the arena | eidolon
+12.4 derbymate act | still can't touch her; pushes her bag across with a skate | leah
+12.5 eidolon act | sinks in under the benches, and waits | derby
 cleared 13 | T5.2910.040 | passed the board (B-0834), not ratified; the same night as the strip club scene, by the players' placing, not Joe's
 13.1 korede on | takes the bus to the penthouse; nobody's home | penthouse
 13.1 dogguard on | with a rifle, minding somebody's dog outside a shop | triomf
@@ -313,17 +322,19 @@ cleared 15 | T5.2910.050 | passed the board (B-0834), not ratified; an evening a
 15.9 diana fact | she is the cause they talk around: not named, and she does nothing (B-0843); nobody there knows
 15.5 ruth act | is the last to turn up: "Four. I came out here to be by myself." | squad
 15.10 ruth act | "Let's go." Nobody has an answer | squad
-cleared 16 | T5.2920.050 | passed the board (B-0834), not ratified; two in the morning, which night isn't stated
-16.1 housekeeper act | tries to fold a fitted sheet with a stranger, can't, and laughs | cabdriver
-16.1 cabdriver act | tries to fold a fitted sheet with a stranger, can't, and laughs | housekeeper
-16.1 eidolon on | comes near the back step of a hotel where the cabs wait; what brings him isn't fear | hotelstep
-16.2 eidolon act | reaches for the laugh the way he once took in every colour, and gets none of it | wholebeing
-16.2 eidolon fact | fear is the only thing he knows how to take; he thinks the sheet makes the laugh
-16.3 cabdog act | lifts its head, looks at nothing for a while, and settles | eidolon
-16.4 eidolon act | keeps clear of the hand holding out a crust to the dog | cabdriver
-16.4 eidolon know | remembers a man with no fear in him at all, and that it was restful to be near | jericho
-16.4 eidolon bond | found him restful to be near | jericho
-16.5 eidolon feel | still hungry, now for something he can't eat
+cleared 16 | T5.2920.050 | rewritten after Joe threw out the first version (B-0856); passed the board, Joe has not read it, not ratified; eleven at night until light, which night isn't stated
+16.1 lockfather feel | afraid every night that somebody will get in and get at his girl | lockdaughter
+16.1 lockfather act | checks the lock, the windows, then the lock again | eidolon
+16.1 eidolon on | already inside the apartment, behind him, starving | lockfather
+16.2 lockfather body | his hands are shaking by three
+16.2 lockfather act | searches the rooms with a hammer, finds her bed empty, and swings round with it raised | lockdaughter
+16.2 fatherhammer on | raised in the father's hand | lockfather
+16.3 lockdaughter act | "Dad?", with a glass of water; runs and locks herself in the bathroom | lockfather
+16.3 lockfather act | the arm stops; nobody is touched | lockdaughter
+16.4 lockfather feel | now afraid of himself; shuts himself away from her | lockdaughter
+16.4 lockdaughter feel | now afraid of him | lockfather
+16.4 eidolon act | feeds on both until it gets light | lockfather
+16.4 eidolon fact | can't make a fear; a man he was holding made two
 cleared 17 | T5.2910.060 | passed the board (B-0834), not ratified; the night before the courthouse steps are closed, the exact day isn't stated
 17.1 leta act | asks them out to an old pool hall | squad
 17.1 poolhall on | half empty, with coin tables | leta
@@ -378,15 +389,3 @@ cleared 18 | T5.2920.060 | passed the board (B-0834), not ratified; the night af
 18.6 docklot on | no cameras, and nobody walks past | leta
 18.6 squad fact | they all blame Whitford; nobody asks whose guards they are | whitford
 18.6 leta fact | blames Whitford; doesn't know it was the Secretary | secdef
-withdrawn 10.1 | Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
-withdrawn 10.2 | Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
-withdrawn 10.3 | Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
-withdrawn 12.1 | Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
-withdrawn 12.2 | Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
-withdrawn 12.3 | Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
-withdrawn 12.4 | Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
-withdrawn 16.1 | Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
-withdrawn 16.2 | Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
-withdrawn 16.3 | Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
-withdrawn 16.4 | Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
-withdrawn 16.5 | Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
