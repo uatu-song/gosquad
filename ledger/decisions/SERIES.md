@@ -291,3 +291,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Joe's idea ('What if'): Eidolon affects the fear center of a person's brain. He can raise cortisol levels so high that someone can literally die of fright. This is his answer to what Eidolon looks like trying to destroy someone (B-0537). Not ratified.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0537
+
+## 2026-12-30: Jericho redirects Eidolon, he does not control it (B-0562)
+
+**Joe, verbatim:** "Think of Jericho not controlling Eidolon, but redirecting"
+
+**Ruled:** Jericho is not controlling Eidolon; he is redirecting it. Refines the earlier wording that Eidolon in CADENS is 'somehow secretly being influenced by Jericho': the influence is steering where it goes, not command over it.
+
+**Filed:** ARCS:CHR-JERICHO, REL:CHR-JERICHO+CHR-EIDOLON

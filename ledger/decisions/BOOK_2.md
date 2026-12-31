@@ -2054,3 +2054,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Kain and Eidolon both want Ahdia because Bellatrix wants Ahdia. She is the big prize for Bellatrix, and for Eidolon and Kain by proxy. MOTIVE for both antagonists in Book 2, alongside Kain's fear campaign (B-0559) and whichever of the three Kain/Eidolon possibilities is chosen (B-0560).
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-EIDOLON, ARCS:CHR-AHDIA
+
+## 2026-12-30: Eidolon's game: open question, ransom idea (B-0563)
+
+**Joe, verbatim:** "What's Eidolon's game? Hold the city ransom until Ahdia turns herself in?"
+
+**Ruled:** OPEN question of Joe's: what is Eidolon's game in Book 2? His idea, not chosen: Eidolon holds the city ransom until Ahdia turns herself in. (Rests on B-0561: Eidolon wants Ahdia by proxy for Bellatrix.)
+
+**Filed:** ARCS:CHR-EIDOLON
