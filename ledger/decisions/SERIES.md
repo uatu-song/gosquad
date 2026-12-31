@@ -451,3 +451,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** OPEN IDEA (Joe: 'I just had an idea... Make sense?'; not ratified): a reason for Montana and the answer to why the parents disappeared. They were always human avatars, not humans. Montana contained their secret human avatar cloning lab. Every few years their avatars need replacing because they melt after so long. This time their genetic materials (like their account) were missing: locked out, or deleted from the server. They came back as different human avatars, Bellatrix as Geneva. Not stated: who removed the material; who Faraz came back as. On file beside it: Naima 'recalled with no explanation to the children'; Montana as a CADENS cataclysm investigation (B-0269).
 
 **Filed:** ARCS:CHR-NAIMA, ARCS:CHR-FARAZ
+
+## 2026-12-31: Whether Faraz came back is unknown (B-0614)
+
+**Joe, verbatim:** "Assuming Faraz came back. Unknown."
+
+**Ruled:** Within the open avatar-lab idea (B-0613): it is not given that Faraz came back at all. Unknown. Do not assume he returned in a new avatar.
+
+**Filed:** ARCS:CHR-FARAZ; amends B-0613
