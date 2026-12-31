@@ -2674,3 +2674,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Joe accepts Claude's fill: from the MCC Leah finds where the fear is coming from, because the drone can detect Eidolon (B-0478); the reading is under TRIOMF, across town from the march at city hall. Tess already saw clones in the TRIOMF garage at 19, so she knows what is down there. The drone translocates Ruth, Tess, Victor and Ben in. So the clone lab is under TRIOMF. SETUP: FAERIS can detect Eidolon (B-0478); Tess in the TRIOMF garage at 19; Ruth gives Leah the drone (B-0651). PAYOFF: the squad arrive in the lab unseen (B-0656).
 
 **Filed:** book-level
+
+## 2026-12-31: Where Kain is from 29 to 34: in the TRIOMF building (B-0662)
+
+**Joe, verbatim:** "Kain is in the building, that's stationary enough"
+
+**Ruled:** Kain is in the TRIOMF building through the march; that is stationary enough (his board piece does not move after 15). Joe's answer to Claude's fill (upstairs watching the march on screens, sending the truck when the fear fails at 34, starting the burn and going down when the lab is entered); the details of that fill are Claude's and are not ruled beyond 'in the building'.
+
+**Filed:** ARCS:CHR-KAIN
