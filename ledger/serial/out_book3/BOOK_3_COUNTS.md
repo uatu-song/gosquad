@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 89 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 90 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -24,7 +24,7 @@
 | 100-23 | Harding Kain | 6 | 2 | 12 |
 | 100-32 | Chief John Whitford | 3 | 1 | 1 |
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 8 |
-| 100-76 | The Secretary of Defense | 2 |  | 1 |
+| 100-76 | The Secretary of Defense | 3 |  | 1 |
 | 100-P1 | Korede Owolowo |  | 4 | 5 |
 | 100-P2 | Leta Owolowo |  | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
@@ -181,6 +181,7 @@
 - B-0749: Strike 'feels sick at how easy he made it' from move 1, then send the move back to the board.
 - B-0756: In move 2 the Secretary of Defense is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing. The move is a phone call, or the start of him setting things in motion in response.
 - B-0757: The rater is correct on move 2 note 3: the Secretary of Defense putting the threat on the record in his own name goes against his Book 1 habit of implying and staying deniable. The move is to be revised to fit his habit.
+- B-0758: For the Secretary of Defense and this part of the book, the less said the better. His move stays spare; the board should not ask for more to be spelled out about him here.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
