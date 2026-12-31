@@ -579,3 +579,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Each character agent is given a brief about Books 1 and 2 and its own character's dossier. Agents are isolated from one another until their characters are in the same square; then they may interact.
 
 **Filed:** book-level; amends B-0724
+
+## 2026-12-31: Dossiers rebuilt in full, with attribute values in a spreadsheet the dashboard can change, and a record of every board state (B-0726)
+
+**Joe, verbatim:** "Rebuild all the dossiers, full spectrum, include character attribute values, in a spreadsheet so that the html can affect the values, but also keep a record of every board state"
+
+**Ruled:** Rebuild all the character dossiers, full spectrum. Include character attribute values. Keep the values in a spreadsheet so that the dashboard page can affect them. Also keep a record of every board state.
+
+**Filed:** book-level
