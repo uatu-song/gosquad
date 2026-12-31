@@ -619,3 +619,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Two more raters on the board, as Claude proposed: one for whether the move fits the board's chain, one for whether it fits the dice. (Claude read Joe's reply as 'Add it.')
 
 **Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0732)
+
+**Joe, verbatim:** "we may need independent agents for some of the categories, like specific themes or specific characters to keep track of. So X number of reviewers per move, depending on what single aspect they're rating."
+
+**Ruled:** Some categories need their own independent agents, such as one per specific theme or one per specific character to keep track of. The number of reviewers per move varies; each still rates a single aspect.
+
+**Filed:** book-level
