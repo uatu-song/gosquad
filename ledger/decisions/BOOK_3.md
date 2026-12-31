@@ -249,3 +249,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The various other values (cards, pair coding and the like) should create results that are at least proportionally biased: a higher value pushes results its way in proportion. Built into the second scoring: each card point moves a result one point, and each pair's standing for Regard and Trust moves the result by its size.
 
 **Filed:** book-level
+
+## 2026-12-31: Book 3 process: team chemistry / synergy is a value that changes logically (B-0708)
+
+**Joe, verbatim:** "team chemistry/synergy should be a thing that is affected logically"
+
+**Ruled:** Team chemistry or synergy should be a thing in the process, and it should be affected logically by what happens (not set arbitrarily). How it is measured and what moves it is Claude's to propose.
+
+**Filed:** book-level
