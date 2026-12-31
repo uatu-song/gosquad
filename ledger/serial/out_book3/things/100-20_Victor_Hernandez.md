@@ -2,12 +2,13 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (2)
+## Rulings (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-20.3.r00.900.001 | B-0682, changed in part by B-0698 | Ruled | All ten factors are rolled on every move (Skill, Nerve, Insight, Charisma, Romance, Trust, Luck, Timing, Notice, Cost; names are Claude's list, accepted as 'all of them'). Other factors determine how each is weighted, probably the specific characters involved. Example: Victor and Leah's romance outcomes are weighted much higher than any other combination. So every character needs to be coded to react to every other. The weights and the form of that coding are not set yet. | Leah Turner, Victor and Leah |
 | 100-20.3.r00.900.002 | B-0786 | Ruled | Victor quits Go Squad by the end of Book 3. It is an end state: it can happen whether or not a mix of pieces shows it. | The Go Squad |
+| 100-20.3.r00.900.003 | B-0810 | Ruled | The complaint file Victor's player invented for move 2, squad is out. Joe: a complaint file is the furthest thing from what a team of vigilantes would be concerned with. The player is told to review the team and the character before writing again. |  |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 
