@@ -46,7 +46,7 @@ Story time T5.2900.015 (provisional, not on the timeline). Cleared: quality boar
 
 ## Move 1, villains: cleared, not ratified
 
-Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality board 7.0; Joe has not answered on it; within days of the ruling.
+Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality board 7.0; Joe is leaving it as written for now (B-0803) and has not said ratified; within days of the ruling.
 
 1. Montclair Country Club, within days of the ruling. Whitford tells the Secretary his plan: a civilian board to hear complaints against his police, one that can hear everything and decide nothing, with a seat left open for Tess. He asks for federal money, so it doesn't run on Kain's.
    Known by: Whitford, Secretary of Defense.

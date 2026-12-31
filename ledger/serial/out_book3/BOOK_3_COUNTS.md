@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 129 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 130 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -78,7 +78,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 9 | 3 | 10 |
+| 510-1 | The Go Squad | 10 | 3 | 10 |
 
 ## 710 Story: setups and payoffs
 
@@ -230,6 +230,7 @@
 - B-0799: The very high luck in move 1 lands on something mundane, like ice cream in the freezer, and not on her father's text.
 - B-0800: In move 1 Tess wonders what Leta saw when she unmasked near her that night, and her father's dinner text doesn't touch what she watched him do a few hours earlier, directing the police. Both were raters' notes; Joe: they hint at the events of the previous book.
 - B-0802: The thread Joe is in works one move at a time with him and runs nothing ahead while he is on a move. Replaces the part of B-0794 that had the next move started in the same thread.
+- B-0803: The villains' half of each move is not worked in the detail the squad's half gets. It has to be continual, consistent with character and as compelling as it needs to be. Serviceable stands for now, and it is tweaked later as needed.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
