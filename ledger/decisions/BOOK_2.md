@@ -1982,3 +1982,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Leah is at the penthouse, not at the parkour academy, while the others compare notes and plan (moves 23 and 24). So the four at the Academy are Tess, Victor, Ben and Ruth, and Ruth is left there alone when the other three go. Ruth's injection of Leah (off page, B-0501) therefore happens at the penthouse.
 
 **Filed:** ARCS:CHR-LEAH, CHAPTERS:CH-2-23, CHAPTERS:CH-2-24; amends B-0551
+
+## 2026-12-30: Leah's injuries; maybe at the Academy with the team in 23-24 (B-0553)
+
+**Joe, verbatim:** "Yeah, it does mean that. I don't think that's a big deal. Maybe it does make sense that she would be there with the rest of the team. Just unable to move, but her injuries are knee and face contusion. She's not on death's door."
+
+**Ruled:** Leah's injuries are a knee injury and a face contusion; she is not on death's door, just unable to move. MAYBE (not settled): it makes sense that she is at the parkour academy with the rest of the team for moves 23 and 24 after all, instead of at the penthouse (B-0552). The proposed shots are written with her at the Academy, marked as a maybe. That Ruth would otherwise have to go back to the penthouse to inject her is not a big deal either way.
+
+**Filed:** ARCS:CHR-LEAH, CHAPTERS:CH-2-23, CHAPTERS:CH-2-24; amends B-0552
