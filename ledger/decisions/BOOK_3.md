@@ -377,3 +377,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Tess feeling sick at how easy her father made it stays. The critique that it should be shame instead is not valid; the tension is compelling.
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: beta run: move 1 (B-0742)
+
+**Joe, verbatim:** "Then she ignores it. Flag it as potential setup"
+
+**Ruled:** In move 1 Tess ignores her father's text; she does not accept. SETUP: her ignoring his text is flagged as a potential setup for a later payoff.
+
+**Filed:** ARCS:CHR-TESS
