@@ -739,5 +739,112 @@
    "MISTAKE: Leta knows Victor from the center, so Tess could explain the file without unmasking. The reason to keep it from her has to be another one.",
    "DICE WORDING: with Leta it should read as low regard first, distrust second; the two changes to Victor, the bad luck and the ordinary cost need saying."
   ]
+ },
+ "5": {
+  "fixed": "A small quiet step at home that touches nobody and leaves the squad's flag a little less covered. A thinking move.",
+  "beat": [
+   [
+    "Late the same day. Korede is waiting at the community center. Victor guesses it's about the borrowed tux. It isn't.",
+    "Joe: \"Korede is there waiting for him to talk.\" Insight a little low.",
+    [
+     "Victor",
+     "Korede"
+    ]
+   ],
+   [
+    "Victor doesn't ask what's wrong. He gives him rice sacks to carry and walks beside him. On the second trip he says, to the sacks, that he wasn't at the vigil yesterday morning and should have been. He was there, in a mask, being beaten. The front desk hears it.",
+    "Nerve low, notice high.",
+    [
+     "Victor",
+     "Korede"
+    ]
+   ],
+   [
+    "He tells him he bit someone's head off this morning. Korede opens up: he cried until he couldn't stand, he has wanted out since the first march, and he goes because Leta organizes them. Does that make him a fake? Victor says no.",
+    "Charisma high.",
+    [
+     "Victor",
+     "Korede"
+    ]
+   ],
+   [
+    "Victor shows him how to move someone who's stuck. Korede tells him the wall is where the police want you, and Victor says he's right. Korede asks what you do if the person isn't stuck but just won't leave. Victor has no move for that.",
+    "Skill a little high. Joe: \"this can be the start of a mentoring relationship between them\"",
+    [
+     "Victor",
+     "Korede"
+    ]
+   ],
+   [
+    "Korede says he's glad Victor wasn't there, because that's why he could come to him, and forgives him for missing it. Victor says \"Okay\" to the rice.",
+    "Cost very high: the lie is why the kid trusts him.",
+    [
+     "Victor",
+     "Korede"
+    ]
+   ],
+   [
+    "Korede goes and says he'll be back for the rest. Alone, Victor can't lift a sack. He starts a message to Leah and doesn't send it.",
+    "His morale drops 3.",
+    [
+     "Victor"
+    ]
+   ]
+  ],
+  "rests_on": "Korede scared before the first march and Victor walking beside him, the vigil, and Victor walking past Ahdia that morning.",
+  "rests_why": "Book 2, and move 2.",
+  "honors_to": "Korede is coming back, and trusts Victor because of a lie.",
+  "honors_to_why": "The board: at 10 this pawn hits back and opens that side further, and at 26 it is taken.",
+  "present": [],
+  "rulings": [
+   "\"Victor goes back to the community center. Korede is there waiting for him to talk.\"",
+   "\"this can be the start of a mentoring relationship between them\""
+  ],
+  "open": [
+   "Tess went to the vigil with Korede and Leta and left them there. When Victor asks who was next to him, Korede only says Leta.",
+   "Korede is a Go Squad fan and doesn't bring them up; no reason is given.",
+   "None of Korede's slow rage shows.",
+   "Korede asks if he's a fake of the one man in the room who is faking, and it doesn't land on Victor.",
+   "The unsent \"sorry\" at the end is worn."
+  ]
+ },
+ "6": {
+  "fixed": "A second piece comes up beside the first, and together they hold the middle. The best move they had. A thinking move.",
+  "beat": [
+   [
+    "The Secretary, after hours in his new office at police headquarters, sits with the police lieutenant whose whole shift was pulled off the convention hall hours before Geneva Windrow was shot. He never mentions it. He remarks that men with something on file get looked after.",
+    "Nerve high, timing high. Book 2: the shift was pulled by the chief's office.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "The lieutenant brings it up himself. The next morning a staffer takes his sworn statement that the order came from the chief's office, and seals it. He doesn't like the Secretary. He signs for his pension and his safety. The statement doesn't say who gave the order, and the Secretary's name is on none of it.",
+    "Charisma low, skill a little low.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "He gets a desk behind the federal guards. The office protects him, and his sealed statement protects the office. All anyone sees is a lieutenant carrying a box down a corridor.",
+    "The board: two pieces side by side hold the middle. Notice a little low, cost low.",
+    [
+     "Secretary of Defense"
+    ]
+   ]
+  ],
+  "rests_on": "The shift pulled by the chief's office in Book 2, and the oversight office at move 2.",
+  "rests_why": "Book 2, and move 2.",
+  "honors_to": "The Secretary holds something that would hurt Whitford first.",
+  "honors_to_why": "The board: at 9 this piece makes the first capture of the game, and at 10 it is taken back.",
+  "present": [],
+  "rulings": [
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+  ],
+  "open": [],
+  "later": [
+   "At 9 this piece takes one of the squad's. Nothing points the lieutenant or his statement at them yet.",
+   "A third quiet foothold in the same building would be a repeat."
+  ]
  }
 }
