@@ -121,3 +121,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The plus/minus values Claude chose (checkmate counted as 20) may be skewing results. Use a more neutral scaling with no award for checkmate: a side wins by margins determined by the match, not by an automatic bonus.
 
 **Filed:** book-level; amends B-0685
+
+## 2026-12-31: Book 3: the game's shape is the runner who eases up and loses at the line (B-0690)
+
+**Joe, verbatim:** "That's a very common trope. Walking the last leg of the marathon, not considering the second place runner was full steam behind and then losing at the last second."
+
+**Ruled:** Reading of the 28-move game, where the squad's side is ahead by the numbers and loses on the last move: a very common trope, walking the last leg of the marathon, not considering that the second-place runner is full steam behind, then losing at the last second. Stated as what the shape is; how the book uses it is not set.
+
+**Filed:** book-level
