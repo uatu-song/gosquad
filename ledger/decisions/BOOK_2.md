@@ -2362,3 +2362,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The 'extreme measures' Whitford agrees to (B-0558) are the advanced crowd dispersal weapons that are real, like the sonic emitter and tear gas. Not killing. So B-0558 and B-0618 both stand: Whitford agrees to crowd weapons (already used at move 17: sound cannon and tear gas); Kain wanting the protesters killed is the step too far. SETUP: move 17's roundup and the agreement; PAYOFF: the split at 24.
 
 **Filed:** ARCS:CHR-WHITFORD, ARCS:CHR-KAIN; amends B-0558
+
+## 2026-12-31: Kain's reason for wanting the protesters killed (B-0620)
+
+**Joe, verbatim:** "Kain's motivation is "Can they still vote? Yeah? Then they leave me no choice.""
+
+**Ruled:** Kain's motivation, as a line (Joe's words): "Can they still vote? Yeah? Then they leave me no choice." Dispersed, gassed or jailed protesters can still vote against him; dead ones cannot. This is his stated reason for going past the crowd weapons (B-0619) to killing (B-0618). Where the line sits is not set.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0618
