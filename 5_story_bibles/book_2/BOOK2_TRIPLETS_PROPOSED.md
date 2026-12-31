@@ -33,7 +33,7 @@ Justifications:
 - Ryu. b-pawn: his secret care of Ahdia. Queen (shared): he is her support and has the crush; his Book 1 set was built on her piece as what he watches. e-pawn (shared with Bourn): where he stands; Joe: if CADENS is compromised he'd be impacted; it falls at 22.
 - Bourn. e-pawn: CADENS; one step at 4, taken at 22. Light bishop: Joe ruled a personal tie to Geneva. King: Bourn comes to Ruth by back channels at 9 and 10; Ruth is who she backs.
 - Leta. g-pawn: still until 33, takes at 34, stands. d-pawn: her brother. King's rook: her partner, from her side.
-- Korede. d-pawn: Joe's. g-pawn: his sister; hers stands at the end, where Joe brings him back beside her. King's rook: Tess pulls him from the pile, and he is her date to the ball at 23.
+- Korede. d-pawn: Joe's. g-pawn: his sister; hers stands at the end, where Joe brings him back beside her. King's rook: Tess pulls him from the pile, and he is her date to the ball. (Corrected: the first pass has the ball at move 15, where this rook does not move; it takes the secret at 23, when the ball line clicks.) THIN.
 - Geneva. Light bishop only; gone at 6.
 
 ## The enemy's side
@@ -47,7 +47,7 @@ Justifications:
 | The crowd | a8 rook | | |
 
 - Kain. King. King's rook: Joe ruled he gets Whitford to agree to extreme measures. Queen: his reach; walks through the squad 18 to 28, thrown away at 27.
-- The secretary and Whitford. King's rook: wakes at 24, takes at 28, gone at 29. Their secret: taken by Tess's rook at 23, the ball. King: "you'll have a friend in the oval office."
+- The secretary and Whitford. King's rook: wakes at 24, takes at 28, gone at 29. Their secret: steps out at 3, sits in the centre from 7, and is taken by Tess's rook at 23, where the squad compare notes and the ball line clicks. (Corrected: the ball itself is at move 15, where their king castles beside their rook.) King: "you'll have a friend in the oval office."
 
 ## Jericho (Joe's, B-0141)
 White a-pawn, Black b7 and f7 pawns. The only set that crosses colours.

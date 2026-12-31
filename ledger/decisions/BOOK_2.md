@@ -2110,3 +2110,79 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The three-piece sets Claude proposed, with their justifications, are saved in 5_story_bibles/book_2/BOOK2_TRIPLETS_PROPOSED.md and are the working set for laying Book 2 out again from move 1 (replaces the one-piece working set of B-0216). Joe on the choice of pieces: it does not really matter to him, though not random. STANDING for this work: be concise and direct, short and sweet with every message.
 
 **Filed:** book-level; replaces B-0216
+
+## 2026-12-30: Second pass, move 1: the opening stays (B-0571)
+
+**Joe, verbatim:** "Sure"
+
+**Ruled:** On the second pass (the game laid out again on the triplets), move 1 keeps Joe's opening as it was: Korede, the march his sister Leta leads, the squad landing. The piece is Korede's pawn, also Leta's and Victor's.
+
+**Filed:** CHAPTERS:CH-2-01
+
+## 2026-12-30: Second pass: keep what tracks, bring only snags (B-0572)
+
+**Joe, verbatim:** "just do me a favor, if it tracks with what we have, then just keep it chugging along. Only bring me what snags"
+
+**Ruled:** On the second pass, where a move of the first-pass draft tracks with the triplet sets, keep it and move on without asking. Bring Joe only the snags.
+
+**Filed:** book-level
+
+## 2026-12-30: Book 2 needs an overhaul for the villain problem (B-0573)
+
+**Joe, verbatim:** "Well, it still needs an overhaul because of the villain problem: I can say what each of them does and not what any of them wants. [five points on Kain, Whitford and the Secretary, Eidolon, wanting Ahdia by proxy, Jericho] So the squad spend the book reacting to events, not to a person who believes something."
+
+**Ruled:** Book 2 still needs an overhaul because of the villain problem: Joe can say what each antagonist does and not what any of them wants, so the squad spend the book reacting to events, not to a person who believes something. His points: Kain is winning; 'Bad for business, permanently' is the first want he says aloud, it is a stock one, and it cuts against the fear campaign, since a frightened march is what gets him votes. Whitford and the Secretary are known only by 'Yes, sir.'; when they go over Kain's head it is unclear what they want that he does not, so the split reads as arranged. Eidolon is the scariest thing in the book but with no want it is weather; the ransom idea is the only place a villain's want points at a person the reader cares about. Wanting Ahdia by proxy is three people borrowing a motive from someone never met in this book, and nobody on the page is actually hunting her. Jericho is the only one who feels like he has his own mind, and the reader does not know he is against them. Nothing here decides the fix.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-EIDOLON, ARCS:CHR-JERICHO, ARCS:CHR-WHITFORD
+
+Full text of Joe's message for the villain-problem ruling above (2026-12-30, 10:58 PM):
+
+> Well, it still needs an overhaul because of the villain problem: I can say what each of them does and not what any of them wants.
+> * Kain. He's winning. "Bad for business, permanently" is the first time he says a want out loud, and it's a stock one. It also cuts against the fear campaign, since a frightened march is what's getting him votes.
+> * Whitford and the Secretary. I only know them by "Yes, sir." When they go over Kain's head near the end, I can't tell what they want that he doesn't, so the split reads as arranged.
+> * Eidolon. The scariest thing in the book, but with no want it's weather. The ransom idea is the only place a villain's want points at a person I care about.
+> * Wanting Ahdia by proxy. That's three people borrowing a motive from someone I never meet in this book. And nobody on the page is actually hunting her.
+> * Jericho. The only one who feels like he has his own mind, and I don't know he's against them.
+> So the squad spend the book reacting to events, not to a person who believes something.
+
+Attribution note for the entry above: per the coordinator, the five bullets are the beta-reader thread's notes, pasted in by Joe, which he agrees with; the call that the book needs an overhaul because of the villain problem is Joe's own. This thread has not checked the beta-reader thread. Treat the bullets as reader notes Joe endorsed, not as his wording, and not as rulings on what any villain wants.
+
+## 2026-12-30: Approach to the villain problem: tell the villains' stories from their pieces (B-0574)
+
+**Joe, verbatim:** "I think it might help to tell the villains' stories based on their piece assignments."
+
+**Ruled:** To work on the villain problem (B-0573), tell each villain's story based on their piece assignments in the triplet working set (B-0570). An approach Joe thinks might help; what each villain wants is still his to rule.
+
+**Filed:** book-level
+
+## 2026-12-30: The reader sees the villains' story (B-0575)
+
+**Joe, verbatim:** "I think it's fine that the protagonists are reacting to the actions of the villains. What more can they do? But the reader should be allowed to see the villain's story to determine whether they're a menace or if they have a point or both or whatever, just to make them a real threat."
+
+**Ruled:** It is fine that the protagonists react to the villains' actions. The fix for the villain problem (B-0573) is that the reader is allowed to see the villains' story, so the reader can judge whether they are a menace, or have a point, or both, and so they are a real threat. Refines B-0573: the squad reacting is not the fault; the villains' side being unseen is.
+
+**Filed:** book-level; amends B-0573
+
+## 2026-12-30: Idea: Bellatrix as the enemy's chess player (B-0576)
+
+**Joe, verbatim:** "And Bellatrix is what, the actual chess player?"
+
+**Ruled:** OPEN idea of Joe's, asked as a question: in Book 2's game Bellatrix holds no piece and is the actual chess player on the enemy's side. Not ruled.
+
+**Filed:** book-level
+
+## 2026-12-30: Moves 24 and 27 need a committed working theory (B-0577)
+
+**Joe, verbatim:** "We need a working theory we commit to for explanations for moves 24 and 27. that's massive loadbearer"
+
+**Ruled:** The book needs a working theory, committed to, that explains the enemy's two failures on the board: at move 24 (a forced win is there and is not taken) and at move 27 (the enemy throws its strongest piece away). Joe: the whole ending rests on it. The theory itself is not yet chosen; standing material is B-0528 (the enemy's members want different things) and B-0529 (they cannot see the win because the squad's identity is the shield).
+
+**Filed:** book-level
+
+## 2026-12-30: Seed the enemy's split; add a villain scene or two (B-0578)
+
+**Joe, verbatim:** "> at 24 nobody on their side wants the same ending -- this needs to be properly seeded. We're missing a villain scene or two. That helped book 1"
+
+**Ruled:** SETUP needed: that at move 24 nobody on the enemy's side wants the same ending (Claude's working theory for 24, B-0577) has to be properly seeded earlier in the book. PAYOFF: moves 24 and 27. Book 2 is missing a villain scene or two; villain scenes helped Book 1. Where they go is not decided.
+
+**Filed:** book-level
