@@ -985,3 +985,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Leah was at the community center all along, having come with Victor from the penthouse meeting. She does community service work (Joe: 'idk') while she lets the boys talk in move 3, squad. Then she is all done, ready to go, and offers Korede a ride (move 4, squad). Replaces her appearing at the center in B-0826.
 
 **Filed:** ARCS:CHR-LEAH, ARCS:CHR-VICTOR, ARCS:CHR-KOREDE; amends B-0826
+
+## 2026-12-31: The opening is slice of life (B-0833)
+
+**Joe, verbatim:** "These first 7 moves or so before conflict starts is slice of life, slowing down to get more personal vignettes of the team. Probably a good idea but that means when we do break the ice with conflict, it has to be good"
+
+**Ruled:** The first seven moves or so of Book 3, before conflict starts, are slice of life: slowing down for personal vignettes of the team. Joe: probably a good idea, and it means that when conflict does break the ice, it has to be good.
+
+**Filed:** book-level
+
+## 2026-12-31: A passed half moves on (B-0834)
+
+**Joe, verbatim:** "it passed, no? Move onto 5, put 6 on deck"
+
+**Ruled:** Move 4 stands because it passed. A half-move that passes the board moves on without waiting for Joe to clear it; Joe reads it and changes what they want. The next one is put on deck as Joe moves to each.
+
+**Filed:** book-level; amends B-0827

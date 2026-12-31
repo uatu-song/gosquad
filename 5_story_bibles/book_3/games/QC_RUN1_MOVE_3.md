@@ -18,7 +18,7 @@ The penthouse, the morning after the night Book 2 ends. Ruth texted the whole te
 4. The show is filmed by a FAERIS drone, using its field adaptive capabilities in unconventional ways. "Where'd you get the spare FAERIS? We could have used one last night!" Ryu smuggled it to her. She gives him up at once and nobody is surprised. It does little to excuse it.
 5. Leah lines the nights up. She gets to the arena and says it as settled: that was the night Ahdia sent them to get her. Ruth says that tip was anonymous. Ahdia doesn't claim it. Leah says "Oh" and nothing more.
 6. So how did she do the powers at the truck, if she was home asleep, or on the island? Ahdia is honestly confused. She didn't do it, and she asks them what happened at the truck, which sounds like stalling. She has owned every absurd thing and refuses the one good one. Victor takes it for one more lie, and tells her this is what lying to them has bought her. None of them believe her. Their trust in her drops; hers in them doesn't.
-7. Leah tells Victor to sit down, he can't even stand up straight. He snaps at her in front of everyone, and she lets it go.
+7. Leah tells Victor to sit down, he can't even stand up straight. He makes a joke of it that nobody laughs at, and sits.
 8. Tess comes to Ahdia's defense a little: she did the same thing, and she got Ruth hurt. Ruth counters. Tess made one bad call on one night and owned it in front of everyone the next day. Ahdia said "Fine" to Ruth's face for months.
 9. Last night a whole march saw their faces. Ruth's theory, from one patient and one crowd: people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera first. Nobody is sure, so masks stay on.
 10. The chief comes round on the news with his police board. Tess says he has offered her the open seat, along with dinner. She isn't going and she isn't answering him. She has only ever sat with him to find things out, the way she did at the ball, for the squad and for Leta, and she doesn't want to do even that. Leah turns the news off. Nobody asks her to take the seat, and nobody makes anything of it. They are who she'd rather be with, and they're there.
@@ -33,7 +33,7 @@ The penthouse, the morning after the night Book 2 ends. Ruth texted the whole te
 - **Luck, a little low:** the one answer he throws back at her, about the truck, is the true one.
 - **Charisma, a little low:** it lands harder than he means.
 - **Cost, even:** his ribs hurt when he raises his voice, and he has said what he needed to.
-- **Leah (trust high, regard a little low):** he snaps at her for being kind. She lets it go.
+- **Leah (trust high, regard a little low):** he sits because she's the one asking. The joke misses, and it's a flat moment between them, no more than that.
 - **Ruth (regard and trust a little high):** she found out last night and told them all by morning. He counts that in her favor.
 - **Leta (regard low, trust a little low):** he hears that Leta wanted Tess at the ball for what she'd learn. He likes Leta a little less for it, and says nothing.
 
@@ -41,4 +41,4 @@ The penthouse, the morning after the night Book 2 ends. Ruth texted the whole te
 **What stands at the end:** Ahdia has told them everything she has, and is the one they don't believe. Nobody knows who helped at the truck.
 **Rests on:** the truck; the island on Ahdia's television; Tess taking her drone off Ruth; the arena; the ball; Whitford's offer at move 1; Ben's time as a soldier.
 **Present:** Ryu is not in the room. Leta holds a share of this piece but doesn't know who the squad are, so she is only spoken about.
-**Invented for this half:** Victor's ribs, Leah telling him to sit, Leah turning the news off, and who asks about the spare FAERIS (Victor, here; the author didn't say).
+**Invented for this half:** Victor's ribs, Leah telling him to sit and his joke missing, Leah turning the news off, and who asks about the spare FAERIS (Victor, here; the author didn't say).
