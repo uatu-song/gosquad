@@ -49,3 +49,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Every move has a series of factors that need values to determine what happens. Each factor is rolled on a d20, and the rolls together, read in that move's conditions and context, give an idea of what happens. His examples of factors: luck, skill, romance, charisma. The final list of factors is not chosen yet; he asked what they could be.
 
 **Filed:** book-level; amends B-0679
+
+## 2026-12-31: Book 3 process: tone is never rolled (B-0681)
+
+**Joe, verbatim:** "I think Tone shouldn't be determined randomly. That's asking for trouble on a reading experience level."
+
+**Ruled:** Tone is not one of the factors decided by dice. Humor/tone comes off the list of rolled factors. The rest of the factor list is still not chosen.
+
+**Filed:** book-level; amends B-0680
