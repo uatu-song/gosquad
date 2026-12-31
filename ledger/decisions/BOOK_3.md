@@ -1001,3 +1001,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 4 stands because it passed. A half-move that passes the board moves on without waiting for Joe to clear it; Joe reads it and changes what they want. The next one is put on deck as Joe moves to each.
 
 **Filed:** book-level; amends B-0827
+
+## 2026-12-31: Setting of move 6, squad (B-0835)
+
+**Joe, verbatim:** "That's tough. She's coming from having a moment with Leta and Korede? She's in her Beetle driving. How could she possibly threaten Eidolon here? If anything, it's her feeling some kind of PTSD, only her hardest moment was before the final scene last book. / Maybe she's feeling PTSD from being detained and abused. That's legitimate. but how to tie it to Eidolon. I'll leave it to the agent to try."
+
+**Ruled:** Move 6, squad: Leah, coming from her moment with Leta and Korede, in her Beetle driving. A maybe of Joe's: she is feeling PTSD from being detained and abused, which Joe calls legitimate. How it ties to Eidolon is left to the agent to try.
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-EIDOLON
