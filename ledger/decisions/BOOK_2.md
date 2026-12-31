@@ -2402,3 +2402,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** In the chase to the clone factory (B-0623) Kain steals a car. The squad, on foot, keep up because the roads are winding and difficult to drive (big city life), and the cityscape is an extension of the squad, or vice versa. Car against parkour: he is held to the streets, they are not.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0623
+
+## 2026-12-31: The chase: the car is moving, just never flat out (B-0625)
+
+**Joe, verbatim:** "Not stuck, just not on a straightaway going 100"
+
+**Ruled:** Correction to B-0624's gloss: Kain's car is not stuck. It is moving the whole time, just never on a straightaway going 100. The winding city streets keep his speed down enough for the squad to keep up.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0624
