@@ -65,3 +65,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** All ten factors are rolled on every move (Skill, Nerve, Insight, Charisma, Romance, Trust, Luck, Timing, Notice, Cost; names are Claude's list, accepted as 'all of them'). Other factors determine how each is weighted, probably the specific characters involved. Example: Victor and Leah's romance outcomes are weighted much higher than any other combination. So every character needs to be coded to react to every other. The weights and the form of that coding are not set yet.
 
 **Filed:** book-level; amends B-0680
+
+## 2026-12-31: Idea: the king means a different thing for each character (B-0683)
+
+**Joe, verbatim:** "What if we made the king mean a different thing for each character as well? that could provide stronger character motives and how their moves are +/- to that flag"
+
+**Ruled:** IDEA, asked as a what-if, not ruled: the king (flag, B-0677) could mean a different thing for each character, to give stronger character motives, with each of their moves read as plus or minus to that flag. What each character's flag is has not been set.
+
+**Filed:** book-level; amends B-0677
