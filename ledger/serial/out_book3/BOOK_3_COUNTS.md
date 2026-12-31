@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 146 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 147 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,7 +15,7 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 17 | 5 | 8 |
-| 100-12 | Ahdia Bacchus | 33 | 8 | 48 |
+| 100-12 | Ahdia Bacchus | 34 | 8 | 48 |
 | 100-16 | Ben Bukowski | 6 | 1 |  |
 | 100-19 | Tess Whitford | 31 | 2 | 5 |
 | 100-20 | Victor Hernandez | 5 | 2 | 1 |
@@ -24,7 +24,7 @@
 | 100-23 | Harding Kain | 7 | 2 | 12 |
 | 100-32 | Chief John Whitford | 6 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 1 |  | 2 |
-| 100-66 | Dr. Ryu Matsuda | 2 | 1 | 8 |
+| 100-66 | Dr. Ryu Matsuda | 3 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 8 |  | 1 |
 | 100-P1 | Korede Owolowo | 3 | 4 | 5 |
 | 100-P2 | Leta Owolowo | 7 | 7 | 4 |
@@ -53,7 +53,8 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 210-2 | FAERIS | 1 |  | 21 |
+| 210-2 | FAERIS | 2 |  | 21 |
+| 210-P5 | The spare FAERIS Ryu smuggled to Ahdia | 1 |  |  |
 
 ## 230 Tech: medical
 
@@ -86,7 +87,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 8 |  | 2 |
+| 420-2 | Ahdia's penthouse | 9 |  | 2 |
 
 ## 460 Places: outside Caledonia
 
@@ -281,6 +282,7 @@
 - B-0819 (changed in part by B-0820): After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? Joe edited the message twice; this is the final wording and replaces B-0818's.
 - B-0820: After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording.
 - B-0821: At the penthouse meeting it makes sense that the team focuses on Ahdia's lying and not on the ethics of what she did. The island's camera crew: she is using FAERIS' field adaptive capabilities in unconventional ways. Whether she explains that in the scene is not ruled; Joe asked whether she does, and in the draft she does not.
+- B-0822: At the penthouse meeting someone asks Ahdia: "Where'd you get the spare FAERIS? We could have used one last night!" Ryu is like the FAERIS wrangler: he smuggled her one, but it does little to excuse it. Who says the line is not given.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

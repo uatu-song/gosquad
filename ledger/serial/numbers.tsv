@@ -273,6 +273,7 @@
 210	P2	CHR-MOTHER-FAERIS	CHR-MOTHER-FAERIS	Mother FAERIS
 210	P3	ryudrone		Ryu's own FAERIS drone
 210	P4	faerisflock		The FAERIS drones as a flock
+210	P5	sparefaeris		The spare FAERIS Ryu smuggled to Ahdia
 220	1	armor1	ITM-FIRAS-ARMOR	Firas's black tactical body armor
 220	2	ruthgear		Ruth's body armor
 220	3	irgoggles	ITM-INFRARED-GOGGLES	The squad's infrared goggles

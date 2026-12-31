@@ -85,3 +85,5 @@ Story time T5.2900.014 (provisional, not on the timeline). Cleared: quality boar
 
 - Move 2, squad: written, not cleared yet.
 - Move 2, villains: written, not cleared yet.
+- Move 3, squad: written, not cleared yet.
+- Move 3, villains: written, not cleared yet.
