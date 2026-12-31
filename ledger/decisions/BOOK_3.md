@@ -105,3 +105,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The squad's first pawn (the minus 32.6 piece) stays open: anyone can be assigned it along with their two other pieces. Different permutations of triplets are needed. Method: create a random set of three pieces for everyone, then work out mathematically where each person lands in the plus/minus column.
 
 **Filed:** book-level
+
+## 2026-12-31: Book 3: shared blame tracks with real life (B-0688)
+
+**Joe, verbatim:** "this could track with real life--nobody is fully to blame for any one thing. Are there any results that are outliers?"
+
+**Ruled:** On the random triplet results, where two or three people usually share the piece that carries the catastrophe: this could track with real life, nobody is fully to blame for any one thing. An observation ('could'), not a fixed rule.
+
+**Filed:** book-level
