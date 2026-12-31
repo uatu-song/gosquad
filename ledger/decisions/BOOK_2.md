@@ -2178,3 +2178,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The book needs a working theory, committed to, that explains the enemy's two failures on the board: at move 24 (a forced win is there and is not taken) and at move 27 (the enemy throws its strongest piece away). Joe: the whole ending rests on it. The theory itself is not yet chosen; standing material is B-0528 (the enemy's members want different things) and B-0529 (they cannot see the win because the squad's identity is the shield).
 
 **Filed:** book-level
+
+## 2026-12-30: Seed the enemy's split; add a villain scene or two (B-0578)
+
+**Joe, verbatim:** "> at 24 nobody on their side wants the same ending -- this needs to be properly seeded. We're missing a villain scene or two. That helped book 1"
+
+**Ruled:** SETUP needed: that at move 24 nobody on the enemy's side wants the same ending (Claude's working theory for 24, B-0577) has to be properly seeded earlier in the book. PAYOFF: moves 24 and 27. Book 2 is missing a villain scene or two; villain scenes helped Book 1. Where they go is not decided.
+
+**Filed:** book-level
