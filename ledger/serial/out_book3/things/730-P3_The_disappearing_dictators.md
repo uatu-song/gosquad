@@ -1,0 +1,11 @@
+# 730-P3 The disappearing dictators: Book 3 so far
+
+Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
+
+## Rulings (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 730-P3.3.r00.900.001 | B-0820 | Ruled | After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording. | Ben Bukowski, Ruth Carter, Ahdia's penthouse, Exile Island, Yasser Arafat, Saddam Hussein, Barrett rifle, in Ben's line |
+
+3 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (8)
+## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,7 +12,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 460-P1.3.r00.900.004 | B-0809 | Ruled | In move 2, squad Ahdia gives Ryu up as the one who knew, and no one is surprised. Leah does not raise her unanswered arena call, because the call led to the squad being tipped off (Claude's reading of 'ripped off'); that the tip was anonymous and not from Ahdia directly may come up naturally to add pressure in the room. The team is learning what she has been doing that whole time; the one real question in the room is how she did the powers at the truck if she was asleep at home, abroad or on Exile Island. | Ahdia Bacchus, Dr. Ryu Matsuda, The Go Squad, Ahdia's penthouse, Leah Turner, The arena parking structure, The truck full of ordnance |
 | 460-P1.3.r00.900.005 | B-0816, holding idea | Ruled | An idea of Joe's, not yet a decision and not to be written now: chapter 2 of Book 3 is a screenplay transcription of the Exile Island episode the squad is watching together. | The Go Squad |
 | 460-P1.3.r00.900.006 | B-0817, changed in part by B-0818, holding idea | Ruled | At the penthouse meeting Ben shows no reaction to what Ahdia did. It could be that he actually agrees with her and thinks he would maybe do the same or more in her shoes. Joe's 'could be', so a likely reading and not locked. | Ben Bukowski, Ahdia Bacchus, Ahdia's penthouse |
-| 460-P1.3.r00.900.007 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Ahdia Bacchus |
-| 460-P1.3.r00.900.008 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Ahdia Bacchus, Kain has copies of himself |
+| 460-P1.3.r00.900.007 | B-0820 | Ruled | After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording. | Ben Bukowski, Ruth Carter, Ahdia's penthouse, The disappearing dictators, Yasser Arafat, Saddam Hussein, Barrett rifle, in Ben's line |
+| 460-P1.3.r00.900.008 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Ahdia Bacchus |
+| 460-P1.3.r00.900.009 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Ahdia Bacchus, Kain has copies of himself |
 
 7 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

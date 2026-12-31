@@ -16,3 +16,5 @@ B-0785 -ahdia
 B-0789 -ahdia -tess -ben -victor -leah -bourn -ryu -korede -leta -diana
 B-0790 -ben -jericho
 B-0791 -ruth -ben -victor -leah -jericho -ryu
+B-0818 -arafat -saddam -barrett -penthouse
+B-0819 -arafat -saddam -barrett -penthouse

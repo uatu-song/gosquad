@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 144 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 145 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,9 +14,9 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 16 | 5 | 8 |
+| 100-2 | Ruth Carter | 17 | 5 | 8 |
 | 100-12 | Ahdia Bacchus | 32 | 8 | 48 |
-| 100-16 | Ben Bukowski | 5 | 1 |  |
+| 100-16 | Ben Bukowski | 6 | 1 |  |
 | 100-19 | Tess Whitford | 31 | 2 | 5 |
 | 100-20 | Victor Hernandez | 5 | 2 | 1 |
 | 100-21 | Leah Turner | 4 | 4 | 3 |
@@ -65,7 +65,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 311-P2 | Barrett rifle, in Ben's line | 2 |  |  |
+| 311-P2 | Barrett rifle, in Ben's line | 1 |  |  |
 
 ## 410 Places: city and public
 
@@ -80,13 +80,13 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 8 |  | 2 |
+| 420-2 | Ahdia's penthouse | 7 |  | 2 |
 
 ## 460 Places: outside Caledonia
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 460-P1 | Exile Island | 8 |  | 7 |
+| 460-P1 | Exile Island | 9 |  | 7 |
 
 ## 510 Organizations: squad and community
 
@@ -124,14 +124,15 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 730-P2 | Eidolon's fear amplification |  | 1 | 1 |
+| 730-P3 | The disappearing dictators | 1 |  | 3 |
 | 730-P9 | Time travel and timeline erasure |  | 2 | 7 |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 740-P3 | Yasser Arafat | 2 |  |  |
-| 740-P4 | Saddam Hussein | 2 |  |  |
+| 740-P3 | Yasser Arafat | 1 |  |  |
+| 740-P4 | Saddam Hussein | 1 |  |  |
 
 ## 810 Themes
 
@@ -265,7 +266,8 @@
 - B-0816: An idea of Joe's, not yet a decision and not to be written now: chapter 2 of Book 3 is a screenplay transcription of the Exile Island episode the squad is watching together.
 - B-0817 (changed in part by B-0818): At the penthouse meeting Ben shows no reaction to what Ahdia did. It could be that he actually agrees with her and thinks he would maybe do the same or more in her shoes. Joe's 'could be', so a likely reading and not locked.
 - B-0818 (changed in part by B-0819): After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett? Joe's draft wording ('something like'), kept exactly; the word 'do' after 'what we would' is Claude's reading of a dropped word.
-- B-0819: After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? Joe edited the message twice; this is the final wording and replaces B-0818's.
+- B-0819 (changed in part by B-0820): After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? Joe edited the message twice; this is the final wording and replaces B-0818's.
+- B-0820: After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
