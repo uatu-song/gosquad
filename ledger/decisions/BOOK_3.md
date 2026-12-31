@@ -305,3 +305,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Kain is the one who wins. The one who delivers that win to him is someone else, not yet named.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0717
+
+## 2026-12-31: Book 3: Ahdia does not cost the game; her time rewind attempt comes after the loss (B-0719)
+
+**Joe, verbatim:** "Ahdia doesn't cost the game based on that. She tries rewinding time as a result of losing."
+
+**Ruled:** Ahdia is not the one who costs the squad the game on the strength of her ending. She tries rewinding time as a result of losing; the attempt follows the loss and does not cause it. Who costs the game is still not named.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0717
