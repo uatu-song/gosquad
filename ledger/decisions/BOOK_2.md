@@ -2498,3 +2498,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Chosen by Joe (Claude's option 1): at 27 Victor's sneak attack (B-0616) is the untested vapor plan from the Academy (B-0544, B-0550) working. It ends the mist only, and the fear lifts off the city. Eidolon's body is still sitting in the lab with the clones (B-0612). The squad find him when the chase reaches the factory, and that is the showdown (B-0601). SETUP: the vapor plan at 23; PAYOFF: 27. SETUP: the still body; PAYOFF: the showdown at the factory (35 to 36). Consequence: the turn after the unmasking (B-0526, B-0545 'until Eidolon pivots') can no longer be Eidolon's doing; what it is instead is open.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-VICTOR; amends B-0616
+
+## 2026-12-31: Two crowds: the marchers and Kain's counter-protesters (B-0638)
+
+**Joe, verbatim:** "counter protesters. That works very well, I think"
+
+**Ruled:** Two crowds at the night march (Claude's option 1, named by Joe): Leta's marchers, and COUNTER-PROTESTERS, who are Kain's followers. The counter-protesters are the crowd that wakes at 33, goes to Kain, and stands in front of him by choice at 35 (B-0622). Leta's marchers are the ones Leta steps in front of at 33 to 34 (B-0526). Board: the counter-protesters are Black's a8 rook ('the crowd'); the piece that walks at Ruth at 31 to 34 and is stopped by Leta's pawn is the h-pawn, which now has an owner (the turned marchers). SETUP needed: counter-protesters seen earlier in the book. NOT settled here: how the forgetting of the squad's faces (B-0186) holds now that the mist ends at 27; Claude's fix was put to Joe and awaits his answer.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-LETA
