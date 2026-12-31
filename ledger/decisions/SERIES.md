@@ -643,3 +643,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** A scene is not limited to the characters on the square. The context for a move includes what other characters are present.
 
 **Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0736)
+
+**Joe, verbatim:** "Yeah, that's what I thought. Well, I'll just have to do a manual override when it gets below quality standards."
+
+**Ruled:** When a move stays below the quality bar, Joe does a manual override himself.
+
+**Filed:** book-level

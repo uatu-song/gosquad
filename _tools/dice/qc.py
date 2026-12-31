@@ -15,13 +15,17 @@ def load(run): return json.load(open(path(run))) if os.path.exists(path(run)) el
 def average(d, n):
     s = d.get(str(n), {})
     R = raters(d, n); return (sum(s[a][-1]["score"] for a in R) / len(R)) if all(a in s for a in R) else None
-def cleared(d, n): a = average(d, n); return a is not None and a >= BAR
+def cleared(d, n):
+    if str(n) in d.get("_override", {}): return True      # Joe's manual override, in his words; only he gives one
+    a = average(d, n); return a is not None and a >= BAR
 def gate(run, n):
     d = load(run); return [k for k in range(1, n) if not cleared(d, k)]
 if __name__ == "__main__":
     cmd, run, n = sys.argv[1], sys.argv[2], int(sys.argv[3]); d = load(run)
     if cmd == "raters":
         d.setdefault("_raters", {})[str(n)] = sys.argv[4:]; json.dump(d, open(path(run), "w"), indent=1); cmd = "status"
+    if cmd == "override":      # qc.py override RUN N "Joe's words, verbatim"
+        d.setdefault("_override", {})[str(n)] = sys.argv[4]; json.dump(d, open(path(run), "w"), indent=1); cmd = "status"
     if cmd == "record":
         a = sys.argv[4]; assert a in raters(d, n), f"aspect must be one of {raters(d, n)}"; sc = float(sys.argv[5]); assert 0 <= sc <= 10
         d.setdefault(str(n), {}).setdefault(a, []).append(dict(score=sc, reasons=sys.argv[6]))
