@@ -185,3 +185,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** After the proposal of three meters (Health, Morale, Power; Heat optional) and the per-move calculation, Joe: okay, test it. Taken as a go to trial the process as proposed, not as locking its parts.
 
 **Filed:** book-level; amends B-0696
+
+## 2026-12-31: Book 3 process: a high Romance roll between two people not coded with each other counts very little (B-0698)
+
+**Joe, verbatim:** "Romance rolling high with two characters who aren't coded with each other should result in a very low impacting result. Make sense?"
+
+**Ruled:** In the per-move calculation, Romance rolling high between two characters who are not coded with each other gives a very low-impact result. It is scaled down, not struck out. The exact scale is Claude's to propose (test value: one fifth).
+
+**Filed:** book-level; amends B-0682
