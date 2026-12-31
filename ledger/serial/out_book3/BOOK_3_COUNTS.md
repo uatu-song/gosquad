@@ -20,7 +20,7 @@
 | 100-19 | Tess Whitford | 13 | 2 | 5 |
 | 100-20 | Victor Hernandez | 1 | 2 | 1 |
 | 100-21 | Leah Turner | 1 | 4 | 3 |
-| 100-22 | Dr. Jericho | 1 |  | 18 |
+| 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 6 | 2 | 12 |
 | 100-32 | Chief John Whitford | 4 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 1 |  | 2 |

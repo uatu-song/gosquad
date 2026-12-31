@@ -59,7 +59,7 @@ def page(f,N,HO,tr,reg,code):
     t+=['','## By piece','','| Code | Piece | Held by | Its moves in the game |','|---|---|---|---|']
     for s,L in(('w',W),('b',B)):
         for p in L:
-            q=key(s,p);t.append(f"| {code(q)} | {'White' if s=='w' else 'Black'}'s {p} | "+(', '.join(f"{reg[h[0]]['name']} ({O[h[3]-1]})" for h in pc[q]) or 'nobody')+f" | {tr.get(q,'')} |")
+            q=key(s,p);t.append(f"| {code(q)} | {'White' if s=='w' else 'Black'}'s {p} | "+(', '.join(f"{reg[h[0]]['name']} ({O[h[3]-1]})" for h in pc[q]) or ('Dr. Jericho (unassigned, so his by B-0773; not one of his three)' if s=='b' else 'nobody'))+f" | {tr.get(q,'')} |")
     t+=['','## Why each one','','Claude\'s reasons, from the triplets file. MEDIUM and THIN are its own marks for a weaker fit.','']
     for k,g in by.items():t+=[f"- **{reg[k]['name']}**: "+' '.join(f"{nm(h)}{J(h)}: {h[4] or 'no reason written.'}" for h in g)]
     open(f,'w').write('\n'.join(t)+'\n')

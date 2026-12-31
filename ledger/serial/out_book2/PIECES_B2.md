@@ -58,11 +58,11 @@
 | 930-P4 | Black's a-pawn | Eidolon (third) | 13; taken 21 |
 | 930-P6 | Black's b-pawn | Dr. Jericho (second) | never moves |
 | 930-P28 | Black's c-pawn | The Secretary of Defense (second), Chief John Whitford (second) | 3, takes 7 (sits on d5); taken 23 |
-| 930-P29 | Black's d-pawn | nobody | 1; taken 7 |
-| 930-P30 | Black's e-pawn | nobody | 5, takes 6 (sits on f5); taken 30 |
+| 930-P29 | Black's d-pawn | Dr. Jericho (unassigned, so his by B-0773; not one of his three) | 1; taken 7 |
+| 930-P30 | Black's e-pawn | Dr. Jericho (unassigned, so his by B-0773; not one of his three) | 5, takes 6 (sits on f5); taken 30 |
 | 930-P7 | Black's f-pawn | Dr. Jericho (third) | never moves |
-| 930-P31 | Black's g-pawn | nobody | 29, takes the rook 30; stands |
-| 930-P32 | Black's h-pawn | nobody | 31, 32; taken 34 |
+| 930-P31 | Black's g-pawn | Dr. Jericho (unassigned, so his by B-0773; not one of his three) | 29, takes the rook 30; stands |
+| 930-P32 | Black's h-pawn | Dr. Jericho (unassigned, so his by B-0773; not one of his three) | 31, 32; taken 34 |
 
 ## Why each one
 
