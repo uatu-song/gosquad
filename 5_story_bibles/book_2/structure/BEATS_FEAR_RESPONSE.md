@@ -549,15 +549,17 @@ What it means: for the first time the squad has all of it, who is behind this an
 3. Ben, flat on his back, ribs strapped, has been following the money since move 14. He makes her say it again, slower. He wants exact words.
 4. So she gives him the other thing, the one from the ball that sounded like nonsense (Joe's line, not set). She says it as a joke on herself. It clicks, with Ben or Leah (Joe, B-0166). PAYOFF of the ball: the chief and the Secretary of Defense are in it together (Joe, B-0161), and it is part of what Kain is building (B-0162).
 5. Victor, from the floor: that does not explain this morning. People they were helping.
-6. Tess looks up at her drone and asks it to show them. It plays what it took at CADENS: the empty hall, the screaming, and its own reading of the thing that was in there (Joe, B-0517: "now they have a FAERIS recording and analysis of Eidolon". PAYOFF).
-7. In the recording, for a second, a man behind glass, doing something (Joe, B-0519). Nobody in the room remarks on it.
-8. They watch it. Then, one at a time, they turn and look at the corner. They understand what is wrong with Ruth. She watches herself be diagnosed.
-9. Ben tries to sit up: so they go back out. They have it now. Ruth opens her mouth for the first time since they landed.
+6. Tess says where she went after the garage: back to CADENS to get Ruth, and Ruth was gone, and she saw what she saw instead (Joe, B-0542).
+7. That is what makes Ruth speak. From the corner, still trembling, she tells them all what Jericho told her (Joe, B-0542; what he told her is ratified at 19: the name, torn from a larger thing, cannot make you afraid of what you are not already, turns up what is there).
+8. Tess plays the recording for all of them (Joe; PAYOFF of B-0517). The empty hall, the screaming, and Eidolon, or as much of him as FAERIS can detect: "Looks like a mist." (Joe)
+9. Ruth (Joe's line, B-0542): "That. That's Eidolon." She is confirming what she learned from Jericho. "She's still in a trembling state" (Joe).
+9a. In the recording, for a second, a man behind glass, doing something (Joe, B-0519). Nobody in the room remarks on it.
+9b. Ben tries to sit up: so they go back out. They have it now, all of it.
 
 MOVE 24, same room, no break:
 
-10. Ruth says no. They are done. The Go Squad is finished (Joe, B-0472, B-0505). Her words are Joe's to give. Shape: she goes round the room as a doctor, pointing: the knee, the ribs, Victor's head. Her fear is losing them (Joe, B-0486), and here they are, half lost already.
-11. They argue it, loud, everyone moving who can. Ben gets to his feet to prove he can and cannot hold it. Tess tells her it is the thing in the recording talking. Ruth does not deny she has it. She says it changes nothing.
+10. Ruth, who has just given them the last piece, says no. They are done. The Go Squad is finished (Joe, B-0472, B-0505). Her words are Joe's to give. Shape: she goes round the room as a doctor, pointing: the knee, the ribs, Victor's head. Her fear is losing them (Joe, B-0486), and here they are, half lost already.
+11. They argue it, loud, everyone moving who can. Ben gets to his feet to prove he can and cannot hold it. Tess tells her it is Eidolon talking. Ruth does not deny she has it. She says it changes nothing.
 12. Tess sends her drone across the room to hang over Ruth. Nothing changes. It can keep the thing off a person; it cannot take it out of one (Joe, B-0511: "prevent (not neutralize)"). Tess watches it fail and knows when it would have worked.
 13. Ruth takes out her earpiece and puts it on the table. She holds her hand out for theirs. Nobody gives her one. She leaves hers.
 14. She walks out with the injector in her pocket. Leah, on the floor, watches her go.
