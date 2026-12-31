@@ -849,3 +849,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 3, squad, at the community center, can be the start of a mentoring relationship between Victor and Korede.
 
 **Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE; amends B-0814
+
+## 2026-12-31: Idea: chapter 2 as the Exile Island episode (B-0816)
+
+**Joe, verbatim:** "Separately, as an idea, chapter 2 of the book is a screenplay transcription of the Exile Island episode the squad is watching together. No need to write it now but I think it would slap."
+
+**Ruled:** An idea of Joe's, not yet a decision and not to be written now: chapter 2 of Book 3 is a screenplay transcription of the Exile Island episode the squad is watching together.
+
+**Filed:** book-level
