@@ -409,3 +409,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In Book 3 Ahdia is assigned the most moves in the game (she is the main character by the most-moves rule).
 
 **Filed:** ARCS:CHR-AHDIA
+
+## 2026-12-31: beta run: move 1 (B-0748)
+
+**Joe, verbatim:** "She responds to Ruth well, and immediately acts. That's not open, are you paying attention"
+
+**Ruled:** Move 1's one counted die (Charisma high) lands on Ruth's text: Tess responds to Ruth well and immediately acts.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-RUTH
