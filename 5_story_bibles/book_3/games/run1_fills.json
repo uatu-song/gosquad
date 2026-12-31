@@ -1222,7 +1222,7 @@
    "Two people talking at a workplace, one guessing wrong first, is close to Victor and Korede at move 3."
   ]
  },
- "10": {
+ "10_gentle_out": {
   "fixed": "The piece that was just chased steps back one square and keeps watching. About even.",
   "beat": [
    [
@@ -1329,7 +1329,7 @@
    "The smell, the flashback and counting things off is the usual way these scenes go. The phone in the shoe, the wrists and \"Your mom\" are only hers."
   ]
  },
- "12": {
+ "12_fasting_out": {
   "fixed": "The piece that was just chased a second time steps back out of reach and settles there for a long time. Their best move.",
   "beat": [
    [
@@ -1646,7 +1646,7 @@
    "This is the third time she says it wasn't her and nobody believes her."
   ]
  },
- "16": {
+ "16_sheet_out": {
   "fixed": "A piece that hasn't moved yet comes out for the first time. A fine move. Eight moves in, nothing has been taken by either side.",
   "beat": [
    [
@@ -1878,6 +1878,172 @@
    "Leah found out in Book 2 that the police had been pulled and private guards put in their place. She doesn't ask whose guards these are.",
    "The guards belong to the Secretary's other piece, the oversight office. Nothing here uses the lieutenant from move 3.",
    "TRIOMF is on every corner, and none of them are at the courthouse."
+  ]
+ },
+ "10": {
+  "fixed": "The piece that was just chased steps back one square and keeps watching. About even.",
+  "beat": [
+   [
+    "Closing time at the club door. Something with no body comes up the street. The last customers stiffen as it goes by. It closes on Tess's back, fast. She turns round and sees a street.",
+    "He wants to feed on her. Insight a little low: he tries her back first.",
+    [
+     "Eidolon",
+     "Tess"
+    ]
+   ],
+   [
+    "She looks at Leta's name on her phone. That's the fear, and her hand starts to shake. Then one of the dancers wants walking to her car. Tess puts the phone and the hand in her pocket and goes to work, and his hold goes down with it.",
+    "Luck high: Tess alone, with that name in front of her. Skill a little low: he only gets the hand.",
+    [
+     "Eidolon",
+     "Tess"
+    ]
+   ],
+   [
+    "So he picks the dancer. She knows the steps behind her are Tess's, and she walks faster anyway. She gets in and locks the car, and won't look at Tess through the glass.",
+    "Nerve a little low: he drops the harder prey for the easy one.",
+    [
+     "Eidolon",
+     "Tess",
+     "The dancer"
+    ]
+   ],
+   [
+    "Tess bolts the club door, then checks the bolt. He's across the street, facing it.",
+    "The board: chased back one step, and still watching.",
+    [
+     "Eidolon"
+    ]
+   ]
+  ],
+  "rests_on": "Ruth in the corridor at CADENS, the drone that kept him off Tess and burned out, and what Tess is afraid of about Leta.",
+  "rests_why": "Book 2, and move 5, squad.",
+  "honors_to": "He's fed a little and hungrier for it, and he knows what sets Tess's fear off.",
+  "honors_to_why": "The board: this piece is chased once more at 6, settles, waits a long time, and is taken at 15.",
+  "present": [
+   "The last customers",
+   "A dancer"
+  ],
+  "rulings": [
+   "\"Eidolon is still a terrifying concept that is supposed to return with a fury and be the biggest threat in this book--necessary for the ending planned\""
+  ],
+  "open": [],
+  "later": [
+   "Tess has seen shaking hands at CADENS, and puts hers down to a long night.",
+   "Ahdia made the squad's move, and has no part in what pushes him back.",
+   "Where he has been, and what became of his body, isn't said."
+  ]
+ },
+ "12": {
+  "fixed": "The piece that was just chased a second time steps back out of reach and settles there for a long time. Their best move.",
+  "beat": [
+   [
+    "Leah's derby team at practice. She's in shoes, walking the others through a drill. The pack closes round her and she drops. She can't get a breath. Her fear is being held down with nobody coming.",
+    "He wants somebody on the floor, and her fear is right at the surface. Skill a little high.",
+    [
+     "Eidolon",
+     "Leah",
+     "The team"
+    ]
+   ],
+   [
+    "A teammate reaches down for her, and he takes her too. Her fear is that she has just wrecked Leah's knee again. She pulls her hand back. So now nobody is coming.",
+    "Insight low: he thinks being left alone will finish Leah.",
+    [
+     "Eidolon"
+    ]
+   ],
+   [
+    "One song ends, and another plays all the way through. The rest stay where they are, waiting for the one who's nearest.",
+    "Charisma a little low: they're only uneasy.",
+    [
+     "The team"
+    ]
+   ],
+   [
+    "Leah gets up in stages, alone. He puts everything into her and it isn't enough. The teammate still can't touch her. She pushes Leah's bag across to her with a skate.",
+    "Cost high, and his power drops 2. Luck low: she has been through this one before.",
+    [
+     "Leah",
+     "The team"
+    ]
+   ],
+   [
+    "He sinks in under the benches, and waits.",
+    "The board: chased a second time, he steps out of reach and settles.",
+    [
+     "Eidolon"
+    ]
+   ]
+  ],
+  "rests_on": "Leah on that team in Book 1, the roundup and the call nobody answered in Book 2, and her evening in the Beetle.",
+  "rests_why": "Books 1 and 2, and move 6, squad.",
+  "honors_to": "He's starving and out of reach. The teammate did leave Leah lying there, so that fear is true now.",
+  "honors_to_why": "The board: he sits there for nine moves, and is taken at 15.",
+  "present": [
+   "The derby team"
+  ],
+  "rulings": [
+   "\"Eidolon is still a terrifying concept that is supposed to return with a fury and be the biggest threat in this book--necessary for the ending planned\""
+  ],
+  "open": [],
+  "later": [
+   "A whole team that's only uneasy waits a long time to help.",
+   "Leah knows what he does, and takes it for the arena.",
+   "Getting up alone could read as being abandoned making her strong."
+  ]
+ },
+ "16": {
+  "fixed": "A piece that hasn't moved yet comes out for the first time. A fine move. Eight moves in, nothing has been taken by either side.",
+  "beat": [
+   [
+    "A ground-floor apartment, eleven at night. A father locks up and turns away. Something is already inside, behind him. He checks the lock again, then the windows, then the lock. Every night he's afraid somebody will get in and get at his girl.",
+    "He's starving. Timing low: he comes when that fear is at its smallest.",
+    [
+     "Eidolon",
+     "The father"
+    ]
+   ],
+   [
+    "By three the father's hands are shaking. He gets a hammer and searches the rooms. He goes back to look at his daughter once more, and her bed is empty. There's a step behind him. He swings round with the hammer up.",
+    "Insight low: he pressed for a collapse, and the man armed himself.",
+    [
+     "Eidolon",
+     "The father"
+    ]
+   ],
+   [
+    "It's her, with a glass of water. \"Dad?\" The arm stops. Nobody is touched. She runs to the bathroom and locks it.",
+    "Skill low: one word breaks his hold.",
+    [
+     "The father",
+     "His daughter"
+    ]
+   ],
+   [
+    "He puts the hammer down in the hall and shuts himself in his room, away from her. Now he's afraid of himself, and she's afraid of him. Neither was there at eleven. Eidolon feeds on both until it gets light. Neither door opens.",
+    "Luck high: she woke up thirsty. He can't make a fear. A man he was holding made two.",
+    [
+     "Eidolon"
+    ]
+   ]
+  ],
+  "rests_on": "The hands checking the lock at 3 a.m., the cop's hand on his holster before he knew it, and what the rink took out of him.",
+  "rests_why": "Book 2, and move 6, villains.",
+  "honors_to": "He's fed. From now on he goes to people who have somebody to protect.",
+  "honors_to_why": "The board: this piece gives check at 17, drops in beside the flag at 25, and covers an escape square at the end.",
+  "present": [
+   "The father",
+   "His daughter"
+  ],
+  "rulings": [
+   "\"Eidolon is still a terrifying concept that is supposed to return with a fury and be the biggest threat in this book--necessary for the ending planned\""
+  ],
+  "open": [],
+  "later": [
+   "A hammer raised at a child is the hardest image in the run so far.",
+   "He feeds all night and nobody's numbers change, so whether he got strength back isn't said.",
+   "Who he hunts from here is new, and later halves have to keep to it."
   ]
  }
 }

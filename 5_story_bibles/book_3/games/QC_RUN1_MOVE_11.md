@@ -36,7 +36,7 @@ Nerve very high (+9). Timing low (-4). Luck a little low (-3). Skill a little hi
 - **Cost, a little low:** it takes next to nothing out of her.
 - **Charisma, even:** she has nobody to talk to.
 
-**The board in the story:** the piece being pushed at is the one Eidolon shares. He isn't here, and he isn't pushing on anybody. What's left is fear at its own size, and Leah pushes back at hers. It gives her room and doesn't go away: the phone stays in the shoe. She does it alone and tells nobody, which is this piece left out on its own.
+**The board in the story:** the piece being pushed at is the one Eidolon shares. He isn't here, and he has no hand in it. What's left is fear at its own size, and Leah pushes back at hers. It gives her room and doesn't go away: the phone stays in the shoe. She does it alone and tells nobody, which is this piece left out on its own.
 **What stands at the end:** Leah got the car moving. Nobody knows she had a bad night. Diana has been that close and got away with it.
 **Who knows what:** Leah has told nobody. She doesn't know who called in the tip that got her out of the arena, and she doesn't wonder about it here. Diana knows Leah had a bad moment. Nobody knows Diana was there.
 **Rests on:** Leta's thank-you and the rust hole at move 4, squad. In Book 2: Leah stomped in the roundup, hundreds bussed to the arena parking structure, her tied hands, the phone worked out of her shoe, Ahdia's phone ringing on an empty bed, "Your mom," the punch, the knee, and Eidolon letting go of the city.

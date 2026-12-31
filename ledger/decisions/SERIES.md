@@ -811,3 +811,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Eidolon is the scariest thing in the series. The Book 3 run's villains' halves at moves 5, 6 and 8 (he backs off, stops feeding, is drawn to strangers laughing over a fitted sheet) turned him into what Joe calls a neutered android, and Joe rejects that as the wrong call. What replaces those three halves is not ruled yet.
 
 **Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-31: The series' absurdity is measured, never random (B-0857)
+
+**Joe, verbatim:** "i'm serious, I get that there are absurdities but it's not random and it's highly measured. This? It's almost insulting."
+
+**Ruled:** The series has absurdities, but they are not random and they are highly measured. Eidolon and the fitted sheet was random absurdity, and Joe calls it almost insulting.
+
+**Filed:** book-level
