@@ -12,7 +12,9 @@ Nothing here is a new ruling. "Ruled" means your words are on file. "Mine" means
 
 ## Pieces
 
-Drawn at random through the logged dice. Ruled: "anyone can be assigned that piece... Keep it open." Every squad piece is held by at least two people. Each of the other side's pieces is held by one. The draw is sealed with the run.
+**Set by you for this beta run:** Tess costs the game. She alone holds the piece that makes the squad's last, catastrophic move. Whitford delivers the win to Kain. He holds the piece that lands the final blow.
+
+Every other piece is drawn at random through the logged dice. Ruled: "anyone can be assigned that piece... Keep it open." Every other squad piece is held by at least two people. Each of the other side's pieces is held by one. The draw is sealed with the run.
 
 ## Fixed for the whole book (ruled)
 

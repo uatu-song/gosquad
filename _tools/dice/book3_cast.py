@@ -36,8 +36,10 @@ STANDING = dict([
 METERS = {"Victor":dict(Health=6,Morale=8,Power=10), "Leah":dict(Health=7,Morale=9,Power=10), "Ahdia":dict(Health=5,Morale=6,Power=4),
           "Ruth":dict(Health=9,Morale=9,Power=10), "Eidolon":dict(Health=10,Morale=6,Power=7), "Kain":dict(Health=10,Morale=10,Power=10)}
 UNSEEN = ["Diana"]      # R: nobody sees her, only her work. Nothing is rolled between her and anyone, and Notice is never read for her.
+FIXED = {"Tess": "e2 pawn", "Whitford": "d8 queen"}     # Joe, for the beta run: Tess costs the game (alone on that pawn); Whitford delivers the win
 def draw():
-    """Black: 15 pieces dealt three each. White: 33 slots over 15 pieces, each piece held at least twice, nobody holding one twice."""
+    """The two fixed seats first. Then Black: the other 14 pieces dealt out, three each (two to Whitford).
+    White: the other 14 pieces, each held at least twice, nobody holding one twice; nobody but Tess holds the e2 pawn."""
     files = "abcdefgh"; back = dict(a="rook",b="knight",c="bishop",d="queen",f="bishop",g="knight",h="rook")
     def pieces(rank_p, rank_b): return [f"{f}{rank_p} pawn" for f in files] + [f"{f}{rank_b} {k}" for f, k in back.items()]
     def shuffle(xs, tag):
@@ -46,11 +48,17 @@ def draw():
             j = dice.roll(i + 1, f"draw {tag}") - 1; xs[i], xs[j] = xs[j], xs[i]
         return xs
     out = {}
-    b = shuffle(pieces(7, 8), "Black")
-    for i, p in enumerate(ENEMY): out[p] = b[3*i:3*i+3]
+    b = shuffle([p for p in pieces(7, 8) if p != "d8 queen"], "Black"); i = 0
+    for p in ENEMY:
+        n = 2 if p == "Whitford" else 3
+        out[p] = (["d8 queen"] if p == "Whitford" else []) + b[i:i+n]; i += n
+    w = [p for p in pieces(2, 1) if p != "e2 pawn"]
     while True:
-        w = pieces(2, 1); pool = shuffle(w, "White") + shuffle(w, "White") + shuffle(w, "White")[:3]
-        hands = {p: pool[3*i:3*i+3] for i, p in enumerate(SQUAD)}
+        pool = shuffle(w, "White") + shuffle(w, "White") + shuffle(w, "White")[:4]      # 32 slots: Tess takes 2, ten others take 3
+        hands = {}; i = 0
+        for p in SQUAD:
+            n = 2 if p == "Tess" else 3
+            hands[p] = (["e2 pawn"] if p == "Tess" else []) + pool[i:i+n]; i += n
         if all(len(set(h)) == 3 for h in hands.values()): break
     out.update(hands); return out
 def cast():

@@ -321,3 +321,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** For the beta test run only: Tess carries the move that costs the squad the game (the squad's first pawn, the catastrophic last squad move). Not a ruling for the book itself.
 
 **Filed:** ARCS:CHR-TESS; amends B-0717
+
+## 2026-12-31: Book 3 beta run: Whitford delivers the win to Kain (B-0721)
+
+**Joe, verbatim:** "Let's go with Whitford."
+
+**Ruled:** For the beta test run: Whitford is the one who delivers the win to Kain (he holds the piece that lands the final blow). Chosen over Claude's pick of Bellatrix. Beta run only.
+
+**Filed:** ARCS:CHR-WHITFORD; amends B-0718
