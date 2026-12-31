@@ -881,3 +881,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? Joe edited the message twice; this is the final wording and replaces B-0818's.
 
 **Filed:** ARCS:CHR-BEN, ARCS:CHR-RUTH; amends B-0818
+
+## 2026-12-31: Ruth and Ben after the meeting (third wording) (B-0820)
+
+**Joe, verbatim:** "Ruth talks to Ben after the meeting "What's on your mind, Ben?" Shrugs. She presses him. He says something like do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? They're getting off easy, in his opinion."
+
+**Ruled:** After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording.
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-RUTH; amends B-0819
