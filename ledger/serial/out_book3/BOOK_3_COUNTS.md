@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 149 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 150 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,10 +15,10 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 17 | 5 | 8 |
-| 100-12 | Ahdia Bacchus | 35 | 8 | 48 |
+| 100-12 | Ahdia Bacchus | 36 | 8 | 48 |
 | 100-16 | Ben Bukowski | 6 | 1 |  |
 | 100-19 | Tess Whitford | 33 | 2 | 5 |
-| 100-20 | Victor Hernandez | 6 | 2 | 1 |
+| 100-20 | Victor Hernandez | 7 | 2 | 1 |
 | 100-21 | Leah Turner | 4 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 7 | 2 | 12 |
@@ -87,7 +87,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 10 |  | 2 |
+| 420-2 | Ahdia's penthouse | 11 |  | 2 |
 
 ## 460 Places: outside Caledonia
 
@@ -285,7 +285,8 @@
 - B-0821: At the penthouse meeting it makes sense that the team focuses on Ahdia's lying and not on the ethics of what she did. The island's camera crew: she is using FAERIS' field adaptive capabilities in unconventional ways. Whether she explains that in the scene is not ruled; Joe asked whether she does, and in the draft she does not.
 - B-0822: At the penthouse meeting someone asks Ahdia: "Where'd you get the spare FAERIS? We could have used one last night!" Ryu is like the FAERIS wrangler: he smuggled her one, but it does little to excuse it. Who says the line is not given.
 - B-0823 (changed in part by B-0824): The squad backs Tess by being the family she wants, not the family she has. Tess is not going to dinner and is not even answering her father. She wants nothing to do with him; the only thing she does with him is try to gather intel, and even that she doesn't want to do. Victor's roof plan, invented by a player, is out (Claude's reading, told to Joe), as is any scheme built on her going near her father.
-- B-0824: The focus of move 2, squad is the confrontation with Ahdia about the absurdity of what she did. Backing Tess is the family being there (B-0823), not a plan. The player for Victor was doing too much; players invent as little as possible beyond what Joe has given.
+- B-0824 (changed in part by B-0825): The focus of move 2, squad is the confrontation with Ahdia about the absurdity of what she did. Backing Tess is the family being there (B-0823), not a plan. The player for Victor was doing too much; players invent as little as possible beyond what Joe has given.
+- B-0825: In move 2, squad Victor is there and he is berating Ahdia. That is all that is needed from him.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

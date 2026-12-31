@@ -92,7 +92,7 @@ On record between the two themselves: 3 lines from Book 1's pages, 0 from Joe's 
 - [Book 3] [the squad] B-0809: They learn what she has been doing that whole time, and ask how she did the powers at the truck. Joe: "3. There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised / 4. She doesn't say anything because the call eventually led to the squad getting ripped off. Leah may just assume that's how it..."
 - [Book 3] B-0817 (changed in part by B-0818, holding idea): A maybe: he shows no reaction because he agrees with her and might do the same or more in her place. Joe: "Ben's no reaction could be him thinking he actually agrees with her and he'd maybe do the same or more if he were in her shoes."
 - [Book 3] [the squad] B-0821: The team focuses on her lying. Joe: "I think it makes sense that's what the team focuses on. Does Ahdia explain how she got a camera crew up there? She's using FAERIS' field adaptive capabilities in... unconventional ways."
-- [Book 3] [the squad] B-0824: They confront her about the absurdity of it; that is the focus of the penthouse meeting. Joe: "We're still on move 2 with that? The focus is the confrontation with Ahdia about the absurdity. Why is that agent doing too much?"
+- [Book 3] [the squad] B-0824 (changed in part by B-0825): They confront her about the absurdity of it; that is the focus of the penthouse meeting. Joe: "We're still on move 2 with that? The focus is the confrontation with Ahdia about the absurdity. Why is that agent doing too much?"
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

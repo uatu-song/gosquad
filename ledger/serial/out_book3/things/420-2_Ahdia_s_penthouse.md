@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (10)
+## Rulings (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 420-2.3.r00.900.007 | B-0820 | Ruled | After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording. | Ben Bukowski, Ruth Carter, Exile Island, The disappearing dictators, Yasser Arafat, Saddam Hussein, Barrett rifle, in Ben's line |
 | 420-2.3.r00.900.008 | B-0821 | Ruled | At the penthouse meeting it makes sense that the team focuses on Ahdia's lying and not on the ethics of what she did. The island's camera crew: she is using FAERIS' field adaptive capabilities in unconventional ways. Whether she explains that in the scene is not ruled; Joe asked whether she does, and in the draft she does not. | Ahdia Bacchus, FAERIS, Exile Island, FAERIS's field adaptive abilities (limited range) |
 | 420-2.3.r00.900.009 | B-0822 | Ruled | At the penthouse meeting someone asks Ahdia: "Where'd you get the spare FAERIS? We could have used one last night!" Ryu is like the FAERIS wrangler: he smuggled her one, but it does little to excuse it. Who says the line is not given. | Ahdia Bacchus, Dr. Ryu Matsuda, FAERIS, The spare FAERIS Ryu smuggled to Ahdia |
-| 420-2.3.r00.900.010 | B-0824 | Ruled | The focus of move 2, squad is the confrontation with Ahdia about the absurdity of what she did. Backing Tess is the family being there (B-0823), not a plan. The player for Victor was doing too much; players invent as little as possible beyond what Joe has given. | Ahdia Bacchus, Tess Whitford, Victor Hernandez |
+| 420-2.3.r00.900.010 | B-0824, changed in part by B-0825 | Ruled | The focus of move 2, squad is the confrontation with Ahdia about the absurdity of what she did. Backing Tess is the family being there (B-0823), not a plan. The player for Victor was doing too much; players invent as little as possible beyond what Joe has given. | Ahdia Bacchus, Tess Whitford, Victor Hernandez |
+| 420-2.3.r00.900.011 | B-0825 | Ruled | In move 2, squad Victor is there and he is berating Ahdia. That is all that is needed from him. | Victor Hernandez, Ahdia Bacchus |
 
 2 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

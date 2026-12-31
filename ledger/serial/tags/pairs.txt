@@ -410,3 +410,4 @@ B-0822 AHDIA RYU >3 | Ryu, the FAERIS wrangler, smuggled her a spare FAERIS.
 B-0823 TESS SQUAD >3 | They back her by being the family she wants, not the family she has.
 B-0823 TESS WHITFORD >3 | She is not going to dinner or answering him; she wants nothing to do with him, and only gathers intel from him, unwillingly.
 B-0824 AHDIA SQUAD >3 | They confront her about the absurdity of it; that is the focus of the penthouse meeting.
+B-0825 AHDIA VICTOR >3 | He berates her at the penthouse meeting.

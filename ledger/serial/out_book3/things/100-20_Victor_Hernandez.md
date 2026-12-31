@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (6)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,7 +11,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-20.3.r00.900.003 | B-0810 | Ruled | The complaint file Victor's player invented for move 2, squad is out. Joe: a complaint file is the furthest thing from what a team of vigilantes would be concerned with. The player is told to review the team and the character before writing again. |  |
 | 100-20.3.r00.900.004 | B-0814, changed in part by B-0815 | Ruled | Move 3, squad: Victor goes back to the community center, and Korede is there waiting for him to talk. | Korede Owolowo, The community center, Old Caledonia |
 | 100-20.3.r00.900.005 | B-0815 | Ruled | Move 3, squad, at the community center, can be the start of a mentoring relationship between Victor and Korede. | Korede Owolowo, The community center, Old Caledonia |
-| 100-20.3.r00.900.006 | B-0824 | Ruled | The focus of move 2, squad is the confrontation with Ahdia about the absurdity of what she did. Backing Tess is the family being there (B-0823), not a plan. The player for Victor was doing too much; players invent as little as possible beyond what Joe has given. | Ahdia Bacchus, Ahdia's penthouse, Tess Whitford |
+| 100-20.3.r00.900.006 | B-0824, changed in part by B-0825 | Ruled | The focus of move 2, squad is the confrontation with Ahdia about the absurdity of what she did. Backing Tess is the family being there (B-0823), not a plan. The player for Victor was doing too much; players invent as little as possible beyond what Joe has given. | Ahdia Bacchus, Ahdia's penthouse, Tess Whitford |
+| 100-20.3.r00.900.007 | B-0825 | Ruled | In move 2, squad Victor is there and he is berating Ahdia. That is all that is needed from him. | Ahdia Bacchus, Ahdia's penthouse |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 
