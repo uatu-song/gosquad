@@ -1886,3 +1886,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Move 22 (Ruth's lowest point; ten shots) is ratified as laid out. Claude's holding picks inside stay marked, including Kain's half (the Secretary of Defense suspends Bourn's agency).
 
 **Filed:** ARCS:CHR-RUTH, CHAPTERS:CH-2-22
+
+## 2026-12-30: Moves 23 and 24 are the same chapter (B-0541)
+
+**Joe, verbatim:** "okay, but I think it should be the same chapter, 23 and 24"
+
+**Ruled:** Moves 23 (they compare notes and it clicks) and 24 (Ruth disbands them; the enemy fails to finish) should be the same chapter. Move 23's shots were met with 'okay'.
+
+**Filed:** ARCS:CHR-RUTH, CHAPTERS:CH-2-23, CHAPTERS:CH-2-24
