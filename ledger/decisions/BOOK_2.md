@@ -2144,3 +2144,5 @@ Full text of Joe's message for the villain-problem ruling above (2026-12-30, 10:
 > * Wanting Ahdia by proxy. That's three people borrowing a motive from someone I never meet in this book. And nobody on the page is actually hunting her.
 > * Jericho. The only one who feels like he has his own mind, and I don't know he's against them.
 > So the squad spend the book reacting to events, not to a person who believes something.
+
+Attribution note for the entry above: per the coordinator, the five bullets are the beta-reader thread's notes, pasted in by Joe, which he agrees with; the call that the book needs an overhaul because of the villain problem is Joe's own. This thread has not checked the beta-reader thread. Treat the bullets as reader notes Joe endorsed, not as his wording, and not as rulings on what any villain wants.
