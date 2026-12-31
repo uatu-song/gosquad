@@ -1870,3 +1870,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Holding ('I think 3', of three readings Claude offered): moves 25 to 26 are Ahdia-Prime's move. Unseen, she draws Eidolon off Ruth at a cost to herself; the squad think they have just watched Ahdia overreach and fall. Keeps the Dec 29 reading (looks like a mistake, is a sacrifice play, B-0207) with Prime in place of our Ahdia. OPEN PROBLEM named by Joe: what Eidolon even looks like trying to destroy someone.
 
 **Filed:** ARCS:CHR-DIANA, ARCS:CHR-AHDIA, ARCS:CHR-EIDOLON; amends B-0207
+
+## 2026-12-30: Moves 26-27: Prime is infected; the squad hit back at Eidolon however they can (B-0539)
+
+**Joe, verbatim:** "He goes after Ahdia, she gets infected. Then what? / Well however they can"
+
+**Ruled:** Holding place: Eidolon goes after Ahdia (Prime, B-0537) and she gets infected. Then Victor and the squad strike back at Eidolon however they can. The means are left open on purpose.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-EIDOLON, ARCS:CHR-DIANA; amends B-0537

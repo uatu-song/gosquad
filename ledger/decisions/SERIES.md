@@ -283,3 +283,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** A step further than detection (B-0478): with its field adaptive abilities FAERIS can prevent, not neutralize, Eidolon from infecting someone it protects. Joe notes field adaptive abilities are the magic wand so far. Two uses: it keeps the heroes unimpaired in that moment, and it makes Tess realize how she failed Ruth (SETUP: Tess takes her drone off Ruth at move 19; PAYOFF: Tess's realization).
 
 **Filed:** MECHANICS:MEC-FAERIS-TELEPORT, ARCS:CHR-TESS, ARCS:CHR-EIDOLON; amends B-0478
+
+## 2026-12-30: Idea: Eidolon works on the brain's fear center and can frighten someone to death (B-0538)
+
+**Joe, verbatim:** "I'm thinking about it a slightly different way. Eidolon affects the fear center of a person's brain. What if he can raise cortisol levels so high, someone can literally die of fright"
+
+**Ruled:** Joe's idea ('What if'): Eidolon affects the fear center of a person's brain. He can raise cortisol levels so high that someone can literally die of fright. This is his answer to what Eidolon looks like trying to destroy someone (B-0537). Not ratified.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0537
