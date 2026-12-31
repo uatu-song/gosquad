@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 34 | 16 | 50 |
+| ruling only |  |  | 35 | 16 | 51 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1900,9 +1900,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: move 24, moved there from 22; after the plan; not ratified as beats yet
 - Rulings: B-0205, B-0505, B-0556, B-0643
 
-**T5.2110.121~2899.931** The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not; none of them can see how close they are to winning (920-P176; somewhere between)
+**T5.2110.121~2899.931** The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not (920-P176; somewhere between)
 - Placed by: move 24; no beats yet
-- Rulings: B-0528, B-0529, B-0596, B-0618, B-0619, B-0620
+- Rulings: B-0528, B-0596, B-0618, B-0619, B-0620
 
 **T5.2110.122~2899.932** Ruth breaks Eidolon's hold on herself, through will and the memory of Firas, and is left with the injector in her hand (920-P198; somewhere between)
 - Placed by: move 25; the squad do not know; no beats yet
@@ -1956,22 +1956,27 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: move 31, at night; where it marches is open; no beats yet
 - Rulings: B-0633, B-0636, B-0638, B-0655
 
-**T5.2110.200~2899.980** Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath (920-P157; somewhere between)
+**T5.2110.200~2899.980** Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath, after Tess kills every camera (920-P157; somewhere between)
 - Placed by: moves 31 to 33, while Eidolon is still at work; no beats yet
-- Rulings: B-0491, B-0534, B-0639
+- Rulings: B-0491, B-0534, B-0639, B-0669, B-0670
 
 **T5.2110.205~2899.985** Leta steps in front of the people turning on Ruth, and they back off (920-P171; somewhere between)
 - Placed by: moves 33 and 34, after the unmasking and Eidolon's pivot; no beats yet
 - Rulings: B-0219, B-0526
+
+**T5.2110.2055~2899.9855** Police come to the march with Whitford, looking for the Go Squad, and never pick them out of the crowd (920-P205; somewhere between)
+- Placed by: after Leta turns the crowd back, move 34; no beats yet
+- Rulings: B-0666, B-0668, B-0672
+- Part of it, off the page: Chief John Whitford, Ruth Carter, Tess Whitford, Victor Hernandez, Ben Bukowski, Leah Turner
 
 **T5.2110.206~2899.986** Leah, at the MCC with the drone, finds where the fear is coming from: under TRIOMF (920-P203; somewhere between)
 - Placed by: move 34; no beats yet
 - Rulings: B-0651, B-0661
 - Part of it, off the page: Leah Turner
 
-**T5.2110.211~2899.9921** The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns the drone out (920-P201; somewhere between)
+**T5.2110.211~2899.9921** The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns out both drones (920-P201; somewhere between)
 - Placed by: move 35; no beats yet
-- Rulings: B-0648, B-0649, B-0652, B-0656, B-0657, B-0661
+- Rulings: B-0648, B-0649, B-0652, B-0656, B-0657, B-0661, B-0674
 - Part of it, off the page: Ruth Carter, Eidolon
 
 **T5.2110.212~2899.9922** The lab starts to burn, and Kain tells the squad he has sent a truck full of ordnance at city hall (920-P202; somewhere between)
@@ -1987,9 +1992,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: after the run; our Ahdia never got out of bed; no beats yet
 - Rulings: B-0532, B-0533, B-0535, B-0536, B-0659, B-0660, B-0663
 
-**T5.2110.214~2899.9925** Eidolon is neutralized, and the mob remembers nothing (920-P162; somewhere between)
+**T5.2110.214~2899.9925** Eidolon is neutralized, and people keep how they felt but not the squad's faces (920-P162; somewhere between)
 - Placed by: after the unmasking, at least through the end of this book; no beats yet
-- Rulings: B-0510, B-0186, B-0639
+- Rulings: B-0510, B-0186, B-0639, B-0673
 
 ## T5.2900
 

@@ -13092,11 +13092,10 @@
 "code": "920-P176",
 "at": "T5.2110.121~2899.931",
 "how": "span",
-"title": "The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not; none of them can see how close they are to winning",
+"title": "The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not",
 "why": "move 24; no beats yet",
 "by": [
 "B-0528",
-"B-0529",
 "B-0596",
 "B-0618",
 "B-0619",
@@ -13283,12 +13282,14 @@
 "code": "920-P157",
 "at": "T5.2110.200~2899.980",
 "how": "span",
-"title": "Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath",
+"title": "Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath, after Tess kills every camera",
 "why": "moves 31 to 33, while Eidolon is still at work; no beats yet",
 "by": [
 "B-0491",
 "B-0534",
-"B-0639"
+"B-0639",
+"B-0669",
+"B-0670"
 ],
 "part": [],
 "seen": []
@@ -13304,6 +13305,27 @@
 "B-0526"
 ],
 "part": [],
+"seen": []
+},
+{
+"code": "920-P205",
+"at": "T5.2110.2055~2899.9855",
+"how": "span",
+"title": "Police come to the march with Whitford, looking for the Go Squad, and never pick them out of the crowd",
+"why": "after Leta turns the crowd back, move 34; no beats yet",
+"by": [
+"B-0666",
+"B-0668",
+"B-0672"
+],
+"part": [
+"100-32",
+"100-2",
+"100-19",
+"100-20",
+"100-16",
+"100-21"
+],
 "seen": []
 },
 {
@@ -13325,7 +13347,7 @@
 "code": "920-P201",
 "at": "T5.2110.211~2899.9921",
 "how": "span",
-"title": "The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns the drone out",
+"title": "The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns out both drones",
 "why": "move 35; no beats yet",
 "by": [
 "B-0648",
@@ -13333,7 +13355,8 @@
 "B-0652",
 "B-0656",
 "B-0657",
-"B-0661"
+"B-0661",
+"B-0674"
 ],
 "part": [
 "100-2",
@@ -13395,12 +13418,13 @@
 "code": "920-P162",
 "at": "T5.2110.214~2899.9925",
 "how": "span",
-"title": "Eidolon is neutralized, and the mob remembers nothing",
+"title": "Eidolon is neutralized, and people keep how they felt but not the squad's faces",
 "why": "after the unmasking, at least through the end of this book; no beats yet",
 "by": [
 "B-0510",
 "B-0186",
-"B-0639"
+"B-0639",
+"B-0673"
 ],
 "part": [],
 "seen": []

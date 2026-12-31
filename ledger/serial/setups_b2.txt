@@ -66,7 +66,8 @@ J B-0510 "the mob won't remember anything after they neutralize Eidolon"
 J B-0186 "they're not able to remember who the Go Squad are after this event. Twist"
 P* B-0186 they cannot remember who the Go Squad are after the event
 R* B-0510 the mob will not remember anything after the squad neutralize Eidolon
-N A twist with nothing planted for it yet: no beat shows fear taking someone's memory. The forgetting needs Eidolon still working on the crowd, because without him there is no hyperfear (B-0639), so he is only wounded at 27 and ended at 35 (B-0644, holding).
+J B-0673 "People don't forget how they felt, they forget specifics like facial features"
+N A twist with nothing planted for it yet. People keep how they felt and lose the specifics, such as faces: it is stress bending the memory, not loss (B-0673). It needs Eidolon still working on the crowd, because without him there is no hyperfear (B-0639), so he is only wounded at 27 and ended at 35 (B-0644, holding).
 = disband
 J B-0472 "Ruth disbands them"
 J B-0556 "She has to disband as the very last thing she says to the squad before they head to face danger"
@@ -146,7 +147,10 @@ J B-0481 "Jericho learns about Mother FAERIS and develops the scheme across the 
 J B-0610 "Jericho wants Godhood and so far, his plan is not clear to me or the reader but it's there"
 S B-0481 Jericho learns about Mother FAERIS
 P* B-0481@later the scheme that he enacts across the many books
-N When Jericho learns of Mother FAERIS is not placed; no beat. The plan stays hidden and its steps are not to be invented (B-0610).
+J B-0664 "Jericho discovers Mother FAERIS by incapacitating CADENS. Just a working theory to hold"
+S* B-0664 Eidolon in CADENS at 20
+P*? B-0664 Jericho's scheme built on Mother FAERIS in later books
+N When Jericho learns of Mother FAERIS is held as a theory: by incapacitating CADENS, which is what Eidolon is for there (B-0664). The plan stays hidden and its steps are not to be invented (B-0610).
 = jerichocso|710|Jericho named as CADENS chief science officer
 J LOG "include a scene where dr. Jericho is at least name dropped as the CADENS chief science officer"
 S* T-0844 at least named as CADENS chief science officer
@@ -809,12 +813,14 @@ S* B-0618 Kain wants to kill the protesters
 P* B-0578 PAYOFF: moves 24 and 27
 P* B-0528 the enemy's own blunder leans on that piece
 N At 24 Whitford and the secretary move without Kain, because he wants the protesters killed and they have a more humane way that is close (B-0618). At 27 Kain throws it away out of pettiness (B-0617). It still has to be seeded earlier, in a villain scene or two that do not exist yet (B-0578), and Kain's line about the vote is not placed (B-0620). No beats.
-= identityshield|710|The secret identity saves the squad, then Ruth asks them to give it up
-A B-0529 "That's good"
-S* B-0529 the secret identity is what saves them at 24
-P* B-0529 it is exactly what Ruth asks them to give up at the unmasking
-P B-0491 Then she tells them what to do: unmask
-N Joe asked whether the enemy simply can't see the win; the identity as the reason, and the pairing with the unmasking, were worded by Claude. No new drone power. Neither moment has a beat.
+= identityshield|710|Whitford comes for the squad and can't find them, because they unmasked
+J B-0666 "Whitford among them, looking for Go Squad but can't find them because the team stripped off their gear"
+J B-0672 "Go squad just blends in, they don't stand apart from the crowd when the cops arrive"
+S M12:3 as terrorists, and asks the chief, by first name, for emergency powers against masks
+S* B-0666 Kain, Whitford and the Secretary do not know who the squad are
+S* B-0666 gear off at the unmasking
+P* B-0666 Whitford walks through the march looking for masked terrorists and passes them
+N The earlier version, where not being known saved them at 24, is cut (B-0667). No beat.
 = primepresent|710|Ahdia Prime was there when Geneva was shot, so her help at the climax is earned
 J B-0536 "Ahdia Prime was present where Geneva was shot. So whether or not readers realize it, it's not Deus Ex Machina"
 S* B-0536 Ahdia-Prime was present where Geneva was shot
@@ -931,13 +937,14 @@ J B-0657 "FAERIS is needed for the interface--burns it out"
 S* B-0649 his lockdown in the lab
 P* B-0648 is what gets through to him
 P* B-0657 reaching Eidolon costs them the drone
-N No beat. Which drone burns out, and for how long, is open.
+P* B-0674 reaching Eidolon burns out both
+N No beat. It takes a drone at each end, Ryu's and the one with Ruth, and both burn out (B-0674).
 = leaheyes|710|Leah can't run, so she is their eyes, and then she goes blind
 J B-0651 "tells her go get into the MCC and be their eyes"
 S* B-0651 Tess gives Ruth her drone at 30
 P* B-0651 is the one who sees the whole city for them
 P* B-0658 the run to the truck with no help from above
-N No beat.
+N No beat. The drone goes from Tess to Ruth to Leah (B-0674).
 = labproof|710|The clone lab is proof, and the squad give it up to save people
 J B-0653 "they don't want to destroy the clone lab, they want to prove its existence, preserve it"
 J B-0656 "if they choose to try to stop the burn instead, they'd be choosing to fail the city"
@@ -960,3 +967,10 @@ S* M20:8a The drone turns on the spot, reading something Tess cannot see
 S* B-0661 FAERIS can detect Eidolon
 P* B-0661 from the MCC Leah finds where the fear is coming from
 N No beat. The words are Claude's; Joe accepted them.
+= killcameras|710|Korede's stream is why Tess kills the cameras
+J B-0669 "no videos. Tess kills every camera"
+A B-0671 "agree"
+S* B-0671 Korede's million views
+R* B-0669 Tess cuts the cameras at the arena
+P* B-0669 the unmasking at 31 to 32 leaves no record
+N Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking.

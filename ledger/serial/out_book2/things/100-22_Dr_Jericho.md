@@ -30,7 +30,7 @@ Beats and rulings, not finished pages.
 | 100-22.2.r00.880.002 | ruling B-0141 | Holds piece | second piece | Book 2: Black's b-pawn |
 | 100-22.2.r00.880.003 | ruling B-0141 | Holds piece | third piece | Book 2: Black's f-pawn |
 
-## Rulings (49)
+## Rulings (50)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -70,19 +70,20 @@ Beats and rulings, not finished pages.
 | 100-22.2.r00.900.034 | B-0610, series | Ruled | MOTIVE: Jericho wants Godhood. So far his plan is not clear to Joe or to the reader, but it is there. So in Book 2 his actions (redirecting Eidolon, CADENS, Mother FAERIS) serve a plan that stays hidden; do not explain it or invent its steps. | CADENS, FAERIS, Eidolon, Mother FAERIS |
 | 100-22.2.r00.900.035 | B-0616, changed in part by B-0637 | Ruled | Move 27, confirmed by Joe ('let's go with that'): Victor manages a sneak attack on Eidolon, and Eidolon infects Kain as a result. Kain's own deep fear (B-0615) then drives the blunder. Joe confirmed he had mixed up Kain with Jericho on having no fear; Jericho's immunity (B-0475) stands, Kain was never immune. Board: Victor's bishop takes Eidolon's knight the move after it took Ahdia's queen; Kain's queen is then thrown away. | Harding Kain, Victor Hernandez, Eidolon, Ahdia Bacchus, Event: Victor lands the vapor plan on Eidolon in a sneak attack and wounds him |
 | 100-22.2.r20.900.036 | B-0630, open, not chosen | Ruled | OPEN, must be answered: between moves 20 and 21, why Eidolon goes from CADENS back to the street has to be on the page. Not yet decided. On file to draw from: he is aimed at Ahdia (B-0604), Kain uses him on the city (B-0559), Jericho only redirects him (B-0562). | Eidolon, Ahdia Bacchus, Harding Kain, CADENS |
-| 100-22.2.r00.900.037 | AR-0818, series | Ruled | Grand, self-serving ambition: to rule Earth, perhaps to usurp the Conclave. | The Conclave |
-| 100-22.2.r00.900.038 | CF-0753, series | Ruled | The Dr. Doom of this universe: grand ambition, wants to rule Earth, may usurp the Conclave. | The Conclave |
-| 100-22.2.r00.900.039 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | CADENS, FAERIS, THE POLICE, everything, Geneva Windrow |
-| 100-22.2.r00.900.040 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), CADENS, FAERIS, THE POLICE, everything, Geneva Windrow |
-| 100-22.2.r00.900.041 | OG-0014, series | Ruled | Jericho may aim to usurp it. | The Conclave |
-| 100-22.2.r00.900.042 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, THE POLICE, everything |
-| 100-22.2.r00.900.043 | TM-0012, series | Ruled | In every timeline it is Faraz, as Jericho, who has Geneva shot. | Faraz Bacchus, Geneva Windrow, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
-| 100-22.2.r00.900.044 | T-0644, series | Ruled | Faraz's present-day identity is withheld. 'Dr. Jericho could be a returning Faraz' is a maybe, NOT ratified ('That could be a reveal, I don't know'). | The parents' disappearance in Montana, Faraz Bacchus |
-| 100-22.2.r00.900.045 | T-0680, series | Ruled | Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded). | Jericho ambition, Faraz Bacchus, The Conclave |
-| 100-22.2.r00.900.046 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Geneva's assassination, CADENS, FAERIS, The shooter, no face shown |
-| 100-22.2.r00.900.047 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, CADENS, THE POLICE, everything |
-| 100-22.2.r00.900.048 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, CADENS, THE POLICE, everything |
-| 100-22.2.r00.900.049 | Y-0074, changed in part by B-0266 | Ruled | It recurs only because Faraz/Raz chooses it each time | Faraz Bacchus, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
+| 100-22.2.r00.900.037 | B-0664, series | Ruled | Working theory to hold (Joe's words): Jericho discovers Mother FAERIS by incapacitating CADENS. In Book 2 this is what Eidolon inside CADENS at move 20 is for (Jericho redirects him, B-0562; the base afraid is play doh in his hands, B-0477); Claude's reading: so once Jericho has what he wanted, Eidolon is no longer held there, which answers the open join 20 to 21 (B-0630). SETUP: Eidolon in CADENS at 20; Tess glimpses Jericho doing something at 19. PAYOFF: Jericho's scheme built on Mother FAERIS in later books (B-0481 to B-0483). | Tess Whitford, CADENS, FAERIS, Eidolon, Mother FAERIS, Jericho's motive: a fear-infected CADENS he can steer |
+| 100-22.2.r00.900.038 | AR-0818, series | Ruled | Grand, self-serving ambition: to rule Earth, perhaps to usurp the Conclave. | The Conclave |
+| 100-22.2.r00.900.039 | CF-0753, series | Ruled | The Dr. Doom of this universe: grand ambition, wants to rule Earth, may usurp the Conclave. | The Conclave |
+| 100-22.2.r00.900.040 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | CADENS, FAERIS, THE POLICE, everything, Geneva Windrow |
+| 100-22.2.r00.900.041 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), CADENS, FAERIS, THE POLICE, everything, Geneva Windrow |
+| 100-22.2.r00.900.042 | OG-0014, series | Ruled | Jericho may aim to usurp it. | The Conclave |
+| 100-22.2.r00.900.043 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, THE POLICE, everything |
+| 100-22.2.r00.900.044 | TM-0012, series | Ruled | In every timeline it is Faraz, as Jericho, who has Geneva shot. | Faraz Bacchus, Geneva Windrow, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
+| 100-22.2.r00.900.045 | T-0644, series | Ruled | Faraz's present-day identity is withheld. 'Dr. Jericho could be a returning Faraz' is a maybe, NOT ratified ('That could be a reveal, I don't know'). | The parents' disappearance in Montana, Faraz Bacchus |
+| 100-22.2.r00.900.046 | T-0680, series | Ruled | Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded). | Jericho ambition, Faraz Bacchus, The Conclave |
+| 100-22.2.r00.900.047 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Geneva's assassination, CADENS, FAERIS, The shooter, no face shown |
+| 100-22.2.r00.900.048 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, CADENS, THE POLICE, everything |
+| 100-22.2.r00.900.049 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, CADENS, THE POLICE, everything |
+| 100-22.2.r00.900.050 | Y-0074, changed in part by B-0266 | Ruled | It recurs only because Faraz/Raz chooses it each time | Faraz Bacchus, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 
 ## First draft, only holding a place, counted apart (9)
 

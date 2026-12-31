@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (6)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,3 +12,4 @@ Beats and rulings, not finished pages.
 | 210-P2.2.r00.900.004 | B-0483, series | Ruled | Bourn (Overseer, Director of CADENS) is the series' Nick Fury stand-in: the spymaster who runs the secret agency, with secrets of her own. (Read as Bourn, said right after the ruling that she is culpable for Mother FAERIS.) | Director Harriet Bourn, CADENS, FAERIS, The Overseer is Bourn, Nick Fury (Bourn as the stand-in) |
 | 210-P2.2.r00.900.005 | B-0583, series | Ruled | Bellatrix sees Eidolon as a weapon. It is kind of an analogue of what the FAERIS drones are to CADENS and the squad: a sentient being used as a tool by those who do not treat it as sentient (FAERIS: 'sentient AI that no one considers sentient'; Mother FAERIS enslaved by CADENS, B-0481 to B-0483; Eidolon sentient, B-0579). PARALLEL to track across the series. | Eidolon, The Go Squad, CADENS, FAERIS, FAERIS becomes aware, Bellatrix, A sentient being used as a tool: Eidolon and FAERIS |
 | 210-P2.2.r00.900.006 | B-0610, series | Ruled | MOTIVE: Jericho wants Godhood. So far his plan is not clear to Joe or to the reader, but it is there. So in Book 2 his actions (redirecting Eidolon, CADENS, Mother FAERIS) serve a plan that stays hidden; do not explain it or invent its steps. | Dr. Jericho, CADENS, FAERIS, Eidolon |
+| 210-P2.2.r00.900.007 | B-0664, series | Ruled | Working theory to hold (Joe's words): Jericho discovers Mother FAERIS by incapacitating CADENS. In Book 2 this is what Eidolon inside CADENS at move 20 is for (Jericho redirects him, B-0562; the base afraid is play doh in his hands, B-0477); Claude's reading: so once Jericho has what he wanted, Eidolon is no longer held there, which answers the open join 20 to 21 (B-0630). SETUP: Eidolon in CADENS at 20; Tess glimpses Jericho doing something at 19. PAYOFF: Jericho's scheme built on Mother FAERIS in later books (B-0481 to B-0483). | Dr. Jericho, Tess Whitford, CADENS, FAERIS, Eidolon, Jericho's motive: a fear-infected CADENS he can steer |

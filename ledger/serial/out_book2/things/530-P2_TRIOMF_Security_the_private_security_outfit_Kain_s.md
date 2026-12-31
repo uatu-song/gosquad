@@ -21,10 +21,11 @@ Beats and rulings, not finished pages.
 | 530-P2.2.b00.610.010 | move 21 4 | Used |  | Kain's security takes over from the police |
 | 530-P2.2.b00.800.001 | move 21 4 | Theme | they stand and do nothing | Institutions fail the people they serve |
 
-## Rulings (3)
+## Rulings (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 530-P2.2.r00.900.001 | B-0450 | Ruled | The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security. | Ben Bukowski, Harding Kain, TRIOMF, Kain's foundation, TRIOMF and what Kain runs through it, everything |
 | 530-P2.2.r00.900.002 | B-0451, series | Ruled | TRIOMF is the name of the diamond mining company as well as the private security firm. | TRIOMF, TRIOMF and what Kain runs through it, everything |
 | 530-P2.2.r19.900.003 | B-0516 | Ruled | Confirmed by Joe: the TRIOMF Security garage is where Tess learns about the Kain clones (move 19, shots 5 to 8). The teleport change (B-0515) leaves that as it is. | Tess Whitford, Harding Kain, TRIOMF, TRIOMF and what Kain runs through it, everything |
+| 530-P2.2.r00.900.004 | B-0668 | Ruled | At the night march, after Leta turns the crowd back, it is the police who arrive with Whitford looking for the Go Squad (B-0666), not TRIOMF Security. | Chief John Whitford, The Go Squad, TRIOMF, THE POLICE, everything, TRIOMF and what Kain runs through it, everything, Leta Owolowo, Event: Police come to the march with Whitford, looking for the Go Squad, and never pick them out of the crowd |

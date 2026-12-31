@@ -22,7 +22,7 @@ Beats and rulings, not finished pages.
 | 410-P22.2.b00.610.014 | move 18 8 | Used | the chief cannot explain it |  |
 | 410-P22.2.b00.610.015 | move 19 7 | Used | not what he is angry about |  |
 
-## Rulings (5)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -31,6 +31,8 @@ Beats and rulings, not finished pages.
 | 410-P22.2.r17.900.003 | B-0446, changed in part by B-0448 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas |
 | 410-P22.2.r18.900.004 | B-0463, changed in part by B-0464 | Ruled | Tess teleports into the arena parking structure (by her FAERIS). Given in answer to whether a reminder of the drone is needed between moves 10 and 19: this is it. | Tess Whitford, FAERIS, Tess's own FAERIS drone |
 | 410-P22.2.r00.900.005 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Tess Whitford, Victor Hernandez, Ruth Carter, Ahdia's penthouse, CADENS, FAERIS, Tess's own FAERIS drone, The squad gets Leah out without Ahdia |
+| 410-P22.2.r00.900.006 | B-0669, changed in part by B-0670 | Ruled | There are no videos of the unmasking. Tess kills every camera before the masks come off (Claude's suggestion, taken by Joe), as the arena's cameras went to snow at 18. People forget the faces (B-0186) and no footage exists. Answers the reader's point about phones. SETUP: Tess cuts the cameras at the arena (18). PAYOFF: the unmasking at 31 to 32 leaves no record. | Tess Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Event: Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath, after Tess kills every camera |
+| 410-P22.2.r00.900.007 | B-0671 | Ruled | Joe agrees with the reader's point 1: the book opens on a job Korede streams to a million people, and that stream is the cause; it is why Tess starts killing cameras. Gives Korede's stream a consequence. SETUP: Korede's million views (ch 2). PAYOFF: Tess cutting cameras at the arena (18) and before the unmasking (B-0669). | Tess Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Korede Owolowo, Korede's phone and stream, The million views |
 
 ## PROPOSED beats, not ratified, not in any total (1)
 

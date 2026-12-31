@@ -1232,7 +1232,7 @@
 710	P122	letapetrified		Leta is petrified at the march, then steps in front of a mob
 710	P123	march2		The one march to TRIOMF headquarters
 710	P124	enemysplit		The enemy fails to finish because its members want different things
-710	P125	identityshield		The secret identity saves the squad, then Ruth asks them to give it up
+710	P125	identityshield		Whitford comes for the squad and can't find them, because they unmasked
 710	P126	primepresent		Ahdia Prime was there when Geneva was shot, so her help at the climax is earned
 710	P127	vaporplan		The squad's guess: deal with Eidolon like a vapor
 710	P128	protestdanger		The protesters are in harm's way, and the squad go because of it
@@ -1254,6 +1254,7 @@
 710	P144	labproof		The clone lab is proof, and the squad give it up to save people
 710	P145	dronefindslab		The drone can find Eidolon, so Leah finds the lab
 710	P146	powersback		The squad's powers come back at the truck, and they think it is Ahdia
+710	P147	killcameras		Korede's stream is why Tess kills the cameras
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2100,12 +2101,12 @@
 920	P154	r_disbands		Event: Ruth disbands the squad, the last thing she says to them before they go out to the courthouse vigil
 920	P155	r_eidolontakesruth		Event: Eidolon targets Ruth inside CADENS, and Ruth panics
 920	P156	r_vbattacked		Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them
-920	P157	r_unmasks		Event: Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath
+920	P157	r_unmasks		Event: Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath, after Tess kills every camera
 920	P158	r_injectsleah		Event: Ruth takes CR-7 for herself in a panic and injects Leah instead
 920	P159	r_lowest		Event: Ruth's lowest point
 920	P160	r_leahback		Event: Leah and Ruth come back and get Victor out, Leah still limping
 920	P161	r_infected		Event: Leta and Korede are infected by Eidolon at the march: Leta is petrified, Korede cries hysterically
-920	P162	r_mobforgets		Event: Eidolon is neutralized, and the mob remembers nothing
+920	P162	r_mobforgets		Event: Eidolon is neutralized, and people keep how they felt but not the squad's faces
 920	P163	b_eidolontakes		Event: Eidolon moves through CADENS and closes on Ruth, and she panics
 920	P164	b_takesinjector		Event: Ruth takes an auto injector from her old lab
 920	P165	b_ryufindsruth		Event: Ryu finds Ruth in the corridor and gets her out
@@ -2119,7 +2120,7 @@
 920	P173	b_marchturns		Event: Eidolon passes through the march, and the people Victor and Ben come to help turn on them
 920	P174	b_infected		Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and does not know why
 920	P175	b_tesssaves		Event: Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta
-920	P176	r_enemysplit		Event: The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not; none of them can see how close they are to winning
+920	P176	r_enemysplit		Event: The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not
 920	P177	r_outfits		Event: Ahdia brings the squad a change of clothes, and it is pajamas or something like it
 920	P178	r_primehelps		Event: The squad suddenly have all their powers at the truck and stop it together; they think Ahdia is back, and it is Ahdia Prime, whom nobody sees
 920	P179	r_primeatshooting		Event: Ahdia Prime is present where Geneva is shot
@@ -2144,10 +2145,11 @@
 920	P198	r_ruthfrees		Event: Ruth breaks Eidolon's hold on herself, through will and the memory of Firas, and is left with the injector in her hand
 920	P199	r_emptybed		Event: Eidolon reaches for Ahdia in her bed and she is not there
 920	P200	r_victortaken		Event: The Secretary's and Whitford's people take Victor
-920	P201	r_lab		Event: The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns the drone out
+920	P201	r_lab		Event: The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns out both drones
 920	P202	r_truck		Event: The lab starts to burn, and Kain tells the squad he has sent a truck full of ordnance at city hall
 920	P203	r_leahfindslab		Event: Leah, at the MCC with the drone, finds where the fear is coming from: under TRIOMF
 920	P204	r_kaininside		Event: Kain is in the TRIOMF building all through the march
+920	P205	r_whitfordlooks		Event: Police come to the march with Whitford, looking for the Go Squad, and never pick them out of the crowd
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

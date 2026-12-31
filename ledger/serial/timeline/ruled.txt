@@ -44,8 +44,8 @@ e r_eidoloncadens T5.2010.110~2030.010 span | Eidolon is inside CADENS, secretly
  b B-0474 B-0476 B-0562
 e r_disbands T5.2110.120~2899.930 span | Ruth disbands the squad, the last thing she says to them before they go out to the courthouse vigil | move 24, moved there from 22; after the plan; not ratified as beats yet
  b B-0205 B-0505 B-0556 B-0643
-e r_unmasks T5.2110.200~2899.980 span | Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath | moves 31 to 33, while Eidolon is still at work; no beats yet
- b B-0491 B-0534 B-0639
+e r_unmasks T5.2110.200~2899.980 span | Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath, after Tess kills every camera | moves 31 to 33, while Eidolon is still at work; no beats yet
+ b B-0491 B-0534 B-0639 B-0669 B-0670
 e r_injectsleah T5.2110.190~2899.970 span | Ruth takes CR-7 for herself in a panic and injects Leah instead | before the unmasking; which move is not placed
  b B-0501 B-0502 B-0504 B-0552 B-0553
 e r_leahback T5.2110.195~2899.975 span | Leah and Ruth come back and get Victor out, Leah still limping | move 29; no beats yet
@@ -54,8 +54,8 @@ e r_leahback T5.2110.195~2899.975 span | Leah and Ruth come back and get Victor 
 e r_tessgives T5.2110.197~2899.9782 span | Tess owns what she did in front of everyone and puts her own drone over Ruth | move 30, the five together again; no beats yet
  b B-0647 B-0488
  w tess,ruth,leah,victor,ben
-e r_mobforgets T5.2110.214~2899.9925 span | Eidolon is neutralized, and the mob remembers nothing | after the unmasking, at least through the end of this book; no beats yet
- b B-0510 B-0186 B-0639
+e r_mobforgets T5.2110.214~2899.9925 span | Eidolon is neutralized, and people keep how they felt but not the squad's faces | after the unmasking, at least through the end of this book; no beats yet
+ b B-0510 B-0186 B-0639 B-0673
 e r_vigil T5.2110.031~2899.906 span | The city waits on the Webb ruling, and the crowd outside the courthouse is a vigil; Eidolon works it | move 21 as Joe now has it; the draft's march in the morning is replaced
  b B-0636 B-0643
 e r_webbruling T5.2110.198~2899.9784 span | The news breaks that Webb will not be indicted | around moves 29 to 30, in the evening; no beats yet
@@ -64,8 +64,8 @@ e r_nightmarch T5.2110.199~2899.9786 span | The planned march rolls as soon as t
  b B-0633 B-0636 B-0638 B-0655
 e r_letastepsin T5.2110.205~2899.985 span | Leta steps in front of the people turning on Ruth, and they back off | moves 33 and 34, after the unmasking and Eidolon's pivot; no beats yet
  b B-0219 B-0526
-e r_enemysplit T5.2110.121~2899.931 span | The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not; none of them can see how close they are to winning | move 24; no beats yet
- b B-0528 B-0529 B-0596 B-0618 B-0619 B-0620
+e r_enemysplit T5.2110.121~2899.931 span | The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not | move 24; no beats yet
+ b B-0528 B-0596 B-0618 B-0619 B-0620
 e r_primehelps T5.2110.2135~2899.9924 span | The squad suddenly have all their powers at the truck and stop it together; they think Ahdia is back, and it is Ahdia Prime, whom nobody sees | after the run; our Ahdia never got out of bed; no beats yet
  b B-0532 B-0533 B-0535 B-0536 B-0659 B-0660 B-0663
 e r_primeatshooting T5.2010.061~2010.099 span | Ahdia Prime is present where Geneva is shot | no ratified beat shows her there
@@ -103,8 +103,8 @@ e r_eidolongift T5.0000.002~2110.050 span | Bellatrix gives Eidolon to Kain as b
 e r_kainpetty T5.2110.124~2899.934 span | Kain throws the win away out of pettiness, after Whitford and the secretary moved without him | move 27; they still cannot afford to cut him loose; no beats yet
  b B-0617
  w kain,whitford,secdef
-e r_lab T5.2110.211~2899.9921 span | The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns the drone out | move 35; no beats yet
- b B-0648 B-0649 B-0652 B-0656 B-0657 B-0661
+e r_lab T5.2110.211~2899.9921 span | The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns out both drones | move 35; no beats yet
+ b B-0648 B-0649 B-0652 B-0656 B-0657 B-0661 B-0674
  w ruth,eidolon
 e r_truck T5.2110.212~2899.9922 span | The lab starts to burn, and Kain tells the squad he has sent a truck full of ordnance at city hall | move 35; no beats yet
  b B-0653 B-0656
@@ -117,3 +117,6 @@ e r_leahfindslab T5.2110.206~2899.986 span | Leah, at the MCC with the drone, fi
 e r_kaininside T5.2110.196~2899.977 span | Kain is in the TRIOMF building all through the march | moves 29 to 34; no beats yet
  b B-0662
  w kain
+e r_whitfordlooks T5.2110.2055~2899.9855 span | Police come to the march with Whitford, looking for the Go Squad, and never pick them out of the crowd | after Leta turns the crowd back, move 34; no beats yet
+ b B-0666 B-0668 B-0672
+ w whitford,ruth,tess,victor,ben,leah
