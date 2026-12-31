@@ -539,3 +539,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Approved: no value pushes a roll by more than 2; standing between two people does not feed the roll that changes it; meters and card changes fire more easily; Confidence feeds Nerve and a captured piece costs its holders. Everything in a move is rolled from where things stood at its start, changes after. Then a few hundred practice games on a stand-in cast.
 
 **Filed:** book-level; amends B-0706
+
+## 2026-12-31: Chess and dice system: by the end someone should be at an extreme (B-0713)
+
+**Joe, verbatim:** "The way I interpret it is that by the end someone should end up near death or superhuman."
+
+**Ruled:** Joe's reading of how outcomes should pile up over a game: by the end, someone should end up near death or superhuman. Changes should accumulate to real extremes for someone, not stay mild.
+
+**Filed:** book-level; amends B-0703
