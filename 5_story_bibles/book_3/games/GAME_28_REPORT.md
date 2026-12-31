@@ -424,7 +424,7 @@ What each move later causes, allows or costs. "Flag" means the king, per your ru
 - **27 Qf1** (White): The queen's only move of the game, toward the knight and away from the mating line. It leaves the f3 knight to be taken.
 - **27... Qxf3** (Black): Removes the knight that has shielded the flag since 11. Threatens mate on the next move.
 - **28 d7** (White): Pushes the pawn from move 1 to within one step of queening. Nothing follows from it.
-- **28... Qe3#** (Black): Mate, on a square guarded by the pawn from move 2, with the knight from move 8 and the rook from move 24 covering the exits.
+- **28... Qe3#** (Black): Mate, on a square guarded by the pawn from move 2, with the knight from move 8 covering one exit. The squad's own unmoved bishop and pawns block the others.
 
 ### The long threads
 
