@@ -1252,5 +1252,72 @@
    "Whether frightening people has stopped drawing him for good, or only tonight. He still has to be a threat at the climax.",
    "He's first shown near anyone in the half where he backs off."
   ]
+ },
+ "11": {
+  "fixed": "A second push at the same thing. It steps out of reach and settles there for a long time. The piece that pushed is left out on its own. A thinking move.",
+  "beat": [
+   [
+    "The same evening, after the church hall. Leah drives off alone and stops at a red light behind an idling bus. The exhaust comes up through the rust hole, and she's back in the arena, waiting for the punch, with her wrists together on the wheel as if they were tied.",
+    "Joe: \"She's in her Beetle driving.\" \"Maybe she's feeling PTSD from being detained and abused. That's legitimate.\"",
+    [
+     "Leah"
+    ]
+   ],
+   [
+    "The light goes green, her bad knee gives, and the car stalls. Somebody honks. Her phone is down in her shoe, where she had it the day she was arrested, and she doesn't remember putting it there.",
+    "The phone in the shoe is Book 2. The stall is the players'.",
+    [
+     "Leah"
+    ]
+   ],
+   [
+    "She pulls one hand off the wheel, then the other, and cranks the window down. Eidolon let go, so nobody is turning this up in her. This one's hers.",
+    "Joe: \"how to tie it to Eidolon. I'll leave it to the agent to try.\"",
+    [
+     "Leah"
+    ]
+   ],
+   [
+    "The horn goes again, and she says \"Your mom\" to an empty car. This time nobody hits her.",
+    "It's what she said to the cop before he hit her in Book 2.",
+    [
+     "Leah"
+    ]
+   ],
+   [
+    "Victor would come if she called, and that's a comfort. She doesn't call. The last time she called for help, it rang and rang.",
+    "The call to Ahdia, on an empty bed.",
+    [
+     "Leah"
+    ]
+   ],
+   [
+    "She's braced for the three tries the Beetle always needs. It catches on the first. She pats the dash, drives on and never thinks about it again.",
+    "Diana's doing, and the page doesn't show it. Nerve very high: she comes within yards of Leah. Timing low: she's too late to stop the stall, and Leah has already got herself through it. Insight and skill a little high: she touches only the car.",
+    [
+     "Diana"
+    ]
+   ],
+   [
+    "At the next light the phone is still in her shoe. She leaves it there.",
+    "The board: what's pushed at steps back and doesn't go away.",
+    [
+     "Leah"
+    ]
+   ]
+  ],
+  "rests_on": "Leta's thank-you, the rust hole in the Beetle, and Leah's arrest.",
+  "rests_why": "Move 4, squad, and the end of Book 2.",
+  "honors_to": "Leah had a bad night and told nobody.",
+  "honors_to_why": "The board: this piece is left out on its own.",
+  "present": [],
+  "rulings": [
+   "\"Maybe she's feeling PTSD from being detained and abused. That's legitimate. but how to tie it to Eidolon. I'll leave it to the agent to try.\""
+  ],
+  "open": [
+   "Leta's \"and for last night\" was minutes ago, and once the bus appears Leah doesn't think of it.",
+   "Your ruling on her fear in the arena has her thinking about Firas. He isn't in this.",
+   "The smell, the flashback and counting things off is the usual way these scenes go. The phone in the shoe, the wrists and \"Your mom\" are only hers."
+  ]
  }
 }
