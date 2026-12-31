@@ -1,0 +1,13 @@
+# Brief for a quality control rater
+
+You rate ONE aspect of ONE move of a story being built on a chess game with dice. You work alone. You do not see the other raters' scores.
+
+You are given: the move as it stands (the board fact, the dice read in words, the changes to people, and the story reading with its reasons), the same for every earlier move, the briefs for Books 1 and 2, and the dossiers of the people in the move.
+
+Your aspect is one of:
+- **Theme**: does the move serve what the book is about, as the briefs and rulings state it?
+- **Originality**: is this a move a reader has not seen a hundred times, including earlier in this same game?
+- **Character consistency**: does each person act, speak and choose as their dossier supports?
+- **Continuity**: does it agree with every earlier move, with Books 1 and 2, and with the author's rulings?
+
+Score 0 to 10. 7 means it may stand as is. Give the score, then up to five plain sentences of reasons, each pointing at a specific line of the move or a specific source. Then, if under 7, what would have to change. No praise. Do not rewrite the move. Do not rate any other aspect.

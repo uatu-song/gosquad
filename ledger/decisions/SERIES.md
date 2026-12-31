@@ -603,3 +603,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The process includes a quality control board: independent agents each rate one aspect (theme, originality, character consistency, continuity, and so on). The process is blocked until the board's average reaches at least 7 of 10.
 
 **Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0730)
+
+**Joe, verbatim:** "Not each beat, each move."
+
+**Ruled:** The quality control board rates each move, not each beat.
+
+**Filed:** book-level; amends B-0729
