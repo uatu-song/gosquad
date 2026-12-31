@@ -393,3 +393,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 1 ends with a text from Ruth telling the team to meet at the penthouse now. Tess replies to that one immediately (unlike her father's, which she ignores). This places move 1 just before Ruth tells the team.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-RUTH
+
+## 2026-12-31: beta run: move 1 (B-0744)
+
+**Joe, verbatim:** "same night, not quite morning"
+
+**Ruled:** Move 1 happens the same night Book 2 ends, not quite morning.
+
+**Filed:** ARCS:CHR-TESS
