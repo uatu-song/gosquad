@@ -17,3 +17,11 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 - [Book 3] [the squad] B-0848 (changed in part by B-0851): She says she knows who they are, and she needs them more than ever. Joe: "Yeah. They're discussing the fact that Webb is being reinstated and that they can't stop fighting. She says she knows who they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since th..."
 - [Book 3] [the squad] B-0851: She invites them to a pool hall. Joe: "idk. she invites them to a pool hall"
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 9, squad, sentence 2: Leta Owolowo "And if he wasn't an engineer?"
+- (not ratified) RUN move 9, squad, sentence 2: Ruth Carter "Then he's still dead." A beat late
+- (not ratified) RUN move 9, squad, sentence 5: Ruth Carter says neither yes nor no, because the others aren't hers to give
+- (not ratified) RUN move 9, squad, sentence 8: Ruth Carter racks again and holds out her hand for the white
+- (not ratified) RUN move 9, squad, sentence 8: Leta Owolowo keeps hold of the white; nobody has promised her anything
+

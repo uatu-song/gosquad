@@ -24,6 +24,10 @@ On record between the two themselves: 0 lines from Book 1's pages, 1 from Joe's 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 2, squad, sentence 11: Victor Hernandez likes her a little less for wanting Tess at the ball
+- (not ratified) RUN move 9, squad, sentence 1: Leta Owolowo passes him the bridge so he won't stretch his ribs
+- (not ratified) RUN move 9, squad, sentence 5: Victor Hernandez starts "I'm just a director at a—" and can't finish
+- (not ratified) RUN move 9, squad, sentence 5: Leta Owolowo "I never thanked you."
+- (not ratified) RUN move 9, squad, sentence 5: Leta Owolowo thanks him
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

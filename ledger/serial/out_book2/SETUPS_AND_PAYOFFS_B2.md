@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 2 so far
 
-148 setups. Joe's own: 115. Worded by Claude and approved by Joe: 5. A reader's picks: 28. The three kinds are in separate parts of this page.
+149 setups. Joe's own: 116. Worded by Claude and approved by Joe: 5. A reader's picks: 28. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
@@ -8,7 +8,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 |---|---|---|---|---|
 | No payoff yet | 12 |  | 7 | 19 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
-| Pays off in a later book | 24 |  |  | 24 |
+| Pays off in a later book | 25 |  |  | 25 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -19,7 +19,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (115)
+## Joe's own (116)
 
 ### No payoff yet (12)
 
@@ -83,7 +83,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P146 The squad's powers come back at the truck, and they think it is Ahdia | "they suddenly have all their powers and they say "Ahdia, it's her, she's back!"" (B-0660) | **ruling B-0660** "the squad's powers depending on Ahdia"<br>**ruling B-0660** "Ruth's realization that together they are unbeatable" | **ruling B-0843** "the squad are finally talking about the truck night" [Book 3] | **ruling B-0660** "the coordinated stop"<br>**ruling B-0660** "the joy that turns when Ruth finds Ahdia out cold in front of the island show" | No beat. It is Ahdia Prime, and nobody sees her. |
 | 710-P147 Korede's stream is why Tess kills the cameras | "no videos. Tess kills every camera" (B-0669)<br>Joe's answer: "agree" (B-0671) | **ruling B-0671** "Korede's million views" | **ruling B-0669** "Tess cuts the cameras at the arena"<br>**ruling B-0808** "Tess reminds them she blinded all the cameras" [Book 3] | **ruling B-0669** "the unmasking at 31 to 32 leaves no record" | Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking. |
 
-### Pays off in a later book (24)
+### Pays off in a later book (25)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -101,7 +101,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P94 Leta's death in Book 3 | "Primarily to set up the emotional toil of her death in book 3" (B-0154)<br>"the setup of the emotional loss for when Lita is murdered" (B-0121)<br>"Makes her death that much more tragic in the next book" (B-0219) | **draft chapter 1 shot 3** "She is organizing it" [reader's pick]<br>**draft dinner at Tess's 2** "A touching, intimate moment between the two of them"<br>**draft dinner at Tess's 6** "The man has more of a problem with me" [reader's pick]<br>**draft move 19 13** "Leta at the kitchen table" [reader's pick] | **ruling B-0219** "Leta steps in front of them and they back off"<br>**ruling B-0777** "lose Leta in this book" [Book 3] | **ruling B-0136** "her death is in Book 3" [Book 3]<br>**ruling B-0781** "Leta dies" [Book 3] | What passes between Tess and Leta in their two scenes is Joe's to give. Leta turning the crowd back (moves 33 and 34) has no beat. |
 | 710-P67 Korede's slow radicalization | "He slowly gets radicalized, rendered complete when his sister is killed" (B-0399) | **draft chapter 1 shot 10** "he can't breathe" [reader's pick]<br>**draft move 15 3** "So well-spoken." |  | **ruling B-0399** "rendered complete when his sister (Leta) is killed" [Book 3] |  |
 | 720-P28 Korede and Leta don't know who the squad are | "He discovers who the go Squad are, at least who Tess is, when his sister dies in book 3" (B-0108)<br>"maintain that Leta and Korede do not know about their Go Squad identities" (B-0396)<br>"He will eventually join the squad, not even in the next book" (B-0107) | **draft chapter 1 shot 6** "Victor acts like he has no idea what the kid means"<br>**ruling B-0842** "continues seeding Korede's Go Squad membership" [Book 3] | **draft dinner at Tess's 4** "Leta and Korede do not know Tess is Go Squad" [reader's pick]<br>**draft dress-up 3** "the squad are the proud parents" [reader's pick]<br>**draft move 19 13** "She knows two things she cannot say how she knows" [reader's pick]<br>**ruling B-0800** "Tess wonders what Leta saw when she unmasked near her" [Book 3] [reader's pick]<br>**ruling B-0826** "Leta hints that she remembers" (Joe: she doesn't come out and say it but she hints at it; Leah catches it and Korede does not) [Book 3] [reader's pick]<br>**ruling B-0848** "Leta says she knows WHO they are" (B-0848 changes B-0396 for Leta only; Korede still does not know) [Book 3] | **ruling B-0108** "at least who Tess is, when his sister Leta dies in Book 3" [Book 3]<br>**ruling B-0107** "He will eventually join the squad" [later books] |  |
-| 720-P29 Isaiah was the engineer behind the mini sun | "Isaiah is the engineer that did designed and built the mini sun tech pivotal in future books" (B-0164) | **draft debate 6** "The man was an engineer."<br>**draft speech and shot 3** "She says what he did for a living" [reader's pick]<br>**ruling B-0849** "seed his involvement in the fusion reactor" [Book 3] |  | **ruling B-0164** "pivotal in future books" [later books]<br>**ruling LC-0018** "caused by a TRIOMF-funded mini-sun" [Book 4] [reader's pick] |  |
+| 720-P29 Isaiah was the engineer behind the mini sun | "Isaiah is the engineer that did designed and built the mini sun tech pivotal in future books" (B-0164) | **draft debate 6** "The man was an engineer."<br>**draft speech and shot 3** "She says what he did for a living" [reader's pick]<br>**ruling B-0849** "seed his involvement in the fusion reactor" [Book 3]<br>**ruling B-0853** "may need seeding a bit harder in Book 2" (Joe's "may"; no Book 2 scene is named) [Book 3] |  | **ruling B-0164** "pivotal in future books" [later books]<br>**ruling LC-0018** "caused by a TRIOMF-funded mini-sun" [Book 4] [reader's pick] |  |
 | 710-P97 Leah says they could lose each other | "she's the one who gets incapacitated later, proving her right, which would devastate Victor" (B-0170) | **draft station 3** "She was not closest"<br>**draft station 6** "She lets him, for one block" [reader's pick] |  | **ruling B-0170** "Her later incapacitation proves her right and devastates him" [Book 3] |  |
 | 710-P109 What Victor does to save someone, and what it costs | "It eats him up afterward, which can follow him into book 3" (B-0189) | **ruling B-0189** "Victor saves Leah by going through citizens" |  | **ruling B-0189** "can follow him into Book 3" [Book 3] | Ruled for move 21 when Leah was the one in danger. Joe's newer shape puts Victor and Ben there, with Leah laid up. Whether Victor still pays this cost is not set. |
 | 710-P113 Ahdia's explanation is a gag that undercuts Eidolon | "it plays a pivotal role in undercutting Eidolon in a climactic scene" (B-0349) | **ruling B-0349** "gag" [Book 3] |  | **ruling B-0349** "undercut" [Book 3] | Both halves are in Book 3. |
@@ -111,6 +111,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 720-P35 Bellatrix was Naima, Ahdia and Firas's mother | "what Bellatrix does not reveal is that she was once Naima, too, Diana's mother" (decisions log)<br>Joe's answer: "ok. we'll go with that" (LOG) | nothing planted yet |  | **ruling CF-0758** "Bellatrix was Naima" [later books] [reader's pick] | Joe agreed it comes after the reveal that Geneva is Bellatrix. Nothing in the Book 2 beats plants it. |
 | 710-P115 Ruth doesn't keep Ahdia's secret this time | "Ruth redeems herself from book 1 by not keeping Ahdia's secret from the rest of the team" (decisions log) | **ruling B-0013** "ends when Ruth finds her asleep with the Exile Island show on TV" [reader's pick] |  | **ruling B-0805** "to talk about what she learned about Ahdia, Exile Island" [Book 3]<br>**ruling OG-0019** "Ruth tells the team Ahdia's secret" [Book 3] |  |
 | 710-P114 Ahdia keeps the squad at arm's length | "the Ahdia and Leah conversation could highlight Ahdia keeping the squad at arm's length" (B-0193)<br>"Part of Ahdia's growth is becoming personally involved and invested in them" (B-0176) | **draft debate 10** "Nobody looks at her for longer than the joke lasts" [reader's pick]<br>**draft debate 12** "Nobody sees her go" [reader's pick] |  | **ruling B-0176** "Part of Ahdia's growth is becoming personally involved" [later books] | The late-night scene with Leah has two beats so far, and neither shows this. |
+| 720-P42 Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") | "His investigation could tie Bennett's death as a targeted hit commissioned by the man himself" (B-0853) | **ruling B-0853** "Ben some much needed heft: his investigation" [Book 3] | **ruling B-0854** "'the man himself' who commissioned the hit on Isaiah Bennett is Kain" [Book 3] | **ruling B-0853** "to create a dimensional rift that brings her to Earth" [Book 3] | An idea of Joe's, not locked. On the surface it is to counter the renewable fuel; underneath it does Bellatrix's bidding, if indirectly. Joe says it may need seeding harder in Book 2; no scene is named. |
 
 ### Pays off in a first-draft beat that was only holding a place (5)
 

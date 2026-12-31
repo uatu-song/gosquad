@@ -311,12 +311,12 @@ cleared 15 | T5.2910.050 | passed the board (B-0834), not ratified; an evening a
 15.9 victor act | leaves a hand on her shoulder a second longer than he needs | ahdia
 15.9 victor bond | still doesn't believe her, and leaves the hand there | ahdia
 15.9 diana fact | she is the cause they talk around: not named, and she does nothing (B-0843); nobody there knows
-withdrawn 15.5 | Ruth probably no longer works as a clinician (B-0850), so her arriving off a shift comes out. New wording is coming
-withdrawn 15.10 | Ruth probably no longer works as a clinician (B-0850), so "I'm on at six" comes out. New wording is coming
+15.5 ruth act | is the last to turn up: "Four. I came out here to be by myself." | squad
+15.10 ruth act | "Let's go." Nobody has an answer | squad
 cleared 16 | T5.2920.050 | passed the board (B-0834), not ratified; two in the morning, which night isn't stated
 16.1 housekeeper act | tries to fold a fitted sheet with a stranger, can't, and laughs | cabdriver
 16.1 cabdriver act | tries to fold a fitted sheet with a stranger, can't, and laughs | housekeeper
-16.1 eidolon on | comes into the all-night laundromat; what brings him isn't fear | laundromat
+16.1 eidolon on | comes near the back step of a hotel where the cabs wait; what brings him isn't fear | hotelstep
 16.2 eidolon act | reaches for the laugh the way he once took in every colour, and gets none of it | wholebeing
 16.2 eidolon fact | fear is the only thing he knows how to take; he thinks the sheet makes the laugh
 16.3 cabdog act | lifts its head, looks at nothing for a while, and settles | eidolon
@@ -324,3 +324,57 @@ cleared 16 | T5.2920.050 | passed the board (B-0834), not ratified; two in the m
 16.4 eidolon know | remembers a man with no fear in him at all, and that it was restful to be near | jericho
 16.4 eidolon bond | found him restful to be near | jericho
 16.5 eidolon feel | still hungry, now for something he can't eat
+cleared 17 | T5.2910.060 | passed the board (B-0834), not ratified; the night before the courthouse steps are closed, the exact day isn't stated
+17.1 leta act | asks them out to an old pool hall | squad
+17.1 poolhall on | half empty, with coin tables | leta
+17.1 leta act | passes him the bridge so he won't stretch his ribs | victor
+17.1 leta act | drags over a stool for her | leah
+17.1 victor body | ribs still not healed
+17.2 leta act | "They gave him his job back." | webb
+17.2 webb fact | has been given his job back
+17.2 ruth act | "He wasn't some junkie or ex-con. The man was an engineer." | isaiah
+17.2 leta act | "And if he wasn't an engineer?" | ruth
+17.2 ruth act | "Then he's still dead." A beat late | leta
+17.2 isaiah fact | he was an engineer | ruth
+17.3 leta feel | "Right now it's nice to care. Give it a year. I've been the punchline. They'll want it back."
+17.4 leta act | "I know who you are. All of you here." | squad
+17.4 leta know | knows who Ruth, Victor and Leah are; whether she knows about Tess is left hanging | squad
+17.5 victor act | starts "I'm just a director at a—" and can't finish | leta
+17.5 ruth act | says neither yes nor no, because the others aren't hers to give | leta
+17.5 leta act | "I never thanked you." | victor
+17.5 leta bond | thanks him | victor
+17.5 leta bond | sees Leah isn't surprised, and doesn't give her away | leah
+17.6 leta act | sinks the eight, the white follows it in, and she loses
+17.6 leta act | "I need you more than ever. I hate that." All she asks is that they don't stop | squad
+17.6 leta bond | needs them more than ever, and hates it | squad
+17.6 leah act | "I knew. Since the church." (the players' line) | ruth
+17.6 leah bond | owns up that she knew and hadn't said | ruth
+17.7 leta act | "Has anybody seen Tess?" | tess
+17.7 leta feel | "The shower's wet when I get home. That's what I get." | tess
+17.7 leta bond | thinks Tess is avoiding her | tess
+17.7 tess fact | is avoiding her (B-0848) | leta
+17.8 ruth act | racks again and holds out her hand for the white | leta
+17.8 leta act | keeps hold of the white; nobody has promised her anything | ruth
+cleared 18 | T5.2920.060 | passed the board (B-0834), not ratified; the night after the pool hall
+18.1 secdef on | at the Montclair clubhouse | montclair
+18.1 whitford on | at the Montclair clubhouse | montclair
+18.1 secdef act | gets him to close the courthouse square, for safety, and lets him think it was his own idea | whitford
+18.1 whitford fact | thinks closing the square was his own idea | secdef
+18.1 secdef feel | wants them off the streets before Kain has them killed, and thinks of it as mercy | kain
+18.1 courtguards fact | come from the oversight office, so there won't be a cop to shout at | secdef
+18.2 leta act | brings people to the courthouse steps at dusk because of Webb | webb
+18.2 courthouse on | fenced off, in the rain | leta
+18.2 courtfence on | around the square | courthouse
+18.2 marchers3 on | come with Leta | leta
+18.2 courtguards act | politely point them to a lot past the docks, two miles off | leta
+18.3 isaiahphoto on | already boxed up | isaiah
+18.3 candlebox on | a guard hands it to Leta | leta
+18.4 leah act | shakes the fence until her palms split | courtfence
+18.4 leah body | her palms split
+18.5 leta act | carries the box the two miles and hears the crowd peel away behind her | candlebox
+18.5 victor act | gives an old man his shoulder, on ribs that haven't healed | oldman3
+18.5 ruth body | warms other people's hands until her own won't close
+18.5 leah body | limps the whole way
+18.6 docklot on | no cameras, and nobody walks past | leta
+18.6 squad fact | they all blame Whitford; nobody asks whose guards they are | whitford
+18.6 leta fact | blames Whitford; doesn't know it was the Secretary | secdef

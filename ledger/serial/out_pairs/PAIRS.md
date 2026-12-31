@@ -34,7 +34,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 - Ben and Whitford: 1 said of the whole squad
 - Ben and SecDef: nothing anywhere
 - Ben and Eidolon: 1 said of the whole squad, 1 Book 2 draft scenes together
-- Ben and Bellatrix: nothing anywhere
+- Ben and Bellatrix: 1 for later books
 - Ryu and Diana: 2 old-file lines
 - Ryu and Leta: nothing anywhere
 - Ryu and Korede: 1 for later books
@@ -172,11 +172,11 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Ben and Leta](BEN_LETA.md) | 0 | 1 | 1 | 0 | 0 | 2 | 2 | 0 |
 | [Ben and Korede](BEN_KOREDE.md) | 0 | 0 | 4 | 0 | 0 | 4 | 2 | 10 |
 | [Ben and Bourn](BEN_BOURN.md) | 0 | 1 | 1 | 4 | 1 | 4 | 0 | 0 |
-| [Ben and Kain](BEN_KAIN.md) | 2 | 3 | 2 | 1 | 14 | 3 | 0 | 2 |
+| [Ben and Kain](BEN_KAIN.md) | 2 | 3 | 2 | 1 | 14 | 3 | 1 | 2 |
 | [Ben and Whitford](BEN_WHITFORD.md) | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | [Ben and SecDef](BEN_SECDEF.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Ben and Eidolon](BEN_EIDOLON.md) | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 |
-| [Ben and Bellatrix](BEN_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Ben and Bellatrix](BEN_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | [Ben and Jericho](BEN_JERICHO.md) | 1 | 0 | 1 | 0 | 4 | 0 | 0 | 0 |
 | [Ryu and Diana](RYU_DIANA.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [Ryu and Leta](RYU_LETA.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -221,7 +221,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Kain and Whitford](KAIN_WHITFORD.md) | 8 | 5 | 0 | 10 | 3 | 6 | 1 | 15 |
 | [Kain and SecDef](KAIN_SECDEF.md) | 0 | 6 | 0 | 0 | 0 | 2 | 0 | 0 |
 | [Kain and Eidolon](KAIN_EIDOLON.md) | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 9 |
-| [Kain and Bellatrix](KAIN_BELLATRIX.md) | 2 | 11 | 0 | 0 | 0 | 0 | 0 | 16 |
+| [Kain and Bellatrix](KAIN_BELLATRIX.md) | 2 | 11 | 0 | 0 | 0 | 0 | 2 | 16 |
 | [Kain and Jericho](KAIN_JERICHO.md) | 6 | 2 | 0 | 0 | 2 | 0 | 0 | 7 |
 | [Whitford and SecDef](WHITFORD_SECDEF.md) | 1 | 4 | 0 | 1 | 0 | 2 | 0 | 0 |
 | [Whitford and Eidolon](WHITFORD_EIDOLON.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

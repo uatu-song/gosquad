@@ -56,6 +56,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - (not ratified) RUN move 1, squad, sentence 1: Leta Owolowo out working the night Tess sits alone
 - (not ratified) RUN move 1, squad, sentence 3: Tess Whitford wonders what she saw when Tess unmasked near her
 - (not ratified) RUN move 5, squad, sentence 4: Tess Whitford afraid she knows about the lie
+- (not ratified) RUN move 9, squad, sentence 7: Leta Owolowo "Has anybody seen Tess?"
+- (not ratified) RUN move 9, squad, sentence 7: Leta Owolowo thinks Tess is avoiding her
 
 ## The Book 3 test run only. NOT the book, not counted
 

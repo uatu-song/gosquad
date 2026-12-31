@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (6)
+## Rulings (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,6 +12,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-16.3.r00.900.004 | B-0818, changed in part by B-0819 | Ruled | After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett? Joe's draft wording ('something like'), kept exactly; the word 'do' after 'what we would' is Claude's reading of a dropped word. | Ruth Carter |
 | 100-16.3.r00.900.005 | B-0819, changed in part by B-0820 | Ruled | After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? Joe edited the message twice; this is the final wording and replaces B-0818's. | Ruth Carter |
 | 100-16.3.r00.900.006 | B-0820 | Ruled | After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording. | Ruth Carter, Ahdia's penthouse, Exile Island, The disappearing dictators, Yasser Arafat, Saddam Hussein, Barrett rifle, in Ben's line |
+| 100-16.3.r00.900.007 | B-0853, changed in part by B-0854, holding idea | Ruled | Isaiah Bennett's tie to the mini sun may need seeding a bit harder in Book 2. Book 3 can bring Ben some much needed heft: his investigation could show Bennett's death was a targeted hit commissioned by 'the man himself' (who that is is being confirmed), on the surface to counter the introduction of the renewable fuel, but actually doing Bellatrix's bidding, if indirectly, to create a dimensional rift that brings her to Earth and the third dimension. Joe's 'could': an idea, not locked. | Bellatrix, Isaiah Bennett, The mini sun, Isaiah Bennett's death was a hit Kain commissioned (Joe's "could"), Webb's killing of Isaiah Bennett, Harding Kain |
+| 100-16.3.r00.900.008 | B-0854 | Ruled | In B-0853, 'the man himself' who commissioned the hit on Isaiah Bennett is Kain, Bellatrix's stooge. | Harding Kain, Bellatrix, Isaiah Bennett, Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

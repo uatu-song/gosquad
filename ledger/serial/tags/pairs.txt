@@ -441,3 +441,7 @@ B-0848 LETA SQUAD >3 | She says she knows who they are, and she needs them more 
 B-0848 LETA TESS >3 | She hasn't seen Tess since the truck night and thinks Tess is avoiding her. Tess is.
 B-0850 AHDIA RUTH >3 | Ruth probably doesn't work as a doctor anymore, now that Ahdia and CADENS are basically funding her.
 B-0851 LETA SQUAD >3 | She invites them to a pool hall.
+B-0853 BEN BELLATRIX >3 | An idea: his investigation could show Bennett's death did her bidding, if indirectly.
+B-0853 BELLATRIX KAIN >3 | An idea: the hit on Isaiah Bennett does her bidding, if indirectly, to create a rift that brings her to Earth.
+B-0854 BELLATRIX KAIN >3 | He is her stooge.
+B-0854 BEN KAIN >3 | An idea: his investigation could show Kain commissioned the hit on Isaiah Bennett.

@@ -532,6 +532,7 @@ J B-0164 "Isaiah is the engineer that did designed and built the mini sun tech p
 S* D:6 The man was an engineer.
 S H:3 She says what he did for a living
 S* B-0849@3 seed his involvement in the fusion reactor
+S* B-0853@3 may need seeding a bit harder in Book 2 ## Joe's "may"; no Book 2 scene is named
 P* B-0164@later pivotal in future books
 P LC-0018@4 caused by a TRIOMF-funded mini-sun
 = victorleah
@@ -1003,3 +1004,9 @@ S* B-0742@3 Tess ignores her father's text
 R B-0797@3 her father texts and she ignores it
 R B-0823@3 Tess is not going to dinner and is not even answering her father
 N Joe flagged it as a potential setup at move 1, squad, of Book 3. No payoff is named.
+= bennetthit|720|Isaiah Bennett's death was a hit Kain commissioned (Joe's "could")
+J B-0853 "His investigation could tie Bennett's death as a targeted hit commissioned by the man himself"
+S* B-0853@3 Ben some much needed heft: his investigation
+R* B-0854@3 'the man himself' who commissioned the hit on Isaiah Bennett is Kain
+P* B-0853@3 to create a dimensional rift that brings her to Earth
+N An idea of Joe's, not locked. On the surface it is to counter the renewable fuel; underneath it does Bellatrix's bidding, if indirectly. Joe says it may need seeding harder in Book 2; no scene is named.

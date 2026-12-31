@@ -129,6 +129,11 @@ On record between the two themselves: 16 lines from Book 1's pages, 9 from Joe's
 
 - [Book 3] [the squad] B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 9, squad, sentence 6: Leah Turner "I knew. Since the church." (the players' line)
+- (not ratified) RUN move 9, squad, sentence 6: Leah Turner owns up that she knew and hadn't said
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/arcs/Leah_Arc_Tracker.md:496: RL-0394, Leah Turner's side: Tries to mediate

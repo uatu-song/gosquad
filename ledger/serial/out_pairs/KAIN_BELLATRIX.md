@@ -24,6 +24,11 @@ On record between the two themselves: 2 lines from Book 1's pages, 11 from Joe's
 - B-0250, RL-1538, Bellatrix's side: The epilogue's 'Focus on the election. Win the presidency.' is to be replaced by something foreboding, along the lines of "I'm not done with you yet, Kain," over the image of a clone factory. Wording to be proposed; page not yet changed. Joe: "something foreboding"
 - B-0256, RL-1541, Bellatrix's side: Bellatrix does not actually want the Hyper Seed. She wants Ahdia. She wanted Ahdia to transcend, and the only way to do that was for Ahdia to be imbued with the Hyper Seed. Joe: "She doesn't actually want the seed. She wants Ahdia."
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] B-0853 (changed in part by B-0854, holding idea): An idea: the hit on Isaiah Bennett does her bidding, if indirectly, to create a rift that brings her to Earth. Joe: "we may need to seed it a bit harder in book 2. I think book 3 can bring Ben some much needed heft. His investigation could tie Bennett's death as a targeted hit commissioned by the man himself to counter the renewable fu..."
+- [Book 3] B-0854: He is her stooge. Joe: "yes, bellatrix's stooge"
+
 ## The old 19-chapter Book 2 draft, since set aside
 
 - 02:1001: RL-0166, Harding Kain's side: He reports to her; she treats him as a tool.

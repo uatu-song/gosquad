@@ -48,6 +48,10 @@ On record between the two themselves: 2 lines from Book 1's pages, 3 from Joe's 
 - T5.2050.030 Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine (Book 2, M12:4-5)
 - T5.2090.020 Ben confronts Kain at the town hall; "Fake news!"; he is walked out (Book 2, M16:2-6)
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] B-0854: An idea: his investigation could show Kain commissioned the hit on Isaiah Bennett. Joe: "yes, bellatrix's stooge"
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - canon/characters/Ben_Bukowski.md:57: RL-0037, Ben Bukowski's side: Kain knows only "Night Knight." Whitford: no contact on the page.

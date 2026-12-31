@@ -215,7 +215,7 @@ for i,(id,ch,scope,v,ks,am,lb) in enumerate(rul):
     hold=', holding idea' if re.match('HOLDING|MAYBE \\(Joe|Holding idea|Holding: |Holding place:|Joe.s idea \\(|Alternate idea|Under the Ahdia-Prime idea|Holding \\(|Maybe \\(|Offered as a maybe|Joe thinks|Leaning',v) or re.search(r'so holding\.?$|\(holding\)',v) else ', open, not chosen' if re.match('OPEN[,: ]',v) else ', part of it a maybe' if 'MAYBE (not settled)' in v or re.search(r'as a maybe:|: holding\)|\bHolding; ',v) or re.search(r'(?<![\w\'])Maybe:|Offered as (?:maybes|questions)',v) else ''
     if id in('B-0532','B-0533'):hold=', chosen by Joe in B-0535'
     if id in('B-0530',):hold=', set aside by B-0535'
-    if id in('B-0644','B-0817') or v.startswith(('An idea of Joe\'s, not yet a decision','A maybe of Joe\'s')):hold=', holding idea'
+    if id in('B-0644','B-0817','B-0853') or v.startswith(('An idea of Joe\'s, not yet a decision','A maybe of Joe\'s')):hold=', holding idea'
     if id=='B-0501':hold=', locked with the rest of the journey by B-0504, some details still a maybe'
     if id in TESTR:hold+=', for the Book 3 test run only, not the book'
     if id in DRID:hold+=', about the first draft, no longer standing'

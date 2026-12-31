@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 174 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 177 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -16,19 +16,19 @@
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 17 | 5 | 9 |
 | 100-12 | Ahdia Bacchus | 42 | 8 | 49 |
-| 100-16 | Ben Bukowski | 6 | 1 |  |
+| 100-16 | Ben Bukowski | 8 | 1 |  |
 | 100-19 | Tess Whitford | 38 | 2 | 5 |
 | 100-20 | Victor Hernandez | 11 | 2 | 1 |
 | 100-21 | Leah Turner | 9 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 7 | 2 | 12 |
+| 100-23 | Harding Kain | 9 | 2 | 12 |
 | 100-32 | Chief John Whitford | 8 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 3 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda | 7 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 8 |  | 1 |
 | 100-P1 | Korede Owolowo | 10 | 4 | 6 |
 | 100-P2 | Leta Owolowo | 16 | 7 | 4 |
-| 100-P3 | Isaiah Bennett | 1 |  | 1 |
+| 100-P3 | Isaiah Bennett | 4 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 6 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 12 |  | 19 |
@@ -40,14 +40,14 @@
 | 180-1 | THE POLICE, everything | 16 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 3 |  | 3 |
 | 180-5 | Regular police officers | 6 |  |  |
-| 180-12 | Cosmic beings | 1 |  |  |
+| 180-12 | Cosmic beings | 3 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
 ## 195 Beings that are not people
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 1 |  | 41 |
+| 195-8 | Bellatrix | 3 |  | 41 |
 | 195-P4 | Eidolon | 2 | 3 | 21 |
 
 ## 210 Tech: FAERIS and its parts
@@ -80,7 +80,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 260-P1 | The mini sun | 1 |  | 4 |
+| 260-P1 | The mini sun | 2 |  | 4 |
 
 ## 311 Props, weapons: firearms and launchers
 
@@ -136,6 +136,7 @@
 | 710-4 | The parents' disappearance in Montana | 1 |  | 6 |
 | 710-13 | Kain collects artifacts | 1 |  |  |
 | 710-26 | Victor and Leah | 2 | 1 |  |
+| 710-P2 | Webb's killing of Isaiah Bennett | 1 |  |  |
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
 | 710-P19 | Ahdia and Ryu's crush | 1 |  |  |
@@ -155,6 +156,7 @@
 | 720-27 | Kain has copies of himself | 3 |  | 4 |
 | 720-P5 | Ahdia secret campaign | 1 |  |  |
 | 720-P11 | Ahdia prime exists | 2 |  |  |
+| 720-P42 | Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") | 2 |  |  |
 
 ## 730 Story: lore and world history
 
@@ -335,8 +337,11 @@
 - B-0846 (changed in part by B-0847): Leta's concern in Book 3: the issues won't trend forever. It is popular now to be socially just; then it will become an easy punching bag again. She is determined not to let that happen, and she pays for it. Webb kills her eventually (B-0783).
 - B-0847 (changed in part by B-0848): Move 9, squad (9 f4): Leta's concern (B-0846) is what she is pushing here. They are discussing the fact that Webb is being reinstated and that they can't stop fighting. Leta says she knows 'why they are' (Joe's words; whether this means who they are is being asked) and that she needs them more than ever. She asks if anyone has seen Tess: she hasn't seen her since the truck night and thinks Tess is avoiding her. Tess is.
 - B-0848 (changed in part by B-0851): Joe edited the message: Leta says she knows WHO they are, and she needs them more than ever. Rest as B-0847: they are discussing that Webb is being reinstated and that they can't stop fighting; she asks if anyone has seen Tess, whom she hasn't seen since the truck night and thinks is avoiding her; Tess is. Changes B-0396 (Leta did not know who the squad are) and goes past move 4's hint: here she says it.
-- B-0849: Book 3 should discuss Isaiah more, and needs to seed his involvement in the fusion reactor. Joe wrote 'Isaiah Bradley'; the pages and earlier rulings have Isaiah Bennett (B-0134); being confirmed. What his involvement in the reactor is has not been said.
+- B-0849 (changed in part by B-0852): Book 3 should discuss Isaiah more, and needs to seed his involvement in the fusion reactor. Joe wrote 'Isaiah Bradley'; the pages and earlier rulings have Isaiah Bennett (B-0134); being confirmed. What his involvement in the reactor is has not been said.
 - B-0851: Place for move 9, squad: Leta invites them to a pool hall. (Joe's 'idk'.)
+- B-0852 (changed in part by B-0853): The Isaiah whose involvement in the fusion reactor is to be seeded is Isaiah Bennett. What the involvement is has still not been said.
+- B-0853 (changed in part by B-0854): Isaiah Bennett's tie to the mini sun may need seeding a bit harder in Book 2. Book 3 can bring Ben some much needed heft: his investigation could show Bennett's death was a targeted hit commissioned by 'the man himself' (who that is is being confirmed), on the surface to counter the introduction of the renewable fuel, but actually doing Bellatrix's bidding, if indirectly, to create a dimensional rift that brings her to Earth and the third dimension. Joe's 'could': an idea, not locked.
+- B-0854: In B-0853, 'the man himself' who commissioned the hit on Isaiah Bennett is Kain, Bellatrix's stooge.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

@@ -168,10 +168,11 @@
 100	P33	fallenmarcher		The marcher who goes down in the crush
 100	P34	lieutenant		The police lieutenant whose shift was pulled off the hall
 100	P35	sealstaffer		The staffer who takes the lieutenant's sealed statement
-100	P36	cabdriver		The cab driver folding a sheet at the laundromat
+100	P36	cabdriver		The cab driver folding a sheet on the hotel's back step
 100	P37	dogguard		The TRIOMF guard minding somebody's dog
 100	P38	dryowner		The dry cleaner's owner who serves Webb
-100	P39	housekeeper		The hotel housekeeper folding a sheet at the laundromat
+100	P39	housekeeper		The hotel housekeeper folding a sheet on the back step
+100	P40	oldman3		The old man Victor helps on the walk to the docks
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -255,6 +256,8 @@
 190	P27	counterpro		Kain's counter-protesters
 190	P28	truckcrew		The driver and the goons on Kain's truck
 190	P29	drycustomers		The customers at the dry cleaner's
+190	P30	courtguards		The oversight office's guards at the courthouse
+190	P31	marchers3		The people Leta brings to the courthouse steps
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -508,6 +511,8 @@
 330	P18	leahkey		Leah's spare key to the penthouse
 330	P19	ryucompass		Ryu's compass
 330	P20	tienote		Korede's note about the TV call
+330	P21	candlebox		The box of candles and Isaiah's photograph
+330	P22	isaiahphoto		Isaiah Bennett's photograph from the courthouse steps
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -728,6 +733,7 @@
 350	P23	kneebrace		Leah's knee brace
 350	P24	marchsigns		The marchers' signs
 350	P25	squadtowel		The towel Tess holds on Victor
+350	P26	courtfence		The fence around the courthouse square
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -834,7 +840,9 @@
 410	P28	poolhall		The pool hall
 410	P29	churchhall		The church hall where Leta thanks the marchers
 410	P30	drycleaner		The dry cleaner's
-410	P31	laundromat		The all-night laundromat
+410	P31	laundromat		The all-night laundromat (scene moved to the hotel's back step; number retired)
+410	P32	docklot		The lot past the docks
+410	P33	hotelstep		The back step of the hotel where the cabs wait
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -1350,6 +1358,7 @@
 720	P39	ruthtells		What Jericho told Ruth about Eidolon, and when the squad hears it
 720	P40	eidolonwhole		Eidolon wants to be whole again
 720	P41	montanalab		Montana held the lab that made the parents' human bodies (open idea)
+720	P42	bennetthit		Isaiah Bennett's death was a hit Kain commissioned (Joe's "could")
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend
