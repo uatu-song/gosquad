@@ -667,3 +667,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The board may not critique things that are normally done at the prose or polish stage (for example tone touches such as a self-undercut). Such critiques are not valid at the move stage.
 
 **Filed:** book-level
+
+## 2026-12-31: dice process: dice stay when pieces change (B-0746)
+
+**Joe, verbatim:** "That makes no sense. The die number are the numbers. They are independent of who"
+
+**Ruled:** The dice numbers rolled for a move are the numbers. They are independent of who holds the piece. Changing who holds a piece does not call for a reroll.
+
+**Filed:** book-level
