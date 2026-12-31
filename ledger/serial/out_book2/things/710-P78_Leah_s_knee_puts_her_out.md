@@ -14,6 +14,12 @@ Beats and rulings, not finished pages.
 | 710-P78.2.b00.610.002 | move 20 10 | Used |  |  |
 | 710-P78.2.b00.610.003 | move 22 7 | Used |  |  |
 
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P78.2.r23.635.003 | ruling B-0553 | Setup returns | "Leah's injuries are a knee injury and a face contusion" |  |
+
 ## Rulings (1)
 
 | Code | Source | Concept | What | With |

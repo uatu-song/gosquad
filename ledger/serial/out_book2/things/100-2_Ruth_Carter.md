@@ -124,7 +124,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.b00.500.020 | move 22 9 | Relationship | she sees her and does not understand | Tess Whitford |
 | 100-2.2.b00.610.011 | move 22 9 | Used | in the corner |  |
 
-## Rulings (126)
+## Rulings (127)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -244,16 +244,17 @@ Beats and rulings, not finished pages.
 | 100-2.2.r23.900.114 | B-0548 | Ruled | Ben should not make the fart joke after Victor does. His 'Light a match?' is cut, and with it Tess's 'It's not an actual fart, Ben' and his 'Sorry! I'm just... spitballing', which depended on it (Claude's reading of the extent). Victor's joke and Ruth's 'Makes sense it's a vapor' stay. Ben offers the soldier's drill instead (B-0547). | Ben Bukowski, Tess Whitford, Victor Hernandez, Eidolon as a mist, what FAERIS can detect |
 | 100-2.2.r23.900.115 | B-0549 | Ruled | Joe's lines for move 23, after the vapor plan is offered. Ruth, doom and gloom: "We don't even know if it's actually a vapor, it's too dangerous". Victor: "Hey, jefe, we already have one gloom girl, it's the best we got." (Gloom Girl is Tess's codename; jefe is Victor's word for Ruth as leader.) Leads into her disbanding them at 24. | Victor Hernandez, Tess Whitford, Disbanding the squad, Eidolon as a mist, what FAERIS can detect |
 | 100-2.2.r23.900.116 | B-0551, changed in part by B-0552 | Ruled | The squad should all be at the parkour academy, not the penthouse, for these proceedings (the comparing of notes, the recording, the plan, read as moves 23 and 24). The whiteboard, like they would if Firas were still there. Consequences in the proposed shots (Claude's): the drone brings them over from the penthouse; after Ruth disbands them the others leave on the plan and Ruth is left in the Academy, where the dagger is (move 25); Leah stays there with her. Read by Claude as the PAYOFF of the shuttered Academy planted at move 9 (B-0360, B-0361). | Firas Bacchus, The Go Squad, The parkour school (the Academy), Ahdia's penthouse, Parkour and freerunning, Leah Turner, The dagger on Firas's filing cabinet, Disbanding the squad, The Academy whiteboard, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know its name and what it does |
-| 100-2.2.r23.900.117 | B-0552 | Ruled | Leah is at the penthouse, not at the parkour academy, while the others compare notes and plan (moves 23 and 24). So the four at the Academy are Tess, Victor, Ben and Ruth, and Ruth is left there alone when the other three go. Ruth's injection of Leah (off page, B-0501) therefore happens at the penthouse. | Leah Turner, The parkour school (the Academy), Ahdia's penthouse, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know its name and what it does |
-| 100-2.2.r00.900.118 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.119 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.120 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.121 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.122 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.123 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.124 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.125 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.126 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r23.900.117 | B-0552, changed in part by B-0553 | Ruled | Leah is at the penthouse, not at the parkour academy, while the others compare notes and plan (moves 23 and 24). So the four at the Academy are Tess, Victor, Ben and Ruth, and Ruth is left there alone when the other three go. Ruth's injection of Leah (off page, B-0501) therefore happens at the penthouse. | Leah Turner, The parkour school (the Academy), Ahdia's penthouse, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know its name and what it does |
+| 100-2.2.r23.900.118 | B-0553 | Ruled | Leah's injuries are a knee injury and a face contusion; she is not on death's door, just unable to move. MAYBE (not settled): it makes sense that she is at the parkour academy with the rest of the team for moves 23 and 24 after all, instead of at the penthouse (B-0552). The proposed shots are written with her at the Academy, marked as a maybe. That Ruth would otherwise have to go back to the penthouse to inject her is not a big deal either way. | Leah Turner, The parkour school (the Academy), Ahdia's penthouse, Parkour and freerunning, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know its name and what it does |
+| 100-2.2.r00.900.119 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.120 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.121 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.122 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.123 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.124 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.125 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.126 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.127 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (71)
 

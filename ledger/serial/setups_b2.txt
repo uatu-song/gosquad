@@ -191,7 +191,7 @@ J B-0166 "when they're comparing notes as a team, Tess mentions it and it clicks
 S* M15:5b One piece sounds like nonsense
 R M15:7 Something that sounded like nonsense
 R M16:1 a line that sounded like nonsense
-P* B-0166 it clicks with Ben or Leah or someone ## Leah is at the penthouse in moves 23 and 24 (B-0552)
+P* B-0166 it clicks with Ben or Leah or someone ## Joe put Leah at the penthouse for moves 23 and 24 (B-0552), then said maybe she is at the Academy with the team (B-0553)
 P B-0199 Tess's overheard line clicks for him
 N The line itself is Joe's to give. The click has no beat.
 = houseguest
@@ -636,6 +636,7 @@ S M17:1 Nobody on the street knows what set it off
 N Not set. Claude's reading of the board (something Ahdia did in secret) was told to Joe and is not ruled.
 = leahknee
 S M17:3a A baton across the knee
+R B-0553 Leah's injuries are a knee injury and a face contusion
 R M17:4b presses on it
 R M18:3 She cannot stand
 P M18:7 Leah is out
@@ -733,7 +734,7 @@ J B-0501 "instead of injecting herself, she injects Leah (off page)"
 S* 1:29:141 The autoinjector stood against her with his thumb still on the plunger
 R* M22:8 The injector is in her fist
 P* B-0502 Ruth giving the injection to Leah instead of herself
-N Joe first offered the scene as a maybe (B-0501), then locked Ruth's journey with it in (B-0504). Leah is at the penthouse during moves 23 and 24 (B-0552). No beat yet, and which move carries it is not placed.
+N Joe first offered the scene as a maybe (B-0501), then locked Ruth's journey with it in (B-0504). Joe put Leah at the penthouse for moves 23 and 24 (B-0552), then said maybe she is at the Academy with the team (B-0553). No beat yet, and which move carries it is not placed.
 = leahback|710|Leah is out for months, and comes back at the last minute for the unmasking
 J B-0506 "Leah arrives with Ruth in move 29"
 J B-0507 "Leah should still be limping but functional enough"
