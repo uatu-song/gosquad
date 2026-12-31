@@ -2322,3 +2322,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Bellatrix provided Eidolon to Kain. Eidolon's human vessel and Kain's clones presumably come from the same clone lab ('presumably': holding, not fixed).
 
 **Filed:** REL:CHR-KAIN+CHR-EIDOLON
+
+## 2026-12-31: Move 27: Kain's own fear consumes him (holding) (B-0615)
+
+**Joe, verbatim:** "I guess fear consuming him would be unexpected since we had been operating under the premiser that Kain had no fear, thus immune. Turns out, everyone has fear, and his is deeply rooted; disappointing daddy or something"
+
+**Ruled:** HOLDING (Joe: 'I guess'): at 27 fear consumes Kain, which would be unexpected. Turns out everyone has fear, and his is deeply rooted: disappointing his father, or something like it (not fixed). Chosen from Claude's option 4 (Eidolon's mist turns on Kain). NOTE on the premise: Joe says 'we had been operating under the premise that Kain had no fear, thus immune'; the only ruling on file about having no fear is Jericho's (B-0475, 'He has no fears, making him immune.'). Nothing on file says Kain is immune. Shown to Joe, his to rule. PAYOFF at 27; SETUP needed: Kain appearing untouched by the fear around him.
+
+**Filed:** ARCS:CHR-KAIN
