@@ -905,3 +905,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** At the penthouse meeting someone asks Ahdia: "Where'd you get the spare FAERIS? We could have used one last night!" Ryu is like the FAERIS wrangler: he smuggled her one, but it does little to excuse it. Who says the line is not given.
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-RYU
+
+## 2026-12-31: How the squad backs Tess; Tess and her father (B-0823)
+
+**Joe, verbatim:** "They are backing Tess by virtue of being the family she wants not the family she has. Also, Tess is not going to dinner, not even answering him. She wants nothing to do with him and the only thing that she does do with her father is try to gather Intel and even that she doesn't want to do."
+
+**Ruled:** The squad backs Tess by being the family she wants, not the family she has. Tess is not going to dinner and is not even answering her father. She wants nothing to do with him; the only thing she does with him is try to gather intel, and even that she doesn't want to do. Victor's roof plan, invented by a player, is out (Claude's reading, told to Joe), as is any scheme built on her going near her father.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-WHITFORD, ARCS:CHR-VICTOR; amends B-0804
