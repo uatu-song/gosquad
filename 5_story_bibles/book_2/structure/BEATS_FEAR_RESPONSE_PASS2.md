@@ -108,3 +108,10 @@ Read of FEAR_RESPONSE_STORY.md with its cover letter.
 - Korede: opens the book streaming masked heroes as a fan; at the last march he could be the one holding the camera when the masks come off.
 - The phones: "If anyone films the unmasking, people may forget the faces, but the footage won't. You'll need an answer for the phones whichever way you go."
 - Leaves the injector scene and the forgetting with Joe. Asks: what is Ruth's background, and does the book mention it before the crowd scene?
+
+## Reader's third reply, on the updated scaffold (pasted by Joe 2026-12-31, 2:10 AM; the reader's voice; not rulings)
+
+- The update fixes the earlier confusion: CR-7 reads clearly from the treatment through to Leah; "the unmasking costs them something because they believe it's permanent. I'd said the forgetting made it free, and that no longer holds."
+- Four new problems: (1) the cameras: "the way she does on every job" against a first job Korede streams to a million; could make his stream the cause. (2) Whitford walking past them: "One of the five is his daughter, and another is Victor, whom his people were holding earlier that evening... If he sees Tess and keeps walking, it could be the best moment in their story. If he doesn't see her, the reader needs to know why." (3) the forgetting rule: if nothing from inside the fear stays, Ruth shouldn't remember CADENS and the vigil crowd shouldn't remember the vigil; tie the loss to the release; need a reason the squad keep their memories. (4) where the drone is: Ruth sends it to Leah, then the squad translocate, then Ryu works through it; "drones" plural, so one burning out doesn't explain the run; say how many and who holds each.
+- "Leta must see Tess unmasked, so she learns the secret and then loses it. She also forgets standing in front of Ruth. Tess and Ruth remember both." A short scene of either with Leta afterward.
+- Asks to settle Whitford first: "Does he see her?"
