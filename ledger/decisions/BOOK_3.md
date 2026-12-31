@@ -625,3 +625,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Webb holds one chess piece in Book 3, not three. Which piece was left to Claude: the b8 knight, shared with Eidolon. It takes Leah's b2 pawn at move 18 and is taken by the a1 rook at 22.
 
 **Filed:** book-level; amends B-0783
+
+## 2026-12-31: Ruth as leader, and her three pieces (B-0785)
+
+**Joe, verbatim:** "First, Ruth is a bad ass leader in this book. Which pieces maximize this for her? / Perfect."
+
+**Ruled:** Ruth is a 'bad ass leader' in Book 3. Her three pieces are the a1 rook, the b1 knight and the a2 pawn: +100.1, 11 moves, the same three Ahdia has in the current proposal. Joe asked which pieces maximize her as leader and answered Claude's list with 'Perfect.' Reading that as an assignment, and which of the three is seen / done / could become, are Claude's.
+
+**Filed:** ARCS:CHR-RUTH
