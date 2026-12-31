@@ -2070,3 +2070,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Eidolon needs a way to communicate, and it does not have to be words. How is not decided. Joe asked who on the team is closest to an empath as a possible channel.
 
 **Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-30: Ryu builds an interface to Eidolon (B-0565)
+
+**Joe, verbatim:** "I think Ryu has get involved, use his tech to create some kind of interface"
+
+**Ruled:** Holding ('I think'): Ryu has to get involved, and uses his tech to create some kind of interface, as the way Eidolon communicates (B-0564, not necessarily words). This is also how Ryu is brought back into the ending (B-0554: he was being forgotten, and would be impacted by CADENS being compromised). What the interface is, where he builds it, and at which move: not decided.
+
+**Filed:** ARCS:CHR-RYU, ARCS:CHR-EIDOLON
