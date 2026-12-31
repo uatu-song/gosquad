@@ -365,6 +365,79 @@ Scores are the engine's, from White's side, in pawns: plus is good for White, mi
 - Material after: White 26, Black 21.
 
 
+## Each move traced forward
+
+What each move later causes, allows or costs. "Flag" means the king, per your ruling. Board facts only.
+
+- **1 e4** (White): This pawn is the one that forks the enemy flag and a rook at 23, takes the rook at 24, and stands one step from becoming a queen when the game ends.
+- **1... d5** (Black): This pawn steps to d4 next move and is what holds up the mating queen at 28.
+- **2 f3** (White): Loosens the squares around the squad's own flag. Seven moves later the pawn is traded off and the line it opened is the one the enemy queen comes in on at 16.
+- **2... d4** (Black): Never moves again. It cramps White's centre all game and guards the square the queen mates on at 28.
+- **3 g3** (White): A second loosening pawn move beside the flag. This pawn retakes on f4 at 10, which strips the edge knight of cover, and the pawn it becomes is taken by the enemy flag at 26.
+- **3... e5** (Black): Sets up the first trade of the game at 9 and 10. The pawn is gone by 10.
+- **4 Nh3** (White): Puts a knight on the edge where it has nowhere to go. It becomes the target at 10 through 13 and is taken at 13.
+- **4... Bb4** (Black): Starts three moves spent on one bishop. It is chased at 5 and 6, parks on b6, and is taken there at 15.
+- **5 a3** (White): The first of four steps by this pawn. It takes the bishop at 15, and its leaving opens the file the corner rook runs down at 19.
+- **5... Ba5** (Black): Lets the bishop be chased again at 6.
+- **6 b4** (White): Leaves this pawn out on b4 alone. An enemy knight takes it at 18, and that knight is then taken on the same square at 22.
+- **6... Bb6** (Black): The bishop sits on b6 for nine moves and is taken at 15.
+- **7 d3** (White): Stays put for the rest of the game. It frees the bishop behind it, which never moves anyway.
+- **7... Nc6** (Black): This knight takes the lone pawn at 18 and is taken at 22, the last of the corner rook's four captures.
+- **8 Nd2** (White): This knight goes to f3 at 11 to shield the flag. It is the piece that could have won the enemy queen at 21 and 22, and its capture at 27 is what sets up mate.
+- **8... Nf6** (Black): This knight gives check at 17, drops in beside the flag at 25, and at the end covers one of the flag's escape squares.
+- **9 f4** (White): Offers the trade that opens the squad's own flag. Everything the enemy queen does from 16 on comes through here.
+- **9... exf4** (Black): First capture of the game. Accepts the trade.
+- **10 gxf4** (White): Retaking this way opens the line next to the flag and leaves the edge knight unprotected. The pawn on f4 stands until the enemy flag itself takes it at 26.
+- **10... Bg4** (Black): This bishop takes the edge knight at 13 and the home bishop at 14, and is taken at 16 by the flag, which is how the flag gets dragged out.
+- **11 Nf3** (White): Blocks the bishop's line. From here this knight is the only thing standing between the enemy queen and the flag, until 27.
+- **11... Qd7** (Black): Lines the queen up behind the bishop. It is what makes the check at 16 possible, and it clears the way for the flag to tuck away at 12.
+- **12 Rg1** (White): Abandons the edge knight. The rook never moves again. At 28 the engine's saving move was this same rook stepping up two squares, and it stayed put.
+- **12... O-O-O** (Black): Tucks the flag away on the side the a-pawn is marching toward. The corner rook arrives on that side at 19. The rook carried with it is the one forked and taken at 23 and 24.
+- **13 a4** (White): Keeps chasing the b6 bishop at the price of the edge knight. The bishop is won at 15.
+- **13... Bxh3** (Black): Takes the edge knight. This bishop goes on to take again at 14 and is lost at 16.
+- **14 a5** (White): Traps the b6 bishop. It falls next move.
+- **14... Bxf1** (Black): Takes a bishop that never moved, but the flag has to take back at 16, and the enemy loses both bishops for it. The engine preferred saving the trapped one.
+- **15 axb6** (White): Completes the a-pawn's run. With it gone from the file, the corner rook has an open line to a7 at 19.
+- **15... cxb6** (Black): Retakes. This pawn is the third thing the corner rook takes, at 21.
+- **16 Kxf1** (White): The flag leaves home for good and can never be put behind cover. It walks to f2, e2 and d2, and is mated on d2.
+- **16... Qh3+** (Black): The queen lands on h3 and stays there for eleven moves. On two of them, 21 and 22, the squad could have won it outright.
+- **17 Kf2** (White): Steps into the knight check at 17. The engine wanted the rook to block instead, which would have kept the flag near home.
+- **17... Ng4+** (Black): Drives the flag to e2. The knight waits on g4 until 25.
+- **18 Ke2** (White): The flag sits on e2 until the rook check at 24 pushes it to d2.
+- **18... Nxb4** (Black): Grabs a pawn and puts the knight where the corner rook will take it at 22. It also pulls a defender away from the enemy's own flag just before the rook arrives.
+- **19 Rxa7** (White): Starts the run: four captures in four moves. It threatens the enemy flag on its back row at once.
+- **19... Kd7** (Black): The first of six steps by the enemy flag. Each of the next three walks into something: a check at 20, a missed fork at 21, a fork at 23.
+- **20 Rxb7+** (White): Takes with check and keeps the flag moving forward.
+- **20... Ke6** (Black): Steps onto the one square where a knight check would also hit the queen. The squad do not play it, at 21 or at 22.
+- **21 Rxb6+** (White): Takes a pawn with check instead of winning the queen. The queen left alive here is the piece that mates at 28.
+- **21... Rd6** (Black): Blocks the check with a rook. That rook now stands exactly where the pawn fork at 23 hits it.
+- **22 Rxb4** (White): Takes the knight instead of winning the queen, the second miss. The rook ends up placed for the check at 26, which drives the enemy flag forward instead of back.
+- **22... Kf6** (Black): Walks onto the forking square. Costs the rook at 24.
+- **23 e5+** (White): The move-1 pawn forks flag and rook. Wins the rook next move.
+- **23... Kf5** (Black): The enemy flag steps forward instead of back. It is now next to the f4 pawn, which it takes at 26.
+- **24 exd6** (White): Takes the rook. The pawn is now two steps from a new queen, which is what the squad reach for at 28 instead of answering the threat.
+- **24... Re8+** (Black): This rook's only move. It pushes the squad's flag to d2, the square it is mated on, and seals the line behind it.
+- **25 Kd2** (White): The flag is now on the square where it ends.
+- **25... Nf2** (Black): Drops the knight in beside the flag. It covers an escape square at the end. By the engine it also gave the squad a forced mate, which they miss at 26.
+- **26 Rb5+** (White): Check, but the wrong one. It misses a forced mate and sends the enemy flag forward to take a pawn and stand in the squad's half.
+- **26... Kxf4** (Black): The enemy flag takes a pawn itself and stands on f4. It gave the squad a second forced mate, missed at 27.
+- **27 Qf1** (White): The queen's only move of the game, toward the knight and away from the mating line. It leaves the f3 knight to be taken.
+- **27... Qxf3** (Black): Removes the knight that has shielded the flag since 11. Threatens mate on the next move.
+- **28 d7** (White): Pushes the pawn from move 1 to within one step of queening. Nothing follows from it.
+- **28... Qe3#** (Black): Mate, on a square guarded by the pawn from move 2, with the knight from move 8 and the rook from move 24 covering the exits.
+
+### The long threads
+
+- **Move 1 to move 28.** The squad's first pawn does the fork at 23, wins the rook at 24, and is what they reach for on the last move.
+- **Move 2 to move 28.** The enemy's second-move pawn never moves again and is what makes the mate stand.
+- **Moves 2, 3, 9, 10 to move 16.** Four pawn moves beside the squad's own flag open the door the queen walks through.
+- **Moves 5 to 15, then 19.** The a-pawn's march wins a bishop and, by leaving, opens the file for the corner rook.
+- **Move 6 to 18 to 22.** The lone b-pawn is bait twice: an enemy knight takes it and is taken on the same square.
+- **Move 8 to 11 to 21, 22, 27.** One knight shields the flag for sixteen moves, could have won the queen twice, and its loss ends the game.
+- **Move 12 to move 28.** The rook that abandoned the edge knight is the piece that could have saved the game on the last move.
+- **Move 16 to move 28.** The queen that arrives with check at 16 is left alive at 21 and 22 and delivers mate.
+- **Moves 19 to 26.** The enemy flag is never pushed back. Every check sends it further forward.
+
 ## Score and material table
 
 | Move | Side | Played | Score after | White material | Black material | Taken | Check |
