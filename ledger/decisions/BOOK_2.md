@@ -1862,3 +1862,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** SETUP (stated by Joe): Ahdia-Prime was present where Geneva was shot (move 6 to 7). PAYOFF: her unseen help at the climax (B-0535). Whether or not readers realize it, it is therefore not deus ex machina. Until now Prime at the shooting was only in Joe's Dec 29 brainstorm, which he marked not canon; this states it. No ratified beat shows her there; nothing in the beats conflicts (our Ahdia stands at the back, hood up, and her rewind fails).
 
 **Filed:** ARCS:CHR-DIANA, ARCS:CHR-AHDIA; amends B-0535
+
+## 2026-12-30: Moves 25-26: it is Prime's move (holding); open problem is what Eidolon looks like trying to destroy someone (B-0537)
+
+**Joe, verbatim:** "I think 3. The problem is what eidolon even looks like trying to destroy someone"
+
+**Ruled:** Holding ('I think 3', of three readings Claude offered): moves 25 to 26 are Ahdia-Prime's move. Unseen, she draws Eidolon off Ruth at a cost to herself; the squad think they have just watched Ahdia overreach and fall. Keeps the Dec 29 reading (looks like a mistake, is a sacrifice play, B-0207) with Prime in place of our Ahdia. OPEN PROBLEM named by Joe: what Eidolon even looks like trying to destroy someone.
+
+**Filed:** ARCS:CHR-DIANA, ARCS:CHR-AHDIA, ARCS:CHR-EIDOLON; amends B-0207
