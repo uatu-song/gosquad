@@ -712,6 +712,7 @@ S* B-0535 unseen help the squad take for Ahdia
 P* B-0022@3 knocked down by herself, Ahdia Prime
 R* B-0659 Ahdia-Prime's unseen help at the climax (B-0535) is at the truck
 R* B-0775@3 Her moves can be impactful, mysterious, and add to the eventual final reveal
+R* B-0792@3 8 moments of her doing things without anyone knowing
 N Joe chose this over our Ahdia turning up (B-0535). Her help is at the truck (B-0659, B-0660). No beat has it yet.
 = bellanaima|720|Bellatrix was Naima, Ahdia and Firas's mother
 J LOG "what Bellatrix does not reveal is that she was once Naima, too, Diana's mother"

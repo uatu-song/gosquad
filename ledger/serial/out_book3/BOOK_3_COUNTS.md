@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 119 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 120 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -30,7 +30,7 @@
 | 100-P2 | Leta Owolowo | 4 | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 3 |  |  |
-| 100-P9 | Diana (Ahdia Prime) | 9 |  | 19 |
+| 100-P9 | Diana (Ahdia Prime) | 10 |  | 19 |
 
 ## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
 
@@ -218,6 +218,7 @@
 - B-0789: Ruth shares pieces with as many of the squad as possible. Claude's pick to do it: f2 pawn, b1 knight, a1 rook (9 moves, +55.9). She shares with Ahdia, Tess, Ben, Victor, Leah, Ryu, Leta and Diana; not Korede or Bourn. Still more moves and fewer points than Ben (8, +68.9), whose pieces are unchanged. Replaces her three in B-0788, one move fewer than there.
 - B-0790 (changed in part by B-0791): Diana goes on the a1 rook, and her other two pieces are shared with few others or hers alone. Claude's pick of the two: c1 bishop (solo, never moves, never taken) and d1 queen (shared only with Ben). 6 moves, +52.6. She gives up the b1 knight and d2 pawn. The c1 bishop is no longer unassigned, so it is no longer Jericho's in Book 3.
 - B-0791: Diana's three: one where the most squad share a move, one shared with the piece in the most danger on its own, and the piece Ahdia ends the book on. If the last is not a move on the board it goes in anyway as an end state. Claude's matching: b1 knight (Ahdia, Ruth, Ben, Victor, Ryu); b2 pawn (Leah's; attacked and unguarded from 13 until taken at 18); a1 rook (Ahdia's last move is on it at 26 and it stands at the end). 8 moves, +70.4. The c1 bishop goes back to Jericho, and the b2 pawn is now shared by Leah and Diana.
+- B-0792: Diana's 8 moves are 8 moments of her doing things without anyone knowing. On the current pieces they are moves 6, 8, 11, 19, 20, 21, 22 and 26.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
