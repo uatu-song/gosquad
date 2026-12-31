@@ -401,3 +401,4 @@ B-0809 AHDIA SQUAD >3 | They learn what she has been doing that whole time, and 
 B-0809 RYU SQUAD >3 | No one is surprised that he knew.
 B-0812 AHDIA TESS >3 | Tess comes to Ahdia's defense a little: she did the same thing.
 B-0812 RUTH TESS >3 | Tess says she got Ruth hurt; Ruth probably counters with how the two differ.
+B-0814 KOREDE VICTOR >3 | Victor goes back to the community center and Korede is there waiting to talk to him.

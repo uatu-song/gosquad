@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 138 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 139 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -18,7 +18,7 @@
 | 100-12 | Ahdia Bacchus | 31 | 8 | 48 |
 | 100-16 | Ben Bukowski | 2 | 1 |  |
 | 100-19 | Tess Whitford | 31 | 2 | 5 |
-| 100-20 | Victor Hernandez | 3 | 2 | 1 |
+| 100-20 | Victor Hernandez | 4 | 2 | 1 |
 | 100-21 | Leah Turner | 4 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 7 | 2 | 12 |
@@ -26,7 +26,7 @@
 | 100-55 | Director Harriet Bourn | 1 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda | 2 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 8 |  | 1 |
-| 100-P1 | Korede Owolowo | 1 | 4 | 5 |
+| 100-P1 | Korede Owolowo | 2 | 4 | 5 |
 | 100-P2 | Leta Owolowo | 7 | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 3 |  |  |
@@ -66,6 +66,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 410-1 | Caledonia |  | 1 |  |
+| 410-27 | The community center, Old Caledonia | 1 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
 | 410-P25 | The courthouse | 3 |  |  |
 
@@ -246,6 +247,7 @@
 - B-0811 (changed in part by B-0812): A rater's note on move 2, squad, that Ahdia did it all alone, the thing Tess owned up to, is dropped. Joe: they are false equivalents. The scene does not have to connect the two.
 - B-0812: In move 2, squad Tess comes to Ahdia's defense a little: she did the same thing, and got Ruth hurt. Ruth probably counters with the difference (Tess's was one act; Ahdia's was months of secret work). Nobody else brings it up. Ryu is not in the room. Replaces B-0811's dropping of the note.
 - B-0813: While Joe is on a move, the next two are prepared in the background. Claude's reading, told to Joe: the next two unwritten half-moves (both halves of move 3 while Joe is on move 2).
+- B-0814: Move 3, squad: Victor goes back to the community center, and Korede is there waiting for him to talk.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
