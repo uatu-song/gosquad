@@ -2146,3 +2146,11 @@ Full text of Joe's message for the villain-problem ruling above (2026-12-30, 10:
 > So the squad spend the book reacting to events, not to a person who believes something.
 
 Attribution note for the entry above: per the coordinator, the five bullets are the beta-reader thread's notes, pasted in by Joe, which he agrees with; the call that the book needs an overhaul because of the villain problem is Joe's own. This thread has not checked the beta-reader thread. Treat the bullets as reader notes Joe endorsed, not as his wording, and not as rulings on what any villain wants.
+
+## 2026-12-30: Approach to the villain problem: tell the villains' stories from their pieces (B-0574)
+
+**Joe, verbatim:** "I think it might help to tell the villains' stories based on their piece assignments."
+
+**Ruled:** To work on the villain problem (B-0573), tell each villain's story based on their piece assignments in the triplet working set (B-0570). An approach Joe thinks might help; what each villain wants is still his to rule.
+
+**Filed:** book-level
