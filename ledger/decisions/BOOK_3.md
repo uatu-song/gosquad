@@ -1081,3 +1081,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Of Claude's three places for move 8, squad, Joe picked the first: the place where the truck night happened. Claude's wording of it, not Joe's: Ryu goes back to take readings and Ahdia turns up; the others arrive; standing on the spot, they finally talk about the truck night.
 
 **Filed:** ARCS:CHR-RYU; amends B-0844
+
+## 2026-12-31: Leta's concern: the issues won't trend forever (B-0846)
+
+**Joe, verbatim:** "Leta's concern: the issues won't trend forever. It's popular now to be socially just. Then it will become an easy punching bag again. She's determined not to let that happen; she pays for it. Webb kills her eventually as we know."
+
+**Ruled:** Leta's concern in Book 3: the issues won't trend forever. It is popular now to be socially just; then it will become an easy punching bag again. She is determined not to let that happen, and she pays for it. Webb kills her eventually (B-0783).
+
+**Filed:** ARCS:CHR-LETA
