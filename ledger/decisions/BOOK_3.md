@@ -777,3 +777,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The squad supporting Tess is the focus of move 2, squad. They can mention her father's police board there, because the reader won't see the villains' scene where it is set up.
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: When move 2, squad happens (B-0805)
+
+**Joe, verbatim:** "Well, I need them to stop because Ruth calls for the whole team in a text to talk about what she learned about Ahdia--Exile Island. / It's the morning after the night after the end of book 2. The way book 2 ended if book 3 doesn't get to it immediately, that's a fail"
+
+**Ruled:** Move 2, squad is the morning after the night Book 2 ends: the whole team at the penthouse, called by Ruth's text, to talk about what she learned about Ahdia, Exile Island. Book 3 gets to it immediately. Claude's reading of 'the morning after the night after the end of book 2': the morning after that night. Claude's change to the villains' side so the police board can be mentioned: Whitford's offer of the seat reaches Tess before the meeting.
+
+**Filed:** book-level; amends B-0804
