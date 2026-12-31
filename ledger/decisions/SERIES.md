@@ -483,3 +483,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Joe's term for what the FAERIS drones do is translocate / translocation, as in Book 1 (v1.5 copy: 'Translocation affects everyone that way'; 'Advanced surveillance and translocation technology'). Use it in beats and notes going forward in place of teleport.
 
 **Filed:** MECHANICS:MEC-FAERIS-TELEPORT
+
+## 2026-12-31: Working theory: Jericho discovers Mother FAERIS by incapacitating CADENS (B-0664)
+
+**Joe, verbatim:** "Jericho discovers Mother FAERIS by incapacitating CADENS. Just a working theory to hold"
+
+**Ruled:** Working theory to hold (Joe's words): Jericho discovers Mother FAERIS by incapacitating CADENS. In Book 2 this is what Eidolon inside CADENS at move 20 is for (Jericho redirects him, B-0562; the base afraid is play doh in his hands, B-0477); Claude's reading: so once Jericho has what he wanted, Eidolon is no longer held there, which answers the open join 20 to 21 (B-0630). SETUP: Eidolon in CADENS at 20; Tess glimpses Jericho doing something at 19. PAYOFF: Jericho's scheme built on Mother FAERIS in later books (B-0481 to B-0483).
+
+**Filed:** ARCS:CHR-JERICHO
