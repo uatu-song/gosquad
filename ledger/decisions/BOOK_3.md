@@ -265,3 +265,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Chemistry should also benefit the pair or group in a given action. If several characters hold a chess piece and it lands on a square, those several characters are involved in that scene. The permutation of characters, whether one or three, should also have an impacting influence on the result.
 
 **Filed:** book-level; amends B-0708
+
+## 2026-12-31: Book 3 process: order of operations within a move likely matters (B-0711)
+
+**Joe, verbatim:** "Does order of operations matter? It likely does"
+
+**Ruled:** Joe on the process: it is complex but understandable to him, so it should be for Claude; and the order of operations likely matters. The order is Claude's to set out.
+
+**Filed:** book-level; amends B-0692
