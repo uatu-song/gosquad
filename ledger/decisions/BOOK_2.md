@@ -2410,3 +2410,243 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Correction to B-0624's gloss: Kain's car is not stuck. It is moving the whole time, just never on a straightaway going 100. The winding city streets keep his speed down enough for the squad to keep up.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0624
+
+## 2026-12-31: Whitford's agreement is seen before the roundup at 17 (B-0627)
+
+**Joe, verbatim:** "file as rulings"
+
+**Ruled:** SETUP: Whitford agreeing to the crowd weapons (B-0558, B-0619) is shown on the page before the roundup at move 17, so the sound cannon arrives as his choice. PAYOFF 1: the roundup at 17. PAYOFF 2: the split at 24, where the reader has watched him say yes once and now watches him stop (B-0618). Where exactly before 17 is not set. (Worded by Claude from the reader's note; made a ruling by Joe.)
+
+**Filed:** CHAPTERS:CH-2-17, ARCS:CHR-WHITFORD
+
+## 2026-12-31: A villain scene at the ball must settle what Ben walks into at 16 (B-0628)
+
+**Joe, verbatim:** "file as rulings"
+
+**Ruled:** If there is a villain scene at the ball (move 15), what Kain, the secretary and Whitford settle in that room has to be what Ben walks into at the town hall (move 16). Otherwise the two scenes only sit side by side. SETUP: the ball scene; PAYOFF: the town hall. Whether the villain scene sits at the ball is still 'if'. (Worded by Claude from the reader's note; made a ruling by Joe.)
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-KAIN
+
+## 2026-12-31: Move 13: Leah says why she acts (B-0629)
+
+**Joe, verbatim:** "file as rulings"
+
+**Ruled:** At move 13 Leah gets one line saying that Kain calling them terrorists (move 12) is why she acts. That makes 12 the cause of 13. The line's words are Joe's to give. (Worded by Claude from the reader's note; made a ruling by Joe.)
+
+**Filed:** ARCS:CHR-LEAH
+
+## 2026-12-31: OPEN: why Eidolon goes from CADENS back to the street (B-0630)
+
+**Joe, verbatim:** "file as rulings"
+
+**Ruled:** OPEN, must be answered: between moves 20 and 21, why Eidolon goes from CADENS back to the street has to be on the page. Not yet decided. On file to draw from: he is aimed at Ahdia (B-0604), Kain uses him on the city (B-0559), Jericho only redirects him (B-0562).
+
+**Filed:** CHAPTERS:CH-2-20, CHAPTERS:CH-2-21, ARCS:CHR-EIDOLON
+
+## 2026-12-31: Whitford's agreement scene names no specifics (B-0631)
+
+**Joe, verbatim:** "No specifics during the discussion. The types of weapons and tactics they use will be shown soon enough. Build suspense this way."
+
+**Ruled:** In the scene where Whitford agrees (B-0627), no specifics are discussed: the weapons and tactics are not named. What they are is shown soon enough, at the roundup. Suspense is built this way: the reader hears the yes and then sees what it meant. SETUP: the unspecific agreement; PAYOFF: the sound cannon and tear gas at 17.
+
+**Filed:** ARCS:CHR-WHITFORD, CHAPTERS:CH-2-17; amends B-0627
+
+## 2026-12-31: Cut down the march; it comes after the no-indictment announcement (B-0632)
+
+**Joe, verbatim:** "I think we should cut down the march. The march should happen after the no indicment announcement"
+
+**Ruled:** The march should be cut down, and it should happen AFTER the announcement that Webb is not indicted. This replaces 'breaks during the march' (B-0522): the announcement now comes first and the march follows it. SETUP: the Webb trial seeded through the book (B-0523); PAYOFF: the announcement, which the march follows. Not stated: which move the announcement lands on, and how much of the march (drafted from move 21 across one day, B-0521) is cut.
+
+**Filed:** book-level; replaces B-0522
+
+## 2026-12-31: The march is pre-planned for the ruling (B-0633)
+
+**Joe, verbatim:** "It is already planned, like a b-copy of a sports article"
+
+**Ruled:** The march is already planned, like the B-copy of a sports article (written ahead for an outcome, ready to run the moment the result is in). The organizers have it ready before the Webb announcement; it goes when the no-indictment news lands (B-0632). So Leta's earlier 'ready to go to the march?' and the setup of her mentioning it to Tess (B-0496) still stand. Corrects Claude's gloss that the announcement, not planning, is what creates the march.
+
+**Filed:** ARCS:CHR-LETA; amends B-0632
+
+## 2026-12-31: A line to set up the march: if it's no indictment, we roll (B-0634)
+
+**Joe, verbatim:** "Maybe helps to add a line saying if/when the announcement is no indictment, we roll"
+
+**Ruled:** MAYBE (Joe: 'Maybe helps'): add a line, said ahead of the ruling, to the effect of: if/when the announcement is no indictment, we roll. SETUP: that line (speaker and place not set; Leta mentioning the march to Tess, B-0496, is the likely spot, Claude's reading). PAYOFF: the march going the moment the announcement lands (B-0632, B-0633). The words are Joe's to give.
+
+**Filed:** ARCS:CHR-LETA; amends B-0633
+
+## 2026-12-31: Working instruction: keep rolling without being asked what is next (B-0635)
+
+**Joe, verbatim:** "okay so--what next? I'm getting tired of asking that. If there's more keeping rolling"
+
+**Ruled:** Joe is tired of asking 'what next'. If there is more, keep rolling: bring the next thing that needs him, one at a time, without waiting to be asked. Goes with B-0572 (keep what tracks, only bring what snags).
+
+**Filed:** book-level
+
+## 2026-12-31: The announcement lands late; the day is a vigil, then one march (B-0636)
+
+**Joe, verbatim:** "Make it 1"
+
+**Ruled:** Chosen by Joe (Claude's option 1): the Webb announcement lands late, around moves 29 to 30. All day the city waits on the ruling. The crowd at move 21 is a vigil outside the courthouse, not a march; Eidolon works that waiting crowd. The news lands in the evening and the pre-planned march (B-0633) rolls at 31 straight to TRIOMF headquarters. One march only (settles B-0497). The crowd that comes at Ruth at 31 is afraid because of Webb, after Eidolon's pieces are gone at 27. Leta's 'hey hon, ready to go to the march?' (B-0520) would move to the evening; her words at 21 are open. SETUP: the day of waiting; PAYOFF: the announcement and the march.
+
+**Filed:** CHAPTERS:CH-2-21; amends B-0632
+
+## 2026-12-31: Move 27 ends the mist only; the body is found at the factory (B-0637)
+
+**Joe, verbatim:** "1"
+
+**Ruled:** Chosen by Joe (Claude's option 1): at 27 Victor's sneak attack (B-0616) is the untested vapor plan from the Academy (B-0544, B-0550) working. It ends the mist only, and the fear lifts off the city. Eidolon's body is still sitting in the lab with the clones (B-0612). The squad find him when the chase reaches the factory, and that is the showdown (B-0601). SETUP: the vapor plan at 23; PAYOFF: 27. SETUP: the still body; PAYOFF: the showdown at the factory (35 to 36). Consequence: the turn after the unmasking (B-0526, B-0545 'until Eidolon pivots') can no longer be Eidolon's doing; what it is instead is open.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-VICTOR; amends B-0616
+
+## 2026-12-31: Two crowds: the marchers and Kain's counter-protesters (B-0638)
+
+**Joe, verbatim:** "counter protesters. That works very well, I think"
+
+**Ruled:** Two crowds at the night march (Claude's option 1, named by Joe): Leta's marchers, and COUNTER-PROTESTERS, who are Kain's followers. The counter-protesters are the crowd that wakes at 33, goes to Kain, and stands in front of him by choice at 35 (B-0622). Leta's marchers are the ones Leta steps in front of at 33 to 34 (B-0526). Board: the counter-protesters are Black's a8 rook ('the crowd'); the piece that walks at Ruth at 31 to 34 and is stopped by Leta's pawn is the h-pawn, which now has an owner (the turned marchers). SETUP needed: counter-protesters seen earlier in the book. NOT settled here: how the forgetting of the squad's faces (B-0186) holds now that the mist ends at 27; Claude's fix was put to Joe and awaits his answer.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-LETA
+
+## 2026-12-31: Ruth saves herself; then she is off the page while Leah recovers (B-0640)
+
+**Joe, verbatim:** "She saves herself through will, and Firas' memory, and then we need a gap of appearance to indicate the passage of time for the sake of Leah's recovery"
+
+**Ruled:** Ruth saves herself, through will and Firas's memory (the flashback, B-0485, B-0501). Nobody pulls Eidolon off her: that part of the 25 to 26 holding place (B-0537, Ahdia-Prime drawing Eidolon off Ruth) no longer stands. After it, a gap in her appearances is needed to show time passing for the sake of Leah's recovery (CR-7, 'not an instant cure', B-0507). She and Leah return at 29 (B-0506). SETUP: the injection, off page; the gap. PAYOFF: Leah on her feet at 29. Not stated: what 26 is now (on the board Eidolon takes Ahdia's piece there).
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-LEAH; amends B-0537
+
+## 2026-12-31: Move 26: Eidolon reaches for Ahdia in her bed and she is not there (B-0641)
+
+**Joe, verbatim:** "How about he reaches for our Ahdia in her bed, but twist, she ain't there. She's in Libya or some shit"
+
+**Ruled:** HOLDING (Joe: 'How about'): at 26 Eidolon reaches for our Ahdia in her bed (he is the hook made to get inside her, B-0604), but, twist, she is not there. She is in Libya or somewhere like it (her secret campaign; the place is not fixed, and the reader is not told where, per the withheld reveal at the book's end). Replaces the rest of the 25 to 26 holding place (B-0537, B-0539: Ahdia-Prime infected). SETUP: Ahdia's empty bed at move 17 (Leah's call rings out on it). PAYOFF: Eidolon's grab at nothing. Board: Eidolon's knight takes Ahdia's queen at 26 and is itself taken by Victor at 27.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-AHDIA; replaces B-0539; amends B-0537
+
+## 2026-12-31: Move 26 is Eidolon's scene, not Ryu's (B-0642)
+
+**Joe, verbatim:** "Which is zero tension from Ryu who knows she's not in there. I don't think it's right. I think it's Eidolon's"
+
+**Ruled:** Move 26 (B-0641) is seen from Eidolon, not from Ryu: Ryu knows she is not in there, so through him there is zero tension. Claude's suggestion of Ryu watching on his screens is rejected. SETUP: Eidolon's bodiless moving camera at move 20 (B-0473); PAYOFF: the same camera going for Ahdia's bed at 26 and finding it empty.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0641
+
+## 2026-12-31: Move 24: the three leave for the courthouse vigil (B-0643)
+
+**Joe, verbatim:** "vigil is fine"
+
+**Ruled:** At 24 Tess, Victor and Ben leave the Academy for the courthouse vigil (B-0636), not a march: that is where the crowd is, and where Tess left Leta and Korede that morning. Proposed by Claude, accepted by Joe. Replaces 'back to the march' in the draft's shot 10 of move 24.
+
+**Filed:** CHAPTERS:CH-2-24
+
+## 2026-12-31: HOLDING (Claude's call, Joe did not object): 27 only wounds Eidolon; he ends at the factory (B-0644)
+
+**Joe, verbatim:** "Honestly, I have no frame of reference for time. I need 10 word summaries of ruths's journey that contain all the events in between so that I know if it's too late or too early. Can you honestly not see for yourself? You're a freaking AI"
+
+**Ruled:** Claude told Joe it would file this unless he said otherwise; he went on without objecting, so it holds until he rules. To square B-0639 (no Eidolon, no hyperfear) with the forgetting at the unmasking (B-0186) and the Dec 29 order (B-0221): Victor's vapor strike at 27 hits Eidolon just after he has reached into the penthouse and found Ahdia's bed empty (B-0641), and only wounds him. Eidolon and the hyperfear run on through the swarm, the unmasking, the pivot and Leta (31 to 34). He is ended once, at the factory (35), before Kain's counter-protesters step in front by choice (B-0622). This corrects B-0637's 'ends the mist' and 'the fear lifts off the city', and B-0636's 'afraid because of Webb, after Eidolon is gone': the crowd at 31 carries both Webb and Eidolon.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0637
+
+## 2026-12-31: Move 25 ends on a cliffhanger: the injector in her hand (B-0645)
+
+**Joe, verbatim:** "Ruth saving herself, then gone until 29. Freeing herself one move after disbanding is quick, but the squad don't know, so I'm holding that while they're out there alone. The gap makes me want her back. The way it could be better is if we leave her after the flashback, inconclusively, with the injector in her hand. Will she won't she. Then it's not a gap, it's a cliffhanger."
+
+**Ruled:** Posted by Joe (the wording reads like a reader's note; filed as his since he posted it without objection): leave Ruth after the flashback, inconclusively, with the injector in her hand. Will she, won't she. Then her absence until 29 is not a gap, it is a cliffhanger. The squad do not know she has freed herself, so the reader holds that while they are out there alone. Fits what is already ruled: the injection of Leah is off page (B-0501). SETUP: the injector in her hand at 25, unresolved. PAYOFF: Leah on her feet beside Ruth at 29 (B-0506), which answers it.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-LEAH; amends B-0640
+
+## 2026-12-31: Move 29: Ruth and Leah get Victor back (B-0646)
+
+**Joe, verbatim:** "okay, whew. Then yeah, get victor"
+
+**Ruled:** Chosen by Joe (Claude's option 1): at 28 the secretary's and Whitford's people take Victor. At 29 Ruth and Leah come back and get him out. SETUP: move 18, Victor carrying Leah out of the parking structure. PAYOFF: Leah, still limping (B-0507), coming for him. It is also Ruth going toward the people she is afraid of losing (B-0486), and it answers the cliffhanger of 25 (B-0645). Board: the secretary and Whitford's rook takes Victor's bishop at 28; Ruth's rook takes it at 29.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-LEAH, ARCS:CHR-VICTOR
+
+## 2026-12-31: Move 30: Tess gives Ruth her drone (B-0647)
+
+**Joe, verbatim:** "1"
+
+**Ruled:** Chosen by Joe (Claude's option 1): at 30, with the five of them together for the first time since the disbanding, Tess owns what she did at 19 in front of everyone and puts her own FAERIS over Ruth. That is her final act, coalescing the squad back together (B-0488), and it is how she pays (B-0151): she walks into the night march with nothing keeping Eidolon off her. SETUP: taking the drone off Ruth at 19; her realization at 23 (B-0543); the drone failing to help an already infected Ruth at 24. PAYOFF: 30. Board: Tess's rook gives itself up. Ruth, who freed herself at 25, is now protected from being taken again (a drone prevents, B-0511).
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-RUTH
+
+## 2026-12-31: How Eidolon ends at the factory: they reach him (B-0648)
+
+**Joe, verbatim:** "1"
+
+**Ruled:** Chosen by Joe (Claude's option 1): at the factory (35) Eidolon is not killed. Ryu's interface (B-0565, B-0584) is what gets through to him: communication that is not language (the motif, B-0588). He is a torn thing that wants to be whole (B-0580). Ruth, who beat her own fear that day (B-0640), is the one who faces him. He lets go of the city; that is his neutralizing, and the hyperfear ends there (B-0639, B-0644). He ends the book alive and changed. SETUP: the interface; Ruth freeing herself at 25; Eidolon's wanting to be whole. PAYOFF: 35. Also holding on Claude's assumption, not objected to: after the unmasking the squad put their masks back on for the chase, since Kain is not under the fear and would remember faces.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-RUTH, ARCS:CHR-RYU
+
+## 2026-12-31: Ryu builds the interface up to the second (B-0649)
+
+**Joe, verbatim:** "He has FAERIS drones. he can be building it up to the second"
+
+**Ruled:** Ryu has FAERIS drones, so he does not need to leave the lab early: he can be building the interface right up to the second it is needed, and the drones bring him or it to the factory (B-0648). Replaces Claude's suggestion that he comes out at move 32. SETUP: Ryu's own drone (B-0479) and his lockdown in the lab (B-0566); PAYOFF: the interface arriving at the last second at 35.
+
+**Filed:** ARCS:CHR-RYU; amends B-0648
+
+## 2026-12-31: Chase: Ruth gives the drone to Leah, who is their eyes from the MCC (B-0651)
+
+**Joe, verbatim:** "I think Ruth receives the drone but then gives it Leah, tells her go get into the MCC and be their eyes. So Leah translocates to the top of the penthouse, watching through the eyes of the FAERIS tracking each runner"
+
+**Ruled:** At the chase (34) Ruth, who received Tess's drone at 30 (B-0647), gives it to Leah and tells her to get into the MCC and be their eyes. Leah translocates to the top of the penthouse and watches through the eyes of the FAERIS, tracking each runner. So Leah does not run (knee), and Ruth has no drone for the chase (Claude's reading: Ruth runs with the others; replaces Claude's suggestion that Ruth translocates in). SETUP: Tess gives Ruth her drone at 30; Leah's knee. PAYOFF: Leah, the one who cannot run, is the one who sees the whole city for them.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0647
+
+## 2026-12-31: Why Kain goes to the clone factory: Eidolon is there (B-0652)
+
+**Joe, verbatim:** "1"
+
+**Ruled:** Chosen by Joe (Claude's option 1) when he asked whether there is a reason Kain goes to the clone factory at all. Eidolon's body sits in that lab (B-0601, B-0612). The fear in the street is the only thing still working for Kain, and after Leta turns the crowd back (34) he goes to make the thing do its job; it fits how he sees Eidolon, as a thing that is his (B-0611). Both sides race for the same room, and Kain and Eidolon share a scene before the end. Replaces the reason in B-0623 ('the one place he feels safe', Claude's wording). SETUP: Kain treats Eidolon as a thing (B-0602, B-0611); Eidolon stationary in the lab (B-0601). PAYOFF: the factory at 35.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0623
+
+## 2026-12-31: Ending turned: the squad want the clone lab as proof; Kain burns it; they run to save people (B-0653)
+
+**Joe, verbatim:** "It's almost like we have to make it that they don't want to destroy the clone lab, they want to prove its existence, preserve it. Kain does want to burn the evidence. So it's not about killing Kain, it's about preventing him from becoming president or saving people who he preemptively set bombs or something to kill protesters. Then we get to have our parkour run across town to save people, evidence burns"
+
+**Ruled:** Joe's idea for the ending (worded as 'almost like', 'or something': holding). The squad do NOT want to destroy the clone lab; they want to prove it exists and preserve it. Kain wants to burn the evidence. So it is not about killing Kain; it is about preventing him from becoming president, OR saving people he has preemptively set bombs (or something) to kill, the protesters. The squad choose the people: a parkour run across town to save them, and the evidence burns. Changes B-0184 (the detonator is no longer Ruth's and she is not there to wipe him out), the car chase to the factory (B-0623, B-0624), and the voluntary shield at the factory (B-0622) is now open. SETUP: Kain wants the protesters dead ('Permanently', 'Can they still vote?', B-0558, B-0620); the clone the squad took at 18. PAYOFF: the choice between the proof and the people; the squad's parkour as how they save them; Kain wins the election because the proof is gone.
+
+**Filed:** book-level; amends B-0184
+
+## 2026-12-31: No car chase: one parkour run only (B-0654)
+
+**Joe, verbatim:** "no car chase because that means parkour going one way and then another and that's not cinematic, that's repetitive"
+
+**Ruled:** The car chase to the factory is cut. With the run across town to save people (B-0653), a chase would mean parkour going one way and then another: not cinematic, repetitive. One parkour run in the ending, the run to save the people. How the squad get to the lab is open.
+
+**Filed:** book-level; replaces B-0624
+
+## 2026-12-31: The march after no indictment goes to police stations or city hall, maybe not TRIOMF (B-0655)
+
+**Joe, verbatim:** "maybe marching to TRIOMF doesn't make sense after the indictment announcement. They'd march on police stations or city hall or something. So, in that case, walk me through the climax"
+
+**Ruled:** Joe, as a maybe: marching on TRIOMF does not make sense after the no-indictment announcement; they would march on police stations or city hall or something. Holding; the destination is not fixed. Puts B-0509 and B-0521's destination (TRIOMF headquarters) in doubt.
+
+**Filed:** book-level; amends B-0521
+
+## 2026-12-31: Move 35 in the lab: Ruth and Eidolon in private, the burn sequence, Kain's truck (B-0656)
+
+**Joe, verbatim:** "Kain wouldn't see the squad coming, especially if they're translocating. So, when they do Ruth has her moment with Eidolon in private, he lets go. Then, Tess who is present is on the computers and says someone intimated a burn sequence but she can override it it will just take time. That's when Kain appears and says he just sent one of his drivers in a truck full of ordnance heading straight for city hall. If they leave now, they may be able to catch him, maybe save those protesters. But if they choose to try to stop the burn instead, they'd be choosing to fail the city."
+
+**Ruled:** Kain does not see the squad coming, especially as they translocate in. Ruth has her moment with Eidolon in private and he lets go. Then Tess, who is present and on the computers, says someone initiated (Joe typed 'intimated') a burn sequence; she can override it, it will just take time. That is when Kain appears and says he has just sent one of his drivers in a truck full of ordnance heading straight for city hall. If they leave now they may be able to catch him and maybe save the protesters; if they choose to try to stop the burn instead, they would be choosing to fail the city. Fills B-0653 (the truck is the 'bombs or something'); the march is at city hall (B-0655). Replaces Claude's reading that Kain is standing over Eidolon when they arrive. SETUP: Tess on the laptops (Book 1); Kain wants the protesters dead (B-0558, B-0620); the drone can translocate people (move 19). PAYOFF: the choice between the proof and the people; the one parkour run (B-0654) is the run to catch the truck.
+
+**Filed:** book-level; amends B-0653
+
+## 2026-12-31: Why they run: the interface needs FAERIS and burns it out (B-0657)
+
+**Joe, verbatim:** "we can do better than that. FAERIS is needed for the interface--burns it out."
+
+**Ruled:** The reason the squad cannot translocate to the truck after the lab: FAERIS is needed for Ryu's interface with Eidolon (B-0648, B-0649), and the interface burns it out. Joe's answer in place of Claude's two options (a moving target; the drone stays in the lab). SETUP: the drone carries the squad in and carries the interface. PAYOFF: reaching Eidolon costs them the drone, so the run to the truck is on foot (B-0654, B-0656). Which drone burns out, and for how long, is open.
+
+**Filed:** MECHANICS:MEC-FAERIS-TELEPORT; amends B-0649
+
+## 2026-12-31: Leah is blind for the run once the drone burns out (B-0658)
+
+**Joe, verbatim:** "1"
+
+**Ruled:** Chosen by Joe (Claude's option 1): there is one drone and one cost. Leah's eyes through the FAERIS (B-0651) get the squad into the lab; when the interface burns the drone out (B-0657) she is blind for the run. The squad have only each other on the earpieces, doing what they did before they had any of this. SETUP: Leah as their eyes from the MCC. PAYOFF: the run to the truck with no help from above.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0651

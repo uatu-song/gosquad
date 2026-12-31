@@ -459,3 +459,27 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Within the open avatar-lab idea (B-0613): it is not given that Faraz came back at all. Unknown. Do not assume he returned in a new avatar.
 
 **Filed:** ARCS:CHR-FARAZ; amends B-0613
+
+## 2026-12-31: Method: every scene must rely on a scene before it (B-0626)
+
+**Joe, verbatim:** "Unless we make sure every scene that is included relies on the scene before, either directly or spread apart widely, the point of writing a story in this way using chess is lost."
+
+**Ruled:** STANDING METHOD RULE: unless every scene that is included relies on the scene before, either directly or spread apart widely, the point of writing a story this way using chess is lost. So each scene laid out names the earlier scene (adjacent or far back) that it depends on; a scene that depends on nothing earlier is a snag to bring to Joe. Same family as B-0418 (scenes need causal impact) and B-0494 (setups and payoffs).
+
+**Filed:** book-level
+
+## 2026-12-31: No Eidolon, no hyperfear (B-0639)
+
+**Joe, verbatim:** "It's muddy. No Eidolon, no hyperfear, and I think that's doing readers a favor"
+
+**Ruled:** RULE, kept clean for the reader: no Eidolon, no hyperfear. Once Eidolon is neutralized there is no lingering flood in people and no pushing from the body. Claude's proposal (mist cut off at 27 but people stay flooded and the body can still pivot them) is rejected as muddy. Consequence to settle: the forgetting of the squad's faces depends on Eidolon's fear (B-0186), so the unmasking has to happen while Eidolon is still active; with B-0637 (mist ends at 27) and the unmasking at 31 to 33 (B-0221) these do not yet line up.
+
+**Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-31: The word is translocate (B-0650)
+
+**Joe, verbatim:** "by the way, I think I use the term translocate in book 1"
+
+**Ruled:** Joe's term for what the FAERIS drones do is translocate / translocation, as in Book 1 (v1.5 copy: 'Translocation affects everyone that way'; 'Advanced surveillance and translocation technology'). Use it in beats and notes going forward in place of teleport.
+
+**Filed:** MECHANICS:MEC-FAERIS-TELEPORT
