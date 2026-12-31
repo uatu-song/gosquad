@@ -665,3 +665,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ruth shares pieces with as many of the squad as possible. Claude's pick to do it: f2 pawn, b1 knight, a1 rook (9 moves, +55.9). She shares with Ahdia, Tess, Ben, Victor, Leah, Ryu, Leta and Diana; not Korede or Bourn. Still more moves and fewer points than Ben (8, +68.9), whose pieces are unchanged. Replaces her three in B-0788, one move fewer than there.
 
 **Filed:** ARCS:CHR-RUTH; amends B-0788
+
+## 2026-12-31: Diana on the a1 rook (B-0790)
+
+**Joe, verbatim:** "what does putting Diana on there cost? Nothing? / make the other two of her pieces low shares with others or solos."
+
+**Ruled:** Diana goes on the a1 rook, and her other two pieces are shared with few others or hers alone. Claude's pick of the two: c1 bishop (solo, never moves, never taken) and d1 queen (shared only with Ben). 6 moves, +52.6. She gives up the b1 knight and d2 pawn. The c1 bishop is no longer unassigned, so it is no longer Jericho's in Book 3.
+
+**Filed:** ARCS:CHR-DIANA
+
+## 2026-12-31: Diana's three pieces (B-0791)
+
+**Joe, verbatim:** "I changed my mind. One on the square where the most squad share a move, then one shared with the piece who is in the most danger on their own, and then the piece that Ahdia ends the book on, assuming that's a move that exists on the board. Much like the victor ruling, if it's not on the board, it will go in anyway as an end state."
+
+**Ruled:** Diana's three: one where the most squad share a move, one shared with the piece in the most danger on its own, and the piece Ahdia ends the book on. If the last is not a move on the board it goes in anyway as an end state. Claude's matching: b1 knight (Ahdia, Ruth, Ben, Victor, Ryu); b2 pawn (Leah's; attacked and unguarded from 13 until taken at 18); a1 rook (Ahdia's last move is on it at 26 and it stands at the end). 8 moves, +70.4. The c1 bishop goes back to Jericho, and the b2 pawn is now shared by Leah and Diana.
+
+**Filed:** ARCS:CHR-DIANA; amends B-0790

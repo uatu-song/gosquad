@@ -50,9 +50,9 @@
   "d2 pawn"
  ],
  "Diana": [
-  "d2 pawn",
   "b1 knight",
-  "d1 queen"
+  "b2 pawn",
+  "a1 rook"
  ],
  "Kain": [
   "a8 rook",
