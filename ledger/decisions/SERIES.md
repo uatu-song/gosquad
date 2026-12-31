@@ -419,3 +419,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** MECHANIC: Bellatrix does not simply appear in person in the third dimension because that is not how interdimensional existence works. The only way to inhabit a third-dimensional environment is through avatar vessel embodiment. Applies to Bellatrix (Geneva was her avatar) and to Eidolon (the human vessel, B-0597).
 
 **Filed:** book-level
+
+## 2026-12-30: Eidolon and Bellatrix: two different forces of nature (B-0608)
+
+**Joe, verbatim:** "Eidolon and Bellatrix are both extradimensional beings but they're not the same. They're both forces of nature but one is a tempest and the other is an active volcano and the fact that one of them isn't even their whole self, they're a mutilated portion of themselves, experiencing thoughts for the first time."
+
+**Ruled:** Eidolon and Bellatrix are both extradimensional beings but they are not the same. Both are forces of nature, but one is a tempest and the other is an active volcano (which is which is not stated). And one of them, Eidolon, is not even his whole self: a mutilated portion of himself, experiencing thoughts for the first time.
+
+**Filed:** ARCS:CHR-EIDOLON
