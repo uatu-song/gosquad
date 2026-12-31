@@ -182,10 +182,10 @@ Joe ruled for the whole series (B-0480, 2026-12-30, which clarifies B-0465) that
 
 ### When a book's moves go back to a draft
 
-On 2026-12-30 Joe set Book 2's laid-out moves back to a draft and started over from which character holds which pieces ("just consider this a draft ... let's start over. We start with ASSIGNING CHARACTERS PIECES"). While `tags/b2_draft.txt` exists:
+On 2026-12-30 (B-0569) Joe set Book 2's laid-out moves back to a draft and started over from which character holds which pieces ("just consider this a draft ... let's start over. We start with ASSIGNING CHARACTERS PIECES"). While `tags/b2_draft.txt` exists:
 
 - every shot, event and payoff that came from those moves is labelled first draft, and nothing is called ratified. The `bNN` and `vNN` codes stay as they are, so nothing already looked up breaks.
-- Joe's own rulings, lines, setups and motives stay in force. The rulings that ratified a move are named in that file and marked as no longer standing.
+- Joe's own rulings, lines, setups and motives stay in force. The rulings that ratified a move, and the old piece set (B-0216), are named in that file and marked as no longer standing.
 - nothing is deleted. The first draft's shots are in the beats file as of commit 0500dc4, and its codes are complete as of this section's commit.
 - new beats, when Joe ratifies them, get coded beside the draft and take over from it.
 

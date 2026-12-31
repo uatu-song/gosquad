@@ -1,4 +1,4 @@
-# While this file exists, everything coded from Book 2's laid-out moves is labelled FIRST DRAFT and nothing is called ratified.
+# Ruling B-0569. While this file exists, everything coded from Book 2's laid-out moves is labelled FIRST DRAFT and nothing is called ratified.
 # Joe, 2026-12-30 (8:50 PM): "just consider this a draft. Now, fuck face, let's start over. We start with ASSIGNING CHARACTERS PIECES"
-# Joe's own rulings, lines, setups and motives stay in force. Rulings that ratified a move are listed here and say so:
-B-0224 B-0232 B-0287 B-0353 B-0354 B-0404 B-0411 B-0469 B-0513 B-0527 B-0540
+# Joe's own rulings, lines, setups and motives stay in force. Rulings that ratified a move, and the old piece set (B-0216), are listed here and say so:
+B-0216 B-0224 B-0232 B-0287 B-0353 B-0354 B-0404 B-0411 B-0469 B-0513 B-0527 B-0540
