@@ -22,4 +22,4 @@ Score 0 to 10. 7 means it may stand as is. Give the score, then up to five plain
 - Tension between what a character feels and what the record says they should feel is not a fault by itself.
 - People who are not on the square may be present in a scene.
 - Every roll is read, not only the extreme ones (ruled Dec 31, 2026: "Every roll should be read. It's a cheap read to only have extreme situations"). A roll near the middle is mild. Do not say a mild roll "did not count".
-- Extremes are rare on purpose (ruled Dec 31, 2026): "The extremes should feel like home runs--they happen, just not every at-bat and at times they're incredibly dramatic but that only comes from juxtaposition with less exciting moments". Do not mark a move down for being quiet.
+- Extremes are rare on purpose (ruled Dec 31, 2026): "The extremes should feel like home runs--they happen, just not every at-bat and at times they're incredibly dramatic but that only comes from juxtaposition with less exciting moments".
