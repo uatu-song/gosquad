@@ -2658,3 +2658,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Joe agrees with Claude's placing ('my thoughts exactly'; read as agreeing to the placing, said right after it). Ahdia-Prime's unseen help at the climax (B-0535) is at the truck. The squad run it down and stop it, but it is still a truck full of ordnance a block from the march with seconds left. Then it is simply gone, and something goes off far out over the water. The squad say 'Ahdia.' Nobody sees Prime. That gives Ruth her reason to go to Ahdia's room that night, to thank her, where she finds her out cold in front of the island show (the book's ending). SETUP: Prime present where Geneva was shot (B-0536); the truck (B-0656); the run (B-0654). PAYOFF: the squad credit Ahdia; Ruth's visit and the island show; Prime revealed at the end of the next book (B-0533).
 
 **Filed:** ARCS:CHR-AHDIA; amends B-0535
+
+## 2026-12-31: At the truck the squad suddenly have their powers: 'Ahdia, it's her, she's back!' (B-0660)
+
+**Joe, verbatim:** "Not simply gone, though, they suddenly have all their powers and they say "Ahdia, it's her, she's back!" and they used their powers in a coordinated way where each of them contributes to stopping the truck just in the nick of time. Leah is blind, doesn't see, and we readers never see her either. But the team feels joyful that she's finally back."
+
+**Ruled:** Corrects Claude's 'simply gone' in B-0659. At the truck the squad suddenly have all their powers. They say 'Ahdia, it's her, she's back!' and use their powers in a coordinated way, each of them contributing, to stop the truck just in the nick of time. Leah is blind (B-0658) and does not see her; the readers never see her either. The team feels joyful that she is finally back. (It is Ahdia-Prime, unseen, B-0535; our Ahdia never got up.) The save is the squad's own, together. SETUP: the squad's powers depending on Ahdia; Ruth's realization that together they are unbeatable (B-0487); Leah blind. PAYOFF: the coordinated stop; the joy that turns when Ruth finds Ahdia out cold in front of the island show; Prime revealed at the end of the next book.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0659
