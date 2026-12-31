@@ -699,3 +699,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The process starts from a pre-loaded complete run: every move played by the character agents in advance. Joe then goes move by move; the quality board rates each, and the agents revise anything later that recent changes require.
 
 **Filed:** book-level
+
+## 2026-12-31: dice process: pre-loaded run (B-0752)
+
+**Joe, verbatim:** "I don't want to burn that many tokens on a test run. I think in theory it works. If we do that step of preloading drafts, I want it to be the set beginning state. Maybe do a review of the process to try to predict fail states and bottle necks or just other issues"
+
+**Ruled:** No full pre-load on the test run (too many tokens); in theory it works. If the pre-loading step is used, the pre-loaded drafts are the set beginning state. Claude reviews the process to predict fail states, bottlenecks and other issues.
+
+**Filed:** book-level; amends B-0751
