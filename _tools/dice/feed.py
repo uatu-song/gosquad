@@ -23,15 +23,16 @@ def outcome(v):
     word = "Slightly" if a < 10 else "Clearly" if a < 25 else "Hugely"
     return ("good" if v > 0 else "bad"), f"{word} {'good' if v > 0 else 'bad'} for the side that moved."
 REPORT = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), "GAME_28_REPORT.md")
+def nm(t): return f"move {(t+1)//2}, {chr(39)+chr(39) and ('squad' if t%2 else 'villains')}"
 _t = open(REPORT).read(); _t = _t[_t.index("## Each move traced forward"):_t.index("### The long threads")]
 LEADS = [re.sub(r"^- \*\*.*?\*\* \((White|Black)\): ", "", l) for l in _t.split("\n") if l.startswith("- **")]
 assert len(LEADS) == 56, len(LEADS)
 g = chess.pgn.read_game(open(PGN)); b = g.board(); boards = []; FROM = []; lastmoved = {}; tags = [e["tag"].rstrip(".") + (" (reply)" if e["side"] == "Black" else "") for e in run["log"]]
 for ti, mv in enumerate(g.mainline_moves()):
     parts = []
-    if mv.from_square in lastmoved: parts.append(f"This piece last moved on turn {lastmoved[mv.from_square]+1}.")
+    if mv.from_square in lastmoved: parts.append(f"This piece last moved on {nm(lastmoved[mv.from_square]+1)}.")
     else: parts.append("This piece has not moved before.")
-    if b.is_capture(mv) and mv.to_square in lastmoved: parts.append(f"It takes the piece that arrived there on turn {lastmoved[mv.to_square]+1}.")
+    if b.is_capture(mv) and mv.to_square in lastmoved: parts.append(f"It takes the piece that arrived there on {nm(lastmoved[mv.to_square]+1)}.")
     elif b.is_capture(mv): parts.append("It takes a piece that had never moved.")
     FROM.append(" ".join(parts)); lastmoved.pop(mv.from_square, None); lastmoved[mv.to_square] = ti
     b.push(mv); rows = str(b).split("\n"); to = mv.to_square
@@ -61,7 +62,7 @@ for i in range(N):
         if c[0] == "standing": stand_changes.append((i + 1, c[1].replace("|", " and ").replace(">", " toward "), c[2], c[3]))
         if c[0] == "card": stats[c[1]][c[2]] += c[3]
         if c[0] == "card": card_changes.append((i + 1, c[1], c[2], c[3]))
-    side = "Squad" if e["side"] == "White" else "Other side"
+    side = "Squad" if e["side"] == "White" else "Villains"
     kind, otext = outcome(e["value"])
     def kind_of(x): return "stood out" if abs(x["off"]) >= 8 else "mild" if abs(x["off"]) >= 4 else "ordinary"   # row shading only; every roll is read (B-0766)
     trs = "".join(f'<tr class="{kind_of(x).replace(" ","-")}"><th scope="row">{E_(phrase(x)[0])}</th><td class="n">{x["dice"]}</td><td class="n">{x["mod"]:+d}</td><td class="n">{x["off"]:+d}</td><td>{level(x["off"])}</td></tr>' for x in e["results"])
@@ -77,7 +78,7 @@ for i in range(N):
     if not e["held"]: who += " (nobody holds this piece, so the whole side rolled for it)"
     def tip(text, why): return f'<span class="why" tabindex="0">{E_(text)}<span class="tipbox" role="tooltip"><b>Why:</b> {E_(why)}</span></span>' if why else E_(text)
     qa = "".join(f"<dt>{E_(q[0])}</dt><dd>{tip(q[1], q[2] if len(q) > 2 else '')}</dd>" for q in fl.get("qa", []))
-    hdr = f'<header><span class="num">{i+1}</span><div><h3>{side}: {who}</h3><p class="sub">Game move {E_(e["tag"])} · piece: {E_(e["piece"])}</p></div><span class="pill {kind}">{E_(otext)}</span></header>'
+    hdr = f'<header><span class="num">{(i+2)//2}</span><div><h3>Move {(i+2)//2}, {side.lower()}: {who}</h3><p class="sub">Game move {E_(e["tag"])} · piece: {E_(e["piece"])}</p></div><span class="pill {kind}">{E_(otext)}</span></header>'
     raw = f'''<article class="move raw {kind}" id="raw-{i+1}">{hdr}
   <div class="body"><div class="left">{board_html(i)}<p class="fixed"><b>Fixed by the board:</b> {E_(fl.get("fixed",""))} Value {e["value"]:+.1f}.</p></div>
   <div class="right"><div class="tw"><table class="dice"><thead><tr><th>Question</th><th>Dice</th><th>Push</th><th>From middle</th><th>Read as</th></tr></thead><tbody>{trs}</tbody></table></div>
@@ -135,8 +136,8 @@ def standing_table():
             o.append(f'<tr><th scope="row">{E_(a)}</th><td class="n">{sgn(x["Regard"])} / {sgn(x["Trust"])}</td><th scope="row">{E_(b)}</th><td class="n">{sgn(y["Regard"])} / {sgn(y["Trust"])}</td><td>{kind}{", " + stt if stt else ""}</td></tr>')
     return '<div class="tw scroll"><table><thead><tr><th>Who</th><th>Regard / trust toward the other</th><th>Other</th><th>Theirs back</th><th>Reads as</th></tr></thead><tbody>' + "".join(o) + '</tbody></table></div><p class="note">Each direction is its own number, −5 to +5. Pairs with nothing on record either way are left out. Start numbers are the dossier readers’ estimates.</p>'
 head = '<thead><tr><th>Who</th><th>Moves</th><th>Pieces (by starting square)</th><th>Health</th><th>Spirits</th><th>Power</th></tr></thead>'
-moved = "".join(f"<li>Move {n}: {E_(a)}, {E_(f.lower())} {'+' if d>0 else ''}{d}</li>" for n, a, f, d in stand_changes) or "<li>Nothing has moved between any two people yet.</li>"
-cardch = "".join(f"<li>Move {n}: {E_(a)}, {E_(f.lower())} {'+' if d>0 else ''}{d}</li>" for n, a, f, d in card_changes) or "<li>No one's card has changed yet.</li>"
+moved = "".join(f"<li>{nm(n).capitalize()}: {E_(a)}, {E_(f.lower())} {'+' if d>0 else ''}{d}</li>" for n, a, f, d in stand_changes) or "<li>Nothing has moved between any two people yet.</li>"
+cardch = "".join(f"<li>{nm(n).capitalize()}: {E_(a)}, {E_(f.lower())} {'+' if d>0 else ''}{d}</li>" for n, a, f, d in card_changes) or "<li>No one's card has changed yet.</li>"
 REAL = bool(run.get("sides"))        # the actual run carries its sides; the beta runs do not
 TITLE = "Book 3 dashboard" if REAL else "Book 3 beta run feed"; H1 = "Book 3" if REAL else "Book 3 beta run"
 LEDE = ("The actual run on the 28-move game." if REAL else "A test of the chess and dice method on the 28-move game.") + " The squad plays the capital letters and loses on the last move. The whole game is rolled and sealed; this page shows only the moves opened so far, newest first."
@@ -188,7 +189,7 @@ p{{margin:0}} .lede{{color:var(--muted);max-width:65ch;margin-top:8px}}
 .chg{{color:var(--warn)}} .scroll{{max-height:420px;overflow-y:auto;margin-top:10px}} .panel ul{{margin:0;padding-left:18px;font-size:15px}} .note{{color:var(--muted);font-size:14px;margin-top:10px}}
 </style></head><body><div class="wrap">
 <header><h1>{H1}</h1><p class="lede">{LEDE}</p></header>
-<div class="strip"><div class="stat"><b>{N} of 56</b><span>turns opened</span></div><div class="stat"><b>Tess</b><span>costs the game (set by you)</span></div><div class="stat"><b>Whitford</b><span>delivers the win to Kain (set by you)</span></div><div class="stat"><b>Clean</b><span>roll checker, every die logged</span></div></div>
+<div class="strip"><div class="stat"><b>{(N+1)//2} of 28</b><span>moves opened ({N} of 56 halves)</span></div><div class="stat"><b>Tess</b><span>costs the game (set by you)</span></div><div class="stat"><b>Whitford</b><span>delivers the win to Kain (set by you)</span></div><div class="stat"><b>Clean</b><span>roll checker, every die logged</span></div></div>
 <main class="feeds"><div class="feedhead"><div><h2>Raw results</h2><p class="note">The board and every die, as rolled.</p></div><div><h2>Story reading <span class="tag">{E_(LABEL)}</span></h2><p class="note">One short paragraph per move. Each one has to fit the dice and the board's chain. Hover over any sentence, or tab to it, to see what justifies it.</p></div></div>
 {"".join(f'<div class="pair">{r}{st_}</div>' for r, st_ in reversed(cards))}</main>
 <aside class="side">

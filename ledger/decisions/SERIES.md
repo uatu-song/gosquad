@@ -763,3 +763,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** All the unassigned pieces on the villain side are Jericho's.
 
 **Filed:** book-level; amends B-0772
+
+## 2026-12-31: What a move is called (B-0801)
+
+**Joe, verbatim:** "Can we clean up our shorthand a bit. What does a Move constitute? both sides or a single side's move? / just anything and be consistent and inform me"
+
+**Ruled:** A move is both sides' turns, 28 in Book 3's game. Each half is named by move and side: move 1, squad; move 1, villains. Claude's choice of wording, at Joe's word to pick one and keep to it.
+
+**Filed:** book-level
