@@ -273,3 +273,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe on the process: it is complex but understandable to him, so it should be for Claude; and the order of operations likely matters. The order is Claude's to set out.
 
 **Filed:** book-level; amends B-0692
+
+## 2026-12-31: Book 3 process: a beta run of the dice system (B-0715)
+
+**Joe, verbatim:** "I guess it's good enough to a do a beta run"
+
+**Ruled:** The system is good enough for a beta run.
+
+**Filed:** book-level; amends B-0700
