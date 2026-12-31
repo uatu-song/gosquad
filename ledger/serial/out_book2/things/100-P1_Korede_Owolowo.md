@@ -82,9 +82,9 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 100-P1.2.r00.880.001 | ruling B-0106 | Holds piece | first piece: Joe's. | Book 2: White's d-pawn |
 | 100-P1.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: his sister; hers stands at the end, where Joe brings him back beside her. | Book 2: White's g-pawn |
-| 100-P1.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: Tess pulls him from the pile, and he is her date to the ball at 23. | Book 2: White's king's rook |
+| 100-P1.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: Tess pulls him from the pile, and he is her date to the ball. (Corrected: the first pass has the ball at move 15, where this rook does not move; it takes the secret at 23, when the ball line clicks.) THIN. | Book 2: White's king's rook |
 
-## Rulings (48)
+## Rulings (49)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -134,5 +134,6 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r00.900.044 | B-0510 | Ruled | There is lots of leeway in what the infected crowd does and sees, because the mob will not remember anything after the squad neutralize Eidolon, at least for the conclusion of this book. (Covers Leta and Korede turning on Tess, and what the crowd sees at the unmasking.) | Eidolon, The Go Squad, Tess Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Leta Owolowo, Event: The squad neutralize Eidolon, and the mob remembers nothing |
 | 100-P1.2.r00.900.045 | B-0525 | Ruled | Changes B-0508: when Eidolon's infection takes them at the march, Leta and Korede do not attack Tess. Leta is petrified and Korede cries hysterically. | Leta Owolowo, Tess Whitford, Eidolon, The march, Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and does not know why |
 | 100-P1.2.r21.900.046 | B-0527, about the first draft, no longer standing | Ruled | Move 21 (the march sets off and the people beside them turn; eleven shots, with Leta petrified and Korede crying) is ratified as laid out, on Joe's 'Go', read by Claude as ratify and move on. Claude's holding picks inside stay marked. | Tess Whitford, Leta Owolowo, The march |
-| 100-P1.2.r00.900.047 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
-| 100-P1.2.r00.900.048 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |
+| 100-P1.2.r01.900.047 | B-0571 | Ruled | On the second pass (the game laid out again on the triplets), move 1 keeps Joe's opening as it was: Korede, the march his sister Leta leads, the squad landing. The piece is Korede's pawn, also Leta's and Victor's. | The Go Squad, Victor Hernandez, Leta Owolowo, The march |
+| 100-P1.2.r00.900.048 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
+| 100-P1.2.r00.900.049 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |

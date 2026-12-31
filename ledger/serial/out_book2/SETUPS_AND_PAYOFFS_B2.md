@@ -1,14 +1,14 @@
 # Setups and payoffs, Book 2 so far
 
-129 setups. Joe's own: 99. Worded by Claude and approved by Joe: 2. A reader's picks: 28. The three kinds are in separate parts of this page.
+131 setups. Joe's own: 101. Worded by Claude and approved by Joe: 2. A reader's picks: 28. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
-| No payoff yet | 10 |  | 7 | 17 |
+| No payoff yet | 11 |  | 7 | 18 |
 | Payoff ruled, no beat yet | 26 | 1 | 1 | 28 |
-| Pays off in a later book | 24 |  |  | 24 |
+| Pays off in a later book | 25 |  |  | 25 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -19,9 +19,9 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (99)
+## Joe's own (101)
 
-### No payoff yet (10)
+### No payoff yet (11)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -35,6 +35,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P91 Ryu's backstory with the FAERIS drones | "There's a whole backstory between Ryu and FAERIS drones" (B-0479) | **ruling B-0479** "There is a whole backstory between Ryu and the FAERIS drones" | **draft move 20 8** "He calls his own" [reader's pick] | open | The backstory itself is not laid out and has no beat. |
 | 720-P38 What Tess glimpses Jericho doing at CADENS | "She glimpses Jericho doing something that he didn't expect her to see but to her means nothing" (B-0519) | **draft move 20 8a** "She glimpses Jericho doing something" |  | open | What Jericho is doing and what it pays off into are not named yet. |
 | 710-P127 The squad's guess: deal with Eidolon like a vapor | "They have to have some kind of plan to neutralize Eidolon" (B-0544)<br>"they go with an untested idea of a plan, that's the best they got" (B-0550)<br>"they come up with a guess that since it's a vapor, they deal with it like a vapor" (B-0544) | **ruling B-0544** "since it is a vapor, they deal with it like a vapor" |  | open | Placed by Joe in move 23. No ratified beat yet. Ben can offer the soldier's drill for gas and vapor (B-0547), and Ruth calls it too dangerous (B-0549). How they do it, and what comes of it from move 27 on, is not set. |
+| 720-P40 Eidolon wants to be whole again | "Eidolon wants to be whole again, whether they know it consciously or not" (B-0580) | **draft tearing 9** "a scrap of fear" [reader's pick]<br>**ruling B-0579** "things feel good or bad to it" [reader's pick]<br>**ruling B-0580** "Eidolon wants to be whole again" |  | open | Joe has ruled what Eidolon wants, and that Eidolon is sentient (B-0579). When the reader learns it, and whether they are ever made whole, is not set. |
 
 ### Payoff ruled, no beat yet (26)
 
@@ -62,12 +63,12 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P119 Tess takes her drone off Ruth, then realizes she failed her | "That's when she realizes she's responsible for Ruth's state of mind" (B-0543)<br>"making Tess realize how she failed Ruth" (B-0511)<br>"She'll be fine, we'll be right back" (B-0512) | **draft move 19 4** "She'll be fine, we'll be right back, we have to" | **ruling B-0511** "prevent, not neutralize, Eidolon from infecting someone it protects"<br>**draft move 20 8a** "Ruth is already gone" [reader's pick]<br>**draft move 21 9** "the drone is holding over her" [reader's pick]<br>**draft move 22 9** "does not understand what she is looking at" [reader's pick] | **ruling B-0543** "Tess realizes she is responsible for Ruth's state of mind at move 23" | Joe placed the realization at move 23, when the recording plays. No ratified beat yet. The reason Tess gives the drone is still a blank Joe left to fill. |
 | 710-P120 The FAERIS recording of Eidolon teaches the team about it | "Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect" (B-0542)<br>"now they have a FAERIS recording and analysis of Eidolon for more information that the team learns about it" (B-0517) | **draft move 20 8a** "The drone turns on the spot, reading something Tess cannot see" |  | **ruling B-0517** "this is how the team learns more about Eidolon"<br>**ruling B-0542** "Tess plays the recording for them all" | Joe placed it in move 23. No ratified beat yet. |
 | 710-P121 The ongoing Webb trial, and the ruling that breaks during the march | "we have to seed the dictators going missing alongside the ongoing Webb trial" (B-0523)<br>"Breaks during the march. It invites even more mob fear" (B-0522) | **ruling B-0523** "the ongoing Webb trial"<br>**draft move 22 3** "The Webb trial runs along the bottom of the screen" [reader's pick] |  | **ruling B-0522** "The news that Webb is not indicted breaks during the march" | Move 22 is the only beat that mentions the trial so far; Joe said to seed it when it is time. When in the day the news breaks is not placed. |
-| 710-P124 The enemy fails to finish because its members want different things | "the enemy fails to finish because its members want different things" (B-0528, a maybe)<br>"it would set up 27, where the enemy's own blunder leans on the piece brought up at 24" (B-0528, a maybe) | **ruling B-0528** "the SecDef and Whitford piece brought up at 24" |  | **ruling B-0528** "the enemy's own blunder leans on that piece" | Joe called this a favorite, so it is held and not settled. Moves 24 and 27 have no beats. |
+| 710-P124 The enemy fails to finish because its members want different things | "the enemy fails to finish because its members want different things" (B-0528, a maybe)<br>"it would set up 27, where the enemy's own blunder leans on the piece brought up at 24" (B-0528, a maybe)<br>"this needs to be properly seeded. We're missing a villain scene or two" (B-0578) | **ruling B-0528** "the SecDef and Whitford piece brought up at 24"<br>**ruling B-0578** "at move 24 nobody on the enemy's side wants the same ending" |  | **ruling B-0578** "PAYOFF: moves 24 and 27"<br>**ruling B-0528** "the enemy's own blunder leans on that piece" | Joe called this a favorite, so it is held and not settled. Joe wants one theory committed to for both moves, because the ending rests on it (B-0577), and it has to be seeded earlier, in a villain scene or two that do not exist yet (B-0578). Moves 24 and 27 have no beats. |
 | 710-P126 Ahdia Prime was there when Geneva was shot, so her help at the climax is earned | "Ahdia Prime was present where Geneva was shot. So whether or not readers realize it, it's not Deus Ex Machina" (B-0536) | **ruling B-0536** "Ahdia-Prime was present where Geneva was shot" | **ruling B-0537** "Unseen, she draws Eidolon off Ruth at a cost to herself" [Joe: maybe] | **ruling B-0536** "her unseen help at the climax" | No ratified beat shows Prime at the shooting, and the climax has no beats. |
 | 720-P39 What Jericho told Ruth about Eidolon, and when the squad hears it | "Ruth tells them all what Jericho told her" (B-0542)<br>"Ruth says, confirming what she learned from Jericho" (B-0542) | **draft move 19 9** "EIDOLON" |  | **ruling B-0542** "Ruth tells them all what Jericho told her" | Placed by Joe in move 23. No ratified beat yet. |
 | 710-P128 The protesters are in harm's way, and the squad go because of it | "They have to go face certain doom because people are in danger" (B-0557)<br>"That has to fundamentally be the stakes at the end" (B-0557)<br>"Kain gets Whitford to agree to extreme measures" (B-0558) | **ruling B-0558** "Kain gets Chief Whitford to agree to extreme measures against them" |  | **ruling B-0557** "The squad go to face certain doom because people are in danger" | No beat yet. Where Kain's scene with Whitford sits, and how the squad learn of it, is not decided. |
 
-### Pays off in a later book (24)
+### Pays off in a later book (25)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -95,6 +96,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 720-P35 Bellatrix was Naima, Ahdia and Firas's mother | "what Bellatrix does not reveal is that she was once Naima, too, Diana's mother" (decisions log)<br>Joe's answer: "ok. we'll go with that" (LOG) | nothing planted yet |  | **ruling CF-0758** "Bellatrix was Naima" [later books] [reader's pick] | Joe agreed it comes after the reveal that Geneva is Bellatrix. Nothing in the Book 2 beats plants it. |
 | 710-P115 Ruth doesn't keep Ahdia's secret this time | "Ruth redeems herself from book 1 by not keeping Ahdia's secret from the rest of the team" (decisions log) | **ruling B-0013** "ends when Ruth finds her asleep with the Exile Island show on TV" [reader's pick] |  | **ruling OG-0019** "Ruth tells the team Ahdia's secret" [Book 3] |  |
 | 710-P114 Ahdia keeps the squad at arm's length | "the Ahdia and Leah conversation could highlight Ahdia keeping the squad at arm's length" (B-0193)<br>"Part of Ahdia's growth is becoming personally involved and invested in them" (B-0176) | **draft debate 10** "Nobody looks at her for longer than the joke lasts" [reader's pick]<br>**draft debate 12** "Nobody sees her go" [reader's pick] |  | **ruling B-0176** "Part of Ahdia's growth is becoming personally involved" [later books] | The late-night scene with Leah has two beats so far, and neither shows this. |
+| 710-P129 Bellatrix gives Eidolon a human avatar | "Bellatrix eventually gives Eidolon a human avatar to exist in" (B-0582) | **ruling B-0583** "Bellatrix sees Eidolon as a weapon" [reader's pick] |  | **ruling B-0582** "Eventually Bellatrix gives Eidolon a human avatar to exist in" [later books] | Which book is not set. No beat plants it yet. |
 
 ### Pays off in a first-draft beat that was only holding a place (5)
 

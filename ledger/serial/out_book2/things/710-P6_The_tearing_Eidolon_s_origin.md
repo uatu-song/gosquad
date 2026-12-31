@@ -18,7 +18,7 @@ Beats and rulings, not finished pages.
 | 710-P6.2.b00.610.010 | tearing 9 | Used |  |  |
 | 710-P6.2.b00.610.011 | tearing 10 | Used |  |  |
 
-## Rulings (6)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -28,3 +28,4 @@ Beats and rulings, not finished pages.
 | 710-P6.2.r00.900.004 | B-0287, changed in part by B-0309, about the first draft, no longer standing | Ruled | The ten tearing shots (Bellatrix tears the fear fragment out of the whole being; Eidolon's origin) are ratified. The tearing is its own chapter, no part of chapter 4. It sits after Geneva is shot; chapter number not set. Shots: BEATS_FEAR_RESPONSE.md. | Eidolon, Bellatrix, Geneva Windrow, The whole being Eidolon is torn from, Geneva's assassination |
 | 710-P6.2.r00.900.005 | B-0310 | Ruled | The tearing happens before the book's events (it is the prologue). It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. This replaces the working reading that the tearing itself happens after Geneva's death; the rest of that ruling (Geneva was Bellatrix's avatar; she then backs Kain) stands. | Eidolon, Bellatrix, Harding Kain, Geneva Windrow, Geneva's assassination |
 | 710-P6.2.r00.900.006 | B-0311 | Ruled | Both stand: the brief poetic prologue (under a page), and the ten-shot tearing chapter used right after Geneva is shot, as the full telling (shots 1-8 what already happened, 9-10 the deployment). To be massaged into place when the book gets there. This reverses 'replace' from B-0309. | Eidolon, Bellatrix, Geneva Windrow, Geneva's assassination |
+| 710-P6.2.r00.900.007 | B-0580, series | Ruled | MOTIVE: Eidolon wants to be whole again, whether they know it consciously or not. (Eidolon is the fear fragment torn from a whole being; sentient, B-0579.) | Eidolon, The whole being Eidolon is torn from |

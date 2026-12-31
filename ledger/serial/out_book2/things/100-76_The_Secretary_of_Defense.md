@@ -21,8 +21,8 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-76.2.r00.880.001 | ruling B-0570 | Holds piece | first piece: wakes at 24, takes at 28, gone at 29. | Book 2: Black's king's rook |
-| 100-76.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: taken by Tess's rook at 23, the ball. | Book 2: Black's c-pawn |
-| 100-76.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: "you'll have a friend in the oval office." | Book 2: Black's king |
+| 100-76.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: steps out at 3, sits in the centre from 7, and is taken by Tess's rook at 23, where the squad compare notes and the ball line clicks. | Book 2: Black's c-pawn |
+| 100-76.2.r00.880.003 | ruling B-0570 | Holds piece | third piece | Book 2: Black's king |
 
 ## Rulings (9)
 

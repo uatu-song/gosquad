@@ -28,7 +28,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 1 | 1 | 33 |
+| 195-8 | Bellatrix | 1 | 1 | 35 |
 
 ## 260 Tech: other devices
 
@@ -46,7 +46,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 1 |  | 7 |
+| 510-1 | The Go Squad | 1 |  | 8 |
 
 ## 530 Organizations: business, politics, crime
 

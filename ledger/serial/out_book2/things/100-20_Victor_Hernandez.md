@@ -88,7 +88,7 @@ Beats and rulings, not finished pages.
 | 100-20.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: his arc is the romance; it falls at 17 when Leah is rounded up. | Book 2: White's g1 knight |
 | 100-20.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: Korede will eventually join the squad; the opening puts Victor beside him. MEDIUM. | Book 2: White's d-pawn |
 
-## Rulings (48)
+## Rulings (49)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -139,7 +139,8 @@ Beats and rulings, not finished pages.
 | 100-20.2.r23.900.045 | B-0548 | Ruled | Ben should not make the fart joke after Victor does. His 'Light a match?' is cut, and with it Tess's 'It's not an actual fart, Ben' and his 'Sorry! I'm just... spitballing', which depended on it (Claude's reading of the extent). Victor's joke and Ruth's 'Makes sense it's a vapor' stay. Ben offers the soldier's drill instead (B-0547). | Ben Bukowski, Ruth Carter, Tess Whitford, Eidolon as a mist, what FAERIS can detect |
 | 100-20.2.r23.900.046 | B-0549 | Ruled | Joe's lines for move 23, after the vapor plan is offered. Ruth, doom and gloom: "We don't even know if it's actually a vapor, it's too dangerous". Victor: "Hey, jefe, we already have one gloom girl, it's the best we got." (Gloom Girl is Tess's codename; jefe is Victor's word for Ruth as leader.) Leads into her disbanding them at 24. | Ruth Carter, Tess Whitford, Disbanding the squad, Eidolon as a mist, what FAERIS can detect |
 | 100-20.2.r23.900.047 | B-0552, changed in part by B-0553 | Ruled | Leah is at the penthouse, not at the parkour academy, while the others compare notes and plan (moves 23 and 24). So the four at the Academy are Tess, Victor, Ben and Ruth, and Ruth is left there alone when the other three go. Ruth's injection of Leah (off page, B-0501) therefore happens at the penthouse. | Leah Turner, Ruth Carter, The parkour school (the Academy), Ahdia's penthouse, Parkour and freerunning, Ben Bukowski, Tess Whitford, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know its name and what it does |
-| 100-20.2.r00.900.048 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
+| 100-20.2.r01.900.048 | B-0571 | Ruled | On the second pass (the game laid out again on the triplets), move 1 keeps Joe's opening as it was: Korede, the march his sister Leta leads, the squad landing. The piece is Korede's pawn, also Leta's and Victor's. | The Go Squad, Korede Owolowo, Leta Owolowo, The march |
+| 100-20.2.r00.900.049 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
 
 ## First draft, only holding a place, counted apart (19)
 

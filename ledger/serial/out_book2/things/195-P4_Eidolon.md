@@ -45,7 +45,7 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.880.003 | ruling B-0138 | Holds piece | third piece | Book 2: Black's a-pawn |
 | 195-P4.2.r00.640.002 | ruling B-0168 | Pays off | "neutralized by Ahdia's dictator show" (named by Joe) (happens in Book 3) |  |
 
-## Rulings (68)
+## Rulings (74)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -117,6 +117,12 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.900.066 | B-0563, open, not chosen | Ruled | OPEN question of Joe's: what is Eidolon's game in Book 2? His idea, not chosen: Eidolon holds the city ransom until Ahdia turns herself in. (Rests on B-0561: Eidolon wants Ahdia by proxy for Bellatrix.) | Ahdia Bacchus, Bellatrix |
 | 195-P4.2.r00.900.067 | B-0564 | Ruled | Eidolon needs a way to communicate, and it does not have to be words. How is not decided. Joe asked who on the team is closest to an empath as a possible channel. |  |
 | 195-P4.2.r00.900.068 | B-0565, holding idea | Ruled | Holding ('I think'): Ryu has to get involved, and uses his tech to create some kind of interface, as the way Eidolon communicates (B-0564, not necessarily words). This is also how Ryu is brought back into the ending (B-0554: he was being forgotten, and would be impacted by CADENS being compromised). What the interface is, where he builds it, and at which move: not decided. | Dr. Ryu Matsuda, CADENS, The interface Ryu builds to Eidolon (held) |
+| 195-P4.2.r00.900.069 | B-0573, changed in part by B-0575 | Ruled | Book 2 still needs an overhaul because of the villain problem: Joe can say what each antagonist does and not what any of them wants, so the squad spend the book reacting to events, not to a person who believes something. His points: Kain is winning; 'Bad for business, permanently' is the first want he says aloud, it is a stock one, and it cuts against the fear campaign, since a frightened march is what gets him votes. Whitford and the Secretary are known only by 'Yes, sir.'; when they go over Kain's head it is unclear what they want that he does not, so the split reads as arranged. Eidolon is the scariest thing in the book but with no want it is weather; the ransom idea is the only place a villain's want points at a person the reader cares about. Wanting Ahdia by proxy is three people borrowing a motive from someone never met in this book, and nobody on the page is actually hunting her. Jericho is the only one who feels like he has his own mind, and the reader does not know he is against them. Nothing here decides the fix. | Harding Kain, Dr. Jericho, Chief John Whitford, Ahdia Bacchus, The Go Squad, The reader gets to see the villains' side |
+| 195-P4.2.r00.900.070 | B-0579, series | Ruled | Eidolon is sentient simply by virtue of being able to live valenced experiences: things feel good or bad to it. So it can have a why of its own, not only a goal it was pointed at. |  |
+| 195-P4.2.r00.900.071 | B-0580, series | Ruled | MOTIVE: Eidolon wants to be whole again, whether they know it consciously or not. (Eidolon is the fear fragment torn from a whole being; sentient, B-0579.) | The whole being Eidolon is torn from, The tearing: Eidolon's origin |
+| 195-P4.2.r00.900.072 | B-0581, series | Ruled | Do not gender Eidolon. No he or she in beats, notes or prose; Joe's own usage is they. Earlier notes and rulings that say 'he' for Eidolon are to be read as ungendered. |  |
+| 195-P4.2.r00.900.073 | B-0582, series | Ruled | Eventually Bellatrix gives Eidolon a human avatar to exist in, and that really messes with them. Which book is not stated here (per the planning files, an embodied Eidolon appears in the book after the 28-move game; not ruled). | Bellatrix |
+| 195-P4.2.r00.900.074 | B-0583, series | Ruled | Bellatrix sees Eidolon as a weapon. It is kind of an analogue of what the FAERIS drones are to CADENS and the squad: a sentient being used as a tool by those who do not treat it as sentient (FAERIS: 'sentient AI that no one considers sentient'; Mother FAERIS enslaved by CADENS, B-0481 to B-0483; Eidolon sentient, B-0579). PARALLEL to track across the series. | Mother FAERIS, The Go Squad, CADENS, FAERIS, FAERIS becomes aware, Bellatrix, A sentient being used as a tool: Eidolon and FAERIS |
 
 ## First draft, only holding a place, counted apart (5)
 

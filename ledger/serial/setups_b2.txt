@@ -792,9 +792,12 @@ N Joe ruled both halves; putting them together is Claude's reading. What brings 
 = enemysplit|710|The enemy fails to finish because its members want different things
 J? B-0528 "the enemy fails to finish because its members want different things"
 J? B-0528 "it would set up 27, where the enemy's own blunder leans on the piece brought up at 24"
+J B-0578 "this needs to be properly seeded. We're missing a villain scene or two"
 S* B-0528 the SecDef and Whitford piece brought up at 24
+S* B-0578 at move 24 nobody on the enemy's side wants the same ending
+P* B-0578 PAYOFF: moves 24 and 27
 P* B-0528 the enemy's own blunder leans on that piece
-N Joe called this a favorite, so it is held and not settled. Moves 24 and 27 have no beats.
+N Joe called this a favorite, so it is held and not settled. Joe wants one theory committed to for both moves, because the ending rests on it (B-0577), and it has to be seeded earlier, in a villain scene or two that do not exist yet (B-0578). Moves 24 and 27 have no beats.
 = identityshield|710|The secret identity saves the squad, then Ruth asks them to give it up
 A B-0529 "That's good"
 S* B-0529 the secret identity is what saves them at 24
@@ -826,3 +829,14 @@ J B-0558 "Kain gets Whitford to agree to extreme measures"
 S* B-0558 Kain gets Chief Whitford to agree to extreme measures against them
 P* B-0557 The squad go to face certain doom because people are in danger
 N No beat yet. Where Kain's scene with Whitford sits, and how the squad learn of it, is not decided.
+= eidolonwhole|720|Eidolon wants to be whole again
+J B-0580 "Eidolon wants to be whole again, whether they know it consciously or not"
+S T:9 a scrap of fear
+S B-0579 things feel good or bad to it
+S* B-0580 Eidolon wants to be whole again
+N Joe has ruled what Eidolon wants, and that Eidolon is sentient (B-0579). When the reader learns it, and whether they are ever made whole, is not set.
+= eidolonavatar|710|Bellatrix gives Eidolon a human avatar
+J B-0582 "Bellatrix eventually gives Eidolon a human avatar to exist in"
+S B-0583 Bellatrix sees Eidolon as a weapon
+P* B-0582@later Eventually Bellatrix gives Eidolon a human avatar to exist in
+N Which book is not set. No beat plants it yet.

@@ -1,0 +1,12 @@
+# 710-P130 The reader gets to see the villains' side: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## Rulings (4)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P130.2.r00.900.001 | B-0573, changed in part by B-0575 | Ruled | Book 2 still needs an overhaul because of the villain problem: Joe can say what each antagonist does and not what any of them wants, so the squad spend the book reacting to events, not to a person who believes something. His points: Kain is winning; 'Bad for business, permanently' is the first want he says aloud, it is a stock one, and it cuts against the fear campaign, since a frightened march is what gets him votes. Whitford and the Secretary are known only by 'Yes, sir.'; when they go over Kain's head it is unclear what they want that he does not, so the split reads as arranged. Eidolon is the scariest thing in the book but with no want it is weather; the ransom idea is the only place a villain's want points at a person the reader cares about. Wanting Ahdia by proxy is three people borrowing a motive from someone never met in this book, and nobody on the page is actually hunting her. Jericho is the only one who feels like he has his own mind, and the reader does not know he is against them. Nothing here decides the fix. | Harding Kain, Eidolon, Dr. Jericho, Chief John Whitford, Ahdia Bacchus, The Go Squad |
+| 710-P130.2.r00.900.002 | B-0574 | Ruled | To work on the villain problem (B-0573), tell each villain's story based on their piece assignments in the triplet working set (B-0570). An approach Joe thinks might help; what each villain wants is still his to rule. |  |
+| 710-P130.2.r00.900.003 | B-0575 | Ruled | It is fine that the protagonists react to the villains' actions. The fix for the villain problem (B-0573) is that the reader is allowed to see the villains' story, so the reader can judge whether they are a menace, or have a point, or both, and so they are a real threat. Refines B-0573: the squad reacting is not the fault; the villains' side being unseen is. | The Go Squad |
+| 710-P130.2.r00.900.004 | B-0578 | Ruled | SETUP needed: that at move 24 nobody on the enemy's side wants the same ending (Claude's working theory for 24, B-0577) has to be properly seeded earlier in the book. PAYOFF: moves 24 and 27. Book 2 is missing a villain scene or two; villain scenes helped Book 1. Where they go is not decided. | The enemy fails to finish because its members want different things |

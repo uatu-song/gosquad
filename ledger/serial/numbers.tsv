@@ -1228,6 +1228,8 @@
 710	P126	primepresent		Ahdia Prime was there when Geneva was shot, so her help at the climax is earned
 710	P127	vaporplan		The squad's guess: deal with Eidolon like a vapor
 710	P128	protestdanger		The protesters are in harm's way, and the squad go because of it
+710	P129	eidolonavatar		Bellatrix gives Eidolon a human avatar
+710	P130	villainstory		The reader gets to see the villains' side
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1300,6 +1302,7 @@
 720	P37	ahdiaprime		Ahdia Prime exists
 720	P38	jerichosecret		What Tess glimpses Jericho doing at CADENS
 720	P39	ruthtells		What Jericho told Ruth about Eidolon, and when the squad hears it
+720	P40	eidolonwhole		Eidolon wants to be whole again
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend
@@ -1567,6 +1570,7 @@
 810	19	powerover	THM-POWER-WITHOUT-OVERSIGHT	Power without oversight
 810	P1	fearresponse		Fear response: fight, flight or freeze as fuel
 810	P2	leadership		What makes for good leadership
+810	P3	usedastool		A sentient being used as a tool: Eidolon and FAERIS
 820	1	alljokes		All jokes
 820	2	j_sat		Satire (police, media, politics, bureaucracy)
 820	3	j_irn		Comic irony

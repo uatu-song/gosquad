@@ -77,11 +77,11 @@ Claude's reasons, from the triplets file. MEDIUM and THIN are its own marks for 
 - **Dr. Ryu Matsuda**: White's b-pawn: his secret care of Ahdia. White's queen: he is her support and has the crush; his Book 1 set was built on her piece as what he watches. White's e-pawn: where he stands; Joe: if CADENS is compromised he'd be impacted; it falls at 22.
 - **Director Harriet Bourn**: White's e-pawn: CADENS; one step at 4, taken at 22. White's light bishop: Joe ruled a personal tie to Geneva. White's king: Bourn comes to Ruth by back channels at 9 and 10; Ruth is who she backs.
 - **Leta Owolowo**: White's g-pawn: still until 33, takes at 34, stands. White's d-pawn: her brother. White's king's rook: her partner, from her side.
-- **Korede Owolowo**: White's d-pawn (Joe's own): Joe's. White's g-pawn: his sister; hers stands at the end, where Joe brings him back beside her. White's king's rook: Tess pulls him from the pile, and he is her date to the ball at 23.
+- **Korede Owolowo**: White's d-pawn (Joe's own): Joe's. White's g-pawn: his sister; hers stands at the end, where Joe brings him back beside her. White's king's rook: Tess pulls him from the pile, and he is her date to the ball. (Corrected: the first pass has the ball at move 15, where this rook does not move; it takes the secret at 23, when the ball line clicks.) THIN.
 - **Geneva Windrow**: White's light bishop: gone at 6.
 - **Harding Kain**: Black's king: no reason written. Black's king's rook: Joe ruled he gets Whitford to agree to extreme measures. Black's queen: his reach; walks through the squad 18 to 28, thrown away at 27.
-- **The Secretary of Defense**: Black's king's rook: wakes at 24, takes at 28, gone at 29. Black's c-pawn: taken by Tess's rook at 23, the ball. Black's king: "you'll have a friend in the oval office."
-- **Chief John Whitford**: Black's king's rook: wakes at 24, takes at 28, gone at 29. Black's c-pawn: taken by Tess's rook at 23, the ball. Black's king: "you'll have a friend in the oval office."
+- **The Secretary of Defense**: Black's king's rook: wakes at 24, takes at 28, gone at 29. Black's c-pawn: steps out at 3, sits in the centre from 7, and is taken by Tess's rook at 23, where the squad compare notes and the ball line clicks. Black's king: no reason written.
+- **Chief John Whitford**: Black's king's rook: wakes at 24, takes at 28, gone at 29. Black's c-pawn: steps out at 3, sits in the centre from 7, and is taken by Tess's rook at 23, where the squad compare notes and the ball line clicks. Black's king: no reason written.
 - **Eidolon**: Black's dark bishop (Joe's own): no reason written. Black's g8 knight (Joe's own): no reason written. Black's a-pawn (Joe's own): no reason written.
 - **The shooter, no face shown**: Black's light bishop: no reason written.
 - **Officer Webb**: Black's b8 knight: no reason written.

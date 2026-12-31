@@ -17,7 +17,7 @@ Beats and rulings, not finished pages.
 | 710-P1.2.b00.610.008 | dinner at Tess's 4 | Used | what the intel is for |  |
 | 710-P1.2.b00.610.009 | move 21 2 | Used | the one it is bigger than |  |
 
-## Rulings (25)
+## Rulings (26)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -46,3 +46,4 @@ Beats and rulings, not finished pages.
 | 710-P1.2.r23.900.023 | B-0550 | Ruled | They go with an untested idea of a plan (treat Eidolon as a vapor), because that is the best they have got. SETUP: an untested plan. PAYOFF: what happens when they try it at the march (27 on); not laid out. | Eidolon, The Go Squad, Eidolon as a mist, what FAERIS can detect, Event: The squad guess that Eidolon is a vapor and can be dealt with like one |
 | 710-P1.2.r24.900.024 | B-0556 | Ruled | Ruth cannot disband the squad and then go on brainstorming at the academy. The disbanding is the very last thing she says to the squad before they head out to face danger. So in the 23-24 chapter the order is: notes, the recording, the plan, gearing up, and then her disbanding as her final words to them. Joe also asked what the squad are heading out to do (overwatch for the march on TRIOMF?); not ruled; the proposed shots hold it as going back to the march. | Ruth Carter, The Go Squad, TRIOMF, Disbanding the squad, TRIOMF and what Kain runs through it, everything, Event: Ruth disbands the squad, the last thing she says to them before they go |
 | 710-P1.2.r24.900.025 | B-0557 | Ruled | The people need to be in danger, whatever the reason is. The squad go to face certain doom because people are in danger: the protesters are in harm's way. That is fundamentally the stakes at the end of Book 2. As laid out so far (squad heading back to the march after 23-24) this is missing, which makes what they are doing contrived. What puts the protesters in danger is not decided. | The Go Squad, The marchers, Event: Kain gets Whitford to agree to extreme measures against the protesters |
+| 710-P1.2.r01.900.026 | B-0571 | Ruled | On the second pass (the game laid out again on the triplets), move 1 keeps Joe's opening as it was: Korede, the march his sister Leta leads, the squad landing. The piece is Korede's pawn, also Leta's and Victor's. | The Go Squad, Victor Hernandez, Korede Owolowo, Leta Owolowo |

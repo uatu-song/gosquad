@@ -363,3 +363,6 @@ pc_b_epawn|930|Book 2: Black's e-pawn||
 pc_b_fpawn|930|Book 2: Black's f-pawn||
 pc_b_gpawn|930|Book 2: Black's g-pawn||
 pc_b_hpawn|930|Book 2: Black's h-pawn||
+usedastool|810|A sentient being used as a tool: Eidolon and FAERIS||a sentient being used as a tool
+villainstory|710|The reader gets to see the villains' side||villain problem/villain's story/villains' story/villain scene
++enemysplit||||enemy's split/on the enemy's side wants

@@ -75,7 +75,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.b00.610.011 | move 22 10 | Used | the last official cover is gone |  |
 | 510-1.2.b00.620.006 | move 22 10 | Knows | not that it has happened |  |
 
-## Rulings (97)
+## Rulings (102)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -169,13 +169,18 @@ Beats and rulings, not finished pages.
 | 510-1.2.r24.900.088 | B-0557 | Ruled | The people need to be in danger, whatever the reason is. The squad go to face certain doom because people are in danger: the protesters are in harm's way. That is fundamentally the stakes at the end of Book 2. As laid out so far (squad heading back to the march after 23-24) this is missing, which makes what they are doing contrived. What puts the protesters in danger is not decided. | The marchers, The march, Event: Kain gets Whitford to agree to extreme measures against the protesters |
 | 510-1.2.r24.900.089 | B-0558 | Ruled | What puts the protesters in harm's way at the end: Kain gets Chief Whitford to agree to extreme measures against them. Kain's line (Joe's, verbatim, 'death with' read as 'dealt with'): "Whitford, I'm going to be president. you'll have a friend in the oval office. But these protesters. They're bad for business. We need them death with. Permanently." This is the danger the squad go out to face (B-0557). Where the scene sits and how the squad learn of it are not decided. | Harding Kain, Chief John Whitford, The marchers, Event: Kain gets Whitford to agree to extreme measures against the protesters |
 | 510-1.2.r00.900.090 | B-0567 | Ruled | The squad use the FAERIS drones to communicate with Ryu (who has locked himself down in his lab, B-0566). | Dr. Ryu Matsuda, Translocation (FAERIS), FAERIS |
-| 510-1.2.r00.900.091 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.092 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.093 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.094 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.095 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.096 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.097 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r01.900.091 | B-0571 | Ruled | On the second pass (the game laid out again on the triplets), move 1 keeps Joe's opening as it was: Korede, the march his sister Leta leads, the squad landing. The piece is Korede's pawn, also Leta's and Victor's. | Victor Hernandez, Korede Owolowo, Leta Owolowo, The march |
+| 510-1.2.r00.900.092 | B-0573, changed in part by B-0575 | Ruled | Book 2 still needs an overhaul because of the villain problem: Joe can say what each antagonist does and not what any of them wants, so the squad spend the book reacting to events, not to a person who believes something. His points: Kain is winning; 'Bad for business, permanently' is the first want he says aloud, it is a stock one, and it cuts against the fear campaign, since a frightened march is what gets him votes. Whitford and the Secretary are known only by 'Yes, sir.'; when they go over Kain's head it is unclear what they want that he does not, so the split reads as arranged. Eidolon is the scariest thing in the book but with no want it is weather; the ransom idea is the only place a villain's want points at a person the reader cares about. Wanting Ahdia by proxy is three people borrowing a motive from someone never met in this book, and nobody on the page is actually hunting her. Jericho is the only one who feels like he has his own mind, and the reader does not know he is against them. Nothing here decides the fix. | Harding Kain, Eidolon, Dr. Jericho, Chief John Whitford, Ahdia Bacchus, The reader gets to see the villains' side |
+| 510-1.2.r00.900.093 | B-0575 | Ruled | It is fine that the protagonists react to the villains' actions. The fix for the villain problem (B-0573) is that the reader is allowed to see the villains' story, so the reader can judge whether they are a menace, or have a point, or both, and so they are a real threat. Refines B-0573: the squad reacting is not the fault; the villains' side being unseen is. | The reader gets to see the villains' side |
+| 510-1.2.r00.900.094 | B-0577 | Ruled | The book needs a working theory, committed to, that explains the enemy's two failures on the board: at move 24 (a forced win is there and is not taken) and at move 27 (the enemy throws its strongest piece away). Joe: the whole ending rests on it. The theory itself is not yet chosen; standing material is B-0528 (the enemy's members want different things) and B-0529 (they cannot see the win because the squad's identity is the shield). |  |
+| 510-1.2.r00.900.095 | B-0583, series | Ruled | Bellatrix sees Eidolon as a weapon. It is kind of an analogue of what the FAERIS drones are to CADENS and the squad: a sentient being used as a tool by those who do not treat it as sentient (FAERIS: 'sentient AI that no one considers sentient'; Mother FAERIS enslaved by CADENS, B-0481 to B-0483; Eidolon sentient, B-0579). PARALLEL to track across the series. | Eidolon, Mother FAERIS, CADENS, FAERIS, FAERIS becomes aware, Bellatrix, A sentient being used as a tool: Eidolon and FAERIS |
+| 510-1.2.r00.900.096 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.097 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.098 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.099 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.100 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.101 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.102 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
 ## First draft, only holding a place, counted apart (22)
 

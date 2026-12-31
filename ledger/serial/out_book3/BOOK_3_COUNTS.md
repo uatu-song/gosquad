@@ -41,7 +41,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-P4 | Eidolon | 1 | 3 | 6 |
+| 195-P4 | Eidolon | 1 | 3 | 11 |
 
 ## 410 Places: city and public
 
@@ -59,7 +59,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad |  | 3 | 7 |
+| 510-1 | The Go Squad |  | 3 | 8 |
 
 ## 710 Story: setups and payoffs
 

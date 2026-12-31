@@ -57,7 +57,7 @@ Beats and rulings, not finished pages.
 | 100-P2.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: her brother. | Book 2: White's d-pawn |
 | 100-P2.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: her partner, from her side. | Book 2: White's king's rook |
 
-## Rulings (37)
+## Rulings (38)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -98,3 +98,4 @@ Beats and rulings, not finished pages.
 | 100-P2.2.r00.900.035 | B-0525 | Ruled | Changes B-0508: when Eidolon's infection takes them at the march, Leta and Korede do not attack Tess. Leta is petrified and Korede cries hysterically. | Korede Owolowo, Tess Whitford, Eidolon, The march, Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and does not know why |
 | 100-P2.2.r00.900.036 | B-0526 | Ruled | Kept as it was (B-0219): at the climax, after the unmasking and Eidolon's pivot, Leta steps in front of the people turning on Ruth (33) and they back off (34). SETUP (now also): Leta petrified by the infection at move 21 (B-0525). PAYOFF: the woman who could not move steps in front of a mob. What brings her out of it, and how she stops them, are not decided. | Ruth Carter, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Eidolon, Event: Leta steps in front of the people turning on Ruth, and they back off |
 | 100-P2.2.r21.900.037 | B-0527, about the first draft, no longer standing | Ruled | Move 21 (the march sets off and the people beside them turn; eleven shots, with Leta petrified and Korede crying) is ratified as laid out, on Joe's 'Go', read by Claude as ratify and move on. Claude's holding picks inside stay marked. | Tess Whitford, Korede Owolowo, The march |
+| 100-P2.2.r01.900.038 | B-0571 | Ruled | On the second pass (the game laid out again on the triplets), move 1 keeps Joe's opening as it was: Korede, the march his sister Leta leads, the squad landing. The piece is Korede's pawn, also Leta's and Victor's. | The Go Squad, Victor Hernandez, Korede Owolowo, The march |
