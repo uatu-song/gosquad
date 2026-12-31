@@ -26,8 +26,15 @@
     ]
    ],
    [
+    "There is ice cream in the freezer.",
+    "Luck very high. Your ruling: the lucky break is something mundane.",
+    [
+     "Tess"
+    ]
+   ],
+   [
     "Her father texts her about the dinner he mentioned at the ball. She ignores it.",
-    "Your scene. Luck very high, by Tess's agent: a way in to Kain's circle arrives unasked, and she sees only her dad. Nerve a little high.",
+    "Your scene. Nerve a little high: she leaves it unanswered.",
     [
      "Tess",
      "Whitford"
@@ -55,10 +62,13 @@
    "Leta isn't there. \"She's not sleeping that night. She's working. Tess is alone with her thoughts.\"",
    "She is alone because she needs to digest all that craziness, and she acknowledges that this repeats going it alone.",
    "She ignores her father's text. Flagged as a potential setup.",
-   "It ends with Ruth's text. Tess answers that one at once."
+   "It ends with Ruth's text. Tess answers that one at once.",
+   "The lucky break is \"something mundane, like ice cream in the freezer or something\"."
   ],
   "open": [
-   "Is the big luck her father's text?"
+   "What is she actually going over? (5 of 6 raters)",
+   "She unmasked near Leta tonight. Does she wonder what Leta saw?",
+   "She saw her father directing the police hours ago, and his dinner text doesn't touch that."
   ],
   "present": [
    "Whitford",
