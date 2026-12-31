@@ -1066,6 +1066,15 @@
      "Leah",
      "Leta"
     ]
+   ],
+   [
+    "Before she goes, she tells Korede to come by the penthouse whenever he wants. He's welcome. She gives him her spare key.",
+    "Joe: \"Leah, who lives at the penthouse, invites him to come over whenever he wants when they're last together, he's welcome.\" Added for move 7.",
+    [
+     "Korede",
+     "Leah",
+     "Leta"
+    ]
    ]
   ],
   "rests_on": "Victor's talk with Korede, and the masks coming off in Leta's march.",
@@ -1365,6 +1374,90 @@
    "At move 5 he can't tell what a fear is about. Here he can tell that one was made on purpose.",
    "Nothing says what he has been feeding on since he let go of the city.",
    "Two halves running, he feels a fear and draws back. A third would be too many."
+  ]
+ },
+ "13": {
+  "fixed": "The squad finally opens a way out for its stronger people. A small step, and this piece never moves again. A thinking move.",
+  "beat": [
+   [
+    "The night Ahdia is out at the club. Leta is at a meeting and Tess is at work, so Korede takes the bus to the penthouse. On the way, a TRIOMF guard with a rifle is minding somebody's dog outside a shop. Nobody's home.",
+    "Joe: \"He takes her up on it sooner than she expects, no one is home.\" \"We can get to know Caledonia more through these slower scenes.\"",
+    [
+     "Korede"
+    ]
+   ],
+   [
+    "Shoes lined up by the door, his own sandwich over the sink, one plate washed. The TV is black, with a light blinking. He opens it up, puts the screws in a saucer in order, and fixes it.",
+    "Joe: \"The TV won't play anything, but it's blinking or signaling. He fixes it.\" \"Korede is a mechanic.\"",
+    [
+     "Korede"
+    ]
+   ],
+   [
+    "\"Hi. You look tired. In a good way.\" It's Ryu, with Bourn behind him, expecting Ahdia. \"This is a wrong number. Is Ahdia home?\" \"Nobody's home, sir. But your call's fixed.\" \"It wasn't broken. It was ringing.\"",
+    "Joe: \"it's bourn and Ryu expecting Ahdia.\" Timing low: the wrong night, and he starts before there's a picture.",
+    [
+     "Korede",
+     "Ryu",
+     "Bourn"
+    ]
+   ],
+   [
+    "Ryu ought to hang up, and has to know how the boy got it open. \"Four screws.\" He takes him for a repairman. \"Is that your mom?\" \"She's my ride.\"",
+    "Nerve high: he stays on and answers everything. Insight low. Regard with Korede a little high.",
+    [
+     "Korede",
+     "Ryu",
+     "Bourn"
+    ]
+   ],
+   [
+    "\"Are you the boyfriend?\" \"No.\" Too fast. \"It hasn't been discussed.\" Bourn looks at him too, and waits. Then he sees Ahdia's slippers are gone. She went out and didn't tell him.",
+    "Cost high, and his morale drops 3. Notice a little high.",
+    [
+     "Korede",
+     "Ryu",
+     "Bourn"
+    ]
+   ],
+   [
+    "Bourn: \"No message.\" Ryu leaves one anyway: somebody called, she'll know who. Korede holds up a pen for his name and doesn't get one.",
+    "Trust with Korede very low, and it drops 1. Trust with Bourn low.",
+    [
+     "Korede",
+     "Ryu",
+     "Bourn"
+    ]
+   ],
+   [
+    "Ryu waves and thinks he's hung up. \"Was my tie straight?\" \"It was straight. You're still on.\" Korede gives him a thumbs-up, and Bourn ends it herself.",
+    "Joe: \"an awkward moment, built for cringe and laughs.\" Luck a little low.",
+    [
+     "Korede",
+     "Ryu",
+     "Bourn"
+    ]
+   ],
+   [
+    "He puts every screw back and leaves a note: \"Somebody called. You'll know who. Tie was straight.\" It doesn't mention that he fixed anything.",
+    "Joe: \"also continues seeding Korede's Go Squad membership (not this book, longer down the line).\"",
+    [
+     "Korede"
+    ]
+   ]
+  ],
+  "rests_on": "Leah's invitation, Ahdia at the club door, and the Secretary's call to Bourn.",
+  "rests_why": "Moves 4 and 5. Bourn wanted to warn Ahdia that somebody is asking about borrowed equipment, and never gets to.",
+  "honors_to": "Bourn's warning hasn't reached Ahdia. She'll come home to a note.",
+  "honors_to_why": "The board: a way is opened, and this piece never moves again.",
+  "present": [],
+  "rulings": [
+   "\"He fixes it and it's bourn and Ryu expecting Ahdia. It's an awkward moment, built for cringe and laughs but also continues seeding Korede's Go Squad membership (not this book, longer down the line).\""
+  ],
+  "open": [
+   "What Korede makes of the two people on the TV is left open.",
+   "Leah lives there and invited him. Nothing says where she is that night.",
+   "Bourn runs a spy agency, and she lets a stranger look at a private call for a good while without a reason given."
   ]
  }
 }
