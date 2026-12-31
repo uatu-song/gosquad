@@ -1105,3 +1105,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe edited the message: Leta says she knows WHO they are, and she needs them more than ever. Rest as B-0847: they are discussing that Webb is being reinstated and that they can't stop fighting; she asks if anyone has seen Tess, whom she hasn't seen since the truck night and thinks is avoiding her; Tess is. Changes B-0396 (Leta did not know who the squad are) and goes past move 4's hint: here she says it.
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-0847
+
+## 2026-12-31: Seed Isaiah's involvement in the fusion reactor (B-0849)
+
+**Joe, verbatim:** "We should honestly discuss Isaiah Bradley more. We need to seed his involvement in the fusion reactor"
+
+**Ruled:** Book 3 should discuss Isaiah more, and needs to seed his involvement in the fusion reactor. Joe wrote 'Isaiah Bradley'; the pages and earlier rulings have Isaiah Bennett (B-0134); being confirmed. What his involvement in the reactor is has not been said.
+
+**Filed:** book-level
