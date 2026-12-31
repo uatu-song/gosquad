@@ -2186,3 +2186,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** SETUP needed: that at move 24 nobody on the enemy's side wants the same ending (Claude's working theory for 24, B-0577) has to be properly seeded earlier in the book. PAYOFF: moves 24 and 27. Book 2 is missing a villain scene or two; villain scenes helped Book 1. Where they go is not decided.
 
 **Filed:** book-level
+
+## 2026-12-30: Ryu's interface: communication that is not language; possible theme or motif (B-0584)
+
+**Joe, verbatim:** "Once Ryu creates an interface, it's not language exactly, but it is communication. This is a concept that could be thematic or a motif throughout"
+
+**Ruled:** Once Ryu creates the interface, what passes between the squad and Eidolon is not language exactly, but it is communication. POSSIBLE THEME / MOTIF (Joe: 'could be'): communication without language, running throughout. Not yet confirmed as a registered motif. Builds on B-0564 (Eidolon needs a way to communicate, not words) and B-0565 (the interface).
+
+**Filed:** ARCS:CHR-RYU, ARCS:CHR-EIDOLON
