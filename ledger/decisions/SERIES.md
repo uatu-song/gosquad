@@ -755,3 +755,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Jericho can hold both a set of three and any pieces not assigned to anyone, on either side. That gives him an edge against both sides, a shadow influence. (Joe had asked whether this could hold for every book.)
 
 **Filed:** book-level
+
+## 2026-12-31: Jericho's pieces: every unassigned villain piece (B-0773)
+
+**Joe, verbatim:** "The villain side is probably littered with unassigned pieces. All Jericho"
+
+**Ruled:** All the unassigned pieces on the villain side are Jericho's.
+
+**Filed:** book-level; amends B-0772
