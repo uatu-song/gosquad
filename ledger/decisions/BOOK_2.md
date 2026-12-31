@@ -2594,3 +2594,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** At the chase (34) Ruth, who received Tess's drone at 30 (B-0647), gives it to Leah and tells her to get into the MCC and be their eyes. Leah translocates to the top of the penthouse and watches through the eyes of the FAERIS, tracking each runner. So Leah does not run (knee), and Ruth has no drone for the chase (Claude's reading: Ruth runs with the others; replaces Claude's suggestion that Ruth translocates in). SETUP: Tess gives Ruth her drone at 30; Leah's knee. PAYOFF: Leah, the one who cannot run, is the one who sees the whole city for them.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0647
+
+## 2026-12-31: Why Kain goes to the clone factory: Eidolon is there (B-0652)
+
+**Joe, verbatim:** "1"
+
+**Ruled:** Chosen by Joe (Claude's option 1) when he asked whether there is a reason Kain goes to the clone factory at all. Eidolon's body sits in that lab (B-0601, B-0612). The fear in the street is the only thing still working for Kain, and after Leta turns the crowd back (34) he goes to make the thing do its job; it fits how he sees Eidolon, as a thing that is his (B-0611). Both sides race for the same room, and Kain and Eidolon share a scene before the end. Replaces the reason in B-0623 ('the one place he feels safe', Claude's wording). SETUP: Kain treats Eidolon as a thing (B-0602, B-0611); Eidolon stationary in the lab (B-0601). PAYOFF: the factory at 35.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0623
