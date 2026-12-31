@@ -329,3 +329,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** For the beta test run: Whitford is the one who delivers the win to Kain (he holds the piece that lands the final blow). Chosen over Claude's pick of Bellatrix. Beta run only.
 
 **Filed:** ARCS:CHR-WHITFORD; amends B-0718
+
+## 2026-12-31: Book 3 process: on test runs Claude fills in the blanks and shows the fill and the questions (B-0722)
+
+**Joe, verbatim:** "Okay, so this is where the variety is primarily introduced. I don't want to think too hard on a beta run, you just fill in the blanks for these test runs, just show me what you filled in and what the questions were"
+
+**Ruled:** The author's choices at each move are where the variety mainly comes in. On beta and test runs Joe does not want to think hard: Claude fills in the blanks itself and shows what it filled in and what the questions were.
+
+**Filed:** book-level; amends B-0701
