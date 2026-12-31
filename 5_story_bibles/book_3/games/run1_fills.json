@@ -207,5 +207,96 @@
   "fixed": "The opening step. A thinking move, not a physical one.",
   "from_board": "Nothing. It is the first move of the game.",
   "rests_why": "From the Book 2 story."
+ },
+ "3": {
+  "fixed": "A quiet step on the squad's own side that props up Tess's piece and passes up taking Whitford's. A slip nobody feels yet. A thinking move.",
+  "beat": [
+   [
+    "Evenings at his community center, before the chief's board first sits, Victor opens a complaints clinic with his legal-aid lawyer, so people hurt by police have somewhere else to go.",
+    "Skill very high, insight high, timing high: he sees the chief's board would hand the police every complainant's name.",
+    [
+     "everyone (public)"
+    ]
+   ],
+   [
+    "TRIOMF Security is on the corner, and the hall fills anyway.",
+    "Nerve and notice a little high.",
+    [
+     "everyone (public)"
+    ]
+   ],
+   [
+    "He offers Leta the hall for her marchers, and she takes it. She knows him only as the center's director.",
+    "Leta's agent.",
+    [
+     "Victor",
+     "Leta"
+    ]
+   ],
+   [
+    "Leta wants the clinic advertised. He balks and can't say why, so she announces it by bullhorn at her next march and warns people TRIOMF is on the corner. He likes her less for it.",
+    "Regard with Leta low (his drops 1), trust a little low, charisma a little low.",
+    [
+     "Victor",
+     "Leta"
+    ]
+   ],
+   [
+    "With Ruth's leave he moves the squad's night watch from the penthouse to the roof across from the center. No roof covers both.",
+    "The board: the squares around the squad's own flag loosen. Luck a little low.",
+    [
+     "Victor",
+     "Ruth",
+     "Leah",
+     "Ahdia"
+    ]
+   ],
+   [
+    "Ruth questions leaving home uncovered, then gives the order herself, with terms: Leah watches and calls in and doesn't go down alone, nobody masked goes into the clinic, and Victor never signals the roof. She tells Ahdia herself.",
+    "Ruth's agent. Regard and trust a little high.",
+    [
+     "Victor",
+     "Ruth",
+     "Leah",
+     "Ahdia"
+    ]
+   ],
+   [
+    "Leah takes the roof, glad of a job that isn't on a couch, and irritated that he told her more than asked her. She says so once.",
+    "Leah's agent. Trust high, regard a little low.",
+    [
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "All three believe home needs no guard, because nobody remembers their faces.",
+    "The board: a slip nobody feels yet.",
+    [
+     "Victor",
+     "Ruth",
+     "Leah"
+    ]
+   ]
+  ],
+  "rests_on": "The arrests at the march, his lawyer getting Ben out, the forgotten faces, and Whitford's board.",
+  "rests_why": "From the Book 2 story and move 1, villains.",
+  "honors_to": "The watch is off the penthouse.",
+  "honors_to_why": "The board: at 9 this pawn is offered and traded off, and the squad's flag stays loosened for the rest of the game.",
+  "present": [
+   "Ahdia"
+  ],
+  "rulings": [],
+  "open": [
+   "What does the clinic do with names that the chief's board won't? (3 raters)",
+   "What is Victor holding back from Leta? He has an honest reason he could give her.",
+   "He puts Leah on a roof alone, limping, with TRIOMF on the corner, and doesn't hesitate.",
+   "Nobody remembers their faces, but Kain's side knew Ruth by name in Book 1. Ruth doesn't raise it.",
+   "Ruth's trust in Ahdia just dropped, and the island isn't felt here.",
+   "Victor was beaten days ago and it costs him nothing.",
+   "Does the clinic back Tess against her father's board? The board says this move props her up.",
+   "Which is given up later: the clinic, the hall or the roof?",
+   "The roof watch and the unguarded home are familiar."
+  ]
  }
 }

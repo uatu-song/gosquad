@@ -753,3 +753,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In move 1 Tess wonders what Leta saw when she unmasked near her that night, and her father's dinner text doesn't touch what she watched him do a few hours earlier, directing the police. Both were raters' notes; Joe: they hint at the events of the previous book.
 
 **Filed:** ARCS:CHR-TESS; amends B-0797
+
+## 2026-12-31: Working ahead (B-0802)
+
+**Joe, verbatim:** "either you can't multitask or you just need separate threads for those agents. I need you completely here with me for one move at a time."
+
+**Ruled:** The thread Joe is in works one move at a time with him and runs nothing ahead while he is on a move. Replaces the part of B-0794 that had the next move started in the same thread.
+
+**Filed:** book-level; amends B-0794
