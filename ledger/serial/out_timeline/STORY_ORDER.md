@@ -1881,9 +1881,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-0544, B-0550
 - Part of it, off the page: Ruth Carter, Tess Whitford, Victor Hernandez, Ben Bukowski
 
-**T5.2110.120~2899.930** Ruth disbands the squad (920-P154; somewhere between)
-- Placed by: move 24, moved there from 22; no beats yet
-- Rulings: B-0205, B-0505
+**T5.2110.120~2899.930** Ruth disbands the squad, the last thing she says to them before they go (920-P154; somewhere between)
+- Placed by: move 24, moved there from 22; after the plan; not ratified as beats yet
+- Rulings: B-0205, B-0505, B-0556
 
 **T5.2110.121~2899.931** The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning (920-P176; somewhere between)
 - Placed by: move 24; the reason for stepping in is Joe's favorite of three, held; no beats yet

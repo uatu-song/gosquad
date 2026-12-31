@@ -3,7 +3,7 @@
 - Ratified shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 671 in force (472 for Book 2, 199 for the series). 21 replaced rulings are left out of the counts and listed at the end. 14 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 673 in force (474 for Book 2, 199 for the series). 21 replaced rulings are left out of the counts and listed at the end. 14 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -56,7 +56,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Looks | Wears | Body | Mind | Uses ability | Ability limit | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme | Holds point of view | Makes a joke | Makes a pop culture reference |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 3.1 | 5 | 32 | 5 | 1 |  |  |  |  |  | 1 |  | 1 |  | 3 | 2 | 2 |  |  | 3 |  | 1 |  |
-| 100-2 | Ruth Carter | debate 3 | 43 | 127 | 22 |  | 2 |  | 4 | 6 | 5 | 5 | 3 | 1 |  | 15 | 20 | 27 | 11 | 9 | 9 |  |  |  |
+| 100-2 | Ruth Carter | debate 3 | 43 | 129 | 22 |  | 2 |  | 4 | 6 | 5 | 5 | 3 | 1 |  | 15 | 20 | 27 | 11 | 9 | 9 |  |  |  |
 | 100-3 | Carl Tucker | move 22 3 | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-10 | Faraz Bacchus |  |  | 21 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-11 | Naima Bacchus |  |  | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -110,7 +110,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | In this class |
 |---|---|---|---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 1.9 | 63 | 76 | 6 |  | 63 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | debate 9 | 22 | 18 | 2 |  | 22 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | debate 9 | 22 | 19 | 2 |  | 22 |
 | 180-5 | Regular police officers | 1.9 | 33 | 18 | 3 |  | 33 |
 | 180-12 | Cosmic beings | tearing 4 | 5 | 43 |  |  | 5 |
 | 180-13 | Kain's copies | debate 9 | 4 | 9 | 1 |  | 4 |
@@ -445,7 +445,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Wears | Mind | Uses ability | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 510-1 | The Go Squad | 1.5 | 33 | 93 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 11 | 6 | 11 |
+| 510-1 | The Go Squad | 1.5 | 33 | 94 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 11 | 6 | 11 |
 | 510-2 | Victor's non-profit | move 19 14 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |
 
 ## 520 Organizations: police, military, government
@@ -460,7 +460,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Acts | Used | Knows | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 530-2 | TRIOMF | move 19 14 | 3 | 8 |  |  |  | 3 |  |  |
+| 530-2 | TRIOMF | move 19 14 | 3 | 9 |  |  |  | 3 |  |  |
 | 530-3 | Kain's foundation | move 14 3 | 4 | 1 |  |  |  | 4 |  |  |
 | 530-P1 | The Conclave |  |  | 20 |  |  |  |  |  |  |
 | 530-P2 | TRIOMF Security, the private security outfit Kain's foundation hires | move 14 1 | 11 | 3 |  |  | 2 | 10 | 1 | 1 |
@@ -540,12 +540,12 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 710-16 | Firas goes into the singularity | treatment 1 | 1 | 2 | 1 |  |  | 1 |  |  |  |
 | 710-26 | Victor and Leah | debate 11 | 5 | 6 |  |  |  | 4 |  | 1 | 1 |
 | 710-30 | Tess can't repeat the teleport |  |  | 1 |  |  |  |  |  |  |  |
-| 710-31 | Disbanding the squad |  |  | 9 |  |  |  |  |  |  |  |
+| 710-31 | Disbanding the squad |  |  | 10 |  |  |  |  |  |  |  |
 | 710-46 | FAERIS becomes aware |  |  | 2 |  |  |  |  |  |  |  |
 | 710-48 | Eighteen months to live |  |  | 1 |  |  |  |  |  |  |  |
 | 710-59 | The squad fights without powers | rewind 5 | 4 |  | 8 |  |  | 4 |  |  |  |
 | 710-79 | The Seed has gone dormant |  |  | 2 |  |  |  |  |  |  |  |
-| 710-P1 | The march | 1.3 | 10 | 23 |  |  | 1 | 9 |  |  |  |
+| 710-P1 | The march | 1.3 | 10 | 24 |  |  | 1 | 9 |  |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1.4 | 4 | 3 |  |  |  | 4 | 2 | 1 |  |
 | 710-P3 | The kettle and the pile | 1.9 | 9 | 8 |  |  |  | 9 |  |  |  |
 | 710-P4 | The million views | 1.5 | 7 | 4 |  |  |  | 2 | 1 | 4 | 1 |
@@ -1022,7 +1022,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 920-P151 | Event: Leta and Tess at the apartment | move 19 13 | 1 |  |  |  | 1 |  |  |  |
 | 920-P152 | Event: Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods | move 19 14 | 1 |  |  |  | 1 |  |  |  |
 | 920-P153 | Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |  |  | 2 |  |  |  |  |  |  |
-| 920-P154 | Event: Ruth disbands the squad |  |  | 2 |  |  |  |  |  |  |
+| 920-P154 | Event: Ruth disbands the squad, the last thing she says to them before they go |  |  | 3 |  |  |  |  |  |  |
 | 920-P157 | Event: Ruth has the Firas flashback, tells the team what it means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath |  |  | 2 |  |  |  |  |  |  |
 | 920-P158 | Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |  |  | 5 |  |  |  |  |  |  |
 | 920-P160 | Event: Leah arrives with Ruth, still limping |  |  | 2 |  |  |  |  |  |  |

@@ -13024,11 +13024,12 @@
 "code": "920-P154",
 "at": "T5.2110.120~2899.930",
 "how": "span",
-"title": "Ruth disbands the squad",
-"why": "move 24, moved there from 22; no beats yet",
+"title": "Ruth disbands the squad, the last thing she says to them before they go",
+"why": "move 24, moved there from 22; after the plan; not ratified as beats yet",
 "by": [
 "B-0205",
-"B-0505"
+"B-0505",
+"B-0556"
 ],
 "part": [],
 "seen": []

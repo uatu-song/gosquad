@@ -17,7 +17,7 @@ Beats and rulings, not finished pages.
 | 710-P1.2.b00.610.008 | dinner at Tess's 4 | Used | what the intel is for |  |
 | 710-P1.2.b00.610.009 | move 21 2 | Used | the one it is bigger than |  |
 
-## Rulings (23)
+## Rulings (24)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -44,3 +44,4 @@ Beats and rulings, not finished pages.
 | 710-P1.2.r00.900.021 | B-0525 | Ruled | Changes B-0508: when Eidolon's infection takes them at the march, Leta and Korede do not attack Tess. Leta is petrified and Korede cries hysterically. | Leta Owolowo, Korede Owolowo, Tess Whitford, Eidolon, Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and does not know why |
 | 710-P1.2.r21.900.022 | B-0527 | Ruled | Move 21 (the march sets off and the people beside them turn; eleven shots, with Leta petrified and Korede crying) is ratified as laid out, on Joe's 'Go', read by Claude as ratify and move on. Claude's holding picks inside stay marked. | Tess Whitford, Korede Owolowo, Leta Owolowo |
 | 710-P1.2.r23.900.023 | B-0550 | Ruled | They go with an untested idea of a plan (treat Eidolon as a vapor), because that is the best they have got. SETUP: an untested plan. PAYOFF: what happens when they try it at the march (27 on); not laid out. | Eidolon, The Go Squad, Eidolon as a mist, what FAERIS can detect, Event: The squad guess that Eidolon is a vapor and can be dealt with like one |
+| 710-P1.2.r24.900.024 | B-0556 | Ruled | Ruth cannot disband the squad and then go on brainstorming at the academy. The disbanding is the very last thing she says to the squad before they head out to face danger. So in the 23-24 chapter the order is: notes, the recording, the plan, gearing up, and then her disbanding as her final words to them. Joe also asked what the squad are heading out to do (overwatch for the march on TRIOMF?); not ruled; the proposed shots hold it as going back to the march. | Ruth Carter, The Go Squad, TRIOMF, Disbanding the squad, TRIOMF and what Kain runs through it, everything, Event: Ruth disbands the squad, the last thing she says to them before they go |
