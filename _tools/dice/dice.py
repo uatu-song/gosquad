@@ -19,13 +19,17 @@ def _rows():
 def _seal(prev, row):
     return hashlib.sha256((prev + json.dumps(row, sort_keys=True)).encode()).hexdigest()[:16]
 
+_last = None
 def roll(sides, what, hidden=False):
-    rows = _rows()
-    prev = rows[-1]["seal"] if rows else "start"
-    row = {"n": len(rows) + 1, "when": time.strftime("%Y-%m-%d %H:%M:%S"), "sides": sides,
+    global _last
+    if _last is None or not os.path.exists(LOG):
+        rows = _rows(); _last = (len(rows), rows[-1]["seal"] if rows else "start")
+    n, prev = _last
+    row = {"n": n + 1, "when": time.strftime("%Y-%m-%d %H:%M:%S"), "sides": sides,
            "what": what, "result": _rng.randint(1, sides), "hidden": hidden}
     row["seal"] = _seal(prev, row)
     with open(LOG, "a") as f: f.write(json.dumps(row) + "\n")
+    _last = (row["n"], row["seal"])
     return row["result"]
 
 def check(verbose=True):

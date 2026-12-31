@@ -233,3 +233,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Something to consider, from Joe's experience: a Python-based RNG isn't very random at all. A concern about where the dice rolls come from; no source chosen yet.
 
 **Filed:** book-level; amends B-0679
+
+## 2026-12-31: Book 3 process: go-ahead to rebuild the scoring; the dice concern is minor (B-0706)
+
+**Joe, verbatim:** "Sure, whatever, I don't really want to spend too much time on this, it's just a stated concern it's only a problem if the outcomes are constantly favorable or constantly negative"
+
+**Ruled:** Go-ahead ('Sure, whatever') to rebuild the scoring as Claude proposed: two dice added together, a bar a factor must clear to be read, weights as a small nudge. On the random-number concern: he does not want to spend much time on it; it is only a problem if outcomes come out constantly favorable or constantly negative.
+
+**Filed:** book-level; amends B-0705
+
+## 2026-12-31: Book 3 process: values must bias results in proportion (B-0707)
+
+**Joe, verbatim:** "Anyway the various other values should create results that are at least proportionally biased"
+
+**Ruled:** The various other values (cards, pair coding and the like) should create results that are at least proportionally biased: a higher value pushes results its way in proportion. Built into the second scoring: each card point moves a result one point, and each pair's standing for Regard and Trust moves the result by its size.
+
+**Filed:** book-level
