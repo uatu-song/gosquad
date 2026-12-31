@@ -2458,3 +2458,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The march should be cut down, and it should happen AFTER the announcement that Webb is not indicted. This replaces 'breaks during the march' (B-0522): the announcement now comes first and the march follows it. SETUP: the Webb trial seeded through the book (B-0523); PAYOFF: the announcement, which the march follows. Not stated: which move the announcement lands on, and how much of the march (drafted from move 21 across one day, B-0521) is cut.
 
 **Filed:** book-level; replaces B-0522
+
+## 2026-12-31: The march is pre-planned for the ruling (B-0633)
+
+**Joe, verbatim:** "It is already planned, like a b-copy of a sports article"
+
+**Ruled:** The march is already planned, like the B-copy of a sports article (written ahead for an outcome, ready to run the moment the result is in). The organizers have it ready before the Webb announcement; it goes when the no-indictment news lands (B-0632). So Leta's earlier 'ready to go to the march?' and the setup of her mentioning it to Tess (B-0496) still stand. Corrects Claude's gloss that the announcement, not planning, is what creates the march.
+
+**Filed:** ARCS:CHR-LETA; amends B-0632
