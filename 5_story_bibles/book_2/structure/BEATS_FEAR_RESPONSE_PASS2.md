@@ -115,3 +115,40 @@ Read of FEAR_RESPONSE_STORY.md with its cover letter.
 - Four new problems: (1) the cameras: "the way she does on every job" against a first job Korede streams to a million; could make his stream the cause. (2) Whitford walking past them: "One of the five is his daughter, and another is Victor, whom his people were holding earlier that evening... If he sees Tess and keeps walking, it could be the best moment in their story. If he doesn't see her, the reader needs to know why." (3) the forgetting rule: if nothing from inside the fear stays, Ruth shouldn't remember CADENS and the vigil crowd shouldn't remember the vigil; tie the loss to the release; need a reason the squad keep their memories. (4) where the drone is: Ruth sends it to Leah, then the squad translocate, then Ryu works through it; "drones" plural, so one burning out doesn't explain the run; say how many and who holds each.
 - "Leta must see Tess unmasked, so she learns the secret and then loses it. She also forgets standing in front of Ruth. Tess and Ruth remember both." A short scene of either with Leta afterward.
 - Asks to settle Whitford first: "Does he see her?"
+
+## Reader's fourth reply (pasted by Joe 2026-12-31, 2:16 AM; the reader's voice; not rulings)
+
+- Cameras: done. Whitford: works; "Keep him at a distance on the page, though. If he's ever close to Tess, the reader will wait for him to see her. She can still see him." Drones: two is right; make sure Leah sends hers back to carry them to the lab so it is there for the interface.
+- The forgetting: distortion is a better rule than a blank, "and it means people still have to live with how they behaved. But it works on strangers. Stress can cost you a face you saw once. It won't cost Leta the face of the woman she lives with, or Korede the man who marched beside him and lent him a tux." So unless those two never see the squad unmasked, they know.
+- Three ways offered: they don't see (Tess and Victor elsewhere in the crowd; but Leta steps in front of Ruth, so she is close); they see and remember; they see and say nothing, with one line near the end telling the reader Leta does. The reader would take the third.
+
+## Reader's fifth reply, on the injector cliffhanger (pasted by Joe 2026-12-31, 2:21 AM; the reader's voice; not rulings)
+
+- Withdraws "put it on the page": "A cliffhanger with a reveal is a real reason to cut away".
+- Order matters for the Firas parallel: "If Ruth cures herself first and then hands Leah a dose she no longer needs, it's generosity, not sacrifice. If she decides it's Leah's while she's still terrified, the giving is part of the cure".
+- "Cured" should mean she can use the fear, not that it is gone; Firas's fear-is-fuel line could carry the office, the march and the lab.
+- The reader needs the pieces before the reveal: Firas's words are seeded (rooftop with Tess, Ruth quoting him before she jumps, the office); the teammates' words are not.
+- Placement: the summary puts her realization at the march ("Ruth has it now"); if the cure happens in Firas's office, make clear the office is where she gets it and the march is where she first acts on it, so the two do not read as the same beat twice.
+
+## Reader's sixth reply, on Leta and Korede (pasted by Joe 2026-12-31, 2:24 AM; the reader's voice; not rulings)
+
+- "It closes the part I raised. Faces alone give nothing away, and Leta shielding a Black woman from racists in her own march is a better reading than the one I had."
+- Four ways in remain: (1) where Tess was: the squad arrive masked, so Tess is missing from Leta's side, then there in a t-shirt where the Go Squad just stood; put Leta at the front and the swarm further back. (2) the unmasking has to be watched to work; are Leta and Korede among the watchers? (3) Leta is the clear-headed one who shakes the fear off, "the worst candidate for a blurred memory". (4) Korede knows the group (they dressed him for the ball) and knows the Go Squad by sight as a fan: "a pattern he'd catch without seeing a single mask come off."
+- Earlier leak: at the vigil Tess is barefaced beside both when she leaves to pull out two masked men; their state covers it, "but it's a second data point."
+- "So with staging, it holds for Leta. I don't think it holds for Korede, and I wouldn't fight that." Suggests Korede working it out and keeping quiet.
+
+## Reader's ratings for flow and story progression (pasted by Joe 2026-12-31, 2:34 AM; the reader's voice; not rulings)
+
+Overall 7 of 10, "with an 8.5 in the middle and about a 5.5 in 'Evening.'"
+- Opening through Geneva: 7.5. Geneva's death, rewound and lost again, "is the best single sequence in the summary." Slows between, because the argument carries a lot of setup.
+- The investigation: 6.5. Leah, Ben, Ruth and Tess each chase a separate thread; the scenes "sit side by side more than they push each other. You could reorder some of them without breaking anything".
+- The ball through the vigil: 8.5. "Here every scene causes the next."
+- The Academy and Ruth alone: 8. The cliffhanger is well placed.
+- "Evening": 5.5. Vapor plan, Kain's spite, Victor's capture and rescue, Ruth's return, the ruling and Tess's apology all in one short stretch; Ruth's return is the big reveal and competes with everything around it.
+- The march to the end: 7.5. The powers returning is the soft spot.
+- Cheapest gain: cut Victor's capture so Ruth walking in with Leah is the event of that section (to 7.5); letting the investigation threads collide sooner would get to 8.
+
+## Reader's ratings for character work (pasted by Joe 2026-12-31, 2:36 AM; the reader's voice; not rulings)
+
+Overall 8 of 10, "the strongest of the three." Ahdia 9 ("'Fine' is a whole character in one word"). Leah 9 ("She's the heart of the book"). Tess 8.5 (most complete arc on the page). Ryu 8 ("'So are you, Ryu' tells me his whole situation"). Ruth 7, most room to rise ("early on she's mostly the one checking on everybody else. The office and the lab could make her a 9"). Leta and Korede 7.5 (would like Leta to want something that is not the movement). Victor 7 (mostly seen through Leah). Ben 6.5 ("he opens the book arguing the squad went too far. Then the police and Kain prove worse than he thought, and we never see what that does to him"). Villains 6 (Whitford the promising one, "a father carrying another man's coat"; Kain "still more role than person").
+Easiest gain: give Ben one moment late in the book where he answers his own argument from the first night, whether he has changed his mind or not.

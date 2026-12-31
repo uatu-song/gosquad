@@ -17,3 +17,51 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In Book 3 Ahdia has explaining to do (the island and her secret campaign). Her explanation is both expected of her and unexpected of stories in general. It is not just a gag: it plays a pivotal role in undercutting Eidolon in a climactic scene. How it undercuts Eidolon is not stated here. (Connects to B-0168: Eidolon is neutralized by Ahdia's dictator show airing on all screens at the Book 3 climax, and to Joe's Dec 20 note that the island broadcast is a late arriving unexpected save.)
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-EIDOLON
+
+## 2026-12-31: Each side's king is the other side's flag, not a character (B-0677)
+
+**Joe, verbatim:** "Let's consider each side's King not a character but the other side's "flag""
+
+**Ruled:** For the Book 3 game: consider each side's king not a character but the other side's 'flag', the thing the other side is trying to take. Said while looking at the 28-move candidate game (not yet chosen). Whether this holds for other books' games was not said. What each flag stands for in the story is not set.
+
+**Filed:** book-level
+
+## 2026-12-31: Jericho playing everyone is the weather; leave it out of Book 3 story readings (B-0678)
+
+**Joe, verbatim:** "Jericho has been playing everyone but that's just the weather. Ignore it, act like you don't know that"
+
+**Ruled:** When reading Book 3's game and laying out its story, ignore that Jericho has been playing everyone. It is background, like the weather. Do not weigh proposals against it or raise it as a gap. Said after Claude called its flag reading thin for making Kain the flag while Jericho plays everyone.
+
+**Filed:** ARCS:CHR-JERICHO
+
+## 2026-12-31: Book 3 process: more randomness; a die on every move decides what it means; introduction until the first piece crosses the center (B-0679)
+
+**Joe, verbatim:** "Let's approach things differently for this one. I want to incorporate more randomness into the mix. We have our anchor moments. The rule should be that until the first pieces crosses the center, it's still exposition/introduction for both sides. Again, we're not talking about storytelling, we're story reporting for now. Let's talk about process. We skipped this in book 2 because I was stuck on specific things happenings. I'm less so here and less so as we go along from here. For every move, we roll a dice and use that as the determiner of what it means. Proposals for this for genuine plot discovery in the process"
+
+**Ruled:** Book 3 is approached differently from Book 2. The anchor moments stand. Until the first piece crosses the center, it is still exposition/introduction for both sides. For now this is story reporting, not storytelling. For every move a die is rolled and the roll determines what the move means, for genuine plot discovery. How the die is read is not chosen yet: he asked for proposals. For Book 3 this changes the Dec 29 rule that dice only set the condition characters arrive in.
+
+**Filed:** book-level; amends B-0070
+
+## 2026-12-31: Book 3 process: every move has a set of factors, each given a value by a d20 (B-0680)
+
+**Joe, verbatim:** "Every move should have a series of factors that need values to determine what happens. What could those factors be that help narrow the outcome/occurrence? I'm thinking about things like luck, skill, romance, charisma, etc and based on how each roll on a d20, it gives us an idea of what happens given a certain set of conditions and context."
+
+**Ruled:** Every move has a series of factors that need values to determine what happens. Each factor is rolled on a d20, and the rolls together, read in that move's conditions and context, give an idea of what happens. His examples of factors: luck, skill, romance, charisma. The final list of factors is not chosen yet; he asked what they could be.
+
+**Filed:** book-level; amends B-0679
+
+## 2026-12-31: Book 3 process: tone is never rolled (B-0681)
+
+**Joe, verbatim:** "I think Tone shouldn't be determined randomly. That's asking for trouble on a reading experience level."
+
+**Ruled:** Tone is not one of the factors decided by dice. Humor/tone comes off the list of rolled factors. The rest of the factor list is still not chosen.
+
+**Filed:** book-level; amends B-0680
+
+## 2026-12-31: Book 3 process: all ten factors rolled on every move, weighted by who is involved (B-0682)
+
+**Joe, verbatim:** "I think all of them but other factors then determine how each are weighted. Probably the specific characters involved--victor and leah's romance outcomes are weighted much higher than with any other combination. This means everyone needs to be coded to react to one another."
+
+**Ruled:** All ten factors are rolled on every move (Skill, Nerve, Insight, Charisma, Romance, Trust, Luck, Timing, Notice, Cost; names are Claude's list, accepted as 'all of them'). Other factors determine how each is weighted, probably the specific characters involved. Example: Victor and Leah's romance outcomes are weighted much higher than any other combination. So every character needs to be coded to react to every other. The weights and the form of that coding are not set yet.
+
+**Filed:** book-level; amends B-0680

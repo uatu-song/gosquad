@@ -2754,3 +2754,19 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Worded by Claude, approved by Joe ('yup'). The team can reach two drones: Tess's and Ryu's. Ahdia's is wherever she is, so the squad never have it. Tess's goes from Tess to Ruth (30) to Leah (34); from the command center Leah uses it to find Eidolon and send Ruth, Tess, Victor and Ben into the lab. Ryu's stays with him in his lab, where he builds the interface. The interface needs a drone at each end, his and the one in the lab with Ruth; reaching Eidolon burns out both. After the lab they have none: Leah is blind, Ryu is cut off, the squad run. Fixes the count asked for in B-0657 and B-0658 ('one drone').
 
 **Filed:** MECHANICS:MEC-FAERIS-TELEPORT; amends B-0657
+
+## 2026-12-31: Victor is not captured: he goes down after the vapor strike and Ruth treats him (B-0675)
+
+**Joe, verbatim:** "sure why not."
+
+**Ruled:** Approved by Joe ('sure why not'), worded by Claude, after the reader said the capture repeats the arena rescue. Victor carries out the vapor strike (27) already beaten from the morning, and it finishes him; he goes down in the street and Whitford's side closes in (28). Then Ruth walks in with Leah (29), and the first thing she does is what she could not do that morning: she gets on her knees and treats him. No capture and no rescue. Ruth's return is the event of that stretch. SETUP: Ruth unable to treat Victor at her lowest point (22). PAYOFF: the doctor who backed into a corner puts him on his feet (29).
+
+**Filed:** ARCS:CHR-VICTOR; replaces B-0646
+
+## 2026-12-31: Book 2 is in good enough shape; on to Book 3 (B-0676)
+
+**Joe, verbatim:** "okay, let's do book three now, I think book 2 is in good enough shape"
+
+**Ruled:** Joe moves on to Book 3: Book 2 is in good enough shape. The scaffold (FEAR_RESPONSE_STORY.md) and the rulings through B-0675 stand as the working state. Left undecided by Joe at this point: Ben's late moment (Claude's lab suggestion, unanswered), Korede at the night march, the order of Ruth's freeing and giving, and the shots for 25 to 36.
+
+**Filed:** book-level

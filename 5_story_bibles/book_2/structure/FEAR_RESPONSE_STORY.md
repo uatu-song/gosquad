@@ -160,9 +160,9 @@ The bodiless thing travels across the city to the penthouse, through Ahdia's doo
 
 ## Evening
 
-Victor carries out the vapor plan and it works. The mist recoils and the fear drops across the city. Kain, out of spite, throws away his own advantage. The Secretary and Whitford's people take Victor.
+Victor carries out the vapor plan, still beaten from the morning. It works. The mist recoils and the fear drops across the city. It also finishes him. He goes down in the street, and Whitford's people start to close in. Kain, out of spite, throws away his own advantage.
 
-Ruth walks in with Leah, limping, on her feet. Ruth gave her the CR-7 instead of taking it herself, the way Firas once did. They get Victor back.
+Ruth walks in with Leah, limping, on her feet. Ruth gave her the CR-7 instead of taking it herself, the way Firas once did. The first thing she does is what she couldn't do that morning: she gets on her knees and treats Victor. The doctor who backed into a corner while he bled puts him on his feet.
 
 Webb: no indictment.
 
@@ -170,11 +170,11 @@ Tess owns what she did and gives Ruth her drone. The march rolls from the courth
 
 ## The march
 
-The fear comes back and the marchers swarm the squad. Ruth has it now: none of them is the strongest, and together they can't be beaten. She tells them to unmask. Tess kills every camera on the street first. Even so, a whole march is about to know their faces, and as far as any of them knows that is for good. They trust her. Masks off, gear off, down to t-shirts. Just people. It seems to work.
+The fear comes back and the marchers swarm the squad. In Firas's office it was about him: to love him was to trust him. Here it becomes about them: none of them is the strongest, and together they can't be beaten. She tells them to unmask. Tess kills every camera on the street first. Even so, a whole march is about to know their faces, and as far as any of them knows that is for good. They trust her. Masks off, gear off, down to t-shirts. Just people. It seems to work.
 
 Then the fear turns up something that was already in the crowd. It is racist, it is the crowd's own, and it lands on Ruth, the Black woman giving orders. Leta steps in front of her, with more of it aimed at her than at Ruth, and turns them back.
 
-Police arrive, Chief Whitford with them, hunting the Go Squad. The march is a moving mass of people and the squad are part of it. The police push through looking for masked terrorists and never pick them out.
+Police arrive, hunting the Go Squad. Tess sees her father across the street, at a distance, giving orders. He never comes near. The march is a moving mass of people and the squad are part of it. The police push through looking for masked terrorists and never pick them out.
 
 The squad have two drones they can reach: Tess's, which Ruth now holds, and Ryu's, which is with him in his lab. Ruth gives hers to Leah and sends her to the command center to be their eyes. From there Leah uses it to find where the fear is coming from: under the TRIOMF building, across town. Tess knows what's down there.
 
