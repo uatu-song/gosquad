@@ -2274,3 +2274,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Most of the mist scenes stay intact. In his human vessel Eidolon remains largely stationary, almost unmoving; a human vessel does not mean he behaves like a human. All the vessel affords is speech, and an eventual physical appearance to have a showdown against. SETUP: the body exists and is still; PAYOFF: the physical showdown (move not placed). With speech available, the need for communication without words (B-0564) and Ryu's interface (B-0565, B-0584) is not withdrawn here; how they fit is open.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0600
+
+## 2026-12-30: Kain and Eidolon: a defective gift (B-0602)
+
+**Joe, verbatim:** "It also gives the ability for him to share scenes with Kain. Kain views Eidolon as a defective gift from Bellatrix to help him get what he wants. Now the question is why Bellatrix did what she did"
+
+**Ruled:** The body lets Eidolon share scenes with Kain. Kain views Eidolon as a defective gift from Bellatrix, given to help him get what he wants. This settles the open relation in B-0560 on Kain's side: Eidolon is his, handed to him, and he thinks it is faulty. OPEN (Joe's question): why Bellatrix did what she did.
+
+**Filed:** REL:CHR-KAIN+CHR-EIDOLON; amends B-0560
