@@ -473,3 +473,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe DISAGREES with the logic that only rolls far from the middle are read (the bar). His earlier line 'by the end someone should end up near death or superhuman' was him stating where that logic leads, not agreeing with it. What replaces the bar is not yet ruled.
 
 **Filed:** book-level
+
+## 2026-12-31: dice process: near death or superhuman (B-0762)
+
+**Joe, verbatim:** "No, I said by that logic. Not that I agree. I disagree"
+
+**Ruled:** B-0713 was misrecorded as Joe's wish. He was stating where Claude's logic leads, and he disagrees with that logic. Not his wish.
+
+**Filed:** book-level; amends B-0713
+
+## 2026-12-31: dice process: the bar a roll must clear (B-0763)
+
+**Joe, verbatim:** "No, I said by that logic. Not that I agree. I disagree"
+
+**Ruled:** Disputed by Joe: he disagrees with the logic behind reading only rolls far from the middle. The bar no longer stands as agreed; its replacement is not ruled. (Linking B-0761 to B-0706 is Claude's.)
+
+**Filed:** book-level; amends B-0706
