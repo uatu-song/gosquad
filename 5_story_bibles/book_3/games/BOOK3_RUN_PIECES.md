@@ -2,9 +2,9 @@
 
 Dec 31 2026. Joe: "prime the actual run by assigning pieces to characters based on a list of +/- numbers." Every match and every one-line reading here is Claude's proposal. Nothing is rolled, played or filed as a ruling.
 
-**Fixed by Joe:** Ahdia gets the most moves and does not cost the game. Kain wins, and someone else delivers it. Only Jericho holds pieces from both sides, and he "can both inhabit a set of three and any unused pieces." Kings are flags.
+**Fixed by Joe:** Ahdia gets the most moves and does not cost the game. Tess is on the pawn that costs it (-92.5), with two high positive pieces beside it. Kain wins, and someone else delivers it. Only Jericho holds pieces from both sides, and he "can both inhabit a set of three and any unused pieces." Kings are flags.
 
-**Carried over from the test, where Joe set them for that run only:** Tess on the pawn that costs the game (-92.5) and Whitford on the queen that delivers the win (+89.2). These are the two biggest numbers on the board.
+**Carried over from the test, where Joe set it for that run only:** Whitford on the queen that delivers the win (+89.2).
 
 ## 1. The list
 
@@ -13,8 +13,8 @@ A piece's +/- is how much its moves raised or lowered its own side's chance of w
 | Squad piece | Moves | +/- | Held by |
 |---|---|---|---|
 | a1 rook | 5 | +53.1 | Ahdia, Ben |
-| a2 pawn | 4 | +30.7 | Ahdia, Ruth, Leta |
-| b1 knight | 2 | +16.3 | Ahdia, Victor, Ryu, Diana |
+| a2 pawn | 4 | +30.7 | Ahdia, Ruth, Tess, Leta |
+| b1 knight | 2 | +16.3 | Ahdia, Tess, Victor, Ryu, Diana |
 | b2 pawn | 1 | +1.0 | Ben, Leta, Korede, Bourn |
 | d2 pawn | 1 | +0.6 | Ryu, Korede, Diana, Jericho |
 | c1 bishop | 0 | +0.0 | Jericho (unassigned) |
@@ -22,9 +22,9 @@ A piece's +/- is how much its moves raised or lowered its own side's chance of w
 | f1 bishop | 0 | +0.0 | Ryu, Bourn |
 | h2 pawn | 0 | +0.0 | Jericho (unassigned) |
 | d1 queen | 1 | -0.5 | Ruth, Leah, Diana |
-| g1 knight | 1 | -3.9 | Tess, Leah, Korede |
+| g1 knight | 1 | -3.9 | Leah, Korede |
 | e1 king | 4 | -10.1 | nobody |
-| g2 pawn | 2 | -11.8 | Tess, Victor, Leta |
+| g2 pawn | 2 | -11.8 | Victor, Leta |
 | f2 pawn | 2 | -13.5 | Victor, Leah |
 | h1 rook | 1 | -21.4 | Ruth, Ben, Bourn |
 | e2 pawn | 4 | -92.5 | Tess |
@@ -58,7 +58,7 @@ A person's +/- is their three pieces added up. Shared pieces count in full for e
 |---|---|---|---|---|---|
 | Ahdia | b1 knight | a2 pawn | a1 rook | +100.1 | 11 |
 | Ruth | h1 rook | a2 pawn | d1 queen | +8.8 | 6 |
-| Tess | g1 knight | g2 pawn | e2 pawn | -108.2 | 7 |
+| Tess | a2 pawn | b1 knight | e2 pawn | -45.5 | 10 |
 | Ben | h1 rook | a1 rook | b2 pawn | +32.7 | 7 |
 | Victor | g2 pawn | f2 pawn | b1 knight | -9.0 | 6 |
 | Leah | g1 knight | f2 pawn | d1 queen | -17.9 | 4 |
@@ -90,10 +90,10 @@ The first line is what others see, the second what they do, the third what they 
 - a2 pawn: Shared with Ahdia. Ruth pays when Ahdia does.
 - d1 queen: The strongest piece on the side, home all game. Steps in at 27, one move too late.
 
-**Tess** (-108.2)
-- g1 knight: Goes out to the edge alone at 4, lost at 13.
-- g2 pawn: Hits back at 10 and is taken by the flag itself at 26.
-- e2 pawn: Reaches for everything at 28 and leaves the door open. CARRIED FROM THE TEST.
+**Tess** (-45.5)
+- a2 pawn: Puts herself in the way for the others, and it pays off at 15.
+- b1 knight: Holds the middle beside the people she fights with, until 27.
+- e2 pawn: Reaches for everything at 28 and leaves the door open.
 
 **Ben** (+32.7)
 - h1 rook: Stands guard and is still standing at the end.
@@ -123,7 +123,7 @@ The first line is what others see, the second what they do, the third what they 
 **Korede** (-2.3)
 - d2 pawn: One small step at 7.
 - b2 pawn: Shared with his sister. Taken at 18.
-- g1 knight: Shared with Tess. Goes out too far.
+- g1 knight: Shared with Leah. Goes out too far.
 
 **Bourn** (-20.4)
 - h1 rook: One order at 12, then stands there.
