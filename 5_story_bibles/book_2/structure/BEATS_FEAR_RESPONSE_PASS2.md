@@ -86,3 +86,15 @@ Pattern: "the squad's own actions chain well. The soft joins are all places wher
 - 20 to 21. "Agreed, still open."
 - 11 to 12. "I wouldn't count it as a problem. Kain escalating with no visible cause is the hook."
 - 12 to 13. "Smallest of the five. Kain calling them terrorists is enough of a push for Leah if she says so."
+
+## Reader's read of the clean scaffold (pasted by Joe 2026-12-31, 1:52 AM; the reader's voice, addressed to Joe; not rulings)
+
+Read of FEAR_RESPONSE_STORY.md with its cover letter.
+
+- Best run: Leah's arrest through the vigil; "each scene causes the next, and Tess borrowing the drone back for one night is the strongest link in the book."
+- Lost the thread: translocation after "no more buttons" (the drones do it; needs saying outright); the injector (never learned what it does, "yet Ruth's arc hangs on it"); "Months" (read as Ahdia's prognosis, not Leah's knee); "Don't go in there!" (speaker unclear); "Evening" (vapor plan, Kain's spite, Victor's capture and rescue go by in a few lines; "The capture also repeats the arena rescue, so I'd cut it.").
+- Drops away: who "she" is in the prologue; how Geneva was actually killed; Bourn and Jericho after the CADENS section; Korede after the vigil. "If any of these are held for Book 3, let the reader see that it's deliberate."
+- Ruth: holds from the rooftop on, barely distinct before. "The bigger problem is that her turning point happens offstage. We leave her holding the injector, then learn she gave it to Leah. That choice is the hinge of the book, so I want to be in the room." Also does not know what she says or does that makes Eidolon let go. "He wasn't some junkie or ex-con" is "a great flaw to plant: she's ranking who deserves grief. Nothing pays it off. Leta shielding her from the crowd could, but that scene needs care. The scaffold doesn't say why this crowd turns on her in particular."
+- Ending: the lab choice lands. The run half lands: "Consider having them all but win before the powers arrive." "The forgetting hurts most. Unmasking is their bravest act, and the memory wipe makes it free. Could one person remember? Leta or Korede would be my pick." The last scene works (wet slipper, empty bed, missing head of state).
+- More, please: Ahdia and Ryu; Leah and Victor.
+- "If you fix one thing first, put Ruth's injector decision on the page."
