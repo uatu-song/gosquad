@@ -5,7 +5,7 @@
   "a1 rook"
  ],
  "Ruth": [
-  "a1 rook",
+  "h1 rook",
   "b1 knight",
   "a2 pawn"
  ],
@@ -15,7 +15,7 @@
   "e2 pawn"
  ],
  "Ben": [
-  "h1 rook",
+  "f1 bishop",
   "a1 rook",
   "d1 queen"
  ],
