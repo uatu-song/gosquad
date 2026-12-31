@@ -10,15 +10,18 @@ cleared 1 | T5.2900.015 | quality board 7.0; Joe still has the raters' notes to 
 1.1 leta bond | out working the night Tess sits alone | tess
 1.2 tess feel | needs to be alone to digest all that craziness
 1.2 tess know | knows sitting alone is the going-it-alone she owned up to in Book 2
-1.3 tess feel | goes round in circles and works nothing out
-1.4 tess fact | there is ice cream in the freezer at home (the mundane lucky break)
-1.5 whitford act | texts her about the dinner he mentioned at the ball | tess
-1.5 tess act | ignores the text | whitford
-1.5 tess bond | leaves his text unanswered | whitford
-1.5 tess setup | she ignores her father's text (Joe: "Flag it as potential setup"); no payoff named | whitford
-1.6 ruth act | texts the team to come to the penthouse now | tess
-1.6 tess act | answers at once and goes | ruth
-1.6 tess bond | answers her at once, where her father got nothing | ruth
+1.3 tess feel | wonders what Leta saw when she unmasked near her tonight | leta
+1.3 tess bond | wonders what she saw when Tess unmasked near her | leta
+1.4 tess feel | goes round in circles and works nothing out
+1.5 tess fact | there is ice cream in the freezer at home (the mundane lucky break)
+1.6 whitford act | texts her about the dinner he mentioned at the ball | tess
+1.7 tess know | watched him direct the police a few hours earlier; his text doesn't touch that | whitford
+1.7 tess act | ignores the text | whitford
+1.7 tess bond | leaves his text unanswered | whitford
+1.7 tess setup | she ignores her father's text (Joe: "Flag it as potential setup"); no payoff named | whitford
+1.8 ruth act | texts the team to come to the penthouse now | tess
+1.8 tess act | answers at once and goes | ruth
+1.8 tess bond | answers her at once, where her father got nothing | ruth
 cleared 2 | T5.2910.010 | quality board 7.0; Joe has not answered on it; within days of the ruling
 2.1 whitford on | at the Montclair Country Club | montclair
 2.1 secdef on | at the Montclair Country Club | montclair

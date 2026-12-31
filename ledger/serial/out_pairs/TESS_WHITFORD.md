@@ -56,12 +56,13 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 - [Book 3] B-0737: He is in the scene by texting her. Joe: "Whitford is in the scene. He's texting her."
 - [Book 3] B-0742: She ignores his text. Flagged as a possible setup. Joe: "Then she ignores it. Flag it as potential setup"
 - [Book 3] B-0779: Whitford's piece delivers the win to Kain in Book 3; Joe's reason is that it maximizes Tess's pain. Joe: "I think so. I think that maximizes Tess's pain."
+- [Book 3] B-0800: His dinner text doesn't touch what she watched him do hours earlier, directing the police. Joe: "She unmasked near Leta that night. Does she wonder what Leta saw? / She watched her father direct the police a few hours earlier, and his dinner text doesn't touch that. / These are good. It hints at the events of the pr..."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 1, sentence 5: Chief John Whitford texts her about the dinner he mentioned at the ball
-- (not ratified) RUN move 1, sentence 5: Tess Whitford ignores the text
-- (not ratified) RUN move 1, sentence 5: Tess Whitford leaves his text unanswered
+- (not ratified) RUN move 1, sentence 6: Chief John Whitford texts her about the dinner he mentioned at the ball
+- (not ratified) RUN move 1, sentence 7: Tess Whitford ignores the text
+- (not ratified) RUN move 1, sentence 7: Tess Whitford leaves his text unanswered
 - (not ratified) RUN move 2, sentence 1: Chief John Whitford leaves a seat on the board open for her
 - (not ratified) RUN move 2, sentence 3: Chief John Whitford announces the board; does not deny the seat is for his daughter when a reporter asks
 - (not ratified) RUN move 2, sentence 4: Chief John Whitford leaves her a message offering the seat

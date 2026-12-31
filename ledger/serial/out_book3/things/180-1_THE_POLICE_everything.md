@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (8)
+## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,7 +13,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 180-1.3.r00.900.005 | B-0779 | Ruled | In the actual run Whitford holds the queen that delivers the win to Kain. Joe's reason: it maximizes Tess's pain. (Joe was answering: does Whitford stay on the queen that wins it?) | Chief John Whitford |
 | 180-1.3.r00.900.006 | B-0783, changed in part by B-0784 | Ruled | Webb kills Leta, in Book 3. Same as his Dec 29 ruling B-0135, which was filed under Book 2 before her death moved to Book 3. Webb holds no chess piece as of this ruling. | Officer Webb, Regular police officers |
 | 180-1.3.r00.900.007 | B-0784 | Ruled | Webb holds one chess piece in Book 3, not three. Which piece was left to Claude: the b8 knight, shared with Eidolon. It takes Leah's b2 pawn at move 18 and is taken by the a1 rook at 22. | Officer Webb, Regular police officers |
-| 180-1.3.r00.900.008 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.008 | B-0800 | Ruled | In move 1 Tess wonders what Leta saw when she unmasked near her that night, and her father's dinner text doesn't touch what she watched him do a few hours earlier, directing the police. Both were raters' notes; Joe: they hint at the events of the previous book. | Tess Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Leta Owolowo |
+| 180-1.3.r00.900.009 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

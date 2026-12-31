@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (6)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P2.3.r00.900.004 | B-0783, changed in part by B-0784 | Ruled | Webb kills Leta, in Book 3. Same as his Dec 29 ruling B-0135, which was filed under Book 2 before her death moved to Book 3. Webb holds no chess piece as of this ruling. | Officer Webb |
 | 100-P2.3.r00.900.005 | B-0796, changed in part by B-0797, holding idea | Ruled | MAYBE (Joe's word): move 1 threads in Tess's inner thoughts about getting married to Leta. Joe's reason: that is what Joe first thought she was at the courthouse for. Given in answer to the note that the records-office scene feels familiar. | Tess Whitford, The courthouse |
 | 100-P2.3.r00.900.006 | B-0798 | Ruled | Leta is not at the apartment in move 1. She and Tess were both at the protest; Leta is an organizer, not sleeping that night but working. Tess is alone with her thoughts. | Tess Whitford |
+| 100-P2.3.r00.900.007 | B-0800 | Ruled | In move 1 Tess wonders what Leta saw when she unmasked near her that night, and her father's dinner text doesn't touch what she watched him do a few hours earlier, directing the police. Both were raters' notes; Joe: they hint at the events of the previous book. | Tess Whitford, THE POLICE, everything, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

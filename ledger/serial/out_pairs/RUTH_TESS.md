@@ -151,9 +151,9 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 1, sentence 6: Ruth Carter texts the team to come to the penthouse now
-- (not ratified) RUN move 1, sentence 6: Tess Whitford answers at once and goes
-- (not ratified) RUN move 1, sentence 6: Tess Whitford answers her at once, where her father got nothing
+- (not ratified) RUN move 1, sentence 8: Ruth Carter texts the team to come to the penthouse now
+- (not ratified) RUN move 1, sentence 8: Tess Whitford answers at once and goes
+- (not ratified) RUN move 1, sentence 8: Tess Whitford answers her at once, where her father got nothing
 
 ## The Book 3 test run only. NOT the book, not counted
 

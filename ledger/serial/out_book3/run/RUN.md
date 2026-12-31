@@ -10,13 +10,17 @@ Story time T5.2900.015 (provisional, not on the timeline). Cleared: quality boar
    Known by: Tess, Leta.
 2. She knows that sitting here by herself is the going-it-alone she owned up to in Book 2. She does it anyway, because she needs to be alone to digest all that craziness.
    Known by: Tess.
-3. She goes round in circles and works nothing out, and the lab is already gone.
+3. She unmasked near Leta tonight, and she wonders what Leta saw.
    Known by: Tess.
-4. There is ice cream in the freezer.
+4. She goes round in circles and works nothing out, and the lab is already gone.
    Known by: Tess.
-5. Her father texts her about the dinner he mentioned at the ball. She ignores it.
+5. There is ice cream in the freezer.
+   Known by: Tess.
+6. Her father texts her about the dinner he mentioned at the ball.
    Known by: Tess, Whitford.
-6. Then Ruth texts the team: the penthouse, now. Tess answers that one at once and goes.
+7. A few hours earlier she watched him direct the police, and his text doesn't touch that. She ignores it.
+   Known by: Tess.
+8. Then Ruth texts the team: the penthouse, now. Tess answers that one at once and goes.
    Known by: Tess, Ruth, Leah, Victor, Ben.
 
 | Code | Who | What kind | What | With |
@@ -27,15 +31,18 @@ Story time T5.2900.015 (provisional, not on the timeline). Cleared: quality boar
 | 100-P2.3.p01.500.001 | Leta Owolowo | Relationship | out working the night Tess sits alone | 100-19 Tess Whitford |
 | 100-19.3.p01.240.001 | Tess Whitford | Mind | needs to be alone to digest all that craziness |  |
 | 100-19.3.p01.620.001 | Tess Whitford | Knows | knows sitting alone is the going-it-alone she owned up to in Book 2 |  |
-| 100-19.3.p01.240.002 | Tess Whitford | Mind | goes round in circles and works nothing out |  |
+| 100-19.3.p01.240.002 | Tess Whitford | Mind | wonders what Leta saw when she unmasked near her tonight | 100-P2 Leta Owolowo |
+| 100-19.3.p01.500.002 | Tess Whitford | Relationship | wonders what she saw when Tess unmasked near her | 100-P2 Leta Owolowo |
+| 100-19.3.p01.240.003 | Tess Whitford | Mind | goes round in circles and works nothing out |  |
 | 100-19.3.p01.200.001 | Tess Whitford | Fact | there is ice cream in the freezer at home (the mundane lucky break) |  |
 | 100-32.3.p01.600.001 | Chief John Whitford | Acts | texts her about the dinner he mentioned at the ball | 100-19 Tess Whitford |
+| 100-19.3.p01.620.002 | Tess Whitford | Knows | watched him direct the police a few hours earlier; his text doesn't touch that | 100-32 Chief John Whitford |
 | 100-19.3.p01.600.001 | Tess Whitford | Acts | ignores the text | 100-32 Chief John Whitford |
-| 100-19.3.p01.500.002 | Tess Whitford | Relationship | leaves his text unanswered | 100-32 Chief John Whitford |
+| 100-19.3.p01.500.003 | Tess Whitford | Relationship | leaves his text unanswered | 100-32 Chief John Whitford |
 | 100-19.3.p01.630.001 | Tess Whitford | Setup planted | she ignores her father's text (Joe: "Flag it as potential setup"); no payoff named | 100-32 Chief John Whitford |
 | 100-2.3.p01.600.001 | Ruth Carter | Acts | texts the team to come to the penthouse now | 100-19 Tess Whitford |
 | 100-19.3.p01.600.002 | Tess Whitford | Acts | answers at once and goes | 100-2 Ruth Carter |
-| 100-19.3.p01.500.003 | Tess Whitford | Relationship | answers her at once, where her father got nothing | 100-2 Ruth Carter |
+| 100-19.3.p01.500.004 | Tess Whitford | Relationship | answers her at once, where her father got nothing | 100-2 Ruth Carter |
 
 ## Move 2: cleared, not ratified
 
