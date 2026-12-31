@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 122 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 123 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,9 +15,9 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 10 | 5 | 8 |
-| 100-12 | Ahdia Bacchus | 25 | 8 | 48 |
+| 100-12 | Ahdia Bacchus | 26 | 8 | 48 |
 | 100-16 | Ben Bukowski | 2 | 1 |  |
-| 100-19 | Tess Whitford | 20 | 2 | 5 |
+| 100-19 | Tess Whitford | 21 | 2 | 5 |
 | 100-20 | Victor Hernandez | 2 | 2 | 1 |
 | 100-21 | Leah Turner | 3 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -60,6 +60,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 410-1 | Caledonia |  | 1 |  |
+| 410-P25 | The courthouse | 1 |  |  |
 
 ## 420 Places: homes
 
@@ -221,6 +222,7 @@
 - B-0792 (changed in part by B-0793): Diana's 8 moves are 8 moments of her doing things without anyone knowing. On the current pieces they are moves 6, 8, 11, 19, 20, 21, 22 and 26.
 - B-0793: Diana has four hidden moments, not eight: moves 6, 8, 11 and 26. She keeps her three pieces, but on the shared a1 rook she steps in only on its last move, 26, the move Ahdia ends on; the others carry 19 to 22. Claude's way of cutting it, answered 'perfect.' Counted on those four, +17.0.
 - B-0794: The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
+- B-0795: Joe is playing move 1 (Tess at the courthouse records counter) as if it is chapter 1. So the scene stays while its notes are worked through, and it comes before Ahdia tells her secret campaign (Claude's reading). The words 'let's just play it like' make this a working choice; the ruling that the book opens with Ahdia's telling has not been withdrawn.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

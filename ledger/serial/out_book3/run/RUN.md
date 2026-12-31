@@ -17,7 +17,7 @@ Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality boar
 5. He believes it bought him his daughter.
    Known by: Whitford.
 6. She only came to the ball to spy.
-   Known by: Tess, Ruth, Leah, Victor, Ben.
+   Known by: Tess, Ruth, Leah, Victor, Ben, Leta, Korede.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (20)
+## Rulings (21)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,7 +25,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-19.3.r00.900.017 | B-0780, changed in part by B-0782 | Ruled | The sacrificed piece (the b2 pawn, taken on move 18) is Leah's. Leah sacrifices herself for Tess. After that she is taken off the board: incapacitated, in a coma. Whether or when she wakes is not said. SETUP and PAYOFF: the pawn's loss clears the way for Tess's rook, which moves for the first time on 19 (Claude's reading of the board). | Leah Turner |
 | 100-19.3.r00.900.018 | B-0781, changed in part by B-0782 | Ruled | Leta dies. (How Tess loses her, B-0777.) It is separate from Leah's sacrifice at move 18. Which move it falls on is not said. | Leta Owolowo |
 | 100-19.3.r00.900.019 | B-0782 | Ruled | Leah is incapacitated saving Tess, not Korede. The rest of B-0124 was not withdrawn, so the riot is still the one in which Leta is killed; that puts Leta's death at move 18 with Leah's sacrifice (Claude's reading, put to Joe, who answered only the Tess part). The word 'separate' in B-0781 was Claude's and is dropped. | Leah Turner, Leta Owolowo, Korede Owolowo |
-| 100-19.3.r00.900.020 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.020 | B-0795 | Ruled | Joe is playing move 1 (Tess at the courthouse records counter) as if it is chapter 1. So the scene stays while its notes are worked through, and it comes before Ahdia tells her secret campaign (Claude's reading). The words 'let's just play it like' make this a working choice; the ruling that the book opens with Ahdia's telling has not been withdrawn. | Ahdia Bacchus, The courthouse |
+| 100-19.3.r00.900.021 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 
