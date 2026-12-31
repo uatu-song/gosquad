@@ -1228,8 +1228,10 @@
 710	P126	primepresent		Ahdia Prime was there when Geneva was shot, so her help at the climax is earned
 710	P127	vaporplan		The squad's guess: deal with Eidolon like a vapor
 710	P128	protestdanger		The protesters are in harm's way, and the squad go because of it
-710	P129	eidolonavatar		Bellatrix gives Eidolon a human avatar
+710	P129	eidolonavatar		Eidolon's human body, and the showdown it allows
 710	P130	villainstory		The reader gets to see the villains' side
+710	P131	secdefsees		The Secretary of Defense starts to see what Kain is
+710	P132	bellaplan		Bellatrix tries for the same goal a second way
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1329,6 +1331,7 @@
 730	P12	jerichoimmune		Jericho has no fears and is immune to Eidolon
 730	P13	timetravel		A seed that time travel could be possible
 730	P14	dieoffright		Eidolon can frighten someone to death
+730	P15	eidolonbody		Eidolon's human body
 740	1	aref_all		Ahdia's pop culture references, all
 740	2	aref_sj		Ahdia's pop culture references: spoken, a joke
 740	3	aref_sp		Ahdia's pop culture references: spoken, not a joke
@@ -1571,6 +1574,7 @@
 810	P1	fearresponse		Fear response: fight, flight or freeze as fuel
 810	P2	leadership		What makes for good leadership
 810	P3	usedastool		A sentient being used as a tool: Eidolon and FAERIS
+810	P4	nolanguage		Communication that is not language (motif, confirmed by Joe)
 820	1	alljokes		All jokes
 820	2	j_sat		Satire (police, media, politics, bureaucracy)
 820	3	j_irn		Comic irony
@@ -2101,10 +2105,12 @@
 920	P183	b_ruthwatches		Event: Ruth watches the march close on Victor and Ben on live television and does not move
 920	P184	b_lowest		Event: Tess brings Victor and Ben home bloody, and Ruth cannot help them
 920	P185	b_suspended		Event: The Secretary of Defense suspends Bourn's agency
-920	P186	r_squadlearns		Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know its name and what it does
+920	P186	r_squadlearns		Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know Eidolon's name and what Eidolon does
 920	P187	r_tessrealizes		Event: Tess realizes she is responsible for Ruth's state of mind
 920	P188	r_vaporplan		Event: The squad guess that Eidolon is a vapor and can be dealt with like one
 920	P189	r_extreme		Event: Kain gets Whitford to agree to extreme measures against the protesters
+920	P190	r_eidolonbody		Event: Bellatrix puts Eidolon into a human body
+920	P191	r_eidolongift		Event: Bellatrix gives Eidolon to Kain as backing, and Kain thinks he is faulty
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

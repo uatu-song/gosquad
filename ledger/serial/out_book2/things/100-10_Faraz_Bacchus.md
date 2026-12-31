@@ -7,7 +7,7 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-10.2.r00.900.001 | B-0266, series | Ruled | The 2026-12-26 ruling that Jericho is Faraz was a placeholder, never a strong feeling, and no longer stands as fact. At best it could be a red herring. Joe wants to avoid an 'I am your father' moment. Faraz's present-day identity is unset. Rulings about Jericho himself (the shooter, the hidden hand, the schemer) are untouched. | Dr. Jericho, The shooter, no face shown |
-| 100-10.2.r00.900.002 | CF-0756, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar. | The Conclave |
+| 100-10.2.r00.900.002 | CF-0756, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar. | The Conclave, Eidolon's human body |
 | 100-10.2.r00.900.003 | CF-0771, series | Ruled | Objected to Naima's return to Earth. | Naima Bacchus |
 | 100-10.2.r00.900.004 | CF-0772, series | Ruled | In their true forms he and Naima are no longer lovers; something lingers that neither can grapple with. | Naima Bacchus |
 | 100-10.2.r00.900.005 | CF-0773, series | Ruled | Parenthood marked him too, differently from Bellatrix. | Bellatrix |

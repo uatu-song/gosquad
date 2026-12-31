@@ -13,7 +13,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 100-12 | Ahdia Bacchus | 6 | 3 | 47 |
+| 100-12 | Ahdia Bacchus | 6 | 3 | 48 |
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 8 |
 | 100-P9 | Diana (Ahdia Prime) | 4 |  | 19 |
 
@@ -28,7 +28,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 1 | 1 | 35 |
+| 195-8 | Bellatrix | 1 | 1 | 37 |
 
 ## 260 Tech: other devices
 

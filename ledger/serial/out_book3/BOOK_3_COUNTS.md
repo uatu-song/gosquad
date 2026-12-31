@@ -13,14 +13,14 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 100-1 | Firas Bacchus | 1 |  | 3 |
+| 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 3 | 4 | 6 |
-| 100-12 | Ahdia Bacchus | 19 | 8 | 47 |
+| 100-12 | Ahdia Bacchus | 19 | 8 | 48 |
 | 100-19 | Tess Whitford | 1 | 2 | 4 |
 | 100-20 | Victor Hernandez |  | 2 | 1 |
 | 100-21 | Leah Turner |  | 4 | 3 |
-| 100-23 | Harding Kain | 3 | 2 | 9 |
-| 100-32 | Chief John Whitford |  | 1 |  |
+| 100-23 | Harding Kain | 3 | 2 | 12 |
+| 100-32 | Chief John Whitford |  | 1 | 1 |
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 8 |
 | 100-P1 | Korede Owolowo |  | 3 | 5 |
 | 100-P2 | Leta Owolowo |  | 7 | 3 |
@@ -32,7 +32,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 1 | 1 | 4 |
+| 180-1 | THE POLICE, everything | 1 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 4 |  | 3 |
 | 180-5 | Regular police officers | 1 |  |  |
 | 180-13 | Kain's copies | 4 |  |  |
@@ -41,7 +41,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-P4 | Eidolon | 1 | 3 | 11 |
+| 195-P4 | Eidolon | 1 | 3 | 14 |
 
 ## 410 Places: city and public
 

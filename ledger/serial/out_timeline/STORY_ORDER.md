@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 21 | 16 | 37 |
+| ruling only |  |  | 23 | 16 | 39 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -110,6 +110,16 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.0000.000~2000.005** The tearing: Bellatrix pulls the fear thread out of the whole being (920-P9; somewhere between; Book 2 first draft, not ratified)
 - Placed by: B-0310: before Book 2 opens. Before or after Book 1 is not set
 - Shown: Book 2 tearing 1-8 (The whole being Eidolon is torn from, The person awake at the window, Bellatrix, The city's dogs, Eidolon, The other colours, scattered when fear is torn out)
+
+**T5.0000.001~2010.105** Bellatrix puts Eidolon into a human body (920-P190; somewhere between)
+- Placed by: after the tearing and before Eidolon first appears; this is why it takes so long; no beats yet
+- Rulings: B-0597, B-0582, B-0600
+- Part of it, off the page: Bellatrix, Eidolon
+
+**T5.0000.002~2110.050** Bellatrix gives Eidolon to Kain as backing, and Kain thinks he is faulty (920-P191; somewhere between)
+- Placed by: after the body is made; when is not decided; no beats yet
+- Rulings: B-0602, B-0603
+- Part of it, off the page: Bellatrix, Harding Kain, Eidolon
 
 ## T5.0010 Before the solar system
 
@@ -1871,7 +1881,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-0558, B-0557
 - Part of it, off the page: Harding Kain, Chief John Whitford
 
-**T5.2110.060~2899.918** Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know its name and what it does (920-P186; somewhere between)
+**T5.2110.060~2899.918** Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know Eidolon's name and what Eidolon does (920-P186; somewhere between)
 - Placed by: move 23, at the Parkour Academy; not ratified as beats yet; Ahdia is not in the room, and Leah is at the penthouse or, maybe, on a mat at the Academy hearing it with them; Joe has not settled which
 - Rulings: B-0541, B-0542, B-0551, B-0552, B-0553
 - Part of it, off the page: Ruth Carter, Tess Whitford, Victor Hernandez, Ben Bukowski

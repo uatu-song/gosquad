@@ -37,4 +37,4 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 - MC-0019: How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.
 - OG-0019: Book 3: Ruth tells the team Ahdia's secret.
 
-47 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
+48 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

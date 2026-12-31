@@ -76,7 +76,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 180-1.2.r00.900.071 | ruling B-0570 | Ruled | first piece: wakes at 24, takes at 28, gone at 29. | Chief John Whitford, Officer Webb, Caledonia Police (CCPD), Regular police officers |
 
-## Rulings (78)
+## Rulings (79)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -152,12 +152,13 @@ Beats and rulings, not finished pages.
 | 180-1.2.r24.900.070 | B-0558 | Ruled | What puts the protesters in harm's way at the end: Kain gets Chief Whitford to agree to extreme measures against them. Kain's line (Joe's, verbatim, 'death with' read as 'dealt with'): "Whitford, I'm going to be president. you'll have a friend in the oval office. But these protesters. They're bad for business. We need them death with. Permanently." This is the danger the squad go out to face (B-0557). Where the scene sits and how the squad learn of it are not decided. | Chief John Whitford |
 | 180-1.2.r00.900.071 | ruling B-0570 | Ruled | first piece: wakes at 24, takes at 28, gone at 29. | Chief John Whitford, Officer Webb, Caledonia Police (CCPD), Regular police officers |
 | 180-1.2.r00.900.072 | B-0573, changed in part by B-0575 | Ruled | Book 2 still needs an overhaul because of the villain problem: Joe can say what each antagonist does and not what any of them wants, so the squad spend the book reacting to events, not to a person who believes something. His points: Kain is winning; 'Bad for business, permanently' is the first want he says aloud, it is a stock one, and it cuts against the fear campaign, since a frightened march is what gets him votes. Whitford and the Secretary are known only by 'Yes, sir.'; when they go over Kain's head it is unclear what they want that he does not, so the split reads as arranged. Eidolon is the scariest thing in the book but with no want it is weather; the ransom idea is the only place a villain's want points at a person the reader cares about. Wanting Ahdia by proxy is three people borrowing a motive from someone never met in this book, and nobody on the page is actually hunting her. Jericho is the only one who feels like he has his own mind, and the reader does not know he is against them. Nothing here decides the fix. | Chief John Whitford |
-| 180-1.2.r00.900.073 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
-| 180-1.2.r00.900.074 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
-| 180-1.2.r00.900.075 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |
-| 180-1.2.r00.900.076 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, CADENS |
-| 180-1.2.r00.900.077 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
-| 180-1.2.r00.900.078 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
+| 180-1.2.r00.900.073 | B-0587, series | Ruled | MOTIVE: Whitford is a corrupt cop because he chose this profession and it did that to him. | Chief John Whitford |
+| 180-1.2.r00.900.074 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
+| 180-1.2.r00.900.075 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
+| 180-1.2.r00.900.076 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |
+| 180-1.2.r00.900.077 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, CADENS |
+| 180-1.2.r00.900.078 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
+| 180-1.2.r00.900.079 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
 
 ## First draft, only holding a place, counted apart (6)
 

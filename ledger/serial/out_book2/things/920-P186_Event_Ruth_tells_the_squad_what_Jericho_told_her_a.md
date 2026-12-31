@@ -1,4 +1,4 @@
-# 920-P186 Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know its name and what it does: Book 2 so far
+# 920-P186 Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know Eidolon's name and what Eidolon does: Book 2 so far
 
 Beats and rulings, not finished pages.
 

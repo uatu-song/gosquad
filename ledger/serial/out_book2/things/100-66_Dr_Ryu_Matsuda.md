@@ -68,7 +68,7 @@ Beats and rulings, not finished pages.
 | 100-66.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: he is her support and has the crush; his Book 1 set was built on her piece as what he watches. | Book 2: White's queen |
 | 100-66.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: where he stands; Joe: if CADENS is compromised he'd be impacted; it falls at 22. | Book 2: White's e-pawn |
 
-## Rulings (44)
+## Rulings (46)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -107,15 +107,17 @@ Beats and rulings, not finished pages.
 | 100-66.2.r23.900.033 | B-0566 | Ruled | Ryu is to be assigned a triplet set of pieces (he has one so far, the White b-pawn, B-0216); which pieces is not yet chosen. In Joe's mind Ryu has locked himself down in his lab (his state once CADENS is compromised, B-0554). During the planning at the parkour academy (move 23) someone can say: "Does anyone know where Ahdia's [slang for love interest] is?" (speaker and the slang word not set). | Ahdia Bacchus, The parkour school (the Academy), Parkour and freerunning, CADENS |
 | 100-66.2.r00.900.034 | B-0567 | Ruled | The squad use the FAERIS drones to communicate with Ryu (who has locked himself down in his lab, B-0566). | Translocation (FAERIS), The Go Squad, FAERIS |
 | 100-66.2.r00.900.035 | B-0568, series | Ruled | In the chess scaffolds, holding pieces of both colours is Jericho's sole characteristic. It signifies that he is on his own side and takes advantage of others' exploits. No other character's triplet crosses colours. (Claude had proposed enemy pieces for Ryu and said 'a triplet can cross colours'; that was Claude generalizing from Jericho and is withdrawn.) | Dr. Jericho |
-| 100-66.2.r00.900.036 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.037 | CF-0768, series | Ruled | AR-Ryu and the real Ryu never meet. | AR-Ryu |
-| 100-66.2.r00.900.038 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Ahdia Bacchus |
-| 100-66.2.r00.900.039 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), CADENS, FAERIS |
-| 100-66.2.r00.900.040 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Ahdia Bacchus |
-| 100-66.2.r00.900.041 | RL-0198 | Ruled | She extorts him for treatments and intel. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.042 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.043 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
-| 100-66.2.r00.900.044 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
+| 100-66.2.r00.900.036 | B-0584, changed in part by B-0588 | Ruled | Once Ryu creates the interface, what passes between the squad and Eidolon is not language exactly, but it is communication. POSSIBLE THEME / MOTIF (Joe: 'could be'): communication without language, running throughout. Not yet confirmed as a registered motif. Builds on B-0564 (Eidolon needs a way to communicate, not words) and B-0565 (the interface). | Eidolon, The Go Squad, Communication that is not language (motif, confirmed by Joe) |
+| 100-66.2.r00.900.037 | B-0601 | Ruled | Most of the mist scenes stay intact. In his human vessel Eidolon remains largely stationary, almost unmoving; a human vessel does not mean he behaves like a human. All the vessel affords is speech, and an eventual physical appearance to have a showdown against. SETUP: the body exists and is still; PAYOFF: the physical showdown (move not placed). With speech available, the need for communication without words (B-0564) and Ryu's interface (B-0565, B-0584) is not withdrawn here; how they fit is open. | Eidolon, Eidolon as a mist, what FAERIS can detect, Eidolon's human body |
+| 100-66.2.r00.900.038 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.039 | CF-0768, series | Ruled | AR-Ryu and the real Ryu never meet. | AR-Ryu |
+| 100-66.2.r00.900.040 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Ahdia Bacchus |
+| 100-66.2.r00.900.041 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), CADENS, FAERIS |
+| 100-66.2.r00.900.042 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Ahdia Bacchus |
+| 100-66.2.r00.900.043 | RL-0198 | Ruled | She extorts him for treatments and intel. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.044 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.045 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
+| 100-66.2.r00.900.046 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
 
 ## First draft, only holding a place, counted apart (8)
 

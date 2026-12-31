@@ -18,7 +18,7 @@ Beats and rulings, not finished pages.
 | 710-P6.2.b00.610.010 | tearing 9 | Used |  |  |
 | 710-P6.2.b00.610.011 | tearing 10 | Used |  |  |
 
-## Rulings (7)
+## Rulings (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -29,3 +29,4 @@ Beats and rulings, not finished pages.
 | 710-P6.2.r00.900.005 | B-0310 | Ruled | The tearing happens before the book's events (it is the prologue). It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. This replaces the working reading that the tearing itself happens after Geneva's death; the rest of that ruling (Geneva was Bellatrix's avatar; she then backs Kain) stands. | Eidolon, Bellatrix, Harding Kain, Geneva Windrow, Geneva's assassination |
 | 710-P6.2.r00.900.006 | B-0311 | Ruled | Both stand: the brief poetic prologue (under a page), and the ten-shot tearing chapter used right after Geneva is shot, as the full telling (shots 1-8 what already happened, 9-10 the deployment). To be massaged into place when the book gets there. This reverses 'replace' from B-0309. | Eidolon, Bellatrix, Geneva Windrow, Geneva's assassination |
 | 710-P6.2.r00.900.007 | B-0580, series | Ruled | MOTIVE: Eidolon wants to be whole again, whether they know it consciously or not. (Eidolon is the fear fragment torn from a whole being; sentient, B-0579.) | Eidolon, The whole being Eidolon is torn from |
+| 710-P6.2.r00.900.008 | B-0597, changed in part by B-0600 | Ruled | The reason it takes so long between the tearing and Eidolon's first appearance is that Bellatrix was stuffing Eidolon into a human avatar. The effect is superhuman. So the avatar (B-0582, 'eventually') happens in Book 2, before Eidolon first appears. OPEN, to be fleshed out: how this sits with the earlier holding places that show Eidolon as a bodiless camera (move 20) and as a mist on the drone recording (move 23, the vapor plan), and with the forms destroyed at 16 and 27. | Eidolon, Bellatrix, Eidolon as a mist, what FAERIS can detect, Eidolon's human body, Event: Bellatrix puts Eidolon into a human body |

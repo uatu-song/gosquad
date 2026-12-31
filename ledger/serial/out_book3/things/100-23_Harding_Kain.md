@@ -15,4 +15,4 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 - B-0152: Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death.
 - B-0217: Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating.
 
-9 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
+12 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

@@ -176,7 +176,7 @@ P* B-0476 Ruth is just the latest to succumb
 P* M20:2 the people Ruth noticed at move 10
 P* M22:6 Her hands are shaking the way the operatives' hands shook at CADENS
 P M20:8a Distant screams and moans from people deep in the throes of the infection
-N It still reads as mourning in the beats. When anyone realizes what Ruth was looking at is not set. Joe: if CADENS is that compromised, Ryu would be impacted (B-0554). Joe's held idea is that he uses his tech to build some kind of interface Eidolon can communicate through, not necessarily in words (B-0564, B-0565). What it is, and in which move, is not decided. Joe sees Ryu locked down in his own lab by then (B-0566), with the squad reaching him through the FAERIS drones (B-0567).
+N It still reads as mourning in the beats. When anyone realizes what Ruth was looking at is not set. Joe: if CADENS is that compromised, Ryu would be impacted (B-0554). Joe's held idea is that he uses his tech to build some kind of interface Eidolon can communicate through, not in words (B-0564, B-0565, B-0584). What it is, and in which move, is not decided. Joe sees Ryu locked down in his own lab by then (B-0566), with the squad reaching him through the FAERIS drones (B-0567).
 = squadconverge|710|Everyone's separate investigations come together
 J B-0162 "It is part of the conspiracy that they coalesce"
 A B-0163 "I think that works"
@@ -300,7 +300,7 @@ J B-0182 "is a mistake from the hand that controls them: either Eidolon, Kain or
 J B-0167 "she gets bailed out by dumb luck or an unforced error by the enemy"
 S M15:4 like a man getting indoors out of weather
 P* B-0184 Kain, instead of simply moving, takes the people as hostages
-N No beat. Kain knows about Eidolon and wants a frightened city to vote for him (B-0559); whether the two are partners, rivals under Bellatrix, or he does not care is open (B-0560). Both want Ahdia for Bellatrix (B-0561). What Eidolon is after in Book 2 is open; Joe's idea is that it holds the city ransom until Ahdia turns herself in (B-0563).
+N No beat. Kain knows about Eidolon and wants a frightened city to vote for him (B-0559); he sees Eidolon as a defective gift from Bellatrix (B-0602). Both want Ahdia for Bellatrix (B-0561). What Eidolon is after in Book 2 is open; Joe's idea is that he holds the city ransom until Ahdia turns herself in (B-0563).
 = ruthdoubt|710|Everyone credits Ruth, and Ruth doesn't believe it
 J B-0119 "That can be how she enters Ahdia's room at the end of the book"
 J B-0212 "she fully embodies leadership in book 3. In book 2, it's doubt, failure, and eventually perseverance"
@@ -834,9 +834,24 @@ J B-0580 "Eidolon wants to be whole again, whether they know it consciously or n
 S T:9 a scrap of fear
 S B-0579 things feel good or bad to it
 S* B-0580 Eidolon wants to be whole again
-N Joe has ruled what Eidolon wants, and that Eidolon is sentient (B-0579). When the reader learns it, and whether they are ever made whole, is not set.
-= eidolonavatar|710|Bellatrix gives Eidolon a human avatar
+N Joe has ruled what Eidolon wants, and that Eidolon is sentient (B-0579). When the reader learns it, and whether he is ever made whole, is not set.
+= eidolonavatar|710|Eidolon's human body, and the showdown it allows
 J B-0582 "Bellatrix eventually gives Eidolon a human avatar to exist in"
+J B-0597 "Bellatrix was stuffing Eidolon into a human avatar"
+J B-0601 "All it affords is speech and an eventual physical appearance to have a showdown against"
 S B-0583 Bellatrix sees Eidolon as a weapon
-P* B-0582@later Eventually Bellatrix gives Eidolon a human avatar to exist in
-N Which book is not set. No beat plants it yet.
+S* B-0597 Bellatrix was stuffing Eidolon into a human avatar
+S* B-0601 the body exists and is still
+P* B-0601 the physical showdown
+N It happens in Book 2, before Eidolon first appears (B-0597). The mist comes out of him, so most mist scenes stand (B-0600, B-0601). Which move holds the showdown, how his being able to speak fits with Ryu's interface, and whether what falls at 16 and 27 is mist or body, are open.
+= secdefsees|710|The Secretary of Defense starts to see what Kain is
+J B-0595 "Which is ironic because he aligns with the greatest threat in the country"
+A B-0596 "I'll take it. keep going"
+S* B-0595 aligns with the greatest threat in the country
+P* B-0596 this is where the secretary starts to see what Kain is, and moves without him
+N The cause for move 24 was worded by Claude and accepted. It needs seeding earlier in a scene that does not exist yet (B-0578), and it pays off at 24 and 27. He wants CADENS gone, out of conviction and not for money (B-0591 to B-0594).
+= bellaplan|710|Bellatrix tries for the same goal a second way
+J B-0606 "In book 1, Bellatrix's plan almost succeeded. In book 2, she's trying something else to achieve the same goal"
+S* B-0606 Book 1's near success
+P* B-0606 Book 2's second attempt by other means
+N Eidolon is the hook: he gets inside Ahdia and her fear makes her burn everything she has (B-0604). Kain gets him as backing (B-0603). No beat shows Bellatrix doing this.

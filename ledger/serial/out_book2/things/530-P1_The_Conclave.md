@@ -8,8 +8,8 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 530-P1.2.r00.900.001 | AR-0818, series | Ruled | Grand, self-serving ambition: to rule Earth, perhaps to usurp the Conclave. | Dr. Jericho |
 | 530-P1.2.r00.900.002 | CF-0753, series | Ruled | The Dr. Doom of this universe: grand ambition, wants to rule Earth, may usurp the Conclave. | Dr. Jericho |
-| 530-P1.2.r00.900.003 | CF-0755, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima). | Bellatrix, Naima Bacchus |
-| 530-P1.2.r00.900.004 | CF-0756, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar. | Faraz Bacchus |
+| 530-P1.2.r00.900.003 | CF-0755, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima). | Bellatrix, Naima Bacchus, Eidolon's human body |
+| 530-P1.2.r00.900.004 | CF-0756, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar. | Faraz Bacchus, Eidolon's human body |
 | 530-P1.2.r00.900.005 | MC-0008, series | Ruled | A time crystal plus a property the Conclave adds. Which property is open. | The Hyper Seed |
 | 530-P1.2.r00.900.006 | OG-0011, series | Ruled | Fascinated with Earth, the only plane with the three axes of physics. Sent Faraz and Naima as infiltrators. | Faraz Bacchus, Naima Bacchus |
 | 530-P1.2.r00.900.007 | OG-0012, series | Ruled | Recalled the two because it deemed the mission over; enough evidence gathered. |  |

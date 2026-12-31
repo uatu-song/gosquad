@@ -6,8 +6,8 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-11.2.r00.900.001 | CF-0755, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima). | Bellatrix, The Conclave |
-| 100-11.2.r00.900.002 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Firas Bacchus, Ahdia Bacchus, Bellatrix |
+| 100-11.2.r00.900.001 | CF-0755, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima). | Bellatrix, The Conclave, Eidolon's human body |
+| 100-11.2.r00.900.002 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Firas Bacchus, Ahdia Bacchus, Bellatrix, Eidolon's human body |
 | 100-11.2.r00.900.003 | CF-0758, series | Ruled | Bellatrix was Naima. Diana does not know. | Bellatrix, Diana (Ahdia Prime) |
 | 100-11.2.r00.900.004 | CF-0771, series | Ruled | Objected to Naima's return to Earth. | Faraz Bacchus |
 | 100-11.2.r00.900.005 | CF-0772, series | Ruled | In their true forms he and Naima are no longer lovers; something lingers that neither can grapple with. | Faraz Bacchus |
