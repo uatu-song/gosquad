@@ -161,3 +161,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** For the character values in the per-move calculation: model them on the old Marvel and DC trading cards' power-level sets (intelligence, strength, speed, agility, etc.) and also include D&D-style attributes. The exact stat list and each character's numbers are not set.
 
 **Filed:** book-level; amends B-0692
+
+## 2026-12-31: Book 3 process: fix each move's non-negotiables before rolling (B-0695)
+
+**Joe, verbatim:** "Let's identify the non-negotiables for each move, like setting. the contextual things that act as constraints and guardrails so that the outcome determines as narrow a list of variable as possible so interpreting the data is both logical and limited to what a given move allows."
+
+**Ruled:** For each move, identify the non-negotiables, such as setting: the contextual things that act as constraints and guardrails, so the rolled outcome decides as narrow a list of variables as possible and interpreting the data is both logical and limited to what that move allows. The list of non-negotiables is not yet set.
+
+**Filed:** book-level; amends B-0692
