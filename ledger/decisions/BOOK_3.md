@@ -417,3 +417,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 1's one counted die (Charisma high) lands on Ruth's text: Tess responds to Ruth well and immediately acts.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-RUTH
+
+## 2026-12-31: beta run: move 1 (B-0749)
+
+**Joe, verbatim:** "strike it. re-eval"
+
+**Ruled:** Strike 'feels sick at how easy he made it' from move 1, then send the move back to the board.
+
+**Filed:** ARCS:CHR-TESS; amends B-0740
