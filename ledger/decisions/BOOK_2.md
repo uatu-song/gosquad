@@ -2650,3 +2650,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Chosen by Joe (Claude's option 1): there is one drone and one cost. Leah's eyes through the FAERIS (B-0651) get the squad into the lab; when the interface burns the drone out (B-0657) she is blind for the run. The squad have only each other on the earpieces, doing what they did before they had any of this. SETUP: Leah as their eyes from the MCC. PAYOFF: the run to the truck with no help from above.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0651
+
+## 2026-12-31: Ahdia-Prime's unseen help is the truck; it sends Ruth to Ahdia's room (B-0659)
+
+**Joe, verbatim:** "my thoughts exactly"
+
+**Ruled:** Joe agrees with Claude's placing ('my thoughts exactly'; read as agreeing to the placing, said right after it). Ahdia-Prime's unseen help at the climax (B-0535) is at the truck. The squad run it down and stop it, but it is still a truck full of ordnance a block from the march with seconds left. Then it is simply gone, and something goes off far out over the water. The squad say 'Ahdia.' Nobody sees Prime. That gives Ruth her reason to go to Ahdia's room that night, to thank her, where she finds her out cold in front of the island show (the book's ending). SETUP: Prime present where Geneva was shot (B-0536); the truck (B-0656); the run (B-0654). PAYOFF: the squad credit Ahdia; Ruth's visit and the island show; Prime revealed at the end of the next book (B-0533).
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0535
