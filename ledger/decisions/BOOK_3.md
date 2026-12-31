@@ -969,3 +969,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Two lines of Joe's for move 5, squad at the strip club: "I thought you were a dancer." "That was just for Page Six, for dad." Speakers read by Claude as Ahdia, then Tess.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-AHDIA; amends B-0829
+
+## 2026-12-31: Victor does not snap at Leah (B-0831)
+
+**Joe, verbatim:** ""He doesn't say sorry for that morning, and she doesn't ask." ?? / No. He doesn't snap at her. What the fuck."
+
+**Ruled:** Victor does not snap at Leah. The players' invention of him snapping at her at the penthouse, telling Korede he bit her head off, and the missed apology at the curb is out of moves 2, 3 and 4, squad.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-LEAH
