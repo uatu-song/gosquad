@@ -2586,3 +2586,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Ryu has FAERIS drones, so he does not need to leave the lab early: he can be building the interface right up to the second it is needed, and the drones bring him or it to the factory (B-0648). Replaces Claude's suggestion that he comes out at move 32. SETUP: Ryu's own drone (B-0479) and his lockdown in the lab (B-0566); PAYOFF: the interface arriving at the last second at 35.
 
 **Filed:** ARCS:CHR-RYU; amends B-0648
+
+## 2026-12-31: Chase: Ruth gives the drone to Leah, who is their eyes from the MCC (B-0651)
+
+**Joe, verbatim:** "I think Ruth receives the drone but then gives it Leah, tells her go get into the MCC and be their eyes. So Leah translocates to the top of the penthouse, watching through the eyes of the FAERIS tracking each runner"
+
+**Ruled:** At the chase (34) Ruth, who received Tess's drone at 30 (B-0647), gives it to Leah and tells her to get into the MCC and be their eyes. Leah translocates to the top of the penthouse and watches through the eyes of the FAERIS, tracking each runner. So Leah does not run (knee), and Ruth has no drone for the chase (Claude's reading: Ruth runs with the others; replaces Claude's suggestion that Ruth translocates in). SETUP: Tess gives Ruth her drone at 30; Leah's knee. PAYOFF: Leah, the one who cannot run, is the one who sees the whole city for them.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0647
