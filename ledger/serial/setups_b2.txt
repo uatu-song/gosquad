@@ -516,6 +516,7 @@ S D:6 the cop who killed him, Webb
 R H:3 She says his name
 P* B-0137 the day it is ruled that Webb will not be indicted
 P* B-0135@3 he is the one who kills Leta
+P* B-0783@3 Webb kills Leta
 N The march has no ratified beat. The trial itself is tracked as its own setup.
 = isaiahengineer|720|Isaiah was the engineer behind the mini sun
 J B-0164 "Isaiah is the engineer that did designed and built the mini sun tech pivotal in future books"
