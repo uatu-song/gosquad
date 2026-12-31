@@ -2306,3 +2306,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Kain was taken down by Ahdia in Book 1, and again in Book 2 (the clone, behind the scenes). She made herself his enemy, but that is not the primary reason he is after her. The primary reason runs through Bellatrix, who has been using Kain since Book 1 (then, to find the Hyper Seed).
 
 **Filed:** REL:CHR-KAIN+CHR-AHDIA
+
+## 2026-12-30: Kain sees Eidolon as a thing (B-0611)
+
+**Joe, verbatim:** "This isn't that deep. I was just remarking on how Kain views him. Not as an equal. As a thing."
+
+**Ruled:** 'Defective gift' (B-0602) is not deep: it is a remark on how Kain views Eidolon. Not as an equal. As a thing. There is no unmet request behind it; do not build one.
+
+**Filed:** REL:CHR-KAIN+CHR-EIDOLON; amends B-0602
