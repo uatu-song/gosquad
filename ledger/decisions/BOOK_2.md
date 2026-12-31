@@ -1918,3 +1918,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** They have to have some kind of plan to neutralize Eidolon. Joe's lines, after the recording: Victor: "Looks like a fart cloud. Are we actually worried about silent but deadly over there?" Ruth, hopelessly, but still letting the science brain speak: "Makes sense it's a vapor." Ben: "Light a match?" Tess: "It's not an actual fart, Ben." Ben: "Sorry! I'm just... spitballing." So they come up with a guess: since it is a vapor, they deal with it like a vapor. How they do that is not set; Joe asked for suggestions. SETUP: the vapor guess. PAYOFF: whatever they try against Eidolon (27 on).
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-VICTOR, ARCS:CHR-BEN, ARCS:CHR-RUTH, ARCS:CHR-TESS, CHAPTERS:CH-2-23; amends B-0542
+
+## 2026-12-30: Confirmed: what seems to work until Eidolon pivots is the unmasking (B-0545)
+
+**Joe, verbatim:** "What "seems to work until Eidolon pivots" is the unmasking so that the people have nothing to fear from them."
+
+**Ruled:** Joe confirms (correcting Claude, who had offered the vapor plan for that role): what 'seems to work until Eidolon pivots' is the unmasking, done so that the people have nothing to fear from them. The vapor plan (B-0544) is a separate thing.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-RUTH; amends B-0187
