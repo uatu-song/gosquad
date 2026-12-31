@@ -2170,3 +2170,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** OPEN idea of Joe's, asked as a question: in Book 2's game Bellatrix holds no piece and is the actual chess player on the enemy's side. Not ruled.
 
 **Filed:** book-level
+
+## 2026-12-30: Moves 24 and 27 need a committed working theory (B-0577)
+
+**Joe, verbatim:** "We need a working theory we commit to for explanations for moves 24 and 27. that's massive loadbearer"
+
+**Ruled:** The book needs a working theory, committed to, that explains the enemy's two failures on the board: at move 24 (a forced win is there and is not taken) and at move 27 (the enemy throws its strongest piece away). Joe: the whole ending rests on it. The theory itself is not yet chosen; standing material is B-0528 (the enemy's members want different things) and B-0529 (they cannot see the win because the squad's identity is the shield).
+
+**Filed:** book-level
