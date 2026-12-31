@@ -2506,3 +2506,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Two crowds at the night march (Claude's option 1, named by Joe): Leta's marchers, and COUNTER-PROTESTERS, who are Kain's followers. The counter-protesters are the crowd that wakes at 33, goes to Kain, and stands in front of him by choice at 35 (B-0622). Leta's marchers are the ones Leta steps in front of at 33 to 34 (B-0526). Board: the counter-protesters are Black's a8 rook ('the crowd'); the piece that walks at Ruth at 31 to 34 and is stopped by Leta's pawn is the h-pawn, which now has an owner (the turned marchers). SETUP needed: counter-protesters seen earlier in the book. NOT settled here: how the forgetting of the squad's faces (B-0186) holds now that the mist ends at 27; Claude's fix was put to Joe and awaits his answer.
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-LETA
+
+## 2026-12-31: Ruth saves herself; then she is off the page while Leah recovers (B-0640)
+
+**Joe, verbatim:** "She saves herself through will, and Firas' memory, and then we need a gap of appearance to indicate the passage of time for the sake of Leah's recovery"
+
+**Ruled:** Ruth saves herself, through will and Firas's memory (the flashback, B-0485, B-0501). Nobody pulls Eidolon off her: that part of the 25 to 26 holding place (B-0537, Ahdia-Prime drawing Eidolon off Ruth) no longer stands. After it, a gap in her appearances is needed to show time passing for the sake of Leah's recovery (CR-7, 'not an instant cure', B-0507). She and Leah return at 29 (B-0506). SETUP: the injection, off page; the gap. PAYOFF: Leah on her feet at 29. Not stated: what 26 is now (on the board Eidolon takes Ahdia's piece there).
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-LEAH; amends B-0537
