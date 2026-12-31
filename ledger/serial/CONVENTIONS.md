@@ -287,4 +287,5 @@ Left out on purpose: things that exist only as a figure of speech ("like a truck
 - Kept apart from the test run: `tags/b3_run.txt`, `out_book3/run/`, pages built by `testrun.py run` (plain `testrun.py` builds both).
 - A move is coded when it clears the quality board. Until Joe ratifies it the slot is `pNN` and it is marked not ratified. When Joe ratifies it, change `cleared` to `ratified` on its line and the slot becomes `bNN`.
 - Things that first appear in an unratified move get their permanent numbers when Joe ratifies it.
-- `testrun.py run who TESS --at 2` answers what Tess has been shown by the end of move 2 of the actual run.
+- `testrun.py run who TESS --at 2` answers what Tess has been shown by the end of move 2, both sides; add `squad` to stop at the squad's half.
+- A move is both sides' turns, and each half is named "move 1, squad" or "move 1, villains" (B-0801). Both halves share the slot of their move.

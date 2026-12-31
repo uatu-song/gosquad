@@ -61,7 +61,7 @@ On record between the two themselves: 8 lines from Book 1's pages, 5 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 2, sentence 1: Chief John Whitford keeps the board off Kain's money and has not told Kain
+- (not ratified) RUN move 1, villains, sentence 1: Chief John Whitford keeps the board off Kain's money and has not told Kain
 
 ## The Book 3 test run only. NOT the book, not counted
 

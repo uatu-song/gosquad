@@ -1,8 +1,8 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 128 in force, filed under Book 3. 0 replaced.
-- Filed elsewhere and naming Book 3: 21, listed below and not counted.
+- Rulings coded: 129 in force, filed under Book 3. 0 replaced.
+- Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
 - Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -222,13 +222,14 @@
 - B-0791: Diana's three: one where the most squad share a move, one shared with the piece in the most danger on its own, and the piece Ahdia ends the book on. If the last is not a move on the board it goes in anyway as an end state. Claude's matching: b1 knight (Ahdia, Ruth, Ben, Victor, Ryu); b2 pawn (Leah's; attacked and unguarded from 13 until taken at 18); a1 rook (Ahdia's last move is on it at 26 and it stands at the end). 8 moves, +70.4. The c1 bishop goes back to Jericho, and the b2 pawn is now shared by Leah and Diana.
 - B-0792 (changed in part by B-0793): Diana's 8 moves are 8 moments of her doing things without anyone knowing. On the current pieces they are moves 6, 8, 11, 19, 20, 21, 22 and 26.
 - B-0793: Diana has four hidden moments, not eight: moves 6, 8, 11 and 26. She keeps her three pieces, but on the shared a1 rook she steps in only on its last move, 26, the move Ahdia ends on; the others carry 19 to 22. Claude's way of cutting it, answered 'perfect.' Counted on those four, +17.0.
-- B-0794 (changed in part by B-0797): The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
+- B-0794 (changed in part by B-0802): The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
 - B-0795 (changed in part by B-0797): Joe is playing move 1 (Tess at the courthouse records counter) as if it is chapter 1. So the scene stays while its notes are worked through, and it comes before Ahdia tells her secret campaign (Claude's reading). The words 'let's just play it like' make this a working choice; the ruling that the book opens with Ahdia's telling has not been withdrawn.
 - B-0796 (changed in part by B-0797): MAYBE (Joe's word): move 1 threads in Tess's inner thoughts about getting married to Leta. Joe's reason: that is what Joe first thought she was at the courthouse for. Given in answer to the note that the records-office scene feels familiar.
 - B-0797 (changed in part by B-0800): Move 1 of the actual run goes back to the scene Joe ruled in the test (B-0736 to B-0750): same night Book 2 ends, not quite morning; Tess alone to digest it; her father texts and she ignores it; Ruth's text calls the team to the penthouse and Tess answers at once. The courthouse records scene is out. The dice stay this run's (Claude's reading). The marriage thought (B-0796, a maybe) was given for the courthouse scene and has no place now; Joe has not withdrawn it.
 - B-0798: Leta is not at the apartment in move 1. She and Tess were both at the protest; Leta is an organizer, not sleeping that night but working. Tess is alone with her thoughts.
 - B-0799: The very high luck in move 1 lands on something mundane, like ice cream in the freezer, and not on her father's text.
 - B-0800: In move 1 Tess wonders what Leta saw when she unmasked near her that night, and her father's dinner text doesn't touch what she watched him do a few hours earlier, directing the police. Both were raters' notes; Joe: they hint at the events of the previous book.
+- B-0802: The thread Joe is in works one move at a time with him and runs nothing ahead while he is on a move. Replaces the part of B-0794 that had the next move started in the same thread.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -277,6 +278,7 @@
 - B-0340: Joe is pretty sure Book 4 (originally Book 3, before Book 2 was split) will need to be split in two, as Book 2 was. (Reading: this makes Books 4 and 5 and moves every later book up one.)
 - B-0341: Joe counts five planned books, with basic architecture for four of them in the chess games (PGNs). He did not name which games or which four. (The coordinator's reading, not Joe's words: Book 2 on the 36-move game, Book 3 on the 28-move game, Books 4 and 5 sharing the 67-move game broken at move 16; candidate PGNs in /mnt/project-files/story_engine/book3_book4_candidates/. Book 1 also has a game, so which four he means is not settled by his words.)
 - B-0676: Joe moves on to Book 3: Book 2 is in good enough shape. The scaffold (FEAR_RESPONSE_STORY.md) and the rulings through B-0675 stand as the working state. Left undecided by Joe at this point: Ben's late moment (Claude's lab suggestion, unanswered), Korede at the night march, the order of Ruth's freeing and giving, and the shots for 25 to 36.
+- B-0801: A move is both sides' turns, 28 in Book 3's game. Each half is named by move and side: move 1, squad; move 1, villains. Claude's choice of wording, at Joe's word to pick one and keep to it.
 - MC-0018: The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.
 - MC-0019: How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.
 - OG-0019: Book 3: Ruth tells the team Ahdia's secret.
@@ -324,7 +326,8 @@ About method, tone or the book as a whole.
 - B-0766 (changed in part by B-0767): Every roll is read. The bar and the three-per-move limit no longer decide what is read. (Joe was answering: should every roll be read, with the ones near the middle as mild, like 'a little late' instead of 'far too late'? The band edges are Claude's: 0 even, 1 to 3 from the middle a little, 4 to 7 plain, 8 or more very.)
 - B-0767: Extreme results happen, but not on every move. Their drama comes only from sitting beside less exciting moments.
 - B-0770: The villain side isn't going to be told, by and large, to the reader side, just what's necessary for strengthening the story. (Said in answer to the board's note that moves 1 and 2 are both one person alone with a message; Joe: that's fine.)
-- B-0794 (changed in part by B-0797): The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
+- B-0794 (changed in part by B-0802): The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
+- B-0802: The thread Joe is in works one move at a time with him and runs nothing ahead while he is on a move. Replaces the part of B-0794 that had the next move started in the same thread.
 
 ## Entries that only record beats being proposed, not counted
 

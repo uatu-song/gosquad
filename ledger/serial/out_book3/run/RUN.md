@@ -2,7 +2,7 @@
 
 Moves as they clear. Slot `pNN` = cleared the quality board and Joe has not ratified it, so it may change; `bNN` = ratified by Joe. In no total and not on the timeline yet. Built by testrun.py run.
 
-## Move 1: cleared, not ratified
+## Move 1, squad: cleared, not ratified
 
 Story time T5.2900.015 (provisional, not on the timeline). Cleared: quality board 7.0; Joe still has the raters' notes to answer; same night Book 2 ends, not quite morning.
 
@@ -44,7 +44,7 @@ Story time T5.2900.015 (provisional, not on the timeline). Cleared: quality boar
 | 100-19.3.p01.600.002 | Tess Whitford | Acts | answers at once and goes | 100-2 Ruth Carter |
 | 100-19.3.p01.500.004 | Tess Whitford | Relationship | answers her at once, where her father got nothing | 100-2 Ruth Carter |
 
-## Move 2: cleared, not ratified
+## Move 1, villains: cleared, not ratified
 
 Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality board 7.0; Joe has not answered on it; within days of the ruling.
 
@@ -63,23 +63,24 @@ Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality boar
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-32.3.p02.100.001 | Chief John Whitford | On the page | at the Montclair Country Club | 410-32 Montclair Country Club |
-| 100-76.3.p02.100.001 | The Secretary of Defense | On the page | at the Montclair Country Club | 410-32 Montclair Country Club |
-| 100-32.3.p02.600.002 | Chief John Whitford | Acts | tells him the plan: a civilian board to hear complaints against his police, able to hear everything and decide nothing | 100-76 The Secretary of Defense |
-| 100-32.3.p02.600.003 | Chief John Whitford | Acts | asks for federal money so the board does not run on Kain's | 100-76 The Secretary of Defense |
-| 100-32.3.p02.500.001 | Chief John Whitford | Relationship | trusts him with the plan | 100-76 The Secretary of Defense |
-| 100-32.3.p02.500.002 | Chief John Whitford | Relationship | keeps the board off Kain's money and has not told Kain | 100-23 Harding Kain |
-| 100-32.3.p02.600.004 | Chief John Whitford | Acts | leaves a seat on the board open for her | 100-19 Tess Whitford |
-| 100-76.3.p02.600.001 | The Secretary of Defense | Acts | says the money can be found, from some other office | 100-32 Chief John Whitford |
-| 100-76.3.p02.600.002 | The Secretary of Defense | Acts | on Kain, says neither yes nor no | 100-32 Chief John Whitford |
-| 100-32.3.p02.600.005 | Chief John Whitford | Acts | announces the board; does not deny the seat is for his daughter when a reporter asks | 100-19 Tess Whitford |
-| 520-1.3.p02.500.001 | Caledonia Police (CCPD) | Relationship | take the board as betrayal | 100-32 Chief John Whitford |
-| 100-32.3.p02.600.006 | Chief John Whitford | Acts | leaves her a message offering the seat | 100-19 Tess Whitford |
-| 100-19.3.p02.600.003 | Tess Whitford | Acts | has not answered; the offer stands | 100-32 Chief John Whitford |
-| 100-19.3.p02.630.002 | Tess Whitford | Setup planted | the offered seat stands unanswered; the fills file says the board and the open seat are still there later | 100-32 Chief John Whitford |
-| 100-32.3.p02.240.001 | Chief John Whitford | Mind | believes the board bought him his daughter |  |
-| 100-32.3.p02.500.003 | Chief John Whitford | Relationship | misreads why she came to the ball | 100-19 Tess Whitford |
-| 100-19.3.p02.200.002 | Tess Whitford | Fact | only came to the ball to spy | 100-32 Chief John Whitford |
+| 100-32.3.p01.100.001 | Chief John Whitford | On the page | at the Montclair Country Club | 410-32 Montclair Country Club |
+| 100-76.3.p01.100.001 | The Secretary of Defense | On the page | at the Montclair Country Club | 410-32 Montclair Country Club |
+| 100-32.3.p01.600.002 | Chief John Whitford | Acts | tells him the plan: a civilian board to hear complaints against his police, able to hear everything and decide nothing | 100-76 The Secretary of Defense |
+| 100-32.3.p01.600.003 | Chief John Whitford | Acts | asks for federal money so the board does not run on Kain's | 100-76 The Secretary of Defense |
+| 100-32.3.p01.500.001 | Chief John Whitford | Relationship | trusts him with the plan | 100-76 The Secretary of Defense |
+| 100-32.3.p01.500.002 | Chief John Whitford | Relationship | keeps the board off Kain's money and has not told Kain | 100-23 Harding Kain |
+| 100-32.3.p01.600.004 | Chief John Whitford | Acts | leaves a seat on the board open for her | 100-19 Tess Whitford |
+| 100-76.3.p01.600.001 | The Secretary of Defense | Acts | says the money can be found, from some other office | 100-32 Chief John Whitford |
+| 100-76.3.p01.600.002 | The Secretary of Defense | Acts | on Kain, says neither yes nor no | 100-32 Chief John Whitford |
+| 100-32.3.p01.600.005 | Chief John Whitford | Acts | announces the board; does not deny the seat is for his daughter when a reporter asks | 100-19 Tess Whitford |
+| 520-1.3.p01.500.001 | Caledonia Police (CCPD) | Relationship | take the board as betrayal | 100-32 Chief John Whitford |
+| 100-32.3.p01.600.006 | Chief John Whitford | Acts | leaves her a message offering the seat | 100-19 Tess Whitford |
+| 100-19.3.p01.600.003 | Tess Whitford | Acts | has not answered; the offer stands | 100-32 Chief John Whitford |
+| 100-19.3.p01.630.002 | Tess Whitford | Setup planted | the offered seat stands unanswered; the fills file says the board and the open seat are still there later | 100-32 Chief John Whitford |
+| 100-32.3.p01.240.001 | Chief John Whitford | Mind | believes the board bought him his daughter |  |
+| 100-32.3.p01.500.003 | Chief John Whitford | Relationship | misreads why she came to the ball | 100-19 Tess Whitford |
+| 100-19.3.p01.200.002 | Tess Whitford | Fact | only came to the ball to spy | 100-32 Chief John Whitford |
 
 ## Not coded
 
+- Move 2, squad: written, not cleared yet.

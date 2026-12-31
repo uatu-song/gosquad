@@ -11,10 +11,10 @@ On record between the two themselves: 0 lines from Book 1's pages, 4 from Joe's 
 
 ## The Book 3 test run only. NOT the book, not counted
 
-- TEST move 2, sentence 2: The Secretary of Defense calls her on the direct channel, later than meant to
-- TEST move 2, sentence 2: Director Harriet Bourn picks up herself
-- TEST move 2, sentence 3: The Secretary of Defense asks why one injection costs taxpayers hundreds of thousands of dollars, and who is getting it
-- TEST move 2, sentence 4: The Secretary of Defense implies the agency could close; cannot say shutdown
+- TEST move 1, villains, sentence 2: The Secretary of Defense calls her on the direct channel, later than meant to
+- TEST move 1, villains, sentence 2: Director Harriet Bourn picks up herself
+- TEST move 1, villains, sentence 3: The Secretary of Defense asks why one injection costs taxpayers hundreds of thousands of dollars, and who is getting it
+- TEST move 1, villains, sentence 4: The Secretary of Defense implies the agency could close; cannot say shutdown
 - B-0768 (for the Book 3 test run only, not the book): Bourn knows of the shutdown threat, by intel or by instinct; which one is not said. Joe: "bourn either knows by Intel or by instinct"
 - B-0769 (for the Book 3 test run only, not the book): The Secretary's move brings up CR-7 and what it costs. Joe: "8. Mention CR-7 and how much it costs. This is helpful exposition."
 

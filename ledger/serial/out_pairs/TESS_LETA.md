@@ -49,13 +49,13 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 1, sentence 1: Tess Whitford shares the apartment; they were both at the protest
-- (not ratified) RUN move 1, sentence 1: Leta Owolowo out working the night Tess sits alone
-- (not ratified) RUN move 1, sentence 3: Tess Whitford wonders what she saw when Tess unmasked near her
+- (not ratified) RUN move 1, squad, sentence 1: Tess Whitford shares the apartment; they were both at the protest
+- (not ratified) RUN move 1, squad, sentence 1: Leta Owolowo out working the night Tess sits alone
+- (not ratified) RUN move 1, squad, sentence 3: Tess Whitford wonders what she saw when Tess unmasked near her
 
 ## The Book 3 test run only. NOT the book, not counted
 
-- TEST move 1, sentence 1: Tess Whitford shares the apartment, awake while the other sleeps
+- TEST move 1, squad, sentence 1: Tess Whitford shares the apartment, awake while the other sleeps
 
 ## The old 19-chapter Book 2 draft, since set aside
 

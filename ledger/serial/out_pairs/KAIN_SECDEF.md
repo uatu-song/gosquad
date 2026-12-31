@@ -18,5 +18,5 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 
 ## The Book 3 test run only. NOT the book, not counted
 
-- TEST move 2, sentence 1: The Secretary of Defense afraid of Kain, who won anyway
+- TEST move 1, villains, sentence 1: The Secretary of Defense afraid of Kain, who won anyway
 

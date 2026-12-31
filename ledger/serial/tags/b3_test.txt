@@ -1,4 +1,5 @@
 # Book 3's test run. A TEST, not the book: nothing here goes in any total, and none of it is true of Book 3.
+# A move is both sides' turns (B-0801). The numbers at the start of the lines below count HALVES, as the keys in the played-moves file do: 1 = move 1, squad; 2 = move 1, villains; 3 = move 2, squad.
 # file = the played moves. The people listed on each sentence there are the only record of who knows it; this file never repeats them.
 file ../../5_story_bibles/book_3/games/beta5_fills.json
 # Rulings Joe gave for the test run alone. They are labelled so everywhere in the codex. The move 1 scene rulings (B-0737 to B-0749) left this list when B-0797 brought that scene into the actual run.

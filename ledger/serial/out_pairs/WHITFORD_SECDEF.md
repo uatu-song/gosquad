@@ -24,15 +24,15 @@ On record between the two themselves: 1 lines from Book 1's pages, 4 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 2, sentence 1: Chief John Whitford tells him the plan: a civilian board to hear complaints against his police, able to hear everything and decide nothing
-- (not ratified) RUN move 2, sentence 1: Chief John Whitford asks for federal money so the board does not run on Kain's
-- (not ratified) RUN move 2, sentence 1: Chief John Whitford trusts him with the plan
-- (not ratified) RUN move 2, sentence 2: The Secretary of Defense says the money can be found, from some other office
-- (not ratified) RUN move 2, sentence 2: The Secretary of Defense on Kain, says neither yes nor no
+- (not ratified) RUN move 1, villains, sentence 1: Chief John Whitford tells him the plan: a civilian board to hear complaints against his police, able to hear everything and decide nothing
+- (not ratified) RUN move 1, villains, sentence 1: Chief John Whitford asks for federal money so the board does not run on Kain's
+- (not ratified) RUN move 1, villains, sentence 1: Chief John Whitford trusts him with the plan
+- (not ratified) RUN move 1, villains, sentence 2: The Secretary of Defense says the money can be found, from some other office
+- (not ratified) RUN move 1, villains, sentence 2: The Secretary of Defense on Kain, says neither yes nor no
 
 ## The Book 3 test run only. NOT the book, not counted
 
-- TEST move 2, sentence 7: The Secretary of Defense texts him to collect every police report of CADENS equipment on masked people
-- TEST move 2, sentence 7: Chief John Whitford says yes and puts his records people on it
-- TEST move 2, sentence 7: Chief John Whitford takes the order
+- TEST move 1, villains, sentence 7: The Secretary of Defense texts him to collect every police report of CADENS equipment on masked people
+- TEST move 1, villains, sentence 7: Chief John Whitford says yes and puts his records people on it
+- TEST move 1, villains, sentence 7: Chief John Whitford takes the order
 

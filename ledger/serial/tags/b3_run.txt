@@ -1,4 +1,5 @@
 # Book 3's actual run. Kept apart from the test run (b3_test.txt).
+# A move is both sides' turns (B-0801). The numbers at the start of the lines below count HALVES, as the keys in the played-moves file do: 1 = move 1, squad; 2 = move 1, villains; 3 = move 2, squad.
 # file = the played moves. The people listed on each sentence there are the only record of who knows it; this file never repeats them.
 file ../../5_story_bibles/book_3/games/run1_fills.json
 # cleared MOVE | story time | how it cleared = passed the quality board, Joe has not ratified it.   ratified MOVE | ... = Joe said yes.
