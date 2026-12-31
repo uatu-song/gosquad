@@ -841,3 +841,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 3, squad: Victor goes back to the community center, and Korede is there waiting for him to talk.
 
 **Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE
+
+## 2026-12-31: Victor mentors Korede (B-0815)
+
+**Joe, verbatim:** "this can be the start of a mentoring relationship between them"
+
+**Ruled:** Move 3, squad, at the community center, can be the start of a mentoring relationship between Victor and Korede.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE; amends B-0814
