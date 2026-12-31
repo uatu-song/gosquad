@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 140 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 141 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -80,13 +80,13 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 460-P1 | Exile Island | 6 |  | 7 |
+| 460-P1 | Exile Island | 7 |  | 7 |
 
 ## 510 Organizations: squad and community
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 12 | 3 | 10 |
+| 510-1 | The Go Squad | 13 | 3 | 10 |
 
 ## 710 Story: setups and payoffs
 
@@ -249,6 +249,7 @@
 - B-0813: While Joe is on a move, the next two are prepared in the background. Claude's reading, told to Joe: the next two unwritten half-moves (both halves of move 3 while Joe is on move 2).
 - B-0814 (changed in part by B-0815): Move 3, squad: Victor goes back to the community center, and Korede is there waiting for him to talk.
 - B-0815: Move 3, squad, at the community center, can be the start of a mentoring relationship between Victor and Korede.
+- B-0816: An idea of Joe's, not yet a decision and not to be written now: chapter 2 of Book 3 is a screenplay transcription of the Exile Island episode the squad is watching together.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (12)
+## Rulings (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 510-1.3.r00.900.010 | B-0803 | Ruled | The villains' half of each move is not worked in the detail the squad's half gets. It has to be continual, consistent with character and as compelling as it needs to be. Serviceable stands for now, and it is tweaked later as needed. |  |
 | 510-1.3.r00.900.011 | B-0804, changed in part by B-0805 | Ruled | The squad supporting Tess is the focus of move 2, squad. They can mention her father's police board there, because the reader won't see the villains' scene where it is set up. | Tess Whitford, THE POLICE, everything |
 | 510-1.3.r00.900.012 | B-0809 | Ruled | In move 2, squad Ahdia gives Ryu up as the one who knew, and no one is surprised. Leah does not raise her unanswered arena call, because the call led to the squad being tipped off (Claude's reading of 'ripped off'); that the tip was anonymous and not from Ahdia directly may come up naturally to add pressure in the room. The team is learning what she has been doing that whole time; the one real question in the room is how she did the powers at the truck if she was asleep at home, abroad or on Exile Island. | Ahdia Bacchus, Dr. Ryu Matsuda, Ahdia's penthouse, Leah Turner, Exile Island, The arena parking structure, The truck full of ordnance |
+| 510-1.3.r00.900.013 | B-0816, holding idea | Ruled | An idea of Joe's, not yet a decision and not to be written now: chapter 2 of Book 3 is a screenplay transcription of the Exile Island episode the squad is watching together. | Exile Island |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 
