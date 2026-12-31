@@ -1,6 +1,6 @@
 # Book 3, the actual run: pieces from the +/- numbers
 
-Dec 31 2026. Joe: "prime the actual run by assigning pieces to characters based on a list of +/- numbers." Tess's three pieces and Whitford's queen are Joe's. Every other match, and every one-line reading, is Claude's proposal. Nothing is rolled or played.
+Dec 31 2026. Joe: "prime the actual run by assigning pieces to characters based on a list of +/- numbers." Tess's three pieces, Whitford's queen and Leah's b2 pawn are Joe's. Every other match, and every one-line reading, is Claude's proposal. Nothing is rolled or played.
 
 **Fixed by Joe:** Ahdia is the main character and does not cost the game. Tess holds the a1 rook, the a2 pawn and the pawn that costs it (-92.5), and has more moves than Ahdia, 13 to 11. Kain wins, and Whitford delivers it on the queen (+89.2). Only Jericho holds pieces from both sides, and he "can both inhabit a set of three and any unused pieces." Kings are flags.
 
@@ -13,17 +13,17 @@ A piece's +/- is how much its moves raised or lowered its own side's chance of w
 | a1 rook | 5 | +53.1 | Ahdia, Tess, Ben |
 | a2 pawn | 4 | +30.7 | Ahdia, Ruth, Tess, Leta |
 | b1 knight | 2 | +16.3 | Ahdia, Victor, Ryu, Diana |
-| b2 pawn | 1 | +1.0 | Ben, Leta, Korede, Bourn |
-| d2 pawn | 1 | +0.6 | Ryu, Korede, Diana, Jericho |
+| b2 pawn | 1 | +1.0 | Leah |
+| d2 pawn | 1 | +0.6 | Ryu, Korede, Bourn, Diana, Jericho |
 | c1 bishop | 0 | +0.0 | Jericho (unassigned) |
 | c2 pawn | 0 | +0.0 | Jericho (unassigned) |
 | f1 bishop | 0 | +0.0 | Ryu, Bourn |
 | h2 pawn | 0 | +0.0 | Jericho (unassigned) |
-| d1 queen | 1 | -0.5 | Ruth, Leah, Diana |
+| d1 queen | 1 | -0.5 | Ruth, Ben, Diana |
 | g1 knight | 1 | -3.9 | Leah, Korede |
 | e1 king | 4 | -10.1 | nobody |
-| g2 pawn | 2 | -11.8 | Victor, Leta |
-| f2 pawn | 2 | -13.5 | Victor, Leah |
+| g2 pawn | 2 | -11.8 | Victor, Leta, Korede |
+| f2 pawn | 2 | -13.5 | Victor, Leah, Leta |
 | h1 rook | 1 | -21.4 | Ruth, Ben, Bourn |
 | e2 pawn | 4 | -92.5 | Tess |
 
@@ -57,13 +57,13 @@ A person's +/- is their three pieces added up. Shared pieces count in full for e
 | Ahdia | b1 knight | a2 pawn | a1 rook | +100.1 | 11 |
 | Ruth | h1 rook | a2 pawn | d1 queen | +8.8 | 6 |
 | Tess | a2 pawn | a1 rook | e2 pawn | -8.7 | 13 |
-| Ben | h1 rook | a1 rook | b2 pawn | +32.7 | 7 |
+| Ben | h1 rook | a1 rook | d1 queen | +31.2 | 7 |
 | Victor | g2 pawn | f2 pawn | b1 knight | -9.0 | 6 |
-| Leah | g1 knight | f2 pawn | d1 queen | -17.9 | 4 |
+| Leah | g1 knight | f2 pawn | b2 pawn | -16.4 | 4 |
 | Ryu | f1 bishop | b1 knight | d2 pawn | +16.9 | 3 |
-| Leta | b2 pawn | a2 pawn | g2 pawn | +19.9 | 7 |
-| Korede | d2 pawn | b2 pawn | g1 knight | -2.3 | 3 |
-| Bourn | h1 rook | f1 bishop | b2 pawn | -20.4 | 2 |
+| Leta | f2 pawn | a2 pawn | g2 pawn | +5.4 | 8 |
+| Korede | d2 pawn | g2 pawn | g1 knight | -15.1 | 4 |
+| Bourn | h1 rook | f1 bishop | d2 pawn | -20.8 | 2 |
 | Diana | d2 pawn | b1 knight | d1 queen | +16.4 | 4 |
 | Kain | a8 rook | c8 bishop | h8 rook | -3.4 | 5 |
 | Whitford | c7 pawn | d7 pawn | d8 queen | +94.1 | 7 |
@@ -93,40 +93,40 @@ The first line is what others see, the second what they do, the third what they 
 - a1 rook: Asleep until 19, then takes four in a row. Her best stretch, shared with Ahdia and Ben.
 - e2 pawn: Reaches for everything at 28 and leaves the door open.
 
-**Ben** (+32.7)
+**Ben** (+31.2)
 - h1 rook: Stands guard and is still standing at the end.
-- a1 rook: Holds for 18 moves, then hits hard.
-- b2 pawn: One step at 6 in plain sight, taken at 18.
+- a1 rook: Holds for 18 moves, then hits hard beside Tess and Ahdia.
+- d1 queen: Held back all game. Steps in at 27.
 
 **Victor** (-9.0)
 - g2 pawn: Answers for the piece beside it, at 10.
 - f2 pawn: Steps out at 2, given up at 9. Shared with Leah.
 - b1 knight: Holds the middle until 27.
 
-**Leah** (-17.9)
-- g1 knight: Early out, early down.
+**Leah** (-16.4)
+- g1 knight: Early out, taken at 13.
 - f2 pawn: Shared with Victor. Given up at 9.
-- d1 queen: Stuck at home, then moves at the very end.
+- b2 pawn: Hers alone. Out in front from 6, and at 18 she sacrifices herself for Tess. Off the board after that, in a coma.
 
 **Ryu** (+16.9)
 - f1 bishop: Never leaves home. Taken there at 14.
 - b1 knight: Shared with Ahdia. Where she is, he is.
 - d2 pawn: One small step at 7 and no more, still standing at the end.
 
-**Leta** (+19.9)
-- b2 pawn: Steps up at 6.
-- a2 pawn: Gets in the way, wins something at 15 and is spent for it.
-- g2 pawn: Answers for the piece beside it. Shared with Victor.
+**Leta** (+5.4)
+- f2 pawn: Steps out in front at 2, given up at 9.
+- a2 pawn: Gets in the way, wins something at 15 and is spent for it. Shared with Tess.
+- g2 pawn: Hits back at 10, taken by the villains' flag itself at 26.
 
-**Korede** (-2.3)
+**Korede** (-15.1)
 - d2 pawn: One small step at 7.
-- b2 pawn: Shared with his sister. Taken at 18.
+- g2 pawn: Shared with his sister.
 - g1 knight: Shared with Leah. Goes out too far.
 
-**Bourn** (-20.4)
+**Bourn** (-20.8)
 - h1 rook: One order at 12, then stands there.
 - f1 bishop: What CADENS has at home. Lost at 14 without moving.
-- b2 pawn: A step offered at 6, taken at 18.
+- d2 pawn: One small step at 7 that holds.
 
 **Diana** (+16.4)
 - d2 pawn: One quiet step at 7 that holds things up to the end.
