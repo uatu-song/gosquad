@@ -2578,3 +2578,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Chosen by Joe (Claude's option 1): at the factory (35) Eidolon is not killed. Ryu's interface (B-0565, B-0584) is what gets through to him: communication that is not language (the motif, B-0588). He is a torn thing that wants to be whole (B-0580). Ruth, who beat her own fear that day (B-0640), is the one who faces him. He lets go of the city; that is his neutralizing, and the hyperfear ends there (B-0639, B-0644). He ends the book alive and changed. SETUP: the interface; Ruth freeing herself at 25; Eidolon's wanting to be whole. PAYOFF: 35. Also holding on Claude's assumption, not objected to: after the unmasking the squad put their masks back on for the chase, since Kain is not under the fear and would remember faces.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-RUTH, ARCS:CHR-RYU
+
+## 2026-12-31: Ryu builds the interface up to the second (B-0649)
+
+**Joe, verbatim:** "He has FAERIS drones. he can be building it up to the second"
+
+**Ruled:** Ryu has FAERIS drones, so he does not need to leave the lab early: he can be building the interface right up to the second it is needed, and the drones bring him or it to the factory (B-0648). Replaces Claude's suggestion that he comes out at move 32. SETUP: Ryu's own drone (B-0479) and his lockdown in the lab (B-0566); PAYOFF: the interface arriving at the last second at 35.
+
+**Filed:** ARCS:CHR-RYU; amends B-0648
