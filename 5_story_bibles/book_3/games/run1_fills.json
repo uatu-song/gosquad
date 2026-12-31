@@ -90,7 +90,7 @@
   "fixed": "The villains' side meets Tess's piece head on and can be taken at once. A thinking move.",
   "beat": [
    [
-    "Montclair Country Club, within days of the ruling. Whitford tells the Secretary his plan: a civilian board to hear complaints against his police, one that can hear everything and decide nothing, with a seat left open for Tess. He asks for federal money, so it doesn't run on Kain's.",
+    "Montclair Country Club, late the same night Book 2 ends. Whitford tells the Secretary his plan: a civilian board to hear complaints against his police, one that can hear everything and decide nothing, with a seat left open for Tess. He asks for federal money, so it doesn't run on Kain's.",
     "Trust with the Secretary high. Skill a little high. Regard even. Nerve a little low: Kain has not been told.",
     [
      "Whitford",
@@ -106,14 +106,14 @@
     ]
    ],
    [
-    "Whitford announces it. The press likes him, his officers take it as betrayal, and he doesn't deny it when a reporter asks if the seat is for his daughter.",
+    "Early the next morning Whitford announces it. The press likes him, his officers take it as betrayal, and he doesn't deny it when a reporter asks if the seat is for his daughter.",
     "Cost high (his spirits drop 2). Timing, Charisma and Notice a little high.",
     [
      "everyone (public announcement)"
     ]
    ],
    [
-    "He leaves Tess a message offering her the seat. She hasn't answered, and the offer stands.",
+    "He leaves Tess a message offering her the seat, and it reaches her before the squad meets that morning. She hasn't answered, and the offer stands.",
     "The board: the piece can be taken at once and is not.",
     [
      "Whitford",
@@ -212,6 +212,245 @@
   "rests_why": "From the Book 2 story."
  },
  "3": {
+  "fixed": "A quiet step on the squad's own side that props up Tess's piece and passes up taking Whitford's. A slip nobody feels yet. A thinking move.",
+  "beat": [
+   [
+    "The penthouse, the morning after. Ruth tells the team what she found: the missing dictators on Ahdia's television, on an island. She hid Ahdia's secret once and won't again.",
+    "Joe: Ruth calls the whole team \"to talk about what she learned about Ahdia--Exile Island.\"",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Ahdia tells it as a joke: the dictators are her doing, the island is hers, and when she tried it on Kain she got a decoy, and it melted.",
+    "Fixed for the book. How the joke goes is Joe's.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Victor asks her who else knows. She has started to answer, without a name, when he drops it and turns to Tess.",
+    "Notice a little high: he catches that it's unfinished and lets it go. The board: home is left loosened.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "He tells Tess the lab was the whole squad's choice. Ruth says leaving it was her order. Leah sits down beside Tess and says she chose the truck too.",
+    "Insight high: he sees she is stuck on the lab more than on her father. Joe: \"the squad supporting Tess is the focus.\"",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "The police board comes up. Tess says the seat is real, she hasn't answered, and it can't decide anything. Nobody tells her what to do about it.",
+    "Joe: \"They can mention the police board.\" The board: Whitford's piece can be taken and the squad declines.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "She leaves out her father's dinner text.",
+    "Tess's agent.",
+    [
+     "Tess"
+    ]
+   ],
+   [
+    "Victor sees that the police board's real power is holding the only copy, the way the lab beat them. So his center will write every complaint in triplicate: one for the person, one for the board, one in a file Tess can use whether or not she takes the seat.",
+    "Skill very high. Timing high: the board hasn't heard anyone yet. Charisma a little low: it sounds like paperwork. Luck a little low: only his overworked center to run it. Cost even.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "He says Leta mustn't get the file, because she would spend people's names at a march. Tess says Leta wouldn't burn people, then agrees, because she can't explain it without unmasking.",
+    "Nerve a little high. Regard with Leta low (his drops 1), trust a little low.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "He tells Leah she is the one he trusts to take complaints down, and asks it stiffly. She says yes, and that he asked like a manager.",
+    "Trust with Leah high, regard a little low.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Ruth lets him have the room before she is finished with Ahdia, backs the file, and tells Ahdia in front of everyone that they aren't done.",
+    "Regard and trust with Ruth a little high.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Ahdia is relieved, and doesn't bring the question back. The answer was Ryu.",
+    "Ahdia's agent. From Book 2.",
+    [
+     "Ahdia"
+    ]
+   ],
+   [
+    "Leah was about to ask why Ahdia never picked up from the arena, and lets it go.",
+    "Leah's agent. From Book 2.",
+    [
+     "Leah"
+    ]
+   ],
+   [
+    "Ruth doesn't ask whether the bed was empty the night Ryu stopped her at the door.",
+    "Ruth's agent. From Book 2.",
+    [
+     "Ruth"
+    ]
+   ]
+  ],
+  "rests_on": "The lab burning and Ruth turning her back on the tanks, the island on Ahdia's television, and Whitford's offer of the seat.",
+  "rests_why": "The end of Book 2, and move 1.",
+  "honors_to": "Victor's file at the center, and Ahdia's unfinished answer.",
+  "honors_to_why": "The board: at 9 this pawn is offered and traded off, and the squad's flag stays loosened for the rest of the game.",
+  "present": [
+   "Ahdia",
+   "Tess",
+   "Ben"
+  ],
+  "rulings": [
+   "\"the squad supporting Tess is the focus of this move\"",
+   "\"They can mention the police board because the reader side won't see that scene.\"",
+   "\"The way book 2 ended if book 3 doesn't get to it immediately, that's a fail\""
+  ],
+  "open": [
+   "Nobody asks Ahdia how the powers came back at the truck, which is what Ruth went to thank her for. She never got up that night, so she can't explain it.",
+   "The squad unmasked in front of a whole march last night and don't know yet that nobody remembers. Nobody mentions it.",
+   "Victor is the one who never lets a held-back name go. Why does he let Ahdia off? (3 raters: too many questions to her get dropped)",
+   "Leah called Ahdia from the arena and she never picked up. Why doesn't Leah say so?",
+   "Why does Victor think so little of Leta? She stepped in front of Ruth last night, and he has seen nothing that explains it. (2 raters)",
+   "Ahdia did it all alone, the very thing Tess is being comforted for. Does anyone see it?",
+   "Which is given up later: the file, the center, or Victor's place beside Tess?",
+   "MISTAKE: Leah was at the command center, not in the lab, so she didn't choose the truck.",
+   "MISTAKE: Leta knows Victor from the center, so Tess could explain the file without unmasking. The reason to keep it from her has to be another one.",
+   "DICE WORDING: with Leta it should read as low regard first, distrust second; the two changes to Victor, the bad luck and the ordinary cost need saying."
+  ]
+ },
+ "4": {
+  "fixed": "The villains' side walks past the confrontation at move 1 instead of trading, and plants something that never moves again. A thinking move.",
+  "beat": [
+   [
+    "Soon after the board is announced, the Secretary releases the money he promised, as an ordinary grant from another department. The city signs, and the filing draws little comment.",
+    "Luck and timing high: year-end money has to be spent. Charisma a little high. Cost low. Notice even.",
+    [
+     "everyone (public filing)"
+    ]
+   ],
+   [
+    "He goes around Kain entirely, and has an aide tell Whitford.",
+    "Nerve low.",
+    [
+     "Secretary of Defense",
+     "Whitford"
+    ]
+   ],
+   [
+    "The grant's terms put a permanent federal oversight office on an empty floor of police headquarters, with a multi-year lease and its own guards. The terms never say what the office may do.",
+    "The board: this pawn never moves again. Luck high: the empty floor. Skill a little low: the gap in the terms.",
+    [
+     "Secretary of Defense",
+     "Whitford"
+    ]
+   ],
+   [
+    "He picked the staff, and doesn't tell Whitford.",
+    "Trust with Whitford a little low.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "He thinks a grant can be cancelled, but an office with people in it tends to stay.",
+    "Insight a little high.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "Whitford asks the aide what was said about Kain and who chose the staff, and gets no answer to either. He doesn't push. He clears the floor and tells his command staff it's only the grant's paperwork.",
+    "Whitford's agent. Regard and trust a little low.",
+    [
+     "Whitford"
+    ]
+   ],
+   [
+    "Whitford thinks the price is fair if Tess says yes.",
+    "Whitford's agent; the open seat from move 1.",
+    [
+     "Whitford"
+    ]
+   ]
+  ],
+  "rests_on": "The money promised at Montclair, and Whitford announcing before anything was behind it.",
+  "rests_why": "Move 1, villains.",
+  "honors_to": "The office stays inside police headquarters.",
+  "honors_to_why": "The board: this pawn never moves again, and at 28 it holds up Whitford's winning queen.",
+  "present": [],
+  "rulings": [],
+  "open": [],
+  "later": [
+   "Kain will be president, so a federal office becomes his. Does the Secretary overlook that, or have a way to keep it?",
+   "Whitford showed the federal agencies the door in Book 2. What does it cost him to let one in?",
+   "The board has this pawn stepping past Tess's. The story barely says the office goes in without waiting for her answer, or what it blocks her from.",
+   "The filing is public. Does Kain hear of it?",
+   "Third half in a row that sets up an institution: the police board, the clinic, now the office.",
+   "What does the office mean for the people the police hurt?",
+   "Year-end money only works if it means the administration's last weeks."
+  ]
+ },
+ "3_clinic_out": {
   "fixed": "A quiet step on the squad's own side that props up Tess's piece and passes up taking Whitford's. A slip nobody feels yet. A thinking move.",
   "beat": [
    [

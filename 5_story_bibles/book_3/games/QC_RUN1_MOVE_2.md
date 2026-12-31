@@ -10,13 +10,13 @@ Insight low (-7). Cost high (+6). Trust with the Secretary high (+4). Nerve a li
 
 ## The story reading
 - **Want:** Whitford wants the anger over the Webb ruling brought to a table he controls before Kain answers it with something worse, and he wants his daughter back beside him.
-- **Where and when:** Montclair Country Club with the Secretary, then police headquarters, within days of the ruling.
-- **Does:** He announces a civilian board to hear complaints against his police, with one seat left open. He leaves Tess a message offering her the seat, picking up his invitation to dinner. She could turn it down or shame him with it in public. She does neither yet, and the offer stands.
+- **Where and when:** Montclair Country Club with the Secretary, late the same night Book 2 ends, then police headquarters early the next morning.
+- **Does:** He announces a civilian board to hear complaints against his police, with one seat left open. He leaves Tess a message offering her the seat, picking up his invitation to dinner. It reaches her before the squad meets at the penthouse that morning. She could turn it down or shame him with it in public. She does neither yet, and the offer stands.
 - **Skill, a little high:** the board can hear everything and decide nothing.
-- **Timing, a little high:** it lands before the next march is called.
+- **Timing, a little high:** it is on the morning news before the next march is called.
 - **Charisma, a little high:** the press likes him, and the message is warm.
 - **Insight, low:** he takes her coming to the ball as a daughter coming home. She came to spy, and he is offering her a reason to look at his department.
-- **Cost, high:** he has to say in public that his police need watching, the thing he has always fought. His officers take it as betrayal and he goes home low.
+- **Cost, high:** he has to say in public that his police need watching, the thing he has always fought. His officers take it as betrayal and the morning leaves him low.
 - **Nerve, a little low:** he tells the Secretary before he tells Kain.
 - **Notice, a little high:** a reporter asks if the seat is for his daughter, and he does not deny it.
 - **Trust, high:** he won't announce until the Secretary has heard it all.

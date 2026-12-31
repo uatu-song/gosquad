@@ -785,3 +785,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 2, squad is the morning after the night Book 2 ends: the whole team at the penthouse, called by Ruth's text, to talk about what she learned about Ahdia, Exile Island. Book 3 gets to it immediately. Claude's reading of 'the morning after the night after the end of book 2': the morning after that night. Claude's change to the villains' side so the police board can be mentioned: Whitford's offer of the seat reaches Tess before the meeting.
 
 **Filed:** book-level; amends B-0804
+
+## 2026-12-31: The truck and the unmasking at the penthouse meeting (B-0808)
+
+**Joe, verbatim:** "1. They should ask. Ahdia should just respond confused and they seem like she's crying wolf. (this should be reflected in their trust meters, high from Ahdia, low for her. / 2. They should mention it. Ruth the doctor should theorize why they may be in the clear. Tess should remind that she blinded all cameras."
+
+**Ruled:** In move 2, squad the team asks Ahdia how the powers came back at the truck. She answers confused, and to them it seems like she is crying wolf. Trust reflects it: high from Ahdia toward them, low from them toward her. They also talk about having unmasked: Ruth, as a doctor, theorizes why they may be in the clear, and Tess reminds them she blinded all the cameras.
+
+**Filed:** ARCS:CHR-AHDIA
