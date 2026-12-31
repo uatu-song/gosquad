@@ -1001,3 +1001,59 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 4 stands because it passed. A half-move that passes the board moves on without waiting for Joe to clear it; Joe reads it and changes what they want. The next one is put on deck as Joe moves to each.
 
 **Filed:** book-level; amends B-0827
+
+## 2026-12-31: Setting of move 6, squad (B-0835)
+
+**Joe, verbatim:** "That's tough. She's coming from having a moment with Leta and Korede? She's in her Beetle driving. How could she possibly threaten Eidolon here? If anything, it's her feeling some kind of PTSD, only her hardest moment was before the final scene last book. / Maybe she's feeling PTSD from being detained and abused. That's legitimate. but how to tie it to Eidolon. I'll leave it to the agent to try."
+
+**Ruled:** Move 6, squad: Leah, coming from her moment with Leta and Korede, in her Beetle driving. A maybe of Joe's: she is feeling PTSD from being detained and abused, which Joe calls legitimate. How it ties to Eidolon is left to the agent to try.
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-EIDOLON
+
+## 2026-12-31: Slice of life like Chainsaw Man scenes (B-0836)
+
+**Joe, verbatim:** "I think the PGN potentially isn't the strongest in the beginning but I think there's real opportunity here to succeed in the slice of life aspect, kinda like Chainsaw Man scenes"
+
+**Ruled:** Joe thinks the chess game potentially isn't the strongest in the beginning, but sees real opportunity to succeed in the slice-of-life aspect of the opening, kind of like Chainsaw Man scenes.
+
+**Filed:** book-level; amends B-0833
+
+## 2026-12-31: Caledonia through the slower scenes (B-0837)
+
+**Joe, verbatim:** "We can get to know Caledonia more through these slower scenes"
+
+**Ruled:** The slower opening scenes of Book 3 are a chance to get to know Caledonia, the city, more.
+
+**Filed:** book-level; amends B-0836
+
+## 2026-12-31: Chapter 2's weirdness carries the quiet chapters (B-0838)
+
+**Joe, verbatim:** "Plus, the weirdness of the chapter 2 dictator reality show should carry for at least a few chapters, held up by the personal lives of our favorite heroes who've been nothing more than costumes for two prior books."
+
+**Ruled:** The weirdness of the chapter 2 dictator reality show should carry for at least a few chapters, held up by the personal lives of the heroes, who have been nothing more than costumes for two prior books.
+
+**Filed:** book-level; amends B-0837
+
+## 2026-12-31: No CADENS youth program (B-0839)
+
+**Joe, verbatim:** "CADENS youth program flyer? NO"
+
+**Ruled:** Claude's idea for move 7, squad of tying Korede to Ryu and Bourn through a CADENS youth program flyer is rejected.
+
+**Filed:** book-level
+
+## 2026-12-31: CADENS is a spy agency (B-0840)
+
+**Joe, verbatim:** "This is a SPY AGENCY"
+
+**Ruled:** Joe's reason for rejecting the CADENS youth program flyer: CADENS is a spy agency. It has no public programs, flyers or tours for outsiders.
+
+**Filed:** book-level; amends B-0839
+
+## 2026-12-31: Move 7, squad: Korede at the penthouse, the TV call (B-0842)
+
+**Joe, verbatim:** "How about: Korede needs a place to stay (no parents, it's just the two of them). Leah, who lives at the penthouse, invites him to come over whenever he wants when they're last together, he's welcome. He takes her up on it sooner than she expects, no one is home. The TV won't play anything, but it's blinking or signaling. He fixes it and it's bourn and Ryu expecting Ahdia. It's an awkward moment, built for cringe and laughs but also continues seeding  Korede's Go Squad membership (not this book, longer down the line)."
+
+**Ruled:** Setting for move 7, squad (7 d3). Korede needs a place to stay: no parents, it is just him and Leta. Leah, who lives at the penthouse, invites him when they are last together to come over whenever he wants. He takes her up on it sooner than she expects and no one is home. The TV won't play anything but is blinking or signaling. He fixes it, and it is Bourn and Ryu expecting Ahdia. An awkward moment built for cringe and laughs, which also continues seeding Korede's Go Squad membership, not in this book, longer down the line.
+
+**Filed:** ARCS:CHR-KOREDE
