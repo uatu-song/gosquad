@@ -120,7 +120,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.b00.500.020 | move 22 7 | Relationship | she crosses the floor to him | Victor Hernandez |
 | 100-21.2.b00.600.023 | move 22 7 | Acts | drags herself across the floor to Victor |  |
 
-## Rulings (76)
+## Rulings (77)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -200,6 +200,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.074 | B-0504, changed in part by B-0505 | Ruled | Locked by Joe: Ruth is infected by Eidolon at move 20 and panics; she disbands the squad (22); move 24 is her lowest point; in her panic she steals CR-7 for herself; with the auto injector in her grip she has her Firas flashback (maybe at the parkour academy, the dagger); she injects Leah instead of herself, off page, as Firas injected Ahdia; she comes out of it after a few moves, closer to the climax; at the climax she tells the team what she has realized (together they are unbeatable) just before the fear-driven civilians swarm, tells them to unmask, and they trust her; Leah makes a surprise last-minute appearance for the unmasking. Which exact moves carry the theft, the flashback and the injection is not placed by Joe (24 and 25 are Claude's reading). | Ruth Carter, Firas Bacchus, Ahdia Bacchus, The Go Squad, CR-7, Parkour and freerunning, The dagger on Firas's filing cabinet, Disbanding the squad, Ruth's fear is losing the people she loves, and Firas's answer to it, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Eidolon, The CR-7 auto injector Ruth takes, Event: Tess brings Victor and Ben home bloody, and Ruth cannot help them, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |
 | 100-21.2.r00.900.075 | B-0506, changed in part by B-0507 | Ruled | Leah arrives with Ruth in move 29, the move where Ruth steps up. This places Leah's surprise return (B-0501) at 29, arriving together with Ruth. | Ruth Carter, Event: Leah arrives with Ruth, still limping |
 | 100-21.2.r00.900.076 | B-0507 | Ruled | When Leah arrives with Ruth at move 29 she should still be limping but functional enough. CR-7 is not an instant cure. | CR-7, Ruth Carter, Event: Leah arrives with Ruth, still limping |
+| 100-21.2.r23.900.077 | B-0551 | Ruled | The squad should all be at the parkour academy, not the penthouse, for these proceedings (the comparing of notes, the recording, the plan, read as moves 23 and 24). The whiteboard, like they would if Firas were still there. Consequences in the proposed shots (Claude's): the drone brings them over from the penthouse; after Ruth disbands them the others leave on the plan and Ruth is left in the Academy, where the dagger is (move 25); Leah stays there with her. Read by Claude as the PAYOFF of the shuttered Academy planted at move 9 (B-0360, B-0361). | Firas Bacchus, Ruth Carter, The Go Squad, The parkour school (the Academy), Ahdia's penthouse, Parkour and freerunning, The dagger on Firas's filing cabinet, Disbanding the squad, The Academy whiteboard, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (9)
 

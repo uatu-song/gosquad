@@ -53,7 +53,7 @@ Beats and rulings, not finished pages.
 | 420-2.2.b00.610.045 | move 22 9 | Used |  |  |
 | 420-2.2.b00.610.046 | move 22 10 | Used |  |  |
 
-## Rulings (18)
+## Rulings (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -71,10 +71,11 @@ Beats and rulings, not finished pages.
 | 420-2.2.r00.900.012 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Tess Whitford, Victor Hernandez, Ruth Carter, CADENS, FAERIS, Tess's own FAERIS drone, The squad gets Leah out without Ahdia, The arena parking structure |
 | 420-2.2.r20.900.013 | B-0471, changed in part by B-0472 | Ruled | After her conversation with Jericho, Ruth arrives back at the penthouse and inexplicably tries to tell the team they need to disband. (Eidolon targeting her, B-0470.) | Ruth Carter, Dr. Jericho, Disbanding the squad, Eidolon |
 | 420-2.2.r20.900.014 | B-0472, changed in part by B-0495 | Ruled | Things go off the rails for the squad before Ruth disbands them. Shape: Ruth has no FAERIS to extract her from CADENS HQ and is abandoned, which may trigger the beginning of her fear state. She runs into Ryu, who brings her back to the penthouse. The squad is missing apart from Leah, asleep; Ahdia's door is closed; Ryu cannot stay; she is alone. Victor and Ben are on patrol (maybe another march is happening); Tess is maybe with Leta again. Victor and Ben are attacked by civilians they are trying to help and almost die. Tess finally gets her head right, appears, saves them and brings them all back to the penthouse. Ruth disbands them. Offered as a shape; placements to be settled with more context. This puts the disbanding after the attack (so the immediate, inexplicable attempt of the earlier message gives way to it), and the attacked pair is Victor and Ben. | Ruth Carter, Victor Hernandez, Ben Bukowski, Tess Whitford, Dr. Ryu Matsuda, Ahdia Bacchus, The Go Squad, Leah Turner, CADENS, FAERIS, Disbanding the squad, Leta Owolowo, Eidolon targets Ruth, Event: Eidolon passes through the march, and the people Victor and Ben come to help turn on them, Event: Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta |
-| 420-2.2.r00.900.015 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ruth Carter, Ahdia Bacchus |
-| 420-2.2.r00.900.016 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | The Go Squad |
-| 420-2.2.r00.900.017 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia Bacchus, The MCC |
-| 420-2.2.r00.900.018 | I-0320 | Ruled | Her base in Book 2. Book 1 ch30:353-359 shows her in it on a roof; the first edition names it the MCC on the roof of her penthouse. | The MCC |
+| 420-2.2.r23.900.015 | B-0551 | Ruled | The squad should all be at the parkour academy, not the penthouse, for these proceedings (the comparing of notes, the recording, the plan, read as moves 23 and 24). The whiteboard, like they would if Firas were still there. Consequences in the proposed shots (Claude's): the drone brings them over from the penthouse; after Ruth disbands them the others leave on the plan and Ruth is left in the Academy, where the dagger is (move 25); Leah stays there with her. Read by Claude as the PAYOFF of the shuttered Academy planted at move 9 (B-0360, B-0361). | Firas Bacchus, Ruth Carter, The Go Squad, The parkour school (the Academy), Parkour and freerunning, Leah Turner, The dagger on Firas's filing cabinet, Disbanding the squad, The Academy whiteboard, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does |
+| 420-2.2.r00.900.016 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ruth Carter, Ahdia Bacchus |
+| 420-2.2.r00.900.017 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | The Go Squad |
+| 420-2.2.r00.900.018 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia Bacchus, The MCC |
+| 420-2.2.r00.900.019 | I-0320 | Ruled | Her base in Book 2. Book 1 ch30:353-359 shows her in it on a roof; the first edition names it the MCC on the roof of her penthouse. | The MCC |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 

@@ -329,7 +329,8 @@ J B-0360 "let's set up the parkour academy here to payoff later at some point in
 J B-0361 "reopening"
 S* M9:6e the Academy is planted here to pay off later
 R M19:14 the block with the shuttered Academy on it
-N The payoff is the Academy reopening (Joe). Which book, and where, is not set.
+R B-0551 The squad should all be at the parkour academy ## Claude reads this as the payoff; Joe has not said so
+N The payoff is the Academy reopening (Joe). Joe has put moves 23 and 24 in the Academy; whether that is the reopening is Claude's reading, so this stays open.
 = basics
 J B-0130 "it's a chance to relearn what made them who they were before the powers"
 S M8:7 no buttons
@@ -811,6 +812,7 @@ P* B-0542 Ruth tells them all what Jericho told her
 N Placed by Joe in move 23. No ratified beat yet.
 = vaporplan|710|The squad's guess: deal with Eidolon like a vapor
 J B-0544 "They have to have some kind of plan to neutralize Eidolon"
+J B-0550 "they go with an untested idea of a plan, that's the best they got"
 J B-0544 "they come up with a guess that since it's a vapor, they deal with it like a vapor"
 S* B-0544 since it is a vapor, they deal with it like a vapor
 N Placed by Joe in move 23. No ratified beat yet. Ben can offer the soldier's drill for gas and vapor (B-0547), and Ruth calls it too dangerous (B-0549). How they do it, and what comes of it from move 27 on, is not set.

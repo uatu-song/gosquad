@@ -8,6 +8,12 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P51.2.b00.635.001 | move 19 14 | Setup returns | "the block with the shuttered Academy on it" (reader's pick) |  |
 
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P51.2.r23.635.002 | ruling B-0551 | Setup returns | "The squad should all be at the parkour academy" (reader's pick) |  |
+
 ## Rulings (4)
 
 | Code | Source | Concept | What | With |

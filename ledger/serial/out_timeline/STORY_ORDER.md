@@ -1867,8 +1867,8 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Shown: Book 2 move 22 10 (The Secretary of Defense)
 
 **T5.2110.060~2899.918** Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does (920-P186; somewhere between)
-- Placed by: move 23; not ratified as beats yet; Ahdia is not in the room
-- Rulings: B-0541, B-0542
+- Placed by: move 23, at the Parkour Academy; not ratified as beats yet; Ahdia is not in the room
+- Rulings: B-0541, B-0542, B-0551
 - Part of it, off the page: Ruth Carter, Tess Whitford, Leah Turner, Victor Hernandez, Ben Bukowski
 
 **T5.2110.061~2899.919** Tess realizes she is responsible for Ruth's state of mind (920-P187; somewhere between)
@@ -1878,7 +1878,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2110.062~2899.921** The squad guess that Eidolon is a vapor and can be dealt with like one (920-P188; somewhere between)
 - Placed by: move 23, after the recording; not ratified as beats yet
-- Rulings: B-0544
+- Rulings: B-0544, B-0550
 - Part of it, off the page: Ruth Carter, Tess Whitford, Victor Hernandez, Ben Bukowski
 
 **T5.2110.120~2899.930** Ruth disbands the squad (920-P154; somewhere between)

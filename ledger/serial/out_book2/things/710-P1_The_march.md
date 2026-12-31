@@ -17,7 +17,7 @@ Beats and rulings, not finished pages.
 | 710-P1.2.b00.610.008 | dinner at Tess's 4 | Used | what the intel is for |  |
 | 710-P1.2.b00.610.009 | move 21 2 | Used | the one it is bigger than |  |
 
-## Rulings (22)
+## Rulings (23)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -43,3 +43,4 @@ Beats and rulings, not finished pages.
 | 710-P1.2.r00.900.020 | B-0523, changed in part by B-0524 | Ruled | SETUP work to do when it is time (not now): seed two running background threads through Book 2's beats. (1) SETUP: dictators going missing. PAYOFF: Ruth finds Ahdia asleep with the island show on (ending). (2) SETUP: the ongoing Webb trial. PAYOFF: the ruling that he is not indicted breaks during the march (B-0522). | Ruth Carter, Ahdia Bacchus, Officer Webb, Exile Island, The disappearing dictators |
 | 710-P1.2.r00.900.021 | B-0525 | Ruled | Changes B-0508: when Eidolon's infection takes them at the march, Leta and Korede do not attack Tess. Leta is petrified and Korede cries hysterically. | Leta Owolowo, Korede Owolowo, Tess Whitford, Eidolon, Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and does not know why |
 | 710-P1.2.r21.900.022 | B-0527 | Ruled | Move 21 (the march sets off and the people beside them turn; eleven shots, with Leta petrified and Korede crying) is ratified as laid out, on Joe's 'Go', read by Claude as ratify and move on. Claude's holding picks inside stay marked. | Tess Whitford, Korede Owolowo, Leta Owolowo |
+| 710-P1.2.r23.900.023 | B-0550 | Ruled | They go with an untested idea of a plan (treat Eidolon as a vapor), because that is the best they have got. SETUP: an untested plan. PAYOFF: what happens when they try it at the march (27 on); not laid out. | Eidolon, The Go Squad, Eidolon as a mist, what FAERIS can detect, Event: The squad guess that Eidolon is a vapor and can be dealt with like one |
