@@ -633,3 +633,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ruth is a 'bad ass leader' in Book 3. Her three pieces are the a1 rook, the b1 knight and the a2 pawn: +100.1, 11 moves, the same three Ahdia has in the current proposal. Joe asked which pieces maximize her as leader and answered Claude's list with 'Perfect.' Reading that as an assignment, and which of the three is seen / done / could become, are Claude's.
 
 **Filed:** ARCS:CHR-RUTH
+
+## 2026-12-31: Victor quits Go Squad (B-0786)
+
+**Joe, verbatim:** "Victor quits Go Squad by the end of this book, idk if that can be found in any piece mix. If not, it can still happen, it's an end state."
+
+**Ruled:** Victor quits Go Squad by the end of Book 3. It is an end state: it can happen whether or not a mix of pieces shows it.
+
+**Filed:** ARCS:CHR-VICTOR
