@@ -865,3 +865,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** At the penthouse meeting Ben shows no reaction to what Ahdia did. It could be that he actually agrees with her and thinks he would maybe do the same or more in her shoes. Joe's 'could be', so a likely reading and not locked.
 
 **Filed:** ARCS:CHR-BEN, ARCS:CHR-AHDIA
+
+## 2026-12-31: Ruth and Ben after the meeting (B-0818)
+
+**Joe, verbatim:** "Ruth talks to Ben after the meeting "What's on your mind, Ben?" Shrugs. She presses him. He says something like do you know how many times in the sticks we would talk about what we would to get within two miles of Arafat or Saddam with a Barrett?"
+
+**Ruled:** After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett? Joe's draft wording ('something like'), kept exactly; the word 'do' after 'what we would' is Claude's reading of a dropped word.
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-RUTH; amends B-0817
