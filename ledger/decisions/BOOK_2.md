@@ -2714,3 +2714,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** At the night march, after Leta turns the crowd back, it is the police who arrive with Whitford looking for the Go Squad (B-0666), not TRIOMF Security.
 
 **Filed:** ARCS:CHR-WHITFORD; amends B-0666
+
+## 2026-12-31: No videos of the unmasking: Tess kills every camera (B-0669)
+
+**Joe, verbatim:** "no videos. Tess kills every camera"
+
+**Ruled:** There are no videos of the unmasking. Tess kills every camera before the masks come off (Claude's suggestion, taken by Joe), as the arena's cameras went to snow at 18. People forget the faces (B-0186) and no footage exists. Answers the reader's point about phones. SETUP: Tess cuts the cameras at the arena (18). PAYOFF: the unmasking at 31 to 32 leaves no record.
+
+**Filed:** ARCS:CHR-TESS
