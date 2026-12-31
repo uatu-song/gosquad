@@ -33,3 +33,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** When reading Book 3's game and laying out its story, ignore that Jericho has been playing everyone. It is background, like the weather. Do not weigh proposals against it or raise it as a gap. Said after Claude called its flag reading thin for making Kain the flag while Jericho plays everyone.
 
 **Filed:** ARCS:CHR-JERICHO
+
+## 2026-12-31: Book 3 process: more randomness; a die on every move decides what it means; introduction until the first piece crosses the center (B-0679)
+
+**Joe, verbatim:** "Let's approach things differently for this one. I want to incorporate more randomness into the mix. We have our anchor moments. The rule should be that until the first pieces crosses the center, it's still exposition/introduction for both sides. Again, we're not talking about storytelling, we're story reporting for now. Let's talk about process. We skipped this in book 2 because I was stuck on specific things happenings. I'm less so here and less so as we go along from here. For every move, we roll a dice and use that as the determiner of what it means. Proposals for this for genuine plot discovery in the process"
+
+**Ruled:** Book 3 is approached differently from Book 2. The anchor moments stand. Until the first piece crosses the center, it is still exposition/introduction for both sides. For now this is story reporting, not storytelling. For every move a die is rolled and the roll determines what the move means, for genuine plot discovery. How the die is read is not chosen yet: he asked for proposals. For Book 3 this changes the Dec 29 rule that dice only set the condition characters arrive in.
+
+**Filed:** book-level; amends B-0070
