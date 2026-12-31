@@ -301,5 +301,77 @@
    "Which is given up later: the clinic, the hall or the roof?",
    "The roof watch and the unguarded home are familiar."
   ]
+ },
+ "4": {
+  "fixed": "The villains' side walks past the confrontation at move 1 instead of trading, and plants something that never moves again. A thinking move.",
+  "beat": [
+   [
+    "Soon after the board is announced, the Secretary releases the money he promised, as an ordinary grant from another department. The city signs, and the filing draws little comment.",
+    "Luck and timing high: year-end money has to be spent. Charisma a little high. Cost low. Notice even.",
+    [
+     "everyone (public filing)"
+    ]
+   ],
+   [
+    "He goes around Kain entirely, and has an aide tell Whitford.",
+    "Nerve low.",
+    [
+     "Secretary of Defense",
+     "Whitford"
+    ]
+   ],
+   [
+    "The grant's terms put a permanent federal oversight office on an empty floor of police headquarters, with a multi-year lease and its own guards. The terms never say what the office may do.",
+    "The board: this pawn never moves again. Luck high: the empty floor. Skill a little low: the gap in the terms.",
+    [
+     "Secretary of Defense",
+     "Whitford"
+    ]
+   ],
+   [
+    "He picked the staff, and doesn't tell Whitford.",
+    "Trust with Whitford a little low.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "He thinks a grant can be cancelled, but an office with people in it tends to stay.",
+    "Insight a little high.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "Whitford asks the aide what was said about Kain and who chose the staff, and gets no answer to either. He doesn't push. He clears the floor and tells his command staff it's only the grant's paperwork.",
+    "Whitford's agent. Regard and trust a little low.",
+    [
+     "Whitford"
+    ]
+   ],
+   [
+    "Whitford thinks the price is fair if Tess says yes.",
+    "Whitford's agent; the open seat from move 1.",
+    [
+     "Whitford"
+    ]
+   ]
+  ],
+  "rests_on": "The money promised at Montclair, and Whitford announcing before anything was behind it.",
+  "rests_why": "Move 1, villains.",
+  "honors_to": "The office stays inside police headquarters.",
+  "honors_to_why": "The board: this pawn never moves again, and at 28 it holds up Whitford's winning queen.",
+  "present": [],
+  "rulings": [],
+  "open": [],
+  "later": [
+   "Kain will be president, so a federal office becomes his. Does the Secretary overlook that, or have a way to keep it?",
+   "Whitford showed the federal agencies the door in Book 2. What does it cost him to let one in?",
+   "The board has this pawn stepping past Tess's. The story barely says the office goes in without waiting for her answer, or what it blocks her from.",
+   "The filing is public. Does Kain hear of it?",
+   "Third half in a row that sets up an institution: the police board, the clinic, now the office.",
+   "What does the office mean for the people the police hurt?",
+   "Year-end money only works if it means the administration's last weeks."
+  ]
  }
 }
