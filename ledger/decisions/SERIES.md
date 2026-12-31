@@ -691,3 +691,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The raters are given Joe's feedback on earlier board notes, so their feedback is better and more relevant.
 
 **Filed:** book-level
+
+## 2026-12-31: dice process: pre-loaded run (B-0751)
+
+**Joe, verbatim:** "So, I think it would make sense to have a pre-loaded complete run and then part of the process as I go through is QC, revisions by the stewards to anything they need to change based on the recent changes."
+
+**Ruled:** The process starts from a pre-loaded complete run: every move played by the character agents in advance. Joe then goes move by move; the quality board rates each, and the agents revise anything later that recent changes require.
+
+**Filed:** book-level
