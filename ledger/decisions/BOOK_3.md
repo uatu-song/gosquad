@@ -457,3 +457,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The planning document may be detailed about the Secretary's move and its significance if necessary. On the reader's side of the story, keeping it mysterious is valid.
 
 **Filed:** book-level; amends B-0758
+
+## 2026-12-31: beta run: move 2 (B-0760)
+
+**Joe, verbatim:** "no didn't. I disagreed in his own name."
+
+**Ruled:** Joe's agreement with the rater on note 3 covers only 'in his own name'. He did not rule that the threat itself goes. (Claude's reading: the threat stays; only the signing in his own name is wrong for him.)
+
+**Filed:** book-level; amends B-0757
