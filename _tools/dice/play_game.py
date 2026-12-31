@@ -40,6 +40,10 @@ def skill_stat(mv, card=None):
     return "Power" if (card or {}).get("Power", 0) >= 3 else "Intelligence"
 def pk(a, b): return "|".join(sorted((a, b)))
 
+def acts(st, p, tag):
+    """Can this person act on this move? cast["only"][p] = the only moves they act on; cast["until"][p] = the last move they are in the game."""
+    only = st.get("only", {}).get(p); last = st.get("until", {}).get(p); t = lambda x: (int(x.rstrip(".")), x.endswith("."))
+    return (only is None or tag in only) and (last is None or t(tag) <= t(last))
 def new_state(cast):
     """cast: {"sides": {"White":[names], "Black":[names]}, "pieces": {name:[3 pieces]}, "cards": {name:{stat:1..7}},
     "weights": {name:{factor:2|3}}, "standing": {"A|B": {"Regard":n, "Trust":n, "status": "couple"|"possible"|None}}}"""
@@ -87,8 +91,9 @@ def play_move(st, mv, n, old=None):
     snap = copy.deepcopy({k: st[k] for k in ("cards","meters","standing","weights")})   # 2. snapshot
     side = mv["side"]; other_side = "Black" if side == "White" else "White"; tag = mv["tag"]
     team = st["sides"][side]
-    holders = [p for p in team if mv["piece"] in st["pieces"][p]]
-    pool = holders or team                                   # a king, or a piece nobody holds, belongs to the side
+    holders = [p for p in team if mv["piece"] in st["pieces"][p] and acts(st, p, tag)]
+    whole = [p for p in team if p not in st.get("apart", []) and acts(st, p, tag)]      # who "the whole side" is on this move
+    pool = holders or whole                                   # a king, or a piece nobody holds, belongs to the side
     able = [p for p in pool if p not in st["benched"]] or pool
     st["benched"] -= set(team)
     keep = old and old["owner"] in able and set(old.get("holders", [old["owner"]] + old.get("others", []))) >= set(holders or [old["owner"]])
@@ -99,7 +104,8 @@ def play_move(st, mv, n, old=None):
         if len(best) == 1: owner = best[0]; break
         able = best
     mates = sorted([p for p in holders if p != owner], key=lambda p: -orolls.get(p, 0))
-    foes = [p for p in st["sides"][other_side] if mv["taken"] and mv["taken"] in st["pieces"][p]]
+    spent = [p for p in st["sides"][other_side] if mv["taken"] and mv["taken"] in st["pieces"][p]]      # everyone holding the captured piece pays for it
+    foes = [p for p in spent if acts(st, p, tag) and p not in [owner] + mates]                             # and these are there for it
     others = (mates[:2] + foes[:1] + mates[2:] + foes[1:])[:3]
     hidden = set(st["unseen"]); paired = [] if owner in hidden else [o for o in others if o not in hidden]
     scene_mates = [p for p in others if p in team]
@@ -140,12 +146,12 @@ def play_move(st, mv, n, old=None):
         if M[owner][low] < 10: M[owner][low] += 1; ev.append(("meter", owner, low, +1))
     if abs(v) >= 10:
         d = 1 if v > 0 else -1
-        for p in (team if abs(v) >= 25 else scene_side):
+        for p in (whole if abs(v) >= 25 else scene_side):
             M[p]["Morale"] = clamp(M[p]["Morale"] + d, 0, 10); ev.append(("meter", p, "Morale", d))
         if abs(v) >= 25:
-            for p in st["sides"][other_side]:
+            for p in [q for q in st["sides"][other_side] if q not in st.get("apart", []) and acts(st, q, tag)]:
                 M[p]["Morale"] = clamp(M[p]["Morale"] - d, 0, 10); ev.append(("meter", p, "Morale", -d))
-    for p in foes:                                           # a captured piece is a part of its holders spent
+    for p in spent:                                          # a captured piece is a part of its holders spent
         for k in ("Morale", "Health"): M[p][k] = max(0, M[p][k] - 2); ev.append(("meter", p, k, -2))
     # 7b. standing: judged on the bare dice, so standing never feeds its own change
     for x in res:
