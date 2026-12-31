@@ -89,3 +89,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** On the plus/minus column: a good move moves the score toward zero, and the difference is the plus value. Claude's reading, used in the first build: for each move, the engine score for the mover's side after the move minus the score after that side's previous move, so answering the other side's error banks the gain and an error banks the loss.
 
 **Filed:** book-level; amends B-0684
+
+## 2026-12-31: Book 3: the last move's catastrophic minus is the story (B-0686)
+
+**Joe, verbatim:** "Dude, -32.6 is catastrophic. That's the story."
+
+**Ruled:** On the 28-move game's plus/minus: the squad's first pawn loses 32.6 on the last move (28 d7, reaching for a new queen while mate in one stands). Joe: that is catastrophic, and that is the story. Who is on that pawn is not assigned.
+
+**Filed:** book-level
