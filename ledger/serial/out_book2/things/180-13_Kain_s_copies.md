@@ -11,13 +11,19 @@ Beats and rulings, not finished pages.
 | 180-13.2.b00.120.003 | move 19 14 | In this class |  | Kain has copies of himself |
 | 180-13.2.b00.120.004 | move 21 1 | In this class |  | Kain has copies of himself |
 
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 180-13.2.r00.900.002 | ruling B-0184 | Ruled | "Ruth goes at the source Kain and his clone factory" (reader's pick) | Kain has copies of himself |
+
 ## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 180-13.2.r00.900.001 | B-0183 | Ruled | The Kains seen in public are avatar clones. The Kain who is checked at Ruth's climax (move 35) has to be the actual Kain: Kain-prime, the source. | Kain has copies of himself |
-| 180-13.2.r00.900.002 | B-0184 | Ruled | Working conclusion (placeholder): the people are in a danger the squad cannot save them all from; Ruth goes at the source Kain and his clone factory with a detonator; Kain, instead of simply moving, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Open: what Eidolon was doing with the people; whether the climax comes from a failed trap for Eidolon. | Kain has copies of himself |
-| 180-13.2.r00.900.003 | B-0217 | Ruled | Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating. | Kain has copies of himself |
+| 180-13.2.r00.900.002 | ruling B-0184 | Ruled | "Ruth goes at the source Kain and his clone factory" (reader's pick) | Kain has copies of himself |
+| 180-13.2.r00.900.003 | B-0612 | Ruled | Bellatrix provided Eidolon to Kain. Eidolon's human vessel and Kain's clones presumably come from the same clone lab ('presumably': holding, not fixed). | Kain has copies of himself |
 | 180-13.2.r00.900.004 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself |
 | 180-13.2.r00.900.005 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself |
 | 180-13.2.r00.900.006 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |

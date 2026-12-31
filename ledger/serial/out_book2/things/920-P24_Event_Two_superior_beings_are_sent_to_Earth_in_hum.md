@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P24.2.r00.900.001 | Y-0068, series | Ruled | Before the children are born: two superior beings are sent to Earth in human avatars |  |
+| 920-P24.2.r00.900.001 | Y-0068, series | Ruled | Before the children are born: two superior beings are sent to Earth in human avatars | Interdimensional beings can only be here in an avatar body |

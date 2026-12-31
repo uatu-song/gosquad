@@ -141,9 +141,10 @@ P* B-0141@later seed his later heel turn
 N The turn itself is in a later book, not placed.
 = jerichoscheme
 J B-0481 "Jericho learns about Mother FAERIS and develops the scheme across the many books he enacts"
+J B-0610 "Jericho wants Godhood and so far, his plan is not clear to me or the reader but it's there"
 S B-0481 Jericho learns about Mother FAERIS
 P* B-0481@later the scheme that he enacts across the many books
-N When Jericho learns of Mother FAERIS is not placed; no beat.
+N When Jericho learns of Mother FAERIS is not placed; no beat. The plan stays hidden and its steps are not to be invented (B-0610).
 = jerichocso|710|Jericho named as CADENS chief science officer
 J LOG "include a scene where dr. Jericho is at least name dropped as the CADENS chief science officer"
 S* T-0844 at least named as CADENS chief science officer
@@ -295,12 +296,16 @@ P* M19:7 what they cost to grow
 P* B-0183 The Kain who is checked at Ruth's climax (move 35) has to be the actual Kain
 P B-0184 Ruth goes at the source Kain and his clone factory
 N Ruth going at the real Kain and the factory is ruled as a working ending, no beat.
-= kainhostages|710|Kain saves himself and breaks Eidolon's hold on the crowd
+= kainhostages|710|Kain's human shield: people who stand in front of him because he told them to
 J B-0182 "is a mistake from the hand that controls them: either Eidolon, Kain or both"
 J B-0167 "she gets bailed out by dumb luck or an unforced error by the enemy"
+J B-0621 "it sets up the last move where Ruth can destroy the clone factory, but Kain uses civilians as a shield"
+J B-0622 "even with Eidolon neutralized, these people make their choices"
 S M15:4 like a man getting indoors out of weather
-P* B-0184 Kain, instead of simply moving, takes the people as hostages
-N No beat. Kain knows about Eidolon and wants a frightened city to vote for him (B-0559); he sees Eidolon as a defective gift from Bellatrix (B-0602). Both want Ahdia for Bellatrix (B-0561). What Eidolon is after in Book 2 is open; Joe's idea is that he holds the city ransom until Ahdia turns herself in (B-0563).
+S* B-0621 Kain wanting the protesters dead
+P* B-0184 Kain, instead of simply moving, takes the people as hostages ## B-0622: they are not hostages, they do it freely
+P* B-0621 the last move, where Ruth can destroy the clone factory, but Kain uses civilians as a shield
+N No beat. By then Eidolon is already neutralized, so these people are choosing it (B-0622). What Ruth does about them is not set. Kain knows about Eidolon and wants a frightened city to vote for him (B-0559); he sees Eidolon as a defective gift from Bellatrix, a thing and not an equal (B-0602, B-0611). Both want Ahdia for Bellatrix (B-0561). What Eidolon is after in Book 2 is open; Joe's idea is that he holds the city ransom until Ahdia turns herself in (B-0563).
 = ruthdoubt|710|Everyone credits Ruth, and Ruth doesn't believe it
 J B-0119 "That can be how she enters Ahdia's room at the end of the book"
 J B-0212 "she fully embodies leadership in book 3. In book 2, it's doubt, failure, and eventually perseverance"
@@ -793,11 +798,16 @@ N Joe ruled both halves; putting them together is Claude's reading. What brings 
 J? B-0528 "the enemy fails to finish because its members want different things"
 J? B-0528 "it would set up 27, where the enemy's own blunder leans on the piece brought up at 24"
 J B-0578 "this needs to be properly seeded. We're missing a villain scene or two"
+J B-0618 "Kain wants to kill the protesters. That's a step too far for Whitford and SecDef"
+J B-0617 "Kain being petty makes more sense and is more character aligned"
+J B-0620 "Can they still vote? Yeah? Then they leave me no choice."
+S* B-0619 Whitford agrees to crowd weapons
 S* B-0528 the SecDef and Whitford piece brought up at 24
 S* B-0578 at move 24 nobody on the enemy's side wants the same ending
+S* B-0618 Kain wants to kill the protesters
 P* B-0578 PAYOFF: moves 24 and 27
 P* B-0528 the enemy's own blunder leans on that piece
-N Joe called this a favorite, so it is held and not settled. Joe wants one theory committed to for both moves, because the ending rests on it (B-0577), and it has to be seeded earlier, in a villain scene or two that do not exist yet (B-0578). Moves 24 and 27 have no beats.
+N At 24 Whitford and the secretary move without Kain, because he wants the protesters killed and they have a more humane way that is close (B-0618). At 27 Kain throws it away out of pettiness (B-0617). It still has to be seeded earlier, in a villain scene or two that do not exist yet (B-0578), and Kain's line about the vote is not placed (B-0620). No beats.
 = identityshield|710|The secret identity saves the squad, then Ruth asks them to give it up
 A B-0529 "That's good"
 S* B-0529 the secret identity is what saves them at 24
@@ -826,7 +836,10 @@ N Placed by Joe in move 23. No ratified beat yet. Ben can offer the soldier's dr
 J B-0557 "They have to go face certain doom because people are in danger"
 J B-0557 "That has to fundamentally be the stakes at the end"
 J B-0558 "Kain gets Whitford to agree to extreme measures"
+J B-0619 "Extreme measures are all the advanced crowd dispersal weapons that are real like the sonic emitter and tear gas"
+S* M17:1 the sound cannon
 S* B-0558 Kain gets Chief Whitford to agree to extreme measures against them
+S* B-0618 Kain wants to kill the protesters
 P* B-0557 The squad go to face certain doom because people are in danger
 N No beat yet. Where Kain's scene with Whitford sits, and how the squad learn of it, is not decided.
 = eidolonwhole|720|Eidolon wants to be whole again
@@ -855,3 +868,14 @@ J B-0606 "In book 1, Bellatrix's plan almost succeeded. In book 2, she's trying 
 S* B-0606 Book 1's near success
 P* B-0606 Book 2's second attempt by other means
 N Eidolon is the hook: he gets inside Ahdia and her fear makes her burn everything she has (B-0604). Kain gets him as backing (B-0603). No beat shows Bellatrix doing this.
+= kainchase|710|The squad chase Kain across the city to the clone factory
+J B-0623 "not as a follow, a chase. A thrilling chase. Parkour!"
+J B-0624 "the cityscape is an extension of the squad or vice versa"
+S* B-0623 the squad's parkour through the book
+P* B-0623 the chase into the last move
+N Kain has a stolen car that keeps moving but never gets a straight road (B-0624, B-0625). Which moves carry the chase, and where the factory is, are not set.
+= montanalab|720|Montana held the lab that made the parents' human bodies (open idea)
+J? B-0613 "Montana contained their secret human avatar cloning lab"
+S 1:2:70 the person who sent us here
+P? B-0613 They were always human avatars, not humans
+N Joe's open idea, not ratified. Who removed the material is not stated, and whether Faraz came back at all is unknown (B-0614).

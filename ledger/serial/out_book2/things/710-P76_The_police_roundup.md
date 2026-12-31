@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 | 710-P76.2.b00.610.006 | move 17 3b | Used |  |  |
 | 710-P76.2.b00.610.007 | move 18 5 | Used | on hundreds of screens |  |
 
-## Rulings (8)
+## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -26,3 +26,4 @@ Beats and rulings, not finished pages.
 | 710-P76.2.r00.900.006 | B-0443 | Ruled | The line "Hey, Webb, get a load of this broad mouthing off." is cut and Webb is not needed at the roundup. | Leah Turner, Officer Webb |
 | 710-P76.2.r17.900.007 | B-0446, changed in part by B-0448 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, THE POLICE, everything, The sound cannon (LRAD), Tear gas, The arena parking structure |
 | 710-P76.2.r00.900.008 | B-0497, changed in part by B-0521 | Ruled | Joe's judgment on the map as it stands (opening march, move 17 roundup at a demonstration, the proposed march at moves 20-21, the climax march and riot at 31-34): one too many march scenes. Which one goes or changes is not ruled. |  |
+| 710-P76.2.r00.900.009 | B-0619 | Ruled | The 'extreme measures' Whitford agrees to (B-0558) are the advanced crowd dispersal weapons that are real, like the sonic emitter and tear gas. Not killing. So B-0558 and B-0618 both stand: Whitford agrees to crowd weapons (already used at move 17: sound cannon and tear gas); Kain wanting the protesters killed is the step too far. SETUP: move 17's roundup and the agreement; PAYOFF: the split at 24. | Chief John Whitford, Harding Kain, The marchers, The sound cannon (LRAD), Tear gas, Event: The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not; none of them can see how close they are to winning |

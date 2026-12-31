@@ -28,7 +28,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 1 | 1 | 37 |
+| 195-8 | Bellatrix | 1 | 1 | 41 |
 
 ## 260 Tech: other devices
 

@@ -13089,11 +13089,15 @@
 "code": "920-P176",
 "at": "T5.2110.121~2899.931",
 "how": "span",
-"title": "The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning",
-"why": "move 24; the reason for stepping in is Joe's favorite of three, held; no beats yet",
+"title": "The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not; none of them can see how close they are to winning",
+"why": "move 24; no beats yet",
 "by": [
 "B-0528",
-"B-0529"
+"B-0529",
+"B-0596",
+"B-0618",
+"B-0619",
+"B-0620"
 ],
 "part": [],
 "seen": []
@@ -13115,12 +13119,29 @@
 "code": "920-P181",
 "at": "T5.2110.123~2899.933",
 "how": "span",
-"title": "Eidolon goes after Ahdia Prime and she is infected; Victor and the squad hit back at Eidolon however they can",
-"why": "moves 26 and 27; held, the means left open; no beats yet",
+"title": "Eidolon goes after Ahdia Prime and she is infected; Victor lands a sneak attack on Eidolon",
+"why": "moves 26 and 27; no beats yet",
 "by": [
-"B-0539"
+"B-0539",
+"B-0616"
 ],
 "part": [],
+"seen": []
+},
+{
+"code": "920-P193",
+"at": "T5.2110.124~2899.934",
+"how": "span",
+"title": "Kain throws the win away out of pettiness, after Whitford and the secretary moved without him",
+"why": "move 27; they still cannot afford to cut him loose; no beats yet",
+"by": [
+"B-0617"
+],
+"part": [
+"100-23",
+"100-32",
+"100-76"
+],
 "seen": []
 },
 {
@@ -13194,6 +13215,20 @@
 "seen": []
 },
 {
+"code": "920-P194",
+"at": "T5.2110.206~2899.992",
+"how": "span",
+"title": "Kain steals a car and the squad chase him on foot across the city to the clone factory",
+"why": "after he loses the street; which moves carry it is not set; no beats yet",
+"by": [
+"B-0623",
+"B-0624",
+"B-0625"
+],
+"part": [],
+"seen": []
+},
+{
 "code": "920-P162",
 "at": "T5.2110.210~2899.990",
 "how": "span",
@@ -13204,6 +13239,23 @@
 "B-0186"
 ],
 "part": [],
+"seen": []
+},
+{
+"code": "920-P192",
+"at": "T5.2110.220~2899.995",
+"how": "span",
+"title": "At the clone factory Ruth can finish it, and Kain's followers stand in front of him because he told them to",
+"why": "the last move, 35 and 36, after Eidolon is neutralized; no beats yet",
+"by": [
+"B-0621",
+"B-0622",
+"B-0184"
+],
+"part": [
+"100-2",
+"100-23"
+],
 "seen": []
 },
 {

@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 23 | 16 | 39 |
+| ruling only |  |  | 26 | 16 | 42 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1900,17 +1900,22 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: move 24, moved there from 22; after the plan; not ratified as beats yet
 - Rulings: B-0205, B-0505, B-0556
 
-**T5.2110.121~2899.931** The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning (920-P176; somewhere between)
-- Placed by: move 24; the reason for stepping in is Joe's favorite of three, held; no beats yet
-- Rulings: B-0528, B-0529
+**T5.2110.121~2899.931** The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not; none of them can see how close they are to winning (920-P176; somewhere between)
+- Placed by: move 24; no beats yet
+- Rulings: B-0528, B-0529, B-0596, B-0618, B-0619, B-0620
 
 **T5.2110.122~2899.932** Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell (920-P180; somewhere between)
 - Placed by: moves 25 and 26, after 24; held; no beats yet
 - Rulings: B-0207, B-0537
 
-**T5.2110.123~2899.933** Eidolon goes after Ahdia Prime and she is infected; Victor and the squad hit back at Eidolon however they can (920-P181; somewhere between)
-- Placed by: moves 26 and 27; held, the means left open; no beats yet
-- Rulings: B-0539
+**T5.2110.123~2899.933** Eidolon goes after Ahdia Prime and she is infected; Victor lands a sneak attack on Eidolon (920-P181; somewhere between)
+- Placed by: moves 26 and 27; no beats yet
+- Rulings: B-0539, B-0616
+
+**T5.2110.124~2899.934** Kain throws the win away out of pettiness, after Whitford and the secretary moved without him (920-P193; somewhere between)
+- Placed by: move 27; they still cannot afford to cut him loose; no beats yet
+- Rulings: B-0617
+- Part of it, off the page: Harding Kain, Chief John Whitford, The Secretary of Defense
 
 **T5.2110.190~2899.970** Ruth takes CR-7 for herself in a panic and injects Leah instead (920-P158; somewhere between)
 - Placed by: before the unmasking; which move is not placed
@@ -1932,9 +1937,18 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: moves 33 and 34, after the unmasking and Eidolon's pivot; no beats yet
 - Rulings: B-0219, B-0526
 
+**T5.2110.206~2899.992** Kain steals a car and the squad chase him on foot across the city to the clone factory (920-P194; somewhere between)
+- Placed by: after he loses the street; which moves carry it is not set; no beats yet
+- Rulings: B-0623, B-0624, B-0625
+
 **T5.2110.210~2899.990** The squad neutralize Eidolon, and the mob remembers nothing (920-P162; somewhere between)
 - Placed by: after the unmasking, at least through the end of this book; no beats yet
 - Rulings: B-0510, B-0186
+
+**T5.2110.220~2899.995** At the clone factory Ruth can finish it, and Kain's followers stand in front of him because he told them to (920-P192; somewhere between)
+- Placed by: the last move, 35 and 36, after Eidolon is neutralized; no beats yet
+- Rulings: B-0621, B-0622, B-0184
+- Part of it, off the page: Ruth Carter, Harding Kain
 
 ## T5.2900
 

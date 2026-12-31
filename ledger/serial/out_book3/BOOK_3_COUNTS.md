@@ -24,7 +24,7 @@
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 8 |
 | 100-P1 | Korede Owolowo |  | 3 | 5 |
 | 100-P2 | Leta Owolowo |  | 7 | 3 |
-| 100-P6 | Geneva Windrow | 1 | 1 | 23 |
+| 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 1 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 5 |  | 19 |
 
@@ -33,15 +33,15 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 1 | 1 | 5 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 4 |  | 3 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 3 |  | 3 |
 | 180-5 | Regular police officers | 1 |  |  |
-| 180-13 | Kain's copies | 4 |  |  |
+| 180-13 | Kain's copies | 3 |  |  |
 
 ## 195 Beings that are not people
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-P4 | Eidolon | 1 | 3 | 14 |
+| 195-P4 | Eidolon | 1 | 3 | 18 |
 
 ## 410 Places: city and public
 
@@ -81,7 +81,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 720-27 | Kain has copies of himself | 4 | 1 | 4 |
+| 720-27 | Kain has copies of himself | 3 |  | 4 |
 | 720-P5 | Ahdia secret campaign | 1 |  |  |
 | 720-P11 | Ahdia prime exists | 2 |  |  |
 

@@ -21,7 +21,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix |  | 1 | 37 |
+| 195-8 | Bellatrix |  | 1 | 41 |
 
 ## 210 Tech: FAERIS and its parts
 
