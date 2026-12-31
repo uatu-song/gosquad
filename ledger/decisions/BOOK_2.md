@@ -2038,3 +2038,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Kain knows about Eidolon, and he does not care that the protesters and generally the whole city will be affected by it. The purpose is to drum up votes: he is running a fear campaign. (Joe wrote 'he either doesn't care'; the second half of the either was not given.) MOTIVE for Kain in Book 2: a frightened city votes for him.
 
 **Filed:** ARCS:CHR-KAIN, REL:CHR-KAIN+CHR-EIDOLON
+
+## 2026-12-30: Kain and Eidolon: three possibilities, not chosen (B-0560)
+
+**Joe, verbatim:** "Doesn't care or is working together with Eidolon. Or, it's a case of the boss (Bellatrix) having too many chefs in the kitchen and they two of them are competing against each other a bit"
+
+**Ruled:** OPEN, Joe's three possibilities for how Kain stands to Eidolon (completes the 'either' of B-0559): (1) Kain does not care what Eidolon does to the city; (2) Kain is working together with Eidolon; (3) the boss, Bellatrix, has too many chefs in the kitchen, and the two of them, Kain and Eidolon, are competing against each other a bit. None chosen yet.
+
+**Filed:** REL:CHR-KAIN+CHR-EIDOLON; amends B-0559
