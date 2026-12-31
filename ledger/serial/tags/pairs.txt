@@ -399,3 +399,4 @@ B-0808 AHDIA SQUAD >3 | They ask how the powers came back at the truck; she answ
 B-0809 AHDIA RYU >3 | She gives him up to the team as the one who knew.
 B-0809 AHDIA SQUAD >3 | They learn what she has been doing that whole time, and ask how she did the powers at the truck.
 B-0809 RYU SQUAD >3 | No one is surprised that he knew.
+B-0811 AHDIA TESS >3 | Ahdia's secret campaign and Tess going it alone are not the same thing; Joe calls them false equivalents.

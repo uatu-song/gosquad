@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (29)
+## Rulings (30)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -34,7 +34,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-19.3.r00.900.026 | B-0804, changed in part by B-0805 | Ruled | The squad supporting Tess is the focus of move 2, squad. They can mention her father's police board there, because the reader won't see the villains' scene where it is set up. | The Go Squad, THE POLICE, everything |
 | 100-19.3.r00.900.027 | B-0805 | Ruled | Move 2, squad is the morning after the night Book 2 ends: the whole team at the penthouse, called by Ruth's text, to talk about what she learned about Ahdia, Exile Island. Book 3 gets to it immediately. Claude's reading of 'the morning after the night after the end of book 2': the morning after that night. Claude's change to the villains' side so the police board can be mentioned: Whitford's offer of the seat reaches Tess before the meeting. | Ruth Carter, Ahdia Bacchus, Ahdia's penthouse, Chief John Whitford, THE POLICE, everything, Exile Island |
 | 100-19.3.r00.900.028 | B-0808 | Ruled | In move 2, squad the team asks Ahdia how the powers came back at the truck. She answers confused, and to them it seems like she is crying wolf. Trust reflects it: high from Ahdia toward them, low from them toward her. They also talk about having unmasked: Ruth, as a doctor, theorizes why they may be in the clear, and Tess reminds them she blinded all the cameras. | Ahdia Bacchus, Ruth Carter, Ahdia's penthouse, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The truck full of ordnance |
-| 100-19.3.r00.900.029 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.029 | B-0811 | Ruled | A rater's note on move 2, squad, that Ahdia did it all alone, the thing Tess owned up to, is dropped. Joe: they are false equivalents. The scene does not have to connect the two. | Ahdia Bacchus |
+| 100-19.3.r00.900.030 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

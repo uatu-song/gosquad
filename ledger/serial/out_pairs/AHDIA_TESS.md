@@ -100,6 +100,7 @@ On record between the two themselves: 8 lines from Book 1's pages, 3 from Joe's 
 - [Book 3] [the squad] B-0804 (changed in part by B-0805): The squad supporting Tess is the focus of the penthouse meeting. Joe: "Give the notes that the squad supporting Tess is the focus of this move. They're at the penthouse right? They can mention the police board because the reader side won't see that scene."
 - [Book 3] [the squad] B-0808: They ask how the powers came back at the truck; she answers confused and seems to be crying wolf. Trust is high from Ahdia toward them and low from them toward her. Joe: "1. They should ask. Ahdia should just respond confused and they seem like she's crying wolf. (this should be reflected in their trust meters, high from Ahdia, low for her. / 2. They should mention it. Ruth the doctor sho..."
 - [Book 3] [the squad] B-0809: They learn what she has been doing that whole time, and ask how she did the powers at the truck. Joe: "3. There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised / 4. She doesn't say anything because the call eventually led to the squad getting ripped off. Leah may just assume that's how it..."
+- [Book 3] B-0811: Ahdia's secret campaign and Tess going it alone are not the same thing; Joe calls them false equivalents. Joe: "6. I don't think this is a logical complaint or critique unless I'm misunderstanding the gripe. They're false equivalents are they not?"
 
 ## The Book 3 test run only. NOT the book, not counted
 

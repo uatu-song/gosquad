@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 135 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 136 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,9 +15,9 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 13 | 5 | 8 |
-| 100-12 | Ahdia Bacchus | 29 | 8 | 48 |
+| 100-12 | Ahdia Bacchus | 30 | 8 | 48 |
 | 100-16 | Ben Bukowski | 2 | 1 |  |
-| 100-19 | Tess Whitford | 29 | 2 | 5 |
+| 100-19 | Tess Whitford | 30 | 2 | 5 |
 | 100-20 | Victor Hernandez | 3 | 2 | 1 |
 | 100-21 | Leah Turner | 4 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -243,6 +243,7 @@
 - B-0808: In move 2, squad the team asks Ahdia how the powers came back at the truck. She answers confused, and to them it seems like she is crying wolf. Trust reflects it: high from Ahdia toward them, low from them toward her. They also talk about having unmasked: Ruth, as a doctor, theorizes why they may be in the clear, and Tess reminds them she blinded all the cameras.
 - B-0809: In move 2, squad Ahdia gives Ryu up as the one who knew, and no one is surprised. Leah does not raise her unanswered arena call, because the call led to the squad being tipped off (Claude's reading of 'ripped off'); that the tip was anonymous and not from Ahdia directly may come up naturally to add pressure in the room. The team is learning what she has been doing that whole time; the one real question in the room is how she did the powers at the truck if she was asleep at home, abroad or on Exile Island.
 - B-0810: The complaint file Victor's player invented for move 2, squad is out. Joe: a complaint file is the furthest thing from what a team of vigilantes would be concerned with. The player is told to review the team and the character before writing again.
+- B-0811: A rater's note on move 2, squad, that Ahdia did it all alone, the thing Tess owned up to, is dropped. Joe: they are false equivalents. The scene does not have to connect the two.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
