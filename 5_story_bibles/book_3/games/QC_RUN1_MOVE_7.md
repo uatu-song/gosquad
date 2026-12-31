@@ -11,10 +11,12 @@ Skill very high (+9). Insight a little high (+2). Nerve a little low (-3). Chari
 ## The author's setting (fixed)
 "Let's say because the move before had Victor talking to Korede, Leah appears and says she's going to "save him from Victor" and asks if he needs a ride anywhere. She drives a shitty old Beetle so Victor's joke is something about out of the frying pan, into the emissions violation. he asks to drive her to Leta who is somewhere a protest organizer would be. When they get there Leta should hint that she remembers. Korede is none the wiser."
 
+And, later: "let's make it so sthat Leah was at the community center all along, coming with Victor from the penthouse meeting. She does community service work (idk) while she let's the boys talk. Then she's all done, ready to go, offers Korede a ride."
+
 Two readings, not yet confirmed by the author: it is Korede who asks Leah to drive him to Leta, and what Leta remembers is the squad's faces from the unmasking.
 
 ## The story reading
-1. Evening at the community center, right after the talk over the rice sacks. The voice calling Victor's name from the front is Leah's. Korede, on his way out, meets her there, and Victor gets himself up and comes out after them. She tells Korede she's here to save him from Victor, and asks if he needs a ride anywhere.
+1. Evening at the community center, right after the talk over the rice sacks. Leah has been there all along, helping out in another part of the building while the two of them talked. Now she's all done and ready to go. She calls Victor from the front, where Korede is on his way out, and Victor gets himself up and joins them. She tells Korede she's going to save him from Victor, and asks if he needs a ride anywhere.
 2. Korede wants to get to Leta without waiting on a bus. He asks her to take him.
 3. At the curb is her shitty old Beetle. Victor's joke: out of the frying pan, into the emissions violation. Leah rolls her eyes. Korede looks from one to the other, works out there's something between those two, and says nothing.
 4. The passenger door sticks. He goes in through the window in one move, like it's nothing.
