@@ -1007,5 +1007,77 @@
    "Holding Tess up is what leaves Ahdia out. The plan doesn't say one costs the other. (2 raters)",
    "Ruth's text said now, before dawn, but the police board is already on the news."
   ]
+ },
+ "7": {
+  "fixed": "The squad's first real piece comes out and goes to the edge, where it has little to do. A small mistake. A nimble move.",
+  "beat": [
+   [
+    "Leah turns up at the center, tells Korede she's here to save him from Victor, and asks if he needs a ride anywhere. He asks her to take him to Leta.",
+    "Joe: \"Leah appears and says she's going to \"save him from Victor\" and asks if he needs a ride anywhere.\"",
+    [
+     "Korede",
+     "Leah",
+     "Victor"
+    ]
+   ],
+   [
+    "Her shitty old Beetle. Victor's joke: out of the frying pan, into the emissions violation. He doesn't say sorry for that morning, and she doesn't ask. Korede works out she's who Victor snapped at, and keeps it to himself.",
+    "The joke is Joe's. Insight a little high.",
+    [
+     "Korede",
+     "Leah",
+     "Victor"
+    ]
+   ],
+   [
+    "The passenger door sticks, so he goes in through the window in one move. There's a rust hole in the floor on his side. He rides with his feet up, holding the strap.",
+    "Skill very high. Trust in Leah very low, and it drops 2. Nerve and luck a little low.",
+    [
+     "Korede",
+     "Leah"
+    ]
+   ],
+   [
+    "A church hall. Leta is going round the marchers, thanking them for last night. Korede goes straight to her. He doesn't tell her what he told Victor.",
+    "Joe: \"Leta who is somewhere a protest organizer would be.\" Regard with Leta very high, trust a little low.",
+    [
+     "Korede",
+     "Leah",
+     "Leta"
+    ]
+   ],
+   [
+    "Leta thanks Leah for the ride, \"and for last night.\" Everybody there has had the same thanks. Leah's smile stays on a beat too long, and she says nothing.",
+    "Joe: \"Leta should hint that she remembers.\"",
+    [
+     "Leah",
+     "Leta"
+    ]
+   ],
+   [
+    "Korede is slapping rust off his jeans and misses it. Leah says goodnight a little too quickly.",
+    "Joe: \"Korede is none the wiser.\" Timing low.",
+    [
+     "Leah",
+     "Leta"
+    ]
+   ]
+  ],
+  "rests_on": "Victor's talk with Korede, Victor snapping at Leah that morning, and the masks coming off in Leta's march.",
+  "rests_why": "Moves 2 and 3, and the end of Book 2.",
+  "honors_to": "Leta remembers, and Leah knows it.",
+  "honors_to_why": "The board: this piece becomes a target from 10 and is taken at 13 without moving again.",
+  "present": [
+   "Victor"
+  ],
+  "rulings": [
+   "\"Leta should hint that she remembers. Korede is none the wiser.\""
+  ],
+  "open": [
+   "Korede's trust in Leah is the biggest roll in the half, and it only lands on her car.",
+   "Leah alone at the wheel at the end repeats Victor alone at the end of move 3.",
+   "Leah's knee needs months, and she's driving fast and one-handed.",
+   "Leah now knows something the squad doesn't. The plan leaves open whether she tells them."
+  ]
  }
 }
