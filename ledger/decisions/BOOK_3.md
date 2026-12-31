@@ -97,3 +97,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** On the 28-move game's plus/minus: the squad's first pawn loses 32.6 on the last move (28 d7, reaching for a new queen while mate in one stands). Joe: that is catastrophic, and that is the story. Who is on that pawn is not assigned.
 
 **Filed:** book-level
+
+## 2026-12-31: Book 3 process: random triplets, then read the plus/minus (B-0687)
+
+**Joe, verbatim:** "anyone can be assigned that piece along with their two other assignments. Keep it open. We need different permutations of triplets. Create a random set of three pieces assigned to everyone, then mathematically see who lands where in the +/- column"
+
+**Ruled:** The squad's first pawn (the minus 32.6 piece) stays open: anyone can be assigned it along with their two other pieces. Different permutations of triplets are needed. Method: create a random set of three pieces for everyone, then work out mathematically where each person lands in the plus/minus column.
+
+**Filed:** book-level
