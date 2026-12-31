@@ -507,3 +507,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** After Eidolon's fear, people do not forget how they felt; they forget specifics like facial features. It is stress induced memory distortion, not loss. So Ruth remembers CADENS and the vigil crowd remember the vigil; what nobody can hold is the squad's faces. Sharpens B-0186 and B-0510; corrects Claude's scaffold wording ('nothing from inside it stays').
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0186
+
+## 2026-12-31: The dice-on-chess process is to be written as a manual and read cold by a third party (B-0702)
+
+**Joe, verbatim:** "Write this out as a manual and give it to a third party agent to read fresh and get their take, not about the book, but about the system that can be applied universally to other stories and characters"
+
+**Ruled:** Write the process out as a manual and give it to a third-party agent to read fresh and give its take: not about the book, but about the system as something that can be applied universally to other stories and characters.
+
+**Filed:** book-level
