@@ -2354,3 +2354,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The enemy's split (moves 24 and 27): Kain wants to kill the protesters. That is a step too far for Whitford and the Secretary of Defense, who have alternate, more humane ('more human', read as humane) solutions for attaining their shared goals, and they are close to enacting theirs. Kain wants to kill the protesters more than he cares about the goal that killing them would achieve. This is the content of 'they move without him' (B-0596) and the object of his pettiness at 27 (B-0617). It supersedes the draft's enemy half of 24 (shot 15: Kain says leave the masked ones). Beside it on file, for Joe to square: B-0558, 'Kain gets Whitford to agree to extreme measures.' SETUP: the split, to be seeded (B-0578); PAYOFF: 24 and 27.
 
 **Filed:** CHAPTERS:CH-2-24, ARCS:CHR-KAIN, ARCS:CHR-WHITFORD; amends B-0596
+
+## 2026-12-31: What 'extreme measures' means (B-0619)
+
+**Joe, verbatim:** "Extreme measures are all the advanced crowd dispersal weapons that are real like the sonic emitter and tear gas."
+
+**Ruled:** The 'extreme measures' Whitford agrees to (B-0558) are the advanced crowd dispersal weapons that are real, like the sonic emitter and tear gas. Not killing. So B-0558 and B-0618 both stand: Whitford agrees to crowd weapons (already used at move 17: sound cannon and tear gas); Kain wanting the protesters killed is the step too far. SETUP: move 17's roundup and the agreement; PAYOFF: the split at 24.
+
+**Filed:** ARCS:CHR-WHITFORD, ARCS:CHR-KAIN; amends B-0558
