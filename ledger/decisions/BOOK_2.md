@@ -2450,3 +2450,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** In the scene where Whitford agrees (B-0627), no specifics are discussed: the weapons and tactics are not named. What they are is shown soon enough, at the roundup. Suspense is built this way: the reader hears the yes and then sees what it meant. SETUP: the unspecific agreement; PAYOFF: the sound cannon and tear gas at 17.
 
 **Filed:** ARCS:CHR-WHITFORD, CHAPTERS:CH-2-17; amends B-0627
+
+## 2026-12-31: Cut down the march; it comes after the no-indictment announcement (B-0632)
+
+**Joe, verbatim:** "I think we should cut down the march. The march should happen after the no indicment announcement"
+
+**Ruled:** The march should be cut down, and it should happen AFTER the announcement that Webb is not indicted. This replaces 'breaks during the march' (B-0522): the announcement now comes first and the march follows it. SETUP: the Webb trial seeded through the book (B-0523); PAYOFF: the announcement, which the march follows. Not stated: which move the announcement lands on, and how much of the march (drafted from move 21 across one day, B-0521) is cut.
+
+**Filed:** book-level; replaces B-0522
