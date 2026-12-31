@@ -801,3 +801,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In move 2, squad Ahdia gives Ryu up as the one who knew, and no one is surprised. Leah does not raise her unanswered arena call, because the call led to the squad being tipped off (Claude's reading of 'ripped off'); that the tip was anonymous and not from Ahdia directly may come up naturally to add pressure in the room. The team is learning what she has been doing that whole time; the one real question in the room is how she did the powers at the truck if she was asleep at home, abroad or on Exile Island.
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-RYU
+
+## 2026-12-31: No complaint file (B-0810)
+
+**Joe, verbatim:** "5. A complaint file is the furthest thing from what a team of vigilantes would be concerned with. It's a fundamental lack of understanding of the team and the character this agent displayed and they should be told to review what they need to do get their shit together."
+
+**Ruled:** The complaint file Victor's player invented for move 2, squad is out. Joe: a complaint file is the furthest thing from what a team of vigilantes would be concerned with. The player is told to review the team and the character before writing again.
+
+**Filed:** ARCS:CHR-VICTOR
