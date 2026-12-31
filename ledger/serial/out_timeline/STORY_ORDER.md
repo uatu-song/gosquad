@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 89 | 15 |  | 104 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 17 | 16 | 33 |
+| ruling only |  |  | 18 | 16 | 34 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1865,6 +1865,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2110.054** The Secretary of Defense suspends Bourn's agency (920-P185; before/after only)
 - Placed by: M22 10, on the television nobody is watching
 - Shown: Book 2 move 22 10 (The Secretary of Defense)
+
+**T5.2110.060~2899.918** Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does (920-P186; somewhere between)
+- Placed by: move 23; not ratified as beats yet; Ahdia is not in the room
+- Rulings: B-0541, B-0542
+- Part of it, off the page: Ruth Carter, Tess Whitford, Leah Turner, Victor Hernandez, Ben Bukowski
 
 **T5.2110.120~2899.930** Ruth disbands the squad (920-P154; somewhere between)
 - Placed by: move 24, moved there from 22; no beats yet

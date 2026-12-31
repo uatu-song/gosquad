@@ -8,8 +8,9 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P120.2.b00.630.001 | move 20 8a | Setup planted | "The drone turns on the spot, reading something Tess cannot see" (named by Joe) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups and payoffs that are ruled and have no beat yet (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P120.2.r19.640.001 | ruling B-0517 | Pays off | "this is how the team learns more about Eidolon" (named by Joe) |  |
+| 710-P120.2.r23.640.002 | ruling B-0542 | Pays off | "Tess plays the recording for them all" (named by Joe) |  |

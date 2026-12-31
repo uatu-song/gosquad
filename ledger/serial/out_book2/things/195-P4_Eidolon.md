@@ -42,7 +42,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 195-P4.2.r00.640.002 | ruling B-0168 | Pays off | "neutralized by Ahdia's dictator show" (named by Joe) (happens in Book 3) |  |
 
-## Rulings (55)
+## Rulings (56)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -101,6 +101,7 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.900.053 | B-0537, changed in part by B-0539, holding idea | Ruled | Holding ('I think 3', of three readings Claude offered): moves 25 to 26 are Ahdia-Prime's move. Unseen, she draws Eidolon off Ruth at a cost to herself; the squad think they have just watched Ahdia overreach and fall. Keeps the Dec 29 reading (looks like a mistake, is a sacrifice play, B-0207) with Prime in place of our Ahdia. OPEN PROBLEM named by Joe: what Eidolon even looks like trying to destroy someone. | Diana (Ahdia Prime), Ahdia Bacchus, Ruth Carter, The Go Squad, Event: Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell |
 | 195-P4.2.r00.900.054 | B-0538, series, holding idea | Ruled | Joe's idea ('What if'): Eidolon affects the fear center of a person's brain. He can raise cortisol levels so high that someone can literally die of fright. This is his answer to what Eidolon looks like trying to destroy someone (B-0537). Not ratified. | What if, Eidolon can frighten someone to death |
 | 195-P4.2.r00.900.055 | B-0539, holding idea | Ruled | Holding place: Eidolon goes after Ahdia (Prime, B-0537) and she gets infected. Then Victor and the squad strike back at Eidolon however they can. The means are left open on purpose. | Victor Hernandez, Diana (Ahdia Prime), Ahdia Bacchus, The Go Squad, Event: Eidolon goes after Ahdia Prime and she is infected; Victor and the squad hit back at Eidolon however they can |
+| 195-P4.2.r23.900.056 | B-0542 | Ruled | In move 23: once Ruth hears Tess say she tried getting her at CADENS but saw what she saw instead, Ruth tells them all what Jericho told her. Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect: it looks like a mist. Ruth's line: "That. That's Eidolon.", confirming what she learned from Jericho. She is still in a trembling state. PAYOFF of the FAERIS recording (B-0517) and of Jericho naming Eidolon to Ruth at move 19. So from 23 the whole squad knows the name and what it does. | Ruth Carter, Tess Whitford, Dr. Jericho, CADENS, FAERIS, Eidolon as a mist, what FAERIS can detect, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 

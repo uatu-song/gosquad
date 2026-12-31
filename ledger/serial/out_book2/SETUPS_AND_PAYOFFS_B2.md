@@ -1,11 +1,11 @@
 # Setups and payoffs, Book 2 so far
 
-126 setups. Joe's own: 96. Worded by Claude and approved by Joe: 2. A reader's picks: 28. The three kinds are in separate parts of this page.
+127 setups. Joe's own: 97. Worded by Claude and approved by Joe: 2. A reader's picks: 28. The three kinds are in separate parts of this page.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
 | No payoff yet | 9 |  | 7 | 16 |
-| Payoff ruled, no beat yet | 23 | 1 | 1 | 25 |
+| Payoff ruled, no beat yet | 24 | 1 | 1 | 26 |
 | Pays off in a later book | 24 |  |  | 24 |
 | Pays off in a provisional beat, expected to change | 5 |  | 4 | 9 |
 | Pays off in a ratified beat | 35 | 1 | 16 | 52 |
@@ -17,7 +17,7 @@
 - "Ruling" means Joe ruled it and no beat has it yet. "Provisional" means moves 8 to 11, which hold the place. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (96)
+## Joe's own (97)
 
 ### No payoff yet (9)
 
@@ -33,7 +33,7 @@
 | 710-P91 Ryu's backstory with the FAERIS drones | "There's a whole backstory between Ryu and FAERIS drones" (B-0479) | **ruling B-0479** "There is a whole backstory between Ryu and the FAERIS drones" | **move 20 8** "He calls his own" [reader's pick] | open | The backstory itself is not laid out and has no beat. |
 | 720-P38 What Tess glimpses Jericho doing at CADENS | "She glimpses Jericho doing something that he didn't expect her to see but to her means nothing" (B-0519) | **move 20 8a** "She glimpses Jericho doing something" |  | open | What Jericho is doing and what it pays off into are not named yet. |
 
-### Payoff ruled, no beat yet (23)
+### Payoff ruled, no beat yet (24)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -56,10 +56,11 @@
 | 710-P2 Webb's killing of Isaiah Bennett | "Officer Webb is the killer and he's the one who kills Leta" (B-0135)<br>"a second march/demonstration in the book, the day it's ruled that webb won't be indicted" (B-0137) | **chapter 1 shot 4** "Say his name!" [reader's pick]<br>**debate 6** "the cop who killed him, Webb" [reader's pick] | **speech and shot 3** "She says his name" [reader's pick] | **ruling B-0137** "the day it is ruled that Webb will not be indicted"<br>**ruling B-0135** "he is the one who kills Leta" [Book 3] | The march has no ratified beat. The trial itself is tracked as its own setup. |
 | 710-P118 Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself | "It also rhymes with Firas injecting Ahdia instead of himself at the end of book 1" (B-0502)<br>"instead of injecting herself, she injects Leah (off page)" (B-0501) | **Book 1 29:141** "The autoinjector stood against her with his thumb still on the plunger" | **move 22 8** "The injector is in her fist" | **ruling B-0502** "Ruth giving the injection to Leah instead of herself" | Joe first offered the scene as a maybe (B-0501), then locked Ruth's journey with it in (B-0504). No beat yet, and which move carries it is not placed. |
 | 710-P117 Leah is out for months, and comes back at the last minute for the unmasking | "Leah arrives with Ruth in move 29" (B-0506)<br>"Leah should still be limping but functional enough" (B-0507)<br>"Leah makes a surprise last minute appearance, makes her able to take part of the unmasking event" (B-0501) | **move 18 7** "Leah is out" [reader's pick]<br>**Book 1 20:41** "designed for trauma patients" [reader's pick] | **move 20 7** "comes out with an auto injector in her coat pocket" [reader's pick]<br>**move 22 7** "on the bad knee" [reader's pick]<br>**ruling B-0503** "CR-7 treats physical injury, which is what lets it work on Leah's knee" | **ruling B-0506** "Leah arrives with Ruth in move 29"<br>**ruling B-0501** "Leah makes a surprise last-minute appearance" | Joe first offered this as a maybe, then locked Ruth's journey with it in (B-0504). No beat yet. How Ruth gets the CR-7, and where she is when she has the flashback, are both open. |
-| 710-P120 The FAERIS recording of Eidolon teaches the team about it | "now they have a FAERIS recording and analysis of Eidolon for more information that the team learns about it" (B-0517) | **move 20 8a** "The drone turns on the spot, reading something Tess cannot see" |  | **ruling B-0517** "this is how the team learns more about Eidolon" | Where the team learns it is not placed. |
+| 710-P120 The FAERIS recording of Eidolon teaches the team about it | "Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect" (B-0542)<br>"now they have a FAERIS recording and analysis of Eidolon for more information that the team learns about it" (B-0517) | **move 20 8a** "The drone turns on the spot, reading something Tess cannot see" |  | **ruling B-0517** "this is how the team learns more about Eidolon"<br>**ruling B-0542** "Tess plays the recording for them all" | Joe placed it in move 23. No ratified beat yet. |
 | 710-P121 The ongoing Webb trial, and the ruling that breaks during the march | "we have to seed the dictators going missing alongside the ongoing Webb trial" (B-0523)<br>"Breaks during the march. It invites even more mob fear" (B-0522) | **ruling B-0523** "the ongoing Webb trial"<br>**move 22 3** "The Webb trial runs along the bottom of the screen" [reader's pick] |  | **ruling B-0522** "The news that Webb is not indicted breaks during the march" | Move 22 is the only beat that mentions the trial so far; Joe said to seed it when it is time. When in the day the news breaks is not placed. |
 | 710-P124 The enemy fails to finish because its members want different things | "the enemy fails to finish because its members want different things" (B-0528, a maybe)<br>"it would set up 27, where the enemy's own blunder leans on the piece brought up at 24" (B-0528, a maybe) | **ruling B-0528** "the SecDef and Whitford piece brought up at 24" |  | **ruling B-0528** "the enemy's own blunder leans on that piece" | Joe called this a favorite, so it is held and not settled. Moves 24 and 27 have no beats. |
 | 710-P126 Ahdia Prime was there when Geneva was shot, so her help at the climax is earned | "Ahdia Prime was present where Geneva was shot. So whether or not readers realize it, it's not Deus Ex Machina" (B-0536) | **ruling B-0536** "Ahdia-Prime was present where Geneva was shot" | **ruling B-0537** "Unseen, she draws Eidolon off Ruth at a cost to herself" [Joe: maybe] | **ruling B-0536** "her unseen help at the climax" | No ratified beat shows Prime at the shooting, and the climax has no beats. |
+| 720-P39 What Jericho told Ruth about Eidolon, and when the squad hears it | "Ruth tells them all what Jericho told her" (B-0542)<br>"Ruth says, confirming what she learned from Jericho" (B-0542) | **move 19 9** "EIDOLON" |  | **ruling B-0542** "Ruth tells them all what Jericho told her" | Placed by Joe in move 23. No ratified beat yet. |
 
 ### Pays off in a later book (24)
 

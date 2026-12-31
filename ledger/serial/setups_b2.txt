@@ -754,10 +754,12 @@ P* M21:9 She understands what it would have been doing over Ruth
 R M22:9 She knows what she is looking at, and whose fault it is
 N The place of the realization is Claude's pick, ratified with the move. The reason Tess gives the drone is still a blank Joe left to fill.
 = recordingpays|710|The FAERIS recording of Eidolon teaches the team about it
+J B-0542 "Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect"
 J B-0517 "now they have a FAERIS recording and analysis of Eidolon for more information that the team learns about it"
 S* M20:8a The drone turns on the spot, reading something Tess cannot see
 P* B-0517 this is how the team learns more about Eidolon
-N Where the team learns it is not placed.
+P* B-0542 Tess plays the recording for them all
+N Joe placed it in move 23. No ratified beat yet.
 = jerichosecret|720|What Tess glimpses Jericho doing at CADENS
 J B-0519 "She glimpses Jericho doing something that he didn't expect her to see but to her means nothing"
 S* M20:8a She glimpses Jericho doing something
@@ -798,3 +800,9 @@ S* B-0536 Ahdia-Prime was present where Geneva was shot
 R*? B-0537 Unseen, she draws Eidolon off Ruth at a cost to herself
 P* B-0536 her unseen help at the climax
 N No ratified beat shows Prime at the shooting, and the climax has no beats.
+= ruthtells|720|What Jericho told Ruth about Eidolon, and when the squad hears it
+J B-0542 "Ruth tells them all what Jericho told her"
+J B-0542 "Ruth says, confirming what she learned from Jericho"
+S* M19:9 EIDOLON
+P* B-0542 Ruth tells them all what Jericho told her
+N Placed by Joe in move 23. No ratified beat yet.

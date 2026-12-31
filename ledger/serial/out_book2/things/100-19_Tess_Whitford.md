@@ -221,7 +221,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.600.047 | move 22 9 | Acts | looks from Ruth to the drone at her own shoulder |  |
 | 100-19.2.b00.620.012 | move 22 9 | Knows | what is wrong with Ruth, and whose fault it is |  |
 
-## Rulings (82)
+## Rulings (83)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -304,9 +304,10 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.077 | B-0521, changed in part by B-0522 | Ruled | It should just be one march from here: the march Leta asks Tess about (B-0520) and the climax march are the same march (to TRIOMF headquarters, B-0509). Resolves 'one too many march scenes' (B-0497). Joe also asks whether the rest of the way can be part of one day; asked, not ruled. | TRIOMF, TRIOMF and what Kain runs through it, everything, Leta Owolowo, The march, The one march to TRIOMF headquarters, TRIOMF headquarters, the tower at the end of the street, Event: The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front |
 | 100-19.2.r00.900.078 | B-0525 | Ruled | Changes B-0508: when Eidolon's infection takes them at the march, Leta and Korede do not attack Tess. Leta is petrified and Korede cries hysterically. | Leta Owolowo, Korede Owolowo, Eidolon, The march, Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth |
 | 100-19.2.r21.900.079 | B-0527 | Ruled | Move 21 (the march sets off and the people beside them turn; eleven shots, with Leta petrified and Korede crying) is ratified as laid out, on Joe's 'Go', read by Claude as ratify and move on. Claude's holding picks inside stay marked. | Korede Owolowo, Leta Owolowo, The march |
-| 100-19.2.r00.900.080 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.081 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.082 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r23.900.080 | B-0542 | Ruled | In move 23: once Ruth hears Tess say she tried getting her at CADENS but saw what she saw instead, Ruth tells them all what Jericho told her. Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect: it looks like a mist. Ruth's line: "That. That's Eidolon.", confirming what she learned from Jericho. She is still in a trembling state. PAYOFF of the FAERIS recording (B-0517) and of Jericho naming Eidolon to Ruth at move 19. So from 23 the whole squad knows the name and what it does. | Ruth Carter, Eidolon, Dr. Jericho, CADENS, FAERIS, Eidolon as a mist, what FAERIS can detect, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does |
+| 100-19.2.r00.900.081 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.082 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.083 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (28)
 

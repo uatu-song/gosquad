@@ -258,6 +258,7 @@
 195	P3	citydogs		The city's dogs
 195	P4	eidolon	CHR-EIDOLON	Eidolon
 195	P5	helminth	CHR-HELMINTH	The Helminth
+195	P6	eidolonmist		Eidolon as a mist, what FAERIS can detect
 210	1	drone	ITM-FAERIS-DRONE	FAERIS drone (the unit that tracks Ahdia)
 210	2	faeris	FAERIS SEC-FAERIS MEC-FAERIS	FAERIS
 210	3	playback		FAERIS holographic playback
@@ -1295,6 +1296,7 @@
 720	P36	whatahdiais		A clue to what Ahdia is
 720	P37	ahdiaprime		Ahdia Prime exists
 720	P38	jerichosecret		What Tess glimpses Jericho doing at CADENS
+720	P39	ruthtells		What Jericho told Ruth about Eidolon, and when the squad hears it
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend
@@ -2092,3 +2094,4 @@
 920	P183	b_ruthwatches		Event: Ruth watches the march close on Victor and Ben on live television and does not move
 920	P184	b_lowest		Event: Tess brings Victor and Ben home bloody, and Ruth cannot help them
 920	P185	b_suspended		Event: The Secretary of Defense suspends Bourn's agency
+920	P186	r_squadlearns		Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does
