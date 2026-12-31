@@ -2250,3 +2250,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Working cause for move 24 (worded by Claude, accepted by Joe): this is where the secretary starts to see what Kain is, and moves without him. SETUP needed earlier (B-0578); PAYOFF at 24 and 27. Builds on B-0528, B-0595.
 
 **Filed:** CHAPTERS:CH-2-24
+
+## 2026-12-30: Eidolon is in a human avatar in Book 2 (B-0597)
+
+**Joe, verbatim:** "You know what? Let's do this. The reason it takes so long between tearing and first appearance is because Bellatrix was stuffing Eidolon into a human avatar. The effect is superhuman. There. Eidolon is The Vision from Marvel, only not a computer, a fear entity that's been ripped from a larger entity."
+
+**Ruled:** The reason it takes so long between the tearing and Eidolon's first appearance is that Bellatrix was stuffing Eidolon into a human avatar. The effect is superhuman. So the avatar (B-0582, 'eventually') happens in Book 2, before Eidolon first appears. OPEN, to be fleshed out: how this sits with the earlier holding places that show Eidolon as a bodiless camera (move 20) and as a mist on the drone recording (move 23, the vapor plan), and with the forms destroyed at 16 and 27.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0582

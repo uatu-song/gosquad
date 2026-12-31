@@ -387,3 +387,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Kain is a Trump analogy, plainly speaking. (Internal reference for building him and those around him; Joe is looking for a real American SecDef as an analogue for the secretary, not chosen.)
 
 **Filed:** ARCS:CHR-KAIN
+
+## 2026-12-30: Eidolon's model: The Vision (B-0598)
+
+**Joe, verbatim:** "You know what? Let's do this. The reason it takes so long between tearing and first appearance is because Bellatrix was stuffing Eidolon into a human avatar. The effect is superhuman. There. Eidolon is The Vision from Marvel, only not a computer, a fear entity that's been ripped from a larger entity."
+
+**Ruled:** Internal reference: Eidolon is The Vision from Marvel, only not a computer: a fear entity that has been ripped from a larger entity, placed in a made body, superhuman. Reference for building the character, not for the page.
+
+**Filed:** ARCS:CHR-EIDOLON
