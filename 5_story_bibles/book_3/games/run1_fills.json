@@ -1645,5 +1645,59 @@
    "Ryu came to measure the spot, and asks nothing while three people tell what it was like. Whether he believes Ahdia isn't said.",
    "This is the third time she says it wasn't her and nobody believes her."
   ]
+ },
+ "16": {
+  "fixed": "A piece that hasn't moved yet comes out for the first time. A fine move. Eight moves in, nothing has been taken by either side.",
+  "beat": [
+   [
+    "Two in the morning, an all-night laundromat under some flats. A hotel housekeeper and a cab driver, strangers, are trying to fold a fitted sheet and can't. They laugh. Eidolon comes in. What brings him isn't fear.",
+    "Timing low: he gets there as the first laugh is ending. Where he's been until now isn't said.",
+    [
+     "Eidolon"
+    ]
+   ],
+   [
+    "He reaches for the laugh the way he once took in every colour, and gets none of it. Fear is the only thing he knows how to take. He thinks it's the sheet that makes the laugh.",
+    "Skill low. Insight low. Nerve a little low: he stops short of touching them.",
+    [
+     "Eidolon"
+    ]
+   ],
+   [
+    "They ball it up and laugh again over the second one. Only the driver's old dog lifts its head, looks at nothing for a while, and settles.",
+    "Luck high: there's a second sheet. Notice a little low.",
+    [
+     "Eidolon"
+    ]
+   ],
+   [
+    "He keeps clear of the hand holding out a crust to the dog. He remembers a man with no fear in him at all, and that it was restful to be near.",
+    "Trust in Bellatrix low: she held out something to eat to him once. Regard for Jericho high, trust low. Neither is in the scene.",
+    [
+     "Eidolon"
+    ]
+   ],
+   [
+    "They go home. He's still hungry, and now it's for something he can't eat.",
+    "Cost a little high: it leaves him a bit thinner.",
+    [
+     "Eidolon"
+    ]
+   ]
+  ],
+  "rests_on": "What he was before he was torn, the cage, and going without fear.",
+  "rests_why": "The opening of Book 2, and move 6, villains.",
+  "honors_to": "He came out on his own account, and he'll want it again.",
+  "honors_to_why": "The board: this piece gives check at 17 and is beside the flag at 25.",
+  "present": [],
+  "rulings": [
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+  ],
+  "open": [],
+  "later": [
+   "Webb was at a dry cleaner's last move, and this is a laundromat. Two in a row. The place can change without touching the rest.",
+   "At move 6 he was disgusted by whoever makes fear to use people. Here he isn't angry at Bellatrix, who did that to him.",
+   "Nothing says why a laugh can reach him now, or which night this is."
+  ]
  }
 }
