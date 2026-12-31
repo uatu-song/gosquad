@@ -1017,3 +1017,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe thinks the chess game potentially isn't the strongest in the beginning, but sees real opportunity to succeed in the slice-of-life aspect of the opening, kind of like Chainsaw Man scenes.
 
 **Filed:** book-level; amends B-0833
+
+## 2026-12-31: Caledonia through the slower scenes (B-0837)
+
+**Joe, verbatim:** "We can get to know Caledonia more through these slower scenes"
+
+**Ruled:** The slower opening scenes of Book 3 are a chance to get to know Caledonia, the city, more.
+
+**Filed:** book-level; amends B-0836
