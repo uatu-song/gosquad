@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (8)
+## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,10 +10,11 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-2.3.r00.900.002 | B-0748, for the Book 3 test run only, not the book | Ruled | Move 1's one counted die (Charisma high) lands on Ruth's text: Tess responds to Ruth well and immediately acts. | Tess Whitford |
 | 100-2.3.r00.900.003 | B-0756, for the Book 3 test run only, not the book | Ruled | In move 2 the Secretary of Defense is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing. The move is a phone call, or the start of him setting things in motion in response. | The Go Squad, Tess Whitford, The Secretary of Defense |
 | 100-2.3.r00.900.004 | B-0785, changed in part by B-0787 | Ruled | Ruth is a 'bad ass leader' in Book 3. Her three pieces are the a1 rook, the b1 knight and the a2 pawn: +100.1, 11 moves, the same three Ahdia has in the current proposal. Joe asked which pieces maximize her as leader and answered Claude's list with 'Perfect.' Reading that as an assignment, and which of the three is seen / done / could become, are Claude's. |  |
-| 100-2.3.r00.900.005 | B-0787 | Ruled | Ruth's totals are split with Ben so that she has more moves than him but fewer points. Pieces picked by Claude to do it: Ruth h1 rook, b1 knight, a2 pawn (7 moves, +25.6); Ben f1 bishop, a1 rook, d1 queen (6 moves, +52.6). Ruth no longer holds the a1 rook. She is still the bad ass leader of B-0785. | Ben Bukowski |
-| 100-2.3.r00.900.006 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
-| 100-2.3.r00.900.007 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
-| 100-2.3.r00.900.008 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
+| 100-2.3.r00.900.005 | B-0787, changed in part by B-0788 | Ruled | Ruth's totals are split with Ben so that she has more moves than him but fewer points. Pieces picked by Claude to do it: Ruth h1 rook, b1 knight, a2 pawn (7 moves, +25.6); Ben f1 bishop, a1 rook, d1 queen (6 moves, +52.6). Ruth no longer holds the a1 rook. She is still the bad ass leader of B-0785. | Ben Bukowski |
+| 100-2.3.r00.900.006 | B-0788 | Ruled | Ruth gets a few more moves. Pieces picked by Claude to do it, keeping B-0787's split (more moves than Ben, fewer points): Ruth h1 rook, a2 pawn, a1 rook (10 moves, +62.4); Ben b1 knight, a1 rook, d1 queen (8 moves, +68.9). They share the a1 rook. | Ben Bukowski |
+| 100-2.3.r00.900.007 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
+| 100-2.3.r00.900.008 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
+| 100-2.3.r00.900.009 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
 
 ## Filed elsewhere and naming Book 3 (5, not counted here)
 

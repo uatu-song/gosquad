@@ -107,8 +107,10 @@ code	thing	concept	source	what	with	story time	tells of
 100-2.3.r00.900.004	Ruth Carter	Ruled	B-0785, changed in part by B-0787	Ruth is a 'bad ass leader' in Book 3. Her three pieces are the a1 rook, the b1 knight and the a2 pawn: +100.1, 11 moves, the same three Ahdia has in the current proposal. Joe asked which pieces maximize her as leader and answered Claude's list with 'Perfect.' Reading that as an assignment, and which of the three is seen / done / could become, are Claude's.			
 100-20.3.r00.900.002	Victor Hernandez	Ruled	B-0786	Victor quits Go Squad by the end of Book 3. It is an end state: it can happen whether or not a mix of pieces shows it.	The Go Squad		
 510-1.3.r00.900.008	The Go Squad	Ruled	B-0786	Victor quits Go Squad by the end of Book 3. It is an end state: it can happen whether or not a mix of pieces shows it.	Victor Hernandez		
-100-2.3.r00.900.005	Ruth Carter	Ruled	B-0787	Ruth's totals are split with Ben so that she has more moves than him but fewer points. Pieces picked by Claude to do it: Ruth h1 rook, b1 knight, a2 pawn (7 moves, +25.6); Ben f1 bishop, a1 rook, d1 queen (6 moves, +52.6). Ruth no longer holds the a1 rook. She is still the bad ass leader of B-0785.	Ben Bukowski		
-100-16.3.r00.900.001	Ben Bukowski	Ruled	B-0787	Ruth's totals are split with Ben so that she has more moves than him but fewer points. Pieces picked by Claude to do it: Ruth h1 rook, b1 knight, a2 pawn (7 moves, +25.6); Ben f1 bishop, a1 rook, d1 queen (6 moves, +52.6). Ruth no longer holds the a1 rook. She is still the bad ass leader of B-0785.	Ruth Carter		
+100-2.3.r00.900.005	Ruth Carter	Ruled	B-0787, changed in part by B-0788	Ruth's totals are split with Ben so that she has more moves than him but fewer points. Pieces picked by Claude to do it: Ruth h1 rook, b1 knight, a2 pawn (7 moves, +25.6); Ben f1 bishop, a1 rook, d1 queen (6 moves, +52.6). Ruth no longer holds the a1 rook. She is still the bad ass leader of B-0785.	Ben Bukowski		
+100-16.3.r00.900.001	Ben Bukowski	Ruled	B-0787, changed in part by B-0788	Ruth's totals are split with Ben so that she has more moves than him but fewer points. Pieces picked by Claude to do it: Ruth h1 rook, b1 knight, a2 pawn (7 moves, +25.6); Ben f1 bishop, a1 rook, d1 queen (6 moves, +52.6). Ruth no longer holds the a1 rook. She is still the bad ass leader of B-0785.	Ruth Carter		
+100-2.3.r00.900.006	Ruth Carter	Ruled	B-0788	Ruth gets a few more moves. Pieces picked by Claude to do it, keeping B-0787's split (more moves than Ben, fewer points): Ruth h1 rook, a2 pawn, a1 rook (10 moves, +62.4); Ben b1 knight, a1 rook, d1 queen (8 moves, +68.9). They share the a1 rook.	Ben Bukowski		
+100-16.3.r00.900.002	Ben Bukowski	Ruled	B-0788	Ruth gets a few more moves. Pieces picked by Claude to do it, keeping B-0787's split (more moves than Ben, fewer points): Ruth h1 rook, a2 pawn, a1 rook (10 moves, +62.4); Ben b1 knight, a1 rook, d1 queen (8 moves, +68.9). They share the a1 rook.	Ruth Carter		
 100-12.3.r00.900.011	Ahdia Bacchus	Ruled	AR-0804	Opens with her telling of the secret campaign and how she came to the island.	Exile Island		
 460-P1.3.r00.900.003	Exile Island	Ruled	AR-0804	Opens with her telling of the secret campaign and how she came to the island.	Ahdia Bacchus		
 100-12.3.r00.900.012	Ahdia Bacchus	Ruled	AR-0805	Reveals she tried to take Kain and he melted: a clone, one of countless decoys.	Harding Kain, Ahdia tries to take Kain and gets a decoy		
@@ -118,7 +120,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-P9.3.r00.900.005	Diana (Ahdia Prime)	Ruled	AR-0806	Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.	Ahdia Bacchus		
 100-12.3.r00.900.014	Ahdia Bacchus	Ruled	AR-0807	Time travel is hinted and warned against through the book; she cannot stop thinking about it.			
 100-12.3.r00.900.015	Ahdia Bacchus	Ruled	AR-0808	The middle of her Book 3 is left open on purpose: shape only, to be built from the other threads.			
-100-2.3.r00.900.006	Ruth Carter	Ruled	AR-0815	Redeems her Book 1 secrecy by telling the team.			
+100-2.3.r00.900.007	Ruth Carter	Ruled	AR-0815	Redeems her Book 1 secrecy by telling the team.			
 100-19.3.r00.900.020	Tess Whitford	Ruled	AR-0820	Brutalizing Webb comes later than first planned.	Officer Webb		
 100-P8.3.r00.900.003	Officer Webb	Ruled	AR-0820	Brutalizing Webb comes later than first planned.	Tess Whitford		
 180-5.3.r00.900.003	Regular police officers	Ruled	AR-0820	Brutalizing Webb comes later than first planned.	Officer Webb		
@@ -129,7 +131,7 @@ code	thing	concept	source	what	with	story time	tells of
 720-P11.3.r00.900.001	Ahdia prime exists	Ruled	K-0503	CHR-AHDIA: learns. At the end of Book 3.	Ahdia Bacchus		
 720-P11.3.r00.900.002	Ahdia prime exists	Ruled	K-0504	READER: learns. At the end of Book 3.			
 720-P5.3.r00.900.001	Ahdia secret campaign	Ruled	K-0505	TEAM: learns. Ruth tells them, in Book 3.	Ruth Carter		
-100-2.3.r00.900.007	Ruth Carter	Ruled	K-0505	TEAM: learns. Ruth tells them, in Book 3.	Ahdia secret campaign		
+100-2.3.r00.900.008	Ruth Carter	Ruled	K-0505	TEAM: learns. Ruth tells them, in Book 3.	Ahdia secret campaign		
 100-12.3.r00.900.019	Ahdia Bacchus	Ruled	K-0506	CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3.	Kain has copies of himself, Exile Island		
 720-27.3.r00.900.003	Kain has copies of himself	Ruled	K-0506	CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3.	Ahdia Bacchus, Exile Island		
 460-P1.3.r00.900.004	Exile Island	Ruled	K-0506	CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3.	Ahdia Bacchus, Kain has copies of himself		
@@ -139,7 +141,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-12.3.r00.900.020	Ahdia Bacchus	Ruled	T-0628	Book 3 retells the Book 2 period from Ahdia's side, with tasteful ties back to Book 2.	Ahdia secret campaign		
 710-P31.3.r00.900.002	Ahdia secret campaign	Ruled	T-0629	How Book 3 opens.			
 710-P31.3.r00.900.003	Ahdia secret campaign	Ruled	T-0630	Ruth tells the team.	Ruth Carter		
-100-2.3.r00.900.008	Ruth Carter	Ruled	T-0630	Ruth tells the team.	Ahdia secret campaign		
+100-2.3.r00.900.009	Ruth Carter	Ruled	T-0630	Ruth tells the team.	Ahdia secret campaign		
 710-13.3.r00.900.001	Kain collects artifacts	Ruled	T-0631	Told in Book 3.			
 710-P46.3.r00.900.001	Ahdia and time travel	Ruled	T-0632	Runs through Book 3.			
 710-P46.3.r00.900.002	Ahdia and time travel	Ruled	T-0633	The warning, and that she can't let it go.			
