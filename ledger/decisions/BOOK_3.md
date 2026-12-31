@@ -225,3 +225,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Character attributes are affected by outcomes too, not only the condition meters. Examples: confidence (Joe notes morale may already cover it, but morale is a condition meter), and romance between two characters, which changes how the pair is coded. So no value is cemented: card stats, pair coding and weights are all subject to change based on the outcomes rolled.
 
 **Filed:** book-level; amends B-0694
+
+## 2026-12-31: Book 3 process: concern that a Python random number generator is not very random (B-0704)
+
+**Joe, verbatim:** "Here's also something to consider. From my experience, a python based RNG isn't very random at all."
+
+**Ruled:** Something to consider, from Joe's experience: a Python-based RNG isn't very random at all. A concern about where the dice rolls come from; no source chosen yet.
+
+**Filed:** book-level; amends B-0679
