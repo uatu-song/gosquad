@@ -1161,3 +1161,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Eidolon is still a terrifying concept. In Book 3 he is supposed to return with a fury and be the biggest threat in the book, which is necessary for the ending planned.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0856
+
+## 2026-12-31: What brings Eidolon back: something Kain does (B-0861)
+
+**Joe, verbatim:** "Kinda beautiful. Well, that has to be saved for when we start writing prose. Now the question is, what bring Eidolon back with a fury? I think it has to be something that Kain does"
+
+**Ruled:** Open question for Book 3: what brings Eidolon back with a fury. Joe thinks it has to be something that Kain does. What it is is not decided.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0858

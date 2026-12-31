@@ -2778,3 +2778,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The problem behind the Book 3 Eidolon misreading: nobody knows what Ruth said to make Eidolon let go at the lab at the end of Book 2. It is to be written now. Joe asked for the Ruth player to say what she thinks she said. Nothing is decided yet.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON
+
+## 2026-12-31: Ruth's words to Eidolon: saved for prose (B-0860)
+
+**Joe, verbatim:** "Kinda beautiful. Well, that has to be saved for when we start writing prose. Now the question is, what bring Eidolon back with a fury? I think it has to be something that Kain does"
+
+**Ruled:** The Ruth player's answer on what she said to make Eidolon let go ('They're not in here.'; she gives him Firas and the place where he isn't; 'The one you're missing isn't there. Let go of them.') is 'kinda beautiful' and has to be saved for when prose writing starts. Saved at ledger/drafts/RUTH_ON_WHAT_SHE_SAID_TO_EIDOLON.md. Not prose, not ratified wording.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON; amends B-0859
