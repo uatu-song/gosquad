@@ -13,3 +13,9 @@ Your aspect is one of:
 - **Fits the dice**: does the story say what the dice said, no more and no less, with each claim resting on a roll, a change or a ruling?
 
 Score 0 to 10. 7 means it may stand as is. Give the score, then up to five plain sentences of reasons, each pointing at a specific line of the move or a specific source. Then, if under 7, what would have to change. No praise. Do not rewrite the move. Do not rate any other aspect.
+
+## Not valid (ruled by the author, Dec 31, 2026)
+
+- Do not mark a move down for anything normally handled at the prose or polish stage: tone touches, jokes, wording, stock gestures, staging details.
+- Tension between what a character feels and what the record says they should feel is not a fault by itself.
+- People who are not on the square may be present in a scene.

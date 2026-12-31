@@ -659,3 +659,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** For the blocked move, Claude gives Joe the issues from the first run and Joe goes down them manually. No more rounds or additions.
 
 **Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0741)
+
+**Joe, verbatim:** "Also not valid to critique things often done in prose or polish stage"
+
+**Ruled:** The board may not critique things that are normally done at the prose or polish stage (for example tone touches such as a self-undercut). Such critiques are not valid at the move stage.
+
+**Filed:** book-level
