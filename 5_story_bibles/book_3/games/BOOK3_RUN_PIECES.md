@@ -1,6 +1,6 @@
 # Book 3, the actual run: pieces from the +/- numbers
 
-Dec 31 2026. Joe: "prime the actual run by assigning pieces to characters based on a list of +/- numbers." Tess's three pieces, Whitford's queen and Leah's b2 pawn are Joe's. Joe asked for Ruth's totals to be split with Ben, so that she has more moves and he has more points, then for a few more moves for her, then for her to share with as many of the squad as possible; which pieces do that is Claude's pick. Joe's too is Webb having one piece only; which piece is Claude's pick. Every other match, and every one-line reading, is Claude's proposal. Nothing is rolled or played.
+Dec 31 2026. Joe: "prime the actual run by assigning pieces to characters based on a list of +/- numbers." Tess's three pieces, Whitford's queen and Leah's b2 pawn are Joe's. Joe asked for Ruth's totals to be split with Ben, so that she has more moves and he has more points, then for a few more moves for her, then for her to share with as many of the squad as possible; which pieces do that is Claude's pick. Diana on the a1 rook, with her other two shared with few others or solo, is Joe's; which two is Claude's pick. Joe's too is Webb having one piece only; which piece is Claude's pick. Every other match, and every one-line reading, is Claude's proposal. Nothing is rolled or played.
 
 **Fixed by Joe:** Ahdia is the main character and does not cost the game. Tess holds the a1 rook, the a2 pawn and the pawn that costs it (-92.5), and has more moves than Ahdia, 13 to 11. Kain wins, and Whitford delivers it on the queen (+89.2). Only Jericho holds pieces from both sides, and he "can both inhabit a set of three and any unused pieces." Kings are flags.
 
@@ -10,12 +10,12 @@ A piece's +/- is how much its moves raised or lowered its own side's chance of w
 
 | Squad piece | Moves | +/- | Held by |
 |---|---|---|---|
-| a1 rook | 5 | +53.1 | Ahdia, Ruth, Tess, Ben |
+| a1 rook | 5 | +53.1 | Ahdia, Ruth, Tess, Ben, Diana |
 | a2 pawn | 4 | +30.7 | Ahdia, Tess, Leta |
-| b1 knight | 2 | +16.3 | Ahdia, Ruth, Ben, Victor, Ryu, Diana |
+| b1 knight | 2 | +16.3 | Ahdia, Ruth, Ben, Victor, Ryu |
 | b2 pawn | 1 | +1.0 | Leah |
-| d2 pawn | 1 | +0.6 | Ryu, Korede, Bourn, Diana, Jericho |
-| c1 bishop | 0 | +0.0 | Jericho (unassigned) |
+| d2 pawn | 1 | +0.6 | Ryu, Korede, Bourn, Jericho |
+| c1 bishop | 0 | +0.0 | Diana |
 | c2 pawn | 0 | +0.0 | Jericho (unassigned) |
 | f1 bishop | 0 | +0.0 | Ryu, Bourn |
 | h2 pawn | 0 | +0.0 | Jericho (unassigned) |
@@ -46,7 +46,7 @@ A piece's +/- is how much its moves raised or lowered its own side's chance of w
 | b8 knight | 2 | -12.9 | Eidolon, Webb |
 | e8 king | 6 | -45.3 | nobody |
 
-The f1 bishop, a7 pawn and b7 pawn are taken without ever moving. The c1 bishop, c2, h2, f7, g7 and h7 pawns never move and are never taken; no one else holds those six, or the a7 and b7 pawns, so they go to Jericho.
+The f1 bishop, a7 pawn and b7 pawn are taken without ever moving. The c1 bishop, c2, h2, f7, g7 and h7 pawns never move and are never taken. Diana holds the c1 bishop. No one else holds the other five, or the a7 and b7 pawns, so they go to Jericho.
 
 ## 2. The characters
 
@@ -64,7 +64,7 @@ A person's +/- is their three pieces added up. Shared pieces count in full for e
 | Leta | f2 pawn | a2 pawn | g1 knight | +13.3 | 7 |
 | Korede | d2 pawn | g2 pawn | g1 knight | -15.1 | 4 |
 | Bourn | h1 rook | f1 bishop | d2 pawn | -20.8 | 2 |
-| Diana | d2 pawn | b1 knight | d1 queen | +16.4 | 4 |
+| Diana | c1 bishop | a1 rook | d1 queen | +52.6 | 6 |
 | Kain | a8 rook | c8 bishop | h8 rook | -3.4 | 5 |
 | Whitford | c7 pawn | d7 pawn | d8 queen | +94.1 | 7 |
 | Secretary of Defense | d7 pawn | e7 pawn | f8 bishop | +11.8 | 7 |
@@ -73,7 +73,7 @@ A person's +/- is their three pieces added up. Shared pieces count in full for e
 | Jericho | d2 pawn | g8 knight | h8 rook | +10.8 | 5 |
 | Webb | b8 knight | none | none | -12.9 | 2 |
 
-Jericho also holds every piece nobody else has: c1 bishop, c2 pawn, h2 pawn, a7 pawn, b7 pawn, f7 pawn, g7 pawn, h7 pawn. They add nothing to his number.
+Jericho also holds every piece nobody else has: c2 pawn, h2 pawn, a7 pawn, b7 pawn, f7 pawn, g7 pawn, h7 pawn. They add nothing to his number.
 
 ## 3. Why each one
 
@@ -86,8 +86,8 @@ The first line is what others see, the second what they do, the third what they 
 
 **Ruth** (+55.9)
 - f2 pawn: Steps out in front at 2, given up at 9. Shared with Victor, Leah and Leta.
-- b1 knight: Holds the line until 27. When it falls, the game ends on the next turn. Shared with Ahdia, Ben, Victor, Ryu and Diana.
-- a1 rook: Four in a row from 19 to 22, and it makes the other side answer to her. Shared with Ahdia, Tess and Ben.
+- b1 knight: Holds the line until 27. When it falls, the game ends on the next turn. Shared with Ahdia, Ben, Victor and Ryu.
+- a1 rook: Four in a row from 19 to 22, and it makes the other side answer to her. Shared with Ahdia, Tess, Ben and Diana.
 
 **Tess** (-8.7)
 - a2 pawn: Puts herself in the way for the others, and it pays off at 15.
@@ -129,9 +129,9 @@ The first line is what others see, the second what they do, the third what they 
 - f1 bishop: What CADENS has at home. Lost at 14 without moving.
 - d2 pawn: One small step at 7 that holds.
 
-**Diana** (+16.4)
-- d2 pawn: One quiet step at 7 that holds things up to the end.
-- b1 knight: Shared with Ahdia. She is Ahdia.
+**Diana** (+52.6)
+- c1 bishop: Hers alone. Never moves and is never taken. There the whole time, in the shadows.
+- a1 rook: The late run from 19. Shared with Ahdia, Ruth, Tess and Ben.
 - d1 queen: There the whole time. Shows itself at 27.
 - Joe: she "won't make an official appearance until the credits scene", and "her moves can be impactful, mysterious, and add to the eventual final reveal."
 
