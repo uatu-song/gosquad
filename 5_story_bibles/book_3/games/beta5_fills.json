@@ -1,34 +1,43 @@
 {
- "_label": "Played by character agents, test only",
+ "_label": "First run by character agents, being revised by you",
  "1": {
   "fixed": "The opening step. A thinking move, not a physical one.",
   "from_board": "Nothing. It is the first move of the game.",
   "beat": [
    [
-    "The night Book 2 ends, on the bus home from the stopped truck, before Ruth has told the team anything. An hour ago Tess watched her father across the street giving orders to hunt the squad.",
-    "Tess's player fixed the night and the place."
+    "Before dawn the night after the truck, on the couch in the apartment she shares with Leta, Tess sits with her hood up while Leta sleeps. The lab's proof has burned and her drone is dead.",
+    "Tess's player chose the time and place. Tess is the only holder of this piece, so she is alone in the move."
    ],
    [
-    "Her drone is burned out, and the drainpipe at the ball got her one line. She wants inside his own house, where the desk is.",
-    "The player's choice of aim, resting on no die."
+    "She works out that the one door Gloom Girl cannot open and Tess Whitford can is her father's: a man who carries Kain's coat also carries Kain's paperwork.",
+    "Insight fairly high (dice 17, six above the middle). It did not clear the bar, so the player used it lightly."
    ],
    [
-    "She texts him first, which she has never done: is dinner still on, at the house, just her. She has to type \"Dad\" to a man she saw carry Kain's coat, and \"just me\" writes Leta out in her own words. She adds a joke about whether there is food, and sends it.",
-    "Joe ruled that Whitford is in the scene, texting her. The cost is Tess's player's showing of the ruled pressure point, her shame at her father."
+    "She writes a yes to his standing invitation to dinner and deletes it several times before she sends it. She tells nobody.",
+    "Nerve somewhat low (dice 7, four below the middle)."
    ],
    [
-    "He is still in uniform at his desk after the night march where his police found no one. He answers yes: his house, just her, there will be food. He names no night; he will once the city lets go of him.",
-    "Charisma high: dice 17, pushed +1, seven above the middle, the only result that cleared the bar. It lands on him. Played by Whitford's own player, who had no dice."
-   ],
-   [
-    "He is pleased by the daughter she just invented.",
-    "Tess's player: the high result is also what it costs her."
+    "His reply comes inside a minute, delighted, offering a date and asking nothing.",
+    "Charisma high: dice 17, pushed +1, seven above the middle. The only result that cleared the bar. He appears only as a text; he is not in the move."
    ]
   ],
-  "honors_to": "She has seen whose \"Yes, sir\" owns his evenings, so she expects the date to wait on Kain. On his side, Kain has won and has already called his police a failure, so every evening goes to keeping his post.",
-  "honors_to_why": "The board: this pawn does not move again until 23, then comes within one step of the big prize and is still reaching when the game is lost. Both players were told only that it waits a long time.",
-  "rests_on": "Book 2: the ball (the forehead kiss and \"come to dinner\"); the garage (\"Yes, sir\").",
-  "rests_why": "Named by both players."
+  "honors_to": "She believes she has found a slow way in, and feels sick at how easy he made it.",
+  "honors_to_why": "The board: this pawn comes within one step of the big prize at the very end and is still reaching when the game is lost. The player was told that in the abstract and chose a slow way in to carry it.",
+  "rests_on": "Book 2: the ball, where her father walked her out and said come to dinner; then the garage, where she heard him say \"Yes, sir.\"",
+  "rests_why": "Named by Tess's player.",
+  "rulings": [
+   "Same night Book 2 ends, not quite morning.",
+   "She is alone because she needs to digest all that craziness, and she acknowledges that this repeats going it alone.",
+   "Whitford is in the scene. He is texting her.",
+   "She ignores his text. Flagged as a potential setup.",
+   "Her feeling sick at how easy he makes it stays. You called it compelling tension.",
+   "It ends with a text from Ruth: the team to meet at the penthouse now. Tess replies to that one at once.",
+   "Not valid for the board: anything done at the prose or polish stage."
+  ],
+  "open": [
+   "Where the one counted die lands (people respond to her well), now that she ignores her father.",
+   "The paragraph above is still the first run as her agent played it. It has not been rewritten to your rulings."
+  ]
  },
  "1_round1": {
   "fixed": "The opening step. A thinking move, not a physical one.",
@@ -81,5 +90,35 @@
   "honors_to_why": "The board: this pawn does not move again until 23, then comes within one step of the big prize and is still reaching when the game is lost. The shame is the ruled pressure point for Tess.",
   "rests_on": "Book 2: the ball (\"come to dinner\"); the garage; owning her solo move with the drone in front of the squad.",
   "rests_why": "Named by Tess's player."
+ },
+ "1_round3": {
+  "fixed": "The opening step. A thinking move, not a physical one.",
+  "from_board": "Nothing. It is the first move of the game.",
+  "beat": [
+   [
+    "The night Book 2 ends, on the bus home from the stopped truck, before Ruth has told the team anything. An hour ago Tess watched her father across the street giving orders to hunt the squad.",
+    "Tess's player fixed the night and the place."
+   ],
+   [
+    "Her drone is burned out, and the drainpipe at the ball got her one line. She wants inside his own house, where the desk is.",
+    "The player's choice of aim, resting on no die."
+   ],
+   [
+    "She texts him first, which she has never done: is dinner still on, at the house, just her. She has to type \"Dad\" to a man she saw carry Kain's coat, and \"just me\" writes Leta out in her own words. She adds a joke about whether there is food, and sends it.",
+    "Joe ruled that Whitford is in the scene, texting her. The cost is Tess's player's showing of the ruled pressure point, her shame at her father."
+   ],
+   [
+    "He is still in uniform at his desk after the night march where his police found no one. He answers yes: his house, just her, there will be food. He names no night; he will once the city lets go of him.",
+    "Charisma high: dice 17, pushed +1, seven above the middle, the only result that cleared the bar. It lands on him. Played by Whitford's own player, who had no dice."
+   ],
+   [
+    "He is pleased by the daughter she just invented.",
+    "Tess's player: the high result is also what it costs her."
+   ]
+  ],
+  "honors_to": "She has seen whose \"Yes, sir\" owns his evenings, so she expects the date to wait on Kain. On his side, Kain has won and has already called his police a failure, so every evening goes to keeping his post.",
+  "honors_to_why": "The board: this pawn does not move again until 23, then comes within one step of the big prize and is still reaching when the game is lost. Both players were told only that it waits a long time.",
+  "rests_on": "Book 2: the ball (the forehead kiss and \"come to dinner\"); the garage (\"Yes, sir\").",
+  "rests_why": "Named by both players."
  }
 }

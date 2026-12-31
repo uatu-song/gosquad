@@ -42,8 +42,9 @@ def board_html(i):
     o.append("   a b c d e f g h")
     return "<pre class=\"board\" aria-label=\"Board after this move\">" + "\n".join(o) + "</pre>"
 BOOK = sys.argv[5] if len(sys.argv) > 5 else None
+_q = os.path.splitext(sys.argv[1])[0] + "_QC.json"; QCALL = json.load(open(_q)) if os.path.exists(_q) else {}; QC = {k: v for k, v in QCALL.items() if not k.startswith("_")}
 if BOOK:
-    import sheet; _c = sheet.load(BOOK); meters = json.loads(json.dumps(_c["meters"])); stats = json.loads(json.dumps(_c["cards"]))
+    import sheet; _c = sheet.load(BOOK); STAND = json.loads(json.dumps(_c["standing"])); meters = json.loads(json.dumps(_c["meters"])); stats = json.loads(json.dumps(_c["cards"]))
 else:
     meters = {p: dict(dict(Health=10, Morale=10, Power=10), **book3_cast.METERS.get(p, {})) for p in book3_cast.CARDS}; stats = json.loads(json.dumps(book3_cast.CARDS))
 stats0 = json.loads(json.dumps(stats))
@@ -53,6 +54,7 @@ for i in range(N):
     e = run["log"][i]; fl = fills.get(str(i + 1), {})
     for c in e["changes"]:
         if c[0] == "meter": meters[c[1]][c[2]] = max(0, min(10, meters[c[1]][c[2]] + c[3]))
+        if c[0] == "standing" and BOOK: STAND.setdefault(c[1], dict(Regard=0, Trust=0)); STAND[c[1]][c[2]] += c[3]
         if c[0] == "standing": stand_changes.append((i + 1, c[1].replace("|", " and ").replace(">", " toward "), c[2], c[3]))
         if c[0] == "card": stats[c[1]][c[2]] += c[3]
         if c[0] == "card": card_changes.append((i + 1, c[1], c[2], c[3]))
@@ -88,6 +90,16 @@ for i in range(N):
   {f'<p class="rests"><b>Honors what it leads to:</b> {tip(fl["honors_to"], fl.get("honors_to_why",""))}</p>' if fl.get("honors_to") else ""}
   {f'<p class="rests"><b>Rests on:</b> {tip(fl["rests_on"], fl.get("rests_why",""))}</p>' if fl.get("rests_on") else ""}
   {f'<p class="rests"><b>Touches an earlier move:</b> {tip(fl["touches"], fl.get("touches_why",""))}</p>' if fl.get("touches") else ""}</article>'''
+    qc = QC.get(str(i + 1), {}); extra = ""
+    if fl.get("rulings"): extra += '<h4>Your rulings on this move</h4><ul class="changes">' + "".join(f"<li>{E_(x)}</li>" for x in fl["rulings"]) + "</ul>"
+    if fl.get("open"): extra += '<h4>Still open</h4><ul class="changes">' + "".join(f"<li>{E_(x)}</li>" for x in fl["open"]) + "</ul>"
+    if qc:
+        rounds = max(len(v) for v in qc.values())
+        qrows = "".join(f'<tr><th scope="row">{E_(a)}</th>' + "".join(f'<td class="n" title="{E_(v[r]["reasons"]) if r < len(v) else ""}">{(format(v[r]["score"], "g") if r < len(v) else "")}</td>' for r in range(rounds)) + "</tr>" for a, v in qc.items())
+        avg = "".join(f'<td class="n"><b>{sum(v[r]["score"] for v in qc.values() if r < len(v)) / max(1, sum(1 for v in qc.values() if r < len(v))):.1f}</b></td>' for r in range(rounds))
+        state = "Opened by your override" if str(i + 1) in QCALL.get("_override", {}) else ("Cleared" if all(v for v in qc.values()) and sum(v[-1]["score"] for v in qc.values()) / len(qc) >= 7 else "Blocked: under 7")
+        extra += f'<h4>Quality board <span class="tag">{state}</span></h4><div class="tw"><table><thead><tr><th>Rater</th>' + "".join(f"<th>Round {r+1}</th>" for r in range(rounds)) + f'</tr></thead><tbody>{qrows}<tr><th scope="row">Average</th>{avg}</tr></tbody></table></div><p class="note">Each rater worked alone. Hover over a score for its reasons.</p>'
+    story = story.replace("</article>", extra + "</article>")
     cards.append((raw, story))
 def bar(v, s): 
     cls = "crit" if v <= 2 else "warn" if v <= 5 else "ok"
@@ -106,6 +118,19 @@ def vcell(p, k):
     v, v0 = stats[p][k], stats0[p][k]
     return f'<td class="n">{v}</td>' if v == v0 else f'<td class="n chg" title="started at {v0}"><b>{v}</b> <small>({"+" if v>v0 else ""}{v-v0})</small></td>'
 values = '<div class="tw"><table><thead><tr><th>Who</th>' + "".join(f'<th title="{k}">{k[:3]}</th>' for k in SN) + '</tr></thead><tbody>' + "".join(f'<tr><th scope="row">{E_(p)}</th>' + "".join(vcell(p, k) for k in SN) + '</tr>' for p in book3_cast.SQUAD + book3_cast.ENEMY) + '</tbody></table></div>'
+def sgn(v): return f"+{v}" if v > 0 else str(v)
+def standing_table():
+    if not BOOK: return ""
+    o = []; ppl = book3_cast.SQUAD + book3_cast.ENEMY
+    for a in ppl:
+        for b in ppl:
+            if a >= b: continue
+            x = STAND.get(f"{a}>{b}", dict(Regard=0, Trust=0)); y = STAND.get(f"{b}>{a}", dict(Regard=0, Trust=0)); m = x["Regard"] + x["Trust"]; t = y["Regard"] + y["Trust"]
+            if not (m or t): continue
+            kind = "mutual" if (m > 0 and t > 0) or (m < 0 and t < 0) else "one way" if (m == 0 or t == 0) else "opposed"
+            stt = (STAND.get("|".join(sorted((a, b)))) or {}).get("status") or ""
+            o.append(f'<tr><th scope="row">{E_(a)}</th><td class="n">{sgn(x["Regard"])} / {sgn(x["Trust"])}</td><th scope="row">{E_(b)}</th><td class="n">{sgn(y["Regard"])} / {sgn(y["Trust"])}</td><td>{kind}{", " + stt if stt else ""}</td></tr>')
+    return '<div class="tw scroll"><table><thead><tr><th>Who</th><th>Regard / trust toward the other</th><th>Other</th><th>Theirs back</th><th>Reads as</th></tr></thead><tbody>' + "".join(o) + '</tbody></table></div><p class="note">Each direction is its own number, −5 to +5. Pairs with nothing on record either way are left out. Start numbers are the dossier readers’ estimates.</p>'
 head = '<thead><tr><th>Who</th><th>Moves</th><th>Pieces (by starting square)</th><th>Health</th><th>Spirits</th><th>Power</th></tr></thead>'
 moved = "".join(f"<li>Move {n}: {E_(a)}, {E_(f.lower())} {'+' if d>0 else ''}{d}</li>" for n, a, f, d in stand_changes) or "<li>Nothing has moved between any two people yet.</li>"
 cardch = "".join(f"<li>Move {n}: {E_(a)}, {E_(f.lower())} {'+' if d>0 else ''}{d}</li>" for n, a, f, d in card_changes) or "<li>No one's card has changed yet.</li>"
@@ -151,7 +176,7 @@ p{{margin:0}} .lede{{color:var(--muted);max-width:65ch;margin-top:8px}}
 .tag{{font:600 11px var(--body);text-transform:uppercase;letter-spacing:.05em;color:var(--warn);border:1px solid var(--warn);border-radius:3px;padding:1px 5px;margin-left:6px;white-space:nowrap}}
 .tw{{overflow-x:auto}} table{{border-collapse:collapse;width:100%;font-size:14px}} th,td{{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:middle}} thead th{{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.05em}}
 .pcs{{font:400 13px var(--mono)}} .bar{{display:inline-block;width:44px;height:7px;background:var(--line);border-radius:4px;vertical-align:middle;margin-right:6px;overflow:hidden}} .bar i{{display:block;height:100%;background:var(--good)}} .bar.warn i{{background:var(--warn)}} .bar.crit i{{background:var(--bad)}} .n{{font-variant-numeric:tabular-nums}}
-.chg{{color:var(--warn)}} .panel ul{{margin:0;padding-left:18px;font-size:15px}} .note{{color:var(--muted);font-size:14px;margin-top:10px}}
+.chg{{color:var(--warn)}} .scroll{{max-height:420px;overflow-y:auto;margin-top:10px}} .panel ul{{margin:0;padding-left:18px;font-size:15px}} .note{{color:var(--muted);font-size:14px;margin-top:10px}}
 </style></head><body><div class="wrap">
 <header><h1>Book 3 beta run</h1><p class="lede">A test of the chess and dice method on the 28-move game. The squad plays the capital letters and loses on the last move. The whole game is rolled and sealed; this page shows only the moves opened so far, newest first.</p></header>
 <div class="strip"><div class="stat"><b>{N} of 56</b><span>turns opened</span></div><div class="stat"><b>Tess</b><span>costs the game (set by you)</span></div><div class="stat"><b>Whitford</b><span>delivers the win to Kain (set by you)</span></div><div class="stat"><b>Clean</b><span>roll checker, every die logged</span></div></div>
@@ -161,7 +186,7 @@ p{{margin:0}} .lede{{color:var(--muted);max-width:65ch;margin-top:8px}}
 <section class="panel"><h2>Squad</h2><div class="tw"><table>{head}<tbody>{rows(book3_cast.SQUAD)}</tbody></table></div></section>
 <section class="panel"><h2>Other side</h2><div class="tw"><table>{head}<tbody>{rows(book3_cast.ENEMY)}</tbody></table></div><p class="note">Listed by how many of the game’s moves each person’s pieces make; most moves first, so the leads are at the top. Both kings are flags. Nobody holds them. Jericho holds nothing.</p></section>
 <section class="panel"><h2>Attribute values</h2>{values}<p class="note">Read from the values spreadsheet. Start numbers are the dossier readers’ estimates, 1 to 7 at the start, up to 10 in play. A changed number shows its change. Every board state is in the spreadsheet’s Board states tab.</p></section>
-<section class="panel"><h2>Between people</h2><ul>{moved}</ul></section>
+<section class="panel"><h2>Between people</h2><h4>Moved in play</h4><ul>{moved}</ul>{standing_table()}</section>
 <section class="panel"><h2>Cards changed</h2><ul>{cardch}</ul></section>
 <section class="panel"><h2>What is whose</h2><ul><li>Yours: the cast, where Book 2 leaves them, Tess and Whitford's seats, the ruled Book 3 points.</li><li>Random: every other piece, drawn through the checked dice.</li><li>The dossier readers’ estimates, not yours: every number on a card or between two people. Change any of them in the spreadsheet’s Start tabs.</li><li>The story side is played by one agent per character. Each has the Books 1 and 2 briefs and its own dossier, and is told nothing of moves it was not in. Claude condenses their answers into the paragraph.</li><li>Claude's, for the test only: what the flags stand for. The squad's flag is its good name with the city. The other side's flag is Kain's hold on his win.</li></ul><p class="note">Health, spirits and power run 0 to 10. Some people start below 10 because of where Book 2 leaves them.</p></section>
 </aside></div></body></html>'''
