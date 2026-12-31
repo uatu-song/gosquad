@@ -41,7 +41,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-P4 | Eidolon | 1 | 3 | 4 |
+| 195-P4 | Eidolon | 1 | 3 | 5 |
 
 ## 410 Places: city and public
 
@@ -96,7 +96,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 810-16 | What if | 2 |  |  |
+| 810-16 | What if | 2 |  | 1 |
 | 810-P2 | What makes for good leadership |  | 1 |  |
 
 ## 920 Time: events, in story order

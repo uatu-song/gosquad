@@ -3,7 +3,7 @@
 - Ratified shots coded: 232: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 654 in force (456 for Book 2, 198 for the series). 21 replaced rulings are left out of the counts and listed at the end. 11 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 656 in force (457 for Book 2, 199 for the series). 21 replaced rulings are left out of the counts and listed at the end. 13 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -59,10 +59,10 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 100-3 | Carl Tucker |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-10 | Faraz Bacchus |  |  | 21 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-11 | Naima Bacchus |  |  | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-12 | Ahdia Bacchus | 2.2 | 41 | 140 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 13 | 13 | 12 | 1 | 25 |  | 7 | 2 |
+| 100-12 | Ahdia Bacchus | 2.2 | 41 | 141 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 13 | 13 | 12 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 38 | 31 | 4 |  | 2 |  | 7 | 4 | 5 | 3 | 1 |  |  | 16 | 14 | 23 | 6 | 7 | 11 |  | 6 |  |
 | 100-19 | Tess Whitford | 1.11 | 69 | 82 | 7 |  | 3 |  | 7 | 4 | 8 | 13 | 3 | 8 | 1 | 17 | 40 | 44 | 13 | 11 | 25 | 1 | 6 |  |
-| 100-20 | Victor Hernandez | 1.6 | 24 | 44 | 5 |  | 3 | 1 | 2 | 2 | 2 | 1 | 1 |  | 2 | 7 | 13 | 16 | 5 | 3 | 6 |  | 3 |  |
+| 100-20 | Victor Hernandez | 1.6 | 24 | 45 | 5 |  | 3 | 1 | 2 | 2 | 2 | 1 | 1 |  | 2 | 7 | 13 | 16 | 5 | 3 | 6 |  | 3 |  |
 | 100-21 | Leah Turner | debate 3 | 39 | 76 | 4 | 1 | 2 |  | 6 | 8 | 2 | 2 | 2 | 4 |  | 13 | 19 | 21 | 10 | 4 | 11 |  | 5 |  |
 | 100-22 | Dr. Jericho | move 19 6 | 7 | 42 | 4 |  |  |  |  |  | 1 |  | 2 |  |  | 1 | 3 | 6 | 1 | 1 |  |  |  |  |
 | 100-23 | Harding Kain | debate 9 | 24 | 46 | 2 |  | 2 | 1 |  |  | 4 |  |  |  |  | 9 | 10 | 9 | 9 | 2 | 8 |  | 1 |  |
@@ -81,7 +81,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 100-P6 | Geneva Windrow | convention 2 | 28 | 62 | 7 |  | 1 | 1 | 2 | 5 |  |  |  |  |  | 6 | 7 | 8 | 9 | 2 | 3 |  | 2 |  |
 | 100-P7 | The shooter, no face shown | hall afterward 5 | 1 | 9 |  |  |  |  |  |  |  | 1 |  |  |  |  |  | 1 |  |  |  |  |  |  |
 | 100-P8 | Officer Webb | debate 6 | 1 | 12 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-P9 | Diana (Ahdia Prime) |  |  | 25 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-P9 | Diana (Ahdia Prime) |  |  | 26 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-P10 | The desk sergeant | station 2 | 1 |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-P11 | The convention security lead | convention 2 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |  |
 | 100-P12 | Geneva's staffer | backstage scene 3 | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
@@ -150,7 +150,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 195-P1 | The whole being Eidolon is torn from | move 19 9 | 6 | 2 |  |  | 1 | 1 | 1 |  | 1 |  | 1 | 2 | 1 |  |  |  | 1 |
 | 195-P2 | The other colours, scattered when fear is torn out | tearing 6 | 2 |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |
 | 195-P3 | The city's dogs | move 13 6 | 2 |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |
-| 195-P4 | Eidolon | hall afterward 1 | 19 | 53 | 3 |  | 2 |  |  |  |  | 1 | 2 | 7 | 6 | 5 | 2 | 1 | 3 |
+| 195-P4 | Eidolon | hall afterward 1 | 19 | 55 | 3 |  | 2 |  |  |  |  | 1 | 2 | 7 | 6 | 5 | 2 | 1 | 3 |
 | 195-P5 | The Helminth |  |  | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 ## 210 Tech: FAERIS and its parts
@@ -442,7 +442,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Wears | Mind | Uses ability | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 510-1 | The Go Squad | 1.5 | 32 | 89 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 10 | 5 | 11 |
+| 510-1 | The Go Squad | 1.5 | 32 | 90 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 10 | 5 | 11 |
 | 510-2 | Victor's non-profit | move 19 14 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |
 
 ## 520 Organizations: police, military, government
@@ -728,6 +728,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 730-P11 | The ancient histories in the signals Jericho studies | move 19 9a | 1 | 2 |  |  | 1 |  |
 | 730-P12 | Jericho has no fears and is immune to Eidolon |  |  | 1 |  |  |  |  |
 | 730-P13 | A seed that time travel could be possible | rewind 2 | 1 |  |  |  |  | 1 |
+| 730-P14 | Eidolon can frighten someone to death |  |  | 1 |  |  |  |  |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
@@ -779,7 +780,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 810-12 | Worthy vs useful | debate 8 | 2 |  |  |  |  | 2 |
 | 810-13 | Team and chosen family | dress-up 3 | 10 |  | 3 |  |  | 10 |
 | 810-15 | Impunity of the powerful | debate 9 | 6 |  | 2 |  |  | 6 |
-| 810-16 | What if |  |  | 1 |  |  |  |  |
+| 810-16 | What if |  |  | 2 |  |  |  |  |
 | 810-17 | Both/and | debate 7 | 1 |  |  |  |  | 1 |
 | 810-18 | Choosing what to do with power | move 16 1 | 10 |  | 1 |  |  | 10 |
 | 810-19 | Power without oversight | move 17 1 | 10 |  | 2 |  |  | 10 |
@@ -1032,6 +1033,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 920-P178 | Event: Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime |  |  | 4 |  |  |  |  |  |  |
 | 920-P179 | Event: Ahdia Prime is present where Geneva is shot |  |  | 1 |  |  |  |  |  |  |
 | 920-P180 | Event: Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell |  |  | 2 |  |  |  |  |  |  |
+| 920-P181 | Event: Eidolon goes after Ahdia Prime and she is infected; Victor and the squad hit back at Eidolon however they can |  |  | 1 |  |  |  |  |  |  |
 
 ## In Book 1 and not in Book 2 so far
 

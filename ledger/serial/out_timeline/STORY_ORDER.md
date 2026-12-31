@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 85 | 15 |  | 100 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 17 | 16 | 33 |
+| ruling only |  |  | 18 | 16 | 34 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1864,6 +1864,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2110.122~2899.932** Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell (920-P180; somewhere between)
 - Placed by: moves 25 and 26, after 24; held; no beats yet
 - Rulings: B-0207, B-0537
+
+**T5.2110.123~2899.933** Eidolon goes after Ahdia Prime and she is infected; Victor and the squad hit back at Eidolon however they can (920-P181; somewhere between)
+- Placed by: moves 26 and 27; held, the means left open; no beats yet
+- Rulings: B-0539
 
 **T5.2110.190~2899.970** Ruth takes CR-7 for herself in a panic and injects Leah instead (920-P158; somewhere between)
 - Placed by: before the unmasking; which move is not placed

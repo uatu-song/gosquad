@@ -66,3 +66,5 @@ e r_primeatshooting T5.2010.061~2010.099 span | Ahdia Prime is present where Gen
  b B-0536
 e r_primesacrifice T5.2110.122~2899.932 span | Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell | moves 25 and 26, after 24; held; no beats yet
  b B-0207 B-0537
+e r_hitback T5.2110.123~2899.933 span | Eidolon goes after Ahdia Prime and she is infected; Victor and the squad hit back at Eidolon however they can | moves 26 and 27; held, the means left open; no beats yet
+ b B-0539
