@@ -189,7 +189,7 @@
    }
   ]
  },
- "3": {
+ "_3_file_out": {
   "Theme": [
    {
     "score": 7.0,
@@ -224,6 +224,44 @@
    {
     "score": 6.5,
     "reasons": "With Leta the low regard reads as distrust. The two changes aren't told. Luck and cost are read loosely."
+   }
+  ]
+ },
+ "3": {
+  "Theme": [
+   {
+    "score": 7.5,
+    "reasons": "The way out stops being a drone or Ahdia and becomes a person standing there. Tess is held up in the same minutes Ahdia is shut out, and the plan doesn't say so."
+   }
+  ],
+  "Originality": [
+   {
+    "score": 7.0,
+    "reasons": "A liar who owns every bad thing is disbelieved over the one good one. Tess is let off three times the same way."
+   }
+  ],
+  "Character consistency": [
+   {
+    "score": 6.5,
+    "reasons": "Victor's roof is what a vigilante would do. He says nothing to Ahdia, Ben has no reaction to the kidnappings, and Ruth nods at a man whose ribs just seized."
+   }
+  ],
+  "Continuity": [
+   {
+    "score": 7.0,
+    "reasons": "The night before holds up. Nobody asks what powered the campaign after they were told she was empty; the catch could tie Tess to the squad; the morning's clock is loose."
+   }
+  ],
+  "Fits the board": [
+   {
+    "score": 7.5,
+    "reasons": "Support from the side and the declined capture are there. The plan doesn't say Victor's choice is itself the loosening."
+   }
+  ],
+  "Fits the dice": [
+   {
+    "score": 7.0,
+    "reasons": "Most land at the right size. The even cost and the snap at Leah read a little heavy."
    }
   ]
  }

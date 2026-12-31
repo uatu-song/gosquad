@@ -201,7 +201,13 @@ def play_move(st, mv, n, old=None):
     st["events"] += [(tag,) + e for e in ev]
     return out
 
-def play(cast, moves=None, old=None):
+def play(cast, moves=None, old=None, author=None):
+    """author = {turn: [[a, b, "Trust", -1], ...]}: changes the author ruled after a turn, a toward b."""
     moves = moves or json.load(open(os.path.join(HERE, "game28_moves.json")))
-    st = new_state(cast); log = [play_move(st, mv, i, old[i] if old else None) for i, mv in enumerate(moves)]
+    st = new_state(cast); log = []
+    for i, mv in enumerate(moves):
+        log.append(play_move(st, mv, i, old[i] if old else None))
+        for a, b, f, d in (author or {}).get(str(i + 1), []):
+            s = stand(st, a, b); was = s[f]; s[f] = clamp(was + d, -5, 5)
+            log[-1]["changes"].append(("standing", dk(a, b), f, s[f] - was))
     return st, log
