@@ -25,3 +25,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** For the Book 3 game: consider each side's king not a character but the other side's 'flag', the thing the other side is trying to take. Said while looking at the 28-move candidate game (not yet chosen). Whether this holds for other books' games was not said. What each flag stands for in the story is not set.
 
 **Filed:** book-level
+
+## 2026-12-31: Jericho playing everyone is the weather; leave it out of Book 3 story readings (B-0678)
+
+**Joe, verbatim:** "Jericho has been playing everyone but that's just the weather. Ignore it, act like you don't know that"
+
+**Ruled:** When reading Book 3's game and laying out its story, ignore that Jericho has been playing everyone. It is background, like the weather. Do not weigh proposals against it or raise it as a gap. Said after Claude called its flag reading thin for making Kain the flag while Jericho plays everyone.
+
+**Filed:** ARCS:CHR-JERICHO
