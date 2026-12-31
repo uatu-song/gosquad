@@ -395,3 +395,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Internal reference: Eidolon is The Vision from Marvel, only not a computer: a fear entity that has been ripped from a larger entity, placed in a made body, superhuman. Reference for building the character, not for the page.
 
 **Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-30: Eidolon is he/him (B-0599)
+
+**Joe, verbatim:** "He can still possess the mist as a sentient invisible vessel that emanates from him. Now we can gender him."
+
+**Ruled:** Now that Eidolon has a human avatar (B-0597), Eidolon is gendered: he/him.
+
+**Filed:** ARCS:CHR-EIDOLON; replaces B-0581

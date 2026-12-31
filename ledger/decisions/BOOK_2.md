@@ -2258,3 +2258,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The reason it takes so long between the tearing and Eidolon's first appearance is that Bellatrix was stuffing Eidolon into a human avatar. The effect is superhuman. So the avatar (B-0582, 'eventually') happens in Book 2, before Eidolon first appears. OPEN, to be fleshed out: how this sits with the earlier holding places that show Eidolon as a bodiless camera (move 20) and as a mist on the drone recording (move 23, the vapor plan), and with the forms destroyed at 16 and 27.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0582
+
+## 2026-12-30: Eidolon's mist (B-0600)
+
+**Joe, verbatim:** "He can still possess the mist as a sentient invisible vessel that emanates from him. Now we can gender him."
+
+**Ruled:** With the body, Eidolon can still possess the mist: a sentient, invisible vessel that emanates from him. So the earlier holding places stand again on this basis: the bodiless moving camera (move 20), the mist on the drone recording and the vapor plan (move 23). Whether the 'forms' destroyed at 16 and 27 are mist or body is not stated.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0597
