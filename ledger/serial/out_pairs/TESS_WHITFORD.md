@@ -53,6 +53,8 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 
 ## Later books, NOT yet true at the end of Book 2
 
+- [Book 3] B-0737: He is in the scene by texting her. Joe: "Whitford is in the scene. He's texting her."
+- [Book 3] B-0742: She ignores his text. Flagged as a possible setup. Joe: "Then she ignores it. Flag it as potential setup"
 - [Book 3] B-0779: Whitford's piece delivers the win to Kain in Book 3; Joe's reason is that it maximizes Tess's pain. Joe: "I think so. I think that maximizes Tess's pain."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
@@ -72,8 +74,6 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 - TEST move 2, sentence 8: Chief John Whitford puts off the dinner she never answered about
 - B-0721 (for the Book 3 test run only, not the book): She costs the squad the game and he delivers the win to Kain. Joe: "Let's go with Whitford."
 - B-0735 (for the Book 3 test run only, not the book): Move 1 is the two of them, not Tess alone. Joe: "For instance, even this one case, it's not just her, it's her and Whitford."
-- B-0737 (for the Book 3 test run only, not the book): He is in the scene by texting her. Joe: "Whitford is in the scene. He's texting her."
-- B-0742 (for the Book 3 test run only, not the book): She ignores his text. Flagged as a possible setup. Joe: "Then she ignores it. Flag it as potential setup"
 
 ## The old 19-chapter Book 2 draft, since set aside
 

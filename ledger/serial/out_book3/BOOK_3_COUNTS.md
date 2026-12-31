@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 124 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 125 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,10 +14,10 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 10 | 5 | 8 |
+| 100-2 | Ruth Carter | 11 | 5 | 8 |
 | 100-12 | Ahdia Bacchus | 26 | 8 | 48 |
 | 100-16 | Ben Bukowski | 2 | 1 |  |
-| 100-19 | Tess Whitford | 22 | 2 | 5 |
+| 100-19 | Tess Whitford | 23 | 2 | 5 |
 | 100-20 | Victor Hernandez | 2 | 2 | 1 |
 | 100-21 | Leah Turner | 3 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -60,13 +60,13 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 410-1 | Caledonia |  | 1 |  |
-| 410-P25 | The courthouse | 2 |  |  |
+| 410-P25 | The courthouse | 3 |  |  |
 
 ## 420 Places: homes
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 1 |  | 2 |
+| 420-2 | Ahdia's penthouse | 2 |  | 2 |
 
 ## 460 Places: outside Caledonia
 
@@ -178,15 +178,15 @@
 - B-0722 (changed in part by B-0724): The author's choices at each move are where the variety mainly comes in. On beta and test runs Joe does not want to think hard: Claude fills in the blanks itself and shows what it filled in and what the questions were.
 - B-0727: By default, the characters with the most moves in the game are the main characters.
 - B-0735 (Book 3 test run only): Beta run move 1 is not Tess alone; it is Tess and Whitford.
-- B-0737 (Book 3 test run only): In beta run move 1, Whitford is in the scene by texting Tess.
-- B-0739 (Book 3 test run only): In move 1, Tess acknowledges that being alone repeats the solo mistake she owned in Book 2, but she just needs to be alone to digest all that craziness.
-- B-0740 (changed in part by B-0749) (Book 3 test run only): Tess feeling sick at how easy her father made it stays. The critique that it should be shame instead is not valid; the tension is compelling.
-- B-0742 (Book 3 test run only): In move 1 Tess ignores her father's text; she does not accept. SETUP: her ignoring his text is flagged as a potential setup for a later payoff.
-- B-0743 (Book 3 test run only): Move 1 ends with a text from Ruth telling the team to meet at the penthouse now. Tess replies to that one immediately (unlike her father's, which she ignores). This places move 1 just before Ruth tells the team.
-- B-0744 (Book 3 test run only): Move 1 happens the same night Book 2 ends, not quite morning.
+- B-0737: In beta run move 1, Whitford is in the scene by texting Tess.
+- B-0739: In move 1, Tess acknowledges that being alone repeats the solo mistake she owned in Book 2, but she just needs to be alone to digest all that craziness.
+- B-0740 (changed in part by B-0749): Tess feeling sick at how easy her father made it stays. The critique that it should be shame instead is not valid; the tension is compelling.
+- B-0742: In move 1 Tess ignores her father's text; she does not accept. SETUP: her ignoring his text is flagged as a potential setup for a later payoff.
+- B-0743: Move 1 ends with a text from Ruth telling the team to meet at the penthouse now. Tess replies to that one immediately (unlike her father's, which she ignores). This places move 1 just before Ruth tells the team.
+- B-0744: Move 1 happens the same night Book 2 ends, not quite morning.
 - B-0745 (changed in part by B-0778): In Book 3 Ahdia is assigned the most moves in the game (she is the main character by the most-moves rule).
-- B-0748 (Book 3 test run only): Move 1's one counted die (Charisma high) lands on Ruth's text: Tess responds to Ruth well and immediately acts.
-- B-0749 (Book 3 test run only): Strike 'feels sick at how easy he made it' from move 1, then send the move back to the board.
+- B-0748: Move 1's one counted die (Charisma high) lands on Ruth's text: Tess responds to Ruth well and immediately acts.
+- B-0749: Strike 'feels sick at how easy he made it' from move 1, then send the move back to the board.
 - B-0756 (Book 3 test run only): In move 2 the Secretary of Defense is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing. The move is a phone call, or the start of him setting things in motion in response.
 - B-0757 (changed in part by B-0760) (Book 3 test run only): The rater is correct on move 2 note 3: the Secretary of Defense putting the threat on the record in his own name goes against his Book 1 habit of implying and staying deniable. The move is to be revised to fit his habit.
 - B-0758 (changed in part by B-0759): For the Secretary of Defense and this part of the book, the less said the better. His move stays spare; the board should not ask for more to be spelled out about him here.
@@ -221,9 +221,10 @@
 - B-0791: Diana's three: one where the most squad share a move, one shared with the piece in the most danger on its own, and the piece Ahdia ends the book on. If the last is not a move on the board it goes in anyway as an end state. Claude's matching: b1 knight (Ahdia, Ruth, Ben, Victor, Ryu); b2 pawn (Leah's; attacked and unguarded from 13 until taken at 18); a1 rook (Ahdia's last move is on it at 26 and it stands at the end). 8 moves, +70.4. The c1 bishop goes back to Jericho, and the b2 pawn is now shared by Leah and Diana.
 - B-0792 (changed in part by B-0793): Diana's 8 moves are 8 moments of her doing things without anyone knowing. On the current pieces they are moves 6, 8, 11, 19, 20, 21, 22 and 26.
 - B-0793: Diana has four hidden moments, not eight: moves 6, 8, 11 and 26. She keeps her three pieces, but on the shared a1 rook she steps in only on its last move, 26, the move Ahdia ends on; the others carry 19 to 22. Claude's way of cutting it, answered 'perfect.' Counted on those four, +17.0.
-- B-0794: The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
-- B-0795: Joe is playing move 1 (Tess at the courthouse records counter) as if it is chapter 1. So the scene stays while its notes are worked through, and it comes before Ahdia tells her secret campaign (Claude's reading). The words 'let's just play it like' make this a working choice; the ruling that the book opens with Ahdia's telling has not been withdrawn.
-- B-0796: MAYBE (Joe's word): move 1 threads in Tess's inner thoughts about getting married to Leta. Joe's reason: that is what Joe first thought she was at the courthouse for. Given in answer to the note that the records-office scene feels familiar.
+- B-0794 (changed in part by B-0797): The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
+- B-0795 (changed in part by B-0797): Joe is playing move 1 (Tess at the courthouse records counter) as if it is chapter 1. So the scene stays while its notes are worked through, and it comes before Ahdia tells her secret campaign (Claude's reading). The words 'let's just play it like' make this a working choice; the ruling that the book opens with Ahdia's telling has not been withdrawn.
+- B-0796 (changed in part by B-0797): MAYBE (Joe's word): move 1 threads in Tess's inner thoughts about getting married to Leta. Joe's reason: that is what Joe first thought she was at the courthouse for. Given in answer to the note that the records-office scene feels familiar.
+- B-0797: Move 1 of the actual run goes back to the scene Joe ruled in the test (B-0736 to B-0750): same night Book 2 ends, not quite morning; Tess alone to digest it; her father texts and she ignores it; Ruth's text calls the team to the penthouse and Tess answers at once. The courthouse records scene is out. The dice stay this run's (Claude's reading). The marriage thought (B-0796, a maybe) was given for the courthouse scene and has no place now; Joe has not withdrawn it.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -319,7 +320,7 @@ About method, tone or the book as a whole.
 - B-0766 (changed in part by B-0767): Every roll is read. The bar and the three-per-move limit no longer decide what is read. (Joe was answering: should every roll be read, with the ones near the middle as mild, like 'a little late' instead of 'far too late'? The band edges are Claude's: 0 even, 1 to 3 from the middle a little, 4 to 7 plain, 8 or more very.)
 - B-0767: Extreme results happen, but not on every move. Their drama comes only from sitting beside less exciting moments.
 - B-0770: The villain side isn't going to be told, by and large, to the reader side, just what's necessary for strengthening the story. (Said in answer to the board's note that moves 1 and 2 are both one person alone with a message; Joe: that's fine.)
-- B-0794: The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
+- B-0794 (changed in part by B-0797): The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
 
 ## Entries that only record beats being proposed, not counted
 

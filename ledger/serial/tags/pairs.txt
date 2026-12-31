@@ -373,10 +373,10 @@ B-0720 TESS SQUAD | She carries the move that costs the squad the game.
 B-0721 KAIN WHITFORD | Whitford is the one who delivers the win to Kain.
 B-0721 TESS WHITFORD | She costs the squad the game and he delivers the win to Kain.
 B-0735 TESS WHITFORD | Move 1 is the two of them, not Tess alone.
-B-0737 TESS WHITFORD | He is in the scene by texting her.
-B-0742 TESS WHITFORD | She ignores his text. Flagged as a possible setup.
-B-0743 RUTH TESS | Ruth texts the team to the penthouse and Tess answers at once, unlike her father's text.
-B-0748 RUTH TESS | Tess responds to Ruth well and acts immediately.
+B-0737 TESS WHITFORD >3 | He is in the scene by texting her.
+B-0742 TESS WHITFORD >3 | She ignores his text. Flagged as a possible setup.
+B-0743 RUTH TESS >3 | Ruth texts the team to the penthouse and Tess answers at once, unlike her father's text.
+B-0748 RUTH TESS >3 | Tess responds to Ruth well and acts immediately.
 B-0756 SECDEF SQUAD | He knows what they did the night before and is strategizing in answer to it.
 B-0768 BOURN SECDEF | Bourn knows of the shutdown threat, by intel or by instinct; which one is not said.
 B-0769 BOURN SECDEF | The Secretary's move brings up CR-7 and what it costs.

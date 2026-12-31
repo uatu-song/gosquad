@@ -145,6 +145,8 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 
 ## Later books, NOT yet true at the end of Book 2
 
+- [Book 3] B-0743: Ruth texts the team to the penthouse and Tess answers at once, unlike her father's text. Joe: "Then end it with a text from Ruth that she does reply to immediately the team to meet at the penthouse now."
+- [Book 3] B-0748: Tess responds to Ruth well and acts immediately. Joe: "She responds to Ruth well, and immediately acts."
 - [Book 3] [the squad] B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
 
 ## The Book 3 test run only. NOT the book, not counted
@@ -153,8 +155,6 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 - TEST move 1, sentence 4: Tess Whitford answers at once and goes
 - TEST move 1, sentence 4: Tess Whitford answers her at once, where her father got nothing
 - B-0720 (for the Book 3 test run only, not the book): She carries the move that costs the squad the game. Joe: "Let's put that on Tess for this beta test run"
-- B-0743 (for the Book 3 test run only, not the book): Ruth texts the team to the penthouse and Tess answers at once, unlike her father's text. Joe: "Then end it with a text from Ruth that she does reply to immediately the team to meet at the penthouse now."
-- B-0748 (for the Book 3 test run only, not the book): Tess responds to Ruth well and acts immediately. Joe: "She responds to Ruth well, and immediately acts."
 
 ## The old 19-chapter Book 2 draft, since set aside
 

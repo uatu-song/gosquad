@@ -55,7 +55,7 @@ if 'who' in sys.argv:
     sys.exit()
 if bad:print('\n'.join('! '+b for b in bad));sys.exit(1)
 O='out_book3/'+DIR;os.makedirs(O,exist_ok=True);open(O+f'/{OUT}.tsv','w').write('code\tthing\tconcept\tsource\twhat\twith\n'+''.join('\t'.join(r)+'\n' for r in rows))
-t=['# Book 3, the actual run','','Moves as they clear. Slot `pNN` = cleared the quality board and Joe has not ratified it, so it may change; `bNN` = ratified by Joe. In no total and not on the timeline yet. Built by testrun.py run.',''] if RUN else ['# Book 3 test run','','A TEST, not the book. In no total, not canon. Built by testrun.py. The test scene for move 1 does not stand in the actual run (Joe, B-0794).','']
+t=['# Book 3, the actual run','','Moves as they clear. Slot `pNN` = cleared the quality board and Joe has not ratified it, so it may change; `bNN` = ratified by Joe. In no total and not on the timeline yet. Built by testrun.py run.',''] if RUN else ['# Book 3 test run','','A TEST, not the book. In no total, not canon. Built by testrun.py. Joe chose the test scene for move 1 for the actual run too (B-0797); that version is coded on the page for the actual run once it clears.','']
 for mv,(at,how) in clr.items():
     t+=[f'## Move {mv}: '+('ratified' if SL[mv]=='b' else 'cleared, not ratified') if RUN else f'## Test move {mv}','',f"Story time {at} ({'provisional' if RUN else 'test only'}, not on the timeline). Cleared: {how}.",'']
     for i,b in enumerate(F[mv]['beat'],1):t+=[f"{i}. {b[0]}",f"   Known by: {', '.join(b[2])}." if len(b)>2 else '   Known by: not listed yet.']
