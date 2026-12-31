@@ -297,3 +297,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Who delivers the win and who costs the game must be decided ahead, not left to a random draw; these should not be surprises, at least in this version. Who they are is not yet named.
 
 **Filed:** book-level; amends B-0687
+
+## 2026-12-31: Book 3: Kain winning and who delivers the win to him are two different things (B-0718)
+
+**Joe, verbatim:** "Kain winning and who delivers it to him are different"
+
+**Ruled:** Kain is the one who wins. The one who delivers that win to him is someone else, not yet named.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0717
