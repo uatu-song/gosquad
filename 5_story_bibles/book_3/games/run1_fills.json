@@ -1319,5 +1319,52 @@
    "Your ruling on her fear in the arena has her thinking about Firas. He isn't in this.",
    "The smell, the flashback and counting things off is the usual way these scenes go. The phone in the shoe, the wrists and \"Your mom\" are only hers."
   ]
+ },
+ "12": {
+  "fixed": "The piece that was just chased a second time steps back out of reach and settles there for a long time. Their best move.",
+  "beat": [
+   [
+    "A night or two after Tess and Ahdia talk at the club door. Eidolon feels another fear within reach, one somebody put there on purpose. It's Leah's, from the arena. He doesn't know whose it is.",
+    "Insight low. Where he is isn't said, because it isn't settled.",
+    [
+     "Eidolon"
+    ]
+   ],
+   [
+    "He could turn it up. He doesn't. He goes still, and stops feeding. In the cage he refused too, and she waited him out until he fed. Nobody is waiting him out now.",
+    "The board: the piece settles. Skill and nerve a little high.",
+    [
+     "Eidolon"
+    ]
+   ],
+   [
+    "He's disgusted by whoever makes fear on purpose to use people. He doesn't know the Secretary exists.",
+    "Regard for the Secretary very low, and it drops 2. Trust a little high: that kind of man can be relied on to do it again.",
+    [
+     "Eidolon"
+    ]
+   ],
+   [
+    "It leaves him hungry, and smaller than he was. Nobody feels him go.",
+    "Cost high, and his power drops 2. Notice low. Luck low: it comes when he's hungriest.",
+    [
+     "Eidolon"
+    ]
+   ]
+  ],
+  "rests_on": "The cage where he was made to feed, the lab where he let go of the city, and a fear getting smaller without him.",
+  "rests_why": "The opening and end of Book 2, and move 5, villains.",
+  "honors_to": "He can refuse. He's still hungry.",
+  "honors_to_why": "The board: this piece sits here for nine moves and is taken at 15.",
+  "present": [],
+  "rulings": [
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+  ],
+  "open": [],
+  "later": [
+   "At move 5 he can't tell what a fear is about. Here he can tell that one was made on purpose.",
+   "Nothing says what he has been feeding on since he let go of the city.",
+   "Two halves running, he feels a fear and draws back. A third would be too many."
+  ]
  }
 }
