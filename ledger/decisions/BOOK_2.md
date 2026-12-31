@@ -1966,3 +1966,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** They go with an untested idea of a plan (treat Eidolon as a vapor), because that is the best they have got. SETUP: an untested plan. PAYOFF: what happens when they try it at the march (27 on); not laid out.
 
 **Filed:** ARCS:CHR-EIDOLON, CHAPTERS:CH-2-23; amends B-0544
+
+## 2026-12-30: Moves 23-24 happen at the parkour academy, at the whiteboard (B-0551)
+
+**Joe, verbatim:** "They should all be at the parkour academy, not the penthouse for these proceedings. The whiteboard, like the would if Firas were still there."
+
+**Ruled:** The squad should all be at the parkour academy, not the penthouse, for these proceedings (the comparing of notes, the recording, the plan, read as moves 23 and 24). The whiteboard, like they would if Firas were still there. Consequences in the proposed shots (Claude's): the drone brings them over from the penthouse; after Ruth disbands them the others leave on the plan and Ruth is left in the Academy, where the dagger is (move 25); Leah stays there with her. Read by Claude as the PAYOFF of the shuttered Academy planted at move 9 (B-0360, B-0361).
+
+**Filed:** CHAPTERS:CH-2-23, CHAPTERS:CH-2-24, ARCS:CHR-FIRAS, ARCS:CHR-RUTH; amends B-0541

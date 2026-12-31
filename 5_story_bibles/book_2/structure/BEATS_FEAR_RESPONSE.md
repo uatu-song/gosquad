@@ -544,13 +544,13 @@ Open: whether Kain's half is right. What Tess says, if anything.
 
 What it means: for the first time the squad has all of it, who is behind this and what is doing it, and the one person who should lead them from here is in the corner with a needle. Shots, no prose. Joe's pieces are marked; the rest are Claude's holding picks.
 
-1. THE PENTHOUSE FLOOR, midday. Tess and Leah are doing Ruth's job on Victor and Ben, badly and fast. Ruth is still in the corner. Nobody asks her again.
-2. Tess talks while her hands work. Last night: the garage, Kain furious that one of his was taken and what they cost to grow, and her father saying "Yes, sir." (ratified at 19).
+1. THE PARKOUR ACADEMY, midday (Joe, B-0551: "They should all be at the parkour academy, not the penthouse for these proceedings. The whiteboard, like the would if Firas were still there."). Tess's drone has brought all of them over from the penthouse, Leah and Ruth included (how they move is Claude's). Dust sheets pulled off, the whiteboard wheeled out, the way Firas ran it. Tess and Leah are still doing Ruth's job on Victor and Ben, on the crash mats. Ruth is against the far wall. Nobody asks her again. (Read as the reopening of the Academy that was planted at move 9, B-0360, B-0361; Claude's reading.)
+2. Tess talks while her hands work, and Ben, from the mat, has her write it on the whiteboard as she goes. Last night: the garage, Kain furious that one of his was taken and what they cost to grow, and her father saying "Yes, sir." (ratified at 19).
 3. Ben, flat on his back, ribs strapped, has been following the money since move 14. He makes her say it again, slower. He wants exact words.
 4. So she gives him the other thing, the one from the ball that sounded like nonsense (Joe's line, not set). She says it as a joke on herself. It clicks, with Ben or Leah (Joe, B-0166). PAYOFF of the ball: the chief and the Secretary of Defense are in it together (Joe, B-0161), and it is part of what Kain is building (B-0162).
 5. Victor, from the floor: that does not explain this morning. People they were helping.
 6. Tess says where she went after the garage: back to CADENS to get Ruth, and Ruth was gone, and she saw what she saw instead (Joe, B-0542).
-7. That is what makes Ruth speak. From the corner, still trembling, she tells them all what Jericho told her (Joe, B-0542; what he told her is ratified at 19: the name, torn from a larger thing, cannot make you afraid of what you are not already, turns up what is there).
+7. That is what makes Ruth speak. From the wall, still trembling, she tells them all what Jericho told her (Joe, B-0542; what he told her is ratified at 19: the name, torn from a larger thing, cannot make you afraid of what you are not already, turns up what is there).
 8. Tess plays the recording for all of them (Joe; PAYOFF of B-0517). The empty hall, the screaming, and Eidolon, or as much of him as FAERIS can detect: "Looks like a mist." (Joe)
 9. Ruth (Joe's line, B-0542): "That. That's Eidolon." She is confirming what she learned from Jericho. "She's still in a trembling state" (Joe).
 9-i. Tess looks from the mist on the recording, to Ruth trembling in the corner, to the drone at her own shoulder (Joe, B-0543): "That's when she realizes she's responsible for Ruth's state of mind". PAYOFF of taking the drone off Ruth at 19 ("She'll be fine, we'll be right back").
@@ -566,13 +566,13 @@ What it means: for the first time the squad has all of it, who is behind this an
 9a. In the recording, for a second, a man behind glass, doing something (Joe, B-0519). Nobody in the room remarks on it.
 9b. Ben tries to sit up: so they go back out. They have it now, all of it.
 
-MOVE 24, same room, no break:
+MOVE 24, same room (the Academy), no break:
 
 10. Ruth, who has just given them the last piece, says no. They are done. The Go Squad is finished (Joe, B-0472, B-0505). Her words are Joe's to give. Shape: she goes round the room as a doctor, pointing: the knee, the ribs, Victor's head. Her fear is losing them (Joe, B-0486), and here they are, half lost already.
 11. They argue it, loud, everyone moving who can. Ben gets to his feet to prove he can and cannot hold it. Tess tells her it is Eidolon talking. Ruth does not deny she has it. She says it changes nothing.
 12. Tess sends her drone across the room to hang over Ruth. Nothing changes. It can keep the thing off a person; it cannot take it out of one (Joe, B-0511: "prevent (not neutralize)"). Tess watches it fail. She already knows when it would have worked.
 13. Ruth takes out her earpiece and puts it on the table. She holds her hand out for theirs. Nobody gives her one. She leaves hers.
-14. She walks out with the injector in her pocket. Leah, on the floor, watches her go.
+14. The four of them go, on the plan she called too dangerous (Joe, B-0550). Leah cannot walk; she stays on the mat. Ruth is left in Firas's building with the board still full of their writing, the injector in her pocket, and the door to his office open (the dagger is in there; move 25).
 15. THE ENEMY'S HALF. A room with the march on its screens. The masked ones vanished mid-morning and nobody in this room knows who they are or where they went (Joe, B-0529: they cannot see how close they are). Kain says leave it; they are finished. The Secretary of Defense and Chief Whitford do not trust him to have it (Joe, B-0528), and send in their own people over his head. SETUP for 27. This time the chief does not say "Yes, sir." (Claude's.)
 
 Open: the nonsense line (Joe's). Who it clicks with. Ruth's words. Who exactly the Secretary and the chief send.
