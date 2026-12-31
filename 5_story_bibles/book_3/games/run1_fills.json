@@ -46,5 +46,59 @@
   "fixed": "The opening step. A thinking move, not a physical one.",
   "from_board": "Nothing. It is the first move of the game.",
   "rests_why": "From the Book 2 story."
+ },
+ "2": {
+  "fixed": "The villains' side meets Tess's piece head on and can be taken at once. A thinking move.",
+  "beat": [
+   [
+    "Montclair Country Club, within days of the ruling. Whitford tells the Secretary his plan: a civilian board to hear complaints against his police, one that can hear everything and decide nothing, with a seat left open for Tess. He asks for federal money, so it doesn't run on Kain's.",
+    "Trust with the Secretary high. Skill a little high. Regard even. Nerve a little low: Kain has not been told.",
+    [
+     "Whitford",
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "The Secretary says the money can be found, from some other office. On Kain he says neither yes nor no.",
+    "The Secretary's agent.",
+    [
+     "Whitford",
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "Whitford announces it. The press likes him, his officers take it as betrayal, and he doesn't deny it when a reporter asks if the seat is for his daughter.",
+    "Cost high (his spirits drop 2). Timing, Charisma and Notice a little high."
+   ],
+   [
+    "He leaves Tess a message offering her the seat. She hasn't answered, and the offer stands.",
+    "The board: the piece can be taken at once and is not.",
+    [
+     "Whitford",
+     "Tess"
+    ]
+   ],
+   [
+    "He believes it bought him his daughter. She only came to the ball to spy.",
+    "Insight low. He misreads her."
+   ]
+  ],
+  "rests_on": "The ball, where Tess danced with him and he asked her to dinner; Webb's no indictment; his break with Kain over killing protesters.",
+  "rests_why": "From the Book 2 story.",
+  "honors_to": "The board and the open seat are still there later.",
+  "honors_to_why": "The board: this pawn steps past next turn, never moves again, and holds up the winning queen at 28. Which part lasts is not settled.",
+  "present": [
+   "Tess"
+  ],
+  "rulings": [],
+  "open": [
+   "The toothless board is a familiar idea. The seat for the spy is the fresh part.",
+   "What could taking the seat cost Tess?",
+   "Kain already shamed the police in public. This time Whitford does it himself, and the move doesn't say so.",
+   "Where is TRIOMF Security, now on every corner?",
+   "Her pole work was on every feed. Does he weigh that before offering her a public seat?",
+   "Does the Secretary warn him he is going too early?",
+   "The Secretary dodging on Kain rests on no roll."
+  ]
  }
 }
