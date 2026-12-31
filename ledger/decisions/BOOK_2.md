@@ -2022,3 +2022,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The people need to be in danger, whatever the reason is. The squad go to face certain doom because people are in danger: the protesters are in harm's way. That is fundamentally the stakes at the end of Book 2. As laid out so far (squad heading back to the march after 23-24) this is missing, which makes what they are doing contrived. What puts the protesters in danger is not decided.
 
 **Filed:** CHAPTERS:CH-2-24
+
+## 2026-12-30: Kain gets Whitford to agree to extreme measures against the protesters (B-0558)
+
+**Joe, verbatim:** "Kain gets Whitford to agree to extreme measures. "Whitford, I'm going to be president. you'll have a friend in the oval office. But these protesters. They're bad for business. We need them death with. Permanently.""
+
+**Ruled:** What puts the protesters in harm's way at the end: Kain gets Chief Whitford to agree to extreme measures against them. Kain's line (Joe's, verbatim, 'death with' read as 'dealt with'): "Whitford, I'm going to be president. you'll have a friend in the oval office. But these protesters. They're bad for business. We need them death with. Permanently." This is the danger the squad go out to face (B-0557). Where the scene sits and how the squad learn of it are not decided.
+
+**Filed:** ARCS:CHR-KAIN, CHAPTERS:CH-2-24
