@@ -429,6 +429,7 @@ J B-0430 "the anonymous call came from him (which we can reveal later)"
 S* M17:5 He does not need to hear the voicemail
 S* M17:5a the squad gets a tip from nobody
 R M18:1 The tip from nobody
+R? B-0809@3 the tip was anonymous and not from Ahdia directly
 N When it comes out that the caller was Ryu is not set.
 = ryucover
 J B-0415 "Anonymous call tipping them off--it's Ryu covering for Ahdia"
@@ -716,6 +717,7 @@ R* B-0775@3 Her moves can be impactful, mysterious, and add to the eventual fina
 R* B-0792@3 doing things without anyone knowing ## four moments, not eight (B-0793)
 R* B-0793@3 four hidden moments
 R B-0808@3 the team asks Ahdia how the powers came back at the truck
+R B-0809@3 how she did the powers at the truck if she was asleep at home
 N Joe chose this over our Ahdia turning up (B-0535). Her help is at the truck (B-0659, B-0660). No beat has it yet.
 = bellanaima|720|Bellatrix was Naima, Ahdia and Firas's mother
 J LOG "what Bellatrix does not reveal is that she was once Naima, too, Diana's mother"

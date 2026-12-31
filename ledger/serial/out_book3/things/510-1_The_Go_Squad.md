@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (11)
+## Rulings (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 510-1.3.r00.900.009 | B-0789 | Ruled | Ruth shares pieces with as many of the squad as possible. Claude's pick to do it: f2 pawn, b1 knight, a1 rook (9 moves, +55.9). She shares with Ahdia, Tess, Ben, Victor, Leah, Ryu, Leta and Diana; not Korede or Bourn. Still more moves and fewer points than Ben (8, +68.9), whose pieces are unchanged. Replaces her three in B-0788, one move fewer than there. | Ruth Carter |
 | 510-1.3.r00.900.010 | B-0803 | Ruled | The villains' half of each move is not worked in the detail the squad's half gets. It has to be continual, consistent with character and as compelling as it needs to be. Serviceable stands for now, and it is tweaked later as needed. |  |
 | 510-1.3.r00.900.011 | B-0804, changed in part by B-0805 | Ruled | The squad supporting Tess is the focus of move 2, squad. They can mention her father's police board there, because the reader won't see the villains' scene where it is set up. | Tess Whitford, THE POLICE, everything |
+| 510-1.3.r00.900.012 | B-0809 | Ruled | In move 2, squad Ahdia gives Ryu up as the one who knew, and no one is surprised. Leah does not raise her unanswered arena call, because the call led to the squad being tipped off (Claude's reading of 'ripped off'); that the tip was anonymous and not from Ahdia directly may come up naturally to add pressure in the room. The team is learning what she has been doing that whole time; the one real question in the room is how she did the powers at the truck if she was asleep at home, abroad or on Exile Island. | Ahdia Bacchus, Dr. Ryu Matsuda, Ahdia's penthouse, Leah Turner, Exile Island, The arena parking structure, The truck full of ordnance |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 

@@ -396,3 +396,6 @@ B-0800 TESS WHITFORD >3 | His dinner text doesn't touch what she watched him do 
 B-0804 TESS SQUAD >3 | The squad supporting Tess is the focus of the penthouse meeting.
 B-0805 AHDIA RUTH >3 | The morning after, Ruth calls the whole team to talk about what she learned about Ahdia: Exile Island.
 B-0808 AHDIA SQUAD >3 | They ask how the powers came back at the truck; she answers confused and seems to be crying wolf. Trust is high from Ahdia toward them and low from them toward her.
+B-0809 AHDIA RYU >3 | She gives him up to the team as the one who knew.
+B-0809 AHDIA SQUAD >3 | They learn what she has been doing that whole time, and ask how she did the powers at the truck.
+B-0809 RYU SQUAD >3 | No one is surprised that he knew.

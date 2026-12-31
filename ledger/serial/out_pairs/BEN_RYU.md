@@ -21,3 +21,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 - T5.2010.060 Geneva's speech, up to the turn toward the wings (Book 2, H:1-7)
 - T5.2010.100 Geneva is shot, and this time it holds (Book 2, W:8-9)
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] [the squad] B-0809: No one is surprised that he knew. Joe: "3. There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised / 4. She doesn't say anything because the call eventually led to the squad getting ripped off. Leah may just assume that's how it..."
+

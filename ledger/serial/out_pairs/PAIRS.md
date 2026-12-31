@@ -23,12 +23,12 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 - Leah and Whitford: 1 said of the whole squad
 - Leah and SecDef: nothing anywhere
 - Leah and Bellatrix: nothing anywhere
-- Victor and Ryu: 1 said of the whole squad, 2 Book 1 scenes together
+- Victor and Ryu: 1 said of the whole squad, 2 Book 1 scenes together, 1 for later books
 - Victor and Diana: 3 said of the whole squad, 1 for later books
 - Victor and Bourn: 1 said of the whole squad, 1 Book 1 scenes together
 - Victor and SecDef: nothing anywhere
 - Victor and Bellatrix: nothing anywhere
-- Ben and Ryu: 1 said of the whole squad, 2 Book 1 scenes together, 3 Book 2 draft scenes together
+- Ben and Ryu: 1 said of the whole squad, 2 Book 1 scenes together, 3 Book 2 draft scenes together, 1 for later books
 - Ben and Diana: 3 said of the whole squad, 1 for later books
 - Ben and Korede: 4 said of the whole squad, 4 Book 2 draft scenes together, 1 for later books, 10 old-file lines
 - Ben and Whitford: 1 said of the whole squad
@@ -74,7 +74,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 - Ruth and Diana: 1 on record; 3 said of the whole squad, 1 for later books, 3 old-file lines
 - Ruth and Whitford: 1 on record; 1 said of the whole squad, 1 Book 2 draft scenes together
 - Ahdia and Korede: 1 on record; 4 said of the whole squad, 1 Book 2 draft scenes together, 2 for later books, 3 old-file lines
-- Tess and Ryu: 2 on record; 1 said of the whole squad, 4 Book 1 scenes together, 1 Book 2 draft scenes together
+- Tess and Ryu: 2 on record; 1 said of the whole squad, 4 Book 1 scenes together, 1 Book 2 draft scenes together, 1 for later books
 - Tess and Bourn: 2 on record; 1 said of the whole squad, 1 Book 1 scenes together, 1 Book 2 draft scenes together
 - Tess and SecDef: 1 on record; 2 Book 2 draft scenes together
 - Tess and Eidolon: 2 on record; 1 said of the whole squad
@@ -97,12 +97,12 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 
 | Pair | Book 1 pages | Joe's rulings | Whole squad | Book 2 draft shots | Scenes, Book 1 | Scenes, Book 2 draft | Later books | Old files |
 |---|---|---|---|---|---|---|---|---|
-| [Ruth and Ahdia](RUTH_AHDIA.md) | 85 | 11 | 54 | 3 | 37 | 4 | 7 | 32 |
+| [Ruth and Ahdia](RUTH_AHDIA.md) | 85 | 11 | 54 | 3 | 37 | 4 | 8 | 32 |
 | [Ruth and Tess](RUTH_TESS.md) | 12 | 14 | 21 | 13 | 33 | 25 | 4 | 15 |
 | [Ruth and Leah](RUTH_LEAH.md) | 16 | 9 | 17 | 1 | 35 | 22 | 1 | 14 |
 | [Ruth and Victor](RUTH_VICTOR.md) | 6 | 4 | 17 | 1 | 32 | 17 | 1 | 14 |
 | [Ruth and Ben](RUTH_BEN.md) | 7 | 3 | 20 | 2 | 32 | 17 | 2 | 22 |
-| [Ruth and Ryu](RUTH_RYU.md) | 10 | 7 | 1 | 3 | 9 | 5 | 0 | 8 |
+| [Ruth and Ryu](RUTH_RYU.md) | 10 | 7 | 1 | 3 | 9 | 5 | 1 | 8 |
 | [Ruth and Diana](RUTH_DIANA.md) | 0 | 1 | 3 | 0 | 0 | 0 | 1 | 3 |
 | [Ruth and Leta](RUTH_LETA.md) | 0 | 3 | 1 | 0 | 0 | 0 | 0 | 0 |
 | [Ruth and Korede](RUTH_KOREDE.md) | 0 | 0 | 4 | 0 | 0 | 2 | 1 | 4 |
@@ -113,11 +113,11 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Ruth and Eidolon](RUTH_EIDOLON.md) | 0 | 10 | 1 | 1 | 0 | 1 | 0 | 0 |
 | [Ruth and Bellatrix](RUTH_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Ruth and Jericho](RUTH_JERICHO.md) | 1 | 6 | 1 | 3 | 2 | 2 | 0 | 7 |
-| [Ahdia and Tess](AHDIA_TESS.md) | 8 | 3 | 41 | 0 | 18 | 3 | 3 | 9 |
-| [Ahdia and Leah](AHDIA_LEAH.md) | 4 | 9 | 37 | 4 | 19 | 4 | 2 | 6 |
-| [Ahdia and Victor](AHDIA_VICTOR.md) | 4 | 0 | 37 | 0 | 19 | 1 | 2 | 7 |
-| [Ahdia and Ben](AHDIA_BEN.md) | 3 | 0 | 40 | 0 | 19 | 5 | 2 | 14 |
-| [Ahdia and Ryu](AHDIA_RYU.md) | 35 | 15 | 1 | 5 | 22 | 7 | 2 | 28 |
+| [Ahdia and Tess](AHDIA_TESS.md) | 8 | 3 | 41 | 0 | 18 | 3 | 4 | 9 |
+| [Ahdia and Leah](AHDIA_LEAH.md) | 4 | 9 | 37 | 4 | 19 | 4 | 3 | 6 |
+| [Ahdia and Victor](AHDIA_VICTOR.md) | 4 | 0 | 37 | 0 | 19 | 1 | 3 | 7 |
+| [Ahdia and Ben](AHDIA_BEN.md) | 3 | 0 | 40 | 0 | 19 | 5 | 3 | 14 |
+| [Ahdia and Ryu](AHDIA_RYU.md) | 35 | 15 | 1 | 5 | 22 | 7 | 4 | 28 |
 | [Ahdia and Diana](AHDIA_DIANA.md) | 0 | 6 | 3 | 0 | 0 | 0 | 5 | 4 |
 | [Ahdia and Leta](AHDIA_LETA.md) | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | [Ahdia and Korede](AHDIA_KOREDE.md) | 0 | 1 | 4 | 0 | 0 | 1 | 2 | 3 |
@@ -131,7 +131,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Tess and Leah](TESS_LEAH.md) | 12 | 6 | 4 | 4 | 45 | 21 | 3 | 15 |
 | [Tess and Victor](TESS_VICTOR.md) | 6 | 3 | 4 | 3 | 43 | 21 | 1 | 12 |
 | [Tess and Ben](TESS_BEN.md) | 5 | 4 | 7 | 4 | 43 | 20 | 1 | 25 |
-| [Tess and Ryu](TESS_RYU.md) | 0 | 2 | 1 | 0 | 4 | 1 | 0 | 0 |
+| [Tess and Ryu](TESS_RYU.md) | 0 | 2 | 1 | 0 | 4 | 1 | 1 | 0 |
 | [Tess and Diana](TESS_DIANA.md) | 0 | 0 | 3 | 0 | 0 | 0 | 1 | 0 |
 | [Tess and Leta](TESS_LETA.md) | 0 | 10 | 1 | 7 | 0 | 6 | 6 | 7 |
 | [Tess and Korede](TESS_KOREDE.md) | 0 | 10 | 4 | 3 | 0 | 10 | 2 | 4 |
@@ -144,7 +144,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Tess and Jericho](TESS_JERICHO.md) | 0 | 2 | 1 | 1 | 4 | 2 | 0 | 1 |
 | [Leah and Victor](LEAH_VICTOR.md) | 19 | 20 | 0 | 9 | 48 | 18 | 1 | 24 |
 | [Leah and Ben](LEAH_BEN.md) | 5 | 3 | 3 | 3 | 46 | 17 | 0 | 20 |
-| [Leah and Ryu](LEAH_RYU.md) | 0 | 3 | 1 | 0 | 2 | 1 | 0 | 0 |
+| [Leah and Ryu](LEAH_RYU.md) | 0 | 3 | 1 | 0 | 2 | 1 | 1 | 0 |
 | [Leah and Diana](LEAH_DIANA.md) | 0 | 1 | 3 | 0 | 0 | 0 | 1 | 0 |
 | [Leah and Leta](LEAH_LETA.md) | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 9 |
 | [Leah and Korede](LEAH_KOREDE.md) | 0 | 0 | 4 | 0 | 0 | 2 | 3 | 0 |
@@ -156,7 +156,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Leah and Bellatrix](LEAH_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Leah and Jericho](LEAH_JERICHO.md) | 1 | 0 | 1 | 0 | 3 | 0 | 0 | 0 |
 | [Victor and Ben](VICTOR_BEN.md) | 4 | 5 | 3 | 5 | 47 | 19 | 0 | 19 |
-| [Victor and Ryu](VICTOR_RYU.md) | 0 | 0 | 1 | 0 | 2 | 0 | 0 | 0 |
+| [Victor and Ryu](VICTOR_RYU.md) | 0 | 0 | 1 | 0 | 2 | 0 | 1 | 0 |
 | [Victor and Diana](VICTOR_DIANA.md) | 0 | 0 | 3 | 0 | 0 | 0 | 1 | 0 |
 | [Victor and Leta](VICTOR_LETA.md) | 0 | 1 | 1 | 0 | 0 | 3 | 0 | 6 |
 | [Victor and Korede](VICTOR_KOREDE.md) | 0 | 3 | 4 | 2 | 0 | 4 | 1 | 3 |
@@ -167,7 +167,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Victor and Eidolon](VICTOR_EIDOLON.md) | 0 | 5 | 1 | 0 | 0 | 1 | 0 | 0 |
 | [Victor and Bellatrix](VICTOR_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Victor and Jericho](VICTOR_JERICHO.md) | 1 | 0 | 1 | 0 | 4 | 0 | 0 | 0 |
-| [Ben and Ryu](BEN_RYU.md) | 0 | 0 | 1 | 1 | 2 | 3 | 0 | 0 |
+| [Ben and Ryu](BEN_RYU.md) | 0 | 0 | 1 | 1 | 2 | 3 | 1 | 0 |
 | [Ben and Diana](BEN_DIANA.md) | 0 | 0 | 3 | 0 | 0 | 0 | 1 | 0 |
 | [Ben and Leta](BEN_LETA.md) | 0 | 1 | 1 | 0 | 0 | 2 | 0 | 0 |
 | [Ben and Korede](BEN_KOREDE.md) | 0 | 0 | 4 | 0 | 0 | 4 | 1 | 10 |

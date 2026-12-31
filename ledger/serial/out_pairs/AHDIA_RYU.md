@@ -117,6 +117,8 @@ On record between the two themselves: 35 lines from Book 1's pages, 15 from Joe'
 
 - [Book 6] B-0031 (filed as Book 5 before the split): Her love story is with AR-Ryu, whose battery dies before she is back in range of Ryu. Joe: "The AR-Ryu and Ahdia love story--by the time she returns to Earth, and is within range of Ryu, her AR-Ryu's battery died right before"
 - [Book 6] AR-0811 (filed as Book 5 before the split): Her feelings turn out not to be for the real Ryu. Joe: "AR-Ryu effectively died and Ahdia's feelings for Ryu are strangely not for him."
+- [Book 3] B-0809: She gives him up to the team as the one who knew. Joe: "3. There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised / 4. She doesn't say anything because the call eventually led to the squad getting ripped off. Leah may just assume that's how it..."
+- [Book 3] [the squad] B-0809: No one is surprised that he knew. Joe: "3. There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised / 4. She doesn't say anything because the call eventually led to the squad getting ripped off. Leah may just assume that's how it..."
 
 ## The old 19-chapter Book 2 draft, since set aside
 

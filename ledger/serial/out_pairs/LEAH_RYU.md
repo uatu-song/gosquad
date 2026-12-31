@@ -21,3 +21,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 
 - T5.2100.177 Ryu leaves Ruth alone in the dark penthouse (Book 2, M20:9-10)
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] [the squad] B-0809: No one is surprised that he knew. Joe: "3. There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised / 4. She doesn't say anything because the call eventually led to the squad getting ripped off. Leah may just assume that's how it..."
+
