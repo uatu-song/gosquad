@@ -2530,3 +2530,19 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Move 26 (B-0641) is seen from Eidolon, not from Ryu: Ryu knows she is not in there, so through him there is zero tension. Claude's suggestion of Ryu watching on his screens is rejected. SETUP: Eidolon's bodiless moving camera at move 20 (B-0473); PAYOFF: the same camera going for Ahdia's bed at 26 and finding it empty.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0641
+
+## 2026-12-31: Move 24: the three leave for the courthouse vigil (B-0643)
+
+**Joe, verbatim:** "vigil is fine"
+
+**Ruled:** At 24 Tess, Victor and Ben leave the Academy for the courthouse vigil (B-0636), not a march: that is where the crowd is, and where Tess left Leta and Korede that morning. Proposed by Claude, accepted by Joe. Replaces 'back to the march' in the draft's shot 10 of move 24.
+
+**Filed:** CHAPTERS:CH-2-24
+
+## 2026-12-31: HOLDING (Claude's call, Joe did not object): 27 only wounds Eidolon; he ends at the factory (B-0644)
+
+**Joe, verbatim:** "Honestly, I have no frame of reference for time. I need 10 word summaries of ruths's journey that contain all the events in between so that I know if it's too late or too early. Can you honestly not see for yourself? You're a freaking AI"
+
+**Ruled:** Claude told Joe it would file this unless he said otherwise; he went on without objecting, so it holds until he rules. To square B-0639 (no Eidolon, no hyperfear) with the forgetting at the unmasking (B-0186) and the Dec 29 order (B-0221): Victor's vapor strike at 27 hits Eidolon just after he has reached into the penthouse and found Ahdia's bed empty (B-0641), and only wounds him. Eidolon and the hyperfear run on through the swarm, the unmasking, the pivot and Leta (31 to 34). He is ended once, at the factory (35), before Kain's counter-protesters step in front by choice (B-0622). This corrects B-0637's 'ends the mist' and 'the fear lifts off the city', and B-0636's 'afraid because of Webb, after Eidolon is gone': the crowd at 31 carries both Webb and Eidolon.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0637
