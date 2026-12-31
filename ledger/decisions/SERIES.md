@@ -299,3 +299,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Jericho is not controlling Eidolon; he is redirecting it. Refines the earlier wording that Eidolon in CADENS is 'somehow secretly being influenced by Jericho': the influence is steering where it goes, not command over it.
 
 **Filed:** ARCS:CHR-JERICHO, REL:CHR-JERICHO+CHR-EIDOLON
+
+## 2026-12-30: Only Jericho's pieces cross colours (B-0568)
+
+**Joe, verbatim:** "They use the FAERIS drones to communicate with Ryu. A triplet can cross colors? Are you just saying that? Crossing colors is supposed to be Jericho's sole characteristic. It's to signify he's on his own side, and takes advantage of others' exploits"
+
+**Ruled:** In the chess scaffolds, holding pieces of both colours is Jericho's sole characteristic. It signifies that he is on his own side and takes advantage of others' exploits. No other character's triplet crosses colours. (Claude had proposed enemy pieces for Ryu and said 'a triplet can cross colours'; that was Claude generalizing from Jericho and is withdrawn.)
+
+**Filed:** ARCS:CHR-JERICHO

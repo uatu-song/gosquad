@@ -566,6 +566,8 @@ What it means: for the first time the squad has all of it, who is behind this an
 9a. In the recording, for a second, a man behind glass, doing something (Joe, B-0519). Nobody in the room remarks on it.
 9b. Ben tries to sit up: so they go back out. They have it now, all of it.
 
+RYU (Joe, B-0566): "In my mind, he's locked himself down in his lab. During the planning in the parkour academy, someone can say \"Does anyone know where Ahdia's [slang for love interest] is?\"" That line belongs in move 23's planning (speaker and the slang word not set). He is to get a triplet of pieces; not yet chosen.
+
 RYU, TO PLACE (Joe, B-0554): "We're forgetting about Ryu. If CADENS is that compromised, he'd be impacted". Joe, B-0564, B-0565: Eidolon needs a way to communicate, "not necessarily words", and "I think Ryu has get involved, use his tech to create some kind of interface". What the interface is, where and when: not decided. On file: he has his own FAERIS (B-0480); a FAERIS can prevent Eidolon infecting someone it protects (B-0511); at move 20 he takes Ruth home and "can't stay".
 
 MOVE 24, same room (the Academy), no break:
