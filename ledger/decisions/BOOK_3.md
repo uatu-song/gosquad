@@ -657,3 +657,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ruth gets a few more moves. Pieces picked by Claude to do it, keeping B-0787's split (more moves than Ben, fewer points): Ruth h1 rook, a2 pawn, a1 rook (10 moves, +62.4); Ben b1 knight, a1 rook, d1 queen (8 moves, +68.9). They share the a1 rook.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-BEN; amends B-0787
+
+## 2026-12-31: Ruth shares with the squad (B-0789)
+
+**Joe, verbatim:** "try to have her share with as many of the squad as possible"
+
+**Ruled:** Ruth shares pieces with as many of the squad as possible. Claude's pick to do it: f2 pawn, b1 knight, a1 rook (9 moves, +55.9). She shares with Ahdia, Tess, Ben, Victor, Leah, Ryu, Leta and Diana; not Korede or Bourn. Still more moves and fewer points than Ben (8, +68.9), whose pieces are unchanged. Replaces her three in B-0788, one move fewer than there.
+
+**Filed:** ARCS:CHR-RUTH; amends B-0788
