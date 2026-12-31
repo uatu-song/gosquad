@@ -2746,3 +2746,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** When the police arrive with Whitford (B-0666, B-0668) the squad are not standing around. It is hustle and bustle, a mass of people; the Go Squad just blend in and do not stand apart from the crowd. Answers the reader's point that one of them is his daughter and another is Victor.
 
 **Filed:** ARCS:CHR-WHITFORD; amends B-0666
+
+## 2026-12-31: Drones the team can reach at the end, and how each is used (B-0674)
+
+**Joe, verbatim:** "yup"
+
+**Ruled:** Worded by Claude, approved by Joe ('yup'). The team can reach two drones: Tess's and Ryu's. Ahdia's is wherever she is, so the squad never have it. Tess's goes from Tess to Ruth (30) to Leah (34); from the command center Leah uses it to find Eidolon and send Ruth, Tess, Victor and Ben into the lab. Ryu's stays with him in his lab, where he builds the interface. The interface needs a drone at each end, his and the one in the lab with Ruth; reaching Eidolon burns out both. After the lab they have none: Leah is blind, Ryu is cut off, the squad run. Fixes the count asked for in B-0657 and B-0658 ('one drone').
+
+**Filed:** MECHANICS:MEC-FAERIS-TELEPORT; amends B-0657

@@ -176,13 +176,13 @@ Then the fear turns up something that was already in the crowd. It is racist, it
 
 Police arrive, Chief Whitford with them, hunting the Go Squad. The march is a moving mass of people and the squad are part of it. The police push through looking for masked terrorists and never pick them out.
 
-Ruth gives the drone to Leah and sends her to the command center to be their eyes. From there Leah finds where the fear is coming from: under the TRIOMF building, across town. Tess knows what's down there.
+The squad have two drones they can reach: Tess's, which Ruth now holds, and Ryu's, which is with him in his lab. Ruth gives hers to Leah and sends her to the command center to be their eyes. From there Leah uses it to find where the fear is coming from: under the TRIOMF building, across town. Tess knows what's down there.
 
 ## The lab
 
-They translocate in, masked, unseen. Rows of tanks. And a man who doesn't move: Eidolon, in a body.
+Leah sends the four of them in with the drone. They arrive masked, unseen. Rows of tanks. And a man who doesn't move: Eidolon, in a body.
 
-Ryu, still building up to the last second, sends an interface through the drone. It isn't language, but it is communication. Ruth faces him alone. He lets go. Across the city the fear lifts. People remember how they felt. What the stress took is the specifics, and nobody who saw the squad's faces can call one back. The squad gave their identities up and nobody kept them. The drone burns out.
+Ryu, still building up to the last second in his own lab, opens an interface between his drone and the one in the room with Ruth. It isn't language, but it is communication. Ruth faces him alone. He lets go. Across the city the fear lifts. People remember how they felt. What the stress took is the specifics, and nobody who saw the squad's faces can call one back. The squad gave their identities up and nobody kept them. The link burns out both drones. Leah's screens go dark, Ryu is cut off, and there is no way to translocate anywhere.
 
 Tess, at the computers: someone has started a burn sequence. She can override it, with time.
 
@@ -192,7 +192,7 @@ Ruth turns her back on the tanks.
 
 ## The run
 
-Across the city on foot, no drone, Leah blind, only each other on the earpieces. They catch the truck. Goons on it. And then, all at once, their powers are back. "Ahdia, it's her, she's back!" Each of them does a part, together, and the truck stops just in time.
+Across the city on foot, no drones, Leah blind, only each other on the earpieces. They catch the truck. Goons on it. And then, all at once, their powers are back. "Ahdia, it's her, she's back!" Each of them does a part, together, and the truck stops just in time.
 
 Behind them the lab burns. Kain wins.
 
