@@ -1049,3 +1049,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe's reason for rejecting the CADENS youth program flyer: CADENS is a spy agency. It has no public programs, flyers or tours for outsiders.
 
 **Filed:** book-level; amends B-0839
+
+## 2026-12-31: Move 7, squad: Korede at the penthouse, the TV call (B-0842)
+
+**Joe, verbatim:** "How about: Korede needs a place to stay (no parents, it's just the two of them). Leah, who lives at the penthouse, invites him to come over whenever he wants when they're last together, he's welcome. He takes her up on it sooner than she expects, no one is home. The TV won't play anything, but it's blinking or signaling. He fixes it and it's bourn and Ryu expecting Ahdia. It's an awkward moment, built for cringe and laughs but also continues seeding  Korede's Go Squad membership (not this book, longer down the line)."
+
+**Ruled:** Setting for move 7, squad (7 d3). Korede needs a place to stay: no parents, it is just him and Leta. Leah, who lives at the penthouse, invites him when they are last together to come over whenever he wants. He takes her up on it sooner than she expects and no one is home. The TV won't play anything but is blinking or signaling. He fixes it, and it is Bourn and Ryu expecting Ahdia. An awkward moment built for cringe and laughs, which also continues seeding Korede's Go Squad membership, not in this book, longer down the line.
+
+**Filed:** ARCS:CHR-KOREDE
