@@ -153,3 +153,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Once the per-move calculation exists, the next step is working out how to make sense of a given result, given that it is constrained to a set positive or negative outcome (the board's result for the move is fixed; the rolled result has to be read inside it).
 
 **Filed:** book-level; amends B-0692
+
+## 2026-12-31: Book 3 process: character values as trading-card power levels plus D&D attributes (B-0694)
+
+**Joe, verbatim:** "Think about the old marvel and DC trading cards and their power levels sets. Like intelligence, strength, speed, agility, etc. and also include D&D style attributes"
+
+**Ruled:** For the character values in the per-move calculation: model them on the old Marvel and DC trading cards' power-level sets (intelligence, strength, speed, agility, etc.) and also include D&D-style attributes. The exact stat list and each character's numbers are not set.
+
+**Filed:** book-level; amends B-0692
