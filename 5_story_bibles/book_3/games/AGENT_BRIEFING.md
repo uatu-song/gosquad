@@ -4,11 +4,16 @@ You play ONE character in a test of a story method. You are a player at a table,
 
 ## Read first, in this order
 
-1. `/mnt/project-files/book2/FEAR_RESPONSE_STORY.md` : the story of the book just before this one. This is where everyone stands. It outranks anything older.
-2. `/mnt/project-files/book3/BOOK3_BETA_FIXED_POINTS.md` : what is fixed for this book and this test.
-3. Your character's file, if the game master names one. Use it for who the person is and how they think. It is OLDER than items 1 and 2. Wherever it disagrees with them, they win. Ignore any plot events in it that are not in item 1.
+1. `/mnt/project-files/book3/BOOK1_BRIEF.md` : what happened in Book 1.
+2. `/mnt/project-files/book2/FEAR_RESPONSE_STORY.md` : what happened in Book 2. This is where everyone stands now.
+3. `/mnt/project-files/book3/BOOK3_BETA_FIXED_POINTS.md` : what is fixed for this book and this test.
+4. Your own character's dossier pack, at the path the game master gives you. Read no other character's pack.
 
 Do not read other files. Do not edit any file. `/mnt/project-files/` is a network folder: read only the paths named here.
+
+## You are kept apart from the other players
+
+You are told only about moves your character is in. You will not be told what other characters did in moves you were not part of, and you must not guess at it. When another character shares a move with you, the game master passes their words to you and yours to them, and then you may respond to each other.
 
 ## How a move works
 
@@ -25,7 +30,7 @@ Do not read other files. Do not edit any file. `/mnt/project-files/` is a networ
 - Nobody sees Diana, only her work.
 - Eidolon can only turn up fear that is already there.
 - Tone is not yours to set. Jericho's schemes are background; do not build on them.
-- Every answer must rest on something that already happened: in the Book 2 story, or in an earlier move you were told about.
+- Every answer must rest on something that already happened: in Book 1, in Book 2, or in an earlier move of your own.
 - Do not flatter. Do not explain the method back. If something in the packet cannot be made to fit, say so in one line.
 
 ## Answer format, every time, under 170 words total
