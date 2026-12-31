@@ -2,8 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 750-P15.2.r00.640.001 | ruling B-0524 | Pays off | "its return in Book 2" (named by Joe) |  |
+| 750-P15.2.b00.610.001 | move 22 3 | Used |  |  |
+| 750-P15.2.b00.640.001 | move 22 3 | Pays off | "Carl Tucker Tonight's morning hour" (named by Joe) |  |

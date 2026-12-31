@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (38)
+## In the ratified shots (45)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -44,6 +44,13 @@ Beats and rulings, not finished pages.
 | 420-2.2.b00.610.036 | move 20 9 | Used | dark |  |
 | 420-2.2.b00.610.037 | move 20 10 | Used |  |  |
 | 420-2.2.b00.610.038 | move 21 10 | Used | where she takes them |  |
+| 420-2.2.b00.610.039 | move 22 1 | Used |  |  |
+| 420-2.2.b00.610.040 | move 22 2 | Used |  |  |
+| 420-2.2.b00.610.041 | move 22 3 | Used |  |  |
+| 420-2.2.b00.610.042 | move 22 5 | Used |  |  |
+| 420-2.2.b00.610.043 | move 22 7 | Used |  |  |
+| 420-2.2.b00.610.044 | move 22 8 | Used |  |  |
+| 420-2.2.b00.610.045 | move 22 10 | Used |  |  |
 
 ## Rulings (18)
 

@@ -2,9 +2,16 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P121.2.b00.610.001 | move 22 3 | Used | along the bottom of the screen |  |
+| 710-P121.2.b00.630.001 | move 22 3 | Setup planted | "The Webb trial runs along the bottom of the screen" (reader's pick) |  |
+
 ## Setups and payoffs that are ruled and have no beat yet (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P121.2.r00.640.001 | ruling B-0522 | Pays off | "The news that Webb is not indicted breaks during the march" (named by Joe) |  |
-| 710-P121.2.r00.630.001 | ruling B-0523 | Setup planted | "the ongoing Webb trial" (named by Joe) |  |
+| 710-P121.2.r00.630.002 | ruling B-0523 | Setup planted | "the ongoing Webb trial" (named by Joe) |  |

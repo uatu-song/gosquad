@@ -330,3 +330,13 @@ e b_infected 2110.042 order | Leta is petrified and Korede cries hysterically be
 e b_tesssaves 2110.050 order | Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta | M21 10 and 11
  s M21:10-11
  b B-0472
+e b_ruthmorning 2110.025 order | Ruth sits up all night with the injector and does not knock on Ahdia's door | M22 1 and 2, "morning light"; read as the morning of the march, before the feed of it
+ s M22:1-2
+e b_ruthwatches 2110.041 order | Ruth watches the march close on Victor and Ben on live television and does not move | M22 3 and 4; the same minutes as M21 6 and 7
+ s M22:3-4
+e b_lowest 2110.052 order | Tess brings Victor and Ben home bloody, and Ruth cannot help them | M22 5 to 9; Ruth's lowest point
+ s M22:5-9
+ b B-0500 B-0504 B-0505
+e b_suspended 2110.054 order | The Secretary of Defense suspends Bourn's agency | M22 10, on the television nobody is watching
+ s M22:10-10
+

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (32)
+## In the ratified shots (33)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -38,6 +38,7 @@ Beats and rulings, not finished pages.
 | 180-5.2.b00.120.030 | move 18 3b | In this class |  | The cops guarding the arena parking structure |
 | 180-5.2.b00.120.031 | move 18 3c | In this class |  | The cop who takes Leah's phone and punches her |
 | 180-5.2.b00.120.032 | move 18 4 | In this class |  | The cops guarding the arena parking structure |
+| 180-5.2.b00.120.033 | move 22 3 | In this class |  | Officer Webb |
 
 ## Rulings (18)
 

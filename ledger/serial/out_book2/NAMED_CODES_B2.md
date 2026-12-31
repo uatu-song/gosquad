@@ -79,6 +79,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same number
 | MEC-TIME-POWER | 610-1 | Time power |
 | MEC-TIME-TRAVEL | 730-P9 | Time travel and timeline erasure |
 | ORG-CADENS | 520-5 | CADENS |
+| ORG-CARL-TUCKER-TONIGHT | 540-1 | Carl Tucker Tonight |
 | ORG-CCPD | 520-1 | Caledonia Police (CCPD) |
 | ORG-CONCLAVE | 530-P1 | The Conclave |
 | ORG-GO-SQUAD | 510-1 | The Go Squad |
@@ -140,6 +141,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same number
 | THR-BACCHUS-PARENTS | 710-4 | The parents' disappearance in Montana |
 | THR-BELLATRIX-RETURNS-AS-GENEVA | 710-P38 | Bellatrix returns as Geneva |
 | THR-BELLATRIX-RUNS-KAIN | 720-21 | The caller works with Kain |
+| THR-CARL-TUCKER-TONIGHT-MEDIA-NARRATIVE | 540-1 | Carl Tucker Tonight |
 | THR-CONCLAVE-INTEREST-IN-EARTH | 710-P37 | Conclave interest in Earth |
 | THR-DOES-RUTH-HAVE-A-POWER | 610-13 | Ruth's callouts |
 | THR-GENEVA-ASSASSINATION | 710-P7 | Geneva's assassination |

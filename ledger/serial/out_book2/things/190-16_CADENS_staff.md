@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Beats and rulings, not finished pages.
 | 190-16.2.b00.610.001 | move 20 6 | Used | she sees the shaking hands everywhere |  |
 | 190-16.2.b00.230.002 | move 20 8a | Body | screams and moans, distant, deep in the infection |  |
 | 190-16.2.b00.800.001 | move 20 8a | Theme | the whole building is in it now | Fear response: fight, flight or freeze as fuel |
+| 190-16.2.b00.610.002 | move 22 6 | Used | whose hands shook the same way |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (6)
 

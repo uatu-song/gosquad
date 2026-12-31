@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (9)
+## In the ratified shots (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Beats and rulings, not finished pages.
 | 730-P2.2.b00.610.007 | move 21 5 | Used | where it passes |  |
 | 730-P2.2.b00.610.008 | move 21 6 | Used |  |  |
 | 730-P2.2.b00.610.009 | move 21 8 | Used |  |  |
+| 730-P2.2.b00.610.010 | move 22 6 | Used |  |  |
 
 ## Rulings (9)
 

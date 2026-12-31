@@ -2,11 +2,12 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-P8.2.b03.610.001 | debate 6 | Used | thrown at Ben | Isaiah Bennett |
+| 100-P8.2.b00.610.002 | move 22 3 | Used | his trial |  |
 
 ## Rulings (12)
 

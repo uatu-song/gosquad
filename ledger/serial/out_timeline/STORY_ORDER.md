@@ -7,10 +7,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | From | Stated | Before/after only | Somewhere between | Ruled | All |
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
-| ratified shots |  | 85 | 15 |  | 100 |
+| ratified shots |  | 89 | 15 |  | 104 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 18 | 16 | 34 |
+| ruling only |  |  | 17 | 16 | 33 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1825,6 +1825,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M18 8, morning to evening
 - Shown: Book 2 move 18 8 (Chief John Whitford, Harding Kain)
 
+**T5.2110.025** Ruth sits up all night with the injector and does not knock on Ahdia's door (920-P182; before/after only)
+- Placed by: M22 1 and 2, "morning light"; read as the morning of the march, before the feed of it
+- Shown: Book 2 move 22 1-2 (Ruth Carter, Leah Turner)
+
 **T5.2110.030** The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front (920-P172; before/after only)
 - Placed by: M21 1 to 4, morning; read as the morning after the night at CADENS, because Tess comes straight from it; the order against M18 8 is not stated
 - Rulings: B-0509, B-0520, B-0521
@@ -1839,6 +1843,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-0472, B-0495
 - Shown: Book 2 move 21 5-7 (Eidolon, The marchers, The marcher who goes down in the crush, Victor Hernandez, Ben Bukowski)
 
+**T5.2110.041** Ruth watches the march close on Victor and Ben on live television and does not move (920-P183; before/after only)
+- Placed by: M22 3 and 4; the same minutes as M21 6 and 7
+- Shown: Book 2 move 22 3-4 (The marchers, Ruth Carter)
+
 **T5.2110.042** Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth (920-P174; before/after only)
 - Placed by: M21 8 and 9
 - Rulings: B-0525, B-0511
@@ -1849,9 +1857,14 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-0472
 - Shown: Book 2 move 21 10-11 (Tess Whitford, Victor Hernandez, Ben Bukowski, The marchers, Leta Owolowo, Korede Owolowo)
 
-**T5.2110.110~2899.920** Ruth's lowest point (920-P159; somewhere between)
-- Placed by: move 22; what happens in it is not laid out
+**T5.2110.052** Tess brings Victor and Ben home bloody, and Ruth cannot help them (920-P184; before/after only)
+- Placed by: M22 5 to 9; Ruth's lowest point
 - Rulings: B-0500, B-0504, B-0505
+- Shown: Book 2 move 22 5-9 (Tess Whitford, Victor Hernandez, Ben Bukowski, Ruth Carter, Leah Turner)
+
+**T5.2110.054** The Secretary of Defense suspends Bourn's agency (920-P185; before/after only)
+- Placed by: M22 10, on the television nobody is watching
+- Shown: Book 2 move 22 10 (The Secretary of Defense)
 
 **T5.2110.120~2899.930** Ruth disbands the squad (920-P154; somewhere between)
 - Placed by: move 24, moved there from 22; no beats yet

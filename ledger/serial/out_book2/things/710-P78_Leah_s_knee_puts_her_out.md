@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the ratified shots (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Beats and rulings, not finished pages.
 | 710-P78.2.b00.635.002 | move 18 3 | Setup returns | "She cannot stand" |  |
 | 710-P78.2.b00.640.001 | move 18 7 | Pays off | "Leah is out" |  |
 | 710-P78.2.b00.610.002 | move 20 10 | Used |  |  |
+| 710-P78.2.b00.610.003 | move 22 7 | Used |  |  |
 
 ## Rulings (1)
 

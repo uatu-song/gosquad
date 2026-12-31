@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (94)
+## In the ratified shots (119)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -100,8 +100,33 @@ Beats and rulings, not finished pages.
 | 100-2.2.b00.800.004 | move 20 10 | Theme | nobody is there | Depression and isolation |
 | 100-2.2.b00.500.018 | move 21 9 | Relationship | she failed her | Tess Whitford |
 | 100-2.2.b00.610.010 | move 21 9 | Used | who was left without it |  |
+| 100-2.2.b00.220.004 | move 22 1 | Wears | has not changed out of the CADENS suit |  |
+| 100-2.2.b00.230.004 | move 22 1 | Body | has not slept |  |
+| 100-2.2.b00.240.004 | move 22 1 | Mind | torn over using it |  |
+| 100-2.2.b00.600.023 | move 22 1 | Acts | picks it up and puts it down |  |
+| 100-2.2.b00.500.019 | move 22 2 | Relationship | she does not knock | Ahdia Bacchus |
+| 100-2.2.b00.600.024 | move 22 2 | Acts | stands at Ahdia's closed door with her hand raised, does not knock |  |
+| 100-2.2.b00.800.005 | move 22 2 | Theme | the door she does not knock on | Secrets and their cost |
+| 100-2.2.b00.600.025 | move 22 4 | Acts | watches from a couch, does not move |  |
+| 100-2.2.b00.620.009 | move 22 4 | Knows | what is happening to Victor and Ben, as it happens |  |
+| 100-2.2.b00.800.006 | move 22 4 | Theme | freeze | Fear response: fight, flight or freeze as fuel |
+| 100-2.2.b00.610.011 | move 22 5 | Used | called for |  |
+| 100-2.2.b00.230.005 | move 22 6 | Body | hands shaking like the operatives' |  |
+| 100-2.2.b00.310.002 | move 22 6 | Ability limit | the doctor cannot work | Medicine |
+| 100-2.2.b00.400.015 | move 22 6 | Speaks | cannot answer one |  |
+| 100-2.2.b00.500.020 | move 22 6 | Relationship | she calls and gets nothing | Tess Whitford |
+| 100-2.2.b00.600.026 | move 22 6 | Acts | does not come |  |
+| 100-2.2.b00.800.007 | move 22 6 | Theme | the doctor freezes | Fear response: fight, flight or freeze as fuel |
+| 100-2.2.b00.800.008 | move 22 6 | Theme | the one thing she is for, and she can't | Worthy vs useful |
+| 100-2.2.b00.230.006 | move 22 8 | Body | sleeve pushed up |  |
+| 100-2.2.b00.240.005 | move 22 8 | Mind | thinks it might help her |  |
+| 100-2.2.b00.310.003 | move 22 8 | Ability limit | does not do it yet |  |
+| 100-2.2.b00.600.027 | move 22 8 | Acts | backs away until she is in the corner |  |
+| 100-2.2.b00.800.009 | move 22 8 | Theme | backs into the corner | Avoidance vs action |
+| 100-2.2.b00.500.021 | move 22 9 | Relationship | she sees what she did | Tess Whitford |
+| 100-2.2.b00.610.012 | move 22 9 | Used | what she is looking at |  |
 
-## Rulings (115)
+## Rulings (116)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -191,12 +216,12 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.084 | B-0493 | Ruled | Conditional: Kain, as a public taunt or dare, is the one who first puts 'unmask' on the table (ironic, since Ruth later takes it). Joe: it works as long as it fits. Where and how it is said is not placed. Jericho's part (telling Ruth why it would work) stands from B-0492. | Harding Kain, Dr. Jericho, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order |
 | 100-2.2.r00.900.085 | B-0498 | Ruled | What happens after Ruth is infected at move 20 needs rethinking. She should come out of Eidolon's hold after a few moves, closer to the climax. (Whether the march at 20-21 stays a march: 'Maybe'.) When exactly she comes out is not placed. | Eidolon, The march, Event: Eidolon moves through CADENS and closes on Ruth, and she panics |
 | 100-2.2.r00.900.086 | B-0499, changed in part by B-0500 | Ruled | The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open. | Director Harriet Bourn, CADENS, Eidolon, Event: Eidolon moves through CADENS and closes on Ruth, and she panics |
-| 100-2.2.r00.900.087 | B-0500, changed in part by B-0501 | Ruled | Move 24 is Ruth's lowest point. What happens in it is not laid out. | Event: Ruth's lowest point |
+| 100-2.2.r00.900.087 | B-0500, changed in part by B-0501 | Ruled | Move 24 is Ruth's lowest point. What happens in it is not laid out. | Event: Tess brings Victor and Ben home bloody, and Ruth cannot help them |
 | 100-2.2.r00.900.088 | B-0501, changed in part by B-0506, locked with the rest of the journey by B-0504, some details still a maybe | Ruled | Maybe (Joe's idea, holding): in a panic Ruth concocts more CR-7, or already took some from CADENS before Ryu takes care of her; she basically steals it because she is scared and thinks it might help her, even if only in her mind. She has the auto injector in her grip and has her Firas flashback (maybe she is at the parkour academy and looking at the dagger again reminds her of Firas). Instead of injecting herself she injects Leah, off page. PAYOFF: Leah makes a surprise last-minute appearance and is able to take part in the unmasking event. | Leah Turner, Firas Bacchus, CR-7, Parkour and freerunning, CADENS, The dagger on Firas's filing cabinet, Dr. Ryu Matsuda, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The CR-7 auto injector Ruth takes, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |
 | 100-2.2.r00.900.089 | B-0502 | Ruled | SETUP and PAYOFF across books (stated by Joe): Ruth giving the injection to Leah instead of herself rhymes with Firas injecting Ahdia instead of himself at the end of Book 1. Setup: Book 1's ending. Payoff: Ruth's choice in Book 2 (B-0501). | Firas Bacchus, Ahdia Bacchus, Leah Turner, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |
 | 100-2.2.r00.900.090 | B-0503, series | Ruled | Firas is the first CR-7 recipient in Book 1, treated for a bullet wound. So CR-7 treats physical injury, which is what lets it work on Leah's knee (B-0501). Book 1 page: Ruth, 'It's designed for trauma patients. Gunshot wounds. Burns. Severe tissue damage.' | Firas Bacchus, CR-7, Leah Turner |
-| 100-2.2.r00.900.091 | B-0504, changed in part by B-0505 | Ruled | Locked by Joe: Ruth is infected by Eidolon at move 20 and panics; she disbands the squad (22); move 24 is her lowest point; in her panic she steals CR-7 for herself; with the auto injector in her grip she has her Firas flashback (maybe at the parkour academy, the dagger); she injects Leah instead of herself, off page, as Firas injected Ahdia; she comes out of it after a few moves, closer to the climax; at the climax she tells the team what she has realized (together they are unbeatable) just before the fear-driven civilians swarm, tells them to unmask, and they trust her; Leah makes a surprise last-minute appearance for the unmasking. Which exact moves carry the theft, the flashback and the injection is not placed by Joe (24 and 25 are Claude's reading). | Firas Bacchus, Ahdia Bacchus, The Go Squad, CR-7, Parkour and freerunning, Leah Turner, The dagger on Firas's filing cabinet, Disbanding the squad, Ruth's fear is losing the people she loves, and Firas's answer to it, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Eidolon, The CR-7 auto injector Ruth takes, Event: Ruth's lowest point, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |
-| 100-2.2.r00.900.092 | B-0505 | Ruled | Ruth's lowest point moves to move 22 and her disbanding of the squad moves to move 24. (Was: disbands at 22, B-0205 and B-0472; lowest point at 24, B-0500.) | The Go Squad, Disbanding the squad, Event: Ruth's lowest point, Event: Ruth disbands the squad |
+| 100-2.2.r00.900.091 | B-0504, changed in part by B-0505 | Ruled | Locked by Joe: Ruth is infected by Eidolon at move 20 and panics; she disbands the squad (22); move 24 is her lowest point; in her panic she steals CR-7 for herself; with the auto injector in her grip she has her Firas flashback (maybe at the parkour academy, the dagger); she injects Leah instead of herself, off page, as Firas injected Ahdia; she comes out of it after a few moves, closer to the climax; at the climax she tells the team what she has realized (together they are unbeatable) just before the fear-driven civilians swarm, tells them to unmask, and they trust her; Leah makes a surprise last-minute appearance for the unmasking. Which exact moves carry the theft, the flashback and the injection is not placed by Joe (24 and 25 are Claude's reading). | Firas Bacchus, Ahdia Bacchus, The Go Squad, CR-7, Parkour and freerunning, Leah Turner, The dagger on Firas's filing cabinet, Disbanding the squad, Ruth's fear is losing the people she loves, and Firas's answer to it, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Eidolon, The CR-7 auto injector Ruth takes, Event: Tess brings Victor and Ben home bloody, and Ruth cannot help them, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |
+| 100-2.2.r00.900.092 | B-0505 | Ruled | Ruth's lowest point moves to move 22 and her disbanding of the squad moves to move 24. (Was: disbands at 22, B-0205 and B-0472; lowest point at 24, B-0500.) | The Go Squad, Disbanding the squad, Event: Tess brings Victor and Ben home bloody, and Ruth cannot help them, Event: Ruth disbands the squad |
 | 100-2.2.r00.900.093 | B-0506, changed in part by B-0507 | Ruled | Leah arrives with Ruth in move 29, the move where Ruth steps up. This places Leah's surprise return (B-0501) at 29, arriving together with Ruth. | Leah Turner, Event: Leah arrives with Ruth, still limping |
 | 100-2.2.r00.900.094 | B-0507 | Ruled | When Leah arrives with Ruth at move 29 she should still be limping but functional enough. CR-7 is not an instant cure. | Leah Turner, CR-7, Event: Leah arrives with Ruth, still limping |
 | 100-2.2.r00.900.095 | B-0511, series | Ruled | A step further than detection (B-0478): with its field adaptive abilities FAERIS can prevent, not neutralize, Eidolon from infecting someone it protects. Joe notes field adaptive abilities are the magic wand so far. Two uses: it keeps the heroes unimpaired in that moment, and it makes Tess realize how she failed Ruth (SETUP: Tess takes her drone off Ruth at move 19; PAYOFF: Tess's realization). | Tess Whitford, Eidolon, Translocation (FAERIS), FAERIS, FAERIS's field adaptive abilities (limited range), Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth |
@@ -211,15 +236,16 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.104 | B-0529 | Ruled | Approved by Joe (worded by Claude): at move 24 the enemy does not take the win because they simply cannot see it. No new drone power: they do not know who the squad are or where they live, so Ruth is beaten somewhere they cannot find, as a woman they have never seen unmasked. It stacks with B-0528 (blind to how close they are, the SecDef and Whitford make their own move instead of backing Kain). SETUP: the secret identity is what saves them at 24. PAYOFF: it is exactly what Ruth asks them to give up at the unmasking (B-0491). | Harding Kain, The Go Squad, Chief John Whitford, The Secretary of Defense, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning |
 | 100-2.2.r00.900.105 | B-0534 | Ruled | At the unmasking the squad not only take their masks off, they also take off their tactical gear, so they are just wearing the shirts they had on underneath: any t-shirt they might be wearing. This replaces Ahdia bringing a change of clothes and the pajamas joke ('the close thing' in his voice message is read as 'the clothes thing'): funny, but this just makes sense. | Ahdia Bacchus, The Go Squad, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The clothes Ahdia would have brought the squad (replaced), The t-shirts under the squad's gear, The squad's tactical gear, taken off at the unmasking, Event: Ruth has the Firas flashback, tells the team what it means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath |
 | 100-2.2.r00.900.106 | B-0537, changed in part by B-0539, holding idea | Ruled | Holding ('I think 3', of three readings Claude offered): moves 25 to 26 are Ahdia-Prime's move. Unseen, she draws Eidolon off Ruth at a cost to herself; the squad think they have just watched Ahdia overreach and fall. Keeps the Dec 29 reading (looks like a mistake, is a sacrifice play, B-0207) with Prime in place of our Ahdia. OPEN PROBLEM named by Joe: what Eidolon even looks like trying to destroy someone. | Diana (Ahdia Prime), Ahdia Bacchus, Eidolon, The Go Squad, Event: Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell |
-| 100-2.2.r00.900.107 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.108 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.109 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.110 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.111 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.112 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.113 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.114 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.115 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r22.900.107 | B-0540 | Ruled | Move 22 (Ruth's lowest point; ten shots) is ratified as laid out. Claude's holding picks inside stay marked, including Kain's half (the Secretary of Defense suspends Bourn's agency). | Harding Kain, Director Harriet Bourn, The Secretary of Defense |
+| 100-2.2.r00.900.108 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.109 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.110 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.111 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.112 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.113 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.114 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.115 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.116 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (71)
 

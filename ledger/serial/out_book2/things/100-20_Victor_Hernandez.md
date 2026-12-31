@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (67)
+## In the ratified shots (73)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -73,6 +73,12 @@ Beats and rulings, not finished pages.
 | 100-20.2.b00.230.002 | move 21 10 | Body | dying | Ben Bukowski |
 | 100-20.2.b00.500.013 | move 21 10 | Relationship | she comes for them | Tess Whitford, Ben Bukowski |
 | 100-20.2.b00.610.005 | move 21 10 | Used | dying, thirty yards away | Ben Bukowski |
+| 100-20.2.b00.610.006 | move 22 4 | Used | on the screen | Ben Bukowski |
+| 100-20.2.b00.230.003 | move 22 5 | Body | bloody, not standing |  |
+| 100-20.2.b00.500.014 | move 22 5 | Relationship | she brings them home | Tess Whitford, Ben Bukowski |
+| 100-20.2.b00.230.004 | move 22 6 | Body | hurt |  |
+| 100-20.2.b00.500.015 | move 22 7 | Relationship | she crosses the floor to him | Leah Turner |
+| 100-20.2.b00.610.007 | move 22 7 | Used | who she is getting to |  |
 
 ## Rulings (45)
 

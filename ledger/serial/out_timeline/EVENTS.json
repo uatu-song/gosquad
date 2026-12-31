@@ -12740,6 +12740,29 @@
 ]
 },
 {
+"code": "920-P182",
+"at": "T5.2110.025",
+"how": "order",
+"title": "Ruth sits up all night with the injector and does not knock on Ahdia's door",
+"why": "M22 1 and 2, \"morning light\"; read as the morning of the march, before the feed of it",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M22",
+"a": 1,
+"z": 2,
+"who": [
+"100-2",
+"100-21"
+],
+"prop": ""
+}
+]
+},
+{
 "code": "920-P172",
 "at": "T5.2110.030",
 "how": "order",
@@ -12813,6 +12836,29 @@
 ]
 },
 {
+"code": "920-P183",
+"at": "T5.2110.041",
+"how": "order",
+"title": "Ruth watches the march close on Victor and Ben on live television and does not move",
+"why": "M22 3 and 4; the same minutes as M21 6 and 7",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M22",
+"a": 3,
+"z": 4,
+"who": [
+"190-P1",
+"100-2"
+],
+"prop": ""
+}
+]
+},
+{
 "code": "920-P174",
 "at": "T5.2110.042",
 "how": "order",
@@ -12869,18 +12915,56 @@
 ]
 },
 {
-"code": "920-P159",
-"at": "T5.2110.110~2899.920",
-"how": "span",
-"title": "Ruth's lowest point",
-"why": "move 22; what happens in it is not laid out",
+"code": "920-P184",
+"at": "T5.2110.052",
+"how": "order",
+"title": "Tess brings Victor and Ben home bloody, and Ruth cannot help them",
+"why": "M22 5 to 9; Ruth's lowest point",
 "by": [
 "B-0500",
 "B-0504",
 "B-0505"
 ],
 "part": [],
-"seen": []
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M22",
+"a": 5,
+"z": 9,
+"who": [
+"100-19",
+"100-20",
+"100-16",
+"100-2",
+"100-21"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P185",
+"at": "T5.2110.054",
+"how": "order",
+"title": "The Secretary of Defense suspends Bourn's agency",
+"why": "M22 10, on the television nobody is watching",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M22",
+"a": 10,
+"z": 10,
+"who": [
+"100-76"
+],
+"prop": ""
+}
+]
 },
 {
 "code": "920-P154",

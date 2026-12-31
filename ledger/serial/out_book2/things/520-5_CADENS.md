@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (13)
+## In the ratified shots (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Beats and rulings, not finished pages.
 | 520-5.2.b00.610.010 | move 20 1 | Used |  |  |
 | 520-5.2.b00.610.011 | move 20 8a | Used |  |  |
 | 520-5.2.b00.610.012 | move 21 5 | Used | where it came from |  |
+| 520-5.2.b00.610.013 | move 22 10 | Used | suspended |  |
 
 ## Rulings (54)
 

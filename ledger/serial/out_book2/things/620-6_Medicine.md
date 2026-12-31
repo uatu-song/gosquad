@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Beats and rulings, not finished pages.
 | 620-6.2.b00.300.003 | move 19 1 | Uses ability | mends her | Ruth Carter |
 | 620-6.2.b00.300.004 | move 19 9a | Uses ability | asks as a doctor would | Ruth Carter |
 | 620-6.2.b00.310.001 | move 20 6 | Ability limit | a doctor who loses count | Ruth Carter |
+| 620-6.2.b00.310.002 | move 22 6 | Ability limit | the doctor cannot work | Ruth Carter |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (1)
 

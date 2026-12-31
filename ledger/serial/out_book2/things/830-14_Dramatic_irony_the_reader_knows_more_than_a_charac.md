@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (29)
+## In the ratified shots (30)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -35,6 +35,7 @@ Beats and rulings, not finished pages.
 | 830-14.2.b00.650.027 | move 20 8a | Occurs | reading something Tess cannot see |  |
 | 830-14.2.b00.650.028 | move 21 1 | Occurs | Tess has come straight from the clones, her father and the screaming |  |
 | 830-14.2.b00.650.029 | move 21 5 | Occurs | The bodiless camera from CADENS |  |
+| 830-14.2.b00.650.030 | move 22 10 | Occurs | the same television nobody is watching |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 

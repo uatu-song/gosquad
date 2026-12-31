@@ -2,6 +2,12 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P118.2.b00.635.001 | move 22 8 | Setup returns | "The injector is in her fist" (named by Joe) |  |
+
 ## Setups and payoffs that are ruled and have no beat yet (1)
 
 | Code | Source | Concept | What | With |

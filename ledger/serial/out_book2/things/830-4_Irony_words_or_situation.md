@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (56)
+## In the ratified shots (58)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -61,7 +61,9 @@ Beats and rulings, not finished pages.
 | 830-4.2.b00.650.053 | move 21 4 | Occurs | lines the route and does nothing |  |
 | 830-4.2.b00.650.054 | move 21 6 | Occurs | civilians they're trying to help |  |
 | 830-4.2.b00.650.055 | move 21 8 | Occurs | Leta, who leads marches, cannot move |  |
-| 830-4.2.b00.650.056 | tearing 5 | Occurs | there is nothing there |  |
+| 830-4.2.b00.650.056 | move 22 4 | Occurs | Ruth is watching it happen to Victor and Ben |  |
+| 830-4.2.b00.650.057 | move 22 6 | Occurs | The doctor does not come |  |
+| 830-4.2.b00.650.058 | tearing 5 | Occurs | there is nothing there |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (9)
 

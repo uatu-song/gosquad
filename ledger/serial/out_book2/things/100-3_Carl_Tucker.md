@@ -2,6 +2,12 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-3.2.b00.610.001 | move 22 3 | Used | his show |  |
+
 ## Rulings (1)
 
 | Code | Source | Concept | What | With |

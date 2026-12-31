@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (10)
+## In the ratified shots (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,8 +14,9 @@ Beats and rulings, not finished pages.
 | 810-19.2.b00.800.006 | move 18 8 | Theme | until order is restored | Harding Kain |
 | 810-19.2.b00.800.007 | move 19 8 | Theme | tells the chief when to nod | Harding Kain |
 | 810-19.2.b00.800.008 | move 19 14 | Theme | he does not pull back | Harding Kain |
-| 810-19.2.b00.800.009 | tearing 6 | Theme | sorts a living thing without anger | Bellatrix |
-| 810-19.2.b00.800.010 | tearing 9 | Theme | she waits until it feeds | Bellatrix |
+| 810-19.2.b00.800.009 | move 22 10 | Theme | one call, and the agency is gone | Harding Kain |
+| 810-19.2.b00.800.010 | tearing 6 | Theme | sorts a living thing without anger | Bellatrix |
+| 810-19.2.b00.800.011 | tearing 9 | Theme | she waits until it feeds | Bellatrix |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (2)
 

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (105)
+## In the ratified shots (108)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -111,6 +111,9 @@ Beats and rulings, not finished pages.
 | 100-16.2.b00.230.004 | move 21 10 | Body | dying | Victor Hernandez |
 | 100-16.2.b00.500.014 | move 21 10 | Relationship | she comes for them | Tess Whitford, Victor Hernandez |
 | 100-16.2.b00.610.006 | move 21 10 | Used | dying, thirty yards away | Victor Hernandez |
+| 100-16.2.b00.610.007 | move 22 4 | Used | on the screen | Victor Hernandez |
+| 100-16.2.b00.230.005 | move 22 5 | Body | bloody |  |
+| 100-16.2.b00.500.015 | move 22 5 | Relationship | she brings them home | Tess Whitford, Victor Hernandez |
 
 ## Rulings (31)
 

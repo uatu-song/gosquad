@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (55)
+## In the ratified shots (57)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -61,8 +61,10 @@ Beats and rulings, not finished pages.
 | 100-23.2.b00.620.002 | move 19 14 | Knows | the way in and out belongs to one outfit |  |
 | 100-23.2.b00.800.008 | move 19 14 | Theme | he does not pull back | Power without oversight |
 | 100-23.2.b00.610.009 | move 21 2 | Used | whose presidency they oppose |  |
+| 100-23.2.b00.610.010 | move 22 10 | Used | his call pays |  |
+| 100-23.2.b00.800.009 | move 22 10 | Theme | one call, and the agency is gone | Power without oversight |
 
-## Rulings (46)
+## Rulings (47)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -103,15 +105,16 @@ Beats and rulings, not finished pages.
 | 100-23.2.r19.900.035 | B-0516 | Ruled | Confirmed by Joe: the TRIOMF Security garage is where Tess learns about the Kain clones (move 19, shots 5 to 8). The teleport change (B-0515) leaves that as it is. | Tess Whitford, TRIOMF, TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires |
 | 100-23.2.r00.900.036 | B-0528, changed in part by B-0529, holding idea | Ruled | The real gap is move 24: why the Secretary of Defense and Whitford step in when Ruth is already beaten. Options Joe named: they want her captured publicly, want the credit, or do not trust Kain to have it. His favorite is the last: the enemy fails to finish because its members want different things. That makes all three of the enemy's misses (24, the miss after it, and 27) feel like one flaw. SETUP: the SecDef and Whitford piece brought up at 24. PAYOFF: move 27, where the enemy's own blunder leans on that piece. Stated as his favorite, so holding. | Ruth Carter, Chief John Whitford, The Secretary of Defense, Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning |
 | 100-23.2.r00.900.037 | B-0529 | Ruled | Approved by Joe (worded by Claude): at move 24 the enemy does not take the win because they simply cannot see it. No new drone power: they do not know who the squad are or where they live, so Ruth is beaten somewhere they cannot find, as a woman they have never seen unmasked. It stacks with B-0528 (blind to how close they are, the SecDef and Whitford make their own move instead of backing Kain). SETUP: the secret identity is what saves them at 24. PAYOFF: it is exactly what Ruth asks them to give up at the unmasking (B-0491). | Ruth Carter, The Go Squad, Chief John Whitford, The Secretary of Defense, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning |
-| 100-23.2.r00.900.038 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
-| 100-23.2.r00.900.039 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
-| 100-23.2.r00.900.040 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
-| 100-23.2.r00.900.041 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
-| 100-23.2.r00.900.042 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
-| 100-23.2.r00.900.043 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
-| 100-23.2.r00.900.044 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
-| 100-23.2.r00.900.045 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
-| 100-23.2.r00.900.046 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
+| 100-23.2.r22.900.038 | B-0540 | Ruled | Move 22 (Ruth's lowest point; ten shots) is ratified as laid out. Claude's holding picks inside stay marked, including Kain's half (the Secretary of Defense suspends Bourn's agency). | Ruth Carter, Director Harriet Bourn, The Secretary of Defense |
+| 100-23.2.r00.900.039 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
+| 100-23.2.r00.900.040 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
+| 100-23.2.r00.900.041 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
+| 100-23.2.r00.900.042 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
+| 100-23.2.r00.900.043 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
+| 100-23.2.r00.900.044 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
+| 100-23.2.r00.900.045 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
+| 100-23.2.r00.900.046 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
+| 100-23.2.r00.900.047 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 

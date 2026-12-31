@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (204)
+## In the ratified shots (214)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -210,6 +210,16 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.600.044 | move 21 10 | Acts | goes, then gets the two of them out |  |
 | 100-19.2.b00.800.024 | move 21 10 | Theme | she leaves the two she loves to save two of hers | Choosing what to do with power |
 | 100-19.2.b00.800.025 | move 21 10 | Theme | goes to the squad | Team and chosen family |
+| 100-19.2.b00.400.018 | move 22 5 | Speaks | "Ruth!" |  |
+| 100-19.2.b00.500.041 | move 22 5 | Relationship | she brings them home | Victor Hernandez, Ben Bukowski |
+| 100-19.2.b00.600.045 | move 22 5 | Acts | lands with Victor and Ben |  |
+| 100-19.2.b00.400.019 | move 22 6 | Speaks | questions, shouted |  |
+| 100-19.2.b00.500.042 | move 22 6 | Relationship | she calls and gets nothing | Ruth Carter |
+| 100-19.2.b00.600.046 | move 22 6 | Acts | holds a towel on Victor, shouts questions |  |
+| 100-19.2.b00.240.009 | move 22 9 | Mind | blames herself |  |
+| 100-19.2.b00.500.043 | move 22 9 | Relationship | she sees what she did | Ruth Carter |
+| 100-19.2.b00.600.047 | move 22 9 | Acts | looks from Ruth to the drone at her own shoulder |  |
+| 100-19.2.b00.620.012 | move 22 9 | Knows | what is wrong with Ruth, and whose fault it is |  |
 
 ## Rulings (82)
 

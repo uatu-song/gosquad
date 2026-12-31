@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (28)
+## In the ratified shots (29)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -34,6 +34,7 @@ Beats and rulings, not finished pages.
 | 190-P1.2.b00.800.005 | move 21 6 | Theme | they turn on the masks | Fear response: fight, flight or freeze as fuel |
 | 190-P1.2.b00.610.008 | move 21 7 | Used |  |  |
 | 190-P1.2.b00.600.009 | move 21 11 | Acts | walk around them |  |
+| 190-P1.2.b00.600.010 | move 22 4 | Acts | close over two masked figures |  |
 
 ## Rulings (10)
 

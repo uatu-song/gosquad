@@ -39,12 +39,14 @@ S 1:30:189 I can't lose any of you, too
 S* B-0484 Ruth panics
 S M20:6 A doctor taking her own pulse and losing count
 R* B-0505 Ruth's lowest point moves to move 22
+R M22:4 Ruth is watching it happen to Victor and Ben, live
+R M22:6 The doctor does not come
 R* B-0498 closer to the climax
 R* B-0501 has her Firas flashback
 R* B-0485 The Firas flashback that frees Ruth from Eidolon should be very tender and sweet
 P* B-0487 the realization that together they are unbeatable
 P* B-0491 her realization (together they are unbeatable)
-N Joe has locked this journey (B-0504). No beat yet for the panic, the flashback or the realization. An early beat that shows this fear on Ruth before Eidolon turns it up is not placed.
+N Joe has locked this journey (B-0504). No beat yet for the flashback or the realization. An early beat that shows this fear on Ruth before Eidolon turns it up is not placed.
 = unmask|710|"Unmask": Kain's taunt, Jericho's reasoning, Ruth's order
 J B-0491 "Then she tells them what to do: unmask. They trust her"
 J? B-0493 "Who says that? Kain? That would be ironic"
@@ -170,6 +172,7 @@ J B-0476 "CADENS operatives were already affected, from Ruth's observations. She
 S* M10:3 who is not sleeping, whose hands shake
 P* B-0476 Ruth is just the latest to succumb
 P* M20:2 the people Ruth noticed at move 10
+P* M22:6 Her hands are shaking the way the operatives' hands shook at CADENS
 P M20:8a Distant screams and moans from people deep in the throes of the infection
 N It still reads as mourning in the beats. When anyone realizes what Ruth was looking at is not set.
 = squadconverge|710|Everyone's separate investigations come together
@@ -204,6 +207,7 @@ J B-0129 "the danger of Kain winning the presidency is dismantling Cadens, which
 S* N:5 The Secretary of Defense wants Bourn's shop gone
 R M10:4 Federal partners thanked and shown the door
 R M19:14 about Bourn's agency
+R M22:10 the Secretary of Defense suspends Bourn's agency
 P* B-0129@later the dismantling of CADENS, which happens in later books
 = cr7cost|720|What one dose of CR-7 costs, and who will call Bourn on it
 J? B-0323 "it could be something that sets up SecDef calling her out for it"
@@ -725,6 +729,7 @@ N The mention and the march are both in move 21, a few shots apart. Joe asked fo
 J B-0502 "It also rhymes with Firas injecting Ahdia instead of himself at the end of book 1"
 J B-0501 "instead of injecting herself, she injects Leah (off page)"
 S* 1:29:141 The autoinjector stood against her with his thumb still on the plunger
+R* M22:8 The injector is in her fist
 P* B-0502 Ruth giving the injection to Leah instead of herself
 N Joe first offered the scene as a maybe (B-0501), then locked Ruth's journey with it in (B-0504). No beat yet, and which move carries it is not placed.
 = leahback|710|Leah is out for months, and comes back at the last minute for the unmasking
@@ -734,6 +739,7 @@ J B-0501 "Leah makes a surprise last minute appearance, makes her able to take p
 S M18:7 Leah is out
 S 1:20:41 designed for trauma patients
 R M20:7 comes out with an auto injector in her coat pocket
+R M22:7 on the bad knee
 R* B-0503 CR-7 treats physical injury, which is what lets it work on Leah's knee
 P* B-0506 Leah arrives with Ruth in move 29
 P* B-0501 Leah makes a surprise last-minute appearance
@@ -745,6 +751,7 @@ S* M19:4 She'll be fine, we'll be right back, we have to
 R* B-0511 prevent, not neutralize, Eidolon from infecting someone it protects
 R M20:8a Ruth is already gone
 P* M21:9 She understands what it would have been doing over Ruth
+R M22:9 She knows what she is looking at, and whose fault it is
 N The place of the realization is Claude's pick, ratified with the move. The reason Tess gives the drone is still a blank Joe left to fill.
 = recordingpays|710|The FAERIS recording of Eidolon teaches the team about it
 J B-0517 "now they have a FAERIS recording and analysis of Eidolon for more information that the team learns about it"
@@ -759,14 +766,15 @@ N What Jericho is doing and what it pays off into are not named yet.
 J B-0523 "we have to seed the dictators going missing alongside the ongoing Webb trial"
 J B-0522 "Breaks during the march. It invites even more mob fear"
 S* B-0523 the ongoing Webb trial
+S M22:3 The Webb trial runs along the bottom of the screen
 P* B-0522 The news that Webb is not indicted breaks during the march
-N No beat mentions the trial yet; Joe said to seed it when it is time. When in the day the news breaks is not placed.
+N Move 22 is the only beat that mentions the trial so far; Joe said to seed it when it is time. When in the day the news breaks is not placed.
 = tuckerback|750|The Carl Tucker show opens Book 1 and can come back in Book 2
 J? B-0524 "Book 1 starts with the Carl Tucker Show. That show can make a reappearance."
 S* 1:1:6 welcome to Carl Tucker Tonight
 R 1:30:125 Welcome to Carl Tucker Tonight
-P* B-0524 its return in Book 2
-N Joe said it can come back. Where it appears is not placed. Using it to carry the missing dictators and the Webb trial is Claude's reading.
+P* M22:3 Carl Tucker Tonight's morning hour
+N Joe said it can come back; this first return is Claude's placement, ratified with move 22. Other returns are not placed. Using it to carry the missing dictators and the Webb trial is Claude's reading.
 = letapetrified|710|Leta is petrified at the march, then steps in front of a mob
 S M21:8 Leta is petrified
 R M21:11 around Leta, who has not moved

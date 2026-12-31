@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (29)
+## In the ratified shots (30)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -32,9 +32,10 @@ Beats and rulings, not finished pages.
 | 830-20.2.b00.650.024 | move 19 8 | Occurs | Kain takes his coat back without looking at him |  |
 | 830-20.2.b00.650.025 | move 19 9a | Occurs | The two match |  |
 | 830-20.2.b00.650.026 | move 21 2 | Occurs | The tower stands at the far end of the street |  |
-| 830-20.2.b00.650.027 | tearing 8 | Occurs | the dark one |  |
-| 830-20.2.b00.650.028 | tearing 9 | Occurs | a shape with too many sides |  |
-| 830-20.2.b00.650.029 | tearing 10 | Occurs | checking the lock |  |
+| 830-20.2.b00.650.027 | move 22 2 | Occurs | her hand raised, and does not knock |  |
+| 830-20.2.b00.650.028 | tearing 8 | Occurs | the dark one |  |
+| 830-20.2.b00.650.029 | tearing 9 | Occurs | a shape with too many sides |  |
+| 830-20.2.b00.650.030 | tearing 10 | Occurs | checking the lock |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (9)
 

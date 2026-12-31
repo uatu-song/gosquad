@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (22)
+## In the ratified shots (23)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -26,8 +26,9 @@ Beats and rulings, not finished pages.
 | 830-2.2.b00.650.018 | move 19 9a | Occurs | a room, a crowd, a city |  |
 | 830-2.2.b00.650.019 | move 19 10 | Occurs | Nothing comes back |  |
 | 830-2.2.b00.650.020 | move 20 6 | Occurs | Walking, then not walking |  |
-| 830-2.2.b00.650.021 | tearing 1 | Occurs | No ground and no sky |  |
-| 830-2.2.b00.650.022 | tearing 9 | Occurs | It refuses. She waits. It feeds |  |
+| 830-2.2.b00.650.021 | move 22 1 | Occurs | picked it up and put it down more than once |  |
+| 830-2.2.b00.650.022 | tearing 1 | Occurs | No ground and no sky |  |
+| 830-2.2.b00.650.023 | tearing 9 | Occurs | It refuses. She waits. It feeds |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 

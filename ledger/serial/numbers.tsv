@@ -705,6 +705,7 @@
 350	P22	podium2		Kain's podium the morning after the arena
 350	P23	kneebrace		Leah's knee brace
 350	P24	marchsigns		The marchers' signs
+350	P25	squadtowel		The towel Tess holds on Victor
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -2087,3 +2088,7 @@
 920	P179	r_primeatshooting		Event: Ahdia Prime is present where Geneva is shot
 920	P180	r_primesacrifice		Event: Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell
 920	P181	r_hitback		Event: Eidolon goes after Ahdia Prime and she is infected; Victor and the squad hit back at Eidolon however they can
+920	P182	b_ruthmorning		Event: Ruth sits up all night with the injector and does not knock on Ahdia's door
+920	P183	b_ruthwatches		Event: Ruth watches the march close on Victor and Ben on live television and does not move
+920	P184	b_lowest		Event: Tess brings Victor and Ben home bloody, and Ruth cannot help them
+920	P185	b_suspended		Event: The Secretary of Defense suspends Bourn's agency

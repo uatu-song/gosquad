@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Beats and rulings, not finished pages.
 | 314-1.2.b00.610.003 | move 18 5 | Used |  |  |
 | 314-1.2.b00.610.004 | move 18 6 | Used |  |  |
 | 314-1.2.b00.610.005 | move 21 10 | Used |  |  |
+| 314-1.2.b00.610.006 | move 22 5 | Used | on the feed |  |
 
 ## Rulings (1)
 

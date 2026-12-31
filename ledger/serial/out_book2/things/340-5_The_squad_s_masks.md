@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,3 +10,4 @@ Beats and rulings, not finished pages.
 | 340-5.2.b00.610.001 | move 12 3 | Used | what he wants outlawed |  |
 | 340-5.2.b00.610.002 | move 12 5 | Used | off |  |
 | 340-5.2.b00.610.003 | move 21 6 | Used | what the crowd sees |  |
+| 340-5.2.b00.610.004 | move 22 4 | Used |  |  |

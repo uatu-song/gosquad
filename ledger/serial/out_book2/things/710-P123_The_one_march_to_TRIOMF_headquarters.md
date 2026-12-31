@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (11)
+## In the ratified shots (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,6 +17,8 @@ Beats and rulings, not finished pages.
 | 710-P123.2.b00.610.008 | move 21 9 | Used |  |  |
 | 710-P123.2.b00.610.009 | move 21 10 | Used |  |  |
 | 710-P123.2.b00.600.002 | move 21 11 | Acts | keeps walking toward the tower |  |
+| 710-P123.2.b00.610.010 | move 22 3 | Used | on the screen |  |
+| 710-P123.2.b00.610.011 | move 22 4 | Used |  |  |
 
 ## Rulings (2)
 
