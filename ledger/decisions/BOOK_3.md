@@ -513,3 +513,27 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** TEST RUN ONLY. On whether Bourn now knows the shutdown threat (board note 7): Bourn either knows by Intel or by instinct. Which of the two is not ruled.
 
 **Filed:** book-level
+
+## 2026-12-31: beta run: move 2 (B-0769)
+
+**Joe, verbatim:** "8. Mention CR-7 and how much it costs. This is helpful exposition. 9. That's fine because the villain side isn't going to be told by and large to the reader side, just what's necessary for strengthening the story. 10. In situations like this, find the metaphor that does work. Or ask me: meeting Tess's pawn can mean he's actually texting Chief Whitford, which by extension affects Tess."
+
+**Ruled:** TEST RUN ONLY. Move 2 mentions CR-7 and how much it costs. This is helpful exposition.
+
+**Filed:** book-level
+
+## 2026-12-31: the villain side and the reader (B-0770)
+
+**Joe, verbatim:** "8. Mention CR-7 and how much it costs. This is helpful exposition. 9. That's fine because the villain side isn't going to be told by and large to the reader side, just what's necessary for strengthening the story. 10. In situations like this, find the metaphor that does work. Or ask me: meeting Tess's pawn can mean he's actually texting Chief Whitford, which by extension affects Tess."
+
+**Ruled:** The villain side isn't going to be told, by and large, to the reader side, just what's necessary for strengthening the story. (Said in answer to the board's note that moves 1 and 2 are both one person alone with a message; Joe: that's fine.)
+
+**Filed:** book-level
+
+## 2026-12-31: board and story: find the metaphor that works (B-0771)
+
+**Joe, verbatim:** "8. Mention CR-7 and how much it costs. This is helpful exposition. 9. That's fine because the villain side isn't going to be told by and large to the reader side, just what's necessary for strengthening the story. 10. In situations like this, find the metaphor that does work. Or ask me: meeting Tess's pawn can mean he's actually texting Chief Whitford, which by extension affects Tess."
+
+**Ruled:** When the story does not match what the board does, find the metaphor that does work, or ask Joe. His example, for test move 2: meeting Tess's pawn can mean the Secretary is actually texting Chief Whitford, which by extension affects Tess.
+
+**Filed:** book-level
