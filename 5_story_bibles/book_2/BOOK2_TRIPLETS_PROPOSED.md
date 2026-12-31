@@ -47,7 +47,7 @@ Justifications:
 | The crowd | a8 rook | | |
 
 - Kain. King. King's rook: Joe ruled he gets Whitford to agree to extreme measures. Queen: his reach; walks through the squad 18 to 28, thrown away at 27.
-- The secretary and Whitford. King's rook: wakes at 24, takes at 28, gone at 29. Their secret: taken by Tess's rook at 23, the ball. King: "you'll have a friend in the oval office."
+- The secretary and Whitford. King's rook: wakes at 24, takes at 28, gone at 29. Their secret: steps out at 3, sits in the centre from 7, and is taken by Tess's rook at 23, where the squad compare notes and the ball line clicks. (Corrected: the ball itself is at move 15, where their king castles beside their rook.) King: "you'll have a friend in the oval office."
 
 ## Jericho (Joe's, B-0141)
 White a-pawn, Black b7 and f7 pawns. The only set that crosses colours.
