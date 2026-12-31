@@ -2682,3 +2682,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Kain is in the TRIOMF building through the march; that is stationary enough (his board piece does not move after 15). Joe's answer to Claude's fill (upstairs watching the march on screens, sending the truck when the fear fails at 34, starting the burn and going down when the lab is entered); the details of that fill are Claude's and are not ruled beyond 'in the building'.
 
 **Filed:** ARCS:CHR-KAIN
+
+## 2026-12-31: The voluntary shield is dropped; the driver, and goons on the truck (B-0663)
+
+**Joe, verbatim:** "there is no new home for it. I'm willing to drop it. Sure, the driver. We can add goons on the truck for the team to have to fight"
+
+**Ruled:** Joe: there is no new home for the followers who shield Kain by choice (B-0622), and he is willing to drop it. The driver of the truck (B-0656) is one of Kain's people, per Claude's suggestion ('Sure, the driver'). Goons can be added on the truck for the team to have to fight. The scene at the factory where Kain hides behind the crowd (B-0183, B-0221's 35, B-0622) no longer stands.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0622
