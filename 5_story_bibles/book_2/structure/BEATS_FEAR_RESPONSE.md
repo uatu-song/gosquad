@@ -566,7 +566,7 @@ What it means: for the first time the squad has all of it, who is behind this an
 9a. In the recording, for a second, a man behind glass, doing something (Joe, B-0519). Nobody in the room remarks on it.
 9b. Ben tries to sit up: so they go back out. They have it now, all of it.
 
-RYU, TO PLACE (Joe, B-0554): "We're forgetting about Ryu. If CADENS is that compromised, he'd be impacted". How, and where it shows, not decided. On file: he has his own FAERIS (B-0480); a FAERIS can prevent Eidolon infecting someone it protects (B-0511); at move 20 he takes Ruth home and "can't stay".
+RYU, TO PLACE (Joe, B-0554): "We're forgetting about Ryu. If CADENS is that compromised, he'd be impacted". Joe, B-0564, B-0565: Eidolon needs a way to communicate, "not necessarily words", and "I think Ryu has get involved, use his tech to create some kind of interface". What the interface is, where and when: not decided. On file: he has his own FAERIS (B-0480); a FAERIS can prevent Eidolon infecting someone it protects (B-0511); at move 20 he takes Ruth home and "can't stay".
 
 MOVE 24, same room (the Academy), no break:
 
