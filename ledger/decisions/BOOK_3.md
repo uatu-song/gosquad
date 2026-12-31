@@ -809,3 +809,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The complaint file Victor's player invented for move 2, squad is out. Joe: a complaint file is the furthest thing from what a team of vigilantes would be concerned with. The player is told to review the team and the character before writing again.
 
 **Filed:** ARCS:CHR-VICTOR
+
+## 2026-12-31: Tess's fault and Ahdia's secret are not the same thing (B-0811)
+
+**Joe, verbatim:** "6. I don't think this is a logical complaint or critique unless I'm misunderstanding the gripe. They're false equivalents are they not?"
+
+**Ruled:** A rater's note on move 2, squad, that Ahdia did it all alone, the thing Tess owned up to, is dropped. Joe: they are false equivalents. The scene does not have to connect the two.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-AHDIA
