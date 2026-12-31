@@ -2218,3 +2218,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** GOAL: the Secretary of Defense wants to get rid of CADENS. MOTIVE: OPEN, Joe left the 'because' unfinished.
 
 **Filed:** book-level
+
+## 2026-12-30: SecDef's motive: conviction or something sinister, not money (B-0592)
+
+**Joe, verbatim:** "SecDef should be more about convictions than money. Or be a russian spy. Something more sinister."
+
+**Ruled:** The Secretary of Defense should be driven by convictions more than money, or be a Russian spy: something more sinister. Money as the motive is out. Which one is OPEN.
+
+**Filed:** book-level; amends B-0591
