@@ -4,10 +4,11 @@
   "from_board": "Nothing. It is the first move of the game.",
   "beat": [
    [
-    "The same night Book 2 ends, not quite morning. Tess is at the apartment she shares with Leta, awake while Leta sleeps.",
-    "Your scene from the test. Notice a little low: Leta doesn't stir.",
+    "The same night Book 2 ends, not quite morning. Tess is at the apartment she shares with Leta, alone with her thoughts. They were both at the protest, and Leta, an organizer, is out working tonight.",
+    "Your ruling. Notice a little low: nobody is home to see her.",
     [
-     "Tess"
+     "Tess",
+     "Leta"
     ]
    ],
    [
@@ -51,6 +52,7 @@
   "rulings": [
    "\"I honestly don't like this as much as the test. Let's go with the test version\"",
    "Same night Book 2 ends, not quite morning.",
+   "Leta isn't there. \"She's not sleeping that night. She's working. Tess is alone with her thoughts.\"",
    "She is alone because she needs to digest all that craziness, and she acknowledges that this repeats going it alone.",
    "She ignores her father's text. Flagged as a potential setup.",
    "It ends with Ruth's text. Tess answers that one at once."
