@@ -545,3 +545,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Diana won't make an official appearance until the credits scene.
 
 **Filed:** ARCS:CHR-DIANA
+
+## 2026-12-31: Diana's moves on the board (B-0775)
+
+**Joe, verbatim:** "No, this could work, considering she's watching them from the shadows since book 2 and even intervening without anyone's knowledge. Her moves can be impactful, mysterious, and add to the eventual final reveal"
+
+**Ruled:** Diana stays on the board in Book 3. She has been watching the squad from the shadows since Book 2 and even intervening without anyone's knowledge. Her moves can be impactful, mysterious, and add to the eventual final reveal. SETUP: her unseen moves. PAYOFF: the final reveal.
+
+**Filed:** ARCS:CHR-DIANA; amends B-0774
