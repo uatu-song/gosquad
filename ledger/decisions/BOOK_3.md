@@ -369,3 +369,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In move 1, Tess acknowledges that being alone repeats the solo mistake she owned in Book 2, but she just needs to be alone to digest all that craziness.
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: beta run: move 1 (B-0740)
+
+**Joe, verbatim:** "2. This is compelling tension. I think this is not a valid critique."
+
+**Ruled:** Tess feeling sick at how easy her father made it stays. The critique that it should be shame instead is not valid; the tension is compelling.
+
+**Filed:** ARCS:CHR-TESS
