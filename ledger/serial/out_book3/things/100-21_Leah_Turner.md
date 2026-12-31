@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (5)
+## Rulings (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-21.3.r00.900.003 | B-0782 | Ruled | Leah is incapacitated saving Tess, not Korede. The rest of B-0124 was not withdrawn, so the riot is still the one in which Leta is killed; that puts Leta's death at move 18 with Leah's sacrifice (Claude's reading, put to Joe, who answered only the Tess part). The word 'separate' in B-0781 was Claude's and is dropped. | Tess Whitford, Leta Owolowo, Korede Owolowo |
 | 100-21.3.r00.900.004 | B-0809 | Ruled | In move 2, squad Ahdia gives Ryu up as the one who knew, and no one is surprised. Leah does not raise her unanswered arena call, because the call led to the squad being tipped off (Claude's reading of 'ripped off'); that the tip was anonymous and not from Ahdia directly may come up naturally to add pressure in the room. The team is learning what she has been doing that whole time; the one real question in the room is how she did the powers at the truck if she was asleep at home, abroad or on Exile Island. | Ahdia Bacchus, Dr. Ryu Matsuda, The Go Squad, Ahdia's penthouse, Exile Island, The arena parking structure, The truck full of ordnance |
 | 100-21.3.r00.900.005 | B-0826 | Ruled | Move 4, squad follows Victor's talk with Korede. Leah appears, says she is going to "save him from Victor", and asks if he needs a ride anywhere. She drives a shitty old Beetle; Victor's joke is something about out of the frying pan, into the emissions violation. Korede asks her to drive him to Leta (Claude's reading of 'he asks to drive her to Leta'), who is somewhere a protest organizer would be. When they get there Leta hints that she remembers; Korede is none the wiser. What she remembers is read by Claude as the squad's faces from the unmasking, told to Joe and not confirmed. | Leta Owolowo, Korede Owolowo, Victor Hernandez, The Go Squad, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Leah's old Beetle |
+| 100-21.3.r00.900.006 | B-0831 | Ruled | Victor does not snap at Leah. The players' invention of him snapping at her at the penthouse, telling Korede he bit her head off, and the missed apology at the curb is out of moves 2, 3 and 4, squad. | Victor Hernandez, Ahdia's penthouse, Korede Owolowo |
 
 ## Filed elsewhere and naming Book 3 (4, not counted here)
 

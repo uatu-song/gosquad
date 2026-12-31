@@ -420,3 +420,4 @@ B-0828 AHDIA TESS >3 | A maybe: move 5, squad is the two of them talking about L
 B-0829 AHDIA TESS >3 | They talk at the strip club, where Tess is the bouncer that night and not dancing.
 B-0830 AHDIA TESS >3 | "I thought you were a dancer." "That was just for Page Six, for dad." (Speakers are the Book 3 thread's reading.)
 B-0830 TESS WHITFORD >3 | Her dancing was just for Page Six, for him.
+B-0831 LEAH VICTOR >3 | Victor does not snap at her.

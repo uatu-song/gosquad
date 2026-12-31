@@ -40,14 +40,17 @@ for l in T:
     if m:
         clr[m[2]]=(m[3],m[4])
         if RUN:SL[m[2]]='p' if m[1]=='cleared' else 'b'
+WD={(m[1],int(m[2])):m[3] for l in T for m in [re.match(r'withdrawn (\d+)\.(\d+) \| (.+)',l)] if m}   # sentences Joe took out, until the wording is corrected: shown struck, nothing coded from them
 for mv in clr:
     B=F[mv]['beat']
     for l in T:
         m=re.match(rf'{mv}\.(\d+) (\S+) (\S+) \| (.+?)(?: \| (\S+))?$',l)
         if not m:continue
+        if (mv,int(m[1])) in WD:continue
         if int(m[1])>len(B):bad.append(l+': no such sentence');continue
         add(NO[m[2]],mv,m[3],m[1],m[4],' '.join(NO[m[5]]) if m[5] else '')
     for i,b in enumerate(B,1):
+        if (mv,i) in WD:continue
         if len(b)<3 and RUN:held.append((mv,i));continue
         if len(b)<3:bad.append(f'move {half(mv)}: sentence {i} has no list of who knows it');continue
         for p in b[2]:
@@ -65,14 +68,14 @@ if 'who' in sys.argv:
     for k,b in F.items():
         if k.isdigit() and int(k)<=mv:
             for i,x in enumerate(b['beat'],1):
-                if len(x)>2 and any(PEO.get(p)==g or p.startswith('everyone') for p in x[2]):print(f"  move {half(k)}, sentence {i}{'' if k in clr else ' (NOT CLEARED)'}: {x[0]}")
+                if len(x)>2 and (k,i) not in WD and any(PEO.get(p)==g or p.startswith('everyone') for p in x[2]):print(f"  move {half(k)}, sentence {i}{'' if k in clr else ' (NOT CLEARED)'}: {x[0]}")
     sys.exit()
 if bad:print('\n'.join('! '+b for b in bad));sys.exit(1)
 O='out_book3/'+DIR;os.makedirs(O,exist_ok=True);open(O+f'/{OUT}.tsv','w').write('code\tthing\tconcept\tsource\twhat\twith\n'+''.join('\t'.join(r)+'\n' for r in rows))
 t=['# Book 3, the actual run','','Moves as they clear. Slot `pNN` = cleared the quality board and Joe has not ratified it, so it may change; `bNN` = ratified by Joe. In no total and not on the timeline yet. Built by testrun.py run.',''] if RUN else ['# Book 3 test run','','A TEST, not the book. In no total, not canon. Built by testrun.py. Joe chose the test scene for move 1 for the actual run too (B-0797); that version is coded on the page for the actual run once it clears.','']
 for mv,(at,how) in clr.items():
     t+=[f'## Move {half(mv)}: '+('ratified' if SL[mv]=='b' else 'cleared, not ratified') if RUN else f'## Test move {half(mv)}','',f"Story time {at} ({'provisional' if RUN else 'test only'}, not on the timeline). Cleared: {how}.",'']
-    for i,b in enumerate(F[mv]['beat'],1):t+=[f"{i}. {b[0]}",f"   Known by: {', '.join(b[2])}." if len(b)>2 else '   Known by: not listed yet.']
+    for i,b in enumerate(F[mv]['beat'],1):t+=[f"{i}. ~~{b[0]}~~",f"   WITHDRAWN: {WD[mv,i]}"] if (mv,i) in WD else [f"{i}. {b[0]}",f"   Known by: {', '.join(b[2])}." if len(b)>2 else '   Known by: not listed yet.']
     t+=['','| Code | Who | What kind | What | With |','|---|---|---|---|---|']+[f'| {r[0]} | {r[1]} | {r[2]} | {r[4]} | {r[5]} |' for r in rows if f'{TAG} move {half(mv)},' in r[3] and not(r[2]=='Knows' and r[4] in was.get(mv,[]))]+['']
 t+=['## Not coded','']+[f'- Move {half(k)}: '+('written, not coded yet (coded when the Book 3 thread sends it).' if RUN else 'not cleared by the quality board.') for k in F if k.isdigit() and k not in clr]
 open(O+f'/{OUT}.md','w').write('\n'.join(t)+'\n');print('actual run' if RUN else 'test run',': moves coded',[half(k) for k in clr],'rows',len(rows),*([f'no list of who knows: {[(half(a),b) for a,b in held]}'] if held else []))

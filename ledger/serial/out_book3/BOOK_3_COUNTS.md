@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 155 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 156 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -18,15 +18,15 @@
 | 100-12 | Ahdia Bacchus | 39 | 8 | 48 |
 | 100-16 | Ben Bukowski | 6 | 1 |  |
 | 100-19 | Tess Whitford | 36 | 2 | 5 |
-| 100-20 | Victor Hernandez | 9 | 2 | 1 |
-| 100-21 | Leah Turner | 5 | 4 | 3 |
+| 100-20 | Victor Hernandez | 10 | 2 | 1 |
+| 100-21 | Leah Turner | 6 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 7 | 2 | 12 |
 | 100-32 | Chief John Whitford | 8 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 1 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda | 3 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 8 |  | 1 |
-| 100-P1 | Korede Owolowo | 5 | 4 | 5 |
+| 100-P1 | Korede Owolowo | 6 | 4 | 5 |
 | 100-P2 | Leta Owolowo | 10 | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 3 |  |  |
@@ -89,7 +89,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 11 |  | 2 |
+| 420-2 | Ahdia's penthouse | 12 |  | 2 |
 
 ## 460 Places: outside Caledonia
 
@@ -295,6 +295,7 @@
 - B-0828 (changed in part by B-0829): A maybe of Joe's, after being at a loss for it: move 5, squad is between Tess and Ahdia, about Leta. No place given; the players pick one (Claude's call, told to Joe).
 - B-0829 (changed in part by B-0830): Move 5, squad, between Tess and Ahdia about Leta, is at the strip club. Tess is there but she is not dancing; she is actually the bouncer.
 - B-0830: Two lines of Joe's for move 5, squad at the strip club: "I thought you were a dancer." "That was just for Page Six, for dad." Speakers read by Claude as Ahdia, then Tess.
+- B-0831: Victor does not snap at Leah. The players' invention of him snapping at her at the penthouse, telling Korede he bit her head off, and the missed apology at the curb is out of moves 2, 3 and 4, squad.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

@@ -151,3 +151,6 @@ cleared 6 | T5.2920.020 | stands under B-0803, not read by Joe and not ratified;
 6.3 ccpd fact | the lieutenant now has a desk behind the federal guards; all anyone sees is a man carrying a box
 6.2 shiftswap fact | the lieutenant whose shift was pulled swears to where the order came from | secdef
 6.3 secdef setup | the sealed statement stays in the office (the fills file: he holds something that would hurt Whitford first) | whitford
+withdrawn 3.7 | Joe, B-0831: "No. He doesn't snap at her." New wording is coming
+withdrawn 5.3 | Joe, B-0831: Victor doesn't snap at Leah, so he has nothing to tell Korede about it. New wording is coming
+withdrawn 5.6 | Joe, B-0831: Victor doesn't snap at Leah, so there is no message to start. New wording is coming

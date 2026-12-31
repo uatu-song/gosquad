@@ -97,8 +97,8 @@ Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality boar
    Known by: Ruth, Ahdia, Tess, Victor, Leah, Ben.
 6. So how did she do the truck, if she was asleep? She is confused and says it wasn't her. Victor takes it for one more lie, and none of them believe her. It was the true answer.
    Known by: Ruth, Ahdia, Tess, Victor, Leah, Ben.
-7. Leah tells Victor to sit down, he can't even stand up straight. He snaps at her in front of everyone.
-   Known by: Ruth, Ahdia, Tess, Victor, Leah, Ben.
+7. ~~Leah tells Victor to sit down, he can't even stand up straight. He snaps at her in front of everyone.~~
+   WITHDRAWN: Joe, B-0831: "No. He doesn't snap at her." New wording is coming
 8. Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.
    Known by: Ruth, Ahdia, Tess, Victor, Leah, Ben.
 9. A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.
@@ -143,11 +143,6 @@ Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality boar
 | 100-12.3.p02.500.002 | Ahdia Bacchus | Relationship | still trusts them | 510-1 The Go Squad |
 | 100-20.3.p02.500.002 | Victor Hernandez | Relationship | takes her answer for one more lie | 100-12 Ahdia Bacchus |
 | 100-P9.3.p02.630.001 | Diana (Ahdia Prime) | Setup planted | Ahdia's true answer, that the truck wasn't her, is not believed | 100-12 Ahdia Bacchus |
-| 100-21.3.p02.600.002 | Leah Turner | Acts | tells him to sit down, he can't stand up straight | 100-20 Victor Hernandez |
-| 100-21.3.p02.500.002 | Leah Turner | Relationship | tells him to sit down | 100-20 Victor Hernandez |
-| 100-20.3.p02.600.003 | Victor Hernandez | Acts | snaps at her in front of everyone | 100-21 Leah Turner |
-| 100-20.3.p02.500.003 | Victor Hernandez | Relationship | snaps at her in front of everyone | 100-21 Leah Turner |
-| 100-20.3.p02.230.001 | Victor Hernandez | Body | can't stand up straight |  |
 | 100-19.3.p02.600.004 | Tess Whitford | Acts | defends her a little: she did the same thing, and Ruth got hurt | 100-12 Ahdia Bacchus |
 | 100-19.3.p02.500.005 | Tess Whitford | Relationship | defends her a little | 100-12 Ahdia Bacchus |
 | 100-2.3.p02.600.005 | Ruth Carter | Acts | counters: one bad call owned the next day, against months of "Fine" | 100-19 Tess Whitford |
@@ -158,10 +153,10 @@ Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality boar
 | 510-1.3.p02.200.001 | The Go Squad | Fact | a whole march saw their faces; nobody is sure they are in the clear, so masks stay on |  |
 | 100-19.3.p02.600.006 | Tess Whitford | Acts | isn't going to dinner and isn't answering him | 100-32 Chief John Whitford |
 | 100-19.3.p02.500.006 | Tess Whitford | Relationship | not answering him, on dinner or the board seat | 100-32 Chief John Whitford |
-| 100-21.3.p02.600.003 | Leah Turner | Acts | turns off the news about the police board | 100-19 Tess Whitford |
+| 100-21.3.p02.600.002 | Leah Turner | Acts | turns off the news about the police board | 100-19 Tess Whitford |
 | 510-1.3.p02.500.002 | The Go Squad | Relationship | back her by being the family she wants; nobody makes anything of the seat | 100-19 Tess Whitford |
 | 100-20.3.p02.240.001 | Victor Hernandez | Mind | likes Leta a little less for wanting Tess at the ball, and says nothing | 100-P2 Leta Owolowo |
-| 100-20.3.p02.500.004 | Victor Hernandez | Relationship | likes her a little less for wanting Tess at the ball | 100-P2 Leta Owolowo |
+| 100-20.3.p02.500.003 | Victor Hernandez | Relationship | likes her a little less for wanting Tess at the ball | 100-P2 Leta Owolowo |
 | 100-16.3.p02.240.001 | Ben Bukowski | Mind | thinks the dictators are getting off easy | 730-P3 The disappearing dictators |
 | 100-2.3.p02.600.006 | Ruth Carter | Acts | presses him afterward about what's on his mind | 100-16 Ben Bukowski |
 | 100-16.3.p02.600.001 | Ben Bukowski | Acts | shrugs, then gives her the Barrett line | 100-2 Ruth Carter |
@@ -212,14 +207,14 @@ Story time T5.2910.020 (provisional, not on the timeline). Cleared: cleared by J
    Known by: Victor, Korede.
 2. Victor doesn't ask what's wrong. He gives him rice sacks to carry and walks beside him. On the second trip he says, to the sacks, that he wasn't at the vigil yesterday morning and should have been. He was there, in a mask, being beaten. The front desk hears it.
    Known by: Victor, Korede.
-3. He tells him he bit someone's head off this morning. Korede opens up: he cried until he couldn't stand, he has wanted out since the first march, and he goes because Leta organizes them. Does that make him a fake? Victor says no.
-   Known by: Victor, Korede.
+3. ~~He tells him he bit someone's head off this morning. Korede opens up: he cried until he couldn't stand, he has wanted out since the first march, and he goes because Leta organizes them. Does that make him a fake? Victor says no.~~
+   WITHDRAWN: Joe, B-0831: Victor doesn't snap at Leah, so he has nothing to tell Korede about it. New wording is coming
 4. Victor shows him how to move someone who's stuck. Korede tells him the wall is where the police want you, and Victor says he's right. Korede asks what you do if the person isn't stuck but just won't leave. Victor has no move for that.
    Known by: Victor, Korede.
 5. Korede says he's glad Victor wasn't there, because that's why he could come to him, and forgives him for missing it. Victor says "Okay" to the rice.
    Known by: Victor, Korede.
-6. Korede goes and says he'll be back for the rest. Alone, Victor can't lift a sack. He starts a message to Leah and doesn't send it.
-   Known by: Victor.
+6. ~~Korede goes and says he'll be back for the rest. Alone, Victor can't lift a sack. He starts a message to Leah and doesn't send it.~~
+   WITHDRAWN: Joe, B-0831: Victor doesn't snap at Leah, so there is no message to start. New wording is coming
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
@@ -227,26 +222,17 @@ Story time T5.2910.020 (provisional, not on the timeline). Cleared: cleared by J
 | 100-P1.3.p03.100.001 | Korede Owolowo | On the page | at the community center | 410-27 The community center, Old Caledonia |
 | 100-20.3.p03.100.002 | Victor Hernandez | On the page | at the community center | 410-27 The community center, Old Caledonia |
 | 100-20.3.p03.240.002 | Victor Hernandez | Mind | guesses wrongly that it is about the borrowed tux | 100-P1 Korede Owolowo |
-| 100-20.3.p03.600.004 | Victor Hernandez | Acts | gives him rice sacks to carry and walks beside him, without asking what's wrong | 100-P1 Korede Owolowo |
-| 100-20.3.p03.600.005 | Victor Hernandez | Acts | tells him he wasn't at the vigil; he was there, masked, being beaten | 100-P1 Korede Owolowo |
-| 100-20.3.p03.500.005 | Victor Hernandez | Relationship | lies to him about the vigil | 100-P1 Korede Owolowo |
+| 100-20.3.p03.600.003 | Victor Hernandez | Acts | gives him rice sacks to carry and walks beside him, without asking what's wrong | 100-P1 Korede Owolowo |
+| 100-20.3.p03.600.004 | Victor Hernandez | Acts | tells him he wasn't at the vigil; he was there, masked, being beaten | 100-P1 Korede Owolowo |
+| 100-20.3.p03.500.004 | Victor Hernandez | Relationship | lies to him about the vigil | 100-P1 Korede Owolowo |
 | 100-20.3.p03.630.001 | Victor Hernandez | Setup planted | the mentoring starts on this lie, and the kid trusts him because of it; no payoff named | 100-P1 Korede Owolowo |
-| 100-20.3.p03.600.006 | Victor Hernandez | Acts | tells him he bit someone's head off this morning | 100-P1 Korede Owolowo |
-| 100-P1.3.p03.600.002 | Korede Owolowo | Acts | tells him he cried until he couldn't stand and has wanted out since the first march | 100-20 Victor Hernandez |
-| 100-P1.3.p03.240.001 | Korede Owolowo | Mind | goes to the marches because Leta organizes them; asks if that makes him a fake | 100-P2 Leta Owolowo |
-| 100-P1.3.p03.500.001 | Korede Owolowo | Relationship | goes because she organizes them | 100-P2 Leta Owolowo |
-| 100-20.3.p03.600.007 | Victor Hernandez | Acts | tells him no, he isn't a fake | 100-P1 Korede Owolowo |
-| 100-20.3.p03.600.008 | Victor Hernandez | Acts | teaches him how to move someone who is stuck | 100-P1 Korede Owolowo |
-| 100-P1.3.p03.600.003 | Korede Owolowo | Acts | teaches him that the wall is where the police want you | 100-20 Victor Hernandez |
-| 100-P1.3.p03.600.004 | Korede Owolowo | Acts | asks what you do if the person isn't stuck but won't leave; Victor has no answer | 100-20 Victor Hernandez |
-| 100-20.3.p03.500.006 | Victor Hernandez | Relationship | starts mentoring him | 100-P1 Korede Owolowo |
-| 100-P1.3.p03.600.005 | Korede Owolowo | Acts | says he's glad Victor wasn't there, and forgives him for missing it | 100-20 Victor Hernandez |
-| 100-P1.3.p03.500.002 | Korede Owolowo | Relationship | trusts him because of the lie | 100-20 Victor Hernandez |
-| 100-20.3.p03.600.009 | Victor Hernandez | Acts | says "Okay" to the rice | 100-P1 Korede Owolowo |
-| 100-P1.3.p03.600.006 | Korede Owolowo | Acts | leaves and says he'll be back for the rest | 100-20 Victor Hernandez |
-| 100-20.3.p03.230.002 | Victor Hernandez | Body | alone, can't lift a sack |  |
-| 100-20.3.p03.600.010 | Victor Hernandez | Acts | starts a message to her and doesn't send it | 100-21 Leah Turner |
-| 100-20.3.p03.500.007 | Victor Hernandez | Relationship | can't send her the message he starts | 100-21 Leah Turner |
+| 100-20.3.p03.600.005 | Victor Hernandez | Acts | teaches him how to move someone who is stuck | 100-P1 Korede Owolowo |
+| 100-P1.3.p03.600.002 | Korede Owolowo | Acts | teaches him that the wall is where the police want you | 100-20 Victor Hernandez |
+| 100-P1.3.p03.600.003 | Korede Owolowo | Acts | asks what you do if the person isn't stuck but won't leave; Victor has no answer | 100-20 Victor Hernandez |
+| 100-20.3.p03.500.005 | Victor Hernandez | Relationship | starts mentoring him | 100-P1 Korede Owolowo |
+| 100-P1.3.p03.600.004 | Korede Owolowo | Acts | says he's glad Victor wasn't there, and forgives him for missing it | 100-20 Victor Hernandez |
+| 100-P1.3.p03.500.001 | Korede Owolowo | Relationship | trusts him because of the lie | 100-20 Victor Hernandez |
+| 100-20.3.p03.600.006 | Victor Hernandez | Acts | says "Okay" to the rice | 100-P1 Korede Owolowo |
 
 ## Move 3, villains: cleared, not ratified
 
