@@ -2666,3 +2666,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Corrects Claude's 'simply gone' in B-0659. At the truck the squad suddenly have all their powers. They say 'Ahdia, it's her, she's back!' and use their powers in a coordinated way, each of them contributing, to stop the truck just in the nick of time. Leah is blind (B-0658) and does not see her; the readers never see her either. The team feels joyful that she is finally back. (It is Ahdia-Prime, unseen, B-0535; our Ahdia never got up.) The save is the squad's own, together. SETUP: the squad's powers depending on Ahdia; Ruth's realization that together they are unbeatable (B-0487); Leah blind. PAYOFF: the coordinated stop; the joy that turns when Ruth finds Ahdia out cold in front of the island show; Prime revealed at the end of the next book.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-0659
+
+## 2026-12-31: How the squad find the lab at 34 (B-0661)
+
+**Joe, verbatim:** "yeah that fill works"
+
+**Ruled:** Joe accepts Claude's fill: from the MCC Leah finds where the fear is coming from, because the drone can detect Eidolon (B-0478); the reading is under TRIOMF, across town from the march at city hall. Tess already saw clones in the TRIOMF garage at 19, so she knows what is down there. The drone translocates Ruth, Tess, Victor and Ben in. So the clone lab is under TRIOMF. SETUP: FAERIS can detect Eidolon (B-0478); Tess in the TRIOMF garage at 19; Ruth gives Leah the drone (B-0651). PAYOFF: the squad arrive in the lab unseen (B-0656).
+
+**Filed:** book-level
