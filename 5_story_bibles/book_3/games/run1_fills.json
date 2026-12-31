@@ -1621,7 +1621,7 @@
     ]
    ],
    [
-    "Nobody has an answer. \"Let's go,\" says Ruth. \"I'm on at six.\"",
+    "Nobody has an answer. \"Let's go,\" says Ruth.",
     "Joe: \"the trick being she's not mentioned in the narrative.\" The cause they're circling is Diana. She isn't named and does nothing.",
     [
      "Ahdia",
@@ -1650,7 +1650,7 @@
   "fixed": "A piece that hasn't moved yet comes out for the first time. A fine move. Eight moves in, nothing has been taken by either side.",
   "beat": [
    [
-    "Two in the morning, an all-night laundromat under some flats. A hotel housekeeper and a cab driver, strangers, are trying to fold a fitted sheet and can't. They laugh. Eidolon comes in. What brings him isn't fear.",
+    "Two in the morning, the back step of a hotel where the cabs wait. The night housekeeper and a cab driver, strangers, are trying to fold a fitted sheet and can't. They laugh. Eidolon comes near. What brings him isn't fear.",
     "Timing low: he gets there as the first laugh is ending. Where he's been until now isn't said.",
     [
      "Eidolon"
@@ -1678,7 +1678,7 @@
     ]
    ],
    [
-    "They go home. He's still hungry, and now it's for something he can't eat.",
+    "The cab gets a call, and she goes back in. He's still hungry, and now it's for something he can't eat.",
     "Cost a little high: it leaves him a bit thinner.",
     [
      "Eidolon"
@@ -1695,9 +1695,189 @@
   ],
   "open": [],
   "later": [
-   "Webb was at a dry cleaner's last move, and this is a laundromat. Two in a row. The place can change without touching the rest.",
    "At move 6 he was disgusted by whoever makes fear to use people. Here he isn't angry at Bellatrix, who did that to him.",
    "Nothing says why a laugh can reach him now, or which night this is."
+  ]
+ },
+ "17": {
+  "fixed": "The squad pushes forward into the middle: the first contact of the game. It offers something up. A small slip. A thinking move.",
+  "beat": [
+   [
+    "An old pool hall, half empty, with coin tables. Leta has asked them out. She and Victor play Ruth and Leah. She passes Victor the bridge so he won't stretch his ribs, and drags over a stool for Leah, who won't sit on it.",
+    "Joe: \"she invites them to a pool hall.\" Regard with Victor high, with Leah a little high.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "\"They gave him his job back.\" \"He wasn't some junkie or ex-con,\" Ruth says. \"The man was an engineer.\" \"And if he wasn't an engineer?\" \"Then he's still dead.\" It comes a beat late.",
+    "Joe: \"They're discussing the fact that Webb is being reinstated.\" Ruth's line is from Book 2's argument. Regard with Ruth a little low.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "\"Right now it's nice to care. Give it a year. I've been the punchline. They'll want it back.\" Leah starts to say something, and sits down.",
+    "Joe: \"It's popular now to be socially just. Then it will become an easy punching bag again.\"",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "Only the eight is left, and it's easy. Her cue ticks against the white. She straightens up and says it to the table: \"I know who you are. All of you here.\"",
+    "Joe: \"She says she knows who they are and she needs them more than ever.\" Nerve low. Skill high.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "Victor: \"I'm just a director at a—\" It dies there. Ruth won't say yes, because the others aren't hers to give, and she won't say no. \"I never thanked you.\" Leta sees Leah isn't surprised, and doesn't give her away.",
+    "Trust with Victor high, and her regard for him rises 1. Insight a little high.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "She takes the shot anyway. The eight drops, and the white goes in after it. She's lost. \"I need you more than ever. I hate that.\" All she asks is that they don't stop. Leah, to Ruth: \"I knew. Since the church.\"",
+    "Luck a little low. Cost a little high: she can't go back to not knowing.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "The table keeps every ball but the white. She picks it up. \"Has anybody seen Tess?\" They're all too slow. \"She's working a lot.\" \"Nights.\" \"She's all right.\" \"The shower's wet when I get home. That's what I get.\"",
+    "Joe: \"she thinks Tess is avoiding her. Tess is.\"",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "Ruth racks them again and holds out her hand for the white. Leta keeps hold of it.",
+    "Nobody has promised her anything.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ]
+  ],
+  "rests_on": "Leta stepping in front of Ruth, her hint to Leah, and Webb getting his uniform.",
+  "rests_why": "The end of Book 2, and moves 4 and 7.",
+  "honors_to": "Leta has said it, and it can't be taken back.",
+  "honors_to_why": "The board: what she pushes forward is taken next turn. It's the first piece lost in the book, and it's the squad's.",
+  "present": [],
+  "rulings": [
+   "\"She says she knows who they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since the truck night and she thinks Tess is avoiding her. Tess is.\"",
+   "\"she invites them to a pool hall\""
+  ],
+  "open": [
+   "Whether Leta knows about Tess too. \"All of you here\" leaves it hanging.",
+   "Victor told Korede he missed the vigil. Leta was there and knows better now, and it doesn't come up.",
+   "It shows how much she needs them more plainly than it shows she won't stop, with them or without them.",
+   "Ruth said nobody could have kept their faces. She doesn't react to being wrong."
+  ]
+ },
+ "18": {
+  "fixed": "The first capture of the game. The piece the squad just pushed forward is taken. Their best move. A fighting move.",
+  "beat": [
+   [
+    "Two glasses at the Montclair clubhouse. The Secretary gets Whitford to close the courthouse square, for safety. Whitford thinks it was his own idea. The guards come from the oversight office, so there won't be a cop for anybody to shout at.",
+    "Charisma and insight high. He wants them off the streets before Kain has them killed, and thinks of it as mercy.",
+    [
+     "Secretary of Defense",
+     "Whitford"
+    ]
+   ],
+   [
+    "At dusk Leta brings people to the courthouse steps, because of Webb. It's raining. There's a fence. The guards are polite, and point them to a lot past the docks, two miles off, where they're allowed to be.",
+    "The board: the first piece lost in the book, and it's the squad's. Luck high: the rain. Timing a little high.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "Isaiah Bennett's photograph and the candles have already been boxed up. A guard hands Leta the box.",
+    "The night before, all she asked was that they don't stop.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "There's nobody to fight. Leah shakes the fence until her palms split.",
+    "His regard for her kind is low and his trust very low, and it drops 1.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "Leta carries the box the two miles and hears the crowd peel away behind her. Victor gives an old man his shoulder, on ribs that haven't healed. Ruth warms other people's hands until her own won't close. Leah limps the whole way.",
+    "Each of the four loses 2 of health and 2 of morale.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "At the lot there aren't any cameras, and nobody walks past. They all blame Whitford.",
+    "Joe: \"the issues won't trend forever.\" Notice low: nobody asks whose guards they are.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ]
+  ],
+  "rests_on": "The crowd at the courthouse, the oversight office and its guards, and what Leta said at the pool hall.",
+  "rests_why": "The end of Book 2, move 2, villains, and move 9, squad.",
+  "honors_to": "They've lost the courthouse steps, and they don't know who took them.",
+  "honors_to_why": "The board: the squad take back on the same square next turn, and the way to their own flag stands open from here on.",
+  "present": [
+   "Oversight guards",
+   "Marchers"
+  ],
+  "rulings": [
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+  ],
+  "open": [],
+  "later": [
+   "Leta leads them away and never says why. She'd have a reason.",
+   "Leah found out in Book 2 that the police had been pulled and private guards put in their place. She doesn't ask whose guards these are.",
+   "The guards belong to the Secretary's other piece, the oversight office. Nothing here uses the lieutenant from move 3.",
+   "TRIOMF is on every corner, and none of them are at the courthouse."
   ]
  }
 }
