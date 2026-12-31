@@ -561,3 +561,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In the actual run Tess is on the piece that costs the game (the squad's first pawn, e2), and her two other pieces are high positive contribution pieces. Which two is Claude's fill, chosen so Ahdia still has the most moves (B-0745): the a2 pawn and the b1 knight.
 
 **Filed:** ARCS:CHR-TESS; amends B-0745
+
+## 2026-12-31: Tess's arc in Book 3 (B-0777)
+
+**Joe, verbatim:** "I think this is also fine, because while Ahdia is in fact the main character, Tess is a fan favorite and it's her time to fail on the big stage. She's going to lose Leta in this book. Her character arc in this book is essential. And Ahdia does more with less."
+
+**Ruled:** Tess is going to lose Leta in this book, and it is her time to fail on the big stage. Her character arc in this book is essential. Ahdia is the main character, and does more with less.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-LETA, ARCS:CHR-AHDIA
