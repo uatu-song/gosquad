@@ -177,3 +177,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Every character carries a health meter and a morale meter through the book. Whether further meters are needed was asked, not decided.
 
 **Filed:** book-level; amends B-0692
+
+## 2026-12-31: Book 3 process: go-ahead to test the dice calculation (B-0697)
+
+**Joe, verbatim:** "Okay. Let's test it out"
+
+**Ruled:** After the proposal of three meters (Health, Morale, Power; Heat optional) and the per-move calculation, Joe: okay, test it. Taken as a go to trial the process as proposed, not as locking its parts.
+
+**Filed:** book-level; amends B-0696

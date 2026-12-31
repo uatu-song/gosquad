@@ -1,0 +1,115 @@
+{
+ "move": {
+  "tag": "1",
+  "san": "e4",
+  "piece": "White e2 pawn",
+  "value": 0.0,
+  "skill_stat": "Intelligence",
+  "holders": [
+   "Ruth",
+   "Victor",
+   "Ryu"
+  ]
+ },
+ "owner_rolls": {
+  "Ruth": 15,
+  "Victor": 11,
+  "Ryu": 9
+ },
+ "owner": "Ruth",
+ "factors": [
+  {
+   "factor": "Skill",
+   "roll": 13,
+   "mod": 2,
+   "weight": 1,
+   "score": 4.5
+  },
+  {
+   "factor": "Nerve",
+   "roll": 11,
+   "mod": 0,
+   "weight": 2,
+   "score": 1.0
+  },
+  {
+   "factor": "Insight",
+   "roll": 6,
+   "mod": 1,
+   "weight": 1,
+   "score": -3.5
+  },
+  {
+   "factor": "Charisma",
+   "roll": 1,
+   "mod": 1,
+   "weight": 1,
+   "score": -8.5
+  },
+  {
+   "factor": "Romance",
+   "roll": 18,
+   "mod": 0,
+   "weight": 1,
+   "score": 7.5
+  },
+  {
+   "factor": "Trust",
+   "roll": 6,
+   "mod": 0,
+   "weight": 4,
+   "score": -18.0
+  },
+  {
+   "factor": "Luck",
+   "roll": 1,
+   "mod": 0,
+   "weight": 1,
+   "score": -9.5
+  },
+  {
+   "factor": "Timing",
+   "roll": 6,
+   "mod": -1,
+   "weight": 1,
+   "score": -5.5
+  },
+  {
+   "factor": "Notice",
+   "roll": 4,
+   "mod": 0,
+   "weight": 1,
+   "score": -6.5
+  },
+  {
+   "factor": "Cost",
+   "roll": 18,
+   "mod": -1,
+   "weight": 1,
+   "score": 6.5
+  }
+ ],
+ "read": [
+  {
+   "factor": "Trust",
+   "roll": 6,
+   "mod": 0,
+   "weight": 4,
+   "score": -18.0
+  },
+  {
+   "factor": "Luck",
+   "roll": 1,
+   "mod": 0,
+   "weight": 1,
+   "score": -9.5
+  },
+  {
+   "factor": "Charisma",
+   "roll": 1,
+   "mod": 1,
+   "weight": 1,
+   "score": -8.5
+  }
+ ]
+}
