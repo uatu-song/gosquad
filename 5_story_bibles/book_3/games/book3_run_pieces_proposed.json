@@ -6,8 +6,8 @@
  ],
  "Ruth": [
   "h1 rook",
-  "b1 knight",
-  "a2 pawn"
+  "a2 pawn",
+  "a1 rook"
  ],
  "Tess": [
   "a2 pawn",
@@ -15,7 +15,7 @@
   "e2 pawn"
  ],
  "Ben": [
-  "f1 bishop",
+  "b1 knight",
   "a1 rook",
   "d1 queen"
  ],

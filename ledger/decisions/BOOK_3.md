@@ -649,3 +649,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ruth's totals are split with Ben so that she has more moves than him but fewer points. Pieces picked by Claude to do it: Ruth h1 rook, b1 knight, a2 pawn (7 moves, +25.6); Ben f1 bishop, a1 rook, d1 queen (6 moves, +52.6). Ruth no longer holds the a1 rook. She is still the bad ass leader of B-0785.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-BEN; amends B-0785
+
+## 2026-12-31: More moves for Ruth (B-0788)
+
+**Joe, verbatim:** "Give a few more moves to Ruth"
+
+**Ruled:** Ruth gets a few more moves. Pieces picked by Claude to do it, keeping B-0787's split (more moves than Ben, fewer points): Ruth h1 rook, a2 pawn, a1 rook (10 moves, +62.4); Ben b1 knight, a1 rook, d1 queen (8 moves, +68.9). They share the a1 rook.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-BEN; amends B-0787
