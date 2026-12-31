@@ -49,6 +49,7 @@ P* B-0491 her realization (together they are unbeatable)
 N Joe has locked this journey (B-0504). No beat yet for the flashback or the realization. An early beat that shows this fear on Ruth before Eidolon turns it up is not placed.
 = unmask|710|"Unmask": Kain's taunt, Jericho's reasoning, Ruth's order
 J B-0491 "Then she tells them what to do: unmask. They trust her"
+J B-0545 "is the unmasking so that the people have nothing to fear from them"
 J? B-0493 "Who says that? Kain? That would be ironic"
 A B-0492 "word"
 S M12:3 as terrorists, and asks the chief, by first name, for emergency powers against masks
@@ -812,4 +813,4 @@ N Placed by Joe in move 23. No ratified beat yet.
 J B-0544 "They have to have some kind of plan to neutralize Eidolon"
 J B-0544 "they come up with a guess that since it's a vapor, they deal with it like a vapor"
 S* B-0544 since it is a vapor, they deal with it like a vapor
-N Placed by Joe in move 23. No ratified beat yet. How they do it, and what comes of it from move 27 on, is not set.
+N Placed by Joe in move 23. No ratified beat yet. Who knows how is held: Ruth most likely, or Ben (B-0546). How they do it, and what comes of it from move 27 on, is not set.
