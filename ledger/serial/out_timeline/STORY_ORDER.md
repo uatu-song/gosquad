@@ -1866,10 +1866,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M22 10, on the television nobody is watching
 - Shown: Book 2 move 22 10 (The Secretary of Defense)
 
-**T5.2110.060~2899.918** Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does (920-P186; somewhere between)
-- Placed by: move 23, at the Parkour Academy; not ratified as beats yet; Ahdia is not in the room
-- Rulings: B-0541, B-0542, B-0551
-- Part of it, off the page: Ruth Carter, Tess Whitford, Leah Turner, Victor Hernandez, Ben Bukowski
+**T5.2110.060~2899.918** Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know its name and what it does (920-P186; somewhere between)
+- Placed by: move 23, at the Parkour Academy; not ratified as beats yet; Ahdia is not in the room, and Leah is at the penthouse
+- Rulings: B-0541, B-0542, B-0551, B-0552
+- Part of it, off the page: Ruth Carter, Tess Whitford, Victor Hernandez, Ben Bukowski
 
 **T5.2110.061~2899.919** Tess realizes she is responsible for Ruth's state of mind (920-P187; somewhere between)
 - Placed by: move 23, as the recording plays; not ratified as beats yet
@@ -1899,7 +1899,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2110.190~2899.970** Ruth takes CR-7 for herself in a panic and injects Leah instead (920-P158; somewhere between)
 - Placed by: before the unmasking; which move is not placed
-- Rulings: B-0501, B-0502, B-0504
+- Rulings: B-0501, B-0502, B-0504, B-0552
 
 **T5.2110.195~2899.975** Leah arrives with Ruth, still limping (920-P160; somewhere between)
 - Placed by: move 29; no beats yet
