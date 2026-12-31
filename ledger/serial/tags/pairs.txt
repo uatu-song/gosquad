@@ -393,7 +393,7 @@ B-0796 LETA TESS >3 | A maybe: at the courthouse Tess thinks about marrying her.
 B-0798 LETA TESS >3 | The night Book 2 ends, Leta is out working as an organizer after the protest they were both at; Tess is home alone.
 B-0800 LETA TESS >3 | Tess wonders what Leta saw when she unmasked near her.
 B-0800 TESS WHITFORD >3 | His dinner text doesn't touch what she watched him do hours earlier, directing the police.
-B-0804 TESS SQUAD >3 | The squad supporting Tess is the focus of the penthouse meeting.
+B-0804 TESS SQUAD >3 | The squad supports her at the penthouse meeting. It was to be the focus; B-0824 makes the confrontation with Ahdia the focus.
 B-0805 AHDIA RUTH >3 | The morning after, Ruth calls the whole team to talk about what she learned about Ahdia: Exile Island.
 B-0808 AHDIA SQUAD >3 | They ask how the powers came back at the truck; she answers confused and seems to be crying wolf. Trust is high from Ahdia toward them and low from them toward her.
 B-0809 AHDIA RYU >3 | She gives him up to the team as the one who knew.
@@ -409,3 +409,4 @@ B-0821 AHDIA SQUAD >3 | The team focuses on her lying.
 B-0822 AHDIA RYU >3 | Ryu, the FAERIS wrangler, smuggled her a spare FAERIS.
 B-0823 TESS SQUAD >3 | They back her by being the family she wants, not the family she has.
 B-0823 TESS WHITFORD >3 | She is not going to dinner or answering him; she wants nothing to do with him, and only gathers intel from him, unwillingly.
+B-0824 AHDIA SQUAD >3 | They confront her about the absurdity of it; that is the focus of the penthouse meeting.
