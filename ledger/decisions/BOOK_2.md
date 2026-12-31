@@ -1998,3 +1998,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ryu has been forgotten in the back half and must be accounted for: if CADENS is that compromised (Eidolon inside it, operatives infected, moves 19-20 on), Ryu would be impacted. How he is impacted is not decided.
 
 **Filed:** ARCS:CHR-RYU, ARCS:CHR-EIDOLON
+
+## 2026-12-30: Ruth's journey is the centre everything else orbits (B-0555)
+
+**Joe, verbatim:** "I can't believe we're not closer to the end based on the story. Frankly, I'm confused. I thought we mapped out Ruth's journey so why aren't we more certain of things? Her journey is what everything else needs to orbit around and support."
+
+**Ruled:** Ruth's journey (locked, B-0504) is what everything else in the back of Book 2 needs to orbit around and support. Other characters' beats from here to the end are placed to serve it, not treated as open questions of equal weight.
+
+**Filed:** ARCS:CHR-RUTH
