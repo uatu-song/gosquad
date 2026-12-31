@@ -1990,3 +1990,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Leah's injuries are a knee injury and a face contusion; she is not on death's door, just unable to move. MAYBE (not settled): it makes sense that she is at the parkour academy with the rest of the team for moves 23 and 24 after all, instead of at the penthouse (B-0552). The proposed shots are written with her at the Academy, marked as a maybe. That Ruth would otherwise have to go back to the penthouse to inject her is not a big deal either way.
 
 **Filed:** ARCS:CHR-LEAH, CHAPTERS:CH-2-23, CHAPTERS:CH-2-24; amends B-0552
+
+## 2026-12-30: Ryu is impacted by the compromise of CADENS (B-0554)
+
+**Joe, verbatim:** "We're forgetting about Ryu. If CADENS is that compromised, he'd be impacted"
+
+**Ruled:** Ryu has been forgotten in the back half and must be accounted for: if CADENS is that compromised (Eidolon inside it, operatives infected, moves 19-20 on), Ryu would be impacted. How he is impacted is not decided.
+
+**Filed:** ARCS:CHR-RYU, ARCS:CHR-EIDOLON
