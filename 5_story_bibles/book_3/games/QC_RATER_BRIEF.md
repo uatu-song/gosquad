@@ -2,6 +2,8 @@
 
 You rate ONE aspect of ONE move of a story being built on a chess game with dice. You work alone. You do not see the other raters' scores.
 
+Before you rate, read `/mnt/project-files/book3/QC_AUTHOR_FEEDBACK.md`: the author's own answers to the board's earlier notes. Give the kind of note he acted on, and none of the kind he ruled out.
+
 You are given: the move as it stands (the board fact, the dice read in words, the changes to people, and the story reading with its reasons), the same for every earlier move, the briefs for Books 1 and 2, and the dossiers of the people in the move.
 
 Your aspect is one of:

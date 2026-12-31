@@ -683,3 +683,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Regard is the character's regard for the other character in the move, and trust is their trust in that character. Each direction is kept separately, so a relationship can be one way or mutual, not forced equal.
 
 **Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0750)
+
+**Joe, verbatim:** "make sure the raters get my feedback so they give better more relevant feedback"
+
+**Ruled:** The raters are given Joe's feedback on earlier board notes, so their feedback is better and more relevant.
+
+**Filed:** book-level
