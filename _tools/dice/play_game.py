@@ -19,6 +19,7 @@ PAIRF = ["Regard","Trust"]
 STATFOR = {"Timing":"Speed","Insight":"Wisdom","Charisma":"Charisma","Nerve":"Nerve"}
 BAR = {1:7, 2:6, 3:5}
 CAP = 2
+TOP = 10                       # card stats: 1 to 7 is the human scale, 8 to 10 is beyond it
 clamp = lambda v, lo, hi: max(lo, min(hi, v))
 def two_d10(what): return dice.roll(10, what) + dice.roll(10, what)
 def level(d): return "very high" if d >= 8 else "high" if d > 0 else "very low" if d <= -8 else "low"
@@ -39,7 +40,7 @@ def new_state(cast):
     st["clears"] = collections.defaultdict(list)      # (person, factor) -> owned-move numbers where it cleared the bar
     st["quiet"] = collections.Counter()               # (person, factor) -> owned moves in a row it stayed quiet
     st["owned"] = collections.Counter(); st["groups"] = collections.defaultdict(list); st["benched"] = set()
-    st["events"] = []
+    st["events"] = []; st["streak"] = {}; st["start_cards"] = copy.deepcopy(cast["cards"])
     return st
 def stand(st, a, b):
     return st["standing"].setdefault(pk(a, b), dict(Regard=0, Trust=0, status=None))
@@ -105,7 +106,7 @@ def play_move(st, mv, n):
     cost = next(x for x in res if x["factor"] == "Cost")["off"]
     which = "Health" if sstat in ("Fighting","Agility") else "Power" if sstat == "Power" else "Morale"
     if cost >= 4:
-        d = 3 if cost >= 7 else 2; M[owner][which] = max(0, M[owner][which] - d); ev.append(("meter", owner, which, -d))
+        d = (3 if cost >= 7 else 2) + (1 if M[owner][which] <= 5 else 0); M[owner][which] = max(0, M[owner][which] - d); ev.append(("meter", owner, which, -d))
     elif cost <= -6:
         low = min(("Health","Power"), key=lambda k: M[owner][k])
         if M[owner][low] < 10: M[owner][low] += 1; ev.append(("meter", owner, low, +1))
@@ -138,16 +139,20 @@ def play_move(st, mv, n):
             st["quiet"][key] += 1
             if st["quiet"][key] >= 5 and W.get(f, 1) > 1:
                 W[f] -= 1; st["quiet"][key] = 0; ev.append(("weight", owner, f, -1))
-    # 7d. the card
-    need = 10 if not scene_mates else 15
-    C = st["cards"][owner]
-    if abs(v) >= need:
-        for x in res:
-            if x.get("stat") and x["notable"]:
-                if x["off"] > 0 and v < 0 and C[x["stat"]] < 7: C[x["stat"]] += 1; ev.append(("card", owner, x["stat"], +1))
-                if x["off"] < 0 and C[x["stat"]] > 1: C[x["stat"]] -= 1; ev.append(("card", owner, x["stat"], -1))
-        d = 1 if v > 0 else -1
-        if 1 <= C["Confidence"] + d <= 7: C["Confidence"] += d; ev.append(("card", owner, "Confidence", d))
+    # 7d. the card. Gains and losses by the same rule. A stat can pass 7 (the top of the ordinary human scale) up to TOP.
+    # Momentum: a third change in a row in the same direction, and each one after, counts double.
+    C = st["cards"][owner]; big = abs(v) >= 10
+    def change(stat, d):
+        run = st["streak"].get(owner, 0)
+        run = (run + d) if run * d > 0 else d
+        st["streak"][owner] = run
+        d2 = d * (2 if abs(run) >= 3 else 1)
+        new = clamp(C[stat] + d2, 1, TOP)
+        if new != C[stat]: ev.append(("card", owner, stat, new - C[stat])); C[stat] = new
+    for x in res:
+        if x.get("stat") and x["notable"] and (big or abs(x["off"]) >= 8):
+            change(x["stat"], 1 if x["off"] > 0 else -1)
+    if big: change("Confidence", 1 if v > 0 else -1)
     # 7e. status
     for o in others:
         s = stand(st, owner, o)

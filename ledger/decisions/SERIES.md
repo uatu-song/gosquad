@@ -547,3 +547,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Joe's reading of how outcomes should pile up over a game: by the end, someone should end up near death or superhuman. Changes should accumulate to real extremes for someone, not stay mild.
 
 **Filed:** book-level; amends B-0703
+
+## 2026-12-31: Chess and dice system: characters can end transformed (B-0714)
+
+**Joe, verbatim:** "people ending up transformed needs to be a possibility--that's what a good story does to characters"
+
+**Ruled:** People ending up transformed must be a possibility; that is what a good story does to characters. Gains and losses follow one rule, streaks carry momentum, and a stat can pass the ordinary scale.
+
+**Filed:** book-level; amends B-0713

@@ -117,9 +117,9 @@ Only results that cleared the bar change anything. "Very" means 8 or more from 1
 
 **5.3 Weights.** A factor that clears the bar in three of a person's last eight owned moves gains a weight point (to 3 at most). A weighted factor that stays quiet for that person's next five owned moves loses one.
 
-**5.4 The card.** Only on a move worth 10 or more either way for a person acting alone, 15 or more with teammates in the scene. A result that cleared the bar high on a move that went badly: that stat goes up one. A result that cleared the bar low: that stat goes down one. Confidence goes up one after owning such a move that went well, down one after one that went badly.
+**5.4 The card.** People can end a story transformed. A stat that cleared the bar on a move worth 10 or more either way, or landed 8 or more from 11 on any move, changes by one for the owner: up if it was high, down if it was low. Gains and losses follow the same rule. Momentum: a third change in a row in the same direction, and each one after, counts double. A stat can rise past 7, the top of the ordinary scale, as far as 10, and can fall to 1. Confidence goes up one after owning a move worth 10 or more that went well, down one after one that went badly. A meter already at 5 or below takes 1 more from each Cost hit.
 
-**5.5 How credit and blame divide.** Card changes go to the owner. Alone, a smaller move is enough to change them (5.4); in company it takes a bigger one. Morale is shared by everyone in the scene.
+**5.5 How credit and blame divide.** Card changes go to the owner. Morale is shared by everyone in the scene.
 
 **5.6 Groups keep a record.** Each distinct set of people who share a move has its results logged under that grouping, so a pair or trio that keeps succeeding or failing together can be seen.
 
@@ -153,7 +153,7 @@ Move: a rook takes a pawn. The board scores it plus 30 for the mover's side. Two
 - Rolls (two d10 each): Skill 13 plus 2 is 15, 4 above: not read. Nerve 6, pushed 0 (Nerve 3 and Confidence 4 average to just under 4, rounded toward zero), 5 below: not read even at the lowered bar of 6. Insight 12: not read. Charisma 9: not read. Luck 19, 8 above: read, very high. Timing 10 plus 1: not read. Notice 11: not read. Cost 16, 5 above: not read, but it still costs (5.1). Regard with B 12, pushed 0: not read. Trust with B 3, pushed minus 1, is 2, 9 below: read, very low.
 - The read: Luck very high, Trust with B very low.
 - Inside a fixed good outcome: A got lucky, and B stopped relying on A while it happened.
-- Changes, in order. Meters: Cost 5 above takes 2 from A's Health; the value of plus 30 lifts Morale 1 for A's whole side and drops it 1 for the other side; holders of the taken pawn lose 2 Morale and 2 Health. Standing: the bare Trust dice were 3, 8 below, so Trust between A and B drops 2, to minus 4: broken. Card: a move worth 15 or more in company, went well: A's Confidence goes to 5. No stat cleared the bar, so no stat moves.
+- Changes, in order. Meters: Cost 5 above takes 2 from A's Health; the value of plus 30 lifts Morale 1 for A's whole side and drops it 1 for the other side; holders of the taken pawn lose 2 Morale and 2 Health. Standing: the bare Trust dice were 3, 8 below, so Trust between A and B drops 2, to minus 4: broken. Card: a move worth 10 or more that went well: A's Confidence goes to 5. No stat cleared the bar or landed 8 away, so no stat moves.
 
 ## What changed
 
@@ -161,13 +161,14 @@ From 0.1 to 0.2: two dice added together replace a single d20; a bar must be cle
 
 From 0.2 to 0.3, after a second outside read: nothing pushes a roll by more than 2; standing changes are judged on the bare dice, so pairs can mend or sour from anywhere; rolls use the numbers as they stood when the move began; Cost, Morale and card changes fire often enough to matter inside one game; Confidence feeds Nerve; a captured piece costs its holders.
 
-## What 300 practice games showed (version 0.3, a stand-in cast)
+## What practice games showed (version 0.3, a stand-in cast, 200 to 300 games)
 
 - Notable results per move: none 22%, one 34%, two 26%, three 18%.
 - A roll pushed the full plus 2 was read high 18% of the time and low 2%. Pushed minus 2: low 16%, high 2%.
-- Standing moved up about as often as down (8.8 against 9.1 times a game). Nothing ran to a limit.
-- By the end, Health was at 5 or below for 29% of people and Morale for 43%. Power almost never fell.
-- About 17 card changes a game, 7 up and 10 down.
+- Standing moved up about as often as down. Nothing ran to a limit.
+- Someone ended near death (Health 2 or less) in 45% of games; at zero in 11%.
+- Someone ended four or more card points above where they began in 73% of games; six or more in 34%. Someone ended four or more below in 64%.
+- A stat rose past 7 in 85% of games. About 23 points gained and 21 lost per game across the cast; about 5 of 16 people ended unchanged.
 - Run as a program. About 1,350 dice a game.
 
 ## Known weak points in this version
@@ -175,7 +176,6 @@ From 0.2 to 0.3, after a second outside read: nothing pushes a roll by more than
 - The thresholds are still first guesses, tuned against one game and one stand-in cast.
 - Two people only change toward each other when they share a move, which means sharing a piece or a capture. Pairs who never share one never move.
 - Power almost never drops.
-- Card stats fall a little more often than they rise.
 - Screen time still follows how often a person's pieces move.
 - The cards, weights and starting standing are only as good as whoever fills them in.
 - One move can still outweigh all the others in the plus/minus when a game is lost from a winning position. The plus/minus feeds no rule; it is a report.
