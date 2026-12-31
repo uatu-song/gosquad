@@ -13,7 +13,7 @@ Story time T5.2900.015 (test only, not on the timeline). Cleared: quality board 
 3. Her father texts her about the dinner he mentioned at the ball. She does not answer.
    Known by: Tess, Whitford.
 4. Then Ruth texts the team: the penthouse, now. Tess answers that one at once and goes.
-   Known by: Tess, Ruth.
+   Known by: Tess, Ruth, Leah, Victor, Ben.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|

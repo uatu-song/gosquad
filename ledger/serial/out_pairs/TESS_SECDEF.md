@@ -11,3 +11,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 1 from Joe's 
 - T5.2080.040 Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony (Book 2, M15:5-5.01)
 - T5.2080.050 Tess listens at the window and does not understand what she hears (Book 2, M15:5.02-6)
 
+## The Book 3 test run only. NOT the book, not counted
+
+- B-0756 (for the Book 3 test run only, not the book): He knows what they did the night before and is strategizing in answer to it. Joe: "Is that it? In this case, of course he's reacting to what Tess, ruth and what the rest of go squad did. He knows about it, and he's strategizing. This is a phone call or the start of secdef setting things in motion in re..."
+

@@ -377,3 +377,4 @@ B-0737 TESS WHITFORD | He is in the scene by texting her.
 B-0742 TESS WHITFORD | She ignores his text. Flagged as a possible setup.
 B-0743 RUTH TESS | Ruth texts the team to the penthouse and Tess answers at once, unlike her father's text.
 B-0748 RUTH TESS | Tess responds to Ruth well and acts immediately.
+B-0756 SECDEF SQUAD | He knows what they did the night before and is strategizing in answer to it.

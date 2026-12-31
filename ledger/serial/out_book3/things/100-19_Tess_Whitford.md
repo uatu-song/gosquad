@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (11)
+## Rulings (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,7 +16,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-19.3.r00.900.008 | B-0744, for the Book 3 test run only, not the book | Ruled | Move 1 happens the same night Book 2 ends, not quite morning. |  |
 | 100-19.3.r00.900.009 | B-0748, for the Book 3 test run only, not the book | Ruled | Move 1's one counted die (Charisma high) lands on Ruth's text: Tess responds to Ruth well and immediately acts. | Ruth Carter |
 | 100-19.3.r00.900.010 | B-0749, for the Book 3 test run only, not the book | Ruled | Strike 'feels sick at how easy he made it' from move 1, then send the move back to the board. |  |
-| 100-19.3.r00.900.011 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.011 | B-0756, for the Book 3 test run only, not the book | Ruled | In move 2 the Secretary of Defense is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing. The move is a phone call, or the start of him setting things in motion in response. | Ruth Carter, The Go Squad, The Secretary of Defense |
+| 100-19.3.r00.900.012 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 
