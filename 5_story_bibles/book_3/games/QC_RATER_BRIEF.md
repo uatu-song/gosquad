@@ -21,3 +21,4 @@ Score 0 to 10. 7 means it may stand as is. Give the score, then up to five plain
 - Do not mark a move down for anything normally handled at the prose or polish stage: tone touches, jokes, wording, stock gestures, staging details.
 - Tension between what a character feels and what the record says they should feel is not a fault by itself.
 - People who are not on the square may be present in a scene.
+- Every roll is read, not only the extreme ones (ruled Dec 31, 2026: "Every roll should be read. It's a cheap read to only have extreme situations"). A roll near the middle is mild. Do not say a mild roll "did not count".

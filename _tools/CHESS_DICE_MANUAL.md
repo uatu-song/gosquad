@@ -40,7 +40,7 @@ It produces a report of a story, not prose. Writing comes after.
 - Mind: Intelligence, Wisdom, Charisma, Nerve, Confidence
 - Power: one line for whatever is special about them
 
-**2.3 Weights.** For each person, one or two factors that matter most to them, rated 2 or 3. A weight does not push a result up or down. It lowers the bar that factor must clear to be read (4.4), so it is noticed more easily in either direction.
+**2.3 Weights.** For each person, one or two factors that matter most to them, rated 2 or 3. A weight does not push a result up or down. It lowers the bar that factor must clear to change anyone's numbers (4.4), so it leaves a mark more easily in either direction.
 
 **2.4 Standing between every two people.** Two signed numbers from minus 5 to plus 5: Regard (do they favor each other) and Trust (would they rely on each other). Most pairs start at 0. Start others from what is already established, and mark each as established or guessed. Also mark each pair's romantic status: a couple, a possibility, or neither.
 
@@ -95,7 +95,9 @@ Every die is logged the moment it is rolled, and the log is checked after every 
 
 **4.3b Order.** Everything in a move is rolled against the numbers as they stood when the move began. Changes are applied only after every roll is in, in this order: meters, standing, weights, the card, then status (broken, couple). Otherwise the result would depend on which factor happened to be rolled first.
 
-**4.4 The bar.** A result is read only if it lands at least 7 away from 11. For a factor weighted 2 the bar is 6; weighted 3, the bar is 5. Of what clears the bar, at most the three furthest from 11 are read. A move may produce three notable things, one, or none. A move with none is a quiet move.
+**4.4 Every roll is read.** (Joe, Dec 31 2026: "Every roll should be read. It's a cheap read to only have extreme situations".) On 11: even. 1 to 3 away: a little high or a little low. 4 to 7 away: high or low. 8 or more away: very high or very low. The only roll left out is Notice for someone who cannot be seen. The band edges are Claude's, not ruled.
+
+**The bar** no longer decides what is read. It only decides which rolls change people's numbers afterward (Part 5): 7 away from 11, or 6 for a factor weighted 2, or 5 weighted 3.
 
 **4.5 Chemistry.** Worked out, never rolled. For the people in this move: the average of Regard plus Trust standing across every pair among them, divided by 2 and rounded toward zero, added to Skill and Timing (inside the limit of 2).
 - One person: no chemistry. They act on their own card.
@@ -150,8 +152,8 @@ Move: a rook takes a pawn. The board scores it plus 30 for the mover's side. Two
 - Ownership: A rolls 14, B rolls 9. A owns it; B is in the scene.
 - A's card: Fighting 6, Nerve 3, Confidence 4, Wisdom 4, Charisma 4, Speed 5. A's weight: Nerve 2. A and B stand at Regard plus 1, Trust minus 2. Meters full.
 - Chemistry for the pair: (1 plus minus 2) divided by 2 is minus one half, which rounds toward zero. Nothing added.
-- Rolls (two d10 each): Skill 13 plus 2 is 15, 4 above: not read. Nerve 6, pushed 0 (Nerve 3 and Confidence 4 average to just under 4, rounded toward zero), 5 below: not read even at the lowered bar of 6. Insight 12: not read. Charisma 9: not read. Luck 19, 8 above: read, very high. Timing 10 plus 1: not read. Notice 11: not read. Cost 16, 5 above: not read, but it still costs (5.1). Regard with B 12, pushed 0: not read. Trust with B 3, pushed minus 1, is 2, 9 below: read, very low.
-- The read: Luck very high, Trust with B very low.
+- Rolls (two d10 each): Skill 13 plus 2 is 15, 4 above: high. Nerve 6, pushed 0 (Nerve 3 and Confidence 4 average to just under 4, rounded toward zero), 5 below: low. Insight 12: a little high. Charisma 9: a little low. Luck 19, 8 above: very high. Timing 10 plus 1: even. Notice 11: even. Cost 16, 5 above: high, and it costs (5.1). Regard with B 12, pushed 0: a little high. Trust with B 3, pushed minus 1, is 2, 9 below: very low.
+- The read: all ten. Luck very high and Trust with B very low stand out most; the rest shade it.
 - Inside a fixed good outcome: A got lucky, and B stopped relying on A while it happened.
 - Changes, in order. Meters: Cost 5 above takes 2 from A's Health; the value of plus 30 lifts Morale 1 for A's whole side and drops it 1 for the other side; holders of the taken pawn lose 2 Morale and 2 Health. Standing: the bare Trust dice were 3, 8 below, so Trust between A and B drops 2, to minus 4: broken. Card: a move worth 10 or more that went well: A's Confidence goes to 5. No stat cleared the bar or landed 8 away, so no stat moves.
 
