@@ -2474,3 +2474,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** MAYBE (Joe: 'Maybe helps'): add a line, said ahead of the ruling, to the effect of: if/when the announcement is no indictment, we roll. SETUP: that line (speaker and place not set; Leta mentioning the march to Tess, B-0496, is the likely spot, Claude's reading). PAYOFF: the march going the moment the announcement lands (B-0632, B-0633). The words are Joe's to give.
 
 **Filed:** ARCS:CHR-LETA; amends B-0633
+
+## 2026-12-31: Working instruction: keep rolling without being asked what is next (B-0635)
+
+**Joe, verbatim:** "okay so--what next? I'm getting tired of asking that. If there's more keeping rolling"
+
+**Ruled:** Joe is tired of asking 'what next'. If there is more, keep rolling: bring the next thing that needs him, one at a time, without waiting to be asked. Goes with B-0572 (keep what tracks, only bring what snags).
+
+**Filed:** book-level
