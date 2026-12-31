@@ -137,3 +137,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The plus/minus used for the triplet draws counts the ending: the final position is scored for what it is (a zero chance for the side mated), on the neutral win-chance scale with no bonus for checkmate. 'I think': his lean, not locked.
 
 **Filed:** book-level; amends B-0689
+
+## 2026-12-31: Book 3 process: one set of calculations per move from character values, move values and dice (B-0692)
+
+**Joe, verbatim:** "yeah run it but just for data. After that, set it aside, we have to then determine how those results impact the move by move dice roll we'll also do. We just need to determine a set of calculations that happen for every move determined by character values, move values, and dice rolls."
+
+**Ruled:** The triplet draw results are data only and are set aside. Next: determine how those results feed the move-by-move dice roll. Needed: a fixed set of calculations run for every move, determined by character values, move values, and dice rolls. The calculations are not yet defined.
+
+**Filed:** book-level
