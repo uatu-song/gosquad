@@ -2338,3 +2338,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Move 27, confirmed by Joe ('let's go with that'): Victor manages a sneak attack on Eidolon, and Eidolon infects Kain as a result. Kain's own deep fear (B-0615) then drives the blunder. Joe confirmed he had mixed up Kain with Jericho on having no fear; Jericho's immunity (B-0475) stands, Kain was never immune. Board: Victor's bishop takes Eidolon's knight the move after it took Ahdia's queen; Kain's queen is then thrown away.
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-VICTOR, ARCS:CHR-EIDOLON; amends B-0615
+
+## 2026-12-31: Move 27: Kain is petty; the others cannot afford to leave him (B-0617)
+
+**Joe, verbatim:** "On second thought, I think Kain being petty makes more sense and is more character aligned. He may have screwed over whitford and SecDef, but they're both in deep enough in the criminality that they can't afford to burn bridges with Kain. They may resent Kain, but they need him to maintain their positions."
+
+**Ruled:** Move 27, Joe's second thought: Kain being petty makes more sense and is more in character than fear consuming him. So the cause of his blunder is pettiness (after the secretary and Whitford moved without him at 24, B-0596), not an infection by Eidolon; the infection (B-0615, and that half of B-0616) is withdrawn. He may have screwed over Whitford and the secretary, but both are in deep enough in the criminality that they cannot afford to burn bridges with Kain. They may resent him, but they need him to keep their positions. Victor's sneak attack on Eidolon at 27 (B-0616) was not withdrawn.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-WHITFORD; replaces B-0615; amends B-0616
