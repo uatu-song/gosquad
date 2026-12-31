@@ -913,3 +913,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The squad backs Tess by being the family she wants, not the family she has. Tess is not going to dinner and is not even answering her father. She wants nothing to do with him; the only thing she does with him is try to gather intel, and even that she doesn't want to do. Victor's roof plan, invented by a player, is out (Claude's reading, told to Joe), as is any scheme built on her going near her father.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-WHITFORD, ARCS:CHR-VICTOR; amends B-0804
+
+## 2026-12-31: Focus of the penthouse meeting (B-0824)
+
+**Joe, verbatim:** "We're still on move 2 with that? The focus is the confrontation with Ahdia about the absurdity. Why is that agent doing too much?"
+
+**Ruled:** The focus of move 2, squad is the confrontation with Ahdia about the absurdity of what she did. Backing Tess is the family being there (B-0823), not a plan. The player for Victor was doing too much; players invent as little as possible beyond what Joe has given.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0823
