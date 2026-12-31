@@ -380,12 +380,13 @@ B-0748 RUTH TESS | Tess responds to Ruth well and acts immediately.
 B-0756 SECDEF SQUAD | He knows what they did the night before and is strategizing in answer to it.
 B-0768 BOURN SECDEF | Bourn knows of the shutdown threat, by intel or by instinct; which one is not said.
 B-0769 BOURN SECDEF | The Secretary's move brings up CR-7 and what it costs.
-B-0777 LETA TESS | Tess is going to lose Leta in Book 3.
-B-0779 TESS WHITFORD | Whitford's piece delivers the win to Kain in Book 3; Joe's reason is that it maximizes Tess's pain.
-B-0779 KAIN WHITFORD | Whitford's piece delivers the win to Kain in Book 3.
-B-0780 LEAH TESS | Leah sacrifices herself for Tess at move 18 of Book 3 and is left in a coma.
-B-0782 LEAH TESS | Leah is incapacitated saving Tess, not Korede.
-B-0781 LETA TESS | Leta dies in Book 3; reading this as how Tess loses her is the Book 3 thread's.
-B-0787 BEN RUTH | Their piece totals in Book 3 are split so she has more moves and he has more points.
-B-0789 RUTH SQUAD | In Book 3 her chess pieces are shared with as many of the squad as possible.
-B-0791 AHDIA DIANA | One of Diana's three pieces in Book 3 is the piece Ahdia ends the book on; if the board has no such move it goes in as an end state.
+B-0777 LETA TESS >3 | Tess is going to lose Leta in Book 3.
+B-0779 TESS WHITFORD >3 | Whitford's piece delivers the win to Kain in Book 3; Joe's reason is that it maximizes Tess's pain.
+B-0779 KAIN WHITFORD >3 | Whitford's piece delivers the win to Kain in Book 3.
+B-0780 LEAH TESS >3 | Leah sacrifices herself for Tess at move 18 of Book 3 and is left in a coma.
+B-0782 LEAH TESS >3 | Leah is incapacitated saving Tess, not Korede.
+B-0781 LETA TESS >3 | Leta dies in Book 3; reading this as how Tess loses her is the Book 3 thread's.
+B-0787 BEN RUTH >3 | Their piece totals in Book 3 are split so she has more moves and he has more points.
+B-0789 RUTH SQUAD >3 | In Book 3 her chess pieces are shared with as many of the squad as possible.
+B-0791 AHDIA DIANA >3 | One of Diana's three pieces in Book 3 is the piece Ahdia ends the book on; if the board has no such move it goes in as an end state.
+B-0796 LETA TESS >3 | A maybe: at the courthouse Tess thinks about marrying her.

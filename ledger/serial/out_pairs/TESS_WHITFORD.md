@@ -1,6 +1,6 @@
 # Tess Whitford and Chief John Whitford
 
-On record between the two themselves: 5 lines from Book 1's pages, 10 from Joe's rulings, 11 from Book 2's first draft. Scenes together: 0 in Book 1, 6 in Book 2's first draft. Old files: 24.
+On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's rulings, 11 from Book 2's first draft. Scenes together: 0 in Book 1, 6 in Book 2's first draft. Old files: 24.
 
 ## Between them on Book 1's pages
 
@@ -23,7 +23,6 @@ On record between the two themselves: 5 lines from Book 1's pages, 10 from Joe's
 - B-0204 (changed in part by B-0382): She scrambles to accept his invitation without looking suspicious. Joe: "for move 20, after she, Leta, Korede discuss it, they view it as a chance to do some reconnaissance so she scrambles to accept the invite without seeming suspicious."
 - B-0457 (part of it a maybe): She spies on his meeting with Kain through her drone. Joe: "I think what needs to happen is something involving her FAERIS drone. That's actually relationship, not just a tool she has constantly trailing her. This is to set up and hint at the AI sentience plotline in later books...."
 - B-0672: He passes through the crowd looking for the squad; his daughter blends in. Joe: "2. They're not standing around, it's a hustle and bustle, mass of people, Go squad just blends in, they don't stand apart from the crowd when the cops arrive."
-- B-0779: Whitford's piece delivers the win to Kain in Book 3; Joe's reason is that it maximizes Tess's pain. Joe: "I think so. I think that maximizes Tess's pain."
 
 ## Said of the whole squad, so true of these two only as part of it
 
@@ -51,6 +50,10 @@ On record between the two themselves: 5 lines from Book 1's pages, 10 from Joe's
 - T5.2080.050 Tess listens at the window and does not understand what she hears (Book 2, M15:5.02-6)
 - T5.2080.060 Tess is back before the song ends; she and Korede ride the bus home (Book 2, M15:6.01-7)
 - T5.2100.160 Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones (Book 2, M19:5)
+
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] B-0779: Whitford's piece delivers the win to Kain in Book 3; Joe's reason is that it maximizes Tess's pain. Joe: "I think so. I think that maximizes Tess's pain."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

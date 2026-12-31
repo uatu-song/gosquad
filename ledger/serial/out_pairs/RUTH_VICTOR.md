@@ -41,7 +41,6 @@ On record between the two themselves: 6 lines from Book 1's pages, 4 from Joe's 
 - B-0487: Her realization: together they are unbeatable. Joe: "Not that they're individually the strongest, but the realization that together, they're unbeatable."
 - B-0491 (changed in part by B-0530): She tells them to unmask. They trust her. Joe: "Ruth has her flashback, she has her realization, tells her team that right before they are about to get swarmed by fear induced civilians. Then she tells them what to do: unmask. They trust her."
 - B-0362: She leads them to the shuttered Academy to get back to their roots. Joe: "Ruth leads them there to bring them back to their roots, but also to face their demons. It's her showing her leadership when all she's doing is what she feels is the right thing to do. They train."
-- B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
 
 ## Book 2, first draft shots
 
@@ -101,6 +100,10 @@ On record between the two themselves: 6 lines from Book 1's pages, 4 from Joe's 
 - T5.2100.070 The squad tries Ahdia, gets nothing, and goes without her (Book 2, M18:1)
 - T5.2100.130 Ruth tells Leah months; Ahdia comes out of her room exhausted (Book 2, M18:7)
 - T5.2110.052 Tess brings Victor and Ben home bloody, and Ruth cannot help them (Book 2, M22:5-9)
+
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] [the squad] B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
 
 ## The old 19-chapter Book 2 draft, since set aside
 

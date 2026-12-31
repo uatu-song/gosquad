@@ -1,6 +1,6 @@
 # Tess Whitford and Leta Owolowo
 
-On record between the two themselves: 0 lines from Book 1's pages, 12 from Joe's rulings, 7 from Book 2's first draft. Scenes together: 0 in Book 1, 6 in Book 2's first draft. Old files: 7.
+On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's rulings, 7 from Book 2's first draft. Scenes together: 0 in Book 1, 6 in Book 2's first draft. Old files: 7.
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 
@@ -14,8 +14,6 @@ On record between the two themselves: 0 lines from Book 1's pages, 12 from Joe's
 - B-0495 (changed in part by B-0509, holding idea): Tess is by her side at the march. Joe: "Let's say that Victor and Ben are serving as overwatch for another Isaiah Bennett march organized by Leta and Tess and Korede are by her side,. Does that track?"
 - B-0525: Infected beside Tess, Leta does not attack her; she is petrified. Joe: "Instead of attacking her, Leta is petrified and korede cries hysterically."
 - B-0121: Tess's Book 2 story sets up the loss of Leta. Joe: "Tess's storyline takes us to the setup of the emotional loss for when Lita is murdered. So our story arc and Lita's are tied, and it's about also fleshing out the police chief Whitford stuff."
-- B-0777 (changed in part by B-0781): Tess is going to lose Leta in Book 3. Joe: "I think this is also fine, because while Ahdia is in fact the main character, Tess is a fan favorite and it's her time to fail on the big stage. She's going to lose Leta in this book. Her character arc in this book is es..."
-- B-0781 (changed in part by B-0782): Leta dies in Book 3; reading this as how Tess loses her is the Book 3 thread's. Joe answered "leta dies" to wording put to him.
 
 ## Said of the whole squad, so true of these two only as part of it
 
@@ -43,6 +41,9 @@ On record between the two themselves: 0 lines from Book 1's pages, 12 from Joe's
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] B-0121: Leta is murdered. Joe: "Tess's storyline takes us to the setup of the emotional loss for when Lita is murdered. So our story arc and Lita's are tied, and it's about also fleshing out the police chief Whitford stuff."
+- [Book 3] B-0777 (changed in part by B-0781): Tess is going to lose Leta in Book 3. Joe: "I think this is also fine, because while Ahdia is in fact the main character, Tess is a fan favorite and it's her time to fail on the big stage. She's going to lose Leta in this book. Her character arc in this book is es..."
+- [Book 3] B-0781 (changed in part by B-0782): Leta dies in Book 3; reading this as how Tess loses her is the Book 3 thread's. Joe answered "leta dies" to wording put to him.
+- [Book 3] B-0796 (holding idea): A maybe: at the courthouse Tess thinks about marrying her. Joe: "maybe thread in an interiority about getting married to Leta, because that's what I initially thought when I read it."
 
 ## The Book 3 test run only. NOT the book, not counted
 

@@ -1,6 +1,6 @@
 # Ruth Carter and Ben Bukowski
 
-On record between the two themselves: 7 lines from Book 1's pages, 4 from Joe's rulings, 2 from Book 2's first draft. Scenes together: 32 in Book 1, 17 in Book 2's first draft. Old files: 22.
+On record between the two themselves: 7 lines from Book 1's pages, 3 from Joe's rulings, 2 from Book 2's first draft. Scenes together: 32 in Book 1, 17 in Book 2's first draft. Old files: 22.
 
 ## Between them on Book 1's pages
 
@@ -24,7 +24,6 @@ On record between the two themselves: 7 lines from Book 1's pages, 4 from Joe's 
 - B-0292 (changed in part by B-0313): In the debate Ruth is against him. Joe: "okay, so what this tells me is that chapter 3 with the flashback should lead back into present day right after the go squad beat up the cops and saved the protesters, a heated debate between everyone; some on the squad f..."
 - B-0547: Either of them could know how to deal with a vapor; he offers the soldier's drill. Joe: ""Every soldier gets drilled on gas and vapor: mask up, get upwind, get clear." this could be what Ben offers too"
 - B-0546 (changed in part by B-0547, holding idea): Ruth is the likeliest to know how hazmat handles a vapor, or maybe Ben. Joe: "Ruth is still the most likely person to know how hazmat would deal with vapor. Or maybe Ben for some reason, being military (Special Forces, I believe)."
-- B-0787 (changed in part by B-0788): Their piece totals in Book 3 are split so she has more moves and he has more points. Joe: "Can we split Ruth's totals with Ben so that she has more moves than him but fewer points?"
 
 ## Said of the whole squad, so true of these two only as part of it
 
@@ -48,7 +47,6 @@ On record between the two themselves: 7 lines from Book 1's pages, 4 from Joe's 
 - B-0362: She leads them to the shuttered Academy to get back to their roots. Joe: "Ruth leads them there to bring them back to their roots, but also to face their demons. It's her showing her leadership when all she's doing is what she feels is the right thing to do. They train."
 - B-0302 (changed in part by B-0304): Ben has the most conservative views on the team. Joe: "Ben's stance is about not destroying the neighborhood. "Protesting is okay, it's an American right" that old yarn. Ben's ex-military so he's got the most conservative views on the team."
 - B-0304: He is tired of the squad's days of protest watch. Joe: "That particular protest didn't get a chance to riot--they were kettled in almost immediately. Ben's point isn't about that particular protest. It should just suggest they've been doing this protest watch for days and he'..."
-- B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
 
 ## Book 2, first draft shots
 
@@ -109,6 +107,11 @@ On record between the two themselves: 7 lines from Book 1's pages, 4 from Joe's 
 - T5.2090.010 Tess tells the squad what she got; Ben decides to face Kain (Book 2, M16:1)
 - T5.2100.070 The squad tries Ahdia, gets nothing, and goes without her (Book 2, M18:1)
 - T5.2110.052 Tess brings Victor and Ben home bloody, and Ruth cannot help them (Book 2, M22:5-9)
+
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] B-0787 (changed in part by B-0788): Their piece totals in Book 3 are split so she has more moves and he has more points. Joe: "Can we split Ruth's totals with Ben so that she has more moves than him but fewer points?"
+- [Book 3] [the squad] B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
 
 ## The old 19-chapter Book 2 draft, since set aside
 

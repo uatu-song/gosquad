@@ -172,7 +172,6 @@ On record between the two themselves: 85 lines from Book 1's pages, 11 from Joe'
 - B-0487: Her realization: together they are unbeatable. Joe: "Not that they're individually the strongest, but the realization that together, they're unbeatable."
 - B-0491 (changed in part by B-0530): She tells them to unmask. They trust her. Joe: "Ruth has her flashback, she has her realization, tells her team that right before they are about to get swarmed by fear induced civilians. Then she tells them what to do: unmask. They trust her."
 - B-0362: She leads them to the shuttered Academy to get back to their roots. Joe: "Ruth leads them there to bring them back to their roots, but also to face their demons. It's her showing her leadership when all she's doing is what she feels is the right thing to do. They train."
-- B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
 
 ## Book 2, first draft shots
 
@@ -233,6 +232,7 @@ On record between the two themselves: 85 lines from Book 1's pages, 11 from Joe'
 - [Book 3] T-0630: Ruth tells the team. Joe: "Ruth redeems herself from book 1 by not keeping Ahdia's secret from the rest of the team."
 - [Book 3] AR-0815: Telling the team is how Ruth redeems her Book 1 secrecy. Joe: "Ruth redeems herself from book 1 by not keeping Ahdia's secret from the rest of the team."
 - [Book 3] [the squad] B-0349: Ahdia has explaining to do about the island and her secret campaign. Joe: "book 3, Ahdia has some 'splainin to do. and her 'splanation is both expected of her and unexpected of stories in general. But then, it's not just a gag--it plays a pivotal role in undercutting Eidolon in a climactic scen..."
+- [Book 3] [the squad] B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
 
 ## The old 19-chapter Book 2 draft, since set aside
 
