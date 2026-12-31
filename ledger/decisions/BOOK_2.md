@@ -2330,3 +2330,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** HOLDING (Joe: 'I guess'): at 27 fear consumes Kain, which would be unexpected. Turns out everyone has fear, and his is deeply rooted: disappointing his father, or something like it (not fixed). Chosen from Claude's option 4 (Eidolon's mist turns on Kain). NOTE on the premise: Joe says 'we had been operating under the premise that Kain had no fear, thus immune'; the only ruling on file about having no fear is Jericho's (B-0475, 'He has no fears, making him immune.'). Nothing on file says Kain is immune. Shown to Joe, his to rule. PAYOFF at 27; SETUP needed: Kain appearing untouched by the fear around him.
 
 **Filed:** ARCS:CHR-KAIN
+
+## 2026-12-31: Move 27: Victor's sneak attack; Eidolon infects Kain (B-0616)
+
+**Joe, verbatim:** "right. I got that mixed up. Okay, let's go with that. Victor manages to sneak attack Eidolon, Eidolon infects Kain as a result. yes?"
+
+**Ruled:** Move 27, confirmed by Joe ('let's go with that'): Victor manages a sneak attack on Eidolon, and Eidolon infects Kain as a result. Kain's own deep fear (B-0615) then drives the blunder. Joe confirmed he had mixed up Kain with Jericho on having no fear; Jericho's immunity (B-0475) stands, Kain was never immune. Board: Victor's bishop takes Eidolon's knight the move after it took Ahdia's queen; Kain's queen is then thrown away.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-VICTOR, ARCS:CHR-EIDOLON; amends B-0615
