@@ -1153,3 +1153,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked whether the villains' halves at moves 5, 6 and 8 (Eidolon backing off, fasting, the fitted sheet) should be thrown out, Joe: yes. They are out of the run and to be rewritten with him as the scariest thing in the series. The dice and the board for those halves stand; only the reading changes (B-0746).
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0855
+
+## 2026-12-31: Eidolon returns with a fury, the biggest threat in Book 3 (B-0858)
+
+**Joe, verbatim:** "Eidolon is still a terrifying concept that is supposed to return with a fury and be the biggest threat in this book--necessary for the ending planned"
+
+**Ruled:** Eidolon is still a terrifying concept. In Book 3 he is supposed to return with a fury and be the biggest threat in the book, which is necessary for the ending planned.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0856
