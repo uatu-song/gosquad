@@ -2046,3 +2046,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** OPEN, Joe's three possibilities for how Kain stands to Eidolon (completes the 'either' of B-0559): (1) Kain does not care what Eidolon does to the city; (2) Kain is working together with Eidolon; (3) the boss, Bellatrix, has too many chefs in the kitchen, and the two of them, Kain and Eidolon, are competing against each other a bit. None chosen yet.
 
 **Filed:** REL:CHR-KAIN+CHR-EIDOLON; amends B-0559
+
+## 2026-12-30: Kain and Eidolon both want Ahdia, by proxy for Bellatrix (B-0561)
+
+**Joe, verbatim:** "Also, they both want Ahdia because Bellatrix wants Ahdia. She's the big prize for Bellatrix, and by Eidolon and Kain by proxy."
+
+**Ruled:** Kain and Eidolon both want Ahdia because Bellatrix wants Ahdia. She is the big prize for Bellatrix, and for Eidolon and Kain by proxy. MOTIVE for both antagonists in Book 2, alongside Kain's fear campaign (B-0559) and whichever of the three Kain/Eidolon possibilities is chosen (B-0560).
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-EIDOLON, ARCS:CHR-AHDIA
