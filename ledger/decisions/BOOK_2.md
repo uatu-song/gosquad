@@ -2394,3 +2394,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** After Kain loses the street (27 to 29) he falls back to the clone factory, the one place he feels safe (Claude's option 3). Joe: not a follow, a chase. A thrilling chase. Parkour. The squad chase Kain there. SETUP: the squad's parkour through the book; PAYOFF: the chase into the last move (35 to 36). Which moves carry the chase is not set (the board's stretch between is 30 to 34; the unmasking is ruled at 31 to 33).
 
 **Filed:** ARCS:CHR-KAIN; amends B-0621
+
+## 2026-12-31: The chase: Kain steals a car; the city is the squad's (B-0624)
+
+**Joe, verbatim:** "he steals a car. The squad is able to keep up because the roads are winding and difficult to drive (big city life) and the cityscape is an extension of the squad or vice versa"
+
+**Ruled:** In the chase to the clone factory (B-0623) Kain steals a car. The squad, on foot, keep up because the roads are winding and difficult to drive (big city life), and the cityscape is an extension of the squad, or vice versa. Car against parkour: he is held to the streets, they are not.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0623
