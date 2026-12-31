@@ -6,19 +6,33 @@
   "beat": [
    [
     "The same night Book 2 ends, not quite morning. Tess is at the apartment she shares with Leta, awake while Leta sleeps.",
-    "Your ruling on the night. The place is from her agent's first run."
+    "Your ruling on the night. The place is from her agent's first run.",
+    [
+     "Tess"
+    ]
    ],
    [
     "She knows that sitting here by herself is the going-it-alone she owned up to in Book 2. She does it anyway, because she needs to be alone to digest all that craziness.",
-    "Your ruling on issue 1."
+    "Your ruling on issue 1.",
+    [
+     "Tess"
+    ]
    ],
    [
-    "Her father texts her about the dinner he mentioned at the ball. She ignores it.",
-    "Your rulings: Whitford is in the scene, texting her; she ignores it. Flagged as a potential setup. That the text is about the dinner is carried over from the first run."
+    "Her father texts her about the dinner he mentioned at the ball. She does not answer.",
+    "Your rulings: Whitford is in the scene, texting her; she ignores it. Flagged as a potential setup. That the text is about the dinner is carried over from the first run.",
+    [
+     "Tess",
+     "Whitford"
+    ]
    ],
    [
     "Then Ruth texts the team: the penthouse, now. Tess answers that one at once and goes.",
-    "Your ruling on the ending. Charisma high (dice 17, pushed +1, seven above the middle), the only result that counted: by your ruling it lands here, she responds to Ruth well and immediately acts."
+    "Your ruling on the ending. Charisma high (dice 17, pushed +1, seven above the middle), the only result that counted: by your ruling it lands here, she responds to Ruth well and immediately acts.",
+    [
+     "Tess",
+     "Ruth"
+    ]
    ]
   ],
   "honors_to": "Her father's text sits unanswered.",
@@ -129,23 +143,40 @@
   "beat": [
    [
     "Election night, after the result is called, in a room in Caledonia where the Secretary of Defense is staying. Whitford is on the phone and has been told what is being sent. The Secretary's security detail is outside the door.",
-    "The Secretary's player chose the time and place, and who else is present. No place of his is on record."
+    "The Secretary's player chose the time and place, and who else is present. No place of his is on record.",
+    [
+     "Secretary of Defense",
+     "Whitford"
+    ]
    ],
    [
     "He wants the shutdown threat put to Bourn himself, on the record, before Kain takes office and makes CADENS his own business.",
-    "The player's choice of aim. Rests on rulings: he wants CADENS gone, and a scene with Bourn is owed."
+    "The player's choice of aim. Rests on rulings: he wants CADENS gone, and a scene with Bourn is owed.",
+    [
+     "Secretary of Defense"
+    ]
    ],
    [
     "Over his direct channel to CADENS leadership he sends Bourn a written demand that she account for CADENS equipment in the hands of the group Kain named terrorists. He meant an ultimatum in his own name. What he sends is a request for an accounting, and late.",
-    "Nerve very low: dice 2, nine below the middle. One of the two results that counted. The board: stepping out to meet it head on, where it could be struck at once."
+    "Nerve very low: dice 2, nine below the middle. One of the two results that counted. The board: stepping out to meet it head on, where it could be struck at once.",
+    [
+     "Secretary of Defense",
+     "Whitford"
+    ]
    ],
    [
     "He sees that the channel is the one thing he holds that Kain cannot buy, and that closing CADENS would spend it.",
-    "Insight high: dice 19, pushed -1, seven above the middle. The other result that counted."
+    "Insight high: dice 19, pushed -1, seven above the middle. The other result that counted.",
+    [
+     "Secretary of Defense"
+    ]
    ],
    [
     "Bourn now has his aim in writing, and he cannot order her.",
-    "The board scores the move as a small loss for his side."
+    "The board scores the move as a small loss for his side.",
+    [
+     "Secretary of Defense"
+    ]
    ]
   ],
   "honors_from": "He answers the night's events with paper, not people.",

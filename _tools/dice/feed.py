@@ -83,7 +83,7 @@ for i in range(N):
   <h4>The board's chain</h4><ul class="changes"><li><b>Comes from:</b> {E_(fl.get("from_board") or FROM[i])}</li><li><b>Leads to:</b> {E_(LEADS[i])}</li></ul>
   <p class="shade">Skill drew on {E_(e["skill_from"].lower())}. Working-together bonus: {e["chemistry"]:+d}.</p>
   <h4>What changed</h4><ul class="changes">{chtxt}</ul></div></div></article>'''
-    beat = " ".join(tip(t, w) for t, w in fl.get("beat", [])) or "Not filled in yet."
+    beat = " ".join(tip(x[0], x[1] + (" Known to: " + ", ".join(x[2]) + "." if len(x) > 2 else "")) for x in fl.get("beat", [])) or "Not filled in yet."
     story = f'''<article class="move story {kind}" id="story-{i+1}">{hdr}
   <p class="beat">{beat}</p>
   {f'<p class="rests"><b>Honors what came before:</b> {tip(fl["honors_from"], fl.get("honors_from_why",""))}</p>' if fl.get("honors_from") else ""}

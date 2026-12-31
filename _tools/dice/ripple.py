@@ -20,7 +20,14 @@ run = json.load(open(sys.argv[1])); fills = json.load(open(sys.argv[2])); N = in
 G = os.path.dirname(os.path.abspath(sys.argv[1])); out = os.path.join(G, "ripple", f"move_{N}"); state = os.path.join(out, "_open.json")
 def people(k):
     e = run["log"][k - 1]; return [e["owner"]] + list(e["others"]) + list(fills.get(str(k), {}).get("present", []))
-def text(k): return " ".join(s for s, _ in fills.get(str(k), {}).get("beat", []))
+def text(k, p=None):
+    """NEED TO KNOW. Each sentence of a move may carry a third entry: the people who know it. With none, only the people
+    on the square know it. A person is shown only the sentences they know."""
+    e = run["log"][k - 1]; square = [e["owner"]] + list(e["others"]); out = []
+    for b in fills.get(str(k), {}).get("beat", []):
+        knows = b[2] if len(b) > 2 else square
+        if p is None or p in knows: out.append(b[0])
+    return " ".join(out) or "(Nothing of this move is known to you.)"
 def blocked(games_dir):
     import glob; b = []
     for f in glob.glob(os.path.join(games_dir, "ripple", "move_*", "_open.json")):
@@ -52,9 +59,9 @@ for k, t in touched.items():
         knows = p in who                              # only someone who was in move N is told what changed in it
         body = [f"# Revision packet for {p}: your move {k} ({t['tag']} {t['san']})", "",
                 "An earlier move has been changed by the author. Check your move below against it and revise only what no longer fits. If nothing needs to change, say so in one line.", ""]
-        if knows: body += [f"## Move {N} as it now stands (you were in it)", text(N), ""]
+        if knows: body += [f"## Move {N} as it now stands: the part your character knows", text(N, p), ""]
         else: body += [f"## What changed", f"You were not in move {N}, so you are not told what happened in it. Someone in your move {k} was. Wait for their revised words before you answer.", ""]
-        body += [f"## Your move {k} as it stood", text(int(k)), "", "Same fixed results, same dice, same format as before."]
+        body += [f"## Your move {k} as it stood: the part your character knows", text(int(k), p), "", "Same fixed results, same dice, same format as before."]
         open(os.path.join(out, f"{k}_{p.replace(' ', '_')}.md"), "w").write("\n".join(body) + "\n")
 json.dump({k: t for k, t in touched.items() if t["played"]}, open(state, "w"), indent=1)
 played = [k for k, t in touched.items() if t["played"]]
