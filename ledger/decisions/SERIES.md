@@ -739,3 +739,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** When Claude is unsure what Joe means, it asks him to confirm before recording or acting, instead of guessing.
 
 **Filed:** book-level
+
+## 2026-12-31: how every agent works: answer the question (B-0765)
+
+**Joe, verbatim:** "From now on, and this goes for every agent I work with, when I ask a a question, just answer the question, don't offer me solutions or ask which option I want you to do. When I ask a question, all I want is an answer. I'll ask for options if I want them"
+
+**Ruled:** For every agent: when Joe asks a question, answer it and stop. No solutions offered, no asking which option he wants. He asks for options when he wants them.
+
+**Filed:** book-level
