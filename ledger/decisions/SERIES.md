@@ -651,3 +651,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** When a move stays below the quality bar, Joe does a manual override himself.
 
 **Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0738)
+
+**Joe, verbatim:** "Just give me the issues with the first run, and I'll go down them as if we were doing it manually to begin with. Stop adding more."
+
+**Ruled:** For the blocked move, Claude gives Joe the issues from the first run and Joe goes down them manually. No more rounds or additions.
+
+**Filed:** book-level

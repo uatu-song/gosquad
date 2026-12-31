@@ -353,3 +353,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Beta run move 1 is not Tess alone; it is Tess and Whitford.
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: beta run: move 1 (B-0737)
+
+**Joe, verbatim:** "Whitford is in the scene. He's texting her."
+
+**Ruled:** In beta run move 1, Whitford is in the scene by texting Tess.
+
+**Filed:** ARCS:CHR-TESS
