@@ -81,3 +81,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Like basketball's +/- stat: for each character, a figure for how much they contributed to or took away from the game's result. 'I think it could help': a tool to build, how it is calculated not set.
 
 **Filed:** book-level
+
+## 2026-12-31: Book 3 process: how plus/minus is counted (B-0685)
+
+**Joe, verbatim:** "A good score moves to zero so the difference is the + value"
+
+**Ruled:** On the plus/minus column: a good move moves the score toward zero, and the difference is the plus value. Claude's reading, used in the first build: for each move, the engine score for the mover's side after the move minus the score after that side's previous move, so answering the other side's error banks the gain and an error banks the loss.
+
+**Filed:** book-level; amends B-0684
