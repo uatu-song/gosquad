@@ -7,3 +7,5 @@ B-0713 -kettle
 B-0768 secdef
 B-0769 secdef
 B-0771 secdef
+B-0776 -ahdia
+B-0776 -squad

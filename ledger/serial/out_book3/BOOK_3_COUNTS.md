@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 103 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 104 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,9 +15,9 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 6 | 5 | 8 |
-| 100-12 | Ahdia Bacchus | 21 | 8 | 48 |
+| 100-12 | Ahdia Bacchus | 22 | 8 | 48 |
 | 100-16 | Ben Bukowski |  | 1 |  |
-| 100-19 | Tess Whitford | 13 | 2 | 5 |
+| 100-19 | Tess Whitford | 14 | 2 | 5 |
 | 100-20 | Victor Hernandez | 1 | 2 | 1 |
 | 100-21 | Leah Turner | 1 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -183,7 +183,7 @@
 - B-0742 (Book 3 test run only): In move 1 Tess ignores her father's text; she does not accept. SETUP: her ignoring his text is flagged as a potential setup for a later payoff.
 - B-0743 (Book 3 test run only): Move 1 ends with a text from Ruth telling the team to meet at the penthouse now. Tess replies to that one immediately (unlike her father's, which she ignores). This places move 1 just before Ruth tells the team.
 - B-0744 (Book 3 test run only): Move 1 happens the same night Book 2 ends, not quite morning.
-- B-0745: In Book 3 Ahdia is assigned the most moves in the game (she is the main character by the most-moves rule).
+- B-0745 (changed in part by B-0776): In Book 3 Ahdia is assigned the most moves in the game (she is the main character by the most-moves rule).
 - B-0748 (Book 3 test run only): Move 1's one counted die (Charisma high) lands on Ruth's text: Tess responds to Ruth well and immediately acts.
 - B-0749 (Book 3 test run only): Strike 'feels sick at how easy he made it' from move 1, then send the move back to the board.
 - B-0756 (Book 3 test run only): In move 2 the Secretary of Defense is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing. The move is a phone call, or the start of him setting things in motion in response.
@@ -202,6 +202,7 @@
 - B-0771: When the story does not match what the board does, find the metaphor that does work, or ask Joe. His example, for test move 2: meeting Tess's pawn can mean the Secretary is actually texting Chief Whitford, which by extension affects Tess.
 - B-0774 (changed in part by B-0775): Diana won't make an official appearance until the credits scene.
 - B-0775: Diana stays on the board in Book 3. She has been watching the squad from the shadows since Book 2 and even intervening without anyone's knowledge. Her moves can be impactful, mysterious, and add to the eventual final reveal. SETUP: her unseen moves. PAYOFF: the final reveal.
+- B-0776: In the actual run Tess is on the piece that costs the game (the squad's first pawn, e2), and her two other pieces are high positive contribution pieces. Which two is Claude's fill, chosen so Ahdia still has the most moves (B-0745): the a2 pawn and the b1 knight.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
