@@ -1,0 +1,450 @@
+[
+{
+"tag": "1",
+"san": "e4",
+"side": "White",
+"piece": "e2 pawn",
+"value": 0.6,
+"taken": null
+},
+{
+"tag": "1...",
+"san": "d5",
+"side": "Black",
+"piece": "d7 pawn",
+"value": -4.5,
+"taken": null
+},
+{
+"tag": "2",
+"san": "f3",
+"side": "White",
+"piece": "f2 pawn",
+"value": -9.0,
+"taken": null
+},
+{
+"tag": "2...",
+"san": "d4",
+"side": "Black",
+"piece": "d7 pawn",
+"value": 7.8,
+"taken": null
+},
+{
+"tag": "3",
+"san": "g3",
+"side": "White",
+"piece": "g2 pawn",
+"value": -0.3,
+"taken": null
+},
+{
+"tag": "3...",
+"san": "e5",
+"side": "Black",
+"piece": "e7 pawn",
+"value": 5.8,
+"taken": null
+},
+{
+"tag": "4",
+"san": "Nh3",
+"side": "White",
+"piece": "g1 knight",
+"value": -3.9,
+"taken": null
+},
+{
+"tag": "4...",
+"san": "Bb4",
+"side": "Black",
+"piece": "f8 bishop",
+"value": -2.0,
+"taken": null
+},
+{
+"tag": "5",
+"san": "a3",
+"side": "White",
+"piece": "a2 pawn",
+"value": 5.5,
+"taken": null
+},
+{
+"tag": "5...",
+"san": "Ba5",
+"side": "Black",
+"piece": "f8 bishop",
+"value": -0.1,
+"taken": null
+},
+{
+"tag": "6",
+"san": "b4",
+"side": "White",
+"piece": "b2 pawn",
+"value": 1.0,
+"taken": null
+},
+{
+"tag": "6...",
+"san": "Bb6",
+"side": "Black",
+"piece": "f8 bishop",
+"value": -1.2,
+"taken": null
+},
+{
+"tag": "7",
+"san": "d3",
+"side": "White",
+"piece": "d2 pawn",
+"value": 0.6,
+"taken": null
+},
+{
+"tag": "7...",
+"san": "Nc6",
+"side": "Black",
+"piece": "b8 knight",
+"value": -3.6,
+"taken": null
+},
+{
+"tag": "8",
+"san": "Nd2",
+"side": "White",
+"piece": "b1 knight",
+"value": 3.5,
+"taken": null
+},
+{
+"tag": "8...",
+"san": "Nf6",
+"side": "Black",
+"piece": "g8 knight",
+"value": -2.1,
+"taken": null
+},
+{
+"tag": "9",
+"san": "f4",
+"side": "White",
+"piece": "f2 pawn",
+"value": -4.5,
+"taken": null
+},
+{
+"tag": "9...",
+"san": "exf4",
+"side": "Black",
+"piece": "e7 pawn",
+"value": 6.0,
+"taken": "f2 pawn"
+},
+{
+"tag": "10",
+"san": "gxf4",
+"side": "White",
+"piece": "g2 pawn",
+"value": -11.5,
+"taken": "e7 pawn"
+},
+{
+"tag": "10...",
+"san": "Bg4",
+"side": "Black",
+"piece": "c8 bishop",
+"value": -0.5,
+"taken": null
+},
+{
+"tag": "11",
+"san": "Nf3",
+"side": "White",
+"piece": "b1 knight",
+"value": 12.9,
+"taken": null
+},
+{
+"tag": "11...",
+"san": "Qd7",
+"side": "Black",
+"piece": "d8 queen",
+"value": -7.5,
+"taken": null
+},
+{
+"tag": "12",
+"san": "Rg1",
+"side": "White",
+"piece": "h1 rook",
+"value": -21.4,
+"taken": null
+},
+{
+"tag": "12...",
+"san": "O-O-O",
+"side": "Black",
+"piece": "e8 king",
+"value": 4.7,
+"taken": null
+},
+{
+"tag": "13",
+"san": "a4",
+"side": "White",
+"piece": "a2 pawn",
+"value": 3.0,
+"taken": null
+},
+{
+"tag": "13...",
+"san": "Bxh3",
+"side": "Black",
+"piece": "c8 bishop",
+"value": 11.3,
+"taken": "g1 knight"
+},
+{
+"tag": "14",
+"san": "a5",
+"side": "White",
+"piece": "a2 pawn",
+"value": 8.8,
+"taken": null
+},
+{
+"tag": "14...",
+"san": "Bxf1",
+"side": "Black",
+"piece": "c8 bishop",
+"value": -13.8,
+"taken": "f1 bishop"
+},
+{
+"tag": "15",
+"san": "axb6",
+"side": "White",
+"piece": "a2 pawn",
+"value": 13.4,
+"taken": "f8 bishop"
+},
+{
+"tag": "15...",
+"san": "cxb6",
+"side": "Black",
+"piece": "c7 pawn",
+"value": 1.6,
+"taken": "a2 pawn"
+},
+{
+"tag": "16",
+"san": "Kxf1",
+"side": "White",
+"piece": "e1 king",
+"value": -0.4,
+"taken": "c8 bishop"
+},
+{
+"tag": "16...",
+"san": "Qh3+",
+"side": "Black",
+"piece": "d8 queen",
+"value": -3.3,
+"taken": null
+},
+{
+"tag": "17",
+"san": "Kf2",
+"side": "White",
+"piece": "e1 king",
+"value": -10.6,
+"taken": null
+},
+{
+"tag": "17...",
+"san": "Ng4+",
+"side": "Black",
+"piece": "g8 knight",
+"value": 13.4,
+"taken": null
+},
+{
+"tag": "18",
+"san": "Ke2",
+"side": "White",
+"piece": "e1 king",
+"value": 0.1,
+"taken": null
+},
+{
+"tag": "18...",
+"san": "Nxb4",
+"side": "Black",
+"piece": "b8 knight",
+"value": -9.3,
+"taken": "b2 pawn"
+},
+{
+"tag": "19",
+"san": "Rxa7",
+"side": "White",
+"piece": "a1 rook",
+"value": 9.8,
+"taken": "a7 pawn"
+},
+{
+"tag": "19...",
+"san": "Kd7",
+"side": "Black",
+"piece": "e8 king",
+"value": -32.0,
+"taken": null
+},
+{
+"tag": "20",
+"san": "Rxb7+",
+"side": "White",
+"piece": "a1 rook",
+"value": 29.8,
+"taken": "b7 pawn"
+},
+{
+"tag": "20...",
+"san": "Ke6",
+"side": "Black",
+"piece": "e8 king",
+"value": -15.6,
+"taken": null
+},
+{
+"tag": "21",
+"san": "Rxb6+",
+"side": "White",
+"piece": "a1 rook",
+"value": 11.1,
+"taken": "c7 pawn"
+},
+{
+"tag": "21...",
+"san": "Rd6",
+"side": "Black",
+"piece": "a8 rook",
+"value": 0.3,
+"taken": null
+},
+{
+"tag": "22",
+"san": "Rxb4",
+"side": "White",
+"piece": "a1 rook",
+"value": 2.8,
+"taken": "b8 knight"
+},
+{
+"tag": "22...",
+"san": "Kf6",
+"side": "Black",
+"piece": "e8 king",
+"value": -2.1,
+"taken": null
+},
+{
+"tag": "23",
+"san": "e5+",
+"side": "White",
+"piece": "e2 pawn",
+"value": 5.3,
+"taken": null
+},
+{
+"tag": "23...",
+"san": "Kf5",
+"side": "Black",
+"piece": "e8 king",
+"value": -0.4,
+"taken": null
+},
+{
+"tag": "24",
+"san": "exd6",
+"side": "White",
+"piece": "e2 pawn",
+"value": 0.6,
+"taken": "a8 rook"
+},
+{
+"tag": "24...",
+"san": "Re8+",
+"side": "Black",
+"piece": "h8 rook",
+"value": -0.7,
+"taken": null
+},
+{
+"tag": "25",
+"san": "Kd2",
+"side": "White",
+"piece": "e1 king",
+"value": 0.8,
+"taken": null
+},
+{
+"tag": "25...",
+"san": "Nf2",
+"side": "Black",
+"piece": "g8 knight",
+"value": -0.4,
+"taken": null
+},
+{
+"tag": "26",
+"san": "Rb5+",
+"side": "White",
+"piece": "a1 rook",
+"value": -0.4,
+"taken": null
+},
+{
+"tag": "26...",
+"san": "Kxf4",
+"side": "Black",
+"piece": "e8 king",
+"value": -0.0,
+"taken": "g2 pawn"
+},
+{
+"tag": "27",
+"san": "Qf1",
+"side": "White",
+"piece": "d1 queen",
+"value": -0.5,
+"taken": null
+},
+{
+"tag": "27...",
+"san": "Qxf3",
+"side": "Black",
+"piece": "d8 queen",
+"value": 0.0,
+"taken": "b1 knight"
+},
+{
+"tag": "28",
+"san": "d7",
+"side": "White",
+"piece": "e2 pawn",
+"value": -99.0,
+"taken": null
+},
+{
+"tag": "28...",
+"san": "Qe3#",
+"side": "Black",
+"piece": "d8 queen",
+"value": 100.0,
+"taken": null
+}
+]

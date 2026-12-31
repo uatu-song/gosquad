@@ -1,6 +1,6 @@
 # The Chess and Dice Story Method: a manual
 
-Version 0.2. A working draft of a process, written so it can be used on any story and any cast.
+Version 0.3. A working draft of a process, written so it can be used on any story and any cast.
 
 ## What it is for
 
@@ -91,11 +91,13 @@ Every die is logged the moment it is rolled, and the log is checked after every 
 | Regard (per person) | warmth | friction | the pair's Regard standing |
 | Trust (per person) | relied on | doubted | the pair's Trust standing |
 
-**4.3 One result.** Roll two d10 and add them (2 to 20, middle 11). Add the card: each stat point above 4 adds one, each below takes one off. Add the pair's standing for Regard and Trust. Subtract for low meters: Health touches Skill and Timing, Morale touches Nerve and Trust, and a Power meter at 3 or below halves the Power stat. So values bias results in proportion to their size, and the dice can still overturn them.
+**4.3 One result.** Roll two d10 and add them (2 to 20, middle 11). Add the card: each stat point above 4 adds one, each below takes one off. Add the pair's standing for Regard and Trust. Subtract for low meters: Health touches Skill and Timing, Morale touches Nerve and Trust, and a Power meter at 3 or below halves the Power stat. **Nothing can push a roll by more than 2 in total**, up or down, however the pieces add up. So values bias results in proportion, and either direction always stays possible. For Regard and Trust the push is half the pair's standing. Nerve takes the average of Nerve and Confidence.
+
+**4.3b Order.** Everything in a move is rolled against the numbers as they stood when the move began. Changes are applied only after every roll is in, in this order: meters, standing, weights, the card, then status (broken, couple). Otherwise the result would depend on which factor happened to be rolled first.
 
 **4.4 The bar.** A result is read only if it lands at least 7 away from 11. For a factor weighted 2 the bar is 6; weighted 3, the bar is 5. Of what clears the bar, at most the three furthest from 11 are read. A move may produce three notable things, one, or none. A move with none is a quiet move.
 
-**4.5 Chemistry.** Worked out, never rolled. For the people in this move: the average of Regard plus Trust standing across every pair among them, divided by 2 and rounded, added to Skill and Timing.
+**4.5 Chemistry.** Worked out, never rolled. For the people in this move: the average of Regard plus Trust standing across every pair among them, divided by 2 and rounded toward zero, added to Skill and Timing (inside the limit of 2).
 - One person: no chemistry. They act on their own card.
 - Two people: that pair's standing.
 - Three or more: the average of all pairs; plus 1 more if every pair is positive, minus 1 more if any pair is broken (Trust at minus 3 or worse).
@@ -109,15 +111,15 @@ A team's overall Chemistry is the average over all its pairs, and is reported, n
 
 Only results that cleared the bar change anything. "Very" means 8 or more from 11.
 
-**5.1 Meters.** A notable high Cost takes 1 (very high: 2) from Health if the move was physical, from Power if the Power stat was used, otherwise from Morale. Morale also moves with the move's value for everyone in the scene: up 1 for a value of plus 15 or more, down 1 for minus 15 or worse, and for the whole side on a swing of 25 or more.
+**5.1 Meters.** Cost at 4 or more above 11 takes 2 (7 or more: 3) from the owner's Health if the move was physical, from Power if the Power stat was used, otherwise from Morale. Cost at 6 or more below 11 gives 1 back to whichever of Health or Power is lower. Morale moves with the move's value: up or down 1 for everyone in the scene on a value of 10 or more either way; on 25 or more, for the whole side, and the opposite for the other side. A captured piece costs each of its holders 2 Morale and 2 Health.
 
-**5.2 Standing between two people.** Notable high Regard or Trust with someone: plus 1 to that standing (very high: plus 2). Notable low: minus 1 (very low: minus 2). Trust at minus 3 marks the pair as broken.
+**5.2 Standing between two people.** Judged on the bare dice, before anything is added, so that where two people stand never feeds the roll that changes where they stand. Bare dice clearing the bar high: plus 1 (8 or more above: plus 2). Low: minus 1 (minus 2). Limits are minus 5 and plus 5. Trust at minus 3 or worse marks the pair as broken, and they can mend. A couple whose Regard falls below zero is no longer one.
 
-**5.3 Weights.** A factor that clears the bar in three of a person's moves gains a weight point (to 3 at most). A weighted factor that stays quiet for that person's next five owned moves loses one.
+**5.3 Weights.** A factor that clears the bar in three of a person's last eight owned moves gains a weight point (to 3 at most). A weighted factor that stays quiet for that person's next five owned moves loses one.
 
-**5.4 The card.** A very high result on a move whose value is minus 10 or worse: that stat goes up one. A very low result on a move whose value is 10 or more either way: that stat goes down one. Confidence goes up one after owning a move worth plus 15 or more, down one after minus 15 or worse.
+**5.4 The card.** Only on a move worth 10 or more either way for a person acting alone, 15 or more with teammates in the scene. A result that cleared the bar high on a move that went badly: that stat goes up one. A result that cleared the bar low: that stat goes down one. Confidence goes up one after owning such a move that went well, down one after one that went badly.
 
-**5.5 How credit and blame divide.** These changes apply in full to a person acting alone. With two in the scene, card and Confidence changes need a second qualifying move before they apply. With three or more, a third. Standing changes always apply in full.
+**5.5 How credit and blame divide.** Card changes go to the owner. Alone, a smaller move is enough to change them (5.4); in company it takes a bigger one. Morale is shared by everyone in the scene.
 
 **5.6 Groups keep a record.** Each distinct set of people who share a move has its results logged under that grouping, so a pair or trio that keeps succeeding or failing together can be seen.
 
@@ -135,7 +137,7 @@ The outcome is fixed, so the rolls can only explain it. When they agree with the
 ## Part 6. Two ways to play it
 
 - **Run it through.** Roll the whole game with nothing struck, then read the log.
-- **Behind the door.** Roll in secret. For each move the author is told only what is fixed and whose move it is, chooses the setting and what that person is trying to do, and then the door opens on the top three factors.
+- **Behind the door.** Roll in secret. For each move the author is told only what is fixed and whose move it is, chooses the setting and what that person is trying to do, and then the door opens on the read.
 
 ## What the dice never touch
 
@@ -143,24 +145,38 @@ The outcome of a move, who wins, the anchor moments, the tone, and the author's 
 
 ## A worked move
 
-Move: a rook takes a pawn. The board scores it plus 30 for the mover's side. Two people hold the rook, A and B. Setting and the rest of Part 3 are fixed. The move is physical, so Skill takes Fighting.
+Move: a rook takes a pawn. The board scores it plus 30 for the mover's side. Two people hold the rook, A and B. Setting and the rest of Part 3 are fixed. The move is a capture, so Skill takes Fighting.
 
 - Ownership: A rolls 14, B rolls 9. A owns it; B is in the scene.
-- A's card: Fighting 6, Nerve 3, Wisdom 4, Charisma 4, Speed 5. A's weight: Nerve 2. A and B stand at Regard plus 1, Trust minus 2. Meters full.
-- Chemistry for the pair: (1 + minus 2) divided by 2, rounded, is 0. Nothing added.
-- Rolls (two d10 each): Skill 13 plus 2 for Fighting is 15, which is 4 above 11: not read. Nerve 6 minus 1 is 5, which is 6 below: weighted, bar 6, read as low. Insight 12: not read. Charisma 9: not read. Luck 19, 8 above: read as very high. Timing 10 plus 1: not read. Notice 11: not read. Cost 16, 5 above: not read. Regard with B 12 plus 1: not read. Trust with B 4 minus 2 is 2, 9 below: read as very low.
-- The read: Luck very high, Trust with B very low, Nerve low.
-- Inside a fixed good outcome: A took it scared and got lucky, and B saw it.
-- Changes: Trust between A and B drops 2, to minus 4, which marks the pair as broken. Morale up 1 for both from the value. No card change: Nerve was low, not very low.
+- A's card: Fighting 6, Nerve 3, Confidence 4, Wisdom 4, Charisma 4, Speed 5. A's weight: Nerve 2. A and B stand at Regard plus 1, Trust minus 2. Meters full.
+- Chemistry for the pair: (1 plus minus 2) divided by 2 is minus one half, which rounds toward zero. Nothing added.
+- Rolls (two d10 each): Skill 13 plus 2 is 15, 4 above: not read. Nerve 6, pushed 0 (Nerve 3 and Confidence 4 average to just under 4, rounded toward zero), 5 below: not read even at the lowered bar of 6. Insight 12: not read. Charisma 9: not read. Luck 19, 8 above: read, very high. Timing 10 plus 1: not read. Notice 11: not read. Cost 16, 5 above: not read, but it still costs (5.1). Regard with B 12, pushed 0: not read. Trust with B 3, pushed minus 1, is 2, 9 below: read, very low.
+- The read: Luck very high, Trust with B very low.
+- Inside a fixed good outcome: A got lucky, and B stopped relying on A while it happened.
+- Changes, in order. Meters: Cost 5 above takes 2 from A's Health; the value of plus 30 lifts Morale 1 for A's whole side and drops it 1 for the other side; holders of the taken pawn lose 2 Morale and 2 Health. Standing: the bare Trust dice were 3, 8 below, so Trust between A and B drops 2, to minus 4: broken. Card: a move worth 15 or more in company, went well: A's Confidence goes to 5. No stat cleared the bar, so no stat moves.
 
-## What changed from version 0.1
+## What changed
 
-Two dice added together replace a single d20. A bar must be cleared for a result to be read, so quiet moves exist. Weights lower the bar and no longer multiply. Values bias results by addition, in proportion. The move's value no longer tilts the rolls. Every move has an owner. Meters have a scale and bind at zero. Cards, weights and standing all change with results. Chemistry is computed for whoever is in the move. Romance is earned over several moves. Every roll is logged and checked.
+From 0.1 to 0.2: two dice added together replace a single d20; a bar must be cleared for a result to be read; weights lower the bar and no longer multiply; the move's value no longer tilts the rolls; every move has an owner; cards, weights and standing change with results; chemistry; every roll logged and checked.
+
+From 0.2 to 0.3, after a second outside read: nothing pushes a roll by more than 2; standing changes are judged on the bare dice, so pairs can mend or sour from anywhere; rolls use the numbers as they stood when the move began; Cost, Morale and card changes fire often enough to matter inside one game; Confidence feeds Nerve; a captured piece costs its holders.
+
+## What 300 practice games showed (version 0.3, a stand-in cast)
+
+- Notable results per move: none 22%, one 34%, two 26%, three 18%.
+- A roll pushed the full plus 2 was read high 18% of the time and low 2%. Pushed minus 2: low 16%, high 2%.
+- Standing moved up about as often as down (8.8 against 9.1 times a game). Nothing ran to a limit.
+- By the end, Health was at 5 or below for 29% of people and Morale for 43%. Power almost never fell.
+- About 17 card changes a game, 7 up and 10 down.
+- Run as a program. About 1,350 dice a game.
 
 ## Known weak points in this version
 
-- The thresholds (the bar, the standing limits, the values of 10, 15 and 25) are first guesses.
-- Version 0.2 has not been run on a full game.
+- The thresholds are still first guesses, tuned against one game and one stand-in cast.
+- Two people only change toward each other when they share a move, which means sharing a piece or a capture. Pairs who never share one never move.
+- Power almost never drops.
+- Card stats fall a little more often than they rise.
 - Screen time still follows how often a person's pieces move.
 - The cards, weights and starting standing are only as good as whoever fills them in.
-- One move can still outweigh all the others in the plus/minus when a game is lost from a winning position.
+- One move can still outweigh all the others in the plus/minus when a game is lost from a winning position. The plus/minus feeds no rule; it is a report.
+- This must be run by a program, not by hand.

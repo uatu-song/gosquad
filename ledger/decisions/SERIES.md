@@ -531,3 +531,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Give the updated process to the same AI that gave the first impression, to reevaluate it now.
 
 **Filed:** book-level; amends B-0702
+
+## 2026-12-31: Chess and dice system: the four adjustments after the second outside read (B-0712)
+
+**Joe, verbatim:** "go"
+
+**Ruled:** Approved: no value pushes a roll by more than 2; standing between two people does not feed the roll that changes it; meters and card changes fire more easily; Confidence feeds Nerve and a captured piece costs its holders. Everything in a move is rolled from where things stood at its start, changes after. Then a few hundred practice games on a stand-in cast.
+
+**Filed:** book-level; amends B-0706
