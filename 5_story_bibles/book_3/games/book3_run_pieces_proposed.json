@@ -83,5 +83,8 @@
   "d2 pawn",
   "g8 knight",
   "h8 rook"
+ ],
+ "Webb": [
+  "b8 knight"
  ]
 }
