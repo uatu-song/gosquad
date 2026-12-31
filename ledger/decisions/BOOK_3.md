@@ -1097,3 +1097,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 9, squad (9 f4): Leta's concern (B-0846) is what she is pushing here. They are discussing the fact that Webb is being reinstated and that they can't stop fighting. Leta says she knows 'why they are' (Joe's words; whether this means who they are is being asked) and that she needs them more than ever. She asks if anyone has seen Tess: she hasn't seen her since the truck night and thinks Tess is avoiding her. Tess is.
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-0846
+
+## 2026-12-31: Move 9, squad: Leta says she knows who they are (B-0848)
+
+**Joe, verbatim:** "Yeah. They're discussing the fact that Webb is being reinstated and that they can't stop fighting. She says she knows who they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since the truck night and she thinks Tess is avoiding her. Tess is."
+
+**Ruled:** Joe edited the message: Leta says she knows WHO they are, and she needs them more than ever. Rest as B-0847: they are discussing that Webb is being reinstated and that they can't stop fighting; she asks if anyone has seen Tess, whom she hasn't seen since the truck night and thinks is avoiding her; Tess is. Changes B-0396 (Leta did not know who the squad are) and goes past move 4's hint: here she says it.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-0847
