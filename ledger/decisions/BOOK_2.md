@@ -2602,3 +2602,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Chosen by Joe (Claude's option 1) when he asked whether there is a reason Kain goes to the clone factory at all. Eidolon's body sits in that lab (B-0601, B-0612). The fear in the street is the only thing still working for Kain, and after Leta turns the crowd back (34) he goes to make the thing do its job; it fits how he sees Eidolon, as a thing that is his (B-0611). Both sides race for the same room, and Kain and Eidolon share a scene before the end. Replaces the reason in B-0623 ('the one place he feels safe', Claude's wording). SETUP: Kain treats Eidolon as a thing (B-0602, B-0611); Eidolon stationary in the lab (B-0601). PAYOFF: the factory at 35.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0623
+
+## 2026-12-31: Ending turned: the squad want the clone lab as proof; Kain burns it; they run to save people (B-0653)
+
+**Joe, verbatim:** "It's almost like we have to make it that they don't want to destroy the clone lab, they want to prove its existence, preserve it. Kain does want to burn the evidence. So it's not about killing Kain, it's about preventing him from becoming president or saving people who he preemptively set bombs or something to kill protesters. Then we get to have our parkour run across town to save people, evidence burns"
+
+**Ruled:** Joe's idea for the ending (worded as 'almost like', 'or something': holding). The squad do NOT want to destroy the clone lab; they want to prove it exists and preserve it. Kain wants to burn the evidence. So it is not about killing Kain; it is about preventing him from becoming president, OR saving people he has preemptively set bombs (or something) to kill, the protesters. The squad choose the people: a parkour run across town to save them, and the evidence burns. Changes B-0184 (the detonator is no longer Ruth's and she is not there to wipe him out), the car chase to the factory (B-0623, B-0624), and the voluntary shield at the factory (B-0622) is now open. SETUP: Kain wants the protesters dead ('Permanently', 'Can they still vote?', B-0558, B-0620); the clone the squad took at 18. PAYOFF: the choice between the proof and the people; the squad's parkour as how they save them; Kain wins the election because the proof is gone.
+
+**Filed:** book-level; amends B-0184
