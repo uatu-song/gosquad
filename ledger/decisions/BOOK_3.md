@@ -1065,3 +1065,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** For move 8, squad (8 Nd2), Joe's maybe: the squad are finally talking about the truck night and how they all suddenly got their powers back. Diana is in the scene only that way: she is what they are talking about without knowing it, she is not named in the narrative, and she does not do anything in this scene. Where, when and who is talking are not given yet.
 
 **Filed:** ARCS:CHR-DIANA
+
+## 2026-12-31: Move 8, squad: starts with Ryu's awkward flirting, interrupted (B-0844)
+
+**Joe, verbatim:** "I think since Ryu is involved, it could start with an intimate moment between the two of them (obviously not overt and mostly awkward flirting) that gets interrupted by the others. The temptation is the penthouse but I think it should be somewhere more dynamic, somehow. I'm open to some creativity here."
+
+**Ruled:** Move 8, squad could start with an intimate moment between Ryu and Ahdia (Claude's reading of 'the two of them'), not overt and mostly awkward flirting, that gets interrupted by the others. Not the penthouse: somewhere more dynamic. Joe is open to some creativity on where.
+
+**Filed:** ARCS:CHR-RYU; amends B-0843
