@@ -32,6 +32,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 - [Book 4] [the squad] B-0107 (series): He eventually joins, not in Book 2 and not in the book after it. Joe: "He's not the main character. He's a developing one. He will eventually join the squad, not even in the next book."
 - [Book 3] B-0814 (changed in part by B-0815): Victor goes back to the community center and Korede is there waiting to talk to him. Joe: "Victor goes back to the community center. Korede is there waiting for him to talk."
 - [Book 3] B-0815: That talk can be the start of a mentoring relationship between them. Joe: "this can be the start of a mentoring relationship between them"
+- [Book 3] B-0826: Leah finds the two of them talking. Joe: "Let's say because the move before had Victor talking to Korede, Leah appears and says she's going to "save him from Victor" and asks if he needs a ride anywhere. She drives a shitty old Beetle so Victor's joke is somethi..."
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

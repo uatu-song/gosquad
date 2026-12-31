@@ -389,3 +389,4 @@ arafat|740|Yasser Arafat||Arafat
 saddam|740|Saddam Hussein||Saddam
 barrett|311|Barrett rifle, in Ben's line||Barrett
 sparefaeris|210|The spare FAERIS Ryu smuggled to Ahdia||spare FAERIS
+beetle|240|Leah's old Beetle||Beetle

@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (7)
+## Rulings (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-20.3.r00.900.005 | B-0815 | Ruled | Move 3, squad, at the community center, can be the start of a mentoring relationship between Victor and Korede. | Korede Owolowo, The community center, Old Caledonia |
 | 100-20.3.r00.900.006 | B-0824, changed in part by B-0825 | Ruled | The focus of move 2, squad is the confrontation with Ahdia about the absurdity of what she did. Backing Tess is the family being there (B-0823), not a plan. The player for Victor was doing too much; players invent as little as possible beyond what Joe has given. | Ahdia Bacchus, Ahdia's penthouse, Tess Whitford |
 | 100-20.3.r00.900.007 | B-0825 | Ruled | In move 2, squad Victor is there and he is berating Ahdia. That is all that is needed from him. | Ahdia Bacchus, Ahdia's penthouse |
+| 100-20.3.r00.900.008 | B-0826 | Ruled | Move 4, squad follows Victor's talk with Korede. Leah appears, says she is going to "save him from Victor", and asks if he needs a ride anywhere. She drives a shitty old Beetle; Victor's joke is something about out of the frying pan, into the emissions violation. Korede asks her to drive him to Leta (Claude's reading of 'he asks to drive her to Leta'), who is somewhere a protest organizer would be. When they get there Leta hints that she remembers; Korede is none the wiser. What she remembers is read by Claude as the squad's faces from the unmasking, told to Joe and not confirmed. | Leah Turner, Leta Owolowo, Korede Owolowo, The Go Squad, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Ryu asks Ahdia for a lift, Leah's old Beetle |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 150 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 151 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -18,16 +18,16 @@
 | 100-12 | Ahdia Bacchus | 36 | 8 | 48 |
 | 100-16 | Ben Bukowski | 6 | 1 |  |
 | 100-19 | Tess Whitford | 33 | 2 | 5 |
-| 100-20 | Victor Hernandez | 7 | 2 | 1 |
-| 100-21 | Leah Turner | 4 | 4 | 3 |
+| 100-20 | Victor Hernandez | 8 | 2 | 1 |
+| 100-21 | Leah Turner | 5 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 7 | 2 | 12 |
 | 100-32 | Chief John Whitford | 7 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 1 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda | 3 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 8 |  | 1 |
-| 100-P1 | Korede Owolowo | 3 | 4 | 5 |
-| 100-P2 | Leta Owolowo | 7 | 7 | 4 |
+| 100-P1 | Korede Owolowo | 4 | 4 | 5 |
+| 100-P2 | Leta Owolowo | 8 | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 3 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 11 |  | 19 |
@@ -67,6 +67,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 240-P6 | The truck full of ordnance | 2 |  |  |
+| 240-P7 | Leah's old Beetle | 1 |  |  |
 
 ## 311 Props, weapons: firearms and launchers
 
@@ -99,7 +100,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 14 | 3 | 10 |
+| 510-1 | The Go Squad | 15 | 3 | 10 |
 
 ## 610 Abilities: powers
 
@@ -116,13 +117,14 @@
 | 710-26 | Victor and Leah | 2 | 1 |  |
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
+| 710-P28 | Ryu asks Ahdia for a lift | 1 |  |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
 | 710-P35 | Ahdia iterations | 1 |  | 8 |
 | 710-P46 | Ahdia and time travel | 4 |  |  |
 | 710-P47 | Ahdia and Firas | 1 |  |  |
 | 710-P53 | Ahdia tries to take Kain and gets a decoy | 3 | 1 |  |
 | 710-P54 | Kain suddenly escalates |  | 1 |  |
-| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 2 |  | 1 |
+| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 |  | 1 |
 
 ## 720 Story: secrets
 
@@ -287,6 +289,7 @@
 - B-0823 (changed in part by B-0824): The squad backs Tess by being the family she wants, not the family she has. Tess is not going to dinner and is not even answering her father. She wants nothing to do with him; the only thing she does with him is try to gather intel, and even that she doesn't want to do. Victor's roof plan, invented by a player, is out (Claude's reading, told to Joe), as is any scheme built on her going near her father.
 - B-0824 (changed in part by B-0825): The focus of move 2, squad is the confrontation with Ahdia about the absurdity of what she did. Backing Tess is the family being there (B-0823), not a plan. The player for Victor was doing too much; players invent as little as possible beyond what Joe has given.
 - B-0825: In move 2, squad Victor is there and he is berating Ahdia. That is all that is needed from him.
+- B-0826: Move 4, squad follows Victor's talk with Korede. Leah appears, says she is going to "save him from Victor", and asks if he needs a ride anywhere. She drives a shitty old Beetle; Victor's joke is something about out of the frying pan, into the emissions violation. Korede asks her to drive him to Leta (Claude's reading of 'he asks to drive her to Leta'), who is somewhere a protest organizer would be. When they get there Leta hints that she remembers; Korede is none the wiser. What she remembers is read by Claude as the squad's faces from the unmasking, told to Joe and not confirmed.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

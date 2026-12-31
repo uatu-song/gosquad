@@ -411,3 +411,8 @@ B-0823 TESS SQUAD >3 | They back her by being the family she wants, not the fami
 B-0823 TESS WHITFORD >3 | She is not going to dinner or answering him; she wants nothing to do with him, and only gathers intel from him, unwillingly.
 B-0824 AHDIA SQUAD >3 | They confront her about the absurdity of it; that is the focus of the penthouse meeting.
 B-0825 AHDIA VICTOR >3 | He berates her at the penthouse meeting.
+B-0826 LEAH VICTOR >3 | She turns up to "save" Korede from him, and he jokes about her old Beetle.
+B-0826 KOREDE LEAH >3 | She offers him a ride in her Beetle and takes him to Leta.
+B-0826 KOREDE VICTOR >3 | Leah finds the two of them talking.
+B-0826 LEAH LETA >3 | When Leah brings Korede to her, Leta hints that she remembers; what she remembers is not confirmed by Joe.
+B-0826 KOREDE LETA >3 | He is taken to her, and is none the wiser about her hint.

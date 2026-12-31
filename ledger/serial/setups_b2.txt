@@ -509,6 +509,7 @@ R DN:4 Leta and Korede do not know Tess is Go Squad
 R DR:3 the squad are the proud parents
 R M19:13 She knows two things she cannot say how she knows
 R B-0800@3 Tess wonders what Leta saw when she unmasked near her
+R B-0826@3 Leta hints that she remembers ## what she remembers is a reading Joe has not confirmed; B-0396 still stands
 P* B-0108@3 at least who Tess is, when his sister Leta dies in Book 3
 P* B-0107@later He will eventually join the squad
 = isaiahkilling

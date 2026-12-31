@@ -136,6 +136,7 @@ On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe'
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] B-0170: Her being put out of action later proves her right and devastates Victor. Joe: "Leah should be the one who is skeptical about closer ties, and she's the one who gets incapacitated later, proving her right, which would devastate Victor, who's been pushing for deeper commitments, being romantic and ca..."
+- [Book 3] B-0826: She turns up to "save" Korede from him, and he jokes about her old Beetle. Joe: "Let's say because the move before had Victor talking to Korede, Leah appears and says she's going to "save him from Victor" and asks if he needs a ride anywhere. She drives a shitty old Beetle so Victor's joke is somethi..."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
