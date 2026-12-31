@@ -217,3 +217,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** A maybe: keep the dice results hidden and play the game out one move at a time, so Joe experiences the story as it goes, making a choice at every move with the roll behind a mystery door. The full trial run already made is sealed and not shown to him.
 
 **Filed:** book-level; amends B-0700
+
+## 2026-12-31: Book 3 process: all character values can change with outcomes (B-0703)
+
+**Joe, verbatim:** "Also, character attributes should be affected by outcomes, too. Like confidence (morale? but that's a condition meter) romance between two characters (which changes their coding). Meaning all values are not cemented and are subject to change based on the given outcomes"
+
+**Ruled:** Character attributes are affected by outcomes too, not only the condition meters. Examples: confidence (Joe notes morale may already cover it, but morale is a condition meter), and romance between two characters, which changes how the pair is coded. So no value is cemented: card stats, pair coding and weights are all subject to change based on the outcomes rolled.
+
+**Filed:** book-level; amends B-0694
