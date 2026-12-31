@@ -2062,3 +2062,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** OPEN question of Joe's: what is Eidolon's game in Book 2? His idea, not chosen: Eidolon holds the city ransom until Ahdia turns herself in. (Rests on B-0561: Eidolon wants Ahdia by proxy for Bellatrix.)
 
 **Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-30: Eidolon needs a way to communicate, not necessarily words (B-0564)
+
+**Joe, verbatim:** "Yeah, we need a way for Eidolon to communicate, not necessarily words. What's the closest we have to an empath on this team?"
+
+**Ruled:** Eidolon needs a way to communicate, and it does not have to be words. How is not decided. Joe asked who on the team is closest to an empath as a possible channel.
+
+**Filed:** ARCS:CHR-EIDOLON
