@@ -93,6 +93,84 @@ The Book 1 page gives him a badge: "His badge hung crookedly from his shirt pock
 - "a second Ryu stood there, edges faintly luminous, grinning at her through the stillness" [B1 L2492]
 - "It stood there glowing, pleased with itself." [B1 L2508]
 
+### Seen through whose eyes
+
+Every description above is filed here by the person whose view it comes through. The quotes are the same ones given in full above; a few not given above are added.
+
+**Through Ahdia Bacchus (Auerbach).** Book 1 chapters 15, 16, 24 and the opening of 30 are hers.
+
+- First sight, the Research Division: "a man in a wrinkled button-down was wheeling his chair between two monitors, loudly arguing both sides" [B1 L2328]; "Japanese and somewhere in his late twenties, her height, wearing the look of a man thirty hours past his last sleep and running on enthusiasm instead" [B1 L2334]; "one over-caffeinated scientist bouncing slightly on his heels" [B1 L2358].
+- Through her visor: "[DR. RYU MATSUDA - CADENS PERSONNEL - CLEARANCE LEVEL 7 - HEART RATE: 82 BPM]" [B1 L2466]; "When she had first put the visor on, the last line had read 78." [B1 L2468]
+- "He looked like a man whose birthday had arrived early." [B1 L2478]
+- The glasses, the gun set down "gingerly with both hands, a man returning a borrowed thing" [B1 L2450], the eye contact that lands "slightly to the left of her" [B1 L2458], the one look "straight on" [B1 L2516].
+- The copy in the visor: "a second Ryu stood there, edges faintly luminous, grinning at her through the stillness" [B1 L2492]; "It stood there glowing, pleased with itself." [B1 L2508]
+- The bunker: "Ryu held down the next chair, fingers drumming between commands. His badge hung crookedly from his shirt pocket" [B1 L2628]; "which the rest of the staff treated as a miracle and Ryu treated as a Tuesday. She got that." [B1 L2628]; "Ryu was holding out a box of tissues, and he had also been holding her biometrics on his center screen for days without mentioning it." [B1 L2710]; "He didn’t tell her to stop. He only documented. She filed that under kindness and left the rest of it alone." [B1 L2770]
+- The bedside: "Ryu was there, glasses crooked, wearing a week without sleep." [B1 L4552]; "His hands hovered uselessly and landed nowhere." [B1 L4556]; "Ryu dealt the facts out with open hands, a man laying down cards he hated." [B1 L4610]; "Somewhere beyond the red, Ryu went clinical." [B1 L4634]
+- The command-centre glass: "He came up on her left and stopped a polite distance short of her shoulder." [B1 L5410]; "His reflection stood in the glass beside hers with a tablet in it he was not reading. Twelve hours of debriefing had worn the Dr. off his name somewhere in the middle of the night, and neither of them had gone back for it." [B1 L5420]
+
+**Through Ruth Carter (Nightingale).** Book 1 chapters 19 and 20 are hers.
+
+- The docks: "Behind it a man in a windbreaker jogged into the light, badge on a lanyard, a scientist doing fieldwork badly." [B1 L3388]; "while above her a man said something calm about protocols" [B1 L3396].
+- The corridor and lab: "Ryu walked ahead of her at a pace that kept turning into a jog. He talked over his shoulder for most of it." [B1 L3486]; "He pushed his glasses up and squared the badge on his shirt pocket with both hands, tidying whatever happened to be nearest." [B1 L3494]; "He took his hands out of his pockets and put them back." [B1 L3506]; "He wheeled his stool back from the bench and sat on it wrong, one leg up, the tablet forgotten against his knee." [B1 L3584]; "He shrugged with one shoulder only." [B1 L3644]; "His fingers took up their drumming on the rail, faster than before." [B1 L3658]
+- "She had been running three words behind him since the elevator" [B1 L3498].
+
+**Through Ryu himself.** One scene, Bourn's office, Book 1 chapter 30 [B1 L5604 to L5688]: "He fixed his tie outside the door, which was a thing he did before every meeting on this floor and had never once helped." [B1 L5604]; "He put his hands on his knees." [B1 L5630]; "He got up out of the chair and sat back down in it." [B1 L5658] See "Narration from inside them" in section 3.
+
+**Through Ben Bukowski.** Book 2 beats only: "Ryu comes through the wrong door looking for her, tie crooked. Ben has never met him and reads him as lost staff." [B2 BEATS, moves 3 and 4, Ben at the convention, shot 5]
+
+**Through Director Harriet Bourn (Overseer; she/her).** No description of his looks comes through her eyes. What she says of him: "Dr. Ryu will be your handler" [B1 L2342]; "Are you anxious, doctor?" [B1 L5608] In the Book 2 beats she "is not surprised to see him" [B2 BEATS, moves 3 and 4, Ben at the convention, shot 5].
+
+**Through the squad.** One label, Book 2: "Someone asks where Ahdia's boyfriend is." [B2 STORY; RULED B-0566]
+
+**Narrator.** Book 1: "Ryu looked at Bourn, and Bourn looked at the place where a patient had been, and then they both turned to the feeds" [B1 L4664] (Ahdia has left the room). Book 2 is "third person omniscient" by the author's note in the beats [B2 BEATS, the treatment, shot 1], so the Book 2 descriptions come through the narrator: the three evenly spaced knocks and the lunch bag [B2 BEATS, the treatment, shots 2-3]; "trying to stand where he is not in the way" [B2 BEATS, move 6, the hall, shot 1]; "the face he has when a number is wrong" [B2 BEATS, move 7, shot 3]; "a man who looks like he works here helping a guest who fainted" [B2 BEATS, the hall afterward, shot 8]; "same clothes, lunch bag empty" [B2 BEATS, move 8, shot 5].
+
+**Through Tess, Leah, Victor, Diana, Leta, Korede, Kain, Whitford, Eidolon, Bellatrix, the Secretary of Defense, Jericho, Firas.** Nothing on record.
+
+### Their places
+
+- **The Research Division lab, CADENS** (where he is first found): behind "a heavy door stenciled in yellow: RESEARCH DIVISION - AUTHORIZED PERSONNEL ONLY" [B1 L2324, L2326]. "Beyond it the facility changed dialect: whiteboards instead of status boards, cables duct-taped across the floor in bundles, equipment she couldn’t name crowded against equipment she couldn’t guess at." [B1 L2328] Two monitors, a wheeled chair, a filing cabinet [B1 L2328, L2330]. "The lab door sealed behind them" [B1 L2358].
+- **The medical bay** (he runs it for her scans): "The medical bay was white and quiet, and the machine in the middle of it looked like a dentist’s chair and a tanning bed had pooled their ambitions. Screens ringed it on articulated arms. Ryu moved between them, waking each one with a tap." [B1 L2362]
+- **The armory**, "Two doors down" [B1 L2436]: "The armory ran deep, racks down both sides and a firing range opening off the far end." [B1 L2440]
+- **The training room:** "mostly empty space under a high ceiling: padded floor, a pendulum hanging on a long cable from a gantry, and a ball suspended from a rig beside a wall display" [B1 L2548].
+- **The bunker / surveillance floor, his chair beside Ahdia's:** "an elevator ride down that lasted long enough to pop her ears twice, twelve-hour shifts, and chairs built by somebody who actively hated the human back" [B1 L2622]; "The Academy feeds ran in night-vision green from four angles" [B1 L2624]; his centre screen and console [B1 L2710, L2764, L2768].
+- **The main research lab** (he badges Ruth in; it becomes her workplace, not his): "He badged them through a door that took two full seconds to decide about him." [B1 L3500] "The room went sixty feet back, and it was the quiet that costs money: four synthesis benches down the left wall, pharmaceutical grade, the good ones. Behind leaded glass stood the isotope libraries, labeled in a hand nobody had rushed, and over the center table a molecular model turned slowly, amber and white, unbuilding and rebuilding itself like weather." [B1 L3502] The cleared desk in the corner is kept for Ruth [B1 L3504, L3506].
+- **The test chamber window**, "Two levels down": "a window looked into a test chamber with a padded floor and a training dummy on a weighted stand, and one FAERIS unit hung at head height in the middle of it" [B1 L3610].
+- **His lab in Book 2:** "Ryu has locked himself in his lab." [B2 STORY]; "In my mind, he's locked himself down in his lab." [RULED B-0566]; "still building up to the last second in his own lab" [B2 STORY]; his drone "is with him in his lab" [B2 STORY]. No description of the room is on record, and whether it is the Research Division room of Book 1 is not stated.
+- **Home:** Nothing on record. The one trace is "My last roommate used to throw pillows at me" [B1 L2340].
+- **Office:** Nothing on record apart from the labs above.
+- **Vehicle:** Nothing on record. He travels by FAERIS translocation [B1 L3388 to L3396; RULED B-0479], asks Ahdia for a lift [RULED B-0316], and has Overseer as his way home from the convention centre [RULED B-0321].
+
+### Signature objects
+
+- **The glasses**, crooked or being pushed up [B1 L2334, L2336, L2490, L2492, L3494, L4552].
+- **The tablet** [B1 L2552, L2564, L3584, L3658, L4626, L5420; B2 BEATS, the treatment, shot 4].
+- **The wrinkled button-down** [B1 L2328] and **the tie that is never straight** [B1 L5604; B2 BEATS, the treatment, shot 6; B2 BEATS, move 6 backstage, shot 5].
+- **The wheeled chair or stool** [B1 L2328, L2330, L2424, L3584].
+- **The console**, whose edge he drums [B1 L2384, L2744, L3520].
+- **The lunch bag of autoinjectors** (Book 2): "a lunch bag of autoinjectors" [B2 STORY]; "In the bag, under an ice pack, a row of autoinjectors." [B2 BEATS, the treatment, shot 3]; later "lunch bag empty" [B2 BEATS, move 8, shot 5]; "the treatment case" [B2 BEATS, move 17, shot 5].
+- **The drink she likes**, which he brings unasked: "He has brought the drink she likes, the right flavor, and does not mention it." [B2 BEATS, the treatment, shot 6]
+- **His FAERIS drone**, one of the flock [RULED B-0479, B-0480]; "Ryu's, which is with him in his lab" [B2 STORY].
+- **The box of tissues** he hands Ahdia [B1 L2710, L2764].
+- **The pen**, tapped as a metronome [B1 L4630].
+- **The badge** on the Book 1 page [B1 L2628, L3388, L3494]; ruled out for the series: "They're like the CIA, not beat cops." [RULED B-0363]
+- Things he hands to Ahdia and does not keep: the suit and visor [B1 L2450, L2458], the panic-button watch [B1 L2526], the mask in "a flat case" [B1 L2530], the AUERBACH crest in "a small flat case" from his pocket [B1 L2582 to L2588].
+
+### How they are staged
+
+- **First entrance, Book 1:** found mid-work and mid-sentence, in motion on a chair, arguing with himself, then colliding with furniture when authority enters: "wheeling his chair between two monitors, loudly arguing both sides" [B1 L2328]; "He looked up, saw Bourn, and rode the chair into a filing cabinet." [B1 L2330]
+- **The room shrinking to him:** "The lab door sealed behind them, and just that fast the entire federal apparatus shrank down to one over-caffeinated scientist bouncing slightly on his heels." [B1 L2358]
+- **As a voice first:** at the docks he is heard before he is seen, "My name is Ryu. I’m here to extract the asset." [B1 L3378], then arrives behind a lit machine: "Something came down the canyon at shoulder height with running lights on it, unhurried and openly visible, towing a stretcher that carried itself. Behind it a man in a windbreaker jogged into the light, badge on a lanyard" [B1 L3388]. After the translocation he is a voice above Ruth: "above her a man said something calm about protocols" [B1 L3396].
+- **As light:** the copy in the visor, "Then light gathered itself beside the console, and a second Ryu stood there, edges faintly luminous" [B1 L2492].
+- **At a bedside:** "Ryu was there, glasses crooked, wearing a week without sleep." [B1 L4552]
+- **As a reflection:** "His reflection stood in the glass beside hers with a tablet in it he was not reading." [B1 L5420]
+- **Outside a door:** "He fixed his tie outside the door" [B1 L5604].
+- **At a console or screen, half turned away:** "without looking up from the console" [B1 L2524]; "He kept his eyes on the screen." [B1 L2396]; "the screen sat angled so that she could read every line from her chair" [B1 L2768].
+- **Book 2, at the door:** a cut from Ahdia's "u up?" text to him: "A knock at the front door, three, evenly spaced. Ryu, with a lunch bag." "He does not come in until she says so." [B2 BEATS, the treatment, shots 2-3; RULED B-0324]
+- **Book 2, in public:** he enters by the wrong way and stands at the edge. "Ryu comes through the wrong door looking for her, tie crooked." [B2 BEATS, moves 3 and 4, Ben at the convention, shot 5] "In the wings, Bourn with a folded page in her hand, and Ryu beside her trying to stand where he is not in the way." [B2 BEATS, move 6, the hall, shot 1] He leaves unnoticed: "a man who looks like he works here helping a guest who fainted. Nobody stops them." [B2 BEATS, the hall afterward, shot 8] "checking door numbers" [B2 BEATS, the treatment, shot 10].
+- **Book 2, kept off screen:** "We do not watch him do it." [B2 BEATS, move 17, shot 5]; the anonymous call is "a tip from nobody" [B2 BEATS, move 17, shot 5a]; in the back half he is in his lab and reached only through the drones [RULED B-0566, B-0567].
+- **Book 2, at a corner and at a closed door:** "Ryu comes round a corner and finds her" [B2 BEATS, move 20, shot 8]; "Ryu looks at Ahdia's closed door, says he can't stay, and goes" [B2 BEATS, move 20, shot 9].
+- Lighting, press or public presentation of him: Nothing on record. He has no public appearance in any ranked source.
+
 ---
 
 ## 3. Voice
@@ -325,6 +403,29 @@ With Bourn:
 - "Ruth: so no buttons. Ryu: no buttons." [B2 BEATS, move 8, shot 7; provisional]
 - His and Ruth's lines at move 20 are the author's to give when it is time [RULED B-0513].
 
+### Narration from inside them
+
+He holds the point of view once in Book 1: the scene in Bourn's office in chapter 30 [B1 L5604 to L5688]. Everywhere else in Book 1 he is seen through Ahdia or Ruth. The lines below are the prose thinking from inside him, kept apart from what he says aloud.
+
+- Habit he knows is useless: "He fixed his tie outside the door, which was a thing he did before every meeting on this floor and had never once helped." [B1 L5604]
+- Reading a display by its shape, and his own part in it: "He knew the shape of that column. He had signed the top half of it himself." [B1 L5618]
+- Getting to the answer before he is told: "He finished it for her." [B1 L5628]
+- Stillness in place of reaction: "The room stayed where it was. He put his hands on his knees." [B1 L5630]
+- Checking a memory against a fact, as arithmetic:
+
+> He put it against what she had told him in the corridor and it came out where it had to. She had said the eighth was in. She had said it with her sleeve already down, and then walked past him into the worst hour of the city’s life. [B1 L5636]
+
+- The body moving ahead of the sentence: "He got up out of the chair and sat back down in it." [B1 L5658]
+- Counting how rare a thing is: "he had seen that seal maybe twice in three years" [B1 L5664]
+- A flat admission: "He did not." [B1 L5670]
+- The one named feeling: "Something in him went cold and stayed there." [B1 L5672]
+
+What the passage shows about how the prose runs inside him: short declaratives; things measured, counted or matched against a record; feeling given as a physical act or a temperature; no pop-culture reference and no rambling in the narration, which are in his speech only. The scene names him "he" from its first line and "Ryu" only in dialogue tags [B1 L5604, L5610].
+
+Elsewhere on the Book 1 page, lines that sit close to his knowledge while the point of view is another's: "The look took too long and he knew it, and knowing it made it longer." [B1 L4564] (Ahdia's scene).
+
+Book 2: nothing in prose yet. The beats give the narrator's knowledge of him in the same register: "He does not soften it and does not know he should." [B2 BEATS, the treatment, shot 4]; "He does not ask; he has the number." [B2 BEATS, the treatment, shot 6]; "He is here a little early for someone who is only doing his job." [B2 BEATS, the treatment, shot 3]; "And the part that he cannot leave alone: she drains at the same rate whether she rewinds or not." [B2 BEATS, move 8, shot 6]
+
 ---
 
 ## 4. History before the story, as stated
@@ -340,6 +441,21 @@ With Bourn:
 - "There is a whole backstory between Ryu and the FAERIS drones (not laid out here)." [RULED B-0479]
 
 Nothing else about his family, birthplace, schooling or life before CADENS is on record in the ranked sources.
+
+### Before Book 1 opens
+
+No date is given for anything in his past. In order, as far as the sources allow:
+
+1. **Decades before.** CADENS begins studying Temporalists: "CADENS has been studying Temporalists for decades" [B1 L2404]. (The agency, before him.)
+2. **Undated, earlier life.** He lives with a roommate: "My last roommate used to throw pillows at me when I—" [B1 L2340]. He watches Spider-Man: Homecoming "Seven for me. Well, eight if you count the time I fell asleep and had to rewatch—" [B1 L2348].
+3. **About three years before the end of Book 1.** He is already attending meetings on Bourn's floor: "he had seen that seal maybe twice in three years" [B1 L5664].
+4. **Three years before Ruth's arrival at CADENS.** Ruth publishes the protocols he later praises: "the cellular regeneration protocols you published three years ago" [B1 L3488]. He has read them: "I’ve read your papers." [B1 L3526] When he read them is not stated.
+5. **Undated, at CADENS.** He becomes "the only person in the building who could interface with FAERIS without the drones going haywire" [B1 L2628]. "There's a whole backstory between Ryu and FAERIS drones." [RULED B-0479] It is not laid out.
+6. **Undated, at CADENS, before Ahdia arrives.** He designs the visor interface, "I designed the interface." [B1 L2462], and the brain-mapping protocol that runs in it [B1 L2498]. The suit is already on its mannequin: "It had very clearly been waiting for her." [B1 L2440]
+7. **Inside Book 1, before his first scene (chapter 15).** From the warehouse incident on he monitors Ahdia: "Dr. Ryu has been monitoring your power usage since the warehouse incident." [B1 L2350] He watches the surveillance of her months in the penthouse [B1 L2572, L2610] and of her climb: "watching you climb thirty-four floors instead of taking the elevator" [B1 L2462]. He prepares a presentation: "It’s only forty-seven slides. I cut it down from ninety." [B1 L2352]
+8. **The thirty hours before he meets her.** Awake: "a man thirty hours past his last sleep" [B1 L2334], working "the readings from the warehouse event" [B1 L2330].
+
+Birth date, birthplace, family, schooling, how he came to CADENS: Nothing on record.
 
 ---
 
@@ -366,6 +482,75 @@ Nothing else about his family, birthplace, schooling or life before CADENS is on
 - He understands that she will not stop: "But Ahdia can’t step back. Every time someone’s in danger, she intervenes. Burns through her life force like it’s infinite." [B1 L3644] and, to Ruth, "Would you?" [B1 L3648]
 - He let her leave the facility early at the end of Book 1, and Bourn understood why [B1 L5614, L5616].
 - In Book 2 she "extorts" him: "she goes on a secret operation by basically extorting Ryu into helping her with CR-7 treatments and Intel" [RULED B-0013]. He covers for her to Ruth and tips the squad anonymously so her absence is not found out [RULED B-0403, B-0415, B-0430].
+
+The same material, split by source.
+
+### Ruled
+
+**Wants (ruled)**
+
+- Ahdia: "Ryu has a crush on Ahdia. She ignores her own mutual interest because of her anxieties about her new life." [RULED B-0239] The two are to be a will-they-won't-they up to the Book 4 cliffhanger [RULED B-0339].
+- To look after her life: "She puts her life at risk and nobody takes care of it, except Ryu who has to do it in secret." [RULED B-0241]
+- The problem itself: the drain that runs "regardless of turning back time, which is a paradox that fascinates Ryu" [RULED B-0180].
+- A ride back to HQ, asked for after he already has his answer, as flirting [RULED B-0316, B-0321].
+
+**Fears (ruled)**
+
+- No ruling names a fear of his. The nearest: when CADENS is compromised, "Ryu would be impacted. How he is impacted is not decided." [RULED B-0554], and "In my mind, he's locked himself down in his lab." [RULED B-0566]
+- Discomfort when Ruth raises the crush: "he gets uncomfortable so the discomfort can be read ambiguously." [RULED B-0405]
+
+**Reasons (ruled)**
+
+- He is "Ahdia's support, for the CR-7 treatments and intel on dictators" [RULED B-0155], and she gets that from him by extortion [RULED B-0013].
+- His treating her is sanctioned from above without being said: "Overseer would want Ahdia taken care of ... It's like a badly kept secret" [RULED B-0323].
+- He covers for her: the anonymous call "is Ryu, covering for Ahdia" [RULED B-0415]; "Don't go in there! She's... she's real sleepy." [RULED B-0403]
+- He is on the spectrum, never stated in the narrative [RULED B-0238].
+- He builds the interface because, in the author's words, "I think Ryu has get involved, use his tech to create some kind of interface" [RULED B-0565].
+
+### On the page
+
+**Wants (Book 1 page)**
+
+- To understand and intervene: "But I’m going to try. That’s what all this is for—understanding the mechanism so we can intervene." [B1 L2412]
+- More time for her: "Then we make the eighteen months count." [B1 L2416]; "Buy you more than eighteen months." [B1 L2544]
+- To be present for her in the field: "it means you’ll never be alone during operations. I’ll always be there. Sort of." [B1 L2514]
+- The answer he could not get: "Why couldn’t we figure this out? We tried everything." [B1 L3584]
+- Her, shown and not said: heart rate 78 to 82 [B1 L2466, L2468]; "He looked like a man whose birthday had arrived early." [B1 L2478]; "She watched the threads. He watched her." [B1 L2410]
+
+**Fears (Book 1 page)**
+
+- Bourn's judgement: "I thought maybe you were calling me in here to admonish me" [B1 L5614]; the tie [B1 L5604].
+- His own talking: "Sorry. I talk too much when I’m excited. Also when I’m nervous. Also in general." [B1 L2336]
+- Telling her where Ruth has gone: "He looked at the door before he looked at her. The look took too long and he knew it, and knowing it made it longer." [B1 L4564]
+- Her taking the doses too soon: "You can’t. The treatment isn’t stable yet." [B1 L4596]
+- What is above CADENS: "Something in him went cold and stayed there." [B1 L5672]
+
+**Reasons (Book 1 page)**
+
+- "I’m not a doctor. I can monitor, warn you when you’re approaching critical thresholds. But stop it?" [B1 L2736] ... "Only you can do that." [B1 L2736]
+- "Then I’ll document what happens. For science." [B1 L2744]
+- "He didn’t tell her to stop. He only documented." [B1 L2770]
+- "But Ahdia can’t step back." [B1 L3644] and "Would you?" [B1 L3648]
+- Why CADENS needs her alive, in his words: "Dimensional breaches. Things we can’t stop. Ahdia might be the only Temporalist who can." [B1 L3596]
+
+**Book 2 story and beats**
+
+- "He stays." [B2 STORY] "He is here a little early for someone who is only doing his job." [B2 BEATS, the treatment, shot 3]
+- "the part that he cannot leave alone: she drains at the same rate whether she rewinds or not" [B2 BEATS, move 8, shot 6]
+- "He can't stay." [B2 STORY, move 20] The reason is not given.
+
+### What they do not feel
+
+Only what a source states or plainly shows he lacks.
+
+- **The sense that a hard number should be softened.** "He does not soften it and does not know he should." [B2 BEATS, the treatment, shot 4]; "Ryu reads her numbers flat and doesn't know he should soften them." [B2 STORY] On the Book 1 page: "for once he didn’t soften it with a reference" [B1 L2724]; "You’re not." [B1 L2716]
+- **A joke as a joke.** "She makes a joke of it. He answers the joke as if it were a question." [B2 BEATS, the treatment, shot 5]
+- **Awe at his own gift with the drones.** "which the rest of the staff treated as a miracle and Ryu treated as a Tuesday" [B1 L2628]
+- **Ease with a weapon.** "setting the gun down gingerly with both hands, a man returning a borrowed thing" [B1 L2450]
+- **The social measure of his own interest.** He "gets it wrong socially by being too interested" [B2 BEATS, move 8, shot 6].
+- **The urge to tell her to stop.** "He didn’t tell her to stop. He only documented." [B1 L2770] (This is what the page shows him not doing; the page does not say what he feels about it.)
+
+Nothing else on record. No source says he lacks fear, guilt, anger or loyalty.
 
 ---
 
@@ -408,6 +593,28 @@ Nothing else about his family, birthplace, schooling or life before CADENS is on
 - Predict the drones: "I don’t know. The drones are learning from her technique, but they’re also developing beyond it." [B1 L3636]
 - Ordinary electronics stop inside her bubble, "which is how I ended up watching you climb thirty-four floors instead of taking the elevator" [B1 L2462].
 - AR-Ryu and Ryu "never meet" [RULED, filed Book 5, RL-0197: "AR-Ryu and Ryu never meet. That exchange would have never happened."].
+
+### What they command
+
+Apart from his own skills: what he can order, call on or open.
+
+- **The FAERIS drones.** He "manages FAERIS operations" [B1 L2342]; title "FAERIS Operations" [B1 L2628]. He orders a unit by voice through a console: "“Watch,” he said, and then, to the console: “Execute enhancement protocol.”" [B1 L3612] He brings a drone with a self-carrying stretcher to the docks and translocates two people out [B1 L3388 to L3396]. He has his own drone of the flock and calls it [RULED B-0479; B2 BEATS, move 20, shot 8]. "He has FAERIS drones. he can be building it up to the second" [RULED B-0649].
+- **Ahdia's panic button**, routed to the nearest unit: "you press this and the nearest FAERIS unit will paint you for translocation" [B1 L2526]. The authority for it is Bourn's: "Bourn authorized it specifically for you." [B1 L2526]
+- **CADENS laboratories and stores.** "I can synthesize whatever formulation you need. We have isotopes you can’t get anywhere else. Computational models to predict cellular response." [B1 L3536] "This is CADENS. We don’t wait for grant approval." [B1 L3540] He offers Ruth "Full access to everything." [B1 L3506]
+- **The scanners, armory and training room**, which he opens and runs alone with Ahdia [B1 L2362, L2436, L2440, L2548].
+- **Doors.** Clearance Level 7 [B1 L2466]; he badges into the armory, the quarters and the main research lab [B1 L2436, L2602, L3500], though one door "took two full seconds to decide about him" [B1 L3500].
+- **CADENS surveillance.** The Academy feeds [B1 L2624]; the penthouse footage [B1 L2610]; "He is a member of CADENS, which can get surveillance anywhere; assume he uses his resources." [RULED B-0430]
+- **The CR-7 supply for Ahdia**, carried out in a lunch bag with Overseer's unspoken consent [B2 STORY; RULED B-0323].
+- **A call for extraction.** He can call Howitzer or Greyhound; in Book 2 they cannot come soon, and he can go out with Overseer instead [RULED B-0321].
+- **AR-Ryu**, the copy of himself in Ahdia's visor [B1 L2498]. He does not direct it; it runs in her frozen time and uploads to him afterward [B1 L2498, L2510].
+
+What he does not command:
+
+- **People.** No staff, assistants or operatives under him are on record. He briefs and extracts; Bourn gives the orders [B1 L4612, L5680].
+- **Clearance.** "Just kidding, I don’t have that authority." [B1 L2486]
+- **Authorization to act.** That sits above Bourn [B1 L5666 to L5672].
+- **Money.** Nothing on record of money of his own. The cost of CR-7 falls on "taxpayers" [RULED B-0323].
+- **After move 35**, his drone is burned out and he "is cut off" [B2 STORY; RULED B-0674].
 
 ---
 
@@ -462,54 +669,90 @@ Not his: move 26 [RULED B-0642]. Dropped: carrying Bourn's message to Ruth; Bour
 
 ## 8. Relationships
 
-**Ruth Carter (Nightingale).** Evidence: he extracts her and Ahdia from the docks [B1 L3378 to L3396]. He admires her work before he has finished walking her to the lab: "the cellular regeneration protocols you published three years ago were genuinely groundbreaking" [B1 L3488]; "I’ve read your papers. It’s revolutionary." [B1 L3526]; "That’s why we needed you." [B1 L3592]; "That’s why you’ll succeed where we failed." [B1 L3604] He synthesizes what she designs; she tells him his synthesis is science and her dosing is art [B1 L3590]. He logs her possible trigger without a question mark [B1 L2750]. She trusts him with her patient: "Ryu can handle it." [B1 L4502] In Book 2 he explains the rewind's cost to her doctor to doctor [B2 BEATS, move 8]; she presses him about his crush and he squirms [RULED B-0405]; he lies to her at Ahdia's door [RULED B-0403, B-0417]; he finds her in the CADENS corridor and takes her home with his drone, and cannot stay [RULED B-0472, B-0479]; his interface is what lets her get through to Eidolon [RULED B-0648, B-0674]. [PAIR RUTH_RYU]
+### Ruth Carter (Nightingale)
+
+Evidence: he extracts her and Ahdia from the docks [B1 L3378 to L3396]. He admires her work before he has finished walking her to the lab: "the cellular regeneration protocols you published three years ago were genuinely groundbreaking" [B1 L3488]; "I’ve read your papers. It’s revolutionary." [B1 L3526]; "That’s why we needed you." [B1 L3592]; "That’s why you’ll succeed where we failed." [B1 L3604] He synthesizes what she designs; she tells him his synthesis is science and her dosing is art [B1 L3590]. He logs her possible trigger without a question mark [B1 L2750]. She trusts him with her patient: "Ryu can handle it." [B1 L4502] In Book 2 he explains the rewind's cost to her doctor to doctor [B2 BEATS, move 8]; she presses him about his crush and he squirms [RULED B-0405]; he lies to her at Ahdia's door [RULED B-0403, B-0417]; he finds her in the CADENS corridor and takes her home with his drone, and cannot stay [RULED B-0472, B-0479]; his interface is what lets her get through to Eidolon [RULED B-0648, B-0674]. [PAIR RUTH_RYU]
 *End of Book 2:* colleagues who respect each other. He has rescued her and built the thing that let her win. He is still hiding Ahdia's absences from her. She has just heard what the television in Ahdia's room is showing; what she makes of his part is not on record.
 
-**Tess Whitford.** Evidence: Book 1, only through the feeds: he watched her fail to translocate and logged her trigger, "Gesture plus eye-tracking." [B1 L2702], giving Ahdia "the look he did with both eyebrows" [B1 L2698] at the raised finger. Book 2: each has a drone of the same flock [RULED B-0480]; theirs are the two drones the team can reach, and both burn out [RULED B-0674]; the squad speak to him through the drones [RULED B-0567]. Tess is in Ruth's ear when Ryu introduces Ruth to Jericho [B2 BEATS, move 11]. [PAIR TESS_RYU]
+### Tess Whitford
+
+Evidence: Book 1, only through the feeds: he watched her fail to translocate and logged her trigger, "Gesture plus eye-tracking." [B1 L2702], giving Ahdia "the look he did with both eyebrows" [B1 L2698] at the raised finger. Book 2: each has a drone of the same flock [RULED B-0480]; theirs are the two drones the team can reach, and both burn out [RULED B-0674]; the squad speak to him through the drones [RULED B-0567]. Tess is in Ruth's ear when Ryu introduces Ruth to Jericho [B2 BEATS, move 11]. [PAIR TESS_RYU]
 *End of Book 2:* allies at a distance. No scene of the two alone is on record.
 
-**Leah Turner.** Evidence: Book 1, the feeds: "Vocalization plus forward momentum." [B1 L2672] Book 2: it is her call he does not pick up [RULED B-0416], and his anonymous tip that gets her found [RULED B-0415, B-0430]. She is asleep when he brings Ruth home [B2 BEATS, move 20]. [PAIR LEAH_RYU]
+### Leah Turner
+
+Evidence: Book 1, the feeds: "Vocalization plus forward momentum." [B1 L2672] Book 2: it is her call he does not pick up [RULED B-0416], and his anonymous tip that gets her found [RULED B-0415, B-0430]. She is asleep when he brings Ruth home [B2 BEATS, move 20]. [PAIR LEAH_RYU]
 *End of Book 2:* she does not know the tip was his ("which we can reveal later"). No direct exchange on record.
 
-**Victor Hernandez.** Evidence: Book 1, the feeds: "That works," [B1 L2682] and "Specific hand position plus grasping motion." [B1 L2684] He reports on Victor's arm after downtown [B1 L5430]. Book 2: only as part of the squad [RULED B-0567]. [PAIR VICTOR_RYU]
+### Victor Hernandez
+
+Evidence: Book 1, the feeds: "That works," [B1 L2682] and "Specific hand position plus grasping motion." [B1 L2684] He reports on Victor's arm after downtown [B1 L5430]. Book 2: only as part of the squad [RULED B-0567]. [PAIR VICTOR_RYU]
 *End of Book 2:* nothing between the two themselves on record.
 
-**Ben Bukowski.** Evidence: Book 1, the feeds: he looped Ben's crouch and asked "That one?" [B1 L2646] Book 2: both are at the convention; the first-draft note reads "never met" [PAIR BEN_RYU]. Only as part of the squad otherwise [RULED B-0567].
+### Ben Bukowski
+
+Evidence: Book 1, the feeds: he looped Ben's crouch and asked "That one?" [B1 L2646] Book 2: both are at the convention; the first-draft note reads "never met" [PAIR BEN_RYU]. Only as part of the squad otherwise [RULED B-0567].
 *End of Book 2:* nothing between the two themselves on record.
 
-**Ryu.** Himself. See AR-Ryu under sections 2, 3, 6 and 7: the copy has "all of real-Ryu’s memories up to the moment you froze time" [B1 L2506], and the two "never meet" [RULED RL-0197].
+### Ryu
 
-**Ahdia Bacchus (Auerbach).** The central relationship. Evidence, Book 1: her handler from the first hour [B1 L2342]; shared references at once (Homecoming, Dragon Ball Z) [B1 L2346, L2472 to L2478]; she puts him at ease, "Relax. I understood maybe forty percent of that, which is my baseline for most conversations." [B1 L2338]; she recognises herself in him, "She got that. Her brain didn’t work like brains were supposed to either." [B1 L2628]; his heart rate goes up when she comes out in the suit and she calls it [B1 L2466 to L2472]; "it means you’ll never be alone during operations. I’ll always be there. Sort of." [B1 L2514]; "You look dangerous" [B1 L2540]; "you’re handling it better than I would" [B1 L2606]. He tells her the truth about her blood and does not tell her to stop; she "filed that under kindness" [B1 L2770]. He put his back against the door to keep her from the doses [B1 L4596]. She lied to him about the eighth dose [B1 L5636]. He let her leave early [B1 L5614]. She dropped the "Dr." [B1 L5420].
+Himself. See AR-Ryu under sections 2, 3, 6 and 7: the copy has "all of real-Ryu’s memories up to the moment you froze time" [B1 L2506], and the two "never meet" [RULED RL-0197].
+
+### Ahdia Bacchus (Auerbach)
+
+The central relationship. Evidence, Book 1: her handler from the first hour [B1 L2342]; shared references at once (Homecoming, Dragon Ball Z) [B1 L2346, L2472 to L2478]; she puts him at ease, "Relax. I understood maybe forty percent of that, which is my baseline for most conversations." [B1 L2338]; she recognises herself in him, "She got that. Her brain didn’t work like brains were supposed to either." [B1 L2628]; his heart rate goes up when she comes out in the suit and she calls it [B1 L2466 to L2472]; "it means you’ll never be alone during operations. I’ll always be there. Sort of." [B1 L2514]; "You look dangerous" [B1 L2540]; "you’re handling it better than I would" [B1 L2606]. He tells her the truth about her blood and does not tell her to stop; she "filed that under kindness" [B1 L2770]. He put his back against the door to keep her from the doses [B1 L4596]. She lied to him about the eighth dose [B1 L5636]. He let her leave early [B1 L5614]. She dropped the "Dr." [B1 L5420].
 Rulings: he is her support for CR-7 and intel on dictators [B-0155]; she extorts him for it [B-0013]; he has a crush, she ignores her mutual interest [B-0239]; only he takes care of her life, in secret [B-0241]; the "u up?" text [B-0324]; the lift exchange is flirting, and "So are you, Ryu." [B-0316, B-0321]; he avoids her ringing phone and covers for her [B-0416, B-0415, B-0403]; the squad call him her love interest [B-0566]; he knows she is not in her bed [B-0642]; will-they-won't-they through to Book 4 [B-0339]. [PAIR AHDIA_RYU]
 *End of Book 2:* not a couple. A possibility, by ruling. He is her only confidant and keeper of her secret campaign; she is asleep in front of the island show, and he is cut off in his lab.
 
-**Diana (Ahdia Prime).** Nothing on record in rulings, Book 1 or Book 2. [PAIR RYU_DIANA lists old planning lines only; see section 11.]
+### Diana (Ahdia Prime)
+
+Nothing on record in rulings, Book 1 or Book 2. [PAIR RYU_DIANA lists old planning lines only; see section 11.]
 *End of Book 2:* nothing on record.
 
-**Leta Owolowo.** Nothing on record. [PAIR RYU_LETA: zero lines.]
+### Leta Owolowo
 
-**Korede Owolowo.** Nothing on record. [PAIR RYU_KOREDE: zero lines.]
+Nothing on record. [PAIR RYU_LETA: zero lines.]
 
-**Director Harriet Bourn (Overseer; she/her).** Evidence, Book 1: his superior. "Director! I didn’t—sorry, I was just—the readings from the warehouse event were—" [B1 L2330] "Bourn’s attention shifted onto him by a single degree, which was apparently enough." [B1 L2340] She skips his slides [B1 L2354]. She quotes his estimates to others [B1 L4428, L4436]. She overrules him at the bedside, "We’re out of time," [B1 L4612] [B1 L4612]. She does not admonish him for letting Auerbach leave, "No, I understand why you did." [B1 L5616] She shows him the late authorization and gives him the order to document and wait [B1 L5664 to L5688]. He calls her "Director" and "ma'am" and, to Ahdia, "Overseer" [B1 L5422].
+### Korede Owolowo
+
+Nothing on record. [PAIR RYU_KOREDE: zero lines.]
+
+### Director Harriet Bourn (Overseer; she/her)
+
+Evidence, Book 1: his superior. "Director! I didn’t—sorry, I was just—the readings from the warehouse event were—" [B1 L2330] "Bourn’s attention shifted onto him by a single degree, which was apparently enough." [B1 L2340] She skips his slides [B1 L2354]. She quotes his estimates to others [B1 L4428, L4436]. She overrules him at the bedside, "We’re out of time," [B1 L4612] [B1 L4612]. She does not admonish him for letting Auerbach leave, "No, I understand why you did." [B1 L5616] She shows him the late authorization and gives him the order to document and wait [B1 L5664 to L5688]. He calls her "Director" and "ma'am" and, to Ahdia, "Overseer" [B1 L5422].
 Book 2: his treating Ahdia is a badly kept secret that Bourn wants to continue [RULED B-0323]; she is his ride home from the convention [RULED B-0321]; after the shot she "looks at her own people one by one and gives the next order to Ben" [B2 STORY] and "can't trust her own floor" [B2 STORY]. [PAIR RYU_BOURN]
 *End of Book 2:* he is still her subordinate, inside a compromised CADENS, locked in his lab. Whether she counts him among those she cannot trust is not on record.
 
-**Harding Kain.** Evidence: no scene together. He names him to Ahdia flatly, "Kain." [B1 L4576], briefs her on his four men [B1 L4788], and calls Kain's lookalike story "absurd" [B1 L5658]. Bourn tells him "We can’t touch him. Not officially." [B1 L5662] [PAIR RYU_KAIN: zero lines between the two.]
+### Harding Kain
+
+Evidence: no scene together. He names him to Ahdia flatly, "Kain." [B1 L4576], briefs her on his four men [B1 L4788], and calls Kain's lookalike story "absurd" [B1 L5658]. Bourn tells him "We can’t touch him. Not officially." [B1 L5662] [PAIR RYU_KAIN: zero lines between the two.]
 *End of Book 2:* Kain has won; nothing between the two on record.
 
-**Chief John Whitford.** Nothing on record. [PAIR RYU_WHITFORD: zero lines.]
+### Chief John Whitford
 
-**Eidolon (he/him).** Evidence, rulings only: if CADENS is compromised Ryu would be impacted, how is open [B-0554]; Ryu builds the interface through which Eidolon communicates, not in words [B-0565, B-0584, B-0588]; the interface is what gets through to him at the factory, and he lets go of the city, alive and changed [B-0648]; reaching him burns out both drones [B-0657, B-0674]. The beats note on file that a FAERIS can prevent Eidolon infecting someone it protects [B2 BEATS, line on Ryu to place]. [PAIR RYU_EIDOLON]
+Nothing on record. [PAIR RYU_WHITFORD: zero lines.]
+
+### Eidolon (he/him)
+
+Evidence, rulings only: if CADENS is compromised Ryu would be impacted, how is open [B-0554]; Ryu builds the interface through which Eidolon communicates, not in words [B-0565, B-0584, B-0588]; the interface is what gets through to him at the factory, and he lets go of the city, alive and changed [B-0648]; reaching him burns out both drones [B-0657, B-0674]. The beats note on file that a FAERIS can prevent Eidolon infecting someone it protects [B2 BEATS, line on Ryu to place]. [PAIR RYU_EIDOLON]
 *End of Book 2:* Ryu is the builder of the only channel that reached him. They do not share a room.
 
-**Bellatrix.** Nothing on record. [PAIR RYU_BELLATRIX: zero lines.]
+### Bellatrix
 
-**The Secretary of Defense.** Nothing between the two on record. One ruling touches Ryu's work: the CR-7 he administers "could be something that sets up SecDef calling her [Bourn] out for it, saying a single injection costs taxpayers hundreds of thousands of dollars" [RULED B-0323]. [PAIR RYU_SECDEF: zero lines.]
+Nothing on record. [PAIR RYU_BELLATRIX: zero lines.]
 
-**Dr. Raz Jericho.** Evidence, Book 1: one line, ruled in the author's words: "we’re still behind Dr. Raz Jericho, the guy your brother tried rescuing at the warehouse that night. He’s leaps and bounds ahead of us and even we don’t know how." [B1 L2404] and "we can’t decipher the man’s math" [B1 L2408] [RULED B-0277, B-0278, B-0279, B-0280]. Book 2: Jericho has been hired by Bourn after Book 1; Ryu introduces Ruth to him [B2 STORY; B2 BEATS, move 11]. [PAIR RYU_JERICHO]
+### The Secretary of Defense
+
+Nothing between the two on record. One ruling touches Ryu's work: the CR-7 he administers "could be something that sets up SecDef calling her [Bourn] out for it, saying a single injection costs taxpayers hundreds of thousands of dollars" [RULED B-0323]. [PAIR RYU_SECDEF: zero lines.]
+
+### Dr. Raz Jericho
+
+Evidence, Book 1: one line, ruled in the author's words: "we’re still behind Dr. Raz Jericho, the guy your brother tried rescuing at the warehouse that night. He’s leaps and bounds ahead of us and even we don’t know how." [B1 L2404] and "we can’t decipher the man’s math" [B1 L2408] [RULED B-0277, B-0278, B-0279, B-0280]. Book 2: Jericho has been hired by Bourn after Book 1; Ryu introduces Ruth to him [B2 STORY; B2 BEATS, move 11]. [PAIR RYU_JERICHO]
 *End of Book 2:* colleagues at CADENS. Ryu regards him as far ahead of CADENS. Nothing ruled about suspicion or closeness between them.
 
-**Firas Bacchus.** Evidence: no scene together and no pair file. Ryu refers to him once, to Ahdia, as "your brother" [B1 L2404] who "tried rescuing" [B1 L2404] Jericho at the warehouse. Firas was on the Academy feeds Ryu watched with Ahdia [B1 L2754].
+### Firas Bacchus
+
+Evidence: no scene together and no pair file. Ryu refers to him once, to Ahdia, as "your brother" [B1 L2404] who "tried rescuing" [B1 L2404] Jericho at the warehouse. Firas was on the Academy feeds Ryu watched with Ahdia [B1 L2754].
 *End of Book 2:* Firas is dead. Nothing further on record.
 
 ---
@@ -543,6 +786,39 @@ Book 2: his treating Ahdia is a badly kept secret that Bourn wants to continue [
 - Ahdia's absences and her campaign, from the squad and from Ruth [RULED B-0403, B-0241].
 - That the anonymous tip was his [RULED B-0430].
 - His crush is not a secret from Ruth or the squad [RULED B-0405, B-0566].
+
+### Who knows about them
+
+**His identity.** He has no codename and no hidden identity on record. He gives his name over an open radio to a stranger: "My name is Ryu. I’m here to extract the asset." [B1 L3378] Ahdia, Ruth, Bourn and CADENS staff know him by name [B1 L2332, L3478, L2628]. The squad know of him by the end of Book 2 as "Ahdia's boyfriend" and can reach him by drone [B2 STORY; RULED B-0566, B-0567]. Ben "has never met him" before the convention and "reads him as lost staff" [B2 BEATS, moves 3 and 4, Ben at the convention, shot 5]. Whether Kain, Whitford, the Secretary of Defense, Bellatrix or Eidolon know of him: nothing on record.
+
+**His rapport with FAERIS (he has no power of his own).** CADENS staff know: "which the rest of the staff treated as a miracle" [B1 L2628]. Ahdia knows [B1 L2628]. Bourn knows; she assigned him on that footing [B1 L2342]. Ruth has watched him command a unit [B1 L3612] and been carried by his drone [RULED B-0479]. The squad know he has a drone they can reach [B2 STORY].
+
+**That he is on the spectrum.** Never stated in the narrative [RULED B-0238]. Ahdia reads it without the word: "neurodivergent pattern recognition" ... "She got that. Her brain didn’t work like brains were supposed to either." [B1 L2628] Who else knows: nothing on record.
+
+**His crush on Ahdia.**
+- Ahdia sees the signs: "I can see your heart rate went up." [B1 L2468]; she "ignores her own mutual interest" [RULED B-0239].
+- Ruth knows and raises it with him [RULED B-0405].
+- The squad know enough to call him her love interest [RULED B-0566].
+- Bourn: at the convention "She asks how he got here; he says he got a ride. She knows exactly whose." [B2 BEATS, moves 3 and 4, Ben at the convention, shot 5] That she knows of the crush is not stated.
+
+**That he treats Ahdia with CR-7 at the penthouse.**
+- Ahdia [RULED B-0155].
+- Bourn: "Overseer would want Ahdia taken care of" [RULED B-0323].
+- CADENS at large, half: "It's like a badly kept secret" [RULED B-0323]; "everyone at CADENS half knows it" [B2 BEATS, the treatment, shot 7].
+- Ruth: "Ruth knows about the CR-7 treatments, she's the lead researcher for it in book 1" [RULED B-0403].
+- The Secretary of Defense may come to know and use the cost against Bourn: "it could be something that sets up SecDef calling her out for it" [RULED B-0323].
+
+**That he supplies Ahdia with intel on dictators and knows of her secret campaign.** Ahdia only, on record [RULED B-0013, B-0155]. Ruth and the squad do not know [RULED B-0241, B-0403]. Bourn: nothing on record that she knows of the intel.
+
+**That he knows Ahdia's bed is empty and lies about it.** No one on record besides Ahdia. Ruth "notices he's being a bit cagey" and can read it as the crush [RULED B-0403, B-0405].
+
+**That the anonymous tip was his.** No one. "So here the reader is not shown who makes it: the squad gets a tip from nobody." [B2 BEATS, move 17, shot 5a]; it "can be revealed later" [RULED B-0415, B-0430].
+
+**That he let Auerbach leave the facility early at the end of Book 1.** Bourn: "No, I understand why you did." [B1 L5616]
+
+**That he has locked himself in his lab.** The squad [B2 STORY; RULED B-0566, B-0567].
+
+**AR-Ryu.** Ahdia and Ryu know the copy exists and what it is [B1 L2498, L2510]. Who else at CADENS knows: nothing on record.
 
 ---
 
@@ -679,6 +955,12 @@ Scale 1 to 7; 4 is an ordinary capable adult.
 - The old 19-chapter Book 2 draft itself (only its one-line summaries in the pair files).
 - `CHARACTER_STATE_INDEX.yaml` and other characters' old profiles and trackers (only the lines the pair files quote).
 - `2_method_actor/stewards/` (excluded by the brief).
+
+**Required-parts pass (added 2026-12-31)**
+
+- Read again for this pass: the Book 1 passages where he is named and the scenes around them, `rule.py history CHR-RYU`, every line naming him in the Book 2 story and beats.
+- Not read for this pass: Book 1 outside those passages; the beats file in full; the pair files; the old planning files.
+- Nothing on record for: his home, an office of his own, a vehicle, any description of his Book 2 lab, how he is lit or presented in public, staff or money he commands, and any point-of-view passage of his beyond the one scene in Bourn's office.
 
 ```json
 {"name": "Dr. Ryu Matsuda", "stats": {"Strength":3,"Speed":3,"Agility":3,"Durability":4,"Fighting":2,"Intelligence":6,"Wisdom":4,"Charisma":3,"Nerve":4,"Confidence":3,"Power":1}, "power_is": "No superhuman power of his own. A singular rapport with the FAERIS drones and his own drone of the flock, which can translocate him and others; that drone is burned out at the end of Book 2.", "confidence_in_stats": {"Strength":"low","Speed":"low","Agility":"low","Durability":"low","Fighting":"low","Intelligence":"high","Wisdom":"medium","Charisma":"medium","Nerve":"medium","Confidence":"medium","Power":"high"}, "meters": {"Health":8,"Morale":5,"Power":1}, "weights": {"Skill":3,"Notice":2}, "standing": {"Ruth": {"Regard":4,"Trust":2,"status":"neither","on_record":true}, "Tess": {"Regard":1,"Trust":0,"status":"neither","on_record":true}, "Leah": {"Regard":1,"Trust":0,"status":"neither","on_record":true}, "Victor": {"Regard":0,"Trust":0,"status":null,"on_record":false}, "Ben": {"Regard":0,"Trust":0,"status":null,"on_record":false}, "Ahdia": {"Regard":5,"Trust":3,"status":"possibility","on_record":true}, "Diana": {"Regard":0,"Trust":0,"status":null,"on_record":false}, "Leta": {"Regard":0,"Trust":0,"status":null,"on_record":false}, "Korede": {"Regard":0,"Trust":0,"status":null,"on_record":false}, "Bourn": {"Regard":3,"Trust":2,"status":"neither","on_record":true}, "Kain": {"Regard":-3,"Trust":-3,"status":"neither","on_record":true}, "Whitford": {"Regard":0,"Trust":0,"status":null,"on_record":false}, "Eidolon": {"Regard":0,"Trust":0,"status":"neither","on_record":true}, "Bellatrix": {"Regard":0,"Trust":0,"status":null,"on_record":false}, "Secretary of Defense": {"Regard":0,"Trust":0,"status":null,"on_record":false}, "Jericho": {"Regard":4,"Trust":2,"status":"neither","on_record":true}, "Firas": {"Regard":0,"Trust":0,"status":"neither","on_record":true}}}

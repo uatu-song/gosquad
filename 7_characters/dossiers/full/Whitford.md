@@ -68,6 +68,76 @@ So: he wears the uniform to Kain's office, and his face is worn.
 
 Height, build, hair, eye colour, weapon, rank insignia: nothing in rulings, Book 1 or the Book 2 story. The old profile supplies some; see section 11.
 
+### Seen through whose eyes
+
+Every description above, filed by whose view it comes through. Quotes are given in full above; here they are sorted.
+
+**Through Kain (Harding Kain).** All three chapter 17 scenes are told from inside Kain, so everything seen of Whitford in person in Book 1 is Kain's view:
+- The appraisal: "still a serviceable asset, but depreciating, the face above the uniform worn well past its book value." [B1 L2804]
+- The folder against his thigh, the faded CLASSIFIED, the second document from inside his jacket [B1 L2804, L2806, L2872].
+- The jaw tightening, the page "he knew by heart," the shrug "like the answer embarrassed him," the folder turned face down, the pacing to the window, the colour "fully up" [B1 L2810–L2862].
+- His reflection: "Kain watched the chief’s reflection in the dark glass and let him finish." [B1 L2860]
+- Kain's reading of the man: "Obsolescence, not ego. A man afraid the market had found a way to route around him" [B1 L2864].
+- Kain watching him squirm: "Kain waited, because the discomfort on the chief was worth watching; it meant the thought had been carried around for days." [B1 L2948]
+- At the glass with the scotch, nodding at the carpet, back turned at the door, "like a man testing ice" [B1 L2922, L2938, L2946, L2950].
+- In the corridor with the guards, and in the elevator: "Whitford watched the floor numbers the whole way. Kain watched nothing at all." [B1 L3014, L3036]
+
+**Through Ruth (Nightingale / Ruth Carter).** No look at the man; the police state he leads, in her patrol-night thinking: "a near police state emerges as local law enforcement, led by Police Chief John Whitford" [B1 L1108]; "Whitford had outlasted many a sitting mayor and had each of them in his corner" [B1 L1116]. Aloud, to Tess: "your father, the Caledonia Police Chief" [B1 L1540]. In the Book 2 draft she is in the CADENS halls when his press conference plays on the wall of screens [B2 STORY; B2 BEATS move 10 shot 4], and she hears his voicemail and "works hard at her face" [B2 BEATS, Ruth confronts Tess, shot 5].
+
+**Through Tess (Gloom Girl / Tess Whitford).**
+- His face, by comparison: Kain's face "did what her father’s face did at a car dealership. He thought he was watching equipment." [B1 L4106]
+- His desk and the frame: "there’s a photo folded inside that picture frame on his desk. Maybe he should actually look at it sometime." [B1 L3798]; "He had never mentioned it." [B1 L3800]
+- Book 2 draft: on the screens, "That's my dad." [B2 STORY]; the ball, the dance and the steps (she reads the head table "Over his shoulder, each time they come round") [B2 BEATS move 15 shots 1, 2, 7]; through the gap in the curtain, "her father and the Secretary finishing each other's sentences, a nickname, a hand on a shoulder" [B2 BEATS move 15 shot 6]; from the roofline and through her drone in the garage, "the chief half a step behind him, carrying Kain's coat" [B2 BEATS move 19 shot 5]; across the street at the night march, "at a distance, giving orders" [B2 STORY].
+
+**Through Battlea / Leah.** In the Book 2 draft she hears the voicemail from the roof doorway [B2 BEATS, Ruth confronts Tess, shot 6]. Aloud in Book 1: “And the Police Chief’s daughter working a pole was on every feed for a month.” [B1 L1526]. No description of the man.
+
+**Through Ahdia (Ahdia Bacchus).** No look at the man. Her words for his force: “Whitford’s thugs beating people for existing while Black.” [B1 L2278]
+
+**Through Bourn (Director Harriet Bourn).** No look at the man. Her words: “Chief Whitford is still hunting your brother’s team.” “Chief Whitford is escalating.” [B1 L2244, L2252]
+
+**Through Mack (CADENS).** “Someone fed Chief Whitford their locations.” [B1 L2148]
+
+**Through Leta (Leta Owolowo).** "The man has more of a problem with me than his daughter moonlighting as a stripper. Men." [RULED B-0391]
+
+**Narrator / the camera, no one character's view.** Book 2 draft only: the press conference replaying "through a lit window ... to an empty couch" [B2 BEATS move 11 shot 7]; the podium the morning after the arena, "the chief is standing next to him, nodding" [B2 BEATS move 18 shot 8]; the room with the march on its screens at move 24 [B2 BEATS moves 23 and 24, shot 15].
+
+**Through his own eyes:** nothing on record. He never holds the point of view (see section 3).
+
+### Their places
+
+- **His desk.** The only thing of his own that is described. On it, a picture frame with Tess's school photo; folded behind it, "another one, both her parents in it and a cake. She had put it there years ago. He had never mentioned it." [B1 L3798, L3800]. Where the desk is (headquarters or home) is not stated.
+- **"The chief's office."** Named only as the place orders come from: a whole shift "swapped off the hall that afternoon, by the chief's office, no reason given" [B2 BEATS move 13 shot 1b; B2 STORY]. Not described.
+- **His table at the ball.** The voicemail offers "a seat at his table" [B2 BEATS, Ruth confronts Tess, shot 5]. The ball is at "A MANSION ... its ballroom, dress uniforms, a band"; "whose mansion is not set" [B2 BEATS move 15 shot 1].
+- **Montclair Country Club.** Where he golfs with the Secretary of Defense, "every third Thursday when he’s in town." [B1 L2840]. Not his; not described beyond Kain's "the same clubhouse weather" [B1 L2848].
+- **Places he is seen in that belong to Kain:** Kain's office forty floors up ("the office smelled of rosemary and old leather") [B1 L2796]; the corridor outside the vault, where "the air ran warmer" [B1 L3014]; the elevator [B1 L3036]; the TRIOMF Security garage, "rows of black vehicles" [B2 BEATS move 19 shot 5].
+- **His home, his police headquarters, his car:** Nothing on record. (The old profile has a house; see section 11.)
+
+### Signature objects
+
+- **The uniform.** "the face above the uniform" [B1 L2804]. He wears it to Kain's office. He also has a jacket with an inside pocket [B1 L2872].
+- **The folder.** "a folder held against his thigh"; "its CLASSIFIED faded from red to pink, which meant copies of copies and years of hands" [B1 L2804, L2806]. He turns it face down [B1 L2850] and leaves with "his folders" [B1 L2942].
+- **The second document.** "From inside his jacket he drew a second document, thinner, unstamped, deniable: specifications, operating parameters, and a last page with a single heading. VULNERABILITIES." [B1 L2872]
+- **The picture frame on his desk,** with the school photo and the folded photo behind it [B1 L3798, L3800].
+- **The scotch "he had barely touched."** [B1 L2922]
+- **Kain's coat,** which he carries in the garage and Kain takes back "without looking at him" [B2 BEATS move 19 shots 5, 8; B2 STORY].
+- **The voicemail** inviting his daughter to the ball [B2 BEATS, Ruth confronts Tess, shot 5].
+- **Weapon, badge, ring, vehicle:** Nothing on record above the old profile (section 11).
+
+### How they are staged
+
+- **First named, not shown.** He enters the book as a name inside Ruth's patrol thinking, set between lines of a broadcast playing on her phone app [B1 L1106–L1118]. For most of Book 1 he is spoken about and unseen.
+- **Announced.** "The intercom announced Chief Whitford at half past eight, and Reed let himself out before being asked." [B1 L2804]
+- **Across a desk from a seated man.** "Kain appraised him across the desk" [B1 L2804]. Whitford stands, paces and comes back; Kain sits and turns his chair [B1 L2858, L2870, L2930].
+- **At dark glass, as a reflection.** "Kain watched the chief’s reflection in the dark glass" [B1 L2860]; "He stood at the glass with a scotch he had barely touched, watching the city light itself district by district below." [B1 L2922]
+- **Back turned, at a door.** "got as far as the door before he stopped"; "Whitford did not turn around when he said it." [B1 L2942, L2946]
+- **Kept outside.** "Whitford stood waiting with the guards, out of earshot of the cases." [B1 L3014]. Then the silent elevator, eyes on the floor numbers [B1 L3036].
+- **Never seen at his own operations in Book 1.** The kettles, the dock trap and the megaphone ("This is CCPD. You are surrounded.") are his force without him in frame [B1 L2148, L3170, L3172].
+- **Book 2 draft, in public: on screens and at podiums.** "A WALL OF SCREENS ... Chief Whitford at a press conference ... Cut to Kain, praising the chief by first name." [B2 BEATS move 10 shot 4]. The same press conference later "replays to an empty couch" through a lit window [B2 BEATS move 11 shot 7]. At the rally Kain asks him "by first name" for emergency powers; he is not shown there [B2 BEATS move 12 shot 3]. The morning after the arena: Kain at a podium, "and the chief is standing next to him, nodding." [B2 BEATS move 18 shot 8]
+- **Book 2 draft, as a voice before a body.** "The chief, warm and easy" on a voicemail [B2 BEATS, Ruth confronts Tess, shot 5].
+- **Book 2 draft, at the ball.** A ballroom, dress uniforms, a band; he "sees her from across the room and comes straight over, delighted, arms out." [B2 BEATS move 15 shot 1]. At the head table Kain "takes the empty chair, between the chief and the Secretary." [B2 BEATS move 15 shot 4]. Upstairs he is seen through a gap in a curtain under a lit window [B2 BEATS move 15 shots 5a, 6].
+- **Book 2 draft, from above and behind another man.** The garage: "Kain walking fast, the chief half a step behind him," watched from the roofline and by a drone "above the lights, unseen" [B2 BEATS move 19 shot 5].
+- **Book 2, last sight: far off.** "Tess sees her father across the street, at a distance, giving orders. He never comes near." [B2 STORY]
+
 ---
 
 ## 3. Voice
@@ -137,6 +207,10 @@ Scene three, the corridor outside the vault and the elevator:
 - Calls the squad "vigilantes" and "a bunch of parkour enthusiasts" [B1 L2842, L2862]; calls Ruth "Carter" [B1 L3034].
 - Says the uncomfortable thing with his back turned or eyes down [B1 L2938, L2946].
 
+### Narration from inside them
+
+Nothing on record. He never holds the point of view. The three Book 1 scenes he appears in are narrated from inside Kain, and what the prose says of his feelings is Kain's reading from outside: he "seemed to dislike where his own sentence was going" [B1 L2852]; "the discomfort on the chief was worth watching; it meant the thought had been carried around for days" [B1 L2948]. The one line that stands nearest to him is two words with no speaker's tag, at the glass: "Subtracting things." [B1 L2922]. In the Book 2 story and beats he is seen only from outside, mostly by his daughter, and the standing rule is that the narrative "does not reveal the machinations" [RULED B-0211].
+
 ---
 
 ## 4. History before the story, as stated
@@ -152,6 +226,23 @@ Scene three, the corridor outside the vault and the elevator:
 - He is on Kain's payroll, with proof of it in the files the squad take from Kain's mansion [B1 L4052].
 
 How long he has been chief in years, where he served before, how he met Kain: not stated in rulings, Book 1 or Book 2. The old profile has a version; see section 11.
+
+### Before Book 1 opens
+
+No dates are given for any of this. In the order the sources allow:
+
+1. He chose the profession of police officer, "and it did that to him." [RULED B-0587]
+2. He became Police Chief of Caledonia and stayed through several mayors: he "had outlasted many a sitting mayor and had each of them in his corner, promising “law and order”" [B1 L1116].
+3. A photograph was taken with "both her parents in it and a cake." Tess folded it behind her school photo in the frame on his desk "years ago. He had never mentioned it." [B1 L3800]
+4. Harm to the family, undescribed: Tess speaks of "the harm he’s caused, to the city, to my family." [B1 L1532]
+5. His police ran the city as Firas saw it "long before he took to the rooftops": "police looting pharmacies to flood the neighborhood with drugs, shooting first and claiming fear for their lives after, ignoring calls for help that came from the wrong people" [B1 L1112].
+6. He went onto Kain's payroll (date not stated; the proof is in Kain's files) [B1 L4052].
+7. He and the Secretary of Defense took up regular golf at Montclair Country Club, "every third Thursday when he’s in town." [B1 L2840]
+8. His daughter worked a pole, and it "was on every feed for a month" [B1 L1526]. She then joined the Go Squad; the squad worked out who she was from the feeds [B1 L1526].
+9. Father and daughter stopped speaking: “I don’t even talk to my dad anymore.” [B1 L1538]
+10. In the six weeks before his visit to Kain, his people logged military-grade surveillance drones at "seventeen separate Go Squad operations" [B1 L2810]. (This falls inside Book 1's span; it is the last thing stated before he first appears.)
+
+Birth, upbringing, rank history, marriage, how he and Kain or he and the Secretary met: Nothing on record above the old profile.
 
 ---
 
@@ -174,6 +265,41 @@ How long he has been chief in years, where he served before, how he met Kain: no
 **What Kain offers him.** "Whitford, I'm going to be president. you'll have a friend in the oval office." [RULED B-0558, Kain's line, the author's words]
 
 **The author's own note on the gap.** "Whitford and the Secretary are known only by 'Yes, sir.'; when they go over Kain's head it is unclear what they want that he does not, so the split reads as arranged." [RULED B-0573]. The fix chosen: the reader is allowed to see the villains' story [RULED B-0575], and the split is to be seeded earlier, with a villain scene or two added [RULED B-0578]. What the "shared goals" and the "alternate" solutions are is not stated in any ruling.
+
+### Ruled
+
+The items above sorted by source. Wants, fears and reasons that rest on the author's rulings:
+
+- **Reason:** "Whitford is a corrupt cop because he chose this profession and it did that to him." [RULED B-0587]
+- **Wants his daughter back in his life:** "Chief Whitford misses his daughter" [RULED B-0203].
+- **Wants to keep his position:** "They may resent him, but they need him to keep their positions." [RULED B-0617]
+- **Wants the "shared goals" he holds with Kain and the Secretary of Defense, reached by "alternate, more humane ... solutions"** [RULED B-0618]. What the goals are is not ruled.
+- **Will use crowd weapons:** "the advanced crowd dispersal weapons that are real, like the sonic emitter and tear gas. Not killing." [RULED B-0619]
+- **Will not kill the protesters:** "a step too far for Whitford and the Secretary of Defense" [RULED B-0618].
+- **Fears burning the bridge:** he and the Secretary "are in deep enough in the criminality that they cannot afford to burn bridges with Kain." [RULED B-0617]
+- **What he is offered:** "you'll have a friend in the oval office." [RULED B-0558]
+- **Does not trust Kain to have the squad handled** at move 24 [B2 BEATS moves 23 and 24, shot 15, citing B-0528].
+
+### On the page
+
+Wants, fears and reasons that rest on Book 1's prose:
+
+- **Wants:** "institutional credibility" [B1 L2862]; an end to officers who "look like fools on every news cycle" [B1 L2858].
+- **Fears (Kain's reading):** "Obsolescence, not ego. A man afraid the market had found a way to route around him" [B1 L2864]. In his own words, the fear is the question people ask: "why we need military equipment and qualified immunity if a bunch of parkour enthusiasts can do it better." [B1 L2862]
+- **Resents being used:** “They’re using us as a test case.” “We’re opposition now? Not law enforcement?” [B1 L2852, L2856]
+- **Unease he acts against:** “You’re talking about human experimentation.” then “When do we deploy?” [B1 L3022, L3030]; "The chief nodded slowly at the carpet." [B1 L2938]
+- **Reason he serves Kain:** he is on Kain's payroll [B1 L4052]; Kain: “You’ll have what you need.” [B1 L2940]
+- **Toward his daughter:** nothing on the Book 1 page from his side. He never speaks of her. The Book 2 draft has him "delighted," asking about her life "like a man who has missed her" [B2 BEATS move 15 shots 1, 2].
+
+### What they do not feel
+
+Only what a source states or plainly shows.
+
+- **His daughter's silence does not hurt him.** "she dismisses or ignores him, thinking that affects him. It doesn't." [RULED B-0203]
+- **Not ego, by Kain's reading.** "Obsolescence, not ego." [B1 L2864]. Whitford says the same of himself: “It’s not about ego.” [B1 L2862]
+- **No objection that holds, short of killing.** He names human experimentation and asks when they deploy [B1 L3022, L3030]; he says yes to the crowd weapons [RULED B-0619]; killing is where he stops [RULED B-0618]. Remorse for the harm his police do is not shown on any page or stated in any ruling.
+- **No stated suspicion of his daughter.** He is "delighted," "a happy man" at the ball while she is there to spy [B2 BEATS move 15 shot 1].
+- Anything else he lacks: Nothing on record.
 
 ---
 
@@ -198,6 +324,24 @@ How long he has been chief in years, where he served before, how he met Kain: no
 - He does not know who the Go Squad are [RULED B-0666]. At the night march he and his police look for masked terrorists and never pick the squad out of the crowd, his daughter among them [RULED B-0666, B-0668, B-0672].
 - He does not understand what Kain says about what was taken and what it cost to grow, "and says yes anyway." [B2 BEATS move 19 shot 7]
 - Fighting ability, fitness, marksmanship: nothing on record above the old profile.
+
+### What they command
+
+Apart from his own skills, what he can order or call on:
+
+- **The Caledonia police (CCPD).** He leads "local law enforcement" [B1 L1108]. His words for them: "My people," "My officers" [B1 L2812, L2858]. Enough of them to put "a whole precinct each" against three squad teams at once [B1 L1506, L2148].
+- **Tactical units.** “I’ll coordinate with tactical.” [B1 L2938]. At the docks: "Fifteen units at minimum, SWAT vans seeded among the cruisers, deployment already out and moving" and floodlights on three sides [B1 L3170].
+- **"Military equipment and qualified immunity."** His own list of what the force has [B1 L2862].
+- **Police surveillance and tracking.** His people detected the CADENS drones [B1 L2810, L2812]; he has "the means to track" his daughter [B1 L1540].
+- **Shift assignments, through "the chief's office."** A whole shift swapped off the convention hall in one afternoon, "no reason given" [B2 BEATS move 13 shot 1b].
+- **Jurisdiction.** Caledonia PD takes "the convention hall and everything in it," federal partners "thanked and shown the door" [B2 BEATS move 10 shot 4].
+- **Crowd weapons.** The sound cannon and tear gas at the roundup [RULED B-0619; B2 STORY], and the riot police who "close from both ends" [B2 STORY].
+- **The mayors.** He "had each of them in his corner" [B1 L1116].
+- **The Secretary of Defense, as a friend and a source, not a subordinate.** Golf, a leaked agency name, a vulnerabilities page [B1 L2840–L2872]; "an old friend" [B2 STORY]. Together the two "send in their own people over his head" at move 24 [B2 BEATS moves 23 and 24, shot 15]; who those people are is listed there as open.
+- **What Kain supplies.** “You’ll have what you need.” [B1 L2940]. He is on Kain's payroll [B1 L4052].
+- **Asked for on his behalf, not shown granted:** "emergency powers against masks" [B2 STORY].
+
+What he does not command: Kain; TRIOMF Security, which replaces his police "on every corner" by Kain's word [B2 BEATS move 18 shot 8]; CADENS; the four giants in torn CCPD uniforms, who follow Kain [B1 L4468, L4788]. His own money, staff by name, deputies, informants: Nothing on record.
 
 ---
 
@@ -367,6 +511,21 @@ End of Book 2: nothing between them.
 - What Kain meant about one of his being taken and what they cost to grow: "The chief does not understand him either" [B2 BEATS move 19 shot 7].
 - About the photo folded behind the school photo on his desk, as far as Tess can tell: "He had never mentioned it." [B1 L3800]
 - Anything of Ahdia, Ahdia Prime, Eidolon as an entity, or Bellatrix: nothing on record.
+
+### Who knows about them
+
+He has no secret identity and no powers. What he hides, and who knows it:
+
+- **That he is on Kain's payroll.** Kain. Night Knight / Ben, who pulled the proof and said so to Kain's face [B1 L4052]. The rest of the squad, who discuss exposing him in the last chapter (Ben, Victor, Ruth and the table) [B1 L5558–L5570]. Not shown made public.
+- **That his office pulled the police shift off the convention hall.** The cop on the cordon; Battlea / Leah; then the squad, who put it together aloud [B2 BEATS move 13 shots 1b, 4; B2 STORY].
+- **That he and the Secretary of Defense "go back a long way and are in something together."** Gloom Girl / Tess, from under the window [B2 STORY; RULED B-0161]; then the squad at the Academy, when it clicks [B2 STORY; RULED B-0162].
+- **That he is "a goon, not a boss."** Tess, from the garage [RULED B-0460]; then the squad, when she tells them [B2 STORY].
+- **That he said yes to Kain about the protesters, and later stopped at killing and worked around him.** Kain and the Secretary of Defense. The reader [RULED B-0575, B-0627]. Nobody in the squad is stated to know.
+- **That he got CADENS's name and vulnerabilities from the Secretary and carried them to Kain.** Kain [B1 L2820–L2872]. The Secretary, if Kain's guess is right: "Men that senior did not slip. They delivered." [B1 L2848]
+- **That he is hunting the squad and escalating.** Bourn and CADENS, who track him [B1 L2244–L2262]; Mack [B1 L2148]; Ahdia, told by Bourn [B1 L2244].
+- **His fear.** Kain, who "priced the recognition for later use." [B1 L2864]
+- **That Tess is his daughter.** The whole squad [B1 L1526, L1540]; Ahdia, from the pharmacy bottle [B1 L2094]; Bourn ("And tell Ms. Whitford I say hello.") [B2 STORY]; Leta and Korede, to whom she is "the chief's daughter" [B2 BEATS, the dinner, shot 4]; the public, since "the Police Chief’s daughter working a pole was on every feed for a month" [B1 L1526].
+- **The photo behind the photo on his desk.** Tess, who put it there [B1 L3800].
 
 ---
 

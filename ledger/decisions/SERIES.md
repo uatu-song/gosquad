@@ -587,3 +587,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Rebuild all the character dossiers, full spectrum. Include character attribute values. Keep the values in a spreadsheet so that the dashboard page can affect them. Also keep a record of every board state.
 
 **Filed:** book-level
+
+## 2026-12-31: dossiers: required parts (B-0728)
+
+**Joe, verbatim:** "Yea"
+
+**Ruled:** Every character dossier must carry all eleven parts found in single dossiers: descriptions filed by whose eyes; their places; signature objects; how they are staged; narration from inside them; what they do not feel; what they command; who knows about them; before Book 1 opens; wants and fears split ruled versus page; one headed relationship entry per person.
+
+**Filed:** book-level

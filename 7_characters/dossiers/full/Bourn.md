@@ -88,6 +88,101 @@ Codename and name together on the page: "Director Overseer Bourn. CADENS." [B1 L
 - She carries nothing on the page. What she commands: FAERIS drones by voice (“FAERIS,” Bourn said. “Warehouse incident. Night of August 14th. Begin playback.” [B1 L1730]); translocation; a folding chair that was not on the roof four seconds earlier [B1 L1690]; the holographic footage; the medical bay; the intercom.
 - Her voice on Mack's earpiece in the field: "a woman’s delivery with the affect sanded off" [B1 L5128]
 
+### Seen through whose eyes
+
+Every description above, filed by the character whose view it comes through. Bourn never holds the point of view herself in Book 1 (see section 3, "Narration from inside her").
+
+**Ahdia** (chapters 13, 14, 15, 24, 28 and 30).
+- First sight on the roof: "silver-gray and somewhere past fifty-five, dressed for a conference room that billed by the hour, and she studied Ahdia slowly and from above" [B1 L1662].
+- The voice: "the practiced tone of an airline announcing a delay it had caused" [B1 L1664]; "each syllable worn smooth from years of use" [B1 L1720]; "From her, flat delivery was what awe looked like." [B1 L1984]
+- The face: "Nothing in Bourn’s face moved while she delivered any of this." [B1 L1684]; "eyes stayed level, and somehow that was worse than any amount of volume" [B1 L1726]
+- The body: "She rose like an executive ending a meeting, as if the chair had been her idea." [B1 L1906]; the turn from the window that "the room felt" [B1 L2226]; "without slowing down or consulting anything" [B1 L2316].
+- Ahdia's readings of her: "Bourn had turned that something into bait and she knew it and Ahdia knew she knew it." [B1 L1920]; "a compliment shaped like a lab result" [B1 L2140]; "the agreement was somehow colder than a refusal would have been" [B1 L2300]; "Bourn kept her beliefs like other people kept spare batteries, interchangeable and in a drawer" [B1 L2322]; "Bourn had chosen it, and Bourn explained nothing, and somehow that made it easier to hold." [B1 L2590]
+- In the medical bay: "Bourn came in wearing the suit she had stood in while five people ran at Kain without her, and she read the room in one pass." [B1 L4602]; "The whole shape of her had come in to say no" [B1 L4614].
+- As a voice only, from the road downtown: "The earpiece came back loud enough for Ahdia to hear it, a woman’s delivery with the affect sanded off." [B1 L5128]
+- In the office: "Same desk, same wall of nothing behind it, same woman who had sent her downtown alone and then written it up as a result." [B1 L5436]; "Sympathy from this desk arrived stamped and dated, like a form with a box on it that had needed ticking." [B1 L5454]; "Bourn did not write any of it down, and that was worse than a pen moving." [B1 L5484]; "The grip was dry and short and correct." [B1 L5514]
+
+**Ruth** (chapters 19, 20 and 23).
+- First sight: "The woman had come in behind her without noise. Silver-gray, past fifty-five, dressed for a boardroom at an hour when boardrooms are dark." [B1 L3400]
+- "Bourn indicated a chair against the wall with two fingers, like a surgeon indicates an instrument." [B1 L3434]
+- "the broad strokes had come in the same flat register" [B1 L3438]; "Bourn stood at the glass beside her and did not look through it." [B1 L3450]
+- Afterward, alone in the corridor: "a woman in a boardroom suit had used the words “shadow government facility” in the tone other people save for parking garage" [B1 L3484].
+- Ruth's reading of the offer: "there was a difference, and it was smaller than either of them was pretending" [B1 L3476].
+- On the pad: "Bourn was on the pad, hands behind her back, her suit unwrinkled at an hour when nobody’s should be." [B1 L4428]
+- In the briefing room: "Bourn’s chin came up. She looked at the corridor, then at Ruth, and said the name low, sure it would work." [B1 L4500]
+
+**Ryu** (one line inside chapter 15; the second office scene of chapter 30).
+- "He caught the Director’s stillness at the edge of his vision." [B1 L2348]
+- "He fixed his tie outside the door, which was a thing he did before every meeting on this floor and had never once helped." [B1 L5604]
+- "Bourn turned her monitor so he could see the column of medical panels on it." [B1 L5618]; "She took a sheet off the folder and turned it face up between them, and he had seen that seal maybe twice in three years." [B1 L5664]; "She squared the sheet with the edge of the desk and did not look up from it." [B1 L5686]
+
+**Kain** (chapter 17; he never sees her).
+- "A person above the Secretary of Defense, with no name and no budget line. Kain reached for a price. Nothing attached." [B1 L2832]
+
+**Whitford and the Secretary of Defense** (chapter 17, reported speech; neither sees her on the page).
+- "Apparently the Overseer doesn’t clear operational details with the Pentagon. Just does what they want." [B1 L2850]
+
+**Mack** (chapter 28, spoken to her by comm).
+- "Overseer wanted authorization before engaging" [B1 L5138]; "Some things are more important than careers, ma’am." [B1 L5144]
+
+**Tess** (chapter 23, spoken to her).
+- "But at least we’ll die doing something. Not waiting for authorization." [B1 L4494]
+
+**Ben** (Book 2, not yet prose).
+- "Director Bourn is beside him before he notices her come up. She got him this job. She does not make small talk; she asks what he sees." [B2 BEATS, move 3 shot 3]
+
+**Geneva Windrow** (Book 2, not yet prose).
+- She "calls her Harriet" and "fixes Bourn's collar, the way you would for someone who never lets anyone near her" [B2 BEATS, move 5 shots 2 and 7].
+
+**Narrator** (no viewpoint character in the room).
+- "Then Ruth was gone too, and Director Harriet Bourn stood alone in her briefing room, thirty-one crises on the wall behind her and one in front, watching five people with no powers between them run at a twenty-foot god because nobody else would go without a signature." [B1 L4504]
+- Book 2 beats written from outside her: "Bourn alone for one second with the page in her hand, then the Director again, walking fast toward the wings." [B2 BEATS, move 5 shot 8]; "Bourn on her knees with both hands on her friend until the medics take her hands away." [B2 BEATS, hall afterward shot 6]
+
+**Leah, Victor, Diana, Leta, Korede, Eidolon, Bellatrix, Jericho, Firas.** No description of her through any of these is on record.
+
+### Her places
+
+No home, private room or vehicle of her own is described in any ranked source. Every place below is CADENS.
+
+- **Her office.** "Bourn had not moved a chair. Same desk, same wall of nothing behind it" [B1 L5436]. "The chair was still too low for the desk, and she was still not going to mention it." [B1 L5440] A right-hand drawer [B1 L5492]; an intercom [B1 L5526]; a monitor she turns toward the visitor [B1 L5618, L5650]; a folder on the desk [B1 L5448, L5664]. Ryu's name for where it sits: "every meeting on this floor" [B1 L5604].
+- **The command center.** "Command center, level three." [B1 L1940] "Holographic displays hung in the air with nothing holding them up. People in tactical gear crossed paths with people in lab coats, and nobody saluted anybody. One whole wall ran live feeds: a storm rotating off some coastline, a sinkhole collecting a crowd, something burning under a headline in a language she couldn’t read." [B1 L1944] Her own name for it: "This is where we actually work." [B1 L1946] Its glass: "The command center glass ran floor to ceiling, and held the cold of four hundred feet of rock behind it." [B1 L5408]
+- **The conference room.** "The conference room offered a long table, a wall-sized display, and chairs with opinions about posture." [B1 L1952] Its window: "the long interior window, the one that looked down into the well of the facility: levels of it descending, screens tracking storms and sinkholes and every other way a planet can go wrong, people moving between them with somewhere to be" [B1 L2222].
+- **The walkway and the Research Division door.** "The route ran along a railed walkway above the command floor, past the wall of live feeds with its storms and sinkholes and burning things in patient rotation. Side corridors branched off at intervals, every one of them labeled and every label an acronym." [B1 L2314] The door is "stenciled in yellow" [B1 L2324]: "RESEARCH DIVISION - AUTHORIZED PERSONNEL ONLY" [B1 L2326].
+- **The medical bay.** "The room was a medical bay built by people with no budget ceiling. Articulated arms lifted Ahdia off the floor and laid her on a table without a human hand touching her, and screens came down on their own" [B1 L3398]. Above it, "an observation window above a lit table" [B1 L3438].
+- **The corridor.** "The corridor ran a hundred yards without a window." [B1 L3484]
+- **The landing pad.** "the landing lights came up green" [B1 L4424]; "Bourn was on the pad" [B1 L4428].
+- **Her briefing room.** The page calls it hers: "her briefing room" [B1 L4504]. "The briefing room ran two floors and a wall of live feeds, thirty-one crises on four continents, and a gallery of consoles staffed by people who hardly looked up." [B1 L4446] In it: "the meta-human tracking board" [B1 L4446], "the personnel wall" [B1 L4448], and a chair "that adjusted itself" [B1 L4448]. When Kain appears "The room’s light went amber." [B1 L4466]
+- **Depth.** "four hundred feet of rock" [B1 L5408]; "four hundred feet of dirt" [B1 L5122].
+- **Book 2.** She is seen only in other people's places: the convention floor, Geneva's dressing room, the wings, the stage [B2 BEATS, moves 3 to 7], and "Firas's office" at the shuttered Academy [B2 BEATS, move 9 shot 8]. Of her own office the beats say only that she will not make her ask there: "It is why she is saying it here and not in her office." [B2 BEATS, move 9 shot 9] Inside CADENS she leaves Ruth "behind in a room" that is not described [RULED B-0377].
+- **Home, car, private quarters.** Nothing on record.
+
+### Signature objects
+
+- **The suit.** Named at every appearance in Book 1 and never described beyond what it is for: "a conference room that billed by the hour" [B1 L1662]; "a boardroom" [B1 L3400]; "a boardroom suit" [B1 L3484]; "unwrinkled" [B1 L4428]; the same one hours later [B1 L4602]. In Book 2 a coat and a jacket [B2 BEATS, move 9 shot 8; hall afterward shot 6].
+- **The folder she does not open.** "Bourn squared a folder she did not open." [B1 L5448] The late authorization comes off it [B1 L5664].
+- **The badge she offers.** "It was a badge. Silver, a cracked shield, the agency’s letters around the rim, and under them the name they had issued her" [B1 L5494]. It is Ahdia's badge, kept in Bourn's right-hand drawer [B1 L5492]. The same crest earlier: "a silver crest—a shield with a crack down its center—CADENS embossed across the top, and below it a single word: AUERBACH" [B1 L2586]. No badge of Bourn's own is shown, and CADENS people carry none visibly [RULED B-0363].
+- **The chair that is already there.** "A folding chair stood open on the gravel. Ahdia was fairly sure it had not existed four seconds ago." [B1 L1690]
+- **The FAERIS drone at her shoulder.** It answers her by name [B1 L1730] and follows her into the room: "The drone floated in after them and settled at head height like a housecat claiming a shelf." [B1 L1952]
+- **Coffee, carried by someone else.** Mack "carried two paper coffee cups" [B1 L1662]; she carries none.
+- **Book 2, the crossed-out page.** Geneva "gives Bourn the crossed-out page to hold, because she will not need it" [B2 BEATS, move 5 shot 7]. Bourn holds it folded in the wings [B2 BEATS, move 6 shot 1], picks it up off the stage floor "and puts it inside her jacket" [B2 BEATS, hall afterward shot 6], and at the Academy it "comes out of the coat, in a sleeve" [B2 BEATS, move 9 shot 8].
+- **Book 2, the collar.** The one thing on her that someone else is shown touching [B2 BEATS, move 5 shot 7] [B2 STORY].
+- **The codename.** She is known outside CADENS by a word and nothing else: “One person. Director. Codename: Overseer.” [B1 L2830]
+- Weapon, jewellery, glasses, phone, vehicle: nothing on record in a ranked source.
+
+### How she is staged
+
+- **She is already there.** On the roof she is standing when Ahdia looks up: "Two strangers stood near the roof edge, unbothered by the drop behind them." [B1 L1662] under "A sky the exact color of dishwater" [B1 L1660]. On the pad she is standing when the transport lands [B1 L4428]. In Book 2 she is "waiting in Firas's office" [B2 STORY] and "beside him before he notices her come up" [B2 BEATS, move 3 shot 3].
+- **Or she comes in behind.** "The woman had come in behind her without noise." [B1 L3400] "The door opened behind him. Bourn came in" [B1 L4602].
+- **Her first line arrives before she is described.** “She’s dying. But you already knew that.” comes ahead of the description of her in the same paragraph [B1 L3400].
+- **Framed from below.** "she studied Ahdia slowly and from above" [B1 L1662], with Ahdia on hands and knees [B1 L1656]. In her office the visitor's chair is "too low for the desk" [B1 L5440].
+- **Against glass and screens.** She speaks "to the glass" of the interior window [B1 L2224]; stands "at the glass" over the lit table [B1 L3450]; stands with "thirty-one crises on the wall behind her and one in front" [B1 L4504]; sits before a "wall of nothing" [B1 L5436].
+- **The room stops for her.** "Mack went still. The drone’s light held where it was, and the only sound left was the building keeping itself alive." [B1 L2226] Ryu "rode the chair into a filing cabinet" [B1 L2330].
+- **Time of day.** Ruth meets her "at an hour when boardrooms are dark" [B1 L3400] and again "at an hour when nobody’s should be" unwrinkled [B1 L4428].
+- **Her exits.** She leaves mid-scene and the scene goes on without her: "already turning to go" [B1 L2354]; "Bourn was gone with a nod to Ryu" [B1 L2358]. In Book 2: "Bourn is gone." [B2 BEATS, move 10 shot 3a]
+- **Left alone in frame.** Twice the picture ends on her by herself: in her briefing room [B1 L4504], and "alone for one second with the page in her hand" [B2 BEATS, move 5 shot 8].
+- **As a voice.** In chapter 28 she is only the earpiece [B1 L5128]; in chapter 30 her last sound to Ahdia is the intercom: "The intercom clicked behind her before the door swung shut." [B1 L5526]
+- **In public.** She has no public appearance in Book 1. In Book 2 at the convention she is on the floor among security and then "In the wings" [B2 BEATS, move 6 shot 1], never on the stage until she kneels on it [B2 BEATS, hall afterward shot 6]. At the Academy she is hidden: "She doesn't reveal herself to the other squad. She waits until they leave." [RULED B-0366]. She announces herself there by a sound, the broadcast she put on [RULED B-0370]. No lighting is specified for her in any Book 2 source.
+
 ---
 
 ## 3. Voice
@@ -396,6 +491,16 @@ To Ryu in the office (chapter 30). Lines without a speech tag are given as they 
 
 Flat delivery; exact numbers; the agency "we"; a pause before the hard part; correction by substitution of one word; no first names (one exception used as leverage); thanks and sympathy delivered as items; questions that already know the answer ("Are you anxious, doctor?" [B1 L5608] "It’s why I asked" [B1 L5612]).
 
+### Narration from inside her
+
+Nothing on record. She never holds the point of view in Book 1: every scene she is in is told through Ahdia, Ruth or Ryu, and the prose gives no thought of hers. Book 2 is not yet prose.
+
+What comes nearest, kept apart from what she says aloud:
+
+- One sentence where the narrator stays with her after the viewpoint character has left the room, and reports what she sees and not what she thinks: "Then Ruth was gone too, and Director Harriet Bourn stood alone in her briefing room, thirty-one crises on the wall behind her and one in front, watching five people with no powers between them run at a twenty-foot god because nobody else would go without a signature." [B1 L4504]
+- Two places where the prose states her intent from outside: "sure it would work" [B1 L4500] and "She had come in to say no. The whole shape of her had come in to say no" [B1 L4614]. Both are read off her by the viewpoint character in the room (Ruth, then Ahdia).
+- Book 2 beats in which the camera goes with her and no other viewpoint is present: "Bourn checks the time and leaves them both. We go with her, backstage, to a door with Geneva's name on it." [B2 BEATS, move 3 shot 6]; "Bourn alone for one second with the page in her hand, then the Director again, walking fast toward the wings." [B2 BEATS, move 5 shot 8]; "In the wings Bourn closes her eyes for a moment." [B2 BEATS, move 6 shot 2]. The beats give no inner line for her. Whose point of view the backstage scene is written in is not stated in the beats.
+
 ---
 
 ## 4. History before the story, as stated
@@ -413,6 +518,23 @@ Very little of her personal past is stated in any ranked source. What is on the 
 - Mother FAERIS: "Mother FAERIS is the big dark secret CADENS holds. Bourn is culpable of basically enslaving her." [RULED B-0482]. The author's parallel: Eidolon to Bellatrix is "kind of an analogue of what the FAERIS drones are to CADENS and the squad: a sentient being used as a tool by those who do not treat it as sentient" [RULED B-0583].
 - Geneva Windrow. Ruled: "Geneva is tied to Harriet Bourn" [RULED B-0128]; "the personal, direct relationship with Geneva" [RULED B-0156]. How long they have known each other, and how they met, is not stated.
 - Family, upbringing, earlier career, how she became Director: nothing in a ranked source. See section 11 for old planning.
+
+### Before Book 1 opens
+
+In order, oldest first. Nothing here is dated to a year; the order is from what each source says about itself.
+
+1. **Three millennia back to four hundred years back.** The record her agency holds: "seven over the past three millennia, we think. None in the last four hundred years." [B1 L1780] (the agency's knowledge, not her life).
+2. **The Cold War.** CADENS runs 890 monitoring sites; "Cataclysm activity has decreased since the 1960s." [B1 L2316] Whether she was with the agency then is not stated.
+3. **Undated, "decades" in old planning only.** Mother FAERIS held by CADENS; Bourn "is culpable of basically enslaving her" [RULED B-0482]. The ruling gives no date.
+4. **Undated, long enough to wear the words down.** She has been saying the agency's and the system's names for "years of use" [B1 L1720].
+5. **The Montana trip.** CADENS detects a possible cataclysm and asks Faraz and Naima Bacchus, contractors, to look; "By the time our team arrived, your parents were gone." [B1 L2218] Ahdia's count when Bourn raises it: "Nineteen years" [B1 L1920]. Whether Bourn was Director, or the one who sent them, is not stated; she says "We".
+6. **Two years before she meets Ruth.** CADENS begins following Ruth's work: "For two years. Since your first paper." [B1 L3458]
+7. **At least three years before the end of Book 1.** Ryu is already working under her: "he had seen that seal maybe twice in three years" [B1 L5664].
+8. **Months before the warehouse.** CADENS tracks Kain: "we’d been tracking him for months before the warehouse" [B1 L2218]; "We were monitoring Kain." [B1 L1680]
+9. **The night of August 14th.** Three drones are on the warehouse [B1 L1730, L1738]. From here her watching of Ahdia begins: "We’ve been watching since the beginning." [B1 L1726]
+10. **Undated.** Her friendship with Geneva Windrow exists before Book 2 [RULED B-0128] [RULED B-0156]; when it began is not stated.
+
+Her birth, family, schooling, service, and the date she became Director: nothing on record in a ranked source.
 
 ---
 
@@ -445,6 +567,38 @@ No ranked source states a fear of hers by name. What the sources show her guardi
 - She waits for clearance when her people do not. Mack: “Overseer wanted authorization before engaging,” Mack said. [B1 L5138] and “Pentagon wanted assurances. SecDef wanted contingencies. We stopped waiting.” [B1 L5140] Her account afterward: “I requested executive clearance to intervene six hours before Auerbach went downtown. Do you know when I received it?” [B1 L5668] He did not. “Forty-seven minutes ago,” Bourn said. “Fourteen hours after the event concluded. With a note thanking us for our ‘patience and restraint during the review process.’” [B1 L5670]
 - The ruled frame: a spymaster "with secrets of her own" [RULED B-0483].
 
+### Ruled
+
+The wants, fears and reasons above that rest on the author's rulings, gathered in one place.
+
+- **Wants, ruled.** Ahdia looked after and won over: "Overseer would want Ahdia taken care of, because she tried recruiting her and is trying to attract her with honey" [RULED B-0323]. The agency kept safe through the election: "protecting the agency, for which the election is pivotal" [RULED B-0156]. Help from outside her own building: "Bourn is asking for help" [RULED B-0368]; she "approaches Ruth" herself and in person [RULED B-0365]. Ruth inside CADENS as "a secret investigator" [RULED B-0196].
+- **Fears, ruled.** No ruling names a fear of hers. Ruled threats she faces: "the threat of the agency being shut down" [RULED B-0157]; "the dismantling of CADENS, which happens in later books" [RULED B-0129]; "She does not know who she can trust inside CADENS." [RULED B-0113]; her own technology turned on her friend, "the hint that FAERIS drones were used" [RULED B-0112]. Her stated case to Ruth: "We have no idea who can do what with possible access to CADENS tech and resources. Everyone is in danger." [RULED B-0368].
+- **Reasons, ruled.** She is "the spymaster who runs the secret agency, with secrets of her own" [RULED B-0483]. The largest of those secrets: "Bourn is culpable of basically enslaving her" (Mother FAERIS) [RULED B-0482]. Her tie to Geneva is "personal, direct" [RULED B-0156]. She answers to no one inside: "She doesn't have to explain herself to anyone." [RULED B-0372]. She acts on a long shot knowingly: "Bourn probably knew the task was a long shot" [RULED B-0195].
+
+### On the page
+
+The wants, fears and reasons above that rest on Book 1's pages and on the Book 2 story and beats.
+
+- **Wants, on the page.** "We care about preventing the next cataclysm." [B1 L2256] "But we need time." [B1 L3444] "We need you to trust us." [B1 L2234] "I want baseline biometrics before she uses powers again." [B1 L2354] "For the authorization to mean something." [B1 L5684] In Book 2: "She asks for one thing: stay behind the podium." [B2 BEATS, move 5 shot 4]; "She wants Ruth inside CADENS, looking." [B2 STORY]
+- **Fears, on the page.** No page states one. What she says she hopes against: "hope that next time, a depressed girl with time powers and a death wish isn’t our only line of defense" [B1 L5688]. What she says will happen to others: "You’ll die out there." [B1 L4492]; "you would’ve spent the rest of your life—however short—watching your brother mourn you while you hid in the shadows" [B1 L2238]. In Book 2, Geneva's joke "about how much Harriet worries" [B2 BEATS, move 5 shot 5]; "She can't trust her own floor." [B2 STORY]
+- **Reasons, on the page.** "We needed to know if you were an asset or a threat." [B1 L1806] "Everything is a test, Ms. Bacchus." [B1 L1864] "Maintaining indigenous resistance movements can prevent larger destabilization events." [B1 L2298] "We don’t care. We care about preventing the next cataclysm." [B1 L2256] "We document everything. We build the file. And we wait." [B1 L5680] Mack's account of her: "Overseer wanted authorization before engaging" [B1 L5138].
+
+### What she does not feel
+
+Only what a source states or plainly shows her to lack.
+
+- **Cruelty, in the telling of hard news.** "There was no cruelty anywhere in it." [B1 L2206] and "It didn’t sound like an accusation." [B1 L2202]
+- **Interest in the private lives of her assets, by her own statement.** "Your personal life—your brother, his team, whatever family drama you’re processing—that’s yours to handle or not handle. We don’t care." [B1 L2256]
+- **Attachment to any one theory.** "She offered all three theories with identical investment" [B1 L2322].
+- **Unease at heights or at translocation.** "unbothered by the drop behind them" [B1 L1662]. Of the sickness she says "It doesn’t improve with repetition." [B1 L1664]; none is shown in her.
+- **Surprise.** "Bourn is not surprised to see him." [B2 BEATS, move 3 shot 5] In Book 1 the things other people need are ready before they ask [B1 L1690, L1950, L2302, L4450].
+- **The need to explain herself.** "Bourn explained nothing" [B1 L2590]; "She doesn't have to explain herself to anyone." [RULED B-0372].
+- **The need to oversell.** "She did not oversell it." [B1 L4454]
+- **Anger at Ryu for letting Ahdia go.** "No, I understand why you did." [B1 L5616]
+- **Ease with being touched or approached.** "someone who never lets anyone near her" [B2 BEATS, move 5 shot 7].
+- **Trust in her own staff, in Book 2.** "She does not know who she can trust inside CADENS." [RULED B-0113].
+- What the sources do not let anyone say she lacks: grief (she kneels "with both hands on her friend" [B2 BEATS, hall afterward shot 6]), sympathy (“I’m very sorry for your loss. I wanted to make sure I told you that.” [B1 L5448]), or doubt (“Is that enough?” [B1 L4654]).
+
 ---
 
 ## 6. Powers, skills and limits
@@ -460,6 +614,18 @@ None. No ranked source gives her any superhuman ability.
 - Surveillance reach: three drones on the warehouse [B1 L1738]; "We had eyes on all three ambush sites" [B1 L2144]; six weeks of unbroken monitoring of Ahdia [B1 L3438]; files with the squad's faces and legal names [B1 L4448]; a board of meta-humans worldwide [B1 L4446].
 - Resources: “You’d have access to our resources. Full lab. Synthesis equipment. Isotopes you can’t get anywhere else.” [B1 L3454]; a medical bay that reads telomeres in under a minute [B1 L3418]; armor cut to the squad's measurements, down to derby laces [B1 L4450].
 - Operatives with codenames: "Everyone operational gets one—Howitzer, Greyhound, Mercury." [B1 L2588] Ruled: "Howitzer is Overseer's second. Greyhound and Mercury are operatives" [RULED B-0375]. Colonel Bentley Mack stands beside her throughout Book 1 [B1 L1668].
+
+Further items she can order or call on, apart from her own skills:
+
+- **Money.** "Shadow group funded through Special Access Programs. Black budget." [B1 L2826] "no name and no budget line" [B1 L2832]. In Book 2 she spends it on Ahdia: "a single injection costs taxpayers hundreds of thousands of dollars" [RULED B-0323].
+- **The network.** "247 active monitoring sites" [B1 L2316]; a wall of "thirty-one crises on four continents" [B1 L4446].
+- **Staff on the floor.** "a gallery of consoles staffed by people who hardly looked up" [B1 L4446]; "People in tactical gear crossed paths with people in lab coats" [B1 L1944]; a janitor on a named protocol, "Protocol Sigma" [B1 L1940]; the voice on her intercom [B1 L5528].
+- **The Research Division and its head.** Dr. Ryu, who "manages FAERIS operations" [B1 L2342], and the treatment that comes out of it [B1 L4604].
+- **Armed teams, through Mack.** "twenty of them, black kit and long guns" [B1 L5120]. On the one occasion shown, they deploy on Mack's word and not hers: "We stopped waiting." [B1 L5140]
+- **Contractors.** Faraz and Naima Bacchus: "They were contractors. We sent them" [B1 L2212]. After Book 1, Dr. Raz Jericho, hired by her [RULED B-0200].
+- **Outsiders she can place.** Ben at the convention: "Bourn got him the gig" [RULED B-0315, holding idea]. Ruth inside CADENS on the battle suit alone [RULED B-0371].
+- **A broadcast in a dead building.** The news playing in the shuttered Academy "is Bourn's doing" [RULED B-0370].
+- **What she cannot call on.** Executive clearance when she asks for it [B1 L5668, L5670]. The Secretary of Defense, who "can’t give them orders" [B1 L2826] and wants the agency gone [RULED B-0591]. In Book 2, her own floor [RULED B-0113].
 
 ### Skills shown
 
@@ -697,6 +863,23 @@ End of Book 2. He is dead. Nothing further on record.
 - Her name and face: Ahdia, Ruth, Ryu, Mack, the four squad members who stood in her briefing room, Geneva.
 - Kain and Whitford, on the Book 1 page, have only "Overseer" [B1 L2830, L2832].
 - In Book 2 the rest of the squad does not see her at the Academy [RULED B-0366].
+
+### Who knows about them
+
+Who holds each of her secrets at the end of Book 2. (Her name and face are in "Who knows her" above.)
+
+- **That "Overseer" is Harriet Bourn.** Everyone who has met her in CADENS. Outside it, Kain and Whitford have the codename only [B1 L2830]. The Secretary of Defense "has direct contact with their leadership" [B1 L2826]. In Book 2 the reader is told the two are one person at the penthouse [B2 BEATS, move 2 shot 8].
+- **Mother FAERIS.** Bourn [RULED B-0482]. Jericho "learns about Mother FAERIS" [RULED B-0481]; the working theory has him find it "by incapacitating CADENS" [RULED B-0664]. Who else inside CADENS knows is not on record. Nothing says the squad, Ruth, Ryu or Ahdia know by the end of Book 2.
+- **That she kept the squad's false belief in their powers going.** Ahdia, who asked for it [B1 L2286 to L2302]; Ryu and Mack, who were in the room or ran it; Ruth, recruited to manage its end [B1 L3470, L3472]; and from chapter 23 the squad itself, told by Ruth on the transport [B1 L4428 to L4442].
+- **That she knew of Ahdia's theft of CADENS gear and let it happen.** Bourn [RULED B-0319]. "Ahdia does not know that." [B2 BEATS, move 2 shot 9]
+- **That she is paying for Ahdia's treatment.** "a badly kept secret" [RULED B-0323]; "everyone at CADENS half knows it" [B2 BEATS, move 2 shot 7]. Ryu knows.
+- **Her friendship with Geneva Windrow.** Geneva. Ryu stands beside her in the wings [B2 BEATS, move 6 shot 1]. Whether it was known to her staff or the public is not stated.
+- **That she went to Ruth for help, and why Ruth is in the building.** Ruth. The rest of the squad did not see her at the Academy [RULED B-0366]. Inside CADENS "Nobody is told why." [B2 BEATS, move 10 shot 2] Tess is in Ruth's ear from move 10 [B2 STORY]. What Ruth passed to the squad about Bourn's ask is not laid out.
+- **That she suspects Tess.** The suspicion is ruled hers [RULED B-0380]. The squad hears "what the expert said" from Ruth and does not buy it [B2 BEATS, move 11 shot 6]; whether anyone knows it is Bourn's own view is not stated.
+- **That she cannot trust her own floor.** Ruth, told at the Academy [B2 STORY]. Ben is shown it in the hall, when she "does not give any of them the next order. She gives it to Ben." [B2 BEATS, hall afterward shot 7]
+- **That her clearance came fourteen hours late.** Ryu, shown the sheet [B1 L5664 to L5670]. Mack knows she waited [B1 L5138].
+- **Powers.** She has none to know of.
+- **Her past, home and family.** Nothing on record, so no one on record knows them.
 
 ---
 

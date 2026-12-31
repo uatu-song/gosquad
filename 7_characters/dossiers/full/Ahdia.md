@@ -118,6 +118,121 @@ Book 1 never gives her hair color, eye color or skin. What the page does give, i
 - Last image: "out cold in bed with the television on" [B2 STORY].
 - The squad's Book 2 battle suits are black with one stripe of color each [B2 BEATS]; no stripe color or Book 2 suit is given for her.
 
+### Seen through whose eyes
+
+The descriptions above are in page order. Here each is filed under the character whose view it comes through. Quotes already given above are repeated only in short; a few not given above are added.
+
+**Narrator (Book 1 chapter 2, Montana; no single character's view).**
+- "Ahdia followed, more measured, carrying her load with both arms." [B1 L220]
+- Her mother "tucked a strand of hair behind her daughter's ear." [B1 L238]
+- "there was no way she would be catching him" [B1 L342]
+- "her curiosity and drive for knowledge, even at such a young age" (through her father Faraz) [B1 L282]
+
+**Her own view of herself (her point-of-view chapters: 3, 5 to 7, 12 to 16, 24, 26, 28 to 30).**
+- Waking, habits, home, hugs: [B1 L358, L360-L364, L372].
+- Her body at the docks: no muscles for the door [B1 L806], "above average height and reach" [B1 L840], "her fumbling attempts" [B1 L840], legs that "gave way to the anxiety of the event" [B1 L852], "slight vertigo" [B1 L856].
+- The Seed from inside: "the cold spot where the Seed sat" [B1 L1994]; "a cold ember" [B1 L2044]; it "ached like a pulled tooth" [B1 L2068]; "It never warmed. She had stopped waiting for it to." [B1 L2626]
+- Herself on CADENS playback: "a small determined idiot in pajamas" [B1 L1732]; "a tiny her ... hands on hips, learning her own physics like a toddler god" [B1 L1830]; "a small gray figure slid down a wall between dumpsters" [B1 L2170]; "a small gray Ahdia leaned her weight into other people's punches" [B1 L2146].
+- In the mirror: "The woman in the mirror stood straight, armored and masked and built for a job ... someone who wasn't Ahdia" [B1 L2542]; "I look ridiculous" [B1 L2538]; "I feel like I'm either cosplaying ... or I look like I'm about to brood on a rooftop." [B1 L2518]
+- On Main Street: "She was barefoot in an intersection on Main Street, in a gown the color of a hospital's idea of calm. Blood came down her arm and onto the pale blue and spread there freely." [B1 L4782]; "The girl in the gown was in serious trouble, and somebody really ought to help her." [B1 L4784]; "Her hands shook badly enough to be interesting." [B1 L4794]
+- In Firas's armor: "It sat too big in the shoulders, and the harness hung low on her hips" [B1 L4952].
+- Her own word for herself: "a tool that wears skin" [B1 L3722].
+
+**Firas.**
+- "He couldn't tell if Ahdia looked uncomfortable or irritated. It was always hard to tell with her." [B1 L548] (chapter 4, his view from the bed)
+- "sitting in your penthouse all day every day"; "Slurpees and Parliaments" [B1 L768]
+- "My sister was already dead inside anyway ... watching TV eight hours a day and eight hours a night, living on raspberry freezes and gummy bears." [B1 L1592]
+- "It'll be loose. You're smaller." [B1 L4946]
+- "I knew you were in there somewhere." [B1 L5372]
+
+**Ruth (chapters 8, 19, 20, 25 and her words elsewhere).**
+- "the dinner wear you're sporting" [B1 L820]; "I didn't think you had it in you!" [B1 L854]
+- "I saw her get shot. There was blood on her clothes" [B1 L1194]
+- At the docks: "a small figure stood with one hand out ... Shoulders squared against something, chin up" [B1 L3284-L3286]; "weight loaded onto the right leg, the left arm swinging dead" [B1 L3290]; the nosebleed, the tremor, the torn gear and hanging mask [B1 L3298]; "The girl was marking incision points." [B1 L3302]; the clinical read of her collapse [B1 L3330].
+- "lying in her lap, bleeding from the nose, twenty-seven years old, and supposed to be dead since August" [B1 L3344]
+- From the CADENS observation window: "a lit table with a small figure on it" [B1 L3438]; the scan threads [B1 L3510].
+- On Main Street: "Ruth watched it happen: shoulders up, chin sideways, a hand rising in a wave." [B1 L4686]; "every step gave less of the girl and more of the patient ... She should not have been vertical." [B1 L4700]; "She smiled at them with red teeth." [B1 L4768]
+- Ruth's words for her: "The 'asset' is a person" [B1 L3380]; "my friend" [B1 L3602]; "worth saving" [B1 L3748].
+- Book 2: "You look like you ran a marathon." [B2 BEATS]
+
+**Kain (chapter 27 and his lines).**
+- "You look like you escaped from psychiatric ... Or possibly intensive care." [B1 L4796]
+- "the girl who should be dead. The one who took a bullet to the chest." [B1 L4804]
+- The armor "sat badly on her. Too wide at the shoulders, the sleeves eating her hands" [B1 L4986]; "The girl swayed ... her breathing had gone shallow and quick and visible from forty feet away." [B1 L4988]; "the girl had not thrown a punch" [B1 L4994]; "She was drowning in armor built for a bigger body" [B1 L5034].
+- His file on her: "thin and ... cheap" [B1 L5850].
+
+**Bourn, Mack and FAERIS (CADENS).**
+- Mack: "Business casual pajamas ... And a wooden plank." [B1 L1736]
+- FAERIS: "Blood pressure 60 over 40. Survival probability: 3.7%." [B1 L1744]; "heart rate zero, respiration zero ... Subject remains ambulatory" [B1 L1758]; "Temporal Phase Variance: 47%", "Telomere Integrity: 18% (CRITICAL)" [B1 L3412-L3414].
+- Bourn's file: "significant depression, social isolation, lack of direction" [B1 L1884]; "unmotivated. Unreliable. Can't commit to anything." [B1 L1892]; "a depressed girl with time powers and a death wish" [B1 L5688].
+
+**Ryu.**
+- "You look dangerous ... In a good way." [B1 L2540]; his "Okay" said "to a point slightly to the left of her" [B1 L2458].
+- His scan: "Her body rendered in gray sections with fine bright threads running through the gray." [B1 L2388]
+- His file: "vindication-seeking behavior superseding self-preservation" [B1 L2768]; his words to Ruth: "Burns through her life force like it's infinite." [B1 L3644]
+
+**The squad.**
+- Leah, on first sight of her alive: "What the hell is going on? Are we dead? We're dead, right?" [B1 L4692]
+- The four on Main Street: "Four people who had buried this woman stood in the wreck of Main Street and looked at her." [B1 L4686]
+- Tess: "And what about Ahdia?" [B1 L5572]; she "wanted to know if she had eaten" [B1 L5692].
+- Book 2, Ben: "the squad didn't beat them. Ahdia did, and nobody on that line could even see her." [B2 BEATS]
+
+**The woman in the white coat (epilogue).** "the girl"; "Agent Auerbach" [B1 L5826, L5846].
+
+**Book 2, the narrator from outside.** "Seen from outside; her point of view stays withheld." [B2 BEATS]. The bathrobe and slippers, the hood, the knee, the wet slipper and the bed are all given this way [B2 STORY] [B2 BEATS]. Korede's view holds nothing of her: "He never sees Ahdia or any palm press; the squad simply has powers." [B2 BEATS]
+
+### Their places
+
+**The penthouse (hers, by inheritance).**
+- "the actual penthouse she lived in, courtesy of an inheritance from her late parents, along with the massive insurance payout that came with their estate" in "the ivory tower she resided in midtown Caledonia" [B1 L360].
+- "her hermit hole, albeit an inordinately well provisioned, luxuriously furnished and nostalgically designed hermit hole" [B1 L362]; "her unnecessarily large abode" [B1 L408].
+- "the thirty-fourth floor" [B1 L1988] of "the highest rise in Caledonia" [B1 L856].
+- Getting in: a keycard elevator, her floor's button "way up top above all those other lowly buttons"; "the only two people who had access were herself and . . . her brother" [B1 L396, L402]. A lobby, and a doorman who waves [B1 L400, L1988]. A stairwell of thirty-four flights, with a residents' gym "she had never once visited" around the fifteenth [B1 L1992].
+- Rooms named on the page: the bathroom where she finds Firas on the floor [B1 L408]; "the guest bedroom", with "her ridiculously expensive sheets" [B1 L450, L504]; the living room with the couch, the TV that "was never off", and "The wall clock above the TV, the one that ran six minutes fast on purpose" [B1 L2002, L2014]; the kitchen with a counter, a coffee mug, a microwave door she can see herself in, and a refrigerator in "its low argument with itself" [B1 L2030, L2042, L2064]; "one long-suffering ottoman" [B1 L2082]; a framed photo on the living room wall [B1 L2078]; a window with "the city at her back" [B1 L758]; a ceiling with a water stain [B1 L3664]; the TV "on the far wall over the fireplace nobody used" and a coffee table [B1 L5532].
+- What the couch is to her: "Home meant the couch. The couch was where she intended to have her breakdown, in comfort, with the TV on." [B1 L1966]; "The couch has been booty calling me." [B1 L5506]; Ryu: "a bed that's not a couch" [B1 L2576].
+- Watched: a FAERIS drone "waited beyond her penthouse window at three in the morning" [B1 L1610].
+- After Book 1 it is the squad's place too: she "just sends me access to her penthouse and bank account" [B1 L5574]; in Book 2 the squad meets there and there is no safe house [RULED B-0064]; Leah lives there at her invitation [RULED B-0172]; the squad drills on its roof [B2 BEATS].
+
+**Her room in the penthouse (Book 2).** A door she closes on the squad; a bed she sits against on the floor; a television; a radiator where "The wet slipper is drying" [B2 BEATS]. It is where Ryu treats her, where the phone "rings and rings on an empty bed", where Eidolon finds the bed empty, and where Ruth finds her "out cold in bed with the television on" [B2 STORY].
+
+**The MCC on the penthouse roof (taken, not hers by right).** "forty feet of nothing hummed on a residential roof and threw no shadow at all" [B1 L5732]; "a machine that belonged to nobody" [B1 L5760]; "a horseshoe of monitors she had no clearance to touch, in a machine she had taken out of a hangar without filling in anything" [B1 L5766]. In Book 2: "the command center on the penthouse roof" [B2 STORY]; "They were in a street a second ago and are standing inside a horseshoe of monitors. Ahdia goes back to the chair." [B2 BEATS]
+
+**Places CADENS lent her (Book 1).** "TEMPORARY QUARTERS 7": "The room was small and clean and belonged to no one, and it held a bed, a desk, a chair, and a lock she controlled." [B1 L2600, L2614]. The bunker: "an elevator ride down that lasted long enough to pop her ears twice, twelve-hour shifts, and chairs built by somebody who actively hated the human back" [B1 L2622]. The chair in Bourn's office, "still too low for the desk" [B1 L5440].
+
+**The house she grew up in.** "their house in the suburbs of Caledonia, the one she was raised in from birth to when they disappeared. She was in the hallway from her bedroom to the kitchen." [B1 L942]
+
+**Vehicles.** None of her own on record. FAERIS drones carry her [RULED, POWERS row PW-0001].
+
+### Signature objects
+
+- **The Hyper Seed**, in her chest, and its light through cloth: blue for the pull, red for the push [B1 L1654, L4616, L4668].
+- **The cigarette** (Parliaments): "lit a cigarette" [B1 L790]; "Slurpees and Parliaments" [B1 L768]; at the end "holding a cigarette she had not lit" [B1 L5766].
+- **The gas-station drink**: "sipping Big Gulps" [B1 L702]; "raspberry freezes and gummy bears" [B1 L1592]; in Book 2 "a gas-station drink and a joke for every turn" [B2 BEATS], "slurpees and twizzlers" [B2 BEATS], and Ryu "has brought the drink she likes" [B2 STORY].
+- **The television**, never off [B1 L2002]; in Book 2 on in her room at the last image [B2 STORY].
+- **The wooden plank** from the docks: "Business casual pajamas ... And a wooden plank." [B1 L1736]
+- **Sneakers** [B1 L1602, L1894] and, at the warehouse, **pajamas** [B1 L1732].
+- **The CADENS issue**: the matte black suit [B1 L2440], the HUD visor [B1 L2462], the panic-button watch [B1 L2526], the black domino mask [B1 L2538], and the silver cracked-shield crest and badge reading AUERBACH [B1 L2586, L5494]. The badge she left on Bourn's desk [B1 L5504].
+- **The hospital gown**, pale blue, with bare feet [B1 L4668, L4782].
+- **Firas's black armor**, too big for her [B1 L4930, L4952].
+- **The eighth autoinjector**, palmed "under the gown" [B1 L4648].
+- **The coat, the socks and the duffel bag** of her return [B1 L5600, L5766].
+- **Book 2: the bathrobe and slippers** [B2 STORY] [RULED B-0347]; the one wet slipper [B2 BEATS]; the hood at the convention [B2 BEATS]; her phone ("u up?"; the "A" at the top of Leah's contacts) [RULED B-0324] [B2 BEATS].
+- **Her FAERIS drone**, taken from CADENS [RULED B-0333, B-0674].
+
+### How they are staged
+
+- **Hidden, then standing up.** Her first entrance to the squad's world is out of sight: "Behind the big blue foam vault at the far end of the activity area, Ahdia Bacchus got to her feet." in a room that "had the exact look of a paused frame" [B1 L1598-L1602].
+- **Small on a screen.** CADENS shows her to herself as playback: "a tiny her", "a small gray figure" [B1 L1830, L2170].
+- **At a distance, one hand out.** "Twenty feet off, at the mouth of the container canyon, a small figure stood with one hand out." [B1 L3284]
+- **Small under a light, seen from above.** "an observation window above a lit table with a small figure on it" [B1 L3438]
+- **Lit by a drone and by her own chest.** "The FAERIS drone's light came first, dropping down through the smoke over the intersection, white and steady. Then space folded ... Ahdia stood in the intersection. Hospital gown, bare feet on broken glass, hair loose, hands spread from her sides, and through the thin fabric the light of the Seed was blue again." [B1 L4668]; "small at the center of a wrecked street, holding five giants still" [B1 L4678].
+- **The still center of a fight.** In the middle of the intersection, swaying, while the squad move as blurs around her [B1 L4982-L4994].
+- **Arms wide at the crater.** "Right hand out at the point, left hand back at the city behind her." [B1 L5262]; then "light in the shape of where she had been" [B1 L5324].
+- **In a doorway.** "She was in the doorway with her hands in her coat pockets. There was a duffel bag on the floor at her feet" [B1 L5600].
+- **Unseen, in the chair.** The last image of Book 1 is her alone "in the middle of a horseshoe of monitors" inside a machine that "threw no shadow at all" [B1 L5732, L5766].
+- **In public she is not seen at all.** Kain's file on her is "thin" [B1 L5850]; in Book 2 "nobody on that line could even see her" [B2 BEATS] and her arrivals and departures are not visible to Korede [RULED B-0227].
+- **Book 2: the one in a bathrobe among battle suits.** "She is in a bathrobe and slippers ..., while everyone around her is in a striped battle suit." [B2 BEATS]. Her exits are unwatched: "In the noise, Ahdia's door closes. Nobody sees her go." [B2 BEATS]. At the convention she is "At the very back, standing, hood up" [B2 BEATS]. For most of the book she is staged as a closed door [B2 STORY] and, at move 26, an empty bed [B2 STORY]. The last image is her asleep with the television on [B2 STORY].
+
 ## 3. Voice
 
 **How she talks.** Fast, dry, self-mocking. She reaches for television, film, anime and games to name whatever is happening to her; she turns fear into a bit; she makes herself the joke before anyone else can. Under real pressure the jokes drop out and she speaks in short flat sentences ("Don't." "I know." "GO!"). She says "like" as filler ("like six times", "like, two weeks ago?"), opens with "Oh" and "Okay", calls the squad "you guys", Firas "baby bro" and "little bro", Ruth "boss". She swears mildly ("Oh shit", "whole-ass"). She is polite to machines and furniture and rude to authority. Much of Book 1's narration around her is in her own idiom; a few such lines are included and marked as thought or narration.
@@ -295,6 +410,57 @@ Book 1 never gives her hair color, eye color or skin. What the page does give, i
 - The phrase "ingenue of an illusionist troupe" is to be spoken in the treatment scene; the speaker is not settled [RULED B-0240] [B2 BEATS].
 - Rule for Book 2: "Ahdia's jokes come out of her mouth, not in the narration." [RULED B-0327]
 
+### Narration from inside them
+
+How the prose thinks when the point of view is hers (Book 1 chapters 3, 5 to 7, 12 to 16, 24, 26, 28 to 30). None of this is said aloud.
+
+**It scores and reviews what happens to her.**
+- "In hindsight every day, it was a terrible idea to wake up pissed off all the time but she was committed now, years deep in a sleep experiment that was yielding interesting findings" [B1 L358]
+- "Very weird. Zero out of ten, would not recommend as a bonding experience." [B1 L512]
+- "the bed was softer than her couch, a finding she was uniquely qualified to certify" [B1 L2614]
+
+**It reaches for a screen.**
+- "her brain did that thing where it cycled through every movie death scene she'd ever watched" [B1 L408]
+- "memory has better production values than any hologram" [B1 L1964]
+- "The confession hung there like a boom mic dropped into the frame." [B1 L1882]
+- "the room was every underground command center she had ever watched from her couch, except real and humming" [B1 L1944]
+- "The movies had promised her a 'high-tech command center,' and the movies had lied again." [B1 L2622]
+- "she watched her brother's team for entire shifts, as she used to watch television. Except that now she was also the network." [B1 L2624]
+- "it had been a set the whole time, and she had been the show without ever once getting to read the script" [B1 L1728]
+
+**It turns on herself before anyone else can.**
+- "at least he got off his butt and did something. Anything, unlike her." [B1 L366]
+- "the last time she worried about missing family members, she was punished with unlimited funds and the lap of luxury" [B1 L396]
+- "delivered at the maximum available cost because that was the only tuition she ever paid" [B1 L2026]
+- "A device keyed to panic and unlocked by serenity, issued to a nervous system already running hot. What could possibly go wrong." [B1 L2026]
+- "Getting angry on purpose turned out to be the easy half, since she owned years of material; letting go on purpose was the work." [B1 L2068]
+- "She told herself it was reconnaissance, which was true, and that it was for their sake, which was also true, and that it had nothing to do with wanting to stand inside other people's lives for a while, which made her two for three." [B1 L2090]
+- "She had manufactured all three, and none of the customers knew the factory existed." [B1 L2782]
+
+**It holds two things as true and does not settle them.**
+- "He had called her dead inside with wet eyes, and both of those were his, and neither one canceled the other." [B1 L1604]
+- "He had the numbers right, and the rest she was not going to sort now, or possibly ever." [B1 L1600]
+- "Both reactions were true, and neither one canceled the other." [B1 L2082]
+- "Ahdia ran it both ways, got two clean answers, and left them both standing." [B1 L2752]
+
+**It does sums to stay upright.**
+- "She stood very still and did the math, because math was a thing you could hold." [B1 L2066]
+- "She worked it out by the clocks: an hour inside ran to three minutes outside, which she wrote down and declined to understand." [B1 L2084]
+- "The day had held one deal, one handler, one suit, one mask, one panic button, one codename, thirty percent and then half, another year and maybe more." [B1 L2616]
+
+**It puts feeling off, and says so.** "She filed it under later and kept going. The meter she couldn't see ran on." [B1 L2084]; "Luck. She turned that one over, found nothing in it she could use, and put it down." [B1 L5432]
+
+**It steps outside her.** "She watched it happen to the girl in the gown. That was the trick and it had never once failed her. You stand slightly to the left of yourself and you do the voiceover." [B1 L4784]
+
+**In the last chapters the jokes thin and the sentences go plain.**
+- "She did not tell him it was okay, because it was not okay." [B1 L4922]
+- "They had come for her, all of them, and nobody had asked her first." [B1 L5358]
+- "She was alive because he decided she would be. She never got to say goodbye." [B1 L5402-L5404]
+- "Sympathy from this desk arrived stamped and dated, like a form with a box on it that had needed ticking." [B1 L5454]
+- "Behind her eyes there was a corridor with doors down both sides of it, lit in colors she had no words for, and a thing at the far end that had turned its attention on her and then taken it somewhere else." [B1 L5522]
+
+**Book 2.** By ruling the book "stays out of her head for the most part, with slight bends such as the Firas flashback" [RULED B-0327]; "Seen from outside; her point of view stays withheld." [B2 BEATS]. No narration from inside her is on record for Book 2. Book 3 is to open with her own telling of the campaign [RULED].
+
 ## 4. History before the story
 
 **By ruling.** She is "Extra-human by birth (daughter of two avatars); exists in one timeline only." [RULED]. Her mother Naima was Bellatrix's first human avatar [PAIR, Ahdia and Bellatrix]. She is the fifth Ahdia; Ahdia Prime (Diana) is the first [PAIR, Ahdia and Diana]. The seven Temporalists before her were all from other worlds; she is Earth's first [RULED B-0273]. None of this is known to her in Book 1.
@@ -318,6 +484,21 @@ Book 1 never gives her hair color, eye color or skin. What the page does give, i
 - "a woman who once cried at a yogurt commercial" [B1 L1782].
 - What CADENS tells her about her parents: "Your parents were working with CADENS when they disappeared in Montana. Or rather, working adjacent to us. They were contractors." [B1 L2212]; "They never worked for us ... We asked more than once. They said no every time, and then they went anyway." [B1 L2216]; "We detected a possible cataclysm and asked them to look. By the time our team arrived, your parents were gone. We never learned what they found." [B1 L2218]
 - The house "in the suburbs of Caledonia, the one she was raised in from birth to when they disappeared"; her mother called her "Ahdi" and made a couscous dish "with dried fruit" and baked bagita [B1 L938-L946].
+
+### Before Book 1 opens
+
+In order, earliest first. Only what a source states.
+
+1. **Over the past three millennia.** Seven Temporalists before her, "None in the last four hundred years" [B1 L1780]; by ruling all seven were from other worlds [RULED B-0273].
+2. **Before her birth.** Her mother Naima is Bellatrix's first human avatar [PAIR, Ahdia and Bellatrix]; Ahdia is "Extra-human by birth (daughter of two avatars)" [RULED]. She is the fifth Ahdia; Ahdia Prime (Diana) is the first [PAIR, Ahdia and Diana]. (Not dated; placed here only because it concerns her origin.)
+3. **Birth to age eight.** Raised in the house "in the suburbs of Caledonia ... from birth to when they disappeared" [B1 L942]. Firas is born two years after her [B1 L176]. The parents travel for work and the children "were always left behind with a nanny or dropped off at a childcare in a military complex" [B1 L176].
+4. **Age eight (Firas six).** The family trip to "Glacial National Park in Montana" [B1 L176-L178]. The tent pole, her mother's lesson, her father's story of the chosen one [B1 L224-L318]. The next day the parents are gone from the campsite [B1 L354]. This is "Nineteen years" before the story [B1 L1920]; chapter 3 says "over fifteen years ago" [B1 L364].
+5. **After Montana.** CADENS arrives to find the parents gone [B1 L2218]. "no rangers, no wreckage, no theory that survived daylight" [B1 L1920]. The parents are "proclaimed dead by the insurance company, who dropped a fat check on her and her younger brother" [B1 L364]; the inheritance and the payout come to her [B1 L360].
+6. **Her teens.** "a first aid course she had taken years ago to be a camp counselor as a teen" [B1 L414].
+7. **The years since.** The penthouse; "smoking, drinking, video games, endless hours of TV and ordering in" [B1 L364]. No job: "No employment history longer than three months." "Multiple therapists over the past decade." [B1 L1884]. Sertraline, which "hadn't done much for her" [B1 L2094]. Firas, after "a period of mourning and self-loathing not unlike her own", opens a parkour school with his inheritance [B1 L366].
+8. **For years before the story.** She knows Ruth for "the length of time she and Firas had been dating" [B1 L374].
+9. **The last "Months? Over a year?"** She dodges Firas's and Ruth's invitations and does not see him [B1 L436]. She has not left the apartment "in days" before the dinner [B1 L400].
+10. **Book 1 opens.** Firas is on patrol as a vigilante and she does not know it [B1 L44-L166]. The warehouse is the "Night of August 14th" [B1 L1730].
 
 ## 5. What she wants, what she fears, why she does what she does
 
@@ -344,6 +525,79 @@ Book 1 never gives her hair color, eye color or skin. What the page does give, i
 **How she copes.** Jokes and television references in place of feeling; "She filed it under later" [B1 L2084]; standing "slightly to the left of yourself" and doing "the voiceover" [B1 L4784]; the smile "she used on cashiers" [B1 L5524]. In Book 2 the joking is ruled to be the brave face: "Ahdia puts on a brave face, says she's fine, and lies to Ruth. Hence the joking." [RULED B-0318]; she is "trying to keep things light while hiding deep pain under the surface (her brother having died in Book 1)" [RULED B-0293]; and "She has a gas-station drink and a joke for every turn, and she makes herself the punchline before anyone can make her the subject." [B2 BEATS]
 
 **Where it goes in Book 2.** The ruled shape: the struggle Korede shows at the start of the book (forced to act for justice) is "carried by Ahdia to the fullest and beyond: she becomes the benevolent dictator, using her powers for good in a way that is morally, ethically and philosophically dubious." [RULED B-0110]. Her withdrawal after Geneva's death "is a red herring. Book 3 shows she was more motivated than ever after it, on a global political cleansing crusade." [RULED B-0131]
+
+### Ruled
+
+The same wants, fears and reasons as above, sorted by source. This list holds only what the author has ruled.
+
+**Wants (ruled).**
+- Book 1: she "uses them in secret out of self-worth and overcompensation" [RULED].
+- Book 2: "Has not stopped; hides it better." [RULED]; she is "more motivated than ever" after Geneva's death, "on a global political cleansing crusade" [RULED B-0131].
+- She "becomes the benevolent dictator, using her powers for good in a way that is morally, ethically and philosophically dubious" [RULED B-0110].
+- Book 3: "Time travel is hinted and warned against through the book; she cannot stop thinking about it." [RULED]
+
+**Fears (ruled).**
+- "She thinks they'll nab her or something if she goes to HQ" [RULED B-0319].
+- "She ignores her own mutual interest because of her anxieties about her new life." [RULED B-0239]
+- Her fear is what Eidolon is meant to use: "He gets inside Ahdia, and her fear makes her burn everything she has." [RULED B-0604]
+
+**Reasons (ruled).**
+- "She loves them for who they are to her but does not allow that love to come back to her; a defense mechanism that she and Leah mirror." [RULED B-0176]
+- The joking is the brave face: "Ahdia puts on a brave face, says she's fine, and lies to Ruth. Hence the joking." [RULED B-0318]; she is "trying to keep things light while hiding deep pain under the surface (her brother having died in Book 1)" [RULED B-0293].
+- "She is grieving, and also running the island." [RULED]
+- Her sparse ties to the squad other than Ruth as the reason she goes solo: an idea on file, not settled [RULED B-0175].
+
+### On the page
+
+This list holds only what Book 1 prints and what the Book 2 story and beats set down.
+
+**Wants (on the page).**
+- "I wanted to not be useless ... For once." [B1 L1880]
+- "Needed to matter. Needed to help." [B1 L3362]
+- "I wanted them to be okay. I wanted them to think they could do this without me." [B1 L2164]
+- To protect "her brother's hope" [B1 L2300]; "It matters to them. That's enough." [B1 L2294]
+- To know about her parents: "She hated that it worked. It worked completely." [B1 L1920]
+- As a child: "I want to see it one day ... I want to know what's inside." [B1 L312]
+- At the end of Book 1: "this city needs us ... you're the only family I have and my family is unbeatable" [B1 L5700].
+- Book 2: she tells Leah she will be there for everyone; if any of them is ever in trouble they can count on her [B2 BEATS].
+
+**Fears (on the page).**
+- "I can't do this again, I can't lose—" [B1 L2020]
+- "she could freeze him to death for the crime of saying good morning" [B1 L2030]
+- That a freeze might never end: "hers, alone in a world-sized diorama" [B1 L2060]
+- "going outside means I might have to be a person and I don't know how to do that anymore" [B1 L3710]
+- "Like I didn't deserve it." [B1 L4750]
+- Being put in a file: "It would go into a folder with a review date and it would belong to them" [B1 L5522]
+- "I'm scared." [B1 L4534]
+- Heights: "slight vertigo" [B1 L856]
+
+**Reasons (on the page).**
+- "He said I was already dead inside, so . . . might as well be useful while . . ." [B1 L3362]
+- "At first, I thought it was just to prove to Firas that I wasn't a screwup." [B1 L5700]
+- "If I'm not useful, what am I?" [B1 L3706]; "I don't know how to be worth anything except this" [B1 L3752]
+- "that would make me a murderer" [B1 L1788]
+- What Firas said "confirmed the whole case she had been building against herself since she was a kid" [B1 L4922].
+- Book 2: "she makes herself the punchline before anyone can make her the subject" [B2 BEATS].
+
+### What they do not feel
+
+Only what a source states or plainly shows she lacks.
+
+- **Pity for Tess.** "Recognition, not pity." [B1 L2094]
+- **Her own anger, on time.** "Ahdia registered that she was angry four seconds after the anger arrived, which was about her average." [B1 L1856]
+- **Any pleasure in a hug.** "Ahdia hated hugs" [B1 L372].
+- **The sting of being alone as a threat.** "Alone was not a threat you could aim at her; alone was the apartment she had lived in for years." [B1 L2264]
+- **Comfort from praise.** "the kind words floated there with nowhere to land" [B1 L1894].
+- **Comfort from Bourn's sympathy.** "It came out flat and she let it stay flat." [B1 L5454]
+- **Like a person.** "I don't feel like one ... I feel like a tool that wears skin." [B1 L3722]
+- **Like a hero.** "No ... I'm really, really not." [B1 L4820]
+- **Worthy of the power.** "Like I didn't deserve it." [B1 L4750]
+- **Forgiveness she will say aloud.** "She did not tell him it was okay, because it was not okay." [B1 L4922]
+- **Fear, in the moment, as her own.** "She watched it happen to the girl in the gown." [B1 L4784]
+- **Any use for luck.** "She turned that one over, found nothing in it she could use, and put it down." [B1 L5432]
+- **Willingness to kill.** She thought about leaving Kain in the blast and did not: "that would make me a murderer" [B1 L1788].
+- **Ownership of the codename.** "the name they had issued her and she had never once answered to in her own head" [B1 L5494]
+- **Book 2, by ruling:** she "does not allow that love to come back to her" [RULED B-0176].
 
 ## 6. Powers, skills and limits
 **How she got it.** Shot in the chest and dying (survival probability 3.7% [B1 L1744]), she stood up with "heart rate zero, respiration zero" [B1 L1758], reached into the TRIOMF crate, and the Hyper Seed "folded into a point of light, and the light ran up the tiny arm and sank into the tiny chest" [B1 L1762]. She was unconscious 2.3 seconds [B1 L1766]. "When I came to, the bullet wound was healed. I knew I could freeze time. I didn't know how I knew. I just did." [B1 L1774]. Bourn: "Previous Temporalists took decades to achieve initial bonding. You did it while dying." [B1 L1776]. There were "seven over the past three millennia ... None in the last four hundred years" [B1 L1780]; by ruling all seven were from other worlds and Ahdia is Earth's first [RULED B-0273].
@@ -418,6 +672,29 @@ Book 1 never gives her hair color, eye color or skin. What the page does give, i
 **Skills without the power.** Wide screen-fed general knowledge ("she knew a lot of movies" [B1 L434]; four-dimensional objects from "YouTube videos" [B1 L798]); a teenage first-aid course [B1 L414]; an aptitude her parents would have steered to engineering [B1 L364]; reading people from their rooms [B1 L2092-L2104]; quick field judgment ("I guessed" [B1 L5480]); money. No combat or parkour training on any page; by ruling she trains parkour with Korede only in Book 6 [RULED].
 
 **What she cannot do.** Translocate herself [RULED]. Use the power for free [B1 L2228]. Recover what is spent except by treatment [RULED]. Keep ordinary electronics or clothes working in her field [B1 L2450, L2462]. Stop a moment for good: "You can't freeze moments. Only delay them." [B1 L4520]. Share the two-handed working with an unpowered person without destroying them [B1 L5294]. Go back in time: Diana prevents it [RULED].
+
+### What they command
+
+What she can order or call on, apart from her own skills.
+
+**Money.** "an inheritance from her late parents, along with the massive insurance payout that came with their estate" [B1 L360]; "unlimited funds and the lap of luxury" [B1 L396]; "the amount they were endowed with was almost impossible to exhaust if they tried" [B1 L438]. She gave Ruth "access to her penthouse and bank account" [B1 L5574]. Money of hers was in what the squad "paid to the Kain Foundation", now under a lawsuit [B1 L5560]: "Ahdia may not get her money back but neither will Kain. That money will get frozen." [B1 L5562]. In Book 2: "more money than she can spend on all the slurpees and twizzlers she wants" [B2 BEATS].
+
+**Property.** The thirty-fourth-floor penthouse and its roof, which serve as the squad's meeting place, Leah's home and the squad's drill ground [B1 L1988] [RULED B-0064, B-0172] [B2 BEATS].
+
+**Machines.**
+- The MCC, a CADENS mobile command center, "a machine she had taken out of a hangar without filling in anything" [B1 L5766]; she works from it in Book 2 [RULED B-0015].
+- A FAERIS drone of her own, taken from CADENS [RULED B-0333, B-0674]; "FAERIS drones are the cameras that let Ahdia do her job, invisible only when they are in stealth" [B2 BEATS]. It moves her and others by translocation [RULED B-0226]. "Ahdia's is wherever she is" [RULED B-0674].
+- The palm buttons on the squad's battlesuits, each of which "only lights a signal on Ahdia's monitor" [RULED B-0226].
+- In Book 1 only, as CADENS issue: the suit, the HUD visor with AR-Ryu, and the watch that has "the nearest FAERIS unit ... paint you for translocation" [B1 L2440-L2526]. The terms Bourn granted then: "FAERIS surveillance of Go Squad operations. Real-time threat assessment. Translocation to intervention points. Extraction afterward." [B1 L2302]
+
+**People.**
+- Ryu Matsuda. In Book 1 he is her assigned handler, "your guy in the chair" [B1 L2342-L2344]. In Book 2 "She extorts him for treatments and intel." [RULED]; he is her support "for the CR-7 treatments and intel on dictators" [RULED B-0155], and he covers for her [RULED B-0415, B-0416].
+- The squad. She does not command them; Ruth does: "This doesn't work without you, boss" [B1 L5714]. Their powers come from her ("The drones carry them; the powers come from Ahdia." [B2 STORY]), and after move 7 she "can't give the squad their powers now" [B2 STORY].
+- No staff, employees or followers of her own are on record. Her building has a doorman [B1 L1988].
+
+**Institutions.** None. She "has not joined CADENS" [RULED B-0065] and turned down its badge [B1 L5504]. CR-7 reaches her with Bourn's knowledge, because Bourn "is trying to attract her with honey" [RULED B-0323]; that is Bourn's choice, not something Ahdia can order.
+
+**The island.** By ruling she runs "a secret operation" and "a global campaign" that puts missing dictators on an island, shown as a reality show [RULED] [B2 STORY]. What she commands there (people, means, place) is not on record.
 
 ## 7. What she does, book by book
 
@@ -754,6 +1031,56 @@ Each entry gives the Book 1 evidence, then Book 2, then where the two stand at t
 - CADENS: by ruling, does not know her time power is live [RULED]. (Bourn does supply her CR-7 [RULED B-0323].)
 - Kain: by a ruling in the pair file, has nothing tying the people he goes after to the Go Squad [PAIR]. In Book 1 he knew her face and was told "the girl is more important than you thought" [B1 L5846].
 - Korede, Leta, the public: have never seen her [RULED B-0227].
+
+### Who knows about them
+
+Who holds each of her secrets, as far as a source says. This gathers the list above and adds the Book 1 record.
+
+**That she is alive (Book 1; she was believed dead from the warehouse on).**
+- CADENS from the first night: "you were never hidden. We've been watching since the beginning." [B1 L1726]
+- Ruth, from the docks [B1 L3288]. Asked to keep it from Firas: "Don't tell him ... Please. Not yet." [B1 L3776]
+- The four others (Ben, Leah, Victor, Tess), from Main Street: "Four people who had buried this woman" [B1 L4686].
+- Firas, from Main Street [B1 L4908].
+- Kain, from Main Street: "the girl who should be dead" [B1 L4804].
+
+**That she is the Temporalist and the source of the squad's powers.**
+- Bourn, Mack, Ryu and FAERIS, from the bonding on [B1 L1680, L1730].
+- Ruth, who worked it out: "Their powers. That was you." [B1 L3348]. She told the four that someone was powering them and kept the name back [B1 L4280-L4292, L4396-L4406].
+- The whole squad, from Main Street on; in Book 2 they work with her openly [RULED B-0225].
+- Jericho knows the kind without knowing her: "Another Temporalist. Someone who can manipulate time." [B1 L4374]
+- Kain saw it done and asked "What are you?" [B1 L4830, L4996]. The woman in the white coat told him she "transcended" and "saw Bellatrix" [B1 L5826-L5832].
+- The voice on Kain's phone (Bellatrix, by ruling) calls the source of the squad's abilities "irrelevant to your objectives" [B1 L3092]; by ruling it is Ahdia she wants [RULED B-0256].
+
+**That her power is still live after Book 1.**
+- The team knows; CADENS does not [RULED]. She told Bourn "The Seed's dormant. Maybe permanently." [B1 L5498]
+- Ruth felt it on the first night back and said "Thank you" [B1 L5762].
+
+**That she took the MCC and a FAERIS drone.**
+- The squad, who use them [B2 STORY].
+- Bourn, who "knows about it and let it happen"; Ahdia does not know Bourn knows [RULED B-0319] [B2 BEATS].
+- Ryu: "That Faeris drone is CADENS property technically." [B2 BEATS]
+
+**Her codename Auerbach.** CADENS people [B1 L5438]; the woman in the white coat and, through her, Kain [B1 L5826]. No source has the squad using it.
+
+**Her condition and her numbers.**
+- Ryu, who reads them [B2 BEATS]; Ruth, who made CR-7 and is told the numbers by Ryu [B1 L3736] [B2 BEATS]; Bourn [B1 L3420].
+- That she lied about the eighth dose: Bourn and Ryu [B1 L5624-L5636].
+- That she rewound time at the convention: Ryu, and Ruth because he tells her [B2 STORY].
+
+**What she saw at the singularity (the corridor; the thing that looked at her).**
+- She has told no one on record; she kept it from Bourn [B1 L5522].
+- The woman in the white coat knows without being told: "She saw the hallway." [B1 L5834]
+
+**The secret campaign and the island.**
+- Ryu, her only help [RULED B-0155]; he "knows she is not in there" when her bed is empty [RULED B-0642].
+- Ruth, from the last page of Book 2, by what is on the television [B2 STORY].
+- Ahdia Prime acts on her timeline unseen [RULED, KNOWLEDGE row K-0509]; what Prime knows of the campaign is not stated in the sources read here.
+- The rest of the squad do not know until Book 3, when Ruth tells them [PAIR, Ruth and Ahdia].
+- That she tried to take Kain at move 12: withheld from the reader and the squad until Book 3 [RULED B-0217]. Whether Kain knows who came for his decoy is not on record.
+
+**What she is by birth (extra-human; daughter of two avatars; the fifth Ahdia).** No character is on record as having told her or anyone on the squad. Bellatrix and Ahdia Prime are the ones the rulings tie to it [RULED] [PAIR].
+
+**Who she is to the public.** Nobody. Korede "never sees Ahdia or any palm press" [B2 BEATS]; Kain, by a ruling in the pair file, has nothing tying the people he goes after to the Go Squad [PAIR].
 
 ## 10. Condition at the end of Book 2
 

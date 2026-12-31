@@ -39,6 +39,67 @@ There is very little. No source gives her height, build, hair, face, skin tone b
 
 Gear: none on record beyond the bullhorn. She wears no suit, carries no drone, and has no mask.
 
+### Seen through whose eyes
+
+Book 2 is shots, not prose, and no source names a point-of-view holder for any scene she is in. The descriptions above are filed here by whose scene each one sits in.
+
+**Korede Owolowo** (the scenes that open on him and follow him; "The crowd thins around Korede while he stays"):
+
+- "Bathroom door opens. Leta is waiting." [B2 BEATS, ch. 1 shot 3] "His sister Leta is at the door." [B2 STORY]
+- "A big crowd, Leta at the front." [B2 BEATS, ch. 1 shot 4]
+- "A mile out, Leta stops the march." [B2 BEATS, ch. 1 shot 8]
+- "He is showing Leta the counter." [B2 BEATS, ch. 2 shot 10]
+
+**Tess Whitford (Gloom Girl)** (the scenes built on her coming home and on what she leaves at the vigil):
+
+- "Leta comes home, they have a touching intimate moment." [RULED B-0394]
+- "Leta laughs." [RULED B-0391]
+- "Leta at the kitchen table cleaning zip-tie cuts on a marcher's wrists; her people were on that concrete." [B2 BEATS, move 19 shot 13]
+- "Leta, pulling on a jacket". [B2 BEATS, move 21 shot 1]
+- "Beside Tess, the infection takes Leta and Korede... Leta, who leads marches, cannot move." [B2 BEATS, move 21 shot 8] "Beside Tess, Leta freezes and Korede sobs." [B2 STORY]
+- From Tess's side she is one of "the two people she loves." [B2 STORY] The beats: "the two people Tess loves outside the squad". [B2 BEATS, move 21 heading]
+
+**Ruth Carter (Nightingale):** no description of Leta is given through Ruth. The one event between them is told from outside: "Leta steps in front of her, with more of it aimed at her than at Ruth, and turns them back." [B2 STORY]
+
+**Chief John Whitford:** no description through him. Only Leta's own report of his view: "The man has more of a problem with me than his daughter moonlighting as a stripper." [RULED B-0391]
+
+**Narrator (a shot with no character's view attached):**
+
+- "STREET LEVEL, the same hour. Leta with a bullhorn and half the crowd she had last week." [B2 BEATS, move 13 shot 6]
+- "The march keeps walking toward the tower, around Leta, who has not moved, and Korede beside her." [B2 BEATS, move 21 shot 11]
+
+**The author, in rulings (no character's eyes):**
+
+- "Leta is also black. Nigerian descent." [RULED B-0218] "leta is also transgender." [RULED B-0665] "a trans woman (representation, no tokenism)". [RULED B-0154]
+- "Leta is petrified". [RULED B-0525]
+
+**Book 1:** no one sees her. She is not in it.
+
+### Their places
+
+- **The apartment she shares with Tess.** The author's name for it: "Leta and Tess' apartment". [RULED B-0449] The beats also head it "TESS'S PLACE" and "LETA AND TESS'S APARTMENT". [B2 BEATS, home shot 1; move 19 shot 13; move 21 shot 1] What is described in it: a couch ("Collapsing on the couch or something", the author's words) [RULED B-0394]; a table where three eat dinner and from which "the other two veto each one" of Tess's draft texts [B2 BEATS, dinner shots 4 and 8, drafter's beat]; "the kitchen table" where she cleans a marcher's cuts [B2 BEATS, move 19 shot 13, drafter's detail]; a door ("Korede is at the door") and somewhere out of her sight where Tess can land ("Tess lands where Leta cannot see it and comes in as herself") [B2 BEATS, move 21 shot 1]. No address, floor, size, furnishings or neighbourhood is given.
+- **The bathroom door.** "Bathroom door opens. Leta is waiting." [B2 BEATS, ch. 1 shot 3] Whose home this bathroom is in is not stated.
+- **The front of the march.** Not a room, but the only other place the sources put her as hers: "A big crowd, Leta at the front." [B2 BEATS, ch. 1 shot 4]
+- **Office, workplace, vehicle:** Nothing on record.
+
+### Signature objects
+
+- **The bullhorn.** "Leta with a bullhorn and half the crowd she had last week." [B2 BEATS, move 13 shot 6] It is the one object the sources put in her hand at a march.
+- **A jacket**, pulled on at the door on the morning of the vigil. [B2 BEATS, move 21 shot 1; drafter's detail] No colour or kind is given.
+- **What she cleans the cuts with** is not named; only the act is given. [B2 BEATS, move 19 shot 13]
+- Nothing else on record: no phone, bag, jewellery, sign, banner or vehicle is given to her in any ranked source. The stream and the phone at the march are Korede's.
+
+### How she is staged
+
+- **First entrance: a door opening on someone already there.** "Bathroom door opens. Leta is waiting." Then her line, then: "Hard cut to the march. Wide. A big crowd, Leta at the front." [B2 BEATS, ch. 1 shots 3-4] The author's own description of the cut: "he comes out and leads us waiting for him, and ready to go a little brother and cut to the march." [RULED B-0099]
+- **In public she is placed at the front of a crowd, in a wide shot, with sound around her:** call and response, "Say his name!" "Isaiah Bennett!" [B2 BEATS, ch. 1 shot 4] The march is shown passing the city, midday toward evening. [B2 BEATS, ch. 1 shots 4-7]
+- **Stopping the frame:** "A mile out, Leta stops the march... The crowd thins around Korede while he stays." [B2 BEATS, ch. 1 shot 8]
+- **At street level, diminished:** "STREET LEVEL, the same hour. Leta with a bullhorn and half the crowd she had last week. People cross the road to avoid the march. A woman pulls her child off the kerb as it passes. Every dog on the block is barking." [B2 BEATS, move 13 shot 6]
+- **Still, with the crowd moving past her:** "The march keeps walking toward the tower, around Leta, who has not moved, and Korede beside her." [B2 BEATS, move 21 shot 11]
+- **At the climax, stepping between:** "Leta steps in front of her". [B2 STORY] The author's statement of the staging as setup and payoff: "the woman who could not move steps in front of a mob." [RULED B-0526]
+- **At home she is staged arriving or already at work:** "Leta comes home" [RULED B-0394]; at the kitchen table over a marcher's wrists [B2 BEATS, move 19 shot 13]; "pulling on a jacket" [B2 BEATS, move 21 shot 1].
+- **Lighting:** Nothing on record beyond time of day (midday toward evening at the first march; "later that night" at the apartment; morning at the vigil; evening at the night march). [B2 BEATS] [RULED B-0449, B-0636]
+
 ---
 
 ## 3. Voice
@@ -73,6 +134,10 @@ All of her lines on record. Three are the author's own words; the rest are draft
 - With a crowd she gives a plain instruction and a real choice ("Now's your chance to leave"), not a speech. No speech of hers is on record.
 - With the bullhorn she leads call and response. The chant at her march: "Say his name!" "Isaiah Bennett!" [B2 BEATS, ch. 1 shot 4; added by the author 2026-12-30]
 
+### Narration from inside her
+
+Nothing on record. She holds the point of view in no finished prose: she is not in Book 1, and Book 2 exists only as story and shots ("Shots, not prose." [B2 BEATS, header]). No ruling gives her a point-of-view chapter or passage. The one tone ruling for the scenes she shares is about Tess, not her: "where the perspective is Tess's it can take a different tone, like a livestreamer". [B2 BEATS, home and dinner heading; RULED B-0387]
+
 ---
 
 ## 4. History before the story, as stated
@@ -87,6 +152,16 @@ Almost nothing is stated.
 - She does not appear in Book 1, and Book 1 says nothing about her (see section 7).
 
 Parents, schooling, work history, how she met Tess, and how long they have been together are not in any ranked source. (The set-aside old draft and the old plan have some of this; see section 11.)
+
+### Before Book 1 opens
+
+No source gives a date for anything in her life, and Book 1 does not mention her. In order, as far as the ranked sources allow:
+
+1. **Birth and family (undated).** Born into a family of Nigerian descent; Black. [RULED B-0218] She is the elder of two: Korede, seventeen in Book 2, is her "little brother". [RULED B-0099] [B2 STORY]
+2. **She is a transgender woman (undated).** [RULED B-0665, B-0154] When and how is not stated.
+3. **Everything else that is stated falls after Book 1, before or at the opening of Book 2, and is undated:** she leads the protests in Caledonia [RULED B-0154]; she is with Tess and they share an apartment [RULED B-0449, B-0390]; the chief has "a problem with" her [RULED B-0391]; Isaiah Bennett is killed by Webb and she organizes the march for him [B2 STORY] [RULED B-0092].
+
+Whether any of item 3 was already true before Book 1 opens is not on record.
 
 ---
 
@@ -110,6 +185,54 @@ Parents, schooling, work history, how she met Tess, and how long they have been 
 - No source gives her a stated inner reason. What is on record is behaviour: she leads from the front, she lets people leave, she tends her people's wounds at her own table (draft detail), and when a mob of her own marchers turns on a Black woman giving orders, she puts herself between them with more of the hatred aimed at her than at the woman she is covering. [RULED B-0094, B-0526] [B2 STORY]
 - Her place in the design, in the author's words on accepting the climax beat: "Makes her death that much more tragic in the next book. Ok" [RULED B-0219, quoted in PAIR RUTH_LETA]
 
+The same material, split by where it comes from:
+
+### Ruled
+
+**Wants:**
+
+- Intelligence for the movement: "Leta's motivation is to get Intel that could be useful for the protest organizing." [RULED B-0396]
+- People who march on to have chosen it: "About a mile before the incident she tells everyone it is their chance to leave. Most leave; those who continue know the police will detain them." [RULED B-0094]
+- A march ready for the Webb ruling, "written ahead for an outcome, ready to run the moment the result is in". [RULED B-0633]
+- To oppose Kain's presidency, which "represents everything wrong with the country" (given with "or something"). [RULED B-0509]
+
+**Fears:**
+
+- Not named. What is ruled is the effect: "Leta is petrified". [RULED B-0525]
+- What is ruled as aimed at her: she "leads the protests in Caledonia, which makes her a target" [RULED B-0154]; "the same racist fear is aimed at her" [RULED B-0219]; "she is a target of what the fear turns up in the crowd on that count too." [RULED B-0665]
+
+**Reasons:**
+
+- None ruled as hers. The rulings give the reason she is in the book: "in Book 2 primarily to set up the emotional toll of her death in Book 3" [RULED B-0154]; "she is a utility character, not a main one." [RULED B-0197]
+
+### On the page
+
+She is on no finished page (not in Book 1; Book 2 is not yet prose). What the Book 2 story and beats hold, which is the nearest thing to a page:
+
+**Wants:**
+
+- "At dinner Leta wants what Tess can learn there for the movement." [B2 STORY] "Leta wants it for the march". [B2 BEATS, dinner shot 4]
+- To march for Isaiah Bennett: "She organized the march, so he goes." [B2 STORY]
+- To get going: "Ready to go, little brother." "Hey hon, ready to go?" [B2 STORY]
+
+**Fears:**
+
+- Shown only as stillness: "Beside Tess, Leta freezes and Korede sobs." [B2 STORY] "Leta, who leads marches, cannot move." [B2 BEATS, move 21 shot 8] The rule for what that fear is: "It turns up what's there." [B2 STORY] What was there is not said.
+
+**Reasons:**
+
+- None stated. Shown: "her people were on that concrete" [B2 BEATS, move 19 shot 13, drafter's detail]; "Leta steps in front of her, with more of it aimed at her than at Ruth, and turns them back." [B2 STORY]
+
+### What she does not feel
+
+Only what a source states or plainly shows:
+
+- **Rage at Tess under the infection.** The author changed the beat so that she does not turn on her partner: "Instead of attacking her, Leta is petrified and korede cries hysterically." [RULED B-0525, replacing B-0508] "the infection takes Leta and Korede, and they do not attack her". [B2 BEATS, move 21 shot 8]
+- **Suspicion of Tess.** Nothing shows any. "Leta and Korede do not know Tess is Go Squad, or who any of the squad are... to them this is the chief's daughter doing a favour for the movement." [B2 BEATS, dinner shot 4; RULED B-0396]
+- **Hurt, at least on the surface, at the chief's view of her.** Told that Tess's father does not know about them, she laughs: "The man has more of a problem with me than his daughter moonlighting as a stripper. Men." [RULED B-0391] What is under the laugh is not on record.
+
+Beyond these, nothing on record.
+
 ---
 
 ## 6. Powers, skills and limits
@@ -132,6 +255,15 @@ Parents, schooling, work history, how she met Tess, and how long they have been 
 - **She does not know what is in her own home.** She does not know Tess is Go Squad. [RULED B-0396]
 - **No fighting ability on record.** Nothing in any source shows her fighting.
 - **She is mortal and marked.** The author has ruled her death. [RULED B-0136, B-0135]
+
+### What she commands
+
+- **The marchers.** The crowd is called hers: "Leta's marchers". [RULED B-0638] "her people were on that concrete." [B2 BEATS, move 19 shot 13, drafter's detail] She can stop them and send most home with a sentence [RULED B-0094], and she can turn back the ones who have turned [RULED B-0526]. The command has limits on record: at half strength "People cross the road to avoid the march" [B2 BEATS, move 13 shot 6]; under Eidolon the crowd walks on "around Leta, who has not moved" [B2 BEATS, move 21 shot 11]; and at the night march her own marchers are the ones who turn. [RULED B-0638, B-0666]
+- **The organizers.** A plural the author uses once: "The organizers have it ready before the Webb announcement; it goes when the no-indictment news lands." [RULED B-0633] Who they are, how many, and what she is to them beyond leading the marches is not stated.
+- **Her brother's reach, by his choice and not her order.** Korede streams her march and the stream reaches "A million views." [B2 BEATS, ch. 2 shot 10] Nothing says she directs it.
+- **Tess's way into the ball, by asking.** "she has a way in. Leta wants it for the march". [B2 BEATS, dinner shot 4] She asks; she does not order.
+- **The Go Squad:** she cannot call on them. She does not know who they are. [RULED B-0396] They come to her marches on their own account. [RULED B-0495]
+- **Money, staff, an office, an institution, machines:** Nothing on record.
 
 ---
 
@@ -199,39 +331,75 @@ Nothing else about Book 3 or later is ruled for her.
 
 ## 8. Relationships
 
+### Ruth Carter (Nightingale)
+
 **Ruth Carter (Nightingale).** Evidence: no scene of the two talking is on record. At the climax the crowd's racism "lands on Ruth, the Black woman giving orders. Leta steps in front of her, with more of it aimed at her than at Ruth, and turns them back." [B2 STORY] [RULED B-0219, B-0526, B-0665] Leta does not know who Ruth is. [RULED B-0396] *End of Book 2:* Leta has shielded Ruth with her own body, as a stranger. By the forgetting rule she cannot call Ruth's face back. [RULED B-0673] Ruth knows what Leta did.
+
+### Tess Whitford (Gloom Girl)
 
 **Tess Whitford (Gloom Girl).** Evidence: partners who share an apartment ("Leta and Tess' apartment") [RULED B-0449]. "So Tess and Leta are together, and Chief Whitford does not know." [RULED B-0390] "Leta comes home, they have a touching intimate moment." [RULED B-0394] She calls Tess "hon". [RULED B-0520] She does not know Tess is Go Squad. [RULED B-0396] She asks Tess for the ball's intelligence. [B2 STORY] In the apartment after CADENS, Tess "knows two things she cannot say how she knows." [B2 BEATS] At the vigil, infected, Leta does not attack Tess; she freezes, and Tess "leaves the two people she loves to save the two who are dying." [B2 STORY] [RULED B-0525] The story's phrase for Leta and Korede from Tess's side: "the two people she loves." Their arcs are tied by ruling. [RULED B-0121] *End of Book 2:* a couple, living together, with Tess's secret intact. Leta has not been told and cannot hold the face she may have seen at the unmasking.
 
+### Leah Turner (Battlea)
+
 **Leah Turner (Battlea).** Evidence between the two: none in rulings, story or beats. As one of the squad, unknown to Leta. [RULED B-0396] Later book: Leah "is incapacitated in the riot in which Leta is killed, saving Korede." [RULED B-0124] *End of Book 2:* nothing on record between them.
+
+### Victor Hernandez (Crimson Sable)
 
 **Victor Hernandez (Crimson Sable).** Evidence: Victor marches in Leta's Isaiah Bennett march as a civilian, beside Korede, "to Korede just a community center director", and is swept up and held. [B2 STORY] As Crimson Sable he and Ben are overwatch over the crowd she organized, and that crowd nearly kills them. [RULED B-0495] [B2 STORY] No exchange between Leta and Victor is on record. *End of Book 2:* she knows him, if at all, as a community man who marches; she does not know he is Go Squad.
 
+### Ben Bukowski (Night Knight)
+
 **Ben Bukowski (Night Knight).** Evidence: overwatch with Victor at her vigil; attacked by her crowd. [RULED B-0495] No exchange on record. *End of Book 2:* nothing between them personally; she does not know who he is.
+
+### Ryu Matsuda
 
 **Ryu Matsuda.** Nothing on record. [PAIR]
 
+### Ahdia Bacchus
+
 **Ahdia Bacchus.** Nothing on record between them. [PAIR] Leta does not know who she is. [RULED B-0396]
+
+### Diana (Ahdia Prime)
 
 **Diana (Ahdia Prime).** Nothing on record. [PAIR]
 
+### Leta
+
 **Leta.** Herself.
+
+### Korede Owolowo
 
 **Korede Owolowo.** Evidence: her younger brother, seventeen. "Ready to go, little brother." He goes to the march because she organized it. [RULED B-0092, B-0099] He stays when she offers everyone the chance to leave. [B2 BEATS] He shows her the million views. [RULED B-0296] He is at her dinner table and offers himself as Tess's date. [RULED B-0390] He is "at the door" on the morning of the vigil and beside her when the fear takes them both: "Leta is petrified and korede cries hysterically." [RULED B-0525] Later book: her death completes his radicalization and is when he learns who Tess is. [RULED B-0399, B-0108] *End of Book 2:* close, both alive, both having been through the infection at the vigil. Whether he is with her at the night march is undecided. [RULED B-0676]
 
+### Director Harriet Bourn
+
 **Director Harriet Bourn.** Nothing on record. [PAIR]
+
+### Harding Kain
 
 **Harding Kain.** Evidence: no meeting. Her march opposes his presidency, which "represents everything wrong with the country". [RULED B-0509] At the night march her marchers face his followers, the counter-protesters. [RULED B-0638] Kain wants "the protesters dealt with. Permanently. 'Can they still vote? Yeah? Then they leave me no choice.'" [B2 STORY] After she turns the crowd back he goes to the lab to make Eidolon do its job. [RULED B-0652] *End of Book 2:* opponents who have never met. Kain wins. Nothing says he knows her name.
 
+### Chief John Whitford
+
 **Chief John Whitford.** Evidence: he is her partner's father and does not know about the two of them. [RULED B-0390] Her own reading: "The man has more of a problem with me than his daughter moonlighting as a stripper." [RULED B-0391] His police kettle her first march. [B2 STORY] In the room at the ball, "Kain turns to Whitford about the protesters. Whitford says yes. We don't hear to what." [B2 STORY] He arrives with the police right after she turns the crowd back. [RULED B-0666, B-0668] *End of Book 2:* he still does not know. She knows him as the chief who is against her. She does not know what Tess learned about him at the garage, so far as any source says.
+
+### Eidolon
 
 **Eidolon (he/him).** Evidence: he infects her at the vigil and she is petrified. [RULED B-0525] His fear, wounded but still running, is in the night march when the crowd turns and she steps in. [RULED B-0644, B-0526] He is the reason she cannot keep the squad's faces. [RULED B-0673] *End of Book 2:* he has let go and the fear has lifted. Nothing says she knows he exists or has heard his name.
 
+### Bellatrix
+
 **Bellatrix.** Nothing on record. [PAIR]
+
+### The Secretary of Defense
 
 **The Secretary of Defense.** Nothing on record. [PAIR]
 
+### Dr. Jericho
+
 **Dr. Jericho.** Nothing on record. [PAIR]
+
+### Firas Bacchus
 
 **Firas Bacchus.** Nothing on record. No pair file was found at the two expected names.
 
@@ -256,6 +424,17 @@ Nothing else about Book 3 or later is ruled for her.
 - Anything, so far as the sources say, about Eidolon, the clones, the lab under TRIOMF, the truck sent to city hall, CADENS, CR-7, the drones, Ahdia, or where Tess goes at night.
 - What Tess saw at the garage about her father. In the holding shape Tess starts to say it and stops. [B2 BEATS move 19 shot 13]
 - That Webb will kill her.
+
+### Who knows about her
+
+She has no secret identity and no powers. What there is to know, and who knows it:
+
+- **That she and Tess are a couple.** Korede knows; he is at the table when Tess "points to herself and Leta". [RULED B-0390] [B2 BEATS, dinner shot 5] Chief Whitford does not: "Tess and Leta are together, and Chief Whitford does not know." [RULED B-0390] Whether the rest of the Go Squad know of her is not stated in any ranked source; the author's own aside leaves it loose: "Tess is maybe with Leta again?" [B2 BEATS, move 20 heading, the author's words, B-0472]
+- **That she leads the protests.** Public. It is what "makes her a target". [RULED B-0154] Chief Whitford knows her well enough to have "a problem with" her, by her own account. [RULED B-0391] Nothing says Kain knows her by name; he speaks only of "the protesters". [B2 STORY]
+- **That she is transgender; that she is Black, of Nigerian descent.** Ruled as facts about her. [RULED B-0665, B-0218] Who in the story knows she is transgender is not stated; the ruling says only that the crowd's fear makes her a target "on that count too". [RULED B-0665]
+- **That she turned the crowd back at the night march.** Ruth, whom she stepped in front of, and the marchers who backed off. [RULED B-0526] [B2 STORY] By the forgetting rule the crowd keep how it felt and lose "specifics like facial features"; that rule is stated for the squad's faces, and nothing says whether it covers hers. [RULED B-0673] "There are no videos of the unmasking." [RULED B-0669]
+- **That she was frozen at the vigil.** Tess, who was beside her and left her; Korede, beside her and crying. [RULED B-0525] [B2 STORY]
+- **That she will die.** No one in the story. It is ruled for Book 3. [RULED B-0136]
 
 ---
 

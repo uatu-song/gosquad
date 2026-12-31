@@ -50,6 +50,141 @@ The hood is her constant. "She sat cross-legged on a crash mat with her hood up.
 - After the docks she uses "The room over the Academy office", which "held a mattress, a duffel, and nine energy-drink cans" [B1 L3784].
 - Book 2: "Leta and Tess's apartment" [RULED; B2 BEATS, move 19.13].
 
+### Seen through whose eyes
+
+The descriptions above and the ones added here, filed by the character whose view they come through. Book 1 line numbers as before.
+
+**Through Ruth (Nightingale)**
+
+- First sight of her in the book: "Gloom Girl was standing by him, obscured by smoke and shade. She handed a set of infrared vision goggles to Ruth." [B1 L996]
+- The warehouse throw and the guards "watching a clearly smaller girl do that to their burly companion" [B1 L1006, L1008]. The guards' view sits inside Ruth's chapter.
+- "Gloom Girl was on her hands and knees, hyperventilating." [B1 L1042]
+- On patrol: "Gloom Girl, standing by the ledge of the roof they were on, peering through a set of binoculars at the streets" [B1 L1132]; she "squashed an imaginary bug under her shoe as she held her hands behind her" [B1 L1166]; "pulling her mask off when she turned away from them so they couldn’t see her face" [B1 L1182].
+- The traffic stop, watched by Ruth "with her binoculars": the GoPro, the audio rig, the gun kick, the arm bar, and "Gloom Girl smiled and waved at the little girl" [B1 L1210 to L1300].
+- Ruth's judgment of her as a runner: "almost balletic in her movements but speed wasn’t her strongest attribute" [B1 L1316].
+- The jump: "Ruth was watching from a building near the bridge through a pair of binoculars." [B1 L1360]
+- Ruth's account of it to the squad: "Gloom Girl mid-air over the river, then gone between one blink and the next. Then a body dropping out of an empty sky four blocks inland, unhurt" [B1 L1472].
+- Ruth's account of her to Ahdia: "I’m pretty sure Gloom Girl is an exotic dancer because of her footwear and also all the singles she pays with" and "Gloom Girl says it helps her depression." [B1 L344]
+- The staging roof: "That was Tess, hood up against the wind." and "Tess had her phone out, the screen lighting her chin blue." [B1 L3120, L3124]
+- The transport: "Tess tasting pennies and keeping it to herself" [B1 L4268]; "Tess had both hands flat on her knees." [B1 L4394]
+- Main Street: "Tess stayed on her knees where Ogden’s shadow had been." [B1 L4672]; with the drone at her shoulder, "Tess went rigid." [B1 L4684]; "Tess picked it out of the air like a stone and came off her knees, and did not stop." [B1 L4720]; "Tess came last, because Tess had to carry her fury the whole distance to the same place, and it cost her." [B1 L4776]
+
+**Through Leah (Battlea)**
+
+- "Gloom Girl was agile, downright bendy, but it would take pure speed to try and lose a helicopter on foot." Leah "knew she was faster than Gloom Girl." [B1 L1368]
+- Said aloud: "Yeah, kid." [B1 L1176]; "You know she’s sensitive." [B1 L1184]; "You know Glooms just avoids dealing with stuff head-on." [B1 L1188]; "And the Police Chief’s daughter working a pole was on every feed for a month" [B1 L1526].
+
+**Through Firas** (the Academy meeting is told from his side of the room)
+
+- "She sat cross-legged on a crash mat with her hood up." [B1 L1482]; "tugging the hood lower over her eyes" [B1 L1488].
+- He argues for disbanding with "his eyes on Gloom Girl" [B1 L1500].
+- "Every eye in the room found Gloom Girl. And settled there." [B1 L1512]
+- "crossing her arms and turning her face toward the climbing wall" [B1 L1542].
+- "Tess did not join it; she unfolded her arms and got to her feet." [B1 L1562]
+- "Gloom Girl had gone small on her mat, hood forward, knees up." [B1 L1632]
+- Said aloud by him: "Gloom Girl’s teleportation" as one of the squad's four assets [B1 L3884].
+
+**Through Victor and Ben (said aloud)**
+
+- Ben: "The heels," ... "Only strippers ever wear those." [B1 L1522]; "Gloom Girl happened." [B1 L4196]
+- Victor: "And the nice bod—" ... "Eye shadow," ... "The nice eye shadow." [B1 L1524]
+
+**Through Ahdia**
+
+- Hearing the name: "Gloom Girl? What the actual?" [B1 L794]
+- In her studio, in frozen time: "Its tenant was asleep on the futon in her work clothes. The pharmacy bottle on the bathroom sink read WHITFORD, TESS, and under the name, Sertraline 100mg." ... "Another depressed girl making rent, sleeping where she landed. Recognition, not pity." [B1 L2094]
+- The bridge "from her side of it: floodlights, a helicopter hammering the air white, and Gloom Girl up on the rail with the whole department closing in. Then she was off the rail, one middle finger raised on the way down." [B1 L2110] In the carry she is "a frozen, folded woman" and "a grown adult over her shoulders" [B1 L2114].
+- On CADENS footage Ahdia "watched herself gather Gloom Girl out of the air like fruit off a high branch" [B1 L2146].
+- On the feeds, failing: "She clicked her heels three times, the full Dorothy method, no ruby, no Toto, and landed squarely in Kansas. The heels worked strictly as shoes." [B1 L2636]
+- The trigger: "went still on the feed, and then, solemnly, raised her middle finger to the sky" and "the gesture was already the truest sentence Tess owned" [B1 L2696, L2698]; "reappeared at the top of the climbing wall, screaming happily" [B1 L2700].
+- "Tess was everywhere and nowhere, finger first." [B1 L2760]
+- "in her apartment, hood up, lit by the laptop, a FAERIS feed watching her watch herself" [B1 L2774].
+- Said aloud: "look at you, Gloom Girl, penny for the pretty lady" [B1 L4714].
+- Reading the roofs before the drop: "Gloom Girl lay flat along the bank cornice with her chin on the stone." [B1 L4810]
+- "Gloom Girl had translocated out with Firas before any of this, and the sentence was still lying in the street without her." [B1 L5040]
+- In the pull of the singularity: "Gloom Girl held position by the overturned bus, arms out from her sides, leaning back against the drag like somebody on the deck of a boat." [B1 L5232]; "Tess at the end of it with her arms around Ben and her legs jammed against the overturned bus." [B1 L5354]
+- At the penthouse: "Tess wanted to know if she had eaten" [B1 L5692].
+
+**Through Harding Kain**
+
+- "Gloom Girl hit nobody. She went out of the air halfway down, arrived neatly on the sidewalk beside a man in a t-shirt who had no business standing there, raised her middle finger at the whole intersection, and took them both out of it." [B1 L4992]
+- "Gloom Girl arrived on top of him out of clear air." [B1 L5000]
+
+**Through the police, the news and CADENS**
+
+- The megaphone on the bridge: "Get down on your knees and put your hands on your head." [B1 L1350]
+- The news: "a burglar and alleged assault perpetrator jumping then . . ." "vanishing into thin air"; the picture is "grainy and wide, a small figure balanced on the bridge rail" [B1 L1476].
+- Bourn's map: "Gloom Girl and Night Knight near the waterfront." [B1 L2144]
+- A CADENS operative: "Translocated out before engagement." [B1 L5162]
+
+**Through her own eyes** (her point-of-view passages; the prose is quoted under "Narration from inside them" in section 3)
+
+- The chase and the bridge: "her legs were beginning to feel like jelly, and her hand grip strength fatigued" [B1 L1342]; "She looked to her left at the police and held up a rude gesture." [B1 L1360]
+- The room over the office, the cans, the tripod, her stomach "arriving late" [B1 L3784 to L3800].
+- The mansion night: "She crouched there with the goggles on" [B1 L4158]; "She surfaced last, ears ringing, mouth full of pennies, hands not willing." [B1 L4188]; "Standing in an alley in wet armor with her hands shaking" [B1 L4256].
+
+**Narrator (no one character's view)**
+
+- "normal people dressed in light black tactical gear" [B1 L1140].
+- At CADENS: "Tess turned slowly in place with her arms out from her sides." [B1 L4446]; "Tess already had her belt in one hand and was not looking at anybody about it." [B1 L4482]
+- The last roof: "Tess had her hood up." [B1 L5732]
+
+**Book 2 (not yet prose; a viewpoint is set for only some of these)**
+
+- Through Korede's phone at the kettle: "what Korede sees of each of them is a blur of black battle suit striped with a colour"; "Tess is purple" [B2 BEATS, chapter 1 colours; RULED].
+- In Ruth's ear inside CADENS: "Her breathing is in Ruth's ear the whole time." and, at the press conference, "the breathing cuts out for the first time" [B2 BEATS, move 10.1, 10.5].
+- Through Leah's phone at the dress-up: "Leah narrating for the camera the way Tess once narrated her" [B2 BEATS, dress-up 1].
+- Through her father at the ball: "The chief sees her from across the room and comes straight over, delighted, arms out." [B2 BEATS, move 15.1]
+- Through Korede at the send-off: "to him they are Tess's friends with a very nice apartment" [B2 BEATS, dress-up; RULED B-0396].
+
+### Their places
+
+- **The tiny studio (Book 1).** "The tiny studio across town had its fire-escape window cracked two inches, so she went in that way. Its tenant was asleep on the futon in her work clothes. The pharmacy bottle on the bathroom sink read WHITFORD, TESS" [B1 L2094]. A futon, a bathroom sink, a fire-escape window. She cuts footage there "hood up, lit by the laptop" [B1 L2774].
+- **The room over the Academy office (Book 1, after the docks).** "The room over the Academy office held a mattress, a duffel, and nine energy-drink cans. She left the cans in frame." [B1 L3784] It has a door frame she translocates to and a jamb she holds [B1 L3788]. In Book 2 the squad finds the shuttered Academy again, including "the room over the office where Tess slept" [B2 BEATS, the Academy 6d].
+- **Her mat at the Academy (Book 1).** "She sat cross-legged on a crash mat with her hood up." [B1 L1482]; "small on her mat" [B1 L1632].
+- **Her overwatch post (Book 1).** "The parking structure east of the mansion was empty after nine. Tess had its northwest corner: three laptops on a milk crate, and a sightline to the mansion’s front elevation." [B1 L3904] She "sat on a crate two blocks east with her hands shaking" [B1 L4126].
+- **Leta and Tess's apartment (Book 2).** "TESS'S PLACE. She comes in and collapses on the couch" [B2 BEATS, dinner 1]. A dinner table where Leta and Korede "veto each one from the table" [B2 BEATS, dinner 8; Claude's holding pick]. "Leta at the kitchen table cleaning zip-tie cuts on a marcher's wrists" [B2 BEATS, move 19.13]. "Tess lands where Leta cannot see it and comes in as herself." [B2 BEATS, move 21.1] Nothing more of the rooms is described.
+- **Her corner at the penthouse (Book 2).** The penthouse is Ahdia's, not hers; her spot in it is "the corner of the couch, knees up" [B2 BEATS, debate 7].
+- **Rooftops (Book 2).** "A ROOFTOP across from CADENS. Tess, old suit, purple stripe. Her FAERIS hangs at her shoulder where it has hung for weeks whenever Ruth is inside." [B2 BEATS, move 19.3]
+- **Her father's desk.** Not her place, but it holds her picture: "that picture frame on his desk", with "her school photo" in it [B1 L3798, L3800].
+- **Vehicles, an office, a family home of her own:** Nothing on record. She rides "the bus home" from the ball [B2 BEATS, move 15.7; Claude's holding pick].
+
+### Signature objects
+
+- **The hood.** Up in the Academy, on the staging roof, at her laptop and on the last roof of Book 1 [B1 L1482, L3120, L2774, L5732]; in Book 2 "hood still up" and "Hood up, phone zipped away for once" [B2 BEATS, debate 3; B2 BEATS, training run 6b].
+- **The phone.** "Tess had her phone out, the screen lighting her chin blue." [B1 L3124]; "Tess had the phone up before Leah cleared the doorway." [B1 L3838]; "Tess lowered the phone, which she hardly ever did." [B1 L3854]; "holding it in both wet hands with absolutely nowhere to send it" [B1 L4248]. Book 2: "Tess is already on her phone." [B2 BEATS, debate 1]; "Tess keeps hiding her phone." [B2 STORY]; in the flashback she "pockets the phone, still recording" [B2 BEATS, chapter 3].
+- **Cameras.** "a GoPro camera that was on a headband" [B1 L1210], later "clipped it to her chest" [B1 L1288]; the phone "in the tripod" [B1 L3784]; "The camera came downstairs with her, because holding it gave her hands a job. Documentary mode." [B1 L3804]
+- **Watching gear.** Binoculars [B1 L1132]; "a collapsed audio device" with a fan, a "sound amplifier" and "an AUX cable" [B1 L1220]; "infrared vision goggles" [B1 L996]; "three laptops on a milk crate" [B1 L3904].
+- **The utility belt.** It holds her mask, the audio device, the cable and "a hydration pack" [B1 L1182, L1220, L1344]. At CADENS she "already had her belt in one hand" [B1 L4482].
+- **The mask.** A black ski mask she pulls off and pockets, then "yanked it down over her head" [B1 L1182, L1288].
+- **The raised middle finger.** A gesture, not an object, but it is what she is known by: "a targeting ritual he could not have invented" [B1 L2704].
+- **The tells.** "The singles," "The heels," "Eye shadow" [B1 L1520 to L1524]. The heels again on the feeds: "The heels worked strictly as shoes." [B1 L2636] At the ball: "Heels off and left in a flowerbed" and "her heels in her lap" on the bus [B2 BEATS, move 15.5a, 15.7].
+- **The pharmacy bottle.** "WHITFORD, TESS ... Sertraline 100mg" [B1 L2094].
+- **Energy-drink cans.** Nine, left in frame [B1 L3784].
+- **The folded photo.** "Folded behind her school photo in that frame was another one, both her parents in it and a cake. She had put it there years ago." [B1 L3800]
+- **The purple stripe.** "Tess's battle suit stripe colour is purple." [RULED]; "old suit, purple stripe" [B2 BEATS, move 19.3].
+- **Her FAERIS drone.** It "hangs at her shoulder" [B2 BEATS, move 19.3]; "the drone on her own shoulder" [B2 STORY]. In Book 1 Ahdia's drone "settled over Tess’s shoulder, close enough to touch" [B1 L4684].
+- **The view counter.** The counter reading 12 that ticks to 13 [RULED B-0235; B2 BEATS, chapter 3].
+- **The word on her hand.** She "wrote the word on her hand. Replicate." [B1 L4028]
+
+### How they are staged
+
+- **First appearance:** in smoke. "Gloom Girl was standing by him, obscured by smoke and shade." [B1 L996]
+- **Under a searchlight.** "The helicopter spotlight locked onto Gloom Girl and it seemed like no matter what she did, they knew where she was." [B1 L1342] On the bridge: "floodlights, a helicopter hammering the air white, and Gloom Girl up on the rail with the whole department closing in." [B1 L2110]
+- **On the news:** "The helicopter footage was grainy and wide, a small figure balanced on the bridge rail." [B1 L1476]
+- **In public before the story:** "the Police Chief’s daughter working a pole was on every feed for a month" [B1 L1526].
+- **Lit by a screen.** "hood up, lit by the laptop" [B1 L2774]; "the screen lighting her chin blue" [B1 L3124].
+- **Staging herself for her own camera.** "She left the cans in frame. She squared the phone in the tripod." [B1 L3784] "She let it sit two seconds and then ruined it." [B1 L3786] "She stood and raised her middle finger at the lens, slowly, like a magician showing both sides of a coin" [B1 L3788].
+- **Arriving from nowhere.** She "appeared at his shoulder and was gone before he turned" [B1 L2704]; "arrived on top of him out of clear air" [B1 L5000]; "arrived neatly on the sidewalk" [B1 L4992].
+- **From above, in the dark.** "The eighth put her in the office, eight feet up, on the crown molding. She crouched there with the goggles on while the second ran out. Below her the room lay open in green and gray" [B1 L4156, L4158]. Her entrance follows "One second of total dark." [B1 L4152]
+- **Behind the camera, not in front of it.** "Tess kept filming after the rest of them turned away." [B1 L3900]
+- **Last image of Book 1:** "Sunset went across the city sideways and put five long shadows down the gravel" and "Tess had her hood up." [B1 L5730, L5732]
+- **Book 2, heard and not seen.** In the flashback: "She jumps. We hear it land, we don't see it." and the clip "caught nothing but the dark and her own yell" [B2 BEATS, chapter 3]. Inside CADENS she is a voice and breathing in Ruth's ear [B2 BEATS, move 10.1]. At the arena "The cameras go to snow; we never see Tess do it." [B2 BEATS, move 18.2; RULED B-0413]
+- **Book 2, as a colour.** At the kettle she is one stripe in "a blur of black battle suit striped with a colour" [B2 BEATS, chapter 1 colours]; the stripe is purple [RULED].
+- **Book 2, in smoke.** "SMOKE BOMBS AND INFRARED, their trademark move" [B2 BEATS, move 18.3; RULED B-0423]; "Tess and Victor translocate in under smoke, on infrared. Nobody sees them." [B2 STORY]
+- **Book 2, dressed up.** "The dress-up scene at the penthouse is treated like a prom scene with proud parents" [RULED B-0395]; "They are stood side by side for pictures." and "somebody tells Tess to stand up straight" [B2 BEATS, dress-up 3; Claude's holding pick]. At the ball: "Tess in a dress, Korede beside her in Victor's tux" and the chief "comes straight over, delighted, arms out" [B2 BEATS, move 15.1].
+- **Book 2, the unmasking.** "Masks off, gear off, down to t-shirts. Just people." after she "kills every camera on the street first" [B2 STORY]. No footage of it exists [RULED B-0669].
+
 ---
 
 ## 3. Voice
@@ -137,6 +272,70 @@ The hood is her constant. "She sat cross-legged on a crash mat with her hood up.
 
 **Verbal habits, from the above:** greets her audience as "your girl, Gloomy"; "duh", "extra as hell", "literally", "Super tactical"; sarcasm that she lets fail in her own mouth ("The laugh she hung on the end of it did not survive the trip out" [B1 L3798]); sentence fragments under stress; hashtags; "Hypothetically."; asks the blunt question for the room ("By who?", "What drones?", "And what about Ahdia?").
 
+### Narration from inside them
+
+She holds the point of view in three stretches of Book 1: the end of the chase to the bridge [B1 L1342 to L1360], chapter 21 [B1 L3782 to L3916, with returns to her through the mansion night], and the office fight, the eleven jumps and the alley in chapter 22 [B1 L4084 to L4256]. Book 2 has no prose yet; the ruling for it is: "As in Book 1, where the perspective is Tess's the telling can take a different tone, like a livestreamer." [RULED B-0387] What follows is the narration only, not her spoken lines.
+
+**The bridge (her thoughts in the chase)**
+
+- "She decided to risk it figuring that if she didn’t try for it, she was done for anyway." [B1 L1342]
+- "The helicopter rotors echoed in the awning she was hiding, hovering like a hawk waiting for the mouse to make its move." [B1 L1344]
+- "It was only appropriate that the helicopter chose her, she considered as she slowed her heart rate. She was, after all, the one that disobeyed the order from Nightingale to stand down. But how could she stand down?" ... "But a child was being arrested. Was that cop even going to be able to apply adult sized cuffs onto a six-year-old?" [B1 L1346]
+- "She looked over the edge and saw the water below, wondering if she could survive the fall. Even if she did, swimming was almost harder than sprinting for miles as she had just done and they’d be waiting for her on the shore." [B1 L1356]
+
+**Chapter 21 (the video diary and the planning)**
+
+- The chapter opens in her register: "The first rule of losing your superpowers was that nobody talked about losing their superpowers." [B1 L3782]
+- "They had been not-talking about it downstairs since the docks, so Tess came up here." [B1 L3784]
+- "She let it sit two seconds and then ruined it." [B1 L3786]
+- "Nothing happened. It used to be instant. Then the room moved a step to the left and she was at the door with the tripod six feet away, her stomach arriving late. She held the jamb until the floor agreed to be a floor." [B1 L3788]
+- "Watching people was the one skill she owned that predated the mask, and she turned it on her own team now, quickly and mercilessly." [B1 L3792]
+- "Then the one she had been circling." ... "Her thumb found the stop button and did not press it." [B1 L3794]
+- "The list of things they could control had gotten very short. Firas had made one anyway." [B1 L3796]
+- "The laugh she hung on the end of it did not survive the trip out." [B1 L3798]
+- "She did not say his name. She never did. Folded behind her school photo in that frame was another one, both her parents in it and a cake. She had put it there years ago. He had never mentioned it." [B1 L3800]
+- "The camera came downstairs with her, because holding it gave her hands a job. Documentary mode. Nobody objected, which told her more than anything anybody said." [B1 L3804]
+- "She had not spoken since breakfast, and Tess had read enough rooms to know precisely what that meant on Leah. It was not attitude. It was terror with absolutely nowhere to go." [B1 L3806]
+- "Firas leaned in, and the lean cost him something across the ribs, and Tess watched him spend it silently." [B1 L3810]
+- "Victor delivered that to the gear bag, which was cowardice, and Tess filmed it anyway." [B1 L3818]
+- "Leah turned from the mirror with her weight on one hip, and Tess got all of it, and would eventually cut two frames after the eyebrow." [B1 L3878]
+- "She read the comments like other people take vitamins." [B1 L3906]
+- "None of it was true this morning. Some of it, apparently, had never been true. The city loved them honestly for a power they could not use anymore and possibly had never owned. She was the one who would have to write that post." [B1 L3912]
+- "The reply count under it read 47 and climbed like a fare meter. She screenshotted it to show Leah after, because Leah would need it after." [B1 L3916]
+
+**Chapter 22 (the office fight, watched on screens)**
+
+- "She had one and it was bad. Four trips minimum, one body each, every arrival slower than the last, and the room still full of men when she came back for the last." ... "On her third laptop the copy bar sat at thirty seconds and declined to hurry." [B1 L4084]
+- "She had told them the slit was a tactical decision and nobody at the table had believed her, and Tess was going to owe her about that for a long time." [B1 L4090]
+- "That was the part Tess would think about afterward. The hand had been open before the armrest got there." [B1 L4092]
+- "After that the smoke gave Tess nothing to see by, and she read the fight like you read a storm from indoors" [B1 L4094].
+- "She put the house feed in her good ear and listened to a dozen professionals lose an argument with a room." ... "A man walked into a bookcase and said sorry to it. Under all of that the team made no sound whatsoever, and that was the trick, and it had cost four years of somebody standing at the mats saying do it again, softer." [B1 L4096]
+- "Tess had watched her do it on a flat track with a helmet on and a whistle going. She had never once seen it done in a gown." [B1 L4098]
+- "She should have felt better than she did. They were holding. They were holding without her and without Gale and without whatever it was that had been doing this for them since the docks, and they were good, and it turned out that had its own cold under it." [B1 L4104]
+- "He was not frightened. He sat in his chair inside his own smoke with his chin up, following the noise around the room, and his face did what her father’s face did at a car dealership. He thought he was watching equipment. Somebody had sold these people something, and he would find out who, and then he would buy two." [B1 L4106]
+- "a guard went through the west glass and stayed audible longer than she wanted" [B1 L4110].
+- "And they kept winning. That was the thing Tess could not find a shelf for." [B1 L4114, L4116]
+- "The plinth stayed upright, and Tess clocked it and lost it inside a second." [B1 L4120]
+- "Firas built this. He built it in a gym with sour mats and a whiteboard nobody could read, and tonight the whole of it was working at full size, on the one night he could not get up the stairs. Tess sat on a crate two blocks east with her hands shaking and was proud of them in a way that was difficult to hold." [B1 L4126]
+- "Tess read that as a rich man taking inventory in the middle of a burglary, and went back to the copy bar, which said eleven seconds." [B1 L4132]
+
+**Chapter 22 (the eleven jumps)**
+
+- "it went as everything had gone since the docks: the finger up, the eyes set, a pause where no pause used to live, then the world stepping a foot to the left without her. She came down badly in the hedge with her stomach still two blocks east." [B1 L4154]
+- "Below her the room lay open in green and gray, and she read it like a wall: the knife nine feet down and two feet left, the desk, the chandelier chain, the whole room a route instead of a fight. She had spent four years going around things, and from up here going around was the answer." [B1 L4158]
+- "There were two things down there and one second to spend on them." ... "She picked Ben." [B1 L4160, L4162]
+- "The chandelier she did not strictly need, and took anyway." ... "Eleven." [B1 L4164]
+- "After that it was only parkour, which is the art of refusing the straight line down. She did not stop the fall, because nobody stops a fall. She bent it." [B1 L4186]
+- "She got the words out in the right order, privately proud of it." [B1 L4212]
+
+**Chapter 22 (the alley)**
+
+- "Tess felt it in her back teeth and in the marrow of both shins, and she knew it, because it was hers. Space folding, run backward: an arrival with no leaving in front of it." [B1 L4238]
+- "Tess knew what she was looking at. That was space folded and let go, the same trick her own body did, done to a building by a thing sold to her as a clock." [B1 L4242]
+- "Four years she had answered that call in a gym and on a rooftop and once with her mouth full, and it had never made her want to sit on the ground. Gloom Girl was a name she had picked at nineteen to be funny about the worst thing in her life. Standing in an alley in wet armor with her hands shaking, she decided she wanted a different one." [B1 L4256]
+
+**What recurs in it, from the quotes above:** things and rooms given a will of their own ("the floor agreed to be a floor", the copy bar "declined to hurry", "said sorry to it"); the body arriving after her ("her stomach arriving late"); a set-up and an undercut ("and then ruined it"); the language of filming and cutting ("would eventually cut two frames after the eyebrow"); the language of freerunning ("she read it like a wall", "a route instead of a fight"); what a thing costs ("Tess watched him spend it", "one second to spend"); her father as the measure for another man's face [B1 L4106].
+
 ---
 
 ## 4. History before the story, as stated
@@ -154,6 +353,24 @@ The hood is her constant. "She sat cross-legged on a crash mat with her hood up.
 - The squad's practice before Book 1 on police abuse: "their general rule was to record it with their cameras and stay out of it. Let YouTube do the rest in exposing the police." [B1 L1346]
 - The rooftop flashback (Book 2, chapter 3, "years ago"): the view counter reads 12. Tess, new, frozen at a rooftop gap with her phone; the others wait across and nobody calls; Firas comes back and says his line (fight, flight or freeze: it is all three and you can use it as fuel); she calls it a fortune cookie; he laughs and jumps; she pockets the phone still recording and jumps, heard and not seen; she posts the dark clip; the counter ticks to 13 [RULED B-0235; B2 STORY; B2 BEATS, chapter 3].
 - "Watching people was the one skill she owned that predated the mask" [B1 L3792].
+
+### Before Book 1 opens
+
+No date is given for any of this. The order below is the order the sources support; where the order is not stated it says so.
+
+1. **Before the mask.** She already watches people: "the one skill she owned that predated the mask" [B1 L3792].
+2. **"Years ago."** She folds a second photo, "both her parents in it and a cake", behind her school photo in the frame on her father's desk. "He had never mentioned it." [B1 L3800]
+3. **Her father's tenure.** John Whitford is police chief and "had outlasted many a sitting mayor" [B1 L1116]. Not placed against the other items.
+4. **Recruitment.** Firas picks her out at his Parkour Academy and recruits her, as he did each of them, "Individually." [B1 L342, L1536]
+5. **At nineteen.** She picks the name Gloom Girl "to be funny about the worst thing in her life" [B1 L4256].
+6. **"Years ago," when she is new.** The rooftop gap: the counter reads 12; Firas says his line; she jumps with the phone recording in her pocket and posts the dark clip; the counter ticks to 13. This is her first post on record [RULED B-0235; B2 BEATS, chapter 3].
+7. **About four years of the squad.** She answers the squad's call for "Four years" [B1 L4256]; codenames only, and they "only recently started showing each other our faces" [B1 L344]. In that time she pays for gear ("she bankrolls us hardest") and tells Ruth the patrols help her depression [B1 L344].
+8. **The Go Squad accounts.** She starts the squad's social media in secret: "The Go Squad stuff, the videos, the hashtags—that’s me. I started it." [B1 L1564] When this began against the other items is not stated.
+9. **The pole.** She works as a stripper "long enough to make the news"; "the Police Chief’s daughter working a pole was on every feed for a month"; "Once it stopped trending, I stopped showing up to work as much—just enough to keep the story alive." [B1 L1526, L1532] Not dated; by the time of Book 1 she still has "work clothes" and pays in singles [B1 L2094, L344].
+10. **The break with her father.** "I don’t even talk to my dad anymore." [B1 L1538] Not dated.
+11. **The squad's standing rule on police abuse.** "record it with their cameras and stay out of it. Let YouTube do the rest" [B1 L1346].
+12. **"Months ago" (counted back from the docks).** She uses the squad's codenames "In a few posts." [B1 L3138] Whether this falls before the first page of Book 1 is not stated.
+13. **Standing condition as the book opens.** Depression, with a prescription for "Sertraline 100mg" [B1 L2094]. She has watched Leah skate "on a flat track with a helmet on and a whistle going" [B1 L4098].
 
 ---
 
@@ -185,6 +402,87 @@ The hood is her constant. "She sat cross-legged on a crash mat with her hood up.
 - She does not see herself as the impulsive one by nature, and the author agrees: "Impulsiveness is not Tess's defining characteristic. Some of the impulsive, costly moves in Book 2 belong to Ruth." [RULED B-0215]
 - She reads comments "like other people take vitamins" [B1 L3906].
 - In Book 2 the opening stream (Korede's, a million views) is the cause of her cutting cameras: "that stream is the cause; it is why Tess starts killing cameras" [RULED B-0671].
+
+The same material, split by source as required.
+
+### Ruled
+
+**Wants (ruled)**
+
+- Nothing to do with her father: "Chief Whitford misses his daughter; she wants nothing to do with him"; she "dismisses or ignores him, thinking that affects him. It doesn't." [RULED B-0203]
+- Her father not to know about her and Leta: "No... I don't want... my dad doesn't know about..." and she points to herself and Leta [RULED].
+- The squad back together: "Tess's final act before the end of Book 2 is coalescing the squad back together." [RULED B-0488]
+- No footage of the squad's faces: "Tess kills every camera before the masks come off" [RULED B-0669]; the author on it, "nothing wrong with hedging there. It needs no excuse as a habit." [RULED B-0670]
+
+**Fears and pressure points (ruled)**
+
+- "Tess's arc carries the theme of her father being someone she is ashamed of. That is the pressure point to squeeze" [RULED B-0452].
+- Her father learning about Leta (the line above) [RULED].
+- Being responsible for what happened to Ruth: at move 23 she "realizes she is responsible for Ruth's state of mind" [RULED B-0543].
+- Being the suspected one is ruled as not coming from the squad: "Nobody on the team actually thinks Tess is the shooter. The suspicion is Bourn's, and maybe the readers share it." [RULED B-0380]
+
+**Reasons (ruled)**
+
+- "Impulsiveness is not Tess's defining characteristic. Some of the impulsive, costly moves in Book 2 belong to Ruth." [RULED B-0215]
+- The camera habit has a cause: Korede's stream, "that stream is the cause; it is why Tess starts killing cameras" [RULED B-0671].
+- The ball is taken on as reconnaissance: "they see the ball as a chance for reconnaissance, so she scrambles to accept the invitation without seeming suspicious" [RULED B-0204].
+- Why she gives up the drone: she "owns what she did at 19 in front of everyone and puts her own FAERIS over Ruth", and "it is how she pays (B-0151)" [RULED B-0647].
+- Her Book 2 storyline "sets up the emotional loss of Leta's murder (Book 3), so her arc and Leta's are tied" [RULED B-0121].
+
+### On the page
+
+**Wants (Book 1 page)**
+
+- "this is the real way I’m trying to fix the harm he’s caused, to the city, to my family." [B1 L1532]
+- "people needed to see. Someone was fighting back. Caledonia needed that hope." [B1 L1564]
+- "We could actually be what I’ve been telling them we are. Real heroes." [B1 L1568]
+- "We’re safer together." [B1 L1502]; "Because there’s no one but us" [B1 L5710].
+- "at least we’ll die doing something. Not waiting for authorization." [B1 L4494]
+- "tell my dad I tried. Tell him I was doing something good even if I sucked at it." ... "Maybe he should actually look at it sometime." [B1 L3798]
+- "she decided she wanted a different one" (a different name) [B1 L4256].
+- "I need space" [B1 L1182].
+- To know who has been helping them: "And we don’t even get to know their name?" [B1 L4394]
+
+**Fears (Book 1 page)**
+
+- "I can’t think about it or I get panic attacks." [B1 L1172]
+- "I’m either dead or I finally got the guts to post it, and I genuinely don’t know which is more terrifying." [B1 L3784]
+- For Ruth: "we don’t know if she’s hurt or hiding or—" ... "Can’t think about that." [B1 L3794]
+- "That we maybe never had them to begin with." [B1 L3790]
+- "She was the one who would have to write that post." [B1 L3912]
+- Firas's reaction to the codenames: "Or kill me" [B1 L3142].
+- "Every eye in the room found Gloom Girl. And settled there." [B1 L1512]
+
+**Reasons (Book 1 page)**
+
+- "But how could she stand down?" ... "a child was being arrested." [B1 L1346]
+- Per Ruth: "Gloom Girl says it helps her depression." [B1 L344]
+- "Small price to pay for people to think that was the actual way I was getting back at Dad for everything he’s done." [B1 L1532]
+- "Gloom Girl was a name she had picked at nineteen to be funny about the worst thing in her life." [B1 L4256]
+- "The camera came downstairs with her, because holding it gave her hands a job." [B1 L3804]
+- "She had spent four years going around things, and from up here going around was the answer." [B1 L4158]
+- "She read the comments like other people take vitamins." [B1 L3906]
+
+**Book 2 story and beats (a draft, not page; given apart from both)**
+
+- "She leaves the two people she loves to save the two who are dying." [B2 STORY]
+- "Tess doesn't want her father to know about the two of them." [B2 STORY]
+- "Tess needs her drone elsewhere tonight." [B2 STORY]; what she needs it for is watching Kain and her father [B2 STORY].
+
+### What they do not feel
+
+Only what a source states or plainly shows.
+
+- **The room's relief.** When the squad laughs after trading real names, "Tess did not join it" [B1 L1562].
+- **The squad's win over her father.** "Tess does not celebrate. It is her father they are happy about." [B2 BEATS, move 13.5]
+- **The comfort of watching the squad hold.** "She should have felt better than she did." [B1 L4104]
+- **Wanting anything to do with her father.** "she wants nothing to do with him" [RULED B-0203].
+- **Regard for clearance.** "Don’t care." [B1 L4482]
+- **Eidolon's fear, while her drone is over her.** "Tess isn't touched; her drone is over her." [B2 STORY]; "Tess is not changed." [B2 BEATS, move 21.9] This is the drone's doing, not hers: she later "walks into the night march with nothing keeping Eidolon off her" [RULED B-0647].
+- **Impulsiveness as her nature.** "Impulsiveness is not Tess's defining characteristic." [RULED B-0215]
+- **Suspicion from her own team.** She is not made to feel it: "They do not treat Tess any differently" [B2 BEATS, move 11.6; RULED B-0380].
+- **Any meaning in what she saw Jericho do.** It "means nothing to her" [RULED B-0519].
+- Nothing else is on record as something she lacks.
 
 ---
 
@@ -234,6 +532,20 @@ The hood is her constant. "She sat cross-legged on a crash mat with her hood up.
 - Her drone cannot take Eidolon's fear out of someone already infected: "Nothing changes; it can keep the thing off a person, not take it out." [B2 STORY]
 - At the end of Book 2 her drone is burned out by Ryu's interface: "reaching Eidolon burns out both. After the lab they have none" [RULED B-0674].
 - She did not kill and is not written as a killer. The old plan's canon note: "Tess does NOT kill anyone. She brutalizes Webb but leaves him alive." [OLD PLAN Tess_Arc_Tracker.md]; the ruling that touches it: "Brutalizing Webb comes later than first planned." [RULED]
+
+### What they command
+
+Apart from her own skills. She holds no rank, staff or office in any source.
+
+- **Her personal FAERIS drone (Book 2).** "In Book 2 she works alone with her own FAERIS." [RULED] It translocates her and others on her order: "on her order, it teleports her away with it" [B2 BEATS, move 19.4; the author's word there is "teleport", ruled since as translocate, B-0650]. She can send it to stand over someone: "Tess sends the drone to hover over her." [B2 STORY] She can hand it on: she "puts her own FAERIS over Ruth" [RULED B-0647], and it then passes from Ruth to Leah [B2 STORY]. Her command of it is not complete: "It doesn't want to leave Ruth." [B2 STORY]; it "teleports Tess away from the garage before she wants to leave" [RULED B-0517]. At the end of Book 2 it is burned out [RULED B-0674].
+- **In Book 1, nothing of her own.** The translocation ran on Ahdia's bubble and FAERIS [B1 L2700]; "Someone with actual powers was amplifying you." [B1 L4284]
+- **An audience.** The Go Squad's following is hers to post to: "The comments came in hundreds inside the hour. Then they came in thousands." [B1 L2776]; "#GoSquad trended locally by morning and regionally by the next night." [B1 L2778] It began at twelve viewers [RULED B-0235].
+- **Money.** "Aside from Firas, she bankrolls us hardest for gear and supplies." [B1 L344] Where the money comes from is not stated beyond the singles.
+- **Cameras and feeds.** On the mansion night, "Four feeds", one of them "the house system, ninety dollars and one of Ben’s favors" [B1 L3904]. In Book 2 she can put other people's cameras out: "The cameras go to snow" [B2 STORY]; "Tess kills every camera on the street first." [B2 STORY] How she does it is not shown [B2 BEATS, move 18.2].
+- **Computers at the clone lab.** "She can override it, with time." [B2 STORY; RULED B-0656]
+- **A way into her father's world.** She does not command the police; what she has is an invitation: "an invitation to the policeman's ball, and he'd love a dance" [B2 STORY], and "come to dinner" [B2 BEATS, move 15.7].
+- **The squad.** She does not lead it. Ruth says "Gloom Girl’s been itching to take point anyway." [B1 L734]; Ruth runs the assignments [B1 L3122]. On the mansion night the others move on her word: "Then we’re leaving." / "Now!" / "Trust me" [B1 L4174, L4180, L4184].
+- **People, staff, institutions, vehicles:** Nothing on record.
 
 ---
 
@@ -305,39 +617,75 @@ Not yet prose. Order follows the story file.
 
 ## 8. Relationships
 
+### Ruth
+
 **Ruth Carter (Nightingale).** Book 1: Ruth is "the standard they all strove for" [B1 L1144]. Ruth asks her opinion on patrol ("Gloomy? ... What do you think?" [B1 L1134]); is sorry for pressing about the warehouse ("I’m sorry, Gloomy." [B1 L1174]); orders her to stand down twice and is disobeyed [B1 L1258, L1274, L1346]; screams when she jumps [B1 L1362]; crouches to her level with "We trust you, Tess." [B1 L1558]. It is Ruth's question that unlocks her trigger [B1 L2694]. Tess fears for her after the docks [B1 L3794], wants to sit on the ground when Ruth's voice comes back [B1 L4256], then turns on her hardest: "You knew. You’ve been lying." [B1 L4728] and comes to the plan last, carrying "her fury" [B1 L4776]. Book 2: they side together against Ben [RULED B-0292]; Tess is Ruth's ear and her drone is Ruth's protection inside CADENS [RULED B-0462]; Ruth never believes the suspicion [RULED B-0380]; Ruth corners her about the phone [RULED B-0384]; Tess takes the drone off Ruth and Ruth is taken by Eidolon [RULED B-0512, B-0478]; Tess realizes "she is responsible for Ruth's state of mind" [RULED B-0543]. **End of Book 2:** Tess has owned it in front of everyone and given Ruth her drone [RULED B-0647]; she unmasks on Ruth's word; they stop the truck together. Repaired and close, with Tess in Ruth's debt by her own reckoning.
+
+### Tess
 
 **Tess.** Self.
 
+### Leah
+
 **Leah Turner (Battlea).** Book 1: patrol partner; Leah "put her hand on Gloom Girl’s shoulder. “Yeah, kid. We’re here for you.”" [B1 L1176]; scolds Ruth on her behalf, "You know she’s sensitive." [B1 L1184]; says of her "Glooms just avoids dealing with stuff head-on" [B1 L1188]; "Nobody here judges you, Glooms" [B1 L1530]; backs her posting, "You weren’t wrong about that." [B1 L1570]; shows her screen as evidence, "Gloom Girl." [B1 L3136]. Tess films her in the red dress, calls her "hot bait", lowers the phone to tell her "You’re not just bait." [B1 L3842 to L3854], screenshots a supportive post "to show Leah after, because Leah would need it after" [B1 L3916], and judges "Tess was going to owe her about that for a long time" over the dress slit [B1 L4090]. Book 2: Leah's "I'm picking the dress" revenge and the prom filming [RULED B-0386, B-0394]; a plan the two make together, offered as a maybe [RULED]; Tess and Victor pull her out of the arena [RULED B-0464]. **End of Book 2:** close teammates; Leah, with a wrecked knee, flew Tess's drone as the squad's eyes [RULED B-0651].
+
+### Victor
 
 **Victor Hernandez (Crimson Sable).** Book 1: his cut-off "the nice bod—" [B1 L1524]; "Did you—" over the codenames [B1 L3132]; she screams "Victor!" when the Tank breaks his arm [B1 L3208]; "Trust me" at the window, and "Victor got her over the rim" of the fountain [B1 L4184, L4188]. Book 2: the two translocate into the arena and fight the cops together [RULED B-0441, B-0464]; she leaves Leta and Korede to save him and Ben [RULED B-0472]; his line "we already have one gloom girl" [B2 STORY]. **End of Book 2:** trusted teammates. Old plan adds a political mentor reading [OLD PLAN Tess_Whitford_EXTENDED.md].
 
+### Ben
+
 **Ben Bukowski (Night Knight).** Book 1: his "who among us . . . leaked?" puts every eye on her [B1 L1510, L1512]; Ruth: "That’s not what Night Knight . . . Ben was saying." [B1 L1558]. On the mansion night she has one second and two targets: "She picked Ben." [B1 L4162] Ben: "Gloom Girl happened." [B1 L4196] She anchors the chain with "her arms around Ben" [B1 L5354]. Book 2: she argues against him in the debate [RULED B-0292]; she saves him with Victor at the vigil [RULED B-0472]; at the Academy he has her write on the whiteboard [B2 BEATS, move 23.2]. **End of Book 2:** teammates on the same side of the truck; the political disagreement is on record and not resolved in any source.
+
+### Ryu
 
 **Ryu Matsuda.** Book 1: he logs her trigger, "Gesture plus eye-tracking." [B1 L2702]; they do not meet on the page that was read. Book 2: he is "Ahdia's boyfriend" to the squad [B2 STORY]; the squad use the drones to talk to him in his lab [RULED B-0567]; his interface burns out her drone [RULED B-0674]. Nothing on record between the two of them personally. **End of Book 2:** an ally at a distance.
 
+### Ahdia
+
 **Ahdia Bacchus.** Book 1: Ahdia is the one who carried her off the bridge and made her power, and saw the bottle with "Recognition, not pity." [B1 L2094, L2110 to L2126, L2698]; Tess knows none of that. Tess defends her unseen against Firas: "That’s what you think about people who are depressed?" [B1 L1632]. First meeting on Main Street: "penny for the pretty lady" [B1 L4714]. Tess asks "And what about Ahdia?" [B1 L5572] and whether she has eaten [B1 L5692]. Book 2: the two drones bring the squad home together [RULED B-0294]; Tess needles the recap [RULED B-0307]; the squad believes Ahdia is down and out [PAIR K-0490]. **End of Book 2:** Tess believes Ahdia came back and saved them at the truck ("Ahdia, it's her, she's back!") [B2 STORY]; warm, and wrong about what Ahdia is doing.
+
+### Diana (Ahdia Prime)
 
 **Diana (Ahdia Prime).** Nothing on record between them. The unseen help the squad credits to Ahdia at the climax "is Prime's" [PAIR B-0533]; Tess does not know she exists.
 
+### Leta
+
 **Leta Owolowo.** Book 1: not in the book. Book 2: her girlfriend; they share an apartment [RULED]. Leta leads marches and is a transgender woman of Nigerian descent [B2 STORY]. "So Tess and Leta are together, and Chief Whitford does not know." [RULED] Leta does not know Tess is Go Squad [RULED B-0396]. "hey hon" [RULED B-0520]. At the vigil Leta is petrified by Eidolon and Tess cannot reach her, and leaves her to save Victor and Ben [RULED B-0525; B2 STORY]. Tess goes back to the vigil for her and Korede [RULED B-0643]. **End of Book 2:** together; Leta alive, having turned the crowd back at the march [B2 STORY]; the secret still between them as far as any source says. Leta's murder is Book 3 [RULED B-0121].
+
+### Korede
 
 **Korede Owolowo.** Leta's brother, seventeen [B2 STORY]. Tess pulls him out of the pile, masked [RULED]. He volunteers as her date to the ball, "I'll go." [RULED], and asks afterward "Did we get anything?" [B2 BEATS, move 15.7]. He does not know she is Go Squad [RULED B-0396]. At the vigil he "cries hysterically" beside her [RULED B-0525]. "Tess's storyline and Korede's are tied through the policeman's ball" [RULED]. **End of Book 2:** family by way of Leta; he is a Go Squad fan who does not know he has been to dinner with one.
 
+### Bourn
+
 **Director Harriet Bourn.** Book 1: Tess defies her at CADENS: "Don’t care."; Bourn: "You’ll die out there."; Tess: "Probably." [B1 L4482 to L4494] Bourn speaks of "Chief Whitford" hunting the team [B1 L2244]. Book 2: "And tell Ms. Whitford I say hello." [RULED]; Bourn suspects Tess of the Geneva shooting because she translocates by drone [RULED B-0114, B-0380]; Tess hears that in Ruth's ear [B2 BEATS, move 11.4]. **End of Book 2:** no meeting on record; Bourn knows who she is; whether the suspicion is cleared is not on record.
+
+### Kain
 
 **Harding Kain.** Book 1: she watches him through cameras all night, notes "Replicate.", reads his face against her father's [B1 L4028, L4106], sees him transformed [B1 L4242]. "The cops? The cops who work for him?" [B1 L4248] Book 2: he is close to her father and names the squad terrorists [B2 STORY]; she watches him in the garage and learns of the clones [RULED B-0460]. He does not know who the squad are [RULED B-0666]. **End of Book 2:** enemy; he has won.
 
+### Whitford
+
 **Chief John Whitford (her father).** Book 1: never on the page together. Estranged [B1 L1538]; the stripping was the decoy revenge and the squad is the real one [B1 L1532]; "tell my dad I tried" and the folded photo [B1 L3798, L3800]; she never says his name [B1 L3800]. The squad's data includes "proof the police chief is on your payroll" [B1 L4052]. Book 2: he misses her; she wants nothing to do with him [RULED B-0203]; he invites her to the ball and is delighted, they dance, he kisses her forehead [B2 STORY; B2 BEATS, move 15]; she learns he and the Secretary are in something with Kain [RULED B-0161], and then that he "is a goon, not a boss" [RULED B-0460]. He is "someone she is ashamed of" [RULED B-0452]. He does not know about her and Leta [RULED]. Too far for him: he will not go along with killing protesters and starts working around Kain [B2 STORY]. **End of Book 2:** she has seen him "across the street, at a distance, giving orders. He never comes near." [B2 STORY] He does not know she is Go Squad, on the ruling that Kain, Whitford and the Secretary do not know who the squad are [RULED B-0666]. Unreconciled.
+
+### Eidolon
 
 **Eidolon (he/him).** Book 2 only. Her drone kept him off Ruth until she took it away [RULED B-0478]. She walks through his aftermath at CADENS and her drone records him as a mist [RULED B-0517, B-0542]. He takes Leta and Korede beside her and cannot take her while the drone is over her [B2 STORY]. She then gives the drone away and "walks into the night march with nothing keeping Eidolon off her" [RULED B-0647]. She is in the lab when Ruth faces him and he lets go [RULED B-0656]. **End of Book 2:** she knows his name, what he does, and that he had a body in the lab; he ended the book alive and changed [RULED B-0648].
 
+### Bellatrix
+
 **Bellatrix.** Nothing on record.
+
+### The Secretary of Defense
 
 **The Secretary of Defense.** Book 1: he golfs with her father [B1 L2840]; no contact with Tess. Book 2: at the head table of the ball, "an old friend" of her father; she sees the two "go back a long way and are in something together" [B2 STORY; RULED B-0161]. **End of Book 2:** she knows he is part of what Kain is building [B2 STORY]; he does not know who she is to the squad.
 
+### Jericho
+
 **Dr. Raz Jericho.** Book 1: she translocates him, unconscious, off Kain's linen shelf to a loading dock: "She left him on his side with his glasses folded into his shirt" [B1 L4156]; "Unconscious but breathing. Got all his research too." [B1 L4212] Book 2: his explanation is what points suspicion at her [B2 STORY]; she glimpses him "doing something that he did not expect her to see, but which means nothing to her" [RULED B-0519]. **End of Book 2:** she rescued him once and has no reason on record to distrust him; she is carrying a thing she saw and does not understand.
+
+### Firas
 
 **Firas Bacchus.** Her recruiter and trainer [B1 L1536]. He looks at her when he argues for disbanding [B1 L1500]; she is the one who gives him the argument he cannot counter [B1 L1502]. She broke his first rule and told him so; he let it stand [B1 L1564 to L1576]. She calls out his words about Ahdia [B1 L1632]. "Firas is going to love this" / "Or kill me" [B1 L3140, L3142]. She watches him spend himself to lean in a doorway [B1 L3810] and thinks, during the office fight, "Firas built this." [B1 L4126] She translocates him out of the street [B1 L4992]. He dies in the singularity [B1 L5384]. Book 2: the rooftop flashback is hers and his [RULED B-0235]. **End of Book 2:** dead; his line and his Academy are what the squad goes back to.
 
@@ -374,6 +722,60 @@ Not yet prose. Order follows the story file.
 - Leta and Korede do not [RULED B-0396]. Her father, Kain and the Secretary do not know who the squad are [RULED B-0666].
 - Her father does not know she is with Leta [RULED].
 - The city knows the police chief's daughter worked a pole [B1 L1526].
+
+### Who knows about them
+
+The list above, with what else the sources hold, by secret.
+
+**That Tess Whitford is Gloom Girl**
+
+- The squad. Each had already matched the codename to the chief's daughter before she said so: "Nobody had told anybody. Each of them had worked it out alone and kept it." [B1 L1528]
+- Ahdia, who read "WHITFORD, TESS" on the bottle in her studio [B1 L2094].
+- Ryu, who watched her on the feeds and logged her trigger [B1 L2702].
+- Bourn and CADENS: "We had eyes on all three ambush sites" [B1 L2144]; in Book 2, "And tell Ms. Whitford I say hello." [RULED]
+- Firas, who recruited her (dead) [B1 L1536].
+- Not Leta or Korede: "Leta and Korede do not know the Go Squad identities (Tess's included)." [RULED B-0396]
+- Not her father, Kain or the Secretary of Defense [RULED B-0666].
+- The marchers who saw her face at the unmasking cannot call it back, and no footage exists [RULED B-0673, B-0669].
+
+**The codename and the power**
+
+- The city knows the codename: "The city knew the codenames—Tess had seen to that months ago" [B1 L3248].
+- The police and the news saw the bridge and called it "vanishing into thin air" [B1 L1476].
+- Kain saw her arrive "out of clear air" [B1 L5000].
+- That the power was never hers: the squad, from Ruth [B1 L4284]; Ahdia, Ryu and CADENS, who ran it [B1 L2700].
+- That she moves by drone in Book 2: the squad, Ryu, Bourn, and Jericho, whose answer about the sealed room "points at Tess" [B2 STORY].
+
+**That she ran the Go Squad accounts**
+
+- The squad, since the Academy meeting [B1 L1564]. Ahdia watched a post go up [B1 L2774].
+
+**The pole and her father**
+
+- The city: "on every feed for a month" [B1 L1526].
+- The squad know why she did it and that she does not speak to him [B1 L1532, L1538].
+- Leta knows both: "The man has more of a problem with me than his daughter moonlighting as a stripper. Men." [RULED B-0392]
+- Ruth and Leah know her father reached out; the reveal is "to Ruth and Leah" [RULED B-0384; B2 BEATS].
+
+**Her depression and medication**
+
+- Ruth and Leah, told on the roof: "I’ve just upped my medication." [B1 L1172] Ruth already had it from her: "Gloom Girl says it helps her depression." [B1 L344]
+- The squad at the Academy heard her speak of "people who are depressed" [B1 L1632].
+- Ahdia, from the bottle; Tess does not know Ahdia saw it [B1 L2094].
+
+**Leta**
+
+- Her father does not know [RULED].
+- Korede knows; he is at the dinner [RULED B-0394].
+- Whether the squad know about Leta is not stated in any source read.
+
+**That she took the drone off Ruth at move 19**
+
+- The squad, all five together: she "owns what she did at 19 in front of everyone" [RULED B-0647].
+
+**The message and the photo for her father**
+
+- Recorded on the unposted video [B1 L3798]. No source shows anyone seeing it.
 
 ---
 
@@ -484,6 +886,7 @@ Scale 1 to 7; 4 is an ordinary capable adult.
 - **Ruling ids:** the rule tool prints rulings without ids. Ids given here were taken from the pair files, the beats file and the BOOKS ledger; where I could not match one, the cite is `[RULED]`.
 - **Ruling B-0151** ("how she pays") is referred to inside B-0647; I did not read B-0151 itself.
 - **Not used, as instructed:** `2_method_actor/stewards/`.
+- **Parts added 2026-12-31 (the required headings):** built from the Book 1 passages already cited plus a fresh read of chapter 21, chapter 22 and the lines around each cite; the rule tool's history for CHR-TESS, which prints long rulings cut short, so ruling text is quoted only as far as it was shown or already stood in this file; and the Tess lines of the Book 2 story and beats, not either file end to end. Pair files and old planning files were not reopened. Viewpoint for the Academy meeting (Firas) and for Main Street (Ruth) was judged from the lines around each cite, not from whole chapters.
 
 ```json
 {"name": "Tess Whitford", "stats": {"Strength":3,"Speed":4,"Agility":6,"Durability":4,"Fighting":5,"Intelligence":5,"Wisdom":4,"Charisma":5,"Nerve":5,"Confidence":3,"Power":3}, "power_is": "Translocation by her personal FAERIS drone: raises her middle finger, looks at the destination, and the drone folds the space; can carry others. The drone is burned out at the end of Book 2.", "confidence_in_stats": {"Strength":"medium","Speed":"medium","Agility":"high","Durability":"low","Fighting":"high","Intelligence":"medium","Wisdom":"medium","Charisma":"medium","Nerve":"medium","Confidence":"medium","Power":"medium"}, "meters": {"Health":8,"Morale":6,"Power":1}, "weights": {"Notice":3,"Trust":2}, "standing": {"Ruth": {"Regard":5,"Trust":5,"status":"neither","on_record":true}, "Leah": {"Regard":4,"Trust":4,"status":"neither","on_record":true}, "Victor": {"Regard":4,"Trust":4,"status":"neither","on_record":true}, "Ben": {"Regard":3,"Trust":4,"status":"neither","on_record":true}, "Ryu": {"Regard":1,"Trust":1,"status":"neither","on_record":true}, "Ahdia": {"Regard":4,"Trust":3,"status":"neither","on_record":true}, "Diana": {"Regard":0,"Trust":0,"status":null,"on_record":false}, "Leta": {"Regard":5,"Trust":5,"status":"couple","on_record":true}, "Korede": {"Regard":4,"Trust":3,"status":"neither","on_record":true}, "Bourn": {"Regard":-1,"Trust":-2,"status":"neither","on_record":true}, "Kain": {"Regard":-5,"Trust":-5,"status":"neither","on_record":true}, "Whitford": {"Regard":-3,"Trust":-5,"status":"neither","on_record":true}, "Eidolon": {"Regard":-4,"Trust":-5,"status":"neither","on_record":true}, "Bellatrix": {"Regard":0,"Trust":0,"status":null,"on_record":false}, "Secretary of Defense": {"Regard":-3,"Trust":-4,"status":"neither","on_record":true}, "Jericho": {"Regard":1,"Trust":0,"status":"neither","on_record":true}, "Firas": {"Regard":5,"Trust":4,"status":"neither","on_record":true}}}

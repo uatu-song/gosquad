@@ -37,6 +37,54 @@ There is no Book 1 description. No source gives his height, build, hair, face or
 
 How he moves: nothing on record for Book 2. (Parkour belongs to a later book by ruling, section 7, and to the old plan, section 11.)
 
+### Seen through whose eyes
+
+The descriptions above, filed by whose view they come through. Book 2 is not prose yet, so "narrator" here means the story summary and the beat sheet's camera.
+
+- **Narrator (the story and the beats' camera).** "Korede, seventeen, at a bathroom mirror, trying to talk himself out of being scared." [B2 STORY]. "Bathroom mirror, midday. Korede, close." [B2 BEATS, ch 1 shot 1]. "The crowd thins around Korede while he stays." [B2 BEATS, ch 1 shot 8]. "Korede beside her in Victor's tux" [B2 BEATS, move 15 shot 1]. "Korede works the room with a plate, seventeen, phone in his breast pocket with the lens out." [B2 BEATS, move 15 shot 3; holding pick]. "He takes each one with the plate in his hand and a polite face." and "the face holds, and the camera finds what the face is costing him" [B2 BEATS, move 15 shot 3]. "He keeps his face." [B2 STORY]. "her heels in her lap, his bow tie undone" [B2 BEATS, move 15 shot 7; holding pick]. "Korede, seventeen, is sobbing." [B2 BEATS, move 21 shot 8]. "Korede sobs." [B2 STORY]. "around Leta, who has not moved, and Korede beside her" [B2 BEATS, move 21 shot 11].
+- **Korede himself.** Chapter 1 is "Korede's perspective" [RULED B-0089] and chapter 2 is "Seen from Korede" [B2 BEATS, ch 2 header], so the pile is his own view of his own body: "he sees the sky but can't breathe, and we use that as imagery of essentially a light at the end of a tunnel. He thinks he's about to die" [RULED B-0095]; "A patch of sky; he can't breathe. He thinks this is it." [B2 BEATS, ch 1 shot 10]; "Korede, on the ground, looks up." [B2 BEATS, ch 2 shot 1]. The mirror is him looking at himself: "He's psyching himself up in the mirror, trying not to be scared" [RULED B-0089]. No source gives what he sees in the mirror.
+- **The author, in rulings.** "a youth who is forced to do things for justice and rights. is terrified and really shouldn't even be in that position." [RULED B-0090]. "He's not the main character. He's a developing one." [RULED B-0107]. "korede cries hysterically" [RULED B-0525]. "the slow simmer of rage he builds below the surface" [RULED B-0399].
+- **Leta.** "Ready to go, little brother." [RULED B-0099; B2 STORY]. No other description of him through her.
+- **Tess.** To her he is one of "the two people she loves" [B2 STORY]. On the roof she uses him as her evidence: "Tess shows him the kid under the pile." [B2 STORY]. At move 24 she is the one who "left Leta petrified and Korede crying in the middle of it" [B2 BEATS, move 24 shot 10; holding reading].
+- **Victor.** The beats' wording beside Victor is "the kid": "Victor acts like he has no idea what the kid means." [B2 BEATS, ch 1 shot 6]. Victor fits him into his own tux, "cuffs turned, a pin in the back of the jacket" [B2 BEATS, dress-up shot 2; holding pick], which is the only record that Victor's tux does not fit him as it is.
+- **The squad at the penthouse.** "proud parents" on "prom night" [RULED B-0395; B2 STORY]. "Somebody fixes Korede's collar" [B2 BEATS, dress-up shot 3; holding pick]. Which member is not said.
+- **The cops at the ball.** "So well-spoken." [RULED B-0398]. "Where is he from, no, originally; whose boy is he; good for the chief's daughter, bringing him." [B2 BEATS, move 15 shot 3; holding pick]. "One squints at him: he looks like that kid from the video." [B2 BEATS, move 15 shot 3; holding pick].
+- **Ruth, Leah, Ben, Ryu, Ahdia, Diana, Bourn, Kain, Whitford, Eidolon, Bellatrix, the Secretary of Defense, Jericho, Firas.** Nothing on record: no source describes him through any of their eyes.
+
+### His places
+
+No room, home, office or vehicle is stated to belong to him.
+
+- **The bathroom with the mirror.** "Bathroom mirror, midday." [B2 BEATS, ch 1 shot 1]. "The mirror is in the bathroom." [RULED B-0099]. "Bathroom door opens. Leta is waiting." [B2 BEATS, ch 1 shot 3]. Whose home the bathroom is in is not said, and the room is not described beyond the mirror and the door.
+- **Leta and Tess's apartment** (theirs, not his). He comes over for dinner and sits at their table [RULED B-0382; B2 BEATS, dinner shots 4 and 8]. On the morning of the vigil "Korede is at the door." [B2 BEATS, move 21 shot 1].
+- **The street.** The march route, "The worst-off blocks, then the gentrified ones" [B2 BEATS, ch 1 shot 7], and the kettle [RULED B-0095]. These are where the book puts him most; they are not his.
+- **The bus.** "They ride the bus home together" [B2 BEATS, move 15 shot 7; holding pick]. Where "home" is for him is not said.
+- **The penthouse and the mansion.** He is a guest at both: "to him they are Tess's friends with a very nice apartment" [B2 BEATS, dress-up header]; the ball is at "A MANSION … whose mansion is not set" [B2 BEATS, move 15 shot 1].
+
+### Signature objects
+
+- **His phone and the stream.** "Korede films himself, streaming." [B2 BEATS, ch 1 shot 5]. "Korede's phone and stream are in." [RULED B-0149]. At the ball it rides "in his breast pocket with the lens out" [B2 BEATS, move 15 shot 3; holding pick].
+- **The view counter.** "End on korede checking to see a million views on his stream." [RULED B-0230]. "He is showing Leta the counter." [B2 BEATS, ch 2 shot 10]. The counter is the object the book cuts on: "The view counter on Korede's phone becomes a view counter on another phone, years ago, reading 12." [B2 BEATS, ch 3 shot 1; RULED B-0235].
+- **Victor's tux** (borrowed for one night). "a tux that Victor lends him" [RULED B-0394]; the bow tie, undone on the bus [B2 BEATS, move 15 shot 7; holding pick].
+- **The plate at the ball.** "with the plate in his hand and a polite face" [B2 BEATS, move 15 shot 3; holding pick].
+- **What he is known by.** The video: "that kid from the video" [B2 BEATS, move 15 shot 3; holding pick]; to the squad, "the kid under the pile" [B2 STORY].
+
+No weapon, vehicle, suit, drone or keepsake is on record.
+
+### How he is staged
+
+- **The opening image of the book.** Close on him at a mirror, in daylight: "Bathroom mirror, midday. Korede, close." [B2 BEATS, ch 1 shot 1]. The author frames the chapter as "a vignette" [RULED B-0090].
+- **Entrance into public.** A hard cut from the bathroom door to the crowd: "ready to go a little brother and cut to the march" [RULED B-0099]. In public he first appears filming himself, on his own stream [B2 BEATS, ch 1 shot 5].
+- **Held in frame while others leave.** "the camera staying on Korede as the crowd thins" [RULED B-0224].
+- **From below, at evening.** The kettle closes in the evening [B2 BEATS, ch 1 shot 9; B2 STORY: "Evening."]. He is at the bottom of the pile with "A patch of sky" above him, "imagery of essentially a light at the end of a tunnel" [B2 BEATS, ch 1 shot 10; RULED B-0095]. Chapter 2 keeps him low: "Korede, on the ground, looks up." [B2 BEATS, ch 2 shot 1].
+- **As the eyes for the squad's entrance.** The squad arrive "in the most dire moments where he feels like he's on his own" [RULED B-0091], and chapter 2 is "the myth coming to life in front of his eyes" [RULED B-0102].
+- **Closing shot of chapter 2.** Him with his phone and the counter, showing Leta, then "Cut." [B2 BEATS, ch 2 shot 10; RULED B-0230, B-0296].
+- **Presented like a prom date.** "Treat it like a prom scene with proud parents" [RULED B-0395]; "stood side by side for pictures"; "sent off from the door like a couple going to prom" [B2 BEATS, dress-up shots 3 and 4; holding picks].
+- **At the ball.** He enters at Tess's side in the tux among "dress uniforms, a band" [B2 BEATS, move 15 shot 1]. Under the compliments the instruction is that "it stays below the surface here: the face holds, and the camera finds what the face is costing him" [B2 BEATS, move 15 shot 3, after B-0399].
+- **At the vigil.** In the doorway first ("Korede is at the door"), then at the front beside Leta and Tess [B2 BEATS, move 21 shots 1 and 2; RULED B-0495]. His last image in Book 2 is standing still while the crowd flows past: "around Leta, who has not moved, and Korede beside her" [B2 BEATS, move 21 shot 11].
+
+How he is lit beyond "midday", "Midday toward evening" [B2 BEATS, ch 1 shot 7] and "Evening" is not on record.
+
 ---
 
 ## 3. Voice
@@ -66,6 +114,20 @@ How he moves: nothing on record for Book 2. (Parkour belongs to a later book by 
 
 Old-plan lines for later books are in section 11.
 
+### Narration from inside him
+
+He holds the point of view for the book's first two chapters: "Ch 1. Korede's perspective." [RULED B-0089]; chapter 2 is "Seen from Korede" [B2 BEATS, ch 2 header]. Book 2 is not prose yet, so no sentence of narration from inside him exists. What the sources fix about how those chapters think, kept apart from what he says aloud:
+
+- **Fear he is arguing with.** "He's psyching himself up in the mirror, trying not to be scared, about the march." [RULED B-0089]. "He is talking himself up and it isn't working." [B2 BEATS, ch 1 shot 1].
+- **The bargain.** "trying to negotiate with himself about not going. It's not his problem." [RULED B-0092]. "He bargains with himself about not going. It isn't his problem." [B2 BEATS, ch 1 shot 2].
+- **Feeling alone.** "the most dire moments where he feels like he's on his own and getting attacked" [RULED B-0091].
+- **The thought under the pile.** "he sees the sky but can't breathe, and we use that as imagery of essentially a light at the end of a tunnel. He thinks he's about to die" [RULED B-0095]. "He thinks this is it." [B2 BEATS, ch 1 shot 10].
+- **Disorientation.** "A hand pulls him out (Tess). Disoriented." [B2 BEATS, ch 1 shot 11].
+- **What his eyes can and cannot make out.** The squad reach him as blurs: "korede saw a blur of black battle suit striped with blue, red, green, etc." [RULED B-0344]. "He never sees Ahdia or any palm press; the squad simply has powers." [B2 BEATS, ch 2 header]. The chapter is "the myth coming to life in front of his eyes" [RULED B-0102].
+- **The fan, as background.** "He's a fan of go squad, no idea who they are. That's just background." [RULED B-0089].
+
+After chapter 2 no source gives him the point of view. At the ball the beats stay outside him: "the camera finds what the face is costing him" [B2 BEATS, move 15 shot 3]. At the vigil he is seen from beside Tess [B2 STORY; B2 BEATS, move 21 shot 8].
+
 ---
 
 ## 4. History before the story, as stated
@@ -78,6 +140,15 @@ Old-plan lines for later books are in section 11.
 - The march he joins is for Isaiah Bennett, "an engineer killed by a cop named Webb" [B2 STORY].
 
 Nothing else is on record: no parents, no home, no school, no work, no earlier marches. The old plan's claim that he was a student at the parkour academy is in section 11.
+
+### Before Book 1 opens
+
+No dated event in his life before Book 1 is on record, and Book 1's pages do not name him. What is stated, in the only order the sources allow:
+
+1. He is born after Leta; she is the elder and calls him "little brother" [RULED B-0099]. The two are "Black, of Nigerian descent" [B2 STORY; RULED B-0218]. No birth date or place is given; he is "seventeen" when Book 2 opens [B2 STORY].
+2. Everything else in the list above (Leta leading the marches, Leta and Tess sharing an apartment, his being a fan of the Go Squad, knowing Victor as a community center director) is stated as true when Book 2 opens. No source says when any of it began, or whether it was already so before Book 1.
+
+Old plan only: "Implied: Student at parkour academy (Ahdia's business)" [OLD PLAN Korede_Arc_Tracker.md]; no higher source confirms it.
 
 ---
 
@@ -96,6 +167,26 @@ Nothing else is on record: no parents, no home, no school, no work, no earlier m
 **What is building in him.** "This is low-key character defining for him. He slowly gets radicalized, rendered complete when his sister is killed. but this is the slow simmer of rage he builds below the surface." [RULED B-0399]. The benevolent racism at the ball is where that simmer starts, and it stays below the surface in Book 2 [RULED B-0398, B-0399; B2 BEATS, move 15 shot 3].
 
 **His place in the book's shape.** Book 2 is built like its chapter 1: "the ending is essentially the same struggle that [Korede] is demonstrating, but [Ahdia] executes it to the fullest, beyond the fullest, because she goes to the extent of becoming the benevolent dictator" [RULED B-0110; names voice-typed in the original as "Paridi" and "Adia"]. His struggle, forced to act for justice, is the one the book's ending carries.
+
+### Ruled
+
+The author's own words on what he wants, fears and why, gathered from the paragraphs above.
+
+- **Fears.** "trying not to be scared, about the march" [RULED B-0089]. "is terrified and really shouldn't even be in that position" [RULED B-0090]. "he feels like he's on his own and getting attacked, nearly killed by the police in riot gear" [RULED B-0091]. "He thinks he's about to die" [RULED B-0095]. Under Eidolon: "korede cries hysterically" [RULED B-0525].
+- **Wants.** Not to go: "trying to negotiate with himself about not going. It's not his problem." [RULED B-0092]. The Go Squad, as a fan: "He's a fan of go squad, no idea who they are." [RULED B-0089]. To help Tess and Leta with the ball: "I'll go." [RULED B-0390].
+- **Reasons.** His sister: "his sister is organizing it, which gives us exposition, but also motivation" [RULED B-0092]. Being pushed into it: "a youth who is forced to do things for justice and rights" [RULED B-0090]. What the ball starts in him: "He slowly gets radicalized, rendered complete when his sister is killed. but this is the slow simmer of rage he builds below the surface." [RULED B-0399].
+
+### On the page
+
+Book 1: nothing on record; he is not in it. Book 2 has no prose page yet; what the story and the beats carry is:
+
+- **Fears.** "trying to talk himself out of being scared" [B2 STORY]. "He is talking himself up and it isn't working." [B2 BEATS, ch 1 shot 1]. "He thinks this is it." [B2 BEATS, ch 1 shot 10]. "Korede sobs." [B2 STORY].
+- **Wants.** To know the night at the ball counted: "Did we get anything?" [B2 BEATS, move 15 shot 7; holding pick]. To talk about the Go Squad: "talks about the Go Squad like a fan" [B2 STORY].
+- **Reasons.** "She organized the march, so he goes." [B2 STORY]. "She is organizing it, and that is why he goes." [B2 BEATS, ch 1 shot 3]. He stays when offered the way out: "Most do. Korede stays." [B2 STORY].
+
+### What he does not feel
+
+Nothing on record. No source states a feeling he lacks.
 
 ---
 
@@ -120,6 +211,17 @@ Nothing else is on record: no parents, no home, no school, no work, no earlier m
 **The consequence of his one skill.** "the book opens on a job Korede streams to a million people, and that stream is the cause; it is why Tess starts killing cameras" [RULED B-0671]. "After that night, Tess kills the cameras before every job." [B2 STORY].
 
 Parkour: by ruling he trains parkour with Ahdia "as peers" at the opening of a later book [RULED B-0034], not in Book 2. See section 7.
+
+### What he commands
+
+Nothing on record. No source gives him staff, followers he can direct, money, an institution or a machine. He is a seventeen-year-old civilian and "not on go squad yet" [RULED B-0058]; the marches are Leta's to call, not his [B2 STORY: "Leta is a transgender woman who leads marches"].
+
+The nearest things on record, none of them command:
+
+- **An audience.** His stream reaches "A million views" [B2 BEATS, ch 2 shot 10; RULED B-0230]. No source shows him directing those viewers to do anything.
+- **A borrowed tux.** Victor's, for one night [RULED B-0394].
+- **A way into the ball.** It is Tess's, as the chief's daughter: "she has a way in" [B2 BEATS, dinner shot 4]; he enters as her date [RULED B-0194].
+- **The squad.** They save him once without his asking and without his knowing who they are [RULED B-0091, B-0148, B-0396]. He cannot call on them.
 
 ---
 
@@ -201,39 +303,75 @@ Then Tess drafts her reply to her father aloud and "the other two veto each one 
 
 ## 8. Relationships
 
+### Ruth Carter
+
 **Ruth Carter.** Nothing between the two themselves [PAIR, RUTH_KOREDE: 0 rulings, 0 lines]. She is in the squad that breaks the kettle in front of him and among the "proud parents" at the dress-up [PAIR; RULED B-0395]. He does not know she is Go Squad [RULED B-0396]. End of Book 2: to him, one of Tess's friends with the very nice apartment; to her, he is Leta's brother and "the kid under the pile".
+
+### Tess Whitford
 
 **Tess Whitford.** The fullest record he has outside his sister [PAIR, TESS_KOREDE: 10 rulings]. She is his sister's partner [RULED B-0390]. Masked, she pulls him out of the pile [RULED B-0148], and he does not know it was her [RULED B-0396]. His stream is why she starts killing cameras [RULED B-0671]. He comes to dinner at her and Leta's place [RULED B-0382], offers "I'll go." [RULED B-0390], and is her date to the ball [RULED B-0194]. Their storylines "are also tied with the policeman's ball" [RULED B-0122]. They ride the bus home together afterwards [B2 BEATS]. At the vigil he is one of "the two people she loves" whom she leaves to save Victor and Ben [B2 STORY]; infected beside her, he does not attack her [RULED B-0525]. End of Book 2: family by way of Leta, and partners for one night's work; he does not know she is Go Squad, and learns it only when Leta dies in Book 3 [RULED B-0108]. Not a couple: the date is cover for the fact that Tess is with his sister.
 
+### Leah Turner
+
 **Leah Turner.** Nothing between the two themselves [PAIR, LEAH_KOREDE]. She is in the kettle fight and the dress-up scene [PAIR]. End of Book 2: one of Tess's friends to him. Later, by ruling, she wrecks her body saving him in the riot where Leta dies [RULED B-0124, B-0152]; that is not yet true at the end of Book 2.
+
+### Victor Hernandez
 
 **Victor Hernandez.** The squad member he actually talks to. "He marches alongside Victor … who talks to him, and he says things about Go Squad, and Victor acts like he has no idea what he's talking about." [RULED B-0096]. He speaks to Victor in a different voice from his camera voice [RULED B-0098]. To Korede he is "just a community center director" [B2 STORY]. Victor lends him the tux [RULED B-0394] and fits it on him with "a lesson in the tie" [B2 BEATS]; the pair file notes that shot as "like a father" [PAIR, VICTOR_KOREDE]. At the vigil Victor is one of the two masked men the crowd beats while Korede sobs nearby [B2 STORY]. End of Book 2: a trusted older man from the community; Korede does not know he is Crimson Sable.
 
+### Ben Bukowski
+
 **Ben Bukowski.** Nothing between the two themselves [PAIR, BEN_KOREDE]. Ben is in the kettle fight, the dress-up, and on overwatch at the vigil [PAIR; B2 STORY]. On the roof Tess answers Ben's objection to beating cops by showing him "the kid under the pile" [B2 STORY]. End of Book 2: strangers in effect; Korede knows him, if at all, as one of Tess's friends.
+
+### Ryu Matsuda
 
 **Ryu Matsuda.** Nothing on record [PAIR, RYU_KOREDE: all zeros].
 
+### Ahdia Bacchus
+
 **Ahdia Bacchus.** One ruling: "No to korede seeing ahdia" [RULED B-0227]. Her arrivals and departures in the kettle are invisible to him; "the squad simply has powers" [B2 BEATS]. The author sets the two side by side in the book's shape: his struggle at the opening is the one she carries "to the fullest, beyond the fullest" at the end [RULED B-0110]. End of Book 2: he has never knowingly seen her. In a later book they train parkour together as peers [RULED B-0034].
+
+### Diana (Ahdia Prime)
 
 **Diana (Ahdia Prime).** Nothing on record [PAIR, DIANA_KOREDE: all zeros].
 
+### Leta Owolowo
+
 **Leta Owolowo.** His sister, and his reason. "Ready to go, little brother." [RULED B-0099]. She organized the march, "which gives us exposition, but also motivation" [RULED B-0092]. He shows her the million views [RULED B-0296]. He eats at her and Tess's table and hears her laugh about the chief before he blurts his offer [RULED B-0392]. He stands by her side at the vigil [RULED B-0495]; the fear takes them together, "Leta is petrified and korede cries hysterically" [RULED B-0525], and the crowd moves around the two of them [B2 BEATS]. Neither knows the squad's identities [RULED B-0396]. End of Book 2: alive, together, close. Her death in Book 3 completes his radicalization [RULED B-0399].
+
+### Korede
 
 **Korede.** Himself.
 
+### Director Harriet Bourn
+
 **Director Harriet Bourn.** Nothing on record [PAIR, KOREDE_BOURN: all zeros].
+
+### Harding Kain
 
 **Harding Kain.** No exchange between them. They are in the same ballroom when Kain arrives late and takes the chair between the chief and the Secretary [PAIR, KOREDE_KAIN; B2 STORY]. Kain later wants the protesters "dealt with. Permanently." [B2 STORY], and Korede is a protester. End of Book 2: Kain has won; nothing says Kain knows he exists.
 
+### Chief John Whitford
+
 **Chief John Whitford.** No exchange between them on record. Korede is the chief's daughter's date at the chief's ball; a cop there says "good for the chief's daughter, bringing him" [B2 BEATS; holding pick]. Whitford walks Tess to the door at the end of the night with Korede on the steps [B2 BEATS; PAIR, KOREDE_WHITFORD]. The chief does not know Tess is with Leta, which is why Korede is there at all [RULED B-0390]. End of Book 2: the chief has met him as his daughter's date.
+
+### Eidolon (he/him)
 
 **Eidolon (he/him).** He infects Korede in the crowd, and Korede's fear comes out as hysterical crying [RULED B-0525; PAIR, KOREDE_EIDOLON]. The crowd will not remember the specifics afterwards [RULED B-0510]. End of Book 2: Korede does not know Eidolon exists.
 
+### Bellatrix
+
 **Bellatrix.** Nothing on record [PAIR, KOREDE_BELLATRIX: all zeros].
+
+### The Secretary of Defense
 
 **The Secretary of Defense.** Same ballroom at move 15; no contact on record [PAIR, KOREDE_SECDEF].
 
+### Dr. Jericho
+
 **Dr. Jericho.** Nothing on record [PAIR, KOREDE_JERICHO: all zeros].
+
+### Firas Bacchus
 
 **Firas Bacchus.** Nothing on record. No pair file exists for the two. The only link is a cut: Korede's view counter becomes the counter on Tess's phone in the Firas flashback [RULED B-0235].
 
@@ -267,6 +405,19 @@ Then Tess drafts her reply to her father aloud and "the other two veto each one 
 - Kain's clones, the lab, the truck, the island. No source puts any of it in front of him.
 
 Whether he was at the night march when the squad unmasked is undecided [RULED B-0676]. Either way, "nobody who saw the squad's faces can call one back" [B2 STORY].
+
+### Who knows about him
+
+He has no powers and no secret identity, so there is little to keep. What others know, as the sources show it:
+
+- **His face and the video: the public.** His stream has "A million views" [RULED B-0230], and a cop at the ball half-recognizes him: "he looks like that kid from the video" [B2 BEATS, move 15 shot 3; holding pick]. He turns it aside ("I get that a lot."), so that cop is not shown to be sure.
+- **That he was the one under the pile: the squad.** Tess pulled him out [RULED B-0148] and later "shows him the kid under the pile", to Ben [B2 STORY]. He does not know they know [RULED B-0396].
+- **That he is Leta's brother: Leta, Tess** [RULED B-0390, B-0382]. The squad dress him for the ball as Tess's date [RULED B-0395], and Victor walks beside him at Leta's march [RULED B-0096].
+- **That the date is cover: Tess, Leta, and the squad who send the two off** [RULED B-0390, B-0395]. Chief Whitford does not know; he "doesn't know about" Tess and Leta [RULED B-0390], and meets Korede as his daughter's date [B2 BEATS, move 15].
+- **Why he was really at the ball (intel for the movement): Leta and Tess** [RULED B-0396; B2 BEATS, dinner shot 4]. Nothing shows anyone at the ball suspecting it.
+- **That he is a Go Squad fan: Victor**, who hears it from him and plays dumb [RULED B-0096], and whoever watches the stream [B2 BEATS, ch 1 shot 5].
+- **That the fear took him at the vigil: Tess**, who was beside him and "cannot get through" [B2 BEATS, move 21 shot 8]. The crowd keeps only how it felt, not the specifics [RULED B-0510; B2 STORY].
+- **Kain, Bourn, Bellatrix, the Secretary of Defense, Jericho, Ryu, Diana, Firas.** Nothing on record that any of them knows he exists. Eidolon infects him as one of a crowd [RULED B-0525]; nothing says he is singled out.
 
 ---
 

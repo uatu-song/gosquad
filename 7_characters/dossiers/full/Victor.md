@@ -64,6 +64,106 @@ Victor Hernandez, codename Crimson Sable ("Crimson" and "Sable" for short), is o
 - After: "Victor's arm is in a sling but that's from the pull, not the temporal forces." [B1 L5430] He "shifted the sling with his good hand" [B1 L5560].
 - Book 2: bloody and "not standing" after the vigil; "Victor's head" is one of the injuries Ruth points at (draft); goes down in the street after the vapor strike; Ruth treats him [B2 BEATS moves 22, 24; RULED B-0675].
 
+### Seen through whose eyes
+
+The descriptions above, filed by whose view they come through. Chapter numbers are Book 1's. Where a passage sits in no one character's view it is filed under "narrator".
+
+**Narrator.**
+
+- The squad on the move: "They jumped, bounced, rolled and dove. But when a person in a high enough building who happened to be looking out their window at night saw their movement, they would swear they weren't running; they were gliding across the rooftops." [B1 L1140]
+- The train roof: "'Something like that,' Crimson Sable said as he prepared to leap off the train he was riding on top of." [B1 L1336] (Ruth has him only by radio in this scene; the page steps outside her to show the train.)
+- The Academy meeting (chapter 12; no single viewer is fixed in the passages read): the remote [B1 L1474], "Sable was the one who paid to break it" [B1 L1544], "Four years of masks, handed over in one plain sentence" [B1 L1548].
+- The penthouse after the battle: the sling and the line said "to the table" [B1 L5560–5570].
+- The last roof: "Victor had rebar taped at one end." [B1 L5732]
+
+**Ruth Carter (Nightingale).**
+
+- In the warehouse, through infrared goggles: "heat signatures moving faster around other signatures, and she recognized their motion to be the Go Squad, Battlea and Crimson Sable, surging through the bodies with flying kicks, baton strikes and body momentum takedowns." [B1 L998] She knows him by how he moves.
+- Outside the burning warehouse: "Crimson Sable touched his own face like he was checking if it was still there." [B1 L1042]; the mask coming off [B1 L1056–1060].
+- By ear, on comms: "sounding relaxed." [B1 L1332]
+- At the docks, as a doctor: "Ruth read the arm as she would a film in a lightbox, elbow driven past its stop, shoulder rolling out of station" [B1 L3206]; "Victor down, arm gone." [B1 L3218]; "Victor's shoulder would want setting." [B1 L3390]; the knuckles [B1 L3118]; "staying clear had never once been Victor's discipline" [B1 L3204].
+- Working out the powers: "Victor's hand closing on a rifle barrel and folding it like foil, in a man who could not deadlift what that takes." [B1 L3338]
+- In the transport: "Victor holding his ribs like Firas held his." [B1 L4268]; "the seat you choose when you think you may need it" [B1 L4270]; "Every one of those sentences was correct. That was the trouble with Victor." [B1 L4386]; "stopped nearer than she would have permitted anyone else" [B1 L4396].
+- At CADENS and on Main Street: the file on the wall [B1 L4448]; the case shut "with one finger" [B1 L4464]; "His hand slid down the rebar until it found balance. The knuckles went pale." [B1 L4732]; "He was pointing at Ahdia, not at Ruth." [B1 L4768]
+
+**Leah Turner (Battlea).**
+
+- From behind a workbench at the construction site: "she saw a cloud of smoke and a flurry of movement from what seemed to be a bo staff. / Crimson! she recognized." Then through her goggles: "her teammate, Crimson Sable, fluidly disabling anyone he could get to, one by one, with elegant lines of successive strikes." [B1 L1404–1406] "The smoke would clear soon and he'd be exposed, she knew." [B1 L1408]
+- On the roof: "Dumbfounded, she looked over at Crimson after he uppercut another SWAT cop ten feet straight up into the air." [B1 L1456]
+- Book 2, in the arena smoke: she "cannot see who has her" until he slides her visor on; "the grin is the first thing she sees through it." [B2 BEATS move 18; RULED B-0425]
+- Book 2 (draft): she sees him come out of holding "already at work" [B2 BEATS station 2].
+
+**The SWAT team on the roof.** "turned their attention to Crimson to see if he was some sort of three-headed beast. Nope, just a normal looking dude in black tactical gear in a fighting stance, looking just as shocked as they did." [B1 L1450]
+
+**Tess Whitford (Gloom Girl).**
+
+- To her camera: "Sable's strength? Gone. He's dealing with it by being pissed at literally everything." [B1 L3792]
+- In the Academy: the plyo box and the gear bag [B1 L3806]; "Victor delivered that to the gear bag, which was cowardice, and Tess filmed it anyway." [B1 L3818]; the zip ties forgotten at the red dress [B1 L3860].
+- From the parking structure, through "Ben's apron cam and Victor's, both dark and jouncing" [B1 L3904] and the house feed: the catering entry [B1 L3936], "Victor held up both hands and looked at them. There was a whole day in it." [B1 L3960], the whole office fight [B1 L4088–4146], "something close to courtesy" [B1 L4120].
+- At the window: "Victor, who had stopped at the frame with the drop in front of him, doing the honest math of a man with nothing left in his hands." [B1 L4182]
+
+**Ahdia Bacchus.**
+
+- Before she has seen him: "Crimson Sable? What a joke." [B1 L794]
+- In stopped time: the community center [B1 L2096]; "Sable's hand had stopped short of his own jaw." [B1 L1596]
+- On a CADENS display, in gray miniature: "Victor frozen nodding along." [B1 L2176]
+- From the bunker: the weight room and the raid [B1 L2680–2688], "Victor stared respectfully at his own hand." [B1 L2686]
+- On Main Street: "Crimson Sable held a length of rebar low and easily in the alley mouth." [B1 L4810]; the ring in the asphalt [B1 L4990]; "Ahdia watched his hands open and shut on the metal." [B1 L5078]; "Victor did not move." [B1 L5086]; "Leah had Victor half off the pavement with his arm across her shoulders." [B1 L5232]; "Victor with both arms around Ruth's waist and all his weight back." [B1 L5354]
+- In the penthouse: "Victor got his good arm around Ahdia's neck and pulled her in and held on." [B1 L5722]
+
+**Ryu Matsuda.** He watches the trigger found and logs it: "Specific hand position plus grasping motion." [B1 L2684] He reports the sling to Ahdia [B1 L5430].
+
+**Firas Bacchus.** One word for what he is to the team: "Sable's muscle" [B1 L3884].
+
+**Director Bourn and CADENS.** By surveillance: "Battlea and Sable at the construction site in Little Poland." [B1 L2144]; "a file with his own face and legal name" [B1 L4448]; "armor cut to measurements nobody had ever given anybody" [B1 L4450].
+
+**Korede Owolowo (Book 2).** "to Korede just a community center director" [B2 STORY].
+
+**The reader of Book 2, chapter 1.** "For the reader he is just who he says he is, treated as any other bystander; only readers of Book 1 would know he is Crimson Sable." [RULED B-0097]; "described only as the community center director" [RULED B-0082].
+
+**Himself.** See "Narration from inside them" in section 3: the one stretch where the page looks out through Victor.
+
+**Through Kain, Whitford, Eidolon, Leta, Jericho, Bellatrix, the Secretary of Defense, Diana.** Nothing on record: no description of Victor comes through any of them.
+
+### Their places
+
+- **The community center (his non-profit).** "The community center said 'nonprofit' from every surface, in the dialect that translates to 'we're one grant away from closing.' She came in past a rubber doorstop wedged for the evening crowd, past a janitor frozen mid-mop, past flyers for a food drive and ESL classes taped up at heights suggesting the ladder had been optional. The donation jar by the front desk held six dollars, all of it coins." [B1 L2096] The page does not name it as Victor's in that paragraph (see section 4). Book 2 calls him "the community center director" [RULED B-0082; B2 STORY], has "a legal-aid lawyer from the community center" (draft) [B2 BEATS move 9, 1], and puts TRIOMF Security on "the block with Victor's non-profit on it" (draft) [B2 BEATS move 19, 14]. The center's name and street are not given.
+- **The back office.** "In the back office a framed wedding photo stood on the desk, and the woman's face in it had been scratched out, gouged deep enough to mark the glass. Ahdia didn't touch that one; she left it where it lived and went back out through the propped door." [B1 L2096] A desk and the photograph are all the page puts in it.
+- **A community center raided in Book 1.** "a raid on a community center in the Old Caledonia district, filed under 'probable cause,' which in Caledonia translated to 'we don't like the people who gather here.'" It has "gym mats," "rafters," a "second-story window," a bench [B1 L2630, L2662, L2688, L2704]. The page does not say this is the same center as the one Ahdia walked through.
+- **Home.** Nothing on record. No apartment, house or room of his own is described on any page or in any ruling. (Old planning gives one; see section 11.)
+- **Vehicle.** Nothing on record. He goes on foot and over roofs ("Walking was the only way any of them ever went" [B1 L4204]) and once on the roof of a train [B1 L1336].
+- **Shared places he works from, not his.** The Parkour Academy (Firas's): mats, plyo boxes, the weight room where he finds his grip [B1 L2680, L3806]; in Book 2 "shuttered and dusty" [B2 BEATS move 9, 6c]. The penthouse and its roof command center (Ahdia's) [B1 L5536; B2 STORY].
+- **Where he sits in other people's places.** A plyo box [B1 L3806]; "somebody's milk crate" [B1 L4198]; "the bench nearest the door" [B1 L4270]; in Book 2, the floor and the crash mats [B2 BEATS move 23, 1 and 5].
+
+### Signature objects
+
+- **The rebar staff (Book 1 only).** "a rebar staff" [B1 L1414]; "a length of rebar" [B1 L4810]; "rebar taped at one end" [B1 L5732]. His trigger grip is "a grip shaped for rebar" [B1 L2680]. **Ruled: "Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him."** [RULED, series, Powers] No replacement object is ruled.
+- **Zip ties.** "Victor had come in with the zip ties and had forgotten what they were for." [B1 L3860]; "kneeling to run the zip ties" [B1 L4044]; "pulled the last tie tight" [B1 L4050].
+- **The ski mask**, which he pulls off when rattled [B1 L1056], and **infrared goggles** [B1 L1422, L4088].
+- **The sling** at the end of Book 1 [B1 L5430, L5560].
+- **The catering apron and its camera** [B1 L3904, L3936].
+- **The tux** he lends Korede [RULED B-0394; B2 STORY].
+- **Leah's visor**, carried into the arena smoke and slid onto her head [RULED B-0425].
+- **A box of pastries** and a legal-aid lawyer, at the precinct (draft) [B2 BEATS move 9, 1; B2 STORY "a lawyer and pastries"].
+- **The knife** he cuts ties with and hands on to the next detainee (draft: "puts the knife in that person's hand") [B2 BEATS move 18, 4; B2 STORY "They cut ties and pass the knife along"].
+- **The summons** from the first march [RULED B-0313; B2 BEATS move 9, 1].
+- **The Book 2 battle suit** with its one stripe; his stripe colour is not set [B2 BEATS debate 3].
+- **A wedding photograph with the woman's face gouged out** stands on the desk of the community center's back office [B1 L2096]. The page does not say whose it is.
+- **Words he is known by:** "chica," "señorita," "jefe" [B1 L1414, L1428, L1496; RULED B-0549]; the codename itself, which Ahdia calls "a joke" [B1 L794] and Leah says "sucks" [RULED B-0427].
+
+### How they are staged
+
+- **Out of smoke, weapon first.** His first fight on the page arrives as "a cloud of smoke and a flurry of movement from what seemed to be a bo staff" before he is a person [B1 L1404]. In the warehouse he is a heat signature told apart by its motion [B1 L998]. In Book 2's arena: "Smoke bombs and infrared, their trademark move. No one sees them." [RULED B-0423]; "The cameras go to snow." [B2 STORY]
+- **By voice before body.** "'On my way to Battlea,' Crimson cut into the frequency, sounding relaxed." The page then cuts to him on top of a train [B1 L1332–1336].
+- **In flashlight beams with his hands up.** "their semi-automatic weapons drawn on them with flashlights. Crimson held his hands up." [B1 L1434] And at the end of that fight, turned to face Leah "with his hands up like Rocky" [B1 L1460]. In Kain's office: "He put his hands out where they could be seen and came off the plinth into the open, three steps" [B1 L4146].
+- **Through a doorway, in costume.** "The door opened on Ben and Victor in catering whites" [B1 L4036]. Before that he is seen only through his own "apron cam," which "swung through a service door held open by a man with a clipboard who never looked up" [B1 L3936].
+- **Placed low and to the side.** "held a length of rebar low and easily in the alley mouth" [B1 L4810]; "the bench nearest the door" [B1 L4270]; lines given "to the gear bag" and "to the table" [B1 L3818, L5570].
+- **In sunset, as one of five.** "Sunset went across the city sideways and put five long shadows down the gravel of the highest roof in it." He goes off the ledge in order, "four seconds apart," and "the wings caught and hardened." [B1 L5730–5754]
+- **In public as a civilian, unmarked.** Book 2 chapter 1: "He is not centered and not identified as Go Squad" [RULED B-0082]; "Never telegraph Victor's identity in chapter 1." [RULED B-0097] At the station he "comes out already at work" (draft) and on the steps they are "Two people with no masks on" (draft) [B2 BEATS station 2, 6].
+- **Masked among civilians.** At the vigil he and Ben "drop in to help, the crowd sees masks, and closes on them." [B2 STORY] At the night march: "Masks off, gear off, down to t-shirts," and when police come "the Go Squad just blend in and do not stand apart from the crowd" [B2 STORY; RULED B-0672].
+- **Lying down.** Carried in bloody, "not standing" (draft) [B2 BEATS move 22]; speaking "from the floor" at the Academy (draft) [B2 BEATS move 23, 5]; down "in the street" after the vapor strike, with Ruth on her knees beside him [RULED B-0675].
+- **How the press or a public audience frames him:** nothing on record for Victor by name. Kain names the Go Squad as a group "terrorists" [B2 STORY]; a neighbour in Book 1 photographs the squad and says "We see you." [B1 L4216–4228]
+
 ---
 
 ## 3. Voice
@@ -146,6 +246,23 @@ Victor Hernandez, codename Crimson Sable ("Crimson" and "Sable" for short), is o
 - Tess, on him without powers: "Sable's strength? Gone. He's dealing with it by being pissed at literally everything." [B1 L3792]
 - On the march in Book 2 he plays dumb about the Go Squad: "Korede says things about the Go Squad; Victor acts as if he has no idea what he is talking about." [RULED B-0096]
 
+### Narration from inside them
+
+Victor holds no chapter of his own in Book 1. The page goes inside him once, for part of one scene: the rooftop at the end of chapter 11, which opens in Leah's view and slides into his after they reach the roof. Everything else about him is seen from outside (see "Seen through whose eyes" in section 2). What the prose thinks from inside him, apart from what he says aloud:
+
+- Checking Leah's wound: "No blood, which was good, but he knew from experience how much it still hurt to be shot in the armor." [B1 L1422]
+- The shared decision, given to both of them at once: "He looked back and down at Battlea. They shared an understanding look; they'd go down fighting." [B1 L1438]
+- The gunshot beside his head: "The loudness was expected even if it still rang in Crimson's ears. Ignoring it the best he could, he threw an open hand quick jab at the officer's throat" [B1 L1442]
+- His reasoning in the fight: "Crimson knew he needed to act fast to get to the others, but the other officers began pulling their triggers at him." [B1 L1444]
+- His surprise at his own kick: "And again, to the surprise of everyone, including Crimson, the officer was kicked like a rag doll clear off the roof to the next building" [B1 L1448]
+- The narration's own voice here is offhand and joking: "to see if he was some sort of three-headed beast. Nope, just a normal looking dude in black tactical gear" [B1 L1450]
+
+In this stretch the narration calls him "Crimson," "Sable" or "Crimson Sable," never Victor; his real name is not yet on the page [B1 L1422–1460 against L1546].
+
+Later the page states what is in him from other people's chapters, without entering his view: "Victor considered it honestly." [B1 L3872, Tess's chapter]; "doing the honest math of a man with nothing left in his hands" [B1 L4182, Tess's chapter]; "because he had gotten there ahead of the rest of them and had been hoping to be wrong" [B1 L5570].
+
+Book 2 is not yet prose. No ruling gives Victor a point-of-view chapter in it. In chapter 1 he is kept outside: "treated as any other bystander" [RULED B-0097]. The beats report one thing held inside him, as draft: "he heard what they said about it. He does not tell her all of it." [B2 BEATS station 5]
+
 ---
 
 ## 4. History before the story, as stated
@@ -158,6 +275,27 @@ Victor Hernandez, codename Crimson Sable ("Crimson" and "Sable" for short), is o
 - He and Ben have done the catering cover before: "We've done the catering staff thing before." [B1 L3942]
 - CADENS has a personnel file on him "with his own face and legal name" [B1 L4448].
 - Family, birthplace, schooling, age: not on the page and not ruled.
+
+### Before Book 1 opens
+
+No date is attached to anything in Victor's past. In order, as far as the page fixes an order:
+
+1. **Undated, earliest.** He is a student in freerunning classes at Firas Bacchus's Parkour Academy, one of "only a handful of students who stood out to him during freerunning classes." Firas trains these recruits "individually," with "Krav Maga and judo that he taught after hours" [B1 L628]. Firas: "That's how I recruited you all. Individually." [B1 L1536]
+2. **Four years before Book 1.** "When we had a small group of reliable traceurs, we organized and called ourselves the Go Squad." [B1 L632] The members "only met when Firas introduced us" and took codenames; his is Crimson Sable. "And for four years, we've done just that. Kept this secret life to ourselves, stayed in the shadows, watched each other's backs." [B1 L634–636]
+3. **During those four years (order within them not given).**
+   - He never tells the others why he does it: "Sable never shares his reasons and that's all we know about him." [B1 L640]
+   - He is shot in the armor at least once: "he knew from experience how much it still hurt to be shot in the armor." [B1 L1422]
+   - He and Ben go undercover as catering staff at least once: "We've done the catering staff thing before." [B1 L3942]
+   - He and Ben drill a back-to-back shape: "They had a name for that shape and had walked it on tape and drilled it in a gym with no smoke in it" [B1 L4102].
+   - The squad learn to move without sound: "it had cost four years of somebody standing at the mats saying do it again, softer." [B1 L4096]
+   - He learns the city: "near perfect topographic knowledge and recall of the Caledonia cityscape" (of the whole squad) [B1 L1142].
+   - Like the others, he works out alone that Gloom Girl is the police chief's daughter and says nothing: "Nobody had told anybody. Each of them had worked it out alone and kept it." [B1 L1526–1528]
+4. **Shortly before Book 1.** "we only recently started showing each other our faces." [B1 L636]
+5. **Undated, running alongside.** He is "a director at a non-profit" doing "community organizing for things like food drives and consumer advocacy" [B1 L1546]. How long he has held the job is not stated.
+6. **Undated.** CADENS compiles "a file with his own face and legal name" [B1 L4448].
+7. **Undated.** A wedding photograph with the woman's face gouged out comes to stand on the desk in the community center's back office [B1 L2096]. Whose it is, and when it was defaced, are not on record.
+
+Birth, childhood, family, schooling, earlier work and any earlier relationship: Nothing on record.
 
 ---
 
@@ -179,6 +317,65 @@ Victor Hernandez, codename Crimson Sable ("Crimson" and "Sable" for short), is o
 - Being useless. On the mansion sill he is "doing the honest math of a man with nothing left in his hands" [B1 L4182]; against Kain's ankle, "It's not working!" with "grief in it, out where anybody could hear" [B1 L5080–5082]; without powers he is "pissed at literally everything" [B1 L3792].
 
 **Why.** Book 1 says he never shares his reasons [B1 L640]. What the page shows instead is the community center [B1 L2096], the raid he helps stop there [B1 L2688], and the choice to go downtown with no powers and no clearance [B1 L4478–4490]. In Book 2 the author frames his costs as costs paid by "the community director" [RULED B-0189].
+
+The same material, split by where it comes from.
+
+### Ruled
+
+**Wants (ruled).**
+
+- More from Leah than she gives: "In a nutshell: Leah treats it as casual sex; Victor wants more." [RULED B-0173] "Victor pushes for deeper commitment, romantic, caring and vulnerable." [RULED B-0170]
+- The romance is his line in Book 2: "Victor: the romance with Leah, not tacked on; aim for crowd-pleasing." [RULED B-0153] "Victor and Leah: an established romance is their line in Book 2." [RULED B-0123]
+- Possible, not firm: "Victor is thinking long-term; his role as community director has never been more crucial in this time of civil strife, and he may be pulling slightly away from the vigilante life." [RULED B-0171]
+- To strike back at Eidolon: "Victor manages a sneak attack on Eidolon" [RULED B-0616], by "the untested vapor plan from the Academy" [RULED B-0637].
+
+**Fears (ruled).**
+
+- Losing her: "The romance turns on a fear of commitment that comes from their line of work: they could lose each other in an instant." [RULED B-0170]
+- He is not immune to Eidolon: "They should be terrified." [PAIR VICTOR_EIDOLON, B-0188] Which fear of his Eidolon turns up is not ruled.
+
+**Reasons (ruled).**
+
+- What he does for Leah is done to prove something to her: "It is a cost the community director pays to prove to Leah that they won't lose each other. It eats him up afterwards and can follow him into Book 3." [RULED B-0189]
+- He rescues her himself and makes it personal: he isolates the cop who punched her and says "And they say chivalry was dead." [RULED B-0441, B-0444]
+- Why he joined the squad: not ruled.
+
+### On the page
+
+**Wants (Book 1 page).**
+
+- "Our city. Our people. Our fight." [B1 L4490]
+- "And we help the people who need it the most." [B1 L5708]
+- To be told the truth: "Who are they?" "That's not enough." "Even though we have a right to know." [B1 L4386–4404]
+- To hit first: "Hit them during setup. Before they're organized." [B1 L3118]
+- The suits: "I wish they let us keep the suits." [B1 L5538]
+- To take Kain's money out of reach by law: "Ahdia may not get her money back but neither will Kain. That money will get frozen." [B1 L5562]
+- Leah: "That a promise? Because if so, you have a deal, señorita" [B1 L1428]; "You look good. That's all I'm saying." [B1 L3868]
+
+**Fears (Book 1 page).** The page never names a fear of his in so many words. What it shows:
+
+- Being of no use: "It's not working!" with "grief in it, out where anybody could hear" [B1 L5080–5082]; "the honest math of a man with nothing left in his hands" [B1 L4182]; "pissed at literally everything" without powers [B1 L3792].
+- Being right about bad news: "he had gotten there ahead of the rest of them and had been hoping to be wrong." [B1 L5570]
+- Being lied to by his own: "How long have you been lying to us?" with his knuckles gone pale [B1 L4732].
+- The exit: "the seat you choose when you think you may need it" [B1 L4270].
+
+**Reasons (Book 1 page).** "Sable never shares his reasons and that's all we know about him." [B1 L640] He states one thing only, and states it about all of them: "If any one of us cared that much about our personal safety, we wouldn't be going out every night dressed like urban ninjas looking for trouble." [B1 L1496]
+
+**Book 2 story and beats (not yet prose).** Draft: at the station he is "sorting out rides home for three people he met in the cell" [B2 BEATS station 2]; he comes for Ben because "Leah did it for me." [B2 STORY]; at the vigil he and Ben "drop in to help" and "won't hit back" [B2 STORY]; from the floor, what he cannot get past is "People they were helping." (draft) [B2 BEATS move 23, 5]
+
+### What they do not feel
+
+Only what a source states or plainly shows he lacks.
+
+- **Care for his own safety**, by his own account: "If any one of us cared that much about our personal safety, we wouldn't be going out every night dressed like urban ninjas looking for trouble." [B1 L1496]
+- **The habit of holding back**: "staying clear had never once been Victor's discipline." [B1 L3204]
+- **Hurry, or alarm, on the way to a fight**: "sounding relaxed"; Ruth: "You don't sound like you're in a rush" [B1 L1332–1334].
+- **A need to explain himself**: "Sable never shares his reasons" [B1 L640].
+- **Any will to hit civilians back**, even while they are killing him: "They won't hit back." [B2 STORY]
+- **Any pull toward the Tamois Heart beyond sensing it**: he stops "a yard short of the plinth, hand half raised" and does not touch it [B1 L4038].
+- **Awe at CADENS**: where Tess says "This is insane" and Leah "I could get used to this," he shuts his case "with one finger": "Hell of a sales pitch." [B1 L4446–4464]
+- **Deference to Bourn's warning**: told "You'll die out there," he has already answered and goes [B1 L4490–4494].
+- Beyond these, nothing on record: no source states an emotion Victor is incapable of.
 
 ---
 
@@ -214,6 +411,20 @@ Victor Hernandez, codename Crimson Sable ("Crimson" and "Sable" for short), is o
 - People and institutions: a non-profit to direct, a consumer advocacy group that can file suit [B1 L1546, L5560]; in Book 2 (draft) he knows the desk sergeant's name and the sergeant's kid by name, and sorts out rides home for people he met in the cell [B2 BEATS station 2, move 9, 1].
 
 **What he cannot do unaided.** Lift more than "a strong man lifts" [B1 L2680]. Beat an enhanced Tank: one wrist turn puts him down [B1 L3206]. Open a biometric vault [B1 L3952–3960]. Hurt Kain at size [B1 L5078]. Stay clear when told to [B1 L3204].
+
+### What they command
+
+What he can order or call on, apart from his own skills.
+
+- **A non-profit.** He is its director: "I'm a director at a non-profit... We do community organizing for things like food drives and consumer advocacy." [B1 L1546] In Book 2 he is "the community center director" [RULED B-0082]. No staff member is named. The one center the page walks through has a janitor, a front desk, an evening crowd, and money that reads as "we're one grant away from closing": "The donation jar by the front desk held six dollars, all of it coins." [B1 L2096]
+- **A consumer advocacy group that can go to court.** "my consumer advocacy group has filed a lawsuit against the money we paid to the Kain Foundation... That money will get frozen." [B1 L5560–5562]
+- **A lawyer.** Draft: "a legal-aid lawyer from the community center" walks into the precinct with him [B2 BEATS move 9, 1]; story: "Victor walks in with a lawyer and pastries." [B2 STORY]
+- **Goodwill at a police front desk.** Draft only: "he knows the desk sergeant's name"; "He knows the desk sergeant's kid by name." [B2 BEATS station 2; move 9, 1]
+- **People he has just met.** Draft only: "sorting out rides home for three people he met in the cell" [B2 BEATS station 2].
+- **In the squad he commands no one.** Ruth runs the assignments ("Victor and Ben would take the loading dock" [B1 L3122]) and Ben lays out the plans [B1 L3928]. Victor is "Sable's muscle" [B1 L3884]. What he can count on is a partner: Ben, in a drilled shape with a name [B1 L4102].
+- **Machines.** None of his own. The FAERIS drone that translocates him into the arena is Tess's [RULED B-0464]. The Book 2 suit's palm button calls Ahdia, and after Geneva's shooting nobody answers it [PAIR AHDIA_VICTOR, B-0226; B2 STORY]. CADENS issued him armor and took it back: "The armored cases had gone back down the elevator that morning with two men who signed for them." [B1 L5536] By the last page of Book 1 all five are in that armor again [B1 L5732].
+- **Money.** Nothing on record of his own. "the money we paid to the Kain Foundation" was the squad's payment out of Ahdia's estate [B1 L5560–5562]. In Book 2 it is Leah who bails him out, "with tip-jar singles" [B2 STORY]. He owns a tux [RULED B-0394].
+- **Institutions, police, press, government.** Nothing on record.
 
 ---
 
@@ -271,39 +482,75 @@ Open in Book 2 per the author: the shots for moves 25 to 36 are not laid out [RU
 
 ## 8. Relationships
 
+### Ruth
+
 **Ruth Carter (Nightingale).** *Evidence.* His leader for four years on comms; "Four years of running on her callouts" [B1 L4268]. He asks her first when the world stops making sense: "What's going on, Nightingale?" [B1 L1056] On the transport he is the one who presses her hardest and reads her correctly: "You know them." "And you're not telling us because they asked you not to." [B1 L4396–4400] On Main Street: "How long have you been lying to us?" [B1 L4732] In the chain he holds her by the waist with "all his weight back" [B1 L5354]. Afterward he takes her side against Ben: "Wrong. Ruth's right." [B1 L5570] In Book 2 she is "jefe" [RULED B-0549]; draft has him standing next to her from the Academy on [B2 BEATS move 9, 6c]. At her lowest she cannot treat him while he bleeds [B2 STORY]; he needles her fear ("we already have one gloom girl") and walks out on her disbanding [B2 STORY]; she kneels in the street and treats him [RULED B-0675]; he unmasks on her word ("They trust her") [B2 STORY]. *End of Book 2.* Her squad member, on his feet because of her, following her calls again. Not a couple.
+
+### Tess
 
 **Tess Whitford (Gloom Girl).** *Evidence.* He teases her ("the nice eye shadow") [B1 L1524] and half-accuses her over the leaked codenames [B1 L3132]. She screams his name when the Tank breaks his arm [B1 L3208]. She comes back for him at the mansion window: "'Trust me,' she said, and took his sleeve, and jumped them both off the sill." He lifts her out of the fountain [B1 L4182–4188]. In Book 2 the two of them translocate into the arena and fight the cops there, "nobody else" [RULED B-0441, B-0464]; she pulls him and Ben out of the crowd at the vigil, leaving Leta and Korede to do it [B2 STORY]; she does Ruth's job on his wounds (draft) [B2 BEATS moves 22–23]. *End of Book 2.* Teammates who have saved each other more than once. Not a couple.
 
+### Leah
+
 **Leah Turner (Battlea).** *Evidence, Book 1.* He goes to her when she is cornered [B1 L1332, L1404]; "Thanks, chica" [B1 L1414]; kneels to check her for wounds [B1 L1422]; "Maybe if you're nice to me, I'll show it to you later." / "That a promise? Because if so, you have a deal, señorita" [B1 L1426–1428]; "standing up between her and the cops" [B1 L1432]; her elbow in his ribs [B1 L1524]; the red dress: "Wow." "You look good. That's all I'm saying." [B1 L3860–3868]; "took a shoe for it" [B1 L3890]; he makes a step of his hands for her in the fight [B1 L4118]; "you'd be wearing . . . not that" [B1 L4698]; she runs across Kain's front to reach him and has "a fist in his collar" [B1 L5090–5094]; she carries him [B1 L5232]; she holds him in the chain [B1 L5354]; "Lot of good it did you." [B1 L5540] *Rulings.* A couple only between Books 1 and 2 [RULED B-0169]; an established romance is their Book 2 line, "not tacked on; aim for crowd-pleasing" [RULED B-0123, B-0153]; "Leah treats it as casual sex; Victor wants more." [RULED B-0173]; "Leah is the skeptic about closer ties; she wants it but is too practical to indulge fully. Victor pushes for deeper commitment, romantic, caring and vulnerable." [RULED B-0170] She bails him out; he takes her hand; "She lets him for one block." [B2 STORY] From the arena she calls Ahdia and not him because Ahdia is "A" in her contacts and her hands are tied, "Not a choice against him" [PAIR LEAH_VICTOR, B-0428]. He comes for her, kisses her "long and deep," and knocks out the cop who hit her [RULED B-0422, B-0444]. When he is carried in bloody, "Leah drags herself across the floor to Victor." [B2 STORY] She is there, limping, when Ruth treats him [RULED B-0675]. *End of Book 2.* A couple. She has not given him the commitment he wants; each has crossed open ground for the other. On Leah's side of the ledger it is still "casual"; on his, more.
+
+### Victor
 
 **Victor.** Himself.
 
+### Ben
+
 **Ben Bukowski (Night Knight).** *Evidence.* His usual partner: the loading dock at the docks [B1 L3122], the catering pair [B1 L3928], back to back in Kain's office in a shape "they had a name for" [B1 L4102], "Don't touch it" [B1 L4040]. Ben tackles him out from under Kain's hand and keeps his head down over him [B1 L5100–5108]. He contradicts Ben flatly: "Wrong... Ruth's right." [B1 L5570] In Book 2 Ben "has the most conservative views on the team" [PAIR VICTOR_BEN, B-0302]; the story calls them (draft) "the two men who disagreed loudest" [B2 BEATS move 9]. Victor gets Ben out of the precinct: "You didn't have to." "Leah did it for me." [B2 STORY] They are overwatch together and are beaten together, refusing to hit back [B2 STORY]; they leave the Academy together [PAIR VICTOR_BEN, B-0643]. *End of Book 2.* Partners who argue and move in step. Not a couple.
+
+### Ryu
 
 **Ryu Matsuda.** *Evidence.* No scene between them on the page. Ryu logs Victor's trigger from the bunker: "Specific hand position plus grasping motion." [B1 L2684] Ryu tells Ahdia "Victor's arm is in a sling" [B1 L5430]. In Book 2 someone at the Academy asks where "Ahdia's boyfriend" is; Ryu has locked himself in his lab [B2 STORY]; the squad talk to him through the drones [PAIR VICTOR_RYU, B-0567]. *End of Book 2.* Nothing direct on record.
 
+### Ahdia
+
 **Ahdia Bacchus.** *Evidence.* She watched him before he knew she lived: the community center [B1 L2096], the weight room [B1 L2680]. She paid for his strength [B1 L2690]. To him she was Firas's dead sister until Main Street. He stops the fight over Ruth's lie for her sake: "He was pointing at Ahdia, not at Ruth." [B1 L4768] In her narration he is "Crimson Sable" until Kain swats him, then "Victor" [B1 L5086]. He helps haul her out of the singularity [B1 L5354]. He sues to freeze the money Firas paid from her estate: "Ahdia may not get her money back but neither will Kain." [B1 L5562] When she walks in with her bag he "got his good arm around Ahdia's neck and pulled her in and held on." [B1 L5722] In Book 2 the squad read her withdrawal as grief and think she is down and out [PAIR AHDIA_VICTOR, K-0490, HL-0007]; at the truck they cry "Ahdia, it's her, she's back!" [B2 STORY]. *End of Book 2.* He believes she saved them at the truck and is glad. He is wrong about who it was. Not a couple.
+
+### Diana (Ahdia Prime)
 
 **Diana (Ahdia Prime).** Nothing on record between them. He never sees her; the squad "just see the work that she does" and take it for Ahdia's [PAIR VICTOR_DIANA, B-0533]. *End of Book 2.* He does not know she exists.
 
+### Leta
+
 **Leta Owolowo.** *Evidence.* He marches in the march she leads [RULED B-0082] and is overwatch for her crowd at the courthouse [RULED B-0495]. She does not know who the squad are [PAIR VICTOR_LETA, B-0396]. At the night march she steps in front of Ruth [B2 STORY]. No exchange between the two is on record. *End of Book 2.* He has guarded her people twice; to her he is, at most, a community center director.
+
+### Korede
 
 **Korede Owolowo.** *Evidence.* They walk the first march side by side and talk; Korede is a Go Squad fan and Victor plays dumb [RULED B-0096]. Victor lends him the tux [RULED B-0394] and (draft) fits it and teaches him the tie [B2 BEATS dress-up 2]. Korede does not know they are the Go Squad [B2 BEATS, B-0396]. Korede is in the vigil crowd, sobbing, when Victor is beaten [B2 STORY]. *End of Book 2.* Friendly, with Victor's secret kept. Korede "will eventually join the squad, not even in the next book" [PAIR VICTOR_KOREDE, B-0107].
 
+### Bourn
+
 **Director Harriet Bourn.** *Evidence.* One scene together. She shows the squad CADENS and offers the armor; he shuts his case: "Hell of a sales pitch." [B1 L4464] She says they will die; he answers "Our city. Our people. Our fight." and leaves [B1 L4484–4494]. Her agency keeps a file on him [B1 L4448]. Nothing in Book 2. *End of Book 2.* Nothing new on record.
+
+### Kain
 
 **Harding Kain.** *Evidence.* Kain fires a rocket at the squad [B1 L1014–1018]. Victor zip-ties him on his own carpet: "Concerned citizens." "Yeah, we know." [B1 L4044–4050] Kain backhands him through a building without looking down [B1 L5086]. Victor's advocacy group sues over the foundation money, and Victor is the one who says "His hands will be clean." [B1 L5560–5570] In Book 2 Kain names the Go Squad terrorists while Victor watches from a roof [B2 STORY]; Kain does not know who the squad are [PAIR VICTOR_KAIN, B-0063]; the squad learn of the clones. *End of Book 2.* Enemy. Kain has won the election; Victor is alive, unidentified, and was among those who stopped Kain's truck.
 
+### Whitford
+
 **Chief John Whitford.** *Evidence.* The force Victor fights through Book 1 is Whitford's. In Book 2 the squad conclude the chief cleared the hall for the shooting [B2 STORY]; after the vapor strike "Whitford's people start to close in" on the fallen Victor [B2 STORY; RULED B-0675]; at the night march Whitford passes through looking for masked terrorists and Victor blends into the crowd [RULED B-0672]. *End of Book 2.* Enemy who has never knowingly seen his face.
+
+### Eidolon
 
 **Eidolon (he/him).** *Evidence.* Victor's first words on seeing him recorded: "Looks like a fart cloud. Are we actually worried about silent but deadly over there?" [RULED B-0544] Eidolon's fear turned the vigil crowd on him that morning [B2 STORY]. Victor "manages a sneak attack on Eidolon" with the vapor plan [RULED B-0616, B-0637]; it costs him his feet [RULED B-0675]. He is in the lab when Eidolon, in a body, lets go to Ruth [B2 STORY]. *End of Book 2.* Victor is the squad member who struck him. The fear is lifted.
 
+### Bellatrix
+
 **Bellatrix.** Nothing on record between them [PAIR VICTOR_BELLATRIX]. He does not know she exists.
+
+### The Secretary of Defense
 
 **The Secretary of Defense.** Nothing on record between them [PAIR VICTOR_SECDEF]. As one of the squad he hears at the Academy that "the chief and the Secretary are part of what Kain is building" [B2 STORY]. The dead ruling that the Secretary's people take Victor was replaced [RULED B-0646, replaced by B-0675].
 
+### Jericho
+
 **Dr. Raz Jericho.** *Evidence.* He and Ben knock Jericho out in the hall [B1 L4020]; "we're taking Jericho and all this research" [B1 L4044]; "We need to get Jericho and go" [B1 L4056]. He questions Jericho in the transport: "So he dies anyway." "Then what do we use?" [B1 L4360–4372] In Book 2 Jericho is at CADENS; the squad hear his theory of the sealed room and what he told Ruth about Eidolon [B2 STORY]. *End of Book 2.* Victor has no reason on record to suspect him.
+
+### Firas
 
 **Firas Bacchus.** *Evidence.* His recruiter and trainer [B1 L1536]. "No offense, jefe" [B1 L1496]. Victor is caught "nodding along" to him [B1 L2176]. He holds the chain while Firas goes into the singularity [B1 L5354–5384]. Book 2 puts the squad back in Firas's Academy among his things [B2 STORY]. No pair file exists for the two. *End of Book 2.* Firas is gone. Victor still fights the way Firas taught and uses Firas's word for the leader.
 
@@ -336,6 +583,41 @@ Open in Book 2 per the author: the shots for moves 25 to 36 are not laid out [RU
 - That Ahdia palmed her eighth dose in Book 1 [B1 L4648, L5626–5630].
 
 **Who knows him.** The squad, Ahdia, Ryu and CADENS know he is Crimson Sable. Korede and Leta do not [B2 BEATS, B-0396]. Kain, Whitford and the Secretary do not know who the squad are [PAIR VICTOR_KAIN, B-0063]. A whole march saw his bare face at the unmasking; "nobody who saw the squad's faces can call one back." [B2 STORY] His legal name is on a police sheet from the first march (draft: "his name is on a sheet") and he holds a summons [B2 BEATS station 4; RULED B-0313].
+
+### Who knows about them
+
+Three separate secrets: that Victor Hernandez is Crimson Sable; that his powers are not his; what he is to Leah.
+
+**That he is Crimson Sable.**
+
+- **Firas Bacchus** knew from the start; he recruited him [B1 L1536].
+- **Ruth, Tess, Leah, Ben** knew his face only "recently" [B1 L636] and learned his name and job when he gave them at the Academy: "My name is Victor. Victor Hernandez." [B1 L1546]
+- **Ahdia Bacchus** learned of the codename from Ruth's telling of the squad's story [B1 L636] and watched him unseen in stopped time, at the community center and the Academy [B1 L2096, L1596].
+- **Ryu Matsuda** knows; he logged the trigger by name [B1 L2680–2684].
+- **Director Bourn and CADENS** know: "eyes on all three ambush sites" [B1 L2144] and "a file with his own face and legal name" [B1 L4448]. Leah: "They know everything about us." [B1 L4448]
+- **The public** knows the codename and no more: "How do they know our codenames?" "There's like . . . hundreds of posts using them." [B1 L3128–3130] A neighbour knows the squad on sight as "Go Squad" and photographs them [B1 L4216–4226].
+- **Harding Kain** has been zip-tied by him in catering whites and asked "Who are you people?"; the answer he got was "Concerned citizens" [B1 L4042–4044]. In Book 2 Kain does not know who the squad are [PAIR VICTOR_KAIN, B-0063].
+- **Korede and Leta Owolowo** do not know [B2 BEATS, B-0396; RULED B-0096]. To Korede he is "just a community center director" [B2 STORY].
+- **Chief Whitford and the police** do not know. They have his legal name as a detained marcher only [RULED B-0292, B-0313]. At the night march Whitford passes him in the crowd [RULED B-0672].
+- **The marchers at the unmasking** saw his bare face; "nobody who saw the squad's faces can call one back." [B2 STORY]
+- **The reader of Book 2, chapter 1**, unless they read Book 1: "only readers of Book 1 would know he is Crimson Sable." [RULED B-0097]
+- **Eidolon, Bellatrix, the Secretary of Defense, Jericho, Diana (Ahdia Prime):** nothing on record of what any of them knows about Victor by name.
+
+**That his powers are borrowed.**
+
+- **Ahdia and Ryu**, who supply and log them [B1 L2680–2690].
+- **Ruth**, who worked it out alone: "Somebody amplified him." [B1 L3338]
+- **The squad**, from Tess's guess ("Maybe we were never actually super. Just regular people with really expensive invisible support." [B1 L3788]) and then from Ruth in the transport: "They were never yours to begin with" [B1 L4280–4284].
+- **The Tank** at the docks: "Your tricks stopped working the moment the EMP hit." [B1 L3258]
+- **CADENS**, whose drones carry them [B1 L4280–4304].
+- That the help at the truck in Book 2 came from Ahdia Prime and not from Ahdia: Victor himself does not know [PAIR VICTOR_DIANA, B-0533].
+
+**That he and Leah are a couple.**
+
+- The squad. The pairing is shown "in the open" for the first time on the station steps: "Two people with no masks on. He takes her hand in the open." (draft) [RULED B-0314; B2 BEATS station 6]
+- Who outside the squad knows: nothing on record.
+
+**That he has reasons he does not share.** Ruth, telling Ahdia about the squad: "Sable never shares his reasons and that's all we know about him." [B1 L640] Nobody on the page is shown to know them.
 
 ---
 

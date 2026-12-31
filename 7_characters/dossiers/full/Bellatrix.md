@@ -115,6 +115,121 @@ Book 2 is not prose yet, so there is no settled physical description. What the s
 
 Her age is ruled: about 30 when Ahdia is 27 [RULED, CHR-GENEVA Series facts]. Old-plan and old-draft descriptions of her looks are in section 11.
 
+### 2f. Seen through whose eyes
+
+The descriptions in 2a to 2e, filed by the view each one comes through. Line numbers are the same as above.
+
+**Through Ahdia Bacchus (Agent Auerbach).**
+
+- The being in the corridor of doors, chapter 29: "Something turned its attention on her." [B1 L5330]; "It was at the far end of the corridor and it was directly in front of her, and both of those were true. It had never been human." [B1 L5332]; "recognition in it going both directions" [B1 L5334]; "It acknowledged her. Then it took its attention elsewhere" [B1 L5338].
+- The same thing remembered in Bourn's office, chapter 30: "a thing at the far end that had turned its attention on her and then taken it somewhere else" [B1 L5522].
+- The unattributed thing in the chapter 24 dream: "It was too big for the hallway, and the hallway held it anyway. It moved slowly and it was old and it was curious. It was not hostile and it was not kind. It looked at her like she had looked at the photographs" [B1 L4540]. The page does not name it.
+- Naima in the chapter 7 vision, Ahdia as an adult: "her mother, as alive as she had remained in her memory, removing her apron as she saw Ahdia, giving her a warm smile" [B1 L948]; "her mother's voice" [B1 L940, L944]; the smell of "her mother's own recipe" [B1 L946].
+- Naima in chapter 2, where the line sits on the eight-year-old: "Ahdia nodded slowly, leaning into her mother's embrace." [B1 L252]. With both children: they "were enthralled with the chance to talk to their mom and dad, who always had amazing and interesting things to tell them" [B1 L180].
+- Geneva's second death, in the Book 2 beats, is staged from where Ahdia stands at the back of the hall, "Told from outside her head": "The pages lift off the floor. The spray gathers itself out of the light. Geneva rises into her turn." [B2 BEATS, move 7, note and shot 2]
+
+**Through Harding Kain.**
+
+- The voice on the phone, chapter 17: "A woman's voice, precise and clinical, statements where questions should be, like someone who had learned English as a technical specification." [B1 L3042]; "She kept calling the Go Squad 'subjects.' He filed the word where she had set it, flat." [B1 L3068]; "She used it without any weight at all." [B1 L3090]; "The line stopped carrying her." [B1 L3102]. His measure of her: "the counterparty had been right twice already without once explaining herself" [B1 L3074].
+- The woman in the white coat, epilogue: "She was standing at the end of the row and she had not been there a moment ago. White coat, no badge on it, no age on her at all, and the proportions of her a degree off in a direction he had long ago stopped trying to put a word to." [B1 L5800]; "She came down the row without hurrying." [B1 L5816]; "She said it as an item already decided in a room he had not been invited into." [B1 L5852]; "The door took her and closed" [B1 L5856].
+
+**Through Faraz Bacchus.**
+
+- Chapter 2 moves in and out of Faraz's view ("Faraz watched from the corner of his eyes as his children unpacked their things" [B1 L222]). The looks that pass between husband and wife come through him: "Naima caught Faraz's eye and nodded toward Ahdia" [B1 L228]; "He darted his eyes to Naima who was equally stunned." [B1 L298]; "Naima gestured to Faraz their sleeping boy and Faraz nodded." [B1 L304]
+
+**Through Ben Bukowski (Night Knight).**
+
+- Geneva's face on the banners, as he walks the hall: "Everywhere he looks, the same face on the banners: Geneva. Everyone in the city knows it." [B2 BEATS, move 3, shot 2]
+- Geneva after the shot: he "puts himself between her and the room, because that is the training, and there is nothing left to shield" [B2 BEATS, hall afterward, shot 2].
+
+**Through Director Harriet Bourn.**
+
+- The backstage scene is hers: "We go with her, backstage, to a door with Geneva's name on it." [B2 BEATS, move 3, shot 6]. Geneva with her shoes off, the dinner, the staffer ("Bourn watches her do it and says nothing." [B2 BEATS, move 5, shot 3]), the collar, the page [B2 BEATS, move 5, shots 1 to 8].
+- From the wings: "In the wings Bourn closes her eyes for a moment." [B2 BEATS, move 6, shot 2]; Geneva "turns toward the wings to find Harriet, smiling" [move 6, shot 7].
+- After: "Bourn on her knees with both hands on her friend until the medics take her hands away." [B2 BEATS, hall afterward, shot 6]
+
+**Through the shooter, with no face.**
+
+- "The hall from that gap, a moment earlier: the whole room laid out below, the podium dead centre, a woman turning to smile at someone in the wings. One held breath. The sound." [B2 BEATS, hall afterward, shot 5]
+
+**Through the whole being that becomes Eidolon.**
+
+- "Attention turns on it, from the far end of everything and from right in front of it, both at once. Nothing has ever looked at it before." [B2 BEATS, tearing shot 4]; "It reaches to take in what she is giving off, and there is nothing there." [tearing shot 5]
+
+**Narrator.**
+
+- Naima's gestures in chapter 2 that sit on no one character: "Naima chuckled and raised her eyebrows knowingly." [B1 L198]; "her eyes twinkling" [B1 L208]; "She reached out and tucked a strand of hair behind her daughter's ear." [B1 L238]; "Naima pulled Ahdia close." [B1 L242]; "Naima kissed the top of her head." [B1 L246]; "Naima giggled" [B1 L302]; "Naima picked up a sleeping Firas into her arms and carried him into the tent." [B1 L308]
+- The parents' cover, told to the reader directly: "Mr. Faraz Bacchus and Mrs. Naima Bacchus, ancient art and antique specialists and collectors" [B1 L174].
+- The tearing as a whole (camera, no named viewer): "She reaches in. She isn't angry and it isn't a fight." [B2 BEATS, tearing shot 6]; "A presence turns its attention on it" [B2 STORY, "Before the book"].
+- Geneva on stage and falling: "Geneva walks out into the noise." [B2 BEATS, move 6, shot 1]; "She drops, not dramatically: like a marionette with its strings cut." [move 6, shot 8]
+
+**Through people who only speak of her.**
+
+- The unnamed woman, of Bellatrix: "Bellatrix doesn't act. She arranges." [B1 L5842]
+- Bourn and Mack, of the parents: "They said no every time, and then they went anyway." [B1 L2216]
+
+### 2g. Their places
+
+**As Bellatrix: the corridor of doors.** The only place the page puts the being. "The corridor was not bleeding in at the edges any more. It was all of it, floor and ceiling and both directions, and the doors ran away from her past where seeing stopped, and every one of them was lit a different color." [B1 L5322]; "The doors were lives, and she knew it without being told." [B1 L5328]; "a corridor with doors down both sides of it, lit in colors she had no words for" [B1 L5522]. The epilogue's word for it is "the hallway" [B1 L5834] and "higher-dimensional space" [B1 L5832]. No source says the corridor belongs to her; she is the thing found in it. In the Book 2 tearing she is placed "from the far end of everything and from right in front of it" over "a city at night", with "No ground and no sky." [B2 BEATS, tearing shots 1 and 4]. The earlier, unattributed hallway of the chapter 24 dream: "Blue doors ran down the left wall, red doors down the right, and the hallway went out of sight both ways." [B1 L4524]
+
+**As Naima: the family house.** "their home in the Caledonian suburbs" [B1 L178]; "their house in the suburbs of Caledonia, the one she was raised in from birth to when they disappeared. She was in the hallway from her bedroom to the kitchen." [B1 L942]; the kitchen, with the couscous and "the bagita that she baked earlier in the day" [B1 L946, L948]. Nothing else of the house is described.
+
+**As Naima: the Army truck.** "a rather large truck that the U.S. Army conveniently provided, very much presented, as though the military personnel were nothing more than a valet, to Faraz at the airport" [B1 L178]; "the bench seating of the truck", the children between the parents [B1 L182]; "the truck bed" with the gear [B1 L220]. It is provided, not owned.
+
+**As Naima: the Montana campsite.** "Glacial National Park in Montana" [B1 L178]; "the clearing" [B1 L204, L220]; "their tent, a campfire" [B1 L202]; "the fire pit was ready" [B1 L254]; "the darkness of the wood around them embracing the light of their fire" [B1 L260]; next day, "their parents were setting up their equipment on their campsite" [B1 L320]. In Ahdia's dream it comes back as "Pine, woodsmoke, the campground" [B1 L4526]. An open idea, not ratified, puts "their secret human avatar cloning lab" in Montana [RULED B-0613, open idea].
+
+**The woman in the white coat: the tank room under Kain's tower.** It is Kain's, built with his money; she stands in it as someone at home. Reached by "a second elevator, which went down … Past four levels that appear on no drawing filed with any office in the city. Forty-seven seconds, lobby to bottom." [B1 L5790]; "The corridor at the bottom was seamless white, with no doors in it, and the sensors sat in the walls where the seams would have been." [B1 L5792]; "The tank room hummed at a pitch you felt in your teeth. Rows of them, glass and fluid and a soft green light coming up from below, and in every one of them a body floating with its chin down and its hands open." [B1 L5794]; "a cylinder stood open and dry, the cradle empty, the number stenciled at eye height. Forty-seven." [B1 L5796]. Ruled: Eidolon's body and Kain's clones "presumably come from the same clone lab" [RULED B-0612, holding].
+
+**The voice on the phone: no place.** She is nowhere on the page. The place is Kain's office: "The office was empty when he came back to it … He sat with the skyline until the phone on the credenza rang at eleven" [B1 L3040].
+
+**As Geneva: the dressing room.** "A DRESSING ROOM. Geneva with her shoes off, a vending-machine dinner open on the counter, a printed speech in front of her covered in other people's notes." [B2 BEATS, move 5, shot 1]; it has "a door with Geneva's name on it" [B2 BEATS, move 3, shot 6].
+
+**As Geneva: the convention hall and its stage.** "THE HALL. Geneva walks out into the noise." [B2 BEATS, move 6, shot 1]; a podium, wings, a lighting rig with a catwalk, "the polished floor" [B2 BEATS, move 6, shots 2, 7, 9; hall afterward, shots 3 and 4]; banners with her face [B2 BEATS, move 3, shot 2]. The hall is hired for the convention, not hers.
+
+**As Geneva: a home, an office, a vehicle.** Nothing on record. (An old-plan residence is in section 11.)
+
+### 2h. Signature objects
+
+**As Bellatrix.** She carries and wears nothing; she has no body on the page. What stands for her in the sources:
+
+- The doors: every sighting of the being is among doors [B1 L5322, L5522].
+- The cage: "She closes a shape with too many sides around it" [B2 BEATS, tearing shot 9]; "cages it" [B2 STORY]. The beats mark the cage shape as the collaborator's pick, in a ratified section [B2 BEATS, the tearing note].
+- The thread: "She keeps one thread, the dark one." [B2 BEATS, tearing shot 8]
+
+**The voice on the phone.** The phone itself: "the phone on the credenza … the one with no line into the building. His engineers had opened that wall twice and found no wire behind it, and it rang anyway when it chose to." [B1 L3040]
+
+**The woman in the white coat.** "White coat, no badge on it" [B1 L5800]. Nothing in her hands is described.
+
+**As Naima.**
+
+- Her apron: "removing her apron as she saw Ahdia" [B1 L948].
+- Her cooking: "the couscous dish, her mother's own recipe with dried fruit, ready to be dipped into by the bagita that she baked earlier in the day" [B1 L946].
+- The tea sets, her addition to every one of Faraz's stories: "'. . . and tea sets!' Naima added." [B1 L184]; "the royal guard and the royal tea sets" [B1 L290].
+- The finds she and Faraz dug up: "the battle axe in Cambodia" [B1 L182]; "many treasures that all have a connection to this legend" [B1 L290]. The page does not say she keeps any of them.
+- "their equipment", set up at the campsite on the second day [B1 L320]. Not described.
+- No jewellery, clothing or carried thing of Naima's is described in Book 1 apart from the apron.
+
+**As Geneva.**
+
+- The speech pages: "a printed speech in front of her covered in other people's notes. She is crossing out a page of it." [B2 BEATS, move 5, shot 1]; "Her pages go up in the air." [move 6, shot 8; B2 STORY]; "The pages lift off the floor." [move 7, shot 2]
+- The crossed-out page, which outlives her: "She gives Bourn the crossed-out page to hold, because she will not need it." [B2 BEATS, move 5, shot 7]; "The crossed-out page is on the floor. She picks it up and puts it inside her jacket." [hall afterward, shot 6]; "The crossed-out page from Geneva's speech comes out of the coat, in a sleeve." [move 9, shot 8]
+- Her shoes, off and then on: "Geneva with her shoes off" [move 5, shot 1]; "She puts her shoes on." [move 5, shot 7]
+- "a vending-machine dinner", half of it handed to Bourn [move 5, shots 1 and 2].
+- The podium she will not stand behind: "she has never once stayed behind a podium" [move 5, shot 4]; the shot goes "through the podium" [move 6, shot 8].
+- Her face on the banners [move 3, shot 2], and after her death the shrines and candles put up to her: "a Windrow shrine, candles, people" [B2 BEATS, move 14, shot 4].
+
+### 2i. How they are staged
+
+**Bellatrix herself: as attention, never as a figure.** She does not enter. The page gives the moment she looks: "Something turned its attention on her." [B1 L5330]. She is in two positions at once, "at the far end of the corridor and … directly in front of her" [B1 L5332]. No light, colour, size or outline is given to her; the light belongs to the doors, "every one of them … lit a different color" [B1 L5322]. Nothing is said aloud: "no words attached to it" [B1 L5334]. She leaves by looking away: "it took its attention elsewhere" [B1 L5338]. The ruling for Book 2 keeps this: "The writing of the tearing scene can be very esoteric and poetic." [RULED B-0243]; "Matches Book 1 ch29's way of showing her (far end and directly in front at once, never human, no words). Nobody is named and nothing is explained." [B2 BEATS, the tearing note]. In the tearing the scene is silent until she acts: "The first sound in the scene. In the city, every dog starts barking at once." [B2 BEATS, tearing shot 7]. Ruled for Book 1 as a whole: the reader gets "a glimpse of Bellatrix" [RULED B-0006].
+
+**The voice on the phone: sound with no source.** Late at night, in an empty office, on an instrument that should not work: "the phone on the credenza rang at eleven, the one with no line into the building" [B1 L3040]. Kain "picked it up on the second ring and waited" [B1 L3042]; she speaks first. She leaves without the sound a line makes: "The call ended without a click." [B1 L3102]
+
+**The woman in the white coat: there without arriving.** Voice before body: "'You look tired,' a woman's voice said." [B1 L5798]; then "She was standing at the end of the row and she had not been there a moment ago." [B1 L5800]. The light is the tanks': "a soft green light coming up from below" [B1 L5794]; the sound is the room's hum, "a pitch you felt in your teeth" [B1 L5794]. She walks the row "without hurrying" [B1 L5816], stops to look into the empty tank [B1 L5840], and gives her last line from the doorway: "She stopped at the door." [B1 L5854]; "The door took her and closed, and the corridor beyond it made no sound." [B1 L5856]. She is never named on the page [RULED B-0251].
+
+**Naima: no staged entrance.** She is first shown already seated in the truck with the children between her and Faraz [B1 L182], then by firelight: "the darkness of the wood around them embracing the light of their fire" [B1 L260]. In the chapter 7 vision she comes voice first ("'Ahdi,' her mother called." [B1 L938]), then smell [B1 L946], then sight, in the kitchen doorway of the old house, taking her apron off [B1 L948]. Her exit is not shown at all: "Mom and dad. They aren't here." [B1 L354]
+
+**Geneva: the public figure.** Before she is seen she is everywhere as a picture: "the same face on the banners" [B2 BEATS, move 3, shot 2]. Her first scene is the opposite of a public one, made "to make the reader like her" [RULED B-0127]: a dressing room, shoes off, a vending-machine dinner [B2 BEATS, move 5, shot 1]. Her public entrance: "Geneva walks out into the noise." [move 6, shot 1]. Her staging is to refuse the furniture: she "sets the prepared speech on the podium and steps out from behind it" [move 6, shot 2]. The crowd answers her with the march's chant and "She lets it run and does not conduct it." [move 6, shot 4]. "The room is hers." [move 6, shot 7]. Her death is under the stage lights: "A fine spray catches the stage lights." [move 6, shot 8]; then "Silence. The buzz of the lights. The pages coming down." [move 6, shot 9]. From the rig she is "a woman turning to smile at someone in the wings", "the podium dead centre" [hall afterward, shot 5]. After death she is staged by the city: shrines, candles, people sobbing, "Caught in passing, from above and through windows" [B2 BEATS, move 9]; a news broadcast about her death playing in a shut building [B2 BEATS, move 9, shot 7]; Kain "says the dead woman's name twice" at his own podium [B2 BEATS, move 9, shot 3]. Ruled: "her policies that would have changed the world are mentioned and make her seem a saint" [RULED B-0160].
+
 ---
 
 ## 3. Voice
@@ -216,6 +331,24 @@ Her habits, from those beats: first names ("Harriet"; the staffer: "Geneva knows
 
 The old draft of her speech is ruled into the book ("well that goes in." [RULED B-0086]) with this limit: "it is written as a debate against Kain and about a man named Daniel Farah; both are out under tonight's rulings, so its shape is kept here and its particulars are not" [B2 BEATS, move 6 note]. Lines from that draft are in section 11.
 
+### 3f. Narration from inside them
+
+She never holds a chapter's point of view in Book 1, and Book 2 is not prose. What exists, kept apart from what she says aloud:
+
+**As Bellatrix.** Nothing on record. The corridor is told from inside Ahdia ("she looked back", "she could not tell" [B1 L5334, L5338]). The one statement the narration makes about the being's own state comes through Ahdia: "there was recognition in it going both directions" [B1 L5334]. The tearing is laid out as camera shots with no interior. Its nearest approach to her inside is a denial, given from outside: "She isn't angry and it isn't a fight." [B2 BEATS, tearing shot 6]; and from the other being's side, "there is nothing there" [tearing shot 5].
+
+**As Naima.** Chapter 2 is told by a narrator who moves between the family. It goes inside Naima for one clause:
+
+- "The children gasped at Faraz's dramatics and Naima smiled at how adorable her babies were." [B1 L278]
+
+Two more lines give her state from close by without entering it: "Naima chuckled and raised her eyebrows knowingly." [B1 L198]; "He darted his eyes to Naima who was equally stunned." [B1 L298]. The chapter's opening speaks for both parents at once, as a decision and its reasons, not as thought: "They didn't often allow their children to accompany them on their excavations." [B1 L170]; "Normally, it would have been out of the question with the nature of their work. The various situations they would find themselves in, political sensitivities to maneuver, local customs that frowned upon the inclusion of children, and school schedules and a sense of normalcy to uphold all precluded bringing the whole family on work trips." [B1 L172]. The chapter's inside passages otherwise belong to Faraz ("She never ceased to amaze and impress Faraz" [B1 L282]) and to the children.
+
+**The voice on the phone.** Nothing on record. The call is told from inside Kain; she is heard only.
+
+**The woman in the white coat.** Nothing on record. The epilogue is told from inside Kain.
+
+**As Geneva.** Nothing on record. The beats are shots from outside, and move 5's note says "Nothing here shows what Geneva really is" [B2 BEATS, move 5 note]. Two shots state what she knows or intends without giving her thought: "She does not look up; she knows the knock." [B2 BEATS, move 5, shot 1]; "smiling, about to say something only for her" [move 6, shot 7].
+
 ---
 
 ## 4. History before the story, as stated
@@ -253,6 +386,25 @@ The old draft of her speech is ruled into the book ("well that goes in." [RULED 
 
 **Kain, before Book 1.** "Bellatrix puppets Kain because he is a billionaire who owns diamond mines that drilled into the earth. She guides him to the Hyper Seed." [RULED B-0258]. On the page, by chapter 17 the phone has rung three times: "This was the third call in six months. The first two had each carried one piece of information. Both pieces had been perfect." [B1 L3040]. An idea of the author's, logged and not ruled: "The Ahdia-5 timeline is the only one where Bellatrix deploys Kain--Bellatrix also learns from the previous timelines and takes away that perfection requires an agent of opposition." [RULED TM-0014, logged idea]
 
+### Before Book 1 opens
+
+The same material as above, set in order. Few dates are stated; where one is, it is given. Entries are in the order the sources put them.
+
+1. **"Before the world had cooled".** The Seeds are "Laid down before the world had cooled, for something that is still on its way." [B1 L5838]. Not her act; it is what she and Faraz are later sent to survey for [RULED B-0263].
+2. **"From the beginning, or at least the functional beginning".** She and another superior being are commissioned to Earth by the Conclave as infiltrators and take human avatars: Naima and Faraz Bacchus [RULED log 2026-12-26; CF-0755]. No date.
+3. **The cover life.** "ancient art and antique specialists and collectors", away "for days, sometimes weeks at a time" [B1 L174]. Digs named on the page: "the battle axe in Cambodia" [B1 L182]. Contract work for CADENS on possible cataclysms, never as members [RULED B-0269, holding; B1 L2212 to L2216].
+4. **Love and a family.** They "unexpectedly fall in love and have a family" [RULED log 2026-12-26; RL-0200]. Ahdia is born, then Firas two years after her [B1 L176, by their ages]. Home: "the Caledonian suburbs" [B1 L178].
+5. **Eight and six years of absences.** The children are "always left behind with a nanny or dropped off at a childcare in a military complex" [B1 L176].
+6. **The phone call.** Shortly before the trip the parents talk "on the phone the other day to the person who sent us here"; Ahdia overhears Schrödinger's cat [B1 L300].
+7. **Montana, day one. Ahdia is eight, Firas six.** Flight, the Army truck, the campsite after sunset, the tent race, the talk with Ahdia about letting Firas struggle, dinner, Faraz's story at the fire, "Not in this timeline!", the children carried to the tent [B1 L178 to L308].
+8. **Montana, day two.** The parents are "setting up their equipment on their campsite" [B1 L320]. The children come back from the woods: "Mom and dad. They aren't here." [B1 L354]. This is the recall: "they are recalled, leaving their children behind with no explanation" [RULED log 2026-12-26; CF-0757]. The Conclave's reason: "their mission was over" [RULED log 2026-12-26]. CADENS arrives after: "By the time our team arrived, your parents were gone." [B1 L2218]
+9. **In true form.** "they are no longer lovers … but something lingers" [RULED log 2026-12-26].
+10. **On Earth without her.** The parents are "proclaimed dead by the insurance company" [B1 L364]; the children inherit [B1 L360].
+11. **The return, "at some point AFTER Naima is recalled".** Against the Conclave's wishes and over Faraz's objection she comes back as Geneva Windrow, "a human construct that is in her teen years (older than Ahdia by a few years)" [RULED log 2026-12-26; TM-0004; RL-0202].
+12. **Timelines 1 to 4** (before ours; ruled, series level). Geneva is killed; Ahdia Prime goes back; three utopias rise and fail; in the last, Bellatrix reveals herself to Prime as Geneva and holds back Naima [RULED TM-0001, TM-0005, TM-0008, K-0511]. See "The timelines before ours" above.
+13. **Timeline 5, ours: Kain.** She "guides him to the Hyper Seed" through his diamond mines [RULED B-0258]. The page gives the calls as "the third call in six months" at chapter 17, the first "months ago" [B1 L3040, L3104]; whether the first call falls before chapter 1 is not stated.
+14. **Nineteen years after Montana, Book 1 opens.** "Nineteen years of no rangers, no wreckage, no theory that survived daylight" [B1 L1920]. Geneva is "about 30 when Ahdia is 27" [RULED, CHR-GENEVA Series facts].
+
 ---
 
 ## 5. What she wants, what she fears, why she does what she does
@@ -278,6 +430,65 @@ The old draft of her speech is ruled into the book ("well that goes in." [RULED 
 **A limit she keeps for her children's sake.** "She can't go further back in time than when the avatars of Faraz and Naima are recalled because then it wouldn't be her own children, it would be a different iteration of them, polluted by the chaos of maths and probabilities that would make them someone else, not the one she and her husband nurtured and raised." [RULED log 2026-12-26; PW-0007; MC-0017]
 
 **Open.** "Why is she empowering Kain by giving him endless clone avatars of himself?" [RULED MC-0024, open]. "Why would she want Diana to allow Geneva to be killed?" is the author's open question, not ruled [RULED log 2026-12-26].
+
+### Ruled
+
+The material above, sorted: what the author has ruled about her wants, fears and reasons.
+
+**Wants.**
+
+- Ahdia, not the Seed: "She wants Ahdia. She wanted Ahdia to transcend" [RULED B-0256].
+- For Ahdia "to burn away her life force with the hyper seed, meaning she needs to use her powers" [RULED B-0281].
+- "to understand parenting love" [RULED B-0590].
+- "to reshape the world into one she knows her children could enjoy" [RULED log 2026-12-26; AR-0817; TM-0015]; "to recreate the conditions for the Conclave to emerge on Earth" [RULED log 2026-12-26].
+- In Book 2, for Kain to win: "He needs to win." [RULED B-0603]; and for Eidolon to work on Ahdia: "He gets inside Ahdia, and her fear makes her burn everything she has." [RULED B-0604]
+- For the Go Squad, in the author's words behind the chapter 17 call: "I want them to suffer, I want them to toil." [RULED B-0284]
+
+**Fears.** Nothing on record. No ruling gives her a fear. The rulings give loss in its place: "trauma and loss" [RULED, CHR-BELLATRIX Series arcs].
+
+**Reasons.**
+
+- "deeply confused and … trying to make sense of trauma and loss"; "all she needs is a good therapist" [RULED log 2026-12-26].
+- "a reactor more than a schemer … a force of nature" [RULED B-0254].
+- "struggling with a lack of emotional intelligence burdened with cosmic abilities" [RULED B-0590].
+- Ahdia "is the child who is like her" [RULED B-0267, holding].
+- Geneva's death left her one horse [RULED B-0244].
+- She will not go back past the recall, because the children then "would be a different iteration of them … not the one she and her husband nurtured and raised" [RULED log 2026-12-26; PW-0007].
+- Still open by the author's own mark: why Ahdia and not Firas [RULED B-0265]; why the clones for Kain [RULED MC-0024].
+
+### On the page
+
+What Book 1's pages and the Book 2 story and beats show, with no ruling needed to read it.
+
+**Wants.**
+
+- *The voice on the phone:* "I require the artifacts gathered and their properties tested." [B1 L3062]; "The subjects kept under strain. No rest. No relief. No end to it." [B1 L3066]; "I wish to see these individuals kept under strain." [B1 L3072]; "Focus on pressure, Mr. Kain. Not comprehension." [B1 L3092]
+- *The woman in the white coat, of Bellatrix:* "She isn't done with you, Kain. Any of you." [B1 L5854]. In the same exchange, speaker untagged: "It means the girl is more important than you thought. It means her death might have consequences we can't predict." [B1 L5846]; "It means we proceed carefully." [B1 L5848]
+- *Bellatrix in the corridor:* the page shows attention and acknowledgment and gives no aim: "It acknowledged her. Then it took its attention elsewhere, and whether that was dismissal or whether it was permission she could not tell" [B1 L5338].
+- *Bellatrix in the tearing:* to keep the dark thread and have it feed on fear: "She keeps one thread, the dark one." [B2 BEATS, tearing shot 8]; "holds out a scrap of fear. It refuses. She waits. It feeds." [tearing shot 9]
+- *Naima, for her children:* that Firas "grow into the person he's meant to become" [B1 L242]; that Ahdia stop fixing things for others: "You don't always have to fix things for other people, Ahdia." [B1 L246]; "The world needs your gifts, my darling. But it also needs you to trust others to find their own strength." [B1 L250]
+- *Geneva:* to say Isaiah Bennett's name from the stage though "Her staff have begged her not to" [B2 BEATS, move 5, shot 6]; to keep Bourn's agency safe, "after November nobody touches it" [move 5, shot 5]; to say "the thing she is not supposed to say: she does not have the answer, and here is what she will do anyway" [move 6, shot 7].
+
+**Fears.** Nothing on record. No page gives her a fear in any of her faces. Geneva is asked to stay behind the podium because the room "has more ways in than the plan covers" and answers that "she has never once stayed behind a podium" [B2 BEATS, move 5, shot 4].
+
+**Reasons.** The page withholds them. Asked why, the voice says "That is not your concern." [B1 L3072] and "I know they must be kept under strain. That is sufficient." [B1 L3096]. Kain notes she has been "right twice already without once explaining herself" [B1 L3074]. Naima gives her reason for holding back help in her own words: "sometimes the kindest thing we can do for people we love is let them struggle a little" [B1 L238]; "Then he learns something from failing. And that's okay too." [B1 L246]. Geneva's reason for the name, in the beats: "She went to see Isaiah Bennett's mother and was meant to stay fifteen minutes." [B2 BEATS, move 5, shot 6]
+
+### What she does not feel
+
+Only what a source states or plainly shows she lacks.
+
+- **Romantic love, in her true form.** "they are no longer lovers, they don't have the language/substrate to feel and behave as such" [RULED log 2026-12-26; CHR-NAIMA Relationships].
+- **Emotional intelligence.** "a lack of emotional intelligence" [RULED B-0590]; "that's how people with no emotional intelligence would view it" [RULED log 2026-12-26, uncoded].
+- **Anything a feeder on feeling can take.** "It reaches to take in what she is giving off, and there is nothing there." [B2 BEATS, tearing shot 5]
+- **Anger, in the tearing.** "She isn't angry and it isn't a fight." [B2 BEATS, tearing shot 6]
+- **Thought for what her tool feels.** "She gives him a tool and never thinks about what the tool feels." [RULED B-0603]
+- **The human habit of scheming.** "Scheming is a human trait." [RULED B-0254]
+- **A wish to reconnect.** She returns "not to reconnect with her children" [RULED log 2026-12-26].
+- **Weight in her words, as the phone voice.** "She used it without any weight at all." [B1 L3090]; "precise and clinical" [B1 L3042].
+- **The means to handle what remains.** "something lingers from their experiences on Earth that neither are equipped to grapple with" [RULED log 2026-12-26]. The lack named here is of equipment; the same ruling says something does linger.
+- **Fear.** No source says she lacks it. No source shows it either; see above.
+
+None of this applies to the avatars as shown. Naima on the page smiles, laughs, holds her daughter and is "stunned" [B1 L246 to L302]; Geneva in the beats is a friend to Bourn [B2 BEATS, move 5, shot 2].
 
 ---
 
@@ -326,6 +537,36 @@ No power is shown. Skills on the page: fieldwork and travel as an "ancient art a
 ### As Geneva
 
 No power is shown, and "Nothing here shows what Geneva really is; that is not made known in Book 2." [B2 BEATS, move 5 note]. Skills in the beats: she holds a hall ("The room is hers." [B2 BEATS, move 6, shot 7]); she remembers people (the staffer, his kid, the recital [move 5, shot 3]); she is "a public figure" whose face the whole city knows [RULED B-0320; B2 BEATS move 3]. Limit: one shot kills her, twice [B2 BEATS, move 6 shot 8; move 7 shot 8].
+
+### What she commands
+
+People, money, institutions and machines she can order or call on, apart from what she can do herself.
+
+**As Bellatrix.**
+
+- **Harding Kain, and through him what is his.** "Kain is her puppet" [RULED CF-0760; RL-0204]; she "has been using Kain since book 1" [RULED B-0605]. She picked him for what he owns: "a billionaire who owns diamond mines that drilled into the earth" [RULED B-0258]. On the page he takes her direction and passes it down: "I'll have Jericho proceed as planned" [B1 L3098]. He does not see it as command: she is "capital with unclear terms: usable, until the terms arrived" [B1 L3102]. In Book 2 he is "the remaining horse" she backs [RULED B-0244]. No source says she gives orders to Kain's staff, security, foundation or police allies directly.
+- **The clone tanks.** She is "giving him endless clone avatars of himself" [RULED MC-0024]. The tank room is under Kain's tower and paid for by him ("All of them paid for." [B1 L5794]); the woman in it speaks as one who runs the work: "We have three more in storage. We can begin the bonding process within a week." [B1 L5820, speaker untagged]. The clone lab is also where Eidolon's body "presumably" comes from [RULED B-0612, holding].
+- **The Hearts' activation protocols.** She holds them and Kain's side cannot get them elsewhere: "Protocols his civilization does not possess." [B1 L3056]; "I will provide them when Dr. Jericho has completed his preliminary analysis." [B1 L3078]
+- **Eidolon (he/him).** Hers to cage and to hand over: "Bellatrix sees Eidolon as a weapon. Kind of an analogous of FAERIS drones to CADENS and the squad." [RULED B-0583]; she "provided him to Kain" [RULED B-0612]; "Over the city, the caged thing is turned loose." [B2 STORY]. The limit: these are "uncontrollable" forces [RULED B-0609], Kain finds the gift "defective" [RULED B-0602], and at the end of Book 2 "He lets go." [B2 STORY]
+- **The phone with no wire.** A line into Kain's office that his engineers cannot find and that "rang anyway when it chose to" [B1 L3040].
+- **The woman in the white coat,** if she is a separate person. The page has her speak for Bellatrix in the third person [B1 L5842, L5854]; the internal ruling makes her presumably Geneva, that is, Bellatrix's own avatar [RULED B-0251].
+- **Money of her own.** Nothing on record.
+
+**What she does not command.**
+
+- **The Conclave.** It commissioned her and recalled her; her return is "against the wishes of the conclave" [RULED log 2026-12-26].
+- **Faraz / Dr. Raz Jericho.** "He objects to her return; she goes anyway." [RULED RL-0202]; "he has no loyalty to Kain or Bellatrix" [RULED B-0140].
+- **CADENS.** As Naima she was a contractor who refused to join: "They never worked for us" [B1 L2216]. The phone voice knows CADENS ("CADENS observes. They do not enhance." [B1 L3090]) and the woman cites "the readings CADENS picked up" [B1 L5832]; no source says how she comes by them.
+
+**As Naima.** Nothing she commands is on record. What the family could call on, through "connections in the military" [B1 L174]: a truck "the U.S. Army conveniently provided … as though the military personnel were nothing more than a valet" [B1 L178]; "a childcare in a military complex" [B1 L176]; "a heavier authorization" for entering hostile nations [B1 L176]; a nanny [B1 L176]. Her estate after the recall went to the children as "an inheritance" and "the massive insurance payout" [B1 L360].
+
+**As Geneva.**
+
+- **A campaign and its staff.** Her staff write her notes ("a printed speech … covered in other people's notes" [B2 BEATS, move 5, shot 1]), beg her not to say the name [move 5, shot 6], and bring her time calls [move 5, shot 3]. She overrules them.
+- **A convention hall full of people.** "The room is hers." [B2 BEATS, move 6, shot 7]; the hall takes up the chant [move 6, shot 4]. The hall's security is not hers: private guards "booked two days before, paid for by Kain's foundation" [B2 BEATS, move 16, shot 3].
+- **The promise of office.** "after November nobody touches it" [B2 BEATS, move 5, shot 5]. She dies a candidate; she never holds the office.
+- **Director Harriet Bourn,** as a friend and not as a subordinate: Bourn comes to ask, and Geneva refuses her [B2 BEATS, move 5, shot 4].
+- **After death.** A city in mourning and a name others use: Kain "says the dead woman's name twice" [B2 BEATS, move 9, shot 3]. Nothing on record that Bellatrix can call on any of it once the avatar is dead.
 
 ---
 
@@ -385,39 +626,75 @@ See section 4. In brief: commissioned to Earth; lives as Naima; has Ahdia and Fi
 
 "Where they stand at the end of Book 2" is given from the sources only. For most of the squad, nothing ties her to them one by one.
 
+### Ruth Carter (Nightingale)
+
 **Ruth Carter (Nightingale).** Nothing on record between the two [PAIR RUTH_BELLATRIX]. As a group, the phone voice calls the Go Squad "subjects" and wants them "kept under strain" [B1 L3066, L3068]. In Book 2 Ruth is the one who faces Eidolon, Bellatrix's weapon, and he lets go [B2 STORY]. *End of Book 2:* Ruth does not know Bellatrix exists; nothing on record of Bellatrix's view of Ruth.
+
+### Tess Whitford (Gloom Girl)
 
 **Tess Whitford (Gloom Girl).** Nothing on record between the two [PAIR TESS_BELLATRIX]. One of the "subjects". *End of Book 2:* nothing on record.
 
+### Leah Turner (Battlea)
+
 **Leah Turner (Battlea).** Nothing on record [PAIR LEAH_BELLATRIX]. One of the "subjects". *End of Book 2:* nothing on record.
+
+### Victor Hernandez (Crimson Sable)
 
 **Victor Hernandez (Crimson Sable).** Nothing on record [PAIR VICTOR_BELLATRIX]. One of the "subjects". *End of Book 2:* nothing on record.
 
+### Ben Bukowski (Night Knight)
+
 **Ben Bukowski (Night Knight).** Nothing on record with Bellatrix [PAIR BEN_BELLATRIX]. With Geneva: he works security at her convention, reaches the stage after the shot "and there is nothing left to shield" [B2 BEATS, hall afterward, shot 2]; his Book 2 storyline "is the investigation of Geneva's assassination" [RULED B-0115]. *End of Book 2:* he does not know what Geneva was; nothing on record from her side.
+
+### Ryu Matsuda
 
 **Ryu Matsuda.** Nothing on record [PAIR RYU_BELLATRIX]. He stands in the wings beside Bourn while Geneva speaks [B2 BEATS, move 6, shot 1]. *End of Book 2:* nothing on record.
 
+### Ahdia Bacchus (Agent Auerbach)
+
 **Ahdia Bacchus (Agent Auerbach).** Her daughter [RULED CF-0757]. As Naima she is tender with her: tucks her hair, holds her, calls her "my queen", "my sweet", "my darling", "Ahdi" [B1 L238 to L250, L938], and is "stunned" by her mind [B1 L298]. As Bellatrix she wants her: "She doesn't actually want the seed. She wants Ahdia." [RULED B-0256]; "the big prize" [RULED B-0561]; the child "who is like her" [RULED B-0267, holding]. What she wants for her is that Ahdia "burn away her life force with the hyper seed" [RULED B-0281]. Their one meeting: "recognition in it going both directions, arriving with no words attached to it" [B1 L5334]; "It acknowledged her." [B1 L5338]; "she acknowledged Auerbach. That means something." [B1 L5842]. Ahdia's side: the parents' loss is the wound of her life [B1 L364, L792]; she had "questions, all of them" [B1 L5336]. *End of Book 2:* Bellatrix's first try nearly worked in Book 1 and Book 2 is the second try by other means [RULED B-0606]; Eidolon went to Ahdia's bed and found it empty [B2 STORY]. Ahdia does not know the thing in the corridor is her mother; no page or ruling says she has a name for it. Neither a couple nor a possibility: mother and daughter.
+
+### Diana (Ahdia Prime)
 
 **Diana (Ahdia Prime).** "Her mother, which Diana does not know." [RULED RL-0203]. "Bellatrix was Naima. Diana does not know." [RULED CF-0758]. In the last utopia Bellatrix showed Diana that Geneva was Bellatrix and held back that she was also Naima [RULED TM-0008, K-0511]. In our timeline "Diana allows Geneva to be killed" [RULED TM-0009] and was "present where Geneva was shot" [RULED B-0536]. *End of Book 2:* Diana knows Geneva was Bellatrix; she does not know Bellatrix was Naima. No source says whether Bellatrix knows Diana is in this timeline.
 
+### Leta Owolowo
+
 **Leta Owolowo.** Nothing on record [PAIR LETA_BELLATRIX]. *End of Book 2:* nothing on record.
+
+### Korede Owolowo
 
 **Korede Owolowo.** Nothing on record [PAIR KOREDE_BELLATRIX]. *End of Book 2:* nothing on record.
 
+### Director Harriet Bourn
+
 **Director Harriet Bourn.** Nothing on record with Bellatrix [PAIR BOURN_BELLATRIX]. With Naima: Bourn's agency sent the parents to Montana; "We asked more than once. They said no every time, and then they went anyway." [B1 L2216, Mack]. With Geneva: "Geneva is tied to Harriet Bourn." [RULED B-0128]; "Bourn: the personal, direct relationship with Geneva; protecting the agency, for which the election is pivotal." [RULED B-0156]. Geneva calls her Harriet, feeds her, promises her agency is safe "after November", gives her the crossed-out page, fixes her collar [B2 BEATS, move 5]; "It is the first time in the book she has been anyone's friend." [B2 BEATS, move 5, shot 2]. Geneva dies turning to smile at her [B2 BEATS, move 6 shot 7; move 7 shot 7]. Bourn kneels "with both hands on her friend until the medics take her hands away" [B2 BEATS, hall afterward, shot 6]. *End of Book 2:* Bourn has lost her friend and keeps the page; she does not know what Geneva was [RULED B-0159]. From Bellatrix's side after the death, nothing on record.
+
+### Harding Kain
 
 **Harding Kain.** "He is her puppet." [RULED RL-0204]. She "puppets Kain because he is a billionaire who owns diamond mines that drilled into the earth. She guides him to the hyper seed." [RULED B-0258]. "Bellatrix has been using Kain since book 1" [RULED B-0605]. She gives him "endless clone avatars of himself" [RULED MC-0024]. The phone voice offers him "partnership" [B1 L3062] and tells him "That is not your concern." [B1 L3072]. The woman in the tank room: "Forty-seven thought he was special too. Thought the Heart made him more than a vessel." [B1 L5816]; "She isn't done with you, Kain. Any of you." [B1 L5854]. His side: she is "usable, until the terms arrived" [B1 L3102]. In Book 2: "she has to back the remaining horse" [RULED B-0244]; "He needs to win. She gives him a tool" [RULED B-0603]; he thinks the tool "defective" [RULED B-0602], meaning he sees Eidolon "Not as an equal. As a thing." [RULED B-0611]. *End of Book 2:* "Kain wins." [B2 STORY]. Her horse came in. He is still her puppet; nothing rules a change.
 
+### Chief John Whitford
+
 **Chief John Whitford.** Nothing on record [PAIR WHITFORD_BELLATRIX]. *End of Book 2:* nothing on record.
+
+### Eidolon
 
 **Eidolon (he/him).** "She tore him, a fragment of fear, out of a single whole being." [PAIR EIDOLON_BELLATRIX; RULED B-0242]. "Bellatrix sees Eidolon as a weapon. Kind of an analogous of FAERIS drones to CADENS and the squad." [RULED B-0583]. She put him in a human body [RULED B-0597], which "REALLY fucks with them" [RULED B-0582]. She "gives him away as a tool and never thinks about what he feels" [PAIR; RULED B-0603]. He is "a mutilated portion of themselves, experiencing thoughts for the first time" [RULED B-0608]. The beat's own label for the two: "keeper and kept" [PAIR, tearing shot 9]. *End of Book 2:* he has let go and the fear has lifted [B2 STORY]; the lab his body stood in has burned [B2 STORY]. What Bellatrix makes of that is not on record.
 
+### Bellatrix
+
 **Bellatrix.** Herself. See the whole file.
+
+### The Secretary of Defense
 
 **The Secretary of Defense.** Nothing on record with Bellatrix [PAIR SECDEF_BELLATRIX]. With Geneva, in the ratified beat: "The Secretary of Defense wants Bourn's shop gone, and one election decides it. Geneva tells her to stop counting; after November nobody touches it." [B2 BEATS, move 5, shot 5]. *End of Book 2:* Geneva is dead and cannot keep that promise; nothing else on record.
 
+### Dr. Raz Jericho
+
 **Dr. Raz Jericho.** "Jericho is Faraz, ruled 2026-12-26" [RULED B-0264, in its note]; "In every timeline it is Faraz, as Jericho, who has Geneva shot." [RULED TM-0012]. As Faraz: "Fell in love in their human avatars and had a family." [RULED RL-0200]; "In their true forms no longer lovers; something lingers that neither can handle." [RULED, CHR-NAIMA]; "He objects to her return; she goes anyway." [RULED RL-0202]. On the page as Faraz and Naima: she calls him "Dear" [B1 L192]; "Your father knows everything! Or so he says." [B1 L288]; they trade looks over the children [B1 L228, L298, L304]. As Jericho: "he has no loyalty to Kain or Bellatrix. He's an opportunist, looking to become a god." [RULED B-0140]. The phone voice on him: "He will fail," [B1 L3054]; "Protocols his civilization does not possess." [B1 L3056]. He shoots Geneva [RULED B-0016]. *End of Book 2:* he has killed her avatar and is not caught; "each loss Bellatrix reacts to in Book 2 starts with him" [RULED B-0267, holding]. No source says Bellatrix knows who fired. Once a couple as avatars; ruled no longer lovers.
+
+### Firas Bacchus
 
 **Firas Bacchus.** Her son [RULED CF-0757]. As Naima: "Firas, my king" [B1 L230]; she carries him asleep to the tent [B1 L308]; she wants him to struggle and grow: "Firas needs to learn to solve problems on his own." [B1 L242]. Held as theory: "Firas, at home being human, looks to her as if he needs nothing." [RULED B-0267]. The author's open question: "why Ahdia and not Firas as well" [RULED B-0265]. She "cannot save [him] from his choices at the end of book 1 to sacrifice himself" [RULED log 2026-12-26]. His side: "After mama and papa . . ." … "I couldn't eat, I couldn't sleep." [B1 L662]. It is his injection that pulls Ahdia out of the corridor and ends Bellatrix's first try [B1 L5340 to L5350; RULED B-0606]. *End of Book 2:* Firas is dead (end of Book 1). No pair file exists for the two.
 
@@ -451,6 +728,47 @@ See section 4. In brief: commissioned to Earth; lives as Naima; has Ahdia and Fi
 - Kain has heard the name "Bellatrix" [B1 L5826]. What he understands her to be is not stated; the phone voice and the woman never explain themselves to him [B1 L3074].
 - The squad know nothing of her.
 - The reader of Book 1 has the name, the corridor, and the unnamed woman; the reader is not told that Naima is Bellatrix.
+
+### Who knows about them
+
+Who knows her secrets, her identity and her powers at the end of Book 2. Stated or shown only.
+
+**That Bellatrix exists.**
+
+- *The Conclave.* It sent her and recalled her [RULED CF-0755; log 2026-12-26].
+- *Faraz / Dr. Raz Jericho.* The other superior being, commissioned with her [RULED log 2026-12-26].
+- *Harding Kain.* He is told "Agent Auerbach saw Bellatrix." and asks "During the singularity?" without asking who she is [B1 L5826, L5830]. What he takes her to be is not stated.
+- *The woman in the white coat.* She names Bellatrix and says what she does and does not do [B1 L5842]. Internally she is presumably Geneva [RULED B-0251].
+- *Diana (Ahdia Prime).* Bellatrix revealed herself to her in the last utopia [RULED TM-0008; K-0510].
+- *Ahdia Bacchus (Agent Auerbach).* She has seen the being and been acknowledged by it [B1 L5334, L5338]. She has no name for it on the page and has told nobody [B1 L5522].
+- *Eidolon (he/him).* He was looked at, torn and caged by her [B2 BEATS, the tearing]; he is "experiencing thoughts for the first time" [RULED B-0608]. What he knows of who she is is not stated.
+- *CADENS.* Its instruments recorded that Ahdia "transcended. Briefly. Made contact with higher-dimensional space." [B1 L5832]. No source says CADENS knows of Bellatrix.
+
+**That Naima was Bellatrix.**
+
+- *Faraz / Jericho,* her partner in the avatars [RULED RL-0200].
+- *The Conclave* [RULED log 2026-12-26].
+- Nobody else on record. Diana does not know [RULED CF-0758; K-0511]. Ahdia and Firas were left "with no explanation" [RULED CF-0757].
+
+**That Geneva was Bellatrix.**
+
+- *Diana (Ahdia Prime)* [RULED TM-0008].
+- *Faraz / Jericho* objected to her return [RULED RL-0202] and in every timeline has Geneva shot [RULED TM-0012]. No source states in so many words what he knows of the Geneva avatar.
+- Nobody in Book 2 learns it: "This is not made known in Book 2." [RULED B-0159]. Bourn, who knew Geneva best, knew her as a friend only [B2 BEATS, move 5].
+
+**That the voice on the phone and the woman in the coat are hers.** Nobody on the page. Kain deals with both and is told nothing [B1 L3074]. The links are rulings [RULED B-0281, B-0251].
+
+**Her powers.**
+
+- *Kain* has seen the phone that rings with no wire, heard his sealed decisions told back to him, and found the woman standing where "she had not been there a moment ago" [B1 L3040, L3052, L5800]. He has the clones [B1 L5794].
+- *Ahdia* has seen her in two places at once [B1 L5332].
+- *Eidolon* has had her reach into him [B2 BEATS, tearing shot 6].
+- *Diana* knows she takes an avatar [RULED TM-0008].
+- That she can travel in time, and the floor she keeps: nobody on record but the author's rulings [RULED PW-0007].
+
+**Who knows she is behind Kain.** Kain himself, in part: "She isn't done with you, Kain." [B1 L5854]. The squad, CADENS and the public: nothing on record.
+
+**The reader.** After Book 1: the name, the corridor, the phone voice and the unnamed woman, with none of them joined to Naima. Book 2 as it stands adds the tearing, where "Nobody is named and nothing is explained." [B2 BEATS, the tearing note], and keeps Geneva's nature back [RULED B-0159].
 
 ---
 

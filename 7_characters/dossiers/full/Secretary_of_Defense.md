@@ -30,6 +30,49 @@ The nearest things on record:
 - At the ball he is "a man with his own security who is not police" at the head table [B2 BEATS, move 15 shot 2; the shot is Claude's draft wording, ratified as laid out under B-0404].
 - At the ball, seen by Tess through a gap in a curtain: "her father and the Secretary finishing each other's sentences, a nickname, a hand on a shoulder." [B2 BEATS, move 15 shot 6; Claude's draft wording]. Which man's hand, and what the nickname is, are not given.
 
+### Seen through whose eyes
+
+No description of his body or face exists under anyone's eyes. What is said of him, filed by whose view it comes through:
+
+- **Chief John Whitford** (speaking aloud to Kain, in Kain's point-of-view chapter). The golfing partner: "The Secretary of Defense and I golf regularly. Montclair Country Club, every third Thursday when he’s in town." [B1 L2840]. The mood: "He was less than pleased about learning that CADENS tech was being used to help vigilantes beat up local precincts." [B1 L2842]. The drinking and the manner: "He implied it. Heavily. After his third whiskey." [B1 L2846]. The limit: "Only the Secretary of Defense has direct contact with their leadership, and even he can’t give them orders." [B1 L2826]. In Book 2, to his daughter: "an old friend" [B2 STORY]; draft: "Her father, pleased: the Secretary of Defense, an old friend." [B2 BEATS, move 15 shot 2].
+- **Harding Kain** (his thoughts and his speech, Chapter 17). In thought: "A person above the Secretary of Defense, with no name and no budget line." [B1 L2832]; "Or the Secretary had wanted it carried. That was likelier. Men that senior did not slip. They delivered." [B1 L2848]. Aloud: "So the Secretary of Defense is angry, but powerless. And in his powerlessness, he shared information he shouldn’t have." [B1 L2866]
+- **Mack** (speaking on comms to Overseer, Chapter 28): "Pentagon wanted assurances. SecDef wanted contingencies. We stopped waiting." [B1 L5140]
+- **Tess Whitford** (Book 2, the ball). The only eyes that see him in person. Over her father's shoulder during the dance: "an empty chair, and a man with his own security who is not police." [B2 BEATS, move 15 shot 2, draft]. Through the gap in the curtain: "her father and the Secretary finishing each other's sentences, a nickname, a hand on a shoulder. They have known each other a long time and they are in something together. Kain between them, raising a glass." [B2 BEATS, move 15 shot 6, draft]. In the story file: "What she can see is that her father and the Secretary go back a long way and are in something together." [B2 STORY]
+- **Director Harriet Bourn and Geneva Windrow** (backstage at the convention; he is spoken of, not seen): "The Secretary of Defense wants Bourn's agency gone; Geneva promises that after November nobody touches it." [B2 STORY]
+- **The author** (rulings, not a character's view): "I only know them by 'Yes, sir.'" [RULED B-0573]; "I think we go with Rumsfeld because Kain isn't president yet" [RULED B-0594].
+- **Narrator:** nothing on record. No passage of plain narration describes him.
+
+### Their places
+
+Nothing on record. No room, home, office or vehicle is given as his or described.
+
+Places he is put in that are not his:
+
+- Montclair Country Club, where he golfs with Whitford "every third Thursday when he’s in town" [B1 L2840]. The club is named, not described; Kain's thought gives it only "the same clubhouse weather" [B1 L2848]. "when he’s in town" is the one statement on where he lives: not always in the city.
+- "the Pentagon", named twice as the institution behind him, never shown [B1 L2850, L5140].
+- The head table at the policeman's ball, and an upstairs room there with a window and a curtain [B2 STORY] [B2 BEATS, move 15, draft].
+- Draft only: "A room with the march on its screens." at move 24, where he, Whitford and Kain watch [B2 BEATS, move 24 shot 15].
+
+### Signature objects
+
+Nothing on record that he carries or wears.
+
+The nearest things attached to him:
+
+- Whiskey: "After his third whiskey." [B1 L2846]
+- The document that came from him and is in Whitford's jacket by Chapter 17: "a second document, thinner, unstamped, deniable: specifications, operating parameters, and a last page with a single heading. VULNERABILITIES." [B1 L2872]. He is never shown holding it.
+- "his own security who is not police" [B2 BEATS, move 15 shot 2, draft].
+
+### How they are staged
+
+- **Book 1:** never staged. He is offstage in both scenes that mention him; he arrives only as a title in other men's mouths [B1 L2826 to L2870, L5140].
+- **Book 2, first entrance:** already seated. "At the head table sits the Secretary of Defense, an old friend." [B2 STORY]. In the draft beats he is first read from a distance, in passes, as Tess turns in the father-daughter dance: "Over his shoulder, each time they come round, she reads the head table: an empty chair, and a man with his own security who is not police." [B2 BEATS, move 15 shot 2, draft]. He is named by the chief, not by himself.
+- **With Kain:** Kain "arrives late and sits between the two men" [B2 STORY]; draft: Kain "takes the empty chair, between the chief and the Secretary." [B2 BEATS, move 15 shot 4]
+- **Upstairs:** seen from outside and below, through a window and "the gap in the curtain", heard only in part [B2 STORY] [B2 BEATS, move 15 shot 6, draft].
+- **Move 22, draft only:** his act reaches the squad "on the same television nobody is watching" [B2 BEATS, move 22 shot 10; Claude's holding pick].
+- **Ruled, on how any of it is shown:** "The narrative won't reveal the machinations, just the blindness of the characters being put through it." [RULED B-0211]
+- Lighting, dress and entrance in public: nothing on record.
+
 ---
 
 ## 3. Voice
@@ -48,6 +91,10 @@ What is reported of his speech:
 
 Verbal habits: none can be drawn beyond implication over statement, and that from one passage.
 
+### Narration from inside them
+
+Nothing on record. He never holds the point of view. The Chapter 17 scene that discusses him is in Kain's point of view [B1 L2796 to L2880]; in Book 2 he is seen from Tess's side at the ball [B2 STORY].
+
 ---
 
 ## 4. History before the story, as stated
@@ -59,6 +106,16 @@ Verbal habits: none can be drawn beyond implication over statement, and that fro
 - Model for the character: Rumsfeld. Author: "I think we go with Rumsfeld because Kain isn't president yet" [RULED B-0594]. Attached to that ruling, and marked there as a reading offered by Claude and not ruled: he distrusts the rival intelligence agency, goes around it, and is driven by certainty and conviction, not money.
 
 Nothing else. No birthplace, family, service record, party, or how he got the job.
+
+### Before Book 1 opens
+
+No date is given for anything. In order, as far as the sources allow:
+
+1. **Long before (undated).** He and John Whitford become friends. Stated only from Book 2: "an old friend" [B2 STORY]; they "go back a long way" [B2 STORY]. How and when they met is not stated.
+2. **Before Chapter 17 (undated).** He holds the office of Secretary of Defense and is the only official with "direct contact" to CADENS's leadership, without authority over it [B1 L2826]. When he took office is not stated.
+3. **A standing custom by Chapter 17.** Golf with Whitford at Montclair Country Club, "regularly", "every third Thursday when he’s in town" [B1 L2840].
+
+Not before Book 1 opens, but before the scene that reports it: at one of those golf days, after CADENS technology had been "used to help vigilantes beat up local precincts", he lets Whitford understand what CADENS is and passes on its vulnerabilities [B1 L2842 to L2846, L2870 to L2872]. That falls inside Book 1's events, offstage.
 
 ---
 
@@ -80,6 +137,34 @@ Nothing else. No birthplace, family, service record, party, or how he got the jo
 
 **Standing problem the author named:** in the endorsed reader notes, "When they go over Kain's head near the end, I can't tell what they want that he doesn't, so the split reads as arranged." [RULED B-0573]. The later rulings B-0591 to B-0596 and B-0617, B-0618 are the answer given so far. The split still has to be seeded earlier in the book; where is not decided [RULED B-0578].
 
+The same material, split by where it comes from:
+
+### Ruled
+
+- **Wants:** "the Secretary of Defense wants to get rid of CADENS." [RULED B-0591]. With Whitford, "alternate more human solutions for attaining their shared goals, and they're close to enacting it." [RULED B-0618]. To keep his position: "they need him to maintain their positions." [RULED B-0617]
+- **Fears:** nothing ruled as a fear. The nearest: he and Whitford are "in deep enough in the criminality that they can't afford to burn bridges with Kain." [RULED B-0617]
+- **Reasons:** "SecDef should be more about convictions than money. Or be a russian spy. Something more sinister." [RULED B-0592]. "I think we go with Rumsfeld because Kain isn't president yet" [RULED B-0594]. "Which is ironic because he aligns with the greatest threat in the country" [RULED B-0595]. At move 24 he "starts to see what Kain is, and moves without him" [RULED B-0596; Claude's wording, accepted by the author with "I'll take it. keep going"]. Of the reasons the author named for stepping in at 24, his favourite is that he and Whitford "do not trust Kain to have it": "the enemy fails to finish because its members want different things" [RULED B-0528].
+- **Still looking:** the author asked "What American SecDef could be a useful analogous." [RULED B-0593]; answered by the Rumsfeld ruling [RULED B-0594].
+
+### On the page
+
+Book 1 only; Book 2 is not yet prose.
+
+- **Wants:** "SecDef wanted contingencies." [B1 L5140]. By Kain's reading, he wanted the CADENS information to reach someone: "Or the Secretary had wanted it carried. That was likelier." [B1 L2848]
+- **Fears:** nothing on the page.
+- **Reasons:** "He was less than pleased about learning that CADENS tech was being used to help vigilantes beat up local precincts." [B1 L2842]. "Apparently the Overseer doesn’t clear operational details with the Pentagon. Just does what they want." [B1 L2850]. "So the Secretary of Defense is angry, but powerless. And in his powerlessness, he shared information he shouldn’t have." [B1 L2866]
+- **Book 2 story file (not prose):** "The Secretary of Defense wants Bourn's agency gone" [B2 STORY]; killing the protesters "is too far for Whitford and the Secretary, who have their own measures. They start working around him." [B2 STORY]
+
+### What they do not feel
+
+No source states outright a feeling he lacks. What is ruled or plainly shown:
+
+- Money does not drive him: "more about convictions than money" [RULED B-0592].
+- He does not trust Kain to finish it [RULED B-0528], and he does not serve him: Kain "isn't president yet" [RULED B-0594].
+- He has no stomach for killing the protesters: "a step too far" [RULED B-0618].
+
+Beyond these, nothing on record.
+
 ---
 
 ## 6. Powers, skills and limits
@@ -100,6 +185,17 @@ Nothing else. No birthplace, family, service record, party, or how he got the jo
 - CADENS's own people act without waiting for him: "SecDef wanted contingencies. We stopped waiting." [B1 L5140]
 - He does not know who the Go Squad are: "Kain, Whitford and the Secretary do not know who the squad are" [RULED B-0666].
 - He is in the criminality too deep to break with Kain [RULED B-0617].
+
+### What they command
+
+- **The Pentagon.** He is its head by office; it is named as the body the Overseer does not clear things with [B1 L2850] and as wanting "assurances" at the Book 1 climax [B1 L5140]. No order of his to it is shown.
+- **A security detail of his own,** "not police" [B2 BEATS, move 15 shot 2, draft].
+- **"Their own people",** shared with Whitford, sent in over Kain's head at move 24 [B2 BEATS, move 24 shot 15, draft]. The story file says only that the two "have their own measures" [B2 STORY]. The beats mark it open: "Who exactly the Secretary and the chief send."
+- **Classified material on CADENS,** enough to hand on its specifications and vulnerabilities [B1 L2870 to L2872].
+- **A channel to CADENS's leadership** that no one else in government has, with no power to order through it [B1 L2826].
+- **Draft only:** the power to suspend Bourn's agency [B2 BEATS, move 22 shot 10; Claude's holding pick, B-0540].
+- **Does not command:** CADENS ("even he can’t give them orders" [B1 L2826]); Mack's strike team ("We stopped waiting." [B1 L5140]); Kain, Whitford's police or TRIOMF Security (nothing on record gives him any of them).
+- **Money, staff by name, machines:** nothing on record.
 
 ---
 
@@ -152,24 +248,77 @@ No ruling read places him in Book 3 or after. See section 11 for one old-plan li
 
 ## 8. Relationships
 
-- **Ruth Carter (Nightingale).** Nothing on record between them [PAIR RUTH_SECDEF: 0 lines, 0 scenes]. He does not know who she is [RULED B-0666]. End of Book 2: no relationship; she is one of the masked "terrorists" his side could not identify.
-- **Tess Whitford.** His old friend's daughter. She is at the ball where he sits at the head table, and she eavesdrops on him, Whitford and Kain from a balcony [B2 STORY]. "She uncovers the secdef and her father are in cahoots during the policeman's ball" [RULED B-0161]. Nothing shows he notices her or knows she is Go Squad. End of Book 2: she knows what he is part of; he knows nothing about her on record.
-- **Leah Turner.** Nothing on record [PAIR LEAH_SECDEF].
-- **Victor Hernandez.** Nothing on record between the two themselves [PAIR VICTOR_SECDEF]. The ruling that had his and Whitford's people take Victor is replaced [RULED B-0675]. End of Book 2: nothing.
-- **Ben Bukowski.** Nothing on record between them [PAIR BEN_SECDEF]. One conditional link: what he, Kain and Whitford settle at the ball has to be what Ben walks into at the town hall, if that villain scene is at the ball [RULED B-0628]. Ben (or Leah) is the one with whom Tess's overheard line clicks [RULED B-0166].
-- **Dr. Ryu Matsuda.** Nothing on record between them [PAIR RYU_SECDEF]. Ryu administers the CR-7 the Secretary could object to on cost [RULED B-0323].
-- **Ahdia Bacchus.** Nothing on record between them [PAIR AHDIA_SECDEF]. Indirect only: her injections, "hundreds of thousands of dollars" each to taxpayers, are the thing he could call Bourn out for [RULED B-0323]. In Book 1 his department is told the Overseer wants "to monitor enhanced individuals in urban environments. Go Squad qualifies." [B1 L2850]. No sign he knows her name.
-- **Diana (Ahdia Prime).** Nothing on record [PAIR DIANA_SECDEF].
-- **Leta Owolowo.** Nothing on record [PAIR LETA_SECDEF]. She leads the protesters whom Kain wants killed and whom he will not see killed [RULED B-0618], but no source connects him to her by name.
-- **Korede Owolowo.** In the same ballroom at move 15 as Tess's date; no exchange [PAIR KOREDE_SECDEF: 1 shared scene, 0 lines].
-- **Director Harriet Bourn (Overseer).** The fullest of his relationships after Whitford and Kain, and still thin. She outranks him in the only chain that matters to him: "A person above the Secretary of Defense" [B1 L2832]; "CADENS operates under Overseer’s complete control, not his" [B1 L2870]; she "doesn’t clear operational details with the Pentagon" [B1 L2850]. He is the only official with direct contact to her [B1 L2826]. He leaked her agency's vulnerabilities to the police chief [B1 L2870 to L2872]. Her people stopped waiting for his "contingencies" [B1 L5140]. In Book 2 he wants her agency gone [RULED B-0591] [B2 STORY], needs a scene with her that makes the shutdown threat known [RULED B-0157], and could call her out over the cost of Ahdia's injections [RULED B-0323]. No scene between them exists in any source read. End of Book 2: he is her institutional enemy. Whether CADENS is suspended is unsettled (draft holding pick only).
-- **Harding Kain.** Never in a scene together in Book 1; the Secretary's information reaches Kain through Whitford, and Kain suspects it was meant to: "Men that senior did not slip. They delivered." [B1 L2848]. In Book 2 they sit at one table and go upstairs together at the ball [B2 STORY]. He serves the sitting administration, not Kain [RULED B-0594]; he "aligns with the greatest threat in the country" [RULED B-0595]; at 24 he "starts to see what Kain is, and moves without him" [RULED B-0596]; killing the protesters is a step too far for him [RULED B-0618]; Kain may have screwed him over, he may resent Kain, and he needs Kain to keep his position [RULED B-0617]. End of Book 2: Kain has won the presidency [B2 STORY]. The Secretary is tied to a man he has seen clearly, resents, and cannot afford to leave.
-- **Chief John Whitford.** His one personal tie. Golf at Montclair Country Club every third Thursday when he is in town [B1 L2840]; the whiskey and the heavy implying [B1 L2846]; the slipped document [B1 L2870]. In Book 2 the chief calls him "an old friend" [B2 STORY]; they "go back a long way and are in something together" [B2 STORY]; draft: "finishing each other's sentences, a nickname, a hand on a shoulder" [B2 BEATS]. "In cahoots" [RULED B-0161]. They act as a pair in every ruling about the split [RULED B-0528, B-0617, B-0618], and share one set of chess pieces [RULED B-0570 working set]. End of Book 2: still allied, both resenting Kain, both needing him.
-- **Eidolon.** Nothing on record [PAIR SECDEF_EIDOLON]. No source says he knows Eidolon exists.
-- **Bellatrix.** Nothing on record [PAIR SECDEF_BELLATRIX].
-- **The Secretary of Defense.** Himself.
-- **Dr. Jericho.** Nothing on record in rulings, Book 1 or the Book 2 story [PAIR SECDEF_JERICHO]. Old-plan lines only; see section 11.
-- **Firas.** Nothing on record. No pair file exists.
+### Ruth Carter (Nightingale)
+
+Nothing on record between them [PAIR RUTH_SECDEF: 0 lines, 0 scenes]. He does not know who she is [RULED B-0666]. End of Book 2: no relationship; she is one of the masked "terrorists" his side could not identify.
+
+### Tess Whitford
+
+His old friend's daughter. She is at the ball where he sits at the head table, and she eavesdrops on him, Whitford and Kain from a balcony [B2 STORY]. "She uncovers the secdef and her father are in cahoots during the policeman's ball" [RULED B-0161]. Nothing shows he notices her or knows she is Go Squad. End of Book 2: she knows what he is part of; he knows nothing about her on record.
+
+### Leah Turner
+
+Nothing on record [PAIR LEAH_SECDEF].
+
+### Victor Hernandez
+
+Nothing on record between the two themselves [PAIR VICTOR_SECDEF]. The ruling that had his and Whitford's people take Victor is replaced [RULED B-0675]. End of Book 2: nothing.
+
+### Ben Bukowski
+
+Nothing on record between them [PAIR BEN_SECDEF]. One conditional link: what he, Kain and Whitford settle at the ball has to be what Ben walks into at the town hall, if that villain scene is at the ball [RULED B-0628]. Ben (or Leah) is the one with whom Tess's overheard line clicks [RULED B-0166].
+
+### Dr. Ryu Matsuda
+
+Nothing on record between them [PAIR RYU_SECDEF]. Ryu administers the CR-7 the Secretary could object to on cost [RULED B-0323].
+
+### Ahdia Bacchus
+
+Nothing on record between them [PAIR AHDIA_SECDEF]. Indirect only: her injections, "hundreds of thousands of dollars" each to taxpayers, are the thing he could call Bourn out for [RULED B-0323]. In Book 1 his department is told the Overseer wants "to monitor enhanced individuals in urban environments. Go Squad qualifies." [B1 L2850]. No sign he knows her name.
+
+### Diana (Ahdia Prime)
+
+Nothing on record [PAIR DIANA_SECDEF].
+
+### Leta Owolowo
+
+Nothing on record [PAIR LETA_SECDEF]. She leads the protesters whom Kain wants killed and whom he will not see killed [RULED B-0618], but no source connects him to her by name.
+
+### Korede Owolowo
+
+In the same ballroom at move 15 as Tess's date; no exchange [PAIR KOREDE_SECDEF: 1 shared scene, 0 lines].
+
+### Director Harriet Bourn (Overseer)
+
+The fullest of his relationships after Whitford and Kain, and still thin. She outranks him in the only chain that matters to him: "A person above the Secretary of Defense" [B1 L2832]; "CADENS operates under Overseer’s complete control, not his" [B1 L2870]; she "doesn’t clear operational details with the Pentagon" [B1 L2850]. He is the only official with direct contact to her [B1 L2826]. He leaked her agency's vulnerabilities to the police chief [B1 L2870 to L2872]. Her people stopped waiting for his "contingencies" [B1 L5140]. In Book 2 he wants her agency gone [RULED B-0591] [B2 STORY], needs a scene with her that makes the shutdown threat known [RULED B-0157], and could call her out over the cost of Ahdia's injections [RULED B-0323]. No scene between them exists in any source read. End of Book 2: he is her institutional enemy. Whether CADENS is suspended is unsettled (draft holding pick only).
+
+### Harding Kain
+
+Never in a scene together in Book 1; the Secretary's information reaches Kain through Whitford, and Kain suspects it was meant to: "Men that senior did not slip. They delivered." [B1 L2848]. In Book 2 they sit at one table and go upstairs together at the ball [B2 STORY]. He serves the sitting administration, not Kain [RULED B-0594]; he "aligns with the greatest threat in the country" [RULED B-0595]; at 24 he "starts to see what Kain is, and moves without him" [RULED B-0596]; killing the protesters is a step too far for him [RULED B-0618]; Kain may have screwed him over, he may resent Kain, and he needs Kain to keep his position [RULED B-0617]. End of Book 2: Kain has won the presidency [B2 STORY]. The Secretary is tied to a man he has seen clearly, resents, and cannot afford to leave.
+
+### Chief John Whitford
+
+His one personal tie. Golf at Montclair Country Club every third Thursday when he is in town [B1 L2840]; the whiskey and the heavy implying [B1 L2846]; the slipped document [B1 L2870]. In Book 2 the chief calls him "an old friend" [B2 STORY]; they "go back a long way and are in something together" [B2 STORY]; draft: "finishing each other's sentences, a nickname, a hand on a shoulder" [B2 BEATS]. "In cahoots" [RULED B-0161]. They act as a pair in every ruling about the split [RULED B-0528, B-0617, B-0618], and share one set of chess pieces [RULED B-0570 working set]. End of Book 2: still allied, both resenting Kain, both needing him.
+
+### Eidolon
+
+Nothing on record [PAIR SECDEF_EIDOLON]. No source says he knows Eidolon exists.
+
+### Bellatrix
+
+Nothing on record [PAIR SECDEF_BELLATRIX].
+
+### The Secretary of Defense
+
+Himself.
+
+### Dr. Jericho
+
+Nothing on record in rulings, Book 1 or the Book 2 story [PAIR SECDEF_JERICHO]. Old-plan lines only; see section 11.
+
+### Firas
+
+Nothing on record. No pair file exists.
 
 ---
 
@@ -187,6 +336,18 @@ No ruling read places him in Book 3 or after. See section 11 for one old-plan li
 - That Tess Whitford overheard him at the ball (nothing on record says he learns it).
 
 **Not on record either way:** whether he knows about Kain's clones or the lab under TRIOMF, Eidolon, Bellatrix, Jericho's role, Ahdia's name or powers, Exile Island, or who shot Geneva Windrow.
+
+### Who knows about them
+
+He has no secret identity and no powers. What he has to hide is the leak and the alliance.
+
+- **That he passed CADENS's vulnerabilities out of the Pentagon:** Whitford, who carried the document [B1 L2870 to L2872], and Kain, who read it and judged the leak deliberate [B1 L2848, L2872]. Nothing on record says Bourn or anyone at CADENS knows.
+- **That he wants CADENS gone:** Bourn and Geneva Windrow speak of it backstage [B2 STORY]. Geneva is then shot dead on stage [B2 STORY].
+- **That he held up the Book 1 strike with "contingencies":** Mack, and Overseer, to whom Mack says it [B1 L5138 to L5140].
+- **That he and Whitford are in something together with Kain:** Whitford and Kain, as parties to it; Tess, from the ball [RULED B-0161]; the squad at the Academy whiteboard from move 23, when the line clicks [B2 STORY] [RULED B-0162, B-0166]. Korede was in the ballroom; nothing says he heard anything [PAIR KOREDE_SECDEF].
+- **That he and Whitford moved without Kain at 24:** Kain, who answers it out of spite at 27 [RULED B-0617] [B2 STORY].
+- **The public:** nothing on record says any of this is public. The proof in the lab burned [B2 STORY].
+- **His open motive (conviction, or "a russian spy"):** unsettled by the author [RULED B-0592], so no one in the story is on record as knowing it.
 
 ---
 

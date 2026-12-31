@@ -67,6 +67,145 @@ The Book 1 page gives no age, no height, no hair, and no eye colour for Ruth. Wh
 **Her home, as Ahdia finds it**
 - "Upstairs, the apartment door was unlocked. The woman fought crime on a volunteer basis and did not lock her fro[nt door]… The New England Journal of Medicine on the nightstand, bristling with sticky notes, a trauma surgery text underneath it. Tactical gear hung behind the winter coats, squared away with terrible neatness. The fridge wore photographs of Ruth and Firas, years of them". [B1 L2092]
 
+### Seen through whose eyes
+
+The descriptions above, filed by the view each comes through, with further ones from the page added. Line numbers already quoted above are given by cite only.
+
+**Through Ahdia** (Book 1 Ch3–7, Ch13–14, end of Ch20, Ch26–29)
+- Already above: the hug [B1 L370]; the smile going with the drink [B1 L386, L388]; the medical bag and the smaller case [B1 L446, L464]; "Professional mask cracking slightly" [B1 L494]; the windbreaker [B1 L816]; the raised eyebrows and the walk away [B1 L828]; the gazelle stride [B1 L830]; the smug smile from the roof [B1 L832]; the feet-first drop to the catwalk [B1 L864]; "fluid as water finding a drain" on the drone footage [B1 L1740]; the apartment [B1 L2092]; the hands on her throat seen on a monitor [B1 L4788]; the corner, talking into her collar [B1 L4810]; boots skidding through glass [B1 L5198].
+- "Another accomplished go-getter, Ruth was an ER doctor, about as high-stakes and stressful as Ahdia could imagine." [B1 L374]
+- "Doctor money was real money." [B1 L446]
+- "Ruth had her gloves on, scissors cutting through his tactical gear like it was tissue paper". [B1 L450]
+- "Ruth's hands moved fast, connecting the vial to the syringe, checking measurements. Very Breaking Bad, except less meth and more saving her brother's life." [B1 L472]
+- "checking his vitals every twenty minutes with the focus of someone who was either saving a life or documenting a failure. Possibly both." [B1 L528]
+- "that thing where she pressed two fingers to his wrist and stared at her watch. Very doctor-like." [B1 L554]
+- "Ruth's voice had that weird mix of pride and terror." [B1 L560]
+- "The last thing Ahdia saw before she passed out was Ruth being hit in the back of the head with the butt of a pistol." [B1 L936]
+- "Ruth was kneeling down, her arms tied behind her back. She was surrounded by men with guns, too many to count, some shrouded in the darkness where the light didn't illuminate." [B1 L954]
+- "The woman fought crime on a volunteer basis and did not lock her front door, and Ahdia stood in the hallway a moment feeling offended on her behalf." [B1 L2092]
+- "Ruth stood in the doorway with a hard case under one arm." [B1 L3670]
+- "all four of them moved when she spoke, and not one of them looked at her while they did it. Ahdia found that with her attention like a tongue finds a chipped tooth. She had absolutely no idea what she was looking at." [B1 L4810]
+- Ahdia names her habit when she sees Firas do it: "the thing Ruth does, running his eyes methodically over her ribs, her arm, her bare feet, filing injuries." [B1 L4912]
+- "Ruth had both hands locked on the arm that had come back far enough to hold, her face pulled out of shape with it, screaming something the roar took before it got anywhere." [B1 L5354]
+
+**Through Firas** (Ch1, Ch12)
+- In Ch1 she is a voice only: "the radio informed" [B1 L152]; "the Nightingale said." [B1 L156]
+- "Ruth had ordered bed and he had bargained her down to this, seated, one morning only." [B1 L1468]
+- Already above: arms folded in the doorframe, "the cadence she saved for bad labs" [B1 L1472].
+- "The room loosened by a degree, but Ruth did not." [B1 L1580]
+- "The quiet in the question was worse than any volume Ruth owned." [B1 L1624]
+- "sitting down beside him on the box, close, not touching." [B1 L1648]
+
+**Through the squad**
+- Leah and Tess on patrol: "Nightingale was the best of them, even more graceful than Firas who taught her. She was the standard they all strove for." [B1 L1144] "Battlea asked, watching Ruth catching her breath." [B1 L1146]
+- Tess, on being chosen by the helicopter: "She was, after all, the one that disobeyed the order from Nightingale to stand down." [B1 L1346]
+- Tess to her camera: "Since Gale disappeared and our powers just . . . stopped working." [B1 L3786] "And Gale . . . nothing since the docks. She won't answer and we don't know if she's hurt or hiding or—" [B1 L3794]
+- Leah: "Gale had been dark since the docks and everyone in that office knew it, and Leah asked anyway, because four years of asking does not switch off in a day." [B1 L4140]
+- Tess in the alley: "Ruth stood at the top of it in full tactical gear, matte black and armored, none of which anybody had seen her wear." [B1 L4262]
+
+**Through Kain and his man Reed** (Ch7, Ch17, Ch27)
+- To her face, bound: "two little birdies stuck in the rafters" [B1 L958]; "Oh, little bird". [B1 L974]
+- Reed: "The medical one. She's the tactical center. Every operation flows through her decisions." [B1 L2882] "She's the weak point." [B1 L2898]
+- Kain reading her file: "Her published account blamed the science—the conference, the reception, the doors that stayed shut. She had been told the reason was her work. The file knew it was a man she had crossed." [B1 L2892]
+- "'She's wasted where she is,' Kain concluded. An appraisal, not sympathy. Mispriced assets offended him on principle." [B1 L2896]
+- "He closed the folder on the badge photograph, a woman who looked into lenses". [B1 L2916] "She built something valuable while they kept her in an ER". [B1 L2916]
+- In the street fight, from Kain's side: "Edgar surged at Nightingale and did not make three steps; they closed on him before he had chosen his stride… the medic left standing behind them." [B1 L5000]
+
+**Through the enhanced officer at the docks (the Tank)**
+- "Dr. Carter." [B1 L3238] "You should have stayed in the ER." [B1 L3242] "Brave. Stupid, but brave." [B1 L3272]
+
+**Through Bourn (she/her)**
+- "You and Dr. Carter were . . . unexpected variables." [B1 L1738]
+- "And you're Dr. Ruth Carter—emergency medicine, Johns Hopkins, cellular regeneration research that conventional medicine laughed out of conferences." [B1 L3404]
+- "We knew you were brilliant. And that brilliance would be needed." [B1 L3462] "Be our liaison—they trust you." [B1 L3470]
+- The last lines of Ch23 stand with Bourn: "Then Ruth was gone too, and Director Harriet Bourn stood alone in her briefing room… watching five people with no powers between them run at a twenty-foot god because nobody else would go without a signature." [B1 L4504]
+
+**Through Ruth herself** (her own point-of-view passages: Ch8–10, Ch18, Ch19, Ch20, Ch23, Ch25)
+- "Ruth sat up slowly, every movement careful, like her body might fall apart if she moved too fast." [B1 L1036]
+- "She went for the gap between the containers, low and fast, and she was fast." [B1 L3268]
+- "set her at the dock edge with her heels on the last inch of it." [B1 L3270]
+- "Then she looked once more through the glass… and got nothing back from her own face in the reflection." [B1 L3480]
+- "Ruth came down the ramp in gear he had never seen her own". [B1 L4328] "She crouched to his level automatically, as she had ten thousand times. In the ER that was a kindness. In armor it read as something else, and she let it." [B1 L4328]
+- "She stood, and her knees reported in." [B1 L4342]
+
+**Narrator**
+- "Nightingale went through it as though it were a door somebody had left unlatched." [B1 L4990]
+- "Ruth put her teeth in her lower lip and kept them there, and the room let her have the whole length of it." [B1 L5726]
+- "Ruth had a harness she had rebuilt twice with her own hands." [B1 L5732]
+- "Ruth stepped up onto the ledge. Arms out. She went off it backward." [B1 L5752]
+
+**Book 2 (story and beats; not yet prose)**
+- Through Korede, move 1: "what Korede sees of each of them is a blur of black battle suit striped with a colour". [B2 BEATS] Ruth's green is a holding place. [RULED B-0346]
+- Through the squad on the roof, move 9: "The others at the edge, looking down at her looking up." [B2 BEATS]
+- Through Tess from a rooftop, move 19: "Below, Ruth crosses the forecourt and the doors open for the suit." [B2 BEATS]
+- Through Eidolon (he/him), move 20, a camera with no body: "Ruth walking away from it down the hall, alone. Nothing rides over her shoulder where the drone used to." "The camera closes on her back, fast. Cut to her face." [B2 BEATS] The author asked for "the POV camera from Evil Dead". [RULED B-0473]
+- Through Tess, move 22: "Tess looks at Ruth in the corner and does not understand what she is looking at." [B2 BEATS]
+- Through the fear-turned crowd at the night march: "Ruth, the Black woman giving orders." [B2 STORY]
+
+### Their places
+
+- **Her apartment.** A building with a lobby guard; the apartment is upstairs. "Upstairs, the apartment door was unlocked… Inside: The New England Journal of Medicine on the nightstand, bristling with sticky notes, a trauma surgery text underneath it. Tactical gear hung behind the winter coats, squared away with terrible neatness. The fridge wore photographs of Ruth and Firas, years of them". [B1 L2092] This is the only description of her home on the page.
+- **The ER.** Her workplace, never shown and never named on the page. "I've been working an ER for three years while I built this." [B1 L3586] "Twelve-hour shifts. Gunshot wounds. Overdoses." [B1 L3726] It is where she met Firas. [B1 L610–648]
+- **The guest bedroom at Ahdia's**, her operating room for one night: "They'd moved Firas to the guest bedroom. Less blood on expensive things, more space to work." [B1 L450]
+- **The CADENS lab** (Ryu's; in Book 2 "her old lab"). "The room went sixty feet back, and it was the quiet that costs money: four synthesis benches down the left wall, pharmaceutical grade, the good ones. Behind leaded glass stood the isotope libraries, labeled in a hand nobody had rushed, and over the center table a molecular model turned slowly, amber and white, unbuilding and rebuilding itself like weather. Ruth had written grant applications for one item on that wall. Three years of them. She never got it." [B1 L3502] "Ruth had built it in a room where nothing had to be begged for". [B1 L3562] It is reached by a corridor that "ran a hundred yards without a window." [B1 L3484] In Book 2: "Her old lab. She goes in, and comes out with an auto injector in her coat pocket". [B2 BEATS, move 20]
+- **The CADENS medical bay and observation window.** "The room was a medical bay built by people with no budget ceiling." [B1 L3398] "Ruth stood at an observation window above a lit table with a small figure on it". [B1 L3438]
+- **Her perch.** She commands from a height, apart from the others. "The staging roof was four stories of cold tar paper with a clean line on the warehouse… Ruth knelt at the parapet with the schematics folded on her thigh." [B1 L3108] "Ruth stood a rooftop two blocks out and calmly called the play". [B1 L2760]
+- **The CADENS transport.** "something the size of a bus stopped being invisible forty feet up… A ramp came down." [B1 L4262] "The hold smelled of ozone and webbing." [B1 L4268] She gives its cockpit orders: "Set down at the extraction point." [B1 L4324]
+- **Ahdia's penthouse**, opened to her at the end of Book 1: "She just sends me access to her penthouse and bank account and doesn't make contact?" [B1 L5574] A television "on the far wall over the fireplace nobody used" and "a coffee table covered in gear they had not put away." [B1 L5532] Its roof is "the highest roof" in the city. [B1 L5730] In Book 2 the squad arrives at the MCC on that roof, and the penthouse is where she lays out her kit and mends Leah. [B2 BEATS, moves 2, 18]
+- **The Parkour Academy and Firas's office** (his, not hers; the place she leads the squad back to). In Book 1 she stands in its doorframe. [B1 L1472] "The dagger sat on the filing cabinet just inside his office door". [B1 L1584] In Book 2: "It is shuttered and dusty." "the crash mats and plyo boxes, the climbing wall, the mirrors, the couch, the whiteboard nobody could read… his office door with the filing cabinet just inside it and the dagger on top where he set it". [B2 BEATS, move 9] "the mats, the whiteboard, Firas's office, the dagger on the filing cabinet." [B2 STORY] Bourn waits for her in that office [RULED B-0366]; she is left in it at move 25. [RULED B-0645]
+- **An office or vehicle of her own:** Nothing on record.
+
+### Signature objects
+
+- **The name.** Nightingale; "Gale" to the squad [B1 L1126]; "little bird" to Kain. [B1 L974]
+- **The squad call.** "No better place than here," which Firas built four years before. [B1 L3152]
+- **The medical bag.** "a medical bag that looked like it cost more than Ahdia's couch." [B1 L446]
+- **The CR-7 case.** "Metal, about the size of a jewelry box… Inside: vials of clear liquid, a syringe, some sort of small electronic thing that looked vaguely science-fictional." [B1 L464, L468]
+- **The Temporal Variant vial and its hard case.** "four milliliters of it, pale blue and faintly cloudy at the bottom until you turned it." [B1 L3562] "a hard case under one arm." [B1 L3670]
+- **Her watch.** "eyes still on her watch, still counting." [B1 L520] "She checked her watch against the window and found nineteen to spare." [B1 L3122]
+- **Her tablet.** "typing notes between pulse checks". [B1 L528] "Ruth's fingers were flying across her tablet again." [B1 L578]
+- **The windbreaker.** "a North Face windbreaker with her hood up." [B1 L816]
+- **Radio.** A hand radio with a call button [B1 L1208]; later "The radio at her collar". [B1 L3374]
+- **Utility belt, hydration pack, binoculars, Lycra ski mask, infrared goggles.** [B1 L1118, L1148, L1294, L1164, L996]
+- **Schematics**, "folded on her thigh." [B1 L3108]
+- **Field kit.** "a tourniquet, gauze, shears, and one ampule of epinephrine". [B1 L3372]
+- **The CADENS armor.** "full tactical gear, matte black and armored". [B1 L4262]
+- **The harness.** "a harness she had rebuilt twice with her own hands." [B1 L5732] In Book 2 she "hangs it over her shoulder like a stethoscope." [B2 STORY, move 2]
+- **Book 2: the battle suit** with its stripe (green is a holding place) [RULED B-0346], a palm button on the glove [RULED B-0226], and the visor and communicator that stay on when the suit comes off. [B2 BEATS, move 9]
+- **Book 2: the earpiece.** Dead at move 19; put on the table at move 24. "She takes out her earpiece and puts it on the table." [B2 BEATS]
+- **Book 2: the CR-7 autoinjector.** "an auto injector in her coat pocket" [B2 BEATS, move 20]; "The auto injector is on the table in front of her… She has picked it up and put it down more than once." [B2 BEATS, move 22]; "She has the auto injector in her grip". [RULED B-0501]
+- **Book 2: Tess's FAERIS drone**, riding with her unseen inside CADENS [B2 STORY], put over her at move 30 [RULED B-0647], and given by her to Leah at 34. [RULED B-0651]
+- **Firas's dagger** is his, not hers; it is what she looks at in his office. "the dagger is an ornament, not a weapon". [B2 BEATS, move 9] [RULED B-0501]
+
+### How they are staged
+
+**Book 1**
+- She enters the book as a voice on a radio: "the radio informed." [B1 L152]
+- First seen, waiting: "When she arrived at the restaurant, Ruth was waiting but Firas was nowhere in sight." [B1 L368]
+- At the docks she appears behind Ahdia in the rain, as a voice first: "'Careful,' a voice from behind her startled… Ruth standing there, wearing a North Face windbreaker with her hood up." [B1 L816] Then above her, on the roof: "standing with her hands in the pockets of her windbreaker" [B1 L832]; "standing, presenting herself where Ahdia proclaimed impossibility." [B1 L846]
+- Before Kain: kneeling, bound, ringed by armed men in a "vast and dimly lit room" [B1 L954], Kain "walking to the edge of the ring of light." [B1 L974] She leaves that scene in smoke cut by flashlight beams. [B1 L990]
+- At the Academy: "Ruth stood against the doorframe with her arms folded." [B1 L1472]
+- On CADENS screens: "Ruth arrived in the little gray world, fluid as water finding a drain." [B1 L1740]
+- Commanding from a distance and a height: "Ruth stood a rooftop two blocks out and calmly called the play". [B1 L2760]
+- On Kain's desk she is paper: "three hundred pages on Ruth Carter, bound like a prospectus" and a badge photograph. [B1 L2880, L2916]
+- The docks trap: "The floodlights arrived all at once, three sides of the lot going white as an operating room." [B1 L3170] She comes down "off her perch and dropping through the fire escape before the sentence ended." [B1 L3214] She ends at the dock edge under yard lights, "Black water at the toe of her boots". [B1 L3226, L3236]
+- At CADENS: at an observation window, getting "nothing back from her own face in the reflection." [B1 L3480]
+- The return: a cloaked transport uncloaks, "A ramp came down. Ruth stood at the top of it in full tactical gear, matte black and armored, none of which anybody had seen her wear." [B1 L4262] "Need a ride?" [B1 L4264]
+- Downtown: "Ruth stood at the corner in gear nobody in this city had ever seen, talking steadily into her collar". [B1 L4810]
+- The day after: "the woman with her palms still flat on the table". [B1 L5712]
+- The last image: "Sunset went across the city sideways and put five long shadows down the gravel of the highest roof in it." [B1 L5730] "Ruth stepped up onto the ledge. Arms out. She went off it backward." [B1 L5752]
+
+**Book 2 (rulings, story and beats)**
+- "Ruth making that announcement while shucking off the battle suit, immediately followed by Ruth jumping off the side of a building. She's performing an advanced parkour move that brings her safely to the landing." [RULED B-0356] The descent is "shown in full"; the move itself is not set. [B2 BEATS, move 9] [RULED B-0676]
+- Entering CADENS: "Ruth crosses the forecourt and the doors open for the suit." [B2 BEATS, move 19] No cover is given to the staff: "Ruth's there, end of story." [RULED B-0372]
+- Move 20 opens on Eidolon's bodiless camera closing on her back. [B2 BEATS] [RULED B-0473]
+- Move 22: "THE PENTHOUSE, morning light. Ruth has not slept and has not changed." She ends the scene backed into the corner of the room, injector in her fist, sleeve pushed up. [B2 BEATS]
+- Move 24: at the door she says the squad is finished and puts her earpiece on the table. [B2 BEATS]
+- Move 25: left in Firas's office "inconclusively, with the injector in her hand… Then it's not a gap, it's a cliffhanger." [RULED B-0645]
+- Move 29: "Ruth walks in with Leah, limping, on her feet." [B2 STORY]
+- The night march: unmasked, tactical gear off, "just any t-shirt that they might be wearing." [RULED B-0534]
+- The last scene: standing over Ahdia's bed with the television on. [B2 STORY]
+
 ---
 
 ## 3. Voice
@@ -180,6 +319,81 @@ The Book 1 page gives no age, no height, no hair, and no eye colour for Ruth. Wh
 - Asked "What did we do last night?": "Nothing. We trained." [B2 STORY, move 12]
 - At move 24 she says "the Go Squad is finished" [B2 STORY]; the disbanding is the very last thing she says before they head out. [RULED B-0556]
 
+### Narration from inside them
+
+Ruth holds the point of view in Book 1 in parts of Ch5 and Ch7, in Ch8–10, in Ch18, Ch19, most of Ch20, Ch23, and the reveal in Ch24–25. What follows is how the prose thinks when it is hers. None of it is spoken aloud. Book 2 is not yet prose; nothing on record there.
+
+**It thinks in medicine.** Plans, people and nights are read as cases.
+- "She would keep the perimeter and call it from comms, because somebody had to see the whole patient." [B1 L3122]
+- "Ruth let them keep the laugh, because a laugh before an op was cheap sedation and she genuinely believed in sedation." [B1 L3144]
+- "like a good trauma bay gets ten minutes before a bad arrival, when the room already knows its shape… It worked, and tonight working was the whole chart." [B1 L3150]
+- "Three heat signatures, and nobody home. Ruth trusted the patient over the chart, every time, in every building." [B1 L3164]
+- "She toggled the power twice, as you re-check a flat line before you believe it". [B1 L3180]
+- "Her eye read the landing automatically: scapula, ribs, spleen if he was unlucky." [B1 L3200]
+- "Ruth read the arm as she would a film in a lightbox, elbow driven past its stop, shoulder rolling out of station". [B1 L3206]
+- "by the second one Ruth had it, because she had done it herself a hundred times with a violet pen on a shaved abdomen. The girl was marking incision points." [B1 L3302]
+- "Ruth's mind did what it did with any presentation that made no sense, which was to quit arguing with the symptoms and go hunting the one disease underneath them." [B1 L3336]
+- "The sentence quit and restarted somewhere else, as sentences do when the blood pressure has opinions." [B1 L3362]
+- "Ben's color went. She had watched that drain a hundred times in an ER, where it meant blood leaving the face for somewhere it was needed more." [B1 L4286]
+- "Ruth crossed to her, and every step gave less of the girl and more of the patient". [B1 L4700]
+
+**It counts, lists and does arithmetic.**
+- "She had pulled enough winter shifts in her life to know the trick: quit negotiating with cold and itemize it." [B1 L3108]
+- "The board sorted itself in one pass, the last clear thinking the night allowed her. Victor down, arm gone. Leah down, status unknown. Ben down, airway bruised at minimum… The math had only the one answer." [B1 L3218]
+- "It would be forty degrees this month. Ten minutes to hypothermia for a strong swimmer, less in armor, and she knew it before she finished stopping." [B1 L3226]
+- "Four percent. A fist, a wall, ten feet of a woman moved sideways out of its way. She made herself hold the number where she could see it." [B1 L3422]
+- "Seven minutes to muster. Eleven to the site. Ruth did that math". [B1 L4478]
+
+**It files what it cannot use and moves on.** The recurring verb is "put away."
+- "She noted it and filed it and went back to the window they were burning." [B1 L3144]
+- "Her research. Three years on a shelf, and it surfaced here at the edge of black water, in a hired mouth. She put it away with everything else she could not use yet." [B1 L3254]
+- "An EMP, then. She set it beside the dead goggles and the thin radio and left it there, because it bought her nothing at this range." [B1 L3260]
+- "She reached that item, turned it twice, and set it down unsolved, because the rest of the list was answering." [B1 L3340]
+- "Ruth registered the professional awe, filed it for a night she could afford, and went straight at the number instead." [B1 L3418]
+- "She was not proud of how efficiently that had worked, and she noticed she was not, and put the noticing away with everything else." [B1 L4342]
+- "She had lab notes on it and a pale blue vial four hundred feet underground, and kept that off her face." [B1 L4358]
+
+**It is dry about its own mistakes.**
+- "It had been an invitation, and she had RSVP'd for five." [B1 L3170]
+- "She allowed herself one full second of professional pride, because that was a thousand hours of dark gym and the pride was earned." [B1 L3178]
+- "Three years of grant applications for isotopes, offered at two in the morning like a mint on a pillow." [B1 L3456]
+- "Ruth let that sit, because there was a difference, and it was smaller than either of them was pretending." [B1 L3476]
+
+**It registers what she holds back, and what the holding costs.**
+- "Her name. She held her feet still and her face closed while it landed, because armor that knew her name changed the size of everything behind it." [B1 L3240]
+- "The word went in somewhere old and sat there. A room of men had decided years ago what her work was worth, and this organization had disagreed and never said so." [B1 L3464]
+- "The sentence had no pronoun in it. She had built it that way, out loud, alone, twice." [B1 L4292]
+- "The honest answer was a name and she did not give it, and the withholding cost what she expected." [B1 L4324]
+- "did not look at him longer than she could afford, and that was the second thing she spent that hour." [B1 L4328]
+- "'Theoretically.' The word tasted like a coin." [B1 L4384]
+- "It was the worst answer available and the only honest one, and she let it sit in front of four people who had gone into gunfire on her word for four years while she sat dark in a bunker and watched." [B1 L4406]
+- "Firas was east of here with a bandage under his shirt and no idea, and Ruth had chosen that too." [B1 L4690]
+- "Ruth had been the voice these people went through doors on, and she felt them stop hearing it that way." [B1 L4766]
+- "They looked at her because she built the plans, because nobody else was standing, and because a liar with a plan beat four honest people without one." [B1 L4772]
+
+**It works a mystery as a diagnosis.**
+- "Ruth's ears should be ringing. Her body should be shredded. She should be dead." [B1 L1028]
+- "Ruth's mind tried to process it. They'd been inside when the RPG fired, and they should be dead." [B1 L1052]
+- "She tried to measure it against all the training that Firas put the Go Squad through… but the training had no answer in it." [B1 L1120]
+- "She had wondered what that meant about her, and the answer was that it meant nothing about her. It meant the other four had been running on something outside their own bodies." [B1 L3342]
+- "That something was lying in her lap, bleeding from the nose, twenty-seven years old, and supposed to be dead since August." [B1 L3344]
+
+**It thinks about the police, the squad and Firas.**
+- "Nightly, especially during their patrols, Ruth ruminated on this, the bigotry, the intolerance… The Go Squad had always resisted tangling with the police but if they weren't wearing a badge, much of what they'd seen them do wouldn't give them pause to act." [B1 L1118]
+- "Ruth knew these supposedly routine stops were twice as likely to go wrong at night in Caledonia than if it were during the middle of the day." [B1 L1212]
+- "Her best freerunning always came to her when she wasn't thinking and was reacting to the topography, when she trusted her memory and instincts… It was also whenever a teammate needed help when she found that extra gear for her motor." [B1 L1314]
+- "She suddenly had a choice to make." [B1 L1320]
+- "Ruth knew he could never help himself, ever." [B1 L694]
+- "Firas had gotten him upright and put a jacket on him, because Firas is constitutionally unable to leave anybody on cold concrete." [B1 L4328]
+- "Four years of running on her callouts, and now they waited in a transport to be told what she was." [B1 L4268]
+- "Every one of those sentences was correct. That was the trouble with Victor." [B1 L4386]
+- "There was a way to walk them up to this, and she had no fuel for the walk." [B1 L5550]
+
+**At the edge of death it goes plain.**
+- "Ruth closed her eyes. Nothing in front of her was worth watching, and some old animal part of her preferred the dark for this." [B1 L3278]
+- "She waited three seconds for the pain, strictly out of habit, and the pain declined to arrive. So she opened her eyes." [B1 L3282]
+- "Nothing in Ruth's training covered a reply to that. She kept her heels where they were." [B1 L3310]
+
 ---
 
 ## 4. History before the story
@@ -194,6 +408,23 @@ The Book 1 page gives no age, no height, no hair, and no eye colour for Ruth. Wh
 - **The police.** "Nightly, especially during their patrols, Ruth ruminated on this, the bigotry, the intolerance, knowing that even though it felt like she ultimately wanted to help the police do their job in protecting and serving the citizens, they found themselves at odds". [B1 L1118]
 - **Winter shifts.** She "had pulled enough winter shif[ts]" to "quit negotiating with cold and itemize it." [B1 L3108]
 - **Book 2 back-story set by ruling.** A tender memory with Firas, perhaps at the Academy, with a dagger: "very tender and sweet, her fear not being heights or fights, but how much she loves him." [RULED B-0485] "Firas words to her, to love him means to trust him, not just that he won't hurt her, but that he's the strongest person she'll ever know." [RULED B-0486]
+
+### Before Book 1 opens
+
+No calendar dates are given for any of this. The page gives counts of years back from Book 1; the order below follows those counts. Where two items carry no count, the order between them is not stated.
+
+1. **Medical school.** "Johns Hopkins medical degree… Top of her class." [B1 L2884, L2886]
+2. **Hopkins wants her for research.** "Hopkins wanted me for research. Brilliant work. Groundbreaking." [B1 L3726]
+3. **She crosses the chief of surgery and is put in the ER.** "She challenged the chief of surgery over patient care protocols. Got sidelined. Been stuck in emergency medicine ever since." [B1 L2890] "Then I challenged the chief of surgery and suddenly I'm in the ER." [B1 L3726] What she was told: "Her published account blamed the science—the conference, the reception, the doors that stayed shut. She had been told the reason was her work. The file knew it was a man she had crossed." [B1 L2892]
+4. **Years before (count not given): Firas starts turning up hurt in her ER; they begin dating.** "You must be the most accident prone man I've ever met." [B1 L610–648] Ahdia has known her "for years, the length of time she and Firas had been dating." [B1 L374] The date at the Overlook and the wine bottle come in this stretch. [B1 L610–648]
+5. **About four years before: she joins the patrols.** She has done it "for four years." [B1 L610–648] "Firas had built the call four years ago". [B1 L3152] "Four years of running on her callouts". [B1 L4268] Body armor is her idea [B1 L654]; Firas teaches her to move. [B1 L1144]
+6. **Three years before: CR-7 begins and is published.** "Published groundbreaking research on cellular regeneration therapy three years ago. Presented at international conferences." [B1 L2886] "Been developing it for three years. Published some early results, got laughed out of a conference. Dismissed as 'improvisation.'" [B1 L472] "I've been working an ER for three years while I built this." [B1 L3586] "Three years of grant applications for isotopes". [B1 L3456]
+7. **Two years before: CADENS starts watching her work.** "For two years. Since your first paper. We knew you'd intersect with our work eventually." [B1 L3458]
+8. **Before the first dose in a person:** CR-7 tested on "tissue cultures. Some animal models." [B1 L476]
+9. **Shortly before Book 1:** "we only recently started showing each other our faces." [B1 L636] The squad still does not know one another's real names. [B1 L636]
+10. **The night Book 1 opens:** on the radio after patrol, a cat down from a telephone pole, dinner planned with Firas and Ahdia: "No body armor." [B1 L152–166]
+
+Set by ruling for Book 2's flashback, undated: a tender moment with Firas, perhaps at the Academy with the dagger, and his words that to love him means to trust him. [RULED B-0485, B-0486, B-0501]
 
 Nothing on record about her parents, family, birthplace, or childhood.
 
@@ -227,6 +458,78 @@ Nothing on record about her parents, family, birthplace, or childhood.
 - Using CR-7 on Firas untested. [B1 L494]
 - Keeping the secret of Ahdia from the squad and from Firas. "She was not proud of how efficiently that had worked". [B1 Ch23] "Firas was east of here with a bandage under his shirt and no idea, and Ruth had chosen that too." [B1 L4690]
 - Book 3: "Ruth redeems herself from book 1 by not keeping Ahdia's secret from the rest of the team." [RULED AR-0815]
+
+The same wants, fears and reasons, split by where they come from.
+
+### Ruled
+
+**Wants (ruled)**
+- To do "what she feels is the right thing to do"; her leading is that and no more. [RULED B-0362]
+- To look after Ahdia: "Ruth should check on Ahdia, she cares about her". [RULED B-0318]
+- For the fear to stop: she takes the CR-7 "because she's scared, and thinks it might help her, even if it's in her mind." [RULED B-0501]
+- A want about Book 2's end is not ruled; what is ruled is its shape: "doubt, failure, and eventually perseverance." [RULED B-0212]
+
+**Fears (ruled)**
+- "Her fear is losing people she loves. That's what gets heightened." [RULED B-0486]
+- Leading: Eidolon (he/him) "makes her fear leadership to the point of disbanding for good." [RULED B-0208]
+- Deciding: "Ruth's safety was not having to make decisions." [RULED B-0205]
+- Loving Firas: "her fear not being heights or fights, but how much she loves him." [RULED B-0485]
+- How the fear shows: "I think she panics." [RULED B-0484]
+
+**Reasons (ruled)**
+- Firas "haunts Ruth specifically". [RULED B-0130]
+- "to love him means to trust him, not just that he won't hurt her, but that he's the strongest person she'll ever know." [RULED B-0486] Turned on the squad: "Not that they're individually the strongest, but the realization that together, they're unbeatable." [RULED B-0487]
+- "She saves herself through will, and Firas' memory." [RULED B-0640]
+- "I think some impulsiveness belongs to ruth." [RULED B-0215]
+- "She feels doubt about her leadership, even though everybody still gives her credit for the success of the team." [RULED B-0118]
+
+### On the page
+
+**Wants (Book 1 page)**
+- "I do it for all the times gunshot victims hobble their way into the ER…" [B1 L610–648]
+- "But really, I do it for him, for Firas. I fell in love with him but I also fell in love with what he does and I fell in love with what I now do." [B1 L610–648]
+- "it changes everything I've been trying to prove for three years." [B1 L582]
+- "I need full disclosure on what you know about her condition. Everything. No secrets." [B1 L3476]
+- "Someone should fight for you as hard as you fight for everyone else." [B1 L3744]
+- "Exposure that's giving people hope. That matters." [B1 L1574]
+- "Bring them to the briefing room. They deserve better than sitting in a transport." [B1 L4438]
+
+**Fears (Book 1 page)**
+- For Firas: she checks his pulse "every twenty minutes for hours". [B1 L516]
+- Before Kain: "Ruth didn't betray any emotions on her face but her eyes were windows into her fright and terror." [B1 L978]
+- For Ahdia: "'Where's Ahdia?' Ruth called out, panic rising in her voice." [B1 L1066]
+- Of what being named brings: "Strangers had names for them now, and a named thing draws eyes, and eyes make every mistake bigger." [B1 L3144]
+- Of panic in her people: "panic killed faster than anything else the night had shown her yet." [B1 L3196]
+- "The gap frightened her more than the fist had." [B1 L3322]
+- "'How do you know my name?' Ruth asked, and hated needing to." [B1 L3244]
+- Of losing the rest: "We just lost Firas. Yesterday… I can't lose any of you, too." [B1 Ch30]
+
+**Reasons (Book 1 page)**
+- Duty: "as the trained medic, that's my duty". [B1 L610–648]
+- The arithmetic of who is worst off: "The math had only the one answer." [B1 L3218] "All four had airways. The woman on the dock did not." [B1 L3390]
+- Friendship over institution: "I'm not doing this for CADENS. I'm doing this because she's my friend." [B1 L3602]
+- She would not have walked away either: "Ruth thought about twelve-hour shifts. She thought about the nights she had stayed past them… 'No,' she said. 'I wouldn't.'" [B1 L3650]
+- Other people's choices are theirs: "It's not your choice. It's theirs." [B1 L4418]
+- An old slight: "A room of men had decided years ago what her work was worth". [B1 L3464]
+- The squad as Firas's: "we're not the Go Squad without Firas. He started all this. It was always his." [B1 L5574]
+
+### What they do not feel
+
+Only what a source states or plainly shows she lacks.
+
+- **No power, and no sense of one.** "Ruth got no trigger, because Ruth had no power." [B1 L2748] When the EMP strips the others: "In herself she felt no change at all, and she had no idea what that meant". [B1 L3190]
+- **No fear of heights or of fights.** "her fear not being heights or fights". [RULED B-0485]
+- **No cold certainty under Eidolon.** The ruling sets panic in its place: "I think she panics." [RULED B-0484]
+- **No pride in breaking Jericho.** "She was not proud of how efficiently that had worked". [B1 L4342]
+- **No patience left for frightened men, that night.** "that had burned off what she kept in reserve for frightened men." [B1 L4336]
+- **No softening when she withholds.** "She did not soften it." [B1 L4296]
+- **No allegiance to CADENS as such.** "I'm not doing this for CADENS." [B1 L3602]
+- **No relish in hurting people.** "Because when we do . . . I feel really bad for them." [B1 L610–648]
+- **No memory of being moved in stopped time.** "her body reported no memory of having traveled." [B1 L3322]
+- **No readable feeling on her own face at CADENS.** She "got nothing back from her own face in the reflection." [B1 L3480]
+- **No belief that the squad is hers.** "It was always his." [B1 L5574]
+- **No ideas, once.** "she had never been so out of ideas." [B1 L3372]
+- **No fuel, the day after Firas.** "she had no fuel for the walk." [B1 L5550]
 
 ---
 
@@ -266,6 +569,37 @@ Nothing on record about her parents, family, birthplace, or childhood.
 - When distracted she slows: she "struggled in at third." [B1 L1144]
 - Under Eidolon she panics and cannot move. [RULED B-0484] [B2 STORY, move 22]
 - Her plan in Book 2 fails; an enemy mistake bails her out. [RULED B-0118, B-0167]
+
+### What they command
+
+What she can order or call on, apart from her own skills.
+
+**People**
+- **The Go Squad, four people.** "Four years of running on her callouts". [B1 L4268] "all four of them moved when she spoke". [B1 L4810] "That's an order." [B1 L3224] While Firas lived he was the leader and she called him so: "Good job, leader." [B1 L152] The split she names when he is laid up: "Night Knight can handle tactical. I'll coordinate medical." [B1 L734] After his death, Ahdia to her with the four others looking on: "This doesn't work without you, boss." [B1 L5714]
+- **Its limits.** Tess disobeys a direct order to stand down. [B1 L1258–1284] The squad walks out of CADENS on its own choice: "We're not waiting." [B1 L4478] After the secret comes out they still turn to her, "because she built the plans". [B1 L4772] In Book 2 they unmask on her word, "They trust her" [RULED B-0491]; when she disbands them at move 24, "Three of them leave anyway." [B2 STORY]
+- **Ahdia in the MCC**, at the end of Book 1, as the squad's eyes: "Everyone's in position… Ready when you are." [B1 L5750]
+- **Leah as the squad's eyes**, Book 2 move 34, on Ruth's order: "tells her go get into the MCC and be their eyes." [RULED B-0651]
+- **A prisoner.** She takes Jericho and sets his terms: "You're going to tell us everything… And then you're going into protective custody". [B1 L4336]
+- **Staff of her own:** Nothing on record.
+
+**Institutions**
+- **CADENS, as liaison.** "Be our liaison—they trust you." [B1 L3470] She gives its Director an instruction and it is followed: "Bring them to the briefing room." [B1 L4438] She does not command its forces; deployment waits on clearance she has no part in. [B1 L4470–4478]
+- **CADENS, Book 2.** She is inside on the Director's say alone: "Overseer is still the director. She doesn't have to explain herself to anyone. Ruth's there, end of story." [RULED B-0372] Her authorization is the suit: "the circuitry embedded in the suit gives her authorization". [RULED B-0371] Howitzer, Greyhound and Mercury take her as an ally; nothing puts them under her. [RULED B-0373–0376]
+- **Her hospital:** she holds no rank there on record; she was sidelined to the ER. [B1 L2890]
+
+**Machines**
+- **The CADENS transport.** "I'm sending help." [B1 L4258] "Set down at the extraction point. We're picking up our prisoner." [B1 L4324]
+- **The CADENS lab.** "Full lab. Synthesis equipment. Isotopes you can't get anywhere else." [B1 L3454] She sets a condition on its use: "I'll need to be present for every dose." [B1 L3574]
+- **The FAERIS drones, Book 1.** Without her knowing, they carry her voice: "FAERIS threading her voice into every earpiece half a breath ahead of need." [B1 L2760] At the docks she orders one directly: "She made the drone show her the feeds first." [B1 L3390]
+- **The palm button, Book 2.** Pressing it "only lights a signal on Ahdia's monitor" [RULED B-0226]; gone at move 8: "so no buttons." [B2 STORY]
+- **Tess's FAERIS drone, Book 2.** It rides with her inside CADENS and is her only comms there [RULED B-0462]; it is Tess's to take away, and Tess takes it at move 19. [RULED B-0511] Hers from move 30 [RULED B-0647]; she hands it to Leah at 34. [RULED B-0651]
+- **Ryu's FAERIS** is his; it brings her home once. [RULED B-0479]
+- **At the end of Book 2:** no drone. Both burned out at the lab. [RULED B-0656]
+
+**Money**
+- Ahdia's: "She just sends me access to her penthouse and bank account". [B1 L5574]
+- Her own: only Ahdia's guess, "Doctor money was real money." [B1 L446]
+- Research funding: none. "Ruth had written grant applications for one item on that wall. Three years of them. She never got it." [B1 L3502]
 
 ---
 
@@ -353,39 +687,75 @@ Still open by ruling: her exact disbanding words, the contents of the flashback,
 
 ## 8. Relationships
 
+### Ruth
+
 **Ruth (herself).** She holds herself to the standard of the people she treats and the man who started the squad. She calls her own field medicine "Improvisation" [B1 L740] and her handling of the squad's trust something "She was not proud of." [B1 Ch23] *End of Book 2:* credited by everyone, doubting herself, exhausted. [RULED B-0118, B-0069]
+
+### Tess
 
 **Tess Whitford (Gloom Girl).** Ruth is the one who gives Tess orders and the one Tess disobeys. [B1 L1258–1284] Ruth tells her "We trust you, Tess." [B1 L1558] and apologises to her: "I'm sorry, Gloomy." [B1 L1174] Ruth asks the question that unlocks Tess's power. [B1 L2694] In Book 2 they side together in the debate [RULED B-0292]; Ruth catches her hiding contact with her father and confronts her [RULED B-0383–0386]; Tess taking the drone exposes Ruth to Eidolon [RULED B-0511]; Tess owns it and puts her FAERIS over Ruth. [RULED B-0647] *End of Book 2:* mended; Tess stands with her.
 
+### Leah
+
 **Leah Turner (Battlea).** The one who checks on Ruth: "You alright, Gale?" [B1 L1146] Ruth confides in her: "Lea… I'm going nuts." [B1 L1186] Leah keeps calling her when she is dark [B1 L4140] and presses her for the truth: "How long, Ruth?" [B1 L4412] Leah tells her "You've been holding us together." [B1 Ch30] In Book 2 Ruth mends Leah after the rescue, tells her "months," and then gives her the stolen CR-7; Leah walks in beside her at move 29, limping. [RULED B-0502, B-0507] Ruth gives her the drone at 34. [RULED B-0651] *End of Book 2:* close; the person Ruth gave her own cure to.
+
+### Victor
 
 **Victor Hernandez (Crimson Sable).** Ruth comes off her perch to save him: "Put him down!" [B1 L3214] He holds her waist in the chain. [B1 L5354] He is the first to back her read on Kain: "Ruth's right." [B1 L5570] "This doesn't work without you, boss." [B1 L5714] In Book 2 he lands beside her at the Academy and stays there [B2 STORY]; he calls her "jefe" [RULED B-0551]; she kneels and treats him at 29. [RULED B-0675] Victor's romantic partner is Leah. *End of Book 2:* her steadiest second.
 
+### Ben
+
 **Ben Bukowski (Night Knight).** "Night Knight's been leading the tactical side for years anyway." [B1 L528–608] He cuts her free at the warehouse: "Nightingale!" / "Night Knight!" [B1 L992–994] He holds her back from the fire. [B1 L1074] In Book 2 she and Tess argue against him in the debate. [RULED B-0292] She watches him attacked on television and cannot move. [B2 STORY, move 22] *End of Book 2:* teammate in good standing; they disagree about the police.
+
+### Ryu
 
 **Ryu Matsuda.** CADENS scientist whose lab she works in. [B1 L3484–3562] She trusts him with her patient: "Ryu can handle it." [B1 L4498–4502] In Book 2 they talk shop about CR-7 and she teases him about his crush on Ahdia [RULED B-0403]; he lies to her at Ahdia's door [RULED B-0405, B-0417]; he finds her panicking in CADENS and brings her home [RULED B-0479]; she reaches Eidolon through his interface. [RULED B-0648] *End of Book 2:* a colleague she relies on, who is keeping Ahdia's secret from her.
 
+### Ahdia
+
 **Ahdia Bacchus.** Firas's sister, known for years. [B1 L374] Ruth sees her shot [B1 L924], believes her dead, and defends her memory. [B1 L1628] Ahdia saves her at the docks; Ruth then keeps her alive and keeps her secret. [B1 Ch19–20] "I'm doing this because she's my friend." [B1 L3602] Ruth holds her arm through the singularity and never lets go. [B1 L5396] Ahdia "sends me access to her penthouse and bank account." [B1 Ch30] "She's clearly tied to Ruth." [RULED B-0175] In Book 2 "Ruth should check on Ahdia, she cares about her," and Ahdia lies to her. [RULED B-0318] *End of Book 2:* Ruth has come to thank her and is standing over her bed as the truth about the island show reaches her. [RULED B-0660]
+
+### Diana (Ahdia Prime)
 
 **Diana (Ahdia Prime).** The squad never sees Prime in Book 2. [PAIR] Prime returns the powers at the truck, unseen; Ruth takes it for Ahdia. [RULED B-0659] *End of Book 2:* nothing on record between them; Ruth does not know she exists.
 
+### Leta
+
 **Leta Owolowo.** Leta does not know the squad's identities. [RULED B-0396] At the night march, when the racist fear lands on Ruth, Leta steps in front of her. [RULED B-0665] *End of Book 2:* Ruth owes her that moment.
+
+### Korede
 
 **Korede Owolowo.** A fan who does not know who they are; in the prom dress-up scene with her. [PAIR] [RULED B-0396] *End of Book 2:* friendly, slight.
 
+### Bourn
+
 **Harriet Bourn (Director Overseer, she/her).** Bourn names Ruth's whole career to her face and offers the lab and the liaison role. [B1 L3404, L3470] "You want me to manage the lie." / "Manage the transition." [B1 Ch19] Ruth walks out on her to fight Kain. [B1 L4496–4504] In Book 2 Bourn comes to Ruth in person to ask for help [RULED B-0365, B-0370]; "And tell Ms. Whitford I say hello." / "I . . . will." [RULED B-0377] Bourn is off-site when Ruth is hit. [RULED B-0474] *End of Book 2:* working allies; Ruth remembers CADENS. [RULED B-0673]
+
+### Kain
 
 **Harding Kain.** He backhands her, calls her "little bird," and raises a pipe to her face. [B1 L970–980] He commissions three hundred pages on her and wants her research. [B1 L2880–2918] His Tank carries his regards. [B1 Ch18] She says the squad must be ready for "cataclysms, cops and Kain." [B1 L5720] In Book 2 Kain does not tie what he knows to the squad's identities [RULED B-0063]; he appears at the lab and wins the election. [RULED B-0674] [B2 STORY] *End of Book 2:* her enemy, and the winner.
 
+### Whitford
+
 **Chief Whitford.** In Book 1 he is the one who tells Kain why she was sidelined. [B1 L2908] She warns Tess that "your father, the Caledonia Police Chief" has the means to track her. [B1 L1540] In Book 2 she sees him on CADENS screens and confronts Tess about his calls [B2 STORY] [RULED B-0385]; he searches the march and cannot find them. [RULED B-0666] *End of Book 2:* no direct meeting on record; an adversary at one remove.
+
+### Eidolon
 
 **Eidolon (he/him).** He targets her inside CADENS once she is unprotected. [RULED B-0470] He amplifies her fear of losing the people she loves and her fear of leading. [RULED B-0486, B-0208] "That. That's Eidolon." [RULED B-0542] She frees herself "through will, and Firas' memory." [RULED B-0640] She faces him alone at the lab and he lets go, alive and changed. [RULED B-0649] *End of Book 2:* she has met him and come through.
 
+### Bellatrix
+
 **Bellatrix.** Nothing on record. [PAIR]
+
+### The Secretary of Defense
 
 **The Secretary of Defense.** Nothing on record. [PAIR]
 
+### Jericho
+
 **Jericho.** In Book 1 a zip-tied prisoner she crouches to: "Save it." [B1 L4328] In Book 2 he first tells her it is only the drones, which she does not buy [B2 STORY, move 11]; then, asked as a doctor, he names Eidolon and gives the reasoning behind unmasking. [RULED B-0461, B-0545] In secret he steers Eidolon and planned for her to be affected. [RULED B-0474, B-0477] *End of Book 2:* she treats him as a useful source and does not know what he did to her.
+
+### Firas
 
 **Firas Bacchus.** "her brother and his girlfriend Ruth." [B1 L362] "Hey, Nightingale." [B1 L542] "Sure, sweetheart." [B1 L608] "Ruth knew he could never help himself, ever." [B1 L694] She saved his life with an untested drug [B1 L486], ordered him to bed and was bargained down [B1 L1468], and tore into him over Ahdia, then sat down beside him. [B1 L1624–1648] She kept Ahdia's survival from him. [B1 L4690] He is dead the day before Ch30. [B1 L5564] "Firas… haunts Ruth specifically." [RULED B-0130] *End of Book 2:* dead; his memory is what she saved herself with. [RULED B-0640] No pair file exists for these two.
 
@@ -411,6 +781,58 @@ Still open by ruling: her exact disbanding words, the contents of the flashback,
 - Who Bellatrix is. [PAIR]
 - That her plan was saved by the enemy's mistake is something she suspects in the form of doubt; the squad credits her. [RULED B-0118]
 - That Leta will die. [RULED B-0665]
+
+### Who knows about them
+
+**That Ruth Carter is Nightingale**
+- Firas, from the start. [B1 L166]
+- Ahdia, from Ch4, told by Ruth at Firas's request. [B1 L606–648]
+- The squad: codenames only until Ch12 ("We don't know each other's real names" [B1 L636]); then she gives her name first: "I'm Ruth Carter. I'm a doctor." [B1 L1558]
+- CADENS: Bourn (she/her), Ryu, and its files. Bourn names her in Ch13 [B1 L1738] and recites her career in Ch19. [B1 L3404] The personnel wall holds the squad's faces and legal names: "They know everything about us." [B1 L4448]
+- Kain's side, in Book 1: Kain has "three hundred pages on Ruth Carter" and calls her "Their leader" [B1 L2880]; Reed knows [B1 L2882]; the enhanced officer at the docks calls her "Dr. Carter" and says "Everyone knows your name now." [B1 L3238, L3246] Her own reading: "Somebody had put a file together, and this man had read it." [B1 L3248]
+- In Book 2, by ruling: "Nothing ties what kain knows as go squad." [RULED B-0063]
+- Leta and Korede do not know. [RULED B-0396]
+- The night march sees her unmasked and cannot keep it: "nobody who saw the squad's faces can call one back." [B2 STORY] "they forget specifics like facial features." [RULED B-0673] Whitford arrives and cannot find the unmasked squad. [RULED B-0666]
+- The public knows the codenames, not the names: "The city knew the codenames". [B1 L3248]
+
+**That she has no power**
+- "Everyone agreed on that, Ruth included". [B1 L2748]
+- Ahdia sees on the feeds that the squad moves early on her callouts and leaves the question open [B1 L2748, L2752]; Ryu logs it as "Leadership vocalizations plus team proximity." [B1 L2750]
+- Her heels lifting off the gravel on the last page: no witness on record. [B1 L5758]
+
+**Her Book 1 secret (Ahdia alive, and the source of the powers)**
+- Known to Ahdia, Ryu and Bourn from the docks on. [B1 Ch19–20]
+- Kept from the squad and from Firas [B1 L4394, L4690] until Ahdia appears downtown and says it herself: "This is not on Ruth." [B1 L4734]
+
+**That she used CR-7 on Firas untested**
+- Ahdia, who watched: "Then I just experimented on my boyfriend without his consent and it didn't help." [B1 L494] Firas, afterward. [B1 L564]
+
+**Why she was really sidelined**
+- Kain and Reed know what she does not: "She had been told the reason was her work. The file knew it was a man she had crossed." [B1 L2892]
+
+**Her work**
+- CADENS watched it for two years. [B1 L3458] Kain wants it: "I want her research." [B1 L2902]
+
+**Her Book 2 work inside CADENS**
+- Bourn, who asked for it in person and unseen by the squad. [RULED B-0365, B-0366]
+- Tess, in her ear; Bourn knows that too: "And tell Ms. Whitford I say hello." [RULED B-0377]
+- The squad: they hear what Jericho told her and do not believe it. "Nobody on the squad believes it." [B2 STORY, move 11]
+- Jericho, who knows she comes to him unprotected and meant her to be affected. [RULED B-0474, B-0477]
+
+**Her fear**
+- Eidolon (he/him), who finds it and turns it up. [RULED B-0470, B-0486]
+- The squad, once Tess understands at move 23 what taking the drone did. [B2 STORY]
+
+**The stolen CR-7**
+- Tess, at move 22, with Victor, Ben and Leah in the room: "Tess looks at Ruth in the corner and does not understand what she is looking at." The injector is in Ruth's fist. [B2 BEATS]
+- Leah, who receives the dose. [RULED B-0502]
+- Whether Ryu or Bourn knows it was taken: Nothing on record.
+
+**That she freed herself**
+- Nobody, at the time: "the squad don't know". [RULED B-0645] They see it when she walks in at move 29. [RULED B-0675]
+
+**Her doubt**
+- Not seen by the squad: "everybody still gives her credit for the success of the team." [RULED B-0118]
 
 ---
 

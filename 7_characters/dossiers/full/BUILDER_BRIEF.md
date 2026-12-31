@@ -52,3 +52,15 @@ End the file with a fenced block marked `json` holding exactly this shape, so a 
 ## Your final message
 
 Under 120 words: the file path, its word count, how many Book 1 passages you cited, and what you could not find.
+
+## Required in every dossier (ruled by the author Dec 31, 2026)
+
+Each of these must be present under its own heading, inside the section named. If the sources hold nothing for one, keep the heading and write "Nothing on record."
+
+- In section 2: **Seen through whose eyes** (each description filed under the character whose view it comes through, or "narrator"); **Their places** (rooms, homes, offices, vehicles that belong to them, as described); **Signature objects** (things they carry, wear or are known by); **How they are staged** (how they are lit, framed and presented when they enter or appear in public).
+- In section 3: **Narration from inside them** (how the prose thinks in their own point-of-view chapters or passages, quoted, kept apart from what they say aloud; "Nothing on record" if they never hold the point of view).
+- In section 4: **Before Book 1 opens** (a dated or ordered timeline entry of what is stated).
+- In section 5: wants, fears and reasons split into **Ruled** and **On the page**; plus **What they do not feel** (only what a source states or plainly shows they lack).
+- In section 6: **What they command** (people, staff, money, institutions, machines they can order or call on, apart from their own skills).
+- In section 8: one headed entry (###) per person on the list.
+- In section 9: **Who knows about them** (who knows their secrets, identity, powers).

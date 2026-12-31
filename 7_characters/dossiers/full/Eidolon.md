@@ -95,6 +95,75 @@ The author's rule for most of the book is that he is "Hidden: the reader sees th
 - "Where it passes, the chant frays. People start looking at the person next to them." `[B2 BEATS, move 21 shot 5]`
 - "Distant screams and moans from people deep in the throes of the infection." `[RULED B-0518]`
 
+### 2h. Seen through whose eyes
+
+The descriptions in 2a to 2g, filed by the view each comes through. Book 2 is not yet prose, so "narrator" here means the story file and the beats' camera.
+
+**Narrator (no character's view):**
+- The whole being over the city: "Something vast drifts over a city at night, feeding on what people feel and leaving them calm." `[B2 STORY, "Before the book"]`; tearing shots 1 to 3 and 6 to 10 `[B2 BEATS]`.
+- "the caged thing" `[B2 STORY, "Geneva"]`.
+- The effects in the city: the window and the lock `[B2 BEATS, tearing shot 10]`; the dogs `[tearing shot 7]`.
+
+**Eidolon himself (the view is his; nothing of him shows):**
+- Before the tearing, the whole being's side: "Nothing has ever looked at it before." `[B2 BEATS, tearing shot 4]` "It does the only thing it knows how to do. It reaches to take in what she is giving off, and there is nothing there." `[tearing shot 5]`
+- "A CADENS CORRIDOR, low and moving, with no body behind the camera" `[B2 BEATS, move 20 shot 1]`; "It turns a corner. Jericho's door, closing. Ruth walking away from it down the hall, alone." `[move 20 shot 3]`; "The camera closes on her back, fast." `[move 20 shot 4]`
+- "The bodiless camera from CADENS, low, moving through legs and signs." `[B2 BEATS, move 21 shot 5]`
+- Move 26 "is seen from Eidolon, not from Ryu" `[RULED B-0642]`: "through Ahdia's door, to her bed. It is empty." `[B2 STORY, "Ruth alone"]`
+
+**Bellatrix:** no description of him comes through her view. What is ruled is how she sees him: "Bellatrix sees Eidolon as a weapon" `[RULED B-0583]`.
+
+**Jericho (Dr. Raz Jericho):** "He draws it on the glass over the last drawing: something that was part of a larger thing, and was torn off." `[B2 BEATS, move 19 shot 9]`
+
+**Ruth (Dr. Ruth Carter):** she does not see him at CADENS: "Cut to her face. She stops walking. Nothing else shows." `[B2 BEATS, move 20 shot 4]` What she sees is his effect: "She sees the shaking hands everywhere now." `[move 20 shot 6]` On the recording: "That. That's Eidolon." `[RULED B-0542]` "Makes sense it's a vapor." `[RULED B-0544]` At the lab she "faces him alone" `[B2 STORY, "The lab"]`; what she sees there is not written.
+
+**Tess (Tess Whitford):** she cannot see him directly: the drone turns "reading something Tess cannot see" `[B2 BEATS, move 20 shot 8a]`. What she hears: "Distant screams and moans from people deep in the throes of the infection." `[RULED B-0518]` On the recording: "Tess looks at the mist, at Ruth, at the drone on her own shoulder" `[B2 STORY, "The Academy"]`.
+
+**A FAERIS drone:** "as much of him as FAERIS can detect: 'Looks like a mist.'" `[B2 BEATS, move 23 shot 8]`; "an empty hall, screaming, and a mist." `[B2 STORY, "The Academy"]`
+
+**Victor (Victor Hernandez, Crimson Sable):** "Looks like a fart cloud. Are we actually worried about silent but deadly over there?" `[RULED B-0544]`
+
+**The four in the lab (Ruth, Tess, Victor, Ben), together:** "Rows of tanks. And a man who doesn't move: Eidolon, in a body." `[B2 STORY, "The lab"]`
+
+**Kain (Harding Kain):** no description of his looks; only the view: "Not as an equal. As a thing." `[RULED B-0611]`; "a defective gift" `[RULED B-0602]`.
+
+**The author, for building him and not for the page:** "Eidolon is The Vision from Marvel, only not a computer" `[RULED B-0598]`.
+
+**Ben, Leah, Ryu, Ahdia, Leta, Korede, and everyone else:** nothing on record of him described through their eyes.
+
+### 2i. His places
+
+Nothing is described as belonging to him. The places he is kept or put:
+
+- **The cage.** "She closes a shape with too many sides around it" `[B2 BEATS, tearing shot 9]`. The cage shape is one of Claude's picks `[B2 BEATS, the tearing]`. He is "turned loose" from it after Geneva is shot `[B2 STORY, "Geneva"]`.
+- **The clone lab under the TRIOMF building**, where the vessel sits. "Eidolon's body is still sitting in the lab with the clones" `[RULED B-0637]`. "under the TRIOMF building, across town" `[B2 STORY, "The march"]`. As described: "Rows of tanks." `[B2 STORY, "The lab"]` The lab is Kain's, not his: the vessel and "Kain's clones presumably come from the same clone lab ('presumably': holding, not fixed)" `[RULED B-0612]`. It burns at the end `[B2 STORY, "The run"]`.
+- **Where he was before any place:** "No ground and no sky. Far below is a city at night" `[B2 BEATS, tearing shot 1]`.
+- **CADENS**, where the mist is "already inside the building" `[B2 BEATS, move 20 shot 1, B-0474]`, is a place he works in, not his.
+
+No home, room, office or vehicle of his is on record.
+
+### 2j. Signature objects
+
+Nothing on record. No source gives him anything he carries or wears; the vessel's clothes are not described.
+
+What others hold that stands for him:
+- The FAERIS recording of the mist, held by Tess `[RULED B-0517]`.
+- Jericho's drawing on the glass `[B2 BEATS, move 19 shot 9]`.
+- "one thread, the dark one" `[B2 BEATS, tearing shot 8]` is what he is, not a thing he has.
+
+### 2k. How he is staged
+
+He makes no public appearance. The author's rule: "Hidden: the reader sees their effects, not the cause" `[RULED B-0138]`. How each of his entrances is framed:
+
+- **The tearing.** Told with no names and no explanation: "Nobody is named and nothing is explained." `[B2 BEATS, the tearing]` The writing "can be very esoteric and poetic" `[B2 BEATS, the tearing]`. It is silent until shot 7: "The first sound in the scene. In the city, every dog starts barking at once." `[tearing shot 7]`
+- **First felt presence, move 20.** "Something like the POV camera from Evil Dead that tracks through the forest into the house." `[RULED B-0473]` The frame is "low and moving, with no body behind the camera" `[B2 BEATS, move 20 shot 1]`. When he reaches Ruth the frame leaves him: "Cut to her face. She stops walking. Nothing else shows." `[move 20 shot 4]`
+- **By sound.** "an almost horror movie scene: distant screams and moans" `[RULED B-0518]`; "The hall itself is empty." `[B2 BEATS, move 20 shot 8a]`
+- **In a crowd.** The same camera, "low, moving through legs and signs" `[B2 BEATS, move 21 shot 5]`.
+- **On a screen.** His first visible form is a drone recording played to the squad: "an empty hall, screaming, and a mist." `[B2 STORY, "The Academy"]`
+- **Move 26.** The move-20 camera again, as setup and payoff: "the same camera going for Ahdia's bed at 26 and finding it empty" `[RULED B-0642]`.
+- **In the body.** Found, not entering: "Rows of tanks. And a man who doesn't move" `[B2 STORY, "The lab"]`. The vessel is there for "an eventual physical appearance to have a showdown against" `[RULED B-0601]`. The meeting with Ruth is "in private" `[RULED B-0656]`.
+
+How he is lit is not on record anywhere. Shots for moves 25 to 36 are "Left undecided" `[RULED B-0676]`.
+
 ---
 
 ## 3. Voice
@@ -129,6 +198,20 @@ The author's rule for most of the book is that he is "Hidden: the reader sees th
 
 Spoken lines attributed to Eidolon exist only in old planning for a later book; they are boxed in section 11.
 
+### Narration from inside him
+
+No prose exists from inside him: he is not in Book 1, and Book 2 is not yet written as prose. What is on record is which passages are his point of view and how the beats and story word them. None of this is speech.
+
+- **Before the tearing, as part of the whole being.** "Nothing has ever looked at it before." `[B2 BEATS, tearing shot 4]` "It does the only thing it knows how to do. It reaches to take in what she is giving off, and there is nothing there." `[tearing shot 5]`
+- **Torn and caged.** "The others scatter out of reach, and it strains after them." `[tearing shot 8]` "It refuses. She waits. It feeds." `[tearing shot 9]`
+- **Move 20, the point of view with no body.** "A point of view with no body, moving." `[B2 BEATS, move 20 notes, B-0473]` "It passes operatives at their desks ... Each one stiffens as it goes by and does not know why." `[move 20 shot 2]` "It turns a corner. Jericho's door, closing. Ruth walking away from it down the hall, alone. Nothing rides over her shoulder where the drone used to." `[move 20 shot 3]` In the story: "It finds Ruth alone and closes on her." `[B2 STORY, "The night at CADENS"]`
+- **Move 21.** "Where it passes, the chant frays." `[B2 BEATS, move 21 shot 5]`
+- **Move 26, ruled as his view.** "Move 26 (B-0641) is seen from Eidolon, not from Ryu: Ryu knows she is not in there, so through him there is zero tension." `[RULED B-0642]` "The bodiless thing travels across the city to the penthouse, through Ahdia's door, to her bed. It is empty." `[B2 STORY, "Ruth alone"]`
+
+How the wording runs in these passages: he is "it", "the thing", "the camera", "something"; short sentences; what he passes and what it does, with no thought given in words. The rulings on what is inside him: "things feel good or bad to it" `[RULED B-0579]`; "experiencing thoughts for the first time" `[RULED B-0608]`.
+
+The lab, move 35, is not told from him in any source.
+
 ---
 
 ## 4. History before the story, as stated
@@ -143,6 +226,19 @@ Spoken lines attributed to Eidolon exist only in old planning for a later book; 
 8. **The old accounts.** Jericho matches a CADENS reading taken over Caledonia since the night of the shooting against old signals: "Places that turned on themselves with no cause anyone could name. The two match. The old accounts have a word for what was there, and that is the name he is giving it." `[B2 BEATS, move 19 shot 9a; the explanation is Claude's, ratified with the move, B-0469]`
 
 How the tearing is told in the book: both a brief poetic prologue under a page and the ten-shot chapter right after Geneva is shot, "shots 1-8 what already happened, 9-10 the deployment" `[RULED B-0311]`.
+
+### Before Book 1 opens
+
+Nothing on record. No source dates any part of his history against Book 1, and he is not in Book 1.
+
+What is stated is ordered only against Book 2, with no dates:
+
+1. He is part of the whole being `[RULED B-0242]`.
+2. Bellatrix tears the being, keeps the dark thread and cages it `[B2 BEATS, tearing shots 6 to 9]`. "The tearing happens before the book's events (it is the prologue)." `[RULED B-0310]` "the tearing has already happened when the book opens" `[B2 BEATS, the tearing]` (the book = Book 2).
+3. Bellatrix puts him into the human vessel, between the tearing and his first appearance `[RULED B-0597]`.
+4. "It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot." `[RULED B-0310]`
+
+The one line that sets him beside Book 1: "In Book 1 Bellatrix's plan almost succeeded ... In Book 2 she is trying something else to achieve the same goal: Eidolon as the hook" `[RULED B-0606]`. It does not say whether the tearing came before or after Book 1's events.
 
 ---
 
@@ -165,6 +261,44 @@ How the tearing is told in the book: both a brief poetic prologue under a page a
 **What he fears:** nothing is ruled. He is a fragment of fear and feeds on fear `[B2 BEATS, tearing shot 9]`; the one recorded thing he avoided is detection: he "didn't want to be detected" and "steered clear of FAERIS field of view" `[RULED B-0478]`. The first time he was offered fear, "It refuses." `[B2 BEATS, tearing shot 9]`
 
 **What the body does to him:** "That REALLY fucks with them" `[RULED B-0582]`. No ruling says how.
+
+The same material, split by source as required:
+
+### Ruled
+
+**Wants:**
+- "Eidolon wants to be whole again, whether they know it consciously or not." `[RULED B-0580]`
+- Ahdia, by proxy: "She's the big prize for Bellatrix, and by Eidolon and Kain by proxy." `[RULED B-0561]`
+- He can have a want of his own: "it can have a why of its own, not only a goal it was pointed at" `[RULED B-0579]`.
+
+**Fears:** nothing ruled. The nearest ruling is what he avoided: he "didn't want to be detected" `[RULED B-0478]`.
+
+**Reasons:**
+- "Eidolon is a living weapon who is forced into the conflict." `[RULED B-0585]`
+- "Eidolon is the hook. He gets inside Ahdia, and her fear makes her burn everything she has." `[RULED B-0604]`
+- Why he lets go: Ryu's interface "is what gets through to him"; "He is a torn thing that wants to be whole" `[RULED B-0648]`.
+- Open by ruling: his game in Book 2 `[RULED B-0563]`; why he goes from CADENS back to the street `[RULED B-0630]`.
+
+### On the page
+
+Book 1: nothing; he is not in it. Book 2 has no prose yet; the story file and the beats are the nearest thing to a page.
+
+**Wants:** "The others scatter out of reach, and it strains after them." `[B2 BEATS, tearing shot 8]` He goes for Ahdia's bed: "through Ahdia's door, to her bed" `[B2 STORY, "Ruth alone"]`.
+
+**Fears:** none shown. Shown instead: "It refuses." `[B2 BEATS, tearing shot 9]`; "The mist recoils" `[B2 STORY, "Evening"]`.
+
+**Reasons:** shown only as what is done to him and what he then does. "She waits. It feeds." `[B2 BEATS, tearing shot 9]` "the caged thing is turned loose" `[B2 STORY, "Geneva"]` "Ruth faces him alone. He lets go." `[B2 STORY, "The lab"]` No reason is given in words on the story's side.
+
+### What he does not feel
+
+Only what a source states or plainly shows he lacks:
+
+- **The rest of himself.** The whole being took in "Every colour" `[B2 BEATS, tearing shot 2]`; of those, Bellatrix "keeps one thread, the dark one. The others scatter out of reach" `[tearing shot 8]`. He is "not even his whole self: a mutilated portion of himself" `[RULED B-0608]`.
+- **Possibly, knowledge of his own want:** "whether they know it consciously or not" `[RULED B-0580]`.
+- **Human behaviour, even in a human body:** "a human vessel does not mean he behaves like a human" `[RULED B-0601]`.
+- **Earlier thought:** he is "experiencing thoughts for the first time" `[RULED B-0608]`.
+
+No source says he lacks any named feeling. The ruling runs the other way on feeling in general: "things feel good or bad to it" `[RULED B-0579]`. The one lack of feeling that is ruled in his story is Bellatrix's, not his: she "never thinks about what the tool feels" `[RULED B-0603]`.
 
 ---
 
@@ -200,6 +334,18 @@ How the tearing is told in the book: both a brief poetic prologue under a page a
 ### What it costs him
 
 Nothing is ruled as a cost of using the power. What is on record is the cost of being what he is: torn, caged, put in a body that "REALLY fucks with them" `[RULED B-0582]`, used as a thing by Kain `[RULED B-0611]`.
+
+### What he commands
+
+Nothing on record. No source gives him people, staff, money, an institution or a machine he can order or call on.
+
+What the sources do state runs the other way:
+- He is the one commanded: "an agent of Bellatrix and Kain" `[RULED B-0143]`; "a living weapon who is forced into the conflict" `[RULED B-0585]`; "Bellatrix provided him to Kain" `[RULED B-0612]`; Jericho redirects him `[RULED B-0562]`.
+- The crowds he turns are not his to order. He "cannot make anyone afraid of something they are not afraid of already" `[B2 BEATS, move 19 shot 9]`; what the march does is "the crowd's own" `[B2 STORY, "The march"]`.
+- The clone lab and the clones are Kain's `[RULED B-0612]`. Nothing says he can use them.
+- The mist is his own vessel, "a sentient, invisible vessel that emanates from him" `[RULED B-0600]`, and is listed under his powers above.
+
+An army he commands appears only in old planning for a later book; it is boxed in section 11.
 
 ---
 
@@ -413,11 +559,18 @@ Very little is stated from his side. Only what a source supports is listed.
 - The squad's faces: in the lab the four "arrive masked" `[B2 STORY]`; the mist was at the unmasking `[RULED B-0644]`. No source says what he himself retains.
 - Anything about Ahdia Prime, the island, or the dictator show. Not stated.
 
+### Who knows about him
+
 **Who knows about him:**
 - Bellatrix (made him), Kain (was given him) `[RULED B-0612, B-0559]`, Jericho (named him, redirects him) `[RULED B-0198, B-0562]`.
 - The squad: Ruth from move 19; "from 23 the whole squad knows the name and what it does" `[RULED B-0542]`. Ruth, Tess, Victor and Ben have seen the body `[B2 STORY]`. Leah has read his location through the drone `[RULED B-0661]`. Ryu built the interface `[RULED B-0565]`.
 - The city does not know his name in any source. People remember how they felt and not the specifics `[RULED B-0673]`.
 - Whitford and the Secretary of Defense: nothing on record that they know of him.
+- That he has a human body: Bellatrix, who made it `[RULED B-0597]`; Kain, who shares scenes with it `[RULED B-0602]`; and from move 35 the four who find it, Ruth, Tess, Victor and Ben `[B2 STORY, "The lab"]`. Leah has only the location, "under the TRIOMF building" `[B2 STORY, "The march"]`.
+- That a FAERIS drone can detect him and keep him off a person: Tess, from the recording and from watching it fail on Ruth `[B2 STORY, "The Academy"]`; the squad with her `[RULED B-0542]`.
+- That he is a fragment torn from something larger: Jericho, and Ruth and the squad through him: "Torn from something larger." `[B2 STORY, "The night at CADENS"]`
+- That he wants to be whole: reached at the lab through the interface `[RULED B-0648]`. No source says who on the squad understands it, beyond Ruth facing him.
+- Bourn, Ahdia, Diana (Ahdia Prime), Leta, Korede: nothing on record that they know his name or what he is.
 
 ---
 

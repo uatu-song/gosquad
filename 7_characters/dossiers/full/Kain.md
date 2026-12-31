@@ -29,6 +29,59 @@ Standing rule for this character: in Book 1 Kain is NOT a presidential candidate
 
 ## 2. Every physical description
 
+### Seen through whose eyes
+
+Each description in this section, filed under the person whose view it comes through. The full quotes are under the headings that follow; lines not quoted elsewhere in this section are given in full here.
+
+**Ahdia Bacchus**
+- From his television ads, before she has met him: "as polished as a turd could shine, with his fake hair, fake tan and obviously tailored suit to hide his gut" [B1 L702].
+- From the warehouse floor (chapter 6 to 7): "his rotund figure, with thickset rings adorning his stubby fists, a three-piece gray suit with a black dress shirt and the least convincing hair-hat she’d ever seen" [B1 L960].
+- From her hospital room, on a rooftop feed: "a shape that read as a man until the scale resolved. Twenty feet of him and more, still person-shaped and wrong everywhere" [B1 L4572].
+- Barefoot in the intersection (chapter 26): "Kain stood twenty-three feet up and was not done." "He had left “human” behind somewhere around the fifteen-foot mark." [B1 L4786] His voice at that size, the head that tips "unhurriedly out to the far end of him", the hand that closes around her middle [B1 L4790, L4796, L4876].
+- On one knee in the street (chapter 28): "Kain stood over all of it at forty feet and had not stopped growing. His bones cracked like gunshots as they went" [B1 L5042]; the fall and the folding of the body [B1 L5118, L5178].
+
+**Firas Bacchus**
+- Through binoculars from the warehouse roof, as he tells it afterwards: "a suit with a haircut" [B1 L696].
+
+**Ruth Carter (Nightingale)**
+- Bound, in the warehouse: the backhand "embellished with heavy rings", the pipe twirled "like an unskilled drum major", and "Ruth saw fire in his eyes, blinded by a lust for violence." [B1 L970, L978, L980]
+- The ad she switches off: "Harding Kain filled the screen in a three-piece suit, heavy rings catching the studio light" [B1 L1478].
+- On the CADENS wall: "Kain stood twenty feet in the middle of Main Street, still growing while they watched, skin gone translucent" [B1 L4468].
+
+**Tess Whitford (Gloom Girl)**, watching by camera from two blocks off (chapters 21 and 22)
+- At his door: "Kain came down his own staircase in shirtsleeves"; he "took her hand and kept it past any schedule Tess recognized" [B1 L3970].
+- His lawn and his office: "nine feet of bronze Harding Kain gazing nobly at nothing." [B1 L3988] "Whoever hung the cameras in that office had hung them for a man who enjoyed being looked at." [B1 L4080]
+- Under Leah's knee: "Kain’s face at an angle no photographer had been allowed." [B1 L4034]
+- In the chair: "Harding Kain went with it, wrists zip-tied and turning slowly under his own chandelier, a nine-figure obstruction nobody had authorization to shoot through." [B1 L4078] "He was not frightened... his face did what her father’s face did at a car dealership." [B1 L4106]
+- At the plinth: "on his hands and knees at the plinth with his face turned up into the light" [B1 L4160].
+- Outside: he "came out through the front wall of his own house at a walk", the Heart "sunk in the middle of his chest", "His eyes flickered rapidly between one state and another." [B1 L4242]
+- In Book 2, from a balcony rail and from a roofline: "Kain between them, raising a glass." "Kain walking fast, the chief half a step behind him, carrying Kain’s coat." [B2 BEATS, moves 15, 19]
+
+**Leah Turner (Battlea)**
+- No description of his looks in her own view. Her words about him: "He’s so gross." [B1 L3976] and, standing over him, "TRIOMF executive, diamond heir, corrupt billionaire experimenting with cosmic artifacts" [B1 L4048].
+
+**Bourn and Ryu**, at Bourn's monitor
+- "A podium, flags behind it, a man with heavy rings on both hands looking gravely into the middle distance." [B1 L5650]
+
+**CADENS footage, watched by Ahdia with Mack**
+- "her past self hauled Kain’s bulk clear of the frozen fireball" [B1 L1786].
+
+**Dr. Raz Jericho** (spoken, not seen)
+- "Massive muscle growth. Bone density increasing exponentially. He’s becoming huge. Strong. Durable." [B1 L4350-4354]
+
+**Kain himself** (his own chapters: 17, 27, epilogue)
+- The rings and the signet at the desk, the waistcoat, the face that stays shut [B1 L2796-2940]. In chapter 27, his own size from inside: "the growth ran on past the point where more of him did him any good. His skin had gone clear enough to read by." [B1 L5032]
+- His lighting, chosen by him: "set where he had asked, no shadow under the eyes" [B1 L5776].
+- His bodies in the tanks: "A boy of nine. A young man with hair. Himself at forty, at fifty, at the weight he carried now and at a weight he had not been in twenty years." [B1 L5794]
+
+**The squad and the crowd in Book 2** (beats, no single point of view fixed)
+- At the rally, seen from the rooftops: "Kain at the podium, not smooth today." [B2 BEATS, move 12]
+- At the ball: "He sits down like a man getting indoors out of weather." [B2 BEATS, move 15]
+- At the town hall, from Ben Bukowski's place at the microphone: "Kain does not flinch. He is not the rattled man of move 12; he is comfortable." [B2 BEATS, move 16]
+
+**Television**
+- "Billionaire businessman Harding Kain" [B1 L1102]; "a hard working American, burning the midnight oil at one of his businesses that he keeps a personal and close eye on" [B1 L1110].
+
 ### Face, hair, build
 
 - Ahdia Bacchus, from his television ads, before she has met him: "She had seen countless Harding Kain ad spots on all the channels she surfed to pass the days while sipping Big Gulps. The guy was as polished as a turd could shine, with his fake hair, fake tan and obviously tailored suit to hide his gut. She wasn’t planning on ever buying a diamond but if she did, it was definitely not going to be from this guy." [B1 L702]
@@ -69,6 +122,23 @@ The rings are on him in every scene and are how the page tracks his attention.
 - "The rings lay still against the blotter." [B1 L3096]
 - "He set one ringed knuckle on the glass above it, fondly, like a man tapping a fish tank." [B1 L4026]
 - At the press conference after downtown: "A podium, flags behind it, a man with heavy rings on both hands looking gravely into the middle distance." [B1 L5650]
+
+### Signature objects
+
+- **The rings and the signet.** On him in every scene; see "The rings" above. "thickset rings adorning his stubby fists" [B1 L960]; "the big signet" [B1 L2800]; "a man with heavy rings on both hands" [B1 L5650].
+- **The three-piece suit and waistcoat.** "a three-piece gray suit with a black dress shirt" [B1 L960]; "Harding Kain filled the screen in a three-piece suit" [B1 L1478].
+- **The hairpiece.** "fake hair" [B1 L702]; "the least convincing hair-hat she’d ever seen" [B1 L960].
+- **The TRIOMF diamond mark.** On the crate: "a logo in the shape of a diamond and the word “TRIOMF” emblazoned below it." [B1 L876]
+- **The lead pipe.** "a lead pipe about a yard long. He gently tested the weight against his hand and smirked" [B1 L976].
+- **The rocket launcher.** "“Here!” he yelled from the catwalk above them, holding a rocket launcher." [B1 L1014]
+- **The phone with no line.** "the phone on the credenza rang at eleven, the one with no line into the building. His engineers had opened that wall twice and found no wire behind it, and it rang anyway when it chose to." [B1 L3040]
+- **The footage he replays.** Watched fourteen times, then "Fifteenth viewing." [B1 L2794-2796, L3102]
+- **The bronze of himself.** "nine feet of bronze Harding Kain gazing nobly at nothing." [B1 L3988]
+- **The Tamois Heart on its plinth, then in his chest.** "He set one ringed knuckle on the glass above it, fondly, like a man tapping a fish tank." [B1 L4026] "The Heart sat sunk in the middle of his chest, red, then gold, then red" [B1 L4242].
+- **The alarm plate under his heel.** "a plate the size of a light switch. His heel was still on it." [B1 L4060]
+- **The tanks.** "Rows of them, glass and fluid and a soft green light coming up from below" [B1 L5794]; the empty one "stenciled at eye height. Forty-seven." [B1 L5796]
+- **The coat (Book 2).** Carried for him by Chief Whitford; he "takes his coat back without looking at him" [B2 BEATS, move 19].
+- **The glass in front of the podium (Book 2).** "Today there is glass in front of the podium, a second ring of private security, and men on the opposite roofs." [B2 BEATS, move 12]
 
 ### How he moves and holds himself
 
@@ -307,6 +377,23 @@ In the tank room, to the unnamed woman:
 
 **Jericho's abduction:** six weeks before chapter 17, from the Natural History Museum, where Jericho "curated the sub-basement" [B1 L2964]. Firas saw the first interrogation at the harbor warehouse [B1 L696-706].
 
+### Before Book 1 opens
+
+In order, as stated. No calendar dates are given in any source read; the spans below are the sources' own.
+
+1. **Two generations back.** His grandfather "pulled diamonds out of ground that fought him, and broke three strikes to keep pulling" [B1 L2802]. His "union men had taught the family that you did not break a strike, you broke the man the other men watched" [B1 L2964].
+2. **One generation back.** His father "built the armored cars that moved the stones" and noticed "that the fear of losing a thing billed better, year over year, than the thing itself." [B1 L2802]
+3. **Harding takes it public.** "Harding had taken that public—TRIOMF, the contracts." [B1 L2802] No year stated.
+4. **Thirty years, up to chapter 17.** "Kain had spent thirty years mapping federal money down to the last classified dollar" [B1 L2820].
+5. **Twenty years back.** The tank room holds him "at a weight he had not been in twenty years" [B1 L5794].
+6. **More than once, undated.** He has rented the mechanism that ends a career: "A committee seat. A quiet lunch." [B1 L2894]
+7. **Years, undated: the clones.** The body numbered forty-seven had "Years of work" in it [B1 L5804]. He once counted the ride down, "back when this part still made him nervous" [B1 L5790].
+8. **Undated: the mines and the Seed.** He "owns diamond mines that drilled into the earth"; Bellatrix "guides him to the Hyper Seed." [RULED B-0258] "Once Kain has the Hyper Seed, out of greed he goes off playbook a bit to find out more about it. That leads him to Jericho" [RULED B-0259].
+9. **Months before the warehouse.** CADENS: "we’d been tracking him for months before the warehouse." [B1 L2218]
+10. **Within six months of chapter 17.** The first of three calls on the phone with no line; on it the woman called the Go Squad "Problematic", "months ago" [B1 L3040, L3104]. Whether that first call falls before the first page is not stated.
+11. **Six weeks before chapter 17.** Jericho is taken from the Natural History Museum [B1 L2964]. Firas tells of the first interrogation in chapter 5, so this sits at or just after the opening of the book, not before it [B1 L696-706].
+12. **Standing before the story.** A diamond billionaire with "countless Harding Kain ad spots on all the channels" [B1 L702].
+
 ---
 
 ## 5. What he wants, what he fears, why he does what he does
@@ -403,6 +490,35 @@ He held it and lost it. It was in the TRIOMF crate at the harbor warehouse; Ahdi
 - **Breaking people by isolation.** Jericho's six weeks in the vault [B1 L2964].
 - **Weapons.** A lead pipe on a bound woman [B1 L976-980]; a rocket launcher fired from a catwalk at six people [B1 L1014-1018, L1750].
 - **Legal and financial cover.** "It’ll connect to the foundation. His hands will be clean." [B1 L5570] "Have legal prepare acquisition documents. Medical board complaints. Patent filings. Make it look clean." [B1 L2914, Reed, taking down his order]
+
+### What he commands
+
+Apart from his own skills: the people, money, institutions and machines he can order or call on.
+
+**Book 1**
+- **TRIOMF and his companies.** "Forty floors below, the city glittered on services his companies billed it for monthly." [B1 L2796] "Military-grade. That phrase had a catalog price, and TRIOMF wrote the catalog." [B1 L2800] "TRIOMF subsidiaries" and "the medical subsidiaries" for patents [B1 L2900, L2906].
+- **Three generations of diamond money.** "The money under him ran three generations deep" [B1 L2802]. Diamond mines [RULED B-0258]. A mansion, a tower, a house "in the south of Marseille", "his own personal warehouse business in Caledonia Harbor" [B1 L3990, L1106].
+- **The foundation.** The Kain Foundation takes donations and is where blame stops: "It’ll connect to the foundation. His hands will be clean." [B1 L5560, L5570] "Kain's PAC is a foundation" [RULED B-0291].
+- **An aide, Reed.** "a young man who was expensive and precisely as useful as he cost" [B1 L2798]; he delivers the file on Ruth Carter and takes down the orders [B1 L2880, L2914]. Further aides at the press conference: "The aides took him off the riser" [B1 L5786].
+- **Lawyers.** "Have legal prepare acquisition documents. Medical board complaints. Patent filings." [B1 L2914] "he has lawyers." [B1 L5660]
+- **Engineers.** "His engineers had opened that wall twice" [B1 L3040].
+- **Armed men.** At the warehouse, "the hired bruiser" and "his human coat rack" [B1 L976]; "Kain and his security detail" [B1 L1046]. In the vault, "Two guards brought Jericho in" [B1 L2964]. At the mansion: "Twelve weapons at the near door, more in the corridor behind it, one man at the balcony window" [B1 L4074]. At the tower, "a man in a gray uniform looked at a screen and stepped aside." [B1 L5786] At the docks, "Kain’s people moving product" and the armored Tank who carries his message [B1 L3110, L3252].
+- **The police chief.** Whitford is "a serviceable asset" [B1 L2804] who says "I’ll coordinate with tactical." [B1 L2938]; the drives hold "proof the police chief is on your payroll." [B1 L4052] Four of Whitford's officers carry his Heart fragments: "He had made four weapons out of four men" [B1 L5008]. "Kain moved two fingers, and the four of them came." [B1 L4838]
+- **A captive expert.** Dr. Raz Jericho, held six weeks in the vault and then put to work in his office [B1 L2964, L4010].
+- **The collection.** "twenty-three" cases of objects in the vault [B1 L2966]; the Tamois Heart; in the epilogue, "We have three more in storage." [B1 L5820] The Hyper Seed, until Ahdia Bacchus bonded with it [B1 L5852].
+- **Television.** "countless Harding Kain ad spots on all the channels" [B1 L702]; a host who calls him "a hard working American" [B1 L1110]; press conferences with the lighting "set where he had asked" [B1 L5776].
+- **The tank room.** Rows of his own bodies, "All of them paid for." [B1 L5794] The woman in the white coat there speaks as one who runs the work: "We can begin the bonding process within a week." [B1 L5820] She is not his to command: "She isn’t done with you, Kain." [B1 L5854]
+
+**Book 2**
+- **TRIOMF Security.** "the private outfit that replaced the police at the hall" [B2 STORY]; named by ruling [RULED B-0450]. "a second ring of private security, and men on the opposite roofs" at his rally; "people chasing them who are not police and are good at it" [B2 BEATS, move 12]. A depot with a job board and a pay window [B2 BEATS, move 14]. "a ring of the security outfit's jackets" around him at the ball [B2 BEATS, move 15]. "TRIOMF Security is on every corner by evening" [B2 STORY]. A garage, "rows of black vehicles" [B2 BEATS, move 19].
+- **The foundation's money.** "the hall was booked two days before the speech, paid by Kain's foundation." [B2 STORY]
+- **Chief Whitford and the police, up to the split.** He asks the chief "for emergency powers against masks" [B2 STORY]; he "tells him where he will stand tomorrow and when he will nod." The chief's answer is "Yes, sir." [B2 BEATS, move 19] Whitford agrees to "the advanced crowd dispersal weapons that are real, like the sonic emitter and tear gas. Not killing." [RULED B-0619] After move 24 the chief and the Secretary "start working around him" [B2 STORY].
+- **The Secretary of Defense, by a call.** "A call to the Secretary of Defense, about Bourn's agency." (a holding pick in the beats) [B2 BEATS, move 19]
+- **The clones and the lab.** "Countless clone decoys of himself." [RULED] The lab is under the TRIOMF building [RULED B-0661]; he can order it burned: "someone has started a burn sequence." [B2 STORY]
+- **Eidolon, as a gift and not as a subordinate.** "Bellatrix provided Eidolon to Kain." [RULED B-0612] He views him as "a defective gift from Bellatrix" [RULED B-0602].
+- **Followers.** "COUNTER-PROTESTERS, who are Kain's followers." [RULED B-0638] A crowd that takes up "Fake news!" [B2 STORY]
+- **A driver and a truck.** "He has just sent a driver in a truck full of ordnance to city hall." [B2 STORY] The driver "is one of Kain's people"; "Goons can be added on the truck" [RULED B-0663].
+- **What he does not command.** Bellatrix: "He is her puppet." [RULED] The team's whereabouts: "Kain neither knows nor posts the team's HQ." [RULED B-0066]
 
 ### Limits
 

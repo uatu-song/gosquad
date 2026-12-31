@@ -36,6 +36,104 @@ Book 1 gives very little of her face or body. What is on the page:
 
 Not on record anywhere above the old-plan line: her hair, eyes, height, build, age, tattoos or piercings. (See section 11 for what the old profile says.)
 
+### Seen through whose eyes
+
+Each description above, and those added here, filed under the person whose view it comes through. Book 2 is not yet prose, so its items have no viewpoint and are filed last.
+
+**Through Ruth Carter (Nightingale)** (Book 1 chapters 8 to 10, 18, 23, 25, and the penthouse the day after).
+- In the warehouse smoke, on infrared, as heat: "She could see heat signatures moving faster around other signatures, and she recognized their motion to be the Go Squad, Battlea and Crimson Sable" [B1 L998]. Her size, in the same view: the guards were "watching a clearly smaller girl do that to their burly companion" [B1 L1008].
+- The mask folded up and "her annoyed expression was clear" [B1 L1126]; the eye roll [B1 L1130]; the finger against the palm [B1 L1162]; the grimace [B1 L1166]; the mask gathered on her forehead [B1 L1184]; "Battlea narrowed her eyebrows and came to stand next to Ruth." [B1 L1192]
+- The rooftop race she wins [B1 L1144], and the drop from the roof to the street, which Ruth follows "with her binoculars" [B1 L1286–L1294].
+- On the docks roof: "Leah lay stretched along the parapet with the binoculars." [B1 L3116]; "thumb moving quickly" on her phone [B1 L3130]; "Two textbook strikes with full hips behind both" [B1 L3210]. Ruth's count of the wounded: "Leah down, status unknown." [B1 L3218]
+- Ruth's reckoning of her as a patient: "a woman Ruth had treated for a hamstring" [B1 L3338].
+- In the transport: "Leah had been silent a long time, still barefoot." [B1 L4408]
+- On Main Street: "Leah’s fist tightened in Ben’s sleeve. Ruth read the panic." [B1 L4692]; "Leah was upright now, holding her ribs" [B1 L4764]; "Leah let go of her ribs slowly." [B1 L4776]
+- At the penthouse: "She sat forward now with her elbows on her knees." [B1 L5576]; "Leah put both hands over her face and left them there a second." [B1 L5702]; "Leah dropped her hands." [B1 L5712]
+
+**Through Tess Whitford (Gloom Girl)** (Book 1 chapter 21, much of it through her phone and the clutch camera).
+- "Leah had the couch and her arms crossed... It was not attitude. It was terror with absolutely nowhere to go." [B1 L3806]; "Leah studied the ceiling... and uncrossed her arms." [B1 L3828]
+- The red dress, all of it: "Floor-length, cut with a slit that was clearly a tactical decision, and Leah walked the mats in it like a fighter." [B1 L3838]; "studied herself like a stranger’s ID" [B1 L3852]; "her weight on one hip... the eyebrow" [B1 L3878].
+- Tess's own words for her: “You look hot,” and “You look like hot bait.” [B1 L3842, L3846]
+- Through the pinhole in the clutch: "Leah said, barely moving her mouth." [B1 L3920]; "the frame jumped where her arm went tight and then loose" [B1 L3996]; "She got him down unhurriedly. She broke nothing, and Tess watched her decide not to." [B1 L4034]
+- The office fight: the heels "came off as ordnance" and "She fought the rest of the night barefoot in the gown." [B1 L4090]; the armrest passed back "without a glance" [B1 L4092]; "Ben’s shoulder opened a lane and Leah was inside the lane before it finished existing." [B1 L4122]
+- The alley: "Leah wrung a pint of fountain out of the ruined red dress and laughed." [B1 L4202]; "Leah crossed the alley in the wrecked dress, stood next to the woman, and put her head close" [B1 L4226].
+- A stranger's photograph that Tess scrolls past: "Battlea half turned away, caught taking it." [B1 L3910]
+
+**Through Ahdia Bacchus (Auerbach)** (Book 1 chapters 15, 16, 26, 28, 29).
+- Her apartment, in frozen time, with nobody in it [B1 L2098].
+- On the bunker feeds: "She stood very still on the feeds and concentrated at a foam block, Jean Grey style" and then the battle cry, "The bubble took Leah mid-stride" [B1 L2668–L2670]; at the raid, "at freeway speed, shoulder first" [B1 L2674].
+- On Main Street before the charge: "Battlea crouched behind the overturned bus, weight forward on her toes." [B1 L4810]
+- Under Kain's fist: "Leah was half on top of her, elbow in her ribs, already pushing off, already gone." [B1 L5058]; "derby instinct, reading the momentum of something enormous" [B1 L5076]; "came up running without losing a stride" [B1 L5094]; "Leah had both hands full of his collar and had stopped moving." [B1 L5108]
+- At the singularity: "Leah had Victor half off the pavement with his arm across her shoulders." [B1 L5232]; in the chain, "Leah holding Victor." [B1 L5354]
+
+**Through Harding Kain** (Book 1 chapter 27).
+- "Battlea took Ogden at the hip like a car coming through an intersection, and Ogden left the ground." [B1 L4990]. In his eyes the five of them are "Five people throwing themselves at something twenty-three feet tall" [B1 L4984].
+
+**Through Victor Hernandez (Crimson Sable)** (the second half of Book 1 chapter 11).
+- "Battlea collapsed on a brick roof door vestibule. Crimson knelt in front of her... No blood, which was good, but he knew from experience how much it still hurt to be shot in the armor." [B1 L1422]; "He looked back and down at Battlea." [B1 L1438]; "From the ground, Battlea kicked the cop’s knee in a sickening crunch" [B1 L1442].
+- His spoken views of her: “Thanks, chica,” [B1 L1414]; “señorita” [B1 L1428]; of the red dress, “Wow.” [B1 L3860]
+
+**Through her own eyes** (the first half of Book 1 chapter 11). She sees herself as small against the force sent for her: "For little old me, she thought." [B1 L1372]. She pictures the story she could tell a judge: "she was some crazy woman" [B1 L1382]. Her body from inside: "sucking air after she felt it all knocked out of her. The pain was tremendous" [B1 L1402]; "the choking pain in her chest" [B1 L1408]. At the mirror, in her own words: “I look like I’m auditioning for a spy movie.” “I look like bait.” “I look like I’m about to seduce a Bond villain.” [B1 L3840, L3844, L3870]
+
+**Through Director Harriet Bourn and CADENS.** On the feeds she (Bourn) shows Ahdia: "Battlea and Sable at the construction site in Little Poland." [B1 L2144]. Somebody at CADENS has looked closely enough to lace her boots: "a pair of boots with the derby laces already run through them by somebody who had noticed" [B1 L4450].
+
+**Through the public.** A bodega owner's post: “Stopped a robbery. Wouldn’t take payment. I gave her coffee anyway. #GoSquad #CaledoniaHeroes” [B1 L3910]. Her codename trends: “Battlea this, Night Knight that.” [B1 L3130]
+
+**Narrator, or the viewpoint is not marked.**
+- The squad as a window-watcher sees them: "they would swear they weren’t running; they were gliding across the rooftops" [B1 L1140].
+- The Academy meeting: "rotating her left shoulder" [B1 L1484]; "Battlea straightened up beside him" [B1 L1548]; "Battlea’s arms were crossed again." [B1 L1636]
+- The CADENS briefing room: "Leah sat in a chair that adjusted itself under her... She made a small approving noise and adjusted it slightly further." [B1 L4448]
+- The last roof: "Leah had the pads she skated in strapped over hers." [B1 L5732]
+
+**Book 2, no viewpoint yet (not prose).** In the kettle the squad are seen through Korede Owolowo: "what Korede sees of each of them is a blur of black battle suit striped with a colour" [B2 BEATS]. In the smoke at the arena Victor looks for her on infrared, "looking for one heat shape and finding hundreds"; "She cannot stand, and she cannot see who has her." [B2 BEATS]. At the cordon the last cop "thinks he is complaining to a barista" [B2 BEATS]. After the cheque, "Victor takes his cup last and looks at her like she hung the moon." [B2 BEATS, drafter's]
+
+### Their places
+
+**Her apartment (Book 1).** One room is described, once, by Ahdia in frozen time: a dresser with the name tag ("the Bean Post, then LEAH, then a smiley face added in Sharpie"), a wall hook with the helmet, "A punching bag hung in the corner, held together with duct tape and spite", and a shelf of "anger-management books, and under them workbooks with actual handwriting in the margins" [B1 L2098]. The ceiling bolt that holds the bag is left "bent out of true" by Ahdia's test [B1 L2100]. Where the apartment is, and what else is in it, is not on record.
+
+**The Bean Post (Book 1) and her counter (Book 2).** In Book 1 the shop is a name only [B1 L1550, L2098]. In Book 2 it is "The coffee shop where Leah works" [B2 STORY]. In the beats: "Leah opens. The TV over the counter is on the hall, the same eleven seconds on a loop. She mutes it and leaves the picture." Two cops "who order from her every morning" take "the table facing the door instead of the window"; a woman "asks if the back exit is unlocked" [B2 BEATS, drafter's, ratified provisionally].
+
+**The second shop (Book 2, move 13).** She transfers "to a coffee shop by the convention hall" [B2 STORY; RULED B-0378, B-0379]. The drafter's holding picks for the montage: "a different apron, a new name tag, an unfamiliar machine, a manager pointing at where the lids are, the convention hall through the shop window" [B2 BEATS].
+
+**Ahdia's penthouse (Book 2), which is not hers.** She "squats in Ahdia's penthouse at Ahdia's invitation" [RULED B-0172] and "never quite acts like it is hers"; the room she goes to is the kitchen [B2 BEATS]. What Book 1 shows of the place: a television "on the far wall over the fireplace nobody used" and "a coffee table covered in gear they had not put away" [B1 L5530–L5536]. On its roof is the command center (the MCC), where the drones set the squad down [B2 STORY], seen on Book 1's last page as "forty feet of nothing hummed on a residential roof and threw no shadow at all" [B1 L5732]. It is her station for the end of Book 2: "get into the MCC and be their eyes" [RULED B-0651]. No room of her own in the penthouse is described.
+
+**The Parkour Academy.** Firas's school, where she was recruited and trained [B1 L628] and where she tries the red dress on, walking "the mats" to "the mirrors" [B1 L3838, L3852]. In Book 2 she is laid up there "on a mat" as a maybe [B2 BEATS; RULED B-0553].
+
+**The rooftops.** The squad's ground is the city's roofs, known by heart: "every landing, fire escape, awning, trellis, even missing bricks in walls" [B1 L1142].
+
+**Vehicles.** None of her own on record. For the gala she arrives in "the hired car" [B1 L3916].
+
+### Signature objects
+
+- **The black Lycra ski mask**, worn "folded up on her forehead" when she talks [B1 L1126, L1184].
+- **The derby helmet**, "stickered over every inch" and carrying "a star for jammer" [B1 L2098].
+- **Her skating pads**, strapped over the CADENS armor [B1 L5732]; in Book 2, "pads under one arm" [B2 BEATS].
+- **Derby laces.** CADENS runs them through her new boots [B1 L4450]; she is "still in her derby laces" at the precinct [B2 BEATS].
+- **The Bean Post name tag** with the Sharpie smiley face [B1 L2098], and in Book 2 her apron, the cardboard trays and "a marker behind her ear" [B2 BEATS].
+- **The punching bag**, "held together with duct tape and spite" [B1 L2098].
+- **The anger-management workbooks**, filled in by hand [B1 L2098].
+- **The red dress** and what went with it: the heels she throws, and the clutch with "a pinhole behind the clasp" [B1 L3834, L3904, L4090].
+- **Two chair armrests** from Kain's office, her weapons for that fight [B1 L4092].
+- **Utility belt and infrared goggles** [B1 L1382, L1406]; in Book 2 **her visor**, which Victor carries into the smoke and slides onto her head [RULED B-0425].
+- **The quick-change duffel**: "a baseball cap, overalls and a bomber coat" [B1 L1370].
+- **Her phone.** She reads the trending posts on it [B1 L3130]; films Tess on it [B2 BEATS]; keeps it in her shoe at the roundup, locked, with Ahdia filed as "A" [RULED B-0428, B-0435].
+- **Tip-jar singles**, the money she bails Victor out with [B2 STORY].
+- **A paper cup of coffee**, in the fan photograph [B1 L3910], and the coffees she hands round the roof [B2 BEATS].
+- **The knee brace** [B2 BEATS].
+- **Tess's FAERIS drone**, handed to her by Ruth for the last run [RULED B-0651].
+- **Her battle cry**, which is not a thing she carries but is what she is known by in the field: "The cry reached him out of the dark first, and then Leah did" [B1 L2674].
+
+### How they are staged
+
+- **She arrives by sound, then by impact.** Her drop to the traffic stop is loud on purpose in its effect: "She landed with a thud and a loud clang that drew the attention of the officers." [B1 L1286]. At the raid, "the cry came out of the dark" [B1 L2760] and "The cry reached him out of the dark first, and then Leah did" [B1 L2674]. On Main Street the four others drop from above and "The fifth did not drop. She came in low across the pavement from the corner, at a dead run." [B1 L4980] (which of the five this is, is not named on the page).
+- **In smoke and on infrared.** Her first appearance in the book is as a heat signature in smoke [B1 L998]. In Book 2 the rescue that reaches her uses "smoke bombs and infrared, their trademark move. No one sees them." [RULED B-0423]
+- **In the dark, by flashlight.** At the construction site she keeps "near the wall in the cover of darkness" while the cops come on "gradually illuminating the whole area, like the tide flowing onto the coast" [B1 L1378, L1384].
+- **In the doorway and at the mirror.** The red dress is revealed by entrance: "Tess had the phone up before Leah cleared the doorway." [B1 L3838]. She is then framed against mirrors three times [B1 L3852, L3862, L3896].
+- **Through a lens.** For the whole gala she is the camera and is rarely in the picture: the clutch feed shows "a car ceiling", then Kain, then "carpet, then wall, then Kain’s face at an angle no photographer had been allowed" [B1 L3904, L4034]. Tess films her and "would eventually cut two frames after the eyebrow" [B1 L3878]. In public she is caught "half turned away" [B1 L3910].
+- **Under Kain's chandelier.** She wheels him out to turn "slowly under his own chandelier" and fights around him [B1 L4078].
+- **Last-page tableau.** "Sunset went across the city sideways and put five long shadows down the gravel of the highest roof in it." [B1 L5730]
+- **Book 2, as ruled.** Out of the mask on the precinct steps: "Two people with no masks on." [B2 BEATS]. At the roundup "No suit, no mask" [B2 BEATS; RULED B-0419]. At move 29 her entrance is a surprise: "Leah makes a surprise last minute appearance" [RULED B-0501], "limping, on her feet" [B2 STORY]. At the march she is one of the squad stripped "down to t-shirts. Just people." [B2 STORY]. Her last staging is unseen, alone at screens that "go dark" [B2 STORY].
+
 ---
 
 ## 3. Voice
@@ -130,6 +228,29 @@ Not on record anywhere above the old-plan line: her hair, eyes, height, build, a
 
 **Verbal habits.** "Gale" for Ruth; "Glooms", "Gloomy", "kid" for Tess; "Sable" and "Crimson" for Victor in the field. Sarcasm aimed at her own situation ("little old me", "hot bait" refused with "Not helping"). Threats delivered as terms of a deal ("if he touches me, I’m breaking his hand"; "I’m haunting all of you"). Radio discipline when it matters ("on Gloom Girl’s six. Do you copy?"). A battle cry: "the sound she made was older than any comic. It was a battle cry, rage under it and forward momentum behind it." [B1 L2670]
 
+### Narration from inside them
+
+She holds the point of view once in Book 1: the first half of chapter 11, the chase from the traffic stop to the construction site [B1 L1368–L1408]. The chapter passes to Victor on the roof [B1 L1422]. Everything below is narration, kept apart from what she says aloud.
+
+- **She weighs herself against the team, and admits the selfish part.** "The helicopter decided to go after Gloom Girl in the shell game. A selfish part of her was relieved but the team-first mentality Battlea harbored knew she was faster than Gloom Girl. Gloom Girl was agile, downright bendy, but it would take pure speed to try and lose a helicopter on foot. Speed and creativity." [B1 L1368]
+- **She argues with Firas in her head and concedes.** "Firas’s idea and one that Battlea always thought was a bit on the paranoid side; when would they ever need to do a quick change? Well, here was a golden opportunity and she was glad that when she needed it, it was available . . . as long as she could get there without being seen." [B1 L1370]
+- **Dry asides at her own danger.** "A police blockade. For little old me, she thought." [B1 L1372]; "Open fire? Seemed a bit excessive." [B1 L1390]; "Battlea felt the urge to chuckle, thinking about all the trouble the cops put themselves through to trap her, until she had to stop due to a sheer wall about twenty feet high. She was trapped." [B1 L1376]
+- **Her training speaks as a rule.** "In moments like these, as far as her training in Firas’s school went, there was always an out. A foothold or handhold that normal people don’t see. All it takes is one to get over." [B1 L1372]
+- **Short verdicts.** "That was it." [B1 L1374]; "She was trapped." [B1 L1376]; "It was over, she knew." [B1 L1402]
+- **She runs the odds plainly.** "She knew her only option was to fight her way out and that wasn’t going to last very long." [B1 L1380]
+- **She wonders about being caught.** "She wondered what it would be like, getting arrested. She wondered if she should ditch her utility belt so when she was apprehended, she could tell a judge she was some crazy woman. It would be a flimsy defense but plausible and that might be all the cards she had left to play in her hand." [B1 L1382]
+- **Technical counting under fire.** "Recognizing it to be either tear gas or a stun grenade, she knew the timing from when the pin was pulled was up to six seconds and she hoped it wasn’t too late" [B1 L1396]; "A flashbang, she noted, judging by the sudden ringing in her ears. At least she wasn’t blinded she figured and hoped that maybe some of them were." [B1 L1398]; "Scanning the environment, she registered about ten flashlights still blocking her way." [B1 L1400]
+- **The decision.** "These cops were intent on using lethal force. She’d go down fighting, she accepted. Getting arrested wasn’t an option." [B1 L1400]
+- **Recognition, with the only exclamation mark in her head.** "Crimson! she recognized." [B1 L1406]
+- **Thinking of him before herself.** "The smoke would clear soon and he’d be exposed, she knew. She pushed aside the choking pain in her chest and scrambled towards him." [B1 L1408]
+- **Surprise at her own body.** "Battlea was surprised she made it all the way to the workbench" [B1 L1404].
+
+Inside her point of view she is "Battlea" and "she", never "Leah"; the real name has not yet been given at that point in the book [B1 L1550].
+
+**Dips into her from other people's chapters.** In Ruth's chapter: "Battlea didn’t have a response. The truth was that she felt just as bewildered as Ruth." [B1 L1200]. In Tess's chapter the narration gives a reason for her act without entering her: "Leah asked anyway, because four years of asking does not switch off in a day." [B1 L4140]. In Ahdia's chapter: "Leah went left because she was fastest and drawing him was the job." [B1 L5064]
+
+**Book 2.** Not yet prose, so no narration exists. By ruling she is to have, as a maybe, a fear flashback of her own at the arena: "She is scared; she has time to think about Firas and about fear." What it shows is not set [RULED B-0454].
+
 ---
 
 ## 4. History before the story, as stated
@@ -144,6 +265,18 @@ Not on record anywhere above the old-plan line: her hair, eyes, height, build, a
 - She had worked out, alone and without telling anyone, that Gloom Girl was the police chief's daughter: "Nobody had told anybody. Each of them had worked it out alone and kept it." [B1 L1528]
 
 Nothing is on record, above the old-plan line, about her family, childhood, schooling, how she came to derby, or how Firas found her.
+
+### Before Book 1 opens
+
+No date is given for anything in her past. In order, as far as the page allows:
+
+1. **Undated, before the squad.** She takes freerunning classes at Firas Bacchus's Parkour Academy and is one of "only a handful of students who stood out to him" [B1 L628]. He recruits each of them separately: “That’s how I recruited you all. Individually.” [B1 L1536]. The squad "only met when Firas introduced us" [B1 L634].
+2. **Four years before Book 1.** The Go Squad begins. "And for four years, we’ve done just that. Kept this secret life to ourselves, stayed in the shadows, watched each other’s backs." [B1 L634]. She takes the codename Battlea [B1 L636]. Firas teaches the recruits "Krav Maga and judo... after hours" [B1 L628] and runs "the group sessions in the dark where they learned to move as one" [B1 L1120].
+3. **Across those four years.** She learns the Caledonia roofs by heart [B1 L1142]. She takes her calls from Ruth: "four years of asking does not switch off in a day" [B1 L4140]. The squad are "four people who had gone into gunfire on her word for four years" [B1 L4406], and have "spent four years arriving in ninety seconds because nobody ever asked them for clearance" [B1 L4478]. She tells the others that patrols help "with her anger issues" [B1 L640]. Firas has the squad hide quick-change bags around the city, which she "always thought was a bit on the paranoid side" [B1 L1370]. Ruth treats her "for a hamstring" [B1 L3338]. The squad "had always resisted tangling with the police" [B1 L1118].
+4. **Undated, alongside.** She works as a barista at the Bean Post and skates as jammer for the Caledonia Roller Derby team [B1 L1550]. She works through anger-management workbooks by hand [B1 L2098].
+5. **Some time before the Academy meeting.** "the Police Chief’s daughter working a pole was on every feed for a month" and Leah works out who Gloom Girl is: “It wasn’t hard math.” She tells nobody [B1 L1526–L1528].
+6. **"Only recently."** The squad "only recently started showing each other our faces"; they still do not know each other's real names when the book opens [B1 L636].
+7. **The night the story reaches her.** Ruth calls the squad for backup before going into Kain's warehouse [B1 L1188], and Leah comes in through the smoke [B1 L998].
 
 ---
 
@@ -164,6 +297,73 @@ Nothing is on record, above the old-plan line, about her family, childhood, scho
 **The white moderate, and the step out of it.** In the Book 2 debate "Leah is the resident white moderate voice" [RULED B-0292]; in the story she "feeds people and wants both sides to be right" [B2 STORY]; in the beats, "the kid mattered, and some of those cops order from her every morning" [B2 BEATS]. What moves her to investigate is Kain calling the squad terrorists [RULED B-0629; B2 STORY: "Leah, stung by the word terrorists"]. At the roundup "She can't stand by and watch, and sticks her nose in where it doesn't belong" [RULED B-0419], and the author states what that is for: "symbolically Leah moves from the white moderate to the person getting actively involved, and also gets stomped with the rest of them" [RULED B-0421].
 
 **Restraint.** With Kain face down under her knee: "She broke nothing, and Tess watched her decide not to." [B1 L4034]. At the roundup, by ruling, "She could put him... through a wall, but she is maybe too exposed, too public, or just outnumbered." [RULED, the 'arrested makes no sense' ruling as changed by B-0406]
+
+The same material sorted by where it comes from, with what the first pass left out.
+
+### Ruled
+
+**Wants.**
+- To be Battlea: "Leah derives her self-value from being Battlea." [RULED B-0172]
+- Victor, within limits: "she wants it but is too practical to indulge fully" [RULED B-0170].
+- To answer Kain's word: at move 13 she "gets one line saying that Kain calling them terrorists (move 12) is why she acts" [RULED B-0629].
+- To step in: "She can't stand by and watch, and sticks her nose in where it doesn't belong." [RULED B-0419]
+
+**Fears.**
+- Losing him: the romance "turns on a fear of commitment that comes from their line of work: they could lose each other in an instant" [RULED B-0170]. "Her later incapacitation proves her right" [RULED B-0170].
+- In the arena: "She is scared; she has time to think about Firas and about fear." [RULED B-0454]
+- The squad as a whole under Eidolon: "They should be terrified" [RULED B-0188].
+- Her standing in a home that is not hers: squatting in the penthouse "gives her self-esteem issues" [RULED B-0172].
+
+**Reasons.**
+- Why she jokes: "Her Your mom joke is coping." [RULED B-0454]. The line "invites more pain, and she knew that was going to happen when she said it" [RULED B-0433].
+- Why she says the codename line: "She is saying something her feelings don't match; that is the joke in that moment." [RULED B-0424]
+- Why she keeps it casual: "Leah treats it as casual sex; Victor wants more." [RULED B-0173]; "Leah is the skeptic about closer ties" [RULED B-0170].
+- Why she calls Ahdia: "because Ahdia's name is "A" in her contacts and her hands are tied" [RULED B-0428], with Ahdia's promise behind it [RULED B-0401].
+- Why she does not fight back at the roundup: "she is maybe too exposed, too public, or just outnumbered" [RULED, as changed by B-0406].
+- What the roundup is for: "symbolically Leah moves from the white moderate to the person getting actively involved, and also gets stomped with the rest of them" [RULED B-0421].
+- What her arc is for: "Her biggest moment, sacrificing her body to save Korede" [RULED B-0152].
+
+### On the page
+
+**Wants.**
+- To keep going: “We’re not quitting,” [B1 L1498]; “How can we say no to that?” [B1 L5702]
+- To hit what deserves it: “It’s also not punching cops in the face, which is what I’d rather be doing.” [B1 L3856]
+- To do "the actual work" and not be the decoy: “Distract the creepy billionaire with my tits while you guys do the actual work.” [B1 L3852]
+- Terms of her own: “But I’m picking the dress. And if he touches me, I’m breaking his hand.” [B1 L3828]
+- The truth, in numbers: “How long, Ruth?” [B1 L4412]
+- Comfort, when it is offered: “I could get used to this.” [B1 L4448]
+- To get to Victor: "turning the wrong way: toward him, out into the open" [B1 L5090].
+- In Book 2, as it stands: she "wants both sides to be right" [B2 STORY].
+
+**Fears.**
+- Capture: "Getting arrested wasn’t an option." [B1 L1400]
+- Being nothing without the speed: “Powers are down... I can’t—they’re just gone.” [B1 L3188]; "It was terror with absolutely nowhere to go." [B1 L3806]
+- Being looked at as bait: “I look like bait.” [B1 L3844]; “Feeling like bait,” [B1 L3920]
+- The impossible: "Leah’s fist tightened in Ben’s sleeve. Ruth read the panic." “Are we dead? We’re dead, right?” [B1 L4692]
+- Being lied to by her own side: “Because it seems like you’ve been keeping a lot of secrets.” [B1 L4764]
+
+**Reasons.**
+- Patrols help "with her anger issues" [B1 L640].
+- "the team-first mentality Battlea harbored" [B1 L1368].
+- Habit of four years: she asks for Gale on a dead channel "because four years of asking does not switch off in a day" [B1 L4140].
+- The job: "Leah went left because she was fastest and drawing him was the job." [B1 L5064]
+- What turns her at the gala: Firas's “You’re being weaponized.” and her answer, “I hate that that makes me feel better.” [B1 L3880–L3882]
+- In Book 2, as it stands: "Leah, stung by the word terrorists" [B2 STORY]; she "can't watch" at the roundup [B2 STORY]; "some of those cops order from her every morning" [B2 BEATS].
+
+### What they do not feel
+
+Only what a source states or plainly shows.
+
+- **Panic in a fall.** "Tumbling down, she didn’t panic and performed one safety roll after the other" [B1 L1376].
+- **Attitude, when she is silent.** "It was not attitude. It was terror with absolutely nowhere to go." [B1 L3806]
+- **Judgment of Tess for her stage work.** “Nobody here judges you, Glooms,” [B1 L1530]
+- **Ownership of where she lives.** She "never quite acts like it is hers" [B2 BEATS].
+- **Immunity to the fear.** None of the squad is immune; "They should be terrified" [RULED B-0188].
+- **Doubt of Ahdia.** When Ahdia comes out of her room after the rescue, "nobody doubts her" [B2 STORY].
+- **What her words say, at the kiss.** “That codename sucks.” is "something her feelings don't match" [RULED B-0424].
+- **Certainty about what saved them.** "The truth was that she felt just as bewildered as Ruth." [B1 L1200]
+
+Nothing else that she lacks is stated in any source.
 
 ---
 
@@ -186,6 +386,18 @@ Against the forty-foot Kain, unpowered: she tackles Ahdia out from under the fis
 **Other skills.** Parkour and rooftop navigation to the squad standard [B1 L1142]. Observation with binoculars and heat signatures [B1 L3116]. Cover work: she holds a French accent and a donor's cover story for the length of a house tour, and answers a trap question about Marseille on Ben's whispered cue [B1 L3988–L3994]. In Book 2: she works a police cordon as a barista and gets a cop to tell her his shift was pulled by the chief's office [B2 STORY]; she runs a roof route "one-handed, tray level, nothing spilled" [B2 BEATS, drafter's]; she operates a FAERIS drone from the command center to track each runner and to find where the fear is coming from, "because the drone can detect him" [RULED B-0651, B-0661].
 
 **Limits.** No power of her own. Body armor stops a round but the hit puts her down and winded [B1 L1402]. The real Tank puts her "through a stacked pallet and down among the broken boards" in two strikes' time [B1 L3210]. She has "anger issues" by her own account [B1 L640]. From move 17 of Book 2 her knee is wrecked: Ruth "gives her the truth: months before she runs again" [B2 STORY]. CR-7 "is not an instant cure" [RULED B-0507]; at the end of Book 2 "Leah does not run (knee)" [RULED B-0651].
+
+### What they command
+
+She gives orders to nobody and has no staff, money or institution of her own on record. What she can call on:
+
+- **People.** The squad, as an equal. In the field she calls plays and they are taken: “Divide and conquer?” [B1 L1304]; “We gotta make waves!” / “Agreed,” [B1 L1416–L1418]. For four years her call for help went to Ruth: “Gale?” [B1 L4138]. In the office fight Ben and Victor serve as her rail, her step and her platform [B1 L4098, L4118]. At the end of Book 2 she is the one directing the other four: she "sends the four of them in with the drone" [B2 STORY].
+- **Strangers, once.** At the arena, with her hands tied, "she has to rely on her fellow detainees" to get the phone from her shoe [RULED B-0428].
+- **Money.** None to speak of. Bail for Victor is counted out "in small bills from a tip jar's worth of singles" [B2 BEATS]. The gala cover name "had cost a donation to Kain’s foundation, and Firas had signed it out of his sister’s estate" [B1 L3928], so the money behind her cover was Ahdia's. She lives on Ahdia's invitation [RULED B-0172].
+- **Her job.** She can get herself moved between shops: the "transfer to a coffee shop near the convention center" [RULED B-0378]. The apron gets her down a police cordon with "Free coffee from the shop on the corner" [B2 BEATS].
+- **Machines, on loan.** Tess's FAERIS drone, handed to her by Ruth, and the command center on the penthouse roof: she "translocates to the top of the penthouse and watches through the eyes of the FAERIS, tracking each runner" [RULED B-0651]. It is one drone, and when the interface burns it out she has nothing [RULED B-0658]. In Book 1 the CADENS armor and winged suit are issued to her, taken back ("The armored cases had gone back down the elevator that morning with two men who signed for them" [B1 L5536]), and worn again on the last roof [B1 L5732].
+- **Standing kit.** Firas's quick-change stashes around the city [B1 L1370]; the squad's radios, "ham radios with tape on the battery doors" [B1 L5536].
+- **The public's goodwill.** A bodega owner hands her coffee she did not ask for [B1 L3910]; a woman in a bathrobe says “We see you. All of us.” [B1 L4228]. By the Book 2 rally Kain has named the squad terrorists [B2 STORY].
 
 ---
 
@@ -264,39 +476,75 @@ Against the forty-foot Kain, unpowered: she tackles Ahdia out from under the fis
 
 ## 8. Relationships
 
+### Ruth
+
 **Ruth Carter (Nightingale).** Evidence, B1: She calls her "Gale"; Ruth calls her "Lea" [B1 L1186]. She watches Ruth's condition and says so [B1 L1146–L1162], scolds her for careless talk near Tess [B1 L1184], and tells her “At least you’re not alone.” [B1 L1188]. She follows Ruth's calls in the field for four years. She is the one who forces “How long, Ruth?” [B1 L4412] and who says “it seems like you’ve been keeping a lot of secrets” [B1 L4764]; the next day she is the one who tells Ruth “You’ve been carrying us.” [B1 L5584]. She waits on Ruth's decision with the rest [B1 L5712]. B2: Ruth stitches her knee and face and tells her the truth about it [B2 STORY]; Ruth gives her the CR-7 she had taken for herself [RULED B-0501]; they return together at move 29 [RULED B-0506]; she unmasks on Ruth's word; Ruth hands her the drone and the job of being their eyes [RULED B-0651]. **End of Book 2:** Ruth is her leader and the person who put her back on her feet; the trust broken on Main Street has been rebuilt by action. Not a couple.
+
+### Tess
 
 **Tess Whitford (Gloom Girl).** Evidence, B1: protective, older-sister register: “Yeah, kid. We’re here for you.” [B1 L1176]; “You know she’s sensitive.” [B1 L1184]; “Nobody here judges you, Glooms,” [B1 L1530]; she squeezes her shoulder and backs her posting [B1 L1570]. She follows her into the traffic stop [B1 L1286]. She also judges her: “You know Glooms just avoids dealing with stuff head-on. We’re different,” [B1 L1188], and holds up her phone as evidence when the codenames leak [B1 L3136]. Tess reads her silence correctly [B1 L3806], lowers the camera for her: “You’re not just bait... That’s not nothing.” [B1 L3854], screenshots a fan post "because Leah would need it after" [B1 L3916], and pulls her out of the office by the collar [B1 L4178]. B2: they plan the coffee-shop transfer together [RULED B-0378]; Leah dresses her for the ball as revenge [RULED B-0386]; Tess, with Victor, fights for her and translocates her out of the arena [RULED B-0438, B-0441]; Tess's drone becomes Leah's eyes. **End of Book 2:** close friends and teammates, each having rescued the other. Not a couple.
 
+### Leah
+
 **Leah.** Herself.
+
+### Victor
 
 **Victor Hernandez (Crimson Sable).** Evidence, B1: he comes for her at the construction site [B1 L1332, L1404]; she covers his back [B1 L1410]; he checks her for wounds; “Maybe if you’re nice to me, I’ll show it to you later,” / “That a promise? Because if so, you have a deal, señorita,” [B1 L1426–L1428]; he stands between her and SWAT, and "They shared an understanding look; they’d go down fighting." [B1 L1438]. She elbows him for a remark about Tess [B1 L1524]; gives her name straight after his [B1 L1548]. The dress: “Wow.” / “Don’t,” [B1 L3860–L3862]; “I may be fine with that,” and he "took a shoe for it" [B1 L3890]. His beach joke when she asks if they are dead [B1 L4698]. She runs to him under Kain's hand [B1 L5090–L5094], carries him [B1 L5232], holds him in the chain [B1 L5354], teases him the next day [B1 L5540]. Rulings: they "became a couple only between Books 1 and 2. Book 1 shows their flirtation" [RULED B-0169]; "an established romance is their line in Book 2" [RULED B-0123]; the romance is to be crowd-pleasing, not tacked on [RULED B-0153, PAIR]; she is the skeptic, he pushes for more [RULED B-0170]; "Leah treats it as casual sex; Victor wants more." [RULED B-0173]. B2: she bails him out and lets him hold her hand for one block [B2 STORY]; he finds her in the smoke, kisses her, takes down the cop who hit her [RULED B-0422, B-0444]; she drags herself across a floor to him [B2 STORY]; she walks in, limping, as Ruth treats him [RULED B-0675]. Also on record: a ruling that Victor saves Leah by going through citizens, to prove they won't lose each other, at a cost that follows him into Book 3 [RULED B-0189]; in the Book 2 story as it now stands, the civilians turn on Victor and Ben while Leah is benched [B2 STORY]. **End of Book 2:** a couple. She has not said it is more than casual; her actions (the bail, the floor, coming for him at 29) run ahead of her words.
 
+### Ben
+
 **Ben Bukowski (Night Knight).** Evidence, B1: teammates for four years; he is her whip in the office fight ("Leah used it" [B1 L4098]) and her platform ("Ben stood up under her" [B1 L4118]); he pulls her off the asphalt [B1 L4672]; "Leah’s fist tightened in Ben’s sleeve" [B1 L4692]; he tackles her and Victor clear of Kain's hand [B1 L5100]; he anchors her in the chain [B1 L5354]. B2: opposite ends of the cop argument, with her in the middle [RULED B-0292]; he makes the diversion that gets her out [RULED B-0413]; nobody calls him from the arena [RULED B-0431]. In the drafter's beats he calls her lead "a man complaining about overtime" and she hands him a coffee, not an I-told-you-so, when his cheque proves it [B2 BEATS]. **End of Book 2:** trusted teammate. Not a couple.
+
+### Ryu
 
 **Ryu Matsuda.** No scene of the two speaking. B1: he logs her trigger from the bunker [B1 L2672]. B2: it is her call that he lets ring out on Ahdia's empty bed, and he is the anonymous tip that gets her found [RULED B-0415, B-0416]. She does not know either thing. **End of Book 2:** to her, Ahdia's CADENS doctor (the squad calls him "Ahdia's boyfriend" [B2 STORY]); what he did for her is unknown to her.
 
+### Ahdia
+
 **Ahdia Bacchus (Auerbach).** Evidence, B1: at first only "Firas’s sister?" [B1 L1192]; she saw her beside the crate [B1 L1070]. Ahdia walks through her apartment unseen and sees "somebody doing the assignment anyway" [B1 L2098], gives her speed, spends her life on the squad. Leah knocks Ahdia out from under Kain's fist [B1 L5058] and is the third link in the chain that hauls her back [B1 L5354]. “How can we say no to that?” [B1 L5702]. Rulings and B2: Leah lives in Ahdia's penthouse at her invitation, with the self-esteem cost [RULED B-0172]; "basically roommates" [RULED B-0174]; each loves the team and won't let love come back [RULED B-0176]; Ahdia's promise, then the call that rings out [RULED B-0401, B-0409]; Ahdia comes out looking exhausted and nobody doubts her [RULED B-0436]. **End of Book 2:** roommate and friend whom she believes was laid up in bed through all of it and who, as far as she knows, came back at the truck. She does not know Ahdia was not in the bed, or why the call went unanswered. Not a couple.
+
+### Diana (Ahdia Prime)
 
 **Diana (Ahdia Prime).** Nothing on record between the two. The squad never see her, only her work, and take it for Ahdia's [RULED B-0533]. Leah is blind when the powers come back, "so she does not see her" [PAIR, B-0660]. **End of Book 2:** Leah does not know she exists.
 
+### Leta
+
 **Leta Owolowo.** Nothing on record between the two themselves. Leta does not know the squad's identities [RULED B-0396]. Leta steps in front of Ruth at the march where Leah has unmasked [B2 STORY]. **End of Book 2:** no relationship on record. (Book 3: Leah is put out of action in the riot in which Leta is killed [RULED B-0124].)
+
+### Korede
 
 **Korede Owolowo.** Book 2 only: he is at the penthouse being dressed for the ball while Leah dresses Tess; to him these are "Tess's friends with a very nice apartment" [B2 BEATS; RULED B-0396]. He is a Go Squad fan who does not know who they are [RULED B-0089, PAIR]. **End of Book 2:** she has met him as Tess's girlfriend's brother; he does not know she is Battlea. (Book 3: she sacrifices her body to save him [RULED B-0152].)
 
+### Bourn
+
 **Director Harriet Bourn.** One shared scene: Bourn (she/her) offers the squad armor and a place; they take the armor and leave without clearance [B1 L4450–L4494]. Bourn names "Battlea and Sable at the construction site" on the ambush feeds [B1 L2144]. Nothing between the two themselves. **End of Book 2:** nothing on record.
+
+### Kain
 
 **Harding Kain.** Evidence, B1: he fires a rocket at her squad [B1 L1014–L1018]. At the gala he "took her hand and kept it past any schedule Tess recognized" [B1 L3970], puts a hand on the small of her back [B1 L3996], tells her Jericho is “making me a god.” [B1 L4018]. “He’s so gross.” [B1 L3976]. She pins him and breaks nothing [B1 L4034], names him: “TRIOMF executive, diamond heir, corrupt billionaire experimenting with cosmic artifacts,” [B1 L4048], and uses him as a shield [B1 L4078]. He nearly kills her and Victor on Main Street. B2: his calling them terrorists is why she acts [RULED B-0629]; she helps uncover his part in the assassination [RULED B-0152]. He does not know the people he goes after are the Go Squad [PAIR, B-0063]. **End of Book 2:** enemy. He has won. She knows he has clones (from Tess) and that he cannot be killed (the team learns; the public never does [PAIR, MC-0025]).
 
+### Whitford
+
 **Chief John Whitford.** Nothing between the two themselves. She knows he is Tess's father and what he has done to the city [B1 L1526, L1532]. In Book 2 her cordon work shows his office pulled the shift off the hall [B2 STORY]. He walks into the march hunting the squad and cannot find them [RULED B-0666]. **End of Book 2:** enemy at a distance; never met.
+
+### Eidolon
 
 **Eidolon.** He (he/him) amplifies fear that is already there [B2 STORY]. None of the squad is immune; "They should be terrified"; Firas's training is what lets them function [RULED B-0188]. Her own fear in the arena is ruled [RULED B-0454]. From the command center she finds him, "because the drone can detect him" [RULED B-0661]. **End of Book 2:** she located him; Ruth faced him; he let go. She has never been in a room with him.
 
+### Bellatrix
+
 **Bellatrix.** Nothing on record.
+
+### The Secretary of Defense
 
 **The Secretary of Defense.** Nothing on record between the two. Through Tess the squad know he and Whitford "are part of what Kain is building" [B2 STORY].
 
+### Jericho
+
 **Dr. Raz Jericho.** B1: she is in the room when Kain sends him out [B1 L4010–L4018]; she hears him explain the Heart in the air and asks “So he’s just . . . big and strong?” [B1 L4352]. B2: nothing between the two; Ruth deals with him. **End of Book 2:** nothing further on record.
+
+### Firas
 
 **Firas Bacchus.** He recruited and trained her [B1 L628, L1536]. She tells him “We’re not quitting,” [B1 L1498] and, when he says his sister was better off dead, “Because it sounded like you meant exactly that.” [B1 L1636]. He asks her to be the bait and says he hates asking [B1 L3826]; he reframes it: “You’re not being objectified... You’re being weaponized.” and she says “I hate that that makes me feel better.” [B1 L3880–L3882]. He coaches her cover [B1 L3980]. He dies in the singularity; the day after, she cannot finish the sentence: “Since it happened. Since he—” [B1 L5582]. In Book 2 her fear flashback in the arena, offered as a maybe, is to Firas and his teaching about fear [RULED B-0454]. **End of Book 2:** dead; his training is still what she runs on.
 
@@ -325,6 +573,37 @@ Against the forty-foot Kain, unpowered: she tackles Ahdia out from under the fis
 - That Ahdia once stood in her apartment and bent her ceiling bolt [B1 L2100].
 
 **Who knows her.** The squad, Ahdia, CADENS. Kain met her face as "Sophie Clement" and does not tie the people he goes after to the Go Squad [PAIR, B-0063]. Leta and Korede do not know she is Battlea [RULED B-0396]. The march saw her bare face when the squad unmasked, and afterward "nobody who saw the squad's faces can call one back" [B2 STORY]. The police who rounded her up took a locked phone and wrote down no names [RULED B-0435; B2 BEATS].
+
+### Who knows about them
+
+The paragraph above, set out person by person, with what it left out.
+
+**Her name and face behind the mask.**
+- **The squad** (Ruth, Tess, Victor, Ben) and **Firas**: faces "only recently" [B1 L636]; her real name and day job from the Academy meeting, where she is the second to give them [B1 L1548–L1550].
+- **Ahdia Bacchus (Auerbach)**: has stood in her apartment and read the name tag [B1 L2098]; in Book 2 her roommate [RULED B-0174].
+- **CADENS**, including Director Bourn (she/her), Mack and Ryu Matsuda: “They know everything about us.” The personnel wall holds files with face and legal name [B1 L4448]. CADENS "had eyes on all three ambush sites" [B1 L2144] and has her measurements and her laces [B1 L4450].
+- **Diana (Ahdia Prime)**: nothing is on record about what she knows of Leah.
+- **Chief Whitford and the police**: do not know. "Someone fed Chief Whitford their locations" on the night of the ambushes [B1 L2148], but not names. In Book 2 he walks through the march and cannot pick the squad out [RULED B-0666]. The arena cops hold her as one uncharged detainee among hundreds, "nobody booked, nobody charged" [B2 BEATS].
+- **Harding Kain**: has seen her bare face at arm's length as "Sophie Clement" and been pinned by her [B1 L3970, L4034]. He does not tie the people he goes after to the Go Squad [PAIR, B-0063].
+- **Dr. Raz Jericho**: was in Kain's office when she came in as Sophie Clement [B1 L4010]; flew out with the squad [B1 L4352]. Nothing states what he knows of her name.
+- **Leta and Korede Owolowo**: do not know. To Korede they are "Tess's friends with a very nice apartment" [B2 BEATS; RULED B-0396].
+- **The march**: saw her face at the unmasking and lost it: "nobody who saw the squad's faces can call one back" [B2 STORY].
+- **Her employer, her regulars, her derby team, any family**: nothing on record that any of them know.
+
+**Her codename.** Public. "Battlea" trends before the docks: “Battlea this, Night Knight that.” [B1 L3130]. Fans post her photograph, half turned away [B1 L3910], and a stranger in an alley asks “Go Squad?” and gets a picture with her [B1 L4216–L4226].
+
+**That her speed was never hers.**
+- **Ahdia**, who gave it [B1 L2670]. **Ryu Matsuda**, who logged her trigger: “Vocalization plus forward momentum.” [B1 L2672]. **Ruth**, who worked it out before the others: "Leah at freeway speed, shoulder first, in a woman Ruth had treated for a hamstring." [B1 L3338]. **CADENS**, on its feeds [B1 L2146].
+- **Leah and the rest of the squad**, from the transport on: “They were never yours to begin with.” [B1 L4280]
+- **The public does not know.** "The city loved them honestly for a power they could not use anymore and possibly had never owned." [B1 L3912]
+
+**Things about her that she has not been told others know.**
+- Ahdia was in her apartment and bent her ceiling bolt [B1 L2100].
+- Ryu let her call ring out and then sent the tip [RULED B-0415, B-0416].
+
+**Her secrets from the squad.** None on record. Whether Victor knows she counts the two of them as casual is ruled as a difference between them [RULED B-0173], not as a secret.
+
+**Her condition.** Ruth knows the knee exactly and tells her [B2 STORY]. That she was dosed with CR-7 is known to Ruth, who did it off page [RULED B-0501]; the squad see the result at move 29 [RULED B-0506].
 
 ---
 

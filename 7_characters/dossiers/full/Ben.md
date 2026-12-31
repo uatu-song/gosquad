@@ -77,6 +77,100 @@ Squad-wide movement that covers him: "They jumped, bounced, rolled and dove" and
 
 Book 2: at the convention "He is easier here than he was in the penthouse: there is a post, and somebody has told him where to stand" [B2 BEATS, Claude's beat]. In the penthouse argument "Ben stays standing" [B2 BEATS, Claude's beat]. After the town hall "Ben does not run home. He walks" [B2 BEATS, Claude's beat].
 
+### Seen through whose eyes
+
+Ben never holds the point of view in Book 1 (see section 3, "Narration from inside him"). Every description of him comes through somebody else. The viewer below is taken from the passage itself in v1.5. Lines already quoted above are given by number only; lines not quoted above are quoted here.
+
+**Ruth Carter (Nightingale)**
+- Her spoken account to Ahdia, chapter 4: ex-military, "obvious in the way he talks and acts," the Marine skills, the guessed PTSD, the argument for guns [B1 L640-642].
+- The warehouse: the "fleshy brick wall" that holds her by both shoulders and cuts her loose [B1 L990-996]; "Night Knight stood frozen, staring at the flames" [B1 L1042].
+- The ambush night, by radio only: [B1 L1328] Q: It sounded like he was running.
+- The docks: [B1 L3108] Q: Ben crouched beside her and delivered the tip from memory, flat as a chart note.
+  Also "as settled fact" [B1 L3114], the Tank holding him "like a man holding a clipboard he meant to read later" [B1 L3212], and her triage of him: "airway bruised at minimum" [B1 L3218], "Ben would breathe wrong for a week" [B1 L3390].
+- Her list once she works the powers out: "Ben leaving a roof at three feet and arriving at thirty, always on the same crouch" [B1 L3338].
+- The transport and the briefing room: "Ben’s color went" and the recalculating [B1 L4286]; "Ben got there in one step" [B1 L4376]; "read it standing" [B1 L4446]; "without hurrying about it" [B1 L4478].
+- Main Street: he "pulled Leah up off the asphalt without taking his eyes from the intersection" [B1 L4672]; "Ben said it" [B1 L4760]; "read the gaps quickly" [B1 L4776].
+- The last roof: "Ben had his old vest on over his" [B1 L5732].
+- Book 2: she watches the vigil on television from a couch: "On the screen the crowd closes over two masked figures" [B2 BEATS]. In the argument she "presses along Ben's ribs until he flinches and denies it" [B2 BEATS, Claude's beat].
+
+**Firas Bacchus** (chapter 12, the Academy)
+- The failed jump and the hand-carved arc [B1 L1464-1466].
+- [B1 L1510] Q: He let each pause sit there and do its work.
+- "hunted for a dignified way into it" [B1 L1552]; "He grinned sheepishly at the floor" [B1 L1556]; "shifted his weight uncomfortably" [B1 L1572]; "with no heat in it at all, which made it land harder" [B1 L1640].
+
+**Ahdia Bacchus (Auerbach)**
+- From memory, on the Academy roof: the air-conditioning unit he wall-ran [B1 L1660].
+- On CADENS feeds: "Night Knight left a rooftop at a doomed angle" [B1 L2146]; "Ben was easier. Ben already had a habit" and the crouch on the feed [B1 L2642-2644]; "like a man on wires nobody had rigged" and "whooping on the high mats" [B1 L2650]; the window and the rafters [B1 L2662].
+- [B1 L2788] Q: On the screens the team was laughing at something Ben had done, loose and in sync, easier together than they had ever been before her. She watched them in night-vision green.
+- Main Street, from the ground: the fire escape and the canisters [B1 L4810]; up the pharmacy face [B1 L5064]; the tackle [B1 L5100]; "Night Knight had his head down over Victor" [B1 L5108]; in the chain, "boots braced, shoulders down" [B1 L5354].
+
+**Tess Whitford (Gloom Girl)** (chapters 21 and 22, much of it through cameras and an earpiece)
+- Her read of him, said to her own camera: the over-planning [B1 L3792]; his reasoning about the switch [B1 L3788].
+- The laptop briefing and the three fingers on the schematic [B1 L3808]; the table and the marker, filmed by her [B1 L3928, L3940].
+- Through his apron cam and the house system: the service stair and the vault corridor [B1 L3944]; on one knee at the panel [B1 L3954]; the palm on the vault door [B1 L3962]; the whisper from the linen closet [B1 L3992].
+- [B1 L4020] Q: Nine seconds later Tess heard a soft double thud in her right ear, hardly louder than a book landing, then Ben breathing hard, and she let out air she had been holding since the gates.
+- [B1 L4068] Q: Ben’s camera swung and filled with men.
+- The whole office fight: the forearm held like a rail, the slow animal, the wall run, the throw, the bookcase, the lane [B1 L4098-4122].
+- [B1 L4142] Q: Ben swept the roofline through the broken glass and found gutter and chimney and cold slate. Then he remembered.
+- Under the knife, and her choice: "She picked Ben" [B1 L4146, L4162-4164]; his collar in her hand through the window [B1 L4178].
+
+**Harding Kain** (chapter 27)
+- [B1 L4978] Q: They came off the buildings at him, four of them dropping out of four directions at once. One off the bank cornice, one off the fire escape above the pharmacy, one out of the alley mouth, one up over the roof of the dead bus.
+- [B1 L4990] Q: Edgar read Night Knight’s line and moved off it correctly, and Night Knight corrected mid-strike at an angle no shoulder should offer and caught him center mass.
+- "Night Knight into a restraint hold" [B1 L5000].
+- Book 2, in speech only: "Mr. Bukowski. You work for me." [B2 STORY].
+
+**Leah Turner (Battlea)**
+- Reports him at second hand: "Night Knight just radioed in" [B1 L1130]. Book 2: she holds her phone out to him, "his face, the cheque, a caption" [B2 BEATS, Claude's beat].
+
+**Korede Owolowo** (Book 2, the kettle)
+- "what Korede sees of each of them is a blur of black battle suit striped with a colour" [B2 BEATS]. Which blur is Ben is not set.
+
+**The whole room** (the squad, chapter 12)
+- "Personal trainer," answered at once [B1 L1554].
+
+**Narrator, no one viewer fixed**
+- The dress scene: "Ben came through with a comms case, mouth already open" [B1 L3874].
+- Chapter 29, the bank coming down, through the "she" of that passage (not checked whether Ruth or Ahdia): "coming down the front of the pharmacy with one elbow locked against his ribs" [B1 L5232].
+- The penthouse: "Ben stood up and then had nowhere to go with it" [B1 L5692].
+- Book 2 beats, which are an outline with no viewpoint set: the suit that does not fit across the shoulders, the blazer and the untouched coffee, the jacket, "flat on his back, ribs strapped" [B2 BEATS].
+
+**Nobody on record.** No passage shows Ben through the eyes of Ryu (who only pulls his clip [B1 L2644]), Victor, Bourn, Jericho, Leta, Whitford, Eidolon, Bellatrix, Diana or the Secretary of Defense.
+
+### His places
+
+Nothing on record that belongs to him: no home, room, office, gym or vehicle of his own is on the Book 1 page, in a ruling, or in the Book 2 story.
+
+Places he works out of that belong to others, as described:
+- The Parkour Academy (Firas's): mats, high mats, rafters, plyo boxes, the office door [B1 L1464-1468, L2650]; its roof and the air-conditioning unit [B1 L1660]. In Book 2: "Dust sheets pulled off, the whiteboard wheeled out, the way Firas ran it"; he lies on the crash mats [B2 BEATS].
+- The penthouse and the command center on its roof (Ahdia's) [B2 STORY]; "the highest roof" in the city at the end of Book 1 [B1 L5730].
+- His posts, each somebody else's ground: the fire escape above the pharmacy [B1 L4810]; a linen closet in Kain's house [B1 L3992]; the oak desk, "the only honest cover in the room" [B1 L4082]; the convention post where "somebody has told him where to stand" [B2 BEATS, Claude's beat]; a boxing gym where he holds pads; the TRIOMF depot window on payday [B2 BEATS, Claude's beat].
+
+### Signature objects
+
+- The old vest, worn over the CADENS armor [B1 L5732]; in Book 2 he "undoes his old vest first, then the black armor under it, every strap in order, and carries it folded" [B2 BEATS, Claude's beat].
+- The mask: the one he orders kept on [B1 L1058] and the one he "has not taken off" on the roof [B2 BEATS, Claude's beat].
+- A combat knife, Book 1 only [B1 L996]. By ruling he now carries nothing in the field but, if wanted, binoculars or a scope with no gun attached [RULED B-0061].
+- The marker and the table [B1 L3928]; the laptop he turns around [B1 L3808]; the comms case [B1 L3874].
+- The data drives: out of the bread basket, then "closed in his fist" until Firas takes them [B1 L4036, L4172, L4268].
+- The apron camera [B1 L3904]; the armor case off the cart [B1 L4478]; "a canister in each hand" [B1 L4810].
+- What he is known by without an object: the athletic crouch, "simple, repeatable, already his" [B1 L2648].
+- Book 2: the cheque, "in his inside pocket" [B2 BEATS, Claude's beat]; the TRIOMF Security jacket with the name on its back, which he keeps on when spat at and gives back at the door [B2 BEATS, Claude's beat; B2 STORY]; the earpiece and lanyard of the convention temp, and the security blazer [B2 BEATS].
+
+### How he is staged
+
+- First entrance: unseen. Smoke, flashlight beams that "cut through like light sabers," and a wall that Ruth runs into and that greets her by codename [B1 L990-992].
+- As a voice: on the radio, running [B1 L1324-1328]; "from the dark" [B1 L3168]; "flat and fast from a linen closet" [B1 L3992]; in Tess's ear as a thud and hard breathing [B1 L4020].
+- Opening a chapter mid-jump with the team watching [B1 L1464].
+- On screens: looped on a CADENS feed [B1 L2644], in "night-vision green" [B1 L2788], and as a jouncing apron cam [B1 L3904].
+- Through a window: "Ben came through a second-story window into a room of drawn weapons" [B1 L2662]; "Ben came through the window and the cry came out of the dark" [B1 L2760].
+- Through a door, in disguise: "The door opened on Ben and Victor in catering whites, and Ben went past Kain to the workstation" [B1 L4036].
+- Held up high before the drop: the fire escape, a canister in each hand [B1 L4810], then one of four "dropping out of four directions at once" [B1 L4978].
+- The closing picture: sunset "put five long shadows down the gravel of the highest roof," all in matte black, his old vest over his [B1 L5730-5732].
+- Book 2, masked: a blur of black suit with one stripe [B2 BEATS]; on Ruth's television, one of "two masked figures" the crowd closes over [B2 BEATS].
+- Book 2, in public as himself: "in the line for the microphone, shuffling forward" in a high-school gym with full bleachers [B2 BEATS, Claude's beat]; "barefaced," laying it out "like a report" [B2 STORY]; then "By the kerb he is a clip": "his face, the cheque, a caption" [B2 STORY; B2 BEATS]. At the arena ramp: "barefaced," "loud, at length," and "Every guard comes to look" [RULED B-0437; B2 BEATS].
+- Lighting of him in particular: nothing on record beyond the smoke, the dark and the sunset above.
+
 ---
 
 ## 3. Voice
@@ -172,6 +266,15 @@ Claude's beat lines, ratified with their sections but not the author's wording [
 
 Said to him: "Mr. Bukowski. You work for me." (Kain) [B2 STORY].
 
+### Narration from inside him
+
+Nothing on record. Ben never holds the point of view in Book 1: every chapter and passage he is in is told through Ruth, Firas, Ahdia, Tess or Kain (section 2, "Seen through whose eyes"). No ruling gives him a point-of-view chapter in Book 2, and the Book 2 story and beats are an outline with no prose.
+
+The nearest things, none of them his own narration:
+- One line in Tess's chapter that reports what went through him: [B1 L4142] Q: Then he remembered. Nobody had known where she was since the water.
+- Ruth's reading of his face, which is her inference: "He was recalculating four years of tactics built on a lie" [B1 L4286].
+- Beat notes that state his mind in outline form [B2 BEATS; the last three are Claude's beats]: "He likes that answer more than he expected to"; "His hands know what to do and there is nothing to do"; "He knows exactly one group of people who come and go like that. He says he saw nothing"; "has decided: the cheque is enough, and it goes to Kain's face, in public, the proper way."
+
 ---
 
 ## 4. History before the story, as stated
@@ -191,6 +294,16 @@ Said to him: "Mr. Bukowski. You work for me." (Kain) [B2 STORY].
 
 Family, home, age, birthplace, rank, unit and service history: none on the Book 1 page, in any ruling, or in the Book 2 story.
 
+### Before Book 1 opens
+
+No date is stated for anything below. The order is the order the sources imply.
+
+1. Military service. He is "ex-military" with "Marine skills" [B1 L640]; held as Special Forces in the author's belief [RULED B-0546]. In it he was drilled on gas and vapor: "mask up, get upwind, get clear" [RULED B-0547]. He has an army friend from that time [B2 BEATS, Claude's beat]. Where, when and how it ended: not stated.
+2. Out of the service, he works as a personal trainer [B1 L1552-1554]. When he began is not stated.
+3. About four years before Book 1: Firas recruits him, alone, out of the Parkour Academy [B1 L1536, L628-630]. The squad has run "for four years" [B1 L634]; the silence in a fight "had cost four years of somebody standing at the mats saying do it again, softer" [B1 L4096].
+4. Across those years, in no stated order: he comes to lead "the tactical side" [B1 L568]; he argues for guns and "never crosses the line" [B1 L642]; he tries a wall run on the Academy's air-conditioning unit and it costs Firas three thousand dollars [B1 L1660]; he and Victor drill the back-to-back shape "in a gym with no smoke in it" [B1 L4102]; the squad runs the catering disguise at least once [B1 L3942]; he keeps a precinct contact who "had been right about enough of them that nobody in the room asked twice" [B1 L3114]; he tells the squad he is ex-military and no more [B1 L640].
+5. Shortly before Book 1: the squad, who "don’t know each other’s real names," have "only recently started showing each other our faces" [B1 L636].
+
 ---
 
 ## 5. What he wants, what he fears, why he does it
@@ -202,6 +315,61 @@ What he wants in a plan. He wants to know how the other side knew [B1 L1506, L31
 What he believes going into Book 2. He is the squad member who "thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood" [RULED B-0292]. His complaint is that the squad are blurring into a street gang, and that "the enemy is made to be the police against its citizens" [RULED B-0297]. His point is not about the chapter 1 march, which was kettled before it could riot; "it should suggest the squad has been doing this protest watch for days and he is tired of it" [RULED B-0304]. In the story file he adds: "And they didn't beat them, Ahdia did" [B2 STORY]. The investigation "leads him into situations where his political convictions are challenged" [RULED B-0115]. Claude's reason for the town hall, not the author's: "he is the one who believes in the proper way of doing things, and he is the only one who can stand up bare-faced" [B2 BEATS].
 
 What he fears. The page gives it through others' eyes. Tess: he over-plans "because if he stops thinking he’ll have to start feeling and I think that might actually kill him" [B1 L3792]. Ruth, watching him learn the powers were never his: "He was recalculating four years of tactics built on a lie, every plan in which a man could clear thirty feet" [B1 L4286]. After the warehouse rocket he "stood frozen, staring at the flames" [B1 L1042]. Ruled for Book 2, of the whole squad and Eidolon: none of them is immune; "They should be terrified"; Firas's training is what lets them function [RULED B-0188, in PAIR BEN_EIDOLON]. What Eidolon turns up in Ben in particular is not stated anywhere.
+
+The same material, filed by source, with what the paragraphs above did not carry.
+
+### Ruled
+
+Wants:
+- To find who was behind Geneva Windrow's assassination, by following the money, "through his own connections and methods" [RULED B-0115, B-0116].
+- The neighborhood left standing: his stance "is about not destroying the neighborhood" [RULED B-0302].
+- To be off protest watch: "the squad has been doing this protest watch for days and he is tired of it" [RULED B-0304].
+
+Fears:
+- Nothing ruled for him alone. Of the squad: none is immune to Eidolon; "They should be terrified" [RULED B-0188].
+- The worry he voices by ruling: "the line between vigilante team and street gang starts to blur" [RULED B-0297].
+
+Reasons:
+- "Ben is ex-military, so he has the most conservative views on the team" [RULED B-0302].
+- He "thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood" [RULED B-0292].
+- The investigation "leads him into situations where his political convictions are challenged" [RULED B-0115].
+- What the book needs of him: "follows the money; at move 16 his evidence lands and Kain turns it"; "That is all that is needed from him, plus any fight scenes where it makes sense to include him" [RULED B-0199].
+
+### On the page
+
+Wants:
+- To know how the other side knew: "How did the cops know where we were all going to be?" [B1 L1506]; "How do they know our codenames?" [B1 L3128].
+- The explanation in full: "Medium version [...] With explanations" [B1 L4274]; "Who are you people?" [B1 L4302].
+- A way to stop Kain that costs nobody their life: "Then we need another option [...] We can’t ask someone to die for us" [B1 L4416].
+- To act now: "We’re not waiting" [B1 L4478].
+- The proof used, and reaching Kain: [B1 L5558, L5568].
+- To go on with the squad: "We don’t" [B1 L5704].
+- Guns for the squad, which he "still argues for" [B1 L642].
+- Book 2, story and beats: a post and somebody to tell him where to stand [B2 BEATS, Claude's beat]; a paycheck that is not a Go Squad thing ("He likes that answer more than he expected to") [B2 BEATS]; exact words on the whiteboard [B2 BEATS]; to go back out, on his feet "to prove he can" [B2 BEATS].
+
+Fears:
+- Exposure: "we’re kind of . . . public now. That’s more exposure than we planned" [B1 L1572].
+- A leak inside the squad [B1 L1510].
+- Bad luck named aloud: "Don’t say that [...] You’ll jinx it" [B1 L3938].
+- Through others' eyes only: feeling (Tess) [B1 L3792]; four years of tactics built on a lie (Ruth) [B1 L4286]; frozen at the flames [B1 L1042].
+
+Reasons:
+- "a great outlet for him to put his Marine skills to use" (Ruth's report of what he says) [B1 L640].
+- Book 2, Claude's and not the author's: he goes "to settle it with paper, either way"; "he is the one who believes in the proper way of doing things, and he is the only one who can stand up bare-faced" [B2 BEATS]. "I'm a veteran holding his cheque" [B2 BEATS, Claude's beat].
+
+### What he does not feel
+
+Only what a source states or plainly shows him lacking.
+
+- Heat when he rebukes: "with no heat in it at all" [B1 L1640].
+- Hurry: "without hurrying about it" [B1 L4478].
+- The others' need for a pause: he "did not need the pause the others took" [B1 L4376].
+- The pull to go at the enemy when his own people are under the hand: he "did not go at Kain. He went at them" [B1 L5100].
+- Any wish to make something of being helped: when Victor gets him out, "Neither of them makes anything of it" [B2 BEATS, Claude's beat].
+- Any urge to hit back at the frightened crowd: "They won't hit back" [B2 STORY].
+- He is not without fear: the ruling is that no squad member is immune [RULED B-0188].
+
+Nothing else on record. No source states an emotion he lacks outright; Tess's line is that he avoids feeling, not that he has none [B1 L3792].
 
 ---
 
@@ -244,6 +412,20 @@ Book 2. The powers are signaled by a palm button on the battle suits; pressing i
 - Against Kain at forty feet the squad cannot hurt him at all [B1 L5078-5086].
 - No guns, by rule [B1 L642; RULED B-0059].
 - In Book 2 his evidence, laid out the proper way, is turned on him in one exchange [B2 STORY]. At the vigil he and Victor "won't hit back" at the crowd and almost die [B2 STORY; RULED B-0472].
+
+### What he commands
+
+Apart from his own skills. He has no staff, no money of his own on record, no institution and no vehicle.
+
+- The squad's tactics. He has led "the tactical side for years" [B1 L568]; Firas counts on "Knight’s planning" [B1 L3884]; he gives orders in the field ("Keep your mask on, Crimson") [B1 L1058]. The squad's leader is Ruth, who runs the assignments and calls the play [B1 L3122, L2760]; in Book 2 they follow her off the building and unmask on her word [B2 STORY].
+- A precinct contact, who passes him tips [B1 L3114]. The last tip on the page was the trap [B1 L3170].
+- Favors. One of them, with ninety dollars, bought Kain's house camera feed [B1 L3904].
+- "His own connections and methods" for the money trail [RULED B-0115]. On the beats these are an old army friend who dispatches for TRIOMF Security and gets him on the payroll, and coworkers on the doors who "nod to him; he works with them" [B2 BEATS, Claude's beat]. He loses that standing at the town hall: they walk him out and ask for the jacket [B2 STORY].
+- Bourn. He does not command her; she got him the convention job and "gives the next order to Ben" [RULED B-0315, holding; B2 STORY]. What he can call on from her after the convention is not on record.
+- CADENS equipment issued to him: the matte black armor, with wings [B1 L4450, L5754].
+- Ahdia's help, while it lasts: a palm button on the battle suit brings her by drone [RULED B-0226]. After the shooting "there are no more buttons" [B2 STORY].
+- The drones. They translocate the squad; he does not run them. Tess's drone carries them to the Academy; Leah, at the command center, sends the four into the lab [B2 BEATS; RULED B-0661, B-0674]. Both reachable drones burn out there.
+- Money: only wages are on record (personal trainer; convention temp, "a paycheck"; the TRIOMF cheque he then uses as evidence) [B1 L1552-1554; B2 BEATS; B2 STORY].
 
 ---
 
@@ -420,6 +602,38 @@ Secrets and identities:
 - Leta and Korede do not know the squad's identities [RULED B-0396].
 - At the night march a whole crowd saw his bare face, and "nobody who saw the squad's faces can call one back. The squad gave their identities up and nobody kept them" [B2 STORY].
 - He has been barefaced in public three times as himself: convention temp, town hall, arena ramp.
+
+### Who knows about him
+
+That Ben Bukowski is Night Knight:
+- Ruth, Tess, Leah and Victor, since the Academy meeting, where he gave his name himself [B1 L1552-1558]. Firas knew and is dead [B1 L1536, L5384].
+- Ahdia, who heard of him from Ruth and watched him on the CADENS feeds [B1 L640, L2146, L2642]. Ryu, who pulled his clip and looped his crouch [B1 L2644]; Ben has never met Ryu and takes him for lost staff [B2 BEATS].
+- Bourn and CADENS. They "had eyes on all three ambush sites" [B1 L2144]; the briefing room has a personnel wall, and Leah's words there are "They know everything about us" [B1 L4448]; his armor was "cut to measurements nobody had ever given anybody" [B1 L4450]. Bourn got him the convention job [RULED B-0315, holding].
+- Jericho rode the CADENS transport with the squad and answered Ben's questions there [B1 L4364-4374]. Whether he has Ben's name is not stated.
+
+Who does not connect the two:
+- Kain. He asked "Who are you people?" in his own office [B1 L4042] and now knows "Mr. Bukowski" as a man who works for him [B2 STORY]; he does not know the people he goes after are the Go Squad [RULED B-0063].
+- Leta and Korede [RULED B-0396]. Korede has seen a striped blur [B2 BEATS].
+- The TRIOMF men who chased the squad across the roofs and then walked a perimeter beside him ("Catch any?" "Not yet.") [B2 BEATS, Claude's beat]. The old army friend knows him as Ben; whether he knows more is not stated.
+- The detective who held him after the shooting [B2 BEATS, Claude's beat]. What the precinct contact knows of him is not stated [B1 L3114].
+- The night-march crowd, who saw his bare face and cannot call it back [B2 STORY].
+- Whitford, Eidolon, Bellatrix, the Secretary of Defense, Diana: nothing on record of what any of them knows about him.
+
+What the public knows:
+- The codename, from Tess's posts: "hundreds of posts using them. Battlea this, Night Knight that" [B1 L3130]; "#GoSquad trended locally by morning and regionally by the next night" [B1 L2778].
+- That the Go Squad are, in Kain's word, terrorists [B2 STORY].
+- Ben Bukowski's face and name as the "Fake news!" clip: "his face, the cheque, a caption" [B2 BEATS, Claude's beat].
+
+That his power was never his own:
+- The squad, Ruth before the others [B1 L3338, L4280-4286]; Ahdia and Ryu, who made it [B1 L2642-2650]; CADENS.
+- Kain saw it for himself on Main Street: "this time he could see where it was coming from" [B1 L4986].
+- At the truck nobody in the squad knows the power is Diana's and not Ahdia's [RULED B-0533, B-0660].
+
+Things about him that he does not know others hold:
+- Tess chose him over stopping Kain at the plinth; only Tess knows [B1 L4160-4164].
+- Tess's read of his over-planning, said to her own camera [B1 L3792].
+- Ruth's guess that he "probably suffers from PTSD," said to Ahdia [B1 L640].
+- Ahdia's hand on his ankle on the doomed jump [B1 L2146]; nothing on the page shows him told of that moment in particular.
 
 ---
 

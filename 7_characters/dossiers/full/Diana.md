@@ -40,6 +40,59 @@ Very little is on record, and none of it is ruled.
 - Clothes, gear: nothing on record.
 - Body in Book 1: Book 1 is common to every timeline [RULED B-0007], so the body that Book 1 describes at twenty-seven was once hers. Book 1's descriptions of Ahdia belong in the Ahdia dossier and are not repeated here.
 
+### Seen through whose eyes
+
+The descriptions above, filed by whose view each comes through, with those found elsewhere in the sources added.
+
+**Our Ahdia (Ahdia-5).**
+- "Um... look no offense but even though you look like me, you kinda look like you've been out in the sun for too long." [AUTHOR DRAFT]
+- "ghost of Christmas past" [AUTHOR DRAFT]
+- "grandma me" [AUTHOR DRAFT]
+- "like you're gonna chee ga goh gah chee and roll out" (on the name "prime") [AUTHOR DRAFT]
+- In Book 1, at twenty-seven, in the corridor of doors, before any Prime is named: "time laid open along it, older versions of her overlapping the present one like frames of film stacked out of order." [B1 L5324]. Book 1 does not say any of these is Prime.
+
+**Herself.**
+- "I'm 67 years old. I think I look pretty good for my age." [AUTHOR DRAFT]
+
+**The squad (Ruth, Tess, Leah, Victor, Ben).**
+- They do not see her. "the squad never see her. They just see the work that she does" [RULED B-0533]. What they say on feeling their powers return: "Ahdia, it's her, she's back!" [RULED B-0660; B2 STORY].
+- Leah: "Leah is blind (B-0658) and does not see her" [RULED B-0660].
+
+**The reader.**
+- "the readers never see her either" [RULED B-0660].
+
+**Narrator (the author's rulings; no prose exists).**
+- "she's knocked down by someone, revealed none other than herself." [RULED B-0022]
+- "book 4 opens with Ahdia prime standing over Ahdia" [RULED B-0028]
+
+**Anyone else** (Ryu, Bourn, Kain, Eidolon, Bellatrix in this timeline, the public): Nothing on record.
+
+### Their places
+
+No room, home, office or vehicle of hers in this timeline is on record. Where she lives between the convention and the truck is not on record.
+
+What the sources hold:
+
+- **The penthouse, in her own past.** She calls it "our penthouse" and speaks of its roof: "chucking yourself off the roof of our penthouse" [AUTHOR DRAFT]. Book 1 happened to her [RULED B-0007], so the penthouse Book 1 describes was once hers. As described there: "the actual penthouse she lived in, courtesy of an inheritance from her late parents, along with the massive insurance payout that came with their estate." [B1 L360]; "the ivory tower she resided in midtown Caledonia." [B1 L360]; "her hermit hole, albeit an inordinately well provisioned, luxuriously furnished and nostalgically designed hermit hole" [B1 L362]; "The penthouse was dark and the TV was off, and the TV was never off" [B1 L2002]; it is above the thirty-fourth floor by the stairs: "Floors twenty-three through thirty-four happened on willpower and railing and her own voice out loud in the dark." [B1 L2000]; "“Hey. My penthouse has excellent TV.”" [B1 L2574]
+- **The penthouse, in this timeline.** The author's draft scene in which she is named is headed "THE PENTHOUSE: NAMING DIANA" [AUTHOR DRAFT]. It is our Ahdia's penthouse; nothing says Prime lives there.
+- **The childhood house, in her own past.** "their house in the suburbs of Caledonia, the one she was raised in from birth to when they disappeared." [B1 L942]
+- **The convention hall and the truck's route.** She is present at both in Book 2 [RULED B-0536, B-0659]. Neither belongs to her. Where in the hall she stands is not on record.
+
+### Signature objects
+
+Nothing on record. No ruling, draft line or Book 2 beat gives her anything she carries, wears or is known by.
+
+Book 1 gives the twenty-seven-year-old Ahdia a hoodie with the blue light under it ("under her hoodie the blue light pulsed in time with her heart" [B1 L4516]) and the CR-7 autoinjector that brought her back ("The autoinjector stood against her with his thumb still on the plunger." [B1 L5350]); Prime names the second: "before he pulled us back with the cr-7" [AUTHOR DRAFT]. Whether Prime at 67 keeps or carries either is not on record.
+
+### How she is staged
+
+No lighting or framing is on record. What the rulings fix is whether she is seen at all, and the two moments when she is.
+
+- **Book 2: kept out of the frame.** "They never see her. They just see the work that she does. And Go squad think they know what they're looking at." [B2 BEATS, the author's words; RULED B-0533]. At the convention: "No ratified beat shows her there" [RULED B-0536]. At the truck: "Leah is blind (B-0658) and does not see her; the readers never see her either." [RULED B-0660]. Her presence is staged only by its effect: "all at once, their powers are back." [B2 STORY]
+- **Her entrance, end of Book 3.** A body knocking our Ahdia down at the edge of light speed, then the face: "Right before she achieves it, she's knocked down by someone, revealed none other than herself. End of book 3. It's Ahdia-Prime." [RULED B-0022]
+- **Book 4, first image.** "book 4 opens with Ahdia prime standing over Ahdia" [RULED B-0028, AR-0809].
+- **Old plan, not ruled.** At the shooting: "Ahdia-Prime is watching from the edges" [OLD PLAN Ahdia_Arc_Tracker.md]. At her old-plan transcendence: "Body dissolves into light - not dying, transforming" [OLD PLAN Diana_Arc_Tracker.md].
+
 ---
 
 ## 3. Voice
@@ -94,9 +147,27 @@ From the scene headed "THE PENTHOUSE: NAMING DIANA":
 
 Kept in section 11, boxed as OLD PLAN. None is ruled.
 
+### Narration from inside her
+
+Nothing on record. She holds the point of view in no source: she is absent from Book 1, unseen in Book 2 [RULED B-0660], and the author's draft of December 31, 2026 is dialogue with stage directions and has no narration from inside her [AUTHOR DRAFT].
+
+Book 1's point-of-view chapters of Ahdia at twenty-seven are her own past [RULED B-0007]. That narration belongs in the Ahdia dossier and is not repeated here.
+
 ---
 
 ## 4. History before the story, as stated
+
+### Before Book 1 opens
+
+In order, as stated. Book 1 is common to every timeline [RULED B-0007], so what Book 1 states of Ahdia's life before its first page is Prime's life too. No source dates any of it by year.
+
+1. **Birth.** She is "Extra-human by birth (daughter of two avatars); exists in one timeline only." [RULED, CHR-AHDIA series fact]. Her parents are Faraz and Naima; Naima is Bellatrix in a human avatar [RULED CF-0758].
+2. **Childhood.** Raised in "their house in the suburbs of Caledonia, the one she was raised in from birth to when they disappeared." [B1 L942]. She has a younger brother, Firas: the insurance company "dropped a fat check on her and her younger brother" [B1 L364].
+3. **The parents vanish.** "their parents disappeared after a trip they took to Montana, over fifteen years ago." [B1 L364]. They "were proclaimed dead by the insurance company" [B1 L364].
+4. **The years after.** The penthouse, "courtesy of an inheritance from her late parents, along with the massive insurance payout that came with their estate." [B1 L360]. No job: "Ahdia’s plans consisted of smoking, drinking, video games, endless hours of TV and ordering in. That was Ahdia’s world ever since their parents disappeared" [B1 L364]. Firas: "She gave up on life years ago." [B1 L1592]
+5. **Book 1 opens.** She is "twenty-seven years old" in Book 1 [B1 L3344].
+
+Before our timeline's Book 1, counted in her own life and not in ours: the prime timeline's Book 1, Geneva's killing, and three trips back with three utopias (the headings below). When in our timeline she arrives is not on record; the rulings place each arrival at the convention [RULED T-0650], which is in Book 2.
 
 ### Book 1 happened to her
 
@@ -173,6 +244,32 @@ Rulings state what she does. Her reasons are given mostly in her own draft lines
 
 **What she grieves.** Firas ("Sucked. really sucked.") and Geneva, whose death she chose to watch this time: "So, ahdia 5, this time. I watched Geneva die. And the look on your face, well, I guess that's how it looked." [AUTHOR DRAFT]
 
+### Ruled
+
+The items above that rest on a ruling, gathered.
+
+**Wants, ruled.**
+- First, to prevent Geneva Windrow's murder: "She's Ahdia Prime because no one stopped her from discovering her ability to go back in time to prevent the murder of Geneva Windrow" [RULED CF-0763, T-0648]. Done three times [RULED T-0649, T-0650, T-0651].
+- Now, that the death stand and our Ahdia stay: "Diana allows Geneva to be killed and prevents Ahdia-5 from traveling back in time." [RULED T-0652]; "Ahdia-5 is stopped from going back by Diana." [RULED PW-0006]
+- To help the Go Squad: she "helps the Go Squad" [RULED CF-0764].
+
+**Fears, ruled.** Nothing on record.
+
+**Reasons, ruled.**
+- Why she first went back: "The world gets thrown into immediate chaos as a result and shortly after, Ahdia Prime stumbles on her ability to travel through time." [RULED T-0648, T-0649]
+- What the three attempts showed her: "Each utopia fails for their own reasons" [RULED T-0653]; "the one constant is the murder of Geneva Windrow; disallowing that throws all into their own kinds of ruin." [RULED, DECISIONS_LOG 2026-12-26, coded T-0673, T-0674]
+- Why she lets Geneva die this time: no ruling states her reason.
+
+### On the page
+
+Nothing on record. She is on no page of Book 1, and Book 2 is not yet prose and never shows her [RULED B-0660]. The wants, fears and reasons that Book 1 puts on the page for Ahdia at twenty-seven are her own past [RULED B-0007] and are in the Ahdia dossier.
+
+Her wants, fears and reasons in her own words exist only in the author's draft, which is neither a ruling nor a page of a book; those lines are quoted above under "Why she stopped", "What she fears", "What it costs her to help in secret" and "What she grieves" [AUTHOR DRAFT].
+
+### What she does not feel
+
+Nothing on record. No source states or plainly shows a feeling she lacks.
+
 ---
 
 ## 6. Powers, skills and limits
@@ -201,6 +298,17 @@ Nothing is ruled about what her powers cost her. For our Ahdia the ruled cost is
 ### Skills
 
 It "took me literally several lifetimes to understand what the heck was going on, let alone accept it" [AUTHOR DRAFT]. She has advised two younger Ahdias (3 and 4) [RULED T-0650, T-0651]. Nothing else is on record.
+
+### What she commands
+
+Nothing on record. No source gives her people, staff, money, an institution or a machine she can order or call on. In Book 2 she works alone and unseen [RULED B-0533, B-0660].
+
+What stands near this heading and is not command:
+
+- The squad act at the truck because their powers return, and they think it is our Ahdia. She gives them no order: "The save is the squad's own, together." [RULED B-0660]
+- The penthouse, the inheritance and the "massive insurance payout" [B1 L360] were hers in her own past. In this timeline they are our Ahdia's; Ruth says of our Ahdia, "She just sends me access to her penthouse and bank account" [B1 L5574]. Nothing says Prime can draw on them.
+- She advised Ahdia-3 and Ahdia-4 [RULED T-0650, T-0651]. Those timelines are erased [RULED T-0655].
+- Later, not yet true: in Book 4 "Diana (Ahdia-Prime) is the team's Ahdia" [RULED AR-0814]. The ruling makes her a member; it gives her no command of the team.
 
 ---
 
@@ -400,6 +508,26 @@ End of Book 2: he is dead, as he is in every timeline, since Book 1 is common to
 - The reader: learns at the end of Book 3 [RULED K-0504].
 - The squad: never see her; think it was Ahdia [RULED B-0533, B-0660].
 - Bellatrix: not on record for this timeline.
+
+### Who knows about her
+
+The list above, set out by what is known: that she exists, who she is, and what she can do.
+
+**At the end of Book 2, in this timeline.**
+- That she exists: nobody on record. Our Ahdia does not know: "Prime is acting on our Ahdia's timeline without her knowing" [RULED K-0509]. The squad "never see her" [RULED B-0533]. The reader has not seen her [RULED B-0660].
+- Her identity (that a first Ahdia is here): nobody on record.
+- Her powers: Ruth, Tess, Leah, Victor and Ben have felt their effect at the truck and put it down to our Ahdia: "Ahdia, it's her, she's back!" [RULED B-0660; B2 STORY]
+- Ryu, Leta, Korede, Bourn, Kain, Whitford, Eidolon, the Secretary of Defense, Jericho: nothing on record.
+- Bellatrix in this timeline: not on record.
+
+**In timelines now erased.**
+- Ahdia-3 and Ahdia-4 met her: she "advises Ahdia-3 to do things differently" and "advises Ahdia-4" [RULED T-0650, T-0651].
+- Bellatrix, as Geneva in the last utopia, knew she meant to go back again and showed herself to her [RULED K-0510]. Prime's draft line: "She knew. How?" [AUTHOR DRAFT]
+- Each of those timelines was erased when she left it [RULED T-0655].
+
+**Later, not yet true.**
+- Our Ahdia and the reader, at the end of Book 3 [RULED B-0022, K-0503, K-0504].
+- The team, in Book 4, when she "is the team's Ahdia" [RULED AR-0814]. How and when they learn is not ruled.
 
 ---
 
