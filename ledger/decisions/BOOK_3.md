@@ -889,3 +889,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording.
 
 **Filed:** ARCS:CHR-BEN, ARCS:CHR-RUTH; amends B-0819
+
+## 2026-12-31: What the team focuses on; how the island is filmed (B-0821)
+
+**Joe, verbatim:** "I think it makes sense that's what the team focuses on. Does Ahdia explain how she got a camera crew up there? She's using FAERIS' field adaptive capabilities in... unconventional ways."
+
+**Ruled:** At the penthouse meeting it makes sense that the team focuses on Ahdia's lying and not on the ethics of what she did. The island's camera crew: she is using FAERIS' field adaptive capabilities in unconventional ways. Whether she explains that in the scene is not ruled; Joe asked whether she does, and in the draft she does not.
+
+**Filed:** ARCS:CHR-AHDIA
