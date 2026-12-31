@@ -1,5 +1,5 @@
 {
- "_label": "Move 1 as you ruled it",
+ "_label": "Move 1 as you ruled it; move 2 revised on your answers",
  "1": {
   "fixed": "The opening step. A thinking move, not a physical one.",
   "from_board": "Nothing. It is the first move of the game.",
@@ -145,6 +145,96 @@
   "from_board": "The squad's opening step, 1 e4.",
   "beat": [
    [
+    "Late the morning after the truck was stopped and the TRIOMF lab burned, in a closed room in Caledonia, the Secretary of Defense is working out his answer to what the squad did overnight. He is afraid of the squad, who beat Kain's plan, and of Kain, who won anyway.",
+    "Joe: he is reacting to what the squad did \"the night before\" and strategizing. Nerve very low (dice 2, nine below the middle). The room is his agent's.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "He calls Bourn on his direct channel, later than he meant to, and she picks up herself.",
+    "Joe: \"This is a phone call or the start of secdef setting things in motion.\" Timing a little low (two below). Luck a little high (one above).",
+    [
+     "Secretary of Defense",
+     "Bourn"
+    ]
+   ],
+   [
+    "He asks her why a single injection of CR-7 costs taxpayers hundreds of thousands of dollars, and who is getting it.",
+    "Joe: \"Mention CR-7 and how much it costs. This is helpful exposition.\" He does not know who the patient is; nothing on record says how he learned of the drug.",
+    [
+     "Secretary of Defense",
+     "Bourn"
+    ]
+   ],
+   [
+    "He lets her understand that agencies have closed over less. He cannot bring himself to say shutdown. She knows what he means anyway.",
+    "Nerve very low. His Book 1 habit of implying. Joe on Bourn: she \"either knows by Intel or by instinct.\" Skill and charisma even: the question is clear and wins him nothing.",
+    [
+     "Secretary of Defense",
+     "Bourn"
+    ]
+   ],
+   [
+    "It costs him a little: she now knows he is reading her spending.",
+    "Cost a little high (three above).",
+    [
+     "Secretary of Defense",
+     "Bourn"
+    ]
+   ],
+   [
+    "He sees that the channel is the one thing he holds that Kain cannot buy, and that closing CADENS would spend it.",
+    "Insight high (dice 19, pushed -1, seven above).",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "Then he texts Whitford to collect every police report of CADENS equipment on masked people. Whitford says yes and puts his records people on it, so more people now know the Secretary has moved.",
+    "Joe: \"meeting Tess's pawn can mean he's actually texting Chief Whitford, which by extension affects Tess.\" Notice high (six above).",
+    [
+     "Secretary of Defense",
+     "Whitford"
+    ]
+   ],
+   [
+    "Whitford texts Tess, under the message she never answered, that work has come up and dinner will have to wait.",
+    "Whitford's agent. This is how the move reaches Tess.",
+    [
+     "Whitford",
+     "Tess"
+    ]
+   ]
+  ],
+  "honors_from": "He answers what the squad did overnight, and it lands on Tess through her father.",
+  "honors_from_why": "Joe's metaphor for the pawn that meets Tess's pawn.",
+  "honors_to": "He believes a threat left hanging is worth more than one carried out, and knows that is partly fear.",
+  "honors_to_why": "The board: this pawn walks past the confrontation next move, stays planted for the whole game, and on the last move holds up the winning blow, which Whitford delivers.",
+  "rests_on": "Book 1: he implied his anger about CADENS technology to Whitford over whiskey; the weaknesses came in a separate, deniable document. Move 1: Whitford's text about dinner, which Tess ignored.",
+  "rests_why": "Named by the two agents.",
+  "present": [
+   "Whitford",
+   "Bourn",
+   "Tess"
+  ],
+  "rulings": [
+   "He is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing.",
+   "This is a phone call, or the start of him setting things in motion in response.",
+   "The rater is correct: signing the threat in his own name goes against his Book 1 habit of implying and staying deniable.",
+   "For this character and this part of the book, the less said the better. The plan may be detailed about it; on the reader's side, keeping it mysterious is valid.",
+   "Only 'in his own name' is wrong. He did not rule that the threat goes.",
+   "On whether Bourn knows the shutdown threat: \"bourn either knows by Intel or by instinct.\"",
+   "\"Mention CR-7 and how much it costs. This is helpful exposition.\"",
+   "\"That's fine because the villain side isn't going to be told by and large to the reader side, just what's necessary for strengthening the story.\"",
+   "\"meeting Tess's pawn can mean he's actually texting Chief Whitford, which by extension affects Tess.\""
+  ]
+ },
+ "2_round1": {
+  "fixed": "The other side steps out to meet the squad's opening head on, in a way that could be struck at once. A thinking move. A slightly poor choice for his side.",
+  "from_board": "The squad's opening step, 1 e4.",
+  "beat": [
+   [
     "Election night, after the result is called, in a room in Caledonia where the Secretary of Defense is staying. Whitford is on the phone and has been told what is being sent. The Secretary's security detail is outside the door.",
     "The Secretary's player chose the time and place, and who else is present. No place of his is on record.",
     [
@@ -190,14 +280,6 @@
   "rests_why": "Named by the Secretary's player.",
   "present": [
    "Whitford"
-  ],
-  "rulings": [
-   "He is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing.",
-   "This is a phone call, or the start of him setting things in motion in response.",
-   "The rater is correct: signing the threat in his own name goes against his Book 1 habit of implying and staying deniable.",
-   "For this character and this part of the book, the less said the better. The plan may be detailed about it; on the reader's side, keeping it mysterious is valid.",
-   "Only 'in his own name' is wrong. He did not rule that the threat goes.",
-   "On whether Bourn knows the shutdown threat: \"bourn either knows by Intel or by instinct.\""
   ]
  }
 }
