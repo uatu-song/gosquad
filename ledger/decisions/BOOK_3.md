@@ -209,3 +209,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** All the dice rolls should be run for a whole match to see how it plays out. Joe will not strike a result because it seems wrong to him (example: two people turning out romantically involved); that would be too biased. Such results could or should influence the end result, or at least the condition everyone arrives in if the end result is predetermined. So no flag-and-veto step during a run.
 
 **Filed:** book-level; amends B-0699
+
+## 2026-12-31: Book 3 process: rolls stay hidden; play one move at a time with Joe choosing before the door opens (B-0701)
+
+**Joe, verbatim:** "maybe keep the results hidden and just play it out one at a time for the sake of me experiencing the story as we go through each move, making choices at every move with the droll behind a mystery door."
+
+**Ruled:** A maybe: keep the dice results hidden and play the game out one move at a time, so Joe experiences the story as it goes, making a choice at every move with the roll behind a mystery door. The full trial run already made is sealed and not shown to him.
+
+**Filed:** book-level; amends B-0700
