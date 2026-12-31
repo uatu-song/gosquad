@@ -2186,3 +2186,123 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** SETUP needed: that at move 24 nobody on the enemy's side wants the same ending (Claude's working theory for 24, B-0577) has to be properly seeded earlier in the book. PAYOFF: moves 24 and 27. Book 2 is missing a villain scene or two; villain scenes helped Book 1. Where they go is not decided.
 
 **Filed:** book-level
+
+## 2026-12-30: Ryu's interface: communication that is not language; possible theme or motif (B-0584)
+
+**Joe, verbatim:** "Once Ryu creates an interface, it's not language exactly, but it is communication. This is a concept that could be thematic or a motif throughout"
+
+**Ruled:** Once Ryu creates the interface, what passes between the squad and Eidolon is not language exactly, but it is communication. POSSIBLE THEME / MOTIF (Joe: 'could be'): communication without language, running throughout. Not yet confirmed as a registered motif. Builds on B-0564 (Eidolon needs a way to communicate, not words) and B-0565 (the interface).
+
+**Filed:** ARCS:CHR-RYU, ARCS:CHR-EIDOLON
+
+## 2026-12-30: Motif confirmed: communication without language (B-0588)
+
+**Joe, verbatim:** "That's sufficient as a motif, I think. Okay so, we know very well what the protagonists do having spent two days on building it. Now, we tell the story to ourselves, not readers, what the antagonists are doing. Eidolon is a living weapon who is forced into the conflict. Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities, Kain has materialistic goals fueled by deep insecurity, Whitford is a corrupt cop because he chose this profession and it did that to him. SecDef wants to get rid of CADENS because..."
+
+**Ruled:** MOTIF: communication that is not language (B-0584) is sufficient as a motif for the book.
+
+**Filed:** book-level; amends B-0584
+
+## 2026-12-30: Method: tell the antagonists' story to ourselves first (B-0589)
+
+**Joe, verbatim:** "That's sufficient as a motif, I think. Okay so, we know very well what the protagonists do having spent two days on building it. Now, we tell the story to ourselves, not readers, what the antagonists are doing. Eidolon is a living weapon who is forced into the conflict. Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities, Kain has materialistic goals fueled by deep insecurity, Whitford is a corrupt cop because he chose this profession and it did that to him. SecDef wants to get rid of CADENS because..."
+
+**Ruled:** The protagonists' side is known. Next step: tell ourselves (not readers) what the antagonists are doing.
+
+**Filed:** book-level
+
+## 2026-12-30: SecDef's goal; motive OPEN (B-0591)
+
+**Joe, verbatim:** "That's sufficient as a motif, I think. Okay so, we know very well what the protagonists do having spent two days on building it. Now, we tell the story to ourselves, not readers, what the antagonists are doing. Eidolon is a living weapon who is forced into the conflict. Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities, Kain has materialistic goals fueled by deep insecurity, Whitford is a corrupt cop because he chose this profession and it did that to him. SecDef wants to get rid of CADENS because..."
+
+**Ruled:** GOAL: the Secretary of Defense wants to get rid of CADENS. MOTIVE: OPEN, Joe left the 'because' unfinished.
+
+**Filed:** book-level
+
+## 2026-12-30: SecDef's motive: conviction or something sinister, not money (B-0592)
+
+**Joe, verbatim:** "SecDef should be more about convictions than money. Or be a russian spy. Something more sinister."
+
+**Ruled:** The Secretary of Defense should be driven by convictions more than money, or be a Russian spy: something more sinister. Money as the motive is out. Which one is OPEN.
+
+**Filed:** book-level; amends B-0591
+
+## 2026-12-30: SecDef is modelled on Rumsfeld (B-0594)
+
+**Joe, verbatim:** "I think we go with Rumsfeld because Kain isn't president yet"
+
+**Ruled:** The Secretary of Defense is a Rumsfeld analogue, chosen because Kain is not president yet (so the secretary serves the sitting administration, not Kain). Reading offered by Claude, not ruled: distrusts the rival intelligence agency, goes around it, driven by certainty and conviction, not money. This points the open motive (B-0592) toward conviction.
+
+**Filed:** book-level; amends B-0592
+
+## 2026-12-30: SecDef's irony: aligned with the greatest threat (B-0595)
+
+**Joe, verbatim:** "Which is ironic because he aligns with the greatest threat in the country"
+
+**Ruled:** IRONY: the secretary, who is sure the country's guardians will miss the threat and that the secretary will not (Claude's short form of the Rumsfeld reading, which Joe answered with this line), aligns with the greatest threat in the country (Kain). Joe's line confirms the irony; the short form of the why is Claude's wording, built on by Joe, not restated by him.
+
+**Filed:** book-level; amends B-0594
+
+## 2026-12-30: Move 24: the secretary starts to see what Kain is (B-0596)
+
+**Joe, verbatim:** "I'll take it. keep going"
+
+**Ruled:** Working cause for move 24 (worded by Claude, accepted by Joe): this is where the secretary starts to see what Kain is, and moves without him. SETUP needed earlier (B-0578); PAYOFF at 24 and 27. Builds on B-0528, B-0595.
+
+**Filed:** CHAPTERS:CH-2-24
+
+## 2026-12-30: Eidolon is in a human avatar in Book 2 (B-0597)
+
+**Joe, verbatim:** "You know what? Let's do this. The reason it takes so long between tearing and first appearance is because Bellatrix was stuffing Eidolon into a human avatar. The effect is superhuman. There. Eidolon is The Vision from Marvel, only not a computer, a fear entity that's been ripped from a larger entity."
+
+**Ruled:** The reason it takes so long between the tearing and Eidolon's first appearance is that Bellatrix was stuffing Eidolon into a human avatar. The effect is superhuman. So the avatar (B-0582, 'eventually') happens in Book 2, before Eidolon first appears. OPEN, to be fleshed out: how this sits with the earlier holding places that show Eidolon as a bodiless camera (move 20) and as a mist on the drone recording (move 23, the vapor plan), and with the forms destroyed at 16 and 27.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0582
+
+## 2026-12-30: Eidolon's mist (B-0600)
+
+**Joe, verbatim:** "He can still possess the mist as a sentient invisible vessel that emanates from him. Now we can gender him."
+
+**Ruled:** With the body, Eidolon can still possess the mist: a sentient, invisible vessel that emanates from him. So the earlier holding places stand again on this basis: the bodiless moving camera (move 20), the mist on the drone recording and the vapor plan (move 23). Whether the 'forms' destroyed at 16 and 27 are mist or body is not stated.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0597
+
+## 2026-12-30: Eidolon's body: largely stationary; what the vessel affords (B-0601)
+
+**Joe, verbatim:** "We can keep most of the "mist" scenes intact. Let's say he remains largely stationary, almost unmoving. Just because they were given a human vessel, doesnt mean they behave like a human. All it affords is speech and an eventual physical appearance to have a showdown against."
+
+**Ruled:** Most of the mist scenes stay intact. In his human vessel Eidolon remains largely stationary, almost unmoving; a human vessel does not mean he behaves like a human. All the vessel affords is speech, and an eventual physical appearance to have a showdown against. SETUP: the body exists and is still; PAYOFF: the physical showdown (move not placed). With speech available, the need for communication without words (B-0564) and Ryu's interface (B-0565, B-0584) is not withdrawn here; how they fit is open.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0600
+
+## 2026-12-30: Kain and Eidolon: a defective gift (B-0602)
+
+**Joe, verbatim:** "It also gives the ability for him to share scenes with Kain. Kain views Eidolon as a defective gift from Bellatrix to help him get what he wants. Now the question is why Bellatrix did what she did"
+
+**Ruled:** The body lets Eidolon share scenes with Kain. Kain views Eidolon as a defective gift from Bellatrix, given to help him get what he wants. This settles the open relation in B-0560 on Kain's side: Eidolon is his, handed to him, and he thinks it is faulty. OPEN (Joe's question): why Bellatrix did what she did.
+
+**Filed:** REL:CHR-KAIN+CHR-EIDOLON; amends B-0560
+
+## 2026-12-30: Why Bellatrix made Eidolon and gave him to Kain (B-0603)
+
+**Joe, verbatim:** "I think 4 makes the most sense"
+
+**Ruled:** Chosen by Joe from Claude's four options (option 4, worded by Claude): plain backing. Kain is the horse Bellatrix has left (B-0245 area: with Geneva dead she backs the remaining horse). He needs to win. She gives him a tool and never thinks about what the tool feels. Fits B-0583 (she sees Eidolon as a weapon) and B-0590 (her lack of emotional intelligence).
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0602
+
+## 2026-12-30: How Bellatrix uses Eidolon to get Ahdia (B-0604)
+
+**Joe, verbatim:** "Again, 4 is the most direct answer and clearest motivation"
+
+**Ruled:** Chosen by Joe from Claude's four options (option 4, worded by Claude), as the most direct answer and clearest motivation: Eidolon is the hook. He gets inside Ahdia, and her fear makes her burn everything she has. This is how Bellatrix, who wants Ahdia (B-0256 area, B-0561), uses Eidolon to get her. Kain's part in getting Ahdia is not stated here.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-AHDIA; amends B-0561
+
+## 2026-12-30: Kain and Ahdia: she made herself his enemy, but that is not the primary reason (B-0605)
+
+**Joe, verbatim:** "Kain was taken down by Ahdia in book 1 and in book 2 (clone behind the scenes). She made herself his enemy but that's not the primary reason. Bellatrix has been using Kain since book 1 to find the hyper seed. What was her logic and reasoning then?"
+
+**Ruled:** Kain was taken down by Ahdia in Book 1, and again in Book 2 (the clone, behind the scenes). She made herself his enemy, but that is not the primary reason he is after her. The primary reason runs through Bellatrix, who has been using Kain since Book 1 (then, to find the Hyper Seed).
+
+**Filed:** REL:CHR-KAIN+CHR-AHDIA

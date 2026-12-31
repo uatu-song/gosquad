@@ -347,3 +347,67 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Bellatrix sees Eidolon as a weapon. It is kind of an analogue of what the FAERIS drones are to CADENS and the squad: a sentient being used as a tool by those who do not treat it as sentient (FAERIS: 'sentient AI that no one considers sentient'; Mother FAERIS enslaved by CADENS, B-0481 to B-0483; Eidolon sentient, B-0579). PARALLEL to track across the series.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-MOTHER-FAERIS
+
+## 2026-12-30: Eidolon: a living weapon forced into the conflict (B-0585)
+
+**Joe, verbatim:** "That's sufficient as a motif, I think. Okay so, we know very well what the protagonists do having spent two days on building it. Now, we tell the story to ourselves, not readers, what the antagonists are doing. Eidolon is a living weapon who is forced into the conflict. Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities, Kain has materialistic goals fueled by deep insecurity, Whitford is a corrupt cop because he chose this profession and it did that to him. SecDef wants to get rid of CADENS because..."
+
+**Ruled:** MOTIVE: Eidolon is a living weapon who is forced into the conflict.
+
+**Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-30: Kain's motive (B-0586)
+
+**Joe, verbatim:** "That's sufficient as a motif, I think. Okay so, we know very well what the protagonists do having spent two days on building it. Now, we tell the story to ourselves, not readers, what the antagonists are doing. Eidolon is a living weapon who is forced into the conflict. Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities, Kain has materialistic goals fueled by deep insecurity, Whitford is a corrupt cop because he chose this profession and it did that to him. SecDef wants to get rid of CADENS because..."
+
+**Ruled:** MOTIVE: Kain has materialistic goals fueled by deep insecurity.
+
+**Filed:** ARCS:CHR-KAIN
+
+## 2026-12-30: Whitford's motive (B-0587)
+
+**Joe, verbatim:** "That's sufficient as a motif, I think. Okay so, we know very well what the protagonists do having spent two days on building it. Now, we tell the story to ourselves, not readers, what the antagonists are doing. Eidolon is a living weapon who is forced into the conflict. Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities, Kain has materialistic goals fueled by deep insecurity, Whitford is a corrupt cop because he chose this profession and it did that to him. SecDef wants to get rid of CADENS because..."
+
+**Ruled:** MOTIVE: Whitford is a corrupt cop because he chose this profession and it did that to him.
+
+**Filed:** ARCS:CHR-WHITFORD
+
+## 2026-12-30: Bellatrix's motive (B-0590)
+
+**Joe, verbatim:** "That's sufficient as a motif, I think. Okay so, we know very well what the protagonists do having spent two days on building it. Now, we tell the story to ourselves, not readers, what the antagonists are doing. Eidolon is a living weapon who is forced into the conflict. Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities, Kain has materialistic goals fueled by deep insecurity, Whitford is a corrupt cop because he chose this profession and it did that to him. SecDef wants to get rid of CADENS because..."
+
+**Ruled:** MOTIVE: Bellatrix wants to understand parenting love; really she is struggling with a lack of emotional intelligence while burdened with cosmic abilities.
+
+**Filed:** book-level
+
+## 2026-12-30: Kain is a Trump analogy (B-0593)
+
+**Joe, verbatim:** "What American SecDef could be a useful analogous. Kain is a trump analogy, plainly speaking."
+
+**Ruled:** Kain is a Trump analogy, plainly speaking. (Internal reference for building him and those around him; Joe is looking for a real American SecDef as an analogue for the secretary, not chosen.)
+
+**Filed:** ARCS:CHR-KAIN
+
+## 2026-12-30: Eidolon's model: The Vision (B-0598)
+
+**Joe, verbatim:** "You know what? Let's do this. The reason it takes so long between tearing and first appearance is because Bellatrix was stuffing Eidolon into a human avatar. The effect is superhuman. There. Eidolon is The Vision from Marvel, only not a computer, a fear entity that's been ripped from a larger entity."
+
+**Ruled:** Internal reference: Eidolon is The Vision from Marvel, only not a computer: a fear entity that has been ripped from a larger entity, placed in a made body, superhuman. Reference for building the character, not for the page.
+
+**Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-30: Eidolon is he/him (B-0599)
+
+**Joe, verbatim:** "He can still possess the mist as a sentient invisible vessel that emanates from him. Now we can gender him."
+
+**Ruled:** Now that Eidolon has a human avatar (B-0597), Eidolon is gendered: he/him.
+
+**Filed:** ARCS:CHR-EIDOLON; replaces B-0581
+
+## 2026-12-30: Bellatrix: same goal, a different method each book (B-0606)
+
+**Joe, verbatim:** "In book 1, Bellatrix's plan almost succeeded. In book 2, she's trying something else to achieve the same goal. That works, it's clean."
+
+**Ruled:** In Book 1 Bellatrix's plan almost succeeded (the Seed into Ahdia, Ahdia burning her life force; stopped when Firas injected her). In Book 2 she is trying something else to achieve the same goal: Eidolon as the hook (B-0604), given to Kain as backing (B-0603). SETUP: Book 1's near success. PAYOFF: Book 2's second attempt by other means.
+
+**Filed:** book-level
