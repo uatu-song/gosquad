@@ -169,3 +169,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** For each move, identify the non-negotiables, such as setting: the contextual things that act as constraints and guardrails, so the rolled outcome decides as narrow a list of variables as possible and interpreting the data is both logical and limited to what that move allows. The list of non-negotiables is not yet set.
 
 **Filed:** book-level; amends B-0692
+
+## 2026-12-31: Book 3 process: everyone carries a health meter and a morale meter (B-0696)
+
+**Joe, verbatim:** "Everyone should carry a health meter, a morale meter--anything else or are those two sufficient?"
+
+**Ruled:** Every character carries a health meter and a morale meter through the book. Whether further meters are needed was asked, not decided.
+
+**Filed:** book-level; amends B-0692
