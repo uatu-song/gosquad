@@ -30,3 +30,4 @@ After his answers the move was rated again and cleared at 7.2.
 | The board's note | What he said | What to learn |
 |---|---|---|
 | Nothing in move 1 prompts him; he reacts to the election, not to the squad. | "Is that it? In this case, of course he's reacting to what Tess, ruth and what the rest of go squad did. He knows about it, and he's strategizing. This is a phone call or the start of secdef setting things in motion in response to the night before" | The other side's answer is a response to what the squad did the night before, taken as a whole, not to the single previous move. Do not ask for a link to one move when the link to the night's events is plain. |
+| He signs the threat in his own name, against his Book 1 habit of implying and staying deniable. | "The rater is correct. Idk what more to say about 3." | Useful. A note that sets a move against a specific habit shown on the Book 1 page, with the line cited, gets accepted outright. |
