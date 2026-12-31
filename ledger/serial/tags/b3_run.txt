@@ -1,0 +1,22 @@
+# Book 3's actual run. Kept apart from the test run (b3_test.txt).
+# file = the played moves. The people listed on each sentence there are the only record of who knows it; this file never repeats them.
+file ../../5_story_bibles/book_3/games/run1_fills.json
+# cleared MOVE | story time | how it cleared = passed the quality board, Joe has not ratified it.   ratified MOVE | ... = Joe said yes.
+# Then MOVE.SENTENCE key word | what | with   (words as in b3_test.txt)
+cleared 2 | T5.2910.010 | quality board 7.0; Joe has not answered on it; within days of the ruling
+2.1 whitford on | at the Montclair Country Club | montclair
+2.1 secdef on | at the Montclair Country Club | montclair
+2.1 whitford act | tells him the plan: a civilian board to hear complaints against his police, able to hear everything and decide nothing | secdef
+2.1 whitford act | asks for federal money so the board does not run on Kain's | secdef
+2.1 whitford bond | trusts him with the plan | secdef
+2.1 whitford bond | keeps the board off Kain's money and has not told Kain | kain
+2.1 whitford act | leaves a seat on the board open for her | tess
+2.2 secdef act | says the money can be found, from some other office | whitford
+2.2 secdef act | on Kain, says neither yes nor no | whitford
+2.3 whitford act | announces the board; does not deny the seat is for his daughter when a reporter asks | tess
+2.3 ccpd bond | take the board as betrayal | whitford
+2.4 whitford act | leaves her a message offering the seat | tess
+2.4 tess act | has not answered; the offer stands | whitford
+2.4 tess setup | the offered seat stands unanswered; the fills file says the board and the open seat are still there later | whitford
+2.5 whitford feel | believes the board bought him his daughter
+2.5 whitford bond | misreads her: she only came to the ball to spy | tess

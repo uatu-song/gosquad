@@ -52,6 +52,14 @@ On record between the two themselves: 5 lines from Book 1's pages, 10 from Joe's
 - T5.2080.060 Tess is back before the song ends; she and Korede ride the bus home (Book 2, M15:6.01-7)
 - T5.2100.160 Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones (Book 2, M19:5)
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 2, sentence 1: Chief John Whitford leaves a seat on the board open for her
+- (not ratified) RUN move 2, sentence 3: Chief John Whitford announces the board; does not deny the seat is for his daughter when a reporter asks
+- (not ratified) RUN move 2, sentence 4: Chief John Whitford leaves her a message offering the seat
+- (not ratified) RUN move 2, sentence 4: Tess Whitford has not answered; the offer stands
+- (not ratified) RUN move 2, sentence 5: Chief John Whitford misreads her: she only came to the ball to spy
+
 ## The Book 3 test run only. NOT the book, not counted
 
 - TEST move 1, sentence 3: Chief John Whitford texts her about the dinner he mentioned at the ball

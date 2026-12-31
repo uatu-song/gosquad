@@ -281,3 +281,10 @@ Left out on purpose: things that exist only as a figure of speech ("like a truck
 - `testrun.py who TESS --at 1` answers what Tess has been shown by then: Books 1 and 2 from `when.py`, then the test moves.
 - Joe's rulings for the test alone are listed in `tags/b3_test.txt` and carry "for the Book 3 test run only, not the book" everywhere.
 - After each cleared move: add its lines to `tags/b3_test.txt`, run `testrun.py --read`, then the ruling steps as usual, with `pair.py --all` last.
+
+## Book 3's actual run
+
+- Kept apart from the test run: `tags/b3_run.txt`, `out_book3/run/`, pages built by `testrun.py run` (plain `testrun.py` builds both).
+- A move is coded when it clears the quality board. Until Joe ratifies it the slot is `pNN` and it is marked not ratified. When Joe ratifies it, change `cleared` to `ratified` on its line and the slot becomes `bNN`.
+- Things that first appear in an unratified move get their permanent numbers when Joe ratifies it.
+- `testrun.py run who TESS --at 2` answers what Tess has been shown by the end of move 2 of the actual run.

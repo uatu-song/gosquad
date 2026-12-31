@@ -22,6 +22,14 @@ On record between the two themselves: 1 lines from Book 1's pages, 4 from Joe's 
 - T5.2080.040 Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony (Book 2, M15:5-5.01)
 - T5.2080.050 Tess listens at the window and does not understand what she hears (Book 2, M15:5.02-6)
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 2, sentence 1: Chief John Whitford tells him the plan: a civilian board to hear complaints against his police, able to hear everything and decide nothing
+- (not ratified) RUN move 2, sentence 1: Chief John Whitford asks for federal money so the board does not run on Kain's
+- (not ratified) RUN move 2, sentence 1: Chief John Whitford trusts him with the plan
+- (not ratified) RUN move 2, sentence 2: The Secretary of Defense says the money can be found, from some other office
+- (not ratified) RUN move 2, sentence 2: The Secretary of Defense on Kain, says neither yes nor no
+
 ## The Book 3 test run only. NOT the book, not counted
 
 - TEST move 2, sentence 7: The Secretary of Defense texts him to collect every police report of CADENS equipment on masked people

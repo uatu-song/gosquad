@@ -10,7 +10,6 @@ B-0771 secdef
 B-0776 -ahdia
 B-0776 -squad
 B-0778 -squad
-B-0779 -police
 B-0781 -leah
 B-0784 -eidolon -leah
 B-0785 -ahdia

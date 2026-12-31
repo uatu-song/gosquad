@@ -56,6 +56,10 @@ On record between the two themselves: 8 lines from Book 1's pages, 6 from Joe's 
 - T5.2100.160 Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones (Book 2, M19:5)
 - T5.2110.010 Kain says the police have failed the city; his security takes the corners (Book 2, M18:8)
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 2, sentence 1: Chief John Whitford keeps the board off Kain's money and has not told Kain
+
 ## The Book 3 test run only. NOT the book, not counted
 
 - B-0721 (for the Book 3 test run only, not the book): Whitford is the one who delivers the win to Kain. Joe: "Let's go with Whitford."

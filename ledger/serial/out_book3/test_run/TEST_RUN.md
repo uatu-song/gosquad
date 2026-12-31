@@ -1,6 +1,6 @@
 # Book 3 test run
 
-A TEST, not the book. In no total, not canon. Built by testrun.py.
+A TEST, not the book. In no total, not canon. Built by testrun.py. The test scene for move 1 does not stand in the actual run (Joe, B-0794).
 
 ## Test move 1
 
