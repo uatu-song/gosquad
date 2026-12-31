@@ -129,3 +129,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Reading of the 28-move game, where the squad's side is ahead by the numbers and loses on the last move: a very common trope, walking the last leg of the marathon, not considering that the second-place runner is full steam behind, then losing at the last second. Stated as what the shape is; how the book uses it is not set.
 
 **Filed:** book-level
+
+## 2026-12-31: Book 3 process: plus/minus is scored with the ending counted (B-0691)
+
+**Joe, verbatim:** "I think with the ending counted. Tell me how a +/- is calculated"
+
+**Ruled:** The plus/minus used for the triplet draws counts the ending: the final position is scored for what it is (a zero chance for the side mated), on the neutral win-chance scale with no bonus for checkmate. 'I think': his lean, not locked.
+
+**Filed:** book-level; amends B-0689
