@@ -1,49 +1,58 @@
-# 28-move game: plus/minus by piece
+# 28-move game: plus/minus by piece (neutral scale)
 
-Per piece until people are assigned; a person's line is the sum of their pieces.
+Replaces the first version, which counted checkmate as 20 pawns.
 
-**How it is counted.** For each move: the engine's score for that piece's side after the move, minus the score after that side's previous move. So if the other side errs and you play the right answer, you bank the gain. If you err, you bank the loss. A good move from behind that brings the score back toward level is a plus. Checkmate counts as 20; scores are capped at 20 either way.
+**Scale.** The engine's score is turned into a chance of winning from 0 to 100, with the standard curve chess sites use. Level is 50. A piece's plus/minus for a move is its side's chance after the move minus its side's chance after that side's previous move. Nothing is added for checkmate.
 
-Stockfish 16, depth 22, same run as the game report.
+**Two columns, because the ending has to be handled one way or the other.**
 
-## White (side total -20.0)
+- **Match only**: stops at the last position that is not a forced mate. The mate and the move that allowed it count for nothing. This is the margin the play itself produced.
+- **With the ending**: the same, but a position that is mate in one counts as a 0 in 100 chance for the side about to be mated. No bonus; that is just what the position is worth.
 
-| Piece | Moves | Plus/minus | Best move | Worst move |
+**Material** is points taken minus own value if captured (pawn 1, knight 3, bishop 3, rook 5, queen 9).
+
+## White (the squad's side)
+
+Side totals: match only +47.0, with the ending -52.0, material +5.
+
+| Piece | Moves | Match only | With the ending | Material |
 |---|---|---|---|---|
-| e1 king (flag) | 4 | +5.6 | 25 Kd2 (+6.8) | 17 Kf2 (-1.2) |
-| a2 pawn | 4 | +3.6 | 15 axb6 (+1.5) | 13 a4 (+0.4) |
-| a1 rook | 5 | +3.4 | 20 Rxb7+ (+3.7) | 26 Rb5+ (-4.8) |
-| b1 knight | 2 | +1.8 | 11 Nf3 (+1.5) | 8 Nd2 (+0.4) |
-| b2 pawn | 1 | +0.1 | 6 b4 (+0.1) | 6 b4 (+0.1) |
-| d2 pawn | 1 | +0.1 | 7 d3 (+0.1) | 7 d3 (+0.1) |
-| c1 bishop | 0 | 0.0 | | |
-| c2 pawn | 0 | 0.0 | | |
-| f1 bishop | 0 | 0.0 | | |
-| h2 pawn | 0 | 0.0 | | |
-| g1 knight | 1 | -0.4 | 4 Nh3 (-0.4) | 4 Nh3 (-0.4) |
-| g2 pawn | 2 | -1.3 | 3 g3 (-0.0) | 10 gxf4 (-1.3) |
-| f2 pawn | 2 | -1.5 | 9 f4 (-0.5) | 2 f3 (-1.0) |
-| d1 queen | 1 | -2.1 | 27 Qf1 (-2.1) | 27 Qf1 (-2.1) |
-| h1 rook | 1 | -2.6 | 12 Rg1 (-2.6) | 12 Rg1 (-2.6) |
-| e2 pawn | 4 | -26.7 | 23 e5+ (+4.3) | 28 d7 (-32.6) |
+| a1 rook | 5 | +53.1 | +53.1 | +6 |
+| a2 pawn | 4 | +30.7 | +30.7 | +2 |
+| b1 knight | 2 | +16.3 | +16.3 | -3 |
+| e2 pawn | 4 | +6.5 | -92.5 | +5 |
+| b2 pawn | 1 | +1.0 | +1.0 | -1 |
+| d2 pawn | 1 | +0.6 | +0.6 | +0 |
+| c1 bishop | 0 | +0.0 | +0.0 | +0 |
+| c2 pawn | 0 | +0.0 | +0.0 | +0 |
+| f1 bishop | 0 | +0.0 | +0.0 | -3 |
+| h2 pawn | 0 | +0.0 | +0.0 | +0 |
+| d1 queen | 1 | -0.5 | -0.5 | +0 |
+| g1 knight | 1 | -3.9 | -3.9 | -3 |
+| e1 king (flag) | 4 | -10.1 | -10.1 | +3 |
+| g2 pawn | 2 | -11.8 | -11.8 | +0 |
+| f2 pawn | 2 | -13.5 | -13.5 | -1 |
+| h1 rook | 1 | -21.4 | -21.4 | +0 |
 
-## Black (side total +20.0)
+## Black (the enemy's side)
 
-| Piece | Moves | Plus/minus | Best move | Worst move |
+Side totals: match only -48.1, with the ending +51.9, material -5.
+
+| Piece | Moves | Match only | With the ending | Material |
 |---|---|---|---|---|
-| d8 queen | 4 | +38.8 | 28... Qe3# (+40.0) | 11... Qd7 (-0.8) |
-| e7 pawn | 2 | +1.3 | 9... exf4 (+0.6) | 3... e5 (+0.6) |
-| a8 rook | 1 | +0.3 | 21... Rd6 (+0.3) | 21... Rd6 (+0.3) |
-| c7 pawn | 1 | +0.2 | 15... cxb6 (+0.2) | 15... cxb6 (+0.2) |
-| d7 pawn | 2 | +0.2 | 2... d4 (+0.8) | 1... d5 (-0.7) |
-| a7 pawn | 0 | 0.0 | | |
-| b7 pawn | 0 | 0.0 | | |
-| f7 pawn | 0 | 0.0 | | |
-| g7 pawn | 0 | 0.0 | | |
-| h7 pawn | 0 | 0.0 | | |
-| c8 bishop | 3 | -0.3 | 13... Bxh3 (+1.3) | 14... Bxf1 (-1.5) |
-| f8 bishop | 3 | -0.4 | 5... Ba5 (-0.0) | 4... Bb4 (-0.2) |
-| b8 knight | 2 | -1.4 | 7... Nc6 (-0.4) | 18... Nxb4 (-1.0) |
-| h8 rook | 1 | -2.8 | 24... Re8+ (-2.8) | 24... Re8+ (-2.8) |
-| g8 knight | 3 | -3.6 | 17... Ng4+ (+1.5) | 25... Nf2 (-4.9) |
-| e8 king (flag) | 6 | -12.2 | 12... O-O-O (+0.5) | 20... Ke6 (-5.3) |
+| e7 pawn | 2 | +11.8 | +11.8 | +0 |
+| g8 knight | 3 | +11.3 | +10.9 | +0 |
+| d7 pawn | 2 | +3.3 | +3.3 | +0 |
+| c7 pawn | 1 | +1.6 | +1.6 | +0 |
+| a8 rook | 1 | +0.3 | +0.3 | -5 |
+| a7 pawn | 0 | +0.0 | +0.0 | -1 |
+| b7 pawn | 0 | +0.0 | +0.0 | -1 |
+| f7 pawn | 0 | +0.0 | +0.0 | +0 |
+| g7 pawn | 0 | +0.0 | +0.0 | +0 |
+| h7 pawn | 0 | +0.0 | +0.0 | +0 |
+| h8 rook | 1 | -0.7 | -0.7 | +0 |
+| c8 bishop | 3 | -3.0 | -3.0 | +3 |
+| f8 bishop | 3 | -3.3 | -3.3 | -3 |
+| d8 queen | 4 | -11.2 | +89.2 | +3 |
+| b8 knight | 2 | -12.9 | -12.9 | -2 |
+| e8 king (flag) | 6 | -45.3 | -45.3 | +1 |
