@@ -2094,3 +2094,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The squad use the FAERIS drones to communicate with Ryu (who has locked himself down in his lab, B-0566).
 
 **Filed:** ARCS:CHR-RYU, MECHANICS:MEC-FAERIS-TELEPORT
+
+## 2026-12-30: Book 2 beats so far are a draft; start over from assigning pieces (B-0569)
+
+**Joe, verbatim:** "Do me a favor just consider this a draft. Now, fuck face, let's start over. We start with ASSIGNING CHARACTERS PIECES"
+
+**Ruled:** Everything built for Book 2's game so far (the working piece set of B-0216 and the beats laid out on it, moves 1 to 24, including those marked ratified) is to be considered a draft. The work starts over, beginning with assigning characters pieces: the three-piece triplet system (as in the ratified Book 1 triplets), which Claude failed to apply when Joe said 'reassign characters' on Dec 29. Joe's own rulings in his own words stay on file as his.
+
+**Filed:** book-level
