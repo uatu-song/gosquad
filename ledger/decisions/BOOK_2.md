@@ -1950,3 +1950,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ben should not make the fart joke after Victor does. His 'Light a match?' is cut, and with it Tess's 'It's not an actual fart, Ben' and his 'Sorry! I'm just... spitballing', which depended on it (Claude's reading of the extent). Victor's joke and Ruth's 'Makes sense it's a vapor' stay. Ben offers the soldier's drill instead (B-0547).
 
 **Filed:** ARCS:CHR-BEN, CHAPTERS:CH-2-23; amends B-0544
+
+## 2026-12-30: Move 23: Ruth's doom and gloom line and Victor's 'one gloom girl' answer (B-0549)
+
+**Joe, verbatim:** "Ruth is doom and gloom saying "We don't even know if it's actually a vapor, it's too dangerous". Victor says "Hey, jefe, we already have one gloom girl, it's the best we got.""
+
+**Ruled:** Joe's lines for move 23, after the vapor plan is offered. Ruth, doom and gloom: "We don't even know if it's actually a vapor, it's too dangerous". Victor: "Hey, jefe, we already have one gloom girl, it's the best we got." (Gloom Girl is Tess's codename; jefe is Victor's word for Ruth as leader.) Leads into her disbanding them at 24.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-VICTOR, CHAPTERS:CH-2-23; amends B-0544
