@@ -1910,3 +1910,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** PAYOFF placed by Joe: Tess realizes she is responsible for Ruth's state of mind at move 23, when the recording plays and Ruth names Eidolon. SETUP: she took her drone off Ruth at move 19 (B-0511, B-0512). Claude had placed the realization in ratified moves 21 and 22; those shots are changed so she does not understand yet.
 
 **Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-23, CHAPTERS:CH-2-21, CHAPTERS:CH-2-22; amends B-0542
+
+## 2026-12-30: Move 23: the squad's plan, deal with Eidolon like a vapor; Joe's lines (B-0544)
+
+**Joe, verbatim:** "They have to have some kind of plan to neutralize Eidolon. "Looks like a fart cloud. Are we actually worried about silent but deadly over there?" Victor says. "Makes sense it's a vapor," Ruth says, hopelessly, but still letting the science brain speak. "Light a match?" Ben offers. "It's not an actual fart, Ben," Tess. "Sorry! I'm just... spitballing." So they come up with a guess that since it's a vapor, they deal with it like a vapor. How's that? Any suggestions?"
+
+**Ruled:** They have to have some kind of plan to neutralize Eidolon. Joe's lines, after the recording: Victor: "Looks like a fart cloud. Are we actually worried about silent but deadly over there?" Ruth, hopelessly, but still letting the science brain speak: "Makes sense it's a vapor." Ben: "Light a match?" Tess: "It's not an actual fart, Ben." Ben: "Sorry! I'm just... spitballing." So they come up with a guess: since it is a vapor, they deal with it like a vapor. How they do that is not set; Joe asked for suggestions. SETUP: the vapor guess. PAYOFF: whatever they try against Eidolon (27 on).
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-VICTOR, ARCS:CHR-BEN, ARCS:CHR-RUTH, ARCS:CHR-TESS, CHAPTERS:CH-2-23; amends B-0542

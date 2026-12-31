@@ -554,6 +554,13 @@ What it means: for the first time the squad has all of it, who is behind this an
 8. Tess plays the recording for all of them (Joe; PAYOFF of B-0517). The empty hall, the screaming, and Eidolon, or as much of him as FAERIS can detect: "Looks like a mist." (Joe)
 9. Ruth (Joe's line, B-0542): "That. That's Eidolon." She is confirming what she learned from Jericho. "She's still in a trembling state" (Joe).
 9-i. Tess looks from the mist on the recording, to Ruth trembling in the corner, to the drone at her own shoulder (Joe, B-0543): "That's when she realizes she's responsible for Ruth's state of mind". PAYOFF of taking the drone off Ruth at 19 ("She'll be fine, we'll be right back").
+9-ii. THE PLAN (Joe, B-0544): "They have to have some kind of plan to neutralize Eidolon." His lines:
+   - "Looks like a fart cloud. Are we actually worried about silent but deadly over there?" Victor says.
+   - "Makes sense it's a vapor," Ruth says, hopelessly, but still letting the science brain speak.
+   - "Light a match?" Ben offers.
+   - "It's not an actual fart, Ben," Tess.
+   - "Sorry! I'm just... spitballing."
+   So they come up with a guess: since it is a vapor, they deal with it like a vapor (Joe). How is not set.
 9a. In the recording, for a second, a man behind glass, doing something (Joe, B-0519). Nobody in the room remarks on it.
 9b. Ben tries to sit up: so they go back out. They have it now, all of it.
 
