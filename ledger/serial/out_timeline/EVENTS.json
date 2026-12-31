@@ -13001,6 +13001,23 @@
 "seen": []
 },
 {
+"code": "920-P188",
+"at": "T5.2110.062~2899.921",
+"how": "span",
+"title": "The squad guess that Eidolon is a vapor and can be dealt with like one",
+"why": "move 23, after the recording; not ratified as beats yet",
+"by": [
+"B-0544"
+],
+"part": [
+"100-2",
+"100-19",
+"100-20",
+"100-16"
+],
+"seen": []
+},
+{
 "code": "920-P154",
 "at": "T5.2110.120~2899.930",
 "how": "span",

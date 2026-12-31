@@ -75,7 +75,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.b00.610.011 | move 22 10 | Used | the last official cover is gone |  |
 | 510-1.2.b00.620.006 | move 22 10 | Knows | not that it has happened |  |
 
-## Rulings (90)
+## Rulings (91)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -162,13 +162,14 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.081 | B-0535, changed in part by B-0536 | Ruled | Joe chooses this as the way to go (read as covering both things said just before it in the project chat): (1) the work done at the climax that the squad credit to Ahdia is Ahdia-Prime's; nobody sees her; our Ahdia never got out of bed to help. (2) At the unmasking they take off masks and tactical gear and stand in the t-shirts underneath. The others (our Ahdia turning up herself, as in the Dec 29 direction; the change of clothes and pajamas) feel a tad gimmicky and are set aside. SETUP: unseen help the squad take for Ahdia. PAYOFF: Ahdia-Prime revealed at the end of the next book. | Ahdia Bacchus, Diana (Ahdia Prime), Ahdia's pajamas, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The clothes Ahdia would have brought the squad (replaced), The squad's tactical gear, taken off at the unmasking, Event: Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime |
 | 510-1.2.r00.900.082 | B-0537, changed in part by B-0539, holding idea | Ruled | Holding ('I think 3', of three readings Claude offered): moves 25 to 26 are Ahdia-Prime's move. Unseen, she draws Eidolon off Ruth at a cost to herself; the squad think they have just watched Ahdia overreach and fall. Keeps the Dec 29 reading (looks like a mistake, is a sacrifice play, B-0207) with Prime in place of our Ahdia. OPEN PROBLEM named by Joe: what Eidolon even looks like trying to destroy someone. | Diana (Ahdia Prime), Ahdia Bacchus, Eidolon, Ruth Carter, Event: Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell |
 | 510-1.2.r00.900.083 | B-0539, holding idea | Ruled | Holding place: Eidolon goes after Ahdia (Prime, B-0537) and she gets infected. Then Victor and the squad strike back at Eidolon however they can. The means are left open on purpose. | Victor Hernandez, Eidolon, Diana (Ahdia Prime), Ahdia Bacchus, Event: Eidolon goes after Ahdia Prime and she is infected; Victor and the squad hit back at Eidolon however they can |
-| 510-1.2.r00.900.084 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.085 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.086 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.087 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.088 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.089 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.090 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r23.900.084 | B-0544 | Ruled | They have to have some kind of plan to neutralize Eidolon. Joe's lines, after the recording: Victor: "Looks like a fart cloud. Are we actually worried about silent but deadly over there?" Ruth, hopelessly, but still letting the science brain speak: "Makes sense it's a vapor." Ben: "Light a match?" Tess: "It's not an actual fart, Ben." Ben: "Sorry! I'm just... spitballing." So they come up with a guess: since it is a vapor, they deal with it like a vapor. How they do that is not set; Joe asked for suggestions. SETUP: the vapor guess. PAYOFF: whatever they try against Eidolon (27 on). | Eidolon, Victor Hernandez, Ben Bukowski, Ruth Carter, Tess Whitford, Eidolon as a mist, what FAERIS can detect, Event: The squad guess that Eidolon is a vapor and can be dealt with like one |
+| 510-1.2.r00.900.085 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.086 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.087 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.088 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.089 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.090 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.091 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (22)
 

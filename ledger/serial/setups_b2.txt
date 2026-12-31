@@ -808,3 +808,8 @@ J B-0542 "Ruth says, confirming what she learned from Jericho"
 S* M19:9 EIDOLON
 P* B-0542 Ruth tells them all what Jericho told her
 N Placed by Joe in move 23. No ratified beat yet.
+= vaporplan|710|The squad's guess: deal with Eidolon like a vapor
+J B-0544 "They have to have some kind of plan to neutralize Eidolon"
+J B-0544 "they come up with a guess that since it's a vapor, they deal with it like a vapor"
+S* B-0544 since it is a vapor, they deal with it like a vapor
+N Placed by Joe in move 23. No ratified beat yet. How they do it, and what comes of it from move 27 on, is not set.

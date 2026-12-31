@@ -1225,6 +1225,7 @@
 710	P124	enemysplit		The enemy fails to finish because its members want different things
 710	P125	identityshield		The secret identity saves the squad, then Ruth asks them to give it up
 710	P126	primepresent		Ahdia Prime was there when Geneva was shot, so her help at the climax is earned
+710	P127	vaporplan		The squad's guess: deal with Eidolon like a vapor
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2096,3 +2097,4 @@
 920	P185	b_suspended		Event: The Secretary of Defense suspends Bourn's agency
 920	P186	r_squadlearns		Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does
 920	P187	r_tessrealizes		Event: Tess realizes she is responsible for Ruth's state of mind
+920	P188	r_vaporplan		Event: The squad guess that Eidolon is a vapor and can be dealt with like one

@@ -124,7 +124,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.b00.500.020 | move 22 9 | Relationship | she sees her and does not understand | Tess Whitford |
 | 100-2.2.b00.610.011 | move 22 9 | Used | in the corner |  |
 
-## Rulings (119)
+## Rulings (120)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -236,17 +236,18 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.106 | B-0537, changed in part by B-0539, holding idea | Ruled | Holding ('I think 3', of three readings Claude offered): moves 25 to 26 are Ahdia-Prime's move. Unseen, she draws Eidolon off Ruth at a cost to herself; the squad think they have just watched Ahdia overreach and fall. Keeps the Dec 29 reading (looks like a mistake, is a sacrifice play, B-0207) with Prime in place of our Ahdia. OPEN PROBLEM named by Joe: what Eidolon even looks like trying to destroy someone. | Diana (Ahdia Prime), Ahdia Bacchus, Eidolon, The Go Squad, Event: Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell |
 | 100-2.2.r22.900.107 | B-0540 | Ruled | Move 22 (Ruth's lowest point; ten shots) is ratified as laid out. Claude's holding picks inside stay marked, including Kain's half (the Secretary of Defense suspends Bourn's agency). | Harding Kain, Director Harriet Bourn, The Secretary of Defense |
 | 100-2.2.r23.900.108 | B-0541, changed in part by B-0542 | Ruled | Moves 23 (they compare notes and it clicks) and 24 (Ruth disbands them; the enemy fails to finish) should be the same chapter. Move 23's shots were met with 'okay'. | Disbanding the squad, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does |
-| 100-2.2.r23.900.109 | B-0542, changed in part by B-0543 | Ruled | In move 23: once Ruth hears Tess say she tried getting her at CADENS but saw what she saw instead, Ruth tells them all what Jericho told her. Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect: it looks like a mist. Ruth's line: "That. That's Eidolon.", confirming what she learned from Jericho. She is still in a trembling state. PAYOFF of the FAERIS recording (B-0517) and of Jericho naming Eidolon to Ruth at move 19. So from 23 the whole squad knows the name and what it does. | Tess Whitford, Eidolon, Dr. Jericho, CADENS, FAERIS, Eidolon as a mist, what FAERIS can detect, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does |
+| 100-2.2.r23.900.109 | B-0542, changed in part by B-0544 | Ruled | In move 23: once Ruth hears Tess say she tried getting her at CADENS but saw what she saw instead, Ruth tells them all what Jericho told her. Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect: it looks like a mist. Ruth's line: "That. That's Eidolon.", confirming what she learned from Jericho. She is still in a trembling state. PAYOFF of the FAERIS recording (B-0517) and of Jericho naming Eidolon to Ruth at move 19. So from 23 the whole squad knows the name and what it does. | Tess Whitford, Eidolon, Dr. Jericho, CADENS, FAERIS, Eidolon as a mist, what FAERIS can detect, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does |
 | 100-2.2.r23.900.110 | B-0543 | Ruled | PAYOFF placed by Joe: Tess realizes she is responsible for Ruth's state of mind at move 23, when the recording plays and Ruth names Eidolon. SETUP: she took her drone off Ruth at move 19 (B-0511, B-0512). Claude had placed the realization in ratified moves 21 and 22; those shots are changed so she does not understand yet. | Tess Whitford, Eidolon, Event: Tess realizes she is responsible for Ruth's state of mind |
-| 100-2.2.r00.900.111 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.112 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.113 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.114 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.115 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.116 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.117 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.118 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.119 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r23.900.111 | B-0544 | Ruled | They have to have some kind of plan to neutralize Eidolon. Joe's lines, after the recording: Victor: "Looks like a fart cloud. Are we actually worried about silent but deadly over there?" Ruth, hopelessly, but still letting the science brain speak: "Makes sense it's a vapor." Ben: "Light a match?" Tess: "It's not an actual fart, Ben." Ben: "Sorry! I'm just... spitballing." So they come up with a guess: since it is a vapor, they deal with it like a vapor. How they do that is not set; Joe asked for suggestions. SETUP: the vapor guess. PAYOFF: whatever they try against Eidolon (27 on). | Eidolon, Victor Hernandez, Ben Bukowski, Tess Whitford, The Go Squad, Eidolon as a mist, what FAERIS can detect, Event: The squad guess that Eidolon is a vapor and can be dealt with like one |
+| 100-2.2.r00.900.112 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.113 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.114 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.115 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.116 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.117 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.118 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.119 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.120 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (71)
 

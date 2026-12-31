@@ -80,7 +80,7 @@ Beats and rulings, not finished pages.
 | 100-20.2.b00.500.015 | move 22 7 | Relationship | she crosses the floor to him | Leah Turner |
 | 100-20.2.b00.610.007 | move 22 7 | Used | who she is getting to |  |
 
-## Rulings (45)
+## Rulings (46)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -128,7 +128,8 @@ Beats and rulings, not finished pages.
 | 100-20.2.r00.900.042 | B-0495, changed in part by B-0509, holding idea | Ruled | Holding ('Let's say'): Victor and Ben serve as overwatch for another Isaiah Bennett march organized by Leta. Tess and Korede are by Leta's side. Joe asked whether it tracks; Korede's presence is shown to him against the earlier ruling that his last Book 2 scene comes after the ball, and awaits his word. | Ben Bukowski, Leta Owolowo, Tess Whitford, Korede Owolowo, Isaiah Bennett, The policeman's ball, Event: Eidolon passes through the march, and the people Victor and Ben come to help turn on them |
 | 100-20.2.r00.900.043 | B-0496, changed in part by B-0520 | Ruled | SETUP (stated by Joe as such): the Isaiah Bennett march of moves 20-21 may need a setup, mentioned by Leta to Tess in one of their interactions. PAYOFF: the march itself, where Victor and Ben are overwatch and civilians turn on them (B-0495, B-0472). Which Leta and Tess interaction carries it is not placed. | Leta Owolowo, Tess Whitford, Ben Bukowski, Isaiah Bennett, The march |
 | 100-20.2.r00.900.044 | B-0539, holding idea | Ruled | Holding place: Eidolon goes after Ahdia (Prime, B-0537) and she gets infected. Then Victor and the squad strike back at Eidolon however they can. The means are left open on purpose. | Eidolon, Diana (Ahdia Prime), Ahdia Bacchus, The Go Squad, Event: Eidolon goes after Ahdia Prime and she is infected; Victor and the squad hit back at Eidolon however they can |
-| 100-20.2.r00.900.045 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
+| 100-20.2.r23.900.045 | B-0544 | Ruled | They have to have some kind of plan to neutralize Eidolon. Joe's lines, after the recording: Victor: "Looks like a fart cloud. Are we actually worried about silent but deadly over there?" Ruth, hopelessly, but still letting the science brain speak: "Makes sense it's a vapor." Ben: "Light a match?" Tess: "It's not an actual fart, Ben." Ben: "Sorry! I'm just... spitballing." So they come up with a guess: since it is a vapor, they deal with it like a vapor. How they do that is not set; Joe asked for suggestions. SETUP: the vapor guess. PAYOFF: whatever they try against Eidolon (27 on). | Eidolon, Ben Bukowski, Ruth Carter, Tess Whitford, The Go Squad, Eidolon as a mist, what FAERIS can detect, Event: The squad guess that Eidolon is a vapor and can be dealt with like one |
+| 100-20.2.r00.900.046 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (19)
 

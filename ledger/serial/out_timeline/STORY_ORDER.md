@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 89 | 15 |  | 104 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 19 | 16 | 35 |
+| ruling only |  |  | 20 | 16 | 36 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1875,6 +1875,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: move 23, as the recording plays; not ratified as beats yet
 - Rulings: B-0511, B-0543
 - Part of it, off the page: Tess Whitford, Ruth Carter
+
+**T5.2110.062~2899.921** The squad guess that Eidolon is a vapor and can be dealt with like one (920-P188; somewhere between)
+- Placed by: move 23, after the recording; not ratified as beats yet
+- Rulings: B-0544
+- Part of it, off the page: Ruth Carter, Tess Whitford, Victor Hernandez, Ben Bukowski
 
 **T5.2110.120~2899.930** Ruth disbands the squad (920-P154; somewhere between)
 - Placed by: move 24, moved there from 22; no beats yet

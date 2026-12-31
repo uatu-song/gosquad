@@ -1,10 +1,10 @@
 # Setups and payoffs, Book 2 so far
 
-127 setups. Joe's own: 97. Worded by Claude and approved by Joe: 2. A reader's picks: 28. The three kinds are in separate parts of this page.
+128 setups. Joe's own: 98. Worded by Claude and approved by Joe: 2. A reader's picks: 28. The three kinds are in separate parts of this page.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
-| No payoff yet | 9 |  | 7 | 16 |
+| No payoff yet | 10 |  | 7 | 17 |
 | Payoff ruled, no beat yet | 25 | 1 | 1 | 27 |
 | Pays off in a later book | 24 |  |  | 24 |
 | Pays off in a provisional beat, expected to change | 5 |  | 4 | 9 |
@@ -17,9 +17,9 @@
 - "Ruling" means Joe ruled it and no beat has it yet. "Provisional" means moves 8 to 11, which hold the place. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (97)
+## Joe's own (98)
 
-### No payoff yet (9)
+### No payoff yet (10)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -32,6 +32,7 @@
 | 720-P23 The anonymous call to the squad is Ryu | "the anonymous call came from him (which we can reveal later)" (B-0430) | **move 17 5** "He does not need to hear the voicemail"<br>**move 17 5a** "the squad gets a tip from nobody" | **move 18 1** "The tip from nobody" [reader's pick] | open | When it comes out that the caller was Ryu is not set. |
 | 710-P91 Ryu's backstory with the FAERIS drones | "There's a whole backstory between Ryu and FAERIS drones" (B-0479) | **ruling B-0479** "There is a whole backstory between Ryu and the FAERIS drones" | **move 20 8** "He calls his own" [reader's pick] | open | The backstory itself is not laid out and has no beat. |
 | 720-P38 What Tess glimpses Jericho doing at CADENS | "She glimpses Jericho doing something that he didn't expect her to see but to her means nothing" (B-0519) | **move 20 8a** "She glimpses Jericho doing something" |  | open | What Jericho is doing and what it pays off into are not named yet. |
+| 710-P127 The squad's guess: deal with Eidolon like a vapor | "They have to have some kind of plan to neutralize Eidolon" (B-0544)<br>"they come up with a guess that since it's a vapor, they deal with it like a vapor" (B-0544) | **ruling B-0544** "since it is a vapor, they deal with it like a vapor" |  | open | Placed by Joe in move 23. No ratified beat yet. How they do it, and what comes of it from move 27 on, is not set. |
 
 ### Payoff ruled, no beat yet (25)
 

@@ -72,3 +72,6 @@ e r_squadlearns T5.2110.060~2899.918 span | Ruth tells the squad what Jericho to
 e r_tessrealizes T5.2110.061~2899.919 span | Tess realizes she is responsible for Ruth's state of mind | move 23, as the recording plays; not ratified as beats yet
  b B-0511 B-0543
  w tess,ruth
+e r_vaporplan T5.2110.062~2899.921 span | The squad guess that Eidolon is a vapor and can be dealt with like one | move 23, after the recording; not ratified as beats yet
+ b B-0544
+ w ruth,tess,victor,ben
