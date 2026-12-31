@@ -176,7 +176,7 @@ P* B-0476 Ruth is just the latest to succumb
 P* M20:2 the people Ruth noticed at move 10
 P* M22:6 Her hands are shaking the way the operatives' hands shook at CADENS
 P M20:8a Distant screams and moans from people deep in the throes of the infection
-N It still reads as mourning in the beats. When anyone realizes what Ruth was looking at is not set. Joe: if CADENS is that compromised, Ryu would be impacted (B-0554). How, and in which move, is not decided.
+N It still reads as mourning in the beats. When anyone realizes what Ruth was looking at is not set. Joe: if CADENS is that compromised, Ryu would be impacted (B-0554). Joe's held idea is that he uses his tech to build some kind of interface Eidolon can communicate through, not necessarily in words (B-0564, B-0565). What it is, and in which move, is not decided.
 = squadconverge|710|Everyone's separate investigations come together
 J B-0162 "It is part of the conspiracy that they coalesce"
 A B-0163 "I think that works"

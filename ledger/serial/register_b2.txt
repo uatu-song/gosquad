@@ -330,3 +330,4 @@ dieoffright|730|Eidolon can frighten someone to death||die of fright/frighten so
 squadtowel|350|The towel Tess holds on Victor||
 eidolonmist|195|Eidolon as a mist, what FAERIS can detect||like a mist/vapor
 +acadboard||||whiteboard
+ryuinterface|250|The interface Ryu builds to Eidolon (held)||an interface/of interface/interface is

@@ -42,7 +42,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 195-P4.2.r00.640.002 | ruling B-0168 | Pays off | "neutralized by Ahdia's dictator show" (named by Joe) (happens in Book 3) |  |
 
-## Rulings (66)
+## Rulings (68)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -112,6 +112,8 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.900.064 | B-0561 | Ruled | Kain and Eidolon both want Ahdia because Bellatrix wants Ahdia. She is the big prize for Bellatrix, and for Eidolon and Kain by proxy. MOTIVE for both antagonists in Book 2, alongside Kain's fear campaign (B-0559) and whichever of the three Kain/Eidolon possibilities is chosen (B-0560). | Harding Kain, Ahdia Bacchus, Bellatrix |
 | 195-P4.2.r00.900.065 | B-0562, series | Ruled | Jericho is not controlling Eidolon; he is redirecting it. Refines the earlier wording that Eidolon in CADENS is 'somehow secretly being influenced by Jericho': the influence is steering where it goes, not command over it. | Dr. Jericho, CADENS, Event: Eidolon is inside CADENS, secretly redirected by Jericho (not controlled), and has already reached operatives there |
 | 195-P4.2.r00.900.066 | B-0563, open, not chosen | Ruled | OPEN question of Joe's: what is Eidolon's game in Book 2? His idea, not chosen: Eidolon holds the city ransom until Ahdia turns herself in. (Rests on B-0561: Eidolon wants Ahdia by proxy for Bellatrix.) | Ahdia Bacchus, Bellatrix |
+| 195-P4.2.r00.900.067 | B-0564 | Ruled | Eidolon needs a way to communicate, and it does not have to be words. How is not decided. Joe asked who on the team is closest to an empath as a possible channel. |  |
+| 195-P4.2.r00.900.068 | B-0565, holding idea | Ruled | Holding ('I think'): Ryu has to get involved, and uses his tech to create some kind of interface, as the way Eidolon communicates (B-0564, not necessarily words). This is also how Ryu is brought back into the ending (B-0554: he was being forgotten, and would be impacted by CADENS being compromised). What the interface is, where he builds it, and at which move: not decided. | Dr. Ryu Matsuda, CADENS, The interface Ryu builds to Eidolon (held) |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 

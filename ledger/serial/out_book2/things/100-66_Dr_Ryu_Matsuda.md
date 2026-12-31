@@ -60,7 +60,7 @@ Beats and rulings, not finished pages.
 | 100-66.2.b00.400.009 | move 20 9 | Speaks | can't stay |  |
 | 100-66.2.b00.600.014 | move 20 9 | Acts | lands with her, looks at the closed door, goes |  |
 
-## Rulings (41)
+## Rulings (42)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -96,15 +96,16 @@ Beats and rulings, not finished pages.
 | 100-66.2.r00.900.030 | B-0501, changed in part by B-0506, locked with the rest of the journey by B-0504, some details still a maybe | Ruled | Maybe (Joe's idea, holding): in a panic Ruth concocts more CR-7, or already took some from CADENS before Ryu takes care of her; she basically steals it because she is scared and thinks it might help her, even if only in her mind. She has the auto injector in her grip and has her Firas flashback (maybe she is at the parkour academy and looking at the dagger again reminds her of Firas). Instead of injecting herself she injects Leah, off page. PAYOFF: Leah makes a surprise last-minute appearance and is able to take part in the unmasking event. | Ruth Carter, Leah Turner, Firas Bacchus, CR-7, Parkour and freerunning, CADENS, The dagger on Firas's filing cabinet, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The CR-7 auto injector Ruth takes, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |
 | 100-66.2.r20.900.031 | B-0513 | Ruled | Move 20 (Eidolon takes Ruth inside CADENS; ten shots) is ratified as laid out. Ryu's and Ruth's lines there are Joe's to give when it is time. Claude's holding picks inside stay marked. | Ruth Carter, CADENS, Eidolon |
 | 100-66.2.r00.900.032 | B-0554 | Ruled | Ryu has been forgotten in the back half and must be accounted for: if CADENS is that compromised (Eidolon inside it, operatives infected, moves 19-20 on), Ryu would be impacted. How he is impacted is not decided. | Eidolon, CADENS |
-| 100-66.2.r00.900.033 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.034 | CF-0768, series | Ruled | AR-Ryu and the real Ryu never meet. | AR-Ryu |
-| 100-66.2.r00.900.035 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Ahdia Bacchus |
-| 100-66.2.r00.900.036 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), CADENS, FAERIS |
-| 100-66.2.r00.900.037 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Ahdia Bacchus |
-| 100-66.2.r00.900.038 | RL-0198 | Ruled | She extorts him for treatments and intel. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.039 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.040 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
-| 100-66.2.r00.900.041 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
+| 100-66.2.r00.900.033 | B-0565, holding idea | Ruled | Holding ('I think'): Ryu has to get involved, and uses his tech to create some kind of interface, as the way Eidolon communicates (B-0564, not necessarily words). This is also how Ryu is brought back into the ending (B-0554: he was being forgotten, and would be impacted by CADENS being compromised). What the interface is, where he builds it, and at which move: not decided. | Eidolon, CADENS, The interface Ryu builds to Eidolon (held) |
+| 100-66.2.r00.900.034 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.035 | CF-0768, series | Ruled | AR-Ryu and the real Ryu never meet. | AR-Ryu |
+| 100-66.2.r00.900.036 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Ahdia Bacchus |
+| 100-66.2.r00.900.037 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), CADENS, FAERIS |
+| 100-66.2.r00.900.038 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Ahdia Bacchus |
+| 100-66.2.r00.900.039 | RL-0198 | Ruled | She extorts him for treatments and intel. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.040 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.041 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
+| 100-66.2.r00.900.042 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (8)
 

@@ -384,6 +384,7 @@
 250	P12	arenacams		The cameras where Leah is held
 250	P13	insidecomms		Ruth and Tess's comms inside CADENS, through the drone
 250	P14	eidolonreading		The CADENS reading over Caledonia since the shooting
+250	P15	ryuinterface		The interface Ryu builds to Eidolon (held)
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
