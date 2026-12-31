@@ -705,3 +705,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
 
 **Filed:** book-level
+
+## 2026-12-31: Move 1 played as chapter 1 (B-0795)
+
+**Joe, verbatim:** "Let's just play it like this is chapter 1. take me through the notes from the raters"
+
+**Ruled:** Joe is playing move 1 (Tess at the courthouse records counter) as if it is chapter 1. So the scene stays while its notes are worked through, and it comes before Ahdia tells her secret campaign (Claude's reading). The words 'let's just play it like' make this a working choice; the ruling that the book opens with Ahdia's telling has not been withdrawn.
+
+**Filed:** book-level
