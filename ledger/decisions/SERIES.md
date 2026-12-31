@@ -675,3 +675,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The dice numbers rolled for a move are the numbers. They are independent of who holds the piece. Changing who holds a piece does not call for a reroll.
 
 **Filed:** book-level
+
+## 2026-12-31: dice process: regard and trust are one-directional (B-0747)
+
+**Joe, verbatim:** "Well make it do that. That would determine their relationship being one way or mutual, not equal"
+
+**Ruled:** Regard is the character's regard for the other character in the move, and trust is their trust in that character. Each direction is kept separately, so a relationship can be one way or mutual, not forced equal.
+
+**Filed:** book-level

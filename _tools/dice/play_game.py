@@ -46,24 +46,38 @@ def new_state(cast):
     st["owned"] = collections.Counter(); st["groups"] = collections.defaultdict(list); st["benched"] = set()
     st["events"] = []; st["streak"] = {}; st["start_cards"] = copy.deepcopy(cast["cards"])
     return st
+def dk(a, b): return f"{a}>{b}"
 def stand(st, a, b):
-    return st["standing"].setdefault(pk(a, b), dict(Regard=0, Trust=0, status=None))
+    """ONE WAY: a's regard for b and a's trust in b. b's toward a is kept separately."""
+    return st["standing"].setdefault(dk(a, b), dict(Regard=0, Trust=0))
+def status(st, a, b):
+    """Couple / possible belongs to the pair, since it takes two."""
+    return st["standing"].setdefault(pk(a, b), dict(status=None))
+def both(st, people):
+    people = list(people); return [stand(st, a, b) for a in people for b in people if a != b]
 def chemistry(st, people):
     """Worked out, never rolled. Average of (Regard+Trust)/2 over every pair among them, toward zero;
     one more if every pair is positive, one less if any pair is broken."""
     people = list(people)
     if len(people) < 2: return 0
-    prs = [stand(st, a, b) for i, a in enumerate(people) for b in people[i+1:]]
+    prs = both(st, people)
     c = toward_zero(sum((p["Regard"] + p["Trust"]) / 2 for p in prs) / len(prs))
     if len(people) >= 3:
         if all(p["Regard"] + p["Trust"] > 0 for p in prs): c += 1
         if any(p["Trust"] <= -3 for p in prs): c -= 1
     return c
 def team_chemistry(st, side):
-    ppl = st["sides"][side]; prs = [stand(st, a, b) for i, a in enumerate(ppl) for b in ppl[i+1:]]
+    ppl = st["sides"][side]; prs = both(st, ppl)
     return sum((p["Regard"] + p["Trust"]) / 2 for p in prs) / len(prs)
 
-def play_move(st, mv, n):
+def play_move(st, mv, n, old=None):
+    """old = the same move from an earlier run. Its dice are kept (the dice are the numbers, whoever holds the piece);
+    only what is added to them is worked out again. A die that was never rolled before is rolled now."""
+    oldown = {x["factor"]: x["dice"] for x in (old or {}).get("results", []) if "with_" not in x}
+    oldpair = collections.defaultdict(dict)
+    for x in (old or {}).get("results", []):
+        if "with_" in x: oldpair[x["with_"]][x["factor"]] = x["dice"]
+    oldpair = list(oldpair.values())
     snap = copy.deepcopy({k: st[k] for k in ("cards","meters","standing","weights")})   # 2. snapshot
     side = mv["side"]; other_side = "Black" if side == "White" else "White"; tag = mv["tag"]
     team = st["sides"][side]
@@ -71,7 +85,9 @@ def play_move(st, mv, n):
     pool = holders or team                                   # a king, or a piece nobody holds, belongs to the side
     able = [p for p in pool if p not in st["benched"]] or pool
     st["benched"] -= set(team)
+    keep = old and old["owner"] in able and set(old.get("holders", [old["owner"]] + old.get("others", []))) >= set(holders or [old["owner"]])
     while True:                                              # 3. who owns it
+        if keep: owner = old["owner"]; orolls = {p: (-old["others"].index(p) if p in old["others"] else -9) for p in pool}; break
         orolls = {p: dice.roll(20, f"{tag} own {p}") for p in able}
         top = max(orolls.values()); best = [p for p in able if orolls[p] == top]
         if len(best) == 1: owner = best[0]; break
@@ -95,15 +111,15 @@ def play_move(st, mv, n):
         if f in ("Skill","Timing"): mod += step(m["Health"]) + chem
         if f == "Nerve": mod += step(m["Morale"])
         mod = clamp(mod, -CAP, CAP)
-        r = two_d10(f"{tag} {owner} {f}"); w = min(3, w_own.get(f, 1))
+        r = oldown[f] if f in oldown else two_d10(f"{tag} {owner} {f}"); w = min(3, w_own.get(f, 1))
         res.append(dict(factor=f, dice=r, mod=mod, off=r + mod - 11, raw=r - 11, bar=BAR[w], stat=stat))
-    for o in paired:
-        s = snap["standing"].get(pk(owner, o), dict(Regard=0, Trust=0, status=None))
+    for i, o in enumerate(paired):
+        s = snap["standing"].get(dk(owner, o), dict(Regard=0, Trust=0)); stt = snap["standing"].get(pk(owner, o), {}).get("status")
         for f in PAIRF:
             mod = toward_zero(s[f] / 2) + (step(m["Morale"]) if f == "Trust" else 0)
             mod = clamp(mod, -CAP, CAP)
-            w = min(3, max(w_own.get(f, 1), snap["weights"].get(o, {}).get(f, 1), 3 if s.get("status") == "couple" and f == "Regard" else 1))
-            r = two_d10(f"{tag} {owner}+{o} {f}")
+            w = min(3, max(w_own.get(f, 1), snap["weights"].get(o, {}).get(f, 1), 3 if stt == "couple" and f == "Regard" else 1))
+            r = oldpair[i][f] if i < len(oldpair) and f in oldpair[i] else two_d10(f"{tag} {owner}+{o} {f}")
             res.append(dict(factor=f, with_=o, dice=r, mod=mod, off=r + mod - 11, raw=r - 11, bar=BAR[w]))
     for x in res: x["notable"] = abs(x["off"]) >= x["bar"] and not (x["factor"] == "Notice" and owner in hidden)
     read = sorted([x for x in res if x["notable"]], key=lambda x: -abs(x["off"]))[:3]    # 6. the read
@@ -129,9 +145,9 @@ def play_move(st, mv, n):
     for x in res:
         if "with_" in x and abs(x["raw"]) >= x["bar"]:
             s = stand(st, owner, x["with_"]); d = (2 if abs(x["raw"]) >= 8 else 1) * (1 if x["raw"] > 0 else -1)
-            old = s[x["factor"]]; s[x["factor"]] = clamp(old + d, -5, 5); ev.append(("standing", pk(owner, x["with_"]), x["factor"], s[x["factor"]] - old))
-            if x["factor"] == "Regard" and x["raw"] >= 8 and s.get("status") is None and dice.roll(20, f"{tag} spark {owner}+{x['with_']}") == 20:
-                s["status"] = "possible"; ev.append(("status", pk(owner, x["with_"]), "possible", 0))
+            was = s[x["factor"]]; s[x["factor"]] = clamp(was + d, -5, 5); ev.append(("standing", dk(owner, x["with_"]), x["factor"], s[x["factor"]] - was))
+            if x["factor"] == "Regard" and x["raw"] >= 8 and status(st, owner, x["with_"]).get("status") is None and dice.roll(20, f"{tag} spark {owner}+{x['with_']}") == 20:
+                status(st, owner, x["with_"])["status"] = "possible"; ev.append(("status", pk(owner, x["with_"]), "possible", 0))
     # 7c. weights
     st["owned"][owner] += 1; k = st["owned"][owner]; W = st["weights"].setdefault(owner, {})
     cleared = {x["factor"] for x in res if x["notable"]}
@@ -161,19 +177,19 @@ def play_move(st, mv, n):
     if big: change("Confidence", 1 if v > 0 else -1)
     # 7e. status
     for o in paired:
-        s = stand(st, owner, o)
-        if s.get("status") == "possible" and s["Regard"] >= 3: s["status"] = "couple"; ev.append(("status", pk(owner, o), "couple", 0))
-        if s.get("status") == "couple" and s["Regard"] <= -1: s["status"] = "possible"; ev.append(("status", pk(owner, o), "apart", 0))
+        s = status(st, owner, o); lo = min(stand(st, owner, o)["Regard"], stand(st, o, owner)["Regard"])     # it takes both of them
+        if s.get("status") == "possible" and lo >= 3: s["status"] = "couple"; ev.append(("status", pk(owner, o), "couple", 0))
+        if s.get("status") == "couple" and lo <= -1: s["status"] = "possible"; ev.append(("status", pk(owner, o), "apart", 0))
     for p in team + st["sides"][other_side]:
         if M[p]["Health"] == 0 or M[p]["Morale"] == 0: st["benched"].add(p)      # an empty Power meter does not bench anyone
     if scene_mates: st["groups"]["+".join(sorted(scene_side))].append((tag, v, [(x["factor"], level(x["off"])) for x in read]))
-    out = dict(tag=tag, san=mv["san"], side=side, piece=mv["piece"], value=v, owner=owner, others=others, held=bool(holders),
+    out = dict(tag=tag, san=mv["san"], side=side, piece=mv["piece"], value=v, owner=owner, others=others, holders=holders, held=bool(holders),
                skill_from=sstat, chemistry=chem, results=res,
                read=[(x["factor"] + (" with " + x["with_"] if "with_" in x else ""), level(x["off"])) for x in read], changes=ev)
     st["events"] += [(tag,) + e for e in ev]
     return out
 
-def play(cast, moves=None):
+def play(cast, moves=None, old=None):
     moves = moves or json.load(open(os.path.join(HERE, "game28_moves.json")))
-    st = new_state(cast); log = [play_move(st, mv, i) for i, mv in enumerate(moves)]
+    st = new_state(cast); log = [play_move(st, mv, i, old[i] if old else None) for i, mv in enumerate(moves)]
     return st, log

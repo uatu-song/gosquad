@@ -28,7 +28,7 @@ def init(path, pieces=None):
         low = ", ".join(k for k, v in d.get("confidence_in_stats", {}).items() if v == "low")
         ws.append([p, "Squad" if p in SQUAD else "Other side"] + [d["stats"][s] for s in STATS] + [d["meters"]["Health"], d["meters"]["Morale"], d["meters"]["Power"], w[0][0], w[0][1], w[1][0], w[1][1], d.get("power_is", ""), low])
     ws2 = wb.create_sheet("Start standing")
-    header(ws2, ["A", "B", "Regard (used)", "Trust (used)", "Status", "A toward B: regard", "A toward B: trust", "B toward A: regard", "B toward A: trust", "On record"])
+    header(ws2, ["A", "B", "Regard, averaged (not used)", "Trust, averaged (not used)", "Status", "A toward B: regard", "A toward B: trust", "B toward A: regard", "B toward A: trust", "On record"])
     def side(a, b):
         s = D[a]["standing"]; k = b if b in s else b.replace(" ", "_") if b.replace(" ", "_") in s else next((x for x in s if x.lower().startswith(b.split()[0].lower())), None)
         return s.get(k, {}) if k else {}
@@ -54,7 +54,11 @@ def load(path):
         weights[p] = {d[k]: int(d[k + " size"]) for k in ("Weight 1", "Weight 2") if d.get(k)}
     standing = {}
     for r in list(wb["Start standing"].iter_rows(values_only=True))[1:]:
-        if r[0] and (r[2] or r[3] or r[4]): standing[pk(r[0], r[1])] = dict(Regard=int(r[2] or 0), Trust=int(r[3] or 0), status=r[4] or None)
+        if not r[0]: continue
+        a, b = r[0], r[1]                      # one way each: A toward B (columns F, G) and B toward A (columns H, I)
+        if r[5] or r[6]: standing[f"{a}>{b}"] = dict(Regard=int(r[5] or 0), Trust=int(r[6] or 0))
+        if r[7] or r[8]: standing[f"{b}>{a}"] = dict(Regard=int(r[7] or 0), Trust=int(r[8] or 0))
+        if r[4]: standing[pk(a, b)] = dict(status=r[4])
     pieces = {r[0]: [x for x in r[1:4] if x] for r in list(wb["Pieces"].iter_rows(values_only=True))[1:] if r[0]}
     return dict(sides={"White": SQUAD, "Black": ENEMY}, pieces=pieces, cards=cards, weights=weights, standing=standing, meters=meters, unseen=unseen)
 def sync(path, runfile, n):
@@ -68,17 +72,21 @@ def sync(path, runfile, n):
         for k in e["changes"]:
             if k[0] == "meter": meters[k[1]][k[2]] = max(0, min(10, meters[k[1]][k[2]] + k[3])); new = meters[k[1]][k[2]]
             elif k[0] == "card": cards[k[1]][k[2]] += k[3]; new = cards[k[1]][k[2]]
-            elif k[0] == "standing": s = standing.setdefault(k[1], dict(Regard=0, Trust=0, status=None)); s[k[2]] += k[3]; new = s[k[2]]
+            elif k[0] == "standing": s = standing.setdefault(k[1], dict(Regard=0, Trust=0)); s[k[2]] += k[3]; new = s[k[2]]
             elif k[0] == "weight": weights.setdefault(k[1], {}); weights[k[1]][k[2]] = weights[k[1]].get(k[2], 1) + k[3]; new = weights[k[1]][k[2]]
-            elif k[0] == "status": s = standing.setdefault(k[1], dict(Regard=0, Trust=0, status=None)); s["status"] = None if k[2] == "apart" else k[2]; new = k[2]
-            ch.append([i + 1, e["tag"], k[0], k[1].replace("|", " and "), k[2], k[3], new])
+            elif k[0] == "status": s = standing.setdefault(k[1], dict(status=None)); s["status"] = None if k[2] == "apart" else k[2]; new = k[2]
+            ch.append([i + 1, e["tag"], k[0], k[1].replace("|", " and ").replace(">", " toward "), k[2], k[3], new])
     mvs = json.load(open(os.path.join(HERE, "game28_moves.json")))
     count = {p: sum(1 for m in mvs if m["side"] == ("White" if p in SQUAD else "Black") and m["piece"] in c["pieces"].get(p, [])) for p in SQUAD + ENEMY}
     cur = wb.create_sheet("Current"); header(cur, ["Who", "Side", "Moves in the game"] + STATS + ["Health", "Morale", "Power meter", "Weights", "After turn"])
     for p in sorted(SQUAD, key=lambda x: -count[x]) + sorted(ENEMY, key=lambda x: -count[x]):
         cur.append([p, "Squad" if p in SQUAD else "Other side", count[p]] + [cards[p][s] for s in STATS] + [meters[p]["Health"], meters[p]["Morale"], meters[p]["Power"], ", ".join(f"{k} {v}" for k, v in weights.get(p, {}).items() if v > 1), n])
-    cs = wb.create_sheet("Current standing"); header(cs, ["A", "B", "Regard", "Trust", "Status"])
-    for k, s in sorted(standing.items()): a, b = k.split("|"); cs.append([a, b, s["Regard"], s["Trust"], s.get("status") or ""])
+    cs = wb.create_sheet("Current standing"); header(cs, ["Who", "Toward", "Regard", "Trust", "Returned regard", "Returned trust", "One way or mutual", "Status"])
+    for k, s in sorted(standing.items()):
+        if ">" not in k: continue
+        a, b = k.split(">"); o = standing.get(f"{b}>{a}", dict(Regard=0, Trust=0)); mine = s["Regard"] + s["Trust"]; theirs = o["Regard"] + o["Trust"]
+        kind = "mutual" if (mine > 0 and theirs > 0) or (mine < 0 and theirs < 0) else "nothing either way" if mine == 0 and theirs == 0 else "one way" if theirs == 0 or mine == 0 else "opposed"
+        cs.append([a, b, s["Regard"], s["Trust"], o["Regard"], o["Trust"], kind, (standing.get(pk(a, b)) or {}).get("status") or ""])
     bs = wb.create_sheet("Board states"); header(bs, ["Turn", "Game move", "Side", "Move", "Piece (by starting square)", "Held by", "Value for the mover", "Position (FEN)", "8", "7", "6", "5", "4", "3", "2", "1"])
     g = chess.pgn.read_game(open(os.path.join(os.path.dirname(os.path.abspath(runfile)), "g28.pgn"))); b = g.board()
     moves = json.load(open(os.path.join(HERE, "game28_moves.json")))

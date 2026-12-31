@@ -53,7 +53,7 @@ for i in range(N):
     e = run["log"][i]; fl = fills.get(str(i + 1), {})
     for c in e["changes"]:
         if c[0] == "meter": meters[c[1]][c[2]] = max(0, min(10, meters[c[1]][c[2]] + c[3]))
-        if c[0] == "standing": stand_changes.append((i + 1, c[1].replace("|", " and "), c[2], c[3]))
+        if c[0] == "standing": stand_changes.append((i + 1, c[1].replace("|", " and ").replace(">", " toward "), c[2], c[3]))
         if c[0] == "card": stats[c[1]][c[2]] += c[3]
         if c[0] == "card": card_changes.append((i + 1, c[1], c[2], c[3]))
     side = "Squad" if e["side"] == "White" else "Other side"
@@ -65,10 +65,10 @@ for i in range(N):
     ch = []
     for c in e["changes"]:
         if c[0] == "meter": ch.append(f"{c[1]}: {c[2].lower()} {'+' if c[3]>0 else ''}{c[3]}")
-        elif c[0] == "standing": ch.append(f"{c[1].replace('|',' and ')}: {c[2].lower()} {'+' if c[3]>0 else ''}{c[3]}")
+        elif c[0] == "standing": ch.append(f"{c[1].replace('|',' and ').replace('>',' toward ')}: {c[2].lower()} {'+' if c[3]>0 else ''}{c[3]}")
         elif c[0] == "card": ch.append(f"{c[1]}: {c[2].lower()} {'+' if c[3]>0 else ''}{c[3]} on their card")
         elif c[0] == "weight": ch.append(f"{c[1]}: {c[2].lower()} matters {'more' if c[3]>0 else 'less'} to them now")
-        elif c[0] == "status": ch.append(f"{c[1].replace('|',' and ')}: now {c[2]}")
+        elif c[0] == "status": ch.append(f"{c[1].replace('|',' and ').replace('>',' toward ')}: now {c[2]}")
     chtxt = "".join(f"<li>{E_(x)}</li>" for x in ch) or "<li>No changes.</li>"
     who = E_(e["owner"]) + (", with " + ", ".join(E_(o) for o in e["others"]) if e["others"] else ", alone")
     if not e["held"]: who += " (nobody holds this piece, so the whole side rolled for it)"
