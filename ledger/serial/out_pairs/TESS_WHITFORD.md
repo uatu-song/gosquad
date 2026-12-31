@@ -65,7 +65,7 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 - (not ratified) RUN move 1, squad, sentence 7: Tess Whitford leaves his text unanswered
 - (not ratified) RUN move 1, villains, sentence 1: Chief John Whitford leaves a seat on the board open for her
 - (not ratified) RUN move 1, villains, sentence 3: Chief John Whitford announces the board; does not deny the seat is for his daughter when a reporter asks
-- (not ratified) RUN move 1, villains, sentence 4: Chief John Whitford leaves her a message offering the seat
+- (not ratified) RUN move 1, villains, sentence 4: Chief John Whitford leaves her a message offering the seat, which reaches her before the squad meets that morning
 - (not ratified) RUN move 1, villains, sentence 4: Tess Whitford has not answered; the offer stands
 - (not ratified) RUN move 1, villains, sentence 5: Chief John Whitford misreads why she came to the ball
 

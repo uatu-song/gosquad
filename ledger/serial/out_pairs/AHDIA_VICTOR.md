@@ -81,6 +81,7 @@ On record between the two themselves: 4 lines from Book 1's pages, 0 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] [the squad] B-0349: Ahdia has explaining to do about the island and her secret campaign. Joe: "book 3, Ahdia has some 'splainin to do. and her 'splanation is both expected of her and unexpected of stories in general. But then, it's not just a gag--it plays a pivotal role in undercutting Eidolon in a climactic scen..."
+- [Book 3] [the squad] B-0808: They ask how the powers came back at the truck; she answers confused and seems to be crying wolf. Trust is high from Ahdia toward them and low from them toward her. Joe: "1. They should ask. Ahdia should just respond confused and they seem like she's crying wolf. (this should be reflected in their trust meters, high from Ahdia, low for her. / 2. They should mention it. Ruth the doctor sho..."
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

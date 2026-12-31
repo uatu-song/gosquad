@@ -715,6 +715,7 @@ R* B-0659 Ahdia-Prime's unseen help at the climax (B-0535) is at the truck
 R* B-0775@3 Her moves can be impactful, mysterious, and add to the eventual final reveal
 R* B-0792@3 doing things without anyone knowing ## four moments, not eight (B-0793)
 R* B-0793@3 four hidden moments
+R B-0808@3 the team asks Ahdia how the powers came back at the truck
 N Joe chose this over our Ahdia turning up (B-0535). Her help is at the truck (B-0659, B-0660). No beat has it yet.
 = bellanaima|720|Bellatrix was Naima, Ahdia and Firas's mother
 J LOG "what Bellatrix does not reveal is that she was once Naima, too, Diana's mother"
@@ -983,6 +984,7 @@ J B-0669 "no videos. Tess kills every camera"
 A B-0671 "agree"
 S* B-0671 Korede's million views
 R* B-0669 Tess cuts the cameras at the arena
+R* B-0808@3 Tess reminds them she blinded all the cameras
 P* B-0669 the unmasking at 31 to 32 leaves no record
 N Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking.
 = dinnertext|710|Tess leaves her father's dinner text unanswered

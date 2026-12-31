@@ -23,7 +23,7 @@ cleared 1 | T5.2900.015 | quality board 7.0; Joe still has the raters' notes to 
 1.8 ruth act | texts the team to come to the penthouse now | tess
 1.8 tess act | answers at once and goes | ruth
 1.8 tess bond | answers her at once, where her father got nothing | ruth
-cleared 2 | T5.2910.010 | quality board 7.0; Joe is leaving it as written for now (B-0803) and has not said ratified; within days of the ruling
+cleared 2 | T5.2900.014 | quality board 7.0; Joe is leaving it as written for now (B-0803) and has not said ratified; sentences 1 and 2 are late the same night Book 2 ends, sentences 3 and 4 early the next morning (T5.2910.005)
 2.1 whitford on | at the Montclair Country Club | montclair
 2.1 secdef on | at the Montclair Country Club | montclair
 2.1 whitford act | tells him the plan: a civilian board to hear complaints against his police, able to hear everything and decide nothing | secdef
@@ -35,7 +35,7 @@ cleared 2 | T5.2910.010 | quality board 7.0; Joe is leaving it as written for no
 2.2 secdef act | on Kain, says neither yes nor no | whitford
 2.3 whitford act | announces the board; does not deny the seat is for his daughter when a reporter asks | tess
 2.3 ccpd bond | take the board as betrayal | whitford
-2.4 whitford act | leaves her a message offering the seat | tess
+2.4 whitford act | leaves her a message offering the seat, which reaches her before the squad meets that morning | tess
 2.4 tess act | has not answered; the offer stands | whitford
 2.4 tess setup | the offered seat stands unanswered; the fills file says the board and the open seat are still there later | whitford
 2.5 whitford feel | believes the board bought him his daughter

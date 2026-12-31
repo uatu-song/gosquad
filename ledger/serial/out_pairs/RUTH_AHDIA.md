@@ -234,6 +234,7 @@ On record between the two themselves: 85 lines from Book 1's pages, 11 from Joe'
 - [Book 3] [the squad] B-0349: Ahdia has explaining to do about the island and her secret campaign. Joe: "book 3, Ahdia has some 'splainin to do. and her 'splanation is both expected of her and unexpected of stories in general. But then, it's not just a gag--it plays a pivotal role in undercutting Eidolon in a climactic scen..."
 - [Book 3] [the squad] B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
 - [Book 3] B-0805: The morning after, Ruth calls the whole team to talk about what she learned about Ahdia: Exile Island. Joe: "Well, I need them to stop because Ruth calls for the whole team in a text to talk about what she learned about Ahdia--Exile Island. / It's the morning after the night after the end of book 2. The way book 2 ended if book..."
+- [Book 3] [the squad] B-0808: They ask how the powers came back at the truck; she answers confused and seems to be crying wolf. Trust is high from Ahdia toward them and low from them toward her. Joe: "1. They should ask. Ahdia should just respond confused and they seem like she's crying wolf. (this should be reflected in their trust meters, high from Ahdia, low for her. / 2. They should mention it. Ruth the doctor sho..."
 
 ## The old 19-chapter Book 2 draft, since set aside
 

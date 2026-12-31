@@ -42,18 +42,18 @@ code	thing	concept	source	what	with
 100-76.3.p01.600.002	The Secretary of Defense	Acts	RUN move 1, villains, sentence 2	on Kain, says neither yes nor no	100-32 Chief John Whitford
 100-32.3.p01.600.005	Chief John Whitford	Acts	RUN move 1, villains, sentence 3	announces the board; does not deny the seat is for his daughter when a reporter asks	100-19 Tess Whitford
 520-1.3.p01.500.001	Caledonia Police (CCPD)	Relationship	RUN move 1, villains, sentence 3	take the board as betrayal	100-32 Chief John Whitford
-100-32.3.p01.600.006	Chief John Whitford	Acts	RUN move 1, villains, sentence 4	leaves her a message offering the seat	100-19 Tess Whitford
+100-32.3.p01.600.006	Chief John Whitford	Acts	RUN move 1, villains, sentence 4	leaves her a message offering the seat, which reaches her before the squad meets that morning	100-19 Tess Whitford
 100-19.3.p01.600.003	Tess Whitford	Acts	RUN move 1, villains, sentence 4	has not answered; the offer stands	100-32 Chief John Whitford
 100-19.3.p01.630.002	Tess Whitford	Setup planted	RUN move 1, villains, sentence 4	the offered seat stands unanswered; the fills file says the board and the open seat are still there later	100-32 Chief John Whitford
 100-32.3.p01.240.001	Chief John Whitford	Mind	RUN move 1, villains, sentence 5	believes the board bought him his daughter	
 100-32.3.p01.500.003	Chief John Whitford	Relationship	RUN move 1, villains, sentence 5	misreads why she came to the ball	100-19 Tess Whitford
 100-19.3.p01.200.002	Tess Whitford	Fact	RUN move 1, villains, sentence 6	only came to the ball to spy	100-32 Chief John Whitford
-100-32.3.p01.620.002	Chief John Whitford	Knows	RUN move 1, villains, sentence 1	Montclair Country Club, within days of the ruling. Whitford tells the Secretary his plan: a civilian board to hear complaints against his police, one that can hear everything and decide nothing, with a seat left open for Tess. He asks for federal money, so it doesn't run on Kain's.	
-100-76.3.p01.620.001	The Secretary of Defense	Knows	RUN move 1, villains, sentence 1	Montclair Country Club, within days of the ruling. Whitford tells the Secretary his plan: a civilian board to hear complaints against his police, one that can hear everything and decide nothing, with a seat left open for Tess. He asks for federal money, so it doesn't run on Kain's.	
+100-32.3.p01.620.002	Chief John Whitford	Knows	RUN move 1, villains, sentence 1	Montclair Country Club, late the same night Book 2 ends. Whitford tells the Secretary his plan: a civilian board to hear complaints against his police, one that can hear everything and decide nothing, with a seat left open for Tess. He asks for federal money, so it doesn't run on Kain's.	
+100-76.3.p01.620.001	The Secretary of Defense	Knows	RUN move 1, villains, sentence 1	Montclair Country Club, late the same night Book 2 ends. Whitford tells the Secretary his plan: a civilian board to hear complaints against his police, one that can hear everything and decide nothing, with a seat left open for Tess. He asks for federal money, so it doesn't run on Kain's.	
 100-32.3.p01.620.003	Chief John Whitford	Knows	RUN move 1, villains, sentence 2	The Secretary says the money can be found, from some other office. On Kain he says neither yes nor no.	
 100-76.3.p01.620.002	The Secretary of Defense	Knows	RUN move 1, villains, sentence 2	The Secretary says the money can be found, from some other office. On Kain he says neither yes nor no.	
-100-32.3.p01.620.004	Chief John Whitford	Knows	RUN move 1, villains, sentence 4	He leaves Tess a message offering her the seat. She hasn't answered, and the offer stands.	
-100-19.3.p01.620.011	Tess Whitford	Knows	RUN move 1, villains, sentence 4	He leaves Tess a message offering her the seat. She hasn't answered, and the offer stands.	
+100-32.3.p01.620.004	Chief John Whitford	Knows	RUN move 1, villains, sentence 4	He leaves Tess a message offering her the seat, and it reaches her before the squad meets that morning. She hasn't answered, and the offer stands.	
+100-19.3.p01.620.011	Tess Whitford	Knows	RUN move 1, villains, sentence 4	He leaves Tess a message offering her the seat, and it reaches her before the squad meets that morning. She hasn't answered, and the offer stands.	
 100-32.3.p01.620.005	Chief John Whitford	Knows	RUN move 1, villains, sentence 5	He believes it bought him his daughter.	
 100-19.3.p01.620.012	Tess Whitford	Knows	RUN move 1, villains, sentence 6	She only came to the ball to spy.	
 100-2.3.p01.620.002	Ruth Carter	Knows	RUN move 1, villains, sentence 6	She only came to the ball to spy.	

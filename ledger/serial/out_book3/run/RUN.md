@@ -46,15 +46,15 @@ Story time T5.2900.015 (provisional, not on the timeline). Cleared: quality boar
 
 ## Move 1, villains: cleared, not ratified
 
-Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality board 7.0; Joe is leaving it as written for now (B-0803) and has not said ratified; within days of the ruling.
+Story time T5.2900.014 (provisional, not on the timeline). Cleared: quality board 7.0; Joe is leaving it as written for now (B-0803) and has not said ratified; sentences 1 and 2 are late the same night Book 2 ends, sentences 3 and 4 early the next morning (T5.2910.005).
 
-1. Montclair Country Club, within days of the ruling. Whitford tells the Secretary his plan: a civilian board to hear complaints against his police, one that can hear everything and decide nothing, with a seat left open for Tess. He asks for federal money, so it doesn't run on Kain's.
+1. Montclair Country Club, late the same night Book 2 ends. Whitford tells the Secretary his plan: a civilian board to hear complaints against his police, one that can hear everything and decide nothing, with a seat left open for Tess. He asks for federal money, so it doesn't run on Kain's.
    Known by: Whitford, Secretary of Defense.
 2. The Secretary says the money can be found, from some other office. On Kain he says neither yes nor no.
    Known by: Whitford, Secretary of Defense.
-3. Whitford announces it. The press likes him, his officers take it as betrayal, and he doesn't deny it when a reporter asks if the seat is for his daughter.
+3. Early the next morning Whitford announces it. The press likes him, his officers take it as betrayal, and he doesn't deny it when a reporter asks if the seat is for his daughter.
    Known by: everyone (public announcement).
-4. He leaves Tess a message offering her the seat. She hasn't answered, and the offer stands.
+4. He leaves Tess a message offering her the seat, and it reaches her before the squad meets that morning. She hasn't answered, and the offer stands.
    Known by: Whitford, Tess.
 5. He believes it bought him his daughter.
    Known by: Whitford.
@@ -74,7 +74,7 @@ Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality boar
 | 100-76.3.p01.600.002 | The Secretary of Defense | Acts | on Kain, says neither yes nor no | 100-32 Chief John Whitford |
 | 100-32.3.p01.600.005 | Chief John Whitford | Acts | announces the board; does not deny the seat is for his daughter when a reporter asks | 100-19 Tess Whitford |
 | 520-1.3.p01.500.001 | Caledonia Police (CCPD) | Relationship | take the board as betrayal | 100-32 Chief John Whitford |
-| 100-32.3.p01.600.006 | Chief John Whitford | Acts | leaves her a message offering the seat | 100-19 Tess Whitford |
+| 100-32.3.p01.600.006 | Chief John Whitford | Acts | leaves her a message offering the seat, which reaches her before the squad meets that morning | 100-19 Tess Whitford |
 | 100-19.3.p01.600.003 | Tess Whitford | Acts | has not answered; the offer stands | 100-32 Chief John Whitford |
 | 100-19.3.p01.630.002 | Tess Whitford | Setup planted | the offered seat stands unanswered; the fills file says the board and the open seat are still there later | 100-32 Chief John Whitford |
 | 100-32.3.p01.240.001 | Chief John Whitford | Mind | believes the board bought him his daughter |  |
@@ -84,3 +84,4 @@ Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality boar
 ## Not coded
 
 - Move 2, squad: written, not cleared yet.
+- Move 2, villains: written, not cleared yet.

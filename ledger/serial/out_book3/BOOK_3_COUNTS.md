@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 132 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 133 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,10 +14,10 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 12 | 5 | 8 |
-| 100-12 | Ahdia Bacchus | 27 | 8 | 48 |
+| 100-2 | Ruth Carter | 13 | 5 | 8 |
+| 100-12 | Ahdia Bacchus | 28 | 8 | 48 |
 | 100-16 | Ben Bukowski | 2 | 1 |  |
-| 100-19 | Tess Whitford | 28 | 2 | 5 |
+| 100-19 | Tess Whitford | 29 | 2 | 5 |
 | 100-20 | Victor Hernandez | 2 | 2 | 1 |
 | 100-21 | Leah Turner | 3 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -55,6 +55,12 @@
 |---|---|---|---|---|
 | 230-4 | CR-7 | 1 |  | 2 |
 
+## 240 Tech: vehicles
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 240-P6 | The truck full of ordnance | 1 |  |  |
+
 ## 410 Places: city and public
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
@@ -66,7 +72,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 3 |  | 2 |
+| 420-2 | Ahdia's penthouse | 4 |  | 2 |
 
 ## 460 Places: outside Caledonia
 
@@ -95,7 +101,7 @@
 | 710-P47 | Ahdia and Firas | 1 |  |  |
 | 710-P53 | Ahdia tries to take Kain and gets a decoy | 3 | 1 |  |
 | 710-P54 | Kain suddenly escalates |  | 1 |  |
-| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 1 |  | 1 |
+| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 2 |  | 1 |
 
 ## 720 Story: secrets
 
@@ -233,6 +239,7 @@
 - B-0803: The villains' half of each move is not worked in the detail the squad's half gets. It has to be continual, consistent with character and as compelling as it needs to be. Serviceable stands for now, and it is tweaked later as needed.
 - B-0804 (changed in part by B-0805): The squad supporting Tess is the focus of move 2, squad. They can mention her father's police board there, because the reader won't see the villains' scene where it is set up.
 - B-0805: Move 2, squad is the morning after the night Book 2 ends: the whole team at the penthouse, called by Ruth's text, to talk about what she learned about Ahdia, Exile Island. Book 3 gets to it immediately. Claude's reading of 'the morning after the night after the end of book 2': the morning after that night. Claude's change to the villains' side so the police board can be mentioned: Whitford's offer of the seat reaches Tess before the meeting.
+- B-0808: In move 2, squad the team asks Ahdia how the powers came back at the truck. She answers confused, and to them it seems like she is crying wolf. Trust reflects it: high from Ahdia toward them, low from them toward her. They also talk about having unmasked: Ruth, as a doctor, theorizes why they may be in the clear, and Tess reminds them she blinded all the cameras.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
