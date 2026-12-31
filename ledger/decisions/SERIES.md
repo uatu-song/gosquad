@@ -467,3 +467,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** STANDING METHOD RULE: unless every scene that is included relies on the scene before, either directly or spread apart widely, the point of writing a story this way using chess is lost. So each scene laid out names the earlier scene (adjacent or far back) that it depends on; a scene that depends on nothing earlier is a snag to bring to Joe. Same family as B-0418 (scenes need causal impact) and B-0494 (setups and payoffs).
 
 **Filed:** book-level
+
+## 2026-12-31: No Eidolon, no hyperfear (B-0639)
+
+**Joe, verbatim:** "It's muddy. No Eidolon, no hyperfear, and I think that's doing readers a favor"
+
+**Ruled:** RULE, kept clean for the reader: no Eidolon, no hyperfear. Once Eidolon is neutralized there is no lingering flood in people and no pushing from the body. Claude's proposal (mist cut off at 27 but people stay flooded and the body can still pivot them) is rejected as muddy. Consequence to settle: the forgetting of the squad's faces depends on Eidolon's fear (B-0186), so the unmasking has to happen while Eidolon is still active; with B-0637 (mist ends at 27) and the unmasking at 31 to 33 (B-0221) these do not yet line up.
+
+**Filed:** ARCS:CHR-EIDOLON
