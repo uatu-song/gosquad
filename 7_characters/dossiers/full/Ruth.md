@@ -8,7 +8,7 @@ Built from, in rank order: the author's rulings under code CHR-RUTH `[RULED B-nn
 
 - **Name and codename:** Dr. Ruth Carter, codename Nightingale. "My codename is Nightingale." [B1 L636] The squad shortens it to "Gale." [B1 L1062, L1074, L1088, L1126]
 - **What she is:** an emergency-room doctor and medical researcher, and the leader of the Go Squad, a crew of masked anti-establishment vigilantes who step in when police assault people. "I'm Ruth Carter. I'm a doctor." [B1 L1558]
-- **Race:** Black. Whitford says it to Kain: "Sir . . . she's Black." [B1 L2908]. Book 2 turns on it: the fear "lands on Ruth (Black)". [RULED B-0187, B-0526, B-0665]
+- **Race:** Black. Reed says it to Kain: "Sir . . . she's Black." [B1 L2908]. Book 2 turns on it: the fear "lands on Ruth (Black)". [RULED B-0187, B-0526, B-0665]
 - **Training:** "emergency medicine, Johns Hopkins, cellular regeneration research that conventional medicine laughed out of conferences." [B1 L3404] "Top of her class." [B1 L2880–2918]
 - **Her invention:** CR-7, cellular regeneration therapy. [B1 L468]
 - **Her person:** Firas Bacchus, founder of the squad, her boyfriend of years; dead at the end of Book 1. [B1 L362, L5564]
@@ -398,7 +398,7 @@ Ruth holds the point of view in Book 1 in parts of Ch5 and Ch7, in Ch8–10, in 
 
 ## 4. History before the story
 
-- **Schooling and career.** "Johns Hopkins medical degree… Top of her class. Published groundbreaking research on cellular regeneration therapy three years ago." [B1 L2880–2918] "She challenged the chief of surgery over patient care protocols. Got sidelined." [B1 L2880–2918] She was told the reason was her work; Whitford's answer to why is "Sir . . . she's Black." [B1 L2908] In her own words: "Hopkins wanted me for research… Then I challenged the chief of surgery and suddenly I'm in the ER. Twelve-hour shifts. Gunshot wounds. Overdoses." [B1 L3726]
+- **Schooling and career.** "Johns Hopkins medical degree… Top of her class. Published groundbreaking research on cellular regeneration therapy three years ago." [B1 L2880–2918] "She challenged the chief of surgery over patient care protocols. Got sidelined." [B1 L2880–2918] She was told the reason was her work; Reed's answer to why is "Sir . . . she's Black." [B1 L2908] In her own words: "Hopkins wanted me for research… Then I challenged the chief of surgery and suddenly I'm in the ER. Twelve-hour shifts. Gunshot wounds. Overdoses." [B1 L3726]
 - **CR-7.** "Been developing it for three years. Published some early results, got laughed out of a conference. Dismissed as 'improvisation.'" [B1 L472] Built in "stolen hours between ER shifts." [B1 Ch20] Tested on "tissue cultures. Some animal models." [B1 L476] CADENS had been "monitoring my research for two years." [B1 L3550] In Book 1 "she's the lead researcher for it." [RULED B-0403]
 - **Meeting Firas.** In the ER of the hospital where she works; he kept coming in hurt. "You must be the most accident prone man I've ever met." [B1 L610–648]
 - **The Overlook.** On a date a gang came at them; she watched him fight, "like watching water move between rocks," and smashed a wine bottle on one of them: "so I helped!" [B1 L610–648]
@@ -647,7 +647,7 @@ What she can order or call on, apart from her own skills.
 
 **Ch26–29.** She coordinates the fight from the roofs. [B1 L4810, L4956] She sees first that Ahdia's power is feeding Kain. [B1 L5010] She hauls Ahdia up and out. [B1 L5046–5066] "Leah, NO!" [B1 L5092] Waves off a medic. [B1 L5150–5156] Holds Ahdia against the pull of the singularity, "losing, an inch and then another inch, boots skidding through glass." [B1 L5198] Ahdia shoves her away; she runs back and is caught, holding a parking meter. [B1 L5242–5252] She is first in the human chain: "Ruth had both hands locked on the arm". [B1 L5354] "Ruth had not let go of her arm. She had not let go of it once". [B1 L5396]
 
-**Ch30.** The day after. Firas is dead. She kills the television sound and says "we're done… The Go Squad. It's all over." [B1 L5552] The others refuse; Victor: "This doesn't work without you, boss." [B1 L5714] She agrees on terms: "we start over." [B1 L5718] On the penthouse roof she gives the speech [B1 L5740], steps off the ledge backward, and flies. [B1 L5752] "'Thank you,' Ruth said into the radio, and went over the parapet." [B1 L5762]
+**Ch30.** The day after. Firas is dead. She kills the television sound and says "we're done… The Go Squad. It's all over." [B1 L5552] The others refuse; Ahdia: "This doesn't work without you, boss." [B1 L5714] She agrees on terms: "we start over." [B1 L5718] On the penthouse roof she gives the speech [B1 L5740], steps off the ledge backward, and flies. [B1 L5752] "'Thank you,' Ruth said into the radio, and went over the parapet." [B1 L5762]
 
 ### BOOK 2 (from the story and beats, with rulings)
 
@@ -701,7 +701,7 @@ Still open by ruling: her exact disbanding words, the contents of the flashback,
 
 ### Victor
 
-**Victor Hernandez (Crimson Sable).** Ruth comes off her perch to save him: "Put him down!" [B1 L3214] He holds her waist in the chain. [B1 L5354] He is the first to back her read on Kain: "Ruth's right." [B1 L5570] "This doesn't work without you, boss." [B1 L5714] In Book 2 he lands beside her at the Academy and stays there [B2 STORY]; he calls her "jefe" [RULED B-0551]; she kneels and treats him at 29. [RULED B-0675] Victor's romantic partner is Leah. *End of Book 2:* her steadiest second.
+**Victor Hernandez (Crimson Sable).** Ruth comes off her perch to save him: "Put him down!" [B1 L3214] He holds her waist in the chain. [B1 L5354] He is the first to back her read on Kain: "Ruth's right." [B1 L5570] In Book 2 he lands beside her at the Academy and stays there [B2 STORY]; he calls her "jefe" [RULED B-0551]; she kneels and treats him at 29. [RULED B-0675] Victor's romantic partner is Leah. *End of Book 2:* her steadiest second.
 
 ### Ben
 

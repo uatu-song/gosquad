@@ -553,7 +553,7 @@ Apart from her own skills. She holds no rank, staff or office in any source.
 
 ### Book 1
 
-1. **Introduced by Ruth's account.** One of five codenamed members: "Night Knight, Gloom Girl, Crimson Sable and Battlea." Thought to be an exotic dancer; bankrolls the squad hardest after Firas [B1 L344]. Ruth tells a wounded Firas "Gloom Girl’s been itching to take point anyway." [B1 L636] Ahdia, hearing the names: "Gloom Girl? What the actual?" [B1 L734]
+1. **Introduced by Ruth's account.** One of five codenamed members: "Night Knight, Gloom Girl, Crimson Sable and Battlea." Thought to be an exotic dancer; bankrolls the squad hardest after Firas [B1 L344]. Ruth tells a wounded Firas "Gloom Girl’s been itching to take point anyway." [B1 L734] Ahdia, hearing the names: "Gloom Girl? What the actual?" [B1 L794]
 2. **Kain's warehouse.** The squad arrives in smoke to save Ruth. "Gloom Girl was standing by him, obscured by smoke and shade. She handed a set of infrared vision goggles to Ruth." [B1 L996] She throws and knocks out a guard who rushes her [B1 L1006]. Kain fires a rocket launcher [B1 L1014 to L1018].
 3. **Outside, alive.** The squad finds itself on the dock with Kain's men tied up. "Gloom Girl was on her hands and knees, hyperventilating." [B1 L1042] "What’s happening? How did we get here?" [B1 L1062]
 4. **Two nights later, patrol with Ruth and Leah.** On a roof with binoculars [B1 L1132]. Second in the race to the Junctions [B1 L1144]. Says she has upped her medication and leaves: "I’m going street-level. I need space" [B1 L1172, L1182].
