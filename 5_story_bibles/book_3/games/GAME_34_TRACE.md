@@ -1,0 +1,83 @@
+# The 34-move game: every move traced forward
+
+What each move later causes, allows or costs. "Flag" means the king. Board facts only; no characters on pieces. Captures, squares and move numbers are from the replay; "the engine wanted" is Stockfish 16 at depth 22. The scored move-by-move report is GAME_34_MOVES.md in the same folder.
+
+- **1 e4** (White; best move): This pawn is traded off at once, at 2. Its leaving opens the middle line that both queens end up fighting on.
+- **1... d5** (Black; small slip): Offered to be taken, and is, next move.
+- **2 exd5** (White; best move): Takes and is retaken. First blood, an even trade, over by move 2.
+- **2... Qxd5** (Black; best move): Brings Black's queen out on its second move. It then moves seven more times before move 10, chased or checking, while the rest of Black's side waits.
+- **3 Nf3** (White; small slip): This knight goes to the edge at 16, comes back at 32, and is one of the few pieces standing at the end.
+- **3... Nf6** (Black; small slip): This knight is taken on this square at 12, and the pawn that retakes leaves a hole a White knight lands in twice, at 28 and 30.
+- **4 c4** (White; small slip): The pawn stays on c4 to the end. Its push invites the queen check that follows.
+- **4... Qe4+** (Black; mistake): Check. It draws White's queen out to e2, where the two queens face each other.
+- **5 Qe2** (White; serious mistake): White's queen blocks and then sits on e2 for twelve moves.
+- **5... Bg4** (Black; small slip): This bishop is left where a pawn can take it from 7 onward. White never does. It backs away at 10 and 11 and survives the whole game.
+- **6 d3** (White; small slip): This pawn holds the middle until 24, when the trade on its square sets off the game's biggest swing.
+- **6... Qf5** (Black; fine): The queen backs away, the third of its early moves.
+- **7 h3** (White; small slip): Attacks the bishop. From here it can be taken for nothing, and it stands there untaken for three moves.
+- **7... Qa5+** (Black; mistake): Check instead of dealing with the bishop.
+- **8 Bd2** (White; best move): Blocks. This bishop moves again at 9 and is traded at 12.
+- **8... Qc5** (Black; BLUNDER): Leaves the bishop hanging again. By the engine the worst move of the opening.
+- **9 Bg5** (White; BLUNDER): White ignores the free bishop a second time and moves its own instead. The single largest miss of the first half.
+- **9... Qa5+** (Black; serious mistake): Another check. The bishop is still hanging.
+- **10 Nc3** (White; small slip): This knight becomes the busiest White piece of the ending: it takes the rook at 25, a pawn at 28 and the queen at 30, and is taken at 30.
+- **10... Bh5** (Black; serious mistake): The bishop finally steps back. It is pushed once more at 11.
+- **11 g4** (White; best move): Chases the bishop again. This pawn goes on to g5 at 23 and is taken there with check at 28.
+- **11... Bg6** (Black; best move): The bishop settles on g6 and does not move again until 32. It ends the game on the board.
+- **12 Bxf6** (White; serious mistake): Trades bishop for knight. It breaks up the pawns in front of where Black's king side would be, and leaves f6 as a weak square.
+- **12... gxf6** (Black; best move): Retakes. This pawn is the one taken on f6 at 28.
+- **13 Bg2** (White; fine): The bishop goes to g2 and never moves again. At 25 the engine wanted this bishop to do the taking; a knight did instead and it cost the queen.
+- **13... Nc6** (Black; fine): This knight is the piece that wins White's queen: d4 at 16, a detour to b3 and back, then the fork at 25.
+- **14 O-O** (White; best move): The flag goes behind cover. It is drawn out at 26 and stands in the open on g3 at the end.
+- **14... O-O-O** (Black; best move): The flag goes to the far side. It moves only once more, to take a rook at 31.
+- **15 Rad1** (White; small slip): Lines this rook up on the d-file. Sixteen moves later it takes the rook facing it and is taken back.
+- **15... e5** (Black; best move): This pawn pushes again at 23 and is traded at 24, the trade that sets off the swing.
+- **16 Nh4** (White; mistake): The knight goes to the edge and sits out the whole middle of the game. It returns at 32.
+- **16... Nd4** (Black; best move): The knight takes the middle square. From here it is the forking piece waiting for its moment.
+- **17 Qe3** (White; best move): The first of six queen moves in a row of White's turns. The queen shuffles from 17 to 22 and ends on g3, the square it is taken on.
+- **17... Bc5** (Black; small slip): This bishop shuffles too, four moves between c5 and b4, then becomes the piece that takes the knight at 30 and a pawn at 33. It is on the board at the end.
+- **18 Qd2** (White; mistake): Queen steps back.
+- **18... Bb4** (Black; small slip): The bishop steps to where a pawn can attack it.
+- **19 a3** (White; small slip): Attacks the bishop. Next move it can be taken for nothing.
+- **19... Nb3** (Black; BLUNDER): Leaves the bishop to be taken. A blunder by the engine.
+- **20 Qe3** (White; BLUNDER): White does not take the bishop. Second time in the game White passes on a free piece.
+- **20... Bc5** (Black; best move): The bishop steps back to safety.
+- **21 Qf3** (White; best move): The queen slides toward the king side, one step from g3.
+- **21... Nd4** (Black; BLUNDER): The knight returns to the middle. It leaves a pawn beside Black's flag free to be taken with check.
+- **22 Qg3** (White; BLUNDER): White does not take it and puts the queen on g3 instead. By the engine the largest single miss in the game. The queen is now on the square where the fork will find it.
+- **22... Rhe8** (Black; serious mistake): The last Black piece to join. This rook takes on e4 at 24 and is taken at 25.
+- **23 g5** (White; serious mistake): Pushes the pawn that will be taken with check at 28.
+- **23... e4** (Black; serious mistake): Offers the trade in the middle.
+- **24 dxe4** (White; best move): Takes. This pawn is taken back at once.
+- **24... Rxe4** (Black; BLUNDER): The rook takes back where two pieces can take it. A blunder that should have lost a rook for nothing.
+- **25 Nxe4** (White; BLUNDER): White takes the rook with the wrong piece. The knight leaving c3 uncovers the square the fork lands on. Costs the queen.
+- **25... Ne2+** (Black; best move): The fork: check to the flag and an attack on the queen.
+- **26 Kh2** (White; best move): The flag steps out. It never gets back behind cover.
+- **26... Nxg3** (Black; best move): Takes the queen. The knight that has circled since 13 is spent doing it.
+- **27 Kxg3** (White; serious mistake): The flag itself takes the knight and now stands in the open on g3.
+- **27... Bd4** (Black; mistake): Passes on taking a knight. That knight takes a pawn at 28 and the queen at 30.
+- **28 Nxf6** (White; serious mistake): The knight lands on the weak square made at 12.
+- **28... Qxg5+** (Black; best move): Takes the pushed pawn with check. Black is now clearly ahead.
+- **29 Ng4** (White; best move): The knight blocks the check, and from here it guards f6.
+- **29... Qf6** (Black; BLUNDER): Black's queen steps onto the one square the knight guards. The game's largest blunder. It turns a won game into a lost one in a single move.
+- **30 Nxf6** (White; best move): Takes the queen.
+- **30... Bxf6** (Black; fine): Takes the knight back. Both queens are now gone.
+- **31 Rxd8+** (White; best move): The rooks lined up since 15 come off.
+- **31... Kxd8** (Black; best move): The flag takes back, its only step since move 14.
+- **32 Nf3** (White; small slip): The edge knight comes back in after sixteen moves away.
+- **32... Bd3** (Black; serious mistake): The bishop from move 5 moves for the first time since 11.
+- **33 Re1** (White; mistake): White's last rook takes the open line.
+- **33... Bxb2** (Black; small slip): Takes a pawn that never moved.
+- **34 Rd1** (White; best move): The last move played. There is no mate on the board. White is ahead 15 to 11 and Black stops here.
+
+## The long threads
+
+- **Moves 2 to 9.** Black's queen moves seven times in its first eight turns. Nothing else on Black's side gets going until 13.
+- **Moves 7 to 10.** A Black bishop can be taken for nothing for three moves and never is.
+- **Moves 19 to 20.** The same thing again with the other bishop.
+- **Move 12 to 28 to 30.** The trade at 12 makes a weak square. A White knight lands on it twice, and the second time it takes the queen.
+- **Moves 13 to 26.** One Black knight circles for thirteen moves and wins White's queen with a fork.
+- **Moves 17 to 22 to 26.** White's queen shuffles six times and ends on the exact square the fork reaches.
+- **Move 15 to 31.** Two rooks face each other for sixteen moves before they come off.
+- **Moves 24 to 30.** Four blunders in seven moves, two by each side. The lead changes hands three times. The last one, at 29, decides it.
+- **The flags.** Neither is ever caught. White's ends in the open; Black's is safe. The game stops with no mate.
