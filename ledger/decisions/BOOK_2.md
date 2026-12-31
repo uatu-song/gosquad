@@ -2282,3 +2282,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The body lets Eidolon share scenes with Kain. Kain views Eidolon as a defective gift from Bellatrix, given to help him get what he wants. This settles the open relation in B-0560 on Kain's side: Eidolon is his, handed to him, and he thinks it is faulty. OPEN (Joe's question): why Bellatrix did what she did.
 
 **Filed:** REL:CHR-KAIN+CHR-EIDOLON; amends B-0560
+
+## 2026-12-30: Why Bellatrix made Eidolon and gave him to Kain (B-0603)
+
+**Joe, verbatim:** "I think 4 makes the most sense"
+
+**Ruled:** Chosen by Joe from Claude's four options (option 4, worded by Claude): plain backing. Kain is the horse Bellatrix has left (B-0245 area: with Geneva dead she backs the remaining horse). He needs to win. She gives him a tool and never thinks about what the tool feels. Fits B-0583 (she sees Eidolon as a weapon) and B-0590 (her lack of emotional intelligence).
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0602
