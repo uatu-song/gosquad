@@ -98,3 +98,13 @@ Read of FEAR_RESPONSE_STORY.md with its cover letter.
 - Ending: the lab choice lands. The run half lands: "Consider having them all but win before the powers arrive." "The forgetting hurts most. Unmasking is their bravest act, and the memory wipe makes it free. Could one person remember? Leta or Korede would be my pick." The last scene works (wet slipper, empty bed, missing head of state).
 - More, please: Ahdia and Ryu; Leah and Victor.
 - "If you fix one thing first, put Ruth's injector decision on the page."
+
+## Reader's second reply on the scaffold (pasted by Joe 2026-12-31, 1:57 AM; the reader's voice; not rulings)
+
+- CR-7: "She made the cure, Firas gave his dose away, and now she takes one for herself and then gives it up. That's a complete arc, and the summary was hiding it." The treatment scene is the place to set it up: one line that Ruth made this, one that Firas gave his away.
+- Why Eidolon lets go: everyone else treats it as a weapon or a vapor; Ruth is a doctor, and it once left people calm until it was torn and caged. "She could be the first person to treat it as a patient. It also can't use her fear against her once she's stopped hiding it."
+- Why the crowd picks Ruth: she gave the order to unmask, so she is visibly in charge when the fear hits. If Eidolon only turns up what is there, "the ugliness has to be the crowd's own". Leta can defend her without listing credentials, which answers "The man was an engineer."
+- Bourn: leaving the tanks to burn may cost Bourn her best lead on Geneva; one short scene where Ruth has to tell her.
+- Korede: opens the book streaming masked heroes as a fan; at the last march he could be the one holding the camera when the masks come off.
+- The phones: "If anyone films the unmasking, people may forget the faces, but the footage won't. You'll need an answer for the phones whichever way you go."
+- Leaves the injector scene and the forgetting with Joe. Asks: what is Ruth's background, and does the book mention it before the crowd scene?
