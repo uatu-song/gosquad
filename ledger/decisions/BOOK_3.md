@@ -897,3 +897,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** At the penthouse meeting it makes sense that the team focuses on Ahdia's lying and not on the ethics of what she did. The island's camera crew: she is using FAERIS' field adaptive capabilities in unconventional ways. Whether she explains that in the scene is not ruled; Joe asked whether she does, and in the draft she does not.
 
 **Filed:** ARCS:CHR-AHDIA
+
+## 2026-12-31: The spare FAERIS (B-0822)
+
+**Joe, verbatim:** ""Where'd you get the spare FAERIS? We could have used one last night!" Ryu is like the FAERIS wrangler-he smuggled her one but it does little to excuse it."
+
+**Ruled:** At the penthouse meeting someone asks Ahdia: "Where'd you get the spare FAERIS? We could have used one last night!" Ryu is like the FAERIS wrangler: he smuggled her one, but it does little to excuse it. Who says the line is not given.
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-RYU
