@@ -227,44 +227,6 @@
    }
   ]
  },
- "3": {
-  "Theme": [
-   {
-    "score": 7.5,
-    "reasons": "The way out stops being a drone or Ahdia and becomes a person standing there. Tess is held up in the same minutes Ahdia is shut out, and the plan doesn't say so."
-   }
-  ],
-  "Originality": [
-   {
-    "score": 7.0,
-    "reasons": "A liar who owns every bad thing is disbelieved over the one good one. Tess is let off three times the same way."
-   }
-  ],
-  "Character consistency": [
-   {
-    "score": 6.5,
-    "reasons": "Victor's roof is what a vigilante would do. He says nothing to Ahdia, Ben has no reaction to the kidnappings, and Ruth nods at a man whose ribs just seized."
-   }
-  ],
-  "Continuity": [
-   {
-    "score": 7.0,
-    "reasons": "The night before holds up. Nobody asks what powered the campaign after they were told she was empty; the catch could tie Tess to the squad; the morning's clock is loose."
-   }
-  ],
-  "Fits the board": [
-   {
-    "score": 7.5,
-    "reasons": "Support from the side and the declined capture are there. The plan doesn't say Victor's choice is itself the loosening."
-   }
-  ],
-  "Fits the dice": [
-   {
-    "score": 7.0,
-    "reasons": "Most land at the right size. The even cost and the snap at Leah read a little heavy."
-   }
-  ]
- },
  "5": {
   "Theme": [
    {
@@ -346,6 +308,82 @@
    {
     "score": 7.0,
     "reasons": "All eight read the right way. The gain in power isn't named; the duty sheet is a little lucky for an even roll."
+   }
+  ]
+ },
+ "_3_roof_out": {
+  "Theme": [
+   {
+    "score": 7.5,
+    "reasons": "The way out stops being a drone or Ahdia and becomes a person standing there. Tess is held up in the same minutes Ahdia is shut out, and the plan doesn't say so."
+   }
+  ],
+  "Originality": [
+   {
+    "score": 7.0,
+    "reasons": "A liar who owns every bad thing is disbelieved over the one good one. Tess is let off three times the same way."
+   }
+  ],
+  "Character consistency": [
+   {
+    "score": 6.5,
+    "reasons": "Victor's roof is what a vigilante would do. He says nothing to Ahdia, Ben has no reaction to the kidnappings, and Ruth nods at a man whose ribs just seized."
+   }
+  ],
+  "Continuity": [
+   {
+    "score": 7.0,
+    "reasons": "The night before holds up. Nobody asks what powered the campaign after they were told she was empty; the catch could tie Tess to the squad; the morning's clock is loose."
+   }
+  ],
+  "Fits the board": [
+   {
+    "score": 7.5,
+    "reasons": "Support from the side and the declined capture are there. The plan doesn't say Victor's choice is itself the loosening."
+   }
+  ],
+  "Fits the dice": [
+   {
+    "score": 7.0,
+    "reasons": "Most land at the right size. The even cost and the snap at Leah read a little heavy."
+   }
+  ]
+ },
+ "3": {
+  "Theme": [
+   {
+    "score": 8.0,
+    "reasons": "Ahdia owns every ridiculous thing and refuses the one good one, and it costs her their belief. Tess is backed by presence alone. Nothing ties Ahdia's lying to needing to carry everything alone."
+   }
+  ],
+  "Originality": [
+   {
+    "score": 7.5,
+    "reasons": "The true denial that costs her their belief turns a familiar scene. Victor being told to sit and snapping is the worn part."
+   }
+  ],
+  "Character consistency": [
+   {
+    "score": 7.5,
+    "reasons": "Victor's anger suits him. Liking Leta less for wanting Tess at the ball doesn't, since he helped send her there. Leah letting the snap go is mild for her."
+   }
+  ],
+  "Continuity": [
+   {
+    "score": 8.0,
+    "reasons": "Picks up from move 1 and agrees with Book 2 and the author's answers. When faces come up, nobody mentions Leta, though Tess spent the night wondering what she saw."
+   }
+  ],
+  "Fits the board": [
+   {
+    "score": 7.5,
+    "reasons": "The capture is declined and the slip is felt by nobody. Nothing Victor does touches Tess, and the plan doesn't say how disbelieving Ahdia opens up the whole squad."
+   }
+  ],
+  "Fits the dice": [
+   {
+    "score": 6.5,
+    "reasons": "Skill, insight and luck land. Leah's high trust has no reading, Leta's low regard is only read as the drop, and 'nobody stops him' clashes with Leah telling him to sit."
    }
   ]
  }

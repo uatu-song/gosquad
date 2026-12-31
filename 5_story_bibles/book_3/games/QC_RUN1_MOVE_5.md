@@ -28,7 +28,7 @@ Late the same day as the penthouse meeting. The evening crowd is drifting in.
 12. Alone, Victor tries to lift a sack, can't, and sits down on it holding his side. He starts a message to Leah, gets as far as "sorry," and doesn't send it. Someone calls his name from the front. He stays where he is.
 
 **How the dice read**
-- **Cost, very high:** Victor could have said "me too" and can't. He lets a scared kid think the man who marched beside him stayed home, and then gets forgiven for it. The lie is now the reason Korede feels safe with him. This morning he walked past Ahdia for keeping something from people who trusted her.
+- **Cost, very high:** Victor could have said "me too" and can't. He lets a scared kid think the man who marched beside him stayed home, and then gets forgiven for it. The lie is now the reason Korede feels safe with him. This morning he berated Ahdia for lying to people who trusted her.
 - **Charisma, high:** he goes first with something small and unflattering, and it opens Korede up.
 - **Notice, high:** the front desk heard the director say he sat the vigil out. It will go round the neighborhood, and he can't correct it.
 - **Nerve, low:** he says it to the rice and hurries past it.
@@ -42,5 +42,5 @@ Late the same day as the penthouse meeting. The evening crowd is drifting in.
 **What Korede doesn't say:** when Leta froze, part of him hoped she was finally scared enough to stop. And helping at the center is something he can tell Leta he's doing instead of marching. He half knows it.
 **What stands at the end:** Korede is coming back tomorrow. He has one thing to do with his hands next time. Victor likes him more, and has started it on a lie he can't take back.
 **Who knows what:** Korede believes Victor missed the vigil, and suspects nothing. In that room only Victor knows he was there (the squad know). The Go Squad isn't mentioned; the masked men at the vigil are part of what Korede can't bring back. Whether Korede was at the night march isn't settled, so nobody brings it up.
-**Rests on:** Korede scared in the mirror before the first march, and Victor walking beside him there; the tux; the courthouse vigil the morning before, with Korede crying beside Leta; Victor beaten in his mask; Victor snapping at Leah and walking past Ahdia that morning.
+**Rests on:** Korede scared in the mirror before the first march, and Victor walking beside him there; the tux; the courthouse vigil the morning before, with Korede crying beside Leta; Victor beaten in his mask; Victor snapping at Leah and berating Ahdia that morning.
 **Invented for this half:** the rice sacks and the back room, the front desk overhearing, Korede wanting out of every march and hoping Leta would stop, the lesson with the sack, the unsent message.

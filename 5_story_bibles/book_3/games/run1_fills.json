@@ -212,7 +212,7 @@
   "rests_why": "From the Book 2 story."
  },
  "3": {
-  "fixed": "A quiet step on the squad's own side that props up Tess's piece and passes up taking Whitford's. A slip nobody feels yet. A thinking move.",
+  "fixed": "A quiet step on the squad's own side that stands beside Tess's piece and passes up taking Whitford's. A slip nobody feels yet. A thinking move.",
   "beat": [
    [
     "The penthouse, the morning after. Ruth tells the team what she found: she went to thank Ahdia for the truck and found her out cold, with the missing dictators on her television, on an island. Then she makes Ahdia tell the rest.",
@@ -239,7 +239,31 @@
     ]
    ],
    [
-    "Leah lines the nights up and says, as settled, that Ahdia sent them to the arena for her. Ben says that tip was anonymous. Ahdia doesn't claim it. Leah says \"Oh.\"",
+    "Victor berates her. They thought she was in bed, they covered for her and worried over her, and she was kidnapping dictators and putting them on a television show. He makes her hear how that sounds.",
+    "Joe: \"He's there, he's berating Ahdia. That's all that's needed.\" Skill very high, insight high: he's right, and he sees the lie worked because they cared about her. Timing high: before her joke can let her off.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "The show is filmed by a FAERIS. \"Where'd you get the spare FAERIS? We could have used one last night!\" Ryu smuggled it to her, and that does little to excuse it.",
+    "Joe's line. He didn't say who asks; Victor does here.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Leah lines the nights up and says, as settled, that Ahdia sent them to the arena for her. Ruth says that tip was anonymous. Ahdia doesn't claim it. Leah says \"Oh.\"",
     "Joe: \"it was an anonymous tip, not from Ahdia directly, it should add to the pressure building in the room\"",
     [
      "Ruth",
@@ -251,8 +275,20 @@
     ]
    ],
    [
-    "So how did she do the truck, if she was asleep? She is confused and says it wasn't her. She has owned every bad thing and refuses the one good one, and they don't believe her.",
-    "Joe: \"Ahdia should just respond confused and they seem like she's crying wolf.\" Each of them trusts her one step less; she still trusts them.",
+    "So how did she do the truck, if she was asleep? She is confused and says it wasn't her. Victor takes it for one more lie, and none of them believe her. It was the true answer.",
+    "Joe: \"Ahdia should just respond confused and they seem like she's crying wolf.\" Each of them trusts her one step less; she still trusts them. Luck a little low, charisma a little low.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Leah tells Victor to sit down, he can't even stand up straight. He snaps at her in front of everyone.",
+    "Trust with Leah high, regard a little low. Cost even.",
     [
      "Ruth",
      "Ahdia",
@@ -287,8 +323,8 @@
     ]
    ],
    [
-    "Tess tells them her father has started a police board that can hear everything and decide nothing, and offered her the open seat. She hasn't answered, and nobody tells her what to do.",
-    "Joe: \"They can mention the police board\" The board: Whitford's piece can be taken and the squad declines.",
+    "The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.",
+    "Joe: \"They are backing Tess by virtue of being the family she wants not the family she has.\" The board: Whitford's piece can be taken and the squad declines.",
     [
      "Ruth",
      "Ahdia",
@@ -299,95 +335,24 @@
     ]
    ],
    [
-    "Ruth says leaving the lab was her own order, so the burn is hers and not Tess's.",
-    "Ruth's agent. From Book 2. Joe: \"the squad supporting Tess is the focus of this move\"",
-    [
-     "Ruth",
-     "Ahdia",
-     "Tess",
-     "Victor",
-     "Leah",
-     "Ben"
-    ]
-   ],
-   [
-    "Victor walks past Ahdia, takes Tess to the window and shows her the roof across from police headquarters, one jump from her father's ledge. Whenever she goes near him, Victor will be there, masked and out of sight. If she comes out a window, he catches her.",
-    "Skill very high: he finds the jump from memory, and Ben can't find the hole in it. Insight high: what scares her is being alone with him. Timing high: he doesn't ask for her answer, only when. Nerve and notice a little high.",
-    [
-     "Ruth",
-     "Ahdia",
-     "Tess",
-     "Victor",
-     "Leah",
-     "Ben"
-    ]
-   ],
-   [
-    "Every way out they ever had was a drone or Ahdia. Now it's a person standing there.",
-    "His Intelligence rises 1. The board: home is left looser, because the plan is built without Ahdia.",
-    [
-     "Ruth",
-     "Ahdia",
-     "Tess",
-     "Victor",
-     "Leah",
-     "Ben"
-    ]
-   ],
-   [
-    "His ribs seize, so he can't test the jump, and Ruth says she'll run it tonight. His joke about catching her dies. It costs him his nights and his place beside Ruth.",
-    "Luck and charisma a little low. Cost even. Regard and trust with Ruth a little high: she gives him the nod.",
-    [
-     "Ruth",
-     "Ahdia",
-     "Tess",
-     "Victor",
-     "Leah",
-     "Ben"
-    ]
-   ],
-   [
-    "He wants Leah as the voice in his ear. She says he can't even stand up straight, and he snaps at her. She says yes: if she says don't jump, he doesn't, and he doesn't talk to her like that.",
-    "Trust with Leah high, regard a little low.",
-    [
-     "Ruth",
-     "Ahdia",
-     "Tess",
-     "Victor",
-     "Leah",
-     "Ben"
-    ]
-   ],
-   [
-    "Tess says Leta wanted whatever she could learn at the ball. Victor likes Leta a little less for it, and doesn't say so.",
+    "Victor hears that Leta wanted Tess at the ball for what she'd learn. He likes Leta a little less for it, and says nothing.",
     "Regard with Leta low (his drops 1), trust a little low.",
     [
      "Victor"
     ]
    ],
    [
-    "Tess takes it. The window is only for when the door is gone, because nobody can be allowed to see the chief's daughter leave by one.",
-    "Tess's agent.",
+    "Ben has said nothing. Afterward Ruth asks him. \"What's on your mind, Ben?\" He shrugs, she presses, and he gives her the Barrett line. They're getting off easy, in his opinion.",
+    "Joe: \"do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter?\"",
     [
      "Ruth",
-     "Ahdia",
-     "Tess",
-     "Victor",
-     "Leah",
      "Ben"
-    ]
-   ],
-   [
-    "Ahdia gives up her place by the window. She sees the plan is built without her, and doesn't argue or leave.",
-    "Ahdia's agent.",
-    [
-     "Ahdia"
     ]
    ]
   ],
   "rests_on": "The truck, the island on Ahdia's television, Tess taking her drone off Ruth, the lab burning, and Whitford's offer of the seat.",
   "rests_why": "The end of Book 2, and move 1.",
-  "honors_to": "Victor on the roof for Tess, and Ahdia the one they don't believe.",
+  "honors_to": "Ahdia, whom none of them believe now, is the one left without cover.",
   "honors_to_why": "The board: at 9 this pawn is offered and traded off, and the squad's flag stays loosened for the rest of the game.",
   "present": [
    "Ahdia",
@@ -395,19 +360,16 @@
    "Ben"
   ],
   "rulings": [
-   "\"the squad supporting Tess is the focus of this move\"",
-   "\"They can mention the police board because the reader side won't see that scene.\"",
-   "\"The way book 2 ended if book 3 doesn't get to it immediately, that's a fail\"",
-   "\"A complaint file is the furthest thing from what a team of vigilantes would be concerned with.\""
+   "\"The focus is the confrontation with Ahdia about the absurdity.\"",
+   "\"He's there, he's berating Ahdia. That's all that's needed.\"",
+   "\"They are backing Tess by virtue of being the family she wants not the family she has.\"",
+   "\"There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised\""
   ],
   "open": [
-   "Victor is the one who presses people who hide things, and here he walks past Ahdia without a word to her.",
-   "Ben hears a teammate has been kidnapping heads of state and has no reaction.",
-   "The hole in the plan is Victor's own ribs. Only Leah says it, and Ruth still nods.",
-   "They were told Ahdia had no power left. Nobody asks what she ran the campaign on.",
-   "A masked man catching the chief's daughter outside police headquarters could tie her to the squad. Tess's rule about the window was added after the scoring.",
-   "Holding Tess up is what leaves Ahdia out. The plan doesn't say one costs the other. (2 raters)",
-   "Ruth's text said now, before dawn, but the police board is already on the news."
+   "Faces come up and nobody mentions Leta, though Tess spent the night wondering what she saw.",
+   "Victor likes Leta less for wanting Tess at the ball, but he helped send her there himself.",
+   "Victor's high trust in Leah doesn't show anywhere.",
+   "The room \"doesn't stop\" Victor, but Leah tells him to sit down."
   ]
  },
  "4": {
@@ -791,7 +753,7 @@
     ]
    ]
   ],
-  "rests_on": "Korede scared before the first march and Victor walking beside him, the vigil, and Victor walking past Ahdia that morning.",
+  "rests_on": "Korede scared before the first march and Victor walking beside him, the vigil, and Victor berating Ahdia that morning.",
   "rests_why": "Book 2, and move 2.",
   "honors_to": "Korede is coming back, and trusts Victor because of a lie.",
   "honors_to_why": "The board: at 10 this pawn hits back and opens that side further, and at 26 it is taken.",
@@ -845,6 +807,205 @@
   "later": [
    "At 9 this piece takes one of the squad's. Nothing points the lieutenant or his statement at them yet.",
    "A third quiet foothold in the same building would be a repeat."
+  ]
+ },
+ "3_roof_out": {
+  "fixed": "A quiet step on the squad's own side that props up Tess's piece and passes up taking Whitford's. A slip nobody feels yet. A thinking move.",
+  "beat": [
+   [
+    "The penthouse, the morning after. Ruth tells the team what she found: she went to thank Ahdia for the truck and found her out cold, with the missing dictators on her television, on an island. Then she makes Ahdia tell the rest.",
+    "Joe: \"to talk about what she learned about Ahdia--Exile Island.\"",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Ahdia makes herself the punchline. The dictators and the island are hers, she did it while they thought she was sick in bed, and when she tried it on Kain she got a decoy, and it melted. She gives Ryu up, and nobody is surprised.",
+    "Joe: \"She should give him up, no one is surprised\" How the joke goes is Joe's.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Leah lines the nights up and says, as settled, that Ahdia sent them to the arena for her. Ben says that tip was anonymous. Ahdia doesn't claim it. Leah says \"Oh.\"",
+    "Joe: \"it was an anonymous tip, not from Ahdia directly, it should add to the pressure building in the room\"",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "So how did she do the truck, if she was asleep? She is confused and says it wasn't her. She has owned every bad thing and refuses the one good one, and they don't believe her.",
+    "Joe: \"Ahdia should just respond confused and they seem like she's crying wolf.\" Each of them trusts her one step less; she still trusts them.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of \"Fine\" while they covered for her.",
+    "Joe: \"hey I did the same thing. I got Ruth hurt.\"",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.",
+    "Joe: \"Ruth the doctor should theorize why they may be in the clear. Tess should remind that she blinded all cameras.\"",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Tess tells them her father has started a police board that can hear everything and decide nothing, and offered her the open seat. She hasn't answered, and nobody tells her what to do.",
+    "Joe: \"They can mention the police board\" The board: Whitford's piece can be taken and the squad declines.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Ruth says leaving the lab was her own order, so the burn is hers and not Tess's.",
+    "Ruth's agent. From Book 2. Joe: \"the squad supporting Tess is the focus of this move\"",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Victor walks past Ahdia, takes Tess to the window and shows her the roof across from police headquarters, one jump from her father's ledge. Whenever she goes near him, Victor will be there, masked and out of sight. If she comes out a window, he catches her.",
+    "Skill very high: he finds the jump from memory, and Ben can't find the hole in it. Insight high: what scares her is being alone with him. Timing high: he doesn't ask for her answer, only when. Nerve and notice a little high.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Every way out they ever had was a drone or Ahdia. Now it's a person standing there.",
+    "His Intelligence rises 1. The board: home is left looser, because the plan is built without Ahdia.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "His ribs seize, so he can't test the jump, and Ruth says she'll run it tonight. His joke about catching her dies. It costs him his nights and his place beside Ruth.",
+    "Luck and charisma a little low. Cost even. Regard and trust with Ruth a little high: she gives him the nod.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "He wants Leah as the voice in his ear. She says he can't even stand up straight, and he snaps at her. She says yes: if she says don't jump, he doesn't, and he doesn't talk to her like that.",
+    "Trust with Leah high, regard a little low.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Tess says Leta wanted whatever she could learn at the ball. Victor likes Leta a little less for it, and doesn't say so.",
+    "Regard with Leta low (his drops 1), trust a little low.",
+    [
+     "Victor"
+    ]
+   ],
+   [
+    "Tess takes it. The window is only for when the door is gone, because nobody can be allowed to see the chief's daughter leave by one.",
+    "Tess's agent.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Victor",
+     "Leah",
+     "Ben"
+    ]
+   ],
+   [
+    "Ahdia gives up her place by the window. She sees the plan is built without her, and doesn't argue or leave.",
+    "Ahdia's agent.",
+    [
+     "Ahdia"
+    ]
+   ]
+  ],
+  "rests_on": "The truck, the island on Ahdia's television, Tess taking her drone off Ruth, the lab burning, and Whitford's offer of the seat.",
+  "rests_why": "The end of Book 2, and move 1.",
+  "honors_to": "Victor on the roof for Tess, and Ahdia the one they don't believe.",
+  "honors_to_why": "The board: at 9 this pawn is offered and traded off, and the squad's flag stays loosened for the rest of the game.",
+  "present": [
+   "Ahdia",
+   "Tess",
+   "Ben"
+  ],
+  "rulings": [
+   "\"the squad supporting Tess is the focus of this move\"",
+   "\"They can mention the police board because the reader side won't see that scene.\"",
+   "\"The way book 2 ended if book 3 doesn't get to it immediately, that's a fail\"",
+   "\"A complaint file is the furthest thing from what a team of vigilantes would be concerned with.\""
+  ],
+  "open": [
+   "Victor is the one who presses people who hide things, and here he walks past Ahdia without a word to her.",
+   "Ben hears a teammate has been kidnapping heads of state and has no reaction.",
+   "The hole in the plan is Victor's own ribs. Only Leah says it, and Ruth still nods.",
+   "They were told Ahdia had no power left. Nobody asks what she ran the campaign on.",
+   "A masked man catching the chief's daughter outside police headquarters could tie her to the squad. Tess's rule about the window was added after the scoring.",
+   "Holding Tess up is what leaves Ahdia out. The plan doesn't say one costs the other. (2 raters)",
+   "Ruth's text said now, before dawn, but the police board is already on the news."
   ]
  }
 }
