@@ -2730,3 +2730,19 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Joe, answering Claude's caution that Tess killing the cameras first could look like the squad hedging: nothing wrong with hedging there. It needs no excuse as a habit. They protect what they can and still show their faces to the march.
 
 **Filed:** ARCS:CHR-TESS; amends B-0669
+
+## 2026-12-31: Korede's stream is why Tess kills cameras (B-0671)
+
+**Joe, verbatim:** "1. agree. 2. They're not standing around, it's a hustle and bustle, mass of people, Go squad just blends in, they don't stand apart from the crowd when the cops arrive. 3. People don't forget how they felt, they forget specifics like facial features. It's stress induced memory distortion, not loss. 4. We need to be clear about the number of drones the team has access to and how they use them at the end."
+
+**Ruled:** Joe agrees with the reader's point 1: the book opens on a job Korede streams to a million people, and that stream is the cause; it is why Tess starts killing cameras. Gives Korede's stream a consequence. SETUP: Korede's million views (ch 2). PAYOFF: Tess cutting cameras at the arena (18) and before the unmasking (B-0669).
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: Why Whitford's police do not find them: the squad blend into the crowd (B-0672)
+
+**Joe, verbatim:** "1. agree. 2. They're not standing around, it's a hustle and bustle, mass of people, Go squad just blends in, they don't stand apart from the crowd when the cops arrive. 3. People don't forget how they felt, they forget specifics like facial features. It's stress induced memory distortion, not loss. 4. We need to be clear about the number of drones the team has access to and how they use them at the end."
+
+**Ruled:** When the police arrive with Whitford (B-0666, B-0668) the squad are not standing around. It is hustle and bustle, a mass of people; the Go Squad just blend in and do not stand apart from the crowd. Answers the reader's point that one of them is his daughter and another is Victor.
+
+**Filed:** ARCS:CHR-WHITFORD; amends B-0666

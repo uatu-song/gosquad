@@ -499,3 +499,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Leta Owolowo is also transgender (with B-0218: Black, of Nigerian descent). Said by Joe when the reader asked about backgrounds for the crowd scene at 33 to 34, where Leta steps in front of the crowd for Ruth: she is a target of what the fear turns up in the crowd on that count too.
 
 **Filed:** ARCS:CHR-LETA
+
+## 2026-12-31: The forgetting is stress-induced memory distortion, not loss (B-0673)
+
+**Joe, verbatim:** "1. agree. 2. They're not standing around, it's a hustle and bustle, mass of people, Go squad just blends in, they don't stand apart from the crowd when the cops arrive. 3. People don't forget how they felt, they forget specifics like facial features. It's stress induced memory distortion, not loss. 4. We need to be clear about the number of drones the team has access to and how they use them at the end."
+
+**Ruled:** After Eidolon's fear, people do not forget how they felt; they forget specifics like facial features. It is stress induced memory distortion, not loss. So Ruth remembers CADENS and the vigil crowd remember the vigil; what nobody can hold is the squad's faces. Sharpens B-0186 and B-0510; corrects Claude's scaffold wording ('nothing from inside it stays').
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0186

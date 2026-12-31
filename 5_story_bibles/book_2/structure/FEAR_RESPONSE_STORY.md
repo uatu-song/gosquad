@@ -12,7 +12,7 @@ The march for Isaiah Bennett, an engineer killed by a cop named Webb. "Say his n
 
 Evening. Riot police close a kettle. Korede ends up at the bottom of a pile, unable to breathe. A hand pulls him out. "No better place!" "No better time!"
 
-The Go Squad hit the police line: black suits, each with a stripe of colour, moving in ways nobody can. One drops from too high. One arrives faster than anyone runs. One kick sends a cop half a block. The kettle breaks, the marchers pour out, and the squad are gone without a word. Korede's stream has a million views. He shows Leta.
+The Go Squad hit the police line: black suits, each with a stripe of colour, moving in ways nobody can. One drops from too high. One arrives faster than anyone runs. One kick sends a cop half a block. The kettle breaks, the marchers pour out, and the squad are gone without a word. Korede's stream has a million views. He shows Leta. After that night, Tess kills the cameras before every job.
 
 ## Years ago
 
@@ -174,7 +174,7 @@ The fear comes back and the marchers swarm the squad. Ruth has it now: none of t
 
 Then the fear turns up something that was already in the crowd. It is racist, it is the crowd's own, and it lands on Ruth, the Black woman giving orders. Leta steps in front of her, with more of it aimed at her than at Ruth, and turns them back.
 
-Police arrive, Chief Whitford with them, hunting the Go Squad. They walk through the march looking for masked terrorists and pass five people in t-shirts.
+Police arrive, Chief Whitford with them, hunting the Go Squad. The march is a moving mass of people and the squad are part of it. The police push through looking for masked terrorists and never pick them out.
 
 Ruth gives the drone to Leah and sends her to the command center to be their eyes. From there Leah finds where the fear is coming from: under the TRIOMF building, across town. Tess knows what's down there.
 
@@ -182,7 +182,7 @@ Ruth gives the drone to Leah and sends her to the command center to be their eye
 
 They translocate in, masked, unseen. Rows of tanks. And a man who doesn't move: Eidolon, in a body.
 
-Ryu, still building up to the last second, sends an interface through the drone. It isn't language, but it is communication. Ruth faces him alone. He lets go. Across the city the fear lifts. It had flooded people so completely that nothing from inside it stays with them, and everyone who saw the squad's faces forgets them. The squad gave their identities up and nobody kept them. The drone burns out.
+Ryu, still building up to the last second, sends an interface through the drone. It isn't language, but it is communication. Ruth faces him alone. He lets go. Across the city the fear lifts. People remember how they felt. What the stress took is the specifics, and nobody who saw the squad's faces can call one back. The squad gave their identities up and nobody kept them. The drone burns out.
 
 Tess, at the computers: someone has started a burn sequence. She can override it, with time.
 
