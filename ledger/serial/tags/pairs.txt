@@ -405,3 +405,4 @@ B-0814 KOREDE VICTOR >3 | Victor goes back to the community center and Korede is
 B-0815 KOREDE VICTOR >3 | That talk can be the start of a mentoring relationship between them.
 B-0817 AHDIA BEN >3 | A maybe: he shows no reaction because he agrees with her and might do the same or more in her place.
 B-0820 BEN RUTH >3 | After the penthouse meeting she presses him; he tells her how his unit talked about getting near a dictator, and thinks Ahdia's dictators are getting off easy.
+B-0821 AHDIA SQUAD >3 | The team focuses on her lying.
