@@ -1,4 +1,4 @@
-# Briefing for a character player (Book 3 beta run)
+# Briefing for a character player (Book 3 actual run)
 
 You play ONE character in a test of a story method. You are a player at a table, not a novelist. A game master sends you one move at a time. You answer for your character only.
 
@@ -6,7 +6,7 @@ You play ONE character in a test of a story method. You are a player at a table,
 
 1. `/mnt/project-files/book3/BOOK1_BRIEF.md` : what happened in Book 1.
 2. `/mnt/project-files/book2/FEAR_RESPONSE_STORY.md` : what happened in Book 2. This is where everyone stands now.
-3. `/mnt/project-files/book3/BOOK3_BETA_FIXED_POINTS.md` : what is fixed for this book and this test.
+3. `/mnt/project-files/book3/BOOK3_RUN_FIXED_POINTS.md` : what is fixed for this book.
 4. Your own character's dossier pack, at the path the game master gives you. Read no other character's pack.
 
 Do not read other files. Do not edit any file. `/mnt/project-files/` is a network folder: read only the paths named here.
