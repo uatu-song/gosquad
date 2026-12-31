@@ -2,7 +2,7 @@
 """Build the dashboard page for a sealed run, showing only the moves opened so far.
    python3 feed.py RUN.json FILLS.json N OUT.html      (N = turns opened)
 Nothing past turn N is written into the page."""
-import json, sys, html, os, chess, chess.pgn
+import json, sys, html, os, re, chess, chess.pgn
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import book3_cast
 run = json.load(open(sys.argv[1])); fills = json.load(open(sys.argv[2])); N = int(sys.argv[3]); out = sys.argv[4]
@@ -19,8 +19,18 @@ def outcome(v):
     if a < 3: return "even", "Even. Nothing won or lost."
     word = "Slightly" if a < 10 else "Clearly" if a < 25 else "Hugely"
     return ("good" if v > 0 else "bad"), f"{word} {'good' if v > 0 else 'bad'} for the side that moved."
-g = chess.pgn.read_game(open(PGN)); b = g.board(); boards = []
-for mv in g.mainline_moves():
+REPORT = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), "GAME_28_REPORT.md")
+_t = open(REPORT).read(); _t = _t[_t.index("## Each move traced forward"):_t.index("### The long threads")]
+LEADS = [re.sub(r"^- \*\*.*?\*\* \((White|Black)\): ", "", l) for l in _t.split("\n") if l.startswith("- **")]
+assert len(LEADS) == 56, len(LEADS)
+g = chess.pgn.read_game(open(PGN)); b = g.board(); boards = []; FROM = []; lastmoved = {}; tags = [e["tag"].rstrip(".") + (" (reply)" if e["side"] == "Black" else "") for e in run["log"]]
+for ti, mv in enumerate(g.mainline_moves()):
+    parts = []
+    if mv.from_square in lastmoved: parts.append(f"This piece last moved on turn {lastmoved[mv.from_square]+1}.")
+    else: parts.append("This piece has not moved before.")
+    if b.is_capture(mv) and mv.to_square in lastmoved: parts.append(f"It takes the piece that arrived there on turn {lastmoved[mv.to_square]+1}.")
+    elif b.is_capture(mv): parts.append("It takes a piece that had never moved.")
+    FROM.append(" ".join(parts)); lastmoved.pop(mv.from_square, None); lastmoved[mv.to_square] = ti
     b.push(mv); rows = str(b).split("\n"); to = mv.to_square
     boards.append((rows, 7 - chess.square_rank(to), chess.square_file(to)))
 def board_html(i):
@@ -62,11 +72,14 @@ for i in range(N):
     raw = f'''<article class="move raw {kind}" id="raw-{i+1}">{hdr}
   <div class="body"><div class="left">{board_html(i)}<p class="fixed"><b>Fixed by the board:</b> {E_(fl.get("fixed",""))} Value {e["value"]:+.1f}.</p></div>
   <div class="right"><div class="tw"><table class="dice"><thead><tr><th>Question</th><th>Dice</th><th>Push</th><th>From middle</th><th>Level</th><th>Read as</th></tr></thead><tbody>{trs}</tbody></table></div>
+  <h4>The board's chain</h4><ul class="changes"><li><b>Comes from:</b> {E_(fl.get("from_board") or FROM[i])}</li><li><b>Leads to:</b> {E_(LEADS[i])}</li></ul>
   <p class="shade">Skill drew on {E_(e["skill_from"].lower())}. Working-together bonus: {e["chemistry"]:+d}.</p>
   <h4>What changed</h4><ul class="changes">{chtxt}</ul></div></div></article>'''
     beat = " ".join(tip(t, w) for t, w in fl.get("beat", [])) or "Not filled in yet."
     story = f'''<article class="move story {kind}" id="story-{i+1}">{hdr}
   <p class="beat">{beat}</p>
+  {f'<p class="rests"><b>Honors what came before:</b> {tip(fl["honors_from"], fl.get("honors_from_why",""))}</p>' if fl.get("honors_from") else ""}
+  {f'<p class="rests"><b>Honors what it leads to:</b> {tip(fl["honors_to"], fl.get("honors_to_why",""))}</p>' if fl.get("honors_to") else ""}
   {f'<p class="rests"><b>Rests on:</b> {tip(fl["rests_on"], fl.get("rests_why",""))}</p>' if fl.get("rests_on") else ""}
   {f'<p class="rests"><b>Touches an earlier move:</b> {tip(fl["touches"], fl.get("touches_why",""))}</p>' if fl.get("touches") else ""}</article>'''
     cards.append((raw, story))
@@ -129,13 +142,13 @@ p{{margin:0}} .lede{{color:var(--muted);max-width:65ch;margin-top:8px}}
 </style></head><body><div class="wrap">
 <header><h1>Book 3 beta run</h1><p class="lede">A test of the chess and dice method on the 28-move game. The squad plays the capital letters and loses on the last move. The whole game is rolled and sealed; this page shows only the moves opened so far, newest first.</p></header>
 <div class="strip"><div class="stat"><b>{N} of 56</b><span>turns opened</span></div><div class="stat"><b>Tess</b><span>costs the game (set by you)</span></div><div class="stat"><b>Whitford</b><span>delivers the win to Kain (set by you)</span></div><div class="stat"><b>Clean</b><span>roll checker, every die logged</span></div></div>
-<main class="feeds"><div class="feedhead"><div><h2>Raw results</h2><p class="note">The board and every die, as rolled.</p></div><div><h2>Story reading <span class="tag">Claude's fill, test only</span></h2><p class="note">One short paragraph per move. Hover over any sentence, or tab to it, to see what justifies it.</p></div></div>
+<main class="feeds"><div class="feedhead"><div><h2>Raw results</h2><p class="note">The board and every die, as rolled.</p></div><div><h2>Story reading <span class="tag">Claude's fill, test only</span></h2><p class="note">One short paragraph per move. Each one has to fit the dice and the board's chain. Hover over any sentence, or tab to it, to see what justifies it.</p></div></div>
 {"".join(f'<div class="pair">{r}{st_}</div>' for r, st_ in reversed(cards))}</main>
 <aside class="side">
 <section class="panel"><h2>Squad</h2><div class="tw"><table>{head}<tbody>{rows(book3_cast.SQUAD)}</tbody></table></div></section>
 <section class="panel"><h2>Other side</h2><div class="tw"><table>{head}<tbody>{rows(book3_cast.ENEMY)}</tbody></table></div><p class="note">Both kings are flags. Nobody holds them. Jericho holds nothing.</p></section>
 <section class="panel"><h2>Between people</h2><ul>{moved}</ul></section>
 <section class="panel"><h2>Cards changed</h2><ul>{cardch}</ul></section>
-<section class="panel"><h2>What is whose</h2><ul><li>Yours: the cast, where Book 2 leaves them, Tess and Whitford's seats, the ruled Book 3 points.</li><li>Random: every other piece, drawn through the checked dice.</li><li>Claude's, for the test only: every number on a card or between two people, and every filled-in blank.</li></ul><p class="note">Health, spirits and power run 0 to 10. Some people start below 10 because of where Book 2 leaves them.</p></section>
+<section class="panel"><h2>What is whose</h2><ul><li>Yours: the cast, where Book 2 leaves them, Tess and Whitford's seats, the ruled Book 3 points.</li><li>Random: every other piece, drawn through the checked dice.</li><li>Claude's, for the test only: every number on a card or between two people, and every filled-in blank.</li><li>Claude's, for the test only: what the flags stand for. The squad's flag is its good name with the city. The other side's flag is Kain's hold on his win.</li></ul><p class="note">Health, spirits and power run 0 to 10. Some people start below 10 because of where Book 2 leaves them.</p></section>
 </aside></div></body></html>'''
 os.makedirs(os.path.dirname(out), exist_ok=True); open(out, "w").write(page); print("wrote", out, len(page))

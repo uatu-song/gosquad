@@ -555,3 +555,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** People ending up transformed must be a possibility; that is what a good story does to characters. Gains and losses follow one rule, streaks carry momentum, and a stat can pass the ordinary scale.
 
 **Filed:** book-level; amends B-0713
+
+## 2026-12-31: Chess and dice system: every beat must honor the board's own chain of cause and effect (B-0723)
+
+**Joe, verbatim:** "right. apply and restart"
+
+**Ruled:** The dice explain how one move went; they are not the causality chain a chess match inherently has. Each move's card must show which earlier move made it possible and what it sets up, and the beat has to honor both. Apply this and restart the beta feed from move 1.
+
+**Filed:** book-level; amends B-0626

@@ -1,142 +1,84 @@
 {
  "1": {
   "fixed": "The opening step. A thinking move, not a physical one.",
-  "meaning": "Tess makes the first move by herself. She thinks it through, sees it clearly and does it right. Something outside her control goes wrong anyway, and it doesn't hurt her yet.",
-  "meaning_why": "Luck was the only result that stood out, and it was low. Skill, insight and timing were a little high. The board scores the move as even, so the bad luck can't cost anything yet.",
-  "qa": [
-   [
-    "Where and when?",
-    "The morning after Book 2 ends. Her own place.",
-    "No die decides this. It is the first move, and the stage is still introductions. Book 2 ends at night, so the next morning is the nearest moment."
-   ],
-   [
-    "Why is she alone?",
-    "Ruth has called everyone in to hear Ahdia. Tess hasn't gone yet.",
-    "Tess is the only holder of this piece, so nobody else is in the move. Your ruled opening has Ruth telling the team about Ahdia, which gives the others somewhere to be."
-   ],
-   [
-    "What is she after?",
-    "The proof that burned. She was at the lab's computers when the burn started, so she's writing down everything she saw before she loses it.",
-    "The board calls it a thinking move, so the roll drew on her intelligence. You seated her as the one who costs the game by reaching for a prize, so her first move starts that reach."
-   ],
-   [
-    "What does she get right?",
-    "She pieces it together correctly. She knows what was in that lab and what it would have proved.",
-    "Skill a little high (dice 13, pushed +1) and insight a little high (dice 14, pushed +1)."
-   ],
-   [
-    "What goes wrong by chance?",
-    "The only record that could back her up was on her drone, and the drone burned out in the lab. It's her word and nothing else.",
-    "Luck low: dice 4, seven below the middle. It was the one result that cleared the bar. Luck means something outside her control, so it had to be a thing she didn't cause."
-   ],
-   [
-    "What does it cost?",
-    "Nothing yet. She's uneasy, and she has a reason to keep reaching for that proof.",
-    "Cost came out ordinary to light (dice 9) and nerve slightly under (dice 8, pushed +1). The board scores the move as even."
-   ]
-  ],
-  "rests_on": "Book 2's lab: the burn sequence, and the drones burning out.",
-  "rests_why": "Your rule that every scene relies on an earlier one. Both facts are in the Book 2 story as it stands.",
+  "from_board": "Nothing. It is the first move of the game.",
   "beat": [
    [
     "The morning after the lab burned, Tess is home alone while Ruth gathers the others to hear Ahdia out.",
     "Tess is the only holder of this piece, so nobody else is in the move. Your ruled opening has Ruth telling the team, which gives the others somewhere to be. Time and place are not rolled."
    ],
    [
-    "She is writing down everything she saw on the lab's computers before the burn took it, and she gets it right: she knows what was down there and what it would have proved.",
+    "She decides she is going to get the proof back, and starts by writing down everything she saw on the lab's computers before the burn took it. She gets it right.",
     "A thinking move, so it drew on her intelligence. Skill a little high (dice 13, pushed +1), insight a little high (dice 14, pushed +1), timing a little high."
    ],
    [
-    "Then she reaches for the one record that could back her up and remembers it was on her drone, which burned out in the same room.",
+    "The one record that could back her up was on her drone, which burned out in the same room.",
     "Luck low: dice 4, seven below the middle. The only result that cleared the bar. Luck has to be something she didn't cause."
    ],
    [
-    "It costs her nothing today. It leaves her with her word, nothing to show for it, and a reason to go looking.",
-    "The board scores the move as even. Cost ordinary to light (dice 9), nerve slightly under (dice 8). You seated her as the one who costs the game by reaching, and this starts the reach."
+    "It costs nothing today. It is the first step of a long reach.",
+    "The board scores the move as even. Cost light (dice 9), nerve slightly under (dice 8)."
    ]
-  ]
+  ],
+  "honors_to": "This is the start of the thread that comes within one step of the big prize at the very end, and is still reaching when the game is lost.",
+  "honors_to_why": "The board: this same pawn forks the other side's flag and a rook at 23, takes the rook at 24, and stands one square from becoming a queen when the game ends. You seated Tess on it as the one who costs the game.",
+  "rests_on": "Book 2's lab: the burn sequence, and the drones burning out.",
+  "rests_why": "Your rule that every scene relies on an earlier one. Both facts are in the Book 2 story as it stands."
  },
  "2": {
   "fixed": "The other side's first step, answering the squad head-on. A thinking move.",
-  "meaning": "He sees the problem clearly and handles it badly.",
-  "meaning_why": "Insight high (dice 18) and skill very low (dice 2). The board scores the move as slightly bad for his side, which agrees with the botch.",
-  "qa": [
-   [
-    "Where and when?",
-    "His office, the same morning.",
-    "No die decides this. He is the only holder of this piece, so he acts alone, and the board has him answering Tess's move directly."
-   ],
-   [
-    "What is he looking at?",
-    "Kain's truck of ordnance from last night. He sees at once that it leads back to all of them.",
-    "Insight high: dice 18, seven above the middle. He had to be understanding something real, and the truck is the freshest liability Book 2 leaves his side."
-   ],
-   [
-    "What is he after?",
-    "Making it disappear before anyone asks.",
-    "The board calls it a thinking move, and Book 2 has him and Whitford already working around Kain."
-   ],
-   [
-    "How does he botch it?",
-    "He moves too late and through official channels, so the cleanup itself leaves a trail.",
-    "Skill very low: dice 2, pushed +1, eight below the middle. Timing a little low (dice 8, pushed -2), which is the 'too late'."
-   ],
-   [
-    "Who notices?",
-    "A few people inside his own building.",
-    "Notice a little high (dice 14) and charisma a little low (dice 7): seen by some, and not well liked for it."
-   ]
-  ],
-  "rests_on": "Book 2: Kain sending the truck, and the Secretary and Whitford already working around him.",
-  "rests_why": "Your rule that every scene relies on an earlier one. Both are in the Book 2 story as it stands.",
-  "touches": "Tess has no proof left, and he has just made some.",
-  "touches_why": "Move 1's bad luck left her with nothing to show. His very low skill here is the first thing in this run that could replace it.",
+  "from_board": "It answers move 1 directly: this pawn steps up to challenge the pawn Tess just advanced.",
   "beat": [
    [
-    "The same morning, in his office, the Secretary of Defense looks at Kain's truck of ordnance from the night before and sees at once that it leads back to all of them.",
-    "He is the only holder of this piece, so he acts alone. Insight high: dice 18, seven above the middle."
+    "The same morning the Secretary of Defense looks at what is left of the lab under TRIOMF and sees at once that a burned room still leaves a trail, and that somebody will come looking.",
+    "He is the only holder of this piece, so he acts alone. Insight high: dice 18, seven above the middle. The board has him answering Tess's move, so he is looking at the same thing she is."
    ],
    [
-    "He sets out to make it disappear before anyone asks.",
-    "A thinking move. Book 2 has him and Whitford already working around Kain."
+    "He moves to lock it down and does it badly: too late, and through official channels, so the cleanup makes paper of its own.",
+    "Skill very low: dice 2, pushed +1, eight below the middle. Timing a little low (dice 8, pushed -2). The board scores the move slightly bad for his side."
    ],
    [
-    "He moves too late and does it through official channels, so the cleanup leaves its own trail, and a few people in his own building notice.",
-    "Skill very low: dice 2, pushed +1, eight below the middle. Timing a little low (dice 8, pushed -2). Notice a little high (dice 14), charisma a little low (dice 7)."
+    "His fix is to hand the site to Whitford's police to seal. A few people in his own building notice.",
+    "Notice a little high (dice 14), charisma a little low (dice 7). Whitford is my choice, to fit what this piece does later."
    ],
    [
     "He comes out of it less sharp than he went in.",
-    "The board scores the move as slightly bad for his side. A very low result takes a point off the stat it drew on: his intelligence drops by one."
-   ]
-  ]
- },
- "3": {
-  "fixed": "The squad's second step. It does not answer the other side's challenge and leaves the squad a little more exposed. A thinking move.",
-  "beat": [
-   [
-    "That afternoon Leta starts planning the next march, with Victor beside her as a volunteer from his non-profit.",
-    "Leta won the roll for this piece (she and Victor both hold it), so it is her move and he is in it. Leta does not know who the squad are, so he is there as himself. Time and place are not rolled."
-   ],
-   [
-    "After turning the crowd back yesterday she is sure the worst is behind them, and she is wrong: she plans as if nothing has changed, when Kain's side now has her marked.",
-    "Insight very low: dice 2, pushed +1, eight below the middle. The board agrees: the move ignores the challenge in front of it and scores slightly bad."
-   ],
-   [
-    "She is not timid about it, and the plan itself is well made.",
-    "Nerve a little high (dice 14, pushed +2). Skill a little high (dice 13, pushed +1). Neither cleared the bar, so this is shading."
-   ],
-   [
-    "She and Victor get on easily, and she comes away liking him more.",
-    "Regard with Victor high: dice 17, six above the middle. It cleared the bar because regard matters more to Victor. Their regard goes up one. Trust was a little high too (dice 15)."
-   ],
-   [
-    "Her judgment is a little worse for it.",
-    "A very low result takes a point off the stat it drew on: her wisdom drops by one."
+    "A very low result takes a point off the stat it drew on: his intelligence drops by one."
    ]
   ],
-  "rests_on": "Book 2: Leta stepping in front of Ruth and turning the crowd, Webb walking with no indictment, and Kain wanting the protesters dealt with for good.",
-  "rests_why": "Your rule that every scene relies on an earlier one. All three are in the Book 2 story as it stands.",
-  "touches": "Move 2 had the other side fumbling. Here the squad's side fails to see it is being answered at all.",
-  "touches_why": "Move 2 was the challenge on the board. This move walks past it."
+  "honors_from": "He is answering Tess. She is reaching for the proof, and he is standing in front of it.",
+  "honors_from_why": "The board: this pawn steps up to challenge the one Tess moved.",
+  "honors_to": "Putting Whitford's people on that site is what later holds up Whitford's finishing blow.",
+  "honors_to_why": "The board: this pawn steps forward next move, never moves again, and guards the square the queen mates on at 28. Whitford holds that queen.",
+  "rests_on": "Book 2: the lab under TRIOMF burning, and the Secretary and Whitford already working around Kain.",
+  "rests_why": "Your rule that every scene relies on an earlier one. Both are in the Book 2 story as it stands."
+ },
+ "3": {
+  "fixed": "The squad's second step. It props up the first one and leaves the squad's own flag a little more exposed. A thinking move.",
+  "from_board": "It backs up move 1: this pawn steps up to protect the pawn Tess advanced, now that it is challenged.",
+  "beat": [
+   [
+    "That afternoon Leta starts planning a march on the sealed TRIOMF site, to demand to know what burned there. Victor is beside her as a volunteer from his non-profit.",
+    "Leta won the roll for this piece (she and Victor both hold it), so it is her move and he is in it. Leta does not know who the squad are, so he is there as himself. The board has this move propping up Tess's, so the march goes where Tess is reaching."
+   ],
+   [
+    "She is sure the city is with them after yesterday. She is wrong about how it will look: a crowd pushing at a police line is exactly the picture the other side needs.",
+    "Insight very low: dice 2, pushed +1, eight below the middle. The board scores the move slightly bad for the squad."
+   ],
+   [
+    "She isn't timid about it, and the plan itself is well made.",
+    "Nerve a little high (dice 14, pushed +2). Skill a little high (dice 13, pushed +1). Shading only."
+   ],
+   [
+    "She and Victor get on easily, and she comes away liking him more. Her judgment is a little worse for the day.",
+    "Regard with Victor high: dice 17, six above the middle; their regard goes up one. A very low result takes a point off the stat it drew on: her wisdom drops by one."
+   ]
+  ],
+  "honors_from": "It backs Tess. She wants the proof, and Leta puts a crowd behind the same question.",
+  "honors_from_why": "The board: this pawn protects the one Tess moved.",
+  "honors_to": "It opens the squad's good name to attack, and that opening is the way Whitford comes in later.",
+  "honors_to_why": "The board: this move loosens the squares around the squad's own flag. Seven moves later the pawn is traded off, and the line it opened is the one the enemy queen comes in on at 16. Whitford holds that queen. The flag standing for the squad's good name is my fill.",
+  "rests_on": "Book 2: Leta turning the crowd back, Webb walking with no indictment, and the lab under TRIOMF.",
+  "rests_why": "Your rule that every scene relies on an earlier one. All three are in the Book 2 story as it stands."
  }
 }
