@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 154 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 155 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,14 +15,14 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 17 | 5 | 8 |
-| 100-12 | Ahdia Bacchus | 38 | 8 | 48 |
+| 100-12 | Ahdia Bacchus | 39 | 8 | 48 |
 | 100-16 | Ben Bukowski | 6 | 1 |  |
-| 100-19 | Tess Whitford | 35 | 2 | 5 |
+| 100-19 | Tess Whitford | 36 | 2 | 5 |
 | 100-20 | Victor Hernandez | 9 | 2 | 1 |
 | 100-21 | Leah Turner | 5 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 7 | 2 | 12 |
-| 100-32 | Chief John Whitford | 7 | 1 | 1 |
+| 100-32 | Chief John Whitford | 8 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 1 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda | 3 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 8 |  | 1 |
@@ -36,7 +36,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 12 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 13 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 3 |  | 3 |
 | 180-5 | Regular police officers | 3 |  |  |
 | 180-12 | Cosmic beings | 1 |  |  |
@@ -83,7 +83,7 @@
 | 410-27 | The community center, Old Caledonia | 3 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
 | 410-P25 | The courthouse | 3 |  |  |
-| 410-P27 | The strip club where Tess works | 1 |  |  |
+| 410-P27 | The strip club where Tess works | 2 |  |  |
 
 ## 420 Places: homes
 
@@ -148,6 +148,7 @@
 |---|---|---|---|---|
 | 740-P3 | Yasser Arafat | 1 |  |  |
 | 740-P4 | Saddam Hussein | 1 |  |  |
+| 740-P5 | Page Six | 1 |  |  |
 
 ## 810 Themes
 
@@ -292,7 +293,8 @@
 - B-0826: Move 4, squad follows Victor's talk with Korede. Leah appears, says she is going to "save him from Victor", and asks if he needs a ride anywhere. She drives a shitty old Beetle; Victor's joke is something about out of the frying pan, into the emissions violation. Korede asks her to drive him to Leta (Claude's reading of 'he asks to drive her to Leta'), who is somewhere a protest organizer would be. When they get there Leta hints that she remembers; Korede is none the wiser. What she remembers is read by Claude as the squad's faces from the unmasking, told to Joe and not confirmed.
 - B-0827: Joe cleared move 3 after reading move 3, squad (Victor and Korede at the community center) with its five rater notes, and answered none of the notes. Move 3, villains stands under B-0803 without Joe reading it. Joe also asked to be asked the locations of the next several scenes ahead of time, with who is in each and what the board says.
 - B-0828 (changed in part by B-0829): A maybe of Joe's, after being at a loss for it: move 5, squad is between Tess and Ahdia, about Leta. No place given; the players pick one (Claude's call, told to Joe).
-- B-0829: Move 5, squad, between Tess and Ahdia about Leta, is at the strip club. Tess is there but she is not dancing; she is actually the bouncer.
+- B-0829 (changed in part by B-0830): Move 5, squad, between Tess and Ahdia about Leta, is at the strip club. Tess is there but she is not dancing; she is actually the bouncer.
+- B-0830: Two lines of Joe's for move 5, squad at the strip club: "I thought you were a dancer." "That was just for Page Six, for dad." Speakers read by Claude as Ahdia, then Tess.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

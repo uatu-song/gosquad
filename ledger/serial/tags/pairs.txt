@@ -418,3 +418,5 @@ B-0826 LEAH LETA >3 | When Leah brings Korede to her, Leta hints that she rememb
 B-0826 KOREDE LETA >3 | He is taken to her, and is none the wiser about her hint.
 B-0828 AHDIA TESS >3 | A maybe: move 5, squad is the two of them talking about Leta.
 B-0829 AHDIA TESS >3 | They talk at the strip club, where Tess is the bouncer that night and not dancing.
+B-0830 AHDIA TESS >3 | "I thought you were a dancer." "That was just for Page Six, for dad." (Speakers are the Book 3 thread's reading.)
+B-0830 TESS WHITFORD >3 | Her dancing was just for Page Six, for him.

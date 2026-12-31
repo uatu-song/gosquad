@@ -481,6 +481,7 @@ R M14:6 which is worse than throwing it
 R M19:5 carrying Kain's coat
 P* M19:8 Yes, sir.
 R M19:13 He's not even
+R B-0830@3 That was just for Page Six, for dad
 N What the shame drives Tess to do after move 19 is not set.
 = letadeath|710|Leta's death in Book 3
 J B-0154 "Primarily to set up the emotional toil of her death in book 3"
