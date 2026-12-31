@@ -2642,3 +2642,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The reason the squad cannot translocate to the truck after the lab: FAERIS is needed for Ryu's interface with Eidolon (B-0648, B-0649), and the interface burns it out. Joe's answer in place of Claude's two options (a moving target; the drone stays in the lab). SETUP: the drone carries the squad in and carries the interface. PAYOFF: reaching Eidolon costs them the drone, so the run to the truck is on foot (B-0654, B-0656). Which drone burns out, and for how long, is open.
 
 **Filed:** MECHANICS:MEC-FAERIS-TELEPORT; amends B-0649
+
+## 2026-12-31: Leah is blind for the run once the drone burns out (B-0658)
+
+**Joe, verbatim:** "1"
+
+**Ruled:** Chosen by Joe (Claude's option 1): there is one drone and one cost. Leah's eyes through the FAERIS (B-0651) get the squad into the lab; when the interface burns the drone out (B-0657) she is blind for the run. The squad have only each other on the earpieces, doing what they did before they had any of this. SETUP: Leah as their eyes from the MCC. PAYOFF: the run to the truck with no help from above.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0651
