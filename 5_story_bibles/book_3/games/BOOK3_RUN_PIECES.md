@@ -118,7 +118,7 @@ The first line is what others see, the second what they do, the third what they 
 **Leta** (+19.9)
 - b2 pawn: Steps up at 6.
 - a2 pawn: Gets in the way, wins something at 15 and is spent for it.
-- g2 pawn: Shared with Tess.
+- g2 pawn: Answers for the piece beside it. Shared with Victor.
 
 **Korede** (-2.3)
 - d2 pawn: One small step at 7.
