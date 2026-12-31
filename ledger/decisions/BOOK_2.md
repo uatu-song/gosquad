@@ -2698,3 +2698,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** After Leta stops the crowd of racists among the marchers (34), the police arrive ('The police arrive?', Joe's question mark), Whitford among them, looking for the Go Squad. They cannot find them, because the team have stripped off their masks and gear and are people in t-shirts in a march (B-0535). This is where not being known saves them, in Joe's mind; he questions why the midday version at 24 (B-0529, worded by Claude) is a thing at all. SETUP: Kain, Whitford and the Secretary do not know who the squad are; Kain's speech against masks (12); gear off at the unmasking (32). PAYOFF: Whitford walks through the march looking for masked terrorists and passes them.
 
 **Filed:** book-level; amends B-0529
+
+## 2026-12-31: The midday 'they cannot see the win' version is cut (B-0667)
+
+**Joe, verbatim:** "midday version is cut. I don't even get why it's in there. Does it represent something from the chess?"
+
+**Ruled:** The midday version (at 24 the enemy does not finish the squad because they do not know who or where they are, B-0529) is cut. Not being known pays off once, at night, when Whitford arrives and cannot find the unmasked squad (B-0666). Why the enemy does not finish at 24 rests on the split alone: Kain wants the protesters killed and Whitford and the Secretary will not go that far (B-0528, B-0618).
+
+**Filed:** book-level; replaces B-0529
