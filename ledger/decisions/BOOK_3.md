@@ -761,3 +761,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The thread Joe is in works one move at a time with him and runs nothing ahead while he is on a move. Replaces the part of B-0794 that had the next move started in the same thread.
 
 **Filed:** book-level; amends B-0794
+
+## 2026-12-31: How deep the villains' side goes (B-0803)
+
+**Joe, verbatim:** "Okay, for the sake of efficiency, I'm not very interested in the minutia of the villains side. As long as it's continual, consistent with character and as compelling as it needs to be, we don't have to go in as deep as the squad side. Serviceable for now is good and we'll tweak retroactively as needed."
+
+**Ruled:** The villains' half of each move is not worked in the detail the squad's half gets. It has to be continual, consistent with character and as compelling as it needs to be. Serviceable stands for now, and it is tweaked later as needed.
+
+**Filed:** book-level
