@@ -2006,3 +2006,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ruth's journey (locked, B-0504) is what everything else in the back of Book 2 needs to orbit around and support. Other characters' beats from here to the end are placed to serve it, not treated as open questions of equal weight.
 
 **Filed:** ARCS:CHR-RUTH
+
+## 2026-12-30: Ruth disbands the squad as her last words before they go (B-0556)
+
+**Joe, verbatim:** "She can't disband the squad and then continue brainstorming at the academy. She has to disband as the very last thing she says to the squad before they head to face danger. And what is it that they're even doing? Overwatch for the march on TRIOMF?"
+
+**Ruled:** Ruth cannot disband the squad and then go on brainstorming at the academy. The disbanding is the very last thing she says to the squad before they head out to face danger. So in the 23-24 chapter the order is: notes, the recording, the plan, gearing up, and then her disbanding as her final words to them. Joe also asked what the squad are heading out to do (overwatch for the march on TRIOMF?); not ruled; the proposed shots hold it as going back to the march.
+
+**Filed:** ARCS:CHR-RUTH, CHAPTERS:CH-2-24
