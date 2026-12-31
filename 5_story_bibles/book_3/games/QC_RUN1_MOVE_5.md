@@ -9,10 +9,10 @@ White's g2 pawn goes one step. Quiet: it touches nobody, takes nothing, and is w
 Cost very high (+9), the one big result. Charisma high (+6). Notice high (+4). Skill a little high (+3). Nerve low (-5). Timing a little low (-3). Insight a little low (-1). Luck a little low (-1). With Korede: regard high (+7), trust a little high (+2). Changes: Victor's morale drops 3; his regard for Korede rises 1.
 
 ## The author's setting (fixed)
-Victor goes back to the community center. Korede is there waiting for him to talk. This can be the start of a mentoring relationship between them.
+Victor goes back to the community center. Korede is there waiting for him to talk. This can be the start of a mentoring relationship between them. The author added later: "let's make it so sthat Leah was at the community center all along, coming with Victor from the penthouse meeting. She does community service work (idk) while she let's the boys talk."
 
 ## The story reading
-Late the same day as the penthouse meeting. The evening crowd is drifting in.
+Late the same day as the penthouse meeting. The evening crowd is drifting in. Victor and Leah have come straight from the penthouse together. She goes off to help out in another part of the building, where she can't hear them, and lets the two of them talk.
 
 1. Korede has been waiting by the front desk. Victor guesses he's come about the borrowed tux and tells him to keep it. Korede says it isn't about that.
 2. Victor doesn't ask what's wrong. He points him at a stack of rice sacks from the food drive, says being the boss means he gets the doors, and walks beside him to the back room.
@@ -24,7 +24,7 @@ Late the same day as the penthouse meeting. The evening crowd is drifting in.
 8. Korede asks what you do if the person isn't stuck but just won't leave. Victor hasn't got a move for that and says so. He's never managed it either. Korede says he wanted them to go home, and stops there. Neither of them says Leta's name.
 9. Korede says he's glad Victor wasn't there yesterday, because that's why he could come to him. He tells him not to feel bad about missing it. Victor says "Okay" to the rice.
 10. Korede puts the dropped sack back on the stack, says he'll be back for the rest, and goes.
-11. Alone, Victor tries to lift a sack, can't, and sits down on it holding his side. Someone calls his name from the front. He stays where he is.
+11. Alone, Victor tries to lift a sack, can't, and sits down on it holding his side. Leah calls his name from the front. He stays where he is a moment longer.
 
 **How the dice read**
 - **Cost, very high:** Victor could have said "me too" and can't. He lets a scared kid think the man who marched beside him stayed home, and then gets forgiven for it. The lie is now the reason Korede feels safe with him. This morning he berated Ahdia for lying to people who trusted her.

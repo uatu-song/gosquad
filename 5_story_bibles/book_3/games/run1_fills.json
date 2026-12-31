@@ -705,8 +705,8 @@
   "fixed": "A small quiet step at home that touches nobody and leaves the squad's flag a little less covered. A thinking move.",
   "beat": [
    [
-    "Late the same day. Korede is waiting at the community center. Victor guesses it's about the borrowed tux. It isn't.",
-    "Joe: \"Korede is there waiting for him to talk.\" Insight a little low.",
+    "Late the same day. Victor and Leah come from the penthouse together, and she goes off to help out in another part of the building. Korede is waiting. Victor guesses it's about the borrowed tux. It isn't.",
+    "Joe: \"Korede is there waiting for him to talk.\" Insight a little low. Joe: \"Leah was at the community center all along, coming with Victor from the penthouse meeting.\"",
     [
      "Victor",
      "Korede"
@@ -756,7 +756,9 @@
   "rests_why": "Book 2, and move 2.",
   "honors_to": "Korede is coming back, and trusts Victor because of a lie.",
   "honors_to_why": "The board: at 10 this pawn hits back and opens that side further, and at 26 it is taken.",
-  "present": [],
+  "present": [
+   "Leah"
+  ],
   "rulings": [
    "\"Victor goes back to the community center. Korede is there waiting for him to talk.\"",
    "\"this can be the start of a mentoring relationship between them\"",
@@ -1015,8 +1017,8 @@
   "fixed": "The squad's first real piece comes out and goes to the edge, where it has little to do. A small mistake. A nimble move.",
   "beat": [
    [
-    "Leah turns up at the center, tells Korede she's here to save him from Victor, and asks if he needs a ride anywhere. He asks her to take him to Leta.",
-    "Joe: \"Leah appears and says she's going to \"save him from Victor\" and asks if he needs a ride anywhere.\"",
+    "Leah has been at the center all along. Now she's all done and ready to go. She tells Korede she's going to save him from Victor, and asks if he needs a ride anywhere. He asks her to take him to Leta.",
+    "Joe: \"Then she's all done, ready to go, offers Korede a ride.\"",
     [
      "Korede",
      "Leah",
