@@ -729,3 +729,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 1 of the actual run goes back to the scene Joe ruled in the test (B-0736 to B-0750): same night Book 2 ends, not quite morning; Tess alone to digest it; her father texts and she ignores it; Ruth's text calls the team to the penthouse and Tess answers at once. The courthouse records scene is out. The dice stay this run's (Claude's reading). The marriage thought (B-0796, a maybe) was given for the courthouse scene and has no place now; Joe has not withdrawn it.
 
 **Filed:** ARCS:CHR-TESS; amends B-0794, B-0795, B-0796
+
+## 2026-12-31: Leta is working the night of move 1 (B-0798)
+
+**Joe, verbatim:** "Leta shouldn't be there. They were both at the protest. Leta's an organizer. She's not sleeping that night. She's working. Tess is alone with her thoughts."
+
+**Ruled:** Leta is not at the apartment in move 1. She and Tess were both at the protest; Leta is an organizer, not sleeping that night but working. Tess is alone with her thoughts.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-0797
