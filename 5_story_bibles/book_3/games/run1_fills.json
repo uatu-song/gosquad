@@ -779,14 +779,17 @@
     "The Secretary, after hours in his new office at police headquarters, sits with the police lieutenant whose whole shift was pulled off the convention hall hours before Geneva Windrow was shot. He never mentions it. He remarks that men with something on file get looked after.",
     "Nerve high, timing high. Book 2: the shift was pulled by the chief's office.",
     [
-     "Secretary of Defense"
+     "Secretary of Defense",
+     "Lieutenant"
     ]
    ],
    [
     "The lieutenant brings it up himself. The next morning a staffer takes his sworn statement that the order came from the chief's office, and seals it. He doesn't like the Secretary. He signs for his pension and his safety. The statement doesn't say who gave the order, and the Secretary's name is on none of it.",
     "Charisma low, skill a little low.",
     [
-     "Secretary of Defense"
+     "Secretary of Defense",
+     "Lieutenant",
+     "Staffer"
     ]
    ],
    [
