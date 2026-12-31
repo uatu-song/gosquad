@@ -12862,11 +12862,10 @@
 "code": "920-P174",
 "at": "T5.2110.042",
 "how": "order",
-"title": "Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth",
+"title": "Leta is petrified and Korede cries hysterically beside Tess, who is not changed and does not know why",
 "why": "M21 8 and 9",
 "by": [
-"B-0525",
-"B-0511"
+"B-0525"
 ],
 "part": [],
 "seen": [
@@ -12982,6 +12981,22 @@
 "100-21",
 "100-20",
 "100-16"
+],
+"seen": []
+},
+{
+"code": "920-P187",
+"at": "T5.2110.061~2899.919",
+"how": "span",
+"title": "Tess realizes she is responsible for Ruth's state of mind",
+"why": "move 23, as the recording plays; not ratified as beats yet",
+"by": [
+"B-0511",
+"B-0543"
+],
+"part": [
+"100-19",
+"100-2"
 ],
 "seen": []
 },

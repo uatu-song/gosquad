@@ -2082,7 +2082,7 @@
 920	P171	r_letastepsin		Event: Leta steps in front of the people turning on Ruth, and they back off
 920	P172	b_marchsets		Event: The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front
 920	P173	b_marchturns		Event: Eidolon passes through the march, and the people Victor and Ben come to help turn on them
-920	P174	b_infected		Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth
+920	P174	b_infected		Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and does not know why
 920	P175	b_tesssaves		Event: Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta
 920	P176	r_enemysplit		Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning
 920	P177	r_outfits		Event: Ahdia brings the squad a change of clothes, and it is pajamas or something like it
@@ -2095,3 +2095,4 @@
 920	P184	b_lowest		Event: Tess brings Victor and Ben home bloody, and Ruth cannot help them
 920	P185	b_suspended		Event: The Secretary of Defense suspends Bourn's agency
 920	P186	r_squadlearns		Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does
+920	P187	r_tessrealizes		Event: Tess realizes she is responsible for Ruth's state of mind

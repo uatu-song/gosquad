@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (214)
+## In the ratified shots (210)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -199,29 +199,25 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.500.038 | move 21 8 | Relationship | cannot reach him | Korede Owolowo |
 | 100-19.2.b00.600.042 | move 21 8 | Acts | tries to get through to them |  |
 | 100-19.2.b00.230.004 | move 21 9 | Body | not changed |  |
-| 100-19.2.b00.240.008 | move 21 9 | Mind | sees what she did |  |
-| 100-19.2.b00.500.039 | move 21 9 | Relationship | she failed her | Ruth Carter |
 | 100-19.2.b00.600.043 | move 21 9 | Acts | looks up |  |
-| 100-19.2.b00.620.011 | move 21 9 | Knows | what the drone would have been doing over Ruth |  |
-| 100-19.2.b00.800.023 | move 21 9 | Theme | what she took off Ruth | Team and chosen family |
+| 100-19.2.b00.620.011 | move 21 9 | Knows | not what the drone holding over her means |  |
 | 100-19.2.b00.300.013 | move 21 10 | Uses ability | in the dark the squad works in | Hand to hand fighting |
 | 100-19.2.b00.310.003 | move 21 10 | Ability limit | cannot bring Leta or Korede back |  |
-| 100-19.2.b00.500.040 | move 21 10 | Relationship | she comes for them | Victor Hernandez, Ben Bukowski |
+| 100-19.2.b00.500.039 | move 21 10 | Relationship | she comes for them | Victor Hernandez, Ben Bukowski |
 | 100-19.2.b00.600.044 | move 21 10 | Acts | goes, then gets the two of them out |  |
-| 100-19.2.b00.800.024 | move 21 10 | Theme | she leaves the two she loves to save two of hers | Choosing what to do with power |
-| 100-19.2.b00.800.025 | move 21 10 | Theme | goes to the squad | Team and chosen family |
+| 100-19.2.b00.800.023 | move 21 10 | Theme | she leaves the two she loves to save two of hers | Choosing what to do with power |
+| 100-19.2.b00.800.024 | move 21 10 | Theme | goes to the squad | Team and chosen family |
 | 100-19.2.b00.400.018 | move 22 5 | Speaks | "Ruth!" |  |
-| 100-19.2.b00.500.041 | move 22 5 | Relationship | she brings them home | Victor Hernandez, Ben Bukowski |
+| 100-19.2.b00.500.040 | move 22 5 | Relationship | she brings them home | Victor Hernandez, Ben Bukowski |
 | 100-19.2.b00.600.045 | move 22 5 | Acts | lands with Victor and Ben |  |
 | 100-19.2.b00.400.019 | move 22 6 | Speaks | questions, shouted |  |
-| 100-19.2.b00.500.042 | move 22 6 | Relationship | she calls and gets nothing | Ruth Carter |
+| 100-19.2.b00.500.041 | move 22 6 | Relationship | she calls and gets nothing | Ruth Carter |
 | 100-19.2.b00.600.046 | move 22 6 | Acts | holds a towel on Victor, shouts questions |  |
-| 100-19.2.b00.240.009 | move 22 9 | Mind | blames herself |  |
-| 100-19.2.b00.500.043 | move 22 9 | Relationship | she sees what she did | Ruth Carter |
-| 100-19.2.b00.600.047 | move 22 9 | Acts | looks from Ruth to the drone at her own shoulder |  |
-| 100-19.2.b00.620.012 | move 22 9 | Knows | what is wrong with Ruth, and whose fault it is |  |
+| 100-19.2.b00.500.042 | move 22 9 | Relationship | she sees her and does not understand | Ruth Carter |
+| 100-19.2.b00.600.047 | move 22 9 | Acts | looks at Ruth in the corner |  |
+| 100-19.2.b00.620.012 | move 22 9 | Knows | not what she is looking at |  |
 
-## Rulings (83)
+## Rulings (84)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -292,7 +288,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.065 | B-0495, changed in part by B-0509, holding idea | Ruled | Holding ('Let's say'): Victor and Ben serve as overwatch for another Isaiah Bennett march organized by Leta. Tess and Korede are by Leta's side. Joe asked whether it tracks; Korede's presence is shown to him against the earlier ruling that his last Book 2 scene comes after the ball, and awaits his word. | Victor Hernandez, Ben Bukowski, Leta Owolowo, Korede Owolowo, Isaiah Bennett, The policeman's ball, Event: Eidolon passes through the march, and the people Victor and Ben come to help turn on them |
 | 100-19.2.r00.900.066 | B-0496, changed in part by B-0520 | Ruled | SETUP (stated by Joe as such): the Isaiah Bennett march of moves 20-21 may need a setup, mentioned by Leta to Tess in one of their interactions. PAYOFF: the march itself, where Victor and Ben are overwatch and civilians turn on them (B-0495, B-0472). Which Leta and Tess interaction carries it is not placed. | Leta Owolowo, Ben Bukowski, Victor Hernandez, Isaiah Bennett, The march |
 | 100-19.2.r00.900.067 | B-0510 | Ruled | There is lots of leeway in what the infected crowd does and sees, because the mob will not remember anything after the squad neutralize Eidolon, at least for the conclusion of this book. (Covers Leta and Korede turning on Tess, and what the crowd sees at the unmasking.) | Eidolon, The Go Squad, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Korede Owolowo, Leta Owolowo, Event: The squad neutralize Eidolon, and the mob remembers nothing |
-| 100-19.2.r00.900.068 | B-0511, series | Ruled | A step further than detection (B-0478): with its field adaptive abilities FAERIS can prevent, not neutralize, Eidolon from infecting someone it protects. Joe notes field adaptive abilities are the magic wand so far. Two uses: it keeps the heroes unimpaired in that moment, and it makes Tess realize how she failed Ruth (SETUP: Tess takes her drone off Ruth at move 19; PAYOFF: Tess's realization). | Eidolon, Translocation (FAERIS), Ruth Carter, FAERIS, FAERIS's field adaptive abilities (limited range), Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth |
+| 100-19.2.r00.900.068 | B-0511, series | Ruled | A step further than detection (B-0478): with its field adaptive abilities FAERIS can prevent, not neutralize, Eidolon from infecting someone it protects. Joe notes field adaptive abilities are the magic wand so far. Two uses: it keeps the heroes unimpaired in that moment, and it makes Tess realize how she failed Ruth (SETUP: Tess takes her drone off Ruth at move 19; PAYOFF: Tess's realization). | Eidolon, Translocation (FAERIS), Ruth Carter, FAERIS, FAERIS's field adaptive abilities (limited range), Event: Tess realizes she is responsible for Ruth's state of mind |
 | 100-19.2.r19.900.069 | B-0512 | Ruled | Tess's line to her drone at move 19 is Joe's, replacing Claude's ('She's fine. It's one night.'): "She'll be fine, we'll be right back, we have to [whatever reason she feels compelled to peel away]". The bracket is his placeholder; the reason is not written. SETUP for Tess realizing she failed Ruth (B-0511). | Ruth Carter, FAERIS, Tess's own FAERIS drone |
 | 100-19.2.r19.900.070 | B-0514, changed in part by B-0515 | Ruled | Claude's shot at the end of move 19 (the drone heads back toward CADENS before Tess tells it to and leaves her behind) is taken back: it complicates things unnecessarily. Instead the drone teleports Tess somewhere on her order and stays with her. So it is with Tess, not Ruth, through move 20, and with her at move 21. | Translocation (FAERIS), Ruth Carter, CADENS |
 | 100-19.2.r19.900.071 | B-0515, changed in part by B-0517 | Ruled | Joe repeated his instruction after Claude applied it only to the end of the move. Read now as covering the whole move: the drone never goes off without Tess. On the rooftop across from CADENS, on her order, it teleports her with it to where she needs to be; at the end it teleports her out again. Which 'her' he means (Tess or Ruth) was asked. | Ruth Carter, CADENS |
@@ -302,12 +298,13 @@ Beats and rulings, not finished pages.
 | 100-19.2.r20.900.075 | B-0519 | Ruled | SETUP: back at CADENS, Tess glimpses Jericho doing something that he did not expect her to see, but which means nothing to her. What he is doing is not given. PAYOFF: not named yet. | Dr. Jericho, CADENS |
 | 100-19.2.r00.900.076 | B-0520, holding idea | Ruled | Holding (asked as a question by Joe): after CADENS the drone teleports Tess home, to Leta. Leta says something like 'hey hon, ready to go to the march?'. This is the Leta-to-Tess mention of the march (SETUP, B-0496), and it leads straight into the march as the next thing. Whether move 21 is therefore the march was asked of Joe. | Leta Owolowo, CADENS, The march, Event: The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front |
 | 100-19.2.r00.900.077 | B-0521, changed in part by B-0522 | Ruled | It should just be one march from here: the march Leta asks Tess about (B-0520) and the climax march are the same march (to TRIOMF headquarters, B-0509). Resolves 'one too many march scenes' (B-0497). Joe also asks whether the rest of the way can be part of one day; asked, not ruled. | TRIOMF, TRIOMF and what Kain runs through it, everything, Leta Owolowo, The march, The one march to TRIOMF headquarters, TRIOMF headquarters, the tower at the end of the street, Event: The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front |
-| 100-19.2.r00.900.078 | B-0525 | Ruled | Changes B-0508: when Eidolon's infection takes them at the march, Leta and Korede do not attack Tess. Leta is petrified and Korede cries hysterically. | Leta Owolowo, Korede Owolowo, Eidolon, The march, Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth |
+| 100-19.2.r00.900.078 | B-0525 | Ruled | Changes B-0508: when Eidolon's infection takes them at the march, Leta and Korede do not attack Tess. Leta is petrified and Korede cries hysterically. | Leta Owolowo, Korede Owolowo, Eidolon, The march, Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and does not know why |
 | 100-19.2.r21.900.079 | B-0527 | Ruled | Move 21 (the march sets off and the people beside them turn; eleven shots, with Leta petrified and Korede crying) is ratified as laid out, on Joe's 'Go', read by Claude as ratify and move on. Claude's holding picks inside stay marked. | Korede Owolowo, Leta Owolowo, The march |
-| 100-19.2.r23.900.080 | B-0542 | Ruled | In move 23: once Ruth hears Tess say she tried getting her at CADENS but saw what she saw instead, Ruth tells them all what Jericho told her. Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect: it looks like a mist. Ruth's line: "That. That's Eidolon.", confirming what she learned from Jericho. She is still in a trembling state. PAYOFF of the FAERIS recording (B-0517) and of Jericho naming Eidolon to Ruth at move 19. So from 23 the whole squad knows the name and what it does. | Ruth Carter, Eidolon, Dr. Jericho, CADENS, FAERIS, Eidolon as a mist, what FAERIS can detect, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does |
-| 100-19.2.r00.900.081 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.082 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.083 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r23.900.080 | B-0542, changed in part by B-0543 | Ruled | In move 23: once Ruth hears Tess say she tried getting her at CADENS but saw what she saw instead, Ruth tells them all what Jericho told her. Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect: it looks like a mist. Ruth's line: "That. That's Eidolon.", confirming what she learned from Jericho. She is still in a trembling state. PAYOFF of the FAERIS recording (B-0517) and of Jericho naming Eidolon to Ruth at move 19. So from 23 the whole squad knows the name and what it does. | Ruth Carter, Eidolon, Dr. Jericho, CADENS, FAERIS, Eidolon as a mist, what FAERIS can detect, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does |
+| 100-19.2.r23.900.081 | B-0543 | Ruled | PAYOFF placed by Joe: Tess realizes she is responsible for Ruth's state of mind at move 23, when the recording plays and Ruth names Eidolon. SETUP: she took her drone off Ruth at move 19 (B-0511, B-0512). Claude had placed the realization in ratified moves 21 and 22; those shots are changed so she does not understand yet. | Ruth Carter, Eidolon, Event: Tess realizes she is responsible for Ruth's state of mind |
+| 100-19.2.r00.900.082 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.083 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.084 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (28)
 

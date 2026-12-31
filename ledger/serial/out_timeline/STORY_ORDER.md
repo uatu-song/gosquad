@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 89 | 15 |  | 104 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 18 | 16 | 34 |
+| ruling only |  |  | 19 | 16 | 35 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1847,9 +1847,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M22 3 and 4; the same minutes as M21 6 and 7
 - Shown: Book 2 move 22 3-4 (The marchers, Ruth Carter)
 
-**T5.2110.042** Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth (920-P174; before/after only)
+**T5.2110.042** Leta is petrified and Korede cries hysterically beside Tess, who is not changed and does not know why (920-P174; before/after only)
 - Placed by: M21 8 and 9
-- Rulings: B-0525, B-0511
+- Rulings: B-0525
 - Shown: Book 2 move 21 8-9 (Leta Owolowo, Korede Owolowo, Tess Whitford)
 
 **T5.2110.050** Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta (920-P175; before/after only)
@@ -1870,6 +1870,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: move 23; not ratified as beats yet; Ahdia is not in the room
 - Rulings: B-0541, B-0542
 - Part of it, off the page: Ruth Carter, Tess Whitford, Leah Turner, Victor Hernandez, Ben Bukowski
+
+**T5.2110.061~2899.919** Tess realizes she is responsible for Ruth's state of mind (920-P187; somewhere between)
+- Placed by: move 23, as the recording plays; not ratified as beats yet
+- Rulings: B-0511, B-0543
+- Part of it, off the page: Tess Whitford, Ruth Carter
 
 **T5.2110.120~2899.930** Ruth disbands the squad (920-P154; somewhere between)
 - Placed by: move 24, moved there from 22; no beats yet

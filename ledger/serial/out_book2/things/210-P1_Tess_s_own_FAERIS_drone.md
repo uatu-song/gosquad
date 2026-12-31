@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (25)
+## In the ratified shots (24)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -30,7 +30,6 @@ Beats and rulings, not finished pages.
 | 210-P1.2.b00.600.007 | move 21 3 | Acts | over Tess, unseen |  |
 | 210-P1.2.b00.600.008 | move 21 9 | Acts | holds over her |  |
 | 210-P1.2.b00.610.009 | move 22 5 | Used | brings them in |  |
-| 210-P1.2.b00.610.010 | move 22 9 | Used | at her shoulder |  |
 
 ## Rulings (11)
 

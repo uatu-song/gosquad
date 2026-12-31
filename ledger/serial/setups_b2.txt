@@ -745,14 +745,16 @@ P* B-0506 Leah arrives with Ruth in move 29
 P* B-0501 Leah makes a surprise last-minute appearance
 N Joe first offered this as a maybe, then locked Ruth's journey with it in (B-0504). No beat yet. How Ruth gets the CR-7, and where she is when she has the flashback, are both open.
 = failedruth|710|Tess takes her drone off Ruth, then realizes she failed her
+J B-0543 "That's when she realizes she's responsible for Ruth's state of mind"
 J B-0511 "making Tess realize how she failed Ruth"
 J B-0512 "She'll be fine, we'll be right back"
 S* M19:4 She'll be fine, we'll be right back, we have to
 R* B-0511 prevent, not neutralize, Eidolon from infecting someone it protects
 R M20:8a Ruth is already gone
-P* M21:9 She understands what it would have been doing over Ruth
-R M22:9 She knows what she is looking at, and whose fault it is
-N The place of the realization is Claude's pick, ratified with the move. The reason Tess gives the drone is still a blank Joe left to fill.
+R M21:9 the drone is holding over her
+R M22:9 does not understand what she is looking at
+P* B-0543 Tess realizes she is responsible for Ruth's state of mind at move 23
+N Joe placed the realization at move 23, when the recording plays. No ratified beat yet. The reason Tess gives the drone is still a blank Joe left to fill.
 = recordingpays|710|The FAERIS recording of Eidolon teaches the team about it
 J B-0542 "Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect"
 J B-0517 "now they have a FAERIS recording and analysis of Eidolon for more information that the team learns about it"

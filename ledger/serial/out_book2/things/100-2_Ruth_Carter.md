@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (119)
+## In the ratified shots (117)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -98,23 +98,21 @@ Beats and rulings, not finished pages.
 | 100-2.2.b00.400.014 | move 20 10 | Speaks | their names |  |
 | 100-2.2.b00.600.022 | move 20 10 | Acts | says their names into the room |  |
 | 100-2.2.b00.800.004 | move 20 10 | Theme | nobody is there | Depression and isolation |
-| 100-2.2.b00.500.018 | move 21 9 | Relationship | she failed her | Tess Whitford |
-| 100-2.2.b00.610.010 | move 21 9 | Used | who was left without it |  |
 | 100-2.2.b00.220.004 | move 22 1 | Wears | has not changed out of the CADENS suit |  |
 | 100-2.2.b00.230.004 | move 22 1 | Body | has not slept |  |
 | 100-2.2.b00.240.004 | move 22 1 | Mind | torn over using it |  |
 | 100-2.2.b00.600.023 | move 22 1 | Acts | picks it up and puts it down |  |
-| 100-2.2.b00.500.019 | move 22 2 | Relationship | she does not knock | Ahdia Bacchus |
+| 100-2.2.b00.500.018 | move 22 2 | Relationship | she does not knock | Ahdia Bacchus |
 | 100-2.2.b00.600.024 | move 22 2 | Acts | stands at Ahdia's closed door with her hand raised, does not knock |  |
 | 100-2.2.b00.800.005 | move 22 2 | Theme | the door she does not knock on | Secrets and their cost |
 | 100-2.2.b00.600.025 | move 22 4 | Acts | watches from a couch, does not move |  |
 | 100-2.2.b00.620.009 | move 22 4 | Knows | what is happening to Victor and Ben, as it happens |  |
 | 100-2.2.b00.800.006 | move 22 4 | Theme | freeze | Fear response: fight, flight or freeze as fuel |
-| 100-2.2.b00.610.011 | move 22 5 | Used | called for |  |
+| 100-2.2.b00.610.010 | move 22 5 | Used | called for |  |
 | 100-2.2.b00.230.005 | move 22 6 | Body | hands shaking like the operatives' |  |
 | 100-2.2.b00.310.002 | move 22 6 | Ability limit | the doctor cannot work | Medicine |
 | 100-2.2.b00.400.015 | move 22 6 | Speaks | cannot answer one |  |
-| 100-2.2.b00.500.020 | move 22 6 | Relationship | she calls and gets nothing | Tess Whitford |
+| 100-2.2.b00.500.019 | move 22 6 | Relationship | she calls and gets nothing | Tess Whitford |
 | 100-2.2.b00.600.026 | move 22 6 | Acts | does not come |  |
 | 100-2.2.b00.800.007 | move 22 6 | Theme | the doctor freezes | Fear response: fight, flight or freeze as fuel |
 | 100-2.2.b00.800.008 | move 22 6 | Theme | the one thing she is for, and she can't | Worthy vs useful |
@@ -123,10 +121,10 @@ Beats and rulings, not finished pages.
 | 100-2.2.b00.310.003 | move 22 8 | Ability limit | does not do it yet |  |
 | 100-2.2.b00.600.027 | move 22 8 | Acts | backs away until she is in the corner |  |
 | 100-2.2.b00.800.009 | move 22 8 | Theme | backs into the corner | Avoidance vs action |
-| 100-2.2.b00.500.021 | move 22 9 | Relationship | she sees what she did | Tess Whitford |
-| 100-2.2.b00.610.012 | move 22 9 | Used | what she is looking at |  |
+| 100-2.2.b00.500.020 | move 22 9 | Relationship | she sees her and does not understand | Tess Whitford |
+| 100-2.2.b00.610.011 | move 22 9 | Used | in the corner |  |
 
-## Rulings (118)
+## Rulings (119)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -224,7 +222,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.092 | B-0505 | Ruled | Ruth's lowest point moves to move 22 and her disbanding of the squad moves to move 24. (Was: disbands at 22, B-0205 and B-0472; lowest point at 24, B-0500.) | The Go Squad, Disbanding the squad, Event: Tess brings Victor and Ben home bloody, and Ruth cannot help them, Event: Ruth disbands the squad |
 | 100-2.2.r00.900.093 | B-0506, changed in part by B-0507 | Ruled | Leah arrives with Ruth in move 29, the move where Ruth steps up. This places Leah's surprise return (B-0501) at 29, arriving together with Ruth. | Leah Turner, Event: Leah arrives with Ruth, still limping |
 | 100-2.2.r00.900.094 | B-0507 | Ruled | When Leah arrives with Ruth at move 29 she should still be limping but functional enough. CR-7 is not an instant cure. | Leah Turner, CR-7, Event: Leah arrives with Ruth, still limping |
-| 100-2.2.r00.900.095 | B-0511, series | Ruled | A step further than detection (B-0478): with its field adaptive abilities FAERIS can prevent, not neutralize, Eidolon from infecting someone it protects. Joe notes field adaptive abilities are the magic wand so far. Two uses: it keeps the heroes unimpaired in that moment, and it makes Tess realize how she failed Ruth (SETUP: Tess takes her drone off Ruth at move 19; PAYOFF: Tess's realization). | Tess Whitford, Eidolon, Translocation (FAERIS), FAERIS, FAERIS's field adaptive abilities (limited range), Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth |
+| 100-2.2.r00.900.095 | B-0511, series | Ruled | A step further than detection (B-0478): with its field adaptive abilities FAERIS can prevent, not neutralize, Eidolon from infecting someone it protects. Joe notes field adaptive abilities are the magic wand so far. Two uses: it keeps the heroes unimpaired in that moment, and it makes Tess realize how she failed Ruth (SETUP: Tess takes her drone off Ruth at move 19; PAYOFF: Tess's realization). | Tess Whitford, Eidolon, Translocation (FAERIS), FAERIS, FAERIS's field adaptive abilities (limited range), Event: Tess realizes she is responsible for Ruth's state of mind |
 | 100-2.2.r19.900.096 | B-0512 | Ruled | Tess's line to her drone at move 19 is Joe's, replacing Claude's ('She's fine. It's one night.'): "She'll be fine, we'll be right back, we have to [whatever reason she feels compelled to peel away]". The bracket is his placeholder; the reason is not written. SETUP for Tess realizing she failed Ruth (B-0511). | Tess Whitford, FAERIS, Tess's own FAERIS drone |
 | 100-2.2.r20.900.097 | B-0513 | Ruled | Move 20 (Eidolon takes Ruth inside CADENS; ten shots) is ratified as laid out. Ryu's and Ruth's lines there are Joe's to give when it is time. Claude's holding picks inside stay marked. | CADENS, Dr. Ryu Matsuda, Eidolon |
 | 100-2.2.r19.900.098 | B-0514, changed in part by B-0515 | Ruled | Claude's shot at the end of move 19 (the drone heads back toward CADENS before Tess tells it to and leaves her behind) is taken back: it complicates things unnecessarily. Instead the drone teleports Tess somewhere on her order and stays with her. So it is with Tess, not Ruth, through move 20, and with her at move 21. | Tess Whitford, Translocation (FAERIS), CADENS |
@@ -238,16 +236,17 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.106 | B-0537, changed in part by B-0539, holding idea | Ruled | Holding ('I think 3', of three readings Claude offered): moves 25 to 26 are Ahdia-Prime's move. Unseen, she draws Eidolon off Ruth at a cost to herself; the squad think they have just watched Ahdia overreach and fall. Keeps the Dec 29 reading (looks like a mistake, is a sacrifice play, B-0207) with Prime in place of our Ahdia. OPEN PROBLEM named by Joe: what Eidolon even looks like trying to destroy someone. | Diana (Ahdia Prime), Ahdia Bacchus, Eidolon, The Go Squad, Event: Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell |
 | 100-2.2.r22.900.107 | B-0540 | Ruled | Move 22 (Ruth's lowest point; ten shots) is ratified as laid out. Claude's holding picks inside stay marked, including Kain's half (the Secretary of Defense suspends Bourn's agency). | Harding Kain, Director Harriet Bourn, The Secretary of Defense |
 | 100-2.2.r23.900.108 | B-0541, changed in part by B-0542 | Ruled | Moves 23 (they compare notes and it clicks) and 24 (Ruth disbands them; the enemy fails to finish) should be the same chapter. Move 23's shots were met with 'okay'. | Disbanding the squad, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does |
-| 100-2.2.r23.900.109 | B-0542 | Ruled | In move 23: once Ruth hears Tess say she tried getting her at CADENS but saw what she saw instead, Ruth tells them all what Jericho told her. Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect: it looks like a mist. Ruth's line: "That. That's Eidolon.", confirming what she learned from Jericho. She is still in a trembling state. PAYOFF of the FAERIS recording (B-0517) and of Jericho naming Eidolon to Ruth at move 19. So from 23 the whole squad knows the name and what it does. | Tess Whitford, Eidolon, Dr. Jericho, CADENS, FAERIS, Eidolon as a mist, what FAERIS can detect, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does |
-| 100-2.2.r00.900.110 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.111 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.112 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.113 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.114 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.115 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.116 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.117 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.118 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r23.900.109 | B-0542, changed in part by B-0543 | Ruled | In move 23: once Ruth hears Tess say she tried getting her at CADENS but saw what she saw instead, Ruth tells them all what Jericho told her. Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect: it looks like a mist. Ruth's line: "That. That's Eidolon.", confirming what she learned from Jericho. She is still in a trembling state. PAYOFF of the FAERIS recording (B-0517) and of Jericho naming Eidolon to Ruth at move 19. So from 23 the whole squad knows the name and what it does. | Tess Whitford, Eidolon, Dr. Jericho, CADENS, FAERIS, Eidolon as a mist, what FAERIS can detect, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here the whole squad knows its name and what it does |
+| 100-2.2.r23.900.110 | B-0543 | Ruled | PAYOFF placed by Joe: Tess realizes she is responsible for Ruth's state of mind at move 23, when the recording plays and Ruth names Eidolon. SETUP: she took her drone off Ruth at move 19 (B-0511, B-0512). Claude had placed the realization in ratified moves 21 and 22; those shots are changed so she does not understand yet. | Tess Whitford, Eidolon, Event: Tess realizes she is responsible for Ruth's state of mind |
+| 100-2.2.r00.900.111 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.112 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.113 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.114 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.115 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.116 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.117 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.118 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.119 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (71)
 

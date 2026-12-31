@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 | 710-P87.2.b00.610.002 | move 20 3 | Used | she has no watch over her |  |
 | 710-P87.2.b00.640.002 | move 20 3 | Pays off | "Nothing rides over her shoulder where the drone used to" (named by Joe) |  |
 | 710-P87.2.b00.610.003 | move 20 8a | Used | too late for Ruth |  |
-| 710-P87.2.b00.610.004 | move 21 9 | Used |  |  |
+| 710-P87.2.b00.610.004 | move 21 9 | Used | the watch is over her now |  |
 | 710-P87.2.b00.640.003 | move 21 9 | Pays off | "the drone is holding over her" (reader's pick) |  |
 
 ## Setups and payoffs that are ruled and have no beat yet (2)
