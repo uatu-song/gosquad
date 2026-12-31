@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 89 | 15 |  | 104 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 20 | 16 | 36 |
+| ruling only |  |  | 21 | 16 | 37 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1865,6 +1865,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2110.054** The Secretary of Defense suspends Bourn's agency (920-P185; before/after only)
 - Placed by: M22 10, on the television nobody is watching
 - Shown: Book 2 move 22 10 (The Secretary of Defense)
+
+**T5.2110.055~2899.929** Kain gets Whitford to agree to extreme measures against the protesters (920-P189; somewhere between)
+- Placed by: before the squad go out to face it; where the scene sits is not decided; no beats yet
+- Rulings: B-0558, B-0557
+- Part of it, off the page: Harding Kain, Chief John Whitford
 
 **T5.2110.060~2899.918** Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know its name and what it does (920-P186; somewhere between)
 - Placed by: move 23, at the Parkour Academy; not ratified as beats yet; Ahdia is not in the room, and Leah is at the penthouse or, maybe, on a mat at the Academy hearing it with them; Joe has not settled which

@@ -63,7 +63,7 @@ Beats and rulings, not finished pages.
 | 100-32.2.b00.610.014 | move 19 13 | Used | the subject |  |
 | 100-32.2.b00.610.015 | move 21 1 | Used | her father, what she has just come from |  |
 
-## Rulings (11)
+## Rulings (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -78,6 +78,7 @@ Beats and rulings, not finished pages.
 | 100-32.2.r00.900.009 | B-0390 | Ruled | How Korede ends up as her date: Tess balks, "No... I don't want... my dad doesn't know about..." and points to herself and Leta. Korede blurts "I'll go." (So Tess and Leta are together, and Chief Whitford does not know.) | Korede Owolowo, Tess Whitford, Leta Owolowo, Tess and Leta are together, and her father doesn't know, Korede goes to the ball as Tess's date |
 | 100-32.2.r00.900.010 | B-0528, changed in part by B-0529, holding idea | Ruled | The real gap is move 24: why the Secretary of Defense and Whitford step in when Ruth is already beaten. Options Joe named: they want her captured publicly, want the credit, or do not trust Kain to have it. His favorite is the last: the enemy fails to finish because its members want different things. That makes all three of the enemy's misses (24, the miss after it, and 27) feel like one flaw. SETUP: the SecDef and Whitford piece brought up at 24. PAYOFF: move 27, where the enemy's own blunder leans on that piece. Stated as his favorite, so holding. | Harding Kain, Ruth Carter, The Secretary of Defense, Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning |
 | 100-32.2.r00.900.011 | B-0529 | Ruled | Approved by Joe (worded by Claude): at move 24 the enemy does not take the win because they simply cannot see it. No new drone power: they do not know who the squad are or where they live, so Ruth is beaten somewhere they cannot find, as a woman they have never seen unmasked. It stacks with B-0528 (blind to how close they are, the SecDef and Whitford make their own move instead of backing Kain). SETUP: the secret identity is what saves them at 24. PAYOFF: it is exactly what Ruth asks them to give up at the unmasking (B-0491). | Harding Kain, Ruth Carter, The Go Squad, The Secretary of Defense, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning |
+| 100-32.2.r24.900.012 | B-0558 | Ruled | What puts the protesters in harm's way at the end: Kain gets Chief Whitford to agree to extreme measures against them. Kain's line (Joe's, verbatim, 'death with' read as 'dealt with'): "Whitford, I'm going to be president. you'll have a friend in the oval office. But these protesters. They're bad for business. We need them death with. Permanently." This is the danger the squad go out to face (B-0557). Where the scene sits and how the squad learn of it are not decided. | Harding Kain, The Go Squad, The marchers, Event: Kain gets Whitford to agree to extreme measures against the protesters |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (6)
 

@@ -818,3 +818,10 @@ J B-0550 "they go with an untested idea of a plan, that's the best they got"
 J B-0544 "they come up with a guess that since it's a vapor, they deal with it like a vapor"
 S* B-0544 since it is a vapor, they deal with it like a vapor
 N Placed by Joe in move 23. No ratified beat yet. Ben can offer the soldier's drill for gas and vapor (B-0547), and Ruth calls it too dangerous (B-0549). How they do it, and what comes of it from move 27 on, is not set.
+= protestdanger|710|The protesters are in harm's way, and the squad go because of it
+J B-0557 "They have to go face certain doom because people are in danger"
+J B-0557 "That has to fundamentally be the stakes at the end"
+J B-0558 "Kain gets Whitford to agree to extreme measures"
+S* B-0558 Kain gets Chief Whitford to agree to extreme measures against them
+P* B-0557 The squad go to face certain doom because people are in danger
+N No beat yet. Where Kain's scene with Whitford sits, and how the squad learn of it, is not decided.

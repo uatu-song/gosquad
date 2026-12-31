@@ -75,3 +75,6 @@ e r_tessrealizes T5.2110.061~2899.919 span | Tess realizes she is responsible fo
 e r_vaporplan T5.2110.062~2899.921 span | The squad guess that Eidolon is a vapor and can be dealt with like one | move 23, after the recording; not ratified as beats yet
  b B-0544 B-0550
  w ruth,tess,victor,ben
+e r_extreme T5.2110.055~2899.929 span | Kain gets Whitford to agree to extreme measures against the protesters | before the squad go out to face it; where the scene sits is not decided; no beats yet
+ b B-0558 B-0557
+ w kain,whitford

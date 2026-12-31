@@ -1,11 +1,11 @@
 # Setups and payoffs, Book 2 so far
 
-128 setups. Joe's own: 98. Worded by Claude and approved by Joe: 2. A reader's picks: 28. The three kinds are in separate parts of this page.
+129 setups. Joe's own: 99. Worded by Claude and approved by Joe: 2. A reader's picks: 28. The three kinds are in separate parts of this page.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
 | No payoff yet | 10 |  | 7 | 17 |
-| Payoff ruled, no beat yet | 25 | 1 | 1 | 27 |
+| Payoff ruled, no beat yet | 26 | 1 | 1 | 28 |
 | Pays off in a later book | 24 |  |  | 24 |
 | Pays off in a provisional beat, expected to change | 5 |  | 4 | 9 |
 | Pays off in a ratified beat | 34 | 1 | 16 | 51 |
@@ -17,7 +17,7 @@
 - "Ruling" means Joe ruled it and no beat has it yet. "Provisional" means moves 8 to 11, which hold the place. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (98)
+## Joe's own (99)
 
 ### No payoff yet (10)
 
@@ -34,7 +34,7 @@
 | 720-P38 What Tess glimpses Jericho doing at CADENS | "She glimpses Jericho doing something that he didn't expect her to see but to her means nothing" (B-0519) | **move 20 8a** "She glimpses Jericho doing something" |  | open | What Jericho is doing and what it pays off into are not named yet. |
 | 710-P127 The squad's guess: deal with Eidolon like a vapor | "They have to have some kind of plan to neutralize Eidolon" (B-0544)<br>"they go with an untested idea of a plan, that's the best they got" (B-0550)<br>"they come up with a guess that since it's a vapor, they deal with it like a vapor" (B-0544) | **ruling B-0544** "since it is a vapor, they deal with it like a vapor" |  | open | Placed by Joe in move 23. No ratified beat yet. Ben can offer the soldier's drill for gas and vapor (B-0547), and Ruth calls it too dangerous (B-0549). How they do it, and what comes of it from move 27 on, is not set. |
 
-### Payoff ruled, no beat yet (25)
+### Payoff ruled, no beat yet (26)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -63,6 +63,7 @@
 | 710-P124 The enemy fails to finish because its members want different things | "the enemy fails to finish because its members want different things" (B-0528, a maybe)<br>"it would set up 27, where the enemy's own blunder leans on the piece brought up at 24" (B-0528, a maybe) | **ruling B-0528** "the SecDef and Whitford piece brought up at 24" |  | **ruling B-0528** "the enemy's own blunder leans on that piece" | Joe called this a favorite, so it is held and not settled. Moves 24 and 27 have no beats. |
 | 710-P126 Ahdia Prime was there when Geneva was shot, so her help at the climax is earned | "Ahdia Prime was present where Geneva was shot. So whether or not readers realize it, it's not Deus Ex Machina" (B-0536) | **ruling B-0536** "Ahdia-Prime was present where Geneva was shot" | **ruling B-0537** "Unseen, she draws Eidolon off Ruth at a cost to herself" [Joe: maybe] | **ruling B-0536** "her unseen help at the climax" | No ratified beat shows Prime at the shooting, and the climax has no beats. |
 | 720-P39 What Jericho told Ruth about Eidolon, and when the squad hears it | "Ruth tells them all what Jericho told her" (B-0542)<br>"Ruth says, confirming what she learned from Jericho" (B-0542) | **move 19 9** "EIDOLON" |  | **ruling B-0542** "Ruth tells them all what Jericho told her" | Placed by Joe in move 23. No ratified beat yet. |
+| 710-P128 The protesters are in harm's way, and the squad go because of it | "They have to go face certain doom because people are in danger" (B-0557)<br>"That has to fundamentally be the stakes at the end" (B-0557)<br>"Kain gets Whitford to agree to extreme measures" (B-0558) | **ruling B-0558** "Kain gets Chief Whitford to agree to extreme measures against them" |  | **ruling B-0557** "The squad go to face certain doom because people are in danger" | No beat yet. Where Kain's scene with Whitford sits, and how the squad learn of it, is not decided. |
 
 ### Pays off in a later book (24)
 

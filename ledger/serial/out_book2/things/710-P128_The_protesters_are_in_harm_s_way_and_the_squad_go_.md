@@ -1,0 +1,10 @@
+# 710-P128 The protesters are in harm's way, and the squad go because of it: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## Setups and payoffs that are ruled and have no beat yet (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P128.2.r24.640.001 | ruling B-0557 | Pays off | "The squad go to face certain doom because people are in danger" (named by Joe) |  |
+| 710-P128.2.r24.630.001 | ruling B-0558 | Setup planted | "Kain gets Chief Whitford to agree to extreme measures against them" (named by Joe) |  |

@@ -36,7 +36,7 @@ Beats and rulings, not finished pages.
 | 190-P1.2.b00.600.009 | move 21 11 | Acts | walk around them |  |
 | 190-P1.2.b00.600.010 | move 22 4 | Acts | close over two masked figures |  |
 
-## Rulings (10)
+## Rulings (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -50,3 +50,5 @@ Beats and rulings, not finished pages.
 | 190-P1.2.r01.900.008 | B-0299 | Ruled | During chapter 1 the marchers do a call and response: 'Say his name!' / 'Isaiah Bennett!' | Isaiah Bennett, The march |
 | 190-P1.2.r03.900.009 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, Ben Bukowski, THE POLICE, everything, The police station (desk, lobby, interview room, steps), Leah is rounded up and held |
 | 190-P1.2.r00.900.010 | B-0440, changed in part by B-0441 | Ruled | The arena parking structure gives space for three things in move 18: a rescue, a fight with the cops, and an opening for the protesters to make a run for it. | THE POLICE, everything, The arena parking structure, The held people run for it |
+| 190-P1.2.r24.900.011 | B-0557 | Ruled | The people need to be in danger, whatever the reason is. The squad go to face certain doom because people are in danger: the protesters are in harm's way. That is fundamentally the stakes at the end of Book 2. As laid out so far (squad heading back to the march after 23-24) this is missing, which makes what they are doing contrived. What puts the protesters in danger is not decided. | The Go Squad, The march, Event: Kain gets Whitford to agree to extreme measures against the protesters |
+| 190-P1.2.r24.900.012 | B-0558 | Ruled | What puts the protesters in harm's way at the end: Kain gets Chief Whitford to agree to extreme measures against them. Kain's line (Joe's, verbatim, 'death with' read as 'dealt with'): "Whitford, I'm going to be president. you'll have a friend in the oval office. But these protesters. They're bad for business. We need them death with. Permanently." This is the danger the squad go out to face (B-0557). Where the scene sits and how the squad learn of it are not decided. | Harding Kain, The Go Squad, Chief John Whitford, Event: Kain gets Whitford to agree to extreme measures against the protesters |
