@@ -6,7 +6,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 210-P1.2.b03.300.001 | debate 1 | Uses ability | one group lands with her | Tess Whitford, Tess's teleportation (by FAERIS) |
+| 210-P1.2.b03.300.001 | debate 1 | Uses ability | one group lands with her | Tess Whitford, Tess's translocation (by FAERIS) |
 | 210-P1.2.b03.610.001 | debate 1 | Used | visible, out of stealth, nobody remarks on it | FAERIS drone (the unit that tracks Ahdia) |
 | 210-P1.2.b00.610.002 | move 18 3 | Used | brings them in |  |
 | 210-P1.2.b00.610.003 | move 18 6 | Used | close round the three of them |  |

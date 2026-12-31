@@ -46,7 +46,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 1 |  | 8 |
+| 510-1 | The Go Squad | 1 |  | 9 |
 
 ## 530 Organizations: business, politics, crime
 

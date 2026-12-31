@@ -1,4 +1,4 @@
-# 710-30 Tess can't repeat the teleport: Book 2 so far
+# 710-30 Tess can't repeat the translocation: Book 2 so far
 
 Beats and rulings, not finished pages.
 

@@ -1,4 +1,4 @@
-# 610-3 Tess's teleportation (by FAERIS)
+# 610-3 Tess's translocation (by FAERIS)
 
 Abilities: powers.
 

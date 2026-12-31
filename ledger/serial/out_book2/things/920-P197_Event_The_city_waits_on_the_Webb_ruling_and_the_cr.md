@@ -1,0 +1,10 @@
+# 920-P197 Event: The city waits on the Webb ruling, and the crowd outside the courthouse is a vigil; Eidolon works it: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## Rulings (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 920-P197.2.r21.900.001 | B-0636 | Ruled | Chosen by Joe (Claude's option 1): the Webb announcement lands late, around moves 29 to 30. All day the city waits on the ruling. The crowd at move 21 is a vigil outside the courthouse, not a march; Eidolon works that waiting crowd. The news lands in the evening and the pre-planned march (B-0633) rolls at 31 straight to TRIOMF headquarters. One march only (settles B-0497). The crowd that comes at Ruth at 31 is afraid because of Webb, after Eidolon's pieces are gone at 27. Leta's 'hey hon, ready to go to the march?' (B-0520) would move to the evening; her words at 21 are open. SETUP: the day of waiting; PAYOFF: the announcement and the march. | Ruth Carter, TRIOMF, TRIOMF and what Kain runs through it, everything, The ongoing Webb trial, the day of waiting, and the ruling, Leta Owolowo, Officer Webb, Eidolon, The march, The one march to TRIOMF headquarters, TRIOMF headquarters, the tower at the end of the street, The courthouse, The vigil outside the courthouse, Event: The news breaks that Webb will not be indicted, Event: The planned march rolls as soon as the ruling lands, and Kain's counter-protesters come out against it |
+| 920-P197.2.r24.900.002 | B-0643 | Ruled | At 24 Tess, Victor and Ben leave the Academy for the courthouse vigil (B-0636), not a march: that is where the crowd is, and where Tess left Leta and Korede that morning. Proposed by Claude, accepted by Joe. Replaces 'back to the march' in the draft's shot 10 of move 24. | The parkour school (the Academy), Ben Bukowski, Tess Whitford, Victor Hernandez, Korede Owolowo, Leta Owolowo, The march, The courthouse, The vigil outside the courthouse, Event: Ruth disbands the squad, the last thing she says to them before they go out to the courthouse vigil |

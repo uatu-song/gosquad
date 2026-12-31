@@ -41,7 +41,7 @@ Abilities: trained skills.
 | 620-4.1.22.300.028 | 22:29 | heel to the sternum | Leah Turner | T5.1510.150 |
 | 620-4.1.22.300.029 | 22:45 | in the clear against rifles | The Go Squad | T5.1510.150 |
 | 620-4.1.22.300.030 | 22:49 | bookcase | Ben Bukowski | T5.1510.150 |
-| 620-4.1.22.300.031 | 22:93 | eleven jumps | Tess Whitford, Tess's teleportation (by FAERIS) | T5.1510.170 |
+| 620-4.1.22.300.031 | 22:93 | eleven jumps | Tess Whitford, Tess's translocation (by FAERIS) | T5.1510.170 |
 | 620-4.1.27.300.032 | 27:11 | goes through his guard | Ben Bukowski, Ruth Carter | T5.1510.350 |
 | 620-4.1.27.300.033 | 27:21 | restraint hold | Ben Bukowski | T5.1510.350 |
 

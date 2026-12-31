@@ -14,4 +14,4 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 - B-0189: Move 21, Eidolon's bait: Victor saves Leah by going through citizens. It is a cost the community director pays to prove to Leah that they won't lose each other. It eats him up afterwards and can follow him into Book 3.
 - B-0219: Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided.
 
-18 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
+19 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

@@ -13,7 +13,7 @@ Beats and rulings, not finished pages.
 | 710-P10.2.b00.610.005 | move 15 1 | Used |  |  |
 | 710-P10.2.b00.610.006 | move 16 1 | Used |  |  |
 
-## Rulings (23)
+## Rulings (24)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -40,3 +40,4 @@ Beats and rulings, not finished pages.
 | 710-P10.2.r00.900.021 | B-0404, about the first draft, no longer standing | Ruled | Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Leah Turner |
 | 710-P10.2.r00.900.022 | B-0412, changed in part by B-0508 | Ruled | Claude's move 18 episode (Korede posts the ball footage, is doxxed and sent away) is definitely unnecessary and is cut. If we don't hear from Korede again in this book in any meaningful way, it's fine: his story ends after the ball. He needs no scene at move 18. | Korede Owolowo, Korede's part in Book 2 ends after the ball |
 | 710-P10.2.r00.900.023 | B-0495, changed in part by B-0509, holding idea | Ruled | Holding ('Let's say'): Victor and Ben serve as overwatch for another Isaiah Bennett march organized by Leta. Tess and Korede are by Leta's side. Joe asked whether it tracks; Korede's presence is shown to him against the earlier ruling that his last Book 2 scene comes after the ball, and awaits his word. | Victor Hernandez, Ben Bukowski, Leta Owolowo, Tess Whitford, Korede Owolowo, Isaiah Bennett, Event: Eidolon passes through the march, and the people Victor and Ben come to help turn on them |
+| 710-P10.2.r00.900.024 | B-0628 | Ruled | If there is a villain scene at the ball (move 15), what Kain, the secretary and Whitford settle in that room has to be what Ben walks into at the town hall (move 16). Otherwise the two scenes only sit side by side. SETUP: the ball scene; PAYOFF: the town hall. Whether the villain scene sits at the ball is still 'if'. (Worded by Claude from the reader's note; made a ruling by Joe.) | Ben Bukowski, Harding Kain, Chief John Whitford, The Secretary of Defense, The reader gets to see the villains' side |

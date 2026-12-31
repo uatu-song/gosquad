@@ -966,7 +966,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 610-1 | Time power | 2:65 |  | 13 | 37 | 41 | 4 | 68 | 2 | 2 |  | 3 | 1 |
 | 610-2 | Enhanced strength | 11:46 |  |  | 3 |  | 1 |  |  |  |  |  |  |
-| 610-3 | Tess's teleportation (by FAERIS) | 12:17 |  | 1 | 11 | 3 | 1 | 4 |  |  |  |  |  |
+| 610-3 | Tess's translocation (by FAERIS) | 12:17 |  | 1 | 11 | 3 | 1 | 4 |  |  |  |  |  |
 | 610-4 | The Go Squad's powers, spoken of as a set | 12:19 |  |  |  |  |  | 38 |  |  |  |  |  |
 | 610-5 | Translocation (FAERIS) | 12:151 | 8 | 2 | 6 | 4 | 1 | 1 |  |  |  |  |  |
 | 610-6 | Force amplification | 13:193 | 3 | 3 | 14 |  |  | 6 | 1 | 6 |  | 4 |  |
@@ -1097,7 +1097,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 710-27 | The SWAT guns do not fire | 11:45 |  |  |  |  |  |  | 2 | 2 | 2 |  |
 | 710-28 | Sudden strength on the rooftop | 11:46 |  |  |  |  | 1 |  | 3 | 3 | 3 |  |
 | 710-29 | Night Knight's quarter-mile jump | 12:1 |  |  |  |  | 2 |  | 2 | 2 | 1 |  |
-| 710-30 | Tess can't repeat the teleport | 12:19 |  |  |  | 1 | 1 |  | 3 | 1 | 2 |  |
+| 710-30 | Tess can't repeat the translocation | 12:19 |  |  |  | 1 | 1 |  | 3 | 1 | 2 |  |
 | 710-31 | Disbanding the squad | 12:27 |  |  |  | 1 | 3 |  | 1 | 1 | 1 |  |
 | 710-32 | The bigger mission coming | 13:53 |  |  |  |  |  |  | 8 | 3 |  |  |
 | 710-33 | Ahdia joins CADENS | 13:61 |  |  |  | 1 | 7 |  | 6 |  | 2 |  |

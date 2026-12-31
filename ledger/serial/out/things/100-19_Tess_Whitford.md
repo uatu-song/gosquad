@@ -247,30 +247,30 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-19.1.10.300.004 | 10:26 | elbow, leg lock, arm bar | Flexibility and close grappling, Hand to hand fighting | T5.1130.080 |
 | 100-19.1.10.300.005 | 10:38 | tight spaces | Parkour and freerunning | T5.1130.090 |
 | 100-19.1.10.300.006 | 10:52 | hides under an awning | Stealth and disappearing | T5.1130.090 |
-| 100-19.1.16.300.007 | 16:79 |  | Tess's teleportation (by FAERIS) | T5.1250.010 |
-| 100-19.1.16.300.008 | 16:83 | torments him | Tess's teleportation (by FAERIS) | T5.1280.010 |
-| 100-19.1.16.300.009 | 16:139 |  | Tess's teleportation (by FAERIS) | T5.1280.010 |
+| 100-19.1.16.300.007 | 16:79 |  | Tess's translocation (by FAERIS) | T5.1250.010 |
+| 100-19.1.16.300.008 | 16:83 | torments him | Tess's translocation (by FAERIS) | T5.1280.010 |
+| 100-19.1.16.300.009 | 16:139 |  | Tess's translocation (by FAERIS) | T5.1280.010 |
 | 100-19.1.21.300.010 | 21:3 |  | Tess's filming and reading people | T5.1510.050 |
-| 100-19.1.21.300.011 | 21:7 | slow, hurts | Tess's teleportation (by FAERIS) | T5.1510.050 |
+| 100-19.1.21.300.011 | 21:7 | slow, hurts | Tess's translocation (by FAERIS) | T5.1510.050 |
 | 100-19.1.21.300.012 | 21:11 | reads her team | Tess's filming and reading people | T5.1510.050 |
 | 100-19.1.21.300.013 | 21:23 | documentary mode | Tess's filming and reading people | T5.1510.060 |
 | 100-19.1.21.300.014 | 21:25 |  | Tess's filming and reading people | T5.1510.060 |
 | 100-19.1.21.300.015 | 21:119 |  | Tess's filming and reading people | T5.1510.070 |
-| 100-19.1.22.300.016 | 22:83 | five jumps in | Tess's teleportation (by FAERIS) | T5.1510.160 |
-| 100-19.1.22.300.017 | 22:85 | carries Jericho out | Tess's teleportation (by FAERIS) | T5.1510.160 |
-| 100-19.1.22.300.018 | 22:93 | eleven jumps | Tess's teleportation (by FAERIS), Hand to hand fighting | T5.1510.170 |
-| 100-19.1.22.300.019 | 22:111 | goes back for Victor | Tess's teleportation (by FAERIS) | T5.1510.170 |
-| 100-19.1.22.300.020 | 22:115 | bends the fall | Tess's teleportation (by FAERIS), Parkour and freerunning | T5.1510.170 |
-| 100-19.1.27.300.021 | 27:13 | takes Firas out | Tess's teleportation (by FAERIS) | T5.1510.350 |
-| 100-19.1.27.300.022 | 27:21 |  | Tess's teleportation (by FAERIS) | T5.1510.350 |
+| 100-19.1.22.300.016 | 22:83 | five jumps in | Tess's translocation (by FAERIS) | T5.1510.160 |
+| 100-19.1.22.300.017 | 22:85 | carries Jericho out | Tess's translocation (by FAERIS) | T5.1510.160 |
+| 100-19.1.22.300.018 | 22:93 | eleven jumps | Tess's translocation (by FAERIS), Hand to hand fighting | T5.1510.170 |
+| 100-19.1.22.300.019 | 22:111 | goes back for Victor | Tess's translocation (by FAERIS) | T5.1510.170 |
+| 100-19.1.22.300.020 | 22:115 | bends the fall | Tess's translocation (by FAERIS), Parkour and freerunning | T5.1510.170 |
+| 100-19.1.27.300.021 | 27:13 | takes Firas out | Tess's translocation (by FAERIS) | T5.1510.350 |
+| 100-19.1.27.300.022 | 27:21 |  | Tess's translocation (by FAERIS) | T5.1510.350 |
 
 ## 310 Ability limit
 
 | Code | Line | What | With | Story time |
 |---|---|---|---|---|
-| 100-19.1.21.310.001 | 21:7 | slower since the docks | Tess's teleportation (by FAERIS) | T5.1510.050 |
-| 100-19.1.22.310.002 | 22:13 | four trips, slower each time | Tess's teleportation (by FAERIS) | T5.1510.150 |
-| 100-19.1.22.310.003 | 22:83 | slow, off by a foot | Tess's teleportation (by FAERIS) | T5.1510.160 |
+| 100-19.1.21.310.001 | 21:7 | slower since the docks | Tess's translocation (by FAERIS) | T5.1510.050 |
+| 100-19.1.22.310.002 | 22:13 | four trips, slower each time | Tess's translocation (by FAERIS) | T5.1510.150 |
+| 100-19.1.22.310.003 | 22:83 | slow, off by a foot | Tess's translocation (by FAERIS) | T5.1510.160 |
 
 ## 320 Parkour move
 
@@ -480,7 +480,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-19.1.14b.600.018 | 14b:77 |  | Gloom Girl jumps off the bridge | T5.1130.110 |
 | 100-19.1.14b.600.019 | 14b:81 | Ahdia catches and carries her |  | T5.1130.115 |
 | 100-19.1.16.600.020 | 16:13 | fails first |  | T5.1210.010 |
-| 100-19.1.16.600.021 | 16:15 | two nights of failing | Tess can't repeat the teleport | T5.1210.010 |
+| 100-19.1.16.600.021 | 16:15 | two nights of failing | Tess can't repeat the translocation | T5.1210.010 |
 | 100-19.1.16.600.022 | 16:75 | raises her middle finger |  | T5.1250.010 |
 | 100-19.1.16.600.023 | 16:153 |  |  | T5.1280.020 |
 | 100-19.1.18.600.024 | 18:31 | used the codenames in posts | Tess posts about the Go Squad | T5.1500.010 |
@@ -542,10 +542,10 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-19.1.21.610.020 | 21:3 | records herself | Tess's phone, Tess's phone tripod | T5.1510.050 |
 | 100-19.1.21.610.021 | 21:23 |  | Tess's phone | T5.1510.060 |
 | 100-19.1.21.610.022 | 21:57 |  | Tess's phone | T5.1510.070 |
-| 100-19.1.21.610.023 | 21:103 |  | Tess's teleportation (by FAERIS) | T5.1510.070 |
+| 100-19.1.21.610.023 | 21:103 |  | Tess's translocation (by FAERIS) | T5.1510.070 |
 | 100-19.1.22.610.024 | 22:177 |  | Tess's phone | T5.1510.190 |
 | 100-19.1.23.610.025 | 23:215 |  | Tess's CADENS belt of smoke and flash | T5.1510.250 |
-| 100-19.1.28.610.026 | 28:3 |  | Tess's teleportation (by FAERIS) | T5.1510.360 |
+| 100-19.1.28.610.026 | 28:3 |  | Tess's translocation (by FAERIS) | T5.1510.360 |
 | 100-19.1.28.610.027 | 28:121 |  |  | T5.1510.380 |
 | 100-19.1.28.610.028 | 28:125 | translocated out | Firas Bacchus | T5.1510.380 |
 | 100-19.1.30.610.029 | 30:139 |  | The squad's ham radios | T5.1520.040 |

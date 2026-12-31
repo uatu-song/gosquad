@@ -42,18 +42,26 @@ e r_decoy T5.2040.020~2050.010 span | Ahdia tries to take Kain and gets a decoy,
  b B-0147 B-0217
 e r_eidoloncadens T5.2010.110~2030.010 span | Eidolon is inside CADENS, secretly redirected by Jericho (not controlled), and has already reached operatives there | before Ruth's first visit, where she sees them; when it began is not ruled, the start here is only the night of the shooting
  b B-0474 B-0476 B-0562
-e r_disbands T5.2110.120~2899.930 span | Ruth disbands the squad, the last thing she says to them before they go | move 24, moved there from 22; after the plan; not ratified as beats yet
- b B-0205 B-0505 B-0556
-e r_unmasks T5.2110.200~2899.980 span | Ruth has the Firas flashback, tells the team what it means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath | near the climax, after the disbanding; no beats yet
- b B-0491 B-0534
+e r_disbands T5.2110.120~2899.930 span | Ruth disbands the squad, the last thing she says to them before they go out to the courthouse vigil | move 24, moved there from 22; after the plan; not ratified as beats yet
+ b B-0205 B-0505 B-0556 B-0643
+e r_unmasks T5.2110.200~2899.980 span | Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath | moves 31 to 33, while Eidolon is still at work; no beats yet
+ b B-0491 B-0534 B-0639
 e r_injectsleah T5.2110.190~2899.970 span | Ruth takes CR-7 for herself in a panic and injects Leah instead | before the unmasking; which move is not placed
  b B-0501 B-0502 B-0504 B-0552 B-0553
-e r_leahback T5.2110.195~2899.975 span | Leah arrives with Ruth, still limping | move 29; no beats yet
- b B-0506 B-0507
-e r_mobforgets T5.2110.210~2899.990 span | The squad neutralize Eidolon, and the mob remembers nothing | after the unmasking, at least through the end of this book; no beats yet
- b B-0510 B-0186
-e r_webbruling T5.2110.031~2899.906 span | The news breaks that Webb will not be indicted | during the march; when in the day is not placed
- b B-0522 B-0137
+e r_leahback T5.2110.195~2899.975 span | Leah and Ruth come back and get Victor out, Leah still limping | move 29; no beats yet
+ b B-0506 B-0507 B-0640 B-0646
+ w leah,ruth,victor
+e r_tessgives T5.2110.197~2899.9782 span | Tess owns what she did in front of everyone and puts her own drone over Ruth | move 30, the five together again; no beats yet
+ b B-0647 B-0488
+ w tess,ruth,leah,victor,ben
+e r_mobforgets T5.2110.214~2899.9925 span | Eidolon is neutralized, and the mob remembers nothing | after the unmasking, at least through the end of this book; no beats yet
+ b B-0510 B-0186 B-0639
+e r_vigil T5.2110.031~2899.906 span | The city waits on the Webb ruling, and the crowd outside the courthouse is a vigil; Eidolon works it | move 21 as Joe now has it; the draft's march in the morning is replaced
+ b B-0636 B-0643
+e r_webbruling T5.2110.198~2899.9784 span | The news breaks that Webb will not be indicted | around moves 29 to 30, in the evening; no beats yet
+ b B-0632 B-0636 B-0137
+e r_nightmarch T5.2110.199~2899.9786 span | The planned march rolls as soon as the ruling lands, and Kain's counter-protesters come out against it | move 31, at night; where it marches is open; no beats yet
+ b B-0633 B-0636 B-0638 B-0655
 e r_letastepsin T5.2110.205~2899.985 span | Leta steps in front of the people turning on Ruth, and they back off | moves 33 and 34, after the unmasking and Eidolon's pivot; no beats yet
  b B-0219 B-0526
 e r_enemysplit T5.2110.121~2899.931 span | The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not; none of them can see how close they are to winning | move 24; no beats yet
@@ -62,10 +70,18 @@ e r_primehelps T5.2110.196~2899.978 span | Someone the squad never see helps at 
  b B-0532 B-0533 B-0535 B-0536
 e r_primeatshooting T5.2010.061~2010.099 span | Ahdia Prime is present where Geneva is shot | no ratified beat shows her there
  b B-0536
-e r_primesacrifice T5.2110.122~2899.932 span | Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell | moves 25 and 26, after 24; held; no beats yet
- b B-0207 B-0537
-e r_hitback T5.2110.123~2899.933 span | Eidolon goes after Ahdia Prime and she is infected; Victor lands a sneak attack on Eidolon | moves 26 and 27; no beats yet
- b B-0539 B-0616
+e r_ruthfrees T5.2110.122~2899.932 span | Ruth breaks Eidolon's hold on herself, through will and the memory of Firas, and is left with the injector in her hand | move 25; the squad do not know; no beats yet
+ b B-0640 B-0645
+ w ruth
+e r_emptybed T5.2110.123~2899.933 span | Eidolon reaches for Ahdia in her bed and she is not there | move 26, seen from Eidolon; held; no beats yet
+ b B-0641 B-0642
+ w eidolon
+e r_hitback T5.2110.1235~2899.9335 span | Victor lands the vapor plan on Eidolon in a sneak attack and wounds him | move 27; that it only wounds him is held; no beats yet
+ b B-0616 B-0637 B-0644
+ w victor,eidolon
+e r_victortaken T5.2110.125~2899.935 span | The Secretary's and Whitford's people take Victor | move 28; no beats yet
+ b B-0646
+ w victor
 e r_squadlearns T5.2110.060~2899.918 span | Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know Eidolon's name and what Eidolon does | move 23, at the Parkour Academy; not ratified as beats yet; Ahdia is not in the room, and Leah is at the penthouse or, maybe, on a mat at the Academy hearing it with them; Joe has not settled which
  b B-0541 B-0542 B-0551 B-0552 B-0553
  w ruth,tess,victor,ben
@@ -75,8 +91,8 @@ e r_tessrealizes T5.2110.061~2899.919 span | Tess realizes she is responsible fo
 e r_vaporplan T5.2110.062~2899.921 span | The squad guess that Eidolon is a vapor and can be dealt with like one | move 23, after the recording; not ratified as beats yet
  b B-0544 B-0550
  w ruth,tess,victor,ben
-e r_extreme T5.2110.055~2899.929 span | Kain gets Whitford to agree to extreme measures against the protesters | before the squad go out to face it; where the scene sits is not decided; no beats yet
- b B-0558 B-0557
+e r_extreme T5.2040.015~2100.005 span | Kain gets Whitford to agree to extreme measures against the protesters | before the roundup at 17; exactly where is not set; no beats yet
+ b B-0558 B-0619 B-0627 B-0631
  w kain,whitford
 e r_eidolonbody T5.0000.001~2010.105 span | Bellatrix puts Eidolon into a human body | after the tearing and before Eidolon first appears; this is why it takes so long; no beats yet
  b B-0597 B-0582 B-0600
@@ -87,8 +103,13 @@ e r_eidolongift T5.0000.002~2110.050 span | Bellatrix gives Eidolon to Kain as b
 e r_kainpetty T5.2110.124~2899.934 span | Kain throws the win away out of pettiness, after Whitford and the secretary moved without him | move 27; they still cannot afford to cut him loose; no beats yet
  b B-0617
  w kain,whitford,secdef
-e r_kainchase T5.2110.206~2899.992 span | Kain steals a car and the squad chase him on foot across the city to the clone factory | after he loses the street; which moves carry it is not set; no beats yet
- b B-0623 B-0624 B-0625
-e r_lastmove T5.2110.220~2899.995 span | At the clone factory Ruth can finish it, and Kain's followers stand in front of him because he told them to | the last move, 35 and 36, after Eidolon is neutralized; no beats yet
- b B-0621 B-0622 B-0184
- w ruth,kain
+e r_lab T5.2110.211~2899.9921 span | The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns the drone out | move 35; no beats yet
+ b B-0648 B-0649 B-0652 B-0656 B-0657
+ w ruth,eidolon
+e r_truck T5.2110.212~2899.9922 span | The lab starts to burn, and Kain tells the squad he has sent a truck full of ordnance at city hall | move 35; no beats yet
+ b B-0653 B-0656
+ w kain,ruth,tess
+e r_kainchase T5.2110.213~2899.9923 span | The squad leave the proof and run across the city on foot to catch the truck, with Leah unable to see for them | after the lab; whether they catch it is not set; no beats yet
+ b B-0653 B-0654 B-0657 B-0658
+e r_lastmove T5.2110.220~2899.995 span | Kain's followers stand in front of him because he told them to | the last move, 35 and 36, after Eidolon is neutralized; where it happens is open since the ending turned; no beats yet
+ b B-0621 B-0622 B-0638 B-0653

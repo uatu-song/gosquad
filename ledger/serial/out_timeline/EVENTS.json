@@ -11167,6 +11167,24 @@
 ]
 },
 {
+"code": "920-P189",
+"at": "T5.2040.015~2100.005",
+"how": "span",
+"title": "Kain gets Whitford to agree to extreme measures against the protesters",
+"why": "before the roundup at 17; exactly where is not set; no beats yet",
+"by": [
+"B-0558",
+"B-0619",
+"B-0627",
+"B-0631"
+],
+"part": [
+"100-23",
+"100-32"
+],
+"seen": []
+},
+{
 "code": "920-P60",
 "at": "T5.2040.020",
 "how": "order",
@@ -12829,14 +12847,14 @@
 ]
 },
 {
-"code": "920-P170",
+"code": "920-P197",
 "at": "T5.2110.031~2899.906",
 "how": "span",
-"title": "The news breaks that Webb will not be indicted",
-"why": "during the march; when in the day is not placed",
+"title": "The city waits on the Webb ruling, and the crowd outside the courthouse is a vigil; Eidolon works it",
+"why": "move 21 as Joe now has it; the draft's march in the morning is replaced",
 "by": [
-"B-0522",
-"B-0137"
+"B-0636",
+"B-0643"
 ],
 "part": [],
 "seen": []
@@ -13001,22 +13019,6 @@
 ]
 },
 {
-"code": "920-P189",
-"at": "T5.2110.055~2899.929",
-"how": "span",
-"title": "Kain gets Whitford to agree to extreme measures against the protesters",
-"why": "before the squad go out to face it; where the scene sits is not decided; no beats yet",
-"by": [
-"B-0558",
-"B-0557"
-],
-"part": [
-"100-23",
-"100-32"
-],
-"seen": []
-},
-{
 "code": "920-P186",
 "at": "T5.2110.060~2899.918",
 "how": "span",
@@ -13075,12 +13077,13 @@
 "code": "920-P154",
 "at": "T5.2110.120~2899.930",
 "how": "span",
-"title": "Ruth disbands the squad, the last thing she says to them before they go",
+"title": "Ruth disbands the squad, the last thing she says to them before they go out to the courthouse vigil",
 "why": "move 24, moved there from 22; after the plan; not ratified as beats yet",
 "by": [
 "B-0205",
 "B-0505",
-"B-0556"
+"B-0556",
+"B-0643"
 ],
 "part": [],
 "seen": []
@@ -13103,29 +13106,50 @@
 "seen": []
 },
 {
-"code": "920-P180",
+"code": "920-P198",
 "at": "T5.2110.122~2899.932",
 "how": "span",
-"title": "Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell",
-"why": "moves 25 and 26, after 24; held; no beats yet",
+"title": "Ruth breaks Eidolon's hold on herself, through will and the memory of Firas, and is left with the injector in her hand",
+"why": "move 25; the squad do not know; no beats yet",
 "by": [
-"B-0207",
-"B-0537"
+"B-0640",
+"B-0645"
 ],
-"part": [],
+"part": [
+"100-2"
+],
+"seen": []
+},
+{
+"code": "920-P199",
+"at": "T5.2110.123~2899.933",
+"how": "span",
+"title": "Eidolon reaches for Ahdia in her bed and she is not there",
+"why": "move 26, seen from Eidolon; held; no beats yet",
+"by": [
+"B-0641",
+"B-0642"
+],
+"part": [
+"195-P4"
+],
 "seen": []
 },
 {
 "code": "920-P181",
-"at": "T5.2110.123~2899.933",
+"at": "T5.2110.1235~2899.9335",
 "how": "span",
-"title": "Eidolon goes after Ahdia Prime and she is infected; Victor lands a sneak attack on Eidolon",
-"why": "moves 26 and 27; no beats yet",
+"title": "Victor lands the vapor plan on Eidolon in a sneak attack and wounds him",
+"why": "move 27; that it only wounds him is held; no beats yet",
 "by": [
-"B-0539",
-"B-0616"
+"B-0616",
+"B-0637",
+"B-0644"
 ],
-"part": [],
+"part": [
+"100-20",
+"195-P4"
+],
 "seen": []
 },
 {
@@ -13141,6 +13165,20 @@
 "100-23",
 "100-32",
 "100-76"
+],
+"seen": []
+},
+{
+"code": "920-P200",
+"at": "T5.2110.125~2899.935",
+"how": "span",
+"title": "The Secretary's and Whitford's people take Victor",
+"why": "move 28; no beats yet",
+"by": [
+"B-0646"
+],
+"part": [
+"100-20"
 ],
 "seen": []
 },
@@ -13164,13 +13202,19 @@
 "code": "920-P160",
 "at": "T5.2110.195~2899.975",
 "how": "span",
-"title": "Leah arrives with Ruth, still limping",
+"title": "Leah and Ruth come back and get Victor out, Leah still limping",
 "why": "move 29; no beats yet",
 "by": [
 "B-0506",
-"B-0507"
+"B-0507",
+"B-0640",
+"B-0646"
 ],
-"part": [],
+"part": [
+"100-21",
+"100-2",
+"100-20"
+],
 "seen": []
 },
 {
@@ -13189,14 +13233,63 @@
 "seen": []
 },
 {
+"code": "920-P195",
+"at": "T5.2110.197~2899.9782",
+"how": "span",
+"title": "Tess owns what she did in front of everyone and puts her own drone over Ruth",
+"why": "move 30, the five together again; no beats yet",
+"by": [
+"B-0647",
+"B-0488"
+],
+"part": [
+"100-19",
+"100-2",
+"100-21",
+"100-20",
+"100-16"
+],
+"seen": []
+},
+{
+"code": "920-P170",
+"at": "T5.2110.198~2899.9784",
+"how": "span",
+"title": "The news breaks that Webb will not be indicted",
+"why": "around moves 29 to 30, in the evening; no beats yet",
+"by": [
+"B-0632",
+"B-0636",
+"B-0137"
+],
+"part": [],
+"seen": []
+},
+{
+"code": "920-P196",
+"at": "T5.2110.199~2899.9786",
+"how": "span",
+"title": "The planned march rolls as soon as the ruling lands, and Kain's counter-protesters come out against it",
+"why": "move 31, at night; where it marches is open; no beats yet",
+"by": [
+"B-0633",
+"B-0636",
+"B-0638",
+"B-0655"
+],
+"part": [],
+"seen": []
+},
+{
 "code": "920-P157",
 "at": "T5.2110.200~2899.980",
 "how": "span",
-"title": "Ruth has the Firas flashback, tells the team what it means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath",
-"why": "near the climax, after the disbanding; no beats yet",
+"title": "Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath",
+"why": "moves 31 to 33, while Eidolon is still at work; no beats yet",
 "by": [
 "B-0491",
-"B-0534"
+"B-0534",
+"B-0639"
 ],
 "part": [],
 "seen": []
@@ -13215,28 +13308,66 @@
 "seen": []
 },
 {
-"code": "920-P194",
-"at": "T5.2110.206~2899.992",
+"code": "920-P201",
+"at": "T5.2110.211~2899.9921",
 "how": "span",
-"title": "Kain steals a car and the squad chase him on foot across the city to the clone factory",
-"why": "after he loses the street; which moves carry it is not set; no beats yet",
+"title": "The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns the drone out",
+"why": "move 35; no beats yet",
 "by": [
-"B-0623",
-"B-0624",
-"B-0625"
+"B-0648",
+"B-0649",
+"B-0652",
+"B-0656",
+"B-0657"
+],
+"part": [
+"100-2",
+"195-P4"
+],
+"seen": []
+},
+{
+"code": "920-P202",
+"at": "T5.2110.212~2899.9922",
+"how": "span",
+"title": "The lab starts to burn, and Kain tells the squad he has sent a truck full of ordnance at city hall",
+"why": "move 35; no beats yet",
+"by": [
+"B-0653",
+"B-0656"
+],
+"part": [
+"100-23",
+"100-2",
+"100-19"
+],
+"seen": []
+},
+{
+"code": "920-P194",
+"at": "T5.2110.213~2899.9923",
+"how": "span",
+"title": "The squad leave the proof and run across the city on foot to catch the truck, with Leah unable to see for them",
+"why": "after the lab; whether they catch it is not set; no beats yet",
+"by": [
+"B-0653",
+"B-0654",
+"B-0657",
+"B-0658"
 ],
 "part": [],
 "seen": []
 },
 {
 "code": "920-P162",
-"at": "T5.2110.210~2899.990",
+"at": "T5.2110.214~2899.9925",
 "how": "span",
-"title": "The squad neutralize Eidolon, and the mob remembers nothing",
+"title": "Eidolon is neutralized, and the mob remembers nothing",
 "why": "after the unmasking, at least through the end of this book; no beats yet",
 "by": [
 "B-0510",
-"B-0186"
+"B-0186",
+"B-0639"
 ],
 "part": [],
 "seen": []
@@ -13245,17 +13376,15 @@
 "code": "920-P192",
 "at": "T5.2110.220~2899.995",
 "how": "span",
-"title": "At the clone factory Ruth can finish it, and Kain's followers stand in front of him because he told them to",
-"why": "the last move, 35 and 36, after Eidolon is neutralized; no beats yet",
+"title": "Kain's followers stand in front of him because he told them to",
+"why": "the last move, 35 and 36, after Eidolon is neutralized; where it happens is open since the ending turned; no beats yet",
 "by": [
 "B-0621",
 "B-0622",
-"B-0184"
+"B-0638",
+"B-0653"
 ],
-"part": [
-"100-2",
-"100-23"
-],
+"part": [],
 "seen": []
 },
 {

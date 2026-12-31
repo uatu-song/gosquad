@@ -246,6 +246,7 @@
 190	P24	arenacops		The cops guarding the arena parking structure
 190	P25	helpers		The two marchers who get Leah's phone out
 190	P26	shieldpeople		The followers who shield Kain
+190	P27	counterpro		Kain's counter-protesters
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -336,7 +337,8 @@
 240	P2	citybus		The bus that takes Korede out of the city
 240	P3	policevans		The police vans at the roundup
 240	P4	policebuses		The buses the detainees are moved in
-240	P5	kaincar		The car Kain steals
+240	P5	kaincar		The car Kain steals (cut)
+240	P6	ordtruck		The truck full of ordnance
 250	1	phoneclips		Phone footage and posts about the Go Squad
 250	2	scanner	ITM-FIRAS-POLICE-SCANNER	Police scanner
 250	3	radio	ITM-HAM-RADIOS ITM-RUTH-RADIO	The squad's ham radios
@@ -810,6 +812,8 @@
 410	P22	arenapark		The arena parking structure
 410	P23	carparkroof		The rooftop car park where Tess takes the patrol apart
 410	P24	marchavenue		The avenue the march takes
+410	P25	courthouse		The courthouse
+410	P26	cityhall		City hall
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -855,6 +859,7 @@
 440	P1	mcc	LOC-MCC ITM-MCC	The MCC
 440	P2	glasslab		The glass-sided lab where Jericho works
 440	P3	oldlab		Ruth's old lab at CADENS
+440	P4	clonelab		The clone lab, Kain's clone factory
 450	1	warehouse	ITM-KAIN-WAREHOUSE	Kain's dockside warehouse
 450	2	skylight		The dockside warehouse's roof windows
 450	3	catwalk		The dockside warehouse catwalk
@@ -929,7 +934,7 @@
 550	2	hopkins		Johns Hopkins
 610	1	timepower	MEC-TIME-POWER THR-AHDIA-LEARNING-HER-POWER SEC-AHDIA-FREEZE	Time power
 610	2	strength		Enhanced strength
-610	3	teleport		Tess's teleportation (by FAERIS)
+610	3	teleport		Tess's translocation (by FAERIS)
 610	4	squadpowers		The Go Squad's powers, spoken of as a set
 610	5	translocation	MEC-FAERIS-TELEPORT	Translocation (FAERIS)
 610	6	forceamp	SEC-AHDIA-S-FORCE-AMPLIFICATION-ON-RELEASE	Force amplification
@@ -1047,7 +1052,7 @@
 710	27	gunsfail	SEC-WHY-THE-SWAT-GUNS-WOULD-NOT-FIRE	The SWAT guns do not fire
 710	28	superkick		Sudden strength on the rooftop
 710	29	superjump		Night Knight's quarter-mile jump
-710	30	tessteleport	THR-WHY-TESS-POWER-STILL-WORKS SEC-TESS-S-TELEPORTATION-STILL-WORKS	Tess can't repeat the teleport
+710	30	tessteleport	THR-WHY-TESS-POWER-STILL-WORKS SEC-TESS-S-TELEPORTATION-STILL-WORKS	Tess can't repeat the translocation
 710	31	disband		Disbanding the squad
 710	32	bigmission	THR-CADENS-AND-THE-COMING-THREAT SEC-COSMIC-THREAT-IS-COMING	The bigger mission coming
 710	33	joincadens	THR-AHDIA-AND-CADENS	Ahdia joins CADENS
@@ -1222,7 +1227,7 @@
 710	P118	firasrhyme		Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself
 710	P119	failedruth		Tess takes her drone off Ruth, then realizes she failed her
 710	P120	recordingpays		The FAERIS recording of Eidolon teaches the team about it
-710	P121	webbtrial		The ongoing Webb trial, and the ruling that breaks during the march
+710	P121	webbtrial		The ongoing Webb trial, the day of waiting, and the ruling
 710	P122	letapetrified		Leta is petrified at the march, then steps in front of a mob
 710	P123	march2		The one march to TRIOMF headquarters
 710	P124	enemysplit		The enemy fails to finish because its members want different things
@@ -1234,7 +1239,18 @@
 710	P130	villainstory		The reader gets to see the villains' side
 710	P131	secdefsees		The Secretary of Defense starts to see what Kain is
 710	P132	bellaplan		Bellatrix tries for the same goal a second way
-710	P133	kainchase		The squad chase Kain across the city to the clone factory
+710	P133	kainchase		One parkour run across the city to save the protesters
+710	P134	leahwhy		Kain calls them terrorists, and that is why Leah acts
+710	P135	emptybed		Eidolon reaches for Ahdia, and her bed is empty
+710	P136	injectorcliff		Ruth is left with the injector in her hand
+710	P137	whitfordyes		Whitford says yes, and the reader doesn't hear to what
+710	P138	villainball		What the villains settle at the ball is what Ben walks into
+710	P139	vigil		The vigil outside the courthouse
+710	P140	counterprotest		Kain's counter-protesters
+710	P141	victorback		Victor carries Leah out, and Leah comes back for him
+710	P142	interfacepays		Ryu's interface is what gets through to Eidolon
+710	P143	leaheyes		Leah can't run, so she is their eyes, and then she goes blind
+710	P144	labproof		The clone lab is proof, and the squad give it up to save people
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2078,15 +2094,15 @@
 920	P151	b_tessleta		Event: Leta and Tess at the apartment
 920	P152	b_kainhalf		Event: Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods
 920	P153	r_eidoloncadens		Event: Eidolon is inside CADENS, secretly redirected by Jericho (not controlled), and has already reached operatives there
-920	P154	r_disbands		Event: Ruth disbands the squad, the last thing she says to them before they go
+920	P154	r_disbands		Event: Ruth disbands the squad, the last thing she says to them before they go out to the courthouse vigil
 920	P155	r_eidolontakesruth		Event: Eidolon targets Ruth inside CADENS, and Ruth panics
 920	P156	r_vbattacked		Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them
-920	P157	r_unmasks		Event: Ruth has the Firas flashback, tells the team what it means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath
+920	P157	r_unmasks		Event: Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath
 920	P158	r_injectsleah		Event: Ruth takes CR-7 for herself in a panic and injects Leah instead
 920	P159	r_lowest		Event: Ruth's lowest point
-920	P160	r_leahback		Event: Leah arrives with Ruth, still limping
+920	P160	r_leahback		Event: Leah and Ruth come back and get Victor out, Leah still limping
 920	P161	r_infected		Event: Leta and Korede are infected by Eidolon at the march: Leta is petrified, Korede cries hysterically
-920	P162	r_mobforgets		Event: The squad neutralize Eidolon, and the mob remembers nothing
+920	P162	r_mobforgets		Event: Eidolon is neutralized, and the mob remembers nothing
 920	P163	b_eidolontakes		Event: Eidolon moves through CADENS and closes on Ruth, and she panics
 920	P164	b_takesinjector		Event: Ruth takes an auto injector from her old lab
 920	P165	b_ryufindsruth		Event: Ryu finds Ruth in the corridor and gets her out
@@ -2105,7 +2121,7 @@
 920	P178	r_primehelps		Event: Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime
 920	P179	r_primeatshooting		Event: Ahdia Prime is present where Geneva is shot
 920	P180	r_primesacrifice		Event: Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell
-920	P181	r_hitback		Event: Eidolon goes after Ahdia Prime and she is infected; Victor lands a sneak attack on Eidolon
+920	P181	r_hitback		Event: Victor lands the vapor plan on Eidolon in a sneak attack and wounds him
 920	P182	b_ruthmorning		Event: Ruth sits up all night with the injector and does not knock on Ahdia's door
 920	P183	b_ruthwatches		Event: Ruth watches the march close on Victor and Ben on live television and does not move
 920	P184	b_lowest		Event: Tess brings Victor and Ben home bloody, and Ruth cannot help them
@@ -2116,9 +2132,17 @@
 920	P189	r_extreme		Event: Kain gets Whitford to agree to extreme measures against the protesters
 920	P190	r_eidolonbody		Event: Bellatrix puts Eidolon into a human body
 920	P191	r_eidolongift		Event: Bellatrix gives Eidolon to Kain as backing, and Kain thinks he is faulty
-920	P192	r_lastmove		Event: At the clone factory Ruth can finish it, and Kain's followers stand in front of him because he told them to
+920	P192	r_lastmove		Event: Kain's followers stand in front of him because he told them to
 920	P193	r_kainpetty		Event: Kain throws the win away out of pettiness, after Whitford and the secretary moved without him
-920	P194	r_kainchase		Event: Kain steals a car and the squad chase him on foot across the city to the clone factory
+920	P194	r_kainchase		Event: The squad leave the proof and run across the city on foot to catch the truck, with Leah unable to see for them
+920	P195	r_tessgives		Event: Tess owns what she did in front of everyone and puts her own drone over Ruth
+920	P196	r_nightmarch		Event: The planned march rolls as soon as the ruling lands, and Kain's counter-protesters come out against it
+920	P197	r_vigil		Event: The city waits on the Webb ruling, and the crowd outside the courthouse is a vigil; Eidolon works it
+920	P198	r_ruthfrees		Event: Ruth breaks Eidolon's hold on herself, through will and the memory of Firas, and is left with the injector in her hand
+920	P199	r_emptybed		Event: Eidolon reaches for Ahdia in her bed and she is not there
+920	P200	r_victortaken		Event: The Secretary's and Whitford's people take Victor
+920	P201	r_lab		Event: The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns the drone out
+920	P202	r_truck		Event: The lab starts to burn, and Kain tells the squad he has sent a truck full of ordnance at city hall
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

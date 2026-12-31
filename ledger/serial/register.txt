@@ -369,7 +369,7 @@ tq7|440|Temporary Quarters 7||TEMPORARY QUARTERS 7
 bunker|440|The surveillance bunker||bunker
 smallfield|610|Shrinking the time field||
 dilation|610|Time bubbles around others, amplified by FAERIS||
-teleport|610|Tess's teleportation (by FAERIS)||
+teleport|610|Tess's translocation (by FAERIS)||
 leap|610|Ben's super-jump (by Ahdia and FAERIS)||
 charge|610|Leah's speed charge (by Ahdia and FAERIS)||
 grip|610|Victor's strength (by Ahdia and FAERIS)||
@@ -382,7 +382,7 @@ biodecline|710|Ahdia's body is breaking down||
 bigmission|710|The bigger mission coming|THR-CADENS-AND-THE-COMING-THREAT SEC-COSMIC-THREAT-IS-COMING|
 firasleft|710|Firas is left behind||
 ryuheart|710|Ryu's heart rate around Ahdia||
-tessteleport|710|Tess can't repeat the teleport|THR-WHY-TESS-POWER-STILL-WORKS SEC-TESS-S-TELEPORTATION-STILL-WORKS|
+tessteleport|710|Tess can't repeat the translocation|THR-WHY-TESS-POWER-STILL-WORKS SEC-TESS-S-TELEPORTATION-STILL-WORKS|
 coldwar|730|Cataclysm history since the Cold War||
 extempore|730|"Power Extempore", another name for the Seed||Power Extempore
 reed|100|Reed, Kain's aide|CHR-REED|Reed

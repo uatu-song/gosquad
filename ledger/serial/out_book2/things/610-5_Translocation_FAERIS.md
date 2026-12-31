@@ -10,7 +10,7 @@ Beats and rulings, not finished pages.
 | 610-5.2.b04.300.002 | treatment 10 | Uses ability | they are simply there | Ahdia Bacchus |
 | 610-5.2.b00.310.001 | hall afterward 8 | Ability limit | she can't take them anywhere |  |
 
-## Rulings (17)
+## Rulings (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,9 +25,11 @@ Beats and rulings, not finished pages.
 | 610-5.2.r19.900.009 | B-0514, changed in part by B-0515 | Ruled | Claude's shot at the end of move 19 (the drone heads back toward CADENS before Tess tells it to and leaves her behind) is taken back: it complicates things unnecessarily. Instead the drone teleports Tess somewhere on her order and stays with her. So it is with Tess, not Ruth, through move 20, and with her at move 21. | Tess Whitford, Ruth Carter, CADENS |
 | 610-5.2.r19.900.010 | B-0517, changed in part by B-0518 | Ruled | The FAERIS teleports Tess away from the garage before she wants to leave, because it is concerned about Ruth. Back to CADENS HQ, but Ruth is already gone. There FAERIS detects Eidolon and, before Tess can be infected, teleports her home. SETUP: they now have a FAERIS recording and analysis of Eidolon. PAYOFF: this is how the team learns more about Eidolon (where is not placed). Replaces Claude's reading in B-0514 and B-0515 that the drone only moves on her order at the end of move 19. | Tess Whitford, Eidolon, Ruth Carter, The Go Squad, CADENS, FAERIS, The FAERIS recording and analysis of Eidolon |
 | 610-5.2.r00.900.011 | B-0567 | Ruled | The squad use the FAERIS drones to communicate with Ryu (who has locked himself down in his lab, B-0566). | Dr. Ryu Matsuda, The Go Squad, FAERIS |
-| 610-5.2.r00.900.012 | MC-0001, series | Ruled | Translocation is FAERIS tech, never Ahdia's power. It costs no baseline. | Ahdia Bacchus, FAERIS |
-| 610-5.2.r00.900.013 | MC-0002, series | Ruled | In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power. | Ahdia Bacchus, FAERIS, The MCC |
-| 610-5.2.r00.900.014 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Dr. Jericho, CADENS, FAERIS, THE POLICE, everything, Geneva Windrow |
-| 610-5.2.r00.900.015 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | CADENS, FAERIS, Dr. Ryu Matsuda |
-| 610-5.2.r00.900.016 | PW-0001, series | Ruled | She does not teleport herself. FAERIS moves her. | Ahdia Bacchus, FAERIS |
-| 610-5.2.r00.900.017 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Tess Whitford, FAERIS |
+| 610-5.2.r00.900.012 | B-0650, series | Ruled | Joe's term for what the FAERIS drones do is translocate / translocation, as in Book 1 (v1.5 copy: 'Translocation affects everyone that way'; 'Advanced surveillance and translocation technology'). Use it in beats and notes going forward in place of teleport. | FAERIS, Tess's translocation (by FAERIS) |
+| 610-5.2.r00.900.013 | B-0657 | Ruled | The reason the squad cannot translocate to the truck after the lab: FAERIS is needed for Ryu's interface with Eidolon (B-0648, B-0649), and the interface burns it out. Joe's answer in place of Claude's two options (a moving target; the drone stays in the lab). SETUP: the drone carries the squad in and carries the interface. PAYOFF: reaching Eidolon costs them the drone, so the run to the truck is on foot (B-0654, B-0656). Which drone burns out, and for how long, is open. | The Go Squad, FAERIS, Dr. Ryu Matsuda, Tess's translocation (by FAERIS), Eidolon, The truck full of ordnance, Event: The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns the drone out, Event: The squad leave the proof and run across the city on foot to catch the truck, with Leah unable to see for them |
+| 610-5.2.r00.900.014 | MC-0001, series | Ruled | Translocation is FAERIS tech, never Ahdia's power. It costs no baseline. | Ahdia Bacchus, FAERIS, Tess's translocation (by FAERIS) |
+| 610-5.2.r00.900.015 | MC-0002, series | Ruled | In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power. | Ahdia Bacchus, FAERIS, The MCC |
+| 610-5.2.r00.900.016 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Dr. Jericho, CADENS, FAERIS, THE POLICE, everything, Geneva Windrow |
+| 610-5.2.r00.900.017 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | CADENS, FAERIS, Dr. Ryu Matsuda |
+| 610-5.2.r00.900.018 | PW-0001, series | Ruled | She does not teleport herself. FAERIS moves her. | Ahdia Bacchus, FAERIS |
+| 610-5.2.r00.900.019 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Tess Whitford, FAERIS |

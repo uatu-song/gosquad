@@ -114,7 +114,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same number
 | SEC-TEAM-WENT-AFTER-KAIN-WITHOUT-POWERS | 710-59 | The squad fights without powers |
 | SEC-TEMPORALISTS | 730-4 | The Temporalist lineage |
 | SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST | 720-2 | Tess posts about the Go Squad |
-| SEC-TESS-S-TELEPORTATION-STILL-WORKS | 710-30 | Tess can't repeat the teleport |
+| SEC-TESS-S-TELEPORTATION-STILL-WORKS | 710-30 | Tess can't repeat the translocation |
 | SEC-WHAT-AHDIA-IS | 720-P9 | What Ahdia is |
 | SEC-WHAT-HAPPENED-TO-THE-BACCHUS-PARENTS | 710-4 | The parents' disappearance in Montana |
 | SEC-WHETHER-RUTH-HAS-A-POWER-OF-HER-OWN | 610-13 | Ruth's callouts |
@@ -162,5 +162,5 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same number
 | THR-TRUTH-ABOUT-THE-TEAM-POWERS | 720-8 | Ahdia caused the squad's "powers" |
 | THR-UTOPIA-ITERATIONS | 710-P39 | Utopia iterations |
 | THR-WHAT-AHDIA-IS | 710-P36 | What Ahdia is |
-| THR-WHY-TESS-POWER-STILL-WORKS | 710-30 | Tess can't repeat the teleport |
+| THR-WHY-TESS-POWER-STILL-WORKS | 710-30 | Tess can't repeat the translocation |
 | THR-WORLD-NEWS-SEEDS | 710-P32 | World news seeds |

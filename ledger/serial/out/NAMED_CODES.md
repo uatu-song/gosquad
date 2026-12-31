@@ -226,7 +226,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | SEC-TEMPORALISTS | 730-4 | The Temporalist lineage |
 | SEC-TESS-IS-ON-ANTIDEPRESSANTS | 350-60 | Tess's Sertraline bottle |
 | SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST | 720-2 | Tess posts about the Go Squad |
-| SEC-TESS-S-TELEPORTATION-STILL-WORKS | 710-30 | Tess can't repeat the teleport |
+| SEC-TESS-S-TELEPORTATION-STILL-WORKS | 710-30 | Tess can't repeat the translocation |
 | SEC-TESS-USED-THE-CODENAMES-IN-HER-POSTS | 710-11 | The codenames are public |
 | SEC-UNKNOWN-VOICE-WOKE-AHDIA | 195-7 | The cold voice that says "Wake up" |
 | SEC-VICTOR-S-WEDDING-PHOTO-WITH-THE-WOMAN-S | 720-15 | The woman scratched out of Victor's photo |
@@ -301,4 +301,4 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | THR-VICTOR-SCRATCHED-OUT-WEDDING-PHOTO | 720-15 | The woman scratched out of Victor's photo |
 | THR-WHAT-KAIN-HAS | 720-6 | Kain has the Hyper Seed |
 | THR-WHO-LEAKED-THE-TEAM-LOCATIONS | 710-23 | How the police found the squad |
-| THR-WHY-TESS-POWER-STILL-WORKS | 710-30 | Tess can't repeat the teleport |
+| THR-WHY-TESS-POWER-STILL-WORKS | 710-30 | Tess can't repeat the translocation |

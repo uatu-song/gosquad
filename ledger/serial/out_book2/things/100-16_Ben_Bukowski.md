@@ -123,7 +123,7 @@ Beats and rulings, not finished pages.
 | 100-16.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: convictions tested; the first loss is the candidate. THIN, no ruling ties him to her. | Book 2: White's light bishop |
 | 100-16.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: the soldier who holds until needed. THIN. | Book 2: White's a1 rook |
 
-## Rulings (36)
+## Rulings (38)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -162,7 +162,9 @@ Beats and rulings, not finished pages.
 | 100-16.2.r23.900.033 | B-0547 | Ruled | After his match joke, Ben can also offer what every soldier is drilled on for gas and vapor: mask up, get upwind, get clear. The wording is Claude's, picked up by Joe as what Ben could offer; not yet a written line. | Eidolon as a mist, what FAERIS can detect |
 | 100-16.2.r23.900.034 | B-0548 | Ruled | Ben should not make the fart joke after Victor does. His 'Light a match?' is cut, and with it Tess's 'It's not an actual fart, Ben' and his 'Sorry! I'm just... spitballing', which depended on it (Claude's reading of the extent). Victor's joke and Ruth's 'Makes sense it's a vapor' stay. Ben offers the soldier's drill instead (B-0547). | Ruth Carter, Tess Whitford, Victor Hernandez, Eidolon as a mist, what FAERIS can detect |
 | 100-16.2.r23.900.035 | B-0552, changed in part by B-0553 | Ruled | Leah is at the penthouse, not at the parkour academy, while the others compare notes and plan (moves 23 and 24). So the four at the Academy are Tess, Victor, Ben and Ruth, and Ruth is left there alone when the other three go. Ruth's injection of Leah (off page, B-0501) therefore happens at the penthouse. | Leah Turner, Ruth Carter, The parkour school (the Academy), Ahdia's penthouse, Parkour and freerunning, Tess Whitford, Victor Hernandez, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know Eidolon's name and what Eidolon does |
-| 100-16.2.r00.900.036 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
+| 100-16.2.r00.900.036 | B-0628 | Ruled | If there is a villain scene at the ball (move 15), what Kain, the secretary and Whitford settle in that room has to be what Ben walks into at the town hall (move 16). Otherwise the two scenes only sit side by side. SETUP: the ball scene; PAYOFF: the town hall. Whether the villain scene sits at the ball is still 'if'. (Worded by Claude from the reader's note; made a ruling by Joe.) | Harding Kain, Chief John Whitford, The Secretary of Defense, The policeman's ball, The reader gets to see the villains' side |
+| 100-16.2.r24.900.037 | B-0643 | Ruled | At 24 Tess, Victor and Ben leave the Academy for the courthouse vigil (B-0636), not a march: that is where the crowd is, and where Tess left Leta and Korede that morning. Proposed by Claude, accepted by Joe. Replaces 'back to the march' in the draft's shot 10 of move 24. | The parkour school (the Academy), Tess Whitford, Victor Hernandez, Korede Owolowo, Leta Owolowo, The march, The courthouse, The vigil outside the courthouse, Event: Ruth disbands the squad, the last thing she says to them before they go out to the courthouse vigil, Event: The city waits on the Webb ruling, and the crowd outside the courthouse is a vigil; Eidolon works it |
+| 100-16.2.r00.900.038 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
 
 ## First draft, only holding a place, counted apart (20)
 

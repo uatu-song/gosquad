@@ -46,7 +46,8 @@ R* B-0501 has her Firas flashback
 R* B-0485 The Firas flashback that frees Ruth from Eidolon should be very tender and sweet
 P* B-0487 the realization that together they are unbeatable
 P* B-0491 her realization (together they are unbeatable)
-N Joe has locked this journey (B-0504), and everything else from here to the end orbits it and supports it (B-0555). No beat yet for the flashback or the realization. An early beat that shows this fear on Ruth before Eidolon turns it up is not placed.
+P* B-0640 Ruth saves herself, through will and Firas's memory
+N Joe has locked this journey (B-0504), and everything else from here to the end orbits it and supports it (B-0555). Joe's newer ruling puts the flashback at 25, alone, where she frees herself (B-0640). An early beat that shows this fear on Ruth before Eidolon turns it up is not placed.
 = unmask|710|"Unmask": Kain's taunt, Jericho's reasoning, Ruth's order
 J B-0491 "Then she tells them what to do: unmask. They trust her"
 J B-0545 "is the unmasking so that the people have nothing to fear from them"
@@ -65,7 +66,7 @@ J B-0510 "the mob won't remember anything after they neutralize Eidolon"
 J B-0186 "they're not able to remember who the Go Squad are after this event. Twist"
 P* B-0186 they cannot remember who the Go Squad are after the event
 R* B-0510 the mob will not remember anything after the squad neutralize Eidolon
-N A twist with nothing planted for it yet: no beat shows fear taking someone's memory.
+N A twist with nothing planted for it yet: no beat shows fear taking someone's memory. The forgetting needs Eidolon still working on the crowd, because without him there is no hyperfear (B-0639), so he is only wounded at 27 and ended at 35 (B-0644, holding).
 = disband
 J B-0472 "Ruth disbands them"
 J B-0556 "She has to disband as the very last thing she says to the squad before they head to face danger"
@@ -81,7 +82,8 @@ J B-0489 "that's all connected. Right before they unmask, she motivates the team
 S B-0472 This puts the disbanding after the attack
 P* B-0488 Tess's final act before the end of Book 2 is coalescing the squad back together
 P* B-0490 it is Ruth who motivates the team to come together
-N Two payoffs, kept apart: Tess brings the squad back, Ruth rallies them right before the unmasking. Neither has a beat.
+P* B-0647 coalescing the squad back together
+N Tess brings the squad back at 30 (B-0647), and Ruth rallies them right before the unmasking. Neither has a beat.
 = tesshead|710|Tess leaves Ruth unwatched, then gets her head right
 J B-0457 "The scene needs her to abandon Ruth or leave Ruth unprotected, right?"
 J B-0472 "Tess finally gets her head right to appear and save them"
@@ -269,8 +271,7 @@ J B-0207 "which brings her appearance back in the book some weight that's needed
 S* W:9 she goes down among the legs
 R M17:4 nobody there to pick up
 P* B-0207 a hail-Mary diversion from defeat
-P*? B-0537 looks like a mistake, is a sacrifice play
-N Moves 25 and 26, no beat. Held for now: the move is Ahdia Prime's, unseen, and the squad think they watched Ahdia overreach and fall (B-0537). Also held: she is infected, and the squad hit back at Eidolon however they can (B-0539). Joe's idea for what Eidolon's attack looks like is someone frightened to death (B-0538).
+N The earlier shape, with Ahdia Prime overreaching at 25 and 26, no longer stands: Ruth frees herself (B-0640) and Eidolon finds Ahdia's bed empty (B-0641). Whether a hail-Mary from Ahdia still happens is not set. Joe's idea for what Eidolon's attack looks like is someone frightened to death (B-0538).
 = kaindecoy
 J B-0217 "we can actually withhold this detail until book 3. For book 2, kain is just suddenly escalating"
 J B-0147 "it turned out to be a decoy that melts into a puddle when taken to the island"
@@ -294,8 +295,8 @@ R D:9 Kain should be dead, but he is on TV
 R M9:3 a man who should be dead ask for their vote
 P* M19:7 what they cost to grow
 P* B-0183 The Kain who is checked at Ruth's climax (move 35) has to be the actual Kain
-P B-0184 Ruth goes at the source Kain and his clone factory
-N Ruth going at the real Kain and the factory is ruled as a working ending, no beat.
+P B-0653 they want to prove it exists and preserve it
+N The ending has turned: the squad want the clone lab as proof and Kain burns it (B-0653). No beat.
 = kainhostages|710|Kain's human shield: people who stand in front of him because he told them to
 J B-0182 "is a mistake from the hand that controls them: either Eidolon, Kain or both"
 J B-0167 "she gets bailed out by dumb luck or an unforced error by the enemy"
@@ -304,8 +305,8 @@ J B-0622 "even with Eidolon neutralized, these people make their choices"
 S M15:4 like a man getting indoors out of weather
 S* B-0621 Kain wanting the protesters dead
 P* B-0184 Kain, instead of simply moving, takes the people as hostages ## B-0622: they are not hostages, they do it freely
-P* B-0621 the last move, where Ruth can destroy the clone factory, but Kain uses civilians as a shield
-N No beat. By then Eidolon is already neutralized, so these people are choosing it (B-0622). What Ruth does about them is not set. Kain knows about Eidolon and wants a frightened city to vote for him (B-0559); he sees Eidolon as a defective gift from Bellatrix, a thing and not an equal (B-0602, B-0611). Both want Ahdia for Bellatrix (B-0561). What Eidolon is after in Book 2 is open; Joe's idea is that he holds the city ransom until Ahdia turns herself in (B-0563).
+P* B-0621 the last move, where Ruth can destroy the clone factory, but Kain uses civilians as a shield ## B-0653: she no longer wants it destroyed
+N No beat. By then Eidolon is already neutralized, so these people are choosing it (B-0622). Since the ending turned, where they stand in front of him is open (B-0653). Kain knows about Eidolon and wants a frightened city to vote for him (B-0559); he sees Eidolon as a defective gift from Bellatrix, a thing and not an equal (B-0602, B-0611). Both want Ahdia for Bellatrix (B-0561). What Eidolon is after in Book 2 is open; Joe's idea is that he holds the city ransom until Ahdia turns herself in (B-0563).
 = ruthdoubt|710|Everyone credits Ruth, and Ruth doesn't believe it
 J B-0119 "That can be how she enters Ahdia's room at the end of the book"
 J B-0212 "she fully embodies leadership in book 3. In book 2, it's doubt, failure, and eventually perseverance"
@@ -707,9 +708,8 @@ J LOG "book 3 ends with Ahdia Prime revealing herself as something/someone that 
 J B-0532 "everyone just assumes naturally that Audia finally got out of bed, which she never did"
 J B-0533 "They just see the work that she does. And Go squad think they know what they're looking at"
 S* B-0535 unseen help the squad take for Ahdia
-R*? B-0537 the squad think they have just watched Ahdia overreach and fall
 P* B-0022@3 knocked down by herself, Ahdia Prime
-N Joe chose this over our Ahdia turning up (B-0535). No beat has it yet.
+N Joe chose this over our Ahdia turning up (B-0535). No beat has it yet, and what she does is open again now that Ruth frees herself (B-0640).
 = bellanaima|720|Bellatrix was Naima, Ahdia and Firas's mother
 J LOG "what Bellatrix does not reveal is that she was once Naima, too, Diana's mother"
 A LOG "ok. we'll go with that"
@@ -731,17 +731,20 @@ J? B-0520 "Leta says hey hon, ready to go to the march? or something like that?"
 J B-0521 "It should just be one march."
 J? B-0496 "This march may need a SETUP, mentioned by Leta to Tess in one of their interactions"
 J? B-0495 "Victor and Ben are serving as overwatch for another Isaiah Bennett march organized by Leta"
+J B-0633 "It is already planned, like a b-copy of a sports article"
+J? B-0634 "if/when the announcement is no indictment, we roll"
 S*? B-0496 mentioned by Leta to Tess in one of their interactions
 S* M21:1 hey hon, ready to go to the march?
 P* M21:6 Victor and Ben get attacked by civilians they're trying to help
-N The mention and the march are both in move 21, a few shots apart. Joe asked for the line as "something like that", so its wording is a placeholder.
+P* B-0636 the pre-planned march (B-0633) rolls at 31
+N The march is planned ahead and rolls at 31, after the ruling (B-0633, B-0636), so Leta's line to Tess would move to the evening. The draft has both in move 21. Where it marches is open: police stations or city hall more likely than TRIOMF (B-0655). The wording of both lines is a placeholder.
 = firasrhyme|710|Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself
 J B-0502 "It also rhymes with Firas injecting Ahdia instead of himself at the end of book 1"
 J B-0501 "instead of injecting herself, she injects Leah (off page)"
 S* 1:29:141 The autoinjector stood against her with his thumb still on the plunger
 R* M22:8 The injector is in her fist
 P* B-0502 Ruth giving the injection to Leah instead of herself
-N Joe first offered the scene as a maybe (B-0501), then locked Ruth's journey with it in (B-0504). Joe put Leah at the penthouse for moves 23 and 24 (B-0552), then said maybe she is at the Academy with the team (B-0553). No beat yet, and which move carries it is not placed.
+N Joe first offered the scene as a maybe (B-0501), then locked Ruth's journey with it in (B-0504). It happens off the page after 25 (B-0640, B-0645). Joe put Leah at the penthouse for moves 23 and 24 (B-0552), then said maybe she is at the Academy with the team (B-0553).
 = leahback|710|Leah is out for months, and comes back at the last minute for the unmasking
 J B-0506 "Leah arrives with Ruth in move 29"
 J B-0507 "Leah should still be limping but functional enough"
@@ -753,7 +756,7 @@ R M22:7 on the bad knee
 R* B-0503 CR-7 treats physical injury, which is what lets it work on Leah's knee
 P* B-0506 Leah arrives with Ruth in move 29
 P* B-0501 Leah makes a surprise last-minute appearance
-N Joe first offered this as a maybe, then locked Ruth's journey with it in (B-0504). No beat yet. How Ruth gets the CR-7, and where she is when she has the flashback, are both open.
+N Joe locked Ruth's journey with this in it (B-0504). She and Ruth come back at 29 and get Victor out (B-0646). No beat yet.
 = failedruth|710|Tess takes her drone off Ruth, then realizes she failed her
 J B-0543 "That's when she realizes she's responsible for Ruth's state of mind"
 J B-0511 "making Tess realize how she failed Ruth"
@@ -764,7 +767,8 @@ R M20:8a Ruth is already gone
 R M21:9 the drone is holding over her
 R M22:9 does not understand what she is looking at
 P* B-0543 Tess realizes she is responsible for Ruth's state of mind at move 23
-N Joe placed the realization at move 23, when the recording plays. No ratified beat yet. The reason Tess gives the drone is still a blank Joe left to fill.
+P* B-0647 puts her own FAERIS over Ruth
+N Joe placed the realization at move 23, when the recording plays, and she makes it good at 30 (B-0647). No ratified beat yet. The reason Tess gives the drone is still a blank Joe left to fill.
 = recordingpays|710|The FAERIS recording of Eidolon teaches the team about it
 J B-0542 "Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect"
 J B-0517 "now they have a FAERIS recording and analysis of Eidolon for more information that the team learns about it"
@@ -776,13 +780,15 @@ N Joe placed it in move 23. No ratified beat yet.
 J B-0519 "She glimpses Jericho doing something that he didn't expect her to see but to her means nothing"
 S* M20:8a She glimpses Jericho doing something
 N What Jericho is doing and what it pays off into are not named yet.
-= webbtrial|710|The ongoing Webb trial, and the ruling that breaks during the march
+= webbtrial|710|The ongoing Webb trial, the day of waiting, and the ruling
 J B-0523 "we have to seed the dictators going missing alongside the ongoing Webb trial"
-J B-0522 "Breaks during the march. It invites even more mob fear"
+J B-0632 "The march should happen after the no indicment announcement"
 S* B-0523 the ongoing Webb trial
 S M22:3 The Webb trial runs along the bottom of the screen
-P* B-0522 The news that Webb is not indicted breaks during the march
-N Move 22 is the only beat that mentions the trial so far; Joe said to seed it when it is time. When in the day the news breaks is not placed.
+S* B-0636 the day of waiting
+P* B-0632 the announcement, which the march follows
+P* B-0636 The news lands in the evening
+N The news lands around moves 29 to 30, and the crowd at move 21 becomes a vigil outside the courthouse (B-0636). The draft's move 21 still has it as a march. Move 22 is the only beat that mentions the trial.
 = tuckerback|750|The Carl Tucker show opens Book 1 and can come back in Book 2
 J? B-0524 "Book 1 starts with the Carl Tucker Show. That show can make a reappearance."
 S* 1:1:6 welcome to Carl Tucker Tonight
@@ -817,7 +823,6 @@ N Joe asked whether the enemy simply can't see the win; the identity as the reas
 = primepresent|710|Ahdia Prime was there when Geneva was shot, so her help at the climax is earned
 J B-0536 "Ahdia Prime was present where Geneva was shot. So whether or not readers realize it, it's not Deus Ex Machina"
 S* B-0536 Ahdia-Prime was present where Geneva was shot
-R*? B-0537 Unseen, she draws Eidolon off Ruth at a cost to herself
 P* B-0536 her unseen help at the climax
 N No ratified beat shows Prime at the shooting, and the climax has no beats.
 = ruthtells|720|What Jericho told Ruth about Eidolon, and when the squad hears it
@@ -831,7 +836,8 @@ J B-0544 "They have to have some kind of plan to neutralize Eidolon"
 J B-0550 "they go with an untested idea of a plan, that's the best they got"
 J B-0544 "they come up with a guess that since it's a vapor, they deal with it like a vapor"
 S* B-0544 since it is a vapor, they deal with it like a vapor
-N Placed by Joe in move 23. No ratified beat yet. Ben can offer the soldier's drill for gas and vapor (B-0547), and Ruth calls it too dangerous (B-0549). How they do it, and what comes of it from move 27 on, is not set.
+P* B-0637 the untested vapor plan from the Academy
+N Placed in move 23, tried at 27. It only wounds Eidolon there, held until Joe rules (B-0644). Ben can offer the soldier's drill for gas and vapor (B-0547), and Ruth calls it too dangerous (B-0549). No ratified beat yet.
 = protestdanger|710|The protesters are in harm's way, and the squad go because of it
 J B-0557 "They have to go face certain doom because people are in danger"
 J B-0557 "That has to fundamentally be the stakes at the end"
@@ -841,13 +847,15 @@ S* M17:1 the sound cannon
 S* B-0558 Kain gets Chief Whitford to agree to extreme measures against them
 S* B-0618 Kain wants to kill the protesters
 P* B-0557 The squad go to face certain doom because people are in danger
-N No beat yet. Where Kain's scene with Whitford sits, and how the squad learn of it, is not decided.
+P* B-0656 heading straight for city hall
+N No beat yet. The reader sees Whitford agree before the roundup at 17 (B-0627). How the squad learn of the danger is answered at 35, when Kain tells them about the truck (B-0656); how they know at 24 is not decided.
 = eidolonwhole|720|Eidolon wants to be whole again
 J B-0580 "Eidolon wants to be whole again, whether they know it consciously or not"
 S T:9 a scrap of fear
 S B-0579 things feel good or bad to it
 S* B-0580 Eidolon wants to be whole again
-N Joe has ruled what Eidolon wants, and that Eidolon is sentient (B-0579). When the reader learns it, and whether he is ever made whole, is not set.
+P* B-0648 He is a torn thing that wants to be whole
+N Eidolon is sentient (B-0579) and ends the book alive and changed (B-0648). When the reader learns what he wants, and whether he is ever made whole, is not set.
 = eidolonavatar|710|Eidolon's human body, and the showdown it allows
 J B-0582 "Bellatrix eventually gives Eidolon a human avatar to exist in"
 J B-0597 "Bellatrix was stuffing Eidolon into a human avatar"
@@ -856,7 +864,8 @@ S B-0583 Bellatrix sees Eidolon as a weapon
 S* B-0597 Bellatrix was stuffing Eidolon into a human avatar
 S* B-0601 the body exists and is still
 P* B-0601 the physical showdown
-N It happens in Book 2, before Eidolon first appears (B-0597). The mist comes out of him, so most mist scenes stand (B-0600, B-0601). Which move holds the showdown, how his being able to speak fits with Ryu's interface, and whether what falls at 16 and 27 is mist or body, are open.
+P* B-0637 The squad find him
+N It happens in Book 2, before Eidolon first appears (B-0597). His body sits in the clone lab, and the squad find him there at 35 (B-0637, B-0652). The showdown is Ruth reaching him, not a killing (B-0648). No beat.
 = secdefsees|710|The Secretary of Defense starts to see what Kain is
 J B-0595 "Which is ironic because he aligns with the greatest threat in the country"
 A B-0596 "I'll take it. keep going"
@@ -868,14 +877,78 @@ J B-0606 "In book 1, Bellatrix's plan almost succeeded. In book 2, she's trying 
 S* B-0606 Book 1's near success
 P* B-0606 Book 2's second attempt by other means
 N Eidolon is the hook: he gets inside Ahdia and her fear makes her burn everything she has (B-0604). Kain gets him as backing (B-0603). No beat shows Bellatrix doing this.
-= kainchase|710|The squad chase Kain across the city to the clone factory
+= kainchase|710|One parkour run across the city to save the protesters
 J B-0623 "not as a follow, a chase. A thrilling chase. Parkour!"
-J B-0624 "the cityscape is an extension of the squad or vice versa"
+J B-0653 "Then we get to have our parkour run across town to save people, evidence burns"
+J B-0654 "no car chase because that means parkour going one way and then another"
 S* B-0623 the squad's parkour through the book
-P* B-0623 the chase into the last move
-N Kain has a stolen car that keeps moving but never gets a straight road (B-0624, B-0625). Which moves carry the chase, and where the factory is, are not set.
+S* B-0657 the drone carries the squad in and carries the interface
+P* B-0656 the run to catch the truck
+P* B-0657 the run to the truck is on foot
+N The chase after Kain's car is cut (B-0654). There is one run, from the lab to the truck. No beat. Whether they catch it is not set.
 = montanalab|720|Montana held the lab that made the parents' human bodies (open idea)
 J? B-0613 "Montana contained their secret human avatar cloning lab"
 S 1:2:70 the person who sent us here
 P? B-0613 They were always human avatars, not humans
 N Joe's open idea, not ratified. Who removed the material is not stated, and whether Faraz came back at all is unknown (B-0614).
+= whitfordyes|710|Whitford says yes, and the reader doesn't hear to what
+J B-0631 "No specifics during the discussion. The types of weapons and tactics they use will be shown soon enough. Build suspense this way."
+S* B-0631 the unspecific agreement
+P* B-0631 the sound cannon and tear gas at 17
+P* B-0627 the reader has watched him say yes once and now watches him stop
+N The roundup is in the draft; the agreement scene is not. It sits before 17, exactly where is not set.
+= villainball|710|What the villains settle at the ball is what Ben walks into
+A B-0628 "file as rulings"
+S* B-0628 the ball scene
+P* B-0628 the town hall
+N Only if there is a villain scene at the ball, which is still an if. Worded by Claude from a reader's note, and made a ruling by Joe.
+= leahwhy|710|Kain calls them terrorists, and that is why Leah acts
+A B-0629 "file as rulings"
+S M12:3 as terrorists
+P* B-0629 Kain calling them terrorists (move 12) is why she acts
+N Leah's line is Joe's to give. The draft's move 13 does not have it.
+= counterprotest|710|Kain's counter-protesters
+J B-0638 "counter protesters. That works very well, I think"
+S* B-0638 counter-protesters seen earlier in the book
+P* B-0638 stands in front of him by choice at 35
+N Nothing plants them yet. Since the ending turned, where they stand in front of Kain is open (B-0653).
+= emptybed|710|Eidolon reaches for Ahdia, and her bed is empty
+J B-0641 "he reaches for our Ahdia in her bed, but twist, she ain't there"
+J B-0642 "I think it's Eidolon's"
+S* M17:4 Ahdia's phone on an empty bed
+S* B-0642 Eidolon's bodiless moving camera at move 20
+P* B-0642 the same camera going for Ahdia's bed at 26 and finding it empty
+N Held (B-0641). Where she is stays hidden from the reader. No beat.
+= injectorcliff|710|Ruth is left with the injector in her hand
+J B-0645 "inconclusively, with the injector in her hand. Will she won't she. Then it's not a gap, it's a cliffhanger."
+S M20:7 comes out with an auto injector in her coat pocket
+S* B-0645 the injector in her hand at 25, unresolved
+P* B-0645 Leah on her feet beside Ruth at 29
+N No beat.
+= victorback|710|Victor carries Leah out, and Leah comes back for him
+J B-0646 "Then yeah, get victor"
+S* B-0646 Victor carrying Leah out of the parking structure
+P* B-0646 Leah, still limping (B-0507), coming for him
+N The Secretary's and Whitford's people take Victor at 28 (B-0646). No beat for the taking or the rescue.
+= interfacepays|710|Ryu's interface is what gets through to Eidolon
+J B-0584 "it's not language exactly, but it is communication"
+J B-0649 "he can be building it up to the second"
+J B-0657 "FAERIS is needed for the interface--burns it out"
+S* B-0649 his lockdown in the lab
+P* B-0648 is what gets through to him
+P* B-0657 reaching Eidolon costs them the drone
+N No beat. Which drone burns out, and for how long, is open.
+= leaheyes|710|Leah can't run, so she is their eyes, and then she goes blind
+J B-0651 "tells her go get into the MCC and be their eyes"
+S* B-0651 Tess gives Ruth her drone at 30
+P* B-0651 is the one who sees the whole city for them
+P* B-0658 the run to the truck with no help from above
+N No beat.
+= labproof|710|The clone lab is proof, and the squad give it up to save people
+J B-0653 "they don't want to destroy the clone lab, they want to prove its existence, preserve it"
+J B-0656 "if they choose to try to stop the burn instead, they'd be choosing to fail the city"
+S* B-0653 the clone the squad took at 18
+S* B-0656 Tess on the laptops (Book 1)
+P* B-0656 the choice between the proof and the people
+P* B-0653 Kain wins the election because the proof is gone
+N Joe worded the turned ending as "almost like", so parts of it are held (B-0653). No beat.

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (4)
+## Rulings (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,3 +10,4 @@ Beats and rulings, not finished pages.
 | 710-P130.2.r00.900.002 | B-0574 | Ruled | To work on the villain problem (B-0573), tell each villain's story based on their piece assignments in the triplet working set (B-0570). An approach Joe thinks might help; what each villain wants is still his to rule. |  |
 | 710-P130.2.r00.900.003 | B-0575 | Ruled | It is fine that the protagonists react to the villains' actions. The fix for the villain problem (B-0573) is that the reader is allowed to see the villains' story, so the reader can judge whether they are a menace, or have a point, or both, and so they are a real threat. Refines B-0573: the squad reacting is not the fault; the villains' side being unseen is. | The Go Squad |
 | 710-P130.2.r00.900.004 | B-0578 | Ruled | SETUP needed: that at move 24 nobody on the enemy's side wants the same ending (Claude's working theory for 24, B-0577) has to be properly seeded earlier in the book. PAYOFF: moves 24 and 27. Book 2 is missing a villain scene or two; villain scenes helped Book 1. Where they go is not decided. | The enemy fails to finish because its members want different things |
+| 710-P130.2.r00.900.005 | B-0628 | Ruled | If there is a villain scene at the ball (move 15), what Kain, the secretary and Whitford settle in that room has to be what Ben walks into at the town hall (move 16). Otherwise the two scenes only sit side by side. SETUP: the ball scene; PAYOFF: the town hall. Whether the villain scene sits at the ball is still 'if'. (Worded by Claude from the reader's note; made a ruling by Joe.) | Ben Bukowski, Harding Kain, Chief John Whitford, The Secretary of Defense, The policeman's ball |

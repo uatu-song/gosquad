@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 26 | 16 | 42 |
+| ruling only |  |  | 33 | 16 | 49 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1563,6 +1563,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Shown: Book 2 move 11 1-5 PROVISIONAL (Dr. Ryu Matsuda, Dr. Jericho, Ruth Carter, Tess Whitford)
 - Told: Book 2 move 11 6 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
+**T5.2040.015~2100.005** Kain gets Whitford to agree to extreme measures against the protesters (920-P189; somewhere between)
+- Placed by: before the roundup at 17; exactly where is not set; no beats yet
+- Rulings: B-0558, B-0619, B-0627, B-0631
+- Part of it, off the page: Harding Kain, Chief John Whitford
+
 **T5.2040.020** On a night roof run Ruth tells the squad what Jericho said and nobody buys it against Tess (920-P60; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M11 6 "night"
 - Shown: Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Leah Turner, Victor Hernandez)
@@ -1844,9 +1849,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-0509, B-0520, B-0521
 - Shown: Book 2 move 21 1-4 (Tess Whitford, Leta Owolowo, Korede Owolowo, The marchers, Victor Hernandez, Ben Bukowski)
 
-**T5.2110.031~2899.906** The news breaks that Webb will not be indicted (920-P170; somewhere between)
-- Placed by: during the march; when in the day is not placed
-- Rulings: B-0522, B-0137
+**T5.2110.031~2899.906** The city waits on the Webb ruling, and the crowd outside the courthouse is a vigil; Eidolon works it (920-P197; somewhere between)
+- Placed by: move 21 as Joe now has it; the draft's march in the morning is replaced
+- Rulings: B-0636, B-0643
 
 **T5.2110.040** Eidolon passes through the march, and the people Victor and Ben come to help turn on them (920-P173; before/after only; Book 2 first draft, not ratified)
 - Placed by: M21 5 to 7
@@ -1876,11 +1881,6 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M22 10, on the television nobody is watching
 - Shown: Book 2 move 22 10 (The Secretary of Defense)
 
-**T5.2110.055~2899.929** Kain gets Whitford to agree to extreme measures against the protesters (920-P189; somewhere between)
-- Placed by: before the squad go out to face it; where the scene sits is not decided; no beats yet
-- Rulings: B-0558, B-0557
-- Part of it, off the page: Harding Kain, Chief John Whitford
-
 **T5.2110.060~2899.918** Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know Eidolon's name and what Eidolon does (920-P186; somewhere between)
 - Placed by: move 23, at the Parkour Academy; not ratified as beats yet; Ahdia is not in the room, and Leah is at the penthouse or, maybe, on a mat at the Academy hearing it with them; Joe has not settled which
 - Rulings: B-0541, B-0542, B-0551, B-0552, B-0553
@@ -1896,59 +1896,94 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-0544, B-0550
 - Part of it, off the page: Ruth Carter, Tess Whitford, Victor Hernandez, Ben Bukowski
 
-**T5.2110.120~2899.930** Ruth disbands the squad, the last thing she says to them before they go (920-P154; somewhere between)
+**T5.2110.120~2899.930** Ruth disbands the squad, the last thing she says to them before they go out to the courthouse vigil (920-P154; somewhere between)
 - Placed by: move 24, moved there from 22; after the plan; not ratified as beats yet
-- Rulings: B-0205, B-0505, B-0556
+- Rulings: B-0205, B-0505, B-0556, B-0643
 
 **T5.2110.121~2899.931** The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not; none of them can see how close they are to winning (920-P176; somewhere between)
 - Placed by: move 24; no beats yet
 - Rulings: B-0528, B-0529, B-0596, B-0618, B-0619, B-0620
 
-**T5.2110.122~2899.932** Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell (920-P180; somewhere between)
-- Placed by: moves 25 and 26, after 24; held; no beats yet
-- Rulings: B-0207, B-0537
+**T5.2110.122~2899.932** Ruth breaks Eidolon's hold on herself, through will and the memory of Firas, and is left with the injector in her hand (920-P198; somewhere between)
+- Placed by: move 25; the squad do not know; no beats yet
+- Rulings: B-0640, B-0645
+- Part of it, off the page: Ruth Carter
 
-**T5.2110.123~2899.933** Eidolon goes after Ahdia Prime and she is infected; Victor lands a sneak attack on Eidolon (920-P181; somewhere between)
-- Placed by: moves 26 and 27; no beats yet
-- Rulings: B-0539, B-0616
+**T5.2110.123~2899.933** Eidolon reaches for Ahdia in her bed and she is not there (920-P199; somewhere between)
+- Placed by: move 26, seen from Eidolon; held; no beats yet
+- Rulings: B-0641, B-0642
+- Part of it, off the page: Eidolon
+
+**T5.2110.1235~2899.9335** Victor lands the vapor plan on Eidolon in a sneak attack and wounds him (920-P181; somewhere between)
+- Placed by: move 27; that it only wounds him is held; no beats yet
+- Rulings: B-0616, B-0637, B-0644
+- Part of it, off the page: Victor Hernandez, Eidolon
 
 **T5.2110.124~2899.934** Kain throws the win away out of pettiness, after Whitford and the secretary moved without him (920-P193; somewhere between)
 - Placed by: move 27; they still cannot afford to cut him loose; no beats yet
 - Rulings: B-0617
 - Part of it, off the page: Harding Kain, Chief John Whitford, The Secretary of Defense
 
+**T5.2110.125~2899.935** The Secretary's and Whitford's people take Victor (920-P200; somewhere between)
+- Placed by: move 28; no beats yet
+- Rulings: B-0646
+- Part of it, off the page: Victor Hernandez
+
 **T5.2110.190~2899.970** Ruth takes CR-7 for herself in a panic and injects Leah instead (920-P158; somewhere between)
 - Placed by: before the unmasking; which move is not placed
 - Rulings: B-0501, B-0502, B-0504, B-0552, B-0553
 
-**T5.2110.195~2899.975** Leah arrives with Ruth, still limping (920-P160; somewhere between)
+**T5.2110.195~2899.975** Leah and Ruth come back and get Victor out, Leah still limping (920-P160; somewhere between)
 - Placed by: move 29; no beats yet
-- Rulings: B-0506, B-0507
+- Rulings: B-0506, B-0507, B-0640, B-0646
+- Part of it, off the page: Leah Turner, Ruth Carter, Victor Hernandez
 
 **T5.2110.196~2899.978** Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime (920-P178; somewhere between)
 - Placed by: chosen by Joe; our Ahdia never got out of bed; no beats yet
 - Rulings: B-0532, B-0533, B-0535, B-0536
 
-**T5.2110.200~2899.980** Ruth has the Firas flashback, tells the team what it means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath (920-P157; somewhere between)
-- Placed by: near the climax, after the disbanding; no beats yet
-- Rulings: B-0491, B-0534
+**T5.2110.197~2899.9782** Tess owns what she did in front of everyone and puts her own drone over Ruth (920-P195; somewhere between)
+- Placed by: move 30, the five together again; no beats yet
+- Rulings: B-0647, B-0488
+- Part of it, off the page: Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, Ben Bukowski
+
+**T5.2110.198~2899.9784** The news breaks that Webb will not be indicted (920-P170; somewhere between)
+- Placed by: around moves 29 to 30, in the evening; no beats yet
+- Rulings: B-0632, B-0636, B-0137
+
+**T5.2110.199~2899.9786** The planned march rolls as soon as the ruling lands, and Kain's counter-protesters come out against it (920-P196; somewhere between)
+- Placed by: move 31, at night; where it marches is open; no beats yet
+- Rulings: B-0633, B-0636, B-0638, B-0655
+
+**T5.2110.200~2899.980** Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath (920-P157; somewhere between)
+- Placed by: moves 31 to 33, while Eidolon is still at work; no beats yet
+- Rulings: B-0491, B-0534, B-0639
 
 **T5.2110.205~2899.985** Leta steps in front of the people turning on Ruth, and they back off (920-P171; somewhere between)
 - Placed by: moves 33 and 34, after the unmasking and Eidolon's pivot; no beats yet
 - Rulings: B-0219, B-0526
 
-**T5.2110.206~2899.992** Kain steals a car and the squad chase him on foot across the city to the clone factory (920-P194; somewhere between)
-- Placed by: after he loses the street; which moves carry it is not set; no beats yet
-- Rulings: B-0623, B-0624, B-0625
+**T5.2110.211~2899.9921** The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns the drone out (920-P201; somewhere between)
+- Placed by: move 35; no beats yet
+- Rulings: B-0648, B-0649, B-0652, B-0656, B-0657
+- Part of it, off the page: Ruth Carter, Eidolon
 
-**T5.2110.210~2899.990** The squad neutralize Eidolon, and the mob remembers nothing (920-P162; somewhere between)
+**T5.2110.212~2899.9922** The lab starts to burn, and Kain tells the squad he has sent a truck full of ordnance at city hall (920-P202; somewhere between)
+- Placed by: move 35; no beats yet
+- Rulings: B-0653, B-0656
+- Part of it, off the page: Harding Kain, Ruth Carter, Tess Whitford
+
+**T5.2110.213~2899.9923** The squad leave the proof and run across the city on foot to catch the truck, with Leah unable to see for them (920-P194; somewhere between)
+- Placed by: after the lab; whether they catch it is not set; no beats yet
+- Rulings: B-0653, B-0654, B-0657, B-0658
+
+**T5.2110.214~2899.9925** Eidolon is neutralized, and the mob remembers nothing (920-P162; somewhere between)
 - Placed by: after the unmasking, at least through the end of this book; no beats yet
-- Rulings: B-0510, B-0186
+- Rulings: B-0510, B-0186, B-0639
 
-**T5.2110.220~2899.995** At the clone factory Ruth can finish it, and Kain's followers stand in front of him because he told them to (920-P192; somewhere between)
-- Placed by: the last move, 35 and 36, after Eidolon is neutralized; no beats yet
-- Rulings: B-0621, B-0622, B-0184
-- Part of it, off the page: Ruth Carter, Harding Kain
+**T5.2110.220~2899.995** Kain's followers stand in front of him because he told them to (920-P192; somewhere between)
+- Placed by: the last move, 35 and 36, after Eidolon is neutralized; where it happens is open since the ending turned; no beats yet
+- Rulings: B-0621, B-0622, B-0638, B-0653
 
 ## T5.2900
 

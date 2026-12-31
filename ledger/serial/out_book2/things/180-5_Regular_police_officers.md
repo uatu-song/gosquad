@@ -44,9 +44,9 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 180-5.2.r00.900.018 | ruling B-0570 | Ruled | first piece | Officer Webb |
+| 180-5.2.r00.900.017 | ruling B-0570 | Ruled | first piece | Officer Webb |
 
-## Rulings (18)
+## Rulings (21)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -64,10 +64,13 @@ Beats and rulings, not finished pages.
 | 180-5.2.r00.900.012 | B-0441, changed in part by B-0444 | Ruled | The fight with the cops is Victor and Tess. There are only a handful of cops watching the detainees, who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening, then knocks him out. (The line itself is not given yet.) | The cops guarding the arena parking structure, The cop who takes Leah's phone and punches her |
 | 180-5.2.r00.900.013 | B-0443 | Ruled | The line "Hey, Webb, get a load of this broad mouthing off." is cut and Webb is not needed at the roundup. | Officer Webb |
 | 180-5.2.r00.900.014 | B-0444 | Ruled | Before knocking out the cop who punched Leah, Victor says: "And they say chivalry was dead." | The cop who takes Leah's phone and punches her |
-| 180-5.2.r00.900.015 | B-0522, changed in part by B-0523 | Ruled | The news that Webb is not indicted breaks during the march. It invites even more mob fear: citizens feeling unsafe and unprotected because of the ruling. Given in answer to laying the rest of the book (moves 21 to 36) across one day with one march, which stands as the holding shape. When in the day the news breaks is not placed. | Officer Webb |
-| 180-5.2.r00.900.016 | B-0523, changed in part by B-0524 | Ruled | SETUP work to do when it is time (not now): seed two running background threads through Book 2's beats. (1) SETUP: dictators going missing. PAYOFF: Ruth finds Ahdia asleep with the island show on (ending). (2) SETUP: the ongoing Webb trial. PAYOFF: the ruling that he is not indicted breaks during the march (B-0522). | Officer Webb |
-| 180-5.2.r00.900.017 | B-0524 | Ruled | Book 1 starts with the Carl Tucker Show. That show can make a reappearance in Book 2, as the vehicle for seeding the missing dictators and the ongoing Webb trial (B-0523). SETUP: Book 1's opening. PAYOFF: its return in Book 2. Where it appears is not placed. | Officer Webb |
-| 180-5.2.r00.900.018 | ruling B-0570 | Ruled | first piece | Officer Webb |
+| 180-5.2.r00.900.015 | B-0523, changed in part by B-0524 | Ruled | SETUP work to do when it is time (not now): seed two running background threads through Book 2's beats. (1) SETUP: dictators going missing. PAYOFF: Ruth finds Ahdia asleep with the island show on (ending). (2) SETUP: the ongoing Webb trial. PAYOFF: the ruling that he is not indicted breaks during the march (B-0522). | Officer Webb |
+| 180-5.2.r00.900.016 | B-0524 | Ruled | Book 1 starts with the Carl Tucker Show. That show can make a reappearance in Book 2, as the vehicle for seeding the missing dictators and the ongoing Webb trial (B-0523). SETUP: Book 1's opening. PAYOFF: its return in Book 2. Where it appears is not placed. | Officer Webb |
+| 180-5.2.r00.900.017 | ruling B-0570 | Ruled | first piece | Officer Webb |
+| 180-5.2.r00.900.018 | B-0632, changed in part by B-0636 | Ruled | The march should be cut down, and it should happen AFTER the announcement that Webb is not indicted. This replaces 'breaks during the march' (B-0522): the announcement now comes first and the march follows it. SETUP: the Webb trial seeded through the book (B-0523); PAYOFF: the announcement, which the march follows. Not stated: which move the announcement lands on, and how much of the march (drafted from move 21 across one day, B-0521) is cut. | Officer Webb |
+| 180-5.2.r00.900.019 | B-0633, changed in part by B-0634 | Ruled | The march is already planned, like the B-copy of a sports article (written ahead for an outcome, ready to run the moment the result is in). The organizers have it ready before the Webb announcement; it goes when the no-indictment news lands (B-0632). So Leta's earlier 'ready to go to the march?' and the setup of her mentioning it to Tess (B-0496) still stand. Corrects Claude's gloss that the announcement, not planning, is what creates the march. | Officer Webb |
+| 180-5.2.r21.900.020 | B-0636 | Ruled | Chosen by Joe (Claude's option 1): the Webb announcement lands late, around moves 29 to 30. All day the city waits on the ruling. The crowd at move 21 is a vigil outside the courthouse, not a march; Eidolon works that waiting crowd. The news lands in the evening and the pre-planned march (B-0633) rolls at 31 straight to TRIOMF headquarters. One march only (settles B-0497). The crowd that comes at Ruth at 31 is afraid because of Webb, after Eidolon's pieces are gone at 27. Leta's 'hey hon, ready to go to the march?' (B-0520) would move to the evening; her words at 21 are open. SETUP: the day of waiting; PAYOFF: the announcement and the march. | Officer Webb |
+| 180-5.2.r00.900.021 | B-0644, holding idea | Ruled | Claude told Joe it would file this unless he said otherwise; he went on without objecting, so it holds until he rules. To square B-0639 (no Eidolon, no hyperfear) with the forgetting at the unmasking (B-0186) and the Dec 29 order (B-0221): Victor's vapor strike at 27 hits Eidolon just after he has reached into the penthouse and found Ahdia's bed empty (B-0641), and only wounds him. Eidolon and the hyperfear run on through the swarm, the unmasking, the pivot and Leta (31 to 34). He is ended once, at the factory (35), before Kain's counter-protesters step in front by choice (B-0622). This corrects B-0637's 'ends the mist' and 'the fear lifts off the city', and B-0636's 'afraid because of Webb, after Eidolon is gone': the crowd at 31 carries both Webb and Eidolon. | Officer Webb |
 
 ## First draft, only holding a place, counted apart (3)
 
