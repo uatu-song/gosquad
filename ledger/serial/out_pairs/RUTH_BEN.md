@@ -112,7 +112,7 @@ On record between the two themselves: 7 lines from Book 1's pages, 3 from Joe's 
 
 - [Book 3] B-0787 (changed in part by B-0788): Their piece totals in Book 3 are split so she has more moves and he has more points. Joe: "Can we split Ruth's totals with Ben so that she has more moves than him but fewer points?"
 - [Book 3] [the squad] B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
-- [Book 3] B-0818: After the penthouse meeting she presses him and he answers with talk from his army days about getting within two miles of a dictator. Joe: "Ruth talks to Ben after the meeting "What's on your mind, Ben?" Shrugs. She presses him. He says something like do you know how many times in the sticks we would talk about what we would to get within two miles of Arafat..."
+- [Book 3] B-0819: After the penthouse meeting she presses him and he answers with talk from his army days about getting within two miles of a dictator. Joe: "Ruth talks to Ben after the meeting "What's on your mind, Ben?" Shrugs. She presses him. He says something like do you know how many times in the sticks we would talk about what we would do to get within two miles of Ara..."
 
 ## The old 19-chapter Book 2 draft, since set aside
 
