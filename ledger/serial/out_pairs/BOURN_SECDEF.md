@@ -9,3 +9,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 4 from Joe's 
 - B-0591 (changed in part by B-0592): The secretary wants to get rid of CADENS, her agency. Joe: "SecDef wants to get rid of CADENS because..."
 - B-0540 (about the first draft, no longer standing): First draft: the secretary suspends her agency. Joe answered "ratify" to wording put to him.
 
+## The Book 3 test run only. NOT the book, not counted
+
+- B-0768 (for the Book 3 test run only, not the book): Bourn knows of the shutdown threat, by intel or by instinct; which one is not said. Joe: "bourn either knows by Intel or by instinct"
+
