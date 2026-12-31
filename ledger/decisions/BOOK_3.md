@@ -1137,3 +1137,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Isaiah Bennett's tie to the mini sun may need seeding a bit harder in Book 2. Book 3 can bring Ben some much needed heft: his investigation could show Bennett's death was a targeted hit commissioned by 'the man himself' (who that is is being confirmed), on the surface to counter the introduction of the renewable fuel, but actually doing Bellatrix's bidding, if indirectly, to create a dimensional rift that brings her to Earth and the third dimension. Joe's 'could': an idea, not locked.
 
 **Filed:** ARCS:CHR-BEN; amends B-0852
+
+## 2026-12-31: The man himself is Kain (B-0854)
+
+**Joe, verbatim:** "yes, bellatrix's stooge"
+
+**Ruled:** In B-0853, 'the man himself' who commissioned the hit on Isaiah Bennett is Kain, Bellatrix's stooge.
+
+**Filed:** ARCS:CHR-BEN; amends B-0853
