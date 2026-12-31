@@ -1942,3 +1942,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** After his match joke, Ben can also offer what every soldier is drilled on for gas and vapor: mask up, get upwind, get clear. The wording is Claude's, picked up by Joe as what Ben could offer; not yet a written line.
 
 **Filed:** ARCS:CHR-BEN, CHAPTERS:CH-2-23; amends B-0546
+
+## 2026-12-30: Move 23: Ben does not make a fart joke after Victor's (B-0548)
+
+**Joe, verbatim:** "I think he shouldn't make the fart joke after Victor does."
+
+**Ruled:** Ben should not make the fart joke after Victor does. His 'Light a match?' is cut, and with it Tess's 'It's not an actual fart, Ben' and his 'Sorry! I'm just... spitballing', which depended on it (Claude's reading of the extent). Victor's joke and Ruth's 'Makes sense it's a vapor' stay. Ben offers the soldier's drill instead (B-0547).
+
+**Filed:** ARCS:CHR-BEN, CHAPTERS:CH-2-23; amends B-0544
