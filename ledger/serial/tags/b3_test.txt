@@ -2,7 +2,7 @@
 # file = the played moves. The people listed on each sentence there are the only record of who knows it; this file never repeats them.
 file ../../5_story_bibles/book_3/games/beta5_fills.json
 # Rulings Joe gave for the test run alone. They are labelled so everywhere in the codex.
-rulings B-0720 B-0721 B-0735 B-0737 B-0739 B-0740 B-0742 B-0743 B-0744 B-0748 B-0749 B-0756
+rulings B-0720 B-0721 B-0735 B-0737 B-0739 B-0740 B-0742 B-0743 B-0744 B-0748 B-0749 B-0756 B-0757
 # cleared MOVE | story time | how it cleared.   Then MOVE.SENTENCE code word | what | with
 cleared 1 | T5.2900.015 | quality board 7.2 (round 4), after Joe's rulings; same night Book 2 ends, not quite morning
 1.1 tess on | awake at the apartment she shares with Leta
