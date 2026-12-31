@@ -144,6 +144,8 @@ On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe'
 - (not ratified) RUN move 2, squad, sentence 7: Leah Turner tells him to sit down
 - (not ratified) RUN move 2, squad, sentence 7: Victor Hernandez snaps at her in front of everyone
 - (not ratified) RUN move 2, squad, sentence 7: Victor Hernandez snaps at her in front of everyone
+- (not ratified) RUN move 3, squad, sentence 6: Victor Hernandez starts a message to her and doesn't send it
+- (not ratified) RUN move 3, squad, sentence 6: Victor Hernandez can't send her the message he starts
 
 ## The old 19-chapter Book 2 draft, since set aside
 

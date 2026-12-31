@@ -34,6 +34,24 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 - [Book 3] B-0815: That talk can be the start of a mentoring relationship between them. Joe: "this can be the start of a mentoring relationship between them"
 - [Book 3] B-0826: Leah finds the two of them talking. Joe: "Let's say because the move before had Victor talking to Korede, Leah appears and says she's going to "save him from Victor" and asks if he needs a ride anywhere. She drives a shitty old Beetle so Victor's joke is somethi..."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 3, squad, sentence 1: Korede Owolowo waits for him to talk
+- (not ratified) RUN move 3, squad, sentence 2: Victor Hernandez gives him rice sacks to carry and walks beside him, without asking what's wrong
+- (not ratified) RUN move 3, squad, sentence 2: Victor Hernandez tells him he wasn't at the vigil; he was there, masked, being beaten
+- (not ratified) RUN move 3, squad, sentence 2: Victor Hernandez lies to him about the vigil
+- (not ratified) RUN move 3, squad, sentence 3: Victor Hernandez tells him he bit someone's head off this morning
+- (not ratified) RUN move 3, squad, sentence 3: Korede Owolowo tells him he cried until he couldn't stand and has wanted out since the first march
+- (not ratified) RUN move 3, squad, sentence 3: Victor Hernandez tells him no, he isn't a fake
+- (not ratified) RUN move 3, squad, sentence 4: Victor Hernandez teaches him how to move someone who is stuck
+- (not ratified) RUN move 3, squad, sentence 4: Korede Owolowo teaches him that the wall is where the police want you
+- (not ratified) RUN move 3, squad, sentence 4: Korede Owolowo asks what you do if the person isn't stuck but won't leave; Victor has no answer
+- (not ratified) RUN move 3, squad, sentence 4: Victor Hernandez starts mentoring him
+- (not ratified) RUN move 3, squad, sentence 5: Korede Owolowo says he's glad Victor wasn't there, and forgives him for missing it
+- (not ratified) RUN move 3, squad, sentence 5: Korede Owolowo trusts him because of the lie
+- (not ratified) RUN move 3, squad, sentence 5: Victor Hernandez says "Okay" to the rice
+- (not ratified) RUN move 3, squad, sentence 6: Korede Owolowo leaves and says he'll be back for the rest
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/arcs/Victor_Arc_Tracker.md:403: RL-0577, Victor Hernandez's side: Organizing wisdom passed down

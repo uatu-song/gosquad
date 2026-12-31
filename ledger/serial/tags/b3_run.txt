@@ -112,3 +112,37 @@ cleared 4 | T5.2920.010 | quality board 7.2; stands under B-0803, not ratified; 
 4.6 whitford act | clears the floor and tells his command staff it is only paperwork | ccpd
 4.7 whitford feel | thinks the price is fair if Tess says yes | tess
 4.7 whitford bond | would pay the price for her yes | tess
+cleared 5 | T5.2910.020 | cleared by Joe after reading it (B-0827: "Move 3 is cleared"); Joe answered none of the raters' notes and did not say ratified; late the same day as the penthouse meeting
+5.1 korede act | waits for him to talk | victor
+5.1 korede on | at the community center | commcenter
+5.1 victor on | at the community center | commcenter
+5.1 victor feel | guesses wrongly that it is about the borrowed tux | korede
+5.2 victor act | gives him rice sacks to carry and walks beside him, without asking what's wrong | korede
+5.2 victor act | tells him he wasn't at the vigil; he was there, masked, being beaten | korede
+5.2 victor bond | lies to him about the vigil | korede
+5.2 victor setup | the mentoring starts on this lie, and the kid trusts him because of it; no payoff named | korede
+5.3 victor act | tells him he bit someone's head off this morning | korede
+5.3 korede act | tells him he cried until he couldn't stand and has wanted out since the first march | victor
+5.3 korede feel | goes to the marches because Leta organizes them; asks if that makes him a fake | leta
+5.3 korede bond | goes because she organizes them | leta
+5.3 victor act | tells him no, he isn't a fake | korede
+5.4 victor act | teaches him how to move someone who is stuck | korede
+5.4 korede act | teaches him that the wall is where the police want you | victor
+5.4 korede act | asks what you do if the person isn't stuck but won't leave; Victor has no answer | victor
+5.4 victor bond | starts mentoring him | korede
+5.5 korede act | says he's glad Victor wasn't there, and forgives him for missing it | victor
+5.5 korede bond | trusts him because of the lie | victor
+5.5 victor act | says "Okay" to the rice | korede
+5.6 korede act | leaves and says he'll be back for the rest | victor
+5.6 victor body | alone, can't lift a sack
+5.6 victor act | starts a message to her and doesn't send it | leah
+5.6 victor bond | can't send her the message he starts | leah
+cleared 6 | T5.2920.020 | stands under B-0803, not read by Joe and not ratified; an evening and the next morning, once the federal office is in
+6.1 secdef act | sits with the police lieutenant whose shift was pulled hours before Geneva Windrow was shot, and hints that men with something on file get looked after | shiftswap
+6.1 secdef on | after hours in the new federal office at police headquarters
+6.2 secdef act | a staffer takes and seals the lieutenant's sworn statement that the order came from the chief's office; the Secretary's name is on none of it | whitford
+6.2 whitford fact | a sealed statement says the order that pulled the shift came from the chief's office; it doesn't say who gave it
+6.2 secdef bond | holds something that would hurt him first | whitford
+6.3 ccpd fact | the lieutenant now has a desk behind the federal guards; all anyone sees is a man carrying a box
+6.2 shiftswap fact | the lieutenant whose shift was pulled swears to where the order came from | secdef
+6.3 secdef setup | the sealed statement stays in the office (the fills file: he holds something that would hurt Whitford first) | whitford

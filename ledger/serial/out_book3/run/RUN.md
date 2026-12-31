@@ -204,7 +204,73 @@ Story time T5.2920.010 (provisional, not on the timeline). Cleared: quality boar
 | 100-32.3.p02.240.002 | Chief John Whitford | Mind | thinks the price is fair if Tess says yes | 100-19 Tess Whitford |
 | 100-32.3.p02.500.005 | Chief John Whitford | Relationship | would pay the price for her yes | 100-19 Tess Whitford |
 
+## Move 3, squad: cleared, not ratified
+
+Story time T5.2910.020 (provisional, not on the timeline). Cleared: cleared by Joe after reading it (B-0827: "Move 3 is cleared"); Joe answered none of the raters' notes and did not say ratified; late the same day as the penthouse meeting.
+
+1. Late the same day. Korede is waiting at the community center. Victor guesses it's about the borrowed tux. It isn't.
+   Known by: Victor, Korede.
+2. Victor doesn't ask what's wrong. He gives him rice sacks to carry and walks beside him. On the second trip he says, to the sacks, that he wasn't at the vigil yesterday morning and should have been. He was there, in a mask, being beaten. The front desk hears it.
+   Known by: Victor, Korede.
+3. He tells him he bit someone's head off this morning. Korede opens up: he cried until he couldn't stand, he has wanted out since the first march, and he goes because Leta organizes them. Does that make him a fake? Victor says no.
+   Known by: Victor, Korede.
+4. Victor shows him how to move someone who's stuck. Korede tells him the wall is where the police want you, and Victor says he's right. Korede asks what you do if the person isn't stuck but just won't leave. Victor has no move for that.
+   Known by: Victor, Korede.
+5. Korede says he's glad Victor wasn't there, because that's why he could come to him, and forgives him for missing it. Victor says "Okay" to the rice.
+   Known by: Victor, Korede.
+6. Korede goes and says he'll be back for the rest. Alone, Victor can't lift a sack. He starts a message to Leah and doesn't send it.
+   Known by: Victor.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-P1.3.p03.600.001 | Korede Owolowo | Acts | waits for him to talk | 100-20 Victor Hernandez |
+| 100-P1.3.p03.100.001 | Korede Owolowo | On the page | at the community center | 410-27 The community center, Old Caledonia |
+| 100-20.3.p03.100.002 | Victor Hernandez | On the page | at the community center | 410-27 The community center, Old Caledonia |
+| 100-20.3.p03.240.002 | Victor Hernandez | Mind | guesses wrongly that it is about the borrowed tux | 100-P1 Korede Owolowo |
+| 100-20.3.p03.600.004 | Victor Hernandez | Acts | gives him rice sacks to carry and walks beside him, without asking what's wrong | 100-P1 Korede Owolowo |
+| 100-20.3.p03.600.005 | Victor Hernandez | Acts | tells him he wasn't at the vigil; he was there, masked, being beaten | 100-P1 Korede Owolowo |
+| 100-20.3.p03.500.005 | Victor Hernandez | Relationship | lies to him about the vigil | 100-P1 Korede Owolowo |
+| 100-20.3.p03.630.001 | Victor Hernandez | Setup planted | the mentoring starts on this lie, and the kid trusts him because of it; no payoff named | 100-P1 Korede Owolowo |
+| 100-20.3.p03.600.006 | Victor Hernandez | Acts | tells him he bit someone's head off this morning | 100-P1 Korede Owolowo |
+| 100-P1.3.p03.600.002 | Korede Owolowo | Acts | tells him he cried until he couldn't stand and has wanted out since the first march | 100-20 Victor Hernandez |
+| 100-P1.3.p03.240.001 | Korede Owolowo | Mind | goes to the marches because Leta organizes them; asks if that makes him a fake | 100-P2 Leta Owolowo |
+| 100-P1.3.p03.500.001 | Korede Owolowo | Relationship | goes because she organizes them | 100-P2 Leta Owolowo |
+| 100-20.3.p03.600.007 | Victor Hernandez | Acts | tells him no, he isn't a fake | 100-P1 Korede Owolowo |
+| 100-20.3.p03.600.008 | Victor Hernandez | Acts | teaches him how to move someone who is stuck | 100-P1 Korede Owolowo |
+| 100-P1.3.p03.600.003 | Korede Owolowo | Acts | teaches him that the wall is where the police want you | 100-20 Victor Hernandez |
+| 100-P1.3.p03.600.004 | Korede Owolowo | Acts | asks what you do if the person isn't stuck but won't leave; Victor has no answer | 100-20 Victor Hernandez |
+| 100-20.3.p03.500.006 | Victor Hernandez | Relationship | starts mentoring him | 100-P1 Korede Owolowo |
+| 100-P1.3.p03.600.005 | Korede Owolowo | Acts | says he's glad Victor wasn't there, and forgives him for missing it | 100-20 Victor Hernandez |
+| 100-P1.3.p03.500.002 | Korede Owolowo | Relationship | trusts him because of the lie | 100-20 Victor Hernandez |
+| 100-20.3.p03.600.009 | Victor Hernandez | Acts | says "Okay" to the rice | 100-P1 Korede Owolowo |
+| 100-P1.3.p03.600.006 | Korede Owolowo | Acts | leaves and says he'll be back for the rest | 100-20 Victor Hernandez |
+| 100-20.3.p03.230.002 | Victor Hernandez | Body | alone, can't lift a sack |  |
+| 100-20.3.p03.600.010 | Victor Hernandez | Acts | starts a message to her and doesn't send it | 100-21 Leah Turner |
+| 100-20.3.p03.500.007 | Victor Hernandez | Relationship | can't send her the message he starts | 100-21 Leah Turner |
+
+## Move 3, villains: cleared, not ratified
+
+Story time T5.2920.020 (provisional, not on the timeline). Cleared: stands under B-0803, not read by Joe and not ratified; an evening and the next morning, once the federal office is in.
+
+1. The Secretary, after hours in his new office at police headquarters, sits with the police lieutenant whose whole shift was pulled off the convention hall hours before Geneva Windrow was shot. He never mentions it. He remarks that men with something on file get looked after.
+   Known by: Secretary of Defense.
+2. The lieutenant brings it up himself. The next morning a staffer takes his sworn statement that the order came from the chief's office, and seals it. He doesn't like the Secretary. He signs for his pension and his safety. The statement doesn't say who gave the order, and the Secretary's name is on none of it.
+   Known by: Secretary of Defense.
+3. He gets a desk behind the federal guards. The office protects him, and his sealed statement protects the office. All anyone sees is a lieutenant carrying a box down a corridor.
+   Known by: Secretary of Defense.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-76.3.p03.600.008 | The Secretary of Defense | Acts | sits with the police lieutenant whose shift was pulled hours before Geneva Windrow was shot, and hints that men with something on file get looked after | 720-P16 The chief's office swapped the police shift off the hall |
+| 100-76.3.p03.100.002 | The Secretary of Defense | On the page | after hours in the new federal office at police headquarters |  |
+| 100-76.3.p03.600.009 | The Secretary of Defense | Acts | a staffer takes and seals the lieutenant's sworn statement that the order came from the chief's office; the Secretary's name is on none of it | 100-32 Chief John Whitford |
+| 100-32.3.p03.200.001 | Chief John Whitford | Fact | a sealed statement says the order that pulled the shift came from the chief's office; it doesn't say who gave it |  |
+| 100-76.3.p03.500.003 | The Secretary of Defense | Relationship | holds something that would hurt him first | 100-32 Chief John Whitford |
+| 520-1.3.p03.200.002 | Caledonia Police (CCPD) | Fact | the lieutenant now has a desk behind the federal guards; all anyone sees is a man carrying a box |  |
+| 720-P16.3.p03.200.001 | The chief's office swapped the police shift off the hall | Fact | the lieutenant whose shift was pulled swears to where the order came from | 100-76 The Secretary of Defense |
+| 100-76.3.p03.630.002 | The Secretary of Defense | Setup planted | the sealed statement stays in the office (the fills file: he holds something that would hurt Whitford first) | 100-32 Chief John Whitford |
+
 ## Not coded
 
-- Move 3, squad: written, not coded yet (coded when the Book 3 thread sends it).
-- Move 3, villains: written, not coded yet (coded when the Book 3 thread sends it).
+- Move 4, squad: written, not coded yet (coded when the Book 3 thread sends it).
+- Move 4, villains: written, not coded yet (coded when the Book 3 thread sends it).
