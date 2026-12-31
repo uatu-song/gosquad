@@ -2514,3 +2514,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Ruth saves herself, through will and Firas's memory (the flashback, B-0485, B-0501). Nobody pulls Eidolon off her: that part of the 25 to 26 holding place (B-0537, Ahdia-Prime drawing Eidolon off Ruth) no longer stands. After it, a gap in her appearances is needed to show time passing for the sake of Leah's recovery (CR-7, 'not an instant cure', B-0507). She and Leah return at 29 (B-0506). SETUP: the injection, off page; the gap. PAYOFF: Leah on her feet at 29. Not stated: what 26 is now (on the board Eidolon takes Ahdia's piece there).
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-LEAH; amends B-0537
+
+## 2026-12-31: Move 26: Eidolon reaches for Ahdia in her bed and she is not there (B-0641)
+
+**Joe, verbatim:** "How about he reaches for our Ahdia in her bed, but twist, she ain't there. She's in Libya or some shit"
+
+**Ruled:** HOLDING (Joe: 'How about'): at 26 Eidolon reaches for our Ahdia in her bed (he is the hook made to get inside her, B-0604), but, twist, she is not there. She is in Libya or somewhere like it (her secret campaign; the place is not fixed, and the reader is not told where, per the withheld reveal at the book's end). Replaces the rest of the 25 to 26 holding place (B-0537, B-0539: Ahdia-Prime infected). SETUP: Ahdia's empty bed at move 17 (Leah's call rings out on it). PAYOFF: Eidolon's grab at nothing. Board: Eidolon's knight takes Ahdia's queen at 26 and is itself taken by Victor at 27.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-AHDIA; replaces B-0539; amends B-0537
