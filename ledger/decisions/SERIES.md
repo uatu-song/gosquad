@@ -435,3 +435,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Which of Eidolon and Bellatrix is the tempest and which the volcano does not matter. The point is that they are uncontrollable and operate on different levels and forms of consciousness.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0608
+
+## 2026-12-30: Jericho wants godhood (B-0610)
+
+**Joe, verbatim:** "Jericho wants Godhood and so far, his plan is not clear to me or the reader but it's there."
+
+**Ruled:** MOTIVE: Jericho wants Godhood. So far his plan is not clear to Joe or to the reader, but it is there. So in Book 2 his actions (redirecting Eidolon, CADENS, Mother FAERIS) serve a plan that stays hidden; do not explain it or invent its steps.
+
+**Filed:** ARCS:CHR-JERICHO
