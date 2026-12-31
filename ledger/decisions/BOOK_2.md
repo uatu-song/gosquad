@@ -2226,3 +2226,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The Secretary of Defense should be driven by convictions more than money, or be a Russian spy: something more sinister. Money as the motive is out. Which one is OPEN.
 
 **Filed:** book-level; amends B-0591
+
+## 2026-12-30: SecDef is modelled on Rumsfeld (B-0594)
+
+**Joe, verbatim:** "I think we go with Rumsfeld because Kain isn't president yet"
+
+**Ruled:** The Secretary of Defense is a Rumsfeld analogue, chosen because Kain is not president yet (so the secretary serves the sitting administration, not Kain). Reading offered by Claude, not ruled: distrusts the rival intelligence agency, goes around it, driven by certainty and conviction, not money. This points the open motive (B-0592) toward conviction.
+
+**Filed:** book-level; amends B-0592
