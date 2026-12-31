@@ -17,3 +17,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In Book 3 Ahdia has explaining to do (the island and her secret campaign). Her explanation is both expected of her and unexpected of stories in general. It is not just a gag: it plays a pivotal role in undercutting Eidolon in a climactic scene. How it undercuts Eidolon is not stated here. (Connects to B-0168: Eidolon is neutralized by Ahdia's dictator show airing on all screens at the Book 3 climax, and to Joe's Dec 20 note that the island broadcast is a late arriving unexpected save.)
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-EIDOLON
+
+## 2026-12-31: Each side's king is the other side's flag, not a character (B-0677)
+
+**Joe, verbatim:** "Let's consider each side's King not a character but the other side's "flag""
+
+**Ruled:** For the Book 3 game: consider each side's king not a character but the other side's 'flag', the thing the other side is trying to take. Said while looking at the 28-move candidate game (not yet chosen). Whether this holds for other books' games was not said. What each flag stands for in the story is not set.
+
+**Filed:** book-level
