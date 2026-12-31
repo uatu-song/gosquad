@@ -289,3 +289,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The beta run uses the actual available characters and the plot's non-negotiables. Roll it, seal the results, and stop there. (Joe, next two messages: 'Stop at the roll seal' / 'after you seal the results'.)
 
 **Filed:** book-level; amends B-0715
+
+## 2026-12-31: Book 3 process: who delivers the win and who costs the game is decided, not drawn (B-0717)
+
+**Joe, verbatim:** "right, I think that needs to be decided. Who is the one who delivers the win, who costs the game, these things shouldn't be surprises, at least not in this version."
+
+**Ruled:** Who delivers the win and who costs the game must be decided ahead, not left to a random draw; these should not be surprises, at least in this version. Who they are is not yet named.
+
+**Filed:** book-level; amends B-0687
