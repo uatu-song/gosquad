@@ -2706,3 +2706,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The midday version (at 24 the enemy does not finish the squad because they do not know who or where they are, B-0529) is cut. Not being known pays off once, at night, when Whitford arrives and cannot find the unmasked squad (B-0666). Why the enemy does not finish at 24 rests on the split alone: Kain wants the protesters killed and Whitford and the Secretary will not go that far (B-0528, B-0618).
 
 **Filed:** book-level; replaces B-0529
+
+## 2026-12-31: It is police with Whitford at the night march (B-0668)
+
+**Joe, verbatim:** "police with whitford. what phones"
+
+**Ruled:** At the night march, after Leta turns the crowd back, it is the police who arrive with Whitford looking for the Go Squad (B-0666), not TRIOMF Security.
+
+**Filed:** ARCS:CHR-WHITFORD; amends B-0666
