@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+"""Build the dashboard page for a sealed run, showing only the moves opened so far.
+   python3 feed.py RUN.json FILLS.json N OUT.html      (N = turns opened)
+Nothing past turn N is written into the page."""
+import json, sys, html, os, chess, chess.pgn
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import book3_cast
+run = json.load(open(sys.argv[1])); fills = json.load(open(sys.argv[2])); N = int(sys.argv[3]); out = sys.argv[4]
+PGN = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), "g28.pgn")
+E_ = html.escape
+WORDS = {"Skill":("done well","botched"),"Nerve":("brave","afraid"),"Insight":("understood it","missed it"),"Charisma":("people came with them","people pulled away"),
+ "Luck":("chance helped","chance hurt"),"Timing":("on time","late"),"Notice":("widely seen","unseen"),"Cost":("heavy price","light price"),
+ "Regard":("warmth","friction"),"Trust":("relied on","doubted")}
+def phrase(x):
+    w = WORDS[x["factor"]][0 if x["off"] > 0 else 1]
+    return x["factor"] + (" with " + x["with_"] if "with_" in x else ""), w
+def outcome(v):
+    a = abs(v); s = "for the squad" 
+    if a < 3: return "even", "Even. Nothing won or lost."
+    word = "Slightly" if a < 10 else "Clearly" if a < 25 else "Hugely"
+    return ("good" if v > 0 else "bad"), f"{word} {'good' if v > 0 else 'bad'} for the side that moved."
+g = chess.pgn.read_game(open(PGN)); b = g.board(); boards = []
+for mv in g.mainline_moves():
+    b.push(mv); rows = str(b).split("\n"); to = mv.to_square
+    boards.append((rows, 7 - chess.square_rank(to), chess.square_file(to)))
+def board_html(i):
+    rows, r, f = boards[i]; o = []
+    for ri, row in enumerate(rows):
+        cells = row.split(" ")
+        cells = [f'<b class="to">{c}</b>' if (ri == r and ci == f) else c for ci, c in enumerate(cells)]
+        o.append(f"{8-ri}  " + " ".join(cells))
+    o.append("   a b c d e f g h")
+    return "<pre class=\"board\" aria-label=\"Board after this move\">" + "\n".join(o) + "</pre>"
+meters = {p: dict(dict(Health=10, Morale=10, Power=10), **book3_cast.METERS.get(p, {})) for p in book3_cast.CARDS}
+start = json.loads(json.dumps(meters)); stand_changes = []; card_changes = []
+cards = []
+for i in range(N):
+    e = run["log"][i]; fl = fills.get(str(i + 1), {})
+    for c in e["changes"]:
+        if c[0] == "meter": meters[c[1]][c[2]] = max(0, min(10, meters[c[1]][c[2]] + c[3]))
+        if c[0] == "standing": stand_changes.append((i + 1, c[1].replace("|", " and "), c[2], c[3]))
+        if c[0] == "card": card_changes.append((i + 1, c[1], c[2], c[3]))
+    side = "Squad" if e["side"] == "White" else "Other side"
+    kind, otext = outcome(e["value"])
+    stood = [x for x in e["results"] if x["notable"]]; stood.sort(key=lambda x: -abs(x["off"])); stood = stood[:3]
+    mild = [x for x in e["results"] if x not in stood and abs(x["off"]) >= 3]
+    def kind_of(x): return "stood out" if x in stood else ("mild" if x in mild else "ordinary")
+    trs = "".join(f'<tr class="{kind_of(x).replace(" ","-")}"><th scope="row">{E_(phrase(x)[0])}</th><td class="n">{x["dice"]}</td><td class="n">{x["mod"]:+d}</td><td class="n">{x["off"]:+d}</td><td>{("very " if abs(x["off"])>=8 else "") + ("high" if x["off"]>0 else "low" if x["off"]<0 else "middle")}</td><td>{kind_of(x)}</td></tr>' for x in e["results"])
+    ch = []
+    for c in e["changes"]:
+        if c[0] == "meter": ch.append(f"{c[1]}: {c[2].lower()} {'+' if c[3]>0 else ''}{c[3]}")
+        elif c[0] == "standing": ch.append(f"{c[1].replace('|',' and ')}: {c[2].lower()} {'+' if c[3]>0 else ''}{c[3]}")
+        elif c[0] == "card": ch.append(f"{c[1]}: {c[2].lower()} {'+' if c[3]>0 else ''}{c[3]} on their card")
+        elif c[0] == "weight": ch.append(f"{c[1]}: {c[2].lower()} matters {'more' if c[3]>0 else 'less'} to them now")
+        elif c[0] == "status": ch.append(f"{c[1].replace('|',' and ')}: now {c[2]}")
+    chtxt = "".join(f"<li>{E_(x)}</li>" for x in ch) or "<li>No changes.</li>"
+    who = E_(e["owner"]) + (", with " + ", ".join(E_(o) for o in e["others"]) if e["others"] else ", alone")
+    if not e["held"]: who += " (nobody holds this piece, so the whole side rolled for it)"
+    def tip(text, why): return f'<span class="why" tabindex="0">{E_(text)}<span class="tipbox" role="tooltip"><b>Why:</b> {E_(why)}</span></span>' if why else E_(text)
+    qa = "".join(f"<dt>{E_(q[0])}</dt><dd>{tip(q[1], q[2] if len(q) > 2 else '')}</dd>" for q in fl.get("qa", []))
+    hdr = f'<header><span class="num">{i+1}</span><div><h3>{side}: {who}</h3><p class="sub">Game move {E_(e["tag"])} · piece: {E_(e["piece"])}</p></div><span class="pill {kind}">{E_(otext)}</span></header>'
+    raw = f'''<article class="move raw {kind}" id="raw-{i+1}">{hdr}
+  <div class="body"><div class="left">{board_html(i)}<p class="fixed"><b>Fixed by the board:</b> {E_(fl.get("fixed",""))} Value {e["value"]:+.1f}.</p></div>
+  <div class="right"><div class="tw"><table class="dice"><thead><tr><th>Question</th><th>Dice</th><th>Push</th><th>From middle</th><th>Level</th><th>Read as</th></tr></thead><tbody>{trs}</tbody></table></div>
+  <p class="shade">Skill drew on {E_(e["skill_from"].lower())}. Working-together bonus: {e["chemistry"]:+d}.</p>
+  <h4>What changed</h4><ul class="changes">{chtxt}</ul></div></div></article>'''
+    story = f'''<article class="move story {kind}" id="story-{i+1}">{hdr}
+  {f'<p class="meaning">{tip(fl["meaning"], fl.get("meaning_why",""))}</p>' if fl.get("meaning") else '<p class="meaning">Not filled in yet.</p>'}
+  <dl class="qa">{qa}</dl>
+  {f'<p class="rests"><b>Rests on:</b> {tip(fl["rests_on"], fl.get("rests_why",""))}</p>' if fl.get("rests_on") else ""}
+  {f'<p class="rests"><b>Touches an earlier move:</b> {tip(fl["touches"], fl.get("touches_why",""))}</p>' if fl.get("touches") else ""}</article>'''
+    cards.append((raw, story))
+def bar(v, s): 
+    cls = "crit" if v <= 2 else "warn" if v <= 5 else "ok"
+    return f'<span class="bar {cls}" title="{v} of 10 (started at {s})"><i style="width:{v*10}%"></i></span><span class="n">{v}</span>'
+def rows(names):
+    o = []
+    for p in names:
+        pcs = run["pieces"][p]; m = meters[p]; s = start[p]
+        set_ = ' <span class="tag">set by you</span>' if p in ("Tess", "Whitford") else ""
+        o.append(f'<tr><th scope="row">{E_(p)}{set_}</th><td class="pcs">{E_(", ".join(pcs))}</td><td>{bar(m["Health"],s["Health"])}</td><td>{bar(m["Morale"],s["Morale"])}</td><td>{bar(m["Power"],s["Power"])}</td></tr>')
+    return "".join(o)
+head = '<thead><tr><th>Who</th><th>Pieces (by starting square)</th><th>Health</th><th>Spirits</th><th>Power</th></tr></thead>'
+moved = "".join(f"<li>Move {n}: {E_(a)}, {E_(f.lower())} {'+' if d>0 else ''}{d}</li>" for n, a, f, d in stand_changes) or "<li>Nothing has moved between any two people yet.</li>"
+cardch = "".join(f"<li>Move {n}: {E_(a)}, {E_(f.lower())} {'+' if d>0 else ''}{d}</li>" for n, a, f, d in card_changes) or "<li>No one's card has changed yet.</li>"
+page = f'''<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book 3 beta run feed</title>
+<meta name="claude:search" content="A dashboard for a test run of a chess and dice story method. It shows who holds which chess pieces, each person's condition, and a feed of the moves opened so far, each with its board, what the dice said and how the blanks were filled in. Reads like a match tracker or play-by-play log.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<style>
+:root{{ /* layout: status strip, then two columns: the feed (wide) and a sticky side panel of cast and condition */
+  --paper:#eef1f4; --card:#ffffff; --ink:#14202b; --muted:#5a6876; --line:#d3dae1; --accent:#0b6e8f;
+  --good:#2f7d4f; --bad:#b3382c; --warn:#b07a12;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace; }}
+@media (prefers-color-scheme: dark){{ :root:not([data-theme="light"]){{ color-scheme:dark; --paper:#0f161d; --card:#17212b; --ink:#e6edf3; --muted:#9aa8b5; --line:#2a3744; --accent:#5cc0e0; --good:#62c389; --bad:#f08576; --warn:#e3b04a; }} }}
+:root[data-theme="dark"]{{ color-scheme:dark; --paper:#0f161d; --card:#17212b; --ink:#e6edf3; --muted:#9aa8b5; --line:#2a3744; --accent:#5cc0e0; --good:#62c389; --bad:#f08576; --warn:#e3b04a; }}
+*{{box-sizing:border-box}} html,body{{margin:0}} body{{background:var(--paper);color:var(--ink);font:16px/1.5 var(--body)}}
+.wrap{{max-width:1240px;margin:0 auto;padding:24px 16px 64px;display:grid;gap:24px}}
+h1{{font:800 30px/1.1 var(--display);margin:0;text-wrap:balance}} h2{{font:800 18px/1.2 var(--display);margin:0 0 12px;text-transform:uppercase;letter-spacing:.04em}}
+h3{{font:600 18px/1.3 var(--body);margin:0}} h4{{font:600 13px/1.2 var(--body);margin:16px 0 8px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}}
+p{{margin:0}} .lede{{color:var(--muted);max-width:65ch;margin-top:8px}}
+.strip{{display:flex;flex-wrap:wrap;gap:12px}} .stat{{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 14px;min-width:150px}}
+.stat b{{display:block;font:800 22px/1.1 var(--display);font-variant-numeric:tabular-nums}} .stat span{{color:var(--muted);font-size:13px}}
+.feeds{{display:grid;gap:16px;min-width:0}} .feedhead,.pair{{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}}
+@media (max-width:900px){{.feedhead,.pair{{grid-template-columns:minmax(0,1fr)}} .feedhead div:first-child{{display:none}}}}
+.side{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;min-width:0;align-items:start}}
+.dice td.n{{font:400 14px var(--mono);font-variant-numeric:tabular-nums;text-align:right}} .dice tr.stood-out th,.dice tr.stood-out td{{font-weight:600;background:color-mix(in srgb,var(--accent) 10%,transparent)}} .dice tr.ordinary td,.dice tr.ordinary th{{color:var(--muted);font-weight:400}}
+.qa{{margin:14px 0 0;display:grid;gap:6px}} .qa dt{{font-weight:600}} .qa dd{{margin:0 0 6px}}
+.why{{position:relative;text-decoration:underline dotted var(--accent);text-underline-offset:3px;cursor:help;outline-offset:2px}} .why:focus-visible{{outline:2px solid var(--accent)}}
+.tipbox{{display:none;position:absolute;left:0;top:100%;z-index:5;width:min(360px,80vw);margin-top:6px;padding:10px 12px;background:var(--ink);color:var(--paper);border-radius:6px;font-size:14px;line-height:1.4;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}}
+.why:hover .tipbox,.why:focus .tipbox{{display:block}}
+.panel,.move{{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px;min-width:0}}
+.move{{border-left:5px solid var(--line)}} .move.good{{border-left-color:var(--good)}} .move.bad{{border-left-color:var(--bad)}}
+.move header{{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap}} .num{{font:800 28px/1 var(--display);color:var(--accent);min-width:34px;font-variant-numeric:tabular-nums}}
+.move header div{{flex:1;min-width:200px}} .sub{{color:var(--muted);font-size:13px}}
+.pill{{font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}} .pill.good{{color:var(--good);border-color:var(--good)}} .pill.bad{{color:var(--bad);border-color:var(--bad)}}
+.body{{display:flex;gap:20px;flex-wrap:wrap;margin-top:12px}} .left{{flex:0 0 auto;max-width:100%}} .right{{flex:1;min-width:240px}} .right h4:first-child{{margin-top:0}}
+.board{{font:400 15px/1.35 var(--mono);margin:0;padding:12px 14px;background:var(--paper);border:1px solid var(--line);border-radius:4px;overflow-x:auto}} .board .to{{color:var(--accent);font-weight:600;text-decoration:underline}}
+.fixed{{font-size:14px;color:var(--muted);max-width:30ch;margin-top:8px}}
+.chips{{list-style:none;margin:0;padding:0;display:grid;gap:6px}} .chip{{border:1px solid var(--line);border-left-width:4px;border-radius:4px;padding:6px 10px;display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}}
+.chip.up{{border-left-color:var(--good)}} .chip.down{{border-left-color:var(--bad)}} .chip .f{{font-weight:600}} .chip .lv{{font:600 13px var(--mono)}} .chip.up .lv{{color:var(--good)}} .chip.down .lv{{color:var(--bad)}} .chip .w{{color:var(--muted)}} .chip.quiet{{color:var(--muted)}}
+.shade{{margin-top:10px;font-size:14px;color:var(--muted)}} .meaning{{margin-top:14px;font-size:17px;max-width:60ch}} .changes{{margin:0;padding-left:18px;font-size:15px}}
+.fill{{margin-top:16px;border-top:1px dashed var(--line);padding-top:4px}} .fill dl{{margin:0;display:grid;gap:6px;max-width:70ch}} .fill dt{{font-weight:600}} .fill dd{{margin:0 0 4px}} .rests{{margin-top:8px;font-size:15px;color:var(--muted)}}
+.tag{{font:600 11px var(--body);text-transform:uppercase;letter-spacing:.05em;color:var(--warn);border:1px solid var(--warn);border-radius:3px;padding:1px 5px;margin-left:6px;white-space:nowrap}}
+.tw{{overflow-x:auto}} table{{border-collapse:collapse;width:100%;font-size:14px}} th,td{{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:middle}} thead th{{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.05em}}
+.pcs{{font:400 13px var(--mono)}} .bar{{display:inline-block;width:44px;height:7px;background:var(--line);border-radius:4px;vertical-align:middle;margin-right:6px;overflow:hidden}} .bar i{{display:block;height:100%;background:var(--good)}} .bar.warn i{{background:var(--warn)}} .bar.crit i{{background:var(--bad)}} .n{{font-variant-numeric:tabular-nums}}
+.panel ul{{margin:0;padding-left:18px;font-size:15px}} .note{{color:var(--muted);font-size:14px;margin-top:10px}}
+</style></head><body><div class="wrap">
+<header><h1>Book 3 beta run</h1><p class="lede">A test of the chess and dice method on the 28-move game. The squad plays the capital letters and loses on the last move. The whole game is rolled and sealed; this page shows only the moves opened so far, newest first.</p></header>
+<div class="strip"><div class="stat"><b>{N} of 56</b><span>turns opened</span></div><div class="stat"><b>Tess</b><span>costs the game (set by you)</span></div><div class="stat"><b>Whitford</b><span>delivers the win to Kain (set by you)</span></div><div class="stat"><b>Clean</b><span>roll checker, every die logged</span></div></div>
+<main class="feeds"><div class="feedhead"><div><h2>Raw results</h2><p class="note">The board and every die, as rolled.</p></div><div><h2>Story reading <span class="tag">Claude's fill, test only</span></h2><p class="note">Hover over any underlined line, or tab to it, to see what justifies it.</p></div></div>
+{"".join(f'<div class="pair">{r}{st_}</div>' for r, st_ in reversed(cards))}</main>
+<aside class="side">
+<section class="panel"><h2>Squad</h2><div class="tw"><table>{head}<tbody>{rows(book3_cast.SQUAD)}</tbody></table></div></section>
+<section class="panel"><h2>Other side</h2><div class="tw"><table>{head}<tbody>{rows(book3_cast.ENEMY)}</tbody></table></div><p class="note">Both kings are flags. Nobody holds them. Jericho holds nothing.</p></section>
+<section class="panel"><h2>Between people</h2><ul>{moved}</ul></section>
+<section class="panel"><h2>Cards changed</h2><ul>{cardch}</ul></section>
+<section class="panel"><h2>What is whose</h2><ul><li>Yours: the cast, where Book 2 leaves them, Tess and Whitford's seats, the ruled Book 3 points.</li><li>Random: every other piece, drawn through the checked dice.</li><li>Claude's, for the test only: every number on a card or between two people, and every filled-in blank.</li></ul><p class="note">Health, spirits and power run 0 to 10. Some people start below 10 because of where Book 2 leaves them.</p></section>
+</aside></div></body></html>'''
+os.makedirs(os.path.dirname(out), exist_ok=True); open(out, "w").write(page); print("wrote", out, len(page))
