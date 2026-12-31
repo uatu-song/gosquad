@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 137 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 138 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -236,7 +236,7 @@
 - B-0798: Leta is not at the apartment in move 1. She and Tess were both at the protest; Leta is an organizer, not sleeping that night but working. Tess is alone with her thoughts.
 - B-0799: The very high luck in move 1 lands on something mundane, like ice cream in the freezer, and not on her father's text.
 - B-0800: In move 1 Tess wonders what Leta saw when she unmasked near her that night, and her father's dinner text doesn't touch what she watched him do a few hours earlier, directing the police. Both were raters' notes; Joe: they hint at the events of the previous book.
-- B-0802: The thread Joe is in works one move at a time with him and runs nothing ahead while he is on a move. Replaces the part of B-0794 that had the next move started in the same thread.
+- B-0802 (changed in part by B-0813): The thread Joe is in works one move at a time with him and runs nothing ahead while he is on a move. Replaces the part of B-0794 that had the next move started in the same thread.
 - B-0803: The villains' half of each move is not worked in the detail the squad's half gets. It has to be continual, consistent with character and as compelling as it needs to be. Serviceable stands for now, and it is tweaked later as needed.
 - B-0804 (changed in part by B-0805): The squad supporting Tess is the focus of move 2, squad. They can mention her father's police board there, because the reader won't see the villains' scene where it is set up.
 - B-0805: Move 2, squad is the morning after the night Book 2 ends: the whole team at the penthouse, called by Ruth's text, to talk about what she learned about Ahdia, Exile Island. Book 3 gets to it immediately. Claude's reading of 'the morning after the night after the end of book 2': the morning after that night. Claude's change to the villains' side so the police board can be mentioned: Whitford's offer of the seat reaches Tess before the meeting.
@@ -245,6 +245,7 @@
 - B-0810: The complaint file Victor's player invented for move 2, squad is out. Joe: a complaint file is the furthest thing from what a team of vigilantes would be concerned with. The player is told to review the team and the character before writing again.
 - B-0811 (changed in part by B-0812): A rater's note on move 2, squad, that Ahdia did it all alone, the thing Tess owned up to, is dropped. Joe: they are false equivalents. The scene does not have to connect the two.
 - B-0812: In move 2, squad Tess comes to Ahdia's defense a little: she did the same thing, and got Ruth hurt. Ruth probably counters with the difference (Tess's was one act; Ahdia's was months of secret work). Nobody else brings it up. Ryu is not in the room. Replaces B-0811's dropping of the note.
+- B-0813: While Joe is on a move, the next two are prepared in the background. Claude's reading, told to Joe: the next two unwritten half-moves (both halves of move 3 while Joe is on move 2).
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -342,7 +343,8 @@ About method, tone or the book as a whole.
 - B-0767: Extreme results happen, but not on every move. Their drama comes only from sitting beside less exciting moments.
 - B-0770: The villain side isn't going to be told, by and large, to the reader side, just what's necessary for strengthening the story. (Said in answer to the board's note that moves 1 and 2 are both one person alone with a message; Joe: that's fine.)
 - B-0794 (changed in part by B-0802): The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
-- B-0802: The thread Joe is in works one move at a time with him and runs nothing ahead while he is on a move. Replaces the part of B-0794 that had the next move started in the same thread.
+- B-0802 (changed in part by B-0813): The thread Joe is in works one move at a time with him and runs nothing ahead while he is on a move. Replaces the part of B-0794 that had the next move started in the same thread.
+- B-0813: While Joe is on a move, the next two are prepared in the background. Claude's reading, told to Joe: the next two unwritten half-moves (both halves of move 3 while Joe is on move 2).
 
 ## Entries that only record beats being proposed, not counted
 
