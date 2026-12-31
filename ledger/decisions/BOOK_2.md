@@ -1886,3 +1886,19 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Move 22 (Ruth's lowest point; ten shots) is ratified as laid out. Claude's holding picks inside stay marked, including Kain's half (the Secretary of Defense suspends Bourn's agency).
 
 **Filed:** ARCS:CHR-RUTH, CHAPTERS:CH-2-22
+
+## 2026-12-30: Moves 23 and 24 are the same chapter (B-0541)
+
+**Joe, verbatim:** "okay, but I think it should be the same chapter, 23 and 24"
+
+**Ruled:** Moves 23 (they compare notes and it clicks) and 24 (Ruth disbands them; the enemy fails to finish) should be the same chapter. Move 23's shots were met with 'okay'.
+
+**Filed:** ARCS:CHR-RUTH, CHAPTERS:CH-2-23, CHAPTERS:CH-2-24
+
+## 2026-12-30: Move 23: Ruth tells them what Jericho told her; the recording shows Eidolon as a mist; 'That. That's Eidolon.' (B-0542)
+
+**Joe, verbatim:** "Once Ruth hears Tess say she tried getting her at CADENS but saw what she saw instead, Ruth tells them all what Jericho told her. Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect. Looks like a mist. "That. That's Eidolon." Ruth says, confirming what she learned from Jericho. She's still in a trembling state"
+
+**Ruled:** In move 23: once Ruth hears Tess say she tried getting her at CADENS but saw what she saw instead, Ruth tells them all what Jericho told her. Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect: it looks like a mist. Ruth's line: "That. That's Eidolon.", confirming what she learned from Jericho. She is still in a trembling state. PAYOFF of the FAERIS recording (B-0517) and of Jericho naming Eidolon to Ruth at move 19. So from 23 the whole squad knows the name and what it does.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-TESS, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-23; amends B-0541
