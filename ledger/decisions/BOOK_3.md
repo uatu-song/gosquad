@@ -833,3 +833,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** While Joe is on a move, the next two are prepared in the background. Claude's reading, told to Joe: the next two unwritten half-moves (both halves of move 3 while Joe is on move 2).
 
 **Filed:** book-level; amends B-0802
+
+## 2026-12-31: Setting of move 3, squad (B-0814)
+
+**Joe, verbatim:** "Victor goes back to the community center. Korede is there waiting for him to talk."
+
+**Ruled:** Move 3, squad: Victor goes back to the community center, and Korede is there waiting for him to talk.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE
