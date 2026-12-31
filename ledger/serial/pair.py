@@ -66,7 +66,7 @@ def pageline(p):
         PG[c]=open(d+(f'first_edition_clean/chapter_{int(c):02d}.txt' if c.isdigit() and int(c)<=11 else f"rewrite_pilot/chapter_{c}_metric_v{3 if c=='18' else 1}.txt")).read().split('\n')
     t=sq(PG[c][int(re.match(r'\d+',k)[0])-1]);return t[:200]+('...' if len(t)>200 else '')
 def look(a,b):
-    o=collections.OrderedDict((k,[]) for k in('page','know','rule','squad','draft','later','old','plan'))
+    o=collections.OrderedDict((k,[]) for k in('page','know','rule','squad','draft','later','test','old','plan'))
     P={a,b};one=lambda x,y:{x,y}==P;team=lambda x,g:x in P and g=='510-1' and (P-{x})<=SQN
     for src,k in((B1,'page'),(B2,'draft')):
         seen={}
@@ -90,7 +90,7 @@ def look(a,b):
     for id,w,later,t in T:
         q=sq(Q.get(id,{}).get('quote'));z=f"{id}{' ('+R[id][0]+')' if R[id][0] else ''}: {t}"+('' if not q else f' Joe answered "{q}" to wording put to him.' if len(q)<16 else f' Joe: "{q[:220]}{"..." if len(q)>220 else ""}"')
         hit=set(w)==P;tm='SQUAD' in w and (set(w)-{'SQUAD'})<=P and (P-set(w))<=SQN and len(P-set(w))==1
-        if hit or tm:o['later' if later else 'rule' if hit else 'squad'].append((f'[Book {later}] ' if later else '')+('[the squad] ' if later and tm else '')+z);done.add(id)
+        if hit or tm:o['test' if 'test run only' in R[id][0] else 'later' if later else 'rule' if hit else 'squad'].append((f'[Book {later}] ' if later else '')+('[the squad] ' if later and tm else '')+z);done.add(id)
     for r in RL:
         x,y=(NUM.get(str(r.get(k)).replace('CHR-','')) for k in 'ab')
         if not x or not y or not one(x,y) or r.get('superseded_by'):continue
@@ -108,7 +108,7 @@ def look(a,b):
             if g:s[bk].append(f"{e['at']} {e['title']} ({'Book 1, ' if bk==1 else 'Book 2, '}{g[0]['c']}:{g[0]['a']}{'-'+str(g[0]['z']) if g[0]['z']!=g[0]['a'] else ''})")
     o['s1'],o['s2']=s[1],s[2]
     return o
-HD=(('page',"Between them on Book 1's pages"),('know',"What one learns of the other on Book 1's pages (a reader's summary, the quote is from the page)"),('rule',"Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)"),('squad','Said of the whole squad, so true of these two only as part of it'),('draft','Book 2, first draft shots'),('s1','Scenes they are both in, Book 1'),('s2','Scenes they are both in, Book 2 first draft'),('later','Later books, NOT yet true at the end of Book 2'),('old','The old 19-chapter Book 2 draft, since set aside'),('plan','Old planning files. Many are out of date; no ruling of Joe\'s stands behind them'))
+HD=(('page',"Between them on Book 1's pages"),('know',"What one learns of the other on Book 1's pages (a reader's summary, the quote is from the page)"),('rule',"Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)"),('squad','Said of the whole squad, so true of these two only as part of it'),('draft','Book 2, first draft shots'),('s1','Scenes they are both in, Book 1'),('s2','Scenes they are both in, Book 2 first draft'),('later','Later books, NOT yet true at the end of Book 2'),('test','The Book 3 test run only. NOT the book, not counted'),('old','The old 19-chapter Book 2 draft, since set aside'),('plan','Old planning files. Many are out of date; no ruling of Joe\'s stands behind them'))
 lines=lambda o:len({re.sub(r'^Book 1, 0?(\w+):(\d+).*',r'\1:\2',x,flags=re.S) for x in o['page']+o['know']})   # one page line counts once, however many entries sit on it
 solid=lambda o:lines(o)+len({x.split(' ')[0].strip(':,') for x in o['rule']})
 def page(a,b,plan=True):

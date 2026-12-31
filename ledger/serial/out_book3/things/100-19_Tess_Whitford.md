@@ -2,11 +2,21 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (1)
+## Rulings (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-19.3.r00.900.001 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.001 | B-0720, for the Book 3 test run only, not the book | Ruled | For the beta test run only: Tess carries the move that costs the squad the game (the squad's first pawn, the catastrophic last squad move). Not a ruling for the book itself. | The Go Squad |
+| 100-19.3.r00.900.002 | B-0735, for the Book 3 test run only, not the book | Ruled | Beta run move 1 is not Tess alone; it is Tess and Whitford. | Chief John Whitford |
+| 100-19.3.r00.900.003 | B-0737, for the Book 3 test run only, not the book | Ruled | In beta run move 1, Whitford is in the scene by texting Tess. | Chief John Whitford |
+| 100-19.3.r00.900.004 | B-0739, for the Book 3 test run only, not the book | Ruled | In move 1, Tess acknowledges that being alone repeats the solo mistake she owned in Book 2, but she just needs to be alone to digest all that craziness. |  |
+| 100-19.3.r00.900.005 | B-0740, changed in part by B-0749, for the Book 3 test run only, not the book | Ruled | Tess feeling sick at how easy her father made it stays. The critique that it should be shame instead is not valid; the tension is compelling. |  |
+| 100-19.3.r00.900.006 | B-0742, for the Book 3 test run only, not the book | Ruled | In move 1 Tess ignores her father's text; she does not accept. SETUP: her ignoring his text is flagged as a potential setup for a later payoff. |  |
+| 100-19.3.r00.900.007 | B-0743, for the Book 3 test run only, not the book | Ruled | Move 1 ends with a text from Ruth telling the team to meet at the penthouse now. Tess replies to that one immediately (unlike her father's, which she ignores). This places move 1 just before Ruth tells the team. | Ruth Carter, Ahdia's penthouse |
+| 100-19.3.r00.900.008 | B-0744, for the Book 3 test run only, not the book | Ruled | Move 1 happens the same night Book 2 ends, not quite morning. |  |
+| 100-19.3.r00.900.009 | B-0748, for the Book 3 test run only, not the book | Ruled | Move 1's one counted die (Charisma high) lands on Ruth's text: Tess responds to Ruth well and immediately acts. | Ruth Carter |
+| 100-19.3.r00.900.010 | B-0749, for the Book 3 test run only, not the book | Ruled | Strike 'feels sick at how easy he made it' from move 1, then send the move back to the board. |  |
+| 100-19.3.r00.900.011 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

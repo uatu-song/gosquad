@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 42 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 87 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,15 +14,15 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 3 | 5 | 8 |
-| 100-12 | Ahdia Bacchus | 19 | 8 | 48 |
+| 100-2 | Ruth Carter | 5 | 5 | 8 |
+| 100-12 | Ahdia Bacchus | 21 | 8 | 48 |
 | 100-16 | Ben Bukowski |  | 1 |  |
-| 100-19 | Tess Whitford | 1 | 2 | 5 |
+| 100-19 | Tess Whitford | 11 | 2 | 5 |
 | 100-20 | Victor Hernandez | 1 | 2 | 1 |
 | 100-21 | Leah Turner | 1 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 18 |
-| 100-23 | Harding Kain | 4 | 2 | 12 |
-| 100-32 | Chief John Whitford |  | 1 | 1 |
+| 100-23 | Harding Kain | 6 | 2 | 12 |
+| 100-32 | Chief John Whitford | 3 | 1 | 1 |
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 8 |
 | 100-P1 | Korede Owolowo |  | 4 | 5 |
 | 100-P2 | Leta Owolowo |  | 7 | 4 |
@@ -34,15 +34,17 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 1 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 4 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 3 |  | 3 |
 | 180-5 | Regular police officers | 1 |  |  |
+| 180-12 | Cosmic beings | 1 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
 ## 195 Beings that are not people
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 195-8 | Bellatrix | 1 |  | 41 |
 | 195-P4 | Eidolon | 1 | 3 | 21 |
 
 ## 410 Places: city and public
@@ -50,6 +52,12 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 410-1 | Caledonia |  | 1 |  |
+
+## 420 Places: homes
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 420-2 | Ahdia's penthouse | 1 |  | 2 |
 
 ## 460 Places: outside Caledonia
 
@@ -61,7 +69,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad |  | 3 | 10 |
+| 510-1 | The Go Squad | 5 | 3 | 10 |
 
 ## 710 Story: setups and payoffs
 
@@ -69,7 +77,7 @@
 |---|---|---|---|---|
 | 710-4 | The parents' disappearance in Montana | 1 |  | 6 |
 | 710-13 | Kain collects artifacts | 1 |  |  |
-| 710-26 | Victor and Leah | 2 | 1 |  |
+| 710-26 | Victor and Leah | 5 | 1 |  |
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
@@ -125,6 +133,51 @@
 - B-0680: Every move has a series of factors that need values to determine what happens. Each factor is rolled on a d20, and the rolls together, read in that move's conditions and context, give an idea of what happens. His examples of factors: luck, skill, romance, charisma. The final list of factors is not chosen yet; he asked what they could be.
 - B-0681: Tone is not one of the factors decided by dice. Humor/tone comes off the list of rolled factors. The rest of the factor list is still not chosen.
 - B-0682: All ten factors are rolled on every move (Skill, Nerve, Insight, Charisma, Romance, Trust, Luck, Timing, Notice, Cost; names are Claude's list, accepted as 'all of them'). Other factors determine how each is weighted, probably the specific characters involved. Example: Victor and Leah's romance outcomes are weighted much higher than any other combination. So every character needs to be coded to react to every other. The weights and the form of that coding are not set yet.
+- B-0683: IDEA, asked as a what-if, not ruled: the king (flag, B-0677) could mean a different thing for each character, to give stronger character motives, with each of their moves read as plus or minus to that flag. What each character's flag is has not been set.
+- B-0684: Like basketball's +/- stat: for each character, a figure for how much they contributed to or took away from the game's result. 'I think it could help': a tool to build, how it is calculated not set.
+- B-0685: On the plus/minus column: a good move moves the score toward zero, and the difference is the plus value. Claude's reading, used in the first build: for each move, the engine score for the mover's side after the move minus the score after that side's previous move, so answering the other side's error banks the gain and an error banks the loss.
+- B-0686: On the 28-move game's plus/minus: the squad's first pawn loses 32.6 on the last move (28 d7, reaching for a new queen while mate in one stands). Joe: that is catastrophic, and that is the story. Who is on that pawn is not assigned.
+- B-0687: The squad's first pawn (the minus 32.6 piece) stays open: anyone can be assigned it along with their two other pieces. Different permutations of triplets are needed. Method: create a random set of three pieces for everyone, then work out mathematically where each person lands in the plus/minus column.
+- B-0688: On the random triplet results, where two or three people usually share the piece that carries the catastrophe: this could track with real life, nobody is fully to blame for any one thing. An observation ('could'), not a fixed rule.
+- B-0689: The plus/minus values Claude chose (checkmate counted as 20) may be skewing results. Use a more neutral scaling with no award for checkmate: a side wins by margins determined by the match, not by an automatic bonus.
+- B-0690: Reading of the 28-move game, where the squad's side is ahead by the numbers and loses on the last move: a very common trope, walking the last leg of the marathon, not considering that the second-place runner is full steam behind, then losing at the last second. Stated as what the shape is; how the book uses it is not set.
+- B-0691: The plus/minus used for the triplet draws counts the ending: the final position is scored for what it is (a zero chance for the side mated), on the neutral win-chance scale with no bonus for checkmate. 'I think': his lean, not locked.
+- B-0692: The triplet draw results are data only and are set aside. Next: determine how those results feed the move-by-move dice roll. Needed: a fixed set of calculations run for every move, determined by character values, move values, and dice rolls. The calculations are not yet defined.
+- B-0693: Once the per-move calculation exists, the next step is working out how to make sense of a given result, given that it is constrained to a set positive or negative outcome (the board's result for the move is fixed; the rolled result has to be read inside it).
+- B-0694: For the character values in the per-move calculation: model them on the old Marvel and DC trading cards' power-level sets (intelligence, strength, speed, agility, etc.) and also include D&D-style attributes. The exact stat list and each character's numbers are not set.
+- B-0695: For each move, identify the non-negotiables, such as setting: the contextual things that act as constraints and guardrails, so the rolled outcome decides as narrow a list of variables as possible and interpreting the data is both logical and limited to what that move allows. The list of non-negotiables is not yet set.
+- B-0696: Every character carries a health meter and a morale meter through the book. Whether further meters are needed was asked, not decided.
+- B-0697: After the proposal of three meters (Health, Morale, Power; Heat optional) and the per-move calculation, Joe: okay, test it. Taken as a go to trial the process as proposed, not as locking its parts.
+- B-0698: In the per-move calculation, Romance rolling high between two characters who are not coded with each other gives a very low-impact result. It is scaled down, not struck out. The exact scale is Claude's to propose (test value: one fifth).
+- B-0699: The Romance factor is made more universal: regard, or favorability. Any two people can favor each other very highly without it being romantic (for example two men or two women who are not queer). Romance between such a pair is not completely barred, just extremely unlikely (a kiss, making love). Name of the factor not fixed between 'regard' and 'favorability'; the mechanism for the rare romantic result is Claude's to propose.
+- B-0700: All the dice rolls should be run for a whole match to see how it plays out. Joe will not strike a result because it seems wrong to him (example: two people turning out romantically involved); that would be too biased. Such results could or should influence the end result, or at least the condition everyone arrives in if the end result is predetermined. So no flag-and-veto step during a run.
+- B-0701: A maybe: keep the dice results hidden and play the game out one move at a time, so Joe experiences the story as it goes, making a choice at every move with the roll behind a mystery door. The full trial run already made is sealed and not shown to him.
+- B-0703: Character attributes are affected by outcomes too, not only the condition meters. Examples: confidence (Joe notes morale may already cover it, but morale is a condition meter), and romance between two characters, which changes how the pair is coded. So no value is cemented: card stats, pair coding and weights are all subject to change based on the outcomes rolled.
+- B-0704: Something to consider, from Joe's experience: a Python-based RNG isn't very random at all. A concern about where the dice rolls come from; no source chosen yet.
+- B-0706: Go-ahead ('Sure, whatever') to rebuild the scoring as Claude proposed: two dice added together, a bar a factor must clear to be read, weights as a small nudge. On the random-number concern: he does not want to spend much time on it; it is only a problem if outcomes come out constantly favorable or constantly negative.
+- B-0707: The various other values (cards, pair coding and the like) should create results that are at least proportionally biased: a higher value pushes results its way in proportion. Built into the second scoring: each card point moves a result one point, and each pair's standing for Regard and Trust moves the result by its size.
+- B-0708: Team chemistry or synergy should be a thing in the process, and it should be affected logically by what happens (not set arbitrarily). How it is measured and what moves it is Claude's to propose.
+- B-0709: Chemistry should also benefit the pair or group in a given action. If several characters hold a chess piece and it lands on a square, those several characters are involved in that scene. The permutation of characters, whether one or three, should also have an impacting influence on the result.
+- B-0711: Joe on the process: it is complex but understandable to him, so it should be for Claude; and the order of operations likely matters. The order is Claude's to set out.
+- B-0715: The system is good enough for a beta run.
+- B-0716: The beta run uses the actual available characters and the plot's non-negotiables. Roll it, seal the results, and stop there. (Joe, next two messages: 'Stop at the roll seal' / 'after you seal the results'.)
+- B-0717: Who delivers the win and who costs the game must be decided ahead, not left to a random draw; these should not be surprises, at least in this version. Who they are is not yet named.
+- B-0718: Kain is the one who wins. The one who delivers that win to him is someone else, not yet named.
+- B-0719: Ahdia is not the one who costs the squad the game on the strength of her ending. She tries rewinding time as a result of losing; the attempt follows the loss and does not cause it. Who costs the game is still not named.
+- B-0720: For the beta test run only: Tess carries the move that costs the squad the game (the squad's first pawn, the catastrophic last squad move). Not a ruling for the book itself.
+- B-0721: For the beta test run: Whitford is the one who delivers the win to Kain (he holds the piece that lands the final blow). Chosen over Claude's pick of Bellatrix. Beta run only.
+- B-0722: The author's choices at each move are where the variety mainly comes in. On beta and test runs Joe does not want to think hard: Claude fills in the blanks itself and shows what it filled in and what the questions were.
+- B-0727: By default, the characters with the most moves in the game are the main characters.
+- B-0735: Beta run move 1 is not Tess alone; it is Tess and Whitford.
+- B-0737: In beta run move 1, Whitford is in the scene by texting Tess.
+- B-0739: In move 1, Tess acknowledges that being alone repeats the solo mistake she owned in Book 2, but she just needs to be alone to digest all that craziness.
+- B-0740: Tess feeling sick at how easy her father made it stays. The critique that it should be shame instead is not valid; the tension is compelling.
+- B-0742: In move 1 Tess ignores her father's text; she does not accept. SETUP: her ignoring his text is flagged as a potential setup for a later payoff.
+- B-0743: Move 1 ends with a text from Ruth telling the team to meet at the penthouse now. Tess replies to that one immediately (unlike her father's, which she ignores). This places move 1 just before Ruth tells the team.
+- B-0744: Move 1 happens the same night Book 2 ends, not quite morning.
+- B-0745: In Book 3 Ahdia is assigned the most moves in the game (she is the main character by the most-moves rule).
+- B-0748: Move 1's one counted die (Charisma high) lands on Ruth's text: Tess responds to Ruth well and immediately acts.
+- B-0749: Strike 'feels sick at how easy he made it' from move 1, then send the move back to the board.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -186,6 +239,31 @@ About method, tone or the book as a whole.
 - B-0677: For the Book 3 game: consider each side's king not a character but the other side's 'flag', the thing the other side is trying to take. Said while looking at the 28-move candidate game (not yet chosen). Whether this holds for other books' games was not said. What each flag stands for in the story is not set.
 - B-0679: Book 3 is approached differently from Book 2. The anchor moments stand. Until the first piece crosses the center, it is still exposition/introduction for both sides. For now this is story reporting, not storytelling. For every move a die is rolled and the roll determines what the move means, for genuine plot discovery. How the die is read is not chosen yet: he asked for proposals. For Book 3 this changes the Dec 29 rule that dice only set the condition characters arrive in.
 - B-0681: Tone is not one of the factors decided by dice. Humor/tone comes off the list of rolled factors. The rest of the factor list is still not chosen.
+- B-0683: IDEA, asked as a what-if, not ruled: the king (flag, B-0677) could mean a different thing for each character, to give stronger character motives, with each of their moves read as plus or minus to that flag. What each character's flag is has not been set.
+- B-0684: Like basketball's +/- stat: for each character, a figure for how much they contributed to or took away from the game's result. 'I think it could help': a tool to build, how it is calculated not set.
+- B-0685: On the plus/minus column: a good move moves the score toward zero, and the difference is the plus value. Claude's reading, used in the first build: for each move, the engine score for the mover's side after the move minus the score after that side's previous move, so answering the other side's error banks the gain and an error banks the loss.
+- B-0688: On the random triplet results, where two or three people usually share the piece that carries the catastrophe: this could track with real life, nobody is fully to blame for any one thing. An observation ('could'), not a fixed rule.
+- B-0689: The plus/minus values Claude chose (checkmate counted as 20) may be skewing results. Use a more neutral scaling with no award for checkmate: a side wins by margins determined by the match, not by an automatic bonus.
+- B-0691: The plus/minus used for the triplet draws counts the ending: the final position is scored for what it is (a zero chance for the side mated), on the neutral win-chance scale with no bonus for checkmate. 'I think': his lean, not locked.
+- B-0692: The triplet draw results are data only and are set aside. Next: determine how those results feed the move-by-move dice roll. Needed: a fixed set of calculations run for every move, determined by character values, move values, and dice rolls. The calculations are not yet defined.
+- B-0693: Once the per-move calculation exists, the next step is working out how to make sense of a given result, given that it is constrained to a set positive or negative outcome (the board's result for the move is fixed; the rolled result has to be read inside it).
+- B-0694: For the character values in the per-move calculation: model them on the old Marvel and DC trading cards' power-level sets (intelligence, strength, speed, agility, etc.) and also include D&D-style attributes. The exact stat list and each character's numbers are not set.
+- B-0695: For each move, identify the non-negotiables, such as setting: the contextual things that act as constraints and guardrails, so the rolled outcome decides as narrow a list of variables as possible and interpreting the data is both logical and limited to what that move allows. The list of non-negotiables is not yet set.
+- B-0696: Every character carries a health meter and a morale meter through the book. Whether further meters are needed was asked, not decided.
+- B-0697: After the proposal of three meters (Health, Morale, Power; Heat optional) and the per-move calculation, Joe: okay, test it. Taken as a go to trial the process as proposed, not as locking its parts.
+- B-0700: All the dice rolls should be run for a whole match to see how it plays out. Joe will not strike a result because it seems wrong to him (example: two people turning out romantically involved); that would be too biased. Such results could or should influence the end result, or at least the condition everyone arrives in if the end result is predetermined. So no flag-and-veto step during a run.
+- B-0701: A maybe: keep the dice results hidden and play the game out one move at a time, so Joe experiences the story as it goes, making a choice at every move with the roll behind a mystery door. The full trial run already made is sealed and not shown to him.
+- B-0704: Something to consider, from Joe's experience: a Python-based RNG isn't very random at all. A concern about where the dice rolls come from; no source chosen yet.
+- B-0706: Go-ahead ('Sure, whatever') to rebuild the scoring as Claude proposed: two dice added together, a bar a factor must clear to be read, weights as a small nudge. On the random-number concern: he does not want to spend much time on it; it is only a problem if outcomes come out constantly favorable or constantly negative.
+- B-0707: The various other values (cards, pair coding and the like) should create results that are at least proportionally biased: a higher value pushes results its way in proportion. Built into the second scoring: each card point moves a result one point, and each pair's standing for Regard and Trust moves the result by its size.
+- B-0708: Team chemistry or synergy should be a thing in the process, and it should be affected logically by what happens (not set arbitrarily). How it is measured and what moves it is Claude's to propose.
+- B-0709: Chemistry should also benefit the pair or group in a given action. If several characters hold a chess piece and it lands on a square, those several characters are involved in that scene. The permutation of characters, whether one or three, should also have an impacting influence on the result.
+- B-0711: Joe on the process: it is complex but understandable to him, so it should be for Claude; and the order of operations likely matters. The order is Claude's to set out.
+- B-0715: The system is good enough for a beta run.
+- B-0716: The beta run uses the actual available characters and the plot's non-negotiables. Roll it, seal the results, and stop there. (Joe, next two messages: 'Stop at the roll seal' / 'after you seal the results'.)
+- B-0717: Who delivers the win and who costs the game must be decided ahead, not left to a random draw; these should not be surprises, at least in this version. Who they are is not yet named.
+- B-0722: The author's choices at each move are where the variety mainly comes in. On beta and test runs Joe does not want to think hard: Claude fills in the blanks itself and shows what it filled in and what the questions were.
+- B-0727: By default, the characters with the most moves in the game are the main characters.
 
 ## Entries that only record beats being proposed, not counted
 

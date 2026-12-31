@@ -2,13 +2,15 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (3)
+## Rulings (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-2.3.r00.900.001 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
-| 100-2.3.r00.900.002 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
-| 100-2.3.r00.900.003 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
+| 100-2.3.r00.900.001 | B-0743, for the Book 3 test run only, not the book | Ruled | Move 1 ends with a text from Ruth telling the team to meet at the penthouse now. Tess replies to that one immediately (unlike her father's, which she ignores). This places move 1 just before Ruth tells the team. | Tess Whitford, Ahdia's penthouse |
+| 100-2.3.r00.900.002 | B-0748, for the Book 3 test run only, not the book | Ruled | Move 1's one counted die (Charisma high) lands on Ruth's text: Tess responds to Ruth well and immediately acts. | Tess Whitford |
+| 100-2.3.r00.900.003 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
+| 100-2.3.r00.900.004 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
+| 100-2.3.r00.900.005 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
 
 ## Filed elsewhere and naming Book 3 (5, not counted here)
 

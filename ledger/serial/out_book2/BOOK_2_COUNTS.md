@@ -4,8 +4,8 @@
 - First-draft shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 785 in force (560 for Book 2, 225 for the series). 29 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
-- Not here: 106 rulings filed under another book.
+- Rulings coded: 813 in force (560 for Book 2, 253 for the series). 29 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Not here: 151 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
 - Setups and payoffs, side by side: SETUPS_AND_PAYOFFS_B2.md.
@@ -558,7 +558,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-79 | The Seed has gone dormant |  |  | 2 |  |  |  |  |  |  |  |
 | 710-P1 | The march | 1.3 | 10 | 37 |  |  | 1 | 9 |  |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1.4 | 4 | 3 |  |  |  | 4 | 2 | 1 |  |
-| 710-P3 | The kettle and the pile | 1.9 | 9 | 8 |  |  |  | 9 |  |  |  |
+| 710-P3 | The kettle and the pile | 1.9 | 9 | 9 |  |  |  | 9 |  |  |  |
 | 710-P4 | The million views | 1.5 | 7 | 5 |  |  |  | 2 | 1 | 4 | 1 |
 | 710-P5 | Firas's line on fear | 3.5 | 1 | 3 | 1 | 1 |  |  | 1 |  |  |
 | 710-P6 | The tearing: Eidolon's origin | move 19 9 | 11 | 9 |  |  |  | 11 |  |  |  |
@@ -1238,6 +1238,33 @@ About method, tone or the book as a whole.
 - B-0589: The protagonists' side is known. Next step: tell ourselves (not readers) what the antagonists are doing.
 - B-0626: STANDING METHOD RULE: unless every scene that is included relies on the scene before, either directly or spread apart widely, the point of writing a story this way using chess is lost. So each scene laid out names the earlier scene (adjacent or far back) that it depends on; a scene that depends on nothing earlier is a snag to bring to Joe. Same family as B-0418 (scenes need causal impact) and B-0494 (setups and payoffs).
 - B-0635: Joe is tired of asking 'what next'. If there is more, keep rolling: bring the next thing that needs him, one at a time, without waiting to be asked. Goes with B-0572 (keep what tracks, only bring what snags).
+- B-0702: Write the process out as a manual and give it to a third-party agent to read fresh and give its take: not about the book, but about the system as something that can be applied universally to other stories and characters.
+- B-0705: Build a parity checker of some kind, for Joe's peace of mind, that runs for every dice roll. Built as _tools/dice/dice.py: every roll is logged the moment it is made, the log shows if any roll is later changed, removed or added, and after every roll the whole log is checked for balance (low/high, odd/even, repeats, each face).
+- B-0710: Give the updated process to the same AI that gave the first impression, to reevaluate it now.
+- B-0712: Approved: no value pushes a roll by more than 2; standing between two people does not feed the roll that changes it; meters and card changes fire more easily; Confidence feeds Nerve and a captured piece costs its holders. Everything in a move is rolled from where things stood at its start, changes after. Then a few hundred practice games on a stand-in cast.
+- B-0714: People ending up transformed must be a possibility; that is what a good story does to characters. Gains and losses follow one rule, streaks carry momentum, and a stat can pass the ordinary scale.
+- B-0723: The dice explain how one move went; they are not the causality chain a chess match inherently has. Each move's card must show which earlier move made it possible and what it sets up, and the beat has to honor both. Apply this and restart the beta feed from move 1.
+- B-0724: Added wrinkle for the next try: Claude does not play each side itself. A separate agent plays each character.
+- B-0725: Each character agent is given a brief about Books 1 and 2 and its own character's dossier. Agents are isolated from one another until their characters are in the same square; then they may interact.
+- B-0726: Rebuild all the character dossiers, full spectrum. Include character attribute values. Keep the values in a spreadsheet so that the dashboard page can affect them. Also keep a record of every board state.
+- B-0728: Every character dossier must carry all eleven parts found in single dossiers: descriptions filed by whose eyes; their places; signature objects; how they are staged; narration from inside them; what they do not feel; what they command; who knows about them; before Book 1 opens; wants and fears split ruled versus page; one headed relationship entry per person.
+- B-0729: The process includes a quality control board: independent agents each rate one aspect (theme, originality, character consistency, continuity, and so on). The process is blocked until the board's average reaches at least 7 of 10.
+- B-0730: The quality control board rates each move, not each beat.
+- B-0731: Two more raters on the board, as Claude proposed: one for whether the move fits the board's chain, one for whether it fits the dice. (Claude read Joe's reply as 'Add it.')
+- B-0732: Some categories need their own independent agents, such as one per specific theme or one per specific character to keep track of. The number of reviewers per move varies; each still rates a single aspect.
+- B-0733: A process to test: when the board blocks a move, send it back to the character agents (stewards) to edit based on the board's feedback.
+- B-0734: A scene is not limited to the characters on the square. The context for a move includes what other characters are present.
+- B-0736: When a move stays below the quality bar, Joe does a manual override himself.
+- B-0738: For the blocked move, Claude gives Joe the issues from the first run and Joe goes down them manually. No more rounds or additions.
+- B-0741: The board may not critique things that are normally done at the prose or polish stage (for example tone touches such as a self-undercut). Such critiques are not valid at the move stage.
+- B-0746: The dice numbers rolled for a move are the numbers. They are independent of who holds the piece. Changing who holds a piece does not call for a reroll.
+- B-0747: Regard is the character's regard for the other character in the move, and trust is their trust in that character. Each direction is kept separately, so a relationship can be one way or mutual, not forced equal.
+- B-0750: The raters are given Joe's feedback on earlier board notes, so their feedback is better and more relevant.
+- B-0751: The process starts from a pre-loaded complete run: every move played by the character agents in advance. Joe then goes move by move; the quality board rates each, and the agents revise anything later that recent changes require.
+- B-0752: No full pre-load on the test run (too many tokens); in theory it works. If the pre-loading step is used, the pre-loaded drafts are the set beginning state. Claude reviews the process to predict fail states, bottlenecks and other issues.
+- B-0753: Telling the agents about a change and having them revise is automated; Claude is taken out of deciding who gets told.
+- B-0754: Or: a block is in place until the affected agents have been informed of the change and are working on it.
+- B-0755: The codex is updated after every move of the process.
 - TM-0010: Each utopia fails for its own reasons (paperwork: book_2/planning/Time_Loop_Utopia_Iterations.md).
 
 ## Entries that only record beats being proposed, not counted

@@ -273,3 +273,11 @@ Left out on purpose: things that exist only as a figure of speech ("like a truck
 - Joe's rulings are tied to pairs by hand in `tags/pairs.txt`: ruling, two names, one plain line. `SQUAD` means it was said of the whole squad; it is shown apart and never counted as a fact about two people. `>3` means it happens in Book 3.
 - After every batch of rulings, run `pair.py --all`. It stops on a replaced ruling and on any new ruling that names two of the cast and has not been read for pairs.
 - It holds what is filed. Dice weights are not in the codex.
+
+## Book 3's test run
+
+- A test move is coded once the quality board or Joe clears it, in `out_book3/test_run/` only. Slot `tNN` stands where a chapter would. It is in no total and not on the timeline.
+- Who knows a sentence is written in one place: the list on that sentence in the played-moves file. `testrun.py` reads it live and turns each name into a Knows row. The codex keeps no second list.
+- `testrun.py who TESS --at 1` answers what Tess has been shown by then: Books 1 and 2 from `when.py`, then the test moves.
+- Joe's rulings for the test alone are listed in `tags/b3_test.txt` and carry "for the Book 3 test run only, not the book" everywhere.
+- After each cleared move: add its lines to `tags/b3_test.txt`, run `testrun.py --read`, then the ruling steps as usual.

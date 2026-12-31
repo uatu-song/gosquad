@@ -45,7 +45,7 @@ On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe'
 - B-0444: Before knocking that cop out: "And they say chivalry was dead." Joe: "have victor say "And they say chivalry was dead.""
 - B-0413 (changed in part by B-0439): Victor goes in to get Leah out of detention. Joe: "Since she's being detained without charges, she's not being held in the prison. In one of the offices or somewhere clearly not protocol. Victor infiltrates with Ben creating a diversion. Tess cut the camera feed "off scr..."
 - B-0675: Leah is there, with Ruth, when Ruth treats Victor in the street. Joe answered "sure why not." to wording put to him.
-- B-0682: Their romance outcomes are to be weighted much higher than with any other combination (Book 3 dice). Joe: "I think all of them but other factors then determine how each are weighted. Probably the specific characters involved--victor and leah's romance outcomes are weighted much higher than with any other combination. This mea..."
+- B-0682 (changed in part by B-0698): Their romance outcomes are to be weighted much higher than with any other combination (Book 3 dice). Joe: "I think all of them but other factors then determine how each are weighted. Probably the specific characters involved--victor and leah's romance outcomes are weighted much higher than with any other combination. This mea..."
 - B-0126: Idea: these two are the ones who find out what is making people fear-driven. Joe: "The answer shouldn't immediately be, oh, an alien entity. That's something that needs to get discovered. The question is how and who?"
 - B-0445, RL-1578, Leah Turner's side: The "this is what I meant" exchange between Leah and Victor is cut. Too on the nose. Joe: "no this is what I meant. too on the nose"
 

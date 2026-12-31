@@ -1,0 +1,57 @@
+#!/usr/bin/env python3
+"""Book 3's test run, coded apart from the book. Source of what is coded: tags/b3_test.txt. Source of who knows what: the lists on each sentence in the played-moves file, read live.
+  testrun.py                    rebuild out_book3/test_run/ ; stops if a cleared move's words changed since it was coded (--read records them after you reread)
+  testrun.py who TESS --at 1    what Tess has been shown by the end of test move 1: Books 1 and 2 (when.py), then the test moves
+Codes are the usual ones with slot tNN (test move NN) where a chapter would be. Moves that have not cleared are listed and not coded."""
+import re,os,sys,json,subprocess,collections
+H=os.path.dirname(os.path.abspath(__file__));os.chdir(H)
+CON=dict(on=(100,'On the page'),feel=(240,'Mind'),bond=(500,'Relationship'),act=(600,'Acts'),use=(610,'Used'),know=(620,'Knows'),setup=(630,'Setup planted'),pay=(640,'Pays off'),fact=(200,'Fact'),body=(230,'Body'))
+T=[l.rstrip('\n') for l in open('tags/b3_test.txt') if l.strip() and l[0]!='#']
+F=json.load(open(next(l[5:] for l in T if l.startswith('file '))))
+NO={}
+for l in open('numbers.tsv'):
+    s,i,k,*r=l.rstrip('\n').split('\t');NO[k]=(f'{s}-{i}',r[-1])
+PEO={}   # names as the played-moves file writes them
+for f in('out/NAMED_CODES.md','out_book2/NAMED_CODES_B2.md'):
+    for m in re.finditer(r'\| CHR-(\S+) \| (\S+) \| (.+?) \|',open(f).read()):PEO[m[1].title()]=(m[2],m[3])
+PEO['Secretary of Defense']=NO['secdef']
+clr=collections.OrderedDict();rows=[];n=collections.Counter();bad=[]
+def add(who,mv,co,s,t,w=''):
+    c,nm=CON[co];n[who[0],c]+=1;rows.append((f"{who[0]}.3.t{int(mv):02d}.{c}.{n[who[0],c]:03d}",who[1],nm,f'TEST move {mv}, sentence {s}',t,w))
+for l in T:
+    m=re.match(r'cleared (\d+) \| (\S+) \| (.+)',l)
+    if m:clr[m[1]]=(m[2],m[3])
+for mv in clr:
+    B=F[mv]['beat']
+    for l in T:
+        m=re.match(rf'{mv}\.(\d+) (\S+) (\S+) \| (.+?)(?: \| (\S+))?$',l)
+        if not m:continue
+        if int(m[1])>len(B):bad.append(l+': no such sentence');continue
+        add(NO[m[2]],mv,m[3],m[1],m[4],' '.join(NO[m[5]]) if m[5] else '')
+    for i,b in enumerate(B,1):
+        if len(b)<3:bad.append(f'move {mv} sentence {i} has no list of who knows it');continue
+        for p in b[2]:
+            if p not in PEO:bad.append(f'move {mv} sentence {i}: {p} is not a name in the codex');continue
+            add(PEO[p],mv,'know',i,b[0])
+W='tags/b3_test_wording.json';now={mv:F[mv]['beat'] and [b[0] for b in F[mv]['beat']] for mv in clr};was=json.load(open(W)) if os.path.exists(W) else {}
+if '--read' in sys.argv:json.dump(now,open(W,'w'),indent=1,ensure_ascii=False);was=now
+for mv in now:
+    if was.get(mv)!=now[mv]:bad.append(f'move {mv} is new or reworded since it was coded: reread it, fix tags/b3_test.txt, then --read')
+if 'who' in sys.argv:
+    w=sys.argv[sys.argv.index('who')+1];mv=int(sys.argv[sys.argv.index('--at')+1]);g=next((v for k,v in PEO.items() if k.upper()==w.upper()),None) or sys.exit(w+': no such name')
+    print(subprocess.run([sys.executable,'when.py','who',w,'--at','T5.2900.012'],capture_output=True,text=True).stdout)
+    print(f'THEN, in the Book 3 TEST RUN through move {mv}:')
+    for k,b in F.items():
+        if k.isdigit() and int(k)<=mv:
+            for i,x in enumerate(b['beat'],1):
+                if len(x)>2 and any(PEO.get(p)==g for p in x[2]):print(f"  move {k}.{i}{'' if k in clr else ' (NOT CLEARED)'}: {x[0]}")
+    sys.exit()
+if bad:print('\n'.join('! '+b for b in bad));sys.exit(1)
+O='out_book3/test_run';os.makedirs(O,exist_ok=True);open(O+'/TEST_RUN.tsv','w').write('code\tthing\tconcept\tsource\twhat\twith\n'+''.join('\t'.join(r)+'\n' for r in rows))
+t=['# Book 3 test run','','A TEST, not the book. In no total, not canon. Built by testrun.py.','']
+for mv,(at,how) in clr.items():
+    t+=[f'## Test move {mv}','',f'Story time {at} (test only, not on the timeline). Cleared: {how}.','']
+    for i,b in enumerate(F[mv]['beat'],1):t+=[f"{i}. {b[0]}",f"   Known by: {', '.join(b[2])}."]
+    t+=['','| Code | Who | What kind | What | With |','|---|---|---|---|---|']+[f'| {r[0]} | {r[1]} | {r[2]} | {r[4]} | {r[5]} |' for r in rows if f'TEST move {mv},' in r[3] and not(r[2]=='Knows' and r[4] in was.get(mv,[]))]+['']
+t+=['## Not coded','']+[f'- Move {k}: not cleared by the quality board.' for k in F if k.isdigit() and k not in clr]
+open(O+'/TEST_RUN.md','w').write('\n'.join(t)+'\n');print('test run: moves coded',list(clr),'rows',len(rows))

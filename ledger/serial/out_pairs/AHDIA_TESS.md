@@ -98,6 +98,10 @@ On record between the two themselves: 8 lines from Book 1's pages, 3 from Joe's 
 
 - [Book 3] [the squad] B-0349: Ahdia has explaining to do about the island and her secret campaign. Joe: "book 3, Ahdia has some 'splainin to do. and her 'splanation is both expected of her and unexpected of stories in general. But then, it's not just a gag--it plays a pivotal role in undercutting Eidolon in a climactic scen..."
 
+## The Book 3 test run only. NOT the book, not counted
+
+- B-0720 (for the Book 3 test run only, not the book): She carries the move that costs the squad the game. Joe: "Let's put that on Tess for this beta test run"
+
 ## The old 19-chapter Book 2 draft, since set aside
 
 - 01:180: RL-0162, Tess Whitford's side: Banter with an edge; Tess starts to apologize.

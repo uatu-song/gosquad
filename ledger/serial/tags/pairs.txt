@@ -369,3 +369,11 @@ B-0258 BELLATRIX KAIN | She puppets him because he is a billionaire whose diamon
 B-0252 BELLATRIX KAIN | The woman in the epilogue tells him: "She isn't done with you, Kain. Any of you."
 B-0259 JERICHO KAIN | Kain goes off playbook out of greed to learn about the Seed, which leads him to Jericho, the only expert.
 B-0277 JERICHO RYU | Ryu says Jericho is leaps and bounds ahead of CADENS and they don't know how.
+B-0720 TESS SQUAD | She carries the move that costs the squad the game.
+B-0721 KAIN WHITFORD | Whitford is the one who delivers the win to Kain.
+B-0721 TESS WHITFORD | She costs the squad the game and he delivers the win to Kain.
+B-0735 TESS WHITFORD | Move 1 is the two of them, not Tess alone.
+B-0737 TESS WHITFORD | He is in the scene by texting her.
+B-0742 TESS WHITFORD | She ignores his text. Flagged as a possible setup.
+B-0743 RUTH TESS | Ruth texts the team to the penthouse and Tess answers at once, unlike her father's text.
+B-0748 RUTH TESS | Tess responds to Ruth well and acts immediately.
