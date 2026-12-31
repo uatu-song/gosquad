@@ -68,7 +68,10 @@
    ],
    [
     "Whitford announces it. The press likes him, his officers take it as betrayal, and he doesn't deny it when a reporter asks if the seat is for his daughter.",
-    "Cost high (his spirits drop 2). Timing, Charisma and Notice a little high."
+    "Cost high (his spirits drop 2). Timing, Charisma and Notice a little high.",
+    [
+     "everyone (public announcement)"
+    ]
    ],
    [
     "He leaves Tess a message offering her the seat. She hasn't answered, and the offer stands.",
@@ -79,8 +82,22 @@
     ]
    ],
    [
-    "He believes it bought him his daughter. She only came to the ball to spy.",
-    "Insight low. He misreads her."
+    "He believes it bought him his daughter.",
+    "Insight low. He misreads her.",
+    [
+     "Whitford"
+    ]
+   ],
+   [
+    "She only came to the ball to spy.",
+    "From Book 2; it is what he has wrong.",
+    [
+     "Tess",
+     "Ruth",
+     "Leah",
+     "Victor",
+     "Ben"
+    ]
    ]
   ],
   "rests_on": "The ball, where Tess danced with him and he asked her to dinner; Webb's no indictment; his break with Kain over killing protesters.",

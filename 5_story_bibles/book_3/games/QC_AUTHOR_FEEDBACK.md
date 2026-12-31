@@ -37,3 +37,7 @@ After his answers the move was rated again and cleared at 7.2.
 | The injection cost is listed as something the move rests on and never used. | "Mention CR-7 and how much it costs. This is helpful exposition." | Useful. A thing named as support and then left out gets put in. |
 | Second move in a row with one person alone, a message, and Whitford on a phone. | "That's fine because the villain side isn't going to be told by and large to the reader side, just what's necessary for strengthening the story." | Not a fault. Most of the villain side stays in the plan. Do not count a villain-side move as an echo the reader will feel. |
 | The pawn meets Tess's pawn, but the story aims at Bourn. | "In situations like this, find the metaphor that does work. Or ask me: meeting Tess's pawn can mean he's actually texting Chief Whitford, which by extension affects Tess." | Useful. What the board does can be honored through a metaphor, including one that reaches a person through someone close to them. |
+
+## The actual run, move 1 (Tess at the records counter; first board gave 6.25)
+
+- His reaction, before answering the notes: "This is a bold way to start the book. Almost--boring. But it's also interesting to see a side of the marches that isn't on the streets and less known about."
