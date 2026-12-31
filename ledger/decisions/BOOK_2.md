@@ -2562,3 +2562,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Chosen by Joe (Claude's option 1): at 28 the secretary's and Whitford's people take Victor. At 29 Ruth and Leah come back and get him out. SETUP: move 18, Victor carrying Leah out of the parking structure. PAYOFF: Leah, still limping (B-0507), coming for him. It is also Ruth going toward the people she is afraid of losing (B-0486), and it answers the cliffhanger of 25 (B-0645). Board: the secretary and Whitford's rook takes Victor's bishop at 28; Ruth's rook takes it at 29.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-LEAH, ARCS:CHR-VICTOR
+
+## 2026-12-31: Move 30: Tess gives Ruth her drone (B-0647)
+
+**Joe, verbatim:** "1"
+
+**Ruled:** Chosen by Joe (Claude's option 1): at 30, with the five of them together for the first time since the disbanding, Tess owns what she did at 19 in front of everyone and puts her own FAERIS over Ruth. That is her final act, coalescing the squad back together (B-0488), and it is how she pays (B-0151): she walks into the night march with nothing keeping Eidolon off her. SETUP: taking the drone off Ruth at 19; her realization at 23 (B-0543); the drone failing to help an already infected Ruth at 24. PAYOFF: 30. Board: Tess's rook gives itself up. Ruth, who freed herself at 25, is now protected from being taken again (a drone prevents, B-0511).
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-RUTH
