@@ -1121,3 +1121,27 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Place for move 9, squad: Leta invites them to a pool hall. (Joe's 'idk'.)
 
 **Filed:** ARCS:CHR-LETA; amends B-0848
+
+## 2026-12-31: Isaiah is Isaiah Bennett (B-0852)
+
+**Joe, verbatim:** "I meant bennett"
+
+**Ruled:** The Isaiah whose involvement in the fusion reactor is to be seeded is Isaiah Bennett. What the involvement is has still not been said.
+
+**Filed:** book-level; amends B-0849
+
+## 2026-12-31: Ben's investigation: Bennett's death as a targeted hit (B-0853)
+
+**Joe, verbatim:** "we may need to seed it a bit harder in book 2. I think book 3 can bring Ben some much needed heft. His investigation could tie Bennett's death as a targeted hit commissioned by the man himself to counter the renewable fuel introduction on the surface but it's actually about doing the bidding of Bellatrix (if indirectly) to create a dimensional rift to bring her to Earth and the 3rd dimension."
+
+**Ruled:** Isaiah Bennett's tie to the mini sun may need seeding a bit harder in Book 2. Book 3 can bring Ben some much needed heft: his investigation could show Bennett's death was a targeted hit commissioned by 'the man himself' (who that is is being confirmed), on the surface to counter the introduction of the renewable fuel, but actually doing Bellatrix's bidding, if indirectly, to create a dimensional rift that brings her to Earth and the third dimension. Joe's 'could': an idea, not locked.
+
+**Filed:** ARCS:CHR-BEN; amends B-0852
+
+## 2026-12-31: The man himself is Kain (B-0854)
+
+**Joe, verbatim:** "yes, bellatrix's stooge"
+
+**Ruled:** In B-0853, 'the man himself' who commissioned the hit on Isaiah Bennett is Kain, Bellatrix's stooge.
+
+**Filed:** ARCS:CHR-BEN; amends B-0853

@@ -23,12 +23,12 @@ The place he picked: where the truck stopped. That "the two of them" is Ryu and 
 5. "You lost, man?" Ben has seen a man at the kerb with a compass, and only then sees who's got him by the tie. Ahdia lets go so fast she leaves it worse than she found it. "He's showing me north." She stands a very normal distance away.
 6. Ben says he was out walking. He shakes Ryu's hand, a beat short. "You were at the convention. Figured you were lost then, too."
 7. Victor is putting up flyers for a food drive. He has the flyers and no tape. The next time anybody looks, he's out on the spot, opening and shutting his hands, and the light has turned. His ribs won't let him hurry. Ben goes over the kerb rail one-handed, picks up the compass without breaking stride, takes the side the cars are on, and walks him in with his forearm out flat like a rail. "You buying me dinner, too?"
-8. Ruth is last, off a shift. She counts heads before she says hello. "Four. I came out here to be by myself."
+8. Ruth is last. She counts heads before she says hello. "Four. I came out here to be by myself."
 9. On the next light Ben crouches on the spot to tie a lace that's already tied. That crouch is how he used to jump. He looks up a bit too long, then hops back to the kerb, the usual couple of feet. "Shoe." Ryu knows exactly what he's looking at. He glances at Ahdia and says nothing. Ben sees the glance.
 10. Ben calls it clear and Ruth steps out without looking. "Nobody's out for a walk. I'll go first." She never had a power to get back. "I just heard all of you sound like yourselves."
 11. "I was asleep," Ahdia says. "I missed it. What was it like?" So they tell her, a light at a time. Ben: "You know when you miss a stair? It was that, backwards. The stair was there." Victor, to the road: "Nothing hurt. That whole day, and then nothing hurt." Ben says he laughed out loud. "I keep—" and he stops. They wait for her to say something, and she says, "No, keep going. Nobody's ever told me this part." In Book 1 she was always the one doing it, from a chair, and never heard how it felt.
 12. "I'd love the credit. It wasn't me." "Okay," Ruth says, in the voice she uses on patients who say they've quit smoking. Then she takes Ahdia's drink, sips it, makes a face, sips it again and hands it back. Victor needs to sit. He puts his hand on Ahdia's shoulder to get down, and leaves it there a second longer than he needs. He doesn't ask her again.
-13. The light changes with nobody on the spot. Nobody has an answer. "Let's go," Ruth says. "I'm on at six." At the corner she counts them again.
+13. The light changes with nobody on the spot. Nobody has an answer. "Let's go," Ruth says. At the corner she counts them again.
 
 **How the dice read (Ben)**
 - **Skill, very high (his agility and his power each go up one):** over the rail, the compass off the road, and Victor walked in through a turning light, all in one go.
@@ -50,5 +50,6 @@ The place he picked: where the truck stopped. That "the two of them" is Ryu and 
 **Planning note, never on the page:** the cause they're talking about is Diana. She isn't named, isn't there and does nothing.
 **Rests on:** the truck in Book 2, and "Ahdia, it's her, she's back!"; Ahdia saying at the penthouse that she didn't do it; the call and the note at move 7; Ben taking Ryu for lost staff at the convention; the crouch, which Ryu and Ahdia picked for him in Book 1 and he doesn't know it; Ruth never having had a power.
 **Present:** passing traffic.
-**Invented for this half:** the spot being in the roadway, with a light and a rail; the compass and notebook; the flyers and the missing tape; the lace; what each of them says it felt like; the drink; Ruth's shift.
+**Invented for this half:** the spot being in the roadway, with a light and a rail; the compass and notebook; the flyers and the missing tape; the lace; what each of them says it felt like; the drink.
 **Corrected after rating (facts only):** how Ahdia knew where to find him, and the name of the second change.
+**Changed on the author's word (B-0850):** Ruth doesn't work hospital shifts any more, so both mentions of one are out.
