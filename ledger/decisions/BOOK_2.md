@@ -1902,3 +1902,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** In move 23: once Ruth hears Tess say she tried getting her at CADENS but saw what she saw instead, Ruth tells them all what Jericho told her. Tess plays the recording for them all. They see Eidolon, at least what FAERIS can detect: it looks like a mist. Ruth's line: "That. That's Eidolon.", confirming what she learned from Jericho. She is still in a trembling state. PAYOFF of the FAERIS recording (B-0517) and of Jericho naming Eidolon to Ruth at move 19. So from 23 the whole squad knows the name and what it does.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-TESS, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-23; amends B-0541
+
+## 2026-12-30: Tess realizes she is responsible for Ruth's state at move 23 (B-0543)
+
+**Joe, verbatim:** "That's when she realizes she's responsible for Ruth's state of mind"
+
+**Ruled:** PAYOFF placed by Joe: Tess realizes she is responsible for Ruth's state of mind at move 23, when the recording plays and Ruth names Eidolon. SETUP: she took her drone off Ruth at move 19 (B-0511, B-0512). Claude had placed the realization in ratified moves 21 and 22; those shots are changed so she does not understand yet.
+
+**Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-23, CHAPTERS:CH-2-21, CHAPTERS:CH-2-22; amends B-0542

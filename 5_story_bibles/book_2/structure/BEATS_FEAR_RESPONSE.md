@@ -517,7 +517,7 @@ What it means: the squad's whole job is helping people, and this morning the peo
 6. Somebody goes down in the crush. Victor and Ben drop in to get them up. The crowd sees the masks, and closes on them (Joe: "Victor and Ben get attacked by civilians they're trying to help").
 7. They will not hit back. Ben covers the one who fell. Victor goes under (Joe: "They almost die.").
 8. Beside Tess, the infection takes Leta and Korede, and they do not attack her (Joe, B-0525, changing B-0508): "Instead of attacking her, Leta is petrified and korede cries hysterically." Leta, who leads marches, cannot move. Korede, seventeen, is sobbing. Tess cannot get through to either of them.
-9. Tess is not changed. She looks up: the drone is holding over her (Joe, B-0511). She understands what it would have been doing over Ruth (Joe: "making Tess realize how she failed Ruth". PAYOFF of the drone leaving Ruth at 19; placed here by Claude).
+9. Tess is not changed. She looks up: the drone is holding over her (Joe, B-0511). She does not yet know what that means. (Her realization about Ruth was placed here by Claude; Joe moved it to move 23, B-0543.)
 10. She cannot bring Leta or Korede back, and thirty yards away two of hers are dying. She goes (Joe: "Tess finally gets her head right"). Out of sight, then smoke, then the dark the squad works in. She gets Victor and Ben out and back to the penthouse (Joe).
 11. The march keeps walking toward the tower, around Leta, who has not moved, and Korede beside her.
 
@@ -535,7 +535,7 @@ What it means: the thing she is most afraid of, losing the people she loves, com
 6. The doctor does not come. Her hands are shaking the way the operatives' hands shook at CADENS (PAYOFF of what she noticed at move 10, B-0476; placed here by Claude). Tess has a towel on Victor and is shouting questions at her. Ruth cannot answer one.
 7. Leah, woken, drags herself across the floor on the bad knee to get to Victor.
 8. Ruth backs away from them until she is in the corner of the room. The injector is in her fist (Joe: "She has the auto injector in her grip"). Sleeve pushed up. She thinks it might help her (Joe). She does not do it yet.
-9. Tess looks from Ruth to the drone at her own shoulder. She knows what she is looking at, and whose fault it is.
+9. Tess looks at Ruth in the corner and does not understand what she is looking at. Not yet (Joe moved her realization to move 23, B-0543).
 10. KAIN'S HALF, on the same television nobody is watching: the Secretary of Defense suspends Bourn's agency (Claude's holding pick, following Kain's call at move 19). The squad's last official cover is gone.
 
 Open: whether Kain's half is right. What Tess says, if anything.
@@ -553,6 +553,7 @@ What it means: for the first time the squad has all of it, who is behind this an
 7. That is what makes Ruth speak. From the corner, still trembling, she tells them all what Jericho told her (Joe, B-0542; what he told her is ratified at 19: the name, torn from a larger thing, cannot make you afraid of what you are not already, turns up what is there).
 8. Tess plays the recording for all of them (Joe; PAYOFF of B-0517). The empty hall, the screaming, and Eidolon, or as much of him as FAERIS can detect: "Looks like a mist." (Joe)
 9. Ruth (Joe's line, B-0542): "That. That's Eidolon." She is confirming what she learned from Jericho. "She's still in a trembling state" (Joe).
+9-i. Tess looks from the mist on the recording, to Ruth trembling in the corner, to the drone at her own shoulder (Joe, B-0543): "That's when she realizes she's responsible for Ruth's state of mind". PAYOFF of taking the drone off Ruth at 19 ("She'll be fine, we'll be right back").
 9a. In the recording, for a second, a man behind glass, doing something (Joe, B-0519). Nobody in the room remarks on it.
 9b. Ben tries to sit up: so they go back out. They have it now, all of it.
 
@@ -560,7 +561,7 @@ MOVE 24, same room, no break:
 
 10. Ruth, who has just given them the last piece, says no. They are done. The Go Squad is finished (Joe, B-0472, B-0505). Her words are Joe's to give. Shape: she goes round the room as a doctor, pointing: the knee, the ribs, Victor's head. Her fear is losing them (Joe, B-0486), and here they are, half lost already.
 11. They argue it, loud, everyone moving who can. Ben gets to his feet to prove he can and cannot hold it. Tess tells her it is Eidolon talking. Ruth does not deny she has it. She says it changes nothing.
-12. Tess sends her drone across the room to hang over Ruth. Nothing changes. It can keep the thing off a person; it cannot take it out of one (Joe, B-0511: "prevent (not neutralize)"). Tess watches it fail and knows when it would have worked.
+12. Tess sends her drone across the room to hang over Ruth. Nothing changes. It can keep the thing off a person; it cannot take it out of one (Joe, B-0511: "prevent (not neutralize)"). Tess watches it fail. She already knows when it would have worked.
 13. Ruth takes out her earpiece and puts it on the table. She holds her hand out for theirs. Nobody gives her one. She leaves hers.
 14. She walks out with the injector in her pocket. Leah, on the floor, watches her go.
 15. THE ENEMY'S HALF. A room with the march on its screens. The masked ones vanished mid-morning and nobody in this room knows who they are or where they went (Joe, B-0529: they cannot see how close they are). Kain says leave it; they are finished. The Secretary of Defense and Chief Whitford do not trust him to have it (Joe, B-0528), and send in their own people over his head. SETUP for 27. This time the chief does not say "Yes, sir." (Claude's.)
