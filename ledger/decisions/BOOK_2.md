@@ -1878,3 +1878,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Holding place: Eidolon goes after Ahdia (Prime, B-0537) and she gets infected. Then Victor and the squad strike back at Eidolon however they can. The means are left open on purpose.
 
 **Filed:** ARCS:CHR-VICTOR, ARCS:CHR-EIDOLON, ARCS:CHR-DIANA; amends B-0537
+
+## 2026-12-30: Move 22 ratified (B-0540)
+
+**Joe, verbatim:** "ratify"
+
+**Ruled:** Move 22 (Ruth's lowest point; ten shots) is ratified as laid out. Claude's holding picks inside stay marked, including Kain's half (the Secretary of Defense suspends Bourn's agency).
+
+**Filed:** ARCS:CHR-RUTH, CHAPTERS:CH-2-22
