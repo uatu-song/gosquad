@@ -1998,3 +1998,19 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ryu has been forgotten in the back half and must be accounted for: if CADENS is that compromised (Eidolon inside it, operatives infected, moves 19-20 on), Ryu would be impacted. How he is impacted is not decided.
 
 **Filed:** ARCS:CHR-RYU, ARCS:CHR-EIDOLON
+
+## 2026-12-30: Ruth's journey is the centre everything else orbits (B-0555)
+
+**Joe, verbatim:** "I can't believe we're not closer to the end based on the story. Frankly, I'm confused. I thought we mapped out Ruth's journey so why aren't we more certain of things? Her journey is what everything else needs to orbit around and support."
+
+**Ruled:** Ruth's journey (locked, B-0504) is what everything else in the back of Book 2 needs to orbit around and support. Other characters' beats from here to the end are placed to serve it, not treated as open questions of equal weight.
+
+**Filed:** ARCS:CHR-RUTH
+
+## 2026-12-30: Ruth disbands the squad as her last words before they go (B-0556)
+
+**Joe, verbatim:** "She can't disband the squad and then continue brainstorming at the academy. She has to disband as the very last thing she says to the squad before they head to face danger. And what is it that they're even doing? Overwatch for the march on TRIOMF?"
+
+**Ruled:** Ruth cannot disband the squad and then go on brainstorming at the academy. The disbanding is the very last thing she says to the squad before they head out to face danger. So in the 23-24 chapter the order is: notes, the recording, the plan, gearing up, and then her disbanding as her final words to them. Joe also asked what the squad are heading out to do (overwatch for the march on TRIOMF?); not ruled; the proposed shots hold it as going back to the march.
+
+**Filed:** ARCS:CHR-RUTH, CHAPTERS:CH-2-24
