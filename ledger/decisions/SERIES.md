@@ -347,3 +347,27 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Bellatrix sees Eidolon as a weapon. It is kind of an analogue of what the FAERIS drones are to CADENS and the squad: a sentient being used as a tool by those who do not treat it as sentient (FAERIS: 'sentient AI that no one considers sentient'; Mother FAERIS enslaved by CADENS, B-0481 to B-0483; Eidolon sentient, B-0579). PARALLEL to track across the series.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-MOTHER-FAERIS
+
+## 2026-12-30: Eidolon: a living weapon forced into the conflict (B-0585)
+
+**Joe, verbatim:** "That's sufficient as a motif, I think. Okay so, we know very well what the protagonists do having spent two days on building it. Now, we tell the story to ourselves, not readers, what the antagonists are doing. Eidolon is a living weapon who is forced into the conflict. Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities, Kain has materialistic goals fueled by deep insecurity, Whitford is a corrupt cop because he chose this profession and it did that to him. SecDef wants to get rid of CADENS because..."
+
+**Ruled:** MOTIVE: Eidolon is a living weapon who is forced into the conflict.
+
+**Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-30: Kain's motive (B-0586)
+
+**Joe, verbatim:** "That's sufficient as a motif, I think. Okay so, we know very well what the protagonists do having spent two days on building it. Now, we tell the story to ourselves, not readers, what the antagonists are doing. Eidolon is a living weapon who is forced into the conflict. Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities, Kain has materialistic goals fueled by deep insecurity, Whitford is a corrupt cop because he chose this profession and it did that to him. SecDef wants to get rid of CADENS because..."
+
+**Ruled:** MOTIVE: Kain has materialistic goals fueled by deep insecurity.
+
+**Filed:** ARCS:CHR-KAIN
+
+## 2026-12-30: Whitford's motive (B-0587)
+
+**Joe, verbatim:** "That's sufficient as a motif, I think. Okay so, we know very well what the protagonists do having spent two days on building it. Now, we tell the story to ourselves, not readers, what the antagonists are doing. Eidolon is a living weapon who is forced into the conflict. Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities, Kain has materialistic goals fueled by deep insecurity, Whitford is a corrupt cop because he chose this profession and it did that to him. SecDef wants to get rid of CADENS because..."
+
+**Ruled:** MOTIVE: Whitford is a corrupt cop because he chose this profession and it did that to him.
+
+**Filed:** ARCS:CHR-WHITFORD
