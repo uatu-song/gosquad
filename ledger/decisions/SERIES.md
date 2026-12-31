@@ -595,3 +595,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Every character dossier must carry all eleven parts found in single dossiers: descriptions filed by whose eyes; their places; signature objects; how they are staged; narration from inside them; what they do not feel; what they command; who knows about them; before Book 1 opens; wants and fears split ruled versus page; one headed relationship entry per person.
 
 **Filed:** book-level
+
+## 2026-12-31: dice process: quality control board (B-0729)
+
+**Joe, verbatim:** "Another idea, part of the process, add a quality control board, independent agents for rating specific aspects like theme, originality, character consistency and continuity etc. Processes are blocked until quality control reaches an average of seven of 10 minimum."
+
+**Ruled:** The process includes a quality control board: independent agents each rate one aspect (theme, originality, character consistency, continuity, and so on). The process is blocked until the board's average reaches at least 7 of 10.
+
+**Filed:** book-level
