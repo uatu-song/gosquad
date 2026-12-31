@@ -787,3 +787,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Joe is not asked for the setting of a villains' half. The villains' players choose it themselves. Claude's reading: this answers the offer to ask for villains' halves too.
 
 **Filed:** book-level; amends B-0806
+
+## 2026-12-31: Korede is a mechanic (B-0841)
+
+**Joe, verbatim:** "Korede is a mechanic (or at least how I imagined him). Maybe Ahdia needs help with something mechanical on the MCC or something? "Is this a trailer on your penthouse?" I don't know. Feels thin."
+
+**Ruled:** Korede is a mechanic, or at least that is how Joe imagined him. The rest of the message (Ahdia needing mechanical help on the MCC, the trailer line) is Joe thinking aloud about move 7, squad, and Joe called it thin; not ruled.
+
+**Filed:** ARCS:CHR-KOREDE
