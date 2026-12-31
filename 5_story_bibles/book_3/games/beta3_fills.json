@@ -109,5 +109,34 @@
     "The board scores the move as slightly bad for his side. A very low result takes a point off the stat it drew on: his intelligence drops by one."
    ]
   ]
+ },
+ "3": {
+  "fixed": "The squad's second step. It does not answer the other side's challenge and leaves the squad a little more exposed. A thinking move.",
+  "beat": [
+   [
+    "That afternoon Leta starts planning the next march, with Victor beside her as a volunteer from his non-profit.",
+    "Leta won the roll for this piece (she and Victor both hold it), so it is her move and he is in it. Leta does not know who the squad are, so he is there as himself. Time and place are not rolled."
+   ],
+   [
+    "After turning the crowd back yesterday she is sure the worst is behind them, and she is wrong: she plans as if nothing has changed, when Kain's side now has her marked.",
+    "Insight very low: dice 2, pushed +1, eight below the middle. The board agrees: the move ignores the challenge in front of it and scores slightly bad."
+   ],
+   [
+    "She is not timid about it, and the plan itself is well made.",
+    "Nerve a little high (dice 14, pushed +2). Skill a little high (dice 13, pushed +1). Neither cleared the bar, so this is shading."
+   ],
+   [
+    "She and Victor get on easily, and she comes away liking him more.",
+    "Regard with Victor high: dice 17, six above the middle. It cleared the bar because regard matters more to Victor. Their regard goes up one. Trust was a little high too (dice 15)."
+   ],
+   [
+    "Her judgment is a little worse for it.",
+    "A very low result takes a point off the stat it drew on: her wisdom drops by one."
+   ]
+  ],
+  "rests_on": "Book 2: Leta stepping in front of Ruth and turning the crowd, Webb walking with no indictment, and Kain wanting the protesters dealt with for good.",
+  "rests_why": "Your rule that every scene relies on an earlier one. All three are in the Book 2 story as it stands.",
+  "touches": "Move 2 had the other side fumbling. Here the squad's side fails to see it is being answered at all.",
+  "touches_why": "Move 2 was the challenge on the board. This move walks past it."
  }
 }
