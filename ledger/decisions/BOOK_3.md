@@ -441,3 +441,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The rater is correct on move 2 note 3: the Secretary of Defense putting the threat on the record in his own name goes against his Book 1 habit of implying and staying deniable. The move is to be revised to fit his habit.
 
 **Filed:** book-level
+
+## 2026-12-31: the Secretary of Defense in the opening (B-0758)
+
+**Joe, verbatim:** "It's better for this character and part of the book the less said the better"
+
+**Ruled:** For the Secretary of Defense and this part of the book, the less said the better. His move stays spare; the board should not ask for more to be spelled out about him here.
+
+**Filed:** book-level
