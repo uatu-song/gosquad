@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 710-P42.2.b00.635.001 | move 19 14 | Setup returns | "about Bourn's agency" (reader's pick) |  |
 | 710-P42.2.b00.635.002 | move 22 10 | Setup returns | "the Secretary of Defense suspends Bourn's agency" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

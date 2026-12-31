@@ -9,7 +9,7 @@ Beats and rulings, not finished pages.
 | 710-P114.2.b03.630.001 | debate 10 | Setup planted | "Nobody looks at her for longer than the joke lasts" (reader's pick) |  |
 | 710-P114.2.b03.630.002 | debate 12 | Setup planted | "Nobody sees her go" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

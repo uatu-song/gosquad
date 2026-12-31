@@ -9,7 +9,7 @@ Beats and rulings, not finished pages.
 | 720-P24.2.b00.630.001 | move 19 9a | Setup planted | "how do you know" (reader's pick) |  |
 | 720-P24.2.b00.640.001 | move 19 9a | Pays off | "The two match" (named by Joe) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

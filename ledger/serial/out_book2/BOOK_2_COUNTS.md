@@ -4,11 +4,12 @@
 - First-draft shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 686 in force (485 for Book 2, 201 for the series). 21 replaced rulings are left out of the counts and listed at the end. 15 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 686 in force (485 for Book 2, 201 for the series). 22 replaced rulings are left out of the counts and listed at the end. 15 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
 - Setups and payoffs, side by side: SETUPS_AND_PAYOFFS_B2.md.
+- Who holds which chess pieces: PIECES_B2.md.
 - Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.
 
 
@@ -56,33 +57,33 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Fact | Looks | Wears | Body | Mind | Uses ability | Ability limit | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme | Holds point of view | Makes a joke | Makes a pop culture reference |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 100-1 | Firas Bacchus | 3.1 | 5 | 32 | 5 | 1 |  |  |  |  |  | 1 |  | 1 |  | 3 | 2 | 2 |  |  | 3 |  | 1 |  |
-| 100-2 | Ruth Carter | debate 3 | 43 | 129 | 22 |  | 2 |  | 4 | 6 | 5 | 5 | 3 | 1 |  | 15 | 20 | 27 | 11 | 9 | 9 |  |  |  |
+| 100-1 | Firas Bacchus | 3.1 | 5 | 31 | 5 | 1 |  |  |  |  |  | 1 |  | 1 |  | 3 | 2 | 2 |  |  | 3 |  | 1 |  |
+| 100-2 | Ruth Carter | debate 3 | 43 | 128 | 22 |  | 2 |  | 4 | 6 | 5 | 5 | 3 | 1 |  | 15 | 20 | 27 | 11 | 9 | 9 |  |  |  |
 | 100-3 | Carl Tucker | move 22 3 | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-10 | Faraz Bacchus |  |  | 21 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-11 | Naima Bacchus |  |  | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-12 | Ahdia Bacchus | 2.2 | 42 | 144 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 14 | 13 | 13 | 1 | 25 |  | 7 | 2 |
+| 100-12 | Ahdia Bacchus | 2.2 | 42 | 143 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 14 | 13 | 13 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 40 | 36 | 4 |  | 2 |  | 7 | 5 | 5 | 3 | 1 |  |  | 16 | 15 | 23 | 7 | 7 | 11 |  | 6 |  |
 | 100-19 | Tess Whitford | 1.11 | 72 | 88 | 7 |  | 3 |  | 7 | 4 | 7 | 13 | 3 | 8 | 1 | 19 | 42 | 47 | 13 | 12 | 24 | 1 | 6 |  |
-| 100-20 | Victor Hernandez | 1.6 | 28 | 49 | 5 |  | 3 | 1 | 2 | 4 | 2 | 1 | 1 |  | 2 | 7 | 15 | 16 | 7 | 3 | 6 |  | 3 |  |
-| 100-21 | Leah Turner | debate 3 | 41 | 79 | 4 | 1 | 2 |  | 6 | 9 | 2 | 2 | 2 | 4 |  | 13 | 20 | 23 | 10 | 4 | 11 |  | 5 |  |
+| 100-20 | Victor Hernandez | 1.6 | 28 | 48 | 5 |  | 3 | 1 | 2 | 4 | 2 | 1 | 1 |  | 2 | 7 | 15 | 16 | 7 | 3 | 6 |  | 3 |  |
+| 100-21 | Leah Turner | debate 3 | 41 | 78 | 4 | 1 | 2 |  | 6 | 9 | 2 | 2 | 2 | 4 |  | 13 | 20 | 23 | 10 | 4 | 11 |  | 5 |  |
 | 100-22 | Dr. Jericho | move 19 6 | 7 | 45 | 4 |  |  |  |  |  | 1 |  | 2 |  |  | 1 | 3 | 6 | 1 | 1 |  |  |  |  |
 | 100-23 | Harding Kain | debate 9 | 25 | 51 | 2 |  | 2 | 1 |  |  | 4 |  |  |  |  | 9 | 10 | 9 | 10 | 2 | 9 |  | 1 |  |
-| 100-32 | Chief John Whitford | debate 9 | 29 | 12 | 3 |  |  |  |  |  | 2 |  |  |  |  | 7 | 20 | 8 | 15 | 1 | 3 |  |  |  |
-| 100-55 | Director Harriet Bourn | treatment 7 | 22 | 31 | 11 |  | 1 |  |  |  | 1 |  |  |  |  | 5 | 12 | 9 | 8 | 3 | 2 |  | 1 |  |
-| 100-66 | Dr. Ryu Matsuda | treatment 2 | 18 | 45 | 5 |  |  | 1 | 2 | 2 | 1 | 1 |  |  |  | 9 | 9 | 14 | 4 | 4 | 3 |  | 3 |  |
-| 100-76 | The Secretary of Defense | backstage scene 5 | 8 | 10 |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 3 | 4 |  |  |  |  |  |
+| 100-32 | Chief John Whitford | debate 9 | 29 | 11 | 3 |  |  |  |  |  | 2 |  |  |  |  | 7 | 20 | 8 | 15 | 1 | 3 |  |  |  |
+| 100-55 | Director Harriet Bourn | treatment 7 | 22 | 30 | 11 |  | 1 |  |  |  | 1 |  |  |  |  | 5 | 12 | 9 | 8 | 3 | 2 |  | 1 |  |
+| 100-66 | Dr. Ryu Matsuda | treatment 2 | 18 | 44 | 5 |  |  | 1 | 2 | 2 | 1 | 1 |  |  |  | 9 | 9 | 14 | 4 | 4 | 3 |  | 3 |  |
+| 100-76 | The Secretary of Defense | backstage scene 5 | 8 | 9 |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 3 | 4 |  |  |  |  |  |
 | 100-132 | Howitzer, CADENS operative | treatment 8 | 1 | 4 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-133 | Greyhound, CADENS operative | treatment 8 | 1 | 5 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-134 | Mercury, CADENS operative |  |  | 3 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-P1 | Korede Owolowo | 1.1 | 29 | 48 |  |  | 2 |  | 3 | 3 | 4 |  |  |  |  | 5 | 10 | 21 | 5 |  | 12 | 2 | 2 |  |
-| 100-P2 | Leta Owolowo | 1.3 | 17 | 38 |  |  | 1 |  | 1 | 2 | 1 |  |  |  |  | 6 | 11 | 11 | 1 | 1 | 6 |  | 1 |  |
+| 100-P2 | Leta Owolowo | 1.3 | 17 | 37 |  |  | 1 |  | 1 | 2 | 1 |  |  |  |  | 6 | 11 | 11 | 1 | 1 | 6 |  | 1 |  |
 | 100-P3 | Isaiah Bennett | 1.4 | 6 | 10 |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  | 6 |  | 1 |  |  |  |
 | 100-P4 | The riot cop kicked half a block | 2.6 | 1 |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-P5 | The person awake at the window | tearing 3 | 2 |  |  |  |  |  |  | 2 |  |  |  |  |  |  |  | 2 |  |  | 2 |  |  |  |
 | 100-P6 | Geneva Windrow | convention 2 | 28 | 62 | 7 |  | 1 | 1 | 2 | 5 |  |  |  |  |  | 6 | 7 | 8 | 9 | 2 | 3 |  | 2 |  |
-| 100-P7 | The shooter, no face shown | hall afterward 5 | 1 | 9 |  |  |  |  |  |  |  | 1 |  |  |  |  |  | 1 |  |  |  |  |  |  |
-| 100-P8 | Officer Webb | debate 6 | 2 | 12 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |
+| 100-P7 | The shooter, no face shown | hall afterward 5 | 1 | 8 |  |  |  |  |  |  |  | 1 |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-P8 | Officer Webb | debate 6 | 2 | 11 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |
 | 100-P9 | Diana (Ahdia Prime) |  |  | 26 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-P10 | The desk sergeant | station 2 | 1 |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-P11 | The convention security lead | convention 2 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |  |
@@ -455,7 +456,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used | Knows |
 |---|---|---|---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | debate 7 | 2 | 1 | 1 |  | 2 |  |
-| 520-5 | CADENS | treatment 7 | 14 | 59 | 6 |  | 13 | 1 |
+| 520-5 | CADENS | treatment 7 | 14 | 58 | 6 |  | 13 | 1 |
 | 520-7 | CIA |  |  | 1 |  |  |  |  |
 
 ## 530 Organizations: business, politics, crime
@@ -1056,6 +1057,43 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 920-P188 | Event: The squad guess that Eidolon is a vapor and can be dealt with like one |  |  | 2 |  |  |  |  |  |  |
 | 920-P189 | Event: Kain gets Whitford to agree to extreme measures against the protesters |  |  | 2 |  |  |  |  |  |  |
 
+## 930 Chess: the pieces of each book's game
+
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted |  |
+|---|---|---|---|---|---|---|
+| 930-P1 | Book 2: White's d-pawn |  |  |  |  |  |  |
+| 930-P2 | Book 2: Black's dark bishop |  |  |  |  |  |  |
+| 930-P3 | Book 2: Black's g8 knight |  |  |  |  |  |  |
+| 930-P4 | Book 2: Black's a-pawn |  |  |  |  |  |  |
+| 930-P5 | Book 2: White's a-pawn |  |  |  |  |  |  |
+| 930-P6 | Book 2: Black's b-pawn |  |  |  |  |  |  |
+| 930-P7 | Book 2: Black's f-pawn |  |  |  |  |  |  |
+| 930-P8 | Book 2: White's king |  |  |  |  |  |  |
+| 930-P9 | Book 2: White's queen |  |  |  |  |  |  |
+| 930-P10 | Book 2: White's a1 rook |  |  |  |  |  |  |
+| 930-P11 | Book 2: White's king's rook |  |  |  |  |  |  |
+| 930-P12 | Book 2: White's dark bishop |  |  |  |  |  |  |
+| 930-P13 | Book 2: White's light bishop |  |  |  |  |  |  |
+| 930-P14 | Book 2: White's b1 knight |  |  |  |  |  |  |
+| 930-P15 | Book 2: White's g1 knight |  |  |  |  |  |  |
+| 930-P16 | Book 2: Black's king |  |  |  |  |  |  |
+| 930-P17 | Book 2: Black's queen |  |  |  |  |  |  |
+| 930-P18 | Book 2: Black's king's rook |  |  |  |  |  |  |
+| 930-P19 | Book 2: Black's a8 rook |  |  |  |  |  |  |
+| 930-P20 | Book 2: Black's light bishop |  |  |  |  |  |  |
+| 930-P21 | Book 2: Black's b8 knight |  |  |  |  |  |  |
+| 930-P22 | Book 2: White's h-pawn |  |  |  |  |  |  |
+| 930-P23 | Book 2: White's b-pawn |  |  |  |  |  |  |
+| 930-P24 | Book 2: White's c-pawn |  |  |  |  |  |  |
+| 930-P25 | Book 2: White's f-pawn |  |  |  |  |  |  |
+| 930-P26 | Book 2: White's g-pawn |  |  |  |  |  |  |
+| 930-P27 | Book 2: White's e-pawn |  |  |  |  |  |  |
+| 930-P28 | Book 2: Black's c-pawn |  |  |  |  |  |  |
+| 930-P29 | Book 2: Black's d-pawn |  |  |  |  |  |  |
+| 930-P30 | Book 2: Black's e-pawn |  |  |  |  |  |  |
+| 930-P31 | Book 2: Black's g-pawn |  |  |  |  |  |  |
+| 930-P32 | Book 2: Black's h-pawn |  |  |  |  |  |  |
+
 ## In Book 1 and not in Book 2 so far
 
 1003 of the 1216 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
@@ -1147,6 +1185,7 @@ About method, tone or the book as a whole.
 - B-0448: The ratification of moves 17 and 18 stands with the later change (the phone rings more than once) included.
 - B-0494: Every setup and payoff Joe states is tracked in the codex. He states them himself as such and is specific, so his words are the source. Unambiguous.
 - B-0569: Everything built for Book 2's game so far (the working piece set of B-0216 and the beats laid out on it, moves 1 to 24, including those marked ratified) is to be considered a draft. The work starts over, beginning with assigning characters pieces: the three-piece triplet system (as in the ratified Book 1 triplets), which Claude failed to apply when Joe said 'reassign characters' on Dec 29. Joe's own rulings in his own words stay on file as his.
+- B-0570: The three-piece sets Claude proposed, with their justifications, are saved in 5_story_bibles/book_2/BOOK2_TRIPLETS_PROPOSED.md and are the working set for laying Book 2 out again from move 1 (replaces the one-piece working set of B-0216). Joe on the choice of pieces: it does not really matter to him, though not random. STANDING for this work: be concise and direct, short and sweet with every message.
 - TM-0010: Each utopia fails for its own reasons (paperwork: book_2/planning/Time_Loop_Utopia_Iterations.md).
 
 ## Entries that only record beats being proposed, not counted
@@ -1160,6 +1199,7 @@ About method, tone or the book as a whole.
 - B-0201: Moves 19 and 20 are Tess scenes: impulsive moves that cost the team. (19: she goes at the visible Kain and misses; 20: she scrambles to cover it.) Tess's pieces: the f1 rook and the f-pawn. (replaced by B-0203)
 - B-0202: Move 19: Tess's impulsive move is against Kain by extension, meaning Chief Whitford. She could be defying her father or attacking him in some non-literal way that does not have the intended effect. (replaced by B-0203)
 - B-0206: Move 24 (placeholder): Bourn removes Ruth from CADENS (revokes her access, for her protection). Something SecDef and Chief Whitford say at the ball (23) alludes to that decision. (replaced by B-0499)
+- B-0216: Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. (replaced by B-0570)
 - B-0237: Chapter 4 (move 2) is a scene around Ahdia's CR-7: a treatment with Ryu at the penthouse. He arrives, and the implication is that he has been sneaking the treatment out of CADENS for her. (replaced by B-0323)
 - B-0305: The recap joke is the sanity check, Ahdia's: "I'm saying it out loud to see if it sounds less insane. He got as tall as this building, we folded him into a hole in the universe like a lawn chair, and he's on channel six. Nope. Still insane." Wording by Claude, picked by Joe; his to adjust in prose. (replaced by B-0306)
 - B-0306: The Book 1 recap in the debate is a three-part exchange, in Joe's sequence: Ahdia's 'Previously, on Go Squad' line (magic rock, forty feet, black hole, morning shows); Tess: 'Who are you explaining this to? We were all there.' Ahdia: 'Somebody might've missed it.'; then Ahdia: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' Full text in the said field and the beats file. (replaced by B-0307)

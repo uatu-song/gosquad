@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 710-P100.2.b00.630.003 | move 15 6 | Setup planted | "they are in something together" (reader's pick) |  |
 | 710-P100.2.b00.635.001 | move 16 1 | Setup returns | "Tess gives them what she got" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

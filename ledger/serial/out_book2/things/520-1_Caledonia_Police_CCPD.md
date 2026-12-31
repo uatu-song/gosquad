@@ -9,6 +9,12 @@ Beats and rulings, not finished pages.
 | 520-1.2.b03.610.001 | debate 7 | Used | some order from her every morning |  |
 | 520-1.2.b03.610.002 | debate 11 | Used | have one of theirs |  |
 
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 520-1.2.r00.880.001 | ruling B-0570 | Holds piece | first piece | Book 2: Black's b8 knight |
+
 ## Rulings (1)
 
 | Code | Source | Concept | What | With |

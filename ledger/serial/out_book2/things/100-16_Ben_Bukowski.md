@@ -115,6 +115,14 @@ Beats and rulings, not finished pages.
 | 100-16.2.b00.230.005 | move 22 5 | Body | bloody |  |
 | 100-16.2.b00.500.015 | move 22 5 | Relationship | she brings them home | Tess Whitford, Victor Hernandez |
 
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-16.2.r00.880.001 | ruling B-0570 | Holds piece | first piece: 3, 14, 16; wins a piece and is taken. | Book 2: White's b1 knight |
+| 100-16.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: convictions tested; the first loss is the candidate. THIN, no ruling ties him to her. | Book 2: White's light bishop |
+| 100-16.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: the soldier who holds until needed. THIN. | Book 2: White's a1 rook |
+
 ## Rulings (36)
 
 | Code | Source | Concept | What | With |

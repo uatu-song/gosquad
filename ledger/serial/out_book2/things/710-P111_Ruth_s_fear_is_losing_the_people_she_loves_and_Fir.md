@@ -12,7 +12,7 @@ Beats and rulings, not finished pages.
 | 710-P111.2.b00.635.001 | move 22 4 | Setup returns | "Ruth is watching it happen to Victor and Ben, live" (reader's pick) |  |
 | 710-P111.2.b00.635.002 | move 22 6 | Setup returns | "The doctor does not come" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (7)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

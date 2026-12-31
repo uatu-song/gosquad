@@ -22,6 +22,14 @@ Beats and rulings, not finished pages.
 | 100-22.2.b00.500.003 | move 20 8a | Relationship | a glimpse, one way | Tess Whitford |
 | 100-22.2.b00.600.006 | move 20 8a | Acts | does something he did not expect Tess to see, not said what |  |
 
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-22.2.r00.880.001 | ruling B-0141 | Holds piece | first piece | Book 2: White's a-pawn |
+| 100-22.2.r00.880.002 | ruling B-0141 | Holds piece | second piece | Book 2: Black's b-pawn |
+| 100-22.2.r00.880.003 | ruling B-0141 | Holds piece | third piece | Book 2: Black's f-pawn |
+
 ## Rulings (45)
 
 | Code | Source | Concept | What | With |

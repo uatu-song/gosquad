@@ -217,6 +217,14 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.600.047 | move 22 9 | Acts | looks at Ruth in the corner |  |
 | 100-19.2.b00.620.012 | move 22 9 | Knows | not what she is looking at |  |
 
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-19.2.r00.880.001 | ruling B-0570 | Holds piece | first piece: beside Ruth from 10, leaves at 20, takes at 23, spends itself at 30. | Book 2: White's king's rook |
+| 100-19.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: its push at 19 opens the square beside the king; Joe ruled she peels away at 19 and is responsible for Ruth's state. | Book 2: White's f-pawn |
+| 100-19.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: they are together; it stands at the end. | Book 2: White's g-pawn |
+
 ## Rulings (88)
 
 | Code | Source | Concept | What | With |

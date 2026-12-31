@@ -9,7 +9,7 @@ Beats and rulings, not finished pages.
 | 710-P121.2.b00.610.001 | move 22 3 | Used | along the bottom of the screen |  |
 | 710-P121.2.b00.630.001 | move 22 3 | Setup planted | "The Webb trial runs along the bottom of the screen" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (2)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

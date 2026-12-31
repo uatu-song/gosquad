@@ -9,7 +9,7 @@ Beats and rulings, not finished pages.
 | 710-P88.2.b00.630.001 | move 19 4 | Setup planted | "It does not go" (named by Joe) |  |
 | 710-P88.2.b00.635.001 | move 19 12 | Setup returns | "She has not given the order" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 710-P94.2.b00.630.003 | dinner at Tess's 6 | Setup planted | "The man has more of a problem with me" (reader's pick) |  |
 | 710-P94.2.b00.630.004 | move 19 13 | Setup planted | "Leta at the kitchen table" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (2)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

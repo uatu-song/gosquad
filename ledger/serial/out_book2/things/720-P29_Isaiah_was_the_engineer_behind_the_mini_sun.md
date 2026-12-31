@@ -9,7 +9,7 @@ Beats and rulings, not finished pages.
 | 720-P29.2.b03.630.001 | debate 6 | Setup planted | "The man was an engineer." (named by Joe) |  |
 | 720-P29.2.b00.630.002 | speech and shot 3 | Setup planted | "She says what he did for a living" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (2)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

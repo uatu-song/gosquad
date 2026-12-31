@@ -65,6 +65,7 @@ occurrence is coded, so a count is a lookup.
 | 850 | Craft: action scenes |
 | 910 | Time: the story clock |
 | 920 | Time: events, in story order |
+| 930 | Chess: the pieces of each book's game |
 
 ## Concepts (what is happening)
 
@@ -99,6 +100,7 @@ occurrence is coded, so a count is a lookup.
 | 850 | Holds the point of view (one row per unbroken stretch) |
 | 860 | Makes a joke |
 | 870 | Makes a pop culture reference |
+| 880 | Holds a chess piece, or is the piece held |
 
 ## Story time (added 2026-12-30: "A timeline code for every event")
 
@@ -180,12 +182,16 @@ There are no finished pages, so nothing in Book 2 is a page count. `build_book.p
 
 Joe ruled for the whole series (B-0480, 2026-12-30, which clarifies B-0465) that the FAERIS drones are a flock: Tess has her own, Ryu has his own. Each one can be many, wherever it needs to be at any time, within its field range. That is one of their field adaptive abilities, and no one knows the upper limits of those. They can teleport anywhere (B-0467). So the entries on shelf 210 for single units are different drones, and stay separate. An "in many places at once" is still the same drone.
 
+### Who holds which chess pieces
+
+Shelf 930 has every piece of a book's game, 32 per game, each with a permanent number. `pieces.py` reads the sets live from the book's triplets file (Book 2: `5_story_bibles/book_2/BOOK2_TRIPLETS_PROPOSED.md`), so a changed set recodes itself. Each holding is a row on the person and a row on the piece (concept 880); each piece's moves are one row (concept 200). The whole thing on one page: `out_book2/PIECES_B2.md`. A new book's game needs its triplets file and working ruling named at the top of `pieces.py`, and its 32 lines in that book's register (`pieces.reglines(N)` prints them).
+
 ### When a book's moves go back to a draft
 
 On 2026-12-30 (B-0569) Joe set Book 2's laid-out moves back to a draft and started over from which character holds which pieces ("just consider this a draft ... let's start over. We start with ASSIGNING CHARACTERS PIECES"). While `tags/b2_draft.txt` exists:
 
 - every shot, event and payoff that came from those moves is labelled first draft, and nothing is called ratified. The `bNN` and `vNN` codes stay as they are, so nothing already looked up breaks.
-- Joe's own rulings, lines, setups and motives stay in force. The rulings that ratified a move, and the old piece set (B-0216), are named in that file and marked as no longer standing.
+- Joe's own rulings, lines, setups and motives stay in force. The rulings that ratified a move are named in that file and marked as no longer standing.
 - nothing is deleted. The first draft's shots are in the beats file as of commit 0500dc4, and its codes are complete as of this section's commit.
 - new beats, when Joe ratifies them, get coded beside the draft and take over from it.
 

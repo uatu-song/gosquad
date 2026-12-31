@@ -10,7 +10,7 @@ Beats and rulings, not finished pages.
 | 710-P93.2.b01.630.002 | shot 1.2 | Setup planted | "It isn't his problem" (named by Joe) |  |
 | 710-P93.2.b01.635.001 | shot 1.8 | Setup returns | "while he stays" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (2)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

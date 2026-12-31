@@ -76,6 +76,14 @@ Beats and rulings, not finished pages.
 | 100-P1.2.b00.500.010 | move 21 11 | Relationship | the two of them left in the middle of it | Leta Owolowo |
 | 100-P1.2.b00.600.021 | move 21 11 | Acts | is beside her |  |
 
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-P1.2.r00.880.001 | ruling B-0106 | Holds piece | first piece: Joe's. | Book 2: White's d-pawn |
+| 100-P1.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: his sister; hers stands at the end, where Joe brings him back beside her. | Book 2: White's g-pawn |
+| 100-P1.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: Tess pulls him from the pile, and he is her date to the ball at 23. | Book 2: White's king's rook |
+
 ## Rulings (48)
 
 | Code | Source | Concept | What | With |

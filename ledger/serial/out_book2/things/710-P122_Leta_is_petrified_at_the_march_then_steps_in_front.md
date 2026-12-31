@@ -9,7 +9,7 @@ Beats and rulings, not finished pages.
 | 710-P122.2.b00.630.001 | move 21 8 | Setup planted | "Leta is petrified" |  |
 | 710-P122.2.b00.635.001 | move 21 11 | Setup returns | "around Leta, who has not moved" |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

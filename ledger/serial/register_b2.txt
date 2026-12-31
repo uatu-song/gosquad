@@ -331,3 +331,35 @@ squadtowel|350|The towel Tess holds on Victor||
 eidolonmist|195|Eidolon as a mist, what FAERIS can detect||like a mist/vapor
 +acadboard||||whiteboard
 ryuinterface|250|The interface Ryu builds to Eidolon (held)||an interface/of interface/interface is
+pc_w_king|930|Book 2: White's king||
+pc_w_queen|930|Book 2: White's queen||
+pc_w_a1rook|930|Book 2: White's a1 rook||
+pc_w_kingsrook|930|Book 2: White's king's rook||
+pc_w_darkbishop|930|Book 2: White's dark bishop||
+pc_w_lightbishop|930|Book 2: White's light bishop||
+pc_w_b1knight|930|Book 2: White's b1 knight||
+pc_w_g1knight|930|Book 2: White's g1 knight||
+pc_w_apawn|930|Book 2: White's a-pawn||
+pc_w_bpawn|930|Book 2: White's b-pawn||
+pc_w_cpawn|930|Book 2: White's c-pawn||
+pc_w_dpawn|930|Book 2: White's d-pawn||
+pc_w_epawn|930|Book 2: White's e-pawn||
+pc_w_fpawn|930|Book 2: White's f-pawn||
+pc_w_gpawn|930|Book 2: White's g-pawn||
+pc_w_hpawn|930|Book 2: White's h-pawn||
+pc_b_king|930|Book 2: Black's king||
+pc_b_queen|930|Book 2: Black's queen||
+pc_b_a8rook|930|Book 2: Black's a8 rook||
+pc_b_kingsrook|930|Book 2: Black's king's rook||
+pc_b_darkbishop|930|Book 2: Black's dark bishop||
+pc_b_lightbishop|930|Book 2: Black's light bishop||
+pc_b_b8knight|930|Book 2: Black's b8 knight||
+pc_b_g8knight|930|Book 2: Black's g8 knight||
+pc_b_apawn|930|Book 2: Black's a-pawn||
+pc_b_bpawn|930|Book 2: Black's b-pawn||
+pc_b_cpawn|930|Book 2: Black's c-pawn||
+pc_b_dpawn|930|Book 2: Black's d-pawn||
+pc_b_epawn|930|Book 2: Black's e-pawn||
+pc_b_fpawn|930|Book 2: Black's f-pawn||
+pc_b_gpawn|930|Book 2: Black's g-pawn||
+pc_b_hpawn|930|Book 2: Black's h-pawn||

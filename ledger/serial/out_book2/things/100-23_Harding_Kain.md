@@ -64,6 +64,14 @@ Beats and rulings, not finished pages.
 | 100-23.2.b00.610.010 | move 22 10 | Used | his call pays |  |
 | 100-23.2.b00.800.009 | move 22 10 | Theme | one call, and the agency is gone | Power without oversight |
 
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-23.2.r00.880.001 | ruling B-0570 | Holds piece | first piece | Book 2: Black's king |
+| 100-23.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: Joe ruled he gets Whitford to agree to extreme measures. | Book 2: Black's king's rook |
+| 100-23.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: his reach; walks through the squad 18 to 28, thrown away at 27. | Book 2: Black's queen |
+
 ## Rulings (51)
 
 | Code | Source | Concept | What | With |

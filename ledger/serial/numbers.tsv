@@ -2101,3 +2101,35 @@
 920	P187	r_tessrealizes		Event: Tess realizes she is responsible for Ruth's state of mind
 920	P188	r_vaporplan		Event: The squad guess that Eidolon is a vapor and can be dealt with like one
 920	P189	r_extreme		Event: Kain gets Whitford to agree to extreme measures against the protesters
+930	P1	pc_w_dpawn		Book 2: White's d-pawn
+930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
+930	P3	pc_b_g8knight		Book 2: Black's g8 knight
+930	P4	pc_b_apawn		Book 2: Black's a-pawn
+930	P5	pc_w_apawn		Book 2: White's a-pawn
+930	P6	pc_b_bpawn		Book 2: Black's b-pawn
+930	P7	pc_b_fpawn		Book 2: Black's f-pawn
+930	P8	pc_w_king		Book 2: White's king
+930	P9	pc_w_queen		Book 2: White's queen
+930	P10	pc_w_a1rook		Book 2: White's a1 rook
+930	P11	pc_w_kingsrook		Book 2: White's king's rook
+930	P12	pc_w_darkbishop		Book 2: White's dark bishop
+930	P13	pc_w_lightbishop		Book 2: White's light bishop
+930	P14	pc_w_b1knight		Book 2: White's b1 knight
+930	P15	pc_w_g1knight		Book 2: White's g1 knight
+930	P16	pc_b_king		Book 2: Black's king
+930	P17	pc_b_queen		Book 2: Black's queen
+930	P18	pc_b_kingsrook		Book 2: Black's king's rook
+930	P19	pc_b_a8rook		Book 2: Black's a8 rook
+930	P20	pc_b_lightbishop		Book 2: Black's light bishop
+930	P21	pc_b_b8knight		Book 2: Black's b8 knight
+930	P22	pc_w_hpawn		Book 2: White's h-pawn
+930	P23	pc_w_bpawn		Book 2: White's b-pawn
+930	P24	pc_w_cpawn		Book 2: White's c-pawn
+930	P25	pc_w_fpawn		Book 2: White's f-pawn
+930	P26	pc_w_gpawn		Book 2: White's g-pawn
+930	P27	pc_w_epawn		Book 2: White's e-pawn
+930	P28	pc_b_cpawn		Book 2: Black's c-pawn
+930	P29	pc_b_dpawn		Book 2: Black's d-pawn
+930	P30	pc_b_epawn		Book 2: Black's e-pawn
+930	P31	pc_b_gpawn		Book 2: Black's g-pawn
+930	P32	pc_b_hpawn		Book 2: Black's h-pawn

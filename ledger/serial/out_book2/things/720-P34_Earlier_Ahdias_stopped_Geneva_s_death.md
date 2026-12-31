@@ -9,7 +9,7 @@ Beats and rulings, not finished pages.
 | 720-P34.2.b00.630.001 | speech and shot 8 | Setup planted | "The shot, shown in full" (named by Joe) |  |
 | 720-P34.2.b00.630.002 | rewind 8 | Setup planted | "One sound. The same sound" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

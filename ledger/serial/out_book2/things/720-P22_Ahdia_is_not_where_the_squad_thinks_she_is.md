@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 | 720-P22.2.b00.635.002 | move 17 5b | Setup returns | "she's real sleepy" (reader's pick) |  |
 | 720-P22.2.b00.610.003 | move 18 1 | Used | they try her, nothing |  |
 
-## Setups and payoffs that are ruled and have no beat yet (2)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

@@ -9,7 +9,7 @@ Beats and rulings, not finished pages.
 | 710-P14.2.b00.635.001 | move 19 9 | Setup returns | "Jericho gives it a name" (reader's pick) |  |
 | 710-P14.2.b00.635.002 | move 19 11 | Setup returns | "He walks her to the door himself" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (3)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

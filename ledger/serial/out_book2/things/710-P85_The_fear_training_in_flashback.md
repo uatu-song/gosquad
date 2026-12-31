@@ -9,7 +9,7 @@ Beats and rulings, not finished pages.
 | 710-P85.2.b03.630.001 | shot 3.5 | Setup planted | "it's all three and you can use it as fuel" (named by Joe) |  |
 | 710-P85.2.b03.630.002 | shot 3.8 | Setup planted | "She jumps" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

@@ -10,7 +10,7 @@ Beats and rulings, not finished pages.
 | 710-P101.2.b00.635.001 | move 12 5 | Setup returns | "masks off" (reader's pick) |  |
 | 710-P101.2.b00.635.002 | move 16 1 | Setup returns | "He goes as himself" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (4)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

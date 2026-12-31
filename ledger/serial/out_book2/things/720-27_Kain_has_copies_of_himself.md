@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 720-27.2.b00.610.001 | move 19 14 | Used | the one taken |  |
 | 720-27.2.b00.610.002 | move 21 1 | Used | what she has just come from |  |
 
-## Setups and payoffs that are ruled and have no beat yet (2)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

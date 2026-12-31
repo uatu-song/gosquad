@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Setups and payoffs that are ruled and have no beat yet (3)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

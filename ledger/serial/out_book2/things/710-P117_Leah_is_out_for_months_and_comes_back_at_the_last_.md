@@ -10,7 +10,7 @@ Beats and rulings, not finished pages.
 | 710-P117.2.b00.635.001 | move 20 7 | Setup returns | "comes out with an auto injector in her coat pocket" (reader's pick) |  |
 | 710-P117.2.b00.635.002 | move 22 7 | Setup returns | "on the bad knee" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (3)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 | 720-P25.2.b00.610.004 | move 22 6 | Used | what she noticed, now in her |  |
 | 720-P25.2.b00.640.003 | move 22 6 | Pays off | "Her hands are shaking the way the operatives' hands shook at CADENS" (named by Joe) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

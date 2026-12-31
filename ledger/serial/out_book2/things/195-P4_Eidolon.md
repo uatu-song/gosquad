@@ -36,10 +36,13 @@ Beats and rulings, not finished pages.
 | 195-P4.2.b00.610.006 | tearing 10 | Used | at work |  |
 | 195-P4.2.b00.630.005 | tearing 10 | Setup planted | "The hands are shaking again" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
+| 195-P4.2.r00.880.001 | ruling B-0138 | Holds piece | first piece | Book 2: Black's dark bishop |
+| 195-P4.2.r00.880.002 | ruling B-0138 | Holds piece | second piece | Book 2: Black's g8 knight |
+| 195-P4.2.r00.880.003 | ruling B-0138 | Holds piece | third piece | Book 2: Black's a-pawn |
 | 195-P4.2.r00.640.002 | ruling B-0168 | Pays off | "neutralized by Ahdia's dictator show" (named by Joe) (happens in Book 3) |  |
 
 ## Rulings (68)

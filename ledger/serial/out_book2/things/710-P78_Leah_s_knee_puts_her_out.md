@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 | 710-P78.2.b00.610.002 | move 20 10 | Used |  |  |
 | 710-P78.2.b00.610.003 | move 22 7 | Used |  |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

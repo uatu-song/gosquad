@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 | 710-P2.2.b00.610.004 | speech and shot 3 | Used |  |  |
 | 710-P2.2.b00.635.001 | speech and shot 3 | Setup returns | "She says his name" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (2)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

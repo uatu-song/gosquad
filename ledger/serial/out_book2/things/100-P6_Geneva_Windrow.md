@@ -53,6 +53,12 @@ Beats and rulings, not finished pages.
 | 100-P6.2.b00.610.008 | move 16 5 | Used |  |  |
 | 100-P6.2.b00.610.009 | move 19 6 | Used | whose shooter goes unasked |  |
 
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-P6.2.r00.880.001 | ruling B-0570 | Holds piece | first piece: gone at 6. | Book 2: White's light bishop |
+
 ## Rulings (62)
 
 | Code | Source | Concept | What | With |

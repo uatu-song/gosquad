@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 710-P119.2.b00.635.002 | move 21 9 | Setup returns | "the drone is holding over her" (reader's pick) |  |
 | 710-P119.2.b00.635.003 | move 22 9 | Setup returns | "does not understand what she is looking at" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (2)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

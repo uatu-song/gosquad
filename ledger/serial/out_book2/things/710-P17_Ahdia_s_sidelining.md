@@ -13,7 +13,7 @@ Beats and rulings, not finished pages.
 | 710-P17.2.b00.635.001 | move 12 1 | Setup returns | "worse than a day of rest should leave her" (reader's pick) |  |
 | 710-P17.2.b00.635.002 | move 18 7 | Setup returns | "looking exhausted" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

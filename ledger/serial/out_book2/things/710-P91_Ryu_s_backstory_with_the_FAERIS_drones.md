@@ -9,7 +9,7 @@ Beats and rulings, not finished pages.
 | 710-P91.2.b00.610.001 | move 20 8 | Used | Ryu calls one too |  |
 | 710-P91.2.b00.635.001 | move 20 8 | Setup returns | "He calls his own" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

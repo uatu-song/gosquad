@@ -36,6 +36,12 @@ Beats and rulings, not finished pages.
 | 190-P1.2.b00.600.009 | move 21 11 | Acts | walk around them |  |
 | 190-P1.2.b00.600.010 | move 22 4 | Acts | close over two masked figures |  |
 
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 190-P1.2.r00.880.001 | ruling B-0570 | Holds piece | first piece | Book 2: Black's a8 rook |
+
 ## Rulings (13)
 
 | Code | Source | Concept | What | With |

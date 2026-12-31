@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 | 720-P2.2.b00.630.002 | hall afterward 5 | Setup planted | "the view is simply not there any more" (reader's pick) |  |
 | 720-P2.2.b00.610.005 | move 19 6 | Used | not asked |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

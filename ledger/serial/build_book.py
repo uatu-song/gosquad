@@ -14,10 +14,10 @@ with contextlib.redirect_stdout(buf):
     try: exec(open('build.py').read())
     except SystemExit as e:
         if e.code: sys.stderr.write(buf.getvalue());raise
-N=int(sys.argv[1]) if len(sys.argv)>1 else 2;CN[900]='Ruled'
+N=int(sys.argv[1]) if len(sys.argv)>1 else 2;CN[900]='Ruled';CN[880]='Holds piece'
 old1={k for k in per if reg[k]['shelf']!=920 and not reg[k]['name'].startswith('Scene: ')}   # everything Book 1's pages have
 bad=[];new=[];extra={}
-import setups2
+import pieces,setups2
 SB=f'setups_b{N}.txt';SE={}
 for f in sorted(glob.glob('setups_b*.txt')):setups2.register(f,reg,bad,new)
 for l in (l for f in sorted(glob.glob('register_b*.txt')) for l in open(f)):
@@ -231,6 +231,15 @@ if SE:
     if '--setups-read' in sys.argv:was=set(rs);open(F,'w').write('\n'.join(sorted(was))+'\n')
     miss=[i for i in rs if i not in was]
     if miss:bad.append(f'rulings not yet read for setups and payoffs: {", ".join(miss)}. Read them, update {SB}, then run with --setups-read')
+if N in pieces.DOC:
+    HO,TR=pieces.load(N,H,reg,bad);rn={x[0]:i for i,x in enumerate(rul)};rs={x[0]:x for x in rul}
+    def pr(i,k,co,t,w):
+        if i not in rn:bad.append(f'pieces: {i} is not in force');return
+        rows.append(((1,rn[i]),f'r{rs[i][1]:02d}','ruling '+i,k,co,t,w))
+    for k,s,p,r,why,i in HO:
+        q=pieces.key(s,p);o=('first','second','third')[r-1]
+        pr(i,k,880,f'{o} piece'+(f': {why}' if why else ''),[q]);pr(i,q,880,f"{o} piece of {reg[k]['name']}",[k])
+    for q,t in TR.items():pr(pieces.WORK[N],q,200,'its moves: '+t,[])
 for k,mem in CLS:
     mem={m for m in mem if '@' not in m};at={}   # a chapter range is Book 1 only
     for r in rows:
@@ -255,7 +264,7 @@ with open(O+(f'/BOOK_{N}_BEATS_AND_RULINGS.tsv' if N in BEATS else f'/BOOK_{N}_R
 S=sorted(set(per)|{k for x in near for k in x[2]},key=NK)
 for k in S:
     t=[f"# {code(k)} {reg[k]['name']}: Book {N} so far",'','Beats and rulings, not finished pages.' if N in BEATS else 'Rulings only. No pages and no beats of this book exist, so nothing here is a page count.','']
-    for nm,sel in (('In the ratified shots',lambda o:o[1]!=900 and not o[5] and o[2][:7]!='ruling '),('Setups and payoffs that are ruled and have no beat yet',lambda o:o[2][:7]=='ruling '),('Rulings',lambda o:o[1]==900),('Ratified PROVISIONALLY, expected to change, counted apart',lambda o:o[5]=='PROVISIONAL'),('PROPOSED beats, not ratified, not in any total',lambda o:o[5]=='PROPOSED')):
+    for nm,sel in (('In the ratified shots',lambda o:o[1]!=900 and not o[5] and o[2][:7]!='ruling '),('Setups, payoffs and chess pieces that are ruled and sit in no beat',lambda o:o[2][:7]=='ruling '),('Rulings',lambda o:o[1]==900),('Ratified PROVISIONALLY, expected to change, counted apart',lambda o:o[5]=='PROVISIONAL'),('PROPOSED beats, not ratified, not in any total',lambda o:o[5]=='PROPOSED')):
         g=[o for o in per[k] if sel(o)]
         if g:t+=[f'## {dl(nm)} ({len(g)})','','| Code | Source | Concept | What | With |','|---|---|---|---|---|']+[f"| {o[0]} | {o[2]} | {CN[o[1]]} | {o[3].replace('|','/')} | {o[4]} |" for o in g]+['']
     g=[x for x in near if k in x[2]]
@@ -263,10 +272,11 @@ for k in S:
     if N>2 and sercount.get(k):t+=[f'{sercount[k]} rulings for the whole series also name this. They are numbered once, on its page in book2/things.','']
     open(f"{O}/things/{code(k)}_"+re.sub(r'[^A-Za-z0-9]+','_',reg[k]['name']).strip('_')[:50]+'.md','w').write('\n'.join(t))
 if SE:print('setups and payoffs',setups2.page(O+f'/SETUPS_AND_PAYOFFS_B{N}.md',N,SE,reg,code,INFO,len(rul),DRAFT))
+if N in pieces.DOC:pieces.page(O+f'/PIECES_B{N}.md',N,HO,TR,reg,code)
 if N==2:numreg.pointers(O+'/things',reg,code)
 firm=[k for k in S if any(not o[5] for o in per[k])]
 sect=lambda p:', '.join((f'chapter {c}' if c.isdigit() else ('' if INFO[c][1][:4]=='move' else 'the ')+INFO[c][1]+('' if INFO[c][2] else ' (chapter not set)'))+f' = {sum(x==c and stat(x,n)==p for x,n in seen)}' for c in INFO if any(x==c and stat(x,n)==p for x,n in seen))
-t=['# Book 2 so far: '+('FIRST DRAFT of the beats, and the rulings' if DRAFT else 'beats and rulings, NOT finished pages'),'',*(['- Joe set the laid-out moves back to a draft on 2026-12-30 and started over from which character holds which chess pieces. Every shot counted here belongs to that first draft and none is ratified. Joe\'s own rulings, lines, setups and motives are still in force. Nothing was deleted.'] if DRAFT else []),f'- Ratified shots coded: {nb}: {sect('')}.',f'- Beats ratified PROVISIONALLY: {npv}: '+(sect('PROVISIONAL') or 'none')+'. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.',f'- PROPOSED beats coded: {npr}'+(f': {sect("PROPOSED")}. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.' if npr else '. Every beat laid out so far is ratified or ratified provisionally.'),f'- Rulings coded: {len(rul)} in force ({sum(x[2]=="Book 2" for x in rul)} for Book 2, {sum(x[2]!="Book 2" for x in rul)} for the series). {len(gone)} replaced rulings are left out of the counts and listed at the end. {nh} in force are holding ideas, marked so in the source column. {len(pend)} entry only records that beats were proposed and is not counted.',f'- Not here: {other} rulings filed under another book.','- Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.','- Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.',*([f'- Setups and payoffs, side by side: SETUPS_AND_PAYOFFS_B{N}.md.'] if SE else []),'- Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.','']
+t=['# Book 2 so far: '+('FIRST DRAFT of the beats, and the rulings' if DRAFT else 'beats and rulings, NOT finished pages'),'',*(['- Joe set the laid-out moves back to a draft on 2026-12-30 and started over from which character holds which chess pieces. Every shot counted here belongs to that first draft and none is ratified. Joe\'s own rulings, lines, setups and motives are still in force. Nothing was deleted.'] if DRAFT else []),f'- Ratified shots coded: {nb}: {sect('')}.',f'- Beats ratified PROVISIONALLY: {npv}: '+(sect('PROVISIONAL') or 'none')+'. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.',f'- PROPOSED beats coded: {npr}'+(f': {sect("PROPOSED")}. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.' if npr else '. Every beat laid out so far is ratified or ratified provisionally.'),f'- Rulings coded: {len(rul)} in force ({sum(x[2]=="Book 2" for x in rul)} for Book 2, {sum(x[2]!="Book 2" for x in rul)} for the series). {len(gone)} replaced rulings are left out of the counts and listed at the end. {nh} in force are holding ideas, marked so in the source column. {len(pend)} entry only records that beats were proposed and is not counted.',f'- Not here: {other} rulings filed under another book.','- Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.','- Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.',*([f'- Setups and payoffs, side by side: SETUPS_AND_PAYOFFS_B{N}.md.'] if SE else []),*([f'- Who holds which chess pieces: PIECES_B{N}.md.'] if N in pieces.DOC else []),'- Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.','']
 if N not in BEATS:
     t=[f'# Book {N} so far: rulings only','',f'- No pages and no beats of Book {N} exist, so nothing here is a page count or a shot count.',f'- Rulings coded: {len(rul)} in force, filed under Book {N}. {len(gone)} replaced.',f'- Filed elsewhere and naming Book {N}: {len(near)}, listed below and not counted.',f'- Rulings for the whole series apply here too. They are numbered once, in Book 2\'s files; the last column says how many name each thing.','- Planning files and chess games are not coded.','- Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.',f'- About this book: {BOOK[N][2]}.'+(f' Game: {BOOK[N][1]}, a reading that Joe has not ruled in words.' if BOOK[N][1] else ''),'']
 RAT=lambda k:[o for o in per[k] if o[1]!=900 and not o[5] and o[2][:7]!='ruling ']   # its rows in ratified shots

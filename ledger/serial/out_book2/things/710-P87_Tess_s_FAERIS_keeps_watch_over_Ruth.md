@@ -17,7 +17,7 @@ Beats and rulings, not finished pages.
 | 710-P87.2.b00.610.004 | move 21 9 | Used | the watch is over her now |  |
 | 710-P87.2.b00.640.003 | move 21 9 | Pays off | "the drone is holding over her" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (2)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

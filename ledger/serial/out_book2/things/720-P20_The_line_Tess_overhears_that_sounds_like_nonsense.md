@@ -12,7 +12,7 @@ Beats and rulings, not finished pages.
 | 720-P20.2.b00.610.002 | move 16 1 | Used |  |  |
 | 720-P20.2.b00.635.002 | move 16 1 | Setup returns | "a line that sounded like nonsense" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (2)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

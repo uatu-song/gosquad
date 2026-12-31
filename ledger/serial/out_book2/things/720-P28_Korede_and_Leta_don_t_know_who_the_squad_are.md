@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 720-P28.2.b00.635.002 | dress-up 3 | Setup returns | "the squad are the proud parents" (reader's pick) |  |
 | 720-P28.2.b00.635.003 | move 19 13 | Setup returns | "She knows two things she cannot say how she knows" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (2)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

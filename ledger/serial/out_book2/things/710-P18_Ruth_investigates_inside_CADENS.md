@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 710-P18.2.b00.635.001 | move 19 6 | Setup returns | "Ruth does not ask who shot Geneva" (reader's pick) |  |
 | 710-P18.2.b00.610.002 | move 20 2 | Used |  |  |
 
-## Setups and payoffs that are ruled and have no beat yet (1)
+## Setups, payoffs and chess pieces that are ruled and sit in no beat (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
