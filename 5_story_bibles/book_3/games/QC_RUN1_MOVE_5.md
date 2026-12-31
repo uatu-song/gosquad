@@ -12,7 +12,7 @@ Cost very high (+9), the one big result. Charisma high (+6). Notice high (+4). S
 Victor goes back to the community center. Korede is there waiting for him to talk. This can be the start of a mentoring relationship between them. The author added later: "let's make it so sthat Leah was at the community center all along, coming with Victor from the penthouse meeting. She does community service work (idk) while she let's the boys talk."
 
 ## The story reading
-Late the same day as the penthouse meeting. The evening crowd is drifting in. Victor and Leah have come straight from the penthouse together. She goes off to help out in another part of the building, where she can't hear them, and lets the two of them talk.
+Late the same day as the penthouse meeting. The evening crowd is drifting in. Victor and Leah have come from the penthouse together. She goes off to help out in another part of the building, where she can't hear them, and lets the two of them talk.
 
 1. Korede has been waiting by the front desk. Victor guesses he's come about the borrowed tux and tells him to keep it. Korede says it isn't about that.
 2. Victor doesn't ask what's wrong. He points him at a stack of rice sacks from the food drive, says being the boss means he gets the doors, and walks beside him to the back room.
