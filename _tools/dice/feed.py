@@ -64,9 +64,9 @@ for i in range(N):
   <div class="right"><div class="tw"><table class="dice"><thead><tr><th>Question</th><th>Dice</th><th>Push</th><th>From middle</th><th>Level</th><th>Read as</th></tr></thead><tbody>{trs}</tbody></table></div>
   <p class="shade">Skill drew on {E_(e["skill_from"].lower())}. Working-together bonus: {e["chemistry"]:+d}.</p>
   <h4>What changed</h4><ul class="changes">{chtxt}</ul></div></div></article>'''
+    beat = " ".join(tip(t, w) for t, w in fl.get("beat", [])) or "Not filled in yet."
     story = f'''<article class="move story {kind}" id="story-{i+1}">{hdr}
-  {f'<p class="meaning">{tip(fl["meaning"], fl.get("meaning_why",""))}</p>' if fl.get("meaning") else '<p class="meaning">Not filled in yet.</p>'}
-  <dl class="qa">{qa}</dl>
+  <p class="beat">{beat}</p>
   {f'<p class="rests"><b>Rests on:</b> {tip(fl["rests_on"], fl.get("rests_why",""))}</p>' if fl.get("rests_on") else ""}
   {f'<p class="rests"><b>Touches an earlier move:</b> {tip(fl["touches"], fl.get("touches_why",""))}</p>' if fl.get("touches") else ""}</article>'''
     cards.append((raw, story))
@@ -106,7 +106,7 @@ p{{margin:0}} .lede{{color:var(--muted);max-width:65ch;margin-top:8px}}
 @media (max-width:900px){{.feedhead,.pair{{grid-template-columns:minmax(0,1fr)}} .feedhead div:first-child{{display:none}}}}
 .side{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;min-width:0;align-items:start}}
 .dice td.n{{font:400 14px var(--mono);font-variant-numeric:tabular-nums;text-align:right}} .dice tr.stood-out th,.dice tr.stood-out td{{font-weight:600;background:color-mix(in srgb,var(--accent) 10%,transparent)}} .dice tr.ordinary td,.dice tr.ordinary th{{color:var(--muted);font-weight:400}}
-.qa{{margin:14px 0 0;display:grid;gap:6px}} .qa dt{{font-weight:600}} .qa dd{{margin:0 0 6px}}
+.beat{{margin-top:14px;font-size:17px;line-height:1.6;max-width:62ch}} .rests{{margin-top:12px}} .qa{{margin:14px 0 0;display:grid;gap:6px}} .qa dt{{font-weight:600}} .qa dd{{margin:0 0 6px}}
 .why{{position:relative;text-decoration:underline dotted var(--accent);text-underline-offset:3px;cursor:help;outline-offset:2px}} .why:focus-visible{{outline:2px solid var(--accent)}}
 .tipbox{{display:none;position:absolute;left:0;top:100%;z-index:5;width:min(360px,80vw);margin-top:6px;padding:10px 12px;background:var(--ink);color:var(--paper);border-radius:6px;font-size:14px;line-height:1.4;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}}
 .why:hover .tipbox,.why:focus .tipbox{{display:block}}
@@ -129,7 +129,7 @@ p{{margin:0}} .lede{{color:var(--muted);max-width:65ch;margin-top:8px}}
 </style></head><body><div class="wrap">
 <header><h1>Book 3 beta run</h1><p class="lede">A test of the chess and dice method on the 28-move game. The squad plays the capital letters and loses on the last move. The whole game is rolled and sealed; this page shows only the moves opened so far, newest first.</p></header>
 <div class="strip"><div class="stat"><b>{N} of 56</b><span>turns opened</span></div><div class="stat"><b>Tess</b><span>costs the game (set by you)</span></div><div class="stat"><b>Whitford</b><span>delivers the win to Kain (set by you)</span></div><div class="stat"><b>Clean</b><span>roll checker, every die logged</span></div></div>
-<main class="feeds"><div class="feedhead"><div><h2>Raw results</h2><p class="note">The board and every die, as rolled.</p></div><div><h2>Story reading <span class="tag">Claude's fill, test only</span></h2><p class="note">Hover over any underlined line, or tab to it, to see what justifies it.</p></div></div>
+<main class="feeds"><div class="feedhead"><div><h2>Raw results</h2><p class="note">The board and every die, as rolled.</p></div><div><h2>Story reading <span class="tag">Claude's fill, test only</span></h2><p class="note">One short paragraph per move. Hover over any sentence, or tab to it, to see what justifies it.</p></div></div>
 {"".join(f'<div class="pair">{r}{st_}</div>' for r, st_ in reversed(cards))}</main>
 <aside class="side">
 <section class="panel"><h2>Squad</h2><div class="tw"><table>{head}<tbody>{rows(book3_cast.SQUAD)}</tbody></table></div></section>

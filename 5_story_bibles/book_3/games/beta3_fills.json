@@ -1,25 +1,113 @@
 {
- "1": {"fixed": "The opening step. A thinking move, not a physical one.",
+ "1": {
+  "fixed": "The opening step. A thinking move, not a physical one.",
   "meaning": "Tess makes the first move by herself. She thinks it through, sees it clearly and does it right. Something outside her control goes wrong anyway, and it doesn't hurt her yet.",
   "meaning_why": "Luck was the only result that stood out, and it was low. Skill, insight and timing were a little high. The board scores the move as even, so the bad luck can't cost anything yet.",
-  "qa": [["Where and when?", "The morning after Book 2 ends. Her own place.", "No die decides this. It is the first move, and the stage is still introductions. Book 2 ends at night, so the next morning is the nearest moment."],
-   ["Why is she alone?", "Ruth has called everyone in to hear Ahdia. Tess hasn't gone yet.", "Tess is the only holder of this piece, so nobody else is in the move. Your ruled opening has Ruth telling the team about Ahdia, which gives the others somewhere to be."],
-   ["What is she after?", "The proof that burned. She was at the lab's computers when the burn started, so she's writing down everything she saw before she loses it.", "The board calls it a thinking move, so the roll drew on her intelligence. You seated her as the one who costs the game by reaching for a prize, so her first move starts that reach."],
-   ["What does she get right?", "She pieces it together correctly. She knows what was in that lab and what it would have proved.", "Skill a little high (dice 13, pushed +1) and insight a little high (dice 14, pushed +1)."],
-   ["What goes wrong by chance?", "The only record that could back her up was on her drone, and the drone burned out in the lab. It's her word and nothing else.", "Luck low: dice 4, seven below the middle. It was the one result that cleared the bar. Luck means something outside her control, so it had to be a thing she didn't cause."],
-   ["What does it cost?", "Nothing yet. She's uneasy, and she has a reason to keep reaching for that proof.", "Cost came out ordinary to light (dice 9) and nerve slightly under (dice 8, pushed +1). The board scores the move as even."]],
+  "qa": [
+   [
+    "Where and when?",
+    "The morning after Book 2 ends. Her own place.",
+    "No die decides this. It is the first move, and the stage is still introductions. Book 2 ends at night, so the next morning is the nearest moment."
+   ],
+   [
+    "Why is she alone?",
+    "Ruth has called everyone in to hear Ahdia. Tess hasn't gone yet.",
+    "Tess is the only holder of this piece, so nobody else is in the move. Your ruled opening has Ruth telling the team about Ahdia, which gives the others somewhere to be."
+   ],
+   [
+    "What is she after?",
+    "The proof that burned. She was at the lab's computers when the burn started, so she's writing down everything she saw before she loses it.",
+    "The board calls it a thinking move, so the roll drew on her intelligence. You seated her as the one who costs the game by reaching for a prize, so her first move starts that reach."
+   ],
+   [
+    "What does she get right?",
+    "She pieces it together correctly. She knows what was in that lab and what it would have proved.",
+    "Skill a little high (dice 13, pushed +1) and insight a little high (dice 14, pushed +1)."
+   ],
+   [
+    "What goes wrong by chance?",
+    "The only record that could back her up was on her drone, and the drone burned out in the lab. It's her word and nothing else.",
+    "Luck low: dice 4, seven below the middle. It was the one result that cleared the bar. Luck means something outside her control, so it had to be a thing she didn't cause."
+   ],
+   [
+    "What does it cost?",
+    "Nothing yet. She's uneasy, and she has a reason to keep reaching for that proof.",
+    "Cost came out ordinary to light (dice 9) and nerve slightly under (dice 8, pushed +1). The board scores the move as even."
+   ]
+  ],
   "rests_on": "Book 2's lab: the burn sequence, and the drones burning out.",
-  "rests_why": "Your rule that every scene relies on an earlier one. Both facts are in the Book 2 story as it stands."},
- "2": {"fixed": "The other side's first step, answering the squad head-on. A thinking move.",
+  "rests_why": "Your rule that every scene relies on an earlier one. Both facts are in the Book 2 story as it stands.",
+  "beat": [
+   [
+    "The morning after the lab burned, Tess is home alone while Ruth gathers the others to hear Ahdia out.",
+    "Tess is the only holder of this piece, so nobody else is in the move. Your ruled opening has Ruth telling the team, which gives the others somewhere to be. Time and place are not rolled."
+   ],
+   [
+    "She is writing down everything she saw on the lab's computers before the burn took it, and she gets it right: she knows what was down there and what it would have proved.",
+    "A thinking move, so it drew on her intelligence. Skill a little high (dice 13, pushed +1), insight a little high (dice 14, pushed +1), timing a little high."
+   ],
+   [
+    "Then she reaches for the one record that could back her up and remembers it was on her drone, which burned out in the same room.",
+    "Luck low: dice 4, seven below the middle. The only result that cleared the bar. Luck has to be something she didn't cause."
+   ],
+   [
+    "It costs her nothing today. It leaves her with her word, nothing to show for it, and a reason to go looking.",
+    "The board scores the move as even. Cost ordinary to light (dice 9), nerve slightly under (dice 8). You seated her as the one who costs the game by reaching, and this starts the reach."
+   ]
+  ]
+ },
+ "2": {
+  "fixed": "The other side's first step, answering the squad head-on. A thinking move.",
   "meaning": "He sees the problem clearly and handles it badly.",
   "meaning_why": "Insight high (dice 18) and skill very low (dice 2). The board scores the move as slightly bad for his side, which agrees with the botch.",
-  "qa": [["Where and when?", "His office, the same morning.", "No die decides this. He is the only holder of this piece, so he acts alone, and the board has him answering Tess's move directly."],
-   ["What is he looking at?", "Kain's truck of ordnance from last night. He sees at once that it leads back to all of them.", "Insight high: dice 18, seven above the middle. He had to be understanding something real, and the truck is the freshest liability Book 2 leaves his side."],
-   ["What is he after?", "Making it disappear before anyone asks.", "The board calls it a thinking move, and Book 2 has him and Whitford already working around Kain."],
-   ["How does he botch it?", "He moves too late and through official channels, so the cleanup itself leaves a trail.", "Skill very low: dice 2, pushed +1, eight below the middle. Timing a little low (dice 8, pushed -2), which is the 'too late'."],
-   ["Who notices?", "A few people inside his own building.", "Notice a little high (dice 14) and charisma a little low (dice 7): seen by some, and not well liked for it."]],
+  "qa": [
+   [
+    "Where and when?",
+    "His office, the same morning.",
+    "No die decides this. He is the only holder of this piece, so he acts alone, and the board has him answering Tess's move directly."
+   ],
+   [
+    "What is he looking at?",
+    "Kain's truck of ordnance from last night. He sees at once that it leads back to all of them.",
+    "Insight high: dice 18, seven above the middle. He had to be understanding something real, and the truck is the freshest liability Book 2 leaves his side."
+   ],
+   [
+    "What is he after?",
+    "Making it disappear before anyone asks.",
+    "The board calls it a thinking move, and Book 2 has him and Whitford already working around Kain."
+   ],
+   [
+    "How does he botch it?",
+    "He moves too late and through official channels, so the cleanup itself leaves a trail.",
+    "Skill very low: dice 2, pushed +1, eight below the middle. Timing a little low (dice 8, pushed -2), which is the 'too late'."
+   ],
+   [
+    "Who notices?",
+    "A few people inside his own building.",
+    "Notice a little high (dice 14) and charisma a little low (dice 7): seen by some, and not well liked for it."
+   ]
+  ],
   "rests_on": "Book 2: Kain sending the truck, and the Secretary and Whitford already working around him.",
   "rests_why": "Your rule that every scene relies on an earlier one. Both are in the Book 2 story as it stands.",
   "touches": "Tess has no proof left, and he has just made some.",
-  "touches_why": "Move 1's bad luck left her with nothing to show. His very low skill here is the first thing in this run that could replace it."}
+  "touches_why": "Move 1's bad luck left her with nothing to show. His very low skill here is the first thing in this run that could replace it.",
+  "beat": [
+   [
+    "The same morning, in his office, the Secretary of Defense looks at Kain's truck of ordnance from the night before and sees at once that it leads back to all of them.",
+    "He is the only holder of this piece, so he acts alone. Insight high: dice 18, seven above the middle."
+   ],
+   [
+    "He sets out to make it disappear before anyone asks.",
+    "A thinking move. Book 2 has him and Whitford already working around Kain."
+   ],
+   [
+    "He moves too late and does it through official channels, so the cleanup leaves its own trail, and a few people in his own building notice.",
+    "Skill very low: dice 2, pushed +1, eight below the middle. Timing a little low (dice 8, pushed -2). Notice a little high (dice 14), charisma a little low (dice 7)."
+   ],
+   [
+    "He comes out of it less sharp than he went in.",
+    "The board scores the move as slightly bad for his side. A very low result takes a point off the stat it drew on: his intelligence drops by one."
+   ]
+  ]
+ }
 }
