@@ -401,3 +401,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 1 happens the same night Book 2 ends, not quite morning.
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: pieces: Ahdia (B-0745)
+
+**Joe, verbatim:** "Oh okay, so obviously the most moves should be assigned to Ahdia for book 3"
+
+**Ruled:** In Book 3 Ahdia is assigned the most moves in the game (she is the main character by the most-moves rule).
+
+**Filed:** ARCS:CHR-AHDIA
