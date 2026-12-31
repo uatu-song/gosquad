@@ -2154,3 +2154,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** To work on the villain problem (B-0573), tell each villain's story based on their piece assignments in the triplet working set (B-0570). An approach Joe thinks might help; what each villain wants is still his to rule.
 
 **Filed:** book-level
+
+## 2026-12-30: The reader sees the villains' story (B-0575)
+
+**Joe, verbatim:** "I think it's fine that the protagonists are reacting to the actions of the villains. What more can they do? But the reader should be allowed to see the villain's story to determine whether they're a menace or if they have a point or both or whatever, just to make them a real threat."
+
+**Ruled:** It is fine that the protagonists react to the villains' actions. The fix for the villain problem (B-0573) is that the reader is allowed to see the villains' story, so the reader can judge whether they are a menace, or have a point, or both, and so they are a real threat. Refines B-0573: the squad reacting is not the fault; the villains' side being unseen is.
+
+**Filed:** book-level; amends B-0573
