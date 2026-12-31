@@ -145,6 +145,9 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 
 ## The Book 3 test run only. NOT the book, not counted
 
+- TEST move 1, sentence 4: Ruth Carter texts the team to meet at the penthouse now
+- TEST move 1, sentence 4: Tess Whitford answers at once and goes
+- TEST move 1, sentence 4: Tess Whitford answers her at once, where her father got nothing
 - B-0720 (for the Book 3 test run only, not the book): She carries the move that costs the squad the game. Joe: "Let's put that on Tess for this beta test run"
 - B-0743 (for the Book 3 test run only, not the book): Ruth texts the team to the penthouse and Tess answers at once, unlike her father's text. Joe: "Then end it with a text from Ruth that she does reply to immediately the team to meet at the penthouse now."
 - B-0748 (for the Book 3 test run only, not the book): Tess responds to Ruth well and acts immediately. Joe: "She responds to Ruth well, and immediately acts."

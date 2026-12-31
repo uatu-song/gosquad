@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (6)
+## Rulings (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,5 +12,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-76.3.r00.900.004 | B-0759 | Ruled | The planning document may be detailed about the Secretary's move and its significance if necessary. On the reader's side of the story, keeping it mysterious is valid. |  |
 | 100-76.3.r00.900.005 | B-0760, for the Book 3 test run only, not the book | Ruled | Joe's agreement with the rater on note 3 covers only 'in his own name'. He did not rule that the threat itself goes. (Claude's reading: the threat stays; only the signing in his own name is wrong for him.) |  |
 | 100-76.3.r00.900.006 | B-0768, for the Book 3 test run only, not the book | Ruled | TEST RUN ONLY. On whether Bourn now knows the shutdown threat (board note 7): Bourn either knows by Intel or by instinct. Which of the two is not ruled. | Director Harriet Bourn |
+| 100-76.3.r00.900.007 | B-0769, for the Book 3 test run only, not the book | Ruled | TEST RUN ONLY. Move 2 mentions CR-7 and how much it costs. This is helpful exposition. | CR-7 |
+| 100-76.3.r00.900.008 | B-0771 | Ruled | When the story does not match what the board does, find the metaphor that does work, or ask Joe. His example, for test move 2: meeting Tess's pawn can mean the Secretary is actually texting Chief Whitford, which by extension affects Tess. | Tess Whitford, Chief John Whitford |
 
 1 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

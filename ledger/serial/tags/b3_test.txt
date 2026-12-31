@@ -2,7 +2,7 @@
 # file = the played moves. The people listed on each sentence there are the only record of who knows it; this file never repeats them.
 file ../../5_story_bibles/book_3/games/beta5_fills.json
 # Rulings Joe gave for the test run alone. They are labelled so everywhere in the codex.
-rulings B-0720 B-0721 B-0735 B-0737 B-0739 B-0740 B-0742 B-0743 B-0744 B-0748 B-0749 B-0756 B-0757 B-0760 B-0768
+rulings B-0720 B-0721 B-0735 B-0737 B-0739 B-0740 B-0742 B-0743 B-0744 B-0748 B-0749 B-0756 B-0757 B-0760 B-0768 B-0769
 # cleared MOVE | story time | how it cleared.   Then MOVE.SENTENCE code word | what | with
 cleared 1 | T5.2900.015 | quality board 7.2 (round 4), after Joe's rulings; same night Book 2 ends, not quite morning
 1.1 tess on | awake at the apartment she shares with Leta
@@ -17,3 +17,23 @@ cleared 1 | T5.2900.015 | quality board 7.2 (round 4), after Joe's rulings; same
 1.4 ruth act | texts the team to meet at the penthouse now | tess
 1.4 tess act | answers at once and goes | ruth
 1.4 tess bond | answers her at once, where her father got nothing | ruth
+cleared 2 | T5.2900.020 | quality board 7.2, second version, on Joe's rulings; late the morning after move 1
+2.1 secdef on | in a closed room in Caledonia
+2.1 secdef act | works out an answer to what the squad did overnight
+2.1 secdef feel | afraid of the squad, who beat Kain's plan | squad
+2.1 secdef bond | afraid of the squad | squad
+2.1 secdef bond | afraid of Kain, who won anyway | kain
+2.2 secdef act | calls her on the direct channel, later than meant to | bourn
+2.2 bourn act | picks up herself | secdef
+2.3 secdef act | asks why one injection costs taxpayers hundreds of thousands of dollars, and who is getting it | bourn
+2.3 cr7 fact | a single injection costs taxpayers hundreds of thousands of dollars
+2.3 secdef fact | does not know who the patient is
+2.4 secdef bond | implies the agency could close; cannot say shutdown | bourn
+2.4 bourn know | knows the shutdown threat is meant (by intel or by instinct, not said which) | secdef
+2.5 bourn know | knows her spending is being read | secdef
+2.6 secdef feel | sees that the channel is the one thing Kain cannot buy, and that closing CADENS would spend it | cadens
+2.7 secdef act | texts him to collect every police report of CADENS equipment on masked people | whitford
+2.7 whitford act | says yes and puts his records people on it | secdef
+2.7 whitford bond | takes the order | secdef
+2.8 whitford act | texts her that work has come up and dinner will have to wait, under the message she never answered | tess
+2.8 whitford bond | puts off the dinner she never answered about | tess

@@ -16,3 +16,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 - T5.2080.040 Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony (Book 2, M15:5-5.01)
 - T5.2080.050 Tess listens at the window and does not understand what she hears (Book 2, M15:5.02-6)
 
+## The Book 3 test run only. NOT the book, not counted
+
+- TEST move 2, sentence 1: The Secretary of Defense afraid of Kain, who won anyway
+

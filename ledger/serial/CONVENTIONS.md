@@ -280,4 +280,4 @@ Left out on purpose: things that exist only as a figure of speech ("like a truck
 - Who knows a sentence is written in one place: the list on that sentence in the played-moves file. `testrun.py` reads it live and turns each name into a Knows row. The codex keeps no second list.
 - `testrun.py who TESS --at 1` answers what Tess has been shown by then: Books 1 and 2 from `when.py`, then the test moves.
 - Joe's rulings for the test alone are listed in `tags/b3_test.txt` and carry "for the Book 3 test run only, not the book" everywhere.
-- After each cleared move: add its lines to `tags/b3_test.txt`, run `testrun.py --read`, then the ruling steps as usual.
+- After each cleared move: add its lines to `tags/b3_test.txt`, run `testrun.py --read`, then the ruling steps as usual, with `pair.py --all` last.

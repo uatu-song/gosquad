@@ -22,3 +22,9 @@ On record between the two themselves: 1 lines from Book 1's pages, 4 from Joe's 
 - T5.2080.040 Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony (Book 2, M15:5-5.01)
 - T5.2080.050 Tess listens at the window and does not understand what she hears (Book 2, M15:5.02-6)
 
+## The Book 3 test run only. NOT the book, not counted
+
+- TEST move 2, sentence 7: The Secretary of Defense texts him to collect every police report of CADENS equipment on masked people
+- TEST move 2, sentence 7: Chief John Whitford says yes and puts his records people on it
+- TEST move 2, sentence 7: Chief John Whitford takes the order
+

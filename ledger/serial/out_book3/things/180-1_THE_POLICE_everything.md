@@ -2,14 +2,15 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (4)
+## Rulings (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 180-1.3.r00.900.001 | B-0721, for the Book 3 test run only, not the book | Ruled | For the beta test run: Whitford is the one who delivers the win to Kain (he holds the piece that lands the final blow). Chosen over Claude's pick of Bellatrix. Beta run only. | Chief John Whitford |
 | 180-1.3.r00.900.002 | B-0735, for the Book 3 test run only, not the book | Ruled | Beta run move 1 is not Tess alone; it is Tess and Whitford. | Chief John Whitford |
 | 180-1.3.r00.900.003 | B-0737, for the Book 3 test run only, not the book | Ruled | In beta run move 1, Whitford is in the scene by texting Tess. | Chief John Whitford |
-| 180-1.3.r00.900.004 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.004 | B-0771 | Ruled | When the story does not match what the board does, find the metaphor that does work, or ask Joe. His example, for test move 2: meeting Tess's pawn can mean the Secretary is actually texting Chief Whitford, which by extension affects Tess. | Chief John Whitford |
+| 180-1.3.r00.900.005 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

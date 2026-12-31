@@ -20,3 +20,36 @@ code	thing	concept	source	what	with
 100-21.3.t01.620.001	Leah Turner	Knows	TEST move 1, sentence 4	Then Ruth texts the team: the penthouse, now. Tess answers that one at once and goes.	
 100-20.3.t01.620.001	Victor Hernandez	Knows	TEST move 1, sentence 4	Then Ruth texts the team: the penthouse, now. Tess answers that one at once and goes.	
 100-16.3.t01.620.001	Ben Bukowski	Knows	TEST move 1, sentence 4	Then Ruth texts the team: the penthouse, now. Tess answers that one at once and goes.	
+100-76.3.t02.100.001	The Secretary of Defense	On the page	TEST move 2, sentence 1	in a closed room in Caledonia	
+100-76.3.t02.600.001	The Secretary of Defense	Acts	TEST move 2, sentence 1	works out an answer to what the squad did overnight	
+100-76.3.t02.240.001	The Secretary of Defense	Mind	TEST move 2, sentence 1	afraid of the squad, who beat Kain's plan	510-1 The Go Squad
+100-76.3.t02.500.001	The Secretary of Defense	Relationship	TEST move 2, sentence 1	afraid of the squad	510-1 The Go Squad
+100-76.3.t02.500.002	The Secretary of Defense	Relationship	TEST move 2, sentence 1	afraid of Kain, who won anyway	100-23 Harding Kain
+100-76.3.t02.600.002	The Secretary of Defense	Acts	TEST move 2, sentence 2	calls her on the direct channel, later than meant to	100-55 Director Harriet Bourn
+100-55.3.t02.600.001	Director Harriet Bourn	Acts	TEST move 2, sentence 2	picks up herself	100-76 The Secretary of Defense
+100-76.3.t02.600.003	The Secretary of Defense	Acts	TEST move 2, sentence 3	asks why one injection costs taxpayers hundreds of thousands of dollars, and who is getting it	100-55 Director Harriet Bourn
+230-4.3.t02.200.001	CR-7	Fact	TEST move 2, sentence 3	a single injection costs taxpayers hundreds of thousands of dollars	
+100-76.3.t02.200.001	The Secretary of Defense	Fact	TEST move 2, sentence 3	does not know who the patient is	
+100-76.3.t02.500.003	The Secretary of Defense	Relationship	TEST move 2, sentence 4	implies the agency could close; cannot say shutdown	100-55 Director Harriet Bourn
+100-55.3.t02.620.001	Director Harriet Bourn	Knows	TEST move 2, sentence 4	knows the shutdown threat is meant (by intel or by instinct, not said which)	100-76 The Secretary of Defense
+100-55.3.t02.620.002	Director Harriet Bourn	Knows	TEST move 2, sentence 5	knows her spending is being read	100-76 The Secretary of Defense
+100-76.3.t02.240.002	The Secretary of Defense	Mind	TEST move 2, sentence 6	sees that the channel is the one thing Kain cannot buy, and that closing CADENS would spend it	520-5 CADENS
+100-76.3.t02.600.004	The Secretary of Defense	Acts	TEST move 2, sentence 7	texts him to collect every police report of CADENS equipment on masked people	100-32 Chief John Whitford
+100-32.3.t02.600.002	Chief John Whitford	Acts	TEST move 2, sentence 7	says yes and puts his records people on it	100-76 The Secretary of Defense
+100-32.3.t02.500.001	Chief John Whitford	Relationship	TEST move 2, sentence 7	takes the order	100-76 The Secretary of Defense
+100-32.3.t02.600.003	Chief John Whitford	Acts	TEST move 2, sentence 8	texts her that work has come up and dinner will have to wait, under the message she never answered	100-19 Tess Whitford
+100-32.3.t02.500.002	Chief John Whitford	Relationship	TEST move 2, sentence 8	puts off the dinner she never answered about	100-19 Tess Whitford
+100-76.3.t02.620.001	The Secretary of Defense	Knows	TEST move 2, sentence 1	Late the morning after the truck was stopped and the TRIOMF lab burned, in a closed room in Caledonia, the Secretary of Defense is working out his answer to what the squad did overnight. He is afraid of the squad, who beat Kain's plan, and of Kain, who won anyway.	
+100-76.3.t02.620.002	The Secretary of Defense	Knows	TEST move 2, sentence 2	He calls Bourn on his direct channel, later than he meant to, and she picks up herself.	
+100-55.3.t02.620.003	Director Harriet Bourn	Knows	TEST move 2, sentence 2	He calls Bourn on his direct channel, later than he meant to, and she picks up herself.	
+100-76.3.t02.620.003	The Secretary of Defense	Knows	TEST move 2, sentence 3	He asks her why a single injection of CR-7 costs taxpayers hundreds of thousands of dollars, and who is getting it.	
+100-55.3.t02.620.004	Director Harriet Bourn	Knows	TEST move 2, sentence 3	He asks her why a single injection of CR-7 costs taxpayers hundreds of thousands of dollars, and who is getting it.	
+100-76.3.t02.620.004	The Secretary of Defense	Knows	TEST move 2, sentence 4	He lets her understand that agencies have closed over less. He cannot bring himself to say shutdown. She knows what he means anyway.	
+100-55.3.t02.620.005	Director Harriet Bourn	Knows	TEST move 2, sentence 4	He lets her understand that agencies have closed over less. He cannot bring himself to say shutdown. She knows what he means anyway.	
+100-76.3.t02.620.005	The Secretary of Defense	Knows	TEST move 2, sentence 5	It costs him a little: she now knows he is reading her spending.	
+100-55.3.t02.620.006	Director Harriet Bourn	Knows	TEST move 2, sentence 5	It costs him a little: she now knows he is reading her spending.	
+100-76.3.t02.620.006	The Secretary of Defense	Knows	TEST move 2, sentence 6	He sees that the channel is the one thing he holds that Kain cannot buy, and that closing CADENS would spend it.	
+100-76.3.t02.620.007	The Secretary of Defense	Knows	TEST move 2, sentence 7	Then he texts Whitford to collect every police report of CADENS equipment on masked people. Whitford says yes and puts his records people on it, so more people now know the Secretary has moved.	
+100-32.3.t02.620.002	Chief John Whitford	Knows	TEST move 2, sentence 7	Then he texts Whitford to collect every police report of CADENS equipment on masked people. Whitford says yes and puts his records people on it, so more people now know the Secretary has moved.	
+100-32.3.t02.620.003	Chief John Whitford	Knows	TEST move 2, sentence 8	Whitford texts Tess, under the message she never answered, that work has come up and dinner will have to wait.	
+100-19.3.t02.620.006	Tess Whitford	Knows	TEST move 2, sentence 8	Whitford texts Tess, under the message she never answered, that work has come up and dinner will have to wait.	

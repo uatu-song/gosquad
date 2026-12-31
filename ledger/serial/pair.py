@@ -86,6 +86,10 @@ def look(a,b):
         if r.get('who') and r.get('source') in(None,'page') and str(r.get('book','1'))=='1' and r.get('quote') and r['who'].startswith('CHR-') and NUM.get(r['who'][4:]) in P:
             x=NUM[r['who'][4:]];y=(P-{x} or P).pop()
             if says(y,sq(r.get('how'))):o['know'].append(f"Book 1, {r.get('chapter')}:{r.get('line')}: {NAME[x]} {r.get('state','').replace('-',' ')}: {sq(r.get('how'))} \"{sq(r['quote'])}\"")
+    if os.path.exists('out_book3/test_run/TEST_RUN.tsv'):   # what passes between two people in the test moves
+        for l in open('out_book3/test_run/TEST_RUN.tsv'):
+            c=l.rstrip('\n').split('\t')
+            if c[2] in('Relationship','Acts') and one(c[0].split('.')[0],c[5].split(' ')[0]):o['test'].append(f'{c[3]}: {c[1]} {c[4]}')
     done=set()
     for id,w,later,t in T:
         q=sq(Q.get(id,{}).get('quote'));z=f"{id}{' ('+R[id][0]+')' if R[id][0] else ''}: {t}"+('' if not q else f' Joe answered "{q}" to wording put to him.' if len(q)<16 else f' Joe: "{q[:220]}{"..." if len(q)>220 else ""}"')

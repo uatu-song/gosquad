@@ -42,6 +42,10 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 
 - [Book 3] B-0121: Leta is murdered. Joe: "Tess's storyline takes us to the setup of the emotional loss for when Lita is murdered. So our story arc and Lita's are tied, and it's about also fleshing out the police chief Whitford stuff."
 
+## The Book 3 test run only. NOT the book, not counted
+
+- TEST move 1, sentence 1: Tess Whitford shares the apartment, awake while the other sleeps
+
 ## The old 19-chapter Book 2 draft, since set aside
 
 - 02:799: RL-0164, Tess Whitford's side: Girlfriends who share the apartment; Tess is rarely home when Leta gets in and lies about why.

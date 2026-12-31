@@ -53,6 +53,11 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 
 ## The Book 3 test run only. NOT the book, not counted
 
+- TEST move 1, sentence 3: Chief John Whitford texts her about the dinner he mentioned at the ball
+- TEST move 1, sentence 3: Tess Whitford does not answer
+- TEST move 1, sentence 3: Tess Whitford his text goes unanswered
+- TEST move 2, sentence 8: Chief John Whitford texts her that work has come up and dinner will have to wait, under the message she never answered
+- TEST move 2, sentence 8: Chief John Whitford puts off the dinner she never answered about
 - B-0721 (for the Book 3 test run only, not the book): She costs the squad the game and he delivers the win to Kain. Joe: "Let's go with Whitford."
 - B-0735 (for the Book 3 test run only, not the book): Move 1 is the two of them, not Tess alone. Joe: "For instance, even this one case, it's not just her, it's her and Whitford."
 - B-0737 (for the Book 3 test run only, not the book): He is in the scene by texting her. Joe: "Whitford is in the scene. He's texting her."

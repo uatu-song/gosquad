@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 98 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 101 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -17,15 +17,15 @@
 | 100-2 | Ruth Carter | 6 | 5 | 8 |
 | 100-12 | Ahdia Bacchus | 21 | 8 | 48 |
 | 100-16 | Ben Bukowski |  | 1 |  |
-| 100-19 | Tess Whitford | 12 | 2 | 5 |
+| 100-19 | Tess Whitford | 13 | 2 | 5 |
 | 100-20 | Victor Hernandez | 1 | 2 | 1 |
 | 100-21 | Leah Turner | 1 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 18 |
 | 100-23 | Harding Kain | 6 | 2 | 12 |
-| 100-32 | Chief John Whitford | 3 | 1 | 1 |
+| 100-32 | Chief John Whitford | 4 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 1 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 8 |
-| 100-76 | The Secretary of Defense | 6 |  | 1 |
+| 100-76 | The Secretary of Defense | 8 |  | 1 |
 | 100-P1 | Korede Owolowo |  | 4 | 5 |
 | 100-P2 | Leta Owolowo |  | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
@@ -36,7 +36,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 4 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 5 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 3 |  | 3 |
 | 180-5 | Regular police officers | 1 |  |  |
 | 180-12 | Cosmic beings | 1 |  |  |
@@ -48,6 +48,12 @@
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 1 |  | 41 |
 | 195-P4 | Eidolon | 1 | 3 | 21 |
+
+## 230 Tech: medical
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 230-4 | CR-7 | 1 |  | 2 |
 
 ## 410 Places: city and public
 
@@ -191,6 +197,9 @@
 - B-0766 (changed in part by B-0767): Every roll is read. The bar and the three-per-move limit no longer decide what is read. (Joe was answering: should every roll be read, with the ones near the middle as mild, like 'a little late' instead of 'far too late'? The band edges are Claude's: 0 even, 1 to 3 from the middle a little, 4 to 7 plain, 8 or more very.)
 - B-0767: Extreme results happen, but not on every move. Their drama comes only from sitting beside less exciting moments.
 - B-0768 (Book 3 test run only): TEST RUN ONLY. On whether Bourn now knows the shutdown threat (board note 7): Bourn either knows by Intel or by instinct. Which of the two is not ruled.
+- B-0769 (Book 3 test run only): TEST RUN ONLY. Move 2 mentions CR-7 and how much it costs. This is helpful exposition.
+- B-0770: The villain side isn't going to be told, by and large, to the reader side, just what's necessary for strengthening the story. (Said in answer to the board's note that moves 1 and 2 are both one person alone with a message; Joe: that's fine.)
+- B-0771: When the story does not match what the board does, find the metaphor that does work, or ask Joe. His example, for test move 2: meeting Tess's pawn can mean the Secretary is actually texting Chief Whitford, which by extension affects Tess.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -285,6 +294,7 @@ About method, tone or the book as a whole.
 - B-0763 (changed in part by B-0766): Disputed by Joe: he disagrees with the logic behind reading only rolls far from the middle. The bar no longer stands as agreed; its replacement is not ruled. (Linking B-0761 to B-0706 is Claude's.)
 - B-0766 (changed in part by B-0767): Every roll is read. The bar and the three-per-move limit no longer decide what is read. (Joe was answering: should every roll be read, with the ones near the middle as mild, like 'a little late' instead of 'far too late'? The band edges are Claude's: 0 even, 1 to 3 from the middle a little, 4 to 7 plain, 8 or more very.)
 - B-0767: Extreme results happen, but not on every move. Their drama comes only from sitting beside less exciting moments.
+- B-0770: The villain side isn't going to be told, by and large, to the reader side, just what's necessary for strengthening the story. (Said in answer to the board's note that moves 1 and 2 are both one person alone with a message; Joe: that's fine.)
 
 ## Entries that only record beats being proposed, not counted
 
