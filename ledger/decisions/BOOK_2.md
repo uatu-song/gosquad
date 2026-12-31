@@ -2610,3 +2610,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Joe's idea for the ending (worded as 'almost like', 'or something': holding). The squad do NOT want to destroy the clone lab; they want to prove it exists and preserve it. Kain wants to burn the evidence. So it is not about killing Kain; it is about preventing him from becoming president, OR saving people he has preemptively set bombs (or something) to kill, the protesters. The squad choose the people: a parkour run across town to save them, and the evidence burns. Changes B-0184 (the detonator is no longer Ruth's and she is not there to wipe him out), the car chase to the factory (B-0623, B-0624), and the voluntary shield at the factory (B-0622) is now open. SETUP: Kain wants the protesters dead ('Permanently', 'Can they still vote?', B-0558, B-0620); the clone the squad took at 18. PAYOFF: the choice between the proof and the people; the squad's parkour as how they save them; Kain wins the election because the proof is gone.
 
 **Filed:** book-level; amends B-0184
+
+## 2026-12-31: No car chase: one parkour run only (B-0654)
+
+**Joe, verbatim:** "no car chase because that means parkour going one way and then another and that's not cinematic, that's repetitive"
+
+**Ruled:** The car chase to the factory is cut. With the run across town to save people (B-0653), a chase would mean parkour going one way and then another: not cinematic, repetitive. One parkour run in the ending, the run to save the people. How the squad get to the lab is open.
+
+**Filed:** book-level; replaces B-0624
