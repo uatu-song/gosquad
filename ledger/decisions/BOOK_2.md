@@ -1974,3 +1974,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The squad should all be at the parkour academy, not the penthouse, for these proceedings (the comparing of notes, the recording, the plan, read as moves 23 and 24). The whiteboard, like they would if Firas were still there. Consequences in the proposed shots (Claude's): the drone brings them over from the penthouse; after Ruth disbands them the others leave on the plan and Ruth is left in the Academy, where the dagger is (move 25); Leah stays there with her. Read by Claude as the PAYOFF of the shuttered Academy planted at move 9 (B-0360, B-0361).
 
 **Filed:** CHAPTERS:CH-2-23, CHAPTERS:CH-2-24, ARCS:CHR-FIRAS, ARCS:CHR-RUTH; amends B-0541
+
+## 2026-12-30: During moves 23-24 Leah is at the penthouse (B-0552)
+
+**Joe, verbatim:** "Leah is at the penthouse."
+
+**Ruled:** Leah is at the penthouse, not at the parkour academy, while the others compare notes and plan (moves 23 and 24). So the four at the Academy are Tess, Victor, Ben and Ruth, and Ruth is left there alone when the other three go. Ruth's injection of Leah (off page, B-0501) therefore happens at the penthouse.
+
+**Filed:** ARCS:CHR-LEAH, CHAPTERS:CH-2-23, CHAPTERS:CH-2-24; amends B-0551
