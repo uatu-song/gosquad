@@ -689,3 +689,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Diana's 8 moves are 8 moments of her doing things without anyone knowing. On the current pieces they are moves 6, 8, 11, 19, 20, 21, 22 and 26.
 
 **Filed:** ARCS:CHR-DIANA
+
+## 2026-12-31: Diana's moments cut to four (B-0793)
+
+**Joe, verbatim:** "I think it's too many by like, half. any way to cut it down even a little? / perfect"
+
+**Ruled:** Diana has four hidden moments, not eight: moves 6, 8, 11 and 26. She keeps her three pieces, but on the shared a1 rook she steps in only on its last move, 26, the move Ahdia ends on; the others carry 19 to 22. Claude's way of cutting it, answered 'perfect.' Counted on those four, +17.0.
+
+**Filed:** ARCS:CHR-DIANA; amends B-0792

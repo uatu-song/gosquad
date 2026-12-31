@@ -50,7 +50,7 @@ The f1 bishop, a7 pawn and b7 pawn are taken without ever moving. The c1 bishop,
 
 ## 2. The characters
 
-A person's +/- is their three pieces added up. Shared pieces count in full for each holder.
+A person's +/- is their three pieces added up. Shared pieces count in full for each holder, except Diana: she acts on 6, 8, 11 and 26 only, and only those are counted.
 
 | Character | What others see | What they do | What they could become | +/- | Moves |
 |---|---|---|---|---|---|
@@ -64,7 +64,7 @@ A person's +/- is their three pieces added up. Shared pieces count in full for e
 | Leta | f2 pawn | a2 pawn | g1 knight | +13.3 | 7 |
 | Korede | d2 pawn | g2 pawn | g1 knight | -15.1 | 4 |
 | Bourn | h1 rook | f1 bishop | d2 pawn | -20.8 | 2 |
-| Diana | b1 knight | b2 pawn | a1 rook | +70.4 | 8 |
+| Diana | b1 knight | b2 pawn | a1 rook | +17.0 | 4 |
 | Kain | a8 rook | c8 bishop | h8 rook | -3.4 | 5 |
 | Whitford | c7 pawn | d7 pawn | d8 queen | +94.1 | 7 |
 | Secretary of Defense | d7 pawn | e7 pawn | f8 bishop | +11.8 | 7 |
@@ -129,10 +129,10 @@ The first line is what others see, the second what they do, the third what they 
 - f1 bishop: What CADENS has at home. Lost at 14 without moving.
 - d2 pawn: One small step at 7 that holds.
 
-**Diana** (+70.4)
+**Diana** (+17.0)
 - b1 knight: Where most of the squad meet: Ahdia, Ruth, Ben, Victor and Ryu. Its best move is 11.
 - b2 pawn: The squad's piece in the most danger on its own, attacked with nothing guarding it from 13 until it is taken at 18. Shared with Leah.
-- a1 rook: The piece Ahdia ends the book on. Her last move is on it at 26, and it is still standing at the end.
+- a1 rook: The piece Ahdia ends the book on. Diana steps in only on its last move, 26; the others carry 19 to 22.
 - Joe: she "won't make an official appearance until the credits scene", and "her moves can be impactful, mysterious, and add to the eventual final reveal."
 
 **Kain** (-3.4)
