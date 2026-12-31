@@ -2078,3 +2078,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Holding ('I think'): Ryu has to get involved, and uses his tech to create some kind of interface, as the way Eidolon communicates (B-0564, not necessarily words). This is also how Ryu is brought back into the ending (B-0554: he was being forgotten, and would be impacted by CADENS being compromised). What the interface is, where he builds it, and at which move: not decided.
 
 **Filed:** ARCS:CHR-RYU, ARCS:CHR-EIDOLON
+
+## 2026-12-30: Ryu needs a triplet; he has locked himself in his lab; the Academy line about him (B-0566)
+
+**Joe, verbatim:** "I need Ryu assigned a triplet set. In my mind, he's locked himself down in his lab. During the planning in the parkour academy, someone can say "Does anyone know where Ahdia's [slang for love interest] is?""
+
+**Ruled:** Ryu is to be assigned a triplet set of pieces (he has one so far, the White b-pawn, B-0216); which pieces is not yet chosen. In Joe's mind Ryu has locked himself down in his lab (his state once CADENS is compromised, B-0554). During the planning at the parkour academy (move 23) someone can say: "Does anyone know where Ahdia's [slang for love interest] is?" (speaker and the slang word not set).
+
+**Filed:** ARCS:CHR-RYU, CHAPTERS:CH-2-23
