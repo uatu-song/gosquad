@@ -929,3 +929,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In move 2, squad Victor is there and he is berating Ahdia. That is all that is needed from him.
 
 **Filed:** ARCS:CHR-VICTOR, ARCS:CHR-AHDIA; amends B-0824
+
+## 2026-12-31: Setting of move 4, squad (B-0826)
+
+**Joe, verbatim:** "Let's say because the move before had Victor talking to Korede, Leah appears and says she's going to "save him from Victor" and asks if he needs a ride anywhere. She drives a shitty old Beetle so Victor's joke is something about out of the frying pan, into the emissions violation. he asks to drive her to Leta who is somewhere a protest organizer would be. When they get there Leta should hint that she remembers. Korede is none the wiser."
+
+**Ruled:** Move 4, squad follows Victor's talk with Korede. Leah appears, says she is going to "save him from Victor", and asks if he needs a ride anywhere. She drives a shitty old Beetle; Victor's joke is something about out of the frying pan, into the emissions violation. Korede asks her to drive him to Leta (Claude's reading of 'he asks to drive her to Leta'), who is somewhere a protest organizer would be. When they get there Leta hints that she remembers; Korede is none the wiser. What she remembers is read by Claude as the squad's faces from the unmasking, told to Joe and not confirmed.
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-LETA, ARCS:CHR-KOREDE, ARCS:CHR-VICTOR
