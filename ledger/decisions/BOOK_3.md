@@ -57,3 +57,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Tone is not one of the factors decided by dice. Humor/tone comes off the list of rolled factors. The rest of the factor list is still not chosen.
 
 **Filed:** book-level; amends B-0680
+
+## 2026-12-31: Book 3 process: all ten factors rolled on every move, weighted by who is involved (B-0682)
+
+**Joe, verbatim:** "I think all of them but other factors then determine how each are weighted. Probably the specific characters involved--victor and leah's romance outcomes are weighted much higher than with any other combination. This means everyone needs to be coded to react to one another."
+
+**Ruled:** All ten factors are rolled on every move (Skill, Nerve, Insight, Charisma, Romance, Trust, Luck, Timing, Notice, Cost; names are Claude's list, accepted as 'all of them'). Other factors determine how each is weighted, probably the specific characters involved. Example: Victor and Leah's romance outcomes are weighted much higher than any other combination. So every character needs to be coded to react to every other. The weights and the form of that coding are not set yet.
+
+**Filed:** book-level; amends B-0680
