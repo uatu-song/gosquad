@@ -779,3 +779,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Before the players write a squad half-move, Joe is asked where and when the scene is set, and they write inside the answer. Villains' halves are not asked unless Joe says so (Claude's limit, told to Joe).
 
 **Filed:** book-level
+
+## 2026-12-31: Villains' settings are not asked (B-0807)
+
+**Joe, verbatim:** "no need to ask. They're on their own. Hopefully they come up with a good plan"
+
+**Ruled:** Joe is not asked for the setting of a villains' half. The villains' players choose it themselves. Claude's reading: this answers the offer to ask for villains' halves too.
+
+**Filed:** book-level; amends B-0806
