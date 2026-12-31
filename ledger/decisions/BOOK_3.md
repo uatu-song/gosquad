@@ -1033,3 +1033,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The weirdness of the chapter 2 dictator reality show should carry for at least a few chapters, held up by the personal lives of the heroes, who have been nothing more than costumes for two prior books.
 
 **Filed:** book-level; amends B-0837
+
+## 2026-12-31: No CADENS youth program (B-0839)
+
+**Joe, verbatim:** "CADENS youth program flyer? NO"
+
+**Ruled:** Claude's idea for move 7, squad of tying Korede to Ryu and Bourn through a CADENS youth program flyer is rejected.
+
+**Filed:** book-level
