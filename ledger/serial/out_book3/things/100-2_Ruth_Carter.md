@@ -2,16 +2,17 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (6)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-2.3.r00.900.001 | B-0743, for the Book 3 test run only, not the book | Ruled | Move 1 ends with a text from Ruth telling the team to meet at the penthouse now. Tess replies to that one immediately (unlike her father's, which she ignores). This places move 1 just before Ruth tells the team. | Tess Whitford, Ahdia's penthouse |
 | 100-2.3.r00.900.002 | B-0748, for the Book 3 test run only, not the book | Ruled | Move 1's one counted die (Charisma high) lands on Ruth's text: Tess responds to Ruth well and immediately acts. | Tess Whitford |
 | 100-2.3.r00.900.003 | B-0756, for the Book 3 test run only, not the book | Ruled | In move 2 the Secretary of Defense is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing. The move is a phone call, or the start of him setting things in motion in response. | The Go Squad, Tess Whitford, The Secretary of Defense |
-| 100-2.3.r00.900.004 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
-| 100-2.3.r00.900.005 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
-| 100-2.3.r00.900.006 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
+| 100-2.3.r00.900.004 | B-0785 | Ruled | Ruth is a 'bad ass leader' in Book 3. Her three pieces are the a1 rook, the b1 knight and the a2 pawn: +100.1, 11 moves, the same three Ahdia has in the current proposal. Joe asked which pieces maximize her as leader and answered Claude's list with 'Perfect.' Reading that as an assignment, and which of the three is seen / done / could become, are Claude's. |  |
+| 100-2.3.r00.900.005 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
+| 100-2.3.r00.900.006 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
+| 100-2.3.r00.900.007 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
 
 ## Filed elsewhere and naming Book 3 (5, not counted here)
 

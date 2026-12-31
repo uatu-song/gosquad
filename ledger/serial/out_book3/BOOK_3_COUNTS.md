@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 112 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 113 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,7 +14,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 6 | 5 | 8 |
+| 100-2 | Ruth Carter | 7 | 5 | 8 |
 | 100-12 | Ahdia Bacchus | 23 | 8 | 48 |
 | 100-16 | Ben Bukowski |  | 1 |  |
 | 100-19 | Tess Whitford | 20 | 2 | 5 |
@@ -211,6 +211,7 @@
 - B-0782: Leah is incapacitated saving Tess, not Korede. The rest of B-0124 was not withdrawn, so the riot is still the one in which Leta is killed; that puts Leta's death at move 18 with Leah's sacrifice (Claude's reading, put to Joe, who answered only the Tess part). The word 'separate' in B-0781 was Claude's and is dropped.
 - B-0783 (changed in part by B-0784): Webb kills Leta, in Book 3. Same as his Dec 29 ruling B-0135, which was filed under Book 2 before her death moved to Book 3. Webb holds no chess piece as of this ruling.
 - B-0784: Webb holds one chess piece in Book 3, not three. Which piece was left to Claude: the b8 knight, shared with Eidolon. It takes Leah's b2 pawn at move 18 and is taken by the a1 rook at 22.
+- B-0785: Ruth is a 'bad ass leader' in Book 3. Her three pieces are the a1 rook, the b1 knight and the a2 pawn: +100.1, 11 moves, the same three Ahdia has in the current proposal. Joe asked which pieces maximize her as leader and answered Claude's list with 'Perfect.' Reading that as an assignment, and which of the three is seen / done / could become, are Claude's.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

@@ -309,6 +309,7 @@ S M9:6c she does not announce it as a decision
 S* B-0118 The team still credits her for their success, and she doubts her leadership
 P* B-0119 credited by everyone, doubting herself
 P* B-0212@3 she fully embodies leadership in Book 3
+P* B-0785@3 'bad ass leader' in Book 3
 N No beat for the doubt after the climax or for the visit. Ruth goes to Ahdia's room to thank her (B-0659).
 = firashaunts
 J B-0130 "Firas, who haunts Ruth specifically"
