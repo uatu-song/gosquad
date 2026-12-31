@@ -577,3 +577,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In the actual run Tess holds the a1 rook, the a2 pawn and the e2 pawn: 13 moves to Ahdia's 11. Ahdia is still the main character. (Joe was confirming that this is what 'this' meant in B-0777.)
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-AHDIA; amends B-0745, B-0776
+
+## 2026-12-31: pieces: Whitford delivers the win, the actual run (B-0779)
+
+**Joe, verbatim:** "I think so. I think that maximizes Tess's pain."
+
+**Ruled:** In the actual run Whitford holds the queen that delivers the win to Kain. Joe's reason: it maximizes Tess's pain. (Joe was answering: does Whitford stay on the queen that wins it?)
+
+**Filed:** ARCS:CHR-WHITFORD, ARCS:CHR-TESS; amends B-0718

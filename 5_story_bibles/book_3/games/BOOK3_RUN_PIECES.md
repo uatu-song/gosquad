@@ -1,10 +1,8 @@
 # Book 3, the actual run: pieces from the +/- numbers
 
-Dec 31 2026. Joe: "prime the actual run by assigning pieces to characters based on a list of +/- numbers." Every match and every one-line reading here is Claude's proposal. Nothing is rolled, played or filed as a ruling.
+Dec 31 2026. Joe: "prime the actual run by assigning pieces to characters based on a list of +/- numbers." Tess's three pieces and Whitford's queen are Joe's. Every other match, and every one-line reading, is Claude's proposal. Nothing is rolled, played or filed as a ruling.
 
-**Fixed by Joe:** Ahdia is the main character and does not cost the game. Tess holds the a1 rook, the a2 pawn and the pawn that costs it (-92.5), and has more moves than Ahdia, 13 to 11. Kain wins, and someone else delivers it. Only Jericho holds pieces from both sides, and he "can both inhabit a set of three and any unused pieces." Kings are flags.
-
-**Carried over from the test, where Joe set it for that run only:** Whitford on the queen that delivers the win (+89.2).
+**Fixed by Joe:** Ahdia is the main character and does not cost the game. Tess holds the a1 rook, the a2 pawn and the pawn that costs it (-92.5), and has more moves than Ahdia, 13 to 11. Kain wins, and Whitford delivers it on the queen (+89.2). Only Jericho holds pieces from both sides, and he "can both inhabit a set of three and any unused pieces." Kings are flags.
 
 ## 1. The list
 
@@ -144,7 +142,7 @@ The first line is what others see, the second what they do, the third what they 
 **Whitford** (+94.1)
 - c7 pawn: Hits back at 15, taken at 21.
 - d7 pawn: Shared with the Secretary. Still there at the end, holding up the last blow.
-- d8 queen: Delivers the win. CARRIED FROM THE TEST.
+- d8 queen: Delivers the win, one move after his daughter's mistake.
 
 **Secretary of Defense** (+11.8)
 - d7 pawn: Steps out at 1, passes the fight at 2, never moves again.
