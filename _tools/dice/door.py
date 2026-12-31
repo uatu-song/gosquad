@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Open one move of a sealed run:  python3 door.py RUN.json N   (N counts turns from 1)"""
-import json, sys, qc
+import json, sys, os, glob, qc
+_w = [f"{os.path.basename(os.path.dirname(f))} -> move {k}" for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), "ripple", "move_*", "_open.json")) for k, t in json.load(open(f)).items() if not t.get("sent")]
+if _w: sys.exit("BLOCKED: a move was changed and these agents have not been informed yet: " + "; ".join(sorted(_w)) + ". Run ripple.py.")
 _b = qc.gate(sys.argv[1], int(sys.argv[2]))
 if _b: sys.exit(f"BLOCKED: quality control has not cleared move(s) {_b}. Rate them first (qc.py).")
 d = json.load(open(sys.argv[1])); e = d["log"][int(sys.argv[2]) - 1]

@@ -35,7 +35,11 @@
    "Not valid for the board: anything done at the prose or polish stage.",
    "\"Feels sick at how easy he made it\" is struck."
   ],
-  "open": []
+  "open": [],
+  "present": [
+   "Whitford",
+   "Ruth"
+  ]
  },
  "1_round1": {
   "fixed": "The opening step. A thinking move, not a physical one.",
@@ -149,6 +153,9 @@
   "honors_to": "He comes away believing he cannot face Bourn directly and must work through paper and Whitford.",
   "honors_to_why": "The board: this pawn walks past the confrontation next move, stays planted for the whole game, and on the last move is what holds up the winning blow, which Whitford delivers. The player was told that only in the abstract.",
   "rests_on": "Book 1: he is the sole contact with CADENS and cannot give it orders. Rulings: he wants CADENS gone; the scene with Bourn is owed; the injection-cost call-out.",
-  "rests_why": "Named by the Secretary's player."
+  "rests_why": "Named by the Secretary's player.",
+  "present": [
+   "Whitford"
+  ]
  }
 }

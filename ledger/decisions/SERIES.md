@@ -707,3 +707,19 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** No full pre-load on the test run (too many tokens); in theory it works. If the pre-loading step is used, the pre-loaded drafts are the set beginning state. Claude reviews the process to predict fail states, bottlenecks and other issues.
 
 **Filed:** book-level; amends B-0751
+
+## 2026-12-31: dice process: revisions after a change (B-0753)
+
+**Joe, verbatim:** "So take yourself out of it and automate it"
+
+**Ruled:** Telling the agents about a change and having them revise is automated; Claude is taken out of deciding who gets told.
+
+**Filed:** book-level
+
+## 2026-12-31: dice process: revisions after a change (B-0754)
+
+**Joe, verbatim:** "or create a block until they are informed and they're working on it"
+
+**Ruled:** Or: a block is in place until the affected agents have been informed of the change and are working on it.
+
+**Filed:** book-level; amends B-0753
