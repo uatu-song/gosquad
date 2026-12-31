@@ -25,10 +25,13 @@ def two_d10(what): return dice.roll(10, what) + dice.roll(10, what)
 def level(d): return "very high" if d >= 8 else "high" if d > 0 else "very low" if d <= -8 else "low"
 def toward_zero(x): return int(x)            # 0.5 -> 0, -0.5 -> 0, 1.5 -> 1
 def step(v): return -2 if v <= 2 else -1 if v <= 5 else 0
-def skill_stat(mv):
+def skill_stat(mv, card=None):
+    """A capture uses fighting, a pawn step thinking, a knight move agility. Any other move uses the person's
+    power if they have one (Power 3 or more on the card), otherwise thinking."""
     if mv["taken"]: return "Fighting"
     kind = mv["piece"].split()[1]
-    return {"pawn":"Intelligence","knight":"Agility"}.get(kind, "Power")
+    if kind in ("pawn", "knight"): return {"pawn":"Intelligence","knight":"Agility"}[kind]
+    return "Power" if (card or {}).get("Power", 0) >= 3 else "Intelligence"
 def pk(a, b): return "|".join(sorted((a, b)))
 
 def new_state(cast):
@@ -82,7 +85,7 @@ def play_move(st, mv, n):
     snapst = dict(st, **snap)
     chem = chemistry(snapst, [owner] + chem_mates)          # 4. chemistry from the snapshot
     card = snap["cards"][owner]; m = snap["meters"][owner]; w_own = snap["weights"].get(owner, {})
-    sstat = skill_stat(mv); res = []
+    sstat = skill_stat(mv, card); res = []
     for f in F:                                              # 5. roll every factor from the snapshot
         stat = sstat if f == "Skill" else STATFOR.get(f)
         sv = card.get(stat, 4) if stat else 4
@@ -162,7 +165,7 @@ def play_move(st, mv, n):
         if s.get("status") == "possible" and s["Regard"] >= 3: s["status"] = "couple"; ev.append(("status", pk(owner, o), "couple", 0))
         if s.get("status") == "couple" and s["Regard"] <= -1: s["status"] = "possible"; ev.append(("status", pk(owner, o), "apart", 0))
     for p in team + st["sides"][other_side]:
-        if min(M[p].values()) == 0: st["benched"].add(p)
+        if M[p]["Health"] == 0 or M[p]["Morale"] == 0: st["benched"].add(p)      # an empty Power meter does not bench anyone
     if scene_mates: st["groups"]["+".join(sorted(scene_side))].append((tag, v, [(x["factor"], level(x["off"])) for x in read]))
     out = dict(tag=tag, san=mv["san"], side=side, piece=mv["piece"], value=v, owner=owner, others=others, held=bool(holders),
                skill_from=sstat, chemistry=chem, results=res,

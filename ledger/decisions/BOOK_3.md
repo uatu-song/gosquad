@@ -337,3 +337,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The author's choices at each move are where the variety mainly comes in. On beta and test runs Joe does not want to think hard: Claude fills in the blanks itself and shows what it filled in and what the questions were.
 
 **Filed:** book-level; amends B-0701
+
+## 2026-12-31: dice process: main characters (B-0727)
+
+**Joe, verbatim:** "by default, make the characters with the most moves the main characters."
+
+**Ruled:** By default, the characters with the most moves in the game are the main characters.
+
+**Filed:** book-level

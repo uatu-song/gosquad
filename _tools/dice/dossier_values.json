@@ -1,0 +1,2308 @@
+{
+ "Ruth": {
+  "name": "Ruth Carter (Nightingale)",
+  "stats": {
+   "Strength": 4,
+   "Speed": 5,
+   "Agility": 6,
+   "Durability": 4,
+   "Fighting": 5,
+   "Intelligence": 6,
+   "Wisdom": 5,
+   "Charisma": 5,
+   "Nerve": 5,
+   "Confidence": 3,
+   "Power": 1
+  },
+  "power_is": "None of her own. Leads by voice; any enhancement is borrowed from Ahdia's time field or a FAERIS drone, and the drones are burned out at the end of Book 2.",
+  "confidence_in_stats": {
+   "Strength": "medium",
+   "Speed": "medium",
+   "Agility": "high",
+   "Durability": "medium",
+   "Fighting": "high",
+   "Intelligence": "high",
+   "Wisdom": "medium",
+   "Charisma": "high",
+   "Nerve": "medium",
+   "Confidence": "high",
+   "Power": "high"
+  },
+  "meters": {
+   "Health": 8,
+   "Morale": 5,
+   "Power": 1
+  },
+  "weights": {
+   "Trust": 3,
+   "Nerve": 2
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Tess": {
+    "Regard": 4,
+    "Trust": 3,
+    "status": null,
+    "on_record": true
+   },
+   "Leah": {
+    "Regard": 5,
+    "Trust": 5,
+    "status": null,
+    "on_record": true
+   },
+   "Victor": {
+    "Regard": 4,
+    "Trust": 5,
+    "status": null,
+    "on_record": true
+   },
+   "Ben": {
+    "Regard": 3,
+    "Trust": 4,
+    "status": null,
+    "on_record": true
+   },
+   "Ryu": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": null,
+    "on_record": true
+   },
+   "Ahdia": {
+    "Regard": 5,
+    "Trust": 3,
+    "status": null,
+    "on_record": true
+   },
+   "Diana": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Leta": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": null,
+    "on_record": true
+   },
+   "Korede": {
+    "Regard": 2,
+    "Trust": 1,
+    "status": null,
+    "on_record": true
+   },
+   "Bourn": {
+    "Regard": 2,
+    "Trust": 2,
+    "status": null,
+    "on_record": true
+   },
+   "Kain": {
+    "Regard": -5,
+    "Trust": -5,
+    "status": null,
+    "on_record": true
+   },
+   "Whitford": {
+    "Regard": -3,
+    "Trust": -4,
+    "status": null,
+    "on_record": true
+   },
+   "Eidolon": {
+    "Regard": -2,
+    "Trust": -3,
+    "status": null,
+    "on_record": true
+   },
+   "Bellatrix": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Secretary of Defense": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Jericho": {
+    "Regard": 1,
+    "Trust": 1,
+    "status": null,
+    "on_record": true
+   },
+   "Firas": {
+    "Regard": 5,
+    "Trust": 5,
+    "status": "couple",
+    "on_record": true
+   }
+  }
+ },
+ "Tess": {
+  "name": "Tess Whitford",
+  "stats": {
+   "Strength": 3,
+   "Speed": 4,
+   "Agility": 6,
+   "Durability": 4,
+   "Fighting": 5,
+   "Intelligence": 5,
+   "Wisdom": 4,
+   "Charisma": 5,
+   "Nerve": 5,
+   "Confidence": 3,
+   "Power": 3
+  },
+  "power_is": "Translocation by her personal FAERIS drone: raises her middle finger, looks at the destination, and the drone folds the space; can carry others. The drone is burned out at the end of Book 2.",
+  "confidence_in_stats": {
+   "Strength": "medium",
+   "Speed": "medium",
+   "Agility": "high",
+   "Durability": "low",
+   "Fighting": "high",
+   "Intelligence": "medium",
+   "Wisdom": "medium",
+   "Charisma": "medium",
+   "Nerve": "medium",
+   "Confidence": "medium",
+   "Power": "medium"
+  },
+  "meters": {
+   "Health": 8,
+   "Morale": 6,
+   "Power": 1
+  },
+  "weights": {
+   "Notice": 3,
+   "Trust": 2
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": 5,
+    "Trust": 5,
+    "status": "neither",
+    "on_record": true
+   },
+   "Leah": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Victor": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ben": {
+    "Regard": 3,
+    "Trust": 4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ryu": {
+    "Regard": 1,
+    "Trust": 1,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ahdia": {
+    "Regard": 4,
+    "Trust": 3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Diana": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Leta": {
+    "Regard": 5,
+    "Trust": 5,
+    "status": "couple",
+    "on_record": true
+   },
+   "Korede": {
+    "Regard": 4,
+    "Trust": 3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Bourn": {
+    "Regard": -1,
+    "Trust": -2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Kain": {
+    "Regard": -5,
+    "Trust": -5,
+    "status": "neither",
+    "on_record": true
+   },
+   "Whitford": {
+    "Regard": -3,
+    "Trust": -5,
+    "status": "neither",
+    "on_record": true
+   },
+   "Eidolon": {
+    "Regard": -4,
+    "Trust": -5,
+    "status": "neither",
+    "on_record": true
+   },
+   "Bellatrix": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Secretary of Defense": {
+    "Regard": -3,
+    "Trust": -4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Jericho": {
+    "Regard": 1,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Firas": {
+    "Regard": 5,
+    "Trust": 4,
+    "status": "neither",
+    "on_record": true
+   }
+  }
+ },
+ "Leah": {
+  "name": "Leah Turner (Battlea)",
+  "stats": {
+   "Strength": 5,
+   "Speed": 3,
+   "Agility": 4,
+   "Durability": 5,
+   "Fighting": 6,
+   "Intelligence": 4,
+   "Wisdom": 4,
+   "Charisma": 5,
+   "Nerve": 6,
+   "Confidence": 3,
+   "Power": 2
+  },
+  "power_is": "None of her own. Speed and multiplied momentum on a battle cry with forward motion, conferred by Ahdia's time bubble through FAERIS drones; unavailable to her for most of Book 2. Speed and Agility are 6 when her knee is sound.",
+  "confidence_in_stats": {
+   "Strength": "medium",
+   "Speed": "high",
+   "Agility": "medium",
+   "Durability": "medium",
+   "Fighting": "high",
+   "Intelligence": "medium",
+   "Wisdom": "medium",
+   "Charisma": "medium",
+   "Nerve": "high",
+   "Confidence": "medium",
+   "Power": "medium"
+  },
+  "meters": {
+   "Health": 6,
+   "Morale": 6,
+   "Power": 3
+  },
+  "weights": {
+   "Nerve": 3,
+   "Cost": 2
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": null,
+    "on_record": true
+   },
+   "Tess": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": null,
+    "on_record": true
+   },
+   "Victor": {
+    "Regard": 5,
+    "Trust": 4,
+    "status": "couple",
+    "on_record": true
+   },
+   "Ben": {
+    "Regard": 3,
+    "Trust": 4,
+    "status": null,
+    "on_record": true
+   },
+   "Ryu": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ahdia": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": null,
+    "on_record": true
+   },
+   "Diana": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Leta": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Korede": {
+    "Regard": 1,
+    "Trust": 0,
+    "status": null,
+    "on_record": true
+   },
+   "Bourn": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Kain": {
+    "Regard": -5,
+    "Trust": -5,
+    "status": null,
+    "on_record": true
+   },
+   "Whitford": {
+    "Regard": -3,
+    "Trust": -4,
+    "status": null,
+    "on_record": true
+   },
+   "Eidolon": {
+    "Regard": -3,
+    "Trust": -5,
+    "status": null,
+    "on_record": true
+   },
+   "Bellatrix": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Secretary of Defense": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Jericho": {
+    "Regard": -1,
+    "Trust": -1,
+    "status": null,
+    "on_record": true
+   },
+   "Firas": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": null,
+    "on_record": true
+   }
+  }
+ },
+ "Victor": {
+  "name": "Victor Hernandez",
+  "stats": {
+   "Strength": 5,
+   "Speed": 5,
+   "Agility": 6,
+   "Durability": 5,
+   "Fighting": 6,
+   "Intelligence": 5,
+   "Wisdom": 4,
+   "Charisma": 5,
+   "Nerve": 6,
+   "Confidence": 5,
+   "Power": 2
+  },
+  "power_is": "No power of his own. Borrowed force amplification (strength and momentum) inside a Temporalist's field, supplied by Ahdia through FAERIS drones in Book 1 and last supplied unseen at the truck in Book 2.",
+  "confidence_in_stats": {
+   "Strength": "high",
+   "Speed": "medium",
+   "Agility": "medium",
+   "Durability": "medium",
+   "Fighting": "high",
+   "Intelligence": "medium",
+   "Wisdom": "medium",
+   "Charisma": "medium",
+   "Nerve": "high",
+   "Confidence": "medium",
+   "Power": "medium"
+  },
+  "meters": {
+   "Health": 5,
+   "Morale": 6,
+   "Power": 3
+  },
+  "weights": {
+   "Regard": 3,
+   "Nerve": 2
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": 4,
+    "Trust": 3,
+    "status": null,
+    "on_record": true
+   },
+   "Tess": {
+    "Regard": 3,
+    "Trust": 4,
+    "status": null,
+    "on_record": true
+   },
+   "Leah": {
+    "Regard": 5,
+    "Trust": 4,
+    "status": "couple",
+    "on_record": true
+   },
+   "Ben": {
+    "Regard": 3,
+    "Trust": 4,
+    "status": null,
+    "on_record": true
+   },
+   "Ryu": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ahdia": {
+    "Regard": 4,
+    "Trust": 3,
+    "status": null,
+    "on_record": true
+   },
+   "Diana": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Leta": {
+    "Regard": 2,
+    "Trust": 1,
+    "status": null,
+    "on_record": true
+   },
+   "Korede": {
+    "Regard": 2,
+    "Trust": 1,
+    "status": null,
+    "on_record": true
+   },
+   "Bourn": {
+    "Regard": 0,
+    "Trust": -1,
+    "status": null,
+    "on_record": true
+   },
+   "Kain": {
+    "Regard": -5,
+    "Trust": -5,
+    "status": null,
+    "on_record": true
+   },
+   "Whitford": {
+    "Regard": -4,
+    "Trust": -5,
+    "status": null,
+    "on_record": true
+   },
+   "Eidolon": {
+    "Regard": -3,
+    "Trust": -4,
+    "status": null,
+    "on_record": true
+   },
+   "Bellatrix": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Secretary of Defense": {
+    "Regard": -2,
+    "Trust": -2,
+    "status": null,
+    "on_record": false
+   },
+   "Jericho": {
+    "Regard": 0,
+    "Trust": -1,
+    "status": null,
+    "on_record": true
+   },
+   "Firas": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": null,
+    "on_record": true
+   }
+  }
+ },
+ "Ben": {
+  "name": "Ben Bukowski",
+  "stats": {
+   "Strength": 6,
+   "Speed": 5,
+   "Agility": 6,
+   "Durability": 5,
+   "Fighting": 6,
+   "Intelligence": 5,
+   "Wisdom": 3,
+   "Charisma": 4,
+   "Nerve": 6,
+   "Confidence": 4,
+   "Power": 2
+  },
+  "power_is": "None of his own. A borrowed super-jump (three feet becomes thirty, triggered by his athletic crouch), present only when Ahdia or Diana supplies it through a FAERIS drone.",
+  "confidence_in_stats": {
+   "Strength": "medium",
+   "Speed": "low",
+   "Agility": "high",
+   "Durability": "medium",
+   "Fighting": "high",
+   "Intelligence": "high",
+   "Wisdom": "medium",
+   "Charisma": "medium",
+   "Nerve": "high",
+   "Confidence": "low",
+   "Power": "medium"
+  },
+  "meters": {
+   "Health": 6,
+   "Morale": 6,
+   "Power": 2
+  },
+  "weights": {
+   "Skill": 3,
+   "Trust": 2
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": 4,
+    "Trust": 3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Tess": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Leah": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Victor": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ryu": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ahdia": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Diana": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Leta": {
+    "Regard": 1,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Korede": {
+    "Regard": 1,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Bourn": {
+    "Regard": 2,
+    "Trust": 2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Kain": {
+    "Regard": -5,
+    "Trust": -5,
+    "status": "neither",
+    "on_record": true
+   },
+   "Whitford": {
+    "Regard": -4,
+    "Trust": -5,
+    "status": "neither",
+    "on_record": true
+   },
+   "Eidolon": {
+    "Regard": -3,
+    "Trust": -3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Bellatrix": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Secretary of Defense": {
+    "Regard": -2,
+    "Trust": -3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Jericho": {
+    "Regard": -1,
+    "Trust": -1,
+    "status": "neither",
+    "on_record": true
+   },
+   "Firas": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": "neither",
+    "on_record": true
+   }
+  }
+ },
+ "Ryu": {
+  "name": "Dr. Ryu Matsuda",
+  "stats": {
+   "Strength": 3,
+   "Speed": 3,
+   "Agility": 3,
+   "Durability": 4,
+   "Fighting": 2,
+   "Intelligence": 6,
+   "Wisdom": 4,
+   "Charisma": 3,
+   "Nerve": 4,
+   "Confidence": 3,
+   "Power": 1
+  },
+  "power_is": "No superhuman power of his own. A singular rapport with the FAERIS drones and his own drone of the flock, which can translocate him and others; that drone is burned out at the end of Book 2.",
+  "confidence_in_stats": {
+   "Strength": "low",
+   "Speed": "low",
+   "Agility": "low",
+   "Durability": "low",
+   "Fighting": "low",
+   "Intelligence": "high",
+   "Wisdom": "medium",
+   "Charisma": "medium",
+   "Nerve": "medium",
+   "Confidence": "medium",
+   "Power": "high"
+  },
+  "meters": {
+   "Health": 8,
+   "Morale": 5,
+   "Power": 1
+  },
+  "weights": {
+   "Skill": 3,
+   "Notice": 2
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": 4,
+    "Trust": 2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Tess": {
+    "Regard": 1,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Leah": {
+    "Regard": 1,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Victor": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ben": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ahdia": {
+    "Regard": 5,
+    "Trust": 3,
+    "status": "possibility",
+    "on_record": true
+   },
+   "Diana": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Leta": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Korede": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Bourn": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Kain": {
+    "Regard": -3,
+    "Trust": -3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Whitford": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Eidolon": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Bellatrix": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Secretary of Defense": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Jericho": {
+    "Regard": 4,
+    "Trust": 2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Firas": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   }
+  }
+ },
+ "Ahdia": {
+  "name": "Ahdia Bacchus (Auerbach)",
+  "stats": {
+   "Strength": 3,
+   "Speed": 3,
+   "Agility": 3,
+   "Durability": 3,
+   "Fighting": 2,
+   "Intelligence": 6,
+   "Wisdom": 3,
+   "Charisma": 4,
+   "Nerve": 6,
+   "Confidence": 3,
+   "Power": 7
+  },
+  "power_is": "Temporalist bonded to the Hyper Seed: stops, slows, speeds up and once rewound time; lends powers to the squad through FAERIS drones; every use burns her own life force",
+  "confidence_in_stats": {
+   "Strength": "medium",
+   "Speed": "medium",
+   "Agility": "medium",
+   "Durability": "medium",
+   "Fighting": "high",
+   "Intelligence": "high",
+   "Wisdom": "medium",
+   "Charisma": "medium",
+   "Nerve": "high",
+   "Confidence": "medium",
+   "Power": "high"
+  },
+  "meters": {
+   "Health": 5,
+   "Morale": 5,
+   "Power": 3
+  },
+  "weights": {
+   "Cost": 3,
+   "Trust": 2
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": 5,
+    "Trust": 3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Tess": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Leah": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Victor": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ben": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ryu": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": "possibility",
+    "on_record": true
+   },
+   "Diana": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Leta": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Korede": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Bourn": {
+    "Regard": -1,
+    "Trust": -2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Kain": {
+    "Regard": -5,
+    "Trust": -5,
+    "status": "neither",
+    "on_record": true
+   },
+   "Whitford": {
+    "Regard": -4,
+    "Trust": -4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Eidolon": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Bellatrix": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Secretary of Defense": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Jericho": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Firas": {
+    "Regard": 5,
+    "Trust": 3,
+    "status": "neither",
+    "on_record": true
+   }
+  }
+ },
+ "Diana": {
+  "name": "Diana",
+  "stats": {
+   "Strength": 3,
+   "Speed": 3,
+   "Agility": 3,
+   "Durability": 4,
+   "Fighting": 4,
+   "Intelligence": 5,
+   "Wisdom": 6,
+   "Charisma": 4,
+   "Nerve": 6,
+   "Confidence": 5,
+   "Power": 7
+  },
+  "power_is": "Ahdia's temporal powers (slowing, stopping and rewinding time) under far better control, including travel back in time, done four times; her presence returns the Go Squad's powers.",
+  "confidence_in_stats": {
+   "Strength": "low",
+   "Speed": "low",
+   "Agility": "low",
+   "Durability": "low",
+   "Fighting": "low",
+   "Intelligence": "medium",
+   "Wisdom": "medium",
+   "Charisma": "low",
+   "Nerve": "medium",
+   "Confidence": "low",
+   "Power": "high"
+  },
+  "meters": {
+   "Health": 7,
+   "Morale": 6,
+   "Power": 9
+  },
+  "weights": {
+   "Timing": 3,
+   "Insight": 3
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": null,
+    "on_record": true
+   },
+   "Tess": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": null,
+    "on_record": true
+   },
+   "Leah": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": null,
+    "on_record": true
+   },
+   "Victor": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": null,
+    "on_record": true
+   },
+   "Ben": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": null,
+    "on_record": true
+   },
+   "Ryu": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ahdia": {
+    "Regard": 4,
+    "Trust": 1,
+    "status": null,
+    "on_record": true
+   },
+   "Leta": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Korede": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Bourn": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Kain": {
+    "Regard": -3,
+    "Trust": -3,
+    "status": null,
+    "on_record": true
+   },
+   "Whitford": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Eidolon": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Bellatrix": {
+    "Regard": 3,
+    "Trust": 1,
+    "status": null,
+    "on_record": true
+   },
+   "Secretary of Defense": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Jericho": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Firas": {
+    "Regard": 5,
+    "Trust": 5,
+    "status": null,
+    "on_record": true
+   }
+  }
+ },
+ "Leta": {
+  "name": "Leta Owolowo",
+  "stats": {
+   "Strength": 4,
+   "Speed": 4,
+   "Agility": 4,
+   "Durability": 4,
+   "Fighting": 3,
+   "Intelligence": 5,
+   "Wisdom": 5,
+   "Charisma": 6,
+   "Nerve": 6,
+   "Confidence": 5,
+   "Power": 1
+  },
+  "power_is": "None. An ordinary person: no powers, no suit, no drone.",
+  "confidence_in_stats": {
+   "Strength": "low",
+   "Speed": "low",
+   "Agility": "low",
+   "Durability": "low",
+   "Fighting": "low",
+   "Intelligence": "medium",
+   "Wisdom": "medium",
+   "Charisma": "high",
+   "Nerve": "medium",
+   "Confidence": "medium",
+   "Power": "high"
+  },
+  "meters": {
+   "Health": 10,
+   "Morale": 6,
+   "Power": 0
+  },
+  "weights": {
+   "Charisma": 3,
+   "Nerve": 3
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": 2,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Tess": {
+    "Regard": 5,
+    "Trust": 4,
+    "status": "couple",
+    "on_record": true
+   },
+   "Leah": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Victor": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ben": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ryu": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ahdia": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Diana": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Korede": {
+    "Regard": 5,
+    "Trust": 4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Bourn": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Kain": {
+    "Regard": -4,
+    "Trust": -4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Whitford": {
+    "Regard": -3,
+    "Trust": -4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Eidolon": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Bellatrix": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Secretary of Defense": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Jericho": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Firas": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   }
+  }
+ },
+ "Korede": {
+  "name": "Korede Owolowo",
+  "stats": {
+   "Strength": 3,
+   "Speed": 4,
+   "Agility": 4,
+   "Durability": 3,
+   "Fighting": 2,
+   "Intelligence": 4,
+   "Wisdom": 3,
+   "Charisma": 5,
+   "Nerve": 4,
+   "Confidence": 3,
+   "Power": 1
+  },
+  "power_is": "None. No powers, no drone, no battle suit; a civilian marcher and live-streamer.",
+  "confidence_in_stats": {
+   "Strength": "low",
+   "Speed": "low",
+   "Agility": "low",
+   "Durability": "low",
+   "Fighting": "medium",
+   "Intelligence": "low",
+   "Wisdom": "low",
+   "Charisma": "medium",
+   "Nerve": "medium",
+   "Confidence": "medium",
+   "Power": "high"
+  },
+  "meters": {
+   "Health": 9,
+   "Morale": 5,
+   "Power": 0
+  },
+  "weights": {
+   "Nerve": 3,
+   "Charisma": 2
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": 1,
+    "Trust": 1,
+    "status": "neither",
+    "on_record": false
+   },
+   "Tess": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Leah": {
+    "Regard": 1,
+    "Trust": 1,
+    "status": "neither",
+    "on_record": false
+   },
+   "Victor": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ben": {
+    "Regard": 1,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": false
+   },
+   "Ryu": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": false
+   },
+   "Ahdia": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Diana": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": false
+   },
+   "Leta": {
+    "Regard": 5,
+    "Trust": 5,
+    "status": "neither",
+    "on_record": true
+   },
+   "Korede": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Bourn": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": false
+   },
+   "Kain": {
+    "Regard": -2,
+    "Trust": -2,
+    "status": "neither",
+    "on_record": false
+   },
+   "Whitford": {
+    "Regard": -2,
+    "Trust": -2,
+    "status": "neither",
+    "on_record": false
+   },
+   "Eidolon": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Bellatrix": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": false
+   },
+   "Secretary of Defense": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": false
+   },
+   "Jericho": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": false
+   },
+   "Firas": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": false
+   }
+  }
+ },
+ "Bourn": {
+  "name": "Director Harriet Bourn (Overseer)",
+  "stats": {
+   "Strength": 3,
+   "Speed": 3,
+   "Agility": 3,
+   "Durability": 4,
+   "Fighting": 4,
+   "Intelligence": 6,
+   "Wisdom": 4,
+   "Charisma": 5,
+   "Nerve": 6,
+   "Confidence": 5,
+   "Power": 1
+  },
+  "power_is": "None of her own. Sole command of CADENS and its FAERIS drones (surveillance, translocation).",
+  "confidence_in_stats": {
+   "Strength": "low",
+   "Speed": "low",
+   "Agility": "low",
+   "Durability": "low",
+   "Fighting": "low",
+   "Intelligence": "high",
+   "Wisdom": "medium",
+   "Charisma": "medium",
+   "Nerve": "high",
+   "Confidence": "medium",
+   "Power": "high"
+  },
+  "meters": {
+   "Health": 9,
+   "Morale": 4,
+   "Power": 0
+  },
+  "weights": {
+   "Insight": 3,
+   "Trust": 2
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Tess": {
+    "Regard": 1,
+    "Trust": -2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Leah": {
+    "Regard": 2,
+    "Trust": 1,
+    "status": "neither",
+    "on_record": true
+   },
+   "Victor": {
+    "Regard": 2,
+    "Trust": 1,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ben": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ryu": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ahdia": {
+    "Regard": 4,
+    "Trust": 1,
+    "status": "neither",
+    "on_record": true
+   },
+   "Diana": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Leta": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Korede": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Kain": {
+    "Regard": -4,
+    "Trust": -5,
+    "status": "neither",
+    "on_record": true
+   },
+   "Whitford": {
+    "Regard": -3,
+    "Trust": -4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Eidolon": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Bellatrix": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Secretary of Defense": {
+    "Regard": -3,
+    "Trust": -4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Jericho": {
+    "Regard": 3,
+    "Trust": 1,
+    "status": "neither",
+    "on_record": true
+   },
+   "Firas": {
+    "Regard": 1,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   }
+  }
+ },
+ "Kain": {
+  "name": "Harding Kain",
+  "stats": {
+   "Strength": 3,
+   "Speed": 2,
+   "Agility": 2,
+   "Durability": 3,
+   "Fighting": 2,
+   "Intelligence": 5,
+   "Wisdom": 2,
+   "Charisma": 5,
+   "Nerve": 5,
+   "Confidence": 5,
+   "Power": 3
+  },
+  "power_is": "Countless clone decoys of himself (avatar clones grown in a lab supplied by Bellatrix); the lab burned at the end of Book 2 and the surviving stock is not stated",
+  "confidence_in_stats": {
+   "Strength": "medium",
+   "Speed": "low",
+   "Agility": "low",
+   "Durability": "low",
+   "Fighting": "medium",
+   "Intelligence": "medium",
+   "Wisdom": "high",
+   "Charisma": "medium",
+   "Nerve": "medium",
+   "Confidence": "medium",
+   "Power": "low"
+  },
+  "meters": {
+   "Health": 10,
+   "Morale": 9,
+   "Power": 4
+  },
+  "weights": {
+   "Cost": 3,
+   "Charisma": 2
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": -1,
+    "Trust": -4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Tess": {
+    "Regard": -3,
+    "Trust": -4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Leah": {
+    "Regard": -2,
+    "Trust": -4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Victor": {
+    "Regard": -3,
+    "Trust": -4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ben": {
+    "Regard": -2,
+    "Trust": -3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ryu": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ahdia": {
+    "Regard": -1,
+    "Trust": -5,
+    "status": "neither",
+    "on_record": true
+   },
+   "Diana": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Leta": {
+    "Regard": -3,
+    "Trust": -3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Korede": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Bourn": {
+    "Regard": -2,
+    "Trust": -4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Whitford": {
+    "Regard": -2,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Eidolon": {
+    "Regard": -3,
+    "Trust": -1,
+    "status": "neither",
+    "on_record": true
+   },
+   "Bellatrix": {
+    "Regard": 2,
+    "Trust": 1,
+    "status": "neither",
+    "on_record": true
+   },
+   "Secretary of Defense": {
+    "Regard": 1,
+    "Trust": -1,
+    "status": "neither",
+    "on_record": true
+   },
+   "Jericho": {
+    "Regard": -1,
+    "Trust": -2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Firas": {
+    "Regard": -2,
+    "Trust": -3,
+    "status": "neither",
+    "on_record": true
+   }
+  }
+ },
+ "Whitford": {
+  "name": "Whitford",
+  "stats": {
+   "Strength": 4,
+   "Speed": 3,
+   "Agility": 3,
+   "Durability": 4,
+   "Fighting": 4,
+   "Intelligence": 5,
+   "Wisdom": 3,
+   "Charisma": 5,
+   "Nerve": 4,
+   "Confidence": 3,
+   "Power": 1
+  },
+  "power_is": "None. No superhuman ability; commands the Caledonia police and its crowd weapons.",
+  "confidence_in_stats": {
+   "Strength": "low",
+   "Speed": "low",
+   "Agility": "low",
+   "Durability": "low",
+   "Fighting": "low",
+   "Intelligence": "medium",
+   "Wisdom": "medium",
+   "Charisma": "medium",
+   "Nerve": "medium",
+   "Confidence": "medium",
+   "Power": "high"
+  },
+  "meters": {
+   "Health": 8,
+   "Morale": 6,
+   "Power": 0
+  },
+  "weights": {
+   "Regard": 3,
+   "Cost": 2
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": -2,
+    "Trust": -3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Tess": {
+    "Regard": 3,
+    "Trust": 2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Leah": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Victor": {
+    "Regard": -2,
+    "Trust": -2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ben": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ryu": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ahdia": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Diana": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Leta": {
+    "Regard": -3,
+    "Trust": -2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Korede": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Bourn": {
+    "Regard": -2,
+    "Trust": -3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Kain": {
+    "Regard": -1,
+    "Trust": -2,
+    "status": "neither",
+    "on_record": true
+   },
+   "Eidolon": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Bellatrix": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Secretary of Defense": {
+    "Regard": 4,
+    "Trust": 4,
+    "status": "neither",
+    "on_record": true
+   },
+   "Jericho": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Firas": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   }
+  }
+ },
+ "Eidolon": {
+  "name": "Eidolon",
+  "stats": {
+   "Strength": 4,
+   "Speed": 1,
+   "Agility": 1,
+   "Durability": 4,
+   "Fighting": 1,
+   "Intelligence": 3,
+   "Wisdom": 2,
+   "Charisma": 1,
+   "Nerve": 4,
+   "Confidence": 2,
+   "Power": 7
+  },
+  "power_is": "Amplifies fear that is already in people (a room, a crowd, a city) through an invisible sentient mist that emanates from his unmoving human vessel; cannot create fear; a FAERIS drone can detect him and keep him off a person.",
+  "confidence_in_stats": {
+   "Strength": "low",
+   "Speed": "medium",
+   "Agility": "medium",
+   "Durability": "low",
+   "Fighting": "low",
+   "Intelligence": "low",
+   "Wisdom": "low",
+   "Charisma": "medium",
+   "Nerve": "low",
+   "Confidence": "low",
+   "Power": "high"
+  },
+  "meters": {
+   "Health": 7,
+   "Morale": 4,
+   "Power": 6
+  },
+  "weights": {
+   "Insight": 3,
+   "Notice": 2
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": 1,
+    "Trust": 1,
+    "status": "neither",
+    "on_record": true
+   },
+   "Tess": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Leah": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Victor": {
+    "Regard": -1,
+    "Trust": -1,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ben": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ryu": {
+    "Regard": 0,
+    "Trust": 1,
+    "status": "neither",
+    "on_record": true
+   },
+   "Ahdia": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Diana": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": false
+   },
+   "Leta": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Korede": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Bourn": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": false
+   },
+   "Kain": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Whitford": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": false
+   },
+   "Bellatrix": {
+    "Regard": -2,
+    "Trust": -3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Secretary of Defense": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": false
+   },
+   "Jericho": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Firas": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": false
+   }
+  }
+ },
+ "Bellatrix": {
+  "name": "Bellatrix",
+  "stats": {
+   "Strength": 4,
+   "Speed": 4,
+   "Agility": 4,
+   "Durability": 3,
+   "Fighting": 3,
+   "Intelligence": 7,
+   "Wisdom": 2,
+   "Charisma": 6,
+   "Nerve": 6,
+   "Confidence": 6,
+   "Power": 7
+  },
+  "power_is": "Extradimensional being: takes human avatars (Naima, Geneva) and exists remotely while one dies; tore a fragment of fear (Eidolon) out of a whole being and caged it; time travel no earlier than the recall",
+  "confidence_in_stats": {
+   "Strength": "low",
+   "Speed": "low",
+   "Agility": "low",
+   "Durability": "medium",
+   "Fighting": "low",
+   "Intelligence": "medium",
+   "Wisdom": "high",
+   "Charisma": "medium",
+   "Nerve": "medium",
+   "Confidence": "medium",
+   "Power": "high"
+  },
+  "meters": {
+   "Health": 10,
+   "Morale": 5,
+   "Power": 10
+  },
+  "weights": {
+   "Notice": 3,
+   "Cost": 2
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Tess": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Leah": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Victor": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ben": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ryu": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ahdia": {
+    "Regard": 4,
+    "Trust": 0,
+    "status": null,
+    "on_record": true
+   },
+   "Diana": {
+    "Regard": 3,
+    "Trust": 0,
+    "status": null,
+    "on_record": true
+   },
+   "Leta": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Korede": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Bourn": {
+    "Regard": 4,
+    "Trust": 3,
+    "status": null,
+    "on_record": true
+   },
+   "Kain": {
+    "Regard": -1,
+    "Trust": 1,
+    "status": null,
+    "on_record": true
+   },
+   "Whitford": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Eidolon": {
+    "Regard": -2,
+    "Trust": 0,
+    "status": null,
+    "on_record": true
+   },
+   "Bellatrix": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Secretary of Defense": {
+    "Regard": -1,
+    "Trust": 0,
+    "status": null,
+    "on_record": true
+   },
+   "Jericho": {
+    "Regard": 2,
+    "Trust": 0,
+    "status": null,
+    "on_record": true
+   },
+   "Firas": {
+    "Regard": 3,
+    "Trust": 0,
+    "status": null,
+    "on_record": true
+   }
+  }
+ },
+ "Secretary_of_Defense": {
+  "name": "The Secretary of Defense",
+  "stats": {
+   "Strength": 4,
+   "Speed": 4,
+   "Agility": 4,
+   "Durability": 4,
+   "Fighting": 4,
+   "Intelligence": 5,
+   "Wisdom": 3,
+   "Charisma": 4,
+   "Nerve": 5,
+   "Confidence": 5,
+   "Power": 1
+  },
+  "power_is": "None. Institutional reach only: cabinet office and sole direct contact with CADENS leadership, with no authority to give it orders.",
+  "confidence_in_stats": {
+   "Strength": "low",
+   "Speed": "low",
+   "Agility": "low",
+   "Durability": "low",
+   "Fighting": "low",
+   "Intelligence": "low",
+   "Wisdom": "medium",
+   "Charisma": "low",
+   "Nerve": "low",
+   "Confidence": "low",
+   "Power": "high"
+  },
+  "meters": {
+   "Health": 10,
+   "Morale": 5,
+   "Power": 0
+  },
+  "weights": {
+   "Trust": 3,
+   "Insight": 2
+  },
+  "standing": {
+   "Ruth": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Tess": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Leah": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Victor": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ben": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ryu": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Ahdia": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Diana": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Leta": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Korede": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": "neither",
+    "on_record": true
+   },
+   "Bourn": {
+    "Regard": -2,
+    "Trust": -3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Kain": {
+    "Regard": -2,
+    "Trust": -3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Whitford": {
+    "Regard": 3,
+    "Trust": 3,
+    "status": "neither",
+    "on_record": true
+   },
+   "Eidolon": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Bellatrix": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Jericho": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   },
+   "Firas": {
+    "Regard": 0,
+    "Trust": 0,
+    "status": null,
+    "on_record": false
+   }
+  }
+ }
+}
