@@ -1025,3 +1025,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The slower opening scenes of Book 3 are a chance to get to know Caledonia, the city, more.
 
 **Filed:** book-level; amends B-0836
+
+## 2026-12-31: Chapter 2's weirdness carries the quiet chapters (B-0838)
+
+**Joe, verbatim:** "Plus, the weirdness of the chapter 2 dictator reality show should carry for at least a few chapters, held up by the personal lives of our favorite heroes who've been nothing more than costumes for two prior books."
+
+**Ruled:** The weirdness of the chapter 2 dictator reality show should carry for at least a few chapters, held up by the personal lives of the heroes, who have been nothing more than costumes for two prior books.
+
+**Filed:** book-level; amends B-0837
