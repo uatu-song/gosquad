@@ -11,6 +11,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 - [Book 3] B-0124 (series, changed in part by B-0782): Leah goes down in the riot in which Leta is killed. Joe: "Leah is incapacitated in the riot that leta is killed, saving korede."
 - [Book 3] B-0826 (changed in part by B-0832): When Leah brings Korede to her, Leta hints that she remembers; what she remembers is not confirmed by Joe. Joe: "Let's say because the move before had Victor talking to Korede, Leah appears and says she's going to "save him from Victor" and asks if he needs a ride anywhere. She drives a shitty old Beetle so Victor's joke is somethi..."
 - [Book 3] B-0835: She drives off after her moment with Leta and Korede. Joe: "That's tough. She's coming from having a moment with Leta and Korede? She's in her Beetle driving. How could she possibly threaten Eidolon here? If anything, it's her feeling some kind of PTSD, only her hardest moment wa..."
+- [Book 3] [the squad] B-0848 (changed in part by B-0851): She says she knows who they are, and she needs them more than ever. Joe: "Yeah. They're discussing the fact that Webb is being reinstated and that they can't stop fighting. She says she knows who they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since th..."
+- [Book 3] [the squad] B-0851: She invites them to a pool hall. Joe: "idk. she invites them to a pool hall"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

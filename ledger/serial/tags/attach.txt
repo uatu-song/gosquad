@@ -26,3 +26,8 @@ B-0838 exile
 B-0842 penttv
 B-0835 beetle
 B-0841 -ahdia -mcc
+B-0849 miniSun
+B-0850 hospital
+B-0849 -seed
+B-0846 -punchbag
+B-0844 -penthouse

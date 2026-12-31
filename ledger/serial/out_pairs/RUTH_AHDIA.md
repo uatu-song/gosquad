@@ -238,12 +238,16 @@ On record between the two themselves: 85 lines from Book 1's pages, 11 from Joe'
 - [Book 3] [the squad] B-0809: They learn what she has been doing that whole time, and ask how she did the powers at the truck. Joe: "3. There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised / 4. She doesn't say anything because the call eventually led to the squad getting ripped off. Leah may just assume that's how it..."
 - [Book 3] [the squad] B-0821: The team focuses on her lying. Joe: "I think it makes sense that's what the team focuses on. Does Ahdia explain how she got a camera crew up there? She's using FAERIS' field adaptive capabilities in... unconventional ways."
 - [Book 3] [the squad] B-0824 (changed in part by B-0825): They confront her about the absurdity of it; that is the focus of the penthouse meeting. Joe: "We're still on move 2 with that? The focus is the confrontation with Ahdia about the absurdity. Why is that agent doing too much?"
+- [Book 3] [the squad] B-0843 (changed in part by B-0844): A maybe: they finally talk about the truck night and how they all suddenly got their powers back. Joe: "move 8--the question is to justify Diana in this scene and the trick being she's not mentioned in the narrative. Maybe they're finally talking about the truck night and how they all suddenly got their powers back. So in ..."
+- [Book 3] B-0850 (series): Ruth probably doesn't work as a doctor anymore, now that Ahdia and CADENS are basically funding her. Joe: "She probably doesn't work anymore. She doesn't need to, now that she's basically being funded by Ahdia and CADENS"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 2, squad, sentence 1: Ruth Carter makes her tell the rest
 - (not ratified) RUN move 2, squad, sentence 8: Ruth Carter holds the months of "Fine" against her
 - (not ratified) RUN move 5, squad, sentence 3: Ruth Carter told her what Leta did at the march
+- (not ratified) RUN move 8, squad, sentence 9: Ruth Carter "Okay," the way she says it to patients who've quit smoking; takes Ahdia's drink
+- (not ratified) RUN move 8, squad, sentence 9: Ruth Carter still doesn't believe her, and is easy with her anyway
 
 ## The old 19-chapter Book 2 draft, since set aside
 

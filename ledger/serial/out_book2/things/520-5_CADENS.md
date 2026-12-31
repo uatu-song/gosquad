@@ -21,7 +21,7 @@ Beats and rulings, not finished pages.
 | 520-5.2.b00.610.012 | move 21 5 | Used | where it came from |  |
 | 520-5.2.b00.610.013 | move 22 10 | Used | suspended |  |
 
-## Rulings (65)
+## Rulings (66)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -77,19 +77,20 @@ Beats and rulings, not finished pages.
 | 520-5.2.r20.900.050 | B-0630, open, not chosen | Ruled | OPEN, must be answered: between moves 20 and 21, why Eidolon goes from CADENS back to the street has to be on the page. Not yet decided. On file to draw from: he is aimed at Ahdia (B-0604), Kain uses him on the city (B-0559), Jericho only redirects him (B-0562). | Eidolon, Ahdia Bacchus, Harding Kain, Dr. Jericho |
 | 520-5.2.r00.900.051 | B-0664, series | Ruled | Working theory to hold (Joe's words): Jericho discovers Mother FAERIS by incapacitating CADENS. In Book 2 this is what Eidolon inside CADENS at move 20 is for (Jericho redirects him, B-0562; the base afraid is play doh in his hands, B-0477); Claude's reading: so once Jericho has what he wanted, Eidolon is no longer held there, which answers the open join 20 to 21 (B-0630). SETUP: Eidolon in CADENS at 20; Tess glimpses Jericho doing something at 19. PAYOFF: Jericho's scheme built on Mother FAERIS in later books (B-0481 to B-0483). | Dr. Jericho, Tess Whitford, FAERIS, Eidolon, Mother FAERIS, Jericho's motive: a fear-infected CADENS he can steer |
 | 520-5.2.r00.900.052 | B-0673, series | Ruled | After Eidolon's fear, people do not forget how they felt; they forget specifics like facial features. It is stress induced memory distortion, not loss. So Ruth remembers CADENS and the vigil crowd remember the vigil; what nobody can hold is the squad's faces. Sharpens B-0186 and B-0510; corrects Claude's scaffold wording ('nothing from inside it stays'). | Eidolon, Ruth Carter, The Go Squad, The vigil outside the courthouse, Event: Eidolon is neutralized, and people keep how they felt but not the squad's faces |
-| 520-5.2.r00.900.053 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow |
-| 520-5.2.r00.900.054 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow |
-| 520-5.2.r00.900.055 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), FAERIS, Dr. Ryu Matsuda |
-| 520-5.2.r00.900.056 | MC-0005, series | Ruled | The Seed was never dormant. That is a secret from CADENS, not from the team. The first use in Book 2 should surprise the reader. | The Hyper Seed |
-| 520-5.2.r00.900.057 | OG-0016, series | Ruled | Jericho becomes chief science officer. | Dr. Jericho, THE POLICE, everything |
-| 520-5.2.r00.900.058 | OG-0017, series | Ruled | CADENS believes the Seed is dormant through Book 2. | The Hyper Seed |
-| 520-5.2.r00.900.059 | PW-0002, series | Ruled | Live through Book 2. The team knows; CADENS does not. | Ahdia Bacchus, Time power |
-| 520-5.2.r00.900.060 | K-0495 | Ruled | CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12. | Ahdia power is live, The Hyper Seed |
-| 520-5.2.r00.900.061 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, Harding Kain |
-| 520-5.2.r00.900.062 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Geneva's assassination, Dr. Jericho, FAERIS, The shooter, no face shown |
-| 520-5.2.r00.900.063 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, THE POLICE, everything |
-| 520-5.2.r00.900.064 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, THE POLICE, everything |
-| 520-5.2.r00.900.065 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, THE POLICE, everything |
+| 520-5.2.r00.900.053 | B-0850, series | Ruled | Ruth probably doesn't work as an ER doctor anymore. She doesn't need to, now that she is basically being funded by Ahdia and CADENS. (Joe's 'probably'.) | Ruth Carter, Ahdia Bacchus, The hospital where Ruth works |
+| 520-5.2.r00.900.054 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow |
+| 520-5.2.r00.900.055 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow |
+| 520-5.2.r00.900.056 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), FAERIS, Dr. Ryu Matsuda |
+| 520-5.2.r00.900.057 | MC-0005, series | Ruled | The Seed was never dormant. That is a secret from CADENS, not from the team. The first use in Book 2 should surprise the reader. | The Hyper Seed |
+| 520-5.2.r00.900.058 | OG-0016, series | Ruled | Jericho becomes chief science officer. | Dr. Jericho, THE POLICE, everything |
+| 520-5.2.r00.900.059 | OG-0017, series | Ruled | CADENS believes the Seed is dormant through Book 2. | The Hyper Seed |
+| 520-5.2.r00.900.060 | PW-0002, series | Ruled | Live through Book 2. The team knows; CADENS does not. | Ahdia Bacchus, Time power |
+| 520-5.2.r00.900.061 | K-0495 | Ruled | CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12. | Ahdia power is live, The Hyper Seed |
+| 520-5.2.r00.900.062 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, Harding Kain |
+| 520-5.2.r00.900.063 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Geneva's assassination, Dr. Jericho, FAERIS, The shooter, no face shown |
+| 520-5.2.r00.900.064 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, THE POLICE, everything |
+| 520-5.2.r00.900.065 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, THE POLICE, everything |
+| 520-5.2.r00.900.066 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, THE POLICE, everything |
 
 ## First draft, only holding a place, counted apart (6)
 

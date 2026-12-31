@@ -16,6 +16,11 @@ On record between the two themselves: 0 lines from Book 1's pages, 1 from Joe's 
 - T5.2110.030 The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front (Book 2, M21:1-4)
 - T5.2110.050 Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta (Book 2, M21:10-11)
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] [the squad] B-0848 (changed in part by B-0851): She says she knows who they are, and she needs them more than ever. Joe: "Yeah. They're discussing the fact that Webb is being reinstated and that they can't stop fighting. She says she knows who they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since th..."
+- [Book 3] [the squad] B-0851: She invites them to a pool hall. Joe: "idk. she invites them to a pool hall"
+
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 2, squad, sentence 11: Victor Hernandez likes her a little less for wanting Tess at the ball

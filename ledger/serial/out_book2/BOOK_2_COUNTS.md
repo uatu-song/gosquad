@@ -4,8 +4,8 @@
 - First-draft shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 821 in force (560 for Book 2, 261 for the series). 29 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
-- Not here: 230 rulings filed under another book.
+- Rulings coded: 822 in force (560 for Book 2, 262 for the series). 29 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Not here: 238 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
 - Setups and payoffs, side by side: SETUPS_AND_PAYOFFS_B2.md.
@@ -58,11 +58,11 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Fact | Looks | Wears | Body | Mind | Uses ability | Ability limit | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme | Holds point of view | Makes a joke | Makes a pop culture reference |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 3.1 | 5 | 33 | 5 | 1 |  |  |  |  |  | 1 |  | 1 |  | 3 | 2 | 2 |  |  | 3 |  | 1 |  |
-| 100-2 | Ruth Carter | debate 3 | 43 | 146 | 22 |  | 2 |  | 4 | 6 | 5 | 5 | 3 | 1 |  | 15 | 20 | 27 | 11 | 9 | 9 |  |  |  |
+| 100-2 | Ruth Carter | debate 3 | 43 | 147 | 22 |  | 2 |  | 4 | 6 | 5 | 5 | 3 | 1 |  | 15 | 20 | 27 | 11 | 9 | 9 |  |  |  |
 | 100-3 | Carl Tucker | move 22 3 | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-10 | Faraz Bacchus |  |  | 23 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-11 | Naima Bacchus |  |  | 17 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-12 | Ahdia Bacchus | 2.2 | 42 | 155 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 14 | 13 | 13 | 1 | 25 |  | 7 | 2 |
+| 100-12 | Ahdia Bacchus | 2.2 | 42 | 156 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 14 | 13 | 13 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 40 | 41 | 4 |  | 2 |  | 7 | 5 | 5 | 3 | 1 |  |  | 16 | 15 | 23 | 7 | 7 | 11 |  | 6 |  |
 | 100-19 | Tess Whitford | 1.11 | 72 | 100 | 7 |  | 3 |  | 7 | 4 | 7 | 13 | 3 | 8 | 1 | 19 | 42 | 47 | 13 | 12 | 24 | 1 | 6 |  |
 | 100-20 | Victor Hernandez | 1.6 | 28 | 58 | 5 |  | 3 | 1 | 2 | 4 | 2 | 1 | 1 |  | 2 | 7 | 15 | 16 | 7 | 3 | 6 |  | 3 |  |
@@ -373,6 +373,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Looks | Used | Theme |
 |---|---|---|---|---|---|---|---|---|---|
 | 410-1 | Caledonia | 1.7 | 7 | 5 | 3 |  | 2 | 5 | 1 |
+| 410-10 | The hospital where Ruth works |  |  | 1 |  |  |  |  |  |
 | 410-26 | The Bean Post | debate 7 | 1 |  | 4 |  |  | 1 |  |
 | 410-27 | The community center, Old Caledonia | 1.6 | 1 | 1 | 1 |  |  | 1 |  |
 | 410-P1 | The march route, worst-off blocks to gentrified | 1.7 | 1 |  |  |  | 1 |  |  |
@@ -464,7 +465,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used | Knows |
 |---|---|---|---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | debate 7 | 2 | 1 | 1 |  | 2 |  |
-| 520-5 | CADENS | treatment 7 | 14 | 65 | 6 |  | 13 | 1 |
+| 520-5 | CADENS | treatment 7 | 14 | 66 | 6 |  | 13 | 1 |
 | 520-7 | CIA |  |  | 1 |  |  |  |  |
 
 ## 530 Organizations: business, politics, crime
@@ -1144,7 +1145,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 ## In Book 1 and not in Book 2 so far
 
-1002 of the 1216 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
+1001 of the 1216 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
 
 | Shelf | Things in Book 1 not here yet |
 |---|---|
@@ -1167,7 +1168,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 340 Props: clothing and worn items | 38 |
 | 350 Props: personal and household | 121 |
 | 360 Props: restraints and fixtures | 22 |
-| 410 Places: city and public | 46 |
+| 410 Places: city and public | 45 |
 | 420 Places: homes | 8 |
 | 430 Places: the Academy | 1 |
 | 440 Places: CADENS sites | 20 |

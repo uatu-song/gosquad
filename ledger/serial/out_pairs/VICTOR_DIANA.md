@@ -11,4 +11,5 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 4] [the squad] AR-0814 (filed before the split: Book 4 or 5): While Ahdia is lost, Diana is the team's Ahdia. Joe: "We aren't entirely without ahdia. Diana is ahdia-prime after all and she's got a much better handle on her powers to help the go squad."
+- [Book 3] [the squad] B-0843 (changed in part by B-0844): She is what they talk about without knowing it; not named, and she does nothing. Joe: "move 8--the question is to justify Diana in this scene and the trick being she's not mentioned in the narrative. Maybe they're finally talking about the truck night and how they all suddenly got their powers back. So in ..."
 

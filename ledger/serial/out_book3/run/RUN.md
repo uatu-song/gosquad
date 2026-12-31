@@ -290,6 +290,8 @@ Story time T5.2910.030 (provisional, not on the timeline). Cleared: passed the b
    Known by: Leah, Leta.
 6. Korede is slapping rust off his jeans and misses it. Leah says goodnight a little too quickly.
    Known by: Leah, Leta.
+7. Before she goes, she tells Korede to come by the penthouse whenever he wants. He's welcome. She gives him her spare key.
+   Known by: Korede, Leah, Leta.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
@@ -312,6 +314,10 @@ Story time T5.2910.030 (provisional, not on the timeline). Cleared: passed the b
 | 100-P1.3.p04.200.001 | Korede Owolowo | Fact | slapping rust off his jeans, he misses the hint | 100-P2 Leta Owolowo |
 | 100-21.3.p04.600.006 | Leah Turner | Acts | says goodnight a little too quickly | 100-P2 Leta Owolowo |
 | 100-21.3.p04.500.003 | Leah Turner | Relationship | leaves quickly after the hint | 100-P2 Leta Owolowo |
+| 100-21.3.p04.600.007 | Leah Turner | Acts | tells him to come by the penthouse whenever he wants, and gives him her spare key (the key is the players', not Joe's) | 100-P1 Korede Owolowo |
+| 330-P18.3.p04.100.001 | Leah's spare key to the penthouse | On the page | from Leah to Korede | 100-P1 Korede Owolowo |
+| 100-21.3.p04.500.004 | Leah Turner | Relationship | welcomes him to the penthouse and gives him her key | 100-P1 Korede Owolowo |
+| 410-P29.3.p04.100.001 | The church hall where Leta thanks the marchers | On the page | Leta thanks the marchers there | 100-P2 Leta Owolowo |
 
 ## Move 4, villains: cleared, not ratified
 
@@ -342,7 +348,7 @@ Story time T5.2920.030 (provisional, not on the timeline). Cleared: passed the b
 
 ## Move 5, squad: cleared, not ratified
 
-Story time T5.2910.040 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; a night after the penthouse meeting, the exact night isn't stated.
+Story time T5.2910.040 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; the same night as the TV call, by the players' placing, not Joe's; the exact night isn't stated.
 
 1. The strip club, at night, with Tess on the door. Ahdia turns up in a coat and slippers, and people stare. Her hands shake until she gets them into her pockets.
    Known by: Ahdia, Tess.
@@ -430,17 +436,17 @@ Story time T5.2910.035 (provisional, not on the timeline). Cleared: passed the b
 | 410-P22.3.p06.100.001 | The arena parking structure | On the page | in her flashback | 100-21 Leah Turner |
 | 100-21.3.p06.230.001 | Leah Turner | Body | her bad knee gives and the car stalls | 240-P7 Leah's old Beetle |
 | 330-21.3.p06.100.001 | Leah's phone | On the page | down in her shoe, where she had it the day she was arrested; she doesn't remember putting it there | 100-21 Leah Turner |
-| 100-21.3.p06.600.007 | Leah Turner | Acts | pulls one hand off the wheel, then the other, and cranks the window down | 240-P7 Leah's old Beetle |
+| 100-21.3.p06.600.008 | Leah Turner | Acts | pulls one hand off the wheel, then the other, and cranks the window down | 240-P7 Leah's old Beetle |
 | 100-21.3.p06.200.001 | Leah Turner | Fact | nobody is turning this fear up in her; this one is hers | 195-P4 Eidolon |
-| 100-21.3.p06.600.008 | Leah Turner | Acts | says "Your mom" to an empty car, what she said to the cop before he hit her in Book 2 | 100-P31 The cop who takes Leah's phone and punches her |
-| 100-21.3.p06.500.004 | Leah Turner | Relationship | he would come if she called, and that's a comfort; she doesn't call | 100-20 Victor Hernandez |
+| 100-21.3.p06.600.009 | Leah Turner | Acts | says "Your mom" to an empty car, what she said to the cop before he hit her in Book 2 | 100-P31 The cop who takes Leah's phone and punches her |
+| 100-21.3.p06.500.005 | Leah Turner | Relationship | he would come if she called, and that's a comfort; she doesn't call | 100-20 Victor Hernandez |
 | 100-21.3.p06.240.002 | Leah Turner | Mind | the last time she called for help, it rang and rang | 100-12 Ahdia Bacchus |
-| 100-21.3.p06.500.005 | Leah Turner | Relationship | her last call for help, to her, went unanswered | 100-12 Ahdia Bacchus |
+| 100-21.3.p06.500.006 | Leah Turner | Relationship | her last call for help, to her, went unanswered | 100-12 Ahdia Bacchus |
 | 240-P7.3.p06.200.002 | Leah's old Beetle | Fact | always needs three tries to start; this time it catches on the first |  |
-| 100-21.3.p06.600.009 | Leah Turner | Acts | pats the dash, drives on and never thinks about it again | 240-P7 Leah's old Beetle |
+| 100-21.3.p06.600.010 | Leah Turner | Acts | pats the dash, drives on and never thinks about it again | 240-P7 Leah's old Beetle |
 | 100-P9.3.p06.600.001 | Diana (Ahdia Prime) | Acts | makes the car start first try, within yards of Leah; the page doesn't show it and no other character knows | 100-21 Leah Turner |
 | 100-P9.3.p06.500.001 | Diana (Ahdia Prime) | Relationship | helps her in secret | 100-21 Leah Turner |
-| 100-21.3.p06.600.010 | Leah Turner | Acts | finds the phone still in her shoe and leaves it there | 330-21 Leah's phone |
+| 100-21.3.p06.600.011 | Leah Turner | Acts | finds the phone still in her shoe and leaves it there | 330-21 Leah's phone |
 
 ## Move 6, villains: cleared, not ratified
 
@@ -465,6 +471,170 @@ Story time T5.2920.040 (provisional, not on the timeline). Cleared: passed the b
 | 195-P4.3.p06.200.003 | Eidolon | Fact | doesn't know the Secretary exists | 100-76 The Secretary of Defense |
 | 195-P4.3.p06.230.001 | Eidolon | Body | left hungry, and smaller than he was |  |
 | 195-P4.3.p06.200.004 | Eidolon | Fact | nobody feels him go |  |
+
+## Move 7, squad: cleared, not ratified
+
+Story time T5.2910.040 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; the same night as the strip club scene, by the players' placing, not Joe's.
+
+1. The night Ahdia is out at the club. Leta is at a meeting and Tess is at work, so Korede takes the bus to the penthouse. On the way, a TRIOMF guard with a rifle is minding somebody's dog outside a shop. Nobody's home.
+   Known by: Korede.
+2. Shoes lined up by the door, his own sandwich over the sink, one plate washed. The TV is black, with a light blinking. He opens it up, puts the screws in a saucer in order, and fixes it.
+   Known by: Korede.
+3. "Hi. You look tired. In a good way." It's Ryu, with Bourn behind him, expecting Ahdia. "This is a wrong number. Is Ahdia home?" "Nobody's home, sir. But your call's fixed." "It wasn't broken. It was ringing."
+   Known by: Korede, Ryu, Bourn.
+4. Ryu ought to hang up, and has to know how the boy got it open. "Four screws." He takes him for a repairman. "Is that your mom?" "She's my ride."
+   Known by: Korede, Ryu, Bourn.
+5. "Are you the boyfriend?" "No." Too fast. "It hasn't been discussed." Bourn looks at him too, and waits. Then he sees Ahdia's slippers are gone. She went out and didn't tell him.
+   Known by: Korede, Ryu, Bourn.
+6. Bourn: "No message." Ryu leaves one anyway: somebody called, she'll know who. Korede holds up a pen for his name and doesn't get one.
+   Known by: Korede, Ryu, Bourn.
+7. Ryu waves and thinks he's hung up. "Was my tie straight?" "It was straight. You're still on." Korede gives him a thumbs-up, and Bourn ends it herself.
+   Known by: Korede, Ryu, Bourn.
+8. He puts every screw back and leaves a note: "Somebody called. You'll know who. Tie was straight." It doesn't mention that he fixed anything.
+   Known by: Korede.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-P1.3.p07.100.002 | Korede Owolowo | On the page | takes the bus to the penthouse; nobody's home | 420-2 Ahdia's penthouse |
+| 100-P37.3.p07.100.001 | The TRIOMF guard minding somebody's dog | On the page | with a rifle, minding somebody's dog outside a shop | 530-2 TRIOMF |
+| 100-P2.3.p07.100.001 | Leta Owolowo | On the page | at a meeting that night |  |
+| 100-19.3.p07.100.004 | Tess Whitford | On the page | at work that night | 410-P27 The strip club where Tess works |
+| 250-P4.3.p07.200.001 | The penthouse TV | Fact | black, with a light blinking |  |
+| 100-P1.3.p07.600.010 | Korede Owolowo | Acts | opens the TV up, puts the screws in a saucer in order, and fixes it | 250-P4 The penthouse TV |
+| 100-66.3.p07.600.002 | Dr. Ryu Matsuda | Acts | "Hi. You look tired. In a good way." He is expecting Ahdia | 100-P1 Korede Owolowo |
+| 100-55.3.p07.100.001 | Director Harriet Bourn | On the page | on the call behind Ryu | 250-P4 The penthouse TV |
+| 100-P1.3.p07.600.011 | Korede Owolowo | Acts | tells him nobody's home but the call's fixed; it was ringing, not broken | 100-66 Dr. Ryu Matsuda |
+| 100-66.3.p07.200.001 | Dr. Ryu Matsuda | Fact | takes him for a repairman | 100-P1 Korede Owolowo |
+| 100-P1.3.p07.600.012 | Korede Owolowo | Acts | asks if Bourn is his mom | 100-66 Dr. Ryu Matsuda |
+| 100-P1.3.p07.600.013 | Korede Owolowo | Acts | asks if he is the boyfriend | 100-66 Dr. Ryu Matsuda |
+| 100-66.3.p07.600.003 | Dr. Ryu Matsuda | Acts | "No." Too fast. "It hasn't been discussed." | 100-P1 Korede Owolowo |
+| 100-66.3.p07.620.001 | Dr. Ryu Matsuda | Knows | sees her slippers are gone: she went out and didn't tell him | 100-12 Ahdia Bacchus |
+| 100-66.3.p07.500.002 | Dr. Ryu Matsuda | Relationship | flustered at being asked if he's the boyfriend; stung that she went out without telling him | 100-12 Ahdia Bacchus |
+| 340-P4.3.p07.100.001 | Ahdia's bathrobe and slippers | On the page | the slippers are gone from the penthouse | 100-12 Ahdia Bacchus |
+| 100-55.3.p07.600.002 | Director Harriet Bourn | Acts | "No message." | 100-P1 Korede Owolowo |
+| 100-66.3.p07.600.004 | Dr. Ryu Matsuda | Acts | leaves a message anyway and won't give his name: somebody called, she'll know who | 100-P1 Korede Owolowo |
+| 100-66.3.p07.500.003 | Dr. Ryu Matsuda | Relationship | won't give his name | 100-P1 Korede Owolowo |
+| 100-66.3.p07.600.005 | Dr. Ryu Matsuda | Acts | thinks he's hung up and asks if his tie was straight | 100-55 Director Harriet Bourn |
+| 100-55.3.p07.600.003 | Director Harriet Bourn | Acts | tells him it was straight and he's still on, then ends the call herself | 100-66 Dr. Ryu Matsuda |
+| 340-45.3.p07.100.001 | Ryu's tie | On the page | straight, for the call | 100-66 Dr. Ryu Matsuda |
+| 100-P1.3.p07.600.014 | Korede Owolowo | Acts | gives him a thumbs-up | 100-66 Dr. Ryu Matsuda |
+| 100-P1.3.p07.600.015 | Korede Owolowo | Acts | puts every screw back and leaves her a note; it doesn't say he fixed anything | 100-12 Ahdia Bacchus |
+| 330-P20.3.p07.100.001 | Korede's note about the TV call | On the page | "Somebody called. You'll know who. Tie was straight." | 100-12 Ahdia Bacchus |
+| 100-P1.3.p07.630.001 | Korede Owolowo | Setup planted | seeds his joining the squad (Joe: "not this book, longer down the line") | 510-1 The Go Squad |
+
+## Move 7, villains: cleared, not ratified
+
+Story time T5.2920.045 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; a few mornings after the march.
+
+1. A few mornings after the march, at a dry cleaner's that's just opening. TRIOMF rifles on the corner outside. A man has come for his uniform. It has hung there since before his leave.
+   Known by: Webb, Shop owner, Customers.
+2. One customer steps aside and finds something to read on the wall. The owner doesn't ask his name or for his ticket. He asks what he owes for the extra weeks. Nothing, she says.
+   Known by: Webb, Shop owner, Customers.
+3. He tells her, kindly, that the bad nights are over, and checks every pocket in front of her. She keeps both hands flat on the counter.
+   Known by: Webb, Shop owner, Customers.
+4. He pins his nameplate on at her mirror. Nobody has said his name. The reader gets it backwards: WEBB.
+   Known by: Webb, Shop owner, Customers.
+5. He holds the door for the next customer, who waits until he's gone.
+   Known by: Webb, Shop owner, Customers.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-P8.3.p07.100.001 | Officer Webb | On the page | at the dry cleaner's for his uniform, there since before his leave | 410-P30 The dry cleaner's |
+| 530-2.3.p07.100.001 | TRIOMF | On the page | rifles on the corner outside | 410-P30 The dry cleaner's |
+| 190-P29.3.p07.600.001 | The customers at the dry cleaner's | Acts | one steps aside and finds something to read on the wall | 100-P8 Officer Webb |
+| 100-P38.3.p07.600.001 | The dry cleaner's owner who serves Webb | Acts | doesn't ask his name or for his ticket, and charges him nothing | 100-P8 Officer Webb |
+| 100-P8.3.p07.200.001 | Officer Webb | Fact | takes fear for good service | 100-P38 The dry cleaner's owner who serves Webb |
+| 100-P8.3.p07.600.001 | Officer Webb | Acts | tells her, kindly, that the bad nights are over, and checks every pocket in front of her | 100-P38 The dry cleaner's owner who serves Webb |
+| 100-P38.3.p07.230.001 | The dry cleaner's owner who serves Webb | Body | keeps both hands flat on the counter |  |
+| 100-P8.3.p07.600.002 | Officer Webb | Acts | pins his nameplate on at her mirror; the reader gets it backwards: WEBB |  |
+| 340-P12.3.p07.100.001 | Webb's nameplate | On the page | read backwards in the mirror | 100-P8 Officer Webb |
+| 100-P8.3.p07.600.003 | Officer Webb | Acts | holds the door for the next customer, who waits until he's gone | 190-P29 The customers at the dry cleaner's |
+
+## Move 8, squad: cleared, not ratified
+
+Story time T5.2910.050 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; an evening after the TV call, the exact day isn't stated.
+
+1. A street near city hall. The spot where the truck stopped is out in the roadway, so you can only stand on it while the light lets you. Ryu lays a compass on the asphalt and hurries back to the kerb. It says north, every time.
+   Known by: Ryu.
+2. Ahdia turns up. "It's still north." "Big if true." She gives him the note word for word. "It was straight for the call. I checked." Tonight it's crooked. "So this one's just for me." She gets hold of the knot. "I could also call when it isn't—"
+   Known by: Ahdia, Ryu.
+3. "You lost, man?" It's Ben. She lets go and leaves the tie worse than she found it. "He's showing me north." Ben shakes Ryu's hand, a beat short.
+   Known by: Ahdia, Ryu, Ben.
+4. Victor has flyers to put up and no tape. The light turns while he's out on the spot, and his ribs won't let him hurry. Ben goes over the rail one-handed, scoops up the compass, takes the side the cars are on and walks him in. "You buying me dinner, too?"
+   Known by: Ahdia, Ryu, Ben, Victor.
+5. ~~Ruth is last. "Four. I came out here to be by myself."~~
+   WITHDRAWN: Ruth probably no longer works as a clinician (B-0850), so her arriving off a shift comes out. New wording is coming
+6. Ben crouches on the spot to tie a lace that's already tied. That's how he used to jump. He hops back to the kerb, the usual couple of feet. "Shoe." Ryu glances at Ahdia and says nothing, and Ben sees it.
+   Known by: Ahdia, Ryu, Ben, Victor, Ruth.
+7. "Nobody's out for a walk. I'll go first." Ruth never had a power to get back. "I just heard all of you sound like yourselves."
+   Known by: Ahdia, Ryu, Ben, Victor, Ruth.
+8. "I was asleep. I missed it. What was it like?" Ben: "You know when you miss a stair? It was that, backwards. The stair was there." Victor: "Nothing hurt. That whole day, and then nothing hurt." "I keep—" Ben says, and stops. "No, keep going," says Ahdia. "Nobody's ever told me this part."
+   Known by: Ahdia, Ryu, Ben, Victor, Ruth.
+9. "I'd love the credit. It wasn't me." "Okay," Ruth says, the way she says it to patients who've quit smoking. Then she takes Ahdia's drink, sips, makes a face, and sips again. Victor puts a hand on Ahdia's shoulder to sit down, and leaves it there a second longer than he needs.
+   Known by: Ahdia, Ryu, Ben, Victor, Ruth.
+10. ~~Nobody has an answer. "Let's go," says Ruth. "I'm on at six."~~
+   WITHDRAWN: Ruth probably no longer works as a clinician (B-0850), so "I'm on at six" comes out. New wording is coming
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-66.3.p08.100.001 | Dr. Ryu Matsuda | On the page | on a street near city hall, at the spot where the truck stopped | 410-P26 City hall |
+| 330-P19.3.p08.610.001 | Ryu's compass | Used | laid on the asphalt; says north, every time | 100-66 Dr. Ryu Matsuda |
+| 100-12.3.p08.600.008 | Ahdia Bacchus | Acts | turns up and gives him Korede's note word for word | 100-66 Dr. Ryu Matsuda |
+| 330-P20.3.p08.100.002 | Korede's note about the TV call | On the page | she knows it by heart | 100-12 Ahdia Bacchus |
+| 340-45.3.p08.100.002 | Ryu's tie | On the page | crooked tonight | 100-66 Dr. Ryu Matsuda |
+| 100-12.3.p08.600.009 | Ahdia Bacchus | Acts | "So this one's just for me." She takes hold of the knot | 100-66 Dr. Ryu Matsuda |
+| 100-12.3.p08.500.004 | Ahdia Bacchus | Relationship | flirts with him over the tie | 100-66 Dr. Ryu Matsuda |
+| 100-66.3.p08.600.006 | Dr. Ryu Matsuda | Acts | "I could also call when it isn't—" and doesn't finish | 100-12 Ahdia Bacchus |
+| 100-66.3.p08.500.004 | Dr. Ryu Matsuda | Relationship | starts to ask if he can call for no reason | 100-12 Ahdia Bacchus |
+| 100-16.3.p08.600.002 | Ben Bukowski | Acts | interrupts: "You lost, man?" | 100-12 Ahdia Bacchus |
+| 100-16.3.p08.600.003 | Ben Bukowski | Acts | shakes his hand, a beat short | 100-66 Dr. Ryu Matsuda |
+| 100-16.3.p08.500.002 | Ben Bukowski | Relationship | a beat short with him | 100-66 Dr. Ryu Matsuda |
+| 100-20.3.p08.230.003 | Victor Hernandez | Body | his ribs won't let him hurry |  |
+| 100-16.3.p08.600.004 | Ben Bukowski | Acts | goes over the rail one-handed, scoops up the compass and walks him in on the traffic side | 100-20 Victor Hernandez |
+| 100-16.3.p08.500.003 | Ben Bukowski | Relationship | takes the side the cars are on | 100-20 Victor Hernandez |
+| 100-16.3.p08.600.005 | Ben Bukowski | Acts | crouches on the spot the way he used to jump, and hops the usual couple of feet: "Shoe." |  |
+| 100-66.3.p08.600.007 | Dr. Ryu Matsuda | Acts | glances at Ahdia and says nothing | 100-16 Ben Bukowski |
+| 100-16.3.p08.200.001 | Ben Bukowski | Fact | decides, wrongly, that Ryu is laughing at him | 100-66 Dr. Ryu Matsuda |
+| 100-16.3.p08.500.004 | Ben Bukowski | Relationship | trusts him less | 100-66 Dr. Ryu Matsuda |
+| 100-2.3.p08.200.001 | Ruth Carter | Fact | never had a power to get back |  |
+| 100-2.3.p08.600.008 | Ruth Carter | Acts | goes first: "I just heard all of you sound like yourselves." | 510-1 The Go Squad |
+| 100-12.3.p08.600.010 | Ahdia Bacchus | Acts | says she was asleep and missed it, and asks what it was like | 510-1 The Go Squad |
+| 100-16.3.p08.240.002 | Ben Bukowski | Mind | "You know when you miss a stair? It was that, backwards. The stair was there." |  |
+| 100-20.3.p08.240.003 | Victor Hernandez | Mind | "Nothing hurt. That whole day, and then nothing hurt." |  |
+| 100-12.3.p08.600.011 | Ahdia Bacchus | Acts | "I'd love the credit. It wasn't me." | 510-1 The Go Squad |
+| 100-2.3.p08.600.009 | Ruth Carter | Acts | "Okay," the way she says it to patients who've quit smoking; takes Ahdia's drink | 100-12 Ahdia Bacchus |
+| 100-2.3.p08.500.003 | Ruth Carter | Relationship | still doesn't believe her, and is easy with her anyway | 100-12 Ahdia Bacchus |
+| 100-20.3.p08.600.010 | Victor Hernandez | Acts | leaves a hand on her shoulder a second longer than he needs | 100-12 Ahdia Bacchus |
+| 100-20.3.p08.500.007 | Victor Hernandez | Relationship | still doesn't believe her, and leaves the hand there | 100-12 Ahdia Bacchus |
+| 100-P9.3.p08.200.001 | Diana (Ahdia Prime) | Fact | she is the cause they talk around: not named, and she does nothing (B-0843); nobody there knows |  |
+
+## Move 8, villains: cleared, not ratified
+
+Story time T5.2920.050 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; two in the morning, which night isn't stated.
+
+1. Two in the morning, an all-night laundromat under some flats. A hotel housekeeper and a cab driver, strangers, are trying to fold a fitted sheet and can't. They laugh. Eidolon comes in. What brings him isn't fear.
+   Known by: Eidolon.
+2. He reaches for the laugh the way he once took in every colour, and gets none of it. Fear is the only thing he knows how to take. He thinks it's the sheet that makes the laugh.
+   Known by: Eidolon.
+3. They ball it up and laugh again over the second one. Only the driver's old dog lifts its head, looks at nothing for a while, and settles.
+   Known by: Eidolon.
+4. He keeps clear of the hand holding out a crust to the dog. He remembers a man with no fear in him at all, and that it was restful to be near.
+   Known by: Eidolon.
+5. They go home. He's still hungry, and now it's for something he can't eat.
+   Known by: Eidolon.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-P39.3.p08.600.001 | The hotel housekeeper folding a sheet at the laundromat | Acts | tries to fold a fitted sheet with a stranger, can't, and laughs | 100-P36 The cab driver folding a sheet at the laundromat |
+| 100-P36.3.p08.600.001 | The cab driver folding a sheet at the laundromat | Acts | tries to fold a fitted sheet with a stranger, can't, and laughs | 100-P39 The hotel housekeeper folding a sheet at the laundromat |
+| 195-P4.3.p08.100.001 | Eidolon | On the page | comes into the all-night laundromat; what brings him isn't fear | 410-P31 The all-night laundromat |
+| 195-P4.3.p08.600.003 | Eidolon | Acts | reaches for the laugh the way he once took in every colour, and gets none of it | 195-P1 The whole being Eidolon is torn from |
+| 195-P4.3.p08.200.005 | Eidolon | Fact | fear is the only thing he knows how to take; he thinks the sheet makes the laugh |  |
+| 195-P7.3.p08.600.001 | The cab driver's old dog | Acts | lifts its head, looks at nothing for a while, and settles | 195-P4 Eidolon |
+| 195-P4.3.p08.600.004 | Eidolon | Acts | keeps clear of the hand holding out a crust to the dog | 100-P36 The cab driver folding a sheet at the laundromat |
+| 195-P4.3.p08.620.009 | Eidolon | Knows | remembers a man with no fear in him at all, and that it was restful to be near | 100-22 Dr. Jericho |
+| 195-P4.3.p08.500.001 | Eidolon | Relationship | found him restful to be near | 100-22 Dr. Jericho |
+| 195-P4.3.p08.240.003 | Eidolon | Mind | still hungry, now for something he can't eat |  |
 
 ## Not coded
 

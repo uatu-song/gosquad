@@ -107,6 +107,7 @@ On record between the two themselves: 8 lines from Book 1's pages, 3 from Joe's 
 - [Book 3] B-0828 (changed in part by B-0829, holding idea): A maybe: move 5, squad is the two of them talking about Leta. Joe: "I'm at a loss for move 5 / maybe 5 is between Tess and Ahdia about Leta."
 - [Book 3] B-0829 (changed in part by B-0830): They talk at the strip club, where Tess is the bouncer that night and not dancing. Joe: "at the strip club. Tess is there but she's not dancing; she's actually the bouncer."
 - [Book 3] B-0830: "I thought you were a dancer." "That was just for Page Six, for dad." (Speakers are the Book 3 thread's reading.) Joe: ""I thought you were a dancer." "That was just for Page Six, for dad.""
+- [Book 3] [the squad] B-0843 (changed in part by B-0844): A maybe: they finally talk about the truck night and how they all suddenly got their powers back. Joe: "move 8--the question is to justify Diana in this scene and the trick being she's not mentioned in the narrative. Maybe they're finally talking about the truck night and how they all suddenly got their powers back. So in ..."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

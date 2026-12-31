@@ -23,6 +23,10 @@ On record between the two themselves: 0 lines from Book 1's pages, 1 from Joe's 
 - [Book 4] [the squad] B-0107 (series): He eventually joins, not in Book 2 and not in the book after it. Joe: "He's not the main character. He's a developing one. He will eventually join the squad, not even in the next book."
 - [Book 3] [the squad] B-0842: The TV call keeps seeding his joining the squad, not in this book, longer down the line. Joe: "How about: Korede needs a place to stay (no parents, it's just the two of them). Leah, who lives at the penthouse, invites him to come over whenever he wants when they're last together, he's welcome. He takes her up on i..."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 7, squad, sentence 8: Korede Owolowo puts every screw back and leaves her a note; it doesn't say he fixed anything
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/arcs/Korede_Arc_Tracker.md:481: RL-0359, Korede Owolowo's side: Knew her as academy owner first

@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (12)
+## Rulings (16)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,6 +18,10 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P2.3.r00.900.010 | B-0829, changed in part by B-0830 | Ruled | Move 5, squad, between Tess and Ahdia about Leta, is at the strip club. Tess is there but she is not dancing; she is actually the bouncer. | Tess Whitford, Ahdia Bacchus, The strip club where Tess works |
 | 100-P2.3.r00.900.011 | B-0835 | Ruled | Move 6, squad: Leah, coming from her moment with Leta and Korede, in her Beetle driving. A maybe of Joe's: she is feeling PTSD from being detained and abused, which Joe calls legitimate. How it ties to Eidolon is left to the agent to try. | Leah Turner, Eidolon, Korede Owolowo, Leah is rounded up and held, Leah's old Beetle |
 | 100-P2.3.r00.900.012 | B-0842 | Ruled | Setting for move 7, squad (7 d3). Korede needs a place to stay: no parents, it is just him and Leta. Leah, who lives at the penthouse, invites him when they are last together to come over whenever he wants. He takes her up on it sooner than she expects and no one is home. The TV won't play anything but is blinking or signaling. He fixes it, and it is Bourn and Ryu expecting Ahdia. An awkward moment built for cringe and laughs, which also continues seeding Korede's Go Squad membership, not in this book, longer down the line. | Korede Owolowo, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, Leah Turner, Director Harriet Bourn, Dr. Ryu Matsuda, The penthouse TV |
+| 100-P2.3.r00.900.013 | B-0846, changed in part by B-0847 | Ruled | Leta's concern in Book 3: the issues won't trend forever. It is popular now to be socially just; then it will become an easy punching bag again. She is determined not to let that happen, and she pays for it. Webb kills her eventually (B-0783). | Officer Webb |
+| 100-P2.3.r00.900.014 | B-0847, changed in part by B-0848 | Ruled | Move 9, squad (9 f4): Leta's concern (B-0846) is what she is pushing here. They are discussing the fact that Webb is being reinstated and that they can't stop fighting. Leta says she knows 'why they are' (Joe's words; whether this means who they are is being asked) and that she needs them more than ever. She asks if anyone has seen Tess: she hasn't seen her since the truck night and thinks Tess is avoiding her. Tess is. | Tess Whitford, Officer Webb, The truck full of ordnance |
+| 100-P2.3.r00.900.015 | B-0848, changed in part by B-0851 | Ruled | Joe edited the message: Leta says she knows WHO they are, and she needs them more than ever. Rest as B-0847: they are discussing that Webb is being reinstated and that they can't stop fighting; she asks if anyone has seen Tess, whom she hasn't seen since the truck night and thinks is avoiding her; Tess is. Changes B-0396 (Leta did not know who the squad are) and goes past move 4's hint: here she says it. | Tess Whitford, The Go Squad, Officer Webb, The truck full of ordnance |
+| 100-P2.3.r00.900.016 | B-0851 | Ruled | Place for move 9, squad: Leta invites them to a pool hall. (Joe's 'idk'.) | The pool hall |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

@@ -12,3 +12,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 
 - B-0396: She does not know who they are. Joe: "maintain that Leta and Korede do not know about their Go Squad identities. Leta's motivation is to get Intel that could be useful for the protest organizing."
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] [the squad] B-0848 (changed in part by B-0851): She says she knows who they are, and she needs them more than ever. Joe: "Yeah. They're discussing the fact that Webb is being reinstated and that they can't stop fighting. She says she knows who they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since th..."
+- [Book 3] [the squad] B-0851: She invites them to a pool hall. Joe: "idk. she invites them to a pool hall"
+

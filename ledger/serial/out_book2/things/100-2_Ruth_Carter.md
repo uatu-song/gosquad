@@ -132,7 +132,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: sits out 28 moves, forced in at 29, last check at 35; Joe has her returning at 29 and making the call at the end; it stood for what Firas left them, and what frees her is Firas. | Book 2: White's a1 rook |
 | 100-2.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: its one quiet step is the last move; Joe's ending is Ruth tucking Ahdia in. | Book 2: White's h-pawn |
 
-## Rulings (146)
+## Rulings (147)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -273,15 +273,16 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.135 | B-0674 | Ruled | Worded by Claude, approved by Joe ('yup'). The team can reach two drones: Tess's and Ryu's. Ahdia's is wherever she is, so the squad never have it. Tess's goes from Tess to Ruth (30) to Leah (34); from the command center Leah uses it to find Eidolon and send Ruth, Tess, Victor and Ben into the lab. Ryu's stays with him in his lab, where he builds the interface. The interface needs a drone at each end, his and the one in the lab with Ruth; reaching Eidolon burns out both. After the lab they have none: Leah is blind, Ryu is cut off, the squad run. Fixes the count asked for in B-0657 and B-0658 ('one drone'). | Translocation (FAERIS), Ahdia Bacchus, The Go Squad, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, Eidolon, Event: The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns out both drones |
 | 100-2.2.r00.900.136 | B-0675 | Ruled | Approved by Joe ('sure why not'), worded by Claude, after the reader said the capture repeats the arena rescue. Victor carries out the vapor strike (27) already beaten from the morning, and it finishes him; he goes down in the street and Whitford's side closes in (28). Then Ruth walks in with Leah (29), and the first thing she does is what she could not do that morning: she gets on her knees and treats him. No capture and no rescue. Ruth's return is the event of that stretch. SETUP: Ruth unable to treat Victor at her lowest point (22). PAYOFF: the doctor who backed into a corner puts him on his feet (29). | Victor Hernandez, Leah Turner, Chief John Whitford, The arena parking structure, Eidolon as a mist, what FAERIS can detect, Event: Ruth walks in with Leah, who is limping, and gets on her knees and treats Victor, Event: Victor, already beaten that morning, goes down in the street after his strike on Eidolon, and Whitford's side closes in |
 | 100-2.2.r00.900.137 | B-0676 | Ruled | Joe moves on to Book 3: Book 2 is in good enough shape. The scaffold (FEAR_RESPONSE_STORY.md) and the rulings through B-0675 stand as the working state. Left undecided by Joe at this point: Ben's late moment (Claude's lab suggestion, unanswered), Korede at the night march, the order of Ruth's freeing and giving, and the shots for 25 to 36. | Ben Bukowski, Korede Owolowo |
-| 100-2.2.r00.900.138 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.139 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.140 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.141 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.142 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.143 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.144 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.145 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.146 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r00.900.138 | B-0850, series | Ruled | Ruth probably doesn't work as an ER doctor anymore. She doesn't need to, now that she is basically being funded by Ahdia and CADENS. (Joe's 'probably'.) | Ahdia Bacchus, CADENS, The hospital where Ruth works |
+| 100-2.2.r00.900.139 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.140 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.141 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.142 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.143 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.144 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.145 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.146 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.147 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## First draft, only holding a place, counted apart (71)
 

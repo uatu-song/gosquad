@@ -32,4 +32,4 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 - B-0676: Joe moves on to Book 3: Book 2 is in good enough shape. The scaffold (FEAR_RESPONSE_STORY.md) and the rulings through B-0675 stand as the working state. Left undecided by Joe at this point: Ben's late moment (Claude's lab suggestion, unanswered), Korede at the night march, the order of Ruth's freeing and giving, and the shots for 25 to 36.
 - OG-0019: Book 3: Ruth tells the team Ahdia's secret.
 
-8 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
+9 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

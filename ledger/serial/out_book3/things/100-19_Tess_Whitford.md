@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (36)
+## Rulings (38)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -41,7 +41,9 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-19.3.r00.900.033 | B-0828, changed in part by B-0829, holding idea | Ruled | A maybe of Joe's, after being at a loss for it: move 5, squad is between Tess and Ahdia, about Leta. No place given; the players pick one (Claude's call, told to Joe). | Ahdia Bacchus, Leta Owolowo |
 | 100-19.3.r00.900.034 | B-0829, changed in part by B-0830 | Ruled | Move 5, squad, between Tess and Ahdia about Leta, is at the strip club. Tess is there but she is not dancing; she is actually the bouncer. | Ahdia Bacchus, Leta Owolowo, The strip club where Tess works |
 | 100-19.3.r00.900.035 | B-0830 | Ruled | Two lines of Joe's for move 5, squad at the strip club: "I thought you were a dancer." "That was just for Page Six, for dad." Speakers read by Claude as Ahdia, then Tess. | Ahdia Bacchus, The strip club where Tess works, Page Six, Chief John Whitford |
-| 100-19.3.r00.900.036 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.036 | B-0847, changed in part by B-0848 | Ruled | Move 9, squad (9 f4): Leta's concern (B-0846) is what she is pushing here. They are discussing the fact that Webb is being reinstated and that they can't stop fighting. Leta says she knows 'why they are' (Joe's words; whether this means who they are is being asked) and that she needs them more than ever. She asks if anyone has seen Tess: she hasn't seen her since the truck night and thinks Tess is avoiding her. Tess is. | Leta Owolowo, Officer Webb, The truck full of ordnance |
+| 100-19.3.r00.900.037 | B-0848, changed in part by B-0851 | Ruled | Joe edited the message: Leta says she knows WHO they are, and she needs them more than ever. Rest as B-0847: they are discussing that Webb is being reinstated and that they can't stop fighting; she asks if anyone has seen Tess, whom she hasn't seen since the truck night and thinks is avoiding her; Tess is. Changes B-0396 (Leta did not know who the squad are) and goes past move 4's hint: here she says it. | Leta Owolowo, The Go Squad, Officer Webb, The truck full of ordnance |
+| 100-19.3.r00.900.038 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

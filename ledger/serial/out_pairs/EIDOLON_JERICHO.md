@@ -10,6 +10,10 @@ On record between the two themselves: 0 lines from Book 1's pages, 5 from Joe's 
 - B-0198: Jericho is the one who gives his name. Joe: "finding Eidolon is something I can't actually imagine, especially if Ben's just following the money. Remember, it's Jericho who shares the name of the entity and what is known about them."
 - B-0664 (series): Jericho uses him to incapacitate CADENS and find Mother FAERIS (working theory). Joe: "Jericho discovers Mother FAERIS by incapacitating CADENS. Just a working theory to hold"
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 8, villains, sentence 4: Eidolon found him restful to be near
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/arcs/Rahs_Jericho_Arc_Tracker.md:314: RL-0434, Dr. Jericho's side: Controls Eidolon through equipment

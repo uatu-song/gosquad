@@ -11,4 +11,4 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 - AR-0814 (filed before the split: Book 4 or 5): While Ahdia is lost, Diana (Ahdia-Prime) is the team's Ahdia, with a better handle on the powers.
 - Y-0078 (filed before the split: Book 4 or 5): Book 4 opens on Prime standing over Ahdia
 
-48 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
+49 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

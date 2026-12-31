@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (13)
+## Rulings (16)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,7 +18,10 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 180-1.3.r00.900.010 | B-0805 | Ruled | Move 2, squad is the morning after the night Book 2 ends: the whole team at the penthouse, called by Ruth's text, to talk about what she learned about Ahdia, Exile Island. Book 3 gets to it immediately. Claude's reading of 'the morning after the night after the end of book 2': the morning after that night. Claude's change to the villains' side so the police board can be mentioned: Whitford's offer of the seat reaches Tess before the meeting. | Ruth Carter, Ahdia Bacchus, Ahdia's penthouse, Tess Whitford, Chief John Whitford, Exile Island |
 | 180-1.3.r00.900.011 | B-0823, changed in part by B-0824 | Ruled | The squad backs Tess by being the family she wants, not the family she has. Tess is not going to dinner and is not even answering her father. She wants nothing to do with him; the only thing she does with him is try to gather intel, and even that she doesn't want to do. Victor's roof plan, invented by a player, is out (Claude's reading, told to Joe), as is any scheme built on her going near her father. | Chief John Whitford |
 | 180-1.3.r00.900.012 | B-0830 | Ruled | Two lines of Joe's for move 5, squad at the strip club: "I thought you were a dancer." "That was just for Page Six, for dad." Speakers read by Claude as Ahdia, then Tess. | Chief John Whitford |
-| 180-1.3.r00.900.013 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.013 | B-0846, changed in part by B-0847 | Ruled | Leta's concern in Book 3: the issues won't trend forever. It is popular now to be socially just; then it will become an easy punching bag again. She is determined not to let that happen, and she pays for it. Webb kills her eventually (B-0783). | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.014 | B-0847, changed in part by B-0848 | Ruled | Move 9, squad (9 f4): Leta's concern (B-0846) is what she is pushing here. They are discussing the fact that Webb is being reinstated and that they can't stop fighting. Leta says she knows 'why they are' (Joe's words; whether this means who they are is being asked) and that she needs them more than ever. She asks if anyone has seen Tess: she hasn't seen her since the truck night and thinks Tess is avoiding her. Tess is. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.015 | B-0848, changed in part by B-0851 | Ruled | Joe edited the message: Leta says she knows WHO they are, and she needs them more than ever. Rest as B-0847: they are discussing that Webb is being reinstated and that they can't stop fighting; she asks if anyone has seen Tess, whom she hasn't seen since the truck night and thinks is avoiding her; Tess is. Changes B-0396 (Leta did not know who the squad are) and goes past move 4's hint: here she says it. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.016 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

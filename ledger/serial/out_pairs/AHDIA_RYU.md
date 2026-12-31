@@ -120,6 +120,8 @@ On record between the two themselves: 35 lines from Book 1's pages, 15 from Joe'
 - [Book 3] B-0809: She gives him up to the team as the one who knew. Joe: "3. There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised / 4. She doesn't say anything because the call eventually led to the squad getting ripped off. Leah may just assume that's how it..."
 - [Book 3] [the squad] B-0809: No one is surprised that he knew. Joe: "3. There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised / 4. She doesn't say anything because the call eventually led to the squad getting ripped off. Leah may just assume that's how it..."
 - [Book 3] B-0822: Ryu, the FAERIS wrangler, smuggled her a spare FAERIS. Joe: ""Where'd you get the spare FAERIS? We could have used one last night!" Ryu is like the FAERIS wrangler-he smuggled her one but it does little to excuse it."
+- [Book 3] B-0844 (changed in part by B-0845): An intimate moment, mostly awkward flirting, that the others interrupt. Joe: "I think since Ryu is involved, it could start with an intimate moment between the two of them (obviously not overt and mostly awkward flirting) that gets interrupted by the others. The temptation is the penthouse but I t..."
+- [Book 3] B-0845: It happens at the place of the truck night. Joe: "One makes the most sense, I guess."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
@@ -127,6 +129,12 @@ On record between the two themselves: 35 lines from Book 1's pages, 15 from Joe'
 - (not ratified) RUN move 2, squad, sentence 2: Ahdia Bacchus gives him up to the team
 - (not ratified) RUN move 2, squad, sentence 4: Dr. Ryu Matsuda smuggled her the spare FAERIS
 - (not ratified) RUN move 2, squad, sentence 4: Dr. Ryu Matsuda smuggled her the spare FAERIS; it does little to excuse it
+- (not ratified) RUN move 7, squad, sentence 5: Dr. Ryu Matsuda flustered at being asked if he's the boyfriend; stung that she went out without telling him
+- (not ratified) RUN move 8, squad, sentence 2: Ahdia Bacchus turns up and gives him Korede's note word for word
+- (not ratified) RUN move 8, squad, sentence 2: Ahdia Bacchus "So this one's just for me." She takes hold of the knot
+- (not ratified) RUN move 8, squad, sentence 2: Ahdia Bacchus flirts with him over the tie
+- (not ratified) RUN move 8, squad, sentence 2: Dr. Ryu Matsuda "I could also call when it isn't—" and doesn't finish
+- (not ratified) RUN move 8, squad, sentence 2: Dr. Ryu Matsuda starts to ask if he can call for no reason
 
 ## The old 19-chapter Book 2 draft, since set aside
 

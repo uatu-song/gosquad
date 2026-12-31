@@ -168,6 +168,10 @@
 100	P33	fallenmarcher		The marcher who goes down in the crush
 100	P34	lieutenant		The police lieutenant whose shift was pulled off the hall
 100	P35	sealstaffer		The staffer who takes the lieutenant's sealed statement
+100	P36	cabdriver		The cab driver folding a sheet at the laundromat
+100	P37	dogguard		The TRIOMF guard minding somebody's dog
+100	P38	dryowner		The dry cleaner's owner who serves Webb
+100	P39	housekeeper		The hotel housekeeper folding a sheet at the laundromat
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -250,6 +254,7 @@
 190	P26	shieldpeople		The followers who shield Kain (dropped)
 190	P27	counterpro		Kain's counter-protesters
 190	P28	truckcrew		The driver and the goons on Kain's truck
+190	P29	drycustomers		The customers at the dry cleaner's
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -264,6 +269,7 @@
 195	P4	eidolon	CHR-EIDOLON	Eidolon
 195	P5	helminth	CHR-HELMINTH	The Helminth
 195	P6	eidolonmist		Eidolon as a mist, what FAERIS can detect
+195	P7	cabdog		The cab driver's old dog
 210	1	drone	ITM-FAERIS-DRONE	FAERIS drone (the unit that tracks Ahdia)
 210	2	faeris	FAERIS SEC-FAERIS MEC-FAERIS	FAERIS
 210	3	playback		FAERIS holographic playback
@@ -499,6 +505,9 @@
 330	P15	deskphone		The desk phone in the room where Leah is held
 330	P16	leahvoicemail		Leah's voicemail to Ahdia
 330	P17	eidolonrec		The FAERIS recording and analysis of Eidolon
+330	P18	leahkey		Leah's spare key to the penthouse
+330	P19	ryucompass		Ryu's compass
+330	P20	tienote		Korede's note about the TV call
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -559,6 +568,7 @@
 340	P9	letajacket		Leta's jacket
 340	P10	changeclothes		The clothes Ahdia would have brought the squad (replaced)
 340	P11	tshirts		The t-shirts under the squad's gear
+340	P12	nameplate		Webb's nameplate
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags
@@ -821,6 +831,10 @@
 410	P25	courthouse		The courthouse
 410	P26	cityhall		City hall
 410	P27	stripclub		The strip club where Tess works
+410	P28	poolhall		The pool hall
+410	P29	churchhall		The church hall where Leta thanks the marchers
+410	P30	drycleaner		The dry cleaner's
+410	P31	laundromat		The all-night laundromat
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment

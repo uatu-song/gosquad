@@ -93,6 +93,11 @@ On record between the two themselves: 3 lines from Book 1's pages, 0 from Joe's 
 - [Book 3] B-0817 (changed in part by B-0818, holding idea): A maybe: he shows no reaction because he agrees with her and might do the same or more in her place. Joe: "Ben's no reaction could be him thinking he actually agrees with her and he'd maybe do the same or more if he were in her shoes."
 - [Book 3] [the squad] B-0821: The team focuses on her lying. Joe: "I think it makes sense that's what the team focuses on. Does Ahdia explain how she got a camera crew up there? She's using FAERIS' field adaptive capabilities in... unconventional ways."
 - [Book 3] [the squad] B-0824 (changed in part by B-0825): They confront her about the absurdity of it; that is the focus of the penthouse meeting. Joe: "We're still on move 2 with that? The focus is the confrontation with Ahdia about the absurdity. Why is that agent doing too much?"
+- [Book 3] [the squad] B-0843 (changed in part by B-0844): A maybe: they finally talk about the truck night and how they all suddenly got their powers back. Joe: "move 8--the question is to justify Diana in this scene and the trick being she's not mentioned in the narrative. Maybe they're finally talking about the truck night and how they all suddenly got their powers back. So in ..."
+
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 8, squad, sentence 3: Ben Bukowski interrupts: "You lost, man?"
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

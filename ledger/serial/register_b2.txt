@@ -395,3 +395,17 @@ sealstaffer|100|The staffer who takes the lieutenant's sealed statement||
 stripclub|410|The strip club where Tess works||strip club
 pagesix|740|Page Six||Page Six
 chainsaw|740|Chainsaw Man||Chainsaw Man
+dryowner|100|The dry cleaner's owner who serves Webb||
+housekeeper|100|The hotel housekeeper folding a sheet at the laundromat||
+cabdriver|100|The cab driver folding a sheet at the laundromat||
+dogguard|100|The TRIOMF guard minding somebody's dog||
+drycustomers|190|The customers at the dry cleaner's||
+cabdog|195|The cab driver's old dog||
+drycleaner|410|The dry cleaner's||
+laundromat|410|The all-night laundromat||
+churchhall|410|The church hall where Leta thanks the marchers||
+poolhall|410|The pool hall||pool hall
+leahkey|330|Leah's spare key to the penthouse||
+tienote|330|Korede's note about the TV call||
+ryucompass|330|Ryu's compass||
+nameplate|340|Webb's nameplate||

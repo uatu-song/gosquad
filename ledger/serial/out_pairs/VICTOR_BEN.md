@@ -103,6 +103,11 @@ On record between the two themselves: 4 lines from Book 1's pages, 5 from Joe's 
 - T5.2110.050 Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta (Book 2, M21:10-11)
 - T5.2110.052 Tess brings Victor and Ben home bloody, and Ruth cannot help them (Book 2, M22:5-9)
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 8, squad, sentence 4: Ben Bukowski goes over the rail one-handed, scoops up the compass and walks him in on the traffic side
+- (not ratified) RUN move 8, squad, sentence 4: Ben Bukowski takes the side the cars are on
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - canon/characters/Ben_Bukowski.md:53: RL-0021, Ben Bukowski's side: catering pair (ch21);

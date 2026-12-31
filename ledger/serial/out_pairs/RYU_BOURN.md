@@ -38,6 +38,11 @@ On record between the two themselves: 6 lines from Book 1's pages, 2 from Joe's 
 - T5.2010.060 Geneva's speech, up to the turn toward the wings (Book 2, H:1-7)
 - T5.2010.100 Geneva is shot, and this time it holds (Book 2, W:8-9)
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 7, squad, sentence 7: Dr. Ryu Matsuda thinks he's hung up and asks if his tie was straight
+- (not ratified) RUN move 7, squad, sentence 7: Director Harriet Bourn tells him it was straight and he's still on, then ends the call herself
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - canon/characters/Harriet_Bourn.md:42: RL-0079, Director Harriet Bourn's side: "Dr. Ryu," "doctor." A single degree of her attention silences him (ch15).

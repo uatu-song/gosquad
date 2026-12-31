@@ -170,6 +170,10 @@ cleared 7 | T5.2910.030 | passed the board; Joe: "it passed, no? Move onto 5" (B
 7.6 korede fact | slapping rust off his jeans, he misses the hint | leta
 7.6 leah act | says goodnight a little too quickly | leta
 7.6 leah bond | leaves quickly after the hint | leta
+7.7 leah act | tells him to come by the penthouse whenever he wants, and gives him her spare key (the key is the players', not Joe's) | korede
+7.7 leahkey on | from Leah to Korede | korede
+7.7 leah bond | welcomes him to the penthouse and gives him her key | korede
+7.4 churchhall on | Leta thanks the marchers there | leta
 cleared 8 | T5.2920.030 | passed the board; Joe: "it passed, no? Move onto 5" (B-0834), not ratified; the march is still fresh
 8.1 secdef act | calls her on the direct line and brings up the frightened crowd at the march | bourn
 8.2 secdef act | implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office; means to hint and as good as announces it | bourn
@@ -182,7 +186,7 @@ cleared 8 | T5.2920.030 | passed the board; Joe: "it passed, no? Move onto 5" (B
 8.3 mack act | is in the room and hears it all | bourn
 8.4 secdef feel | struck by what fear did to thousands of people with nobody giving an order; thinks it was a crowd panicking
 8.4 secdef fact | doesn't know Eidolon exists | eidolon
-cleared 9 | T5.2910.040 | passed the board (B-0834), not ratified; a night after the penthouse meeting, the exact night isn't stated
+cleared 9 | T5.2910.040 | passed the board (B-0834), not ratified; the same night as the TV call, by the players' placing, not Joe's; the exact night isn't stated
 9.1 tess on | on the door of the strip club, at night | stripclub
 9.1 ahdia on | turns up at the strip club in a coat and slippers | stripclub
 9.1 ahdia body | her hands shake until she gets them into her pockets
@@ -238,3 +242,85 @@ cleared 12 | T5.2920.040 | passed the board (B-0834), not ratified; a night or t
 12.3 eidolon fact | doesn't know the Secretary exists | secdef
 12.4 eidolon body | left hungry, and smaller than he was
 12.4 eidolon fact | nobody feels him go
+cleared 13 | T5.2910.040 | passed the board (B-0834), not ratified; the same night as the strip club scene, by the players' placing, not Joe's
+13.1 korede on | takes the bus to the penthouse; nobody's home | penthouse
+13.1 dogguard on | with a rifle, minding somebody's dog outside a shop | triomf
+13.1 leta on | at a meeting that night
+13.1 tess on | at work that night | stripclub
+13.2 penttv fact | black, with a light blinking
+13.2 korede act | opens the TV up, puts the screws in a saucer in order, and fixes it | penttv
+13.3 ryu act | "Hi. You look tired. In a good way." He is expecting Ahdia | korede
+13.3 bourn on | on the call behind Ryu | penttv
+13.3 korede act | tells him nobody's home but the call's fixed; it was ringing, not broken | ryu
+13.4 ryu fact | takes him for a repairman | korede
+13.4 korede act | asks if Bourn is his mom | ryu
+13.5 korede act | asks if he is the boyfriend | ryu
+13.5 ryu act | "No." Too fast. "It hasn't been discussed." | korede
+13.5 ryu know | sees her slippers are gone: she went out and didn't tell him | ahdia
+13.5 ryu bond | flustered at being asked if he's the boyfriend; stung that she went out without telling him | ahdia
+13.5 ahdiarobe on | the slippers are gone from the penthouse | ahdia
+13.6 bourn act | "No message." | korede
+13.6 ryu act | leaves a message anyway and won't give his name: somebody called, she'll know who | korede
+13.6 ryu bond | won't give his name | korede
+13.7 ryu act | thinks he's hung up and asks if his tie was straight | bourn
+13.7 bourn act | tells him it was straight and he's still on, then ends the call herself | ryu
+13.7 ryutie on | straight, for the call | ryu
+13.7 korede act | gives him a thumbs-up | ryu
+13.8 korede act | puts every screw back and leaves her a note; it doesn't say he fixed anything | ahdia
+13.8 tienote on | "Somebody called. You'll know who. Tie was straight." | ahdia
+13.8 korede setup | seeds his joining the squad (Joe: "not this book, longer down the line") | squad
+cleared 14 | T5.2920.045 | passed the board (B-0834), not ratified; a few mornings after the march
+14.1 webb on | at the dry cleaner's for his uniform, there since before his leave | drycleaner
+14.1 triomf on | rifles on the corner outside | drycleaner
+14.2 drycustomers act | one steps aside and finds something to read on the wall | webb
+14.2 dryowner act | doesn't ask his name or for his ticket, and charges him nothing | webb
+14.2 webb fact | takes fear for good service | dryowner
+14.3 webb act | tells her, kindly, that the bad nights are over, and checks every pocket in front of her | dryowner
+14.3 dryowner body | keeps both hands flat on the counter
+14.4 webb act | pins his nameplate on at her mirror; the reader gets it backwards: WEBB
+14.4 nameplate on | read backwards in the mirror | webb
+14.5 webb act | holds the door for the next customer, who waits until he's gone | drycustomers
+cleared 15 | T5.2910.050 | passed the board (B-0834), not ratified; an evening after the TV call, the exact day isn't stated
+15.1 ryu on | on a street near city hall, at the spot where the truck stopped | cityhall
+15.1 ryucompass use | laid on the asphalt; says north, every time | ryu
+15.2 ahdia act | turns up and gives him Korede's note word for word | ryu
+15.2 tienote on | she knows it by heart | ahdia
+15.2 ryutie on | crooked tonight | ryu
+15.2 ahdia act | "So this one's just for me." She takes hold of the knot | ryu
+15.2 ahdia bond | flirts with him over the tie | ryu
+15.2 ryu act | "I could also call when it isn't—" and doesn't finish | ahdia
+15.2 ryu bond | starts to ask if he can call for no reason | ahdia
+15.3 ben act | interrupts: "You lost, man?" | ahdia
+15.3 ben act | shakes his hand, a beat short | ryu
+15.3 ben bond | a beat short with him | ryu
+15.4 victor body | his ribs won't let him hurry
+15.4 ben act | goes over the rail one-handed, scoops up the compass and walks him in on the traffic side | victor
+15.4 ben bond | takes the side the cars are on | victor
+15.6 ben act | crouches on the spot the way he used to jump, and hops the usual couple of feet: "Shoe."
+15.6 ryu act | glances at Ahdia and says nothing | ben
+15.6 ben fact | decides, wrongly, that Ryu is laughing at him | ryu
+15.6 ben bond | trusts him less | ryu
+15.7 ruth fact | never had a power to get back
+15.7 ruth act | goes first: "I just heard all of you sound like yourselves." | squad
+15.8 ahdia act | says she was asleep and missed it, and asks what it was like | squad
+15.8 ben feel | "You know when you miss a stair? It was that, backwards. The stair was there."
+15.8 victor feel | "Nothing hurt. That whole day, and then nothing hurt."
+15.9 ahdia act | "I'd love the credit. It wasn't me." | squad
+15.9 ruth act | "Okay," the way she says it to patients who've quit smoking; takes Ahdia's drink | ahdia
+15.9 ruth bond | still doesn't believe her, and is easy with her anyway | ahdia
+15.9 victor act | leaves a hand on her shoulder a second longer than he needs | ahdia
+15.9 victor bond | still doesn't believe her, and leaves the hand there | ahdia
+15.9 diana fact | she is the cause they talk around: not named, and she does nothing (B-0843); nobody there knows
+withdrawn 15.5 | Ruth probably no longer works as a clinician (B-0850), so her arriving off a shift comes out. New wording is coming
+withdrawn 15.10 | Ruth probably no longer works as a clinician (B-0850), so "I'm on at six" comes out. New wording is coming
+cleared 16 | T5.2920.050 | passed the board (B-0834), not ratified; two in the morning, which night isn't stated
+16.1 housekeeper act | tries to fold a fitted sheet with a stranger, can't, and laughs | cabdriver
+16.1 cabdriver act | tries to fold a fitted sheet with a stranger, can't, and laughs | housekeeper
+16.1 eidolon on | comes into the all-night laundromat; what brings him isn't fear | laundromat
+16.2 eidolon act | reaches for the laugh the way he once took in every colour, and gets none of it | wholebeing
+16.2 eidolon fact | fear is the only thing he knows how to take; he thinks the sheet makes the laugh
+16.3 cabdog act | lifts its head, looks at nothing for a while, and settles | eidolon
+16.4 eidolon act | keeps clear of the hand holding out a crust to the dog | cabdriver
+16.4 eidolon know | remembers a man with no fear in him at all, and that it was restful to be near | jericho
+16.4 eidolon bond | found him restful to be near | jericho
+16.5 eidolon feel | still hungry, now for something he can't eat

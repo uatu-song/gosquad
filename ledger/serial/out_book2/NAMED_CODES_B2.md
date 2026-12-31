@@ -55,6 +55,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same number
 | LOC-CALEDONIA | 410-1 | Caledonia |
 | LOC-EXILE-ISLAND | 460-P1 | Exile Island |
 | LOC-FUSION-REACTOR | 260-P1 | The mini sun |
+| LOC-HOSPITAL | 410-10 | The hospital where Ruth works |
 | LOC-KAIN-MANSION | 450-13 | Kain's mansion |
 | LOC-MCC | 440-P1 | The MCC |
 | LOC-MONTANA | 460-2 | Glacier National Park, Montana |

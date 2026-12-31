@@ -30,4 +30,6 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 - (not ratified) RUN move 4, squad, sentence 1: Leah Turner tells him she's going to save him from Victor, and offers him a ride
 - (not ratified) RUN move 4, squad, sentence 1: Korede Owolowo asks her to take him to Leta
 - (not ratified) RUN move 4, squad, sentence 3: Korede Owolowo rides with his feet up, holding the strap
+- (not ratified) RUN move 4, squad, sentence 7: Leah Turner tells him to come by the penthouse whenever he wants, and gives him her spare key (the key is the players', not Joe's)
+- (not ratified) RUN move 4, squad, sentence 7: Leah Turner welcomes him to the penthouse and gives him her key
 

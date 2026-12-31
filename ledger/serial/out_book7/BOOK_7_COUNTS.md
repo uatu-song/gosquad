@@ -13,7 +13,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 100-12 | Ahdia Bacchus | 4 |  | 48 |
+| 100-12 | Ahdia Bacchus | 4 |  | 49 |
 | 100-P1 | Korede Owolowo | 4 |  | 6 |
 
 ## 620 Abilities: trained skills
