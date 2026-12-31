@@ -2370,3 +2370,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Kain's motivation, as a line (Joe's words): "Can they still vote? Yeah? Then they leave me no choice." Dispersed, gassed or jailed protesters can still vote against him; dead ones cannot. This is his stated reason for going past the crowd weapons (B-0619) to killing (B-0618). Where the line sits is not set.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0618
+
+## 2026-12-31: The last move: Ruth, the clone factory, and Kain's human shield (B-0621)
+
+**Joe, verbatim:** "And it sets up the last move where Ruth can destroy the clone factory, but Kain uses civilians as a shield"
+
+**Ruled:** SETUP: Kain wanting the protesters dead ('Can they still vote?', B-0618, B-0620). PAYOFF: the last move, where Ruth can destroy the clone factory, but Kain uses civilians as a shield. Board (35 to 36): Ruth's rook gives check to Kain, the crowd's rook steps in front and is pinned there, and Ruth's last pawn steps at it. What Ruth does about the shield, and where the factory is, are not stated here.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-KAIN; amends B-0620
