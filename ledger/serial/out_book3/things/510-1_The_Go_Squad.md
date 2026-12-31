@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (6)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 510-1.3.r00.900.004 | B-0719 | Ruled | Ahdia is not the one who costs the squad the game on the strength of her ending. She tries rewinding time as a result of losing; the attempt follows the loss and does not cause it. Who costs the game is still not named. | Ahdia Bacchus |
 | 510-1.3.r00.900.005 | B-0720, for the Book 3 test run only, not the book | Ruled | For the beta test run only: Tess carries the move that costs the squad the game (the squad's first pawn, the catastrophic last squad move). Not a ruling for the book itself. | Tess Whitford |
 | 510-1.3.r00.900.006 | B-0756, for the Book 3 test run only, not the book | Ruled | In move 2 the Secretary of Defense is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing. The move is a phone call, or the start of him setting things in motion in response. | Ruth Carter, Tess Whitford, The Secretary of Defense |
+| 510-1.3.r00.900.007 | B-0775 | Ruled | Diana stays on the board in Book 3. She has been watching the squad from the shadows since Book 2 and even intervening without anyone's knowledge. Her moves can be impactful, mysterious, and add to the eventual final reveal. SETUP: her unseen moves. PAYOFF: the final reveal. | Diana (Ahdia Prime) |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 

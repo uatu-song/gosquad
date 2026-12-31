@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 102 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 103 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -30,7 +30,7 @@
 | 100-P2 | Leta Owolowo |  | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 1 |  |  |
-| 100-P9 | Diana (Ahdia Prime) | 6 |  | 19 |
+| 100-P9 | Diana (Ahdia Prime) | 7 |  | 19 |
 
 ## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
 
@@ -77,7 +77,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 6 | 3 | 10 |
+| 510-1 | The Go Squad | 7 | 3 | 10 |
 
 ## 710 Story: setups and payoffs
 
@@ -200,7 +200,8 @@
 - B-0769 (Book 3 test run only): TEST RUN ONLY. Move 2 mentions CR-7 and how much it costs. This is helpful exposition.
 - B-0770: The villain side isn't going to be told, by and large, to the reader side, just what's necessary for strengthening the story. (Said in answer to the board's note that moves 1 and 2 are both one person alone with a message; Joe: that's fine.)
 - B-0771: When the story does not match what the board does, find the metaphor that does work, or ask Joe. His example, for test move 2: meeting Tess's pawn can mean the Secretary is actually texting Chief Whitford, which by extension affects Tess.
-- B-0774: Diana won't make an official appearance until the credits scene.
+- B-0774 (changed in part by B-0775): Diana won't make an official appearance until the credits scene.
+- B-0775: Diana stays on the board in Book 3. She has been watching the squad from the shadows since Book 2 and even intervening without anyone's knowledge. Her moves can be impactful, mysterious, and add to the eventual final reveal. SETUP: her unseen moves. PAYOFF: the final reveal.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
