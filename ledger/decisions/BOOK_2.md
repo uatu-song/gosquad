@@ -2522,3 +2522,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** HOLDING (Joe: 'How about'): at 26 Eidolon reaches for our Ahdia in her bed (he is the hook made to get inside her, B-0604), but, twist, she is not there. She is in Libya or somewhere like it (her secret campaign; the place is not fixed, and the reader is not told where, per the withheld reveal at the book's end). Replaces the rest of the 25 to 26 holding place (B-0537, B-0539: Ahdia-Prime infected). SETUP: Ahdia's empty bed at move 17 (Leah's call rings out on it). PAYOFF: Eidolon's grab at nothing. Board: Eidolon's knight takes Ahdia's queen at 26 and is itself taken by Victor at 27.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-AHDIA; replaces B-0539; amends B-0537
+
+## 2026-12-31: Move 26 is Eidolon's scene, not Ryu's (B-0642)
+
+**Joe, verbatim:** "Which is zero tension from Ryu who knows she's not in there. I don't think it's right. I think it's Eidolon's"
+
+**Ruled:** Move 26 (B-0641) is seen from Eidolon, not from Ryu: Ryu knows she is not in there, so through him there is zero tension. Claude's suggestion of Ryu watching on his screens is rejected. SETUP: Eidolon's bodiless moving camera at move 20 (B-0473); PAYOFF: the same camera going for Ahdia's bed at 26 and finding it empty.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0641
