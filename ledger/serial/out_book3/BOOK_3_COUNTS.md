@@ -24,7 +24,7 @@
 | 100-23 | Harding Kain | 6 | 2 | 12 |
 | 100-32 | Chief John Whitford | 3 | 1 | 1 |
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 8 |
-| 100-76 | The Secretary of Defense | 4 |  | 1 |
+| 100-76 | The Secretary of Defense | 5 |  | 1 |
 | 100-P1 | Korede Owolowo |  | 4 | 5 |
 | 100-P2 | Leta Owolowo |  | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
@@ -270,7 +270,6 @@ About method, tone or the book as a whole.
 - B-0717: Who delivers the win and who costs the game must be decided ahead, not left to a random draw; these should not be surprises, at least in this version. Who they are is not yet named.
 - B-0722: The author's choices at each move are where the variety mainly comes in. On beta and test runs Joe does not want to think hard: Claude fills in the blanks itself and shows what it filled in and what the questions were.
 - B-0727: By default, the characters with the most moves in the game are the main characters.
-- B-0760: Joe's agreement with the rater on note 3 covers only 'in his own name'. He did not rule that the threat itself goes. (Claude's reading: the threat stays; only the signing in his own name is wrong for him.)
 
 ## Entries that only record beats being proposed, not counted
 

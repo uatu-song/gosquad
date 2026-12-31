@@ -71,6 +71,9 @@ def bookof(id,b):
         print(f'note: {id} was refiled in the ledger as {b}; its line in books.txt is not used')
     return b,''
 # Book-wide first draft (tags/bN_draft.txt): Joe set the laid-out moves back to a draft. Labels only; codes and rows stay as they are.
+ATT={}   # rulings whose words name nobody, tied by hand to whom they are about
+for l in open(f'{H}/tags/attach.txt'):
+    if l.strip() and l[0]!='#':ATT[l.split()[0]]=l.split()[1:]
 TESTR=set(re.findall(r'B-\d+',next(l for l in open(f'{H}/tags/b3_test.txt') if l.startswith('rulings '))))   # Joe's rulings for the test run alone
 DF=f'{H}/tags/b{N}_draft.txt';DRAFT=os.path.exists(DF);DRID=set(re.findall(r'B-\d+',re.sub(r'(?m)^#.*','',open(DF).read()))) if DRAFT else set()
 def dl(s):
@@ -181,7 +184,7 @@ def gather(N):
         if not ch:
             c=[int(x['chapter']) for x in cat[r['id']] if str(x.get('code','')).startswith(f'CH-{N}-') and str(x.get('chapter')).isdigit()]
             ch=c[0] if c else 0
-        ks=[key(c) for x in cat[r['id']] for c in codes(x)]+([key(r['code'])] if r['code'].startswith('CHR-') else [])+match(f"{r['value']} {r['field']}")+evs(r['id'])
+        ks=[key(c) for x in cat[r['id']] for c in codes(x)]+([key(r['code'])] if r['code'].startswith('CHR-') else [])+match(f"{r['value']} {r['field']}")+evs(r['id'])+ATT.get(r['id'],[])
         rul.append((r['id'],ch,scope,str(r['value']),ks,r.get('amended_by'),lb))
     for r in own:
         b,lb=bookof(r['id'],r.get('book'))
