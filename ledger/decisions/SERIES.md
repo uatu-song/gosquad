@@ -403,3 +403,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Now that Eidolon has a human avatar (B-0597), Eidolon is gendered: he/him.
 
 **Filed:** ARCS:CHR-EIDOLON; replaces B-0581
+
+## 2026-12-30: Bellatrix: same goal, a different method each book (B-0606)
+
+**Joe, verbatim:** "In book 1, Bellatrix's plan almost succeeded. In book 2, she's trying something else to achieve the same goal. That works, it's clean."
+
+**Ruled:** In Book 1 Bellatrix's plan almost succeeded (the Seed into Ahdia, Ahdia burning her life force; stopped when Firas injected her). In Book 2 she is trying something else to achieve the same goal: Eidolon as the hook (B-0604), given to Kain as backing (B-0603). SETUP: Book 1's near success. PAYOFF: Book 2's second attempt by other means.
+
+**Filed:** book-level
