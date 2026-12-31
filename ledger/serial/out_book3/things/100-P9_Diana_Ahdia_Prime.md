@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (10)
+## Rulings (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,9 +12,10 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P9.3.r00.900.004 | B-0775 | Ruled | Diana stays on the board in Book 3. She has been watching the squad from the shadows since Book 2 and even intervening without anyone's knowledge. Her moves can be impactful, mysterious, and add to the eventual final reveal. SETUP: her unseen moves. PAYOFF: the final reveal. | The Go Squad |
 | 100-P9.3.r00.900.005 | B-0790, changed in part by B-0791 | Ruled | Diana goes on the a1 rook, and her other two pieces are shared with few others or hers alone. Claude's pick of the two: c1 bishop (solo, never moves, never taken) and d1 queen (shared only with Ben). 6 moves, +52.6. She gives up the b1 knight and d2 pawn. The c1 bishop is no longer unassigned, so it is no longer Jericho's in Book 3. |  |
 | 100-P9.3.r00.900.006 | B-0791 | Ruled | Diana's three: one where the most squad share a move, one shared with the piece in the most danger on its own, and the piece Ahdia ends the book on. If the last is not a move on the board it goes in anyway as an end state. Claude's matching: b1 knight (Ahdia, Ruth, Ben, Victor, Ryu); b2 pawn (Leah's; attacked and unguarded from 13 until taken at 18); a1 rook (Ahdia's last move is on it at 26 and it stands at the end). 8 moves, +70.4. The c1 bishop goes back to Jericho, and the b2 pawn is now shared by Leah and Diana. | Ahdia Bacchus |
-| 100-P9.3.r00.900.007 | B-0792 | Ruled | Diana's 8 moves are 8 moments of her doing things without anyone knowing. On the current pieces they are moves 6, 8, 11, 19, 20, 21, 22 and 26. |  |
-| 100-P9.3.r00.900.008 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Ahdia Bacchus |
-| 100-P9.3.r00.900.009 | T-0635 | Ruled | Prime's existence is revealed at the end of Book 3. | Ahdia iterations |
-| 100-P9.3.r00.900.010 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Ahdia Bacchus, Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down |
+| 100-P9.3.r00.900.007 | B-0792, changed in part by B-0793 | Ruled | Diana's 8 moves are 8 moments of her doing things without anyone knowing. On the current pieces they are moves 6, 8, 11, 19, 20, 21, 22 and 26. |  |
+| 100-P9.3.r00.900.008 | B-0793 | Ruled | Diana has four hidden moments, not eight: moves 6, 8, 11 and 26. She keeps her three pieces, but on the shared a1 rook she steps in only on its last move, 26, the move Ahdia ends on; the others carry 19 to 22. Claude's way of cutting it, answered 'perfect.' Counted on those four, +17.0. | Ahdia Bacchus |
+| 100-P9.3.r00.900.009 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Ahdia Bacchus |
+| 100-P9.3.r00.900.010 | T-0635 | Ruled | Prime's existence is revealed at the end of Book 3. | Ahdia iterations |
+| 100-P9.3.r00.900.011 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Ahdia Bacchus, Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down |
 
 19 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
