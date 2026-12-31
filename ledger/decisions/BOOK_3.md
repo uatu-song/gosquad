@@ -1009,3 +1009,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 6, squad: Leah, coming from her moment with Leta and Korede, in her Beetle driving. A maybe of Joe's: she is feeling PTSD from being detained and abused, which Joe calls legitimate. How it ties to Eidolon is left to the agent to try.
 
 **Filed:** ARCS:CHR-LEAH, ARCS:CHR-EIDOLON
+
+## 2026-12-31: Slice of life like Chainsaw Man scenes (B-0836)
+
+**Joe, verbatim:** "I think the PGN potentially isn't the strongest in the beginning but I think there's real opportunity here to succeed in the slice of life aspect, kinda like Chainsaw Man scenes"
+
+**Ruled:** Joe thinks the chess game potentially isn't the strongest in the beginning, but sees real opportunity to succeed in the slice-of-life aspect of the opening, kind of like Chainsaw Man scenes.
+
+**Filed:** book-level; amends B-0833
