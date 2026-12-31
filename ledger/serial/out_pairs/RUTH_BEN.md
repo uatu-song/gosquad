@@ -1,6 +1,6 @@
 # Ruth Carter and Ben Bukowski
 
-On record between the two themselves: 7 lines from Book 1's pages, 3 from Joe's rulings, 2 from Book 2's first draft. Scenes together: 32 in Book 1, 17 in Book 2's first draft. Old files: 22.
+On record between the two themselves: 7 lines from Book 1's pages, 4 from Joe's rulings, 2 from Book 2's first draft. Scenes together: 32 in Book 1, 17 in Book 2's first draft. Old files: 22.
 
 ## Between them on Book 1's pages
 
@@ -24,6 +24,7 @@ On record between the two themselves: 7 lines from Book 1's pages, 3 from Joe's 
 - B-0292 (changed in part by B-0313): In the debate Ruth is against him. Joe: "okay, so what this tells me is that chapter 3 with the flashback should lead back into present day right after the go squad beat up the cops and saved the protesters, a heated debate between everyone; some on the squad f..."
 - B-0547: Either of them could know how to deal with a vapor; he offers the soldier's drill. Joe: ""Every soldier gets drilled on gas and vapor: mask up, get upwind, get clear." this could be what Ben offers too"
 - B-0546 (changed in part by B-0547, holding idea): Ruth is the likeliest to know how hazmat handles a vapor, or maybe Ben. Joe: "Ruth is still the most likely person to know how hazmat would deal with vapor. Or maybe Ben for some reason, being military (Special Forces, I believe)."
+- B-0787: Their piece totals in Book 3 are split so she has more moves and he has more points. Joe: "Can we split Ruth's totals with Ben so that she has more moves than him but fewer points?"
 
 ## Said of the whole squad, so true of these two only as part of it
 
