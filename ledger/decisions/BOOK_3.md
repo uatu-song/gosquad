@@ -281,3 +281,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The system is good enough for a beta run.
 
 **Filed:** book-level; amends B-0700
+
+## 2026-12-31: Book 3 process: the beta run uses the real cast and plot non-negotiables, and stops once sealed (B-0716)
+
+**Joe, verbatim:** "use the actual available characters and plot non-negotiables"
+
+**Ruled:** The beta run uses the actual available characters and the plot's non-negotiables. Roll it, seal the results, and stop there. (Joe, next two messages: 'Stop at the roll seal' / 'after you seal the results'.)
+
+**Filed:** book-level; amends B-0715
