@@ -31,7 +31,10 @@
     "Your ruling on the ending. Charisma high (dice 17, pushed +1, seven above the middle), the only result that counted: by your ruling it lands here, she responds to Ruth well and immediately acts.",
     [
      "Tess",
-     "Ruth"
+     "Ruth",
+     "Leah",
+     "Victor",
+     "Ben"
     ]
    ]
   ],
@@ -187,6 +190,10 @@
   "rests_why": "Named by the Secretary's player.",
   "present": [
    "Whitford"
+  ],
+  "rulings": [
+   "He is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing.",
+   "This is a phone call, or the start of him setting things in motion in response."
   ]
  }
 }

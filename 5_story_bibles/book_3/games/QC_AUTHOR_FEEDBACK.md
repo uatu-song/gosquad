@@ -24,3 +24,9 @@ Every rater reads this before rating. It is the author's own response to notes t
 | "Feels sick" rests on no roll. | "strike it. re-eval" | Useful. A claim with no die, ruling or earlier event behind it can go. |
 
 After his answers the move was rated again and cleared at 7.2.
+
+## Move 2 (Secretary of Defense; first board gave 6.5)
+
+| The board's note | What he said | What to learn |
+|---|---|---|
+| Nothing in move 1 prompts him; he reacts to the election, not to the squad. | "Is that it? In this case, of course he's reacting to what Tess, ruth and what the rest of go squad did. He knows about it, and he's strategizing. This is a phone call or the start of secdef setting things in motion in response to the night before" | The other side's answer is a response to what the squad did the night before, taken as a whole, not to the single previous move. Do not ask for a link to one move when the link to the night's events is plain. |
