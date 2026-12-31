@@ -2306,3 +2306,107 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Kain was taken down by Ahdia in Book 1, and again in Book 2 (the clone, behind the scenes). She made herself his enemy, but that is not the primary reason he is after her. The primary reason runs through Bellatrix, who has been using Kain since Book 1 (then, to find the Hyper Seed).
 
 **Filed:** REL:CHR-KAIN+CHR-AHDIA
+
+## 2026-12-30: Kain sees Eidolon as a thing (B-0611)
+
+**Joe, verbatim:** "This isn't that deep. I was just remarking on how Kain views him. Not as an equal. As a thing."
+
+**Ruled:** 'Defective gift' (B-0602) is not deep: it is a remark on how Kain views Eidolon. Not as an equal. As a thing. There is no unmet request behind it; do not build one.
+
+**Filed:** REL:CHR-KAIN+CHR-EIDOLON; amends B-0602
+
+## 2026-12-30: Eidolon's body and Kain's clones: the same clone lab (B-0612)
+
+**Joe, verbatim:** "Bellatrix provided him to Kain--they presumably come from the same clone lab"
+
+**Ruled:** Bellatrix provided Eidolon to Kain. Eidolon's human vessel and Kain's clones presumably come from the same clone lab ('presumably': holding, not fixed).
+
+**Filed:** REL:CHR-KAIN+CHR-EIDOLON
+
+## 2026-12-31: Move 27: Kain's own fear consumes him (holding) (B-0615)
+
+**Joe, verbatim:** "I guess fear consuming him would be unexpected since we had been operating under the premiser that Kain had no fear, thus immune. Turns out, everyone has fear, and his is deeply rooted; disappointing daddy or something"
+
+**Ruled:** HOLDING (Joe: 'I guess'): at 27 fear consumes Kain, which would be unexpected. Turns out everyone has fear, and his is deeply rooted: disappointing his father, or something like it (not fixed). Chosen from Claude's option 4 (Eidolon's mist turns on Kain). NOTE on the premise: Joe says 'we had been operating under the premise that Kain had no fear, thus immune'; the only ruling on file about having no fear is Jericho's (B-0475, 'He has no fears, making him immune.'). Nothing on file says Kain is immune. Shown to Joe, his to rule. PAYOFF at 27; SETUP needed: Kain appearing untouched by the fear around him.
+
+**Filed:** ARCS:CHR-KAIN
+
+## 2026-12-31: Move 27: Victor's sneak attack; Eidolon infects Kain (B-0616)
+
+**Joe, verbatim:** "right. I got that mixed up. Okay, let's go with that. Victor manages to sneak attack Eidolon, Eidolon infects Kain as a result. yes?"
+
+**Ruled:** Move 27, confirmed by Joe ('let's go with that'): Victor manages a sneak attack on Eidolon, and Eidolon infects Kain as a result. Kain's own deep fear (B-0615) then drives the blunder. Joe confirmed he had mixed up Kain with Jericho on having no fear; Jericho's immunity (B-0475) stands, Kain was never immune. Board: Victor's bishop takes Eidolon's knight the move after it took Ahdia's queen; Kain's queen is then thrown away.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-VICTOR, ARCS:CHR-EIDOLON; amends B-0615
+
+## 2026-12-31: Move 27: Kain is petty; the others cannot afford to leave him (B-0617)
+
+**Joe, verbatim:** "On second thought, I think Kain being petty makes more sense and is more character aligned. He may have screwed over whitford and SecDef, but they're both in deep enough in the criminality that they can't afford to burn bridges with Kain. They may resent Kain, but they need him to maintain their positions."
+
+**Ruled:** Move 27, Joe's second thought: Kain being petty makes more sense and is more in character than fear consuming him. So the cause of his blunder is pettiness (after the secretary and Whitford moved without him at 24, B-0596), not an infection by Eidolon; the infection (B-0615, and that half of B-0616) is withdrawn. He may have screwed over Whitford and the secretary, but both are in deep enough in the criminality that they cannot afford to burn bridges with Kain. They may resent him, but they need him to keep their positions. Victor's sneak attack on Eidolon at 27 (B-0616) was not withdrawn.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-WHITFORD; replaces B-0615; amends B-0616
+
+## 2026-12-31: The split at 24: Kain wants the protesters killed, the other two do not (B-0618)
+
+**Joe, verbatim:** "I think I got it. Kain wants to kill the protesters. That's a step too far for Whitford and SecDef who have alternate more human solutions for attaining their shared goals, and they're close to enacting it. Kain wants to kill the protesters more than he does about attaining the goal that would achieve."
+
+**Ruled:** The enemy's split (moves 24 and 27): Kain wants to kill the protesters. That is a step too far for Whitford and the Secretary of Defense, who have alternate, more humane ('more human', read as humane) solutions for attaining their shared goals, and they are close to enacting theirs. Kain wants to kill the protesters more than he cares about the goal that killing them would achieve. This is the content of 'they move without him' (B-0596) and the object of his pettiness at 27 (B-0617). It supersedes the draft's enemy half of 24 (shot 15: Kain says leave the masked ones). Beside it on file, for Joe to square: B-0558, 'Kain gets Whitford to agree to extreme measures.' SETUP: the split, to be seeded (B-0578); PAYOFF: 24 and 27.
+
+**Filed:** CHAPTERS:CH-2-24, ARCS:CHR-KAIN, ARCS:CHR-WHITFORD; amends B-0596
+
+## 2026-12-31: What 'extreme measures' means (B-0619)
+
+**Joe, verbatim:** "Extreme measures are all the advanced crowd dispersal weapons that are real like the sonic emitter and tear gas."
+
+**Ruled:** The 'extreme measures' Whitford agrees to (B-0558) are the advanced crowd dispersal weapons that are real, like the sonic emitter and tear gas. Not killing. So B-0558 and B-0618 both stand: Whitford agrees to crowd weapons (already used at move 17: sound cannon and tear gas); Kain wanting the protesters killed is the step too far. SETUP: move 17's roundup and the agreement; PAYOFF: the split at 24.
+
+**Filed:** ARCS:CHR-WHITFORD, ARCS:CHR-KAIN; amends B-0558
+
+## 2026-12-31: Kain's reason for wanting the protesters killed (B-0620)
+
+**Joe, verbatim:** "Kain's motivation is "Can they still vote? Yeah? Then they leave me no choice.""
+
+**Ruled:** Kain's motivation, as a line (Joe's words): "Can they still vote? Yeah? Then they leave me no choice." Dispersed, gassed or jailed protesters can still vote against him; dead ones cannot. This is his stated reason for going past the crowd weapons (B-0619) to killing (B-0618). Where the line sits is not set.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0618
+
+## 2026-12-31: The last move: Ruth, the clone factory, and Kain's human shield (B-0621)
+
+**Joe, verbatim:** "And it sets up the last move where Ruth can destroy the clone factory, but Kain uses civilians as a shield"
+
+**Ruled:** SETUP: Kain wanting the protesters dead ('Can they still vote?', B-0618, B-0620). PAYOFF: the last move, where Ruth can destroy the clone factory, but Kain uses civilians as a shield. Board (35 to 36): Ruth's rook gives check to Kain, the crowd's rook steps in front and is pinned there, and Ruth's last pawn steps at it. What Ruth does about the shield, and where the factory is, are not stated here.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-KAIN; amends B-0620
+
+## 2026-12-31: The human shield is voluntary (B-0622)
+
+**Joe, verbatim:** "Those people aren't hostages. They're brainwashed morons who do it voluntarily because Kain told them to. That's also the sad part of that scene, that even with Eidolon neutralized, these people make their choices."
+
+**Ruled:** At the last move the people shielding Kain are not hostages (corrects that word in B-0184). They are brainwashed followers who do it voluntarily because Kain told them to. That is the sad part of the scene: even with Eidolon neutralized, these people make their choices. So Eidolon is neutralized BEFORE the last move, and the shield cannot be blamed on him. The rest of B-0184 (Ruth, the source Kain, the clone factory, the detonator, Ruth cannot finish him) is not changed here.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-RUTH; amends B-0184
+
+## 2026-12-31: How they reach the clone factory: a parkour chase after Kain (B-0623)
+
+**Joe, verbatim:** "I like 3 but not as a follow, a chase. A thrilling chase. Parkour!"
+
+**Ruled:** After Kain loses the street (27 to 29) he falls back to the clone factory, the one place he feels safe (Claude's option 3). Joe: not a follow, a chase. A thrilling chase. Parkour. The squad chase Kain there. SETUP: the squad's parkour through the book; PAYOFF: the chase into the last move (35 to 36). Which moves carry the chase is not set (the board's stretch between is 30 to 34; the unmasking is ruled at 31 to 33).
+
+**Filed:** ARCS:CHR-KAIN; amends B-0621
+
+## 2026-12-31: The chase: Kain steals a car; the city is the squad's (B-0624)
+
+**Joe, verbatim:** "he steals a car. The squad is able to keep up because the roads are winding and difficult to drive (big city life) and the cityscape is an extension of the squad or vice versa"
+
+**Ruled:** In the chase to the clone factory (B-0623) Kain steals a car. The squad, on foot, keep up because the roads are winding and difficult to drive (big city life), and the cityscape is an extension of the squad, or vice versa. Car against parkour: he is held to the streets, they are not.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0623
+
+## 2026-12-31: The chase: the car is moving, just never flat out (B-0625)
+
+**Joe, verbatim:** "Not stuck, just not on a straightaway going 100"
+
+**Ruled:** Correction to B-0624's gloss: Kain's car is not stuck. It is moving the whole time, just never on a straightaway going 100. The winding city streets keep his speed down enough for the squad to keep up.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0624

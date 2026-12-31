@@ -411,3 +411,51 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** In Book 1 Bellatrix's plan almost succeeded (the Seed into Ahdia, Ahdia burning her life force; stopped when Firas injected her). In Book 2 she is trying something else to achieve the same goal: Eidolon as the hook (B-0604), given to Kain as backing (B-0603). SETUP: Book 1's near success. PAYOFF: Book 2's second attempt by other means.
 
 **Filed:** book-level
+
+## 2026-12-30: Interdimensional beings need an avatar vessel (B-0607)
+
+**Joe, verbatim:** "And she doesn't simply appear in person in the 3rd dimension because... that's not interdimensional existence works? The only way to inhabit a third dimensional environment is through the avatar vessel embodiment."
+
+**Ruled:** MECHANIC: Bellatrix does not simply appear in person in the third dimension because that is not how interdimensional existence works. The only way to inhabit a third-dimensional environment is through avatar vessel embodiment. Applies to Bellatrix (Geneva was her avatar) and to Eidolon (the human vessel, B-0597).
+
+**Filed:** book-level
+
+## 2026-12-30: Eidolon and Bellatrix: two different forces of nature (B-0608)
+
+**Joe, verbatim:** "Eidolon and Bellatrix are both extradimensional beings but they're not the same. They're both forces of nature but one is a tempest and the other is an active volcano and the fact that one of them isn't even their whole self, they're a mutilated portion of themselves, experiencing thoughts for the first time."
+
+**Ruled:** Eidolon and Bellatrix are both extradimensional beings but they are not the same. Both are forces of nature, but one is a tempest and the other is an active volcano (which is which is not stated). And one of them, Eidolon, is not even his whole self: a mutilated portion of himself, experiencing thoughts for the first time.
+
+**Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-30: Tempest and volcano: what the comparison is for (B-0609)
+
+**Joe, verbatim:** "Doesn't matter. It's just about the fact that they're uncontrollable and operate on different levels and forms of consciousness"
+
+**Ruled:** Which of Eidolon and Bellatrix is the tempest and which the volcano does not matter. The point is that they are uncontrollable and operate on different levels and forms of consciousness.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0608
+
+## 2026-12-30: Jericho wants godhood (B-0610)
+
+**Joe, verbatim:** "Jericho wants Godhood and so far, his plan is not clear to me or the reader but it's there."
+
+**Ruled:** MOTIVE: Jericho wants Godhood. So far his plan is not clear to Joe or to the reader, but it is there. So in Book 2 his actions (redirecting Eidolon, CADENS, Mother FAERIS) serve a plan that stays hidden; do not explain it or invent its steps.
+
+**Filed:** ARCS:CHR-JERICHO
+
+## 2026-12-30: OPEN IDEA: Montana held the parents' avatar cloning lab (B-0613)
+
+**Joe, verbatim:** "I just had an idea. A reason for Montana and the answer to why the parents disappeared. They were always human avatars, not humans. Montana contained their secret human avatar cloning lab. Every few years or so, their avatars need replacement because they melt after so long. This time, their genetic materials, kind of like their account, was missing, kind of like being locked out, or deleted from the server. They came back as different human avatars, Bellatrix as Geneva. Make sense?"
+
+**Ruled:** OPEN IDEA (Joe: 'I just had an idea... Make sense?'; not ratified): a reason for Montana and the answer to why the parents disappeared. They were always human avatars, not humans. Montana contained their secret human avatar cloning lab. Every few years their avatars need replacing because they melt after so long. This time their genetic materials (like their account) were missing: locked out, or deleted from the server. They came back as different human avatars, Bellatrix as Geneva. Not stated: who removed the material; who Faraz came back as. On file beside it: Naima 'recalled with no explanation to the children'; Montana as a CADENS cataclysm investigation (B-0269).
+
+**Filed:** ARCS:CHR-NAIMA, ARCS:CHR-FARAZ
+
+## 2026-12-31: Whether Faraz came back is unknown (B-0614)
+
+**Joe, verbatim:** "Assuming Faraz came back. Unknown."
+
+**Ruled:** Within the open avatar-lab idea (B-0613): it is not given that Faraz came back at all. Unknown. Do not assume he returned in a new avatar.
+
+**Filed:** ARCS:CHR-FARAZ; amends B-0613
