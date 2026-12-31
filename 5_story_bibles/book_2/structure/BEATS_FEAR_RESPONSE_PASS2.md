@@ -147,3 +147,8 @@ Overall 7 of 10, "with an 8.5 in the middle and about a 5.5 in 'Evening.'"
 - "Evening": 5.5. Vapor plan, Kain's spite, Victor's capture and rescue, Ruth's return, the ruling and Tess's apology all in one short stretch; Ruth's return is the big reveal and competes with everything around it.
 - The march to the end: 7.5. The powers returning is the soft spot.
 - Cheapest gain: cut Victor's capture so Ruth walking in with Leah is the event of that section (to 7.5); letting the investigation threads collide sooner would get to 8.
+
+## Reader's ratings for character work (pasted by Joe 2026-12-31, 2:36 AM; the reader's voice; not rulings)
+
+Overall 8 of 10, "the strongest of the three." Ahdia 9 ("'Fine' is a whole character in one word"). Leah 9 ("She's the heart of the book"). Tess 8.5 (most complete arc on the page). Ryu 8 ("'So are you, Ryu' tells me his whole situation"). Ruth 7, most room to rise ("early on she's mostly the one checking on everybody else. The office and the lab could make her a 9"). Leta and Korede 7.5 (would like Leta to want something that is not the movement). Victor 7 (mostly seen through Leah). Ben 6.5 ("he opens the book arguing the squad went too far. Then the police and Kain prove worse than he thought, and we never see what that does to him"). Villains 6 (Whitford the promising one, "a father carrying another man's coat"; Kain "still more role than person").
+Easiest gain: give Ben one moment late in the book where he answers his own argument from the first night, whether he has changed his mind or not.
