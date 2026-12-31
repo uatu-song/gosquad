@@ -2298,3 +2298,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Chosen by Joe from Claude's four options (option 4, worded by Claude), as the most direct answer and clearest motivation: Eidolon is the hook. He gets inside Ahdia, and her fear makes her burn everything she has. This is how Bellatrix, who wants Ahdia (B-0256 area, B-0561), uses Eidolon to get her. Kain's part in getting Ahdia is not stated here.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-AHDIA; amends B-0561
+
+## 2026-12-30: Kain and Ahdia: she made herself his enemy, but that is not the primary reason (B-0605)
+
+**Joe, verbatim:** "Kain was taken down by Ahdia in book 1 and in book 2 (clone behind the scenes). She made herself his enemy but that's not the primary reason. Bellatrix has been using Kain since book 1 to find the hyper seed. What was her logic and reasoning then?"
+
+**Ruled:** Kain was taken down by Ahdia in Book 1, and again in Book 2 (the clone, behind the scenes). She made herself his enemy, but that is not the primary reason he is after her. The primary reason runs through Bellatrix, who has been using Kain since Book 1 (then, to find the Hyper Seed).
+
+**Filed:** REL:CHR-KAIN+CHR-AHDIA
