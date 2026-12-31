@@ -148,8 +148,10 @@
   "present": [
    "Tess"
   ],
-  "rulings": [],
-  "open": [
+  "rulings": [
+   "Stands as it is. \"Serviceable for now is good and we'll tweak retroactively as needed.\""
+  ],
+  "later": [
    "The toothless board is a familiar idea. The seat for the spy is the fresh part.",
    "What could taking the seat cost Tess?",
    "Kain already shamed the police in public. This time Whitford does it himself, and the move doesn't say so.",
@@ -157,7 +159,8 @@
    "Her pole work was on every feed. Does he weigh that before offering her a public seat?",
    "Does the Secretary warn him he is going too early?",
    "The Secretary dodging on Kain rests on no roll."
-  ]
+  ],
+  "open": []
  },
  "1_courthouse_out": {
   "beat": [
