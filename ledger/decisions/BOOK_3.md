@@ -953,3 +953,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** A maybe of Joe's, after being at a loss for it: move 5, squad is between Tess and Ahdia, about Leta. No place given; the players pick one (Claude's call, told to Joe).
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-AHDIA, ARCS:CHR-LETA
+
+## 2026-12-31: Place of move 5, squad (B-0829)
+
+**Joe, verbatim:** "at the strip club. Tess is there but she's not dancing; she's actually the bouncer."
+
+**Ruled:** Move 5, squad, between Tess and Ahdia about Leta, is at the strip club. Tess is there but she is not dancing; she is actually the bouncer.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-AHDIA; amends B-0828
