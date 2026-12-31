@@ -1924,18 +1924,18 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-0617
 - Part of it, off the page: Harding Kain, Chief John Whitford, The Secretary of Defense
 
-**T5.2110.125~2899.935** The Secretary's and Whitford's people take Victor (920-P200; somewhere between)
+**T5.2110.125~2899.935** Victor, already beaten that morning, goes down in the street after his strike on Eidolon, and Whitford's side closes in (920-P200; somewhere between)
 - Placed by: move 28; no beats yet
-- Rulings: B-0646
+- Rulings: B-0675
 - Part of it, off the page: Victor Hernandez
 
 **T5.2110.190~2899.970** Ruth takes CR-7 for herself in a panic and injects Leah instead (920-P158; somewhere between)
 - Placed by: before the unmasking; which move is not placed
 - Rulings: B-0501, B-0502, B-0504, B-0552, B-0553
 
-**T5.2110.195~2899.975** Leah and Ruth come back and get Victor out, Leah still limping (920-P160; somewhere between)
+**T5.2110.195~2899.975** Ruth walks in with Leah, who is limping, and gets on her knees and treats Victor (920-P160; somewhere between)
 - Placed by: move 29; no beats yet
-- Rulings: B-0506, B-0507, B-0640, B-0646
+- Rulings: B-0506, B-0507, B-0640, B-0675
 - Part of it, off the page: Leah Turner, Ruth Carter, Victor Hernandez
 
 **T5.2110.196~2899.977** Kain is in the TRIOMF building all through the march (920-P204; somewhere between)

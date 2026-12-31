@@ -15,7 +15,7 @@ Beats and rulings, not finished pages.
 | 710-P75.2.b00.610.005 | move 18 3c | Used |  |  |
 | 710-P75.2.b00.640.001 | move 18 6 | Pays off | "they are gone" |  |
 
-## Rulings (6)
+## Rulings (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -24,4 +24,3 @@ Beats and rulings, not finished pages.
 | 710-P75.2.r00.900.003 | B-0423 | Ruled | In the rescue the squad use smoke bombs and infrared, their trademark move. No one sees them. | Victor Hernandez, Leah Turner, The Go Squad, The squad's infrared goggles, Smoke grenades, Smoke and infrared, the trademark move |
 | 710-P75.2.r00.900.004 | B-0438, changed in part by B-0463 | Ruled | Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport Leah out. So the exit is a teleport by Tess and Victor, and Ruth does not go in. | Ruth Carter, Tess Whitford, Victor Hernandez, Leah Turner |
 | 710-P75.2.r00.900.005 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Tess Whitford, Victor Hernandez, Ruth Carter, Ahdia's penthouse, CADENS, FAERIS, Tess's own FAERIS drone, The arena parking structure |
-| 710-P75.2.r00.900.006 | B-0646 | Ruled | Chosen by Joe (Claude's option 1): at 28 the secretary's and Whitford's people take Victor. At 29 Ruth and Leah come back and get him out. SETUP: move 18, Victor carrying Leah out of the parking structure. PAYOFF: Leah, still limping (B-0507), coming for him. It is also Ruth going toward the people she is afraid of losing (B-0486), and it answers the cliffhanger of 25 (B-0645). Board: the secretary and Whitford's rook takes Victor's bishop at 28; Ruth's rook takes it at 29. | Ruth Carter, Leah Turner, Victor Hernandez, Chief John Whitford, The Secretary of Defense, The parking structure, Event: Leah and Ruth come back and get Victor out, Leah still limping, Event: The Secretary's and Whitford's people take Victor |

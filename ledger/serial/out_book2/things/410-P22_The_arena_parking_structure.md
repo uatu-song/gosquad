@@ -22,7 +22,7 @@ Beats and rulings, not finished pages.
 | 410-P22.2.b00.610.014 | move 18 8 | Used | the chief cannot explain it |  |
 | 410-P22.2.b00.610.015 | move 19 7 | Used | not what he is angry about |  |
 
-## Rulings (7)
+## Rulings (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@ Beats and rulings, not finished pages.
 | 410-P22.2.r00.900.005 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Tess Whitford, Victor Hernandez, Ruth Carter, Ahdia's penthouse, CADENS, FAERIS, Tess's own FAERIS drone, The squad gets Leah out without Ahdia |
 | 410-P22.2.r00.900.006 | B-0669, changed in part by B-0670 | Ruled | There are no videos of the unmasking. Tess kills every camera before the masks come off (Claude's suggestion, taken by Joe), as the arena's cameras went to snow at 18. People forget the faces (B-0186) and no footage exists. Answers the reader's point about phones. SETUP: Tess cuts the cameras at the arena (18). PAYOFF: the unmasking at 31 to 32 leaves no record. | Tess Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Event: Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath, after Tess kills every camera |
 | 410-P22.2.r00.900.007 | B-0671 | Ruled | Joe agrees with the reader's point 1: the book opens on a job Korede streams to a million people, and that stream is the cause; it is why Tess starts killing cameras. Gives Korede's stream a consequence. SETUP: Korede's million views (ch 2). PAYOFF: Tess cutting cameras at the arena (18) and before the unmasking (B-0669). | Tess Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Korede Owolowo, Korede's phone and stream, The million views |
+| 410-P22.2.r00.900.008 | B-0675 | Ruled | Approved by Joe ('sure why not'), worded by Claude, after the reader said the capture repeats the arena rescue. Victor carries out the vapor strike (27) already beaten from the morning, and it finishes him; he goes down in the street and Whitford's side closes in (28). Then Ruth walks in with Leah (29), and the first thing she does is what she could not do that morning: she gets on her knees and treats him. No capture and no rescue. Ruth's return is the event of that stretch. SETUP: Ruth unable to treat Victor at her lowest point (22). PAYOFF: the doctor who backed into a corner puts him on his feet (29). | Victor Hernandez, Ruth Carter, Leah Turner, Chief John Whitford, Eidolon as a mist, what FAERIS can detect, Event: Ruth walks in with Leah, who is limping, and gets on her knees and treats Victor, Event: Victor, already beaten that morning, goes down in the street after his strike on Eidolon, and Whitford's side closes in |
 
 ## PROPOSED beats, not ratified, not in any total (1)
 

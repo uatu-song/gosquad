@@ -753,7 +753,7 @@ R M22:7 on the bad knee
 R* B-0503 CR-7 treats physical injury, which is what lets it work on Leah's knee
 P* B-0506 Leah arrives with Ruth in move 29
 P* B-0501 Leah makes a surprise last-minute appearance
-N Joe locked Ruth's journey with this in it (B-0504). She and Ruth come back at 29 and get Victor out (B-0646). No beat yet.
+N Joe locked Ruth's journey with this in it (B-0504). She and Ruth come back at 29, and Ruth treats Victor (B-0675). No beat yet.
 = failedruth|710|Tess takes her drone off Ruth, then realizes she failed her
 J B-0543 "That's when she realizes she's responsible for Ruth's state of mind"
 J B-0511 "making Tess realize how she failed Ruth"
@@ -925,11 +925,12 @@ S M20:7 comes out with an auto injector in her coat pocket
 S* B-0645 the injector in her hand at 25, unresolved
 P* B-0645 Leah on her feet beside Ruth at 29
 N No beat.
-= victorback|710|Victor carries Leah out, and Leah comes back for him
-J B-0646 "Then yeah, get victor"
-S* B-0646 Victor carrying Leah out of the parking structure
-P* B-0646 Leah, still limping (B-0507), coming for him
-N The Secretary's and Whitford's people take Victor at 28 (B-0646). No beat for the taking or the rescue.
+= victorback|710|Ruth couldn't treat Victor that morning, and she comes back and does
+A B-0675 "sure why not."
+S* M22:6 The doctor does not come
+S* B-0675 Ruth unable to treat Victor at her lowest point
+P* B-0675 the doctor who backed into a corner puts him on his feet
+N The earlier version, where Victor is taken and Leah comes back for him, is replaced (B-0675). No beat for his fall or for Ruth's return.
 = interfacepays|710|Ryu's interface is what gets through to Eidolon
 J B-0584 "it's not language exactly, but it is communication"
 J B-0649 "he can be building it up to the second"

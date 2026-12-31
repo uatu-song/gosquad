@@ -1248,7 +1248,7 @@
 710	P138	villainball		What the villains settle at the ball is what Ben walks into
 710	P139	vigil		The vigil outside the courthouse
 710	P140	counterprotest		Kain's counter-protesters
-710	P141	victorback		Victor carries Leah out, and Leah comes back for him
+710	P141	victorback		Ruth couldn't treat Victor that morning, and she comes back and does
 710	P142	interfacepays		Ryu's interface is what gets through to Eidolon
 710	P143	leaheyes		Leah can't run, so she is their eyes, and then she goes blind
 710	P144	labproof		The clone lab is proof, and the squad give it up to save people
@@ -2104,7 +2104,7 @@
 920	P157	r_unmasks		Event: Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath, after Tess kills every camera
 920	P158	r_injectsleah		Event: Ruth takes CR-7 for herself in a panic and injects Leah instead
 920	P159	r_lowest		Event: Ruth's lowest point
-920	P160	r_leahback		Event: Leah and Ruth come back and get Victor out, Leah still limping
+920	P160	r_leahback		Event: Ruth walks in with Leah, who is limping, and gets on her knees and treats Victor
 920	P161	r_infected		Event: Leta and Korede are infected by Eidolon at the march: Leta is petrified, Korede cries hysterically
 920	P162	r_mobforgets		Event: Eidolon is neutralized, and people keep how they felt but not the squad's faces
 920	P163	b_eidolontakes		Event: Eidolon moves through CADENS and closes on Ruth, and she panics
@@ -2144,7 +2144,7 @@
 920	P197	r_vigil		Event: The city waits on the Webb ruling, and the crowd outside the courthouse is a vigil; Eidolon works it
 920	P198	r_ruthfrees		Event: Ruth breaks Eidolon's hold on herself, through will and the memory of Firas, and is left with the injector in her hand
 920	P199	r_emptybed		Event: Eidolon reaches for Ahdia in her bed and she is not there
-920	P200	r_victortaken		Event: The Secretary's and Whitford's people take Victor
+920	P200	r_victortaken		Event: Victor, already beaten that morning, goes down in the street after his strike on Eidolon, and Whitford's side closes in
 920	P201	r_lab		Event: The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns out both drones
 920	P202	r_truck		Event: The lab starts to burn, and Kain tells the squad he has sent a truck full of ordnance at city hall
 920	P203	r_leahfindslab		Event: Leah, at the MCC with the drone, finds where the fear is coming from: under TRIOMF

@@ -48,8 +48,8 @@ e r_unmasks T5.2110.200~2899.980 span | Ruth tells the team what the Firas flash
  b B-0491 B-0534 B-0639 B-0669 B-0670
 e r_injectsleah T5.2110.190~2899.970 span | Ruth takes CR-7 for herself in a panic and injects Leah instead | before the unmasking; which move is not placed
  b B-0501 B-0502 B-0504 B-0552 B-0553
-e r_leahback T5.2110.195~2899.975 span | Leah and Ruth come back and get Victor out, Leah still limping | move 29; no beats yet
- b B-0506 B-0507 B-0640 B-0646
+e r_leahback T5.2110.195~2899.975 span | Ruth walks in with Leah, who is limping, and gets on her knees and treats Victor | move 29; no beats yet
+ b B-0506 B-0507 B-0640 B-0675
  w leah,ruth,victor
 e r_tessgives T5.2110.197~2899.9782 span | Tess owns what she did in front of everyone and puts her own drone over Ruth | move 30, the five together again; no beats yet
  b B-0647 B-0488
@@ -79,8 +79,8 @@ e r_emptybed T5.2110.123~2899.933 span | Eidolon reaches for Ahdia in her bed an
 e r_hitback T5.2110.1235~2899.9335 span | Victor lands the vapor plan on Eidolon in a sneak attack and wounds him | move 27; that it only wounds him is held; no beats yet
  b B-0616 B-0637 B-0644
  w victor,eidolon
-e r_victortaken T5.2110.125~2899.935 span | The Secretary's and Whitford's people take Victor | move 28; no beats yet
- b B-0646
+e r_victortaken T5.2110.125~2899.935 span | Victor, already beaten that morning, goes down in the street after his strike on Eidolon, and Whitford's side closes in | move 28; no beats yet
+ b B-0675
  w victor
 e r_squadlearns T5.2110.060~2899.918 span | Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know Eidolon's name and what Eidolon does | move 23, at the Parkour Academy; not ratified as beats yet; Ahdia is not in the room, and Leah is at the penthouse or, maybe, on a mat at the Academy hearing it with them; Joe has not settled which
  b B-0541 B-0542 B-0551 B-0552 B-0553

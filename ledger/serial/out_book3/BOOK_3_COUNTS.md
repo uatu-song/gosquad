@@ -1,8 +1,8 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 36 in force, filed under Book 3. 0 replaced.
-- Filed elsewhere and naming Book 3: 20, listed below and not counted.
+- Rulings coded: 42 in force, filed under Book 3. 0 replaced.
+- Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
 - Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -14,15 +14,17 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 3 | 4 | 8 |
+| 100-2 | Ruth Carter | 3 | 5 | 8 |
 | 100-12 | Ahdia Bacchus | 19 | 8 | 48 |
+| 100-16 | Ben Bukowski |  | 1 |  |
 | 100-19 | Tess Whitford | 1 | 2 | 5 |
-| 100-20 | Victor Hernandez |  | 2 | 1 |
-| 100-21 | Leah Turner |  | 4 | 3 |
-| 100-23 | Harding Kain | 3 | 2 | 12 |
+| 100-20 | Victor Hernandez | 1 | 2 | 1 |
+| 100-21 | Leah Turner | 1 | 4 | 3 |
+| 100-22 | Dr. Jericho | 1 |  | 18 |
+| 100-23 | Harding Kain | 4 | 2 | 12 |
 | 100-32 | Chief John Whitford |  | 1 | 1 |
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 8 |
-| 100-P1 | Korede Owolowo |  | 3 | 5 |
+| 100-P1 | Korede Owolowo |  | 4 | 5 |
 | 100-P2 | Leta Owolowo |  | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 1 |  |  |
@@ -67,7 +69,7 @@
 |---|---|---|---|---|
 | 710-4 | The parents' disappearance in Montana | 1 |  | 6 |
 | 710-13 | Kain collects artifacts | 1 |  |  |
-| 710-26 | Victor and Leah |  | 1 |  |
+| 710-26 | Victor and Leah | 2 | 1 |  |
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
@@ -117,6 +119,12 @@
 - B-0147: Book 3 reveals that Ahdia tried to take Kain, but it was a decoy that melted into a puddle when brought to the island.
 - B-0336: The melting of the Kain decoy does not need a move in Book 3's own game. Book 3 imports a move from Book 2's game for it; by then it is basically a flashback. (Reading, not said by Joe in this message: the move is Book 2's move 12, where B-0217 already places Ahdia's attempt to take Kain, withheld until Book 3.) Context: said in the Book 3 thread after Claude, proposing the 28-move game, said nothing in its opening reads as the decoy melting; Joe has not explicitly ruled that the 28-move game is Book 3's game. Re-filed here from commit f3e694c on claude/project-thread-63d9od, whose ids collided.
 - B-0349: In Book 3 Ahdia has explaining to do (the island and her secret campaign). Her explanation is both expected of her and unexpected of stories in general. It is not just a gag: it plays a pivotal role in undercutting Eidolon in a climactic scene. How it undercuts Eidolon is not stated here. (Connects to B-0168: Eidolon is neutralized by Ahdia's dictator show airing on all screens at the Book 3 climax, and to Joe's Dec 20 note that the island broadcast is a late arriving unexpected save.)
+- B-0677: For the Book 3 game: consider each side's king not a character but the other side's 'flag', the thing the other side is trying to take. Said while looking at the 28-move candidate game (not yet chosen). Whether this holds for other books' games was not said. What each flag stands for in the story is not set.
+- B-0678: When reading Book 3's game and laying out its story, ignore that Jericho has been playing everyone. It is background, like the weather. Do not weigh proposals against it or raise it as a gap. Said after Claude called its flag reading thin for making Kain the flag while Jericho plays everyone.
+- B-0679: Book 3 is approached differently from Book 2. The anchor moments stand. Until the first piece crosses the center, it is still exposition/introduction for both sides. For now this is story reporting, not storytelling. For every move a die is rolled and the roll determines what the move means, for genuine plot discovery. How the die is read is not chosen yet: he asked for proposals. For Book 3 this changes the Dec 29 rule that dice only set the condition characters arrive in.
+- B-0680: Every move has a series of factors that need values to determine what happens. Each factor is rolled on a d20, and the rolls together, read in that move's conditions and context, give an idea of what happens. His examples of factors: luck, skill, romance, charisma. The final list of factors is not chosen yet; he asked what they could be.
+- B-0681: Tone is not one of the factors decided by dice. Humor/tone comes off the list of rolled factors. The rest of the factor list is still not chosen.
+- B-0682: All ten factors are rolled on every move (Skill, Nerve, Insight, Charisma, Romance, Trust, Luck, Timing, Notice, Cost; names are Claude's list, accepted as 'all of them'). Other factors determine how each is weighted, probably the specific characters involved. Example: Victor and Leah's romance outcomes are weighted much higher than any other combination. So every character needs to be coded to react to every other. The weights and the form of that coding are not set yet.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -164,6 +172,7 @@
 - B-0339: The most important thing to foster up to the Book 4 cliffhanger where Ahdia is lost is a will-they-won't-they dynamic between Ahdia and Ryu. (Reading: 'that plotline' and 'that point' are the losing of Ahdia that ends the first half of Book 4, so this covers Books 2, 3 and the first half of Book 4.)
 - B-0340: Joe is pretty sure Book 4 (originally Book 3, before Book 2 was split) will need to be split in two, as Book 2 was. (Reading: this makes Books 4 and 5 and moves every later book up one.)
 - B-0341: Joe counts five planned books, with basic architecture for four of them in the chess games (PGNs). He did not name which games or which four. (The coordinator's reading, not Joe's words: Book 2 on the 36-move game, Book 3 on the 28-move game, Books 4 and 5 sharing the 67-move game broken at move 16; candidate PGNs in /mnt/project-files/story_engine/book3_book4_candidates/. Book 1 also has a game, so which four he means is not settled by his words.)
+- B-0676: Joe moves on to Book 3: Book 2 is in good enough shape. The scaffold (FEAR_RESPONSE_STORY.md) and the rulings through B-0675 stand as the working state. Left undecided by Joe at this point: Ben's late moment (Claude's lab suggestion, unanswered), Korede at the night march, the order of Ruth's freeing and giving, and the shots for 25 to 36.
 - MC-0018: The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.
 - MC-0019: How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.
 - OG-0019: Book 3: Ruth tells the team Ahdia's secret.
@@ -174,6 +183,9 @@ About method, tone or the book as a whole.
 
 - B-0024: not complete; the middle is open
 - B-0133: Book 3 is almost like Deadpool.
+- B-0677: For the Book 3 game: consider each side's king not a character but the other side's 'flag', the thing the other side is trying to take. Said while looking at the 28-move candidate game (not yet chosen). Whether this holds for other books' games was not said. What each flag stands for in the story is not set.
+- B-0679: Book 3 is approached differently from Book 2. The anchor moments stand. Until the first piece crosses the center, it is still exposition/introduction for both sides. For now this is story reporting, not storytelling. For every move a die is rolled and the roll determines what the move means, for genuine plot discovery. How the die is read is not chosen yet: he asked for proposals. For Book 3 this changes the Dec 29 rule that dice only set the condition characters arrive in.
+- B-0681: Tone is not one of the factors decided by dice. Humor/tone comes off the list of rolled factors. The rest of the factor list is still not chosen.
 
 ## Entries that only record beats being proposed, not counted
 

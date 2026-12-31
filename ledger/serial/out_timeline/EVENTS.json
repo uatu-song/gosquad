@@ -13171,10 +13171,10 @@
 "code": "920-P200",
 "at": "T5.2110.125~2899.935",
 "how": "span",
-"title": "The Secretary's and Whitford's people take Victor",
+"title": "Victor, already beaten that morning, goes down in the street after his strike on Eidolon, and Whitford's side closes in",
 "why": "move 28; no beats yet",
 "by": [
-"B-0646"
+"B-0675"
 ],
 "part": [
 "100-20"
@@ -13201,13 +13201,13 @@
 "code": "920-P160",
 "at": "T5.2110.195~2899.975",
 "how": "span",
-"title": "Leah and Ruth come back and get Victor out, Leah still limping",
+"title": "Ruth walks in with Leah, who is limping, and gets on her knees and treats Victor",
 "why": "move 29; no beats yet",
 "by": [
 "B-0506",
 "B-0507",
 "B-0640",
-"B-0646"
+"B-0675"
 ],
 "part": [
 "100-21",
