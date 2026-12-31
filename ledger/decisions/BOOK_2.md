@@ -2194,3 +2194,27 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Once Ryu creates the interface, what passes between the squad and Eidolon is not language exactly, but it is communication. POSSIBLE THEME / MOTIF (Joe: 'could be'): communication without language, running throughout. Not yet confirmed as a registered motif. Builds on B-0564 (Eidolon needs a way to communicate, not words) and B-0565 (the interface).
 
 **Filed:** ARCS:CHR-RYU, ARCS:CHR-EIDOLON
+
+## 2026-12-30: Motif confirmed: communication without language (B-0588)
+
+**Joe, verbatim:** "That's sufficient as a motif, I think. Okay so, we know very well what the protagonists do having spent two days on building it. Now, we tell the story to ourselves, not readers, what the antagonists are doing. Eidolon is a living weapon who is forced into the conflict. Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities, Kain has materialistic goals fueled by deep insecurity, Whitford is a corrupt cop because he chose this profession and it did that to him. SecDef wants to get rid of CADENS because..."
+
+**Ruled:** MOTIF: communication that is not language (B-0584) is sufficient as a motif for the book.
+
+**Filed:** book-level; amends B-0584
+
+## 2026-12-30: Method: tell the antagonists' story to ourselves first (B-0589)
+
+**Joe, verbatim:** "That's sufficient as a motif, I think. Okay so, we know very well what the protagonists do having spent two days on building it. Now, we tell the story to ourselves, not readers, what the antagonists are doing. Eidolon is a living weapon who is forced into the conflict. Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities, Kain has materialistic goals fueled by deep insecurity, Whitford is a corrupt cop because he chose this profession and it did that to him. SecDef wants to get rid of CADENS because..."
+
+**Ruled:** The protagonists' side is known. Next step: tell ourselves (not readers) what the antagonists are doing.
+
+**Filed:** book-level
+
+## 2026-12-30: SecDef's goal; motive OPEN (B-0591)
+
+**Joe, verbatim:** "That's sufficient as a motif, I think. Okay so, we know very well what the protagonists do having spent two days on building it. Now, we tell the story to ourselves, not readers, what the antagonists are doing. Eidolon is a living weapon who is forced into the conflict. Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities, Kain has materialistic goals fueled by deep insecurity, Whitford is a corrupt cop because he chose this profession and it did that to him. SecDef wants to get rid of CADENS because..."
+
+**Ruled:** GOAL: the Secretary of Defense wants to get rid of CADENS. MOTIVE: OPEN, Joe left the 'because' unfinished.
+
+**Filed:** book-level

@@ -371,3 +371,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** MOTIVE: Whitford is a corrupt cop because he chose this profession and it did that to him.
 
 **Filed:** ARCS:CHR-WHITFORD
+
+## 2026-12-30: Bellatrix's motive (B-0590)
+
+**Joe, verbatim:** "That's sufficient as a motif, I think. Okay so, we know very well what the protagonists do having spent two days on building it. Now, we tell the story to ourselves, not readers, what the antagonists are doing. Eidolon is a living weapon who is forced into the conflict. Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities, Kain has materialistic goals fueled by deep insecurity, Whitford is a corrupt cop because he chose this profession and it did that to him. SecDef wants to get rid of CADENS because..."
+
+**Ruled:** MOTIVE: Bellatrix wants to understand parenting love; really she is struggling with a lack of emotional intelligence while burdened with cosmic abilities.
+
+**Filed:** book-level
