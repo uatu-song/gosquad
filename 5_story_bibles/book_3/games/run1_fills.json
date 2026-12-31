@@ -1459,5 +1459,73 @@
    "Leah lives there and invited him. Nothing says where she is that night.",
    "Bourn runs a spy agency, and she lets a stranger look at a private call for a good while without a reason given."
   ]
+ },
+ "14": {
+  "fixed": "This piece comes out for the first time. Their side is now well ahead in getting its people into play. A small slip: another one first was better.",
+  "beat": [
+   [
+    "A few mornings after the march, at a dry cleaner's that's just opening. TRIOMF rifles on the corner outside. A man has come for his uniform. It has hung there since before his leave.",
+    "Timing a little high. Luck high: it's ready, it's pressed, and it turns out to be free.",
+    [
+     "Webb",
+     "Shop owner",
+     "Customers"
+    ]
+   ],
+   [
+    "One customer steps aside and finds something to read on the wall. The owner doesn't ask his name or for his ticket. He asks what he owes for the extra weeks. Nothing, she says.",
+    "Nerve a little high: the quiet doesn't bother him. Insight a little low: he takes fear for good service.",
+    [
+     "Webb",
+     "Shop owner",
+     "Customers"
+    ]
+   ],
+   [
+    "He tells her, kindly, that the bad nights are over, and checks every pocket in front of her. She keeps both hands flat on the counter.",
+    "Read on Eidolon, who he doesn't know exists: regard a little high for people being frightened, trust low.",
+    [
+     "Webb",
+     "Shop owner",
+     "Customers"
+    ]
+   ],
+   [
+    "He pins his nameplate on at her mirror. Nobody has said his name. The reader gets it backwards: WEBB.",
+    "He killed Isaiah Bennett, and he wasn't indicted.",
+    [
+     "Webb",
+     "Shop owner",
+     "Customers"
+    ]
+   ],
+   [
+    "He holds the door for the next customer, who waits until he's gone.",
+    "The board: he's out on the street, and nothing is touched or threatened.",
+    [
+     "Webb",
+     "Shop owner",
+     "Customers"
+    ]
+   ]
+  ],
+  "rests_on": "Isaiah Bennett, and Webb not being indicted.",
+  "rests_why": "Book 2.",
+  "honors_to": "Webb is back on the street, and nobody in that shop said a word.",
+  "honors_to_why": "The board: this piece takes the lone pawn at 18 and is taken there at 22.",
+  "present": [
+   "Shop owner",
+   "Customers"
+  ],
+  "rulings": [
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+  ],
+  "open": [],
+  "later": [
+   "Being noticed rolled a little low, but everybody in the shop knows who he is.",
+   "Isaiah Bennett isn't named in the scene.",
+   "He sees that she's frightened and never thinks it's of him. The half doesn't say so outright.",
+   "How long he was off work isn't settled."
+  ]
  }
 }
