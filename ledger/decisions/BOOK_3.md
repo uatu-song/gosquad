@@ -945,3 +945,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe cleared move 3 after reading move 3, squad (Victor and Korede at the community center) with its five rater notes, and answered none of the notes. Move 3, villains stands under B-0803 without Joe reading it. Joe also asked to be asked the locations of the next several scenes ahead of time, with who is in each and what the board says.
 
 **Filed:** book-level
+
+## 2026-12-31: Maybe: move 5, squad (B-0828)
+
+**Joe, verbatim:** "I'm at a loss for move 5 / maybe 5 is between Tess and Ahdia about Leta."
+
+**Ruled:** A maybe of Joe's, after being at a loss for it: move 5, squad is between Tess and Ahdia, about Leta. No place given; the players pick one (Claude's call, told to Joe).
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-AHDIA, ARCS:CHR-LETA
