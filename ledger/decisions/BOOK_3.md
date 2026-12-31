@@ -937,3 +937,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 4, squad follows Victor's talk with Korede. Leah appears, says she is going to "save him from Victor", and asks if he needs a ride anywhere. She drives a shitty old Beetle; Victor's joke is something about out of the frying pan, into the emissions violation. Korede asks her to drive him to Leta (Claude's reading of 'he asks to drive her to Leta'), who is somewhere a protest organizer would be. When they get there Leta hints that she remembers; Korede is none the wiser. What she remembers is read by Claude as the squad's faces from the unmasking, told to Joe and not confirmed.
 
 **Filed:** ARCS:CHR-LEAH, ARCS:CHR-LETA, ARCS:CHR-KOREDE, ARCS:CHR-VICTOR
+
+## 2026-12-31: Move 3 cleared by Joe (B-0827)
+
+**Joe, verbatim:** "Move 3 is cleared. Since move 4 isn't ready, ask me the locations of the the next several scenes with the same details"
+
+**Ruled:** Joe cleared move 3 after reading move 3, squad (Victor and Korede at the community center) with its five rater notes, and answered none of the notes. Move 3, villains stands under B-0803 without Joe reading it. Joe also asked to be asked the locations of the next several scenes ahead of time, with who is in each and what the board says.
+
+**Filed:** book-level
