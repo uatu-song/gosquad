@@ -731,3 +731,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The codex is updated after every move of the process.
 
 **Filed:** book-level
+
+## 2026-12-31: how Claude works: confirm, don't guess (B-0764)
+
+**Joe, verbatim:** "just get fucking confirmation instead of guessing if you're confused about what I'm saying"
+
+**Ruled:** When Claude is unsure what Joe means, it asks him to confirm before recording or acting, instead of guessing.
+
+**Filed:** book-level
