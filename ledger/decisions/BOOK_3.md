@@ -553,3 +553,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Diana stays on the board in Book 3. She has been watching the squad from the shadows since Book 2 and even intervening without anyone's knowledge. Her moves can be impactful, mysterious, and add to the eventual final reveal. SETUP: her unseen moves. PAYOFF: the final reveal.
 
 **Filed:** ARCS:CHR-DIANA; amends B-0774
+
+## 2026-12-31: pieces: Tess, the actual run (B-0776)
+
+**Joe, verbatim:** "Can we put Tess on the piece that costs the game but then assign her two other high positive contribution pieces?"
+
+**Ruled:** In the actual run Tess is on the piece that costs the game (the squad's first pawn, e2), and her two other pieces are high positive contribution pieces. Which two is Claude's fill, chosen so Ahdia still has the most moves (B-0745): the a2 pawn and the b1 knight.
+
+**Filed:** ARCS:CHR-TESS; amends B-0745
