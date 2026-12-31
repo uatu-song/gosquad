@@ -2014,3 +2014,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ruth cannot disband the squad and then go on brainstorming at the academy. The disbanding is the very last thing she says to the squad before they head out to face danger. So in the 23-24 chapter the order is: notes, the recording, the plan, gearing up, and then her disbanding as her final words to them. Joe also asked what the squad are heading out to do (overwatch for the march on TRIOMF?); not ruled; the proposed shots hold it as going back to the march.
 
 **Filed:** ARCS:CHR-RUTH, CHAPTERS:CH-2-24
+
+## 2026-12-30: The stakes at the end: the protesters are in harm's way (B-0557)
+
+**Joe, verbatim:** "It's not there yet. The people need to be in danger, whatever the reason is. They have to go face certain doom because people are in danger. That has to fundamentally be the stakes at the end. The protester are in harm's way. Right now that's missing and it makes what they're doing contrived."
+
+**Ruled:** The people need to be in danger, whatever the reason is. The squad go to face certain doom because people are in danger: the protesters are in harm's way. That is fundamentally the stakes at the end of Book 2. As laid out so far (squad heading back to the march after 23-24) this is missing, which makes what they are doing contrived. What puts the protesters in danger is not decided.
+
+**Filed:** CHAPTERS:CH-2-24
