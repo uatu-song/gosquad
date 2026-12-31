@@ -571,3 +571,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Added wrinkle for the next try: Claude does not play each side itself. A separate agent plays each character.
 
 **Filed:** book-level; amends B-0722
+
+## 2026-12-31: Chess and dice system: how character agents are briefed and kept apart (B-0725)
+
+**Joe, verbatim:** "Each agent should be given a brief about books 1 and 2, and the respective character dossiers. Isolate them from one another until they're in the same square. Then they may interact."
+
+**Ruled:** Each character agent is given a brief about Books 1 and 2 and its own character's dossier. Agents are isolated from one another until their characters are in the same square; then they may interact.
+
+**Filed:** book-level; amends B-0724
