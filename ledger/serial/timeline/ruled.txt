@@ -40,8 +40,8 @@ e r_primestands T5.3000.010 ruled | Book 4 opens on Prime standing over Ahdia |
  b Y-0078
 e r_decoy T5.2040.020~2050.010 span | Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island | the night of move 12, kept from the reader until Book 3
  b B-0147 B-0217
-e r_eidoloncadens T5.2010.110~2030.010 span | Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there | before Ruth's first visit, where she sees them; when it began is not ruled, the start here is only the night of the shooting
- b B-0474 B-0476
+e r_eidoloncadens T5.2010.110~2030.010 span | Eidolon is inside CADENS, secretly redirected by Jericho (not controlled), and has already reached operatives there | before Ruth's first visit, where she sees them; when it began is not ruled, the start here is only the night of the shooting
+ b B-0474 B-0476 B-0562
 e r_disbands T5.2110.120~2899.930 span | Ruth disbands the squad, the last thing she says to them before they go | move 24, moved there from 22; after the plan; not ratified as beats yet
  b B-0205 B-0505 B-0556
 e r_unmasks T5.2110.200~2899.980 span | Ruth has the Firas flashback, tells the team what it means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath | near the climax, after the disbanding; no beats yet

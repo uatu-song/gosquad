@@ -300,7 +300,7 @@ J B-0182 "is a mistake from the hand that controls them: either Eidolon, Kain or
 J B-0167 "she gets bailed out by dumb luck or an unforced error by the enemy"
 S M15:4 like a man getting indoors out of weather
 P* B-0184 Kain, instead of simply moving, takes the people as hostages
-N No beat. Kain knows about Eidolon and wants a frightened city to vote for him (B-0559); whether the two are partners, rivals under Bellatrix, or he does not care is open (B-0560). Both want Ahdia for Bellatrix (B-0561).
+N No beat. Kain knows about Eidolon and wants a frightened city to vote for him (B-0559); whether the two are partners, rivals under Bellatrix, or he does not care is open (B-0560). Both want Ahdia for Bellatrix (B-0561). What Eidolon is after in Book 2 is open; Joe's idea is that it holds the city ransom until Ahdia turns herself in (B-0563).
 = ruthdoubt|710|Everyone credits Ruth, and Ruth doesn't believe it
 J B-0119 "That can be how she enters Ahdia's room at the end of the book"
 J B-0212 "she fully embodies leadership in book 3. In book 2, it's doubt, failure, and eventually perseverance"
@@ -674,7 +674,8 @@ N No answer in the beats.
 J B-0468 "here needs to be a plausible explanation for how he knows"
 S M19:9a how do you know
 P* M19:9a The two match
-P B-0474 secretly being influenced by Jericho
+J B-0562 "Think of Jericho not controlling Eidolon, but redirecting"
+P B-0474 secretly being influenced by Jericho ## he redirects it, he does not control it (B-0562)
 N What Jericho leaves out (that Eidolon is already inside CADENS) is background only, not written into a beat (Joe).
 = ryufaeris
 J B-0479 "There's a whole backstory between Ryu and FAERIS drones"

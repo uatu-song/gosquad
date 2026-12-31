@@ -41,7 +41,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-P4 | Eidolon | 1 | 3 | 5 |
+| 195-P4 | Eidolon | 1 | 3 | 6 |
 
 ## 410 Places: city and public
 
