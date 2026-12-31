@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (13)
+## Rulings (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,9 +16,10 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-2.3.r00.900.008 | B-0797, changed in part by B-0800 | Ruled | Move 1 of the actual run goes back to the scene Joe ruled in the test (B-0736 to B-0750): same night Book 2 ends, not quite morning; Tess alone to digest it; her father texts and she ignores it; Ruth's text calls the team to the penthouse and Tess answers at once. The courthouse records scene is out. The dice stay this run's (Claude's reading). The marriage thought (B-0796, a maybe) was given for the courthouse scene and has no place now; Joe has not withdrawn it. | Tess Whitford, Ahdia's penthouse, The courthouse |
 | 100-2.3.r00.900.009 | B-0805 | Ruled | Move 2, squad is the morning after the night Book 2 ends: the whole team at the penthouse, called by Ruth's text, to talk about what she learned about Ahdia, Exile Island. Book 3 gets to it immediately. Claude's reading of 'the morning after the night after the end of book 2': the morning after that night. Claude's change to the villains' side so the police board can be mentioned: Whitford's offer of the seat reaches Tess before the meeting. | Ahdia Bacchus, Ahdia's penthouse, Tess Whitford, Chief John Whitford, THE POLICE, everything, Exile Island |
 | 100-2.3.r00.900.010 | B-0808 | Ruled | In move 2, squad the team asks Ahdia how the powers came back at the truck. She answers confused, and to them it seems like she is crying wolf. Trust reflects it: high from Ahdia toward them, low from them toward her. They also talk about having unmasked: Ruth, as a doctor, theorizes why they may be in the clear, and Tess reminds them she blinded all the cameras. | Ahdia Bacchus, Ahdia's penthouse, Tess Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The truck full of ordnance |
-| 100-2.3.r00.900.011 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
-| 100-2.3.r00.900.012 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
-| 100-2.3.r00.900.013 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
+| 100-2.3.r00.900.011 | B-0812 | Ruled | In move 2, squad Tess comes to Ahdia's defense a little: she did the same thing, and got Ruth hurt. Ruth probably counters with the difference (Tess's was one act; Ahdia's was months of secret work). Nobody else brings it up. Ryu is not in the room. Replaces B-0811's dropping of the note. | Tess Whitford, Ahdia Bacchus, Dr. Ryu Matsuda |
+| 100-2.3.r00.900.012 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
+| 100-2.3.r00.900.013 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
+| 100-2.3.r00.900.014 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
 
 ## Filed elsewhere and naming Book 3 (5, not counted here)
 
