@@ -515,3 +515,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Write the process out as a manual and give it to a third-party agent to read fresh and give its take: not about the book, but about the system as something that can be applied universally to other stories and characters.
 
 **Filed:** book-level
+
+## 2026-12-31: Every dice roll runs through a checker (B-0705)
+
+**Joe, verbatim:** "okay, I guess. Let's build a parity checker of some kind, just for my peace of mind that runs for every dice roll"
+
+**Ruled:** Build a parity checker of some kind, for Joe's peace of mind, that runs for every dice roll. Built as _tools/dice/dice.py: every roll is logged the moment it is made, the log shows if any roll is later changed, removed or added, and after every roll the whole log is checked for balance (low/high, odd/even, repeats, each face).
+
+**Filed:** book-level; amends B-0704
