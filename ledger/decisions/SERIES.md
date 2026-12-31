@@ -411,3 +411,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** In Book 1 Bellatrix's plan almost succeeded (the Seed into Ahdia, Ahdia burning her life force; stopped when Firas injected her). In Book 2 she is trying something else to achieve the same goal: Eidolon as the hook (B-0604), given to Kain as backing (B-0603). SETUP: Book 1's near success. PAYOFF: Book 2's second attempt by other means.
 
 **Filed:** book-level
+
+## 2026-12-30: Interdimensional beings need an avatar vessel (B-0607)
+
+**Joe, verbatim:** "And she doesn't simply appear in person in the 3rd dimension because... that's not interdimensional existence works? The only way to inhabit a third dimensional environment is through the avatar vessel embodiment."
+
+**Ruled:** MECHANIC: Bellatrix does not simply appear in person in the third dimension because that is not how interdimensional existence works. The only way to inhabit a third-dimensional environment is through avatar vessel embodiment. Applies to Bellatrix (Geneva was her avatar) and to Eidolon (the human vessel, B-0597).
+
+**Filed:** book-level
