@@ -200,7 +200,7 @@ nothing=[];nh=0
 for i,(id,ch,scope,v,ks,am,lb) in enumerate(rul):
     ks=list(dict.fromkeys(ks))
     if not ks:nothing.append((id,v))
-    hold=', holding idea' if re.match('Holding idea|Holding: |Holding place:|Joe.s idea \\(|Alternate idea|Under the Ahdia-Prime idea|Holding \\(|Maybe \\(|Offered as a maybe|Joe thinks|Leaning',v) or re.search(r'so holding\.?$|\(holding\)',v) else ', part of it a maybe' if re.search(r'(?<![\w\'])Maybe:|Offered as (?:maybes|questions)',v) else ''
+    hold=', holding idea' if re.match('Holding idea|Holding: |Holding place:|Joe.s idea \\(|Alternate idea|Under the Ahdia-Prime idea|Holding \\(|Maybe \\(|Offered as a maybe|Joe thinks|Leaning',v) or re.search(r'so holding\.?$|\(holding\)',v) else ', part of it a maybe' if 'MAYBE (not settled)' in v or re.search(r'(?<![\w\'])Maybe:|Offered as (?:maybes|questions)',v) else ''
     if id in('B-0532','B-0533'):hold=', chosen by Joe in B-0535'
     if id in('B-0530',):hold=', set aside by B-0535'
     if id=='B-0501':hold=', locked with the rest of the journey by B-0504, some details still a maybe'
