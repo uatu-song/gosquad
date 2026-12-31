@@ -2030,3 +2030,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** What puts the protesters in harm's way at the end: Kain gets Chief Whitford to agree to extreme measures against them. Kain's line (Joe's, verbatim, 'death with' read as 'dealt with'): "Whitford, I'm going to be president. you'll have a friend in the oval office. But these protesters. They're bad for business. We need them death with. Permanently." This is the danger the squad go out to face (B-0557). Where the scene sits and how the squad learn of it are not decided.
 
 **Filed:** ARCS:CHR-KAIN, CHAPTERS:CH-2-24
+
+## 2026-12-30: Kain knows about Eidolon and runs on fear (B-0559)
+
+**Joe, verbatim:** "So Kain knows about Eidolon and he either doesn't care that the protesters and generally the whole city will be affected by Eidolon. This is to drum up votes but running on a fear campaign."
+
+**Ruled:** Kain knows about Eidolon, and he does not care that the protesters and generally the whole city will be affected by it. The purpose is to drum up votes: he is running a fear campaign. (Joe wrote 'he either doesn't care'; the second half of the either was not given.) MOTIVE for Kain in Book 2: a frightened city votes for him.
+
+**Filed:** ARCS:CHR-KAIN, REL:CHR-KAIN+CHR-EIDOLON
