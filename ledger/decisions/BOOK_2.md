@@ -2482,3 +2482,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Joe is tired of asking 'what next'. If there is more, keep rolling: bring the next thing that needs him, one at a time, without waiting to be asked. Goes with B-0572 (keep what tracks, only bring what snags).
 
 **Filed:** book-level
+
+## 2026-12-31: The announcement lands late; the day is a vigil, then one march (B-0636)
+
+**Joe, verbatim:** "Make it 1"
+
+**Ruled:** Chosen by Joe (Claude's option 1): the Webb announcement lands late, around moves 29 to 30. All day the city waits on the ruling. The crowd at move 21 is a vigil outside the courthouse, not a march; Eidolon works that waiting crowd. The news lands in the evening and the pre-planned march (B-0633) rolls at 31 straight to TRIOMF headquarters. One march only (settles B-0497). The crowd that comes at Ruth at 31 is afraid because of Webb, after Eidolon's pieces are gone at 27. Leta's 'hey hon, ready to go to the march?' (B-0520) would move to the evening; her words at 21 are open. SETUP: the day of waiting; PAYOFF: the announcement and the march.
+
+**Filed:** CHAPTERS:CH-2-21; amends B-0632
