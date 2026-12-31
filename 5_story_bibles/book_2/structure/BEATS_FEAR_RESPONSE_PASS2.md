@@ -121,3 +121,11 @@ Read of FEAR_RESPONSE_STORY.md with its cover letter.
 - Cameras: done. Whitford: works; "Keep him at a distance on the page, though. If he's ever close to Tess, the reader will wait for him to see her. She can still see him." Drones: two is right; make sure Leah sends hers back to carry them to the lab so it is there for the interface.
 - The forgetting: distortion is a better rule than a blank, "and it means people still have to live with how they behaved. But it works on strangers. Stress can cost you a face you saw once. It won't cost Leta the face of the woman she lives with, or Korede the man who marched beside him and lent him a tux." So unless those two never see the squad unmasked, they know.
 - Three ways offered: they don't see (Tess and Victor elsewhere in the crowd; but Leta steps in front of Ruth, so she is close); they see and remember; they see and say nothing, with one line near the end telling the reader Leta does. The reader would take the third.
+
+## Reader's fifth reply, on the injector cliffhanger (pasted by Joe 2026-12-31, 2:21 AM; the reader's voice; not rulings)
+
+- Withdraws "put it on the page": "A cliffhanger with a reveal is a real reason to cut away".
+- Order matters for the Firas parallel: "If Ruth cures herself first and then hands Leah a dose she no longer needs, it's generosity, not sacrifice. If she decides it's Leah's while she's still terrified, the giving is part of the cure".
+- "Cured" should mean she can use the fear, not that it is gone; Firas's fear-is-fuel line could carry the office, the march and the lab.
+- The reader needs the pieces before the reveal: Firas's words are seeded (rooftop with Tess, Ruth quoting him before she jumps, the office); the teammates' words are not.
+- Placement: the summary puts her realization at the march ("Ruth has it now"); if the cure happens in Firas's office, make clear the office is where she gets it and the march is where she first acts on it, so the two do not read as the same beat twice.
