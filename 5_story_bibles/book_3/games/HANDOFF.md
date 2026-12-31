@@ -1,7 +1,7 @@
 # Book 3 beta run: handoff
 Written Dec 31 2026, about 1:50 PM Detroit time, by the retired thread "Lay out Book 3 story". Joe's instruction: "then retire and hand it off".
 
-Every quote of Joe's below was copied by script from the thread's messages, not from notes, and links to the message. The full list of his Book 3 messages today is at the bottom. The same words with their ruling numbers are in `ledger/decisions/BOOK_3.md` and `SERIES.md` (last filed B-0764, next B-0765).
+Every quote of Joe's below was copied by script from the thread's messages, not from notes, and links to the message. The full list of his Book 3 messages today is at the bottom. The same words with their ruling numbers are in `ledger/decisions/BOOK_3.md` and `SERIES.md` (last filed B-0765, next B-0766).
 
 ## Why the thread was retired
 It had grown too long and worked from compressed notes of earlier talk. In its last fifteen minutes it restated Joe's rulings in looser words and then treated the restatement as his, three times. His words:
@@ -16,6 +16,10 @@ It had grown too long and worked from compressed notes of earlier talk. In its l
 - "there's something actually broken about you" ([1:41 PM](#cmsg_017ZikZUwRwu8CkgqUF3qtEy83t28w3cVXsrCY1zUgTkvp/cmsg_017ZikZUwRwu8CkgqUF3qtEy61yFuzxQAYELj9eGjvQUF3))
 
 For the next thread: quote him, never paraphrase a ruling. If unsure what he means, ask one yes or no question before recording or acting. Reread the real messages before saying what was said earlier. Do not bring him what the dice already answer. Short messages, one item at a time, no praise, no "filed", no drafting unless he says draft, no sealed results ahead of his move.
+
+## Added 1:44 PM, after the handoff was written (B-0765, every agent)
+- "From now on, and this goes for every agent I work with, when I ask a a question, just answer the question, don't offer me solutions or ask which option I want you to do. When I ask a question, all I want is an answer. I'll ask for options if I want them" ([1:44 PM](#cmsg_017ZikZUwRwu8CkgqUF3qtEy83t28w3cVXsrCY1zUgTkvp/cmsg_017ZikZUwRwu8CkgqUF3qtEyRi161mYzmDQngPs9q9kxwp))
+
 
 ## The codex
 
