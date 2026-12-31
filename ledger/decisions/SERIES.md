@@ -459,3 +459,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Within the open avatar-lab idea (B-0613): it is not given that Faraz came back at all. Unknown. Do not assume he returned in a new avatar.
 
 **Filed:** ARCS:CHR-FARAZ; amends B-0613
+
+## 2026-12-31: Method: every scene must rely on a scene before it (B-0626)
+
+**Joe, verbatim:** "Unless we make sure every scene that is included relies on the scene before, either directly or spread apart widely, the point of writing a story in this way using chess is lost."
+
+**Ruled:** STANDING METHOD RULE: unless every scene that is included relies on the scene before, either directly or spread apart widely, the point of writing a story this way using chess is lost. So each scene laid out names the earlier scene (adjacent or far back) that it depends on; a scene that depends on nothing earlier is a snag to bring to Joe. Same family as B-0418 (scenes need causal impact) and B-0494 (setups and payoffs).
+
+**Filed:** book-level
