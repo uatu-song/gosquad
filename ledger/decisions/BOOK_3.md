@@ -1041,3 +1041,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Claude's idea for move 7, squad of tying Korede to Ryu and Bourn through a CADENS youth program flyer is rejected.
 
 **Filed:** book-level
+
+## 2026-12-31: CADENS is a spy agency (B-0840)
+
+**Joe, verbatim:** "This is a SPY AGENCY"
+
+**Ruled:** Joe's reason for rejecting the CADENS youth program flyer: CADENS is a spy agency. It has no public programs, flyers or tours for outsiders.
+
+**Filed:** book-level; amends B-0839
