@@ -201,3 +201,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The Romance factor is made more universal: regard, or favorability. Any two people can favor each other very highly without it being romantic (for example two men or two women who are not queer). Romance between such a pair is not completely barred, just extremely unlikely (a kiss, making love). Name of the factor not fixed between 'regard' and 'favorability'; the mechanism for the rare romantic result is Claude's to propose.
 
 **Filed:** book-level; amends B-0698
+
+## 2026-12-31: Book 3 process: roll the whole match through without striking results (B-0700)
+
+**Joe, verbatim:** "I think what should happen is all of these dice rolls happening for a whole match to see how it occurs. It would be too biased of me to say, "What? These two shouldn't be romantically involved" and then strike it. That could/should be influential to the end result (at least what condition everyone arrives if the end result is pre-determined)"
+
+**Ruled:** All the dice rolls should be run for a whole match to see how it plays out. Joe will not strike a result because it seems wrong to him (example: two people turning out romantically involved); that would be too biased. Such results could or should influence the end result, or at least the condition everyone arrives in if the end result is predetermined. So no flag-and-veto step during a run.
+
+**Filed:** book-level; amends B-0699
