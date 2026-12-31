@@ -2626,3 +2626,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Joe, as a maybe: marching on TRIOMF does not make sense after the no-indictment announcement; they would march on police stations or city hall or something. Holding; the destination is not fixed. Puts B-0509 and B-0521's destination (TRIOMF headquarters) in doubt.
 
 **Filed:** book-level; amends B-0521
+
+## 2026-12-31: Move 35 in the lab: Ruth and Eidolon in private, the burn sequence, Kain's truck (B-0656)
+
+**Joe, verbatim:** "Kain wouldn't see the squad coming, especially if they're translocating. So, when they do Ruth has her moment with Eidolon in private, he lets go. Then, Tess who is present is on the computers and says someone intimated a burn sequence but she can override it it will just take time. That's when Kain appears and says he just sent one of his drivers in a truck full of ordnance heading straight for city hall. If they leave now, they may be able to catch him, maybe save those protesters. But if they choose to try to stop the burn instead, they'd be choosing to fail the city."
+
+**Ruled:** Kain does not see the squad coming, especially as they translocate in. Ruth has her moment with Eidolon in private and he lets go. Then Tess, who is present and on the computers, says someone initiated (Joe typed 'intimated') a burn sequence; she can override it, it will just take time. That is when Kain appears and says he has just sent one of his drivers in a truck full of ordnance heading straight for city hall. If they leave now they may be able to catch him and maybe save the protesters; if they choose to try to stop the burn instead, they would be choosing to fail the city. Fills B-0653 (the truck is the 'bombs or something'); the march is at city hall (B-0655). Replaces Claude's reading that Kain is standing over Eidolon when they arrive. SETUP: Tess on the laptops (Book 1); Kain wants the protesters dead (B-0558, B-0620); the drone can translocate people (move 19). PAYOFF: the choice between the proof and the people; the one parkour run (B-0654) is the run to catch the truck.
+
+**Filed:** book-level; amends B-0653
