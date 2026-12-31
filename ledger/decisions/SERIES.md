@@ -443,3 +443,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** MOTIVE: Jericho wants Godhood. So far his plan is not clear to Joe or to the reader, but it is there. So in Book 2 his actions (redirecting Eidolon, CADENS, Mother FAERIS) serve a plan that stays hidden; do not explain it or invent its steps.
 
 **Filed:** ARCS:CHR-JERICHO
+
+## 2026-12-30: OPEN IDEA: Montana held the parents' avatar cloning lab (B-0613)
+
+**Joe, verbatim:** "I just had an idea. A reason for Montana and the answer to why the parents disappeared. They were always human avatars, not humans. Montana contained their secret human avatar cloning lab. Every few years or so, their avatars need replacement because they melt after so long. This time, their genetic materials, kind of like their account, was missing, kind of like being locked out, or deleted from the server. They came back as different human avatars, Bellatrix as Geneva. Make sense?"
+
+**Ruled:** OPEN IDEA (Joe: 'I just had an idea... Make sense?'; not ratified): a reason for Montana and the answer to why the parents disappeared. They were always human avatars, not humans. Montana contained their secret human avatar cloning lab. Every few years their avatars need replacing because they melt after so long. This time their genetic materials (like their account) were missing: locked out, or deleted from the server. They came back as different human avatars, Bellatrix as Geneva. Not stated: who removed the material; who Faraz came back as. On file beside it: Naima 'recalled with no explanation to the children'; Montana as a CADENS cataclysm investigation (B-0269).
+
+**Filed:** ARCS:CHR-NAIMA, ARCS:CHR-FARAZ
