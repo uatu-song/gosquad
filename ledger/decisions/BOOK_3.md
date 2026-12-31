@@ -857,3 +857,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** An idea of Joe's, not yet a decision and not to be written now: chapter 2 of Book 3 is a screenplay transcription of the Exile Island episode the squad is watching together.
 
 **Filed:** book-level
+
+## 2026-12-31: Ben's silence about the island (B-0817)
+
+**Joe, verbatim:** "Ben's no reaction could be him thinking he actually agrees with her and he'd maybe do the same or more if he were in her shoes."
+
+**Ruled:** At the penthouse meeting Ben shows no reaction to what Ahdia did. It could be that he actually agrees with her and thinks he would maybe do the same or more in her shoes. Joe's 'could be', so a likely reading and not locked.
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-AHDIA
