@@ -129,3 +129,10 @@ Read of FEAR_RESPONSE_STORY.md with its cover letter.
 - "Cured" should mean she can use the fear, not that it is gone; Firas's fear-is-fuel line could carry the office, the march and the lab.
 - The reader needs the pieces before the reveal: Firas's words are seeded (rooftop with Tess, Ruth quoting him before she jumps, the office); the teammates' words are not.
 - Placement: the summary puts her realization at the march ("Ruth has it now"); if the cure happens in Firas's office, make clear the office is where she gets it and the march is where she first acts on it, so the two do not read as the same beat twice.
+
+## Reader's sixth reply, on Leta and Korede (pasted by Joe 2026-12-31, 2:24 AM; the reader's voice; not rulings)
+
+- "It closes the part I raised. Faces alone give nothing away, and Leta shielding a Black woman from racists in her own march is a better reading than the one I had."
+- Four ways in remain: (1) where Tess was: the squad arrive masked, so Tess is missing from Leta's side, then there in a t-shirt where the Go Squad just stood; put Leta at the front and the swarm further back. (2) the unmasking has to be watched to work; are Leta and Korede among the watchers? (3) Leta is the clear-headed one who shakes the fear off, "the worst candidate for a blurred memory". (4) Korede knows the group (they dressed him for the ball) and knows the Go Squad by sight as a fan: "a pattern he'd catch without seeing a single mask come off."
+- Earlier leak: at the vigil Tess is barefaced beside both when she leaves to pull out two masked men; their state covers it, "but it's a second data point."
+- "So with staging, it holds for Leta. I don't think it holds for Korede, and I wouldn't fight that." Suggests Korede working it out and keeping quiet.
