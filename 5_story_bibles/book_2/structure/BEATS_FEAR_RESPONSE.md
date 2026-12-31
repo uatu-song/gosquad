@@ -562,6 +562,7 @@ What it means: for the first time the squad has all of it, who is behind this an
    - What Ben offers instead (Joe, B-0547; the wording is Claude's, approved as what Ben could say, not yet a line): every soldier gets drilled on gas and vapor: mask up, get upwind, get clear. Ruth is the other likely one to know how hazmat deals with a vapor (Joe, B-0546).
    - Ruth, doom and gloom (Joe's lines, B-0549): "We don't even know if it's actually a vapor, it's too dangerous".
    - Victor: "Hey, jefe, we already have one gloom girl, it's the best we got."
+   - Joe (B-0550): "So they go with an untested idea of a plan, that's the best they got".
 9a. In the recording, for a second, a man behind glass, doing something (Joe, B-0519). Nobody in the room remarks on it.
 9b. Ben tries to sit up: so they go back out. They have it now, all of it.
 

@@ -1958,3 +1958,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Joe's lines for move 23, after the vapor plan is offered. Ruth, doom and gloom: "We don't even know if it's actually a vapor, it's too dangerous". Victor: "Hey, jefe, we already have one gloom girl, it's the best we got." (Gloom Girl is Tess's codename; jefe is Victor's word for Ruth as leader.) Leads into her disbanding them at 24.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-VICTOR, CHAPTERS:CH-2-23; amends B-0544
+
+## 2026-12-30: The squad go with an untested idea of a plan (B-0550)
+
+**Joe, verbatim:** "So they go with an untested idea of a plan, that's the best they got"
+
+**Ruled:** They go with an untested idea of a plan (treat Eidolon as a vapor), because that is the best they have got. SETUP: an untested plan. PAYOFF: what happens when they try it at the march (27 on); not laid out.
+
+**Filed:** ARCS:CHR-EIDOLON, CHAPTERS:CH-2-23; amends B-0544
