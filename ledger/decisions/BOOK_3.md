@@ -505,3 +505,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Extreme results happen, but not on every move. Their drama comes only from sitting beside less exciting moments.
 
 **Filed:** book-level; amends B-0766
+
+## 2026-12-31: beta run: move 2 (B-0768)
+
+**Joe, verbatim:** "7. bourn either knows by Intel or by instinct. 8. What injection?"
+
+**Ruled:** TEST RUN ONLY. On whether Bourn now knows the shutdown threat (board note 7): Bourn either knows by Intel or by instinct. Which of the two is not ruled.
+
+**Filed:** book-level
