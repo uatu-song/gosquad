@@ -523,7 +523,7 @@ What it means: the squad's whole job is helping people, and this morning the peo
 
 Open: when the Webb news breaks.
 
-### Move 22: Ruth's lowest point — shots laid out by Claude 2026-12-30; PROPOSED, not ratified
+### Move 22: Ruth's lowest point — shots laid out by Claude 2026-12-30; RATIFIED by Joe 2026-12-30 ("ratify"), B-0540
 
 What it means: the thing she is most afraid of, losing the people she loves, comes through the door bleeding, and the doctor cannot move. Shots, no prose. Joe's pieces are marked; the rest are Claude's holding picks.
 
@@ -539,6 +539,22 @@ What it means: the thing she is most afraid of, losing the people she loves, com
 10. KAIN'S HALF, on the same television nobody is watching: the Secretary of Defense suspends Bourn's agency (Claude's holding pick, following Kain's call at move 19). The squad's last official cover is gone.
 
 Open: whether Kain's half is right. What Tess says, if anything.
+
+### Move 23: they compare notes, and it clicks — shots laid out by Claude 2026-12-30; PROPOSED, not ratified
+
+What it means: for the first time the squad has all of it, who is behind this and what is doing it, and the one person who should lead them from here is in the corner with a needle. Shots, no prose. Joe's pieces are marked; the rest are Claude's holding picks.
+
+1. THE PENTHOUSE FLOOR, midday. Tess and Leah are doing Ruth's job on Victor and Ben, badly and fast. Ruth is still in the corner. Nobody asks her again.
+2. Tess talks while her hands work. Last night: the garage, Kain furious that one of his was taken and what they cost to grow, and her father saying "Yes, sir." (ratified at 19).
+3. Ben, flat on his back, ribs strapped, has been following the money since move 14. He makes her say it again, slower. He wants exact words.
+4. So she gives him the other thing, the one from the ball that sounded like nonsense (Joe's line, not set). She says it as a joke on herself. It clicks, with Ben or Leah (Joe, B-0166). PAYOFF of the ball: the chief and the Secretary of Defense are in it together (Joe, B-0161), and it is part of what Kain is building (B-0162).
+5. Victor, from the floor: that does not explain this morning. People they were helping.
+6. Tess looks up at her drone and asks it to show them. It plays what it took at CADENS: the empty hall, the screaming, and its own reading of the thing that was in there (Joe, B-0517: "now they have a FAERIS recording and analysis of Eidolon". PAYOFF).
+7. In the recording, for a second, a man behind glass, doing something (Joe, B-0519). Nobody in the room remarks on it.
+8. They watch it. Then, one at a time, they turn and look at the corner. They understand what is wrong with Ruth. She watches herself be diagnosed.
+9. Ben tries to sit up: so they go back out. They have it now. Ruth opens her mouth for the first time since they landed.
+
+Open: the nonsense line (Joe's). Who it clicks with.
 
 ## Ruth's journey from move 20 to the end — LOCKED by Joe 2026-12-30 (B-0504: "okay so that should lock in Ruth's journey for the rest of the way.")
 
