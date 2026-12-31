@@ -17,12 +17,12 @@ Luck high (+6). Notice a little high (+2). Nerve a little low (-3). Insight a li
 - **Timing, a little low:** by the time he feels it, it's already smaller.
 - **Charisma, a little low:** he reaches nobody.
 - **Notice, a little high:** Tess feels the night ease a little, and puts it down to having said it out loud.
-- **Luck, high:** she's half right, and doesn't think about it again. Nobody knows he was near, and nothing presses him further tonight.
+- **Luck, high:** she's right, and doesn't think about it again. Nobody knows he was near, and nothing presses him further tonight.
 - **Cost, a little low:** a little closeness to something familiar.
-- **Regard for and trust in the Secretary, a little low:** he doesn't know the man exists. Frightening people to move them no longer draws him, and he was used that way before.
+- **Regard for and trust in the Secretary, a little low:** he doesn't know the man exists. Tonight, frightening people to move them doesn't draw him. He was used that way before.
 - **What the reader sees:** no more than Tess's shoulders coming down.
 - **Takes away:** a fear can get smaller without him, and he doesn't understand how.
 - **Who knows what:** nobody knows he's there. He learns no name and no secret, and has nothing he could tell.
 - **Rests on:** the lab, where Ruth faced him and he let go of the city; Tess saying what she's afraid of at move 5, squad.
 - **Present:** nobody with him.
-- **Invented for this half:** that he feels this one fear shrink and that it's familiar to him, and Tess feeling the night ease.
+- **Invented for this half:** that he feels this one fear shrink and that it's familiar to him, that frightening people doesn't draw him tonight, and Tess feeling the night ease.

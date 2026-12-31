@@ -16,7 +16,7 @@ Two readings, not yet confirmed by the author: it is Korede who asks Leah to dri
 ## The story reading
 1. Evening at the community center, right after the talk over the rice sacks. The voice calling Victor's name from the front is Leah's. Korede, on his way out, meets her there, and Victor gets himself up and comes out after them. She tells Korede she's here to save him from Victor, and asks if he needs a ride anywhere.
 2. Korede wants to get to Leta without waiting on a bus. He asks her to take him.
-3. At the curb is her shitty old Beetle. Victor's joke: out of the frying pan, into the emissions violation. Leah rolls her eyes and gives him a second to say sorry for that morning. He doesn't, and she doesn't ask. Korede looks once from Victor to Leah, works out who it was that Victor snapped at, and says nothing, as he was asked.
+3. At the curb is her shitty old Beetle. Victor's joke: out of the frying pan, into the emissions violation. Leah rolls her eyes. Korede looks from one to the other, works out there's something between those two, and says nothing.
 4. The passenger door sticks. He goes in through the window in one move, like it's nothing.
 5. There's a rust hole in the floor on his side. Leah tells him to mind it, a bit late. She drives fast and one-handed. He rides with his feet up, holding the strap, watching the road go by underneath.
 6. A church hall. Leta is going round the marchers, thanking them for last night and asking who got home all right. Korede is out the window as soon as the car stops and goes straight to her. He tells her he's been at the center carrying rice. He doesn't tell her what he said there.
@@ -41,6 +41,6 @@ Two readings, not yet confirmed by the author: it is Korede who asks Leah to dri
 **The board in the story:** a short ride out to the edge of things. It helps nobody, and it leaves Leah somewhere she didn't need to be, known by someone.
 **What stands at the end:** Leta remembers, and Leah knows it. Whether Leah tells anyone is left open. Leta means it kindly: she wants one of them to know that somebody remembers and is grateful.
 **Who knows what:** Korede is none the wiser about any of it. Nobody else in the hall notices. Whether Leta also saw Tess's face is left to the author.
-**Rests on:** Victor's confession to Korede over the rice; Victor snapping at Leah that morning; Leah helping dress Korede for the ball; the masks coming off in Leta's march, and Leta stepping in front of Ruth.
+**Rests on:** Victor's talk with Korede over the rice; Leah helping dress Korede for the ball; the masks coming off in Leta's march, and Leta stepping in front of Ruth.
 **Changes a Book 2 fact:** Book 2 says nobody who saw the squad's faces can call one back. The author's setting makes Leta the exception.
 **Invented for this half:** the sticking door, the rust hole, the window, the church hall and Leta's thanks, Leah's limp showing, the pause at the wheel.

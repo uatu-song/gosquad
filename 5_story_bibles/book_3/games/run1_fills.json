@@ -287,8 +287,8 @@
     ]
    ],
    [
-    "Leah tells Victor to sit down, he can't even stand up straight. He snaps at her in front of everyone.",
-    "Trust with Leah high, regard a little low. Cost even.",
+    "Leah tells Victor to sit down, he can't even stand up straight. He makes a joke of it that nobody laughs at, and sits.",
+    "Trust with Leah high: he sits because she's the one asking. Regard a little low: the joke misses.",
     [
      "Ruth",
      "Ahdia",
@@ -368,7 +368,6 @@
   "open": [
    "Faces come up and nobody mentions Leta, though Tess spent the night wondering what she saw.",
    "Victor likes Leta less for wanting Tess at the ball, but he helped send her there himself.",
-   "Victor's high trust in Leah doesn't show anywhere.",
    "The room \"doesn't stop\" Victor, but Leah tells him to sit down."
   ]
  },
@@ -722,7 +721,7 @@
     ]
    ],
    [
-    "He tells him he bit someone's head off this morning. Korede opens up: he cried until he couldn't stand, he has wanted out since the first march, and he goes because Leta organizes them. Does that make him a fake? Victor says no.",
+    "Korede opens up: he cried until he couldn't stand, he has wanted out since the first march, and he goes because Leta organizes them. Does that make him a fake? Victor says no.",
     "Charisma high.",
     [
      "Victor",
@@ -746,7 +745,7 @@
     ]
    ],
    [
-    "Korede goes and says he'll be back for the rest. Alone, Victor can't lift a sack. He starts a message to Leah and doesn't send it.",
+    "Korede goes and says he'll be back for the rest. Alone, Victor can't lift a sack. He sits down on it, holding his side.",
     "His morale drops 3.",
     [
      "Victor"
@@ -768,8 +767,7 @@
    "Tess went to the vigil with Korede and Leta and left them there. When Victor asks who was next to him, Korede only says Leta.",
    "Korede is a Go Squad fan and doesn't bring them up; no reason is given.",
    "None of Korede's slow rage shows.",
-   "Korede asks if he's a fake of the one man in the room who is faking, and it doesn't land on Victor.",
-   "The unsent \"sorry\" at the end is worn."
+   "Korede asks if he's a fake of the one man in the room who is faking, and it doesn't land on Victor."
   ]
  },
  "6": {
@@ -1026,7 +1024,7 @@
     ]
    ],
    [
-    "Her shitty old Beetle. Victor's joke: out of the frying pan, into the emissions violation. He doesn't say sorry for that morning, and she doesn't ask. Korede works out she's who Victor snapped at, and keeps it to himself.",
+    "Her shitty old Beetle. Victor's joke: out of the frying pan, into the emissions violation. Korede works out there's something between the two of them, and says nothing.",
     "The joke is Joe's. Insight a little high.",
     [
      "Korede",
@@ -1068,7 +1066,7 @@
     ]
    ]
   ],
-  "rests_on": "Victor's talk with Korede, Victor snapping at Leah that morning, and the masks coming off in Leta's march.",
+  "rests_on": "Victor's talk with Korede, and the masks coming off in Leta's march.",
   "rests_why": "Moves 2 and 3, and the end of Book 2.",
   "honors_to": "Leta remembers, and Leah knows it.",
   "honors_to_why": "The board: this piece becomes a target from 10 and is taken at 13 without moving again.",
@@ -1210,6 +1208,46 @@
    "In Book 1 Ahdia overheard Tess tell the squad she only danced to make the news. Is she teasing, or had she not heard that part?",
    "Ahdia offers \"Ruth is still here\" as comfort, but Ruth doesn't believe her either.",
    "Two people talking at a workplace, one guessing wrong first, is close to Victor and Korede at move 3."
+  ]
+ },
+ "10": {
+  "fixed": "The piece that was just chased steps back one square and keeps watching. About even.",
+  "beat": [
+   [
+    "Eidolon feels one fear, already there, get smaller. He doesn't turn it up. He draws back a little and keeps his attention on it.",
+    "He has let the city go and pushes on nobody, but his presence lingers. Nerve a little low.",
+    [
+     "Eidolon"
+    ]
+   ],
+   [
+    "He can't tell whose it is, what it's about, or what shrank it.",
+    "Skill, insight and timing a little low.",
+    [
+     "Eidolon"
+    ]
+   ],
+   [
+    "Tess feels the night ease a little, and puts it down to having said it out loud. She's right. Nobody knows he was near.",
+    "Notice a little high, luck high.",
+    [
+     "Tess"
+    ]
+   ]
+  ],
+  "rests_on": "The lab, where Ruth faced him and he let go of the city, and Tess saying what she's afraid of.",
+  "rests_why": "The end of Book 2, and move 5, squad.",
+  "honors_to": "A fear can get smaller without him, and he doesn't understand how.",
+  "honors_to_why": "The board: this piece is chased once more at 6, settles, waits a long time, and is taken at 15.",
+  "present": [],
+  "rulings": [
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+  ],
+  "open": [],
+  "later": [
+   "Where he is, and what became of his body when the lab burned, isn't said.",
+   "Whether frightening people has stopped drawing him for good, or only tonight. He still has to be a threat at the climax.",
+   "He's first shown near anyone in the half where he backs off."
   ]
  }
 }
