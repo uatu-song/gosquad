@@ -1073,3 +1073,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 8, squad could start with an intimate moment between Ryu and Ahdia (Claude's reading of 'the two of them'), not overt and mostly awkward flirting, that gets interrupted by the others. Not the penthouse: somewhere more dynamic. Joe is open to some creativity on where.
 
 **Filed:** ARCS:CHR-RYU; amends B-0843
+
+## 2026-12-31: Move 8, squad: at the place of the truck night (B-0845)
+
+**Joe, verbatim:** "One makes the most sense, I guess."
+
+**Ruled:** Of Claude's three places for move 8, squad, Joe picked the first: the place where the truck night happened. Claude's wording of it, not Joe's: Ryu goes back to take readings and Ahdia turns up; the others arrive; standing on the spot, they finally talk about the truck night.
+
+**Filed:** ARCS:CHR-RYU; amends B-0844
