@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 95 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 97 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -155,7 +155,7 @@
 - B-0701 (changed in part by B-0722): A maybe: keep the dice results hidden and play the game out one move at a time, so Joe experiences the story as it goes, making a choice at every move with the roll behind a mystery door. The full trial run already made is sealed and not shown to him.
 - B-0703 (changed in part by B-0713): Character attributes are affected by outcomes too, not only the condition meters. Examples: confidence (Joe notes morale may already cover it, but morale is a condition meter), and romance between two characters, which changes how the pair is coded. So no value is cemented: card stats, pair coding and weights are all subject to change based on the outcomes rolled.
 - B-0704 (changed in part by B-0705): Something to consider, from Joe's experience: a Python-based RNG isn't very random at all. A concern about where the dice rolls come from; no source chosen yet.
-- B-0706 (changed in part by B-0763): Go-ahead ('Sure, whatever') to rebuild the scoring as Claude proposed: two dice added together, a bar a factor must clear to be read, weights as a small nudge. On the random-number concern: he does not want to spend much time on it; it is only a problem if outcomes come out constantly favorable or constantly negative.
+- B-0706 (changed in part by B-0766): Go-ahead ('Sure, whatever') to rebuild the scoring as Claude proposed: two dice added together, a bar a factor must clear to be read, weights as a small nudge. On the random-number concern: he does not want to spend much time on it; it is only a problem if outcomes come out constantly favorable or constantly negative.
 - B-0707: The various other values (cards, pair coding and the like) should create results that are at least proportionally biased: a higher value pushes results its way in proportion. Built into the second scoring: each card point moves a result one point, and each pair's standing for Regard and Trust moves the result by its size.
 - B-0708 (changed in part by B-0709): Team chemistry or synergy should be a thing in the process, and it should be affected logically by what happens (not set arbitrarily). How it is measured and what moves it is Claude's to propose.
 - B-0709: Chemistry should also benefit the pair or group in a given action. If several characters hold a chess piece and it lands on a square, those several characters are involved in that scene. The permutation of characters, whether one or three, should also have an impacting influence on the result.
@@ -186,7 +186,9 @@
 - B-0760 (Book 3 test run only): Joe's agreement with the rater on note 3 covers only 'in his own name'. He did not rule that the threat itself goes. (Claude's reading: the threat stays; only the signing in his own name is wrong for him.)
 - B-0761: Joe DISAGREES with the logic that only rolls far from the middle are read (the bar). His earlier line 'by the end someone should end up near death or superhuman' was him stating where that logic leads, not agreeing with it. What replaces the bar is not yet ruled.
 - B-0762: B-0713 was misrecorded as Joe's wish. He was stating where Claude's logic leads, and he disagrees with that logic. Not his wish.
-- B-0763: Disputed by Joe: he disagrees with the logic behind reading only rolls far from the middle. The bar no longer stands as agreed; its replacement is not ruled. (Linking B-0761 to B-0706 is Claude's.)
+- B-0763 (changed in part by B-0766): Disputed by Joe: he disagrees with the logic behind reading only rolls far from the middle. The bar no longer stands as agreed; its replacement is not ruled. (Linking B-0761 to B-0706 is Claude's.)
+- B-0766 (changed in part by B-0767): Every roll is read. The bar and the three-per-move limit no longer decide what is read. (Joe was answering: should every roll be read, with the ones near the middle as mild, like 'a little late' instead of 'far too late'? The band edges are Claude's: 0 even, 1 to 3 from the middle a little, 4 to 7 plain, 8 or more very.)
+- B-0767: Extreme results happen, but not on every move. Their drama comes only from sitting beside less exciting moments.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -266,7 +268,7 @@ About method, tone or the book as a whole.
 - B-0701 (changed in part by B-0722): A maybe: keep the dice results hidden and play the game out one move at a time, so Joe experiences the story as it goes, making a choice at every move with the roll behind a mystery door. The full trial run already made is sealed and not shown to him.
 - B-0703 (changed in part by B-0713): Character attributes are affected by outcomes too, not only the condition meters. Examples: confidence (Joe notes morale may already cover it, but morale is a condition meter), and romance between two characters, which changes how the pair is coded. So no value is cemented: card stats, pair coding and weights are all subject to change based on the outcomes rolled.
 - B-0704 (changed in part by B-0705): Something to consider, from Joe's experience: a Python-based RNG isn't very random at all. A concern about where the dice rolls come from; no source chosen yet.
-- B-0706 (changed in part by B-0763): Go-ahead ('Sure, whatever') to rebuild the scoring as Claude proposed: two dice added together, a bar a factor must clear to be read, weights as a small nudge. On the random-number concern: he does not want to spend much time on it; it is only a problem if outcomes come out constantly favorable or constantly negative.
+- B-0706 (changed in part by B-0766): Go-ahead ('Sure, whatever') to rebuild the scoring as Claude proposed: two dice added together, a bar a factor must clear to be read, weights as a small nudge. On the random-number concern: he does not want to spend much time on it; it is only a problem if outcomes come out constantly favorable or constantly negative.
 - B-0707: The various other values (cards, pair coding and the like) should create results that are at least proportionally biased: a higher value pushes results its way in proportion. Built into the second scoring: each card point moves a result one point, and each pair's standing for Regard and Trust moves the result by its size.
 - B-0708 (changed in part by B-0709): Team chemistry or synergy should be a thing in the process, and it should be affected logically by what happens (not set arbitrarily). How it is measured and what moves it is Claude's to propose.
 - B-0709: Chemistry should also benefit the pair or group in a given action. If several characters hold a chess piece and it lands on a square, those several characters are involved in that scene. The permutation of characters, whether one or three, should also have an impacting influence on the result.
@@ -278,7 +280,9 @@ About method, tone or the book as a whole.
 - B-0727: By default, the characters with the most moves in the game are the main characters.
 - B-0761: Joe DISAGREES with the logic that only rolls far from the middle are read (the bar). His earlier line 'by the end someone should end up near death or superhuman' was him stating where that logic leads, not agreeing with it. What replaces the bar is not yet ruled.
 - B-0762: B-0713 was misrecorded as Joe's wish. He was stating where Claude's logic leads, and he disagrees with that logic. Not his wish.
-- B-0763: Disputed by Joe: he disagrees with the logic behind reading only rolls far from the middle. The bar no longer stands as agreed; its replacement is not ruled. (Linking B-0761 to B-0706 is Claude's.)
+- B-0763 (changed in part by B-0766): Disputed by Joe: he disagrees with the logic behind reading only rolls far from the middle. The bar no longer stands as agreed; its replacement is not ruled. (Linking B-0761 to B-0706 is Claude's.)
+- B-0766 (changed in part by B-0767): Every roll is read. The bar and the three-per-move limit no longer decide what is read. (Joe was answering: should every roll be read, with the ones near the middle as mild, like 'a little late' instead of 'far too late'? The band edges are Claude's: 0 even, 1 to 3 from the middle a little, 4 to 7 plain, 8 or more very.)
+- B-0767: Extreme results happen, but not on every move. Their drama comes only from sitting beside less exciting moments.
 
 ## Entries that only record beats being proposed, not counted
 
