@@ -193,3 +193,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In the per-move calculation, Romance rolling high between two characters who are not coded with each other gives a very low-impact result. It is scaled down, not struck out. The exact scale is Claude's to propose (test value: one fifth).
 
 **Filed:** book-level; amends B-0682
+
+## 2026-12-31: Book 3 process: the Romance factor becomes universal regard / favorability (B-0699)
+
+**Joe, verbatim:** "I think it would be great to make romance something more universal. Like, regard, or favorability. That way if two men or two women who aren't queer are matched, they may still favor each other very highly and not be romantic. At the same time, they shouldn't be completely barred from it, just an extremely low liklihood that they're going to kiss or make love or something."
+
+**Ruled:** The Romance factor is made more universal: regard, or favorability. Any two people can favor each other very highly without it being romantic (for example two men or two women who are not queer). Romance between such a pair is not completely barred, just extremely unlikely (a kiss, making love). Name of the factor not fixed between 'regard' and 'favorability'; the mechanism for the rare romantic result is Claude's to propose.
+
+**Filed:** book-level; amends B-0698
