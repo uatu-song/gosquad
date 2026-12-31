@@ -465,3 +465,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe's agreement with the rater on note 3 covers only 'in his own name'. He did not rule that the threat itself goes. (Claude's reading: the threat stays; only the signing in his own name is wrong for him.)
 
 **Filed:** book-level; amends B-0757
+
+## 2026-12-31: dice process: which rolls are read (B-0761)
+
+**Joe, verbatim:** "No, I said by that logic. Not that I agree. I disagree"
+
+**Ruled:** Joe DISAGREES with the logic that only rolls far from the middle are read (the bar). His earlier line 'by the end someone should end up near death or superhuman' was him stating where that logic leads, not agreeing with it. What replaces the bar is not yet ruled.
+
+**Filed:** book-level
