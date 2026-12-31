@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (5)
+## Rulings (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P2.3.r00.900.003 | B-0782 | Ruled | Leah is incapacitated saving Tess, not Korede. The rest of B-0124 was not withdrawn, so the riot is still the one in which Leta is killed; that puts Leta's death at move 18 with Leah's sacrifice (Claude's reading, put to Joe, who answered only the Tess part). The word 'separate' in B-0781 was Claude's and is dropped. | Leah Turner, Tess Whitford, Korede Owolowo |
 | 100-P2.3.r00.900.004 | B-0783, changed in part by B-0784 | Ruled | Webb kills Leta, in Book 3. Same as his Dec 29 ruling B-0135, which was filed under Book 2 before her death moved to Book 3. Webb holds no chess piece as of this ruling. | Officer Webb |
 | 100-P2.3.r00.900.005 | B-0796, changed in part by B-0797, holding idea | Ruled | MAYBE (Joe's word): move 1 threads in Tess's inner thoughts about getting married to Leta. Joe's reason: that is what Joe first thought she was at the courthouse for. Given in answer to the note that the records-office scene feels familiar. | Tess Whitford, The courthouse |
+| 100-P2.3.r00.900.006 | B-0798 | Ruled | Leta is not at the apartment in move 1. She and Tess were both at the protest; Leta is an organizer, not sleeping that night but working. Tess is alone with her thoughts. | Tess Whitford |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

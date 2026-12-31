@@ -390,3 +390,4 @@ B-0787 BEN RUTH >3 | Their piece totals in Book 3 are split so she has more move
 B-0789 RUTH SQUAD >3 | In Book 3 her chess pieces are shared with as many of the squad as possible.
 B-0791 AHDIA DIANA >3 | One of Diana's three pieces in Book 3 is the piece Ahdia ends the book on; if the board has no such move it goes in as an end state.
 B-0796 LETA TESS >3 | A maybe: at the courthouse Tess thinks about marrying her.
+B-0798 LETA TESS >3 | The night Book 2 ends, Leta is out working as an organizer after the protest they were both at; Tess is home alone.

@@ -44,6 +44,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - [Book 3] B-0777 (changed in part by B-0781): Tess is going to lose Leta in Book 3. Joe: "I think this is also fine, because while Ahdia is in fact the main character, Tess is a fan favorite and it's her time to fail on the big stage. She's going to lose Leta in this book. Her character arc in this book is es..."
 - [Book 3] B-0781 (changed in part by B-0782): Leta dies in Book 3; reading this as how Tess loses her is the Book 3 thread's. Joe answered "leta dies" to wording put to him.
 - [Book 3] B-0796 (changed in part by B-0797, holding idea): A maybe: at the courthouse Tess thinks about marrying her. Joe: "maybe thread in an interiority about getting married to Leta, because that's what I initially thought when I read it."
+- [Book 3] B-0798: The night Book 2 ends, Leta is out working as an organizer after the protest they were both at; Tess is home alone. Joe: "Leta shouldn't be there. They were both at the protest. Leta's an organizer. She's not sleeping that night. She's working. Tess is alone with her thoughts."
 
 ## The Book 3 test run only. NOT the book, not counted
 

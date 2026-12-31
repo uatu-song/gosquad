@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 125 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 126 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -17,7 +17,7 @@
 | 100-2 | Ruth Carter | 11 | 5 | 8 |
 | 100-12 | Ahdia Bacchus | 26 | 8 | 48 |
 | 100-16 | Ben Bukowski | 2 | 1 |  |
-| 100-19 | Tess Whitford | 23 | 2 | 5 |
+| 100-19 | Tess Whitford | 24 | 2 | 5 |
 | 100-20 | Victor Hernandez | 2 | 2 | 1 |
 | 100-21 | Leah Turner | 3 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -27,7 +27,7 @@
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 8 |
 | 100-76 | The Secretary of Defense | 8 |  | 1 |
 | 100-P1 | Korede Owolowo | 1 | 4 | 5 |
-| 100-P2 | Leta Owolowo | 5 | 7 | 4 |
+| 100-P2 | Leta Owolowo | 6 | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 3 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 11 |  | 19 |
@@ -224,7 +224,8 @@
 - B-0794 (changed in part by B-0797): The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
 - B-0795 (changed in part by B-0797): Joe is playing move 1 (Tess at the courthouse records counter) as if it is chapter 1. So the scene stays while its notes are worked through, and it comes before Ahdia tells her secret campaign (Claude's reading). The words 'let's just play it like' make this a working choice; the ruling that the book opens with Ahdia's telling has not been withdrawn.
 - B-0796 (changed in part by B-0797): MAYBE (Joe's word): move 1 threads in Tess's inner thoughts about getting married to Leta. Joe's reason: that is what Joe first thought she was at the courthouse for. Given in answer to the note that the records-office scene feels familiar.
-- B-0797: Move 1 of the actual run goes back to the scene Joe ruled in the test (B-0736 to B-0750): same night Book 2 ends, not quite morning; Tess alone to digest it; her father texts and she ignores it; Ruth's text calls the team to the penthouse and Tess answers at once. The courthouse records scene is out. The dice stay this run's (Claude's reading). The marriage thought (B-0796, a maybe) was given for the courthouse scene and has no place now; Joe has not withdrawn it.
+- B-0797 (changed in part by B-0798): Move 1 of the actual run goes back to the scene Joe ruled in the test (B-0736 to B-0750): same night Book 2 ends, not quite morning; Tess alone to digest it; her father texts and she ignores it; Ruth's text calls the team to the penthouse and Tess answers at once. The courthouse records scene is out. The dice stay this run's (Claude's reading). The marriage thought (B-0796, a maybe) was given for the courthouse scene and has no place now; Joe has not withdrawn it.
+- B-0798: Leta is not at the apartment in move 1. She and Tess were both at the protest; Leta is an organizer, not sleeping that night but working. Tess is alone with her thoughts.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
