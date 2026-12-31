@@ -1136,5 +1136,80 @@
    "He knows about the shift pulled the day Geneva was shot, and doesn't tell Bourn.",
    "The polite threat is familiar. His interest in the panic is the new part and could shape the call."
   ]
+ },
+ "9": {
+  "fixed": "A small step that pushes back something that has just come near. It backs off one step and keeps watching. A thinking move.",
+  "beat": [
+   [
+    "The strip club, at night, with Tess on the door. Ahdia turns up in a coat and slippers, and people stare. Her hands shake until she gets them into her pockets.",
+    "Joe: \"at the strip club. Tess is there but she's not dancing; she's actually the bouncer.\" Notice very high.",
+    [
+     "Ahdia",
+     "Tess"
+    ]
+   ],
+   [
+    "\"I thought you were a dancer.\" \"That was just for Page Six, for dad.\"",
+    "Joe's lines, exact. That Ahdia says the first and Tess the second is Claude's reading.",
+    [
+     "Ahdia",
+     "Tess"
+    ]
+   ],
+   [
+    "Ahdia has come to say thank you, and asks about Leta. Ruth told her what Leta did at the march. Anyone who does that for a stranger is someone she'd trust.",
+    "Joe: \"maybe 5 is between Tess and Ahdia about Leta.\" Trust with Leta high, and it rises 1.",
+    [
+     "Ahdia",
+     "Tess"
+    ]
+   ],
+   [
+    "Tess doesn't know what Leta saw, and hasn't asked. Ahdia takes it for fear of being caught. It isn't. Tess is scared Leta already knows she's been lied to, and is waiting to see if she'll say so.",
+    "Insight low: Ahdia answers the wrong fear. Timing very high: it's the one lull, and Tess is ready to say it.",
+    [
+     "Ahdia",
+     "Tess"
+    ]
+   ],
+   [
+    "Ahdia says it stung that Tess stood up for her and still didn't believe her. Tess still doesn't. She's sorry it stung, and doesn't take it back.",
+    "Nerve a little high. Regard with Tess even.",
+    [
+     "Ahdia",
+     "Tess"
+    ]
+   ],
+   [
+    "Tess asks about her hands. \"Fine,\" Ahdia says. Tess doesn't believe that either.",
+    "Trust with Tess low, and it drops 1. \"Fine\" is what she told Ruth for months.",
+    [
+     "Ahdia",
+     "Tess"
+    ]
+   ],
+   [
+    "Customers come up, one filming Ahdia's slippers. Tess puts her palm over the lens and asks for ID.",
+    "Luck a little low.",
+    [
+     "Ahdia",
+     "Tess"
+    ]
+   ]
+  ],
+  "rests_on": "Tess wondering what Leta saw, the penthouse meeting, and Leta stepping in front of Ruth.",
+  "rests_why": "Moves 1 and 2, and the end of Book 2.",
+  "honors_to": "Tess has said out loud what she's afraid of, and it hasn't gone.",
+  "honors_to_why": "The board: the piece backs off one step and keeps watching. This one goes after it again at 13 and 14 and takes it at 15.",
+  "present": [],
+  "rulings": [
+   "\"at the strip club. Tess is there but she's not dancing; she's actually the bouncer.\"",
+   "\"I thought you were a dancer.\" \"That was just for Page Six, for dad.\""
+  ],
+  "open": [
+   "In Book 1 Ahdia overheard Tess tell the squad she only danced to make the news. Is she teasing, or had she not heard that part?",
+   "Ahdia offers \"Ruth is still here\" as comfort, but Ruth doesn't believe her either.",
+   "Two people talking at a workplace, one guessing wrong first, is close to Victor and Korede at move 3."
+  ]
  }
 }
