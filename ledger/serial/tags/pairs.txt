@@ -403,3 +403,4 @@ B-0812 AHDIA TESS >3 | Tess comes to Ahdia's defense a little: she did the same 
 B-0812 RUTH TESS >3 | Tess says she got Ruth hurt; Ruth probably counters with how the two differ.
 B-0814 KOREDE VICTOR >3 | Victor goes back to the community center and Korede is there waiting to talk to him.
 B-0815 KOREDE VICTOR >3 | That talk can be the start of a mentoring relationship between them.
+B-0817 AHDIA BEN >3 | A maybe: he shows no reaction because he agrees with her and might do the same or more in her place.
