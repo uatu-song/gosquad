@@ -2378,3 +2378,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** SETUP: Kain wanting the protesters dead ('Can they still vote?', B-0618, B-0620). PAYOFF: the last move, where Ruth can destroy the clone factory, but Kain uses civilians as a shield. Board (35 to 36): Ruth's rook gives check to Kain, the crowd's rook steps in front and is pinned there, and Ruth's last pawn steps at it. What Ruth does about the shield, and where the factory is, are not stated here.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-KAIN; amends B-0620
+
+## 2026-12-31: The human shield is voluntary (B-0622)
+
+**Joe, verbatim:** "Those people aren't hostages. They're brainwashed morons who do it voluntarily because Kain told them to. That's also the sad part of that scene, that even with Eidolon neutralized, these people make their choices."
+
+**Ruled:** At the last move the people shielding Kain are not hostages (corrects that word in B-0184). They are brainwashed followers who do it voluntarily because Kain told them to. That is the sad part of the scene: even with Eidolon neutralized, these people make their choices. So Eidolon is neutralized BEFORE the last move, and the shield cannot be blamed on him. The rest of B-0184 (Ruth, the source Kain, the clone factory, the detonator, Ruth cannot finish him) is not changed here.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-RUTH; amends B-0184
