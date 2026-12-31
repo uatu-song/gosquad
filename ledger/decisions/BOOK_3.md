@@ -1089,3 +1089,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Leta's concern in Book 3: the issues won't trend forever. It is popular now to be socially just; then it will become an easy punching bag again. She is determined not to let that happen, and she pays for it. Webb kills her eventually (B-0783).
 
 **Filed:** ARCS:CHR-LETA
+
+## 2026-12-31: Move 9, squad: Leta, Webb reinstated, has anyone seen Tess (B-0847)
+
+**Joe, verbatim:** "Yeah. They're discussing the fact that Webb is being reinstated and that they can't stop fighting. She says she knows why they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since the truck night and she thinks Tess is avoiding her. Tess is."
+
+**Ruled:** Move 9, squad (9 f4): Leta's concern (B-0846) is what she is pushing here. They are discussing the fact that Webb is being reinstated and that they can't stop fighting. Leta says she knows 'why they are' (Joe's words; whether this means who they are is being asked) and that she needs them more than ever. She asks if anyone has seen Tess: she hasn't seen her since the truck night and thinks Tess is avoiding her. Tess is.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-0846
