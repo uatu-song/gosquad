@@ -2466,3 +2466,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The march is already planned, like the B-copy of a sports article (written ahead for an outcome, ready to run the moment the result is in). The organizers have it ready before the Webb announcement; it goes when the no-indictment news lands (B-0632). So Leta's earlier 'ready to go to the march?' and the setup of her mentioning it to Tess (B-0496) still stand. Corrects Claude's gloss that the announcement, not planning, is what creates the march.
 
 **Filed:** ARCS:CHR-LETA; amends B-0632
+
+## 2026-12-31: A line to set up the march: if it's no indictment, we roll (B-0634)
+
+**Joe, verbatim:** "Maybe helps to add a line saying if/when the announcement is no indictment, we roll"
+
+**Ruled:** MAYBE (Joe: 'Maybe helps'): add a line, said ahead of the ruling, to the effect of: if/when the announcement is no indictment, we roll. SETUP: that line (speaker and place not set; Leta mentioning the march to Tess, B-0496, is the likely spot, Claude's reading). PAYOFF: the march going the moment the announcement lands (B-0632, B-0633). The words are Joe's to give.
+
+**Filed:** ARCS:CHR-LETA; amends B-0633
