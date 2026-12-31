@@ -681,3 +681,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Diana's three: one where the most squad share a move, one shared with the piece in the most danger on its own, and the piece Ahdia ends the book on. If the last is not a move on the board it goes in anyway as an end state. Claude's matching: b1 knight (Ahdia, Ruth, Ben, Victor, Ryu); b2 pawn (Leah's; attacked and unguarded from 13 until taken at 18); a1 rook (Ahdia's last move is on it at 26 and it stands at the end). 8 moves, +70.4. The c1 bishop goes back to Jericho, and the b2 pawn is now shared by Leah and Diana.
 
 **Filed:** ARCS:CHR-DIANA; amends B-0790
+
+## 2026-12-31: Diana's eight moments (B-0792)
+
+**Joe, verbatim:** "Those are 8 moments of Diana doing things without anyone knowing"
+
+**Ruled:** Diana's 8 moves are 8 moments of her doing things without anyone knowing. On the current pieces they are moves 6, 8, 11, 19, 20, 21, 22 and 26.
+
+**Filed:** ARCS:CHR-DIANA
