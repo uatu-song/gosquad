@@ -723,3 +723,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Or: a block is in place until the affected agents have been informed of the change and are working on it.
 
 **Filed:** book-level; amends B-0753
+
+## 2026-12-31: dice process: codex after every move (B-0755)
+
+**Joe, verbatim:** "is the codex being utilized here? It should be updated after every move anyway"
+
+**Ruled:** The codex is updated after every move of the process.
+
+**Filed:** book-level
