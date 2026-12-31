@@ -2110,3 +2110,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The three-piece sets Claude proposed, with their justifications, are saved in 5_story_bibles/book_2/BOOK2_TRIPLETS_PROPOSED.md and are the working set for laying Book 2 out again from move 1 (replaces the one-piece working set of B-0216). Joe on the choice of pieces: it does not really matter to him, though not random. STANDING for this work: be concise and direct, short and sweet with every message.
 
 **Filed:** book-level; replaces B-0216
+
+## 2026-12-30: Second pass, move 1: the opening stays (B-0571)
+
+**Joe, verbatim:** "Sure"
+
+**Ruled:** On the second pass (the game laid out again on the triplets), move 1 keeps Joe's opening as it was: Korede, the march his sister Leta leads, the squad landing. The piece is Korede's pawn, also Leta's and Victor's.
+
+**Filed:** CHAPTERS:CH-2-01
