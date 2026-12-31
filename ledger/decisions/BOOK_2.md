@@ -2634,3 +2634,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Kain does not see the squad coming, especially as they translocate in. Ruth has her moment with Eidolon in private and he lets go. Then Tess, who is present and on the computers, says someone initiated (Joe typed 'intimated') a burn sequence; she can override it, it will just take time. That is when Kain appears and says he has just sent one of his drivers in a truck full of ordnance heading straight for city hall. If they leave now they may be able to catch him and maybe save the protesters; if they choose to try to stop the burn instead, they would be choosing to fail the city. Fills B-0653 (the truck is the 'bombs or something'); the march is at city hall (B-0655). Replaces Claude's reading that Kain is standing over Eidolon when they arrive. SETUP: Tess on the laptops (Book 1); Kain wants the protesters dead (B-0558, B-0620); the drone can translocate people (move 19). PAYOFF: the choice between the proof and the people; the one parkour run (B-0654) is the run to catch the truck.
 
 **Filed:** book-level; amends B-0653
+
+## 2026-12-31: Why they run: the interface needs FAERIS and burns it out (B-0657)
+
+**Joe, verbatim:** "we can do better than that. FAERIS is needed for the interface--burns it out."
+
+**Ruled:** The reason the squad cannot translocate to the truck after the lab: FAERIS is needed for Ryu's interface with Eidolon (B-0648, B-0649), and the interface burns it out. Joe's answer in place of Claude's two options (a moving target; the drone stays in the lab). SETUP: the drone carries the squad in and carries the interface. PAYOFF: reaching Eidolon costs them the drone, so the run to the truck is on foot (B-0654, B-0656). Which drone burns out, and for how long, is open.
+
+**Filed:** MECHANICS:MEC-FAERIS-TELEPORT; amends B-0649
