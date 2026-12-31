@@ -611,3 +611,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The quality control board rates each move, not each beat.
 
 **Filed:** book-level; amends B-0729
+
+## 2026-12-31: dice process: quality control board (B-0731)
+
+**Joe, verbatim:** "Had it."
+
+**Ruled:** Two more raters on the board, as Claude proposed: one for whether the move fits the board's chain, one for whether it fits the dice. (Claude read Joe's reply as 'Add it.')
+
+**Filed:** book-level

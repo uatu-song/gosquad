@@ -6,7 +6,7 @@ The next move stays shut until the board's average for the move before it is 7 o
   python3 qc.py status RUN.json N                            scores, average, CLEARED or BLOCKED
   python3 qc.py gate   RUN.json N                            exit 1 unless every move before N has cleared"""
 import json, os, sys
-ASPECTS = ["Theme", "Originality", "Character consistency", "Continuity"]      # the four Joe named; add here when he names more
+ASPECTS = ["Theme", "Originality", "Character consistency", "Continuity", "Fits the board", "Fits the dice"]
 BAR = 7.0
 def path(run): return os.path.splitext(run)[0] + "_QC.json"
 def load(run): return json.load(open(path(run))) if os.path.exists(path(run)) else {}

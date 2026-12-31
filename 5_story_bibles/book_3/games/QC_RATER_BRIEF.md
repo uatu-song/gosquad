@@ -9,5 +9,7 @@ Your aspect is one of:
 - **Originality**: is this a move a reader has not seen a hundred times, including earlier in this same game?
 - **Character consistency**: does each person act, speak and choose as their dossier supports?
 - **Continuity**: does it agree with every earlier move, with Books 1 and 2, and with the author's rulings?
+- **Fits the board**: does the story honor the chess move's own chain, what it comes from and what it leads to?
+- **Fits the dice**: does the story say what the dice said, no more and no less, with each claim resting on a roll, a change or a ruling?
 
 Score 0 to 10. 7 means it may stand as is. Give the score, then up to five plain sentences of reasons, each pointing at a specific line of the move or a specific source. Then, if under 7, what would have to change. No praise. Do not rewrite the move. Do not rate any other aspect.
