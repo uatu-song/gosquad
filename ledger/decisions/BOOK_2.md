@@ -2690,3 +2690,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Joe: there is no new home for the followers who shield Kain by choice (B-0622), and he is willing to drop it. The driver of the truck (B-0656) is one of Kain's people, per Claude's suggestion ('Sure, the driver'). Goons can be added on the truck for the team to have to fight. The scene at the factory where Kain hides behind the crowd (B-0183, B-0221's 35, B-0622) no longer stands.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0622
+
+## 2026-12-31: The unmasking saves them from Whitford: he arrives and cannot find them (B-0666)
+
+**Joe, verbatim:** "Why is it even a thing? I thought it happened after leta stops the crowd of racists among them. The police arrive? Whitford among them, looking for Go Squad but can't find them because the team stripped off their gear."
+
+**Ruled:** After Leta stops the crowd of racists among the marchers (34), the police arrive ('The police arrive?', Joe's question mark), Whitford among them, looking for the Go Squad. They cannot find them, because the team have stripped off their masks and gear and are people in t-shirts in a march (B-0535). This is where not being known saves them, in Joe's mind; he questions why the midday version at 24 (B-0529, worded by Claude) is a thing at all. SETUP: Kain, Whitford and the Secretary do not know who the squad are; Kain's speech against masks (12); gear off at the unmasking (32). PAYOFF: Whitford walks through the march looking for masked terrorists and passes them.
+
+**Filed:** book-level; amends B-0529
