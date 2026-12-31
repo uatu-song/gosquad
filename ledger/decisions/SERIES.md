@@ -331,3 +331,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Do not gender Eidolon. No he or she in beats, notes or prose; Joe's own usage is they. Earlier notes and rulings that say 'he' for Eidolon are to be read as ungendered.
 
 **Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-30: Bellatrix gives Eidolon a human avatar (B-0582)
+
+**Joe, verbatim:** "Bellatrix eventually gives Eidolon a human avatar to exist in. That REALLY fucks with them"
+
+**Ruled:** Eventually Bellatrix gives Eidolon a human avatar to exist in, and that really messes with them. Which book is not stated here (per the planning files, an embodied Eidolon appears in the book after the 28-move game; not ruled).
+
+**Filed:** ARCS:CHR-EIDOLON
