@@ -145,3 +145,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The triplet draw results are data only and are set aside. Next: determine how those results feed the move-by-move dice roll. Needed: a fixed set of calculations run for every move, determined by character values, move values, and dice rolls. The calculations are not yet defined.
 
 **Filed:** book-level
+
+## 2026-12-31: Book 3 process: read each result inside the move's fixed positive or negative outcome (B-0693)
+
+**Joe, verbatim:** "Once we have that, we see how we can make sense of a given result in that it's constrained to a set positive or negative outcome"
+
+**Ruled:** Once the per-move calculation exists, the next step is working out how to make sense of a given result, given that it is constrained to a set positive or negative outcome (the board's result for the move is fixed; the rolled result has to be read inside it).
+
+**Filed:** book-level; amends B-0692
