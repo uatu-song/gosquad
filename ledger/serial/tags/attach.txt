@@ -1,2 +1,6 @@
-# A ruling whose words do not name who it is about: ID, then register keys.
+# Corrections to which things a ruling is about, where matching on its words gets it wrong. ID, then register keys; -key takes one away.
 B-0760 secdef
+B-0698 -victorleah
+B-0699 -victorleah
+B-0703 -victorleah
+B-0713 -kettle

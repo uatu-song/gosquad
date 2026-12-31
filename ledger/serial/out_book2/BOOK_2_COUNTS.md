@@ -558,7 +558,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-79 | The Seed has gone dormant |  |  | 2 |  |  |  |  |  |  |  |
 | 710-P1 | The march | 1.3 | 10 | 37 |  |  | 1 | 9 |  |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1.4 | 4 | 3 |  |  |  | 4 | 2 | 1 |  |
-| 710-P3 | The kettle and the pile | 1.9 | 9 | 9 |  |  |  | 9 |  |  |  |
+| 710-P3 | The kettle and the pile | 1.9 | 9 | 8 |  |  |  | 9 |  |  |  |
 | 710-P4 | The million views | 1.5 | 7 | 5 |  |  |  | 2 | 1 | 4 | 1 |
 | 710-P5 | Firas's line on fear | 3.5 | 1 | 3 | 1 | 1 |  |  | 1 |  |  |
 | 710-P6 | The tearing: Eidolon's origin | move 19 9 | 11 | 9 |  |  |  | 11 |  |  |  |
@@ -1242,6 +1242,7 @@ About method, tone or the book as a whole.
 - B-0705 (changed in part by B-0706): Build a parity checker of some kind, for Joe's peace of mind, that runs for every dice roll. Built as _tools/dice/dice.py: every roll is logged the moment it is made, the log shows if any roll is later changed, removed or added, and after every roll the whole log is checked for balance (low/high, odd/even, repeats, each face).
 - B-0710: Give the updated process to the same AI that gave the first impression, to reevaluate it now.
 - B-0712: Approved: no value pushes a roll by more than 2; standing between two people does not feed the roll that changes it; meters and card changes fire more easily; Confidence feeds Nerve and a captured piece costs its holders. Everything in a move is rolled from where things stood at its start, changes after. Then a few hundred practice games on a stand-in cast.
+- B-0713 (changed in part by B-0762): Joe's reading of how outcomes should pile up over a game: by the end, someone should end up near death or superhuman. Changes should accumulate to real extremes for someone, not stay mild.
 - B-0714: People ending up transformed must be a possibility; that is what a good story does to characters. Gains and losses follow one rule, streaks carry momentum, and a stat can pass the ordinary scale.
 - B-0723: The dice explain how one move went; they are not the causality chain a chess match inherently has. Each move's card must show which earlier move made it possible and what it sets up, and the beat has to honor both. Apply this and restart the beta feed from move 1.
 - B-0724 (changed in part by B-0725): Added wrinkle for the next try: Claude does not play each side itself. A separate agent plays each character.

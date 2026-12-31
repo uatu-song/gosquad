@@ -184,7 +184,7 @@ def gather(N):
         if not ch:
             c=[int(x['chapter']) for x in cat[r['id']] if str(x.get('code','')).startswith(f'CH-{N}-') and str(x.get('chapter')).isdigit()]
             ch=c[0] if c else 0
-        ks=[key(c) for x in cat[r['id']] for c in codes(x)]+([key(r['code'])] if r['code'].startswith('CHR-') else [])+match(f"{r['value']} {r['field']}")+evs(r['id'])+ATT.get(r['id'],[])
+        ks=[key(c) for x in cat[r['id']] for c in codes(x)]+([key(r['code'])] if r['code'].startswith('CHR-') else [])+match(f"{r['value']} {r['field']}")+evs(r['id'])+[k for k in ATT.get(r['id'],[]) if k[0]!='-'];ks=[k for k in ks if '-'+k not in ATT.get(r['id'],[])]
         rul.append((r['id'],ch,scope,str(r['value']),ks,r.get('amended_by'),lb))
     for r in own:
         b,lb=bookof(r['id'],r.get('book'))
@@ -310,7 +310,7 @@ for k in S:
         cur=reg[k]['shelf'];t+=['',f'## {cur} {SH[cur]}','']+([*WARN(cur),'| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | '+' | '.join(CN[u] for u in US(cur))+' |','|'+'---|'*(7+len(US(cur)))] if N in BEATS else ['| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |','|---|---|---|---|---|'])
     a=len({o[2] for o in per[k] if o[1]!=900 and not o[5] and o[2][:7]!='ruling '});q=len({o[2] for o in per[k] if o[5]=='PROPOSED'});pv=len({o[2] for o in per[k] if o[5]=='PROVISIONAL'});b=sum(o[1]==900 for o in per[k])
     t.append(f"| {code(k)} | {reg[k]['name']} | {FI(k)} | {a or ''} | {b or ''} | {pv or ''} | {q or ''} | "+' | '.join(str(sum(o[1]==u for o in RAT(k)) or '') for u in US(cur))+' |' if N in BEATS else f"| {code(k)} | {reg[k]['name']} | {b or ''} | {sum(k in x[2] for x in near) or ''} | {sercount.get(k,'') or ''} |")
-if N not in BEATS:t+=['',f'## Every ruling filed under Book {N}','']+[f"- {x[0]}{x[6]}: {x[3]}" for x in rul]+['',f'## Filed elsewhere and naming Book {N}, not counted','']+[f"- {x[0]}{' ('+x[3]+')' if x[3] else ''}: {x[1]}" for x in near]
+if N not in BEATS:t+=['',f'## Every ruling filed under Book {N}','']+[f"- {x[0]}{x[6]}{f' (changed in part by {x[5]})' if x[5] else ''}{' (Book 3 test run only)' if x[0] in TESTR else ''}: {x[3]}" for x in rul]+['',f'## Filed elsewhere and naming Book {N}, not counted','']+[f"- {x[0]}{' ('+x[3]+')' if x[3] else ''}: {x[1]}" for x in near]
 if N in BEATS:
     gz=[k for k in reg if k not in per and k in old1]
     t+=['','## In Book 1 and not in Book 2 so far','',f'{len(gz)} of the {len(old1)} things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.','']
