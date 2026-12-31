@@ -803,3 +803,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Ruth probably doesn't work as an ER doctor anymore. She doesn't need to, now that she is basically being funded by Ahdia and CADENS. (Joe's 'probably'.)
 
 **Filed:** ARCS:CHR-RUTH
+
+## 2026-12-31: Eidolon is the scariest thing in the series (B-0855)
+
+**Joe, verbatim:** "I don't understand. what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?"
+
+**Ruled:** Eidolon is the scariest thing in the series. The Book 3 run's villains' halves at moves 5, 6 and 8 (he backs off, stops feeding, is drawn to strangers laughing over a fitted sheet) turned him into what Joe calls a neutered android, and Joe rejects that as the wrong call. What replaces those three halves is not ruled yet.
+
+**Filed:** ARCS:CHR-EIDOLON
