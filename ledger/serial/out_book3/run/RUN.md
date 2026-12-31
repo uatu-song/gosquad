@@ -253,9 +253,9 @@ Story time T5.2910.020 (provisional, not on the timeline). Cleared: cleared by J
 Story time T5.2920.020 (provisional, not on the timeline). Cleared: stands under B-0803, not read by Joe and not ratified; an evening and the next morning, once the federal office is in.
 
 1. The Secretary, after hours in his new office at police headquarters, sits with the police lieutenant whose whole shift was pulled off the convention hall hours before Geneva Windrow was shot. He never mentions it. He remarks that men with something on file get looked after.
-   Known by: Secretary of Defense.
+   Known by: Secretary of Defense, Lieutenant.
 2. The lieutenant brings it up himself. The next morning a staffer takes his sworn statement that the order came from the chief's office, and seals it. He doesn't like the Secretary. He signs for his pension and his safety. The statement doesn't say who gave the order, and the Secretary's name is on none of it.
-   Known by: Secretary of Defense.
+   Known by: Secretary of Defense, Lieutenant, Staffer.
 3. He gets a desk behind the federal guards. The office protects him, and his sealed statement protects the office. All anyone sees is a lieutenant carrying a box down a corridor.
    Known by: Secretary of Defense.
 

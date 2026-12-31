@@ -392,3 +392,4 @@ sparefaeris|210|The spare FAERIS Ryu smuggled to Ahdia||spare FAERIS
 beetle|240|Leah's old Beetle||Beetle
 lieutenant|100|The police lieutenant whose shift was pulled off the hall||police lieutenant
 sealstaffer|100|The staffer who takes the lieutenant's sealed statement||
+stripclub|410|The strip club where Tess works||strip club

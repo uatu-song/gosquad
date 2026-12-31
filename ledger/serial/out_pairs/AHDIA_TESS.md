@@ -104,7 +104,8 @@ On record between the two themselves: 8 lines from Book 1's pages, 3 from Joe's 
 - [Book 3] [the squad] B-0821: The team focuses on her lying. Joe: "I think it makes sense that's what the team focuses on. Does Ahdia explain how she got a camera crew up there? She's using FAERIS' field adaptive capabilities in... unconventional ways."
 - [Book 3] [the squad] B-0823 (changed in part by B-0824): They back her by being the family she wants, not the family she has. Joe: "They are backing Tess by virtue of being the family she wants not the family she has. Also, Tess is not going to dinner, not even answering him. She wants nothing to do with him and the only thing that she does do with h..."
 - [Book 3] [the squad] B-0824 (changed in part by B-0825): They confront her about the absurdity of it; that is the focus of the penthouse meeting. Joe: "We're still on move 2 with that? The focus is the confrontation with Ahdia about the absurdity. Why is that agent doing too much?"
-- [Book 3] B-0828 (holding idea): A maybe: move 5, squad is the two of them talking about Leta. Joe: "I'm at a loss for move 5 / maybe 5 is between Tess and Ahdia about Leta."
+- [Book 3] B-0828 (changed in part by B-0829, holding idea): A maybe: move 5, squad is the two of them talking about Leta. Joe: "I'm at a loss for move 5 / maybe 5 is between Tess and Ahdia about Leta."
+- [Book 3] B-0829: They talk at the strip club, where Tess is the bouncer that night and not dancing. Joe: "at the strip club. Tess is there but she's not dancing; she's actually the bouncer."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

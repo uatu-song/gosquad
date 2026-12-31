@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 153 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 154 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,9 +15,9 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 17 | 5 | 8 |
-| 100-12 | Ahdia Bacchus | 37 | 8 | 48 |
+| 100-12 | Ahdia Bacchus | 38 | 8 | 48 |
 | 100-16 | Ben Bukowski | 6 | 1 |  |
-| 100-19 | Tess Whitford | 34 | 2 | 5 |
+| 100-19 | Tess Whitford | 35 | 2 | 5 |
 | 100-20 | Victor Hernandez | 9 | 2 | 1 |
 | 100-21 | Leah Turner | 5 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -27,7 +27,7 @@
 | 100-66 | Dr. Ryu Matsuda | 3 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 8 |  | 1 |
 | 100-P1 | Korede Owolowo | 5 | 4 | 5 |
-| 100-P2 | Leta Owolowo | 9 | 7 | 4 |
+| 100-P2 | Leta Owolowo | 10 | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 3 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 11 |  | 19 |
@@ -83,6 +83,7 @@
 | 410-27 | The community center, Old Caledonia | 3 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
 | 410-P25 | The courthouse | 3 |  |  |
+| 410-P27 | The strip club where Tess works | 1 |  |  |
 
 ## 420 Places: homes
 
@@ -290,7 +291,8 @@
 - B-0825: In move 2, squad Victor is there and he is berating Ahdia. That is all that is needed from him.
 - B-0826: Move 4, squad follows Victor's talk with Korede. Leah appears, says she is going to "save him from Victor", and asks if he needs a ride anywhere. She drives a shitty old Beetle; Victor's joke is something about out of the frying pan, into the emissions violation. Korede asks her to drive him to Leta (Claude's reading of 'he asks to drive her to Leta'), who is somewhere a protest organizer would be. When they get there Leta hints that she remembers; Korede is none the wiser. What she remembers is read by Claude as the squad's faces from the unmasking, told to Joe and not confirmed.
 - B-0827: Joe cleared move 3 after reading move 3, squad (Victor and Korede at the community center) with its five rater notes, and answered none of the notes. Move 3, villains stands under B-0803 without Joe reading it. Joe also asked to be asked the locations of the next several scenes ahead of time, with who is in each and what the board says.
-- B-0828: A maybe of Joe's, after being at a loss for it: move 5, squad is between Tess and Ahdia, about Leta. No place given; the players pick one (Claude's call, told to Joe).
+- B-0828 (changed in part by B-0829): A maybe of Joe's, after being at a loss for it: move 5, squad is between Tess and Ahdia, about Leta. No place given; the players pick one (Claude's call, told to Joe).
+- B-0829: Move 5, squad, between Tess and Ahdia about Leta, is at the strip club. Tess is there but she is not dancing; she is actually the bouncer.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
