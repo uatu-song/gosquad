@@ -13,6 +13,8 @@ Skill very high (+9). Insight a little high (+2). Nerve a little low (-3). Chari
 
 And, later: "let's make it so sthat Leah was at the community center all along, coming with Victor from the penthouse meeting. She does community service work (idk) while she let's the boys talk. Then she's all done, ready to go, offers Korede a ride."
 
+And, for move 7: "Leah, who lives at the penthouse, invites him to come over whenever he wants when they're last together, he's welcome." (Added after this half was rated.)
+
 Two readings, not yet confirmed by the author: it is Korede who asks Leah to drive him to Leta, and what Leta remembers is the squad's faces from the unmasking.
 
 ## The story reading
@@ -24,7 +26,7 @@ Two readings, not yet confirmed by the author: it is Korede who asks Leah to dri
 6. A church hall. Leta is going round the marchers, thanking them for last night and asking who got home all right. Korede is out the window as soon as the car stops and goes straight to her. He tells her he's been at the center carrying rice. He doesn't tell her what he said there.
 7. Leta thanks Leah for bringing him, "and for last night." Everybody in the hall has had the same thanks from her tonight, so it sounds like one more. Leah was only there as one of the squad, and nobody is supposed to be able to place her.
 8. Leah has her counter smile on, and it stays a beat too long. She doesn't nod, deny it or ask what Leta means. She looks for Korede. He's bent over, slapping rust off his jeans.
-9. Korede looks up, cheerful. He missed it. He thanks Leah, and it comes out sounding like a complaint about the car. She grumbles that he's taking half of it with him, says goodnight to them both a little too quickly, and goes. She sits a moment with her hands on the wheel before she turns the key.
+9. Korede looks up, cheerful. He missed it. Before she goes, Leah tells him to come by the penthouse, where she lives, whenever he wants. He's welcome. She gives him her spare key. He thanks Leah, and it comes out sounding like a complaint about the car. She grumbles that he's taking half of it with him, says goodnight to them both a little too quickly, and goes. She sits a moment with her hands on the wheel before she turns the key.
 
 **How the dice read (Korede)**
 - **Skill, very high:** in and out of a Beetle's window without touching the frame. The second time is cleaner (his agility rises).
