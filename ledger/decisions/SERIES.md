@@ -563,3 +563,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The dice explain how one move went; they are not the causality chain a chess match inherently has. Each move's card must show which earlier move made it possible and what it sets up, and the beat has to honor both. Apply this and restart the beta feed from move 1.
 
 **Filed:** book-level; amends B-0626
+
+## 2026-12-31: Chess and dice system: separate agents play each character (B-0724)
+
+**Joe, verbatim:** "Okay cool. Let's try something else now. Added wrinkle. Instead of playing each side yourself. fire up separate agents to play each character"
+
+**Ruled:** Added wrinkle for the next try: Claude does not play each side itself. A separate agent plays each character.
+
+**Filed:** book-level; amends B-0722
