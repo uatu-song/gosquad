@@ -1798,5 +1798,86 @@
    "It shows how much she needs them more plainly than it shows she won't stop, with them or without them.",
    "Ruth said nobody could have kept their faces. She doesn't react to being wrong."
   ]
+ },
+ "18": {
+  "fixed": "The first capture of the game. The piece the squad just pushed forward is taken. Their best move. A fighting move.",
+  "beat": [
+   [
+    "Two glasses at the Montclair clubhouse. The Secretary gets Whitford to close the courthouse square, for safety. Whitford thinks it was his own idea. The guards come from the oversight office, so there won't be a cop for anybody to shout at.",
+    "Charisma and insight high. He wants them off the streets before Kain has them killed, and thinks of it as mercy.",
+    [
+     "Secretary of Defense",
+     "Whitford"
+    ]
+   ],
+   [
+    "At dusk Leta brings people to the courthouse steps, because of Webb. It's raining. There's a fence. The guards are polite, and point them to a lot past the docks, two miles off, where they're allowed to be.",
+    "The board: the first piece lost in the book, and it's the squad's. Luck high: the rain. Timing a little high.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "Isaiah Bennett's photograph and the candles have already been boxed up. A guard hands Leta the box.",
+    "The night before, all she asked was that they don't stop.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "There's nobody to fight. Leah shakes the fence until her palms split.",
+    "His regard for her kind is low and his trust very low, and it drops 1.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "Leta carries the box the two miles and hears the crowd peel away behind her. Victor gives an old man his shoulder, on ribs that haven't healed. Ruth warms other people's hands until her own won't close. Leah limps the whole way.",
+    "Each of the four loses 2 of health and 2 of morale.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ],
+   [
+    "At the lot there aren't any cameras, and nobody walks past. They all blame Whitford.",
+    "Joe: \"the issues won't trend forever.\" Notice low: nobody asks whose guards they are.",
+    [
+     "Leta",
+     "Ruth",
+     "Victor",
+     "Leah"
+    ]
+   ]
+  ],
+  "rests_on": "The crowd at the courthouse, the oversight office and its guards, and what Leta said at the pool hall.",
+  "rests_why": "The end of Book 2, move 2, villains, and move 9, squad.",
+  "honors_to": "They've lost the courthouse steps, and they don't know who took them.",
+  "honors_to_why": "The board: the squad take back on the same square next turn, and the way to their own flag stands open from here on.",
+  "present": [
+   "Oversight guards",
+   "Marchers"
+  ],
+  "rulings": [
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+  ],
+  "open": [],
+  "later": [
+   "Leta leads them away and never says why. She'd have a reason.",
+   "Leah found out in Book 2 that the police had been pulled and private guards put in their place. She doesn't ask whose guards these are.",
+   "The guards belong to the Secretary's other piece, the oversight office. Nothing here uses the lieutenant from move 3.",
+   "TRIOMF is on every corner, and none of them are at the courthouse."
+  ]
  }
 }
