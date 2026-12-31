@@ -475,3 +475,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** RULE, kept clean for the reader: no Eidolon, no hyperfear. Once Eidolon is neutralized there is no lingering flood in people and no pushing from the body. Claude's proposal (mist cut off at 27 but people stay flooded and the body can still pivot them) is rejected as muddy. Consequence to settle: the forgetting of the squad's faces depends on Eidolon's fear (B-0186), so the unmasking has to happen while Eidolon is still active; with B-0637 (mist ends at 27) and the unmasking at 31 to 33 (B-0221) these do not yet line up.
 
 **Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-31: The word is translocate (B-0650)
+
+**Joe, verbatim:** "by the way, I think I use the term translocate in book 1"
+
+**Ruled:** Joe's term for what the FAERIS drones do is translocate / translocation, as in Book 1 (v1.5 copy: 'Translocation affects everyone that way'; 'Advanced surveillance and translocation technology'). Use it in beats and notes going forward in place of teleport.
+
+**Filed:** MECHANICS:MEC-FAERIS-TELEPORT
