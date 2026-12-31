@@ -1926,3 +1926,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Joe confirms (correcting Claude, who had offered the vapor plan for that role): what 'seems to work until Eidolon pivots' is the unmasking, done so that the people have nothing to fear from them. The vapor plan (B-0544) is a separate thing.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-RUTH; amends B-0187
+
+## 2026-12-30: Who knows how to deal with a vapor: Ruth most likely, or Ben from his military background (B-0546)
+
+**Joe, verbatim:** "Ruth is still the most likely person to know how hazmat would deal with vapor. Or maybe Ben for some reason, being military (Special Forces, I believe)."
+
+**Ruled:** Holding: Ruth is still the most likely person to know how hazmat would deal with a vapor. Or maybe Ben, being military (Special Forces, Joe believes). Book 1's page has Ruth as an ER doctor and Night Knight as ex-military; Special Forces is not on the Book 1 page as searched.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-BEN; amends B-0544
