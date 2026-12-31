@@ -1205,7 +1205,7 @@ About method, tone or the book as a whole.
 - B-0053: Play the whole campaign out without chapter structure; cut it into chapters only once the whole campaign exists.
 - B-0056: What goes on the page is decided by what the reader should and should not know at that point in the story.
 - B-0057: Trial: Book 2 combines the existing draft's set pieces (riot opening, shooting, alley, patrol mob, protest night) with the campaign's events between and after them.
-- B-0070: D&D play only determines the condition in which characters arrive at the next point on the move map. It does not generate plot.
+- B-0070 (changed in part by B-0679): D&D play only determines the condition in which characters arrive at the next point on the move map. It does not generate plot.
 - B-0072: Book 2 is told cinematically (outside, on what happens and is seen), not from inside characters' heads.
 - B-0074: Checkmate in a book's game must match how the book ends, or at least its climactic moment.
 - B-0077: The 17-move game (jssong3 vs salafed) is the game for the whole series arc. Book 2 no longer has a PGN.
@@ -1236,19 +1236,19 @@ About method, tone or the book as a whole.
 - B-0570: The three-piece sets Claude proposed, with their justifications, are saved in 5_story_bibles/book_2/BOOK2_TRIPLETS_PROPOSED.md and are the working set for laying Book 2 out again from move 1 (replaces the one-piece working set of B-0216). Joe on the choice of pieces: it does not really matter to him, though not random. STANDING for this work: be concise and direct, short and sweet with every message.
 - B-0572: On the second pass, where a move of the first-pass draft tracks with the triplet sets, keep it and move on without asking. Bring Joe only the snags.
 - B-0589: The protagonists' side is known. Next step: tell ourselves (not readers) what the antagonists are doing.
-- B-0626: STANDING METHOD RULE: unless every scene that is included relies on the scene before, either directly or spread apart widely, the point of writing a story this way using chess is lost. So each scene laid out names the earlier scene (adjacent or far back) that it depends on; a scene that depends on nothing earlier is a snag to bring to Joe. Same family as B-0418 (scenes need causal impact) and B-0494 (setups and payoffs).
+- B-0626 (changed in part by B-0723): STANDING METHOD RULE: unless every scene that is included relies on the scene before, either directly or spread apart widely, the point of writing a story this way using chess is lost. So each scene laid out names the earlier scene (adjacent or far back) that it depends on; a scene that depends on nothing earlier is a snag to bring to Joe. Same family as B-0418 (scenes need causal impact) and B-0494 (setups and payoffs).
 - B-0635: Joe is tired of asking 'what next'. If there is more, keep rolling: bring the next thing that needs him, one at a time, without waiting to be asked. Goes with B-0572 (keep what tracks, only bring what snags).
-- B-0702: Write the process out as a manual and give it to a third-party agent to read fresh and give its take: not about the book, but about the system as something that can be applied universally to other stories and characters.
-- B-0705: Build a parity checker of some kind, for Joe's peace of mind, that runs for every dice roll. Built as _tools/dice/dice.py: every roll is logged the moment it is made, the log shows if any roll is later changed, removed or added, and after every roll the whole log is checked for balance (low/high, odd/even, repeats, each face).
+- B-0702 (changed in part by B-0710): Write the process out as a manual and give it to a third-party agent to read fresh and give its take: not about the book, but about the system as something that can be applied universally to other stories and characters.
+- B-0705 (changed in part by B-0706): Build a parity checker of some kind, for Joe's peace of mind, that runs for every dice roll. Built as _tools/dice/dice.py: every roll is logged the moment it is made, the log shows if any roll is later changed, removed or added, and after every roll the whole log is checked for balance (low/high, odd/even, repeats, each face).
 - B-0710: Give the updated process to the same AI that gave the first impression, to reevaluate it now.
 - B-0712: Approved: no value pushes a roll by more than 2; standing between two people does not feed the roll that changes it; meters and card changes fire more easily; Confidence feeds Nerve and a captured piece costs its holders. Everything in a move is rolled from where things stood at its start, changes after. Then a few hundred practice games on a stand-in cast.
 - B-0714: People ending up transformed must be a possibility; that is what a good story does to characters. Gains and losses follow one rule, streaks carry momentum, and a stat can pass the ordinary scale.
 - B-0723: The dice explain how one move went; they are not the causality chain a chess match inherently has. Each move's card must show which earlier move made it possible and what it sets up, and the beat has to honor both. Apply this and restart the beta feed from move 1.
-- B-0724: Added wrinkle for the next try: Claude does not play each side itself. A separate agent plays each character.
+- B-0724 (changed in part by B-0725): Added wrinkle for the next try: Claude does not play each side itself. A separate agent plays each character.
 - B-0725: Each character agent is given a brief about Books 1 and 2 and its own character's dossier. Agents are isolated from one another until their characters are in the same square; then they may interact.
 - B-0726: Rebuild all the character dossiers, full spectrum. Include character attribute values. Keep the values in a spreadsheet so that the dashboard page can affect them. Also keep a record of every board state.
 - B-0728: Every character dossier must carry all eleven parts found in single dossiers: descriptions filed by whose eyes; their places; signature objects; how they are staged; narration from inside them; what they do not feel; what they command; who knows about them; before Book 1 opens; wants and fears split ruled versus page; one headed relationship entry per person.
-- B-0729: The process includes a quality control board: independent agents each rate one aspect (theme, originality, character consistency, continuity, and so on). The process is blocked until the board's average reaches at least 7 of 10.
+- B-0729 (changed in part by B-0730): The process includes a quality control board: independent agents each rate one aspect (theme, originality, character consistency, continuity, and so on). The process is blocked until the board's average reaches at least 7 of 10.
 - B-0730: The quality control board rates each move, not each beat.
 - B-0731: Two more raters on the board, as Claude proposed: one for whether the move fits the board's chain, one for whether it fits the dice. (Claude read Joe's reply as 'Add it.')
 - B-0732: Some categories need their own independent agents, such as one per specific theme or one per specific character to keep track of. The number of reviewers per move varies; each still rates a single aspect.
@@ -1260,9 +1260,9 @@ About method, tone or the book as a whole.
 - B-0746: The dice numbers rolled for a move are the numbers. They are independent of who holds the piece. Changing who holds a piece does not call for a reroll.
 - B-0747: Regard is the character's regard for the other character in the move, and trust is their trust in that character. Each direction is kept separately, so a relationship can be one way or mutual, not forced equal.
 - B-0750: The raters are given Joe's feedback on earlier board notes, so their feedback is better and more relevant.
-- B-0751: The process starts from a pre-loaded complete run: every move played by the character agents in advance. Joe then goes move by move; the quality board rates each, and the agents revise anything later that recent changes require.
+- B-0751 (changed in part by B-0752): The process starts from a pre-loaded complete run: every move played by the character agents in advance. Joe then goes move by move; the quality board rates each, and the agents revise anything later that recent changes require.
 - B-0752: No full pre-load on the test run (too many tokens); in theory it works. If the pre-loading step is used, the pre-loaded drafts are the set beginning state. Claude reviews the process to predict fail states, bottlenecks and other issues.
-- B-0753: Telling the agents about a change and having them revise is automated; Claude is taken out of deciding who gets told.
+- B-0753 (changed in part by B-0754): Telling the agents about a change and having them revise is automated; Claude is taken out of deciding who gets told.
 - B-0754: Or: a block is in place until the affected agents have been informed of the change and are working on it.
 - B-0755: The codex is updated after every move of the process.
 - B-0764: When Claude is unsure what Joe means, it asks him to confirm before recording or acting, instead of guessing.

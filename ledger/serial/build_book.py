@@ -211,7 +211,7 @@ sercount=collections.Counter(k for x in gather(2)[0] if x[2]=='series' for k in 
 nothing=[];nh=0
 for i,(id,ch,scope,v,ks,am,lb) in enumerate(rul):
     ks=list(dict.fromkeys(ks))
-    if not ks:nothing.append((id,v))
+    if not ks:nothing.append((id+(f' (changed in part by {am})' if am else '')+(' (Book 3 test run only)' if id in TESTR else ''),v))
     hold=', holding idea' if re.match('HOLDING|MAYBE \\(Joe|Holding idea|Holding: |Holding place:|Joe.s idea \\(|Alternate idea|Under the Ahdia-Prime idea|Holding \\(|Maybe \\(|Offered as a maybe|Joe thinks|Leaning',v) or re.search(r'so holding\.?$|\(holding\)',v) else ', open, not chosen' if re.match('OPEN[,: ]',v) else ', part of it a maybe' if 'MAYBE (not settled)' in v or re.search(r'as a maybe:|: holding\)|\bHolding; ',v) or re.search(r'(?<![\w\'])Maybe:|Offered as (?:maybes|questions)',v) else ''
     if id in('B-0532','B-0533'):hold=', chosen by Joe in B-0535'
     if id in('B-0530',):hold=', set aside by B-0535'
