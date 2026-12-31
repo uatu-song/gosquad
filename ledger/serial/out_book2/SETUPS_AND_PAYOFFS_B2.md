@@ -1,12 +1,12 @@
 # Setups and payoffs, Book 2 so far
 
-147 setups. Joe's own: 114. Worded by Claude and approved by Joe: 5. A reader's picks: 28. The three kinds are in separate parts of this page.
+148 setups. Joe's own: 115. Worded by Claude and approved by Joe: 5. A reader's picks: 28. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
-| No payoff yet | 11 |  | 7 | 18 |
+| No payoff yet | 12 |  | 7 | 19 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
 | Pays off in a later book | 24 |  |  | 24 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
@@ -19,9 +19,9 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (114)
+## Joe's own (115)
 
-### No payoff yet (11)
+### No payoff yet (12)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -36,6 +36,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 720-P38 What Tess glimpses Jericho doing at CADENS | "She glimpses Jericho doing something that he didn't expect her to see but to her means nothing" (B-0519) | **draft move 20 8a** "She glimpses Jericho doing something" |  | open | What Jericho is doing and what it pays off into are not named yet. |
 | 720-P41 Montana held the lab that made the parents' human bodies (open idea) | "Montana contained their secret human avatar cloning lab" (B-0613, a maybe) | **Book 1 2:70** "the person who sent us here" [reader's pick] |  | **ruling B-0613** "They were always human avatars, not humans" [Joe: maybe] [reader's pick] | Joe's open idea, not ratified. Who removed the material is not stated, and whether Faraz came back at all is unknown (B-0614). |
 | 710-P140 Kain's counter-protesters | "counter protesters. That works very well, I think" (B-0638) | **ruling B-0638** "counter-protesters seen earlier in the book" |  | open | They were to stand in front of Kain by choice at 35. Joe dropped that (B-0663), so what they lead to is open. Nothing plants them yet. |
+| 710-P148 Tess leaves her father's dinner text unanswered | "Flag it as potential setup" (B-0742) | **ruling B-0742** "Tess ignores her father's text" [Book 3] | **ruling B-0797** "her father texts and she ignores it" [Book 3] [reader's pick] | open | Joe flagged it as a potential setup at move 1 of Book 3. No payoff is named. |
 
 ### Payoff ruled, no beat yet (40)
 

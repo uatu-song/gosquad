@@ -983,3 +983,8 @@ S* B-0671 Korede's million views
 R* B-0669 Tess cuts the cameras at the arena
 P* B-0669 the unmasking at 31 to 32 leaves no record
 N Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking.
+= dinnertext|710|Tess leaves her father's dinner text unanswered
+J B-0742 "Flag it as potential setup"
+S* B-0742@3 Tess ignores her father's text
+R B-0797@3 her father texts and she ignores it
+N Joe flagged it as a potential setup at move 1 of Book 3. No payoff is named.

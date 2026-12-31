@@ -46,6 +46,11 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - [Book 3] B-0796 (changed in part by B-0797, holding idea): A maybe: at the courthouse Tess thinks about marrying her. Joe: "maybe thread in an interiority about getting married to Leta, because that's what I initially thought when I read it."
 - [Book 3] B-0798: The night Book 2 ends, Leta is out working as an organizer after the protest they were both at; Tess is home alone. Joe: "Leta shouldn't be there. They were both at the protest. Leta's an organizer. She's not sleeping that night. She's working. Tess is alone with her thoughts."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 1, sentence 1: Tess Whitford shares the apartment; they were both at the protest
+- (not ratified) RUN move 1, sentence 1: Leta Owolowo out working the night Tess sits alone
+
 ## The Book 3 test run only. NOT the book, not counted
 
 - TEST move 1, sentence 1: Tess Whitford shares the apartment, awake while the other sleeps

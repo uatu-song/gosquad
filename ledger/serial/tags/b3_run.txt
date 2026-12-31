@@ -3,6 +3,22 @@
 file ../../5_story_bibles/book_3/games/run1_fills.json
 # cleared MOVE | story time | how it cleared = passed the quality board, Joe has not ratified it.   ratified MOVE | ... = Joe said yes.
 # Then MOVE.SENTENCE key word | what | with   (words as in b3_test.txt)
+cleared 1 | T5.2900.015 | quality board 7.0; Joe still has the raters' notes to answer; same night Book 2 ends, not quite morning
+1.1 tess on | alone at the apartment she shares with Leta
+1.1 leta act | out working as an organizer tonight; not at the apartment
+1.1 tess bond | shares the apartment; they were both at the protest | leta
+1.1 leta bond | out working the night Tess sits alone | tess
+1.2 tess feel | needs to be alone to digest all that craziness
+1.2 tess know | knows sitting alone is the going-it-alone she owned up to in Book 2
+1.3 tess feel | goes round in circles and works nothing out
+1.4 tess fact | there is ice cream in the freezer at home (the mundane lucky break)
+1.5 whitford act | texts her about the dinner he mentioned at the ball | tess
+1.5 tess act | ignores the text | whitford
+1.5 tess bond | leaves his text unanswered | whitford
+1.5 tess setup | she ignores her father's text (Joe: "Flag it as potential setup"); no payoff named | whitford
+1.6 ruth act | texts the team to come to the penthouse now | tess
+1.6 tess act | answers at once and goes | ruth
+1.6 tess bond | answers her at once, where her father got nothing | ruth
 cleared 2 | T5.2910.010 | quality board 7.0; Joe has not answered on it; within days of the ruling
 2.1 whitford on | at the Montclair Country Club | montclair
 2.1 secdef on | at the Montclair Country Club | montclair

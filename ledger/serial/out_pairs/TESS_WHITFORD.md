@@ -59,6 +59,9 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
+- (not ratified) RUN move 1, sentence 5: Chief John Whitford texts her about the dinner he mentioned at the ball
+- (not ratified) RUN move 1, sentence 5: Tess Whitford ignores the text
+- (not ratified) RUN move 1, sentence 5: Tess Whitford leaves his text unanswered
 - (not ratified) RUN move 2, sentence 1: Chief John Whitford leaves a seat on the board open for her
 - (not ratified) RUN move 2, sentence 3: Chief John Whitford announces the board; does not deny the seat is for his daughter when a reporter asks
 - (not ratified) RUN move 2, sentence 4: Chief John Whitford leaves her a message offering the seat

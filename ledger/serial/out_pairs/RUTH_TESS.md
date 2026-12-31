@@ -149,6 +149,12 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 - [Book 3] B-0748: Tess responds to Ruth well and acts immediately. Joe: "She responds to Ruth well, and immediately acts."
 - [Book 3] [the squad] B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 1, sentence 6: Ruth Carter texts the team to come to the penthouse now
+- (not ratified) RUN move 1, sentence 6: Tess Whitford answers at once and goes
+- (not ratified) RUN move 1, sentence 6: Tess Whitford answers her at once, where her father got nothing
+
 ## The Book 3 test run only. NOT the book, not counted
 
 - TEST move 1, sentence 4: Ruth Carter texts the team to meet at the penthouse now
