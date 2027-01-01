@@ -2627,3 +2627,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Joe's corrected note (edited 1:29 PM; it first read 'book 2' by a slip): Ahdia burning out in Book 1 and Book 3 need to match. She doesn't collapse, she transcends. Bellatrix gets another brief experience with her, but not the same thing again; something more has to happen this time. Which Book 3 scene is not settled.
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-BELLATRIX; replaces B-1037
+
+## 2027-01-01: what Bellatrix says to Ahdia when she transcends: tender, plays as menacing, later learned genuine (B-1049)
+
+**Joe, verbatim:** "Now the question is what Bellatrix says to Ahdia, now that she thinks her plan to get is her complete. It should be eerily and creepily tender that plays as menacing to the reader, even though we'll later learn it's genuine."
+
+**Ruled:** In the Book 3 scene where Ahdia transcends and faces Bellatrix, Bellatrix speaks to her thinking her plan is complete. It should be eerily and creepily tender, playing as menacing to the reader, though we later learn it is genuine. The words themselves are not set (being worked out in the treatment thread). Joe's sentence reads 'her plan to get is her complete' as typed.
+
+**Filed:** ARCS:CHR-BELLATRIX, ARCS:CHR-AHDIA; amends B-1048
