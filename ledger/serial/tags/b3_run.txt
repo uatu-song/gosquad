@@ -734,3 +734,49 @@ cleared 30 | T5.2920.112 | shown to Joe, who has not ratified it; all of it is t
 30.5 leta bond | takes a second to close her own hand | tess
 30.6 whitford act | opens his mouth to say the name, alone, and doesn't | isaiah
 30.6 bullhorn on | on his knees, still switched on; his own breath comes out of it | whitford
+cleared 31 | T5.2920.120 | shown to Joe, who has not ratified it. What Joe ruled: the docks (B-0911), Exile Island as a recurring point of discussion, with power vacuums making bigger problems (B-0912 to B-0914), judgement on Ahdia carried by the scenes (B-0915). The players' picks: the night, all six going, Kain growing copies there, the tanks being Bellatrix's, the lost proof, and every particular use of the island; the night after the sound cannon
+31.1 penthouse on | the island show is on
+31.1 exile on | on TV, and argued over; nobody settles it | ahdia
+31.1 victor act | "I'm still mad at you. Turn it up." | ahdia
+31.1 ahdia act | on people dancing where a dictator ruled: "See? Happy." Turns the TV off | victor
+31.1 powervacuums on | one missing general has become three, says Victor | victor
+31.1 ruth act | "You took it out. Nobody closed." | ahdia
+31.1 ruth bond | doesn't scold her, and doesn't know that she'd put him back | ahdia
+31.1 ahdiajudged on | the news answers her, and nobody lectures | ahdia
+31.2 ahdia act | "Let's go to his." | kain
+31.2 ruth act | says yes, rubbing her wrist; all six go | squad
+31.2 ruth act | tells them to say it out loud if something old starts hurting | squad
+31.2 ruth setup | tells Tess she's got one too, "After"; not said yet | tess
+31.3 docks on | Kain's lot, where the warehouse burned down in Book 1 | warehouse
+31.3 dockcontainers on | green light in the seams
+31.3 hallmachine on | parked on the lot | churchhall
+31.3 ruth act | talks the guards into going home: "I haven't looked at your faces." | dockguards
+31.4 docktanks on | the size of a man, full and warm, nobody in them | kainclones
+31.4 dockkain act | asks what she wants for it: "Everybody wants something." | ruth
+31.4 ruth act | "There was a hall. Put it back." | dockkain
+31.4 dockkain fact | doesn't know her voice | ruth
+31.5 ruth act | puts her hand in every tank, and leaves it too long in the last one | docktanks
+31.5 docktanks act | the last one finds her pulse; every lid comes down and every light comes on | ruth
+31.5 tess act | grabs for her and loses the camera | ruth
+31.5 dockcamera on | a lid shuts on it | docktanks
+31.5 ruth act | "Leave it." Gives up the proof, and nods to Leah | leah
+31.6 victor act | laces his hands and puts her up into the machine: "Bring it back with a full tank." | leah
+31.6 leah bond | goes up by his hands | victor
+31.6 earprotectors on | she leaves them hanging | leah
+31.6 leah act | asks if anybody is in there, and waits for an answer | dockcontainers
+31.6 leah pay | lets out the yell she swallowed at the hall (move 13, villains; the players' link) | churchhall
+31.6 leah act | puts the machine through all of it | docktanks
+31.6 hallmachine use | Kain's own machine destroys his tanks | docktanks
+31.6 kain fact | loses the tanks for his next bodies | docktanks
+31.7 palletstrap on | round his wrist | dockkain
+31.7 ruth act | checks it isn't too tight; nobody checked hers | dockkain
+31.7 ahdia act | watches her do it, and then looks somewhere else | ruth
+31.7 ahdiajudged on | it's shown and nobody says it | ahdia
+31.7 ruth act | counts out loud: "Six." | squad
+31.8 ahdia know | the one they tied up isn't the one from the church | dockkain
+31.8 ben act | "It's the empty chairs I don't like. Somebody always sits down." | exile
+31.8 powervacuums on | the empty chairs, from Ben | ben
+31.8 ben setup | "I've got something for you. Tonight." Not said yet; what he found about Isaiah Bennett at move 11 | ruth
+31.9 kain act | looks at the phone with no line in it | credphone
+31.9 credphone on | doesn't ring | kain
+31.9 bellatrix bond | lets him be frightened and doesn't ring | kain

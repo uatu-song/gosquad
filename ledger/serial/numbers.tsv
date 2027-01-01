@@ -189,6 +189,7 @@
 100	P54	garagekain		The Kain copy, eleven weeks old, who goes to CADENS
 100	P55	bottleman		The man in the plain coat who opens the bottle on the crowd
 100	P56	limpingman		The marcher who goes home limping
+100	P57	dockkain		The Kain sitting with the tanks at the docks
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -279,6 +280,7 @@
 190	P34	isaiahtails		The two men paid to follow Isaiah Bennett
 190	P35	cadensofficers		The four CADENS officers in the garage
 190	P36	garageguards		Kain's three guards in the CADENS garage
+190	P37	dockguards		The guards on Kain's lot at the docks
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -432,6 +434,8 @@
 250	P15	ryuinterface		The interface Ryu builds to Eidolon (held)
 250	P16	shackle		What the Secretary uses to shackle Eidolon
 250	P17	bonearch		The arch that reads age from bones
+250	P18	dockcamera		The camera Tess films the tanks with
+250	P19	docktanks		The tanks for Kain's next bodies, at the docks
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
@@ -782,6 +786,8 @@
 350	P27	eidolonbottle		The bottle Eidolon is held in, as liquid
 350	P28	deadpayphone		The dead payphone near city hall
 350	P29	extinguisher		The Secretary's fire extinguisher
+350	P30	earprotectors		The machine driver's ear protectors
+350	P31	palletstrap		The pallet strapping that ties Kain at the docks
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -971,6 +977,7 @@
 450	28	tanks		The tanks with the Kain copies
 450	P1	triomfgarage		The TRIOMF Security garage
 450	P2	triomfhq		TRIOMF headquarters, the tower at the end of the street
+450	P3	dockcontainers		The shipping containers that hold Kain's tanks
 460	1	usa		The United States
 460	2	glacier	LOC-MONTANA	Glacier National Park, Montana
 460	3	childcare		The Army base childcare

@@ -133,6 +133,7 @@ On record between the two themselves: 16 lines from Book 1's pages, 9 from Joe's
 
 - (not ratified) RUN move 9, squad, sentence 6: Leah Turner "I knew. Since the church." (the players' line)
 - (not ratified) RUN move 9, squad, sentence 6: Leah Turner owns up that she knew and hadn't said
+- (not ratified) RUN move 16, squad, sentence 5: Ruth Carter "Leave it." Gives up the proof, and nods to Leah
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

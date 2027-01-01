@@ -248,6 +248,9 @@ On record between the two themselves: 85 lines from Book 1's pages, 11 from Joe'
 - (not ratified) RUN move 5, squad, sentence 3: Ruth Carter told her what Leta did at the march
 - (not ratified) RUN move 8, squad, sentence 9: Ruth Carter "Okay," the way she says it to patients who've quit smoking; takes Ahdia's drink
 - (not ratified) RUN move 8, squad, sentence 9: Ruth Carter still doesn't believe her, and is easy with her anyway
+- (not ratified) RUN move 16, squad, sentence 1: Ruth Carter "You took it out. Nobody closed."
+- (not ratified) RUN move 16, squad, sentence 1: Ruth Carter doesn't scold her, and doesn't know that she'd put him back
+- (not ratified) RUN move 16, squad, sentence 7: Ahdia Bacchus watches her do it, and then looks somewhere else
 
 ## The old 19-chapter Book 2 draft, since set aside
 

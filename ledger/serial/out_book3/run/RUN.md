@@ -1334,6 +1334,77 @@ Story time T5.2920.112 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-32.3.p15.600.024 | Chief John Whitford | Acts | opens his mouth to say the name, alone, and doesn't | 100-P3 Isaiah Bennett |
 | 250-P8.3.p15.100.002 | Leta's bullhorn | On the page | on his knees, still switched on; his own breath comes out of it | 100-32 Chief John Whitford |
 
+## Move 16, squad: cleared, not ratified
+
+Story time T5.2920.120 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: the docks (B-0911), Exile Island as a recurring point of discussion, with power vacuums making bigger problems (B-0912 to B-0914), judgement on Ahdia carried by the scenes (B-0915). The players' picks: the night, all six going, Kain growing copies there, the tanks being Bellatrix's, the lost proof, and every particular use of the island; the night after the sound cannon.
+
+1. The penthouse, Ahdia's show on. "I'm still mad at you," says Victor. "Turn it up." Then the news: people dancing in the street where one of them used to rule. "See? Happy," says Ahdia. "Guy at the center danced when his general went missing," says Victor. "Now he's got three generals, and he can't get his mother on the phone." "You took it out," says Ruth. "Nobody closed. I don't know that I'd put him back." Ahdia turns the TV off. It's never off.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
+2. "Kain came to where Leta's people live and knocked it down. Let's go to his." Ruth's rubbing her wrist. "Yes." All six go. "If something old starts hurting, say it out loud. Don't be brave at me." She hears herself. "I've got one too," she tells Tess. "After."
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
+3. Kain's lot, where the warehouse burned down. Shipping containers with green light in the seams, and the machine that knocked down the hall. "You're cold, and he's paying you to get hurt over warm water. Go home. I haven't looked at your faces." The guards go.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
+4. Tanks the size of a man, full and warm, with nobody in them. They're beds, made up for the morning. "You're the one they all look at," says Kain. "What do you want for it? Everybody wants something." "There was a hall. Put it back." He doesn't know her voice.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah, Kain.
+5. Ruth puts her hand in every tank, to be sure nobody's in there. The last one finds her pulse and thinks somebody's arrived. Every lid comes down, and every light on the lot comes on. Tess grabs for her, and a lid shuts on the camera. "Leave it," says Ruth, and nods to Leah.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah, Kain.
+6. Victor laces his hands and Leah goes up into Kain's machine. "Bring it back with a full tank." She leaves the ear protectors hanging. "Anybody in there?" She waits for an answer. Nobody waited at the hall. Then she lets out the yell she swallowed, and puts it through all of it.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah, Kain.
+7. Ruth checks the strap on Kain's wrist isn't too tight. Nobody checked hers. Ahdia watches her do it, and then looks somewhere else. They're in the middle of the lot with every light on them. She counts out loud. "Here," says Ahdia. "Six," says Ruth.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah, Kain.
+8. In the van. "That wasn't the one from the church," says Ahdia. "It's the empty chairs I don't like," says Ben, looking out of the window. "Somebody always sits down." Then, to Ruth, "I've got something for you. Tonight."
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
+9. In the office across town, the other Kain sits looking at the phone with no line in it. It doesn't ring.
+   Known by: Kain, Bellatrix.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 420-2.3.p16.100.002 | Ahdia's penthouse | On the page | the island show is on |  |
+| 460-P1.3.p16.100.001 | Exile Island | On the page | on TV, and argued over; nobody settles it | 100-12 Ahdia Bacchus |
+| 100-20.3.p16.600.017 | Victor Hernandez | Acts | "I'm still mad at you. Turn it up." | 100-12 Ahdia Bacchus |
+| 100-12.3.p16.600.024 | Ahdia Bacchus | Acts | on people dancing where a dictator ruled: "See? Happy." Turns the TV off | 100-20 Victor Hernandez |
+| 710-P165.3.p16.100.001 | The power vacuums left by the missing dictators | On the page | one missing general has become three, says Victor | 100-20 Victor Hernandez |
+| 100-2.3.p16.600.018 | Ruth Carter | Acts | "You took it out. Nobody closed." | 100-12 Ahdia Bacchus |
+| 100-2.3.p16.500.006 | Ruth Carter | Relationship | doesn't scold her, and doesn't know that she'd put him back | 100-12 Ahdia Bacchus |
+| 810-P5.3.p16.100.001 | Judgement on Ahdia, passed by the scenes and not by everyone in them | On the page | the news answers her, and nobody lectures | 100-12 Ahdia Bacchus |
+| 100-12.3.p16.600.025 | Ahdia Bacchus | Acts | "Let's go to his." | 100-23 Harding Kain |
+| 100-2.3.p16.600.019 | Ruth Carter | Acts | says yes, rubbing her wrist; all six go | 510-1 The Go Squad |
+| 100-2.3.p16.600.020 | Ruth Carter | Acts | tells them to say it out loud if something old starts hurting | 510-1 The Go Squad |
+| 100-2.3.p16.630.001 | Ruth Carter | Setup planted | tells Tess she's got one too, "After"; not said yet | 100-19 Tess Whitford |
+| 410-16.3.p16.100.001 | The docks, Caledonia Harbor | On the page | Kain's lot, where the warehouse burned down in Book 1 | 450-1 Kain's dockside warehouse |
+| 450-P3.3.p16.100.001 | The shipping containers that hold Kain's tanks | On the page | green light in the seams |  |
+| 240-P9.3.p16.100.001 | The machine that goes through the church hall's wall | On the page | parked on the lot | 410-P29 The church hall where Leta thanks the marchers |
+| 100-2.3.p16.600.021 | Ruth Carter | Acts | talks the guards into going home: "I haven't looked at your faces." | 190-P37 The guards on Kain's lot at the docks |
+| 250-P19.3.p16.100.001 | The tanks for Kain's next bodies, at the docks | On the page | the size of a man, full and warm, nobody in them | 720-27 Kain has copies of himself |
+| 100-P57.3.p16.600.001 | The Kain sitting with the tanks at the docks | Acts | asks what she wants for it: "Everybody wants something." | 100-2 Ruth Carter |
+| 100-2.3.p16.600.022 | Ruth Carter | Acts | "There was a hall. Put it back." | 100-P57 The Kain sitting with the tanks at the docks |
+| 100-P57.3.p16.200.001 | The Kain sitting with the tanks at the docks | Fact | doesn't know her voice | 100-2 Ruth Carter |
+| 100-2.3.p16.600.023 | Ruth Carter | Acts | puts her hand in every tank, and leaves it too long in the last one | 250-P19 The tanks for Kain's next bodies, at the docks |
+| 250-P19.3.p16.600.001 | The tanks for Kain's next bodies, at the docks | Acts | the last one finds her pulse; every lid comes down and every light comes on | 100-2 Ruth Carter |
+| 100-19.3.p16.600.030 | Tess Whitford | Acts | grabs for her and loses the camera | 100-2 Ruth Carter |
+| 250-P18.3.p16.100.001 | The camera Tess films the tanks with | On the page | a lid shuts on it | 250-P19 The tanks for Kain's next bodies, at the docks |
+| 100-2.3.p16.600.024 | Ruth Carter | Acts | "Leave it." Gives up the proof, and nods to Leah | 100-21 Leah Turner |
+| 100-20.3.p16.600.018 | Victor Hernandez | Acts | laces his hands and puts her up into the machine: "Bring it back with a full tank." | 100-21 Leah Turner |
+| 100-21.3.p16.500.009 | Leah Turner | Relationship | goes up by his hands | 100-20 Victor Hernandez |
+| 350-P30.3.p16.100.001 | The machine driver's ear protectors | On the page | she leaves them hanging | 100-21 Leah Turner |
+| 100-21.3.p16.600.016 | Leah Turner | Acts | asks if anybody is in there, and waits for an answer | 450-P3 The shipping containers that hold Kain's tanks |
+| 100-21.3.p16.640.001 | Leah Turner | Pays off | lets out the yell she swallowed at the hall (move 13, villains; the players' link) | 410-P29 The church hall where Leta thanks the marchers |
+| 100-21.3.p16.600.017 | Leah Turner | Acts | puts the machine through all of it | 250-P19 The tanks for Kain's next bodies, at the docks |
+| 240-P9.3.p16.610.001 | The machine that goes through the church hall's wall | Used | Kain's own machine destroys his tanks | 250-P19 The tanks for Kain's next bodies, at the docks |
+| 100-23.3.p16.200.003 | Harding Kain | Fact | loses the tanks for his next bodies | 250-P19 The tanks for Kain's next bodies, at the docks |
+| 350-P31.3.p16.100.001 | The pallet strapping that ties Kain at the docks | On the page | round his wrist | 100-P57 The Kain sitting with the tanks at the docks |
+| 100-2.3.p16.600.025 | Ruth Carter | Acts | checks it isn't too tight; nobody checked hers | 100-P57 The Kain sitting with the tanks at the docks |
+| 100-12.3.p16.600.026 | Ahdia Bacchus | Acts | watches her do it, and then looks somewhere else | 100-2 Ruth Carter |
+| 810-P5.3.p16.100.002 | Judgement on Ahdia, passed by the scenes and not by everyone in them | On the page | it's shown and nobody says it | 100-12 Ahdia Bacchus |
+| 100-2.3.p16.600.026 | Ruth Carter | Acts | counts out loud: "Six." | 510-1 The Go Squad |
+| 100-12.3.p16.620.041 | Ahdia Bacchus | Knows | the one they tied up isn't the one from the church | 100-P57 The Kain sitting with the tanks at the docks |
+| 100-16.3.p16.600.011 | Ben Bukowski | Acts | "It's the empty chairs I don't like. Somebody always sits down." | 460-P1 Exile Island |
+| 710-P165.3.p16.100.002 | The power vacuums left by the missing dictators | On the page | the empty chairs, from Ben | 100-16 Ben Bukowski |
+| 100-16.3.p16.630.001 | Ben Bukowski | Setup planted | "I've got something for you. Tonight." Not said yet; what he found about Isaiah Bennett at move 11 | 100-2 Ruth Carter |
+| 100-23.3.p16.600.021 | Harding Kain | Acts | looks at the phone with no line in it | 330-18 Kain's credenza phone |
+| 330-18.3.p16.100.003 | Kain's credenza phone | On the page | doesn't ring | 100-23 Harding Kain |
+| 195-8.3.p16.500.002 | Bellatrix | Relationship | lets him be frightened and doesn't ring | 100-23 Harding Kain |
+
 ## Not coded
 
-- Move 16, squad: written, not coded yet (coded when the Book 3 thread sends it).
+- Move 16, villains: written, not coded yet (coded when the Book 3 thread sends it).

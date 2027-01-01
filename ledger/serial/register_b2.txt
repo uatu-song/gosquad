@@ -470,3 +470,10 @@ limpingman|100|The marcher who goes home limping||
 tesshoodie|340|Tess's hoodie||
 powervacuums|710|The power vacuums left by the missing dictators||power vacuums
 ahdiajudged|810|Judgement on Ahdia, passed by the scenes and not by everyone in them||
+docktanks|250|The tanks for Kain's next bodies, at the docks||
+dockkain|100|The Kain sitting with the tanks at the docks||
+dockguards|190|The guards on Kain's lot at the docks||
+dockcontainers|450|The shipping containers that hold Kain's tanks||
+dockcamera|250|The camera Tess films the tanks with||
+palletstrap|350|The pallet strapping that ties Kain at the docks||
+earprotectors|350|The machine driver's ear protectors||
