@@ -179,3 +179,5 @@ Asked "Does the squad retreat to Exile Island in this run too?": "idk, my point 
 Learn: the retreat is not set. The complaint is that thirteen moves of halves never touch the island. It is running the whole time: 28 people held there, filmed by FAERIS, Ahdia's doing, the squad knows since the penthouse. Players should use it where their character would.
 Joe (10:10 PM, B-0914): "it should be a point of discussion, recurring bit, maybe the world is actually happier, but there are also power vacuums that form even bigger problems"
 Learn: the island comes back as talk, again and again, and it cuts both ways: "maybe" a happier world, and power vacuums with "even bigger problems". Characters argue it; nobody settles it.
+Joe (10:11 PM, B-0915): "Judgement on Ahdia should constantly be passed but not judgementally from everyone, just in messaging of the scenes and themes itself"
+Learn: the book keeps weighing what Ahdia did, but not by having every character tell her off. The scenes and what they are about carry it.
