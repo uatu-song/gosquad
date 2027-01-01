@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2407 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2412 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -249,6 +249,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Book 2: White's light bishop |  | 930-P13 | book2/things/930-P13_Book_2_White_s_light_bishop.md |
 | Book 2: White's queen |  | 930-P9 | book2/things/930-P9_Book_2_White_s_queen.md |
 | Both/and |  | 810-17 | book1/things/810-17_Both_and.md; book2/things/810-17_Both_and.md |
+| Bourn gives Ryu authorization: "There isn't time for anybody else's." |  | 710-P215 | book3/run/RUN.md |
 | Bourn has Ahdia looked after with CR-7, a badly kept secret | badly kept secret | 720-P4 | book2/things/720-P4_Bourn_has_Ahdia_looked_after_with_CR_7_a_badly_kep.md |
 | Bourn kills Kain up close, and it's a clone | not a snipe: up close, snipes Kain | 710-P158 | book3/things/710-P158_Bourn_kills_Kain_up_close_and_it_s_a_clone.md |
 | Bourn's agency hangs on the election |  | 710-P42 | book2/things/710-P42_Bourn_s_agency_hangs_on_the_election.md |
@@ -368,7 +369,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Dive |  | 630-11 | book1/things/630-11_Dive.md |
 | Donors and politicians at the gala |  | 190-28 | book1/things/190-28_Donors_and_politicians_at_the_gala.md |
 | Downtown Caledonia | downtown, Downtown | 410-41 | book1/things/410-41_Downtown_Caledonia.md |
-| Dr. Jericho | Jericho | 100-22 | book1/things/100-22_Dr_Jericho.md; book2/things/100-22_Dr_Jericho.md; book3/things/100-22_Dr_Jericho.md |
+| Dr. Jericho | Jericho | 100-22 | book1/things/100-22_Dr_Jericho.md; book2/things/100-22_Dr_Jericho.md; book3/things/100-22_Dr_Jericho.md; book3/run/RUN.md |
 | Dr. Ryu Matsuda | Ryu, Ryu Matsuda | 100-66 | book1/things/100-66_Dr_Ryu_Matsuda.md; book2/things/100-66_Dr_Ryu_Matsuda.md; book3/things/100-66_Dr_Ryu_Matsuda.md; book4/things/100-66_Dr_Ryu_Matsuda.md; book5/things/100-66_Dr_Ryu_Matsuda.md; book6/things/100-66_Dr_Ryu_Matsuda.md; book3/run/RUN.md |
 | Dragon Ball Z |  | 740-78 | book1/things/740-78_Dragon_Ball_Z.md |
 | Dramatic irony (the reader knows more than a character) |  | 830-14 | book1/things/830-14_Dramatic_irony_the_reader_knows_more_than_a_charac.md; book2/things/830-14_Dramatic_irony_the_reader_knows_more_than_a_charac.md |
@@ -394,7 +395,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Eidolon speaks, through Ryu's interface | he now speaks, Eidolon speaks | 710-P169 | book2/things/710-P169_Eidolon_speaks_through_Ryu_s_interface.md; book3/things/710-P169_Eidolon_speaks_through_Ryu_s_interface.md; book3/run/RUN.md |
 | Eidolon targets Ruth | Eidolon targets her, affecting Ruth, affect Ruth, latest to succumb, beginning of her fear state | 710-P89 | book2/things/710-P89_Eidolon_targets_Ruth.md |
 | Eidolon wants to be whole again |  | 720-P40 | book2/things/720-P40_Eidolon_wants_to_be_whole_again.md |
-| Eidolon's blanket comes down as black rain, and he locks |  | 730-P21 | book3/things/730-P21_Eidolon_s_blanket_comes_down_as_black_rain_and_he_.md |
+| Eidolon's blanket comes down as black rain, and he locks |  | 730-P21 | book3/things/730-P21_Eidolon_s_blanket_comes_down_as_black_rain_and_he_.md; book3/run/RUN.md |
 | Eidolon's fear amplification |  | 730-P2 | book2/things/730-P2_Eidolon_s_fear_amplification.md; book3/things/730-P2_Eidolon_s_fear_amplification.md |
 | Eidolon's final rage fear, on the march that persists |  | 710-P187 | book3/things/710-P187_Eidolon_s_final_rage_fear_on_the_march_that_persis.md; book3/run/RUN.md |
 | Eidolon's human body | a human avatar, human vessel, made body, With the body | 730-P15 | book2/things/730-P15_Eidolon_s_human_body.md; book3/run/RUN.md |
@@ -759,6 +760,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: The drones begin making the effect without Ahdia |  | 920-151 | book1/things/920-151_Event_The_drones_begin_making_the_effect_without_A.md |
 | Event: The eighth dose goes nowhere; she hides it in her fist |  | 920-189 | book1/things/920-189_Event_The_eighth_dose_goes_nowhere_she_hides_it_in.md |
 | Event: The election: Kain wins it |  | 920-P225 | book3/things/920-P225_Event_The_election_Kain_wins_it.md |
+| Event: The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain |  | 920-P261 | book2/things/920-P261_Event_The_Exile_Island_show_comes_up_on_every_scre.md; book3/things/920-P261_Event_The_Exile_Island_show_comes_up_on_every_scre.md |
 | Event: The family flies and drives to the park in Montana |  | 920-7 | book1/things/920-7_Event_The_family_flies_and_drives_to_the_park_in_M.md |
 | Event: The fight in the office |  | 920-171 | book1/things/920-171_Event_The_fight_in_the_office.md |
 | Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved |  | 920-P224 | book3/things/920-P224_Event_The_final_confrontation_Gloom_Girl_unmasks_t.md |
@@ -1628,6 +1630,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The Bean Post | Bean Post | 410-26 | book1/things/410-26_The_Bean_Post.md; book2/things/410-26_The_Bean_Post.md |
 | The bed and nightstand in Temporary Quarters 7 |  | 350-71 | book1/things/350-71_The_bed_and_nightstand_in_Temporary_Quarters_7.md |
 | The Between |  | 470-P2 | book2/things/470-P2_The_Between.md; book4/things/470-P2_The_Between.md; book5/things/470-P2_The_Between.md; book6/things/470-P2_The_Between.md |
+| The big screen on the courthouse |  | 250-P28 | book3/run/RUN.md |
 | The bigger mission coming |  | 710-32 | book1/things/710-32_The_bigger_mission_coming.md |
 | The bin of confiscated phones |  | 350-P21 | book2/things/350-P21_The_bin_of_confiscated_phones.md |
 | The black hole and what escapes it | black hole | 730-2 | book1/things/730-2_The_black_hole_and_what_escapes_it.md; book2/things/730-2_The_black_hole_and_what_escapes_it.md |
@@ -1788,7 +1791,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The ending of Book 3: Kain's win on TV, and Ahdia on the roof | last scene, ending, The End | 710-P205 | book2/things/710-P205_The_ending_of_Book_3_Kain_s_win_on_TV_and_Ahdia_on.md; book3/things/710-P205_The_ending_of_Book_3_Kain_s_win_on_TV_and_Ahdia_on.md |
 | The enemy fails to finish because its members want different things |  | 710-P124 | book2/things/710-P124_The_enemy_fails_to_finish_because_its_members_want.md |
 | The enhanced officers' torn uniforms |  | 340-40 | book1/things/340-40_The_enhanced_officers_torn_uniforms.md |
-| The Exile Island show streamed on every screen, which neutralizes Eidolon |  | 710-P186 | book2/things/710-P186_The_Exile_Island_show_streamed_on_every_screen_whi.md; book3/things/710-P186_The_Exile_Island_show_streamed_on_every_screen_whi.md |
+| The Exile Island show streamed on every screen, which neutralizes Eidolon |  | 710-P186 | book2/things/710-P186_The_Exile_Island_show_streamed_on_every_screen_whi.md; book3/things/710-P186_The_Exile_Island_show_streamed_on_every_screen_whi.md; book3/run/RUN.md |
 | The expensive watch | expensive watch | 350-50 | book1/things/350-50_The_expensive_watch.md |
 | The FAERIS drone at the docks extraction |  | 210-6 | book1/things/210-6_The_FAERIS_drone_at_the_docks_extraction.md |
 | The FAERIS drones as a flock | a flock | 210-P4 | book2/things/210-P4_The_FAERIS_drones_as_a_flock.md; book3/things/210-P4_The_FAERIS_drones_as_a_flock.md |
@@ -2133,6 +2136,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The sedan Kain throws |  | 240-14 | book1/things/240-14_The_sedan_Kain_throws.md |
 | The Seed has gone dormant |  | 710-79 | book1/things/710-79_The_Seed_has_gone_dormant.md; book2/things/710-79_The_Seed_has_gone_dormant.md |
 | The Seed is replacing Ahdia |  | 710-49 | book1/things/710-49_The_Seed_is_replacing_Ahdia.md |
+| The set next to Leah's bed at CADENS |  | 250-P29 | book3/run/RUN.md |
 | The shaking hands at the window |  | 750-P13 | book2/things/750-P13_The_shaking_hands_at_the_window.md |
 | The shape with too many sides |  | 350-P1 | book2/things/350-P1_The_shape_with_too_many_sides.md |
 | The shooter, no face shown | the shooter | 100-P7 | book2/things/100-P7_The_shooter_no_face_shown.md |
@@ -2299,6 +2303,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The wine bottle | wine bottle | 313-2 | book1/things/313-2_The_wine_bottle.md |
 | The wine cellar | wine cellar | 450-16 | book1/things/450-16_The_wine_cellar.md |
 | The Wizard of Oz |  | 740-85 | book1/things/740-85_The_Wizard_of_Oz.md |
+| The woman Ben turns on her side, whose phone lights up with the island |  | 100-P73 | book3/run/RUN.md |
 | The woman dressed as a night watchman who holds Eidolon's regulator |  | 100-P65 | book3/run/RUN.md |
 | The woman in the bathrobe |  | 100-111 | book1/things/100-111_The_woman_in_the_bathrobe.md |
 | The woman in the front row who can't think whose name is on her sign |  | 100-P71 | book3/run/RUN.md |

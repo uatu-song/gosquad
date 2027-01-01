@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 341 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 342 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -18,12 +18,12 @@
 | 100-3 | Carl Tucker | 1 |  |  |
 | 100-12 | Ahdia Bacchus | 74 | 8 | 49 |
 | 100-16 | Ben Bukowski | 29 | 1 |  |
-| 100-19 | Tess Whitford | 94 | 2 | 6 |
+| 100-19 | Tess Whitford | 95 | 2 | 6 |
 | 100-20 | Victor Hernandez | 21 | 3 | 1 |
 | 100-21 | Leah Turner | 23 | 4 | 3 |
 | 100-22 | Dr. Jericho | 3 |  | 20 |
 | 100-23 | Harding Kain | 67 | 2 | 13 |
-| 100-32 | Chief John Whitford | 22 | 1 | 1 |
+| 100-32 | Chief John Whitford | 23 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 17 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 16 | 1 | 8 |
@@ -44,7 +44,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 48 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 49 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 16 |  | 3 |
 | 180-5 | Regular police officers | 25 |  |  |
 | 180-10 | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | 1 |  |  |
@@ -227,7 +227,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 53 | 3 | 10 |
+| 510-1 | The Go Squad | 54 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -266,7 +266,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 710-3 | "No better place, no better time" | 2 |  |  |
+| 710-3 | "No better place, no better time" | 3 |  |  |
 | 710-4 | The parents' disappearance in Montana | 1 |  | 6 |
 | 710-7 | Freezing time costs Ahdia something | 1 |  |  |
 | 710-13 | Kain collects artifacts | 1 |  |  |
@@ -322,12 +322,12 @@
 | 710-P190 | Tess's blunder, out of rage and grief | 1 |  |  |
 | 710-P191 | The protesters stand as the squad's king in the final confrontation | 4 |  |  |
 | 710-P192 | The whole squad nearly wiped out, where Diana acts | 2 |  |  |
-| 710-P193 | Gloom Girl unmasks to her father: "look around. . . dad." | 6 |  |  |
+| 710-P193 | Gloom Girl unmasks to her father: "look around. . . dad." | 7 |  |  |
 | 710-P194 | Whitford comes with cops, the National Guard, the crowd weapons and jets | 2 |  |  |
 | 710-P195 | Kain wins the election: the loss in Book 3 | 6 |  |  |
 | 710-P196 | The weapons and riot gear go from the police into the protesters' hands, who put them down | 2 |  |  |
 | 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 3 |  |  |
-| 710-P198 | The final confrontation: moves 24 to 28, at the march | 23 |  |  |
+| 710-P198 | The final confrontation: moves 24 to 28, at the march | 24 |  |  |
 | 710-P199 | Eidolon blankets the city in fear and pain | 3 |  |  |
 | 710-P200 | Kain calls supporters in from across the country and incites a riot | 2 |  |  |
 | 710-P201 | Ahdia stands in front of Kain's cameras and says nothing | 2 |  |  |
@@ -465,6 +465,7 @@
 | 920-P258 | Event: Kain strikes the ring, Eidolon blankets the city, and the five go down with everybody else | 5 |  |  |
 | 920-P259 | Event: The suits come back for about a minute; Tess could take Kain's ring, and hits Kain first | 1 |  |  |
 | 920-P260 | Event: Kain walks down into the road and takes the church hall fuse out of Korede's hand | 1 |  |  |
+| 920-P261 | Event: The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain | 2 |  | 1 |
 
 ## Every ruling filed under Book 3
 
@@ -741,7 +742,7 @@
 - B-0991: Yes to both: the Eidolon rewrites in halves 29 to 45 (move 15, squad to move 23, squad) as written on the plan, and move 23 on both sides (halves 45 and 46) as changed at Joe's word.
 - B-0992: The threat of the whole team being wiped out falls where Diana acts (move 26, squad, her fourth hidden moment, B-0793). The squad stepping out of the threat at move 25, squad has to be something less dramatic than that.
 - B-0993 (changed in part by B-1004): For the final confrontation (moves 24 to 28), the protesters are the pressure point: they stand as the squad's king, at least for this purpose. Every threat to the squad's king in those moves is a threat to the march.
-- B-0994 (changed in part by B-0996): Joe's own exchange for the final confrontation. One of the villains, maybe Whitford, says, probably to Gloom Girl, masked: "Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl: "We can, sure. But look around. . . dad." She unmasks to him. "There's no place than here. No better time than now." A dramatic thing follows. The unmasking is Joe's to introduce and he has. Which move it falls on is not said.
+- B-0994 (changed in part by B-1035): Joe's own exchange for the final confrontation. One of the villains, maybe Whitford, says, probably to Gloom Girl, masked: "Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl: "We can, sure. But look around. . . dad." She unmasks to him. "There's no place than here. No better time than now." A dramatic thing follows. The unmasking is Joe's to introduce and he has. Which move it falls on is not said.
 - B-0995: Whitford's appearance in the final confrontation is with force: Caledonia cops and the national guard, all the unethical weapons the Secretary of Defense has authorized for use against the civilian population, jets flying overhead loudly.
 - B-0996 (changed in part by B-0997): Whatever dramatic thing Go Squad does after Tess's line is sort of desperate and double edged. The people are saved and the police force rendered harmless. Joe's imagining, not settled ('Just my imagination right now'): Diana secretly swaps all the weapons and riot gear into the hands of the people being abused; the cops cower and surrender, expecting brutality; instead the civilians put down the weapons and take off the gear. What losing looks like was asked as a question and is not answered by Joe here.
 - B-0997 (changed in part by B-0998): The loss in Book 3 is the election results. The march to election day needs to be tracked from the start of the book to the end.
@@ -782,6 +783,7 @@
 - B-1032 (changed in part by B-1033): Joe takes move 27, both sides as shown. Squad: the Exile Island show comes up on every screen (Ryu, with Bourn's code; Jericho turns on the first set, off the page), people laugh, Eidolon's blanket comes down as black rain and he locks; Ben goes round Kain to reach somebody. Villains: the Secretary signs for it, Whitford arrives with the police, the Guard, jets and the weapons, cuts the five off from the march, and says Joe's speech to Gloom Girl over a loudhailer left on.
 - B-1033: Joe takes move 28, both sides as shown, with Ryu's drones taking the weapons and gear off the police and giving them to the people; every drone burns out doing it, the island goes off the screens, and the squad has no drones and no translocating after. Squad: Joe's lines, Tess unmasks to her father, the people put the weapons down. Villains: Kain's picture for the country, the headline, then Joe's ending. Whether no translocating holds for good or only to the end of this book is not said.
 - B-1034: The line Diana says at the very end of Book 3 is "Don't do that. Trust.", the first line of Joe's draft monologue, and nothing more.
+- B-1035: Tess says the squad's call to her father: "No better place than here. No better time than now." Corrects the line as first typed ("There's no place than here.").
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

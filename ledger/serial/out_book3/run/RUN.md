@@ -2789,5 +2789,69 @@ Story time T5.2970.060 (on the timeline). Ratified By Joe on 2027-01-01, beats 1
 | 340-10.3.b26.630.002 | Kain's rings | Setup planted | hanging where anybody on the ground could reach it | 100-23 Harding Kain |
 | 340-P24.3.b26.100.003 | Reed's hat, which Kain puts on | On the page | still on his head | 100-23 Harding Kain |
 
+## Move 27, squad: ratified
+
+Story time T5.2970.070 (on the timeline). Ratified By Joe on 2027-01-01, beats 1 to 10 with "Take it" (B-1032). What Joe ruled: the Exile Island show on every screen is what neutralizes Eidolon (B-0168, B-0980); it's Ryu's idea, with Bourn enabling it, and Jericho turns on the first set, off the page (B-1032); his blanket comes down as black rain and he locks; and Ben goes round Kain to reach somebody (B-1032). The players' picks, which Joe accepted with the whole: the pulse, the keyboard and the keys out loud; Bourn's code and both their lines; the general crying; the woman and her phone; "Do that again"; "What's funny?"; Ahdia laughing and crying; that the soldier's alive; and that it's the whole world's screens. Straight after Kain takes the fuse.
+
+1. CADENS. Ryu's on the floor by Leah's bed, and her monitor's racing, like everybody's. The set next to her comes on. It's the island. Her pulse drops, for a second or two.
+   Known by: Ryu.
+2. He watches the number. There's a general in a clean shirt at an empty table, and nobody's brought him his curly fries, and he's crying about it. It drops again. Ryu's own chest lets go for a second, too.
+   Known by: Ryu.
+3. He drags the keyboard down onto the floor. His hands shake, so he says the keys out loud. It stops at a lock. Bourn's on the floor in the doorway. "Are we cleared for this?" "You have my authorization, doctor," she says, and she reads him her code. "There isn't time for anybody else's."
+   Known by: Ryu, Bourn.
+4. The road. Ben's just turned a woman on her side, and the phone in her hand lights up. So does everybody else's, and so does the big screen on the courthouse. Her eyes had stopped. They move.
+   Known by: Ben, everyone (public).
+5. She breathes out through her nose. It's nearly a laugh, and it isn't in time with the rest of them. Right over her there's a hole in the black.
+   Known by: Ben.
+6. Ben props the phone up where she can see it, and he goes on to the next one. He's turning them to face a screen now. He doesn't watch it. He's going by their eyes. Kain's got his back to him, close enough to reach, with the ring on, and Ben goes round him to get to somebody.
+   Known by: Ben.
+7. Ruth's got her hand flat on a man's back. "Do that again," she says. He does. Then there's another one, and then you can hear it going up the hill. The holes are running together, and the streetlights are coming back through.
+   Known by: Ruth, everyone (public).
+8. Kain brings the ring down. The one in gray snaps round to face them all, and nothing comes off him. He brings it down again. He takes one step, and locks. "What's funny?" says Kain. His own people are laughing. He puts a hand up to his hat.
+   Known by: Kain, everyone (public).
+9. Then all of it comes down at once, over the whole city, as black rain. It runs off down the drains. There's a gray body standing in the road, in the middle of a step. Its breath shows, and it's white.
+   Known by: Kain, Ahdia, Ruth, Tess, Ben, Victor, everyone (public).
+10. Ahdia's still on the steps with her cheek on the stone. She's laughing with her mouth shut, and she's crying, and she can't tell which one started.
+   Known by: Ahdia.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 250-P29.3.b27.100.001 | The set next to Leah's bed at CADENS | On the page | comes on with the island | 100-21 Leah Turner |
+| 100-22.3.b27.600.001 | Dr. Jericho | Acts | turns it on: a planning note, never on the page; nobody suspects | 250-P29 The set next to Leah's bed at CADENS |
+| 460-P1.3.b27.100.003 | Exile Island | On the page | the island is what's on | 100-66 Dr. Ryu Matsuda |
+| 100-21.3.b27.230.007 | Leah Turner | Body | her pulse is racing, and it drops for a second or two | 460-P1 Exile Island |
+| 100-66.3.b27.600.015 | Dr. Ryu Matsuda | Acts | on the floor by her bed | 100-21 Leah Turner |
+| 100-P59.3.b27.100.001 | The general on Exile Island, the one who gets the Arby's | On the page | in a clean shirt at an empty table, crying about his curly fries | 350-P33 The general's order: two beef and cheddars, curly fries, no horsey sauce, a widescreen DVD |
+| 350-P33.3.b27.640.001 | The general's order: two beef and cheddars, curly fries, no horsey sauce, a widescreen DVD | Pays off | the order from moves 17 and 18, which never got there | 100-P59 The general on Exile Island, the one who gets the Arby's |
+| 740-P7.3.b27.100.003 | Arby's | On the page | the curly fries | 100-P59 The general on Exile Island, the one who gets the Arby's |
+| 100-66.3.b27.600.016 | Dr. Ryu Matsuda | Acts | watches the number, and it drops again | 100-21 Leah Turner |
+| 100-66.3.b27.600.017 | Dr. Ryu Matsuda | Acts | drags the keyboard down, and says the keys out loud | 710-P186 The Exile Island show streamed on every screen, which neutralizes Eidolon |
+| 710-P215.3.b27.100.001 | Bourn gives Ryu authorization: "There isn't time for anybody else's." | On the page | "You have my authorization, doctor." She reads him her code | 100-66 Dr. Ryu Matsuda |
+| 100-55.3.b27.600.017 | Director Harriet Bourn | Acts | gives him her code; "There isn't time for anybody else's." | 100-66 Dr. Ryu Matsuda |
+| 100-55.3.b27.640.001 | Director Harriet Bourn | Pays off | the order that came fourteen hours late (Book 1, and move 12, squad) | 710-P215 Bourn gives Ryu authorization: "There isn't time for anybody else's." |
+| 100-55.3.b27.500.005 | Director Harriet Bourn | Relationship | trusts him with it | 100-66 Dr. Ryu Matsuda |
+| 710-P186.3.b27.100.001 | The Exile Island show streamed on every screen, which neutralizes Eidolon | On the page | everybody's phone, and the big screen | 190-P1 The marchers |
+| 250-P28.3.b27.100.001 | The big screen on the courthouse | On the page | the island's on it | 460-P1 Exile Island |
+| 100-P73.3.b27.100.001 | The woman Ben turns on her side, whose phone lights up with the island | On the page | her eyes had stopped, and they move | 100-16 Ben Bukowski |
+| 100-16.3.b27.600.047 | Ben Bukowski | Acts | has just turned her on her side | 100-P73 The woman Ben turns on her side, whose phone lights up with the island |
+| 100-P73.3.b27.600.001 | The woman Ben turns on her side, whose phone lights up with the island | Acts | breathes out through her nose, nearly a laugh, out of time with the rest | 710-P214 The people who've gone quiet breathe together, in and out |
+| 195-P6.3.b27.100.008 | Eidolon as a mist, what FAERIS can detect | On the page | there's a hole in it right over her | 100-P73 The woman Ben turns on her side, whose phone lights up with the island |
+| 100-16.3.b27.600.048 | Ben Bukowski | Acts | props the phone up and turns people to face a screen, going by their eyes | 190-P1 The marchers |
+| 100-16.3.b27.600.049 | Ben Bukowski | Acts | goes round Kain to get to somebody | 100-23 Harding Kain |
+| 340-10.3.b27.100.007 | Kain's rings | On the page | close enough to reach | 100-16 Ben Bukowski |
+| 100-2.3.b27.600.060 | Ruth Carter | Acts | "Do that again." Her hand's flat on a man's back | 190-P1 The marchers |
+| 190-P1.3.b27.600.005 | The marchers | Acts | laughing, going up the hill, and the holes run together | 195-P6 Eidolon as a mist, what FAERIS can detect |
+| 340-10.3.b27.610.007 | Kain's rings | Used | brings it down twice, and nothing comes off Eidolon | 195-P4 Eidolon |
+| 720-P45.3.b27.200.001 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | Fact | it works the body, and that's all | 195-P4 Eidolon |
+| 195-P4.3.b27.600.024 | Eidolon | Acts | snaps round, takes one step, and locks | 100-23 Harding Kain |
+| 100-23.3.b27.600.062 | Harding Kain | Acts | "What's funny?" Puts a hand up to his hat | 190-P47 Kain's supporters from across the country |
+| 190-P47.3.b27.600.003 | Kain's supporters from across the country | Acts | laughing | 100-23 Harding Kain |
+| 730-P21.3.b27.100.001 | Eidolon's blanket comes down as black rain, and he locks | On the page | over the whole city, and off down the drains | 195-P4 Eidolon |
+| 730-P19.3.b27.100.003 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | On the page | standing in the road in the middle of a step | 195-P4 Eidolon |
+| 100-P61.3.b27.100.003 | The soldier whose body Eidolon is put in, a dispensable grunt | On the page | the breath shows, and it's white: it's the soldier's | 730-P19 Eidolon's new body in Book 3, a Frankenstein of tech and biology |
+| 710-P186.3.b27.640.001 | The Exile Island show streamed on every screen, which neutralizes Eidolon | Pays off | the show neutralizes Eidolon | 195-P4 Eidolon |
+| 100-12.3.b27.600.039 | Ahdia Bacchus | Acts | laughing with her mouth shut, and crying, and can't tell which one started | 460-P1 Exile Island |
+| 460-P1.3.b27.640.001 | Exile Island | Pays off | the thing the squad were angry with her about (move 2, squad) is what works; nobody tells her so | 100-12 Ahdia Bacchus |
+
 ## Not coded
 

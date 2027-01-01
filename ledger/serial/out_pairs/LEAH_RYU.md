@@ -25,3 +25,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 
 - [Book 3] [the squad] B-0809: No one is surprised that he knew. Joe: "3. There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised / 4. She doesn't say anything because the call eventually led to the squad getting ripped off. Leah may just assume that's how it..."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- RUN move 27, squad, sentence 1: Dr. Ryu Matsuda on the floor by her bed
+- RUN move 27, squad, sentence 2: Dr. Ryu Matsuda watches the number, and it drops again
+

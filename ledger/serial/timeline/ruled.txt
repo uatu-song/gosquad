@@ -278,6 +278,9 @@ e r_b3m51 T5.2970.050 ruled | The suits come back for about a minute; Tess could
 e r_b3m52 T5.2970.060 ruled | Kain walks down into the road and takes the church hall fuse out of Korede's hand | Book 3, move 26, villains; ratified
  b B-1031
  w kain,korede,victor
+e r_b3m53 T5.2970.070 ruled | The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain | Book 3, move 27, squad; ratified
+ b B-1032 B-0168 B-0980
+ w ryu,bourn,leah,ben,ruth,ahdia,kain,eidolon
 e r_b3final T5.2980.010 ruled | The final confrontation: Gloom Girl unmasks to her father, and the people are saved | moves 24 to 28 are the confrontation (B-1004), moves 24 to 28 are all taken, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
  b B-0993 B-0994 B-0995 B-0996 B-0999 B-1000 B-1004
  w tess,whitford,marchers,ccpd

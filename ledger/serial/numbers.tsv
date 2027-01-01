@@ -205,6 +205,7 @@
 100	P70	newleader		The new leader of the movement, an unnamed citizen
 100	P71	signwoman		The woman in the front row who can't think whose name is on her sign
 100	P72	womanonarm		The marcher Tess holds on to by the elbow when Eidolon comes in
+100	P73	phonewoman		The woman Ben turns on her side, whose phone lights up with the island
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -482,6 +483,8 @@
 250	P25	whitfordradio		Whitford's police radio
 250	P26	chiefmic		The microphone Whitford gets two words into
 250	P27	hospmics		The microphones in front of the hospital
+250	P28	courtscreen		The big screen on the courthouse
+250	P29	leahset		The set next to Leah's bed at CADENS
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
@@ -1508,6 +1511,7 @@
 710	P212	dronesburnout		Ryu's drones take the weapons and give them to the people, and every one burns out: no drones and no translocating after
 710	P213	dianasline		Diana's line, the last of Book 3: "Don't do that. Trust."
 710	P214	breathingtogether		The people who've gone quiet breathe together, in and out
+710	P215	bournauth		Bourn gives Ryu authorization: "There isn't time for anybody else's."
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2483,6 +2487,7 @@
 920	P258	r_b3m50		Event: Kain strikes the ring, Eidolon blankets the city, and the five go down with everybody else
 920	P259	r_b3m51		Event: The suits come back for about a minute; Tess could take Kain's ring, and hits Kain first
 920	P260	r_b3m52		Event: Kain walks down into the road and takes the church hall fuse out of Korede's hand
+920	P261	r_b3m53		Event: The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

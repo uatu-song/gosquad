@@ -54,3 +54,4 @@
 50 | names | B-1029 B-1006 | Kain stands among Kain's own people, who are all down, and counts them as votes. Nobody outside Caledonia sees it. | "They can still vote"
 51 | none
 52 | none
+53 | seen | B-1032 | The island's on every screen, and Kain's own people laugh in front of Kain. What the country sees is the island, not Kain. | "His own people are laughing."

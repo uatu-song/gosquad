@@ -1633,3 +1633,41 @@ ratified 52 | T5.2970.060 | By Joe on 2027-01-01, beats 1 to 9 with "Take it" (B
 52.9 kain fact | the only one on his feet, out in the open, with his hat on | marchers
 52.9 rings setup | hanging where anybody on the ground could reach it | kain
 52.9 reedhat on | still on his head | kain
+
+ratified 53 | T5.2970.070 | By Joe on 2027-01-01, beats 1 to 10 with "Take it" (B-1032). What Joe ruled: the Exile Island show on every screen is what neutralizes Eidolon (B-0168, B-0980); it's Ryu's idea, with Bourn enabling it, and Jericho turns on the first set, off the page (B-1032); his blanket comes down as black rain and he locks; and Ben goes round Kain to reach somebody (B-1032). The players' picks, which Joe accepted with the whole: the pulse, the keyboard and the keys out loud; Bourn's code and both their lines; the general crying; the woman and her phone; "Do that again"; "What's funny?"; Ahdia laughing and crying; that the soldier's alive; and that it's the whole world's screens. Straight after Kain takes the fuse
+53.1 leahset on | comes on with the island | leah
+53.1 jericho act | turns it on: a planning note, never on the page; nobody suspects | leahset
+53.1 exile on | the island is what's on | ryu
+53.1 leah body | her pulse is racing, and it drops for a second or two | exile
+53.1 ryu act | on the floor by her bed | leah
+53.2 thegeneral on | in a clean shirt at an empty table, crying about his curly fries | generalorder
+53.2 generalorder pay | the order from moves 17 and 18, which never got there | thegeneral
+53.2 arbys on | the curly fries | thegeneral
+53.2 ryu act | watches the number, and it drops again | leah
+53.3 ryu act | drags the keyboard down, and says the keys out loud | allscreens
+53.3 bournauth on | "You have my authorization, doctor." She reads him her code | ryu
+53.3 bourn act | gives him her code; "There isn't time for anybody else's." | ryu
+53.3 bourn pay | the order that came fourteen hours late (Book 1, and move 12, squad) | bournauth
+53.3 bourn bond | trusts him with it | ryu
+53.4 allscreens on | everybody's phone, and the big screen | marchers
+53.4 courtscreen on | the island's on it | exile
+53.4 phonewoman on | her eyes had stopped, and they move | ben
+53.4 ben act | has just turned her on her side | phonewoman
+53.5 phonewoman act | breathes out through her nose, nearly a laugh, out of time with the rest | breathingtogether
+53.5 eidolonmist on | there's a hole in it right over her | phonewoman
+53.6 ben act | props the phone up and turns people to face a screen, going by their eyes | marchers
+53.6 ben act | goes round Kain to get to somebody | kain
+53.6 rings on | close enough to reach | ben
+53.7 ruth act | "Do that again." Her hand's flat on a man's back | marchers
+53.7 marchers act | laughing, going up the hill, and the holes run together | eidolonmist
+53.8 rings use | brings it down twice, and nothing comes off Eidolon | eidolon
+53.8 ringcontrol fact | it works the body, and that's all | eidolon
+53.8 eidolon act | snaps round, takes one step, and locks | kain
+53.8 kain act | "What's funny?" Puts a hand up to his hat | kainsupporters
+53.8 kainsupporters act | laughing | kain
+53.9 blackrain on | over the whole city, and off down the drains | eidolon
+53.9 eidolonbody3 on | standing in the road in the middle of a step | eidolon
+53.9 gruntsoldier on | the breath shows, and it's white: it's the soldier's | eidolonbody3
+53.9 allscreens pay | the show neutralizes Eidolon | eidolon
+53.10 ahdia act | laughing with her mouth shut, and crying, and can't tell which one started | exile
+53.10 exile pay | the thing the squad were angry with her about (move 2, squad) is what works; nobody tells her so | ahdia

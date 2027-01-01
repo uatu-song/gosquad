@@ -1234,7 +1234,7 @@ N Joe took both moves as shown (B-1029, B-1031). Diana isn't seen, and nobody kn
 J B-0994 "We can, sure. But look around. . . dad."
 S* B-0666 Kain, Whitford and the Secretary do not know who the squad are
 P* B-0994@3 She unmasks to him
-N Joe's own exchange. That it's Whitford who speaks, and to Gloom Girl, is "maybe" and "probably". As taken (B-1032, B-1033): Whitford says it over a loudhailer at move 27, villains, and Gloom Girl unmasks at move 28, squad. What follows is the drones taking the weapons.
+N Joe's own exchange. That it's Whitford who speaks, and to Gloom Girl, is "maybe" and "probably". As taken (B-1032, B-1033): Whitford says it over a loudhailer at move 27, villains, and Gloom Girl unmasks at move 28, squad. What follows is the drones taking the weapons. Gloom Girl's last line is the squad's call: "No better place than here. No better time than now." (B-1035)
 = forcearrives
 J B-0995 "jets flying overhead loudly"
 S* B-0619 Whitford agrees to crowd weapons

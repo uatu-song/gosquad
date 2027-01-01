@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 37 | 69 | 106 |
+| ruling only |  |  | 37 | 70 | 107 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2269,6 +2269,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: Book 3, move 26, villains; ratified
 - Rulings: B-1031
 - Part of it, off the page: Harding Kain, Korede Owolowo, Victor Hernandez
+
+**T5.2970.070** The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain (920-P261; ruled)
+- Placed by: Book 3, move 27, squad; ratified
+- Rulings: B-1032, B-0168, B-0980
+- Part of it, off the page: Dr. Ryu Matsuda, Director Harriet Bourn, Leah Turner, Ben Bukowski, Ruth Carter, Ahdia Bacchus, Harding Kain, Eidolon
 
 ## T5.2980
 

@@ -52,6 +52,8 @@ On record between the two themselves: 6 lines from Book 1's pages, 2 from Joe's 
 - RUN move 14, villains, sentence 4: Director Harriet Bourn lets him use what she had refused him
 - RUN move 14, villains, sentence 11: Director Harriet Bourn "Can you build another?" and doesn't wait for him to answer
 - RUN move 14, villains, sentence 11: Dr. Ryu Matsuda keeps two things from her: it still works, and who "an operator" was
+- RUN move 27, squad, sentence 3: Director Harriet Bourn gives him her code; "There isn't time for anybody else's."
+- RUN move 27, squad, sentence 3: Director Harriet Bourn trusts him with it
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

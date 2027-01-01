@@ -609,3 +609,7 @@ breathingtogether|710|The people who've gone quiet breathe together, in and out|
 dronesburnout|710|Ryu's drones take the weapons and give them to the people, and every one burns out: no drones and no translocating after||
 dianasline|710|Diana's line, the last of Book 3: "Don't do that. Trust."||Don't do that. Trust
 blackrain|730|Eidolon's blanket comes down as black rain, and he locks||
+phonewoman|100|The woman Ben turns on her side, whose phone lights up with the island||
+courtscreen|250|The big screen on the courthouse||
+leahset|250|The set next to Leah's bed at CADENS||
+bournauth|710|Bourn gives Ryu authorization: "There isn't time for anybody else's."||

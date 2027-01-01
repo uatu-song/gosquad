@@ -56,6 +56,10 @@ On record between the two themselves: 2 lines from Book 1's pages, 3 from Joe's 
 - [Book 3] [the squad] B-0960 (changed in part by B-0961): Move 22, squad: they reach him beside his tanks. Joe: "Yes but Leah didn't call it. She was just watching from the MCC. Ahdia was the one who typically called it. Victor is on the field. No one needs to be in the MCC to call it, because it's so well planned and they're all s..."
 - [Book 3] B-1032 (changed in part by B-1033): Ben goes round him, to reach somebody on the ground. Joe answered "Take it" to wording put to him.
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- RUN move 27, squad, sentence 6: Ben Bukowski goes round Kain to get to somebody
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - canon/characters/Ben_Bukowski.md:57: RL-0037, Ben Bukowski's side: Kain knows only "Night Knight." Whitford: no contact on the page.

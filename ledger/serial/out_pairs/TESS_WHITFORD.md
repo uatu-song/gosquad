@@ -61,10 +61,11 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 - [Book 3] B-0830: Her dancing was just for Page Six, for him. Joe: ""I thought you were a dancer." "That was just for Page Six, for dad.""
 - [Book 3] [the squad] B-0959 (changed in part by B-0960, its maybe taken by Joe in B-0960): They answer Leta's death with a message, where he's most vulnerable. Joe's maybe; yes to it in B-0960. Joe: "Ask Ruth what they target to respond to the death of Leta."
 - [Book 3] [the squad] B-0960 (changed in part by B-0961): Move 21, squad: they reach him on the bridge. Joe: "Yes but Leah didn't call it. She was just watching from the MCC. Ahdia was the one who typically called it. Victor is on the field. No one needs to be in the MCC to call it, because it's so well planned and they're all s..."
-- [Book 3] B-0994 (changed in part by B-0996, who says the first speech a maybe): In the final confrontation she says "We can, sure. But look around. . . dad." and unmasks to him. That he's the one who speaks first is Joe's maybe. Joe: "One of the villains, maybe Whitford, says, probably to Gloom Girl (masked), "Why are you so concerned with these political terrorists (the protesters)? It's like saving lemmings, hell bent on killing themselves, throwing..."
+- [Book 3] B-0994 (changed in part by B-1035, who says the first speech a maybe): In the final confrontation she says "We can, sure. But look around. . . dad." and unmasks to him. That he's the one who speaks first is Joe's maybe. Joe: "One of the villains, maybe Whitford, says, probably to Gloom Girl (masked), "Why are you so concerned with these political terrorists (the protesters)? It's like saving lemmings, hell bent on killing themselves, throwing..."
 - [Book 3] B-1001 (changed in part by B-1002): The same news item names Tess as the chief's daughter. Joe: ""Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer [first name I don't remember] Webb" Smaller text "Daughter of Caledonia Police Chief John Whitford" The way the press are biased against..."
 - [Book 3] B-1032 (changed in part by B-1033): He says his speech to Gloom Girl over a loudhailer, not knowing who she is. Joe answered "Take it" to wording put to him.
 - [Book 3] B-1033: She unmasks to him. Joe: "Take it, Ryu's drones"
+- [Book 3] B-1035: She says the squad's call to him: "No better place than here. No better time than now." Joe: "Yes, the squad's call"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
