@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (7)
+## Rulings (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,5 +13,6 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-55.3.r00.900.005 | B-0886, holding idea | Ruled | Joe does not know what Bourn does in move 12; location, as a guess: CADENS HQ | CADENS |
 | 100-55.3.r00.900.006 | B-0887, changed in part by B-0888 | Ruled | Through her spy network/resources Bourn learns of the assassination attempt on Tess; she retaliates with her own; she snipes Kain right between the eyes; it is a clone | Harding Kain, Tess Whitford, Kain puts a hit on Tess, and the bullet disappears, Bourn kills Kain up close, and it's a clone |
 | 100-55.3.r00.900.007 | B-0888 | Ruled | Bourn herself; not a snipe: up close, silencer, translocates in and out via FAERIS; it is a clone. Kain retaliates in turn and that is the taking of the piece | Harding Kain, FAERIS, Bourn kills Kain up close, and it's a clone, Kain puts a hit on Tess, and the bullet disappears |
+| 100-55.3.r00.900.008 | B-0896 | Ruled | Kain's answer to Bourn is the Kain steward's idea, taken by Joe: he buys Leta's church hall before breakfast and has a machine through its front wall by noon, in daylight, after his man asks everyone to step outside; nobody is hurt | Harding Kain, Leta Owolowo, The church hall where Leta thanks the marchers, Kain buys Leta's church hall and has it knocked down |
 
 2 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

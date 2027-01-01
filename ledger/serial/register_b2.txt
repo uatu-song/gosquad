@@ -399,7 +399,7 @@ dryowner|100|The dry cleaner's owner who serves Webb||
 dogguard|100|The TRIOMF guard minding somebody's dog||
 drycustomers|190|The customers at the dry cleaner's||
 drycleaner|410|The dry cleaner's||
-churchhall|410|The church hall where Leta thanks the marchers||
+churchhall|410|The church hall where Leta thanks the marchers||church hall
 poolhall|410|The pool hall||pool hall
 leahkey|330|Leah's spare key to the penthouse||
 tienote|330|Korede's note about the TV call||
@@ -448,3 +448,6 @@ oldjail|410|The old city jail where the two rivers meet||
 clubdee|100|Dee, a dancer at Tess's club||
 clubroxanne|100|Roxanne, a dancer at Tess's club||
 jailkey|330|The key to Kain's cell||
+hallwrecked|710|Kain buys Leta's church hall and has it knocked down||Kain's answer to Bourn/machine through its front wall
+hallmachine|240|The machine that goes through the church hall's wall||
+mainfuse|330|The main fuse from the church hall||

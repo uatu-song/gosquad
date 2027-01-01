@@ -32,4 +32,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 - (not ratified) RUN move 4, squad, sentence 3: Korede Owolowo rides with his feet up, holding the strap
 - (not ratified) RUN move 4, squad, sentence 7: Leah Turner tells him to come by the penthouse whenever he wants, and gives him her spare key (the key is the players', not Joe's)
 - (not ratified) RUN move 4, squad, sentence 7: Leah Turner welcomes him to the penthouse and gives him her key
+- (not ratified) RUN move 13, villains, sentence 3: Leah Turner goes in after him: "Leave the chairs, Korede."
+- (not ratified) RUN move 13, villains, sentence 3: Leah Turner goes in after him
+- (not ratified) RUN move 13, villains, sentence 5: Korede Owolowo gets her out, turning sideways the way Victor showed him with a rice sack
+- (not ratified) RUN move 13, villains, sentence 5: Korede Owolowo goes back for her
 

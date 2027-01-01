@@ -574,3 +574,31 @@ cleared 25 | T5.2920.098 | shown to Joe, who has not ratified it. What Joe ruled
 25.7 leta bond | kisses her for caring about Isaiah | tess
 25.7 tess fact | knows who paid to have Isaiah followed and doesn't say so; "It's not just you." | leta
 25.7 tess setup | Leta still hasn't been told what Ben found about Isaiah; Ruth is to hear it first | isaiah
+cleared 26 | T5.2920.099 | shown to Joe, who has not ratified it. What Joe approved: Kain buys the church hall before breakfast, his man asks everyone to step outside, and a machine goes through the front wall by noon, with nobody hurt (B-0896). The players' picks, not Joe's: that Leta, Leah and Korede are hurt, Bellatrix's call, the police cars and the rest; the morning after Tess and Leta make up
+26.1 kain act | pays the hall's owner three times what it's worth, before breakfast | churchhall
+26.1 credphone on | rings with no line in it | bellatrix
+26.1 bellatrix act | calls: "You lost a vessel. You are still here." "Do not stop at one." | kain
+26.1 bellatrix bond | gives him orders, and calls him a vessel | kain
+26.1 kain bond | takes her orders | bellatrix
+26.2 churchhall on | Leah is pouring coffee there with the marchers | leah
+26.2 reed act | knocks, one hand bandaged, and asks them all to step outside: Mr. Kain owns the building now | leta
+26.2 leta act | "Go home, or come stand with me." | marchers3
+26.2 ccpd on | two cars at the end of the street, and nobody gets out | churchhall
+26.3 korede act | goes back in for the chairs, then to the fuse box, because nobody has shut anything off | churchhall
+26.3 kain act | watches him go in: "The boy can carry out some chairs. I'm not an animal." | korede
+26.3 armoredcars on | Kain watches from one | kain
+26.3 leah act | goes in after him: "Leave the chairs, Korede." | korede
+26.3 leah bond | goes in after him | korede
+26.4 leta act | counts heads, is two short, and goes in | churchhall
+26.5 hallmachine act | goes through the front wall at noon | churchhall
+26.5 leah act | shouts that there are people in here | hallmachine
+26.5 leta act | has him by the jacket at the back door and puts her back to the brick | korede
+26.5 leta bond | takes the brick for him | korede
+26.5 leah body | hit in the shoulder, short of the door
+26.5 korede act | gets her out, turning sideways the way Victor showed him with a rice sack | leah
+26.5 korede bond | goes back for her | leah
+26.5 victor setup | what he taught Korede about moving someone pays off here (move 3, squad; the players' link) | korede
+26.6 leta act | goes round everybody, one at a time: "Who's missing?" | marchers3
+26.6 mainfuse on | in Korede's hand: "I turned it off. I left the chairs." | korede
+26.7 kain act | "Now it's a lot. They can go home." | leta
+26.7 kain bond | has her place knocked down in front of her | leta

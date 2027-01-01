@@ -7,3 +7,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 - T5.2080.030 The policeman's ball: the dance, Korede among the cops, Kain takes the empty chair (Book 2, M15:1-4)
 - T5.2080.040 Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony (Book 2, M15:5-5.01)
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 13, villains, sentence 3: Harding Kain watches him go in: "The boy can carry out some chairs. I'm not an animal."
+

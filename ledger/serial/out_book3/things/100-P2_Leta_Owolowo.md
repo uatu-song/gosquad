@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (20)
+## Rulings (21)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P2.3.r00.900.018 | B-0890 | Ruled | The strip club again; Ahdia brings Leta there; the strippers are all friends of theirs and support it; when Tess and Leta kiss and make up, they clap and some cry | Ahdia Bacchus, Tess Whitford, The strip club where Tess works, The strippers at Tess's club, all friends of Tess and Leta, Ahdia brings Tess and Leta back together |
 | 100-P2.3.r00.900.019 | B-0891, changed in part by B-0892 | Ruled | Same event. Leta dies first; Leah's sacrifice to save Tess comes after. Leta's death is before move 18's blow, not on it | Leah Turner, Tess Whitford, Leah sacrifices herself for Tess, Webb kills Leta |
 | 100-P2.3.r00.900.020 | B-0893 | Ruled | SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it) | Officer Webb, Leah Turner, Tess Whitford, Leah sacrifices herself for Tess, Webb kills Leta |
+| 100-P2.3.r00.900.021 | B-0896 | Ruled | Kain's answer to Bourn is the Kain steward's idea, taken by Joe: he buys Leta's church hall before breakfast and has a machine through its front wall by noon, in daylight, after his man asks everyone to step outside; nobody is hurt | Harding Kain, Director Harriet Bourn, The church hall where Leta thanks the marchers, Kain buys Leta's church hall and has it knocked down |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

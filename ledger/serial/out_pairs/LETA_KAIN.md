@@ -8,3 +8,12 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 - B-0652: After she turns the crowd back he goes to the lab to make Eidolon do its job. Joe answered "1" to wording put to him.
 - B-0638: At the night march her marchers face his followers. Joe: "counter protesters. That works very well, I think"
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] B-0896: He buys her church hall and puts a machine through its front wall, after asking everyone to step outside; nobody is hurt. Joe: "that's a good idea. It's appalling. tell them good job"
+
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 13, villains, sentence 7: Harding Kain "Now it's a lot. They can go home."
+- (not ratified) RUN move 13, villains, sentence 7: Harding Kain has her place knocked down in front of her
+

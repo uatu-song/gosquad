@@ -369,6 +369,7 @@
 240	P6	ordtruck		The truck full of ordnance
 240	P7	beetle		Leah's old Beetle
 240	P8	fencevan		The van parked in the gap in the fence
+240	P9	hallmachine		The machine that goes through the church hall's wall
 250	1	phoneclips		Phone footage and posts about the Go Squad
 250	2	scanner	ITM-FIRAS-POLICE-SCANNER	Police scanner
 250	3	radio	ITM-HAM-RADIOS ITM-RUTH-RADIO	The squad's ham radios
@@ -540,6 +541,7 @@
 330	P27	genevapage		Geneva's crossed-out page, carried by Bourn
 330	P28	shotreport		The report on the shot at Tess
 330	P29	jailkey		The key to Kain's cell
+330	P30	mainfuse		The main fuse from the church hall
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -1329,6 +1331,7 @@
 710	P157	hitontess		Kain puts a hit on Tess, and the bullet disappears
 710	P158	bournhits		Bourn kills Kain up close, and it's a clone
 710	P159	reconcile		Ahdia brings Tess and Leta back together
+710	P160	hallwrecked		Kain buys Leta's church hall and has it knocked down
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

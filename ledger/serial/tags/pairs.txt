@@ -488,3 +488,5 @@ B-0891 LEAH TESS >3 | Leah's sacrifice saves Tess, after Leta dies in the same e
 B-0893 LETA WEBB >3 | Set at move 18, villains: Webb kills her.
 B-0893 LEAH TESS >3 | Set at move 18, villains: Leah sacrifices herself for Tess.
 B-0893 LEAH WEBB >3 | Webb's piece takes hers at 18.
+B-0896 BOURN KAIN >3 | His answer to her is to knock down Leta's church hall.
+B-0896 KAIN LETA >3 | He buys her church hall and puts a machine through its front wall, after asking everyone to step outside; nobody is hurt.

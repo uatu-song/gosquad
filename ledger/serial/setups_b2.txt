@@ -1053,6 +1053,7 @@ S* B-0882@3 Kain putting a hit on Tess is also antagonizing Whitford
 S* B-0881@3 a sniper bullet that mysteriously disappears (Diana)
 P* B-0888@3 up close, silencer, translocates in and out via FAERIS; it is a clone
 P* B-0888@3 Kain retaliates in turn and that is the taking of the piece
+P* B-0896@3 he buys Leta's church hall before breakfast and has a machine through its front wall by noon
 N Kain puts the hit on Tess at move 11, Bourn answers at 12, Kain answers her at 13. Nobody knows about Diana and the bullet; that Bourn might is only a maybe (B-0885).
 = tessavoids|710|Tess avoids Leta, and Ahdia brings them back together
 J B-0889 "Ahdia facilitates a reconciliation between Tess and Leta"

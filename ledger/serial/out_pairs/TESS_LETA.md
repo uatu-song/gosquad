@@ -74,7 +74,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - (not ratified) RUN move 13, squad, sentence 5: Leta Owolowo kisses her and makes up
 - (not ratified) RUN move 13, squad, sentence 5: Tess Whitford they kiss and make up
 - (not ratified) RUN move 13, squad, sentence 6: Leta Owolowo tells her Ahdia said she missed her: "When you're ready."
-- (not ratified) RUN move 13, squad, sentence 7: Leta Owolowo falls asleep on her shoulder in the cab
+- (not ratified) RUN move 13, squad, sentence 7: Leta Owolowo "You've been looking at him. I thought it was just me, still." Kisses the top of her head
+- (not ratified) RUN move 13, squad, sentence 7: Leta Owolowo kisses her for caring about Isaiah
 
 ## The Book 3 test run only. NOT the book, not counted
 

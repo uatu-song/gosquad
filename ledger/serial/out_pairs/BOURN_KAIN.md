@@ -18,6 +18,7 @@ On record between the two themselves: 6 lines from Book 1's pages, 0 from Joe's 
 
 - [Book 3] B-0887 (changed in part by B-0888): She kills him between the eyes; it is a clone. Joe: "So, through her spy network/resources, she learns of the assassination attempt on Tess. She retaliates with her own. She snipes him, right between the eyes. It's a clone."
 - [Book 3] B-0888: She does it herself, up close, with a silencer, translocating in and out via FAERIS; he retaliates in turn. Joe: "Kain retaliates in turn and that's the taking of the piece. Bourn herself. And change it from snipe to up close silencer translocate in and out via FAERIS"
+- [Book 3] B-0896: His answer to her is to knock down Leta's church hall. Joe: "that's a good idea. It's appalling. tell them good job"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
