@@ -222,3 +222,5 @@ Joe (11:31 PM, B-0925): "she takes her mask off to hold Leta in her arms and wai
 Asked whether Leah is in her mask at the hall too (11:33 PM): "I don't know. maybe not? depends on her state of being during these events. Did she come as Battlea or as Leah Turner?"
 Learn: not set. A "maybe not". It depends on Leah's state that night; her steward answers it and it is marked as picked.
 Joe (11:34 PM, B-0926): "I think it works as her out of costume. But is anyone there as Go Squad?"
+Joe (11:35 PM), on move 18, squad ending at the Academy: "I think a bench at the Academy is slop; the academy happens to be near by?"
+Learn: the Academy as where they end up reads to Joe as convenient. Told him it is not near (most of an hour on foot) and was Ruth's steward's pick. What replaces it is not set.
