@@ -1225,3 +1225,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ben's Barrett line to Ruth after the penthouse meeting is a character line. It is not supposed to foreshadow anything, and is not an open thread to be picked up.
 
 **Filed:** ARCS:CHR-BEN; amends B-0820
+
+## 2026-12-31: Moves with nothing taken can still be foreboding (B-0869)
+
+**Joe, verbatim:** "It's only quiet if we interpret it that way. It doesn't have to be loud, it can still be foreboding, it can still build something"
+
+**Ruled:** On Claude calling moves 10 to 12 'still quiet' because nothing is taken: it is only quiet if it is interpreted that way. A move doesn't have to be loud; it can still be foreboding, and it can still build something.
+
+**Filed:** book-level; amends B-0833
