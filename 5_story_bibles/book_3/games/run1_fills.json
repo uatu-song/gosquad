@@ -405,6 +405,14 @@
     ]
    ],
    [
+    "The first thing the new staff ask the police for is the head count from every march this year, on one page.",
+    "He saw what fear did to those marches.",
+    [
+     "Secretary of Defense",
+     "Whitford"
+    ]
+   ],
+   [
     "He thinks a grant can be cancelled, but an office with people in it tends to stay.",
     "Insight a little high.",
     [
@@ -431,7 +439,9 @@
   "honors_to": "The office stays inside police headquarters.",
   "honors_to_why": "The board: this pawn never moves again, and at 28 it holds up Whitford's winning queen.",
   "present": [],
-  "rulings": [],
+  "rulings": [
+   "\"Can we edit the SecDef to be part of reviving Eidolon. He sees the benefit of weaponizing fear. He's Donald Rumsfeld.\""
+  ],
   "open": [],
   "later": [
    "Kain will be president, so a federal office becomes his. Does the Secretary overlook that, or have a way to keep it?",
@@ -1098,7 +1108,7 @@
   "fixed": "A long-range piece comes out for the first time and pokes at the squad's side. A small mistake. A thinking move.",
   "beat": [
    [
-    "The Secretary calls Bourn himself, on the direct line only he has. He asks after her agency and brings up the frightened crowd at the march.",
+    "The Secretary calls Bourn himself, on the direct line only he has. He asks after her agency and brings up the frightened crowd at the march. Did anybody give an order? No, he says, nobody did.",
     "Timing high: the march is fresh. Nerve and charisma a little high.",
     [
      "Secretary of Defense",
@@ -1123,7 +1133,7 @@
     ]
    ],
    [
-    "He's struck by what fear did to thousands of people with nobody giving an order. He thinks it was a crowd panicking.",
+    "He's struck by what fear did to thousands of people with nobody giving an order. For weeks half the marchers stayed home, and nobody had to send them. He doesn't know yet if anybody could rely on it.",
     "Eidolon shares the piece: regard a little high, trust even. He isn't in it, and the Secretary doesn't know he exists.",
     [
      "Secretary of Defense"
@@ -1138,7 +1148,8 @@
    "Bourn"
   ],
   "rulings": [
-   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\"",
+   "\"Can we edit the SecDef to be part of reviving Eidolon. He sees the benefit of weaponizing fear. He's Donald Rumsfeld.\""
   ],
   "open": [],
   "later": [
@@ -1804,7 +1815,7 @@
   "beat": [
    [
     "Two glasses at the Montclair clubhouse. The Secretary gets Whitford to close the courthouse square, for safety. Whitford thinks it was his own idea. The guards come from the oversight office, so there won't be a cop for anybody to shout at.",
-    "Charisma and insight high. He wants them off the streets before Kain has them killed, and thinks of it as mercy.",
+    "Charisma and insight high. He wants them off the streets before Kain has them killed, which is a step too far for him, and a waste besides. Frightened people go home and stay there. He hasn't got a way to do that, so he uses a fence.",
     [
      "Secretary of Defense",
      "Whitford"
@@ -1859,6 +1870,13 @@
      "Victor",
      "Leah"
     ]
+   ],
+   [
+    "A count is sent to him. Most went home, and some walked the whole two miles. Those will be back, and he'll need another fence. Whatever was in this city before needed none of that. He'd like to know whose it was.",
+    "Insight high. Nerve a little low: he doesn't go and look. It leads to move 10, villains.",
+    [
+     "Secretary of Defense"
+    ]
    ]
   ],
   "rests_on": "The crowd at the courthouse, the oversight office and its guards, and what Leta said at the pool hall.",
@@ -1870,7 +1888,8 @@
    "Marchers"
   ],
   "rulings": [
-   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\"",
+   "\"Can we edit the SecDef to be part of reviving Eidolon. He sees the benefit of weaponizing fear. He's Donald Rumsfeld.\""
   ],
   "open": [],
   "later": [
@@ -2058,7 +2077,7 @@
   "fixed": "The piece that was just chased steps back one square and keeps watching. About even.",
   "beat": [
    [
-    "Bourn rings him back on the direct line. Will he put it in writing? He won't. He says there's no hurry, and lets his deadline go.",
+    "Bourn rings him back on the direct line. Will he put it in writing? He won't. Is there a hurry? No, he says, there isn't, and he lets his deadline go.",
     "The board: chased back one step, without letting go. Nerve a little low.",
     [
      "Secretary of Defense",
@@ -2067,15 +2086,15 @@
    ],
    [
     "To get off the subject, he tells her how many were hurt at the march. She says he has the wrong crowd. The worst of it was at the vigil, and most of those went down on the courthouse steps, packed in, with no way out.",
-    "Skill and charisma a little low. Luck high: she's only correcting him, and it's the most useful thing anybody has told him.",
+    "Skill and charisma a little low. Luck high: she's only correcting him, and it's the most useful thing anybody has told him. It happened twice in a day, in two places.",
     [
      "Secretary of Defense",
      "Bourn"
     ]
    ],
    [
-    "He writes down one word. Steps.",
-    "Insight a little low: she means people needed looking after. He hears that they shouldn't be standing there.",
+    "He thanks her, and doesn't ask how any of them are. He writes down one word. Steps.",
+    "Insight a little low: she means people needed looking after. He hears where, and how many.",
     [
      "Secretary of Defense"
     ]
@@ -2083,13 +2102,14 @@
   ],
   "rests_on": "His call to Bourn, where she asked for it in writing and asked how many were hurt, and the vigil outside the courthouse.",
   "rests_why": "Move 4, villains, and Book 2.",
-  "honors_to": "CADENS is safe for now. He has no plan for the steps, only the word.",
+  "honors_to": "CADENS is safe for now. He has no plan for the steps, only the word. He has stopped thinking of it as a crowd that panicked.",
   "honors_to_why": "The board: this piece is chased once more at 6, settles, waits a long time, and is taken at 15.",
   "present": [
    "Bourn, on the phone"
   ],
   "rulings": [
-   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\"",
+   "\"Can we edit the SecDef to be part of reviving Eidolon. He sees the benefit of weaponizing fear. He's Donald Rumsfeld.\""
   ],
   "open": [],
   "later": [
@@ -2101,7 +2121,7 @@
   "fixed": "The piece that was just chased a second time steps back out of reach and settles there for a long time. Their best move.",
   "beat": [
    [
-    "After hours, in his office at police headquarters. Only the lieutenant is still at his desk. The Secretary sits down at an empty one and phones his aide. If Bourn rings the direct line, let it ring. Until he says.",
+    "After hours, in his office at police headquarters. Only the lieutenant is still at his desk. The Secretary sits down at an empty one and phones his aide. If Bourn rings the direct line, let it ring. Until he says. And he wants the number of emergency calls in the city on the day of the vigil and the march, hour by hour, on one page.",
     "The board: chased a second time, he steps out of reach and settles. Cost high: that line is the one thing he has that nobody else does.",
     [
      "Secretary of Defense",
@@ -2110,8 +2130,15 @@
     ]
    ],
    [
-    "He stays there in the dark in his overcoat. The heat is off. Down the street a few people are minding candles and Isaiah Bennett's photograph on the courthouse steps. He watches them for a long time. He thinks they look cold.",
+    "He stays there in the dark in his overcoat. The heat is off. Down the street a few people are minding candles and Isaiah Bennett's photograph on the courthouse steps. He watches them for a long time. He counts them. Later he counts them again. Nobody has gone home.",
     "Insight low: they chose to be there. He sees people nobody has sent home. Notice low: nobody upstairs knows he's in the building.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "The fear didn't wear off that night. It stopped, all over the city at once. He doesn't know why, and he can't leave it alone.",
+    "What he's already sure the page will say.",
     [
      "Secretary of Defense"
     ]
@@ -2127,7 +2154,8 @@
    "The aide, on the phone"
   ],
   "rulings": [
-   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\"",
+   "\"Can we edit the SecDef to be part of reviving Eidolon. He sees the benefit of weaponizing fear. He's Donald Rumsfeld.\""
   ],
   "open": [],
   "later": [
@@ -2186,5 +2214,97 @@
    "The reader isn't told whose voice it is.",
    "Two strangers in a small shop, one half after Webb's dry cleaner's."
   ]
+ },
+ "20": {
+  "fixed": "A long-range piece that has sat at home all book comes out for the first time and points at the squad's strongest piece. A mistake: there was something stronger to do, and the squad are let off. A thinking move.",
+  "beat": [
+   [
+    "A few nights after the fence, late, in the burned lab under the TRIOMF building. The Secretary has worked out whom to ask. Every week the city got worse, Kain did better.",
+    "The board: Kain's first move in the book. Timing a little high: the same week the heart starts. Notice low: nobody upstairs knows there's a light on.",
+    [
+     "Kain",
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "The Secretary lays down his page of emergency calls. They climb all day, drop once in the evening, climb again, and late that night they stop. Kain lays his poll numbers beside it. They go flat the same night. \"It was a gift,\" Kain says. \"It broke.\" He doesn't say who gave it.",
+    "Joe: \"maybe because the poll numbers aren't climbing like they used to.\" Charisma high. Regard for Bellatrix low, and it drops 1.",
+    [
+     "Kain",
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "One tank is lit. In it is a man's shape, burned black. The eyelids are gone, so the eyes are always open. The scientists have its heart going, but it won't wake. What did it live on? the Secretary asks. Fear, Kain says. Nobody has fed it.",
+    "Joe: \"the body burned.\" Skill high: they got a heart beating in that. Luck high: this one tank held.",
+    [
+     "Kain",
+     "Secretary of Defense",
+     "Reed",
+     "Two scientists"
+    ]
+   ],
+   [
+    "Reed, Kain's aide, has stayed by the elevator since they came down. Kain moves two fingers. Reed comes, smiling, and puts his hand on the tank's rail. The eyes move to Reed.",
+    "Nerve high. Book 1: the two fingers that called the four officers.",
+    [
+     "Kain",
+     "Secretary of Defense",
+     "Reed",
+     "Two scientists"
+    ]
+   ],
+   [
+    "Reed goes down on his knees, holding his wrist. He says his hand is burning. Each time he cries out, the water in the tank climbs, until it comes over the rim and onto Kain's shoes. The shape is taking up more room than it did.",
+    "Joe: \"Eidolon understands pain in addition to fear and now he wants both.\" Cost a little low: an aide's hand and a pair of shoes, for now.",
+    [
+     "Kain",
+     "Secretary of Defense",
+     "Reed",
+     "Two scientists"
+    ]
+   ],
+   [
+    "Kain is delighted. Then, \"Enough.\" He raps the glass with his ring. The eyes stay on Reed.",
+    "Joe: \"what revives is something else, something worse, and he doesn't control it.\" Insight a little low: he thinks the rail was hot. Trust in Bellatrix high: he's sure it will do what it's for.",
+    [
+     "Kain",
+     "Secretary of Defense",
+     "Reed",
+     "Two scientists"
+    ]
+   ],
+   [
+    "The Secretary puts his own hand on the rail. It's cold. He doesn't say so.",
+    "He has a hand in this, and he's the one who notices.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "In the elevator, going up, Reed opens his hand. There isn't a mark on it. It's still burning.",
+    "Joe: \"The fear centers of the brain can now also impact the pain centers.\"",
+    [
+     "Reed",
+     "Two scientists"
+    ]
+   ]
+  ],
+  "rests_on": "The page of emergency calls, what the Secretary wanted after the fence, and Eidolon letting the city go before the lab burned.",
+  "rests_why": "Moves 6 and 9, villains, and the end of Book 2.",
+  "honors_to": "Eidolon is awake, he's bigger than he was, and he didn't stop when Kain told him to.",
+  "honors_to_why": "The board: this piece does great damage at 13 and 14, then is lost.",
+  "present": [
+   "Secretary of Defense",
+   "Reed",
+   "Two scientists",
+   "Eidolon"
+  ],
+  "rulings": [
+   "\"I'm just imagining that Kain got his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to. But what revives is something else, something worse, and he doesn't control it.\"",
+   "\"Can we edit the SecDef to be part of reviving Eidolon. He sees the benefit of weaponizing fear. He's Donald Rumsfeld.\""
+  ],
+  "open": [],
+  "later": []
  }
 }

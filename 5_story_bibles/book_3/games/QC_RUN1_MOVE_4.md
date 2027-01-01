@@ -11,7 +11,7 @@ Nerve low (-6). Luck high (+5). Timing high (+5). Cost low (-5). Skill a little 
 ## The story reading
 - **Want:** the Secretary wants something lasting under Whitford's board without having it out with Kain.
 - **Where and when:** Washington and Caledonia police headquarters, soon after the board is announced.
-- **Does:** he releases the money he promised, as an ordinary grant from another department. Its terms put a permanent federal oversight office inside police headquarters, with a multi-year lease, its own guards and staff he picked.
+- **Does:** he releases the money he promised, as an ordinary grant from another department. Its terms put a permanent federal oversight office inside police headquarters, with a multi-year lease, its own guards and staff he picked. The first thing the staff ask the police for is the head count from every march this year, on one page.
 - **Nerve, low:** he goes around Kain entirely, and has an aide tell Whitford.
 - **Luck and timing, high:** a floor of the building is empty, and there is year-end money that has to be spent before the administration leaves.
 - **Insight, a little high:** he sees that a grant can be cancelled, but an office with people in it tends to stay.
@@ -23,4 +23,6 @@ Nerve low (-6). Luck high (+5). Timing high (+5). Cost low (-5). Skill a little 
 - **Takes away:** the Secretary believes he has a foothold that doesn't depend on Whitford's judgment or Kain's goodwill. Whitford feels like a landlord in his own building, and thinks the price is fair if Tess says yes.
 - **Rests on:** the money promised at Montclair, and Whitford announcing before anything was behind it.
 - **Present:** the aide, by phone.
-- **Invented for this half:** the oversight office and its terms, the empty floor, the lease, the guards, the hand-picked staff, the aide, the year-end money, the city's signature, Whitford's two questions and what he tells his staff.
+- **Invented for this half:** the oversight office and its terms, the empty floor, the lease, the guards, the hand-picked staff, the aide, the year-end money, the city's signature, the request for the head counts, Whitford's two questions and what he tells his staff.
+
+**Revised after rating:** the Secretary is a colder man now, on the author's word. He saw what fear did to this city and wants it. What happens is the same.
