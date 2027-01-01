@@ -2371,3 +2371,19 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** At the start of the final confrontation Kain is inviting his supporters from across the country and inciting a riot, January 6 style. This replaces the stewards' line where he waits for the march to do something ugly first.
 
 **Filed:** ARCS:CHR-KAIN; amends B-1004
+
+## 2027-01-01: move 24, squad: what Tess takes from Kain (B-1009)
+
+**Joe, verbatim:** "On the beat 'She hooks his hair off with two fingers,': Love this"
+
+**Ruled:** Gloom Girl hooks Kain's fake hair off with two fingers, on camera. Joe's answer to that beat of the stewards' version. He has not yet said yes to the rest of move 24, squad.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-KAIN; amends B-1005
+
+## 2027-01-01: move 24, squad: Ahdia in front of the camera while Tess takes the hair (B-1010)
+
+**Joe, verbatim:** "Adjust this. Ahdia appears in front of camera (using her powers). Doesn't say anything, let's him go on and on trying to egg her on. Ahdia just stares. Behind him, Gloom Girl does the thing to steal his hair. They both blink out of sight."
+
+**Ruled:** Ahdia appears in front of the camera, using her powers. She says nothing and lets Kain go on and on trying to egg her on; she just stares. Behind him, Gloom Girl steals his hair. They both blink out of sight. Replaces the stewards' beats 2 and 3 (Tess alone, gone by herself).
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-KAIN; amends B-1009
