@@ -1,0 +1,252 @@
+# Setups and payoffs of Book 3 against its 56 halves, read from the sentences themselves on 2027-01-01. Built into out_book3/SETUPS_AND_PAYOFFS_B3.md by setups3.py.
+# = name | state | whose | note      state: IN answered on the page, PART some of it, OUT not on the page, LATER meant for a later book.  whose: ruling numbers, or "reader" (one reader's pairing)
+# S / R / P half.sentence exact words     planted, comes back, pays off. B2 or B1 = planted in that book.
+= Leta has always known who Tess is | IN | B-0848 B-0953 B-0955 | Ruth, Victor and Leah know she's waiting to be told. Ruth passes it on after she's dead.
+S 7.5 "and for last night."
+R 17.7 "I want her to tell me."
+R 25.4 "Is there something you want to tell me?"
+P 36.5 "I know. I've always known you..."
+P 37.7 "'I want her to tell me,'" says Ruth
+= Webb kills Leta | IN | B-0783 B-0922 | The man who wasn't indicted.
+S 14.4 The reader gets it backwards: WEBB.
+S 17.2 "They gave him his job back."
+P 36.4 He draws, and shoots her, once.
+= Leah gives herself for Tess | IN | B-0780 B-0952 | She goes off the roof by herself and doesn't wake.
+S 31.1 Leah's is still on its hook.
+S 35.7 She takes her mask off the hook.
+P 36.6 It's Leah's back.
+= Korede finds out Gloom Girl is Tess | IN | B-0922 B-0924 | The rest of the squad isn't known to Korede.
+S 31.5 Korede starts to turn his head that way.
+P 36.5 "Tess?" says Korede.
+= Saying Isaiah Bennett's name | IN | reader | Whitford is still the one who won't say it. See the other name, below.
+S 30.5 "Say his name, and you can have it."
+S 36.4 "Isaiah Bennett. Say his—"
+R 43.9 "Say his name."
+P 37.10 Leta didn't get to finish.
+P 46.6 signs holding the name Isaiah Bennett
+= Tess's pictures come back in the headline | IN | B-0830 B-1001 B-1002 | 
+S 9.2 "That was just for Page Six, for dad."
+S 43.9 She keeps hitting him.
+P 56.3 There's the old picture of her from Page Six
+= Tess goes for Webb | IN | B-0923 B-0960 B-1015 to B-1018 | It costs the squad the one thing they'd won.
+S 39.6 she's got her arm round a man's neck for longer than she has to
+S 42.7 Across the street there's somebody in the bus shelter, in a gray hood.
+P 43.9 Gloom Girl hits him in the mouth.
+P 44.1 "He did his duty, and this is his face now. Look what they do."
+= Ben holds back what he saw Tess do | IN | reader | 
+S 39.10 "Later," he says.
+P 41.8 He's told her about Tess and the man at the door.
+= Ruth thinks Tess has been sleeping | IN | reader | 
+S 41.8 Ruth thinks quiet's a good sign.
+R 43.7 "I'm gonna go sleep," she says.
+P 45.3 "I wasn't sleeping," she tells Ruth.
+= Whitford knew an officer fired | IN | B-0962 B-0964 | Tess heard him say it and only tells Ben that she knew he was going to.
+S 38.2 The list of who was in the line is in his car, face down.
+S 41.4 "There were two," he says.
+R 42.6 Whitford got two words out.
+P 44.7 "An officer of mine fired twice in that hall. It was Webb."
+P 44.12 "I knew he was going to," says Tess.
+= Kain's fake hair | IN | B-1009 B-1010 | Also planted in Book 1.
+S 23.4 "Hair?" "No."
+S 28.6 His own hair grows in and lifts the false hair off.
+P 47.10 She hooks his hair off with two fingers
+= Kain's ring works Eidolon | IN | B-0983 B-1005 | It stops working when the black comes down. Kain still has the ring at the end.
+S 20.4 He raps the tank with his ring.
+S 38.8 "It came with him," he tells Reed, about the ring.
+R 47.15 He's got the ring.
+P 50.1 He brings the ring down on the microphone stand, once.
+P 53.8 He brings it down again. He takes one step, and locks.
+= The body made without pain | IN | B-1006 | No sentence shows Kain making it; that it can't feel pain is said at move 24, villains.
+S 48.2 They can't feel it. Neither can he.
+P 50.8 There's blood coming out of his nose and both his eyes, and he hasn't noticed.
+= Kain's tanks, and the Brutes out of them | IN | B-1021 to B-1024 | 
+S 40.3 Down here they've all got his face.
+P 48.2 There are five of them, and they have to duck.
+P 49.4 They can't turn, and they can't pick anybody out.
+= Eidolon wants pain as well as fear | IN | B-0862 to B-0865 B-0942 | 
+S 20.8 There isn't a mark on it. It's still burning.
+S 29.3 "Where does it hurt?" he asks a man.
+P 50.4 Whatever you're afraid of, your body feels it.
+= They think he'll let go like last time | IN | B-0939 B-0942 | 
+S 29.5 "Nobody fought him, and he let go. Get that off him, and he'll chill out."
+P 29.7 He stops jerking.
+P 34.5 They shut, and they won't open.
+= Tess and Ahdia switched him loose | IN | B-0931 B-0939 | They keep it from Ruth through the hall, and then say it.
+S 31.8 Neither of them says.
+P 37.5 "I told them to switch it off. I was sure."
+= The marchers stay | IN | B-0975 B-0985 B-0993 | 
+S 26.7 "They can go home." They don't.
+S 46.7 Nobody leaves.
+P 50.3 He hits the road right beside the march.
+P 55.10 Then you can hear them going down, all the way up the street.
+= Kain wants voters, so they're made mindless | IN | B-0620 B-0986 | The black comes down and they wake.
+S 48.4 "Who else are they going to vote for?" says Kain.
+P 50.7 She can't think whose name it is.
+P 50.8 "They can still vote," he says.
+= Exile Island ends Eidolon | IN | B-0168 B-0980 | How the stream gets out is Ryu with Bourn's code. Joe's "I imagine" also had a maybe about Jericho, and that isn't on the page.
+S 3.2 The dictators and the island are hers
+S 33.5 "I have to get DVDs and Arby's to the general tonight."
+P 53.4 So does everybody else's, and so does the big screen on the courthouse.
+P 53.9 Then all of it comes down at once, over the whole city, as black rain.
+= The order the general never got | IN | reader | 
+S 33.5 "I can't let him down. It's a whole thing."
+R 35.2 "Two beef and cheddars," says Ahdia. "Curly fries."
+P 53.2 nobody's brought him his curly fries, and he's crying about it
+= The authorization that came fourteen hours late | IN | reader | Also Book 1.
+S 23.2 "Last time it came fourteen hours late."
+P 53.3 "You have my authorization, doctor," she says
+= Ryu's interface | IN | B-0935 B-0936 B-0981 | 
+S 28.11 It isn't broken, and it won't do anything without a drone at each end.
+P 29.1 the machines in him turn out to do
+P 35.5 "It isn't broken."
+= The ambulances held back | IN | reader | 
+S 33.3 There are four ambulances at the bottom of the hill, and a police car across the road in front of them.
+R 41.7 "That's how you let one through."
+P 49.2 "Ambulance! Let it through!"
+= Ben counted, and kept walking | IN | reader | 
+S 37.4 He's the one who counted, and kept walking.
+P 47.5 I'm not walking past anybody tonight.
+P 53.6 Ben props the phone up where she can see it, and he goes on to the next one.
+= Tess let go of Leta's sleeve | IN | reader | 
+S 30.4 She sees who's coming up the hill, and lets go of it.
+R 35.3 "I let go of her hand. Sleeve. Whatever."
+P 50.6 Tess pushes her arm up the woman's sleeve to the elbow
+P 55.12 unhooks the elbow
+= What Victor taught Korede | IN | reader | 
+S 5.4 Victor shows him how to move someone who's stuck.
+P 26.5 turns sideways, the way Victor showed him with a rice sack
+= Victor's lie about the vigil | IN | B-0871 B-0872 | Korede forgives him, and is never told where he really was.
+S 5.2 he wasn't at the vigil yesterday morning and should have been
+P 19.7 "He missed the vigil," he tells the old man, about Victor. "He's here now."
+= "Tell me if I look good" | IN | reader | 
+S 31.1 "Tell me if I look good," he says
+R 33.4 "How do I look?"
+P 47.3 "Somebody tell me if I look good," says Victor.
+= The squad's call | IN | B-1035 | Also Book 1.
+S 47.5 No better place than here."
+P 55.3 "No better place than here. No better time than now."
+= The fuse from the church hall | IN | reader | It ends up in Kain's pocket, and nothing more is said about it.
+S 26.6 He's got the main fuse in it.
+P 52.6 "I turned it off," says Korede.
+= The squad's smoke | IN | B-1012 | 
+S 31.3 Smoke, all up the street.
+P 47.14 They crop-dust the crowd with smoke till it's a ring.
+= The Secretary's deadline on CADENS | IN | reader | 
+S 8.2 a reason to shut it before he leaves office
+R 10.1 he lets his deadline go
+P 28.9 with an order to collect the weapons
+= "Steps" | IN | reader | 
+S 10.3 He writes down one word. Steps.
+P 18.1 The Secretary gets Whitford to close the courthouse square, for safety.
+= The night the fear stopped | IN | reader | 
+S 12.3 It stopped, all over the city at once.
+P 20.2 They go flat the same night.
+P 28.8 It's dated the night the fear stopped.
+= The sound cannon | IN | B-0995 | 
+S 30.2 The sound cannon puts everybody down
+P 54.3 and gas, and the sound cannon
+= "You can go home" | IN | B-0994 | 
+S 30.5 "Go home, Ms. Owolowo."
+P 54.8 "You can go home. Right now!"
+P 55.1 "We can, sure," says Gloom Girl. "But look around. . . dad."
+= The weapons and the gear change hands | IN | B-0996 B-1033 | 
+S 54.3 On the trucks there's a dish
+P 55.6 The people they'd been pointing it at have got it.
+= Diana is there and nobody knows | IN | B-0775 B-0793 B-1031 | Four moments and the truck. Nothing on the page says the four are hers; the reader only sees her at the end.
+S 3.6 She is confused and says it wasn't her.
+R 11.6 It catches on the first.
+R 21.6 There's no hole in the window.
+R 51.1 The suits come back on
+P 56.11 Diana knocks her down.
+= Turning time back for Geneva | IN | B-0179 B-0719 B-1019 | Planted in Book 2. In Book 3 it isn't mentioned before the ending.
+S B2 Ahdia turns it back once, and Geneva is shot again
+P 56.9 remembers briefly turning back time
+P 56.10 She tries to do it again.
+= Ahdia's powers give out | IN | reader | 
+S 35.4 Ahdia goes down a street short of the hall
+S 50.5 Nothing happens. She does it again. She doesn't tell them.
+P 54.5 "I haven't had anything all night."
+= Kain wins the election | IN | B-0997 to B-1003 B-1019 | The campaign scenes are still to come. See Kain campaigning, below.
+S 20.1 Every week the city got worse, Kain did better.
+S 28.4 "When I win, I sign your budget."
+P 56.2 "They took the guns off our police. I stood there, and I bled for you."
+P 56.4 Kain's win
+= Tess isn't answering the father | PART | B-0742 | Joe flagged the unanswered text as a potential setup. Tess goes on not answering, and then calls the chief "dad." The dinner itself is never brought up again after the penthouse.
+S 1.6 Her father texts her about the dinner he mentioned at the ball.
+R 3.10 She isn't going to dinner and isn't answering him.
+R 38.1 He gets her recorded voice, and hangs up before the tone.
+R 54.1 Whitford's ringing Tess. She doesn't pick up.
+P 55.1 dad."
+= If Leah wakes up | PART | B-0780 B-1019 | Leah's hand moves, and that's all the book says. The phone never rings.
+S 47.2 Ahdia turns her phone's ringer all the way up, shows him, and puts it on the seat.
+P 56.7 Leah's hand moves in the other room.
+= The soldier Eidolon was put in | PART | B-0977 B-0982 B-0984 B-0987 | Ben reaches once, and the second try gets nothing, as Joe ruled it. The name is found and the reader isn't told it. The last of the soldier is a body standing in the road, breathing. What becomes of the soldier isn't said.
+S 29.1 A private volunteered for a medical study
+R 34.3 "Who's your sergeant, son?" The eyes come round to him.
+R 39.8 "You dropped this. What's his name?"
+R 40.2 He reads it once, folds it in half, and puts it in his overcoat.
+R 43.3 Nothing comes back.
+P 53.9 Its breath shows, and it's white.
+= Exile Island as a running bit | PART | B-0912 to B-0918 | Joe asked for a recurring bit and a point of discussion. It's at move 2, squad, then nowhere until move 17, squad; then moves 18, 27 and 28, squad. Ahdia never says "I'll be right back" in any sentence.
+S 3.3 kidnapping dictators and putting them on a television show
+P 33.5 Arby's
+P 35.2 Curly fries.
+= Ahdia's explanation undercuts Eidolon | PART | B-0349 | The show undercuts him. The explanation Ahdia gave at the penthouse isn't what does it, and nobody ties the two together.
+S 3.2 Ahdia makes herself the punchline.
+P 53.10 She's laughing with her mouth shut, and she's crying
+= Ahdia bringing Tess and Leta together | PART | B-0889 B-0897 | It happens. Joe said it needs better setup in earlier scenes. The one earlier sentence is at the strip club, and that was there before Joe's note.
+S 9.3 Ahdia has come to say thank you, and asks about Leta.
+P 25.1 "I brought you somebody."
+= Leta's church hall matters before it goes | PART | B-0899 | Joe asked for earlier places to be swapped for it. It's on the page once before the wall comes down, and mentioned once more. No scene was moved.
+S 7.4 A church hall. Leta is going round the marchers, thanking them for last night.
+R 17.6 "I knew. Since the church."
+P 26.5 The machine goes through the front wall.
+= Kain had Isaiah Bennett followed | PART | B-0853 B-0854 B-0880 | Ben and Tess know Kain's foundation paid for it. Nobody else is ever told, and Tess doesn't tell Leta. That Kain ordered the killing is Joe's "could."
+S 21.4 Kain's foundation paid two men to follow Isaiah Bennett for a month.
+R 25.7 Tess knows who paid to have him followed.
+= Kain paid to have Tess shot | PART | B-0881 B-0882 | Whitford and Bourn know, and Bourn shoots a Kain the same week. Tess is never told. Whitford never asks Kain.
+S 21.6 Across the way a man on a roof fires.
+R 22.5 "What's in your hand?"
+R 32.3 There's a question Whitford could ask him, about a casing.
+P 23.4 One shot, right between the eyes.
+= The Secretary's office and its guards | PART | reader | The guards are used for the fence, and then pulled out to protect the Secretary. The head count from every march is never used.
+S 4.3 a permanent federal oversight office on an empty floor of police headquarters
+S 4.5 the head count from every march this year
+R 18.1 The guards come from the oversight office
+P 40.1 He pulls in every guard he's got
+= Ahdia's true answer about the truck | PART | B-0808 B-0809 | The reader can work it out when Diana appears. The squad never learn they were wrong not to believe Ahdia.
+S 3.6 It was the true answer.
+R 15.9 "I'd love the credit. It wasn't me."
+P 56.11 Diana knocks her down.
+= Kain has seen Tess with Ahdia | PART | B-0898 B-0905 | Kain sees them together and thinks about it. Kain doesn't act on it in any sentence, and is told who Gloom Girl is by "dad."
+S 27.4 He looks from her to Ahdia, and says nothing.
+P 56.1 "That's your girl, John," says Kain.
+= Tess's other thing | OUT | reader | Tess tells Ruth there's another thing, and it's for after. It's never said.
+S 45.5 "There's another thing," says Tess. "After."
+= The lieutenant and the sealed statement | OUT | reader | The Secretary asks where the lieutenant is, and nobody answers. The statement is never opened.
+S 6.2 takes his sworn statement that the order came from the chief's office, and seals it
+R 44.10 "Where's the lieutenant?"
+= The empty seat on the police board | OUT | reader | The offer stands, and neither the seat nor the board comes up after the penthouse.
+S 2.4 She hasn't answered, and the offer stands.
+R 3.10 The chief's police board comes round on the news
+= The other name Whitford won't say | OUT | reader | The file's own note leaves it open who it is. The codex reads it as Isaiah Bennett, and that's a reading.
+S 44.8 There's another name. He has it, and he shakes his head.
+= How Bellatrix reaches Kain | OUT | B-0989 | Joe said this needs explaining at move 24, villains. It isn't explained there or anywhere. Bellatrix reaches Kain on a phone with no line, and comes in person once, at the river.
+S 26.1 the phone with no line in it rings
+R 28.1 The phone with no line in it rings.
+R 34.1 Bellatrix looks at him, and then at the five of them.
+= Victor quits | OUT | B-0786 | Joe ruled that Victor quits by the end of Book 3. Victor is with the team in the penthouse at the end, and no sentence says whether Victor has quit.
+S 55.11 His hand goes to the strap under his jaw, and stays there, and then he puts it down.
+= Power vacuums where the dictators were | OUT | B-0914 | Joe's ruling. The scene that used it was rewritten, and no sentence has it now. That the world might be happier is a maybe.
+= Isaiah and the fusion reactor | OUT | B-0849 B-0852 | Joe asked for it to be seeded in Book 3. What's on the page is that Isaiah was an engineer. No sentence mentions a reactor. It pays off in later books.
+S 17.2 "The man was an engineer."
+= Kain campaigning, with Reed | OUT | B-0976 | One or two scenes, with anti Go Squad propaganda, saved by Joe for the treatment polish.
+= Bourn's page with Tess and Leta's address | OUT | reader | Bourn has it and hasn't sent anybody. It doesn't come back.
+S 23.6 The top page is an address with two names on it, Tess's and Leta's.
+= Eidolon in the drains | LATER | B-0979 | Joe has Eidolon growing more articulate across several books.
+S 53.9 It runs off down the drains.
+= Korede joins the squad | LATER | B-0107 B-0842 | Joe: "not this book, longer down the line."
+S 13.3 "But your call's fixed."
+R 55.9 He crouches, and puts it down in the road, pointing away from both of them.
+= Who Diana is | LATER | B-0774 B-1031 | Joe's draft of what Diana says next is in PRIME_MONOLOGUE_AND_NAMING_DIANA.md.
+S 56.11 "Don't do that. Trust."
