@@ -338,3 +338,6 @@ While the Eidolon list is redone. Joe (Jan 1, 10:12 AM, B-0978): "The regulator 
 
 Joe (Jan 1, 10:13 AM, B-0979): "Eidolon will become more and more articulate, until they speak with the eloquence from extradimensional awareness and wisdom across several books of growth."
 Learn: his few words now are the low end of a climb that takes several books; don't make him eloquent early.
+
+Joe (Jan 1, 10:15 AM, B-0980): "And remember, he's Kain's biggest weapon until the Exile Island all-screens stream. Ryu's idea, I imagine. Maybe Jericho's influence. Maybe with Bourn's enabling. Last minute idea in a desperate moment."
+Learn: nothing before the stream may weaken Eidolon as Kain's weapon; the soldier's crack and Kain's ring must not make him safer.
