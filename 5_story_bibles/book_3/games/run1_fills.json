@@ -4740,5 +4740,96 @@
    "What Tess's other thing is, and when she says it."
   ],
   "later": []
+ },
+ "46": {
+  "fixed": "What they've all been standing behind has just been hit. It could go back, and it comes forward, right beside the piece Victor and Korede share. It's the best there is, and it's still a little worse for them. Nothing's taken.",
+  "beat": [
+   [
+    "Webb goes off in the ambulance. Nobody's gone home, and nobody's making a sound. Kain's phone rings. He'd switched it off.",
+    "Notice high. Timing a little high.",
+    [
+     "Kain",
+     "Korede"
+    ]
+   ],
+   [
+    "\"He said it, and they are still here. You are hiding, Mr. Kain. They will stand there until one of you says it.\"",
+    "Insight high. Skill a little low: she means it as a fact, and he hears permission.",
+    [
+     "Kain",
+     "Bellatrix"
+    ]
+   ],
+   [
+    "He goes down the steps, into the thick of them. \"All right. He shot her. So what? She kept this city up every night. And last night you slept.\"",
+    "The board: it could go back, and it comes forward.",
+    [
+     "Kain",
+     "Korede",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "\"You're not sorry. Neither am I.\" One man claps, and then it's a lot of them.",
+    "They've been waiting for somebody to tell them it was all right.",
+    [
+     "Kain",
+     "Korede",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "A woman in one of his hats turns her boy round by the shoulders and walks him off. Four or five go after her.",
+    "Not everybody.",
+    [
+     "Korede"
+    ]
+   ],
+   [
+    "He stops a foot away from Korede, one step up. \"I told you all to go home.\" He waits for him to shout, or swing.",
+    "The board: it's right beside Korede's piece.",
+    [
+     "Kain",
+     "Korede",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Korede takes his hands out of his pockets, and there's nothing in them. \"Leta Owolowo,\" he says. He doesn't step back. Nobody says it after him. The old man unfolds his chair and sits down.",
+    "Leta's hands were empty.",
+    [
+     "Kain",
+     "Korede",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Bellatrix had thought it was the words that mattered. Kain's used the same ones the officer did, and they've done something else. The brother hasn't stepped back from either of them. She goes on looking at him.",
+    "She reacts. She doesn't plan.",
+    [
+     "Bellatrix"
+    ]
+   ],
+   [
+    "Kain turns round to go back up, and there's nothing up there. The clapping's behind him, and he doesn't like having it behind him.",
+    "Cost a little high.",
+    [
+     "Kain"
+    ]
+   ]
+  ],
+  "rests_on": "Everything Webb said. \"I let you be told that nobody fired.\" The phone with no line in it.",
+  "rests_why": "Moves 13, 22 and 23.",
+  "honors_to": "Kain's said it himself, with his own face, and there isn't anybody in front of him.",
+  "honors_to_why": "The board: his piece is still under attack, and nobody's guarding it.",
+  "present": [
+   "the old man with the folding chair",
+   "Kain's followers",
+   "Kain's two men",
+   "cameras"
+  ],
+  "rulings": [],
+  "open": [],
+  "later": []
  }
 }
