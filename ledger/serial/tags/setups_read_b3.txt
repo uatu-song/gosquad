@@ -221,7 +221,7 @@ P 56.11 Diana knocks her down.
 = Kain has seen Tess with Ahdia | PART | B-0898 B-0905 | Kain sees them together and thinks about it. Kain doesn't act on it in any sentence, and is told who Gloom Girl is by "dad."
 S 27.4 He looks from her to Ahdia, and says nothing.
 P 56.1 "That's your girl, John," says Kain.
-= Ahdia burning out is what Bellatrix wants | OUT | B-1039 | Joe: the whole trilogy has been leading there. No sentence in Book 3 says it. Planted in Book 1, and in Book 2 by B-1038. Bellatrix does ask for her at the river.
+= Ahdia burning out is what Bellatrix wants | OUT | B-1039 | Joe: the whole trilogy has been leading there. No sentence in Book 3 says it. Planted in Book 1. Bellatrix does ask for her at the river.
 S 34.1 She is among them.
 = Tess's other thing | OUT | reader | Tess tells Ruth there's another thing, and it's for after. It's never said. The final notes on move 28, squad say it's still owed, and that Ruth hasn't been told what Tess heard on the bridge.
 S 45.5 "There's another thing," says Tess. "After."

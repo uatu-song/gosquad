@@ -254,7 +254,6 @@ R M8:6 She cannot use any of it for the time being
 R M12:1 worse than a day of rest should leave her
 R M18:7 looking exhausted
 P* B-0131@3 she was more motivated than ever after it
-N Joe has changed shot 9 of the second try (move 7): Ahdia transcends there and doesn't collapse (B-1038). The draft shots aren't rewritten.
 = ahdiaaway
 J LOG "Ruth stumbles upon her secret when she unexpectedly pays Ahdia a visit one night"
 S M12:1 You look like you ran a marathon
@@ -1333,23 +1332,14 @@ N Kain sends them at the march at move 24, villains. At move 25, squad the march
 = bellatrixplot|720|Ahdia burning out is what Bellatrix has been pushing for the whole trilogy
 J B-1039 "EXACTLY what Bellatrix has been plotting"
 S* B-0256 She wanted Ahdia to transcend
-R* B-1038 collapse becomes a transcendence
 P* B-1039@3 exactly what Bellatrix has been plotting
 N No sentence of Book 3 says it. At move 17, villains, Bellatrix sends Eidolon at the five and says "She is among them."
-= transcend2|710|Ahdia transcends at Geneva's shooting, as in Book 1, and doesn't collapse
-J B-1037 "She doesn't collapse, she transcends."
-J B-1038 "Yes, in Book 2"
-S 1:29:113 every one of them was lit a different color
-S 1:29:121 Something turned its attention on her.
-R 1:30:425 She transcended. Briefly.
-P* B-1038 collapse becomes a transcendence, like the one in Book 1
-R* B-1040 comes face to face with Bellatrix again
-N Ahdia injects CR-8 right before, meets Bellatrix again, and is pulled back (B-1040). What's different this time, in the treatment thread's words taken by Joe: Bellatrix has been waiting, the doors shut until the only way left is toward her, and she reaches for Ahdia and misses (B-1041). It falls after the rewind and before the shot that holds. Ahdia has Firas's battlesuit on under the hoodie, and it's slightly too big, which Joe calls an important detail (B-1043); it hung off Ahdia the same way at the end of Book 1. The first-draft shots still have Ahdia go down in the aisle after it (shot 9 of the second try, move 7) and in bed afterward (move 8).
-= cr8saves|710|Ahdia injects herself with CR-8 before she transcends, and it pulls her back to Earth
+= cr8saves|710|The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (not in Book 2; which book isn't said)
 J B-1040 "We need to seed something here."
 J B-1040 "instead of self-sacrifice, she actually injects herself and saves herself"
+J B-1042 "only get reminded by the reveal of the auto-injector in the leg"
 S* 1:29:141 The autoinjector stood against her with his thumb still on the plunger
-S B-1041 Ryu gives her the untested, slow CR-8 with her CR-7 at the penthouse
-P* B-1040 pulled back to Earth because the CR-8 takes a minute
-P* B-1042 only reminded by the reveal of the auto-injector in her leg
-N Joe asked for it to be seeded (B-1040) and took the penthouse, when Ryu brings the CR-7 (B-1041). That place, and that it's untested and slow, are the treatment thread's words. The pull isn't explained when it happens: Bellatrix is confused and so is the reader, until the injector shows (B-1042). The draft shots aren't rewritten. The name is a play on the word create.
+S 1:29:121 Something turned its attention on her.
+P* B-1040@later pulled back to Earth because the CR-8 takes a minute
+P* B-1042@later only reminded by the reveal of the auto-injector in her leg
+N NOT IN BOOK 2 (B-1044): Ahdia doesn't transcend in Book 2, and the CR-8 isn't used or introduced there. Which book it belongs in isn't said, and it still needs seeding. Joe's own: the CR-8 is Ryu's improvement, Ahdia injects herself right before transcending, comes face to face with Bellatrix again, and is pulled back because it takes a minute; Bellatrix is confused and so is the reader; Firas's battlesuit is slightly too big (B-1040, B-1042, B-1043). The six steps of B-1041 were written for Geneva's shooting, so they have no place now.
