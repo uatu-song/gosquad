@@ -139,6 +139,9 @@ On record between the two themselves: 5 lines from Book 1's pages, 4 from Joe's 
 - RUN move 22, squad, sentence 11: Ben Bukowski goes the way she went
 - RUN move 22, squad, sentence 3: Ben Bukowski pulls his fingers off her wrist and walks her past
 - RUN move 22, villains, sentence 12: Ben Bukowski holds her hands in a bucket of ice
+- RUN move 24, squad, sentence 3: Tess Whitford holds a hand out to Ben, then gives him the other one
+- RUN move 24, squad, sentence 3: Ben Bukowski does her straps
+- RUN move 24, squad, sentence 6: Ben Bukowski holds his arm out to her, puts his mask on, and holds the door
 
 ## The Book 3 test run only. NOT the book, not counted
 

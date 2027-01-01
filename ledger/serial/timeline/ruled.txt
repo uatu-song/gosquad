@@ -179,7 +179,10 @@ e r_b3m45 T5.2960.010 ruled | Kain puts Webb on the courthouse steps to say he d
 e r_b3m46 T5.2960.020 ruled | Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves | Book 3, move 23, villains; ratified
  b B-0991 B-0973 B-0974 B-0975
  w kain,korede
-e r_b3final T5.2980.010 ruled | The final confrontation: Gloom Girl unmasks to her father, and the people are saved | moves 24 to 28 are the confrontation (B-1004), no half of it is written yet and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
+e r_b3m47 T5.2970.010 ruled | The squad in the MCC and Ben's speech; then the courthouse, where Ahdia stares, Gloom Girl takes Kain's hair, and the five land in a ring of smoke | Book 3, move 24, squad; ratified; the evening of the same day as move 23
+ b B-1020 B-1004 B-1008 B-1009 B-1010 B-1011 B-1012 B-1013 B-1014
+ w ahdia,ruth,tess,ben,victor,kain
+e r_b3final T5.2980.010 ruled | The final confrontation: Gloom Girl unmasks to her father, and the people are saved | moves 24 to 28 are the confrontation (B-1004), only move 24, squad is written, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
  b B-0993 B-0994 B-0995 B-0996 B-0999 B-1000 B-1004
  w tess,whitford,marchers,ccpd
 e r_b3election T5.2980.020~2989.900 span | The election: Kain wins it | a few months after the final confrontation (B-1003), and before the last scene, where it's on TV (B-1019); no date is ruled

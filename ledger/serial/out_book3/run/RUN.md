@@ -2430,6 +2430,108 @@ Story time T5.2960.020 (on the timeline). Ratified By Joe on 2027-01-01, as chan
 | 190-P1.3.b23.640.001 | The marchers | Pays off | Leta gave the same chance at the march that opens Book 2, and most left | 100-P2 Leta Owolowo |
 | 710-P182.3.b23.630.001 | The city marches in force with Leta's name and Isaiah Bennett's | Setup planted | the ones who stay are the victims of Eidolon's final rage fear (B-0985) | 710-P187 Eidolon's final rage fear, on the march that persists |
 
+## Move 24, squad: ratified
+
+Story time T5.2970.010 (on the timeline). Ratified By Joe on 2027-01-01, the whole half with "yes" (B-1020). What Joe ruled: this starts the final confrontation (B-1004); Kain inviting supporters in and inciting a riot (B-1008); Ahdia in front of the camera saying nothing, Gloom Girl taking the hair with two fingers, and both blinking out (B-1005, B-1009, B-1010); the battle suits, the wingsuits, the ring of smoke and the hero pose, after they blink out (B-1011 to B-1013); basic protections, none impervious (B-1007); and the last exchange in the MCC, with a speech from Ben (B-1014). The players' picks, which Joe accepted with the whole: what's said and done in the MCC, and the words of the speech; the ledge, her folded arms and letting him finish; what Kain says; the nosebleed; the evening and the courthouse; the front rows having already gone; the cameras being turned off; and the battle suits being the basic protections.
+
+1. The MCC, with the lights off and the masks off. They've planned for Eidolon. What they've got will slow him down, and it won't stop him.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor.
+2. Nobody's taken Leah's seat. Victor's on the floor with his back against it. Ahdia turns her phone's ringer all the way up, shows him, and puts it on the seat.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor.
+3. Tess can't do up her own gloves. She holds a hand out to Ben, and he does the strap. Then she gives him the other one. "Somebody tell me if I look good," says Victor.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor.
+4. Ruth goes round them in the dark, a hand on each shoulder, counting. The last thing she puts her hand on is the back of Leah's seat. "Six," she says.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor.
+5. Ben: "They told everybody out there to go home, and nobody did. They know who's waiting at that courthouse, and they're walking at it in sneakers. We can't cover all of them. I've counted it every way there is. The night of the hall, I counted who stayed behind, and I kept walking. I'm not walking past anybody tonight. You see somebody go down, you get them up, and then you get the next one. If it's you on the ground, put your hand up, and I'll have it. On your feet. No better place than here."
+   Known by: Ahdia, Ruth, Tess, Ben, Victor.
+6. "No better time than now." He holds his arm out to Tess. He puts his mask on, and goes and holds the door.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor.
+7. The courthouse, that evening. Thousands of Kain's people, from all over the country. "They're coming up that road right now. You came all this way. Go and meet them."
+   Known by: Kain, everyone (public).
+8. Ahdia's in front of the camera, masked. She wasn't there a second ago. "Well, look at this. They sent one." He goes on and on, trying to get her to do something, and she just stares.
+   Known by: Kain, Ahdia, Tess, everyone (public).
+9. Behind him, Gloom Girl's hanging upside down from the ledge, with her arms folded. He smooths his hair down for the nearest camera, and she lets him finish.
+   Known by: Tess, Ahdia, everyone (public).
+10. "I've got all night, sweetheart. I've got the whole country right behind me, and you've got a mask and a". She hooks his hair off with two fingers, every camera on him. They both blink out of sight.
+   Known by: Kain, Ahdia, Tess, everyone (public).
+11. Both his hands go to his head. Somebody in his own crowd laughs, and then it isn't only one. The front rows have already gone down the road.
+   Known by: Kain, everyone (public).
+12. He shouts for the cameras to be turned off, and they are. All over the country the picture goes.
+   Known by: Kain, everyone (public).
+13. A roof. Tess is holding Ahdia up, and her nose is bleeding under the mask. The five of them jump.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor.
+14. All five come over the roofs in formation, by wingsuit, in CADENS battle suits. They crop-dust the crowd with smoke till it's a ring. They land together in the clear middle of it, hero pose, ready to go.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor, Kain, everyone (public).
+15. Some of his people are laughing at him, and the rest can't see their hands. The cameras are off. He's got the ring.
+   Known by: Kain.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 440-P1.3.b24.100.003 | The MCC | On the page | the lights off and the masks off | 510-1 The Go Squad |
+| 340-5.3.b24.100.004 | The squad's masks | On the page | off | 510-1 The Go Squad |
+| 220-P12.3.b24.100.001 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | On the page | what they've got will slow him down, and it won't stop him | 195-P4 Eidolon |
+| 510-1.3.b24.620.002 | The Go Squad | Knows | what they've planned won't stop Eidolon | 195-P4 Eidolon |
+| 350-P42.3.b24.100.001 | Leah's empty seat in the MCC | On the page | nobody's taken it | 100-21 Leah Turner |
+| 100-20.3.b24.600.035 | Victor Hernandez | Acts | on the floor with his back against her seat | 100-21 Leah Turner |
+| 330-3.3.b24.100.001 | Ahdia's phone | On the page | the ringer all the way up, and left on the seat | 100-21 Leah Turner |
+| 100-12.3.b24.600.033 | Ahdia Bacchus | Acts | turns the ringer up and shows him that she has | 100-20 Victor Hernandez |
+| 100-12.3.b24.640.001 | Ahdia Bacchus | Pays off | "If she wakes up, ring me" (move 19, squad) | 100-20 Victor Hernandez |
+| 100-19.3.b24.230.005 | Tess Whitford | Body | can't do up her own gloves | 340-P23 Tess's gloves, which she can't do up herself |
+| 340-P23.3.b24.100.001 | Tess's gloves, which she can't do up herself | On the page | Ben does the straps | 100-16 Ben Bukowski |
+| 100-19.3.b24.500.021 | Tess Whitford | Relationship | holds a hand out to Ben, then gives him the other one | 100-16 Ben Bukowski |
+| 100-16.3.b24.600.038 | Ben Bukowski | Acts | does her straps | 100-19 Tess Whitford |
+| 340-P21.3.b24.100.002 | The hair tie on Tess's wrist, not hers | On the page | he works round it; named in the half's own text, not in the short sentence | 100-16 Ben Bukowski |
+| 100-20.3.b24.640.003 | Victor Hernandez | Pays off | "Somebody tell me if I look good." Said to Leah at move 16, squad | 100-21 Leah Turner |
+| 100-2.3.b24.600.055 | Ruth Carter | Acts | goes round them in the dark, a hand on each shoulder, counting | 510-1 The Go Squad |
+| 710-P208.3.b24.100.001 | Ruth counts the squad: "Six," with Leah counted | On the page | "Six." The last one is the back of Leah's seat | 100-21 Leah Turner |
+| 350-P42.3.b24.100.002 | Leah's empty seat in the MCC | On the page | Ruth's hand on the back of it | 100-2 Ruth Carter |
+| 100-2.3.b24.500.010 | Ruth Carter | Relationship | counts Leah with the rest | 100-21 Leah Turner |
+| 710-P203.3.b24.100.001 | The team's last exchange in the MCC, and Ben's speech | On the page | the speech | 510-1 The Go Squad |
+| 100-16.3.b24.600.039 | Ben Bukowski | Acts | "They told everybody out there to go home, and nobody did." | 190-P1 The marchers |
+| 100-16.3.b24.600.040 | Ben Bukowski | Acts | "I'm not walking past anybody tonight." | 190-P1 The marchers |
+| 100-16.3.b24.640.003 | Ben Bukowski | Pays off | the night of the hall he counted who stayed behind, and kept walking (move 16) | 410-P29 The church hall where Leta thanks the marchers |
+| 100-16.3.b24.630.002 | Ben Bukowski | Setup planted | "If it's you on the ground, put your hand up, and I'll have it." | 510-1 The Go Squad |
+| 710-3.3.b24.100.002 | "No better place, no better time" | On the page | "No better place than here." | 100-16 Ben Bukowski |
+| 710-3.3.b24.100.003 | "No better place, no better time" | On the page | "No better time than now." | 510-1 The Go Squad |
+| 710-3.3.b24.640.001 | "No better place, no better time" | Pays off | the squad's own call, from Book 1 | 510-1 The Go Squad |
+| 100-16.3.b24.600.041 | Ben Bukowski | Acts | holds his arm out to her, puts his mask on, and holds the door | 100-19 Tess Whitford |
+| 410-P25.3.b24.100.006 | The courthouse | On the page | that evening | 100-23 Harding Kain |
+| 190-P47.3.b24.100.001 | Kain's supporters from across the country | On the page | thousands, from all over the country | 100-23 Harding Kain |
+| 710-P200.3.b24.100.001 | Kain calls supporters in from across the country and incites a riot | On the page | "You came all this way. Go and meet them." | 190-P1 The marchers |
+| 100-23.3.b24.600.048 | Harding Kain | Acts | sends them at the march | 190-P1 The marchers |
+| 250-35.3.b24.100.001 | The press cameras | On the page | on Kain when she appears | 100-12 Ahdia Bacchus |
+| 100-12.3.b24.600.034 | Ahdia Bacchus | Acts | in front of the camera, masked; she just stares and says nothing | 100-23 Harding Kain |
+| 710-P201.3.b24.100.001 | Ahdia stands in front of Kain's cameras and says nothing | On the page | the whole country sees it | 100-23 Harding Kain |
+| 610-1.3.b24.610.004 | Time power | Used | she wasn't there a second ago | 100-12 Ahdia Bacchus |
+| 100-23.3.b24.600.049 | Harding Kain | Acts | "Well, look at this. They sent one." Goes on and on, trying to get her to do something | 100-12 Ahdia Bacchus |
+| 100-19.3.b24.600.067 | Tess Whitford | Acts | hanging upside down behind him with her arms folded; lets him finish | 100-23 Harding Kain |
+| 440-P6.3.b24.100.001 | The ledge over the courthouse doors | On the page | she hangs from it | 100-19 Tess Whitford |
+| 340-P22.3.b24.100.004 | Kain's fake hair | On the page | he smooths it down for the nearest camera | 100-23 Harding Kain |
+| 100-23.3.b24.600.050 | Harding Kain | Acts | "I've got the whole country right behind me, and you've got a mask and a" | 100-12 Ahdia Bacchus |
+| 100-19.3.b24.600.068 | Tess Whitford | Acts | hooks his hair off with two fingers | 100-23 Harding Kain |
+| 710-P189.3.b24.100.001 | Tess takes Kain's hair in front of the cameras (move 24, squad) | On the page | the taking of the hair | 100-23 Harding Kain |
+| 340-P22.3.b24.100.005 | Kain's fake hair | On the page | off, with every camera on him | 100-19 Tess Whitford |
+| 340-P22.3.b24.640.001 | Kain's fake hair | Pays off | the fake hair of Book 1, and "His hair is perfect" (move 12, squad) | 100-23 Harding Kain |
+| 250-35.3.b24.100.002 | The press cameras | On the page | every one of them on him | 100-23 Harding Kain |
+| 610-1.3.b24.610.005 | Time power | Used | they both blink out of sight | 100-12 Ahdia Bacchus |
+| 100-23.3.b24.230.003 | Harding Kain | Body | both his hands go to his head | 340-P22 Kain's fake hair |
+| 190-P47.3.b24.600.001 | Kain's supporters from across the country | Acts | somebody laughs, and then it isn't only one | 100-23 Harding Kain |
+| 190-P47.3.b24.630.001 | Kain's supporters from across the country | Setup planted | the front rows have already gone down the road | 190-P1 The marchers |
+| 100-23.3.b24.600.051 | Harding Kain | Acts | shouts for the cameras to be turned off | 250-35 The press cameras |
+| 710-P207.3.b24.100.001 | Kain has the cameras turned off, so the country stops seeing | On the page | they're turned off; all over the country the picture goes | 100-23 Harding Kain |
+| 710-P207.3.b24.630.001 | Kain has the cameras turned off, so the country stops seeing | Setup planted | the country won't see what comes next; Caledonia will (B-1000) | 720-P47 Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version |
+| 420-P5.3.b24.100.001 | The tallest roof across the road from the courthouse | On the page | the five of them jump from it | 510-1 The Go Squad |
+| 100-19.3.b24.600.069 | Tess Whitford | Acts | holds Ahdia up | 100-12 Ahdia Bacchus |
+| 100-12.3.b24.230.007 | Ahdia Bacchus | Body | her nose is bleeding under the mask | 710-7 Freezing time costs Ahdia something |
+| 710-7.3.b24.100.003 | Freezing time costs Ahdia something | On the page | what the freeze cost her | 100-12 Ahdia Bacchus |
+| 710-P202.3.b24.100.001 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose | On the page | over the roofs in formation, and down together in the clear middle, hero pose | 510-1 The Go Squad |
+| 220-14.3.b24.610.004 | The squad's wings | Used | all five | 510-1 The Go Squad |
+| 220-P2.3.b24.100.001 | The squad's battle suits | On the page | CADENS battle suits | 510-1 The Go Squad |
+| 620-P1.3.b24.610.003 | Smoke and infrared, the trademark move | Used | the crowd crop-dusted with smoke till it's a ring | 190-P47 Kain's supporters from across the country |
+| 620-P1.3.b24.640.001 | Smoke and infrared, the trademark move | Pays off | the squad's trademark move | 510-1 The Go Squad |
+| 190-P47.3.b24.100.002 | Kain's supporters from across the country | On the page | some are laughing at him, and the rest can't see their hands | 100-23 Harding Kain |
+| 100-23.3.b24.240.007 | Harding Kain | Mind | laughed at by his own people | 190-P47 Kain's supporters from across the country |
+| 340-10.3.b24.630.001 | Kain's rings | Setup planted | the cameras are off, and he's got the ring | 195-P4 Eidolon |
+
 ## Not coded
 
-- Move 24, squad: written, not coded yet (coded when the Book 3 thread sends it).

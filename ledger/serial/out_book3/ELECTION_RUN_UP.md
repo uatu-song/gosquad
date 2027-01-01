@@ -1,13 +1,13 @@
 # The run-up to the election, Book 3
 
-Moves 1 to 23 as written so far, then the rulings that aren't in a written half yet. Joe, B-0997: "The march to election day needs to be tracked from the start to end."
+Moves 1 to 24 as written so far, then the rulings that aren't in a written half yet. Joe, B-0997: "The march to election day needs to be tracked from the start to end."
 
 ## Where it stands
 
 - **The result:** Kain wins. Carl Tucker reports it at the start of the last scene (B-1019).
 - **When the election is:** a few months after the last confrontation. Joe: "A few months later. It doesn't matter." (B-1003) No date is ruled, and none is needed.
 - **How long until election day:** no half says. It falls after the last move; moves 24 to 28 are the last confrontation (B-1004).
-- **Of the 46 halves:** 3 name the run or the poll numbers, 4 only look ahead to the present administration ending or Kain taking over, without saying how soon, 5 show Kain in public without the election coming up, and 34 have nothing.
+- **Of the 47 halves:** 3 name the run or the poll numbers, 4 only look ahead to the present administration ending or Kain taking over, without saying how soon, 6 show Kain in public without the election coming up, and 34 have nothing.
 
 ## What Book 2 leaves
 
@@ -79,6 +79,7 @@ Moves 1 to 23 as written so far, then the rulings that aren't in a written half 
 | Move 22, villains | the same night, from about two in the morning till it's nearly light. | Kain in public | Kain holds up the picture of Webb's face outside the hospital, at about two in the morning. "Look what they do." | none | ratified |
 | Move 23, squad | the same morning, from when it starts to get light till a bit after seven. | Kain in public | Kain puts Webb in front of the cameras at the courthouse, before a crowd of Kain's own people. It goes wrong. "There are eleven cameras" "There's a woman halfway down in one of his hats" | none | ratified |
 | Move 23, villains | a few minutes later. Then Korede's stream, and the march. | Kain in public | Kain tells the crowd Webb shot Leta and "So what?" It was recorded, and it goes out on Korede's stream. "He shot her. So what? She kept this city up every night. And last night you slept." | none | ratified |
+| Move 24, squad | the evening of the same day. The final confrontation starts here, and goes on to move 28, squad. | Kain in public | Kain, with the whole country watching, sends supporters at the march. Gloom Girl takes his hair on camera, and he has the cameras turned off, so the country doesn't see the squad land. "He shouts for the cameras to be turned off, and they are. All over the country the picture goes." | B-1008, B-1009, B-1010 | ratified |
 
 ## Ruled, not in a written half yet
 

@@ -1416,3 +1416,70 @@ ratified 46 | T5.2960.020 | By Joe on 2027-01-01, as changed at Joe's word (B-09
 46.7 marchers act | nobody leaves | newleader
 46.7 marchers pay | Leta gave the same chance at the march that opens Book 2, and most left | leta
 46.7 letamarch setup | the ones who stay are the victims of Eidolon's final rage fear (B-0985) | finalfear
+
+ratified 47 | T5.2970.010 | By Joe on 2027-01-01, the whole half with "yes" (B-1020). What Joe ruled: this starts the final confrontation (B-1004); Kain inviting supporters in and inciting a riot (B-1008); Ahdia in front of the camera saying nothing, Gloom Girl taking the hair with two fingers, and both blinking out (B-1005, B-1009, B-1010); the battle suits, the wingsuits, the ring of smoke and the hero pose, after they blink out (B-1011 to B-1013); basic protections, none impervious (B-1007); and the last exchange in the MCC, with a speech from Ben (B-1014). The players' picks, which Joe accepted with the whole: what's said and done in the MCC, and the words of the speech; the ledge, her folded arms and letting him finish; what Kain says; the nosebleed; the evening and the courthouse; the front rows having already gone; the cameras being turned off; and the battle suits being the basic protections
+47.1 mcc on | the lights off and the masks off | squad
+47.1 squadmasks on | off | squad
+47.1 squadprotections on | what they've got will slow him down, and it won't stop him | eidolon
+47.1 squad know | what they've planned won't stop Eidolon | eidolon
+47.2 leahseat on | nobody's taken it | leah
+47.2 victor act | on the floor with his back against her seat | leah
+47.2 ahdiaphone on | the ringer all the way up, and left on the seat | leah
+47.2 ahdia act | turns the ringer up and shows him that she has | victor
+47.2 ahdia pay | "If she wakes up, ring me" (move 19, squad) | victor
+47.3 tess body | can't do up her own gloves | tessgloves
+47.3 tessgloves on | Ben does the straps | ben
+47.3 tess bond | holds a hand out to Ben, then gives him the other one | ben
+47.3 ben act | does her straps | tess
+47.3 wristhairtie on | he works round it; named in the half's own text, not in the short sentence | ben
+47.3 victor pay | "Somebody tell me if I look good." Said to Leah at move 16, squad | leah
+47.4 ruth act | goes round them in the dark, a hand on each shoulder, counting | squad
+47.4 countsix on | "Six." The last one is the back of Leah's seat | leah
+47.4 leahseat on | Ruth's hand on the back of it | ruth
+47.4 ruth bond | counts Leah with the rest | leah
+47.5 benspeech on | the speech | squad
+47.5 ben act | "They told everybody out there to go home, and nobody did." | marchers
+47.5 ben act | "I'm not walking past anybody tonight." | marchers
+47.5 ben pay | the night of the hall he counted who stayed behind, and kept walking (move 16) | churchhall
+47.5 ben setup | "If it's you on the ground, put your hand up, and I'll have it." | squad
+47.5 motto on | "No better place than here." | ben
+47.6 motto on | "No better time than now." | squad
+47.6 motto pay | the squad's own call, from Book 1 | squad
+47.6 ben act | holds his arm out to her, puts his mask on, and holds the door | tess
+47.7 courthouse on | that evening | kain
+47.7 kainsupporters on | thousands, from all over the country | kain
+47.7 kaininvites on | "You came all this way. Go and meet them." | marchers
+47.7 kain act | sends them at the march | marchers
+47.8 presscams on | on Kain when she appears | ahdia
+47.8 ahdia act | in front of the camera, masked; she just stares and says nothing | kain
+47.8 ahdiastare on | the whole country sees it | kain
+47.8 timepower use | she wasn't there a second ago | ahdia
+47.8 kain act | "Well, look at this. They sent one." Goes on and on, trying to get her to do something | ahdia
+47.9 tess act | hanging upside down behind him with her arms folded; lets him finish | kain
+47.9 courtledge on | she hangs from it | tess
+47.9 kainhair on | he smooths it down for the nearest camera | kain
+47.10 kain act | "I've got the whole country right behind me, and you've got a mask and a" | ahdia
+47.10 tess act | hooks his hair off with two fingers | kain
+47.10 tessring on | the taking of the hair | kain
+47.10 kainhair on | off, with every camera on him | tess
+47.10 kainhair pay | the fake hair of Book 1, and "His hair is perfect" (move 12, squad) | kain
+47.10 presscams on | every one of them on him | kain
+47.10 timepower use | they both blink out of sight | ahdia
+47.11 kain body | both his hands go to his head | kainhair
+47.11 kainsupporters act | somebody laughs, and then it isn't only one | kain
+47.11 kainsupporters setup | the front rows have already gone down the road | marchers
+47.12 kain act | shouts for the cameras to be turned off | presscams
+47.12 camerasoff on | they're turned off; all over the country the picture goes | kain
+47.12 camerasoff setup | the country won't see what comes next; Caledonia will (B-1000) | whoknowsfinal
+47.13 acrossroof on | the five of them jump from it | squad
+47.13 tess act | holds Ahdia up | ahdia
+47.13 ahdia body | her nose is bleeding under the mask | powercost
+47.13 powercost on | what the freeze cost her | ahdia
+47.14 squadlands on | over the roofs in formation, and down together in the clear middle, hero pose | squad
+47.14 wingsuits use | all five | squad
+47.14 battlesuits on | CADENS battle suits | squad
+47.14 smokesight use | the crowd crop-dusted with smoke till it's a ring | kainsupporters
+47.14 smokesight pay | the squad's trademark move | squad
+47.15 kainsupporters on | some are laughing at him, and the rest can't see their hands | kain
+47.15 kain feel | laughed at by his own people | kainsupporters
+47.15 rings setup | the cameras are off, and he's got the ring | eidolon

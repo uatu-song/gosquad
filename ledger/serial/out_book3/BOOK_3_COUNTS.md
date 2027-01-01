@@ -422,6 +422,7 @@
 | 920-P225 | Event: The election: Kain wins it | 5 |  |  |
 | 920-P226 | Event: The news says Tess faces charges for assaulting Webb | 2 |  |  |
 | 920-P227 | Event: The last night of Book 3: Carl Tucker reports Kain's win, the team and Korede sit in the penthouse, Ahdia leaves quietly, and Leah's hand moves | 1 |  |  |
+| 920-P228 | Event: The squad in the MCC and Ben's speech; then the courthouse, where Ahdia stares, Gloom Girl takes Kain's hair, and the five land in a ring of smoke | 9 |  |  |
 
 ## Every ruling filed under Book 3
 

@@ -1,6 +1,6 @@
 # Book 3: counts from the moves Joe has ratified
 
-- Ratified: move 15, squad; move 15, villains; move 16, squad; move 16, villains; move 17, squad; move 17, villains; move 18, squad; move 18, villains; move 19, squad; move 19, villains; move 20, squad; move 20, villains; move 21, squad; move 21, villains; move 22, squad; move 22, villains; move 23, squad; move 23, villains.
+- Ratified: move 15, squad; move 15, villains; move 16, squad; move 16, villains; move 17, squad; move 17, villains; move 18, squad; move 18, villains; move 19, squad; move 19, villains; move 20, squad; move 20, villains; move 21, squad; move 21, villains; move 22, squad; move 22, villains; move 23, squad; move 23, villains; move 24, squad.
 - Counted from the sentences of those halves, not from finished pages. Every other half is in no total here.
 - "Knows" counts the sentences a person has been shown, plus what they are tagged as learning.
 - The rows behind each number are in RUN.tsv: search the code and `.3.b`.
@@ -9,13 +9,13 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 100-2 | Ruth Carter | 114 | 1 |  | 4 | 37 |  | 64 |  | 4 | 1 | 3 |
-| 100-12 | Ahdia Bacchus | 62 |  |  | 2 | 15 |  | 38 | 1 |  | 1 | 5 |
-| 100-16 | Ben Bukowski | 86 |  |  | 1 | 27 |  | 54 | 1 | 2 |  | 1 |
-| 100-19 | Tess Whitford | 131 |  | 3 | 1 | 42 |  | 75 | 4 | 1 | 1 | 4 |
-| 100-20 | Victor Hernandez | 56 |  | 1 |  | 18 |  | 32 |  | 2 | 1 | 2 |
+| 100-2 | Ruth Carter | 124 | 1 |  | 5 | 38 |  | 72 |  | 4 | 1 | 3 |
+| 100-12 | Ahdia Bacchus | 77 |  |  | 2 | 17 |  | 49 | 1 | 1 | 1 | 6 |
+| 100-16 | Ben Bukowski | 100 |  |  | 1 | 31 |  | 62 | 2 | 3 |  | 1 |
+| 100-19 | Tess Whitford | 147 |  | 3 | 2 | 45 |  | 86 | 4 | 1 | 1 | 5 |
+| 100-20 | Victor Hernandez | 66 |  | 1 |  | 19 |  | 40 |  | 3 | 1 | 2 |
 | 100-21 | Leah Turner | 35 | 1 |  | 1 | 9 |  | 20 | 1 |  | 1 | 2 |
-| 100-23 | Harding Kain | 72 |  | 5 | 2 | 27 |  | 32 |  | 1 | 3 | 2 |
+| 100-23 | Harding Kain | 85 |  | 6 | 2 | 31 |  | 39 |  | 1 | 3 | 3 |
 | 100-32 | Chief John Whitford | 81 | 1 | 2 |  | 32 |  | 37 | 2 | 3 | 4 |  |
 | 100-66 | Dr. Ryu Matsuda | 7 |  |  |  | 3 |  | 3 |  | 1 |  |  |
 | 100-73 | Reed, Kain's aide | 4 |  |  |  | 3 |  |  |  |  | 1 |  |
@@ -50,6 +50,7 @@
 | 190-P43 | The two men Kain puts outside Webb's door | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 190-P44 | The two people in hard hats who collect the pod | 1 |  |  |  | 1 |  |  |  |  |  |  |
 | 190-P45 | Kain's followers on the courthouse steps | 1 |  |  |  | 1 |  |  |  |  |  |  |
+| 190-P47 | Kain's supporters from across the country | 4 | 2 |  |  | 1 |  |  | 1 |  |  |  |
 
 ## 195
 
@@ -70,7 +71,9 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 220-14 | The squad's wings | 4 | 1 |  |  |  | 3 |  |  |  |  |  |
+| 220-14 | The squad's wings | 5 | 1 |  |  |  | 4 |  |  |  |  |  |
+| 220-P2 | The squad's battle suits | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 220-P12 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 240
 
@@ -88,6 +91,7 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 250-35 | The press cameras | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 250-P8 | Leta's bullhorn | 5 | 3 |  |  |  | 2 |  |  |  |  |  |
 | 250-P15 | The interface Ryu builds to Eidolon (held) | 2 | 1 |  |  |  | 1 |  |  |  |  |  |
 | 250-P16 | The remote regulator that shackles Eidolon | 4 | 3 |  |  |  | 1 |  |  |  |  |  |
@@ -116,6 +120,7 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 330-3 | Ahdia's phone | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 330-P1 | Korede's phone and stream | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 330-P19 | Ryu's compass | 1 |  |  |  |  | 1 |  |  |  |  |  |
 | 330-P21 | The box of candles and Isaiah's photograph | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -131,15 +136,17 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 340-5 | The squad's masks | 3 | 3 |  |  |  |  |  |  |  |  |  |
-| 340-10 | Kain's rings | 5 | 2 |  |  |  | 3 |  |  |  |  |  |
+| 340-5 | The squad's masks | 4 | 4 |  |  |  |  |  |  |  |  |  |
+| 340-10 | Kain's rings | 6 | 2 |  |  |  | 3 |  | 1 |  |  |  |
 | 340-47 | Leah's skating pads | 2 | 1 |  |  |  | 1 |  |  |  |  |  |
 | 340-P15 | Leta's sleeve | 3 | 3 |  |  |  |  |  |  |  |  |  |
 | 340-P16 | The coat Korede puts over Leta | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 340-P17 | The vest with WEBB on it | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 340-P18 | The soldier's boots, with a number and no name | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 340-P19 | Webb's uniform | 2 | 2 |  |  |  |  |  |  |  |  |  |
-| 340-P21 | The hair tie on Tess's wrist, not hers | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 340-P21 | The hair tie on Tess's wrist, not hers | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 340-P22 | Kain's fake hair | 3 | 2 |  |  |  |  |  |  | 1 |  |  |
+| 340-P23 | Tess's gloves, which she can't do up herself | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 350
 
@@ -152,6 +159,7 @@
 | 350-P38 | Webb's chewing gum | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | 350-P39 | The parachute Eidolon's pod came down on | 3 | 2 |  |  |  | 1 |  |  |  |  |  |
 | 350-P41 | The signs with Leta Owolowo's and Isaiah Bennett's names | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 350-P42 | Leah's empty seat in the MCC | 2 | 2 |  |  |  |  |  |  |  |  |  |
 
 ## 360
 
@@ -165,7 +173,7 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 410-24 | Frederick Douglass Bridge | 4 | 4 |  |  |  |  |  |  |  |  |  |
-| 410-P25 | The courthouse | 4 | 4 |  |  |  |  |  |  |  |  |  |
+| 410-P25 | The courthouse | 5 | 5 |  |  |  |  |  |  |  |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 410-P37 | The river bank under the bridge | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 410-P40 | The compound the squad hit, a few days after Leta's death | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -175,6 +183,7 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 420-2 | Ahdia's penthouse | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 420-P5 | The tallest roof across the road from the courthouse | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 430
 
@@ -186,7 +195,8 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 440-P1 | The MCC | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 440-P1 | The MCC | 3 | 3 |  |  |  |  |  |  |  |  |  |
+| 440-P6 | The ledge over the courthouse doors | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 450
 
@@ -204,7 +214,7 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 510-1 | The Go Squad | 10 | 1 |  |  | 5 |  | 1 | 1 |  | 2 |  |
+| 510-1 | The Go Squad | 11 | 1 |  |  | 5 |  | 2 | 1 |  | 2 |  |
 
 ## 520
 
@@ -216,22 +226,22 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 610-1 | Time power | 4 | 1 |  |  |  | 3 |  |  |  |  |  |
+| 610-1 | Time power | 6 | 1 |  |  |  | 5 |  |  |  |  |  |
 | 610-P5 | Outside its field, FAERIS's drone can only look (the players' pick, not a rule) | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 620
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 620-P1 | Smoke and infrared, the trademark move | 2 |  |  |  |  | 2 |  |  |  |  |  |
+| 620-P1 | Smoke and infrared, the trademark move | 4 |  |  |  |  | 3 |  |  | 1 |  |  |
 | 620-P2 | The instant change into costume, by Ahdia's powers | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 710
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 710-3 | "No better place, no better time" | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 710-7 | Freezing time costs Ahdia something | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 710-3 | "No better place, no better time" | 4 | 3 |  |  |  |  |  |  | 1 |  |  |
+| 710-7 | Freezing time costs Ahdia something | 3 | 3 |  |  |  |  |  |  |  |  |  |
 | 710-P78 | Leah's knee puts her out | 3 | 3 |  |  |  |  |  |  |  |  |  |
 | 710-P153 | Webb kills Leta | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | 710-P156 | Leah sacrifices herself for Tess | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -251,7 +261,14 @@
 | 710-P181 | Korede's stream after Kain on the steps: "Leta Owolowo." | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 2 | 1 |  |  |  |  |  | 1 |  |  |  |
 | 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 710-P189 | Tess takes Kain's hair in front of the cameras (move 24, squad) | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 710-P200 | Kain calls supporters in from across the country and incites a riot | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 710-P201 | Ahdia stands in front of Kain's cameras and says nothing | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 710-P202 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 710-P203 | The team's last exchange in the MCC, and Ben's speech | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P204 | Ben watches Tess beat Webb and says nothing | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 710-P207 | Kain has the cameras turned off, so the country stops seeing | 2 | 1 |  |  |  |  |  | 1 |  |  |  |
+| 710-P208 | Ruth counts the squad: "Six," with Leah counted | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 720
 

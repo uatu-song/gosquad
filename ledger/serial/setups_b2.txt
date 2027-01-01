@@ -1210,7 +1210,7 @@ S 1:7:42 least convincing hair-hat
 S* B-0888@3 it is a clone
 P* B-1009@3 hooks Kain's fake hair off with two fingers, on camera
 P* B-1010@3 Gloom Girl steals his hair
-N Kain's double sits without hair at move 12, squad ("Hair?"). Joe first suggested the ring (B-0988, replaced by B-1005). Joe has taken the whole of move 24, squad (B-1020).
+N On the page of move 24, squad. Kain's double sits without hair at move 12, squad ("Hair?"). Joe first suggested the ring (B-0988, replaced by B-1005). Joe has taken the whole of move 24, squad (B-1020).
 = bellatrixaccess|720|How Bellatrix has access to Kain
 J B-0989 "Bellatrix's access to Kain needs to be explained here."
 S B-0603 She gives him a tool
@@ -1284,12 +1284,12 @@ N Joe's words. No half has shown Kain making this clone, and no move is set.
 J B-1007 "could only manage basic protections, nothing that's impervious"
 S* B-0188 The Go Squad are not immune or resistant to Eidolon
 P* B-1007@3 The team game planned for Eidolon's blanket
-N What the protections are isn't said, and no half shows the planning. No move set.
+N At move 24, squad they've planned already. That the battle suits are the protections is a players' pick.
 = kaininvites
 J B-1008 "He's inviting his supporters from across the country. Inciting a riot."
 S* B-0289 Kain runs for president as an independent
 P* B-1008@3 inviting his supporters from across the country
-N At move 24, squad, the start of the final confrontation. "Jan. 6 style" is Joe's. No half has shown the invitation yet.
+N At move 24, squad, the start of the final confrontation. "Jan. 6 style" is Joe's. Shown at move 24, squad (B-1020).
 = squadlands
 J B-1012 "crop dusting the crowd with smoke, their signature, in a circle that obscures everyone in a donut"
 S* B-0423 smoke bombs and infrared, their trademark move

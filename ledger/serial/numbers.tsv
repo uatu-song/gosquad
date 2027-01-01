@@ -691,6 +691,7 @@
 340	P20	kainring		Kain's ring, rapped for Eidolon (same thing as Book 1's 340 Kain's rings; number retired)
 340	P21	wristhairtie		The hair tie on Tess's wrist, not hers
 340	P22	kainhair		Kain's fake hair
+340	P23	tessgloves		Tess's gloves, which she can't do up herself
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags
@@ -866,6 +867,7 @@
 350	P39	parachute		The parachute Eidolon's pod came down on
 350	P40	stepschair		The old man's folding chair at the courthouse (half rewritten; number retired)
 350	P41	namesigns		The signs with Leta Owolowo's and Isaiah Bennett's names
+350	P42	leahseat		Leah's empty seat in the MCC
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -999,6 +1001,7 @@
 420	P2	ahdiaroom		Ahdia's room
 420	P3	letaplace		Leta and Korede's place
 420	P4	penthouseroof		The roof of Ahdia's penthouse
+420	P5	acrossroof		The tallest roof across the road from the courthouse
 430	1	academy	LOC-ACADEMY ITM-ACADEMY	The parkour school (the Academy)
 430	2	academyoffice		Firas's office at the Academy
 430	3	climbwall		The Academy climbing wall
@@ -1033,6 +1036,7 @@
 440	P3	oldlab		Ruth's old lab at CADENS
 440	P4	clonelab		The clone lab, Kain's clone factory
 440	P5	cadensgarage		The unmarked garage that leads into CADENS
+440	P6	courtledge		The ledge over the courthouse doors
 450	1	warehouse	ITM-KAIN-WAREHOUSE	Kain's dockside warehouse
 450	2	skylight		The dockside warehouse's roof windows
 450	3	catwalk		The dockside warehouse catwalk
@@ -1491,6 +1495,8 @@
 710	P204	benwitness		Ben watches Tess beat Webb and says nothing
 710	P205	book3ending		The ending of Book 3: Kain's win on TV, and Ahdia on the roof
 710	P206	leahhand		Leah's hand moves while she's in a coma
+710	P207	camerasoff		Kain has the cameras turned off, so the country stops seeing
+710	P208	countsix		Ruth counts the squad: "Six," with Leah counted
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2430,6 +2436,7 @@
 920	P225	r_b3election		Event: The election: Kain wins it
 920	P226	r_b3headline		Event: The news says Tess faces charges for assaulting Webb
 920	P227	r_b3lastnight		Event: The last night of Book 3: Carl Tucker reports Kain's win, the team and Korede sit in the penthouse, Ahdia leaves quietly, and Leah's hand moves
+920	P228	r_b3m47		Event: The squad in the MCC and Ben's speech; then the courthouse, where Ahdia stares, Gloom Girl takes Kain's hair, and the five land in a ring of smoke
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

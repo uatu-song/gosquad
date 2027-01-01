@@ -13841,11 +13841,38 @@
 "seen": []
 },
 {
+"code": "920-P228",
+"at": "T5.2970.010",
+"how": "ruled",
+"title": "The squad in the MCC and Ben's speech; then the courthouse, where Ahdia stares, Gloom Girl takes Kain's hair, and the five land in a ring of smoke",
+"why": "Book 3, move 24, squad; ratified; the evening of the same day as move 23",
+"by": [
+"B-1020",
+"B-1004",
+"B-1008",
+"B-1009",
+"B-1010",
+"B-1011",
+"B-1012",
+"B-1013",
+"B-1014"
+],
+"part": [
+"100-12",
+"100-2",
+"100-19",
+"100-16",
+"100-20",
+"100-23"
+],
+"seen": []
+},
+{
 "code": "920-P224",
 "at": "T5.2980.010",
 "how": "ruled",
 "title": "The final confrontation: Gloom Girl unmasks to her father, and the people are saved",
-"why": "moves 24 to 28 are the confrontation (B-1004), no half of it is written yet and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)",
+"why": "moves 24 to 28 are the confrontation (B-1004), only move 24, squad is written, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)",
 "by": [
 "B-0993",
 "B-0994",

@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 37 | 36 | 73 |
+| ruling only |  |  | 37 | 37 | 74 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2101,10 +2101,17 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-0991, B-0973, B-0974, B-0975
 - Part of it, off the page: Harding Kain, Korede Owolowo
 
+## T5.2970
+
+**T5.2970.010** The squad in the MCC and Ben's speech; then the courthouse, where Ahdia stares, Gloom Girl takes Kain's hair, and the five land in a ring of smoke (920-P228; ruled)
+- Placed by: Book 3, move 24, squad; ratified; the evening of the same day as move 23
+- Rulings: B-1020, B-1004, B-1008, B-1009, B-1010, B-1011, B-1012, B-1013, B-1014
+- Part of it, off the page: Ahdia Bacchus, Ruth Carter, Tess Whitford, Ben Bukowski, Victor Hernandez, Harding Kain
+
 ## T5.2980
 
 **T5.2980.010** The final confrontation: Gloom Girl unmasks to her father, and the people are saved (920-P224; ruled)
-- Placed by: moves 24 to 28 are the confrontation (B-1004), no half of it is written yet and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
+- Placed by: moves 24 to 28 are the confrontation (B-1004), only move 24, squad is written, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
 - Rulings: B-0993, B-0994, B-0995, B-0996, B-0999, B-1000, B-1004
 - Part of it, off the page: Tess Whitford, Chief John Whitford, The marchers, Caledonia Police (CCPD)
 

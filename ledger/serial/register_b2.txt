@@ -589,3 +589,9 @@ penthouseroof|420|The roof of Ahdia's penthouse||
 brutes|190|Brutes, Kain's oversized clones (not the Tanks of Book 1)||Brute/Brutes
 headkain|190|The head Kain at the courthouse: a Brute with his mental faculties||head Kain
 brutemaking|610|How the Brutes are made: genetic modification, steroids, short-term gain||
+leahseat|350|Leah's empty seat in the MCC||
+tessgloves|340|Tess's gloves, which she can't do up herself||
+countsix|710|Ruth counts the squad: "Six," with Leah counted||
+courtledge|440|The ledge over the courthouse doors||
+acrossroof|420|The tallest roof across the road from the courthouse||
+camerasoff|710|Kain has the cameras turned off, so the country stops seeing||
