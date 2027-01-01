@@ -392,3 +392,5 @@ Learn: the flag can be given a body for a stretch of the game when Joe says so; 
 
 Joe (Jan 1, 10:39 AM, B-0994): One of the villains, maybe Whitford, says, probably to Gloom Girl (masked), "Why are you so concerned with these political terrorists (the protesters)? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl replies, "We can, sure. But look around. . . dad." Unmasks to him. "There's no place than here. No better time than now." [dramatic thing happens to follow].
 Learn: the one unmasking in the ending is Joe's own, Tess to her father, by her choice and in her words. Nobody else is to add to it or build others off it.
+
+Joe (Jan 1, 10:41 AM, B-0995): "Whitford's appearance is with force (Caledonia cops and the national guard), all the unethical weapons authorized by SecDef to use against the civilian population, jets flying overhead loudly."
