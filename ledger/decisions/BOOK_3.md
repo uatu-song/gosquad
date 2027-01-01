@@ -2291,3 +2291,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Joe's maybe: the loss isn't an instant one. Tess unmasking herself gave Kain everything they needed to win the election, months later. The thread told Joe it works: her unmasking is the catastrophic last squad move, and Whitford, who delivers the win, is the one she unmasks to.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-KAIN, ARCS:CHR-WHITFORD; amends B-0997
+
+## 2027-01-01: the loss: grace shown, and they vote for Kain anyway (B-0999)
+
+**Joe, verbatim:** "The people are saved but what it cost are all those cops and Kain followers still not learning their lesson despite the eminent grace and empathy they were shown. They still vote in numbers for Kain. The whole country was watching Caledonia."
+
+**Ruled:** The people are saved. What it cost: all those cops and Kain followers still don't learn their lesson despite the eminent grace and empathy they were shown. They still vote in numbers for Kain. The whole country was watching Caledonia.
+
+**Filed:** book-level; amends B-0998
