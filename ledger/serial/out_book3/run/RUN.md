@@ -852,6 +852,8 @@ Story time T5.2920.070 (provisional, not on the timeline). Cleared: quality boar
 | 100-76.3.p10.600.022 | The Secretary of Defense | Acts | asks him if he could march on a foot that felt like that; no, Reed says | 100-73 Reed, Kain's aide |
 | 100-73.3.p10.230.002 | Reed, Kain's aide | Body | no mark on his hand, and it's still burning |  |
 | 100-76.3.p10.500.008 | The Secretary of Defense | Relationship | asks about the pain as a use for it | 100-73 Reed, Kain's aide |
+| 340-10.3.p10.610.001 | Kain's rings | Used | raps the tank with it: "Enough." | 195-P4 Eidolon |
+| 340-10.3.p10.100.001 | Kain's rings | On the page | turned half a turn before "Go ahead" | 100-76 The Secretary of Defense |
 
 ## Move 11, squad: cleared, not ratified
 
@@ -1135,8 +1137,9 @@ Story time T5.2920.099 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-23.3.p13.600.015 | Harding Kain | Acts | "Now it's a lot. They can go home." | 100-P2 Leta Owolowo |
 | 190-P31.3.p13.600.002 | The people Leta brings to the courthouse steps | Acts | don't go home | 100-23 Harding Kain |
 | 100-23.3.p13.600.016 | Harding Kain | Acts | has the engine turned off and sits looking at the gap; one isn't plenty any more | 410-P29 The church hall where Leta thanks the marchers |
-| 340-10.3.p13.100.001 | Kain's rings | On the page | the signet starts to turn on his finger | 100-23 Harding Kain |
+| 340-10.3.p13.100.002 | Kain's rings | On the page | the signet starts to turn on his finger | 100-23 Harding Kain |
 | 100-23.3.p13.500.007 | Harding Kain | Relationship | has her place knocked down in front of her | 100-P2 Leta Owolowo |
+| 340-10.3.p13.100.003 | Kain's rings | On the page | the signet starts to turn on his finger | 100-23 Harding Kain |
 
 ## Move 14, squad: cleared, not ratified
 
@@ -1895,6 +1898,7 @@ Story time T5.2930.020 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to
 | 330-P41.3.b19.100.002 | Whitford's list of who was in the line | On the page | still on the seat next to him, face down | 100-32 Chief John Whitford |
 | 250-P8.3.b19.100.002 | Leta's bullhorn | On the page | on top of the list | 100-32 Chief John Whitford |
 | 350-P39.3.b19.100.002 | The parachute Eidolon's pod came down on | On the page | gone from the lot after dark; who took it isn't shown | 410-P29 The church hall where Leta thanks the marchers |
+| 340-10.3.b19.610.002 | Kain's rings | Used | raps the radio with it: "Enough." | 195-P4 Eidolon |
 
 ## Move 20, squad: ratified
 
@@ -2167,7 +2171,7 @@ Story time T5.2950.020 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to
 | 100-P61.3.b22.100.002 | The soldier whose body Eidolon is put in, a dispensable grunt | On the page | breathes out white, like anybody's on a cold night, and his hand closes | 100-12 Ahdia Bacchus |
 | 195-P6.3.b22.100.007 | Eidolon as a mist, what FAERIS can detect | On the page | then the next breath's black, and there's less of it | 195-P4 Eidolon |
 | 195-P4.3.b22.600.018 | Eidolon | Acts | comes and stands between him and the door | 100-23 Harding Kain |
-| 340-P20.3.b22.610.001 | Kain's ring, rapped for Eidolon | Used | brings it down on the rail: "Enough." | 195-P4 Eidolon |
+| 340-10.3.b22.610.003 | Kain's rings | Used | brings it down on the rail: "Enough." | 195-P4 Eidolon |
 | 195-P4.3.b22.600.019 | Eidolon | Acts | stops, and doesn't go back | 100-23 Harding Kain |
 | 100-23.3.b22.620.047 | Harding Kain | Knows | Eidolon isn't where he had him locked up, and doesn't do what he's told | 195-P4 Eidolon |
 | 710-7.3.b22.100.002 | Freezing time costs Ahdia something | On the page | she's down on the roof | 100-12 Ahdia Bacchus |

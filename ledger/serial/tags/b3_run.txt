@@ -1248,7 +1248,7 @@ ratified 43 | T5.2950.020 | By Joe on 2027-01-01 ("Yes to all pending", B-0964),
 43.5 gruntsoldier on | breathes out white, like anybody's on a cold night, and his hand closes | ahdia
 43.5 eidolonmist on | then the next breath's black, and there's less of it | eidolon
 43.5 eidolon act | comes and stands between him and the door | kain
-43.5 kainring use | brings it down on the rail: "Enough." | eidolon
+43.5 rings use | brings it down on the rail: "Enough." | eidolon
 43.5 eidolon act | stops, and doesn't go back | kain
 43.5 kain know | Eidolon isn't where he had him locked up, and doesn't do what he's told | eidolon
 43.6 powercost on | she's down on the roof | ahdia
@@ -1361,3 +1361,7 @@ cleared 45 | T5.2960.010 | not seen by Joe in this version, and not ratified; Ko
 45.13 ruth act | walks away with her middle finger up over her shoulder (B-0969) | kain
 45.13 squad on | he calls her one of them, and gives no proof | kain
 37.6 stepsoldman act | tells her about something that went straight up last night | ruth
+20.4 rings use | raps the tank with it: "Enough." | eidolon
+20.7 rings on | turned half a turn before "Go ahead" | secdef
+26.7 rings on | the signet starts to turn on his finger | kain
+38.8 rings use | raps the radio with it: "Enough." | eidolon

@@ -760,6 +760,8 @@ code	thing	concept	source	what	with
 100-76.3.p10.600.022	The Secretary of Defense	Acts	RUN move 10, villains, sentence 8	asks him if he could march on a foot that felt like that; no, Reed says	100-73 Reed, Kain's aide
 100-73.3.p10.230.002	Reed, Kain's aide	Body	RUN move 10, villains, sentence 8	no mark on his hand, and it's still burning	
 100-76.3.p10.500.008	The Secretary of Defense	Relationship	RUN move 10, villains, sentence 8	asks about the pain as a use for it	100-73 Reed, Kain's aide
+340-10.3.p10.610.001	Kain's rings	Used	RUN move 10, villains, sentence 4	raps the tank with it: "Enough."	195-P4 Eidolon
+340-10.3.p10.100.001	Kain's rings	On the page	RUN move 10, villains, sentence 7	turned half a turn before "Go ahead"	100-76 The Secretary of Defense
 100-23.3.p10.620.001	Harding Kain	Knows	RUN move 10, villains, sentence 1	A few nights after the fence, late, in the burned lab under the TRIOMF building. The Secretary has worked out whom to ask. Every week the city got worse, Kain did better. Kain makes him ask twice. The Secretary comes down carrying a fire extinguisher, and stands it by the elevator. Nobody mentions it.	
 100-76.3.p10.620.028	The Secretary of Defense	Knows	RUN move 10, villains, sentence 1	A few nights after the fence, late, in the burned lab under the TRIOMF building. The Secretary has worked out whom to ask. Every week the city got worse, Kain did better. Kain makes him ask twice. The Secretary comes down carrying a fire extinguisher, and stands it by the elevator. Nobody mentions it.	
 100-23.3.p10.620.002	Harding Kain	Knows	RUN move 10, villains, sentence 2	The Secretary lays down his page of emergency calls. They climb all day, drop once in the evening, climb again, and late that night they stop. Kain lays his poll numbers beside it. They go flat the same night. "It was a gift," Kain says. "It broke." He doesn't say who gave it.	
@@ -999,8 +1001,9 @@ code	thing	concept	source	what	with
 100-23.3.p13.600.015	Harding Kain	Acts	RUN move 13, villains, sentence 7	"Now it's a lot. They can go home."	100-P2 Leta Owolowo
 190-P31.3.p13.600.002	The people Leta brings to the courthouse steps	Acts	RUN move 13, villains, sentence 7	don't go home	100-23 Harding Kain
 100-23.3.p13.600.016	Harding Kain	Acts	RUN move 13, villains, sentence 7	has the engine turned off and sits looking at the gap; one isn't plenty any more	410-P29 The church hall where Leta thanks the marchers
-340-10.3.p13.100.001	Kain's rings	On the page	RUN move 13, villains, sentence 7	the signet starts to turn on his finger	100-23 Harding Kain
+340-10.3.p13.100.002	Kain's rings	On the page	RUN move 13, villains, sentence 7	the signet starts to turn on his finger	100-23 Harding Kain
 100-23.3.p13.500.007	Harding Kain	Relationship	RUN move 13, villains, sentence 7	has her place knocked down in front of her	100-P2 Leta Owolowo
+340-10.3.p13.100.003	Kain's rings	On the page	RUN move 13, villains, sentence 7	the signet starts to turn on his finger	100-23 Harding Kain
 100-23.3.p13.620.019	Harding Kain	Knows	RUN move 13, villains, sentence 1	The morning after Tess and Leta make up. Whitford lets Kain out of the cell. Before breakfast Kain pays the owner of the church hall three times what it's worth. In his office, the phone with no line in it rings. "You lost a vessel. You are still here." "One of them makes the crowd calm. That is no use. The rest will get up again." "One's plenty," says Kain. "Do not stop at one."	
 195-8.3.p13.620.001	Bellatrix	Knows	RUN move 13, villains, sentence 1	The morning after Tess and Leta make up. Whitford lets Kain out of the cell. Before breakfast Kain pays the owner of the church hall three times what it's worth. In his office, the phone with no line in it rings. "You lost a vessel. You are still here." "One of them makes the crowd calm. That is no use. The rest will get up again." "One's plenty," says Kain. "Do not stop at one."	
 100-23.3.p13.620.020	Harding Kain	Knows	RUN move 13, villains, sentence 2	Late morning. Leah is pouring coffee in the hall. Reed knocks, one hand bandaged. "Mr. Kain owns the building now. Would you all step outside, please?" They have until noon. "Go home, or come stand with me," says Leta. Reed thanks each of them at the door. Two police cars sit at the end of the street, and nobody gets out.	
@@ -1762,6 +1765,7 @@ code	thing	concept	source	what	with
 330-P41.3.b19.100.002	Whitford's list of who was in the line	On the page	RUN move 19, villains, sentence 9	still on the seat next to him, face down	100-32 Chief John Whitford
 250-P8.3.b19.100.002	Leta's bullhorn	On the page	RUN move 19, villains, sentence 9	on top of the list	100-32 Chief John Whitford
 350-P39.3.b19.100.002	The parachute Eidolon's pod came down on	On the page	RUN move 19, villains, sentence 10	gone from the lot after dark; who took it isn't shown	410-P29 The church hall where Leta thanks the marchers
+340-10.3.b19.610.002	Kain's rings	Used	RUN move 19, villains, sentence 8	raps the radio with it: "Enough."	195-P4 Eidolon
 100-32.3.b19.620.039	Chief John Whitford	Knows	RUN move 19, villains, sentence 1	Whitford watches his daughter on the courthouse steps. "She's my girlfriend." He rings her. He gets her recorded voice, and hangs up before the tone.	
 100-32.3.b19.620.040	Chief John Whitford	Knows	RUN move 19, villains, sentence 2	The list of who was in the line is in his car, face down. He'd have to say he heard two shots, and let the news say nobody fired, and that the woman with the bullhorn was his daughter's. He tells himself there'll be a review.	
 100-23.3.b19.620.038	Harding Kain	Knows	RUN move 19, villains, sentence 3	"Ask him what he needs," says Kain, about Webb. "Don't tell John."	
@@ -1975,7 +1979,7 @@ code	thing	concept	source	what	with
 100-P61.3.b22.100.002	The soldier whose body Eidolon is put in, a dispensable grunt	On the page	RUN move 22, squad, sentence 5	breathes out white, like anybody's on a cold night, and his hand closes	100-12 Ahdia Bacchus
 195-P6.3.b22.100.007	Eidolon as a mist, what FAERIS can detect	On the page	RUN move 22, squad, sentence 5	then the next breath's black, and there's less of it	195-P4 Eidolon
 195-P4.3.b22.600.018	Eidolon	Acts	RUN move 22, squad, sentence 5	comes and stands between him and the door	100-23 Harding Kain
-340-P20.3.b22.610.001	Kain's ring, rapped for Eidolon	Used	RUN move 22, squad, sentence 5	brings it down on the rail: "Enough."	195-P4 Eidolon
+340-10.3.b22.610.003	Kain's rings	Used	RUN move 22, squad, sentence 5	brings it down on the rail: "Enough."	195-P4 Eidolon
 195-P4.3.b22.600.019	Eidolon	Acts	RUN move 22, squad, sentence 5	stops, and doesn't go back	100-23 Harding Kain
 100-23.3.b22.620.047	Harding Kain	Knows	RUN move 22, squad, sentence 5	Eidolon isn't where he had him locked up, and doesn't do what he's told	195-P4 Eidolon
 710-7.3.b22.100.002	Freezing time costs Ahdia something	On the page	RUN move 22, squad, sentence 6	she's down on the roof	100-12 Ahdia Bacchus

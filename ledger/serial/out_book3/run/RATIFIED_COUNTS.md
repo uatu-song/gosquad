@@ -128,13 +128,13 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 340-5 | The squad's masks | 3 | 3 |  |  |  |  |  |  |  |  |  |
+| 340-10 | Kain's rings | 2 |  |  |  |  | 2 |  |  |  |  |  |
 | 340-47 | Leah's skating pads | 2 | 1 |  |  |  | 1 |  |  |  |  |  |
 | 340-P15 | Leta's sleeve | 3 | 3 |  |  |  |  |  |  |  |  |  |
 | 340-P16 | The coat Korede puts over Leta | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 340-P17 | The vest with WEBB on it | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 340-P18 | The soldier's boots, with a number and no name | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 340-P19 | Webb's uniform | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 340-P20 | Kain's ring, rapped for Eidolon | 1 |  |  |  |  | 1 |  |  |  |  |  |
 | 340-P21 | The hair tie on Tess's wrist, not hers | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 350

@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (13)
+## Rulings (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,7 +18,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-66.3.r00.900.010 | B-0902, changed in part by B-0903 | Ruled | Involve the NPC officers too (asked Joe: CADENS's, like Mack?) | Director Harriet Bourn, Colonel Bentley Mack, CADENS, CADENS operatives by codename |
 | 100-66.3.r00.900.011 | B-0935, changed in part by B-0936 | Ruled | The interface Ryu invented (Book 2) is part of Eidolon's new body, so he now speaks. It is shocking, not least that the Secretary of Defense got the tech. IDEA, 'maybe': the interface is what Ryu and Bourn lose (their piece is taken at move 14, villains), and that results in this. | Eidolon, Director Harriet Bourn, The Secretary of Defense, The interface Ryu builds to Eidolon (held), Eidolon speaks, through Ryu's interface, Eidolon's new body in Book 3, a Frankenstein of tech and biology |
 | 100-66.3.r00.900.012 | B-0936 | Ruled | SET: what Ryu and Bourn lose at move 14, villains is Ryu's interface. The Secretary of Defense gets the tech, and it is used so that Eidolon speaks. Also Joe on his own 'maybe': he is asking whether it works; answer that. | Eidolon, Director Harriet Bourn, The Secretary of Defense, The Secretary gets Ryu's interface, and Ryu and Bourn lose it, Eidolon speaks, through Ryu's interface, The interface Ryu builds to Eidolon (held) |
-| 100-66.3.r00.900.013 | B-0980, whose idea it is a maybe | Ruled | Eidolon is Kain's biggest weapon until the Exile Island all-screens stream (B-0168). Joe imagines the stream as Ryu's idea, maybe with Jericho's influence, maybe with Bourn's enabling: a last minute idea in a desperate moment. The three names are Joe's 'I imagine' and 'maybe', not settled. | Eidolon, Harding Kain, Dr. Jericho, Director Harriet Bourn, Korede's phone and stream, Exile Island, The Exile Island show streamed on every screen, which neutralizes Eidolon |
+| 100-66.3.r00.900.013 | B-0980, whose idea it is a maybe | Ruled | Eidolon is Kain's biggest weapon until the Exile Island all-screens stream (B-0168). Joe imagines the stream as Ryu's idea, maybe with Jericho's influence, maybe with Bourn's enabling: a last minute idea in a desperate moment. The three names are Joe's 'I imagine' and 'maybe', not settled. | Eidolon, Harding Kain, Dr. Jericho, Director Harriet Bourn, Exile Island, The Exile Island show streamed on every screen, which neutralizes Eidolon |
+| 100-66.3.r00.900.014 | B-0981, for now | Ruled | For now, Ryu's interface is what allows Eidolon to communicate (B-0935). 'For now' sits against B-0979: later in the series he grows articulate. | Eidolon, The interface Ryu builds to Eidolon (held), Eidolon speaks, through Ryu's interface, Eidolon becomes more and more articulate across the books |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 288 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 289 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -25,7 +25,7 @@
 | 100-32 | Chief John Whitford | 16 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 16 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
-| 100-66 | Dr. Ryu Matsuda | 13 | 1 | 8 |
+| 100-66 | Dr. Ryu Matsuda | 14 | 1 | 8 |
 | 100-73 | Reed, Kain's aide | 2 |  |  |
 | 100-76 | The Secretary of Defense | 20 |  | 1 |
 | 100-P1 | Korede Owolowo | 21 | 4 | 6 |
@@ -66,7 +66,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 6 |  | 41 |
-| 195-P4 | Eidolon | 36 | 8 | 25 |
+| 195-P4 | Eidolon | 37 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -106,7 +106,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 250-P4 | The penthouse TV | 1 |  |  |
-| 250-P15 | The interface Ryu builds to Eidolon (held) | 2 |  |  |
+| 250-P15 | The interface Ryu builds to Eidolon (held) | 3 |  |  |
 | 250-P16 | The remote regulator that shackles Eidolon | 6 |  |  |
 
 ## 260 Tech: other devices
@@ -131,7 +131,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 330-P1 | Korede's phone and stream | 4 |  |  |
+| 330-P1 | Korede's phone and stream | 3 |  |  |
 | 330-P40 | The picture of Webb's face after Tess beats him | 1 |  |  |
 
 ## 340 Props: clothing and worn items
@@ -267,7 +267,7 @@
 | 710-P165 | The power vacuums left by the missing dictators | 1 |  |  |
 | 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 4 |  |  |
 | 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 4 |  |  |
-| 710-P169 | Eidolon speaks, through Ryu's interface | 2 |  | 1 |
+| 710-P169 | Eidolon speaks, through Ryu's interface | 3 |  | 1 |
 | 710-P170 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | 1 |  |  |
 | 710-P172 | Go Squad arrive at the march in style | 3 |  |  |
 | 710-P173 | Moves 15 to 18 run as one unbroken night | 8 |  |  |
@@ -281,6 +281,7 @@
 | 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 2 |  |  |
 | 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 1 |  |  |
 | 710-P184 | Kain politicking, with Reed as his campaign manager (for the treatment polish) | 1 |  |  |
+| 710-P185 | Eidolon becomes more and more articulate across the books | 1 |  | 1 |
 | 710-P186 | The Exile Island show streamed on every screen, which neutralizes Eidolon | 1 |  | 1 |
 
 ## 720 Story: secrets
@@ -624,6 +625,7 @@
 - B-0977: Any humanity in that body is the soldier's, the one they did this to, never Eidolon's. Ben started it with "Who's your sergeant, son?" (move 17, villains), and that could cause the slightest crack in the Eidolon possession.
 - B-0978: The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped. Changes the part of B-0865 and B-0867 that says Kain doesn't control what was revived: he didn't at the revival, and now has a way.
 - B-0980: Eidolon is Kain's biggest weapon until the Exile Island all-screens stream (B-0168). Joe imagines the stream as Ryu's idea, maybe with Jericho's influence, maybe with Bourn's enabling: a last minute idea in a desperate moment. The three names are Joe's 'I imagine' and 'maybe', not settled.
+- B-0981: For now, Ryu's interface is what allows Eidolon to communicate (B-0935). 'For now' sits against B-0979: later in the series he grows articulate.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

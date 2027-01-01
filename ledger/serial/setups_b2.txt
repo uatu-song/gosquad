@@ -1110,6 +1110,7 @@ N Move 22, squad, straight after the visit to Kain (B-0960); written and ratifie
 = eidolonspeaks
 J B-0935 "The interface Ryu invented also being used so that Eidolon now speaks"
 J B-0936 "no, make it happen"
+J B-0981 "For now, the interface allows Eidolon to communicate"
 S* B-0648 is what gets through to him
 S* B-0936@3 The Secretary of Defense gets the tech
 P* B-0935@3 so he now speaks
@@ -1173,7 +1174,7 @@ N Joe's idea, worded as one ("If anything", "could"). Any humanity in that body 
 = eidolonspeech
 J B-0979 "Eidolon will become more and more articulate"
 S* B-0979 more and more articulate
-N For the whole series, across several books of growth, ending in "the eloquence from extradimensional awareness and wisdom". In Book 3 he first speaks through Ryu's interface. Joe's sentence says "they"; the codex keeps "he", per Joe's own later ruling on the body.
+N For the whole series, across several books of growth, ending in "the eloquence from extradimensional awareness and wisdom". For now, in Book 3, Ryu's interface is what lets him communicate (B-0981). Joe's sentence says "they"; the codex keeps "he", per Joe's own later ruling on the body.
 = allscreens
 J B-0980 "Last minute idea in a desperate moment."
 S B-0980@3 a last minute idea in a desperate moment
