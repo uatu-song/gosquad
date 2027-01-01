@@ -10,7 +10,7 @@ Charisma low (-6). Cost low (-6). Nerve high (+4). Timing high (+4). Notice a li
 
 ## The story reading
 - **Want:** the Secretary wants a hold in Caledonia that will still be there when Kain takes over.
-- **Where and when:** his new oversight office inside police headquarters, after hours, weeks before the present administration leaves.
+- **Where and when:** his new oversight office inside police headquarters, after hours.
 - **Does:** he picks up a person: the police lieutenant whose whole shift was pulled off the convention hall one afternoon, hours before Geneva Windrow was shot there. The Secretary sits with him, never gives his name and never mentions the shift. He remarks that men who retire angry get forgotten, and men with something on file get looked after. The lieutenant raises that day himself. The next morning a staffer takes his sworn statement that the order came from the chief's office, seals it, and arranges a desk for him behind the federal guards, as liaison to the police. The Secretary's name is on none of it.
 - **Why, when it hurts Whitford first:** Kain's foundation booked the hall and his guards stood where the police should have been, so the Secretary thinks Kain can't let the pulled shift be opened either. He tells himself it is safer with him than with anyone else. He hasn't asked himself whether he would use it.
 - **Nerve, high:** he goes in person, face showing, to a man who could walk straight upstairs to Whitford. All the man could report is a talk about retirement.
