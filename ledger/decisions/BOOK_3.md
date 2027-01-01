@@ -2331,3 +2331,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Election day is a few months after the last confrontation. The exact length doesn't matter.
 
 **Filed:** book-level; amends B-0998
+
+## 2027-01-01: move 24, squad is the start of the final confrontation (B-1004)
+
+**Joe, verbatim:** "I mean, it's all part of the final confrontation, just the start of it"
+
+**Ruled:** Asked whether they are still in the final confrontation at move 24, squad: it's all part of the final confrontation, just the start of it. So moves 24 to 28 are one confrontation, at the march, and move 24, squad opens it.
+
+**Filed:** book-level; amends B-0993
