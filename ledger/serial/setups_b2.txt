@@ -1277,3 +1277,8 @@ J B-1007 "could only manage basic protections, nothing that's impervious"
 S* B-0188 The Go Squad are not immune or resistant to Eidolon
 P* B-1007@3 The team game planned for Eidolon's blanket
 N What the protections are isn't said, and no half shows the planning. No move set.
+= kaininvites
+J B-1008 "He's inviting his supporters from across the country. Inciting a riot."
+S* B-0289 Kain runs for president as an independent
+P* B-1008@3 inviting his supporters from across the country
+N At move 24, squad, the start of the final confrontation. "Jan. 6 style" is Joe's. No half has shown the invitation yet.

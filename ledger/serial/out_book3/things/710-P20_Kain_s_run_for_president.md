@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (5)
+## Rulings (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,3 +11,4 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 710-P20.3.r00.900.003 | B-0998, changed in part by B-1003, a maybe | Ruled | Joe's maybe: the loss isn't an instant one. Tess unmasking herself gave Kain everything they needed to win the election, months later. The thread told Joe it works: her unmasking is the catastrophic last squad move, and Whitford, who delivers the win, is the one she unmasks to. | Tess Whitford, Harding Kain, Chief John Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The election, Event: The election: Kain wins it, Kain wins the election: the loss in Book 3, Gloom Girl unmasks to her father: "look around. . . dad." |
 | 710-P20.3.r00.900.004 | B-0999, changed in part by B-1000 | Ruled | The people are saved. What it cost: all those cops and Kain followers still don't learn their lesson despite the eminent grace and empathy they were shown. They still vote in numbers for Kain. The whole country was watching Caledonia. | Caledonia, Harding Kain, THE POLICE, everything, Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved, Event: The election: Kain wins it, Kain wins the election: the loss in Book 3, Caledonia Police (CCPD), Kain's followers on the courthouse steps, The marchers |
 | 710-P20.3.r00.900.005 | B-1003 | Ruled | Election day is a few months after the last confrontation. The exact length doesn't matter. | The election, Event: The election: Kain wins it, Kain wins the election: the loss in Book 3 |
+| 710-P20.3.r00.900.006 | B-1008 | Ruled | At the start of the final confrontation Kain is inviting his supporters from across the country and inciting a riot, January 6 style. This replaces the stewards' line where he waits for the march to do something ugly first. | Harding Kain, The march, Kain calls supporters in from across the country and incites a riot, Kain's supporters from across the country, The final confrontation: moves 24 to 28, at the march |

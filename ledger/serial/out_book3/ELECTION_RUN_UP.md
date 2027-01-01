@@ -1,6 +1,6 @@
 # The run-up to the election, Book 3
 
-Moves 1 to 23 as written so far, then the rulings with no move yet. Joe, B-0997: "The march to election day needs to be tracked from the start to end."
+Moves 1 to 23 as written so far, then the rulings that aren't in a written half yet. Joe, B-0997: "The march to election day needs to be tracked from the start to end."
 
 ## Where it stands
 
@@ -79,11 +79,12 @@ Moves 1 to 23 as written so far, then the rulings with no move yet. Joe, B-0997:
 | Move 23, squad | the same morning, from when it starts to get light till a bit after seven. | Kain in public | Kain puts Webb in front of the cameras at the courthouse, before a crowd of Kain's own people. It goes wrong. "There are eleven cameras" "There's a woman halfway down in one of his hats" | none | ratified |
 | Move 23, villains | a few minutes later. Then Korede's stream, and the march. | Kain in public | Kain tells the crowd Webb shot Leta and "So what?" It was recorded, and it goes out on Korede's stream. "He shot her. So what? She kept this city up every night. And last night you slept." | none | ratified |
 
-## Ruled, no move yet
+## Ruled, not in a written half yet
 
 - One or two scenes of Kain campaigning, with Reed as campaign manager, and anti Go Squad propaganda. He may be in and out of Caledonia, because it's a national race. For the treatment polish. (B-0976)
 - Eidolon's final rage fear falls on the marchers who stay. Kain thinks it'll help the polling numbers. (B-0985)
 - Kain no longer wants the voters who can't be converted dead. Eidolon is to make them mindless. (B-0986)
+- At the start of the last confrontation (move 24, squad, not written yet) Kain invites supporters from across the country and incites a riot, "Jan. 6 style." (B-1008)
 - Whitford delivers the win to Kain. (B-0779)
 - The loss is the election results. (B-0997)
 - A maybe of Joe's: Tess unmasking herself gives Kain everything needed to win. (B-0998)

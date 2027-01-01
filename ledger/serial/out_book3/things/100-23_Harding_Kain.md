@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (50)
+## Rulings (51)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -55,7 +55,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-23.3.r00.900.047 | B-1000 | Ruled | Caledonia knows what happened. The rest of the country are subject to Kain's propaganda about what happened. | Caledonia, Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved, The marchers, Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version, Kain wins the election: the loss in Book 3 |
 | 100-23.3.r00.900.048 | B-1005 | Ruled | Not the ring. At move 24, squad Tess takes something else of Kain's; it can even be his attention, or something to distract him. Kain keeps the ring. | Tess Whitford, Kain's rings, Tess takes something of Kain's that isn't the ring (move 24, squad), The final confrontation: moves 24 to 28, at the march |
 | 100-23.3.r00.900.049 | B-1006, changed in part by B-1007 | Ruled | In the final confrontation Eidolon blankets the city in fear and pain. Kain is in it too, bleeding from his nose and eyes, but standing unperturbed, because he is a clone, and this clone he made specifically without pain receptors. | Eidolon, Kain has copies of himself, The Kain clone made without pain receptors, Eidolon blankets the city in fear and pain, Eidolon feeds on pain as well as fear, and inflicts it, The final confrontation: moves 24 to 28, at the march, Eidolon's final rage fear, on the march that persists |
-| 100-23.3.r00.900.050 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
+| 100-23.3.r00.900.050 | B-1008 | Ruled | At the start of the final confrontation Kain is inviting his supporters from across the country and inciting a riot, January 6 style. This replaces the stewards' line where he waits for the march to do something ugly first. | The march, Kain calls supporters in from across the country and incites a riot, Kain's supporters from across the country, Kain's run for president, The final confrontation: moves 24 to 28, at the march |
+| 100-23.3.r00.900.051 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

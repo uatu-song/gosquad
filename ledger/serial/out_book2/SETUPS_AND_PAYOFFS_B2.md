@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 2 so far
 
-190 setups. Joe's own: 156. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
+191 setups. Joe's own: 157. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
@@ -8,7 +8,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 |---|---|---|---|---|
 | No payoff yet | 23 |  | 7 | 30 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
-| Pays off in a later book | 54 |  | 1 | 55 |
+| Pays off in a later book | 55 |  | 1 | 56 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -19,7 +19,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (156)
+## Joe's own (157)
 
 ### No payoff yet (23)
 
@@ -94,7 +94,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P146 The squad's powers come back at the truck, and they think it is Ahdia | "they suddenly have all their powers and they say "Ahdia, it's her, she's back!"" (B-0660) | **ruling B-0660** "the squad's powers depending on Ahdia"<br>**ruling B-0660** "Ruth's realization that together they are unbeatable" | **ruling B-0843** "the squad are finally talking about the truck night" [Book 3] | **ruling B-0660** "the coordinated stop"<br>**ruling B-0660** "the joy that turns when Ruth finds Ahdia out cold in front of the island show" | No beat. It is Ahdia Prime, and nobody sees her. |
 | 710-P147 Korede's stream is why Tess kills the cameras | "no videos. Tess kills every camera" (B-0669)<br>Joe's answer: "agree" (B-0671) | **ruling B-0671** "Korede's million views" | **ruling B-0669** "Tess cuts the cameras at the arena"<br>**ruling B-0808** "Tess reminds them she blinded all the cameras" [Book 3] | **ruling B-0669** "the unmasking at 31 to 32 leaves no record" | Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking. |
 
-### Pays off in a later book (54)
+### Pays off in a later book (55)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -152,6 +152,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P199 Eidolon blankets the city in fear and pain | "The fear and pain that Eidolon blankets the city in." (B-1006) | **ruling B-0985** "victims of Eidolon's final rage fear" [Book 3] |  | **ruling B-1006** "Eidolon blankets the city in fear and pain" [Book 3] | In the final confrontation. No move set. |
 | 190-P46 The Kain clone made without pain receptors | "this clone he made specifically without pain receptors" (B-1006) | **ruling B-0888** "it is a clone" [Book 3]<br>**ruling B-0900** "another clone" [Book 3] |  | **ruling B-1006** "standing unperturbed, because he is a clone" [Book 3] | Joe's words. No half has shown Kain making this clone, and no move is set. |
 | 220-P12 The squad's basic protections against Eidolon's fear and pain, none of them impervious | "could only manage basic protections, nothing that's impervious" (B-1007) | **ruling B-0188** "The Go Squad are not immune or resistant to Eidolon" |  | **ruling B-1007** "The team game planned for Eidolon's blanket" [Book 3] | What the protections are isn't said, and no half shows the planning. No move set. |
+| 710-P200 Kain calls supporters in from across the country and incites a riot | "He's inviting his supporters from across the country. Inciting a riot." (B-1008) | **ruling B-0289** "Kain runs for president as an independent" |  | **ruling B-1008** "inviting his supporters from across the country" [Book 3] | At move 24, squad, the start of the final confrontation. "Jan. 6 style" is Joe's. No half has shown the invitation yet. |
 
 ### Pays off in a first-draft beat that was only holding a place (5)
 
