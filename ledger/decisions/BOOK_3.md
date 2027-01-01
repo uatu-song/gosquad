@@ -1961,3 +1961,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Yes to all pending: Eidolon's recall placed at the hall just after Leah goes down (he goes straight up and flies to TRIOMF); move 19, villains; moves 20, 21 and 22, both halves, as written (halves 38 to 44), including the changed beats in 36 and 37.
 
 **Filed:** book-level; amends B-0963
+
+## 2027-01-01: move 23, squad: how its setting is reached (B-0965)
+
+**Joe, verbatim:** "Kain chooses next"
+
+**Ruled:** Kain's steward picks what Kain does next, and that sets where Tess's move 23 happens. Joe confirmed that reading with "Yes" (8:49 AM).
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-TESS
