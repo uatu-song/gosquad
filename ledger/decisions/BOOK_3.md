@@ -1417,3 +1417,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Each character's steward is to be its own individual lasting thread, not a throwaway agent; this is what Joe meant from the start
 
 **Filed:** book-level
+
+## 2026-12-31: move 13, villains: Kain's retaliation (B-0896)
+
+**Joe, verbatim:** "that's a good idea. It's appalling. tell them good job"
+
+**Ruled:** Kain's answer to Bourn is the Kain steward's idea, taken by Joe: he buys Leta's church hall before breakfast and has a machine through its front wall by noon, in daylight, after his man asks everyone to step outside; nobody is hurt
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-LETA
