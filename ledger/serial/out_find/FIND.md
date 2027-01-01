@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2431 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2432 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -986,6 +986,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Hong Kong action movies |  | 740-88 | book1/things/740-88_Hong_Kong_action_movies.md |
 | Hope and what sustains it |  | 810-3 | book1/things/810-3_Hope_and_what_sustains_it.md; book2/things/810-3_Hope_and_what_sustains_it.md |
 | How Bellatrix has access to Kain | phone with no line, Bellatrix's phone, how Bellatrix talks to Kain | 720-P46 | book2/things/720-P46_How_Bellatrix_has_access_to_Kain.md; book3/things/720-P46_How_Bellatrix_has_access_to_Kain.md |
+| How Bellatrix perceives time: "By what future?" | sees the future, By what future, time perception, nonlinear time | 730-P22 | book3/things/730-P22_How_Bellatrix_perceives_time_By_what_future.md |
 | How Caledonia is policed |  | 730-1 | book1/things/730-1_How_Caledonia_is_policed.md |
 | How Jericho knows about Eidolon | for how he knows | 720-P24 | book2/things/720-P24_How_Jericho_knows_about_Eidolon.md |
 | How the Brutes are made: genetic modification, steroids, short-term gain |  | 610-P6 | book3/things/610-P6_How_the_Brutes_are_made_genetic_modification_stero.md; book3/run/RUN.md |

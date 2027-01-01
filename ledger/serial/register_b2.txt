@@ -625,3 +625,4 @@ policekneel|710|The police on their knees, and nobody's told them to||
 kainpicture|710|Kain's picture for the country: the police on their knees and the crowd with the guns, cut a minute before they're put down||
 letaunflattering|330|The unflattering picture of Leta that goes with the headline||
 cr8|230|CR-8, Ryu's improvement on CR-7||CR-8
+bellatrixtime|730|How Bellatrix perceives time: "By what future?"||

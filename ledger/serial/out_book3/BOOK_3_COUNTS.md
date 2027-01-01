@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 350 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 351 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 28, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -50,7 +50,7 @@
 | 180-4 | TRIOMF and what Kain runs through it, everything | 16 |  | 3 |
 | 180-5 | Regular police officers | 25 |  |  |
 | 180-10 | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | 1 |  |  |
-| 180-12 | Cosmic beings | 17 |  |  |
+| 180-12 | Cosmic beings | 18 |  |  |
 | 180-13 | Kain's copies | 9 |  |  |
 
 ## 190 Groups with no countable members (crowds, squads of police)
@@ -75,7 +75,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 17 | 1 | 41 |
+| 195-8 | Bellatrix | 18 | 1 | 41 |
 | 195-P4 | Eidolon | 49 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
@@ -347,7 +347,7 @@
 | 710-P212 | Ryu's drones take the weapons and give them to the people, and every one burns out: no drones and no translocating after | 1 |  |  |
 | 710-P213 | Diana's line, the last of Book 3: "Don't do that. Trust." | 1 |  |  |
 | 710-P216 | Whitford's speech to Gloom Girl: "You can go home. Right now!" | 1 |  |  |
-| 710-P220 | The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3, the night Leta dies) | 6 |  |  |
+| 710-P220 | The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3, the night Leta dies) | 7 |  |  |
 
 ## 720 Story: secrets
 
@@ -365,7 +365,7 @@
 | 720-P48 | The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md) | 4 |  | 4 |
 | 720-P49 | One consciousness, not split: only one Kain clone has Kain's mind (working rule, not cemented) | 1 |  |  |
 | 720-P50 | Ahdia burning out is what Bellatrix has been pushing for the whole trilogy | 2 |  |  |
-| 720-P51 | Bellatrix is tender with Ahdia, it reads as menace, and later it turns out to be genuine | 3 |  |  |
+| 720-P51 | Bellatrix is tender with Ahdia, it reads as menace, and later it turns out to be genuine | 4 |  |  |
 
 ## 730 Story: lore and world history
 
@@ -379,6 +379,7 @@
 | 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 7 |  |  |
 | 730-P20 | Eidolon is not to be humanized: not brooding, not standing idle | 3 |  |  |
 | 730-P21 | Eidolon's blanket comes down as black rain, and he locks | 1 |  |  |
+| 730-P22 | How Bellatrix perceives time: "By what future?" | 1 |  |  |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
@@ -805,7 +806,8 @@
 - B-1048 (changed in part by B-1049): Joe's corrected note (edited 1:29 PM; it first read 'book 2' by a slip): Ahdia burning out in Book 1 and Book 3 need to match. She doesn't collapse, she transcends. Bellatrix gets another brief experience with her, but not the same thing again; something more has to happen this time. Which Book 3 scene is not settled.
 - B-1049: In the Book 3 scene where Ahdia transcends and faces Bellatrix, Bellatrix speaks to her thinking her plan is complete. It should be eerily and creepily tender, playing as menacing to the reader, though we later learn it is genuine. The words themselves are not set (being worked out in the treatment thread). Joe's sentence reads 'her plan to get is her complete' as typed.
 - B-1050 (changed in part by B-1051): Taken by Joe on a card; in the treatment only, the written halves are not changed. PLACE (the treatment thread's, taken by Joe): move 8, squad ('Where the truck stopped'): Ryu gives Ahdia the untested, slow CR-8. Move 16, squad ('No better place'): she changes into Firas's battlesuit, slightly too big. Move 17 into 18, squad ('A street short'), a street short of the hall: while everything is stopped she comes apart, injects herself, transcends, faces Bellatrix, is pulled back without knowing why, falls in the road; Ryu finds the empty injector in her leg. BELLATRIX'S LINES (the treatment thread's, taken by Joe): 'There you are.' 'You are so tired. I know. I have watched every day of it.' 'I let you struggle. It was the kindest thing I could do.' 'You do not have to fix anything now. It is finished. Come and wash up.' and, as Ahdia slips away, 'Where are you going?' JOE'S OWN, sent right after: 'At long last...' (read by the treatment thread as her opening, before 'There you are.'; Joe did not say where it goes). Joe's own from before: the CR-8, injecting herself, facing Bellatrix, the unexplained pull, the minute, the suit slightly too big (B-1040, B-1042, B-1043).
-- B-1051: Bellatrix's last line in the CR-8 scene, as Ahdia slips away, is Joe's: 'By what divination?' It replaces the treatment thread's 'Where are you going?' Joe's direction for it: 'What's happening?' but less human. Joe offered the line asking 'How's that'; per the coordinator it is in the treatment.
+- B-1051 (changed in part by B-1052): Bellatrix's last line in the CR-8 scene, as Ahdia slips away, is Joe's: 'By what divination?' It replaces the treatment thread's 'Where are you going?' Joe's direction for it: 'What's happening?' but less human. Joe offered the line asking 'How's that'; per the coordinator it is in the treatment.
+- B-1052: Joe's reason for the line 'By what divination?': it is perplexing and more regal sounding and still works. 'By what future?' is really accurate to how Bellatrix perceives time. Per the coordinator the line itself stays 'By what divination?'.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
