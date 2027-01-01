@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (13)
+## Rulings (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-21.3.r00.900.011 | B-0891, changed in part by B-0892 | Ruled | Same event. Leta dies first; Leah's sacrifice to save Tess comes after. Leta's death is before move 18's blow, not on it | Leta Owolowo, Tess Whitford, Leah sacrifices herself for Tess, Webb kills Leta |
 | 100-21.3.r00.900.012 | B-0893 | Ruled | SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it) | Leta Owolowo, Officer Webb, Tess Whitford, Leah sacrifices herself for Tess, Webb kills Leta |
 | 100-21.3.r00.900.013 | B-0907, holding idea | Ruled | Probably. Asked: would this Kain know Leah's face from the mansion in Book 1; Joe: probably. Whether and when he sees her is not set | Harding Kain, Kain's mansion |
+| 100-21.3.r00.900.014 | B-0919 | Ruled | Ruth's steward's answer, taken by Joe: over the side and under the deck along the steel to the bank, Ruth first calling every hold; Ahdia could stop the whole bridge and Ruth tells her 'No. Climb.'; Leah climbs on her knee and when it goes Victor carries her on his ribs; all six get down; the van is left behind. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Frederick Douglass Bridge, The Go Squad, Ruth's callouts, The van the squad take to the docks |
 
 ## Filed elsewhere and naming Book 3 (4, not counted here)
 

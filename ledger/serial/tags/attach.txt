@@ -65,3 +65,4 @@ B-0917 exile dictators islanderrands arbys translocation
 B-0916 exile
 B-0917 -teleport
 B-0918 exile islanderrands ahdia
+B-0919 bridge squad ruth ahdia leah victor callouts squadvan3

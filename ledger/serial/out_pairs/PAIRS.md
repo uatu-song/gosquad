@@ -97,7 +97,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 
 | Pair | Book 1 pages | Joe's rulings | Whole squad | Book 2 draft shots | Scenes, Book 1 | Scenes, Book 2 draft | Later books | Old files |
 |---|---|---|---|---|---|---|---|---|
-| [Ruth and Ahdia](RUTH_AHDIA.md) | 85 | 11 | 54 | 3 | 37 | 4 | 12 | 32 |
+| [Ruth and Ahdia](RUTH_AHDIA.md) | 85 | 11 | 54 | 3 | 37 | 4 | 13 | 32 |
 | [Ruth and Tess](RUTH_TESS.md) | 12 | 14 | 21 | 13 | 33 | 25 | 6 | 15 |
 | [Ruth and Leah](RUTH_LEAH.md) | 16 | 9 | 17 | 1 | 35 | 22 | 1 | 14 |
 | [Ruth and Victor](RUTH_VICTOR.md) | 6 | 4 | 17 | 1 | 32 | 17 | 1 | 14 |
@@ -142,7 +142,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Tess and Eidolon](TESS_EIDOLON.md) | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 0 |
 | [Tess and Bellatrix](TESS_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Tess and Jericho](TESS_JERICHO.md) | 0 | 2 | 1 | 1 | 4 | 2 | 0 | 1 |
-| [Leah and Victor](LEAH_VICTOR.md) | 19 | 20 | 0 | 9 | 48 | 18 | 5 | 24 |
+| [Leah and Victor](LEAH_VICTOR.md) | 19 | 20 | 0 | 9 | 48 | 18 | 6 | 24 |
 | [Leah and Ben](LEAH_BEN.md) | 5 | 3 | 3 | 3 | 46 | 17 | 0 | 20 |
 | [Leah and Ryu](LEAH_RYU.md) | 0 | 3 | 1 | 0 | 2 | 1 | 1 | 0 |
 | [Leah and Diana](LEAH_DIANA.md) | 0 | 1 | 3 | 0 | 0 | 0 | 2 | 0 |

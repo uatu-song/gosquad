@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 231 in force, filed under Book 3. 2 replaced.
+- Rulings coded: 232 in force, filed under Book 3. 2 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,12 +14,12 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 18 | 6 | 9 |
-| 100-12 | Ahdia Bacchus | 53 | 8 | 49 |
+| 100-2 | Ruth Carter | 19 | 6 | 9 |
+| 100-12 | Ahdia Bacchus | 54 | 8 | 49 |
 | 100-16 | Ben Bukowski | 13 | 1 |  |
 | 100-19 | Tess Whitford | 53 | 2 | 6 |
-| 100-20 | Victor Hernandez | 16 | 3 | 1 |
-| 100-21 | Leah Turner | 13 | 4 | 3 |
+| 100-20 | Victor Hernandez | 17 | 3 | 1 |
+| 100-21 | Leah Turner | 14 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 28 | 2 | 13 |
 | 100-32 | Chief John Whitford | 10 | 1 | 1 |
@@ -86,6 +86,7 @@
 |---|---|---|---|---|
 | 240-P6 | The truck full of ordnance | 6 |  |  |
 | 240-P7 | Leah's old Beetle | 2 |  |  |
+| 240-P10 | The van the squad take to the docks | 1 |  |  |
 
 ## 250 Tech: surveillance and communications
 
@@ -118,6 +119,7 @@
 |---|---|---|---|---|
 | 410-1 | Caledonia | 2 | 1 |  |
 | 410-16 | The docks, Caledonia Harbor | 1 |  |  |
+| 410-24 | Frederick Douglass Bridge | 1 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
 | 410-P25 | The courthouse | 5 |  |  |
@@ -155,7 +157,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 21 | 3 | 10 |
+| 510-1 | The Go Squad | 22 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -168,6 +170,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 610-5 | Translocation (FAERIS) | 1 |  | 13 |
+| 610-13 | Ruth's callouts | 1 |  |  |
 | 610-P2 | FAERIS's field adaptive abilities (limited range) | 1 |  | 3 |
 
 ## 710 Story: setups and payoffs
@@ -457,6 +460,7 @@
 - B-0916: You're still morally dubious. Turn it up. (replaces the steward's: I'm still mad at you. Turn it up.)
 - B-0917: Ahdia casually says things like: I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing.
 - B-0918: Joe on the island bit (Ahdia's casual errands): utterly hilarious, and weirdly, peppered into the most terrifying villains.
+- B-0919: Ruth's steward's answer, taken by Joe: over the side and under the deck along the steel to the bank, Ruth first calling every hold; Ahdia could stop the whole bridge and Ruth tells her 'No. Climb.'; Leah climbs on her knee and when it goes Victor carries her on his ribs; all six get down; the van is left behind.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

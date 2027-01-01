@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (21)
+## Rulings (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 510-1.3.r00.900.019 | B-0874 | Ruled | Asked whether Victor takes Korede on the mission as himself, with Korede still not knowing he is Go Squad: as himself, not as Sable. | Victor Hernandez, Korede Owolowo |
 | 510-1.3.r00.900.020 | B-0912, changed in part by B-0913 | Ruled | Joe confirms the gap: the island is in no half after move 2, squad. Joe's note on earlier drafts: the squad is pushed to the brink and retreats to Exile Island. Not yet placed in this run; asked. | Ahdia's penthouse, Exile Island |
 | 510-1.3.r00.900.021 | B-0913, changed in part by B-0914 | Ruled | Asked whether the squad retreats to the island in this run, Joe: idk; the point is the island is not being used. The retreat is not set. The island should be in use in the halves. | Exile Island |
+| 510-1.3.r00.900.022 | B-0919 | Ruled | Ruth's steward's answer, taken by Joe: over the side and under the deck along the steel to the bank, Ruth first calling every hold; Ahdia could stop the whole bridge and Ruth tells her 'No. Climb.'; Leah climbs on her knee and when it goes Victor carries her on his ribs; all six get down; the van is left behind. | Ruth Carter, Ahdia Bacchus, Leah Turner, Victor Hernandez, Frederick Douglass Bridge, Ruth's callouts, The van the squad take to the docks |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 
