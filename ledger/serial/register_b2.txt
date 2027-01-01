@@ -466,8 +466,6 @@ weaponlamp|220|The lamp that makes a body feel everything half a second late||
 weaponyears|220|The weapon that makes a body live the years it skipped||
 doorslip|330|Kain's slip of paper with the CADENS door on it||
 bottleman|100|The man in the plain coat who opens the canister on the crowd||
-limpingman|100|The marcher who goes home limping||
-tesshoodie|340|Tess's hoodie||
 powervacuums|710|The power vacuums left by the missing dictators||power vacuums
 ahdiajudged|810|Judgement on Ahdia, passed by the scenes and not by everyone in them||
 docktanks|250|The tanks for Kain's next bodies, at the docks||
@@ -510,3 +508,13 @@ gruntsoldier|100|The soldier whose body Eidolon is put in, a dispensable grunt||
 accidentteam|190|The Pentagon accident team that collects the weapons and the interface||
 collectorder|330|The order the Secretary signs to collect the weapons||
 contactpage|330|Ryu's one page on the interface: "Contact made. Not language. Both units lost."||
+watchwoman|100|The woman dressed as a night watchman who holds Eidolon's regulator||
+watchman2|100|The man dressed as a night watchman who comes out to the vessel with her||
+thereman|100|The marcher who answers Eidolon: "There"||
+gruntdoctor|100|The doctor who asks the soldier where it hurts||
+wherehurt|750|"Where does it hurt?"||
+medicalhold|330|The soldier's "medical hold" form||
+kainaskpage|330|The Secretary's page of what he was going to ask Kain for||
+instantchange|620|The instant change into costume, by Ahdia's powers||instantly change into costume
+squadarrives|710|Go Squad arrive at the march in style||Go Squad arrive
+onenight|710|Moves 15 to 18 run as one unbroken night||

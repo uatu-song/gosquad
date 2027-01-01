@@ -21,6 +21,4 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 - (not ratified) RUN move 14, squad, sentence 2: Ahdia Bacchus stands against her shoulder and stays there
 - (not ratified) RUN move 14, squad, sentence 2: Ahdia Bacchus stays right by her
 - (not ratified) RUN move 14, squad, sentence 5: Ahdia Bacchus tells her, "He thinks I'm somebody."
-- (not ratified) RUN move 15, squad, sentence 2: Ahdia Bacchus "Stay there."
-- (not ratified) RUN move 15, squad, sentence 5: Leta Owolowo "I don't do 'stay there.'" Puts the key in her pocket
 

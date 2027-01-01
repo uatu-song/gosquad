@@ -11,3 +11,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 2 from Joe's 
 
 - B-0188: None of them is immune; they should be terrified. Firas's training is what lets them function. Joe: "why are the go squad immune or resistant to Eidolon? They shouldn't be. They should be terrified"
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 15, squad, sentence 8: Tess Whitford tells him he can let go
+

@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (60)
+## Rulings (63)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -63,9 +63,12 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-19.3.r00.900.055 | B-0923 | Ruled | Webb is without empathy; don't humanize him. A few nights after Leta's death, Tess stalks him as Gloom Girl, ambushes him and beats him nearly to death; only stopped by Ben, who was trailing her, knowing what she was getting into. | Officer Webb, Ben Bukowski, Leta Owolowo, Webb kills Leta, Webb is without empathy, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
 | 100-19.3.r00.900.056 | B-0924 | Ruled | Only Korede sees Tess's face when she takes the mask off; not the cops, not the marchers. | Korede Owolowo, THE POLICE, everything, The marchers, Tess takes off her mask when Leta dies, and Korede sees it's her, The squad's masks |
 | 100-19.3.r00.900.057 | B-0925 | Ruled | She takes her mask off to hold Leta in her arms and wail in tears. (Filed as Tess: Joe's earlier words were 'Tess removes her mask'.) | Leta Owolowo, Tess takes off her mask when Leta dies, and Korede sees it's her, The squad's masks, Webb kills Leta |
-| 100-19.3.r00.900.058 | B-0939 | Ruled | Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose. | Ahdia Bacchus, Leta Owolowo, Eidolon, The remote regulator that shackles Eidolon, Eidolon is loose |
+| 100-19.3.r00.900.058 | B-0939, changed in part by B-0942 | Ruled | Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose. | Ahdia Bacchus, Leta Owolowo, Eidolon, The remote regulator that shackles Eidolon, Eidolon is loose |
 | 100-19.3.r00.900.059 | B-0940 | Ruled | What shackles him, and what Ahdia, Tess and Leta take: some kind of remote device, a regulator of some kind. | Eidolon, Ahdia Bacchus, Leta Owolowo, The remote regulator that shackles Eidolon |
-| 100-19.3.r00.900.060 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.060 | B-0942, changed in part by B-0943 | Ruled | Their logic: he is not bad, he is being controlled; if they do what they did last time he will calm down. They are wrong: this is not the same entity, this one has tasted fire and pain. | Eidolon, Ahdia Bacchus, Leta Owolowo, The remote regulator that shackles Eidolon |
+| 100-19.3.r00.900.061 | B-0943 | Ruled | Tess is the most likely one to say "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled.", because Ahdia wasn't there at the end of Book 2. | Ahdia Bacchus, Eidolon |
+| 100-19.3.r00.900.062 | B-0948 | Ruled | Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant. | Ahdia Bacchus, Ruth Carter, The Go Squad, Smoke grenades, The instant change into costume, by Ahdia's powers, Go Squad arrive at the march in style, Smoke and infrared, the trademark move, Time power |
+| 100-19.3.r00.900.063 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

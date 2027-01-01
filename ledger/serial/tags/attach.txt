@@ -58,7 +58,6 @@ B-0906 stripclub public
 B-0907 mansion
 B-0908 churchhall
 B-0909 secdef
-B-0911 docks warehouse -ahdia
 B-0914 exile dictators powervacuums
 B-0915 ahdiajudged exile
 B-0917 exile dictators islanderrands arbys translocation
@@ -88,3 +87,11 @@ B-0938 airdropvessel eidolonbody3 eidolon eidolonloose
 B-0939 shackle eidolonloose ahdia tess leta
 B-0940 shackle eidolon ahdia tess leta
 B-0941 eidolonmist eidolonbody3 eidolon -eidolonbody
+B-0942 eidolon shackle tess ahdia leta
+B-0943 tess ahdia eidolon
+B-0944 letadies leta marchers3 onenight
+B-0945 onenight
+B-0946 onenight
+B-0947 squadarrives squad onenight
+B-0948 squadarrives instantchange smoke1 smokesight timepower ahdia tess ruth squad
+B-0949 onenight squadarrives whitford bridge eidolonmist riverbank churchhall ahdia squad marchers3

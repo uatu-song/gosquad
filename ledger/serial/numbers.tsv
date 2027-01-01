@@ -188,12 +188,16 @@
 100	P53	machinedriver		The driver of the machine at the church hall
 100	P54	garagekain		The Kain copy, eleven weeks old, who goes to CADENS
 100	P55	bottleman		The man in the plain coat who opens the canister on the crowd
-100	P56	limpingman		The marcher who goes home limping
+100	P56	limpingman		The marcher who goes home limping (half rewritten; number retired)
 100	P57	dockkain		The Kain sitting with the tanks at the docks
 100	P58	lotofficer		The officer Whitford leaves on Kain's lot
 100	P59	thegeneral		The general on Exile Island, the one who gets the Arby's
 100	P60	wristwoman		The woman whose healed wrist hurts again
 100	P61	gruntsoldier		The soldier whose body Eidolon is put in, a dispensable grunt
+100	P62	gruntdoctor		The doctor who asks the soldier where it hurts
+100	P63	thereman		The marcher who answers Eidolon: "There"
+100	P64	watchman2		The man dressed as a night watchman who comes out to the vessel with her
+100	P65	watchwoman		The woman dressed as a night watchman who holds Eidolon's regulator
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -574,6 +578,8 @@
 330	P34	letanote		Leta's note to Tess: "At the hall. This beats a towel. Bring coffee."
 330	P35	collectorder		The order the Secretary signs to collect the weapons
 330	P36	contactpage		Ryu's one page on the interface: "Contact made. Not language. Both units lost."
+330	P37	kainaskpage		The Secretary's page of what he was going to ask Kain for
+330	P38	medicalhold		The soldier's "medical hold" form
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -636,7 +642,7 @@
 340	P11	tshirts		The t-shirts under the squad's gear
 340	P12	nameplate		Webb's nameplate
 340	P13	kaincoat		Kain's coat
-340	P14	tesshoodie		Tess's hoodie
+340	P14	tesshoodie		Tess's hoodie (half rewritten; number retired)
 340	P15	letasleeve		Leta's sleeve
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
@@ -1088,6 +1094,7 @@
 620	16	gadgets		Building gadgets
 620	17	interrogate		Interrogation and negotiation
 620	P1	smokesight		Smoke and infrared, the trademark move
+620	P2	instantchange		The instant change into costume, by Ahdia's powers
 630	1	p_all		All parkour and freerunning moves
 630	2	p_run		Sprint or running line
 630	3	p_wallrun		Wall run
@@ -1389,6 +1396,8 @@
 710	P168	webbambush		Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her
 710	P169	eidolonspeaks		Eidolon speaks, through Ryu's interface
 710	P170	interfacelost		The Secretary gets Ryu's interface, and Ryu and Bourn lose it
+710	P171	eidolonnotsame		They think Eidolon will let go the way he did last time, and he isn't the same
+710	P172	squadarrives		Go Squad arrive at the march in style
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1723,6 +1732,7 @@
 750	P16	outfitjoke		Ahdia brings the squad a change of outfits, and it's pajamas
 750	P17	islanderrands		Ahdia's errands for the dictators, said as if they're nothing
 750	P18	webbirony		Cruel irony: the man who wasn't indicted kills Leta
+750	P19	wherehurt		"Where does it hurt?"
 810	1	ordinary	THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT	Ordinary people choosing to act
 810	2	instfail	THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE	Institutions fail the people they serve
 810	3	hope	THM-HOPE-AND-WHAT-SUSTAINS-IT	Hope and what sustains it

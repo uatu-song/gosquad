@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (31)
+## Rulings (33)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -35,8 +35,10 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P2.3.r00.900.027 | B-0922, changed in part by B-0927 | Ruled | An army of cops in riot gear; Webb is one of many, not alone; cruel irony: the man who wasn't indicted kills Leta. Korede is there. At Leta's death Tess removes her mask and Korede sees it's Tess. Replaces the stewards' version (Webb alone on a night shift, Korede at home, Tess and Leah there as themselves). | Officer Webb, Korede Owolowo, Tess Whitford, Leah Turner, THE POLICE, everything, The riot police at the march, Webb kills Leta, Cruel irony: the man who wasn't indicted kills Leta, Tess takes off her mask when Leta dies, and Korede sees it's her, The squad's masks, The church hall where Leta thanks the marchers |
 | 100-P2.3.r00.900.028 | B-0923 | Ruled | Webb is without empathy; don't humanize him. A few nights after Leta's death, Tess stalks him as Gloom Girl, ambushes him and beats him nearly to death; only stopped by Ben, who was trailing her, knowing what she was getting into. | Officer Webb, Tess Whitford, Ben Bukowski, Webb kills Leta, Webb is without empathy, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
 | 100-P2.3.r00.900.029 | B-0925 | Ruled | She takes her mask off to hold Leta in her arms and wail in tears. (Filed as Tess: Joe's earlier words were 'Tess removes her mask'.) | Tess Whitford, Tess takes off her mask when Leta dies, and Korede sees it's her, The squad's masks, Webb kills Leta |
-| 100-P2.3.r00.900.030 | B-0939 | Ruled | Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose. | Ahdia Bacchus, Tess Whitford, Eidolon, The remote regulator that shackles Eidolon, Eidolon is loose |
+| 100-P2.3.r00.900.030 | B-0939, changed in part by B-0942 | Ruled | Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose. | Ahdia Bacchus, Tess Whitford, Eidolon, The remote regulator that shackles Eidolon, Eidolon is loose |
 | 100-P2.3.r00.900.031 | B-0940 | Ruled | What shackles him, and what Ahdia, Tess and Leta take: some kind of remote device, a regulator of some kind. | Eidolon, Ahdia Bacchus, Tess Whitford, The remote regulator that shackles Eidolon |
+| 100-P2.3.r00.900.032 | B-0942, changed in part by B-0943 | Ruled | Their logic: he is not bad, he is being controlled; if they do what they did last time he will calm down. They are wrong: this is not the same entity, this one has tasted fire and pain. | Eidolon, Ahdia Bacchus, Tess Whitford, The remote regulator that shackles Eidolon |
+| 100-P2.3.r00.900.033 | B-0944, changed in part by B-0945 | Ruled | The march is the chaos that results in Leta's death. No sleeping on it and coming back: the run from the march to her death keeps its momentum with no orderly break. Answers the open question on move 18 running as one long affair (with B-0921 to B-0927). | The march, Webb kills Leta, The people Leta brings to the courthouse steps, Moves 15 to 18 run as one unbroken night |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

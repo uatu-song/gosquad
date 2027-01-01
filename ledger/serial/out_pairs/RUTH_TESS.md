@@ -160,6 +160,7 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 - (not ratified) RUN move 2, squad, sentence 8: Ruth Carter counters: one bad call owned the next day, against months of "Fine"
 - (not ratified) RUN move 2, squad, sentence 8: Ruth Carter tells Tess's one bad call apart from Ahdia's months
 - (not ratified) RUN move 11, squad, sentence 7: Ruth Carter texts to ask if Ben rang
+- (not ratified) RUN move 15, squad, sentence 5: Tess Whitford should ring her, and doesn't
 - (not ratified) RUN move 16, squad, sentence 5: Tess Whitford grabs for her and loses the camera
 - (not ratified) RUN move 17, squad, sentence 6: Tess Whitford "It's after."
 - (not ratified) RUN move 17, squad, sentence 6: Ruth Carter won't look at her while she says it

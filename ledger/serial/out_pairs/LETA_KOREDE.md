@@ -42,6 +42,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 - (not ratified) RUN move 4, squad, sentence 4: Korede Owolowo goes straight to her, and keeps from her what he told Victor
 - (not ratified) RUN move 13, villains, sentence 5: Leta Owolowo has him by the jacket at the back door and puts her back to the wall coming down
 - (not ratified) RUN move 13, villains, sentence 5: Leta Owolowo puts herself between him and it
+- (not ratified) RUN move 15, squad, sentence 9: Leta Owolowo stands in the bricks with her brother and counts who stayed
 
 ## The old 19-chapter Book 2 draft, since set aside
 

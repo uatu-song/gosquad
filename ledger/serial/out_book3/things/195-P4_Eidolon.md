@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (27)
+## Rulings (30)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -30,9 +30,12 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 195-P4.3.r00.900.022 | B-0936 | Ruled | SET: what Ryu and Bourn lose at move 14, villains is Ryu's interface. The Secretary of Defense gets the tech, and it is used so that Eidolon speaks. Also Joe on his own 'maybe': he is asking whether it works; answer that. | Director Harriet Bourn, Dr. Ryu Matsuda, The Secretary of Defense, The Secretary gets Ryu's interface, and Ryu and Bourn lose it, Eidolon speaks, through Ryu's interface, The interface Ryu builds to Eidolon (held) |
 | 195-P4.3.r00.900.023 | B-0937 | Ruled | Asked 'Is the biology a living soldier they put him into?': yes for now, a dispensable grunt. May be retconned if needed. | The soldier whose body Eidolon is put in, a dispensable grunt, Eidolon's new body in Book 3, a Frankenstein of tech and biology |
 | 195-P4.3.r00.900.024 | B-0938 | Ruled | No canister of gas. An airdropped vessel that Eidolon, embodied, appears out of. Very dramatic. | The airdropped vessel Eidolon appears out of, Eidolon's new body in Book 3, a Frankenstein of tech and biology, Eidolon is loose |
-| 195-P4.3.r00.900.025 | B-0939 | Ruled | Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose. | Ahdia Bacchus, Tess Whitford, Leta Owolowo, The remote regulator that shackles Eidolon, Eidolon is loose |
+| 195-P4.3.r00.900.025 | B-0939, changed in part by B-0942 | Ruled | Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose. | Ahdia Bacchus, Tess Whitford, Leta Owolowo, The remote regulator that shackles Eidolon, Eidolon is loose |
 | 195-P4.3.r00.900.026 | B-0940 | Ruled | What shackles him, and what Ahdia, Tess and Leta take: some kind of remote device, a regulator of some kind. | Ahdia Bacchus, Tess Whitford, Leta Owolowo, The remote regulator that shackles Eidolon |
 | 195-P4.3.r00.900.027 | B-0941 | Ruled | Asked whether Book 2's ruling still holds in Book 3 ('He can still possess the mist as a sentient invisible vessel that emanates from him.'): yes. He is embodied and the mist still comes off him. | Eidolon as a mist, what FAERIS can detect, Eidolon's new body in Book 3, a Frankenstein of tech and biology |
+| 195-P4.3.r00.900.028 | B-0942, changed in part by B-0943 | Ruled | Their logic: he is not bad, he is being controlled; if they do what they did last time he will calm down. They are wrong: this is not the same entity, this one has tasted fire and pain. | Ahdia Bacchus, Tess Whitford, Leta Owolowo, The remote regulator that shackles Eidolon |
+| 195-P4.3.r00.900.029 | B-0943 | Ruled | Tess is the most likely one to say "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled.", because Ahdia wasn't there at the end of Book 2. | Tess Whitford, Ahdia Bacchus |
+| 195-P4.3.r00.900.030 | B-0949 | Ruled | Joe took the line for the night: after the squad's entrance at move 16, Whitford turns on them and shuts the bridge; they get out under it and leave the marchers behind; Eidolon's mist finds them on the bank; Ahdia stops it and they head back; then the hall. Everything after 16 up to 18 happens in rapid succession, not over hours. The docks and tanks scene and the Academy stop drop out. | Ahdia Bacchus, The Go Squad, The parkour school (the Academy), The docks, Caledonia Harbor, Chief John Whitford, The marchers, Moves 15 to 18 run as one unbroken night, Go Squad arrive at the march in style, Frederick Douglass Bridge, Eidolon as a mist, what FAERIS can detect, The far bank of the river, under the bridge, The church hall where Leta thanks the marchers, The people Leta brings to the courthouse steps |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

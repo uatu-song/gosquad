@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 253 in force, filed under Book 3. 3 replaced.
+- Rulings coded: 260 in force, filed under Book 3. 4 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,21 +14,21 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 20 | 6 | 9 |
-| 100-12 | Ahdia Bacchus | 60 | 8 | 49 |
+| 100-2 | Ruth Carter | 21 | 6 | 9 |
+| 100-12 | Ahdia Bacchus | 64 | 8 | 49 |
 | 100-16 | Ben Bukowski | 14 | 1 |  |
-| 100-19 | Tess Whitford | 60 | 2 | 6 |
+| 100-19 | Tess Whitford | 63 | 2 | 6 |
 | 100-20 | Victor Hernandez | 17 | 3 | 1 |
 | 100-21 | Leah Turner | 17 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 29 | 2 | 13 |
-| 100-32 | Chief John Whitford | 12 | 1 | 1 |
+| 100-23 | Harding Kain | 28 | 2 | 13 |
+| 100-32 | Chief John Whitford | 13 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 15 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 12 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 17 |  | 1 |
 | 100-P1 | Korede Owolowo | 15 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 31 | 7 | 4 |
+| 100-P2 | Leta Owolowo | 33 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 4 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 10 |  |  |
@@ -40,8 +40,8 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 25 | 1 | 5 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 5 |  | 3 |
+| 180-1 | THE POLICE, everything | 26 | 1 | 5 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 4 |  | 3 |
 | 180-5 | Regular police officers | 11 |  |  |
 | 180-12 | Cosmic beings | 5 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
@@ -52,9 +52,9 @@
 |---|---|---|---|---|
 | 190-9 | The people of Caledonia | 1 |  | 1 |
 | 190-18 | CADENS operatives by codename | 2 |  |  |
-| 190-P1 | The marchers | 2 |  |  |
+| 190-P1 | The marchers | 3 |  |  |
 | 190-P2 | The riot police at the march | 2 |  |  |
-| 190-P31 | The people Leta brings to the courthouse steps | 1 |  |  |
+| 190-P31 | The people Leta brings to the courthouse steps | 3 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
 | 190-P33 | The strippers at Tess's club, all friends of Tess and Leta | 1 |  |  |
 
@@ -63,8 +63,8 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 5 |  | 41 |
-| 195-P4 | Eidolon | 27 | 7 | 24 |
-| 195-P6 | Eidolon as a mist, what FAERIS can detect | 3 | 2 | 1 |
+| 195-P4 | Eidolon | 30 | 7 | 24 |
+| 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
 ## 210 Tech: FAERIS and its parts
@@ -101,7 +101,7 @@
 |---|---|---|---|---|
 | 250-P4 | The penthouse TV | 1 |  |  |
 | 250-P15 | The interface Ryu builds to Eidolon (held) | 2 |  |  |
-| 250-P16 | The remote regulator that shackles Eidolon | 3 |  |  |
+| 250-P16 | The remote regulator that shackles Eidolon | 4 |  |  |
 
 ## 260 Tech: other devices
 
@@ -114,6 +114,12 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 311-P2 | Barrett rifle, in Ben's line | 2 |  |  |
+
+## 314 Props, weapons: grenades and smoke
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 314-1 | Smoke grenades | 1 |  |  |
 
 ## 340 Props: clothing and worn items
 
@@ -132,16 +138,16 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 410-1 | Caledonia | 2 | 1 |  |
-| 410-16 | The docks, Caledonia Harbor | 1 |  |  |
-| 410-24 | Frederick Douglass Bridge | 2 |  |  |
+| 410-16 | The docks, Caledonia Harbor | 2 |  |  |
+| 410-24 | Frederick Douglass Bridge | 3 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
 | 410-P25 | The courthouse | 5 |  |  |
 | 410-P27 | The strip club where Tess works | 3 |  | 1 |
 | 410-P28 | The pool hall | 1 |  |  |
-| 410-P29 | The church hall where Leta thanks the marchers | 7 |  |  |
+| 410-P29 | The church hall where Leta thanks the marchers | 8 |  |  |
 | 410-P34 | The secret government science facility | 2 |  |  |
-| 410-P37 | The far bank of the river, under the bridge | 1 |  |  |
+| 410-P37 | The far bank of the river, under the bridge | 2 |  |  |
 | 410-P38 | The houses above the river bank | 1 |  |  |
 
 ## 420 Places: homes
@@ -154,7 +160,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 430-1 | The parkour school (the Academy) | 1 |  |  |
+| 430-1 | The parkour school (the Academy) | 2 |  |  |
 
 ## 440 Places: CADENS sites
 
@@ -166,7 +172,6 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 450-1 | Kain's dockside warehouse | 1 |  |  |
 | 450-13 | Kain's mansion | 1 |  |  |
 
 ## 460 Places: outside Caledonia
@@ -179,7 +184,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 23 | 3 | 10 |
+| 510-1 | The Go Squad | 26 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -192,10 +197,17 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 610-1 | Time power | 1 |  | 4 |
+| 610-1 | Time power | 2 |  | 4 |
 | 610-5 | Translocation (FAERIS) | 1 |  | 13 |
 | 610-13 | Ruth's callouts | 1 |  |  |
 | 610-P2 | FAERIS's field adaptive abilities (limited range) | 1 |  | 3 |
+
+## 620 Abilities: trained skills
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 620-P1 | Smoke and infrared, the trademark move | 1 |  |  |
+| 620-P2 | The instant change into costume, by Ahdia's powers | 1 |  |  |
 
 ## 710 Story: setups and payoffs
 
@@ -205,6 +217,7 @@
 | 710-7 | Freezing time costs Ahdia something | 1 |  |  |
 | 710-13 | Kain collects artifacts | 1 |  |  |
 | 710-26 | Victor and Leah | 2 | 1 |  |
+| 710-P1 | The march | 2 |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1 |  |  |
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
@@ -219,7 +232,7 @@
 | 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 |  | 1 |
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
 | 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 3 |  |  |
-| 710-P153 | Webb kills Leta | 8 | 1 |  |
+| 710-P153 | Webb kills Leta | 9 | 1 |  |
 | 710-P156 | Leah sacrifices herself for Tess | 7 |  |  |
 | 710-P157 | Kain puts a hit on Tess, and the bullet disappears | 4 |  |  |
 | 710-P158 | Bourn kills Kain up close, and it's a clone | 3 |  |  |
@@ -231,6 +244,7 @@
 | 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 1 |  |  |
 | 710-P169 | Eidolon speaks, through Ryu's interface | 2 |  |  |
 | 710-P170 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | 1 |  |  |
+| 710-P172 | Go Squad arrive at the march in style | 3 |  |  |
 
 ## 720 Story: secrets
 
@@ -285,6 +299,7 @@
 |---|---|---|---|---|
 | 920-P61 | Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down | 1 |  |  |
 | 920-P73 | Event: Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island | 1 |  |  |
+| 920-P206 | Moves 15 to 18 run as one unbroken night | 5 |  |  |
 
 ## Every ruling filed under Book 3
 
@@ -484,7 +499,6 @@
 - B-0908: Joe assumes the same location as move 14, squad: the knocked-down church
 - B-0909: Whatever the Secretary was using to shackle Eidolon
 - B-0910 (changed in part by B-0940): Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not
-- B-0911: The docks (Kain's lot where the warehouse burned down), as Ahdia's steward answered when Joe said 'ask ahdia where the location is'. Joe took the docks; the night, the masks and the machine being kept there are the steward's, not ruled.
 - B-0912 (changed in part by B-0913): Joe confirms the gap: the island is in no half after move 2, squad. Joe's note on earlier drafts: the squad is pushed to the brink and retreats to Exile Island. Not yet placed in this run; asked.
 - B-0913 (changed in part by B-0914): Asked whether the squad retreats to the island in this run, Joe: idk; the point is the island is not being used. The retreat is not set. The island should be in use in the halves.
 - B-0914: A point of discussion and a recurring bit. Maybe the world is actually happier; but power vacuums form even bigger problems.
@@ -511,9 +525,17 @@
 - B-0936: SET: what Ryu and Bourn lose at move 14, villains is Ryu's interface. The Secretary of Defense gets the tech, and it is used so that Eidolon speaks. Also Joe on his own 'maybe': he is asking whether it works; answer that.
 - B-0937: Asked 'Is the biology a living soldier they put him into?': yes for now, a dispensable grunt. May be retconned if needed.
 - B-0938: No canister of gas. An airdropped vessel that Eidolon, embodied, appears out of. Very dramatic.
-- B-0939: Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose.
+- B-0939 (changed in part by B-0942): Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose.
 - B-0940: What shackles him, and what Ahdia, Tess and Leta take: some kind of remote device, a regulator of some kind.
 - B-0941: Asked whether Book 2's ruling still holds in Book 3 ('He can still possess the mist as a sentient invisible vessel that emanates from him.'): yes. He is embodied and the mist still comes off him.
+- B-0942 (changed in part by B-0943): Their logic: he is not bad, he is being controlled; if they do what they did last time he will calm down. They are wrong: this is not the same entity, this one has tasted fire and pain.
+- B-0943: Tess is the most likely one to say "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled.", because Ahdia wasn't there at the end of Book 2.
+- B-0944 (changed in part by B-0945): The march is the chaos that results in Leta's death. No sleeping on it and coming back: the run from the march to her death keeps its momentum with no orderly break. Answers the open question on move 18 running as one long affair (with B-0921 to B-0927).
+- B-0945 (changed in part by B-0946): The stewards' scenes are cool, but the sequence does not flow at all.
+- B-0946 (changed in part by B-0949): Moves 15 to 18 are to be streamlined.
+- B-0947 (changed in part by B-0948): At move 16 the Go Squad arrive at the march, in style: a dramatic superhero entrance. Replaces the docks as the setting for move 16, squad.
+- B-0948: Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant.
+- B-0949: Joe took the line for the night: after the squad's entrance at move 16, Whitford turns on them and shuts the bridge; they get out under it and leave the marchers behind; Eidolon's mist finds them on the bank; Ahdia stops it and they head back; then the hall. Everything after 16 up to 18 happens in rapid succession, not over hours. The docks and tanks scene and the Academy stop drop out.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -630,4 +652,5 @@ About method, tone or the book as a whole.
 
 - B-0892: Webb kills Leta. Placement is Claude's reading, told to Joe: move 18, villains (the only half Webb's piece acts in), Leta killed first, then Leah's sacrifice for Tess in the same event (replaced by B-0893)
 - B-0904: Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalists. He doesn't know what to make of it immediately (replaced by B-0905)
+- B-0911: The docks (Kain's lot where the warehouse burned down), as Ahdia's steward answered when Joe said 'ask ahdia where the location is'. Joe took the docks; the night, the masks and the machine being kept there are the steward's, not ruled. (replaced by B-0947)
 - B-0928: Not an actual bottle. Joe meant the verb 'to bottle'. Something less weird: a canister, some kind of gas container. (replaced by B-0938)

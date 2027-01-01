@@ -1048,7 +1048,7 @@ S* B-0878@3 Kain only bears it to bide his time
 P* B-0909@3 Whatever the Secretary was using to shackle Eidolon ## the squad take it at move 15
 R* B-0939@3 taking what shackles him could be the strategic error itself
 P* B-0910@3 Eidolon is loose from move 15, squad on
-N At move 15 there is no canister of gas: he is embodied and appears out of an airdropped vessel (B-0938). What the squad take is the remote device that regulates him (B-0940), and taking it is their strategic error (B-0939). What comes back is something worse that Kain doesn't control (B-0865, B-0877).
+N At move 15 there is no canister of gas: he is embodied and appears out of an airdropped vessel (B-0938). What the squad take is the remote device that regulates him (B-0940), and taking it is their strategic error (B-0939): they think he's being controlled and will let go the way he did in Book 2, and he isn't the same entity (B-0942). What comes back is something worse that Kain doesn't control (B-0865, B-0877).
 = vigillie|710|Victor lied to Korede about missing the vigil, and makes up for it
 J B-0871 "Victor feels bad about lying to him, wants to make up for it"
 S* B-0871@3 feels bad about lying to him
@@ -1109,3 +1109,9 @@ S* B-0648 is what gets through to him
 S* B-0936@3 The Secretary of Defense gets the tech
 P* B-0935@3 so he now speaks
 N The interface is from Book 2. The Secretary gets it at move 14, villains, and it's what Ryu and Bourn lose there; how he gets it there is the players' pick. The body is a living soldier, a dispensable grunt, which Joe says can be retconned (B-0937).
+= eidolonnotsame|710|They think Eidolon will let go the way he did last time, and he isn't the same
+J B-0942 "This is not the same entity. This one has tasted fire and pain."
+S* B-0648 is what gets through to him
+S* B-0862@3 his body burned in the lab fire at the end of Book 2
+P* B-0942@3 if they do what they did last time he will calm down
+N Move 15, squad.

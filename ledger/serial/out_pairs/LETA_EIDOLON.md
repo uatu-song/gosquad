@@ -8,3 +8,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 - B-0525: His fear leaves her petrified. Joe: "Instead of attacking her, Leta is petrified and korede cries hysterically."
 - B-0526: Later she steps in front of the crowd he turned. Joe answered "Keep as it was" to wording put to him.
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 15, squad, sentence 6: Leta Owolowo goes out in front of him with her raw palms up: "It hurts here."
+
