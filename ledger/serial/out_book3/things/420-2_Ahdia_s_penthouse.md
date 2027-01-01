@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (16)
+## Rulings (17)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,5 +22,6 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 420-2.3.r00.900.014 | B-0842 | Ruled | Setting for move 7, squad (7 d3). Korede needs a place to stay: no parents, it is just him and Leta. Leah, who lives at the penthouse, invites him when they are last together to come over whenever he wants. He takes her up on it sooner than she expects and no one is home. The TV won't play anything but is blinking or signaling. He fixes it, and it is Bourn and Ryu expecting Ahdia. An awkward moment built for cringe and laughs, which also continues seeding Korede's Go Squad membership, not in this book, longer down the line. | Korede Owolowo, Ahdia Bacchus, The Go Squad, Leah Turner, Director Harriet Bourn, Dr. Ryu Matsuda, Leta Owolowo, The penthouse TV |
 | 420-2.3.r00.900.015 | B-0868 | Ruled | Ben's Barrett line to Ruth after the penthouse meeting is a character line. It is not supposed to foreshadow anything, and is not an open thread to be picked up. | Ben Bukowski, Ruth Carter, Barrett rifle, in Ben's line |
 | 420-2.3.r00.900.016 | B-0871, changed in part by B-0872 | Ruled | Setting for move 10, squad (10 gxf4): Victor comes to the penthouse looking for Leah and finds Korede. Victor feels bad about lying to him (move 3, squad: that he missed the vigil) and wants to make up for it. What they do about what was taken at the courthouse steps is not yet said. | Victor Hernandez, Korede Owolowo, Leah Turner, The courthouse, The vigil outside the courthouse |
+| 420-2.3.r00.900.017 | B-0912, changed in part by B-0913 | Ruled | Joe confirms the gap: the island is in no half after move 2, squad. Joe's note on earlier drafts: the squad is pushed to the brink and retreats to Exile Island. Not yet placed in this run; asked. | The Go Squad, Exile Island |
 
 2 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

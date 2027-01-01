@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 224 in force, filed under Book 3. 2 replaced.
+- Rulings coded: 226 in force, filed under Book 3. 2 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -130,7 +130,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 16 |  | 2 |
+| 420-2 | Ahdia's penthouse | 17 |  | 2 |
 
 ## 440 Places: CADENS sites
 
@@ -149,13 +149,13 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 460-P1 | Exile Island | 12 |  | 7 |
+| 460-P1 | Exile Island | 14 |  | 7 |
 
 ## 510 Organizations: squad and community
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 19 | 3 | 10 |
+| 510-1 | The Go Squad | 21 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -440,6 +440,8 @@
 - B-0909: Whatever the Secretary was using to shackle Eidolon
 - B-0910: Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not
 - B-0911: The docks (Kain's lot where the warehouse burned down), as Ahdia's steward answered when Joe said 'ask ahdia where the location is'. Joe took the docks; the night, the masks and the machine being kept there are the steward's, not ruled.
+- B-0912 (changed in part by B-0913): Joe confirms the gap: the island is in no half after move 2, squad. Joe's note on earlier drafts: the squad is pushed to the brink and retreats to Exile Island. Not yet placed in this run; asked.
+- B-0913: Asked whether the squad retreats to the island in this run, Joe: idk; the point is the island is not being used. The retreat is not set. The island should be in use in the halves.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

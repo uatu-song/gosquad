@@ -1076,3 +1076,9 @@ N SETUP STILL NEEDS WORK in earlier scenes (B-0899). No scene is named. So far i
 J B-0898 "Recognizes her and says something about their confrontation in book 1"
 P* B-0898@3 he recognizes her and says something about their confrontation in Book 1
 N Move 14, squad, not written yet. The plant is the confrontation in Book 1; what Kain says is not decided.
+= islandunused|710|Exile Island is set up early in Book 3 and not used after
+J B-0912 "That's a real gap. The dictator island thing is real."
+J B-0913 "my point is it's not being used"
+S B-0013 ends when Ruth finds her asleep with the Exile Island show on TV
+P* B-0863@3 until the Exile Island streaming
+N NOT PICKED UP in this run: it is in the chapter 2 screenplay (a draft Joe has not ruled on) and the penthouse scene (move 2, squad), and in no half from there through move 15, villains. Joe wants it in use. The one later use Joe has named is the streaming at the end of the book (B-0863). The squad retreating to the island is from earlier drafts; asked if it happens in this run, Joe said "idk", so it is not set.
