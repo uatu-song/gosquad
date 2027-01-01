@@ -2810,3 +2810,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** A play on Book 1: Ahdia has another auto injector, not CR-7 but Ryu's improvement on it, CR-8 (a play on the word create). Instead of self-sacrifice she injects herself and saves herself, right before she transcends. She goes through the process again and comes face to face with Bellatrix again, but is inexplicably pulled back to Earth because the CR-8 takes a minute. It needs seeding. Said in the Book 3 treatment thread about the burnout scene; the coordinator places it at Geneva's shooting in Book 2.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-1038
+
+## 2027-01-01: the CR-8 scene, six steps, taken for the Book 2 treatment (B-1041)
+
+**Joe, verbatim:** "Card in the Book 3 treatment thread, 'Put this CR-8 version into the Book 2 treatment?' (All six steps go in: Ryu giving her the CR-8 at the penthouse, and the rest at Geneva's shooting.): Put it in"
+
+**Ruled:** Taken by Joe on a card. JOE'S OWN: the CR-8 as Ryu's improvement; she uses the injector on herself before she transcends; she transcends anyway and is face to face with Bellatrix again; she is inexplicably pulled back to Earth; it took a minute. THE TREATMENT THREAD'S, TAKEN BY JOE: Ryu gives her the untested, slow CR-8 with her CR-7 at the penthouse; at the convention Geneva is shot, Ahdia rewinds it and burns everything she has left; nothing happens at first when she injects; the corridor of doors, Bellatrix has been waiting, the doors shut until the only way left is toward her; Bellatrix reaches for her and misses; she wakes on the hall floor with the empty injector in her leg, has nothing left to stop time with, and the same shot happens.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-1040
