@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (15)
+## Rulings (16)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,8 +18,9 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-P9.3.r00.900.010 | B-0881 | Ruled | something like a hitman, a sniper bullet that mysteriously disappears (Diana) | Harding Kain, Kain puts a hit on Tess, and the bullet disappears, Tess Whitford |
 | 100-P9.3.r00.900.011 | B-0885, holding idea | Ruled | Bourn might know about Diana; who knows how; she is Nick Fury. A 'might', not a fact: B-0793 (nobody knows Diana's moments) stands until Joe says more | Director Harriet Bourn, Nick Fury (Bourn as the stand-in) |
 | 100-P9.3.r00.900.012 | B-0992 | Ruled | The threat of the whole team being wiped out falls where Diana acts (move 26, squad, her fourth hidden moment, B-0793). The squad stepping out of the threat at move 25, squad has to be something less dramatic than that. | Ahdia Bacchus, Ruth Carter, Tess Whitford, Ben Bukowski, The Go Squad, The whole squad nearly wiped out, where Diana acts |
-| 100-P9.3.r00.900.013 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Ahdia Bacchus |
-| 100-P9.3.r00.900.014 | T-0635 | Ruled | Prime's existence is revealed at the end of Book 3. | Ahdia iterations |
-| 100-P9.3.r00.900.015 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Ahdia Bacchus, Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down |
+| 100-P9.3.r00.900.013 | B-0996, changed in part by B-0997, the gear swap and Diana doing it an idea | Ruled | Whatever dramatic thing Go Squad does after Tess's line is sort of desperate and double edged. The people are saved and the police force rendered harmless. Joe's imagining, not settled ('Just my imagination right now'): Diana secretly swaps all the weapons and riot gear into the hands of the people being abused; the cops cower and surrender, expecting brutality; instead the civilians put down the weapons and take off the gear. What losing looks like was asked as a question and is not answered by Joe here. | Tess Whitford, The Go Squad, THE POLICE, everything, The riot police at the march, Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved, The marchers, Caledonia Police (CCPD), Gloom Girl unmasks to her father: "look around. . . dad.", The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) |
+| 100-P9.3.r00.900.014 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Ahdia Bacchus |
+| 100-P9.3.r00.900.015 | T-0635 | Ruled | Prime's existence is revealed at the end of Book 3. | Ahdia iterations |
+| 100-P9.3.r00.900.016 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Ahdia Bacchus, Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down |
 
 19 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

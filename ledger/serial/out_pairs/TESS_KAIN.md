@@ -50,6 +50,7 @@ On record between the two themselves: 1 lines from Book 1's pages, 2 from Joe's 
 - [Book 3] [the squad] B-0959 (changed in part by B-0960, its maybe taken by Joe in B-0960): They answer Leta's death with a message, where he's most vulnerable. Joe's maybe; yes to it in B-0960. Joe: "Ask Ruth what they target to respond to the death of Leta."
 - [Book 3] [the squad] B-0960 (changed in part by B-0961): Move 22, squad: they reach him beside his tanks. Joe: "Yes but Leah didn't call it. She was just watching from the MCC. Ahdia was the one who typically called it. Victor is on the field. No one needs to be in the MCC to call it, because it's so well planned and they're all s..."
 - [Book 3] B-0988 (Joe suggests it, subject to change): Joe's suggestion: at move 24 she takes his Eidolon ring, or whatever matters more to him. Joe: "Tess is sharper, more proficient, more unpredictable than ever to taking Kain's Eidolon ring (suggestion. subject to change to whatever is more important than that to Kain)."
+- [Book 3] B-0998 (changed in part by B-0999, a maybe): Joe's maybe: unmasking herself gave Kain everything needed to win the election, months later. Joe: "Maybe the loss isn't an instant one. But Tess unmasking herself gave Kain everything they needed to win the election (months later)?"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

@@ -1468,6 +1468,8 @@
 710	P192	wipeout		The whole squad nearly wiped out, where Diana acts
 710	P193	dadunmask		Gloom Girl unmasks to her father: "look around. . . dad."
 710	P194	forcearrives		Whitford comes with cops, the National Guard, the crowd weapons and jets
+710	P195	electionloss		Kain wins the election: the loss in Book 3
+710	P196	gearswap		The weapons and riot gear swapped into the protesters' hands, who put them down (an idea)
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1547,6 +1549,7 @@
 720	P44	letaknew		Leta has always known who Tess is
 720	P45	ringcontrol		Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift
 720	P46	bellatrixaccess		How Bellatrix has access to Kain
+720	P47	whoknowsfinal		Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend
@@ -2402,6 +2405,8 @@
 920	P221	r_b3m44		Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb
 920	P222	r_b3m45		Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all
 920	P223	r_b3m46		Event: Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves
+920	P224	r_b3final		Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved
+920	P225	r_b3election		Event: The election: Kain wins it
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

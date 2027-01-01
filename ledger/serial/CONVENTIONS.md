@@ -290,3 +290,7 @@ Left out on purpose: things that exist only as a figure of speech ("like a truck
 - `testrun.py run who TESS --at 2` answers what Tess has been shown by the end of move 2, both sides; add `squad` to stop at the squad's half.
 - A move is both sides' turns, and each half is named "move 1, squad" or "move 1, villains" (B-0801). Both halves share the slot of their move.
 - Someone with no named code gets a permanent number as soon as a coded move needs one: a line in `register_b2.txt`, used in `tags/b3_run.txt`. `testrun.py` also needs the name the played-moves file uses for them, on the line beside `Lieutenant`.
+
+## The run-up to the election (added 2027-01-01, B-0997)
+
+`out_book3/ELECTION_RUN_UP.md` is the one list, move 1 to the end. Source: `tags/election.txt`, one line for every coded half, `none` included. `testrun.py run` rebuilds it and prints `! election:` if a coded half has no line, if quoted words aren't in the half's file, or if a ruling names the election and isn't on the list (add it in `election.py`).

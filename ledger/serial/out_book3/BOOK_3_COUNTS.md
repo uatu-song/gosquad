@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 303 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 308 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -17,12 +17,12 @@
 | 100-2 | Ruth Carter | 32 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 67 | 8 | 49 |
 | 100-16 | Ben Bukowski | 21 | 1 |  |
-| 100-19 | Tess Whitford | 79 | 2 | 6 |
+| 100-19 | Tess Whitford | 81 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
 | 100-22 | Dr. Jericho | 2 |  | 20 |
-| 100-23 | Harding Kain | 45 | 2 | 13 |
-| 100-32 | Chief John Whitford | 18 | 1 | 1 |
+| 100-23 | Harding Kain | 49 | 2 | 13 |
+| 100-32 | Chief John Whitford | 19 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 16 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 14 | 1 | 8 |
@@ -34,7 +34,7 @@
 | 100-P3 | Isaiah Bennett | 6 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 17 |  |  |
-| 100-P9 | Diana (Ahdia Prime) | 15 |  | 19 |
+| 100-P9 | Diana (Ahdia Prime) | 16 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
 | 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 6 |  |  |
 | 100-P70 | The new leader of the movement, an unnamed citizen | 1 |  |  |
@@ -43,9 +43,9 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 36 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 39 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 9 |  | 3 |
-| 180-5 | Regular police officers | 18 |  |  |
+| 180-5 | Regular police officers | 19 |  |  |
 | 180-12 | Cosmic beings | 8 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
@@ -55,12 +55,13 @@
 |---|---|---|---|---|
 | 190-9 | The people of Caledonia | 1 |  | 1 |
 | 190-18 | CADENS operatives by codename | 2 |  |  |
-| 190-P1 | The marchers | 9 |  |  |
-| 190-P2 | The riot police at the march | 2 |  |  |
+| 190-P1 | The marchers | 12 |  |  |
+| 190-P2 | The riot police at the march | 3 |  |  |
 | 190-P31 | The people Leta brings to the courthouse steps | 3 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
 | 190-P33 | The strippers at Tess's club, all friends of Tess and Leta | 1 |  |  |
 | 190-P43 | The two men Kain puts outside Webb's door | 1 |  |  |
+| 190-P45 | Kain's followers on the courthouse steps | 1 |  |  |
 
 ## 195 Beings that are not people
 
@@ -154,7 +155,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 410-1 | Caledonia | 4 | 1 |  |
+| 410-1 | Caledonia | 6 | 1 |  |
 | 410-16 | The docks, Caledonia Harbor | 2 |  |  |
 | 410-24 | Frederick Douglass Bridge | 4 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
@@ -204,13 +205,13 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 40 | 3 | 10 |
+| 510-1 | The Go Squad | 41 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 520-1 | Caledonia Police (CCPD) | 2 |  |  |
+| 520-1 | Caledonia Police (CCPD) | 4 |  |  |
 | 520-5 | CADENS | 6 |  | 20 |
 | 520-10 | The National Guard | 1 |  |  |
 
@@ -248,8 +249,9 @@
 | 710-P2 | Webb's killing of Isaiah Bennett | 1 |  |  |
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
+| 710-P15 | The election | 2 |  |  |
 | 710-P19 | Ahdia and Ryu's crush | 1 |  |  |
-| 710-P20 | Kain's run for president | 1 |  |  |
+| 710-P20 | Kain's run for president | 4 |  |  |
 | 710-P25 | Ahdia's CR-7 treatment with Ryu | 2 |  |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
 | 710-P35 | Ahdia iterations | 1 |  | 8 |
@@ -259,7 +261,7 @@
 | 710-P54 | Kain suddenly escalates |  | 1 |  |
 | 710-P72 | Leah is rounded up and held | 1 |  |  |
 | 710-P78 | Leah's knee puts her out | 1 |  |  |
-| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 4 |  | 1 |
+| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 5 |  | 1 |
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
 | 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 5 |  |  |
 | 710-P153 | Webb kills Leta | 11 | 1 |  |
@@ -294,8 +296,10 @@
 | 710-P190 | Tess's blunder, out of rage and grief | 1 |  |  |
 | 710-P191 | The protesters stand as the squad's king in the final confrontation | 3 |  |  |
 | 710-P192 | The whole squad nearly wiped out, where Diana acts | 1 |  |  |
-| 710-P193 | Gloom Girl unmasks to her father: "look around. . . dad." | 2 |  |  |
+| 710-P193 | Gloom Girl unmasks to her father: "look around. . . dad." | 4 |  |  |
 | 710-P194 | Whitford comes with cops, the National Guard, the crowd weapons and jets | 1 |  |  |
+| 710-P195 | Kain wins the election: the loss in Book 3 | 4 |  |  |
+| 710-P196 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -308,6 +312,7 @@
 | 720-P44 | Leta has always known who Tess is | 3 |  |  |
 | 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 2 |  |  |
 | 720-P46 | How Bellatrix has access to Kain | 1 |  |  |
+| 720-P47 | Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version | 1 |  |  |
 
 ## 730 Story: lore and world history
 
@@ -379,6 +384,8 @@
 | 920-P221 | Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb | 2 |  |  |
 | 920-P222 | Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all | 6 |  |  |
 | 920-P223 | Event: Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves | 4 |  |  |
+| 920-P224 | Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved | 6 |  |  |
+| 920-P225 | Event: The election: Kain wins it | 3 |  |  |
 
 ## Every ruling filed under Book 3
 
@@ -656,8 +663,13 @@
 - B-0991: Yes to both: the Eidolon rewrites in halves 29 to 45 (move 15, squad to move 23, squad) as written on the plan, and move 23 on both sides (halves 45 and 46) as changed at Joe's word.
 - B-0992: The threat of the whole team being wiped out falls where Diana acts (move 26, squad, her fourth hidden moment, B-0793). The squad stepping out of the threat at move 25, squad has to be something less dramatic than that.
 - B-0993: For the final confrontation (moves 24 to 28), the protesters are the pressure point: they stand as the squad's king, at least for this purpose. Every threat to the squad's king in those moves is a threat to the march.
-- B-0994 (changed in part by B-0995): Joe's own exchange for the final confrontation. One of the villains, maybe Whitford, says, probably to Gloom Girl, masked: "Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl: "We can, sure. But look around. . . dad." She unmasks to him. "There's no place than here. No better time than now." A dramatic thing follows. The unmasking is Joe's to introduce and he has. Which move it falls on is not said.
+- B-0994 (changed in part by B-0996): Joe's own exchange for the final confrontation. One of the villains, maybe Whitford, says, probably to Gloom Girl, masked: "Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl: "We can, sure. But look around. . . dad." She unmasks to him. "There's no place than here. No better time than now." A dramatic thing follows. The unmasking is Joe's to introduce and he has. Which move it falls on is not said.
 - B-0995: Whitford's appearance in the final confrontation is with force: Caledonia cops and the national guard, all the unethical weapons the Secretary of Defense has authorized for use against the civilian population, jets flying overhead loudly.
+- B-0996 (changed in part by B-0997): Whatever dramatic thing Go Squad does after Tess's line is sort of desperate and double edged. The people are saved and the police force rendered harmless. Joe's imagining, not settled ('Just my imagination right now'): Diana secretly swaps all the weapons and riot gear into the hands of the people being abused; the cops cower and surrender, expecting brutality; instead the civilians put down the weapons and take off the gear. What losing looks like was asked as a question and is not answered by Joe here.
+- B-0997 (changed in part by B-0998): The loss in Book 3 is the election results. The march to election day needs to be tracked from the start of the book to the end.
+- B-0998 (changed in part by B-0999): Joe's maybe: the loss isn't an instant one. Tess unmasking herself gave Kain everything they needed to win the election, months later. The thread told Joe it works: her unmasking is the catastrophic last squad move, and Whitford, who delivers the win, is the one she unmasks to.
+- B-0999 (changed in part by B-1000): The people are saved. What it cost: all those cops and Kain followers still don't learn their lesson despite the eminent grace and empathy they were shown. They still vote in numbers for Kain. The whole country was watching Caledonia.
+- B-1000: Caledonia knows what happened. The rest of the country are subject to Kain's propaganda about what happened.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

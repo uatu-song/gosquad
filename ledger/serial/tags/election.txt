@@ -1,0 +1,50 @@
+# The run-up to the election, half by half (B-0997: "needs to be tracked from the start to end"). Built into out_book3/ELECTION_RUN_UP.md by election.py, which testrun.py run calls.
+# key | kind | rulings | what, in plain words | "exact words from the half's file" (checked)
+# kinds: names = the candidacy, the numbers or the vote is in the half; seen = Kain in front of the public, the election itself not mentioned; clock = says how long the present administration, or the time before Kain takes over, has left; none = nothing
+# EVERY coded half needs a line; the build stops on one that has none. A kind is a reader's sorting, not a ruling.
+1 | none
+2 | none
+3 | none
+4 | clock | | The Secretary's money has to be spent before the present administration leaves. | "year-end money that has to be spent before the administration leaves"
+5 | none
+6 | clock | | It's set weeks before the present administration leaves, and the Secretary is planning for when Kain takes over. | "weeks before the present administration leaves" | "a hold in Caledonia that will still be there when Kain takes over"
+7 | none
+8 | clock | | The Secretary wants CADENS closed before this administration ends. | "before this administration ends" | "before he leaves office"
+9 | none
+10 | none
+11 | none
+12 | clock | | The Secretary is waiting out his last weeks. | "wait out his last weeks"
+13 | none
+14 | none
+15 | none
+16 | none
+17 | none
+18 | clock | | The Secretary wants the marchers off the streets before Kain takes over. | "before Kain takes over and has them killed"
+19 | none
+20 | names | B-0865 B-0867 B-0877 | Kain's poll numbers have stopped climbing. They went flat the night the emergency calls stopped. It's why he has Eidolon revived. | "Kain is running for president, and his numbers have stopped climbing." | "Every week the city got worse, Kain did better." | "They go flat the same night."
+21 | none
+22 | none
+23 | seen | | Kain gives a live television interview while Bourn shoots his double. | "An interview, going out live."
+24 | names | | Only in the half's closing note: he's still running. | "Kain is out of reach and still running for president."
+25 | none
+26 | names | | Only in the note on the dice: Bellatrix gives orders to a man who's running for president. | "gives a man running for president his orders"
+27 | none
+28 | none
+29 | none
+30 | none
+31 | none
+32 | none
+33 | none
+34 | none
+35 | none
+36 | none
+37 | none
+38 | none
+39 | none
+40 | none
+41 | none
+42 | seen | | Kain steps in front of Whitford at the press conference and says an officer did his duty. They show it again that evening. | "on the worst night this city's had"
+43 | none
+44 | seen | | Kain holds up the picture of Webb's face outside the hospital, at about two in the morning. | "Look what they do."
+45 | seen | | Kain puts Webb in front of the cameras at the courthouse, before a crowd of Kain's own people. It goes wrong. | "There are eleven cameras" | "There's a woman halfway down in one of his hats"
+46 | seen | | Kain tells the crowd Webb shot Leta and "So what?" It was recorded, and it goes out on Korede's stream. | "He shot her. So what? She kept this city up every night. And last night you slept."

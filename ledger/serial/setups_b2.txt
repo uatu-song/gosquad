@@ -1229,3 +1229,22 @@ J B-0995 "jets flying overhead loudly"
 S* B-0619 Whitford agrees to crowd weapons
 P* B-0995@3 unethical weapons the Secretary of Defense has authorized
 N Joe's words, for the final confrontation. No move set.
+= gearswap
+J B-0996 "the civilians put down the weapons and take off their gear"
+S* B-0619 Whitford agrees to crowd weapons
+S* B-0995@3 unethical weapons the Secretary of Defense has authorized
+P* B-0996@3 The people are saved and the police force rendered harmless
+N That the squad does something desperate and double edged after Tess's line is Joe's ruling. The swap, and Diana doing it, is "just my imagination right now". No move set.
+= electionloss
+J B-0997 "The loss is the election results."
+S* B-0289 Kain runs for president as an independent
+S* B-0986@3 has Eidolon make them mindless
+S* B-0998@3 Tess unmasking herself gave Kain everything they needed
+P* B-0997@3 The loss in Book 3 is the election results
+P* B-0999@3 They still vote in numbers for Kain
+N That it comes months after the unmasking, and because of it, is Joe's maybe (B-0998). No election day is set. The whole run-up is in out_book3/ELECTION_RUN_UP.md.
+= whoknowsfinal
+J B-1000 "the rest of the country are subject to Kain's propaganda about what happened"
+S* B-0976@3 anti Go Squad propaganda
+S* B-0999@3 The whole country was watching Caledonia
+N Joe's words. No scene shows it yet, and how Kain's version differs isn't said.

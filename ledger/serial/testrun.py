@@ -88,5 +88,5 @@ if RUN:   # one document to count from, ratified halves only
     for c in sorted(C,key=key):
         if c.split('-')[0]!=sh:sh=c.split('-')[0];tt+=['',f'## {sh}','','| Code | Name | Total | '+' | '.join(US)+' |','|'+'---|'*(3+len(US))]
         tt.append(f'| {c} | {NM[c]} | {sum(C[c].values())} | '+' | '.join(str(C[c][u] or '') for u in US)+' |')
-    open(O+'/RATIFIED_COUNTS.md','w').write('\n'.join(tt)+'\n');print('ratified:',done,'rows',len(R),'things',len(C))
+    open(O+'/RATIFIED_COUNTS.md','w').write('\n'.join(tt)+'\n');print('ratified:',done,'rows',len(R),'things',len(C));subprocess.run([sys.executable,'election.py'])
 if not RUN and 'who' not in sys.argv:sys.exit(subprocess.run([sys.executable,'testrun.py','run']+[a for a in sys.argv[1:] if a=='--read']).returncode)

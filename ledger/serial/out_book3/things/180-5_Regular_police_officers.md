@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (18)
+## Rulings (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,4 +23,5 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 180-5.3.r00.900.015 | B-0966 | Ruled | Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick. | Officer Webb |
 | 180-5.3.r00.900.016 | B-0967, its maybe taken by Joe in B-0968 | Ruled | Tess does not go to Webb as herself: she brutalized him, she's done. Joe's idea, given as a maybe: Ruth as her champion. The thread's answer to the maybe: it works (the piece stays Tess's, Ruth acts for her; it follows Ruth's 'Get out from in front of Webb'). | Officer Webb |
 | 180-5.3.r00.900.017 | B-0973, changed in part by B-0974 | Ruled | At the end of whatever Kain is doing, it turns out to be a recording on a YouTube stream with the view counter climbing. It cuts to Korede's face on his own channel; he looks like he's been crying. People tune in because he caught Go Squad on video at the start of Book 2. The chat says his sister was the one Webb killed. After a long silence he says one thing, "Leta Owolowo.", and kills the stream. | Officer Webb |
-| 180-5.3.r00.900.018 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 180-5.3.r00.900.018 | B-0996, changed in part by B-0997, the gear swap and Diana doing it an idea | Ruled | Whatever dramatic thing Go Squad does after Tess's line is sort of desperate and double edged. The people are saved and the police force rendered harmless. Joe's imagining, not settled ('Just my imagination right now'): Diana secretly swaps all the weapons and riot gear into the hands of the people being abused; the cops cower and surrender, expecting brutality; instead the civilians put down the weapons and take off the gear. What losing looks like was asked as a question and is not answered by Joe here. | The riot police at the march |
+| 180-5.3.r00.900.019 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |

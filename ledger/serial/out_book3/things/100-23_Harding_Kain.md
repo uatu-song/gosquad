@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (45)
+## Rulings (49)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -50,7 +50,11 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-23.3.r00.900.042 | B-0986 | Ruled | In Book 2 Kain wanted to kill the voters he couldn't convert. In Book 3 he changes his approach: he has Eidolon make them mindless. | Eidolon, The marchers, The city marches in force with Leta's name and Isaiah Bennett's, Eidolon's final rage fear, on the march that persists, Kain changes from killing the voters he can't convert to making them mindless |
 | 100-23.3.r00.900.043 | B-0988, Joe suggests it, subject to change | Ruled | Joe's suggestion, subject to change: at move 24, squad, Tess, sharper, more proficient and more unpredictable than ever, takes Kain's Eidolon ring, or whatever is more important than that to Kain. | Tess Whitford, Eidolon, Kain's rings, Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift, Tess takes Kain's Eidolon ring, or whatever matters more to Kain |
 | 100-23.3.r00.900.044 | B-0989, the epilogue woman a maybe | Ruled | Bellatrix's access to Kain needs to be explained at move 24, villains. Joe points at the unnamed woman in the Book 1 epilogue as a maybe; not settled. | Bellatrix, The Intermediary (the woman on Kain's phone; the woman in the white coat), How Bellatrix has access to Kain |
-| 100-23.3.r00.900.045 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
+| 100-23.3.r00.900.045 | B-0997, changed in part by B-0998 | Ruled | The loss in Book 3 is the election results. The march to election day needs to be tracked from the start of the book to the end. | The election, Event: The election: Kain wins it, Kain's run for president, Kain wins the election: the loss in Book 3 |
+| 100-23.3.r00.900.046 | B-0998, changed in part by B-0999, a maybe | Ruled | Joe's maybe: the loss isn't an instant one. Tess unmasking herself gave Kain everything they needed to win the election, months later. The thread told Joe it works: her unmasking is the catastrophic last squad move, and Whitford, who delivers the win, is the one she unmasks to. | Tess Whitford, Chief John Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The election, Event: The election: Kain wins it, Kain's run for president, Kain wins the election: the loss in Book 3, Gloom Girl unmasks to her father: "look around. . . dad." |
+| 100-23.3.r00.900.047 | B-0999, changed in part by B-1000 | Ruled | The people are saved. What it cost: all those cops and Kain followers still don't learn their lesson despite the eminent grace and empathy they were shown. They still vote in numbers for Kain. The whole country was watching Caledonia. | Caledonia, THE POLICE, everything, Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved, Event: The election: Kain wins it, Kain's run for president, Kain wins the election: the loss in Book 3, Caledonia Police (CCPD), Kain's followers on the courthouse steps, The marchers |
+| 100-23.3.r00.900.048 | B-1000 | Ruled | Caledonia knows what happened. The rest of the country are subject to Kain's propaganda about what happened. | Caledonia, Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved, The marchers, Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version, Kain wins the election: the loss in Book 3 |
+| 100-23.3.r00.900.049 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

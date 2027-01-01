@@ -142,3 +142,8 @@ B-0992 squad diana wipeout
 B-0993 marchers squad letamarch squadking finalfear -march
 B-0994 tess whitford marchers squadmasks dadunmask squadking -march
 B-0995 whitford secdef ccpd nationalguard marchers forcearrives jets dadunmask squadking
+B-0996 squad diana marchers ccpd dadunmask gearswap -march
+B-0997 kain kainrun electionloss -march
+B-0998 tess kain kainrun electionloss dadunmask
+B-0999 kain kainrun electionloss ccpd stepsfans marchers
+B-1000 kain marchers whoknowsfinal electionloss

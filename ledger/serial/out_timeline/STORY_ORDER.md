@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 35 | 34 | 69 |
+| ruling only |  |  | 36 | 35 | 71 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2100,6 +2100,18 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: Book 3, move 23, villains; ratified
 - Rulings: B-0991, B-0973, B-0974, B-0975
 - Part of it, off the page: Harding Kain, Korede Owolowo
+
+## T5.2980
+
+**T5.2980.010** The final confrontation: Gloom Girl unmasks to her father, and the people are saved (920-P224; ruled)
+- Placed by: no half written yet and no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
+- Rulings: B-0993, B-0994, B-0995, B-0996, B-0999, B-1000
+- Part of it, off the page: Tess Whitford, Chief John Whitford, The marchers, Caledonia Police (CCPD)
+
+**T5.2980.020~3000.000** The election: Kain wins it (920-P225; somewhere between)
+- Placed by: after the final confrontation, maybe months later (B-0998, a maybe); no date is ruled, nor whether it falls before or after the end of Book 3
+- Rulings: B-0997, B-0998, B-0999
+- Part of it, off the page: Harding Kain
 
 ## T5.2990
 

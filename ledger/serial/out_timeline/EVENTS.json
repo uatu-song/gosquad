@@ -13837,6 +13837,44 @@
 "seen": []
 },
 {
+"code": "920-P224",
+"at": "T5.2980.010",
+"how": "ruled",
+"title": "The final confrontation: Gloom Girl unmasks to her father, and the people are saved",
+"why": "no half written yet and no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)",
+"by": [
+"B-0993",
+"B-0994",
+"B-0995",
+"B-0996",
+"B-0999",
+"B-1000"
+],
+"part": [
+"100-19",
+"100-32",
+"190-P1",
+"520-1"
+],
+"seen": []
+},
+{
+"code": "920-P225",
+"at": "T5.2980.020~3000.000",
+"how": "span",
+"title": "The election: Kain wins it",
+"why": "after the final confrontation, maybe months later (B-0998, a maybe); no date is ruled, nor whether it falls before or after the end of Book 3",
+"by": [
+"B-0997",
+"B-0998",
+"B-0999"
+],
+"part": [
+"100-23"
+],
+"seen": []
+},
+{
 "code": "920-P61",
 "at": "T5.2990.010",
 "how": "ruled",
@@ -14401,6 +14439,10 @@
 "100-P33": [
 "The marcher who goes down in the crush",
 ""
+],
+"520-1": [
+"Caledonia Police (CCPD)",
+"ORG-CCPD"
 ]
 }
 }
