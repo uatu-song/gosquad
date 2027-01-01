@@ -2802,3 +2802,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** In Book 2, at Geneva's shooting, Ahdia's collapse becomes a transcendence, like the one in Book 1. What more happens with Bellatrix this time is still open.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-1037
+
+## 2027-01-01: CR-8: Ahdia injects herself and is pulled back (B-1040)
+
+**Joe, verbatim:** "We need to seed something here. I meant to add this somewhere, but it's a play on book 1. She has another auto injector but it's not CR-7. It's Ryu's improvement on it, CR-8 (a play on the word create). And instead of self-sacrifice, she actually injects herself and saves herself. Let's say, right before she transcends, so she does go through the process again, comes face to face with Bellatrix again, but inexplicably gets pulled back to Earth because the CR-8 takes a minute."
+
+**Ruled:** A play on Book 1: Ahdia has another auto injector, not CR-7 but Ryu's improvement on it, CR-8 (a play on the word create). Instead of self-sacrifice she injects herself and saves herself, right before she transcends. She goes through the process again and comes face to face with Bellatrix again, but is inexplicably pulled back to Earth because the CR-8 takes a minute. It needs seeding. Said in the Book 3 treatment thread about the burnout scene; the coordinator places it at Geneva's shooting in Book 2.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-1038
