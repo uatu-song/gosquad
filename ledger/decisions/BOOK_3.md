@@ -1425,3 +1425,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Kain's answer to Bourn is the Kain steward's idea, taken by Joe: he buys Leta's church hall before breakfast and has a machine through its front wall by noon, in daylight, after his man asks everyone to step outside; nobody is hurt
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-LETA
+
+## 2026-12-31: note on move 13, squad: setup owed (B-0897)
+
+**Joe, verbatim:** "add a note, Ahdia facilitating this has to be better setup in previous scenes somehow"
+
+**Ruled:** Ahdia facilitating the Tess and Leta reconciliation has to be better set up in previous scenes somehow. Open: which scenes, and how
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA
