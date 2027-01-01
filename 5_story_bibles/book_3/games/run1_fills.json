@@ -3677,8 +3677,8 @@
     ]
    ],
    [
-    "Kain's going to send his own men. \"No, sir,\" says Whitford. \"Mine.\" They stop across the whole front of the hall: shields, helmets, one long line. \"Shields and hands. Walk them out. No live ammunition.\" In the middle one of them's chewing gum, with his visor up. He looks at his watch. He opens the strap on his holster.",
-    "\"It has to be an army of cops, in riot gear\"; \"he's one of many\"",
+    "Kain's going to send his own men. \"No, sir,\" says Whitford. \"Mine.\" He's read the list of who's in the line, and turned it face down. They stop across the whole front of the hall: shields, helmets, one long line. \"Shields and hands. Walk them out. No live ammunition.\" A bag goes along the line, and they drop their magazines in it. In the middle one of them's chewing gum, with his visor up. He drops his in. He doesn't mention the round that's still in the gun. He looks at his watch. He opens the strap on his holster.",
+    "\"It has to be an army of cops, in riot gear\"; \"he's one of many\"; \"No live ammunition.\"",
     [
      "Whitford",
      "Webb"
@@ -3701,7 +3701,7 @@
     ]
    ],
    [
-    "Eidolon comes up through the line from behind. The officer next to the one with the gum folds up. The one with the gum steps over into the gap. Eidolon gets to him, and there's nothing in there to eat. He goes round him, the way you'd go round a post.",
+    "Eidolon comes up through the line from behind. The officer next to the one with the gum folds up. The one with the gum steps over into the gap. Eidolon gets to him, and there's hardly anything in there to eat. He goes round him, the way you'd go round a post.",
     "\"Webb is without empathy. don't humanize him.\"",
     [
      "Eidolon",
@@ -3766,7 +3766,7 @@
     ]
    ],
    [
-    "Out by the car Whitford's heard it twice. He said no live ammunition.",
+    "Out by the car Whitford's heard it twice. He said no live ammunition. He doesn't turn the list over.",
     "The game master's pick.",
     [
      "Whitford"
@@ -3782,7 +3782,7 @@
   ],
   "rests_on": "Isaiah Bennett. Webb's uniform. \"Say his name, and you can have it.\" Korede's chairs. \"When you're ready.\"",
   "rests_why": "Book 2; moves 7, 13 and 15.",
-  "honors_to": "Two texts nobody's answered yet. Leah's out of it. Korede's holding up a mask with police all round him.",
+  "honors_to": "Everybody at the front saw Webb do it. Two texts nobody's answered yet. Leah's out of it. Korede's holding up a mask with police all round him.",
   "honors_to_why": "The board: Leah's last piece is gone, and the squad moves next.",
   "present": [
    "About forty marchers",
@@ -3795,9 +3795,59 @@
    "\"Her death is when Tess removes her mask and Korede sees it's tess\"",
    "\"Webb is without empathy. don't humanize him.\"",
    "\"only korede\"",
-   "\"I think it works as her out of costume.\""
+   "\"I think it works as her out of costume.\"",
+   "\"No live ammunition.\""
   ],
   "open": [],
   "later": []
+ },
+ "_next": {
+  "title": "move 19, squad",
+  "rows": [
+   [
+    "Who",
+    "The piece Ahdia, Ruth, Tess and Ben share. It has not moved all book. (Diana shares it too, and acts on it only at move 26.)"
+   ],
+   [
+    "What the move is for",
+    "It goes the whole length of the board and takes a piece nobody but Jericho holds, one that never moved. A good move for the squad (+9.8). It is the first of four takes in a row by this same piece."
+   ],
+   [
+    "Where each was last",
+    [
+     "Tess: on the hall floor at first light, one hand on Leah's wound, the other holding Leta's sleeve; she hasn't let go",
+     "Ahdia: on the Academy mats after Ryu's one dose",
+     "Ruth, Ben, Ryu: at the Academy; none of them has heard",
+     "Victor: at the Academy with ice on his ribs; he knows Leah went to the hall",
+     "Leah: shot, her head hit the floor, breathing, not waking",
+     "Leta: dead",
+     "Korede: at home in bed; hasn't heard",
+     "Webb: alive, in uniform, gun still up, \"She reached for me\""
+    ]
+   ],
+   [
+    "What is hanging",
+    [
+     "Everybody has to be told",
+     "Forty people saw Webb shoot an unarmed woman who was asking for a chair for him",
+     "Tess never got to tell Leta about Isaiah, or that she knows Leta knows",
+     "Eidolon is all over the city",
+     "Ahdia still hasn't been told Leta knew",
+     "Ahdia's stop is a line in a CADENS log; Ryu thinks she gave them their powers back at the truck"
+    ]
+   ],
+   [
+    "Who doesn't know what",
+    [
+     "Nobody in the hall knows who Tess or Leah are, past a girlfriend and a friend with coffee",
+     "Whitford doesn't know his daughter was in that hall, or about her and Leta",
+     "Nobody knows about Bellatrix"
+    ]
+   ],
+   [
+    "The other side",
+    "Webb has his story. Bellatrix watched and got nothing she wanted. Right after this move, the other side's flag moves, and it is a very bad move for them."
+   ]
+  ]
  }
 }
