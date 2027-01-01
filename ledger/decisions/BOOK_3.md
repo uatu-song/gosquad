@@ -2563,3 +2563,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Joe takes move 27, both sides as shown. Squad: the Exile Island show comes up on every screen (Ryu, with Bourn's code; Jericho turns on the first set, off the page), people laugh, Eidolon's blanket comes down as black rain and he locks; Ben goes round Kain to reach somebody. Villains: the Secretary signs for it, Whitford arrives with the police, the Guard, jets and the weapons, cuts the five off from the march, and says Joe's speech to Gloom Girl over a loudhailer left on.
 
 **Filed:** book-level; amends B-1031
+
+## 2027-01-01: move 28, both sides: taken; the drones take the weapons (B-1033)
+
+**Joe, verbatim:** "Card 'Take move 28, and who takes the weapons off the police?': Take it, Ryu's drones"
+
+**Ruled:** Joe takes move 28, both sides as shown, with Ryu's drones taking the weapons and gear off the police and giving them to the people; every drone burns out doing it, the island goes off the screens, and the squad has no drones and no translocating after. Squad: Joe's lines, Tess unmasks to her father, the people put the weapons down. Villains: Kain's picture for the country, the headline, then Joe's ending. Whether no translocating holds for good or only to the end of this book is not said.
+
+**Filed:** book-level; amends B-1032
