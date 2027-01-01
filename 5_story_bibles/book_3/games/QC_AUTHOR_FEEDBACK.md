@@ -164,3 +164,7 @@ Learn: he probably would. Joe has NOT said he sees her or recognizes her at any 
 Asked what they take from the Secretary: "whatever he was using to shackle eidolon"
 Learn: the squad's best gain is also what lets Eidolon go. Asked Joe whether Eidolon is loose from here; not answered yet. How three people at the church get at it is not set.
 Asked "So Eidolon is loose from this move on?": "why not" (9:52 PM, B-0910). Eidolon is loose from move 15, squad.
+
+## Move 16, squad (Joe, Dec 31 2026, 10:04 PM)
+Asked "Where and when is move 16, squad?": "ask ahdia where the location is"
+Learn: Joe may hand a setting to a character's steward. Bring back her answer in her own words; it is her pick until Joe takes it.
