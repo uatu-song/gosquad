@@ -1241,3 +1241,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The Secretary of Defense is edited to be part of reviving Eidolon. He sees the benefit of weaponizing fear. Internal reference for who he is: Donald Rumsfeld.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0867
+
+## 2026-12-31: Move 10, squad: Victor finds Korede at the penthouse (B-0871)
+
+**Joe, verbatim:** "Victor comes to the penthouse looking for Leah, finds Korede. Victor feels bad about lying to him, wants to make up for it. What did the opposition take at the courthouse steps?"
+
+**Ruled:** Setting for move 10, squad (10 gxf4): Victor comes to the penthouse looking for Leah and finds Korede. Victor feels bad about lying to him (move 3, squad: that he missed the vigil) and wants to make up for it. What they do about what was taken at the courthouse steps is not yet said.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE
+
+## 2026-12-31: Move 10, squad: Victor takes Korede on a mission (B-0872)
+
+**Joe, verbatim:** "So to make up for lying to him, he takes Korede on a mission, kid friendly, a little risky, as an act of revenge but also fun."
+
+**Ruled:** Move 10, squad: to make up for lying to him, Victor takes Korede on a mission: kid friendly, a little risky, an act of revenge (for what was taken at the courthouse steps) but also fun.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE; amends B-0871
