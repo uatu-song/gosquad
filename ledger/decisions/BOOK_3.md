@@ -1977,3 +1977,36 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick.
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-WEBB, ARCS:CHR-TESS
+
+## 2027-01-01: move 23, squad: who faces Webb on the steps (B-0967)
+
+**Joe, verbatim:** "No, she brutalized him. She's done. Maybe Ruth as her champion"
+
+**Ruled:** Tess does not go to Webb as herself: she brutalized him, she's done. Joe's idea, given as a maybe: Ruth as her champion. The thread's answer to the maybe: it works (the piece stays Tess's, Ruth acts for her; it follows Ruth's 'Get out from in front of Webb').
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-RUTH, ARCS:CHR-WEBB
+
+## 2027-01-01: move 23, squad: Ruth on the steps (B-0968)
+
+**Joe, verbatim:** "No. She goes not in costume. Stop trying to out everyone"
+
+**Ruled:** Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-TESS
+
+## 2027-01-01: move 23, squad: the moment as she walks away (B-0969)
+
+**Joe, verbatim:** "A moment as she's walking away. "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!"
+She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." She walks away with her middle finger up over her shoulder."
+
+**Ruled:** Joe's own lines, added to the end of move 23, squad at the courthouse steps, as she walks away. Read by the thread as Ruth (she is the one on the steps); who shouts is not said.
+
+**Filed:** ARCS:CHR-RUTH
+
+## 2027-01-01: move 23, squad: who shouts as she walks away (B-0970)
+
+**Joe, verbatim:** "Kain"
+
+**Ruled:** Kain is the one who shouts "That's right, run home to your little gang, the go squad..." at her as she walks away from the steps.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-RUTH; amends B-0969
