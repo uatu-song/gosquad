@@ -2355,3 +2355,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** In the final confrontation Eidolon blankets the city in fear and pain. Kain is in it too, bleeding from his nose and eyes, but standing unperturbed, because he is a clone, and this clone he made specifically without pain receptors.
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-EIDOLON
+
+## 2027-01-01: the final confrontation: the squad's protections (B-1007)
+
+**Joe, verbatim:** "The team game planned for this, but could only manage basic protections, nothing that's impervious. Lots of moving parts here we need to keep track of."
+
+**Ruled:** The team game planned for Eidolon's blanket, but could only manage basic protections, nothing that's impervious. The confrontation has many moving parts that need to be kept track of.
+
+**Filed:** book-level; amends B-1006
