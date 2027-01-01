@@ -1977,3 +1977,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick.
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-WEBB, ARCS:CHR-TESS
+
+## 2027-01-01: move 23, squad: who faces Webb on the steps (B-0967)
+
+**Joe, verbatim:** "No, she brutalized him. She's done. Maybe Ruth as her champion"
+
+**Ruled:** Tess does not go to Webb as herself: she brutalized him, she's done. Joe's idea, given as a maybe: Ruth as her champion. The thread's answer to the maybe: it works (the piece stays Tess's, Ruth acts for her; it follows Ruth's 'Get out from in front of Webb').
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-RUTH, ARCS:CHR-WEBB
