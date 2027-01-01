@@ -30,7 +30,7 @@ Asked "So Eidolon is loose from this move on?": "why not"
   6. Tess sends Korede ahead with the kids, and takes the rest up the side street at her own pace. A man's holding a knee that nobody touched. She's seen this before. At the march it was fear. It turned up what people already had.
   7. Ahdia puts her hand on the handle, next to the man's hand. She doesn't pull. It hurts, and she stays. "What happens at sixty?" He's at forty-one. He doesn't know. "Then give it to me." He lets go.
   8. She turns the tap to shut it, and she turns it the wrong way. It opens all the way. By the time she's got it back, there's nothing in the slot.
-  9. Her rib stops hurting, all at once. All round her people are still bent over. She gets a whole breath, the first one since noon. "It's empty," she says. "It's done." The phones are only now coming back up. Everybody who'd been filming had a hand that hurt.
+  9. Her rib stops hurting, all at once. All round her people are still bent over, and she's looking in the slot. She gets a whole breath, the first one since this afternoon. "It's empty," she says. "It's done." The phones are only now coming back up. Everybody who'd been filming had a hand that hurt.
   10. "I don't do 'stay there,'" says Leta. The man has gone, with nothing in his hands, and they're all still here. She puts the key in her pocket.
   11. Tess drops her hoodie over the thing before the phones get close. She wants Ruth to look at it tonight. All she says in front of Leta is that it shouldn't stay in the street. She's looking at people's shoes. They're wet. "Where'd it go?" Nobody answers her. Once Leta's over with Korede, she says it low. "That was like the march. I'm not sure. I'm telling you anyway." "It stopped," says Ahdia. "I felt it stop."
   12. At police headquarters the Secretary stands at a dark window with the phone. "Did it work?" That's before he asks who took it. Three women, the man thinks. "Does anybody know it was ours? No. Then it wasn't." He puts the phone down. He had one thing over Kain this morning. He's still at the window when it gets light.
@@ -50,8 +50,8 @@ Asked "So Eidolon is loose from this move on?": "why not"
 - **Timing, a little high:** she gets there before sixty.
 - **Notice, a little high:** the man saw her up close, and he can say three women.
 - **Cost, a little low:** some pain, and none of it leaves a mark.
-- **Morale, nerve and confidence, up:** at noon she kept her hands in her pockets. This time she used them, in front of people, with no power.
-- **Tess, up one:** at noon she put Ahdia there. This time Ahdia walked there herself and left everybody else to her. She's more frightened for her than sorry.
+- **Morale, nerve and confidence, up:** that afternoon she kept her hands in her pockets. This time she used them, in front of people, with no power.
+- **Tess, up one:** that afternoon she put Ahdia there. This time Ahdia walked there herself and left everybody else to her. She's more frightened for her than sorry.
 - **Leta, up one:** he came to send her people home, and they didn't go.
 - **The Secretary, lower in morale and health:** the bottle was all he had over Kain, and he's up all night with it.
 - **Eidolon, lower in morale and health:** the bottle starved him. He comes out raw and ravenous, and no smaller. By the end of the night he's got more of them than he started with.
