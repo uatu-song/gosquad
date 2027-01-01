@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (18)
+## Rulings (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,7 +22,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 460-P1.3.r00.900.014 | B-0915 | Ruled | Constantly passed, but not judgementally from everyone; carried in the messaging of the scenes and themes themselves. | Ahdia Bacchus, Judgement on Ahdia, passed by the scenes and not by everyone in them |
 | 460-P1.3.r00.900.015 | B-0916 | Ruled | You're still morally dubious. Turn it up. (replaces the steward's: I'm still mad at you. Turn it up.) | Victor Hernandez, Ahdia Bacchus |
 | 460-P1.3.r00.900.016 | B-0917 | Ruled | Ahdia casually says things like: I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing. | Ahdia Bacchus, Ahdia's errands for the dictators, said as if they're nothing, Arby's, The disappearing dictators, Translocation (FAERIS) |
-| 460-P1.3.r00.900.017 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Ahdia Bacchus |
-| 460-P1.3.r00.900.018 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Ahdia Bacchus, Kain has copies of himself |
+| 460-P1.3.r00.900.017 | B-0918 | Ruled | Joe on the island bit (Ahdia's casual errands): utterly hilarious, and weirdly, peppered into the most terrifying villains. | Ahdia Bacchus, Ahdia's errands for the dictators, said as if they're nothing |
+| 460-P1.3.r00.900.018 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Ahdia Bacchus |
+| 460-P1.3.r00.900.019 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Ahdia Bacchus, Kain has copies of himself |
 
 7 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

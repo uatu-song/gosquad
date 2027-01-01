@@ -64,3 +64,4 @@ B-0915 ahdiajudged exile
 B-0917 exile dictators islanderrands arbys translocation
 B-0916 exile
 B-0917 -teleport
+B-0918 exile islanderrands ahdia
