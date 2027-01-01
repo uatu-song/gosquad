@@ -5556,5 +5556,103 @@
   "later": [
    "That what's left of Eidolon is in the drains."
   ]
+ },
+ "54": {
+  "fixed": "Their strongest piece takes the last one guarding the march, and stops right beside it. It threatens to finish it next move. There's still time to answer.",
+  "beat": [
+   [
+    "Whitford's ringing Tess. She doesn't pick up. The next one that rings is the Secretary. \"Kain's men have bullets, John. Would you rather he cleared the street? Nobody dies with these.\" He's signing for it while he talks.",
+    "Joe: \"all the unethical weapons authorized by SecDef\".",
+    [
+     "Whitford"
+    ]
+   ],
+   [
+    "People are getting each other up. Korede's sending them down his side street, the ones with kids first. Then the jets come over, low, and it's so loud that everybody who'd got up goes down again.",
+    "Joe: \"jets flying overhead loudly.\" Notice high.",
+    [
+     "Korede",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "It's the Caledonia police and the National Guard, out of every street but one. On the trucks there's a dish that makes your skin feel like it's on fire, and a light that blinds you for an hour, and gas, and the sound cannon.",
+    "Joe: \"with force (Caledonia cops and the national guard)\".",
+    [
+     "everyone (public)"
+    ]
+   ],
+   [
+    "\"You took your time, John,\" says Kain. He points at the people on the ground. \"There they are.\" Then he goes and stands behind John's line.",
+    "He hasn't got anybody in front of him of his own.",
+    [
+     "Kain",
+     "Whitford"
+    ]
+   ],
+   [
+    "\"I've got nothing,\" Ahdia tells the other four. \"I haven't had anything all night.\" This time she looks round for them. She holds out her hand, and Ruth takes it. The five of them go and stand in front of the march.",
+    "It answers \"Don't touch my hands,\" at move 25.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "The trucks and the shields come through between, and cut them off from it. He's left them one street, behind them. It's open, and he means it.",
+    "The board: it takes the last piece guarding the king. Skill a little low.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor",
+     "Whitford",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Four of them stay where they are. Gloom Girl keeps turning round and going back, at the shields. He goes over to her himself. He's got one hand pointing down the open street, and a loudhailer in the other, held low. He hasn't noticed it's still on.",
+    "She's masked, and he doesn't know her.",
+    [
+     "Whitford",
+     "Tess"
+    ]
+   ],
+   [
+    "\"Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!\"",
+    "Joe's, word for word.",
+    [
+     "Whitford",
+     "Tess",
+     "everyone (public)"
+    ]
+   ]
+  ],
+  "rests_on": "\"An officer of mine fired twice.\" \"No live ammunition.\" \"Don't touch my hands.\"",
+  "rests_why": "Moves 15, 18, 22 and 25.",
+  "honors_to": "He's told her she can go home, right now. There's one thing aimed at the march, and somebody has to be looking at it.",
+  "honors_to_why": "The board: it's Tess's own piece next. She could stop it.",
+  "present": [
+   "the Caledonia police",
+   "the National Guard",
+   "the march",
+   "Kain's followers",
+   "cameras"
+  ],
+  "rulings": [
+   "\"Whitford's appearance is with force (Caledonia cops and the national guard), all the unethical weapons authorized by SecDef to use against the civilian population, jets flying overhead loudly.\"",
+   "The speech, word for word as Joe typed it.",
+   "Joe took move 27, both sides: \"Take it\""
+  ],
+  "open": [
+   "Who the other name was that he didn't say at move 22."
+  ],
+  "later": [
+   "The loudhailer's still on."
+  ]
  }
 }
