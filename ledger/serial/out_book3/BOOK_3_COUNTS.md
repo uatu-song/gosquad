@@ -282,7 +282,7 @@
 | 710-P163 | Eidolon is loose | 5 |  |  |
 | 710-P165 | The power vacuums left by the missing dictators | 1 |  |  |
 | 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 4 |  |  |
-| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 7 |  |  |
+| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 8 |  |  |
 | 710-P169 | Eidolon speaks, through Ryu's interface | 3 |  | 1 |
 | 710-P170 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | 1 |  |  |
 | 710-P172 | Go Squad arrive at the march in style | 3 |  |  |
@@ -316,7 +316,7 @@
 | 710-P201 | Ahdia stands in front of Kain's cameras and says nothing | 1 |  |  |
 | 710-P202 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose | 3 |  |  |
 | 710-P203 | The team's last exchange in the MCC, and Ben's speech | 1 |  |  |
-| 710-P204 | Ben watches Tess beat Webb and says nothing | 2 |  |  |
+| 710-P204 | Ben watches Tess beat Webb and says nothing | 3 |  |  |
 
 ## 720 Story: secrets
 

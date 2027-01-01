@@ -117,6 +117,7 @@ On record between the two themselves: 5 lines from Book 1's pages, 4 from Joe's 
 - [Book 3] B-0923: He trails her, knowing what she's getting into, and is the only thing that stops her beating Webb to death (by being a witness, B-1016). Joe: "Also, Webb is without empathy. don't humanize him. And later on, a few nights later, Tess stalks him as Gloom Girl and ambushes him, beats him nearly to death, only stopped by Ben who was trailing her, knowing what she w..."
 - [Book 3] B-1015 (changed in part by B-1016): She turns on him mid-beating, expecting him to tell her to stop. Neither says anything, and she goes back to it. He witnesses. Joe: "The scene where Tess is brutalizing Webb. In the middle of it, she senses someone behind her. She reacts ready to defend herself. It's Ben. She's about to yell in protest anticipating him to tell her to stop. But he does..."
 - [Book 3] B-1016 (changed in part by B-1017): He stops her by being a witness: having him there is enough for her not to take it further. She walks away past him, and he looks at her with something like recognition, not judgement, not approval. Joe: "He did stop her but by being a witness. He wouldn't have judged either way, but simply having him there gave her enough consciousness not to take it further. When she's done, she walks away past Ben who stares at her wit..."
+- [Book 3] B-1017: What passes between them there is wordless. Joe answered "Wordless." to wording put to him.
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
