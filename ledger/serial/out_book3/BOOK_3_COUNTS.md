@@ -217,7 +217,6 @@
 | 710-7 | Freezing time costs Ahdia something | 1 |  |  |
 | 710-13 | Kain collects artifacts | 1 |  |  |
 | 710-26 | Victor and Leah | 2 | 1 |  |
-| 710-P1 | The march | 1 |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1 |  |  |
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
