@@ -1689,3 +1689,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** She can fumble, just not because she doesn't know righty tighty lefty loosey.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-0929
+
+## 2026-12-31: move 15, squad: the kind of fumble (B-0931)
+
+**Joe, verbatim:** "This is actually worse. the fumble should something non-mechanical, but in strategy."
+
+**Ruled:** Emptying it on purpose is worse. The fumble should be something non-mechanical: a fumble in strategy.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0930

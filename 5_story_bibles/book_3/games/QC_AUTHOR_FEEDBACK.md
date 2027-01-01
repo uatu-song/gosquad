@@ -240,3 +240,5 @@ Learn: "bottled" was a verb. The players built a literal bottle of black water w
 Learn: a slightly low skill die is not Ahdia fumbling a valve. A low roll on the lead never makes her a klutz. Eidolon still gets out at this move ("why not"), and they still take "whatever he was using to shackle eidolon"; the how has to be one that doesn't make her incompetent.
 Joe (11:44 PM, B-0930): "She can fumble, just not because she doesn't know righty tighty lefty loosely."
 Learn: a fumble is allowed. The wrong-way valve is what's out.
+Ahdia's steward answered: "I emptied it on purpose. If I just shut it, the next guy opens it on them again..." Joe (11:45 PM, B-0931): "This is actually worse. the fumble should something non-mechanical, but in strategy."
+Learn: not her hands and not a deliberate release. Her mistake is a strategic one: a call that is wrong about the situation, and Eidolon gets out because of it.
