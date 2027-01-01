@@ -1569,3 +1569,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Constantly passed, but not judgementally from everyone; carried in the messaging of the scenes and themes themselves.
 
 **Filed:** ARCS:CHR-AHDIA
+
+## 2026-12-31: move 16, squad: Victor's line to Ahdia at the TV (B-0916)
+
+**Joe, verbatim:** ""I'm still mad at you. Turn it up." change it to "You're still morally dubious. Turn it up.""
+
+**Ruled:** You're still morally dubious. Turn it up. (replaces the steward's: I'm still mad at you. Turn it up.)
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-AHDIA
