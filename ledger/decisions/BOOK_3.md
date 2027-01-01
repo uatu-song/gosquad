@@ -1529,3 +1529,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not
 
 **Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-31: move 16, squad: location (B-0911)
+
+**Joe, verbatim:** "ok the docks it is"
+
+**Ruled:** The docks (Kain's lot where the warehouse burned down), as Ahdia's steward answered when Joe said 'ask ahdia where the location is'. Joe took the docks; the night, the masks and the machine being kept there are the steward's, not ruled.
+
+**Filed:** book-level
