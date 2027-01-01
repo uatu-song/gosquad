@@ -228,3 +228,5 @@ Joe (11:36 PM): "no that's fine if it took them time and effort. That then makes
 Learn: the Academy stands. Joe's question is about the squad getting home and resting before the shooting happens somewhere else: he sees a break where it could run as one long affair.
 Joe (11:38 PM, B-0927): "Whitford orders, "No live ammunition.""
 Learn: Joe's line, replacing the stewards' "Nobody fires." Whitford sending the police stays.
+Joe (11:39 PM): "I think it's a mistake to break it up unless the break is necessary for some story reason. Otherwise, explain why Tess and Leah go to the church"
+Learn: a rest in the middle of a running night needs a story reason. As written, Tess and Leah reach the hall by a note and a coffee run; told Joe so.
