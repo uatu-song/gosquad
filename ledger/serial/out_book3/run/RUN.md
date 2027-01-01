@@ -2900,5 +2900,71 @@ Story time T5.2970.080 (on the timeline). Ratified By Joe on 2027-01-01, beats 1
 | 100-32.3.b27.600.054 | Chief John Whitford | Acts | "They all can just go home at any time. You can go home. Right now!" | 100-19 Tess Whitford |
 | 710-P193.3.b27.630.001 | Gloom Girl unmasks to her father: "look around. . . dad." | Setup planted | he tells his own daughter she can go home | 100-32 Chief John Whitford |
 
+## Move 28, squad: ratified
+
+Story time T5.2970.090 (on the timeline). Ratified By Joe on 2027-01-01, with "Take it, Ryu's drones" (B-1033). What Joe ruled: Tess's words to her father and the unmasking (B-0994), and the squad's call in full (B-1035); the people saved, the police harmless, and the people putting the weapons down (B-0996); that it's Ryu's drones, every one burns out, and the squad has no drones and no translocating after (B-1033); and that the blunder comes out of rage and grief (B-0990). The players' picks, which Joe accepted with the whole: the heels of her hands; "Tess"; the knuckles; "Take it all off them," and Bourn's line; Korede, the pistol and the name on the vest; the boy with the rifle; Victor's strap; the hood and the elbow. Straight after Whitford's speech.
+
+1. "We can, sure," says Gloom Girl. "But look around. . . dad."
+   Known by: Tess, Whitford, everyone (public).
+2. Her fingers won't do it. She gets the heels of both hands under the edge of the mask, and shoves. It takes her two goes, and he has to stand there and wait.
+   Known by: Tess, Whitford, everyone (public).
+3. "No better place than here. No better time than now."
+   Known by: Tess, Whitford, everyone (public).
+4. "Tess," he says. It goes down the whole street, and so did "dad." His hand's come up to hide her face from the cameras, and it's too late. Then he sees her knuckles.
+   Known by: Tess, Whitford, everyone (public).
+5. She's looking at him, and she doesn't look at anything else. Kain's right behind him, watching John's face while John looks at her hands.
+   Known by: Tess, Kain.
+6. CADENS. "Take it all off them," Ryu tells the drones. "That's every one we've got, doctor," says Bourn, and she doesn't stop him. Then it's gone, out of all their hands at once: the shields, and the helmets, and the vests, and the guns, and what was on the trucks. The people they'd been pointing it at have got it. The drones burn out doing it, every one of them, and the island goes off every screen.
+   Known by: Ryu, Bourn, everyone (public).
+7. The police are on their knees. Nobody's told them to. They know what they'd do.
+   Known by: everyone (public).
+8. Korede's got a pistol, and a man's vest on. The man's right in front of him. He wants to. He holds it long enough for the man to shut his eyes.
+   Known by: Korede.
+9. He crouches, and puts it down in the road, pointing away from both of them. He takes the vest off. He reads the name on it, and it isn't one he knows. He lays it down next to the gun, name up.
+   Known by: Korede, everyone (public).
+10. Next to Ruth there's a boy with a rifle, and he's looking at her to tell him. Her hand's already out for it. She puts it down by her side. It's the longest minute of the night. He lays it down. Then you can hear them going down, all the way up the street.
+   Known by: Ruth, everyone (public).
+11. None of them's got a mask on, and none of them has all night. Victor looks down at himself. His hand goes to the strap under his jaw, and stays there, and then he puts it down.
+   Known by: Victor.
+12. Tess puts her hood up. She doesn't go near the other four. She sits down by the woman on the steps, and unhooks the elbow.
+   Known by: Tess.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-19.3.b28.600.076 | Tess Whitford | Acts | "We can, sure. But look around. . . dad." | 100-32 Chief John Whitford |
+| 710-P193.3.b28.100.001 | Gloom Girl unmasks to her father: "look around. . . dad." | On the page | Joe's, word for word | 100-32 Chief John Whitford |
+| 100-19.3.b28.230.007 | Tess Whitford | Body | her fingers won't do it; she uses the heels of both hands, and it takes two goes | 340-5 The squad's masks |
+| 340-5.3.b28.100.005 | The squad's masks | On the page | hers comes off | 100-19 Tess Whitford |
+| 710-3.3.b28.100.004 | "No better place, no better time" | On the page | "No better place than here. No better time than now." | 100-32 Chief John Whitford |
+| 710-3.3.b28.640.002 | "No better place, no better time" | Pays off | the squad's call, from Book 1 | 100-19 Tess Whitford |
+| 100-32.3.b28.600.055 | Chief John Whitford | Acts | "Tess." His hand comes up to hide her face from the cameras | 100-19 Tess Whitford |
+| 250-P30.3.b28.640.001 | Whitford's loudhailer, left on | Pays off | "dad" and "Tess" both go down the whole street | 100-19 Tess Whitford |
+| 100-32.3.b28.620.066 | Chief John Whitford | Knows | his daughter is Gloom Girl | 100-19 Tess Whitford |
+| 100-32.3.b28.240.006 | Chief John Whitford | Mind | sees her knuckles | 100-19 Tess Whitford |
+| 250-35.3.b28.100.003 | The press cameras | On the page | on her face | 100-19 Tess Whitford |
+| 100-19.3.b28.600.077 | Tess Whitford | Acts | looks at him and at nothing else | 100-32 Chief John Whitford |
+| 710-P190.3.b28.100.002 | Tess's blunder, out of rage and grief | On the page | the one the board has: the thing aimed at the march is behind him, and she doesn't look | 100-23 Harding Kain |
+| 100-23.3.b28.600.064 | Harding Kain | Acts | watches his face while he looks at her hands | 100-32 Chief John Whitford |
+| 100-66.3.b28.600.018 | Dr. Ryu Matsuda | Acts | "Take it all off them." | 210-P4 The FAERIS drones as a flock |
+| 100-55.3.b28.600.018 | Director Harriet Bourn | Acts | "That's every one we've got, doctor." Doesn't stop him | 100-66 Dr. Ryu Matsuda |
+| 710-P196.3.b28.100.001 | The weapons and riot gear go from the police into the protesters' hands, who put them down | On the page | the shields, helmets, vests, guns and what was on the trucks, out of the police's hands and into the people's | 190-P1 The marchers |
+| 710-P212.3.b28.100.001 | Ryu's drones take the weapons and give them to the people, and every one burns out: no drones and no translocating after | On the page | every one of them | 210-P4 The FAERIS drones as a flock |
+| 610-5.3.b28.100.001 | Translocation (FAERIS) | On the page | moves things and not people, and it's the last of it | 710-P212 Ryu's drones take the weapons and give them to the people, and every one burns out: no drones and no translocating after |
+| 460-P1.3.b28.100.004 | Exile Island | On the page | goes off every screen | 710-P186 The Exile Island show streamed on every screen, which neutralizes Eidolon |
+| 710-P217.3.b28.100.001 | The police on their knees, and nobody's told them to | On the page | they know what they'd do | 520-1 Caledonia Police (CCPD) |
+| 311-P7.3.b28.100.001 | The pistol that ends up in Korede's hand | On the page | in Korede's hand | 100-P1 Korede Owolowo |
+| 100-P1.3.b28.240.003 | Korede Owolowo | Mind | wants to, and holds it long enough for the man to shut his eyes | 520-1 Caledonia Police (CCPD) |
+| 100-P1.3.b28.600.047 | Korede Owolowo | Acts | puts it down in the road, pointing away from both of them | 311-P7 The pistol that ends up in Korede's hand |
+| 340-P25.3.b28.100.001 | The policeman's vest Korede takes off, name up | On the page | laid down next to the gun, name up | 100-P1 Korede Owolowo |
+| 710-P196.3.b28.100.002 | The weapons and riot gear go from the police into the protesters' hands, who put them down | On the page | the first one put down | 100-P1 Korede Owolowo |
+| 100-P74.3.b28.100.001 | The boy with a rifle who looks at Ruth | On the page | looks at her to tell him | 100-2 Ruth Carter |
+| 100-2.3.b28.600.062 | Ruth Carter | Acts | her hand's out for it, and she puts it down by her side | 100-P74 The boy with a rifle who looks at Ruth |
+| 190-P1.3.b28.600.006 | The marchers | Acts | lay the weapons down, all the way up the street | 710-P196 The weapons and riot gear go from the police into the protesters' hands, who put them down |
+| 190-P1.3.b28.200.001 | The marchers | Fact | none of them has had a mask on all night | 100-20 Victor Hernandez |
+| 100-20.3.b28.600.043 | Victor Hernandez | Acts | his hand goes to the strap of his mask, stays there, and comes down | 340-5 The squad's masks |
+| 100-20.3.b28.630.003 | Victor Hernandez | Setup planted | Joe: he quits by the end of the book; he doesn't here | 510-1 The Go Squad |
+| 100-19.3.b28.600.078 | Tess Whitford | Acts | puts her hood up and keeps away from the other four | 510-1 The Go Squad |
+| 100-P72.3.b28.100.004 | The marcher Tess holds on to by the elbow when Eidolon comes in | On the page | Tess sits down by her and unhooks the elbow | 100-19 Tess Whitford |
+
 ## Not coded
 

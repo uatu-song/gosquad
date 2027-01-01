@@ -14455,11 +14455,36 @@
 "seen": []
 },
 {
+"code": "920-P263",
+"at": "T5.2970.090",
+"how": "ruled",
+"title": "Tess unmasks to her father; Ryu's drones take the weapons off the police and burn out, and the people lay them down",
+"why": "Book 3, move 28, squad; ratified",
+"by": [
+"B-1033",
+"B-1035",
+"B-0994",
+"B-0996",
+"B-0990"
+],
+"part": [
+"100-19",
+"100-32",
+"100-23",
+"100-66",
+"100-55",
+"100-P1",
+"100-2",
+"100-20"
+],
+"seen": []
+},
+{
 "code": "920-P224",
 "at": "T5.2980.010",
 "how": "ruled",
 "title": "The final confrontation: Gloom Girl unmasks to her father, and the people are saved",
-"why": "moves 24 to 28 are the confrontation (B-1004), moves 24 to 28 are all taken, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)",
+"why": "moves 24 to 28 are the confrontation (B-1004), moves 24 to 28 are all taken; the unmasking is on move 28, squad, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)",
 "by": [
 "B-0993",
 "B-0994",

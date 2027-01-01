@@ -471,6 +471,7 @@
 | 920-P260 | Event: Kain walks down into the road and takes the church hall fuse out of Korede's hand | 1 |  |  |
 | 920-P261 | Event: The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain | 2 |  | 1 |
 | 920-P262 | Event: Whitford comes with the police, the Guard, the weapons and jets, cuts the five off from the march, and tells Gloom Girl to go home | 3 |  |  |
+| 920-P263 | Event: Tess unmasks to her father; Ryu's drones take the weapons off the police and burn out, and the people lay them down | 5 |  |  |
 
 ## Every ruling filed under Book 3
 

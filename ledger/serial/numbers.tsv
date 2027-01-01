@@ -206,6 +206,7 @@
 100	P71	signwoman		The woman in the front row who can't think whose name is on her sign
 100	P72	womanonarm		The marcher Tess holds on to by the elbow when Eidolon comes in
 100	P73	phonewoman		The woman Ben turns on her side, whose phone lights up with the island
+100	P74	rifleboy		The boy with a rifle who looks at Ruth
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -516,6 +517,7 @@
 311	P4	gunmanrifle		The rifle of the man on the roof
 311	P5	bournpistol		Bourn's pistol and silencer
 311	P6	webbgun		Officer Webb's gun
+311	P7	korpistol		The pistol that ends up in Korede's hand
 312	1	knife1	ITM-NIGHT-KNIGHT-COMBAT-KNIFE	Night Knight's combat knife
 312	2	moved: dagger		(moved off this shelf) The dagger on Firas's filing cabinet
 312	3	knife2		The mansion guard's knife
@@ -701,6 +703,7 @@
 340	P22	kainhair		Kain's fake hair
 340	P23	tessgloves		Tess's gloves, which she can't do up herself
 340	P24	reedhat		Reed's hat, which Kain puts on
+340	P25	korvest		The policeman's vest Korede takes off, name up
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags
@@ -1517,6 +1520,7 @@
 710	P214	breathingtogether		The people who've gone quiet breathe together, in and out
 710	P215	bournauth		Bourn gives Ryu authorization: "There isn't time for anybody else's."
 710	P216	lemmings		Whitford's speech to Gloom Girl: "You can go home. Right now!"
+710	P217	policekneel		The police on their knees, and nobody's told them to
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2494,6 +2498,7 @@
 920	P260	r_b3m52		Event: Kain walks down into the road and takes the church hall fuse out of Korede's hand
 920	P261	r_b3m53		Event: The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain
 920	P262	r_b3m54		Event: Whitford comes with the police, the Guard, the weapons and jets, cuts the five off from the march, and tells Gloom Girl to go home
+920	P263	r_b3m55		Event: Tess unmasks to her father; Ryu's drones take the weapons off the police and burn out, and the people lay them down
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

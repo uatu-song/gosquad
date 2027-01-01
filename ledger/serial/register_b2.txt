@@ -618,3 +618,7 @@ blindlight|260|The light that blinds you for an hour||
 whitfordloudhailer|250|Whitford's loudhailer, left on||
 lemmings|710|Whitford's speech to Gloom Girl: "You can go home. Right now!"||lemmings
 onestreet|420|The one street Whitford leaves open behind the squad||
+korpistol|311|The pistol that ends up in Korede's hand||
+korvest|340|The policeman's vest Korede takes off, name up||
+rifleboy|100|The boy with a rifle who looks at Ruth||
+policekneel|710|The police on their knees, and nobody's told them to||

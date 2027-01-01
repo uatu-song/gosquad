@@ -92,6 +92,7 @@ On record between the two themselves: 8 lines from Book 1's pages, 5 from Joe's 
 - RUN move 21, villains, sentence 3: Chief John Whitford is behind him, nodding, before he's decided to
 - RUN move 22, villains, sentence 15: Chief John Whitford lets it ring
 - RUN move 27, villains, sentence 4: Harding Kain "You took your time, John." Points at the people, and goes and stands behind his line
+- RUN move 28, squad, sentence 5: Harding Kain watches his face while he looks at her hands
 
 ## The Book 3 test run only. NOT the book, not counted
 

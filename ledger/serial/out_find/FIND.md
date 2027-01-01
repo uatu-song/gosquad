@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2418 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2423 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -741,6 +741,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Tess records her message |  | 920-155 | book1/things/920-155_Event_Tess_records_her_message.md |
 | Event: Tess sits alone, ignores her father's text, and answers Ruth's |  | 920-P229 | book3/things/920-P229_Event_Tess_sits_alone_ignores_her_father_s_text_an.md |
 | Event: Tess tells the squad what she got; Ben decides to face Kain |  | 920-P103 | book2/things/920-P103_Event_Tess_tells_the_squad_what_she_got_Ben_decide.md |
+| Event: Tess unmasks to her father; Ryu's drones take the weapons off the police and burn out, and the people lay them down |  | 920-P263 | book3/things/920-P263_Event_Tess_unmasks_to_her_father_Ryu_s_drones_take.md |
 | Event: Tess uses the codenames in a few posts |  | 920-137 | book1/things/920-137_Event_Tess_uses_the_codenames_in_a_few_posts.md |
 | Event: Tess's FAERIS teleports her out of the garage before she wants to leave, worried about Ruth |  | 920-P166 | book2/things/920-P166_Event_Tess_s_FAERIS_teleports_her_out_of_the_garag.md |
 | Event: Tess, Leta and Korede talk about the ball at dinner; Korede offers to go; Tess says yes to her father |  | 920-P96 | book2/things/920-P96_Event_Tess_Leta_and_Korede_talk_about_the_ball_at_.md |
@@ -1370,7 +1371,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ryu's box of tissues | tissues | 350-77 | book1/things/350-77_Ryu_s_box_of_tissues.md |
 | Ryu's compass |  | 330-P19 | book3/run/RUN.md |
 | Ryu's copy inside the visor |  | 750-60 | book1/things/750-60_Ryu_s_copy_inside_the_visor.md |
-| Ryu's drones take the weapons and give them to the people, and every one burns out: no drones and no translocating after | burn out, burned out drones, no more teleporting | 710-P212 | book3/things/710-P212_Ryu_s_drones_take_the_weapons_and_give_them_to_the.md |
+| Ryu's drones take the weapons and give them to the people, and every one burns out: no drones and no translocating after | burn out, burned out drones, no more teleporting | 710-P212 | book3/things/710-P212_Ryu_s_drones_take_the_weapons_and_give_them_to_the.md; book3/run/RUN.md |
 | Ryu's FAERIS handling and science |  | 620-12 | book1/things/620-12_Ryu_s_FAERIS_handling_and_science.md |
 | Ryu's glasses |  | 340-23 | book1/things/340-23_Ryu_s_glasses.md |
 | Ryu's handgun |  | 311-9 | book1/things/311-9_Ryu_s_handgun.md |
@@ -1646,6 +1647,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The box that holds the Hyper Seed |  | 350-22 | book1/things/350-22_The_box_that_holds_the_Hyper_Seed.md |
 | The boxing gym |  | 410-P14 | book2/things/410-P14_The_boxing_gym.md |
 | The boy at the mirror and the ending are the same struggle |  | 710-P93 | book2/things/710-P93_The_boy_at_the_mirror_and_the_ending_are_the_same_.md |
+| The boy with a rifle who looks at Ruth |  | 100-P74 | book3/run/RUN.md |
 | The bread basket and napkin dispenser | bread basket | 350-102 | book1/things/350-102_The_bread_basket_and_napkin_dispenser.md |
 | The briefing room | briefing room | 440-21 | book1/things/440-21_The_briefing_room.md |
 | The broken crate plank | plank | 313-3 | book1/things/313-3_The_broken_crate_plank.md |
@@ -2064,6 +2066,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The piece of paper with the soldier's name on it |  | 330-P42 | book3/run/RUN.md |
 | The pierogies of Little Poland |  | 350-1 | book1/things/350-1_The_pierogies_of_Little_Poland.md |
 | The pigeon in the dream | pigeon | 195-5 | book1/things/195-5_The_pigeon_in_the_dream.md |
+| The pistol that ends up in Korede's hand |  | 311-P7 | book3/run/RUN.md |
 | The pistol that knocks Ruth out |  | 311-4 | book1/things/311-4_The_pistol_that_knocks_Ruth_out.md |
 | The place with no ground and no sky |  | 470-P1 | book2/things/470-P1_The_place_with_no_ground_and_no_sky.md |
 | The planning laptop |  | 330-23 | book1/things/330-23_The_planning_laptop.md |
@@ -2074,6 +2077,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The police at the roundup |  | 190-P22 | book2/things/190-P22_The_police_at_the_roundup.md |
 | The police barriers on the bridge |  | 360-P5 | book3/run/RUN.md |
 | The police lieutenant whose shift was pulled off the hall | police lieutenant | 100-P34 | book3/run/RUN.md |
+| The police on their knees, and nobody's told them to |  | 710-P217 | book3/run/RUN.md |
 | The police roundup | roundup | 710-P76 | book2/things/710-P76_The_police_roundup.md |
 | The police say no officer fired |  | 710-P176 | book3/things/710-P176_The_police_say_no_officer_fired.md; book3/run/RUN.md |
 | The police station (desk, lobby, interview room, steps) | precinct, the station, in holding, of holding | 410-P4 | book2/things/410-P4_The_police_station_desk_lobby_interview_room_steps.md |
@@ -2082,6 +2086,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The police's flashbang |  | 750-37 | book1/things/750-37_The_police_s_flashbang.md |
 | THE POLICE, everything | police, Police, cop, cops, officer, officers, CCPD, SWAT, precinct | 180-1 | book1/things/180-1_THE_POLICE_everything.md; book2/things/180-1_THE_POLICE_everything.md; book3/things/180-1_THE_POLICE_everything.md |
 | The policeman's ball | policeman's ball, the ball | 710-P10 | book2/things/710-P10_The_policeman_s_ball.md |
+| The policeman's vest Korede takes off, name up |  | 340-P25 | book3/run/RUN.md |
 | The pool hall | pool hall | 410-P28 | book3/things/410-P28_The_pool_hall.md; book3/run/RUN.md |
 | The power vacuums left by the missing dictators | power vacuums | 710-P165 | book3/things/710-P165_The_power_vacuums_left_by_the_missing_dictators.md |
 | The press cameras |  | 250-35 | book1/things/250-35_The_press_cameras.md; book3/things/250-35_The_press_cameras.md; book3/run/RUN.md |
@@ -2293,7 +2298,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The waterfront ambush site | waterfront | 410-29 | book1/things/410-29_The_waterfront_ambush_site.md |
 | The weapon that hums at the note a skeleton rings at |  | 220-P9 | book3/run/RUN.md |
 | The weapon that makes a body live the years it skipped |  | 220-P11 | book3/run/RUN.md |
-| The weapons and riot gear go from the police into the protesters' hands, who put them down | weapon swap, role reversal, disarm | 710-P196 | book2/things/710-P196_The_weapons_and_riot_gear_go_from_the_police_into_.md; book3/things/710-P196_The_weapons_and_riot_gear_go_from_the_police_into_.md |
+| The weapons and riot gear go from the police into the protesters' hands, who put them down | weapon swap, role reversal, disarm | 710-P196 | book2/things/710-P196_The_weapons_and_riot_gear_go_from_the_police_into_.md; book3/things/710-P196_The_weapons_and_riot_gear_go_from_the_police_into_.md; book3/run/RUN.md |
 | The weight machine |  | 350-75 | book1/things/350-75_The_weight_machine.md |
 | The weird CADENS weapons Ryu gets to test | test out some weapons | 220-P8 | book3/things/220-P8_The_weird_CADENS_weapons_Ryu_gets_to_test.md; book3/run/RUN.md |
 | The west lawn | west lawn | 450-19 | book1/things/450-19_The_west_lawn.md |
@@ -2334,7 +2339,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Touch placed in frozen time |  | 640-21 | book1/things/640-21_Touch_placed_in_frozen_time.md |
 | Training montages |  | 740-82 | book1/things/740-82_Training_montages.md |
 | Transfusion rig |  | 230-7 | book1/things/230-7_Transfusion_rig.md |
-| Translocation (FAERIS) | Translocation, translocation, teleport, teleporting, teleportation, blink, blink out, jump | 610-5 | book1/things/610-5_Translocation_FAERIS.md; book2/things/610-5_Translocation_FAERIS.md; book3/things/610-5_Translocation_FAERIS.md |
+| Translocation (FAERIS) | Translocation, translocation, teleport, teleporting, teleportation, blink, blink out, jump | 610-5 | book1/things/610-5_Translocation_FAERIS.md; book2/things/610-5_Translocation_FAERIS.md; book3/things/610-5_Translocation_FAERIS.md; book3/run/RUN.md |
 | Translocation makes people throw up |  | 750-45 | book1/things/750-45_Translocation_makes_people_throw_up.md |
 | Transport cockpit crew |  | 190-32 | book1/things/190-32_Transport_cockpit_crew.md |
 | TRIOMF |  | 530-2 | book1/things/530-2_TRIOMF.md; book2/things/530-2_TRIOMF.md; book3/things/530-2_TRIOMF.md; book4/things/530-2_TRIOMF.md; book3/run/RUN.md |

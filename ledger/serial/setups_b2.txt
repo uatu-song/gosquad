@@ -1219,7 +1219,7 @@ N For move 24, villains. Joe points at the woman in the Book 1 epilogue as a may
 J B-0990 "Whatever it is, it's out of rage and grief."
 S* B-0783@3 Webb kills Leta
 P* B-1031@3 Tess could take the ring and hits him first
-N Joe: "I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief." Both stand: the swing at move 26, squad, which Joe has taken, and the blunder on the board at move 28, squad, which isn't taken yet. "Not 26" in B-0990 was Claude's reading of the board, not Joe's words.
+N Joe: "I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief." Both stand: the swing at move 26, squad, which Joe has taken, and the blunder on the board at move 28, squad, where Tess looks at Whitford and not at what's behind Whitford (B-1033). "Not 26" in B-0990 was Claude's reading of the board, not Joe's words.
 = squadking
 J B-0993 "center the protesters as the pressure point"
 S B-0975@3 nobody leaves

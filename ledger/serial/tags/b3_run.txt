@@ -1708,3 +1708,39 @@ ratified 54 | T5.2970.080 | By Joe on 2027-01-01, beats 1 to 8 with "Take it" (B
 54.8 lemmings on | Joe's, word for word | tess
 54.8 whitford act | "They all can just go home at any time. You can go home. Right now!" | tess
 54.8 dadunmask setup | he tells his own daughter she can go home | whitford
+
+ratified 55 | T5.2970.090 | By Joe on 2027-01-01, with "Take it, Ryu's drones" (B-1033). What Joe ruled: Tess's words to her father and the unmasking (B-0994), and the squad's call in full (B-1035); the people saved, the police harmless, and the people putting the weapons down (B-0996); that it's Ryu's drones, every one burns out, and the squad has no drones and no translocating after (B-1033); and that the blunder comes out of rage and grief (B-0990). The players' picks, which Joe accepted with the whole: the heels of her hands; "Tess"; the knuckles; "Take it all off them," and Bourn's line; Korede, the pistol and the name on the vest; the boy with the rifle; Victor's strap; the hood and the elbow. Straight after Whitford's speech
+55.1 tess act | "We can, sure. But look around. . . dad." | whitford
+55.1 dadunmask on | Joe's, word for word | whitford
+55.2 tess body | her fingers won't do it; she uses the heels of both hands, and it takes two goes | squadmasks
+55.2 squadmasks on | hers comes off | tess
+55.3 motto on | "No better place than here. No better time than now." | whitford
+55.3 motto pay | the squad's call, from Book 1 | tess
+55.4 whitford act | "Tess." His hand comes up to hide her face from the cameras | tess
+55.4 whitfordloudhailer pay | "dad" and "Tess" both go down the whole street | tess
+55.4 whitford know | his daughter is Gloom Girl | tess
+55.4 whitford feel | sees her knuckles | tess
+55.4 presscams on | on her face | tess
+55.5 tess act | looks at him and at nothing else | whitford
+55.5 tessblunder on | the one the board has: the thing aimed at the march is behind him, and she doesn't look | kain
+55.5 kain act | watches his face while he looks at her hands | whitford
+55.6 ryu act | "Take it all off them." | faerisflock
+55.6 bourn act | "That's every one we've got, doctor." Doesn't stop him | ryu
+55.6 gearswap on | the shields, helmets, vests, guns and what was on the trucks, out of the police's hands and into the people's | marchers
+55.6 dronesburnout on | every one of them | faerisflock
+55.6 translocation on | moves things and not people, and it's the last of it | dronesburnout
+55.6 exile on | goes off every screen | allscreens
+55.7 policekneel on | they know what they'd do | ccpd
+55.8 korpistol on | in Korede's hand | korede
+55.8 korede feel | wants to, and holds it long enough for the man to shut his eyes | ccpd
+55.9 korede act | puts it down in the road, pointing away from both of them | korpistol
+55.9 korvest on | laid down next to the gun, name up | korede
+55.9 gearswap on | the first one put down | korede
+55.10 rifleboy on | looks at her to tell him | ruth
+55.10 ruth act | her hand's out for it, and she puts it down by her side | rifleboy
+55.10 marchers act | lay the weapons down, all the way up the street | gearswap
+55.11 marchers fact | none of them has had a mask on all night | victor
+55.11 victor act | his hand goes to the strap of his mask, stays there, and comes down | squadmasks
+55.11 victor setup | Joe: he quits by the end of the book; he doesn't here | squad
+55.12 tess act | puts her hood up and keeps away from the other four | squad
+55.12 womanonarm on | Tess sits down by her and unhooks the elbow | tess
