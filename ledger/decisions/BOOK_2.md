@@ -2866,3 +2866,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** For the first plant (the 'u up?' scene, where Ryu lines up the CR-7 injectors): something that even mentions the problem at all within natural conversation is enough. The coordinator's reading, not Joe's words: no unlabeled injector is shown. Joe did not spell out 'the problem' here; his proposal called the other plant 'the exact moment he realizes CR-7 isn't enough'.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-1054
+
+## 2027-01-01: 'u up?': the CR-7 exchange and Ahdia's flirtation (B-1057)
+
+**Joe, verbatim:** "Replying to the treatment thread's exchange ('It used to last you a week,' says Ryu. 'You're going through it faster.' / 'I'm a growing girl,' says Ahdia. / 'You're not,' says Ryu. He's checked.): Add Ahdia's flirtation, "Maybe I just want you to visit more often.""
+
+**Ruled:** JOE'S OWN line for Ahdia, added to the exchange in 'u up?': 'Maybe I just want you to visit more often.' THE TREATMENT THREAD'S exchange it is added to (shown to Joe, who replied to it with this addition): Ryu: 'It used to last you a week. You're going through it faster.' Ahdia: 'I'm a growing girl.' Ryu: 'You're not.' He's checked. ('A week' might change to fit how often he treats her.) Where exactly the new line sits in the exchange was not said.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-1056
