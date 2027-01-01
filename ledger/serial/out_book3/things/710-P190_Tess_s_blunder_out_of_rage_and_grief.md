@@ -6,4 +6,4 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P190.3.r00.900.001 | B-0990 | Ruled | Wherever Tess's blunder falls (on the board it is move 28, squad, the last squad move, not 26), whatever it is, it's out of rage and grief. | Tess Whitford, Grief and how to carry it, Leta Owolowo |
+| 710-P190.3.r00.900.001 | B-0990 | Ruled | Wherever Tess's blunder falls (on the board it is move 28, squad, the last squad move, not 26), whatever it is, it's out of rage and grief. | Tess Whitford, Grief and how to carry it, Event: The suits come back for about a minute; Tess could take Kain's ring, and hits Kain first, Leta Owolowo |

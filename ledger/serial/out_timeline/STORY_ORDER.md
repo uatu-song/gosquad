@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 37 | 66 | 103 |
+| ruling only |  |  | 37 | 68 | 105 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2254,6 +2254,16 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: Book 3, move 25, squad; ratified
 - Rulings: B-1029, B-0992, B-0993
 - Part of it, off the page: Ruth Carter, Ahdia Bacchus, Tess Whitford, Ben Bukowski, Victor Hernandez, Korede Owolowo
+
+**T5.2970.040** Kain strikes the ring, Eidolon blankets the city, and the five go down with everybody else (920-P258; ruled)
+- Placed by: Book 3, move 25, villains; ratified
+- Rulings: B-1029, B-1006, B-0985, B-0986, B-0992
+- Part of it, off the page: Harding Kain, Eidolon, Ruth Carter, Ahdia Bacchus, Tess Whitford, Ben Bukowski, Victor Hernandez
+
+**T5.2970.050** The suits come back for about a minute; Tess could take Kain's ring, and hits Kain first (920-P259; ruled)
+- Placed by: Book 3, move 26, squad; ratified
+- Rulings: B-1031, B-0990
+- Part of it, off the page: Ruth Carter, Ahdia Bacchus, Tess Whitford, Ben Bukowski, Victor Hernandez, Harding Kain, Eidolon
 
 ## T5.2980
 

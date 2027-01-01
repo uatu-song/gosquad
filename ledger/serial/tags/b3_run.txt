@@ -1535,3 +1535,77 @@ ratified 49 | T5.2970.030 | By Joe on 2027-01-01, the six beats with "Take it" (
 49.6 newleader act | looks up the road and down it, and steps back out into the middle | marchers
 49.6 marchers act | step back out; nobody's got off | newleader
 49.6 squadking on | the march steps to the side and back | marchers
+
+ratified 50 | T5.2970.040 | By Joe on 2027-01-01, beats 1 to 9 with "Take it" (B-1029). What Joe ruled: Eidolon blankets the city in fear and pain, and Kain bleeds from the nose and eyes but stands unperturbed, in a clone without pain receptors (B-1006); the marchers who stay are the victims of his final rage fear (B-0985), to make them mindless (B-0986); the team's protections are basic (B-1007); the wipeout comes here (B-0992). The players' picks, which Joe accepted with the whole: the microphone stand; the screaming that gets there first; that your body feels what you're afraid of; about a minute; what each of the five does; the woman and her sign; Reed going down; "They can still vote"; "More"; that nobody's dead; and that it stops at the edge of the city. Straight after the Brutes run past
+50.1 kain act | brings the ring down on the microphone stand, once | eidolon
+50.1 rings use | once, on the microphone stand | eidolon
+50.1 micstand on | he brings the ring down on it | kain
+50.1 ringcontrol on | how he gives the order | eidolon
+50.2 citybroken on | screaming, a long way off, then closer, one neighborhood at a time | marchers
+50.3 eidolon act | comes in low and fast, black, and hits the road right beside the march | marchers
+50.3 eidolonmist on | pours down onto every street, and goes out in every direction till there isn't any sky | marchers
+50.3 citywidefear on | the whole city; indoors is no better | eidolon
+50.4 eidolonpain on | whatever you're afraid of, your body feels it, and there isn't a mark on anybody | eidolon
+50.5 squadprotections on | the suits hold for about a minute | squad
+50.5 battlesuits use | about a minute | squad
+50.5 ben act | gets somebody up, and then the next one | marchers
+50.5 ben pay | "You see somebody go down, you get them up" (the MCC, move 24, squad) | marchers
+50.5 victor act | walks a man to a doorway and goes back | marchers
+50.5 tess act | hooks people together by the elbows, and puts herself on the end, on his side | marchers
+50.5 womanonarm on | on the end of Tess's arm | tess
+50.5 ahdia act | closes her hand, and nothing happens, twice | eidolon
+50.5 timepower limit | nothing happens | ahdia
+50.5 ahdia know | her powers don't answer, and she doesn't tell them | squad
+50.6 squadprotections on | the suits stop helping | squad
+50.6 wipeout on | each of the five goes down in something that's already happened | squad
+50.6 ruth act | counts four, and then three; they're all right there | squad
+50.6 ben act | on his knees over a man who's breathing, checking and checking again | marchers
+50.6 victor act | "She can't say it." Leaves the line for CADENS, and his legs go | leah
+50.6 victor bond | tries to get to her | leah
+50.6 tess act | the woman slides out of her arm; pushes her arm up the woman's sleeve and lies down on it | womanonarm
+50.6 tess pay | Leta's sleeve, which she let go of (move 15, villains) | letasleeve
+50.6 ahdia act | "Don't touch my hands." Backs away from all of them | squad
+50.7 signwoman on | can't think whose name is on her sign | namesigns
+50.7 mindless on | it starts with a name | signwoman
+50.7 namesigns on | she's carrying one | signwoman
+50.8 kainsupporters on | down, all over the steps | kain
+50.8 reed on | down with them | kain
+50.8 kainnopain on | bleeding from his nose and both eyes, and he hasn't noticed | kain
+50.8 kain act | "They can still vote." | kainsupporters
+50.8 reedhat on | he's still in his hat | kain
+50.8 kainrun on | votes | kain
+50.9 finalfear on | street by street they stop screaming, and their eyes are open | marchers
+50.9 mindless on | open eyes | marchers
+50.9 eidolon act | "More." | marchers
+
+ratified 51 | T5.2970.050 | By Joe on 2027-01-01, the whole half with "Take it" (B-1031). What Joe ruled: Diana acts here without anyone knowing (B-0793, B-0992); she winds the five suits back about a minute, suits only, no people; Ruth, Ahdia and Tess go for Kain; Tess could take the ring and hits him first; the suits stop (B-1031); Tess's blunder is out of rage and grief (B-0990). Diana's part is a planning note and never on the page. The players' picks, which Joe accepted with the whole: what's said; who goes and who stays; the rail; the hooked elbow; the swing; his hand over the ring; and that nobody had worked out what the ring did before this. About a minute after the suits give out
+51.1 squadprotections on | the suits come back on, one at a time, and not evenly | squad
+51.1 battlesuits use | back on, for about a minute | squad
+51.1 victor act | "About time," to his suit | battlesuits
+51.1 diana act | winds the five suits back about a minute: a planning note, never on the page; nobody knows | squad
+51.1 diana bond | helps them in secret | squad
+51.1 suitrewind on | planning note; everybody takes it for the suits | squad
+51.2 ruth act | lets go of the two she's got; "Get hold of whoever's next to you!" | marchers
+51.2 marchers act | some of them can; a hand goes out, and then the next one | ruth
+51.3 ruth act | "Him." Looks round for five, gets three, and goes without the others | kain
+51.3 ben act | turns people on their sides so they can breathe, and some of them are Kain's | kainsupporters
+51.3 ben pay | "I'm not walking past anybody tonight" (move 24, squad) | marchers
+51.3 victor act | gets somebody up against a wall | marchers
+51.4 ahdia act | first up the steps, on her hands and feet, and never looks round | kain
+51.4 kain act | "That's far enough." Brings the ring down on the rail | ahdia
+51.4 rings use | on the rail | eidolon
+51.4 eidolon act | turns round in the road | ahdia
+51.4 ahdia body | goes down on the steps | eidolon
+51.4 ruth body | goes down right behind Ahdia | eidolon
+51.5 tess act | stops to hook the woman's elbow through the next man's, and checks that it holds | womanonarm
+51.5 womanonarm on | hooked to the man lying next to her | tess
+51.5 tess know | has seen what the ring does | rings
+51.6 rings on | at his side; all she has to do is take it | tess
+51.6 kain feel | nothing in his face, watching a whole street go quiet | marchers
+51.7 tess act | hits him first, one swing with a hand that won't close, hardly a slap | kain
+51.7 tessblunder on | she hits him and doesn't take the ring | rings
+51.7 kain act | puts his other hand over the ring | tess
+51.7 kain know | the ring is what they want | rings
+51.8 squadprotections on | the suits stop | squad
+51.8 tess body | goes down at his feet | kain
+51.8 womanonarm on | the elbow's still hooked | tess

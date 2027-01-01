@@ -14348,6 +14348,51 @@
 "seen": []
 },
 {
+"code": "920-P258",
+"at": "T5.2970.040",
+"how": "ruled",
+"title": "Kain strikes the ring, Eidolon blankets the city, and the five go down with everybody else",
+"why": "Book 3, move 25, villains; ratified",
+"by": [
+"B-1029",
+"B-1006",
+"B-0985",
+"B-0986",
+"B-0992"
+],
+"part": [
+"100-23",
+"195-P4",
+"100-2",
+"100-12",
+"100-19",
+"100-16",
+"100-20"
+],
+"seen": []
+},
+{
+"code": "920-P259",
+"at": "T5.2970.050",
+"how": "ruled",
+"title": "The suits come back for about a minute; Tess could take Kain's ring, and hits Kain first",
+"why": "Book 3, move 26, squad; ratified",
+"by": [
+"B-1031",
+"B-0990"
+],
+"part": [
+"100-2",
+"100-12",
+"100-19",
+"100-16",
+"100-20",
+"100-23",
+"195-P4"
+],
+"seen": []
+},
+{
 "code": "920-P224",
 "at": "T5.2980.010",
 "how": "ruled",

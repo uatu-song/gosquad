@@ -203,6 +203,8 @@
 100	P68	hatwoman		The woman in Kain's hat on the courthouse steps (half rewritten; number retired)
 100	P69	stepsoldman		The old man on the courthouse steps with the folding chair
 100	P70	newleader		The new leader of the movement, an unnamed citizen
+100	P71	signwoman		The woman in the front row who can't think whose name is on her sign
+100	P72	womanonarm		The marcher Tess holds on to by the elbow when Eidolon comes in
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -869,6 +871,7 @@
 350	P40	stepschair		The old man's folding chair at the courthouse (half rewritten; number retired)
 350	P41	namesigns		The signs with Leta Owolowo's and Isaiah Bennett's names
 350	P42	leahseat		Leah's empty seat in the MCC
+350	P43	micstand		The microphone stand Kain brings the ring down on
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -2473,6 +2476,8 @@
 920	P255	r_b3m28		Event: Kain goes to CADENS and dies there, a clone, and it costs CADENS the interface
 920	P256	r_b3m48		Event: Kain opens the courthouse doors on five Brutes with Kain's face and sends them at the march
 920	P257	r_b3m49		Event: Ruth yells "Ambulance!", the march pulls over, and the Brutes run up an empty road
+920	P258	r_b3m50		Event: Kain strikes the ring, Eidolon blankets the city, and the five go down with everybody else
+920	P259	r_b3m51		Event: The suits come back for about a minute; Tess could take Kain's ring, and hits Kain first
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

@@ -1195,7 +1195,7 @@ N New for Book 2, taken by Joe on 2027-01-01. The players' proposal, and Joe's y
 J B-0985 "The march that persists, they're the ones who are the victims of Eidolon's final rage fear"
 S* B-0975@3 nobody leaves
 P* B-0985@3 victims of Eidolon's final rage fear
-N The march at the end of move 23, villains is the setup. It threatens to kill everyone or leave them as zombie husks. It isn't placed on a move yet. The Exile Island stream on every screen is what ends Eidolon as a weapon (B-0168, B-0980).
+N The march at the end of move 23, villains is the setup. It threatens to kill everyone or leave them as zombie husks. It comes at move 25, villains (B-1029). The Exile Island stream on every screen is what ends Eidolon as a weapon (B-0168, B-0980).
 = mindless
 J B-0620 "Can they still vote? Yeah? Then they leave me no choice."
 J B-0986 "he changes his approach to make them mindless"
@@ -1218,7 +1218,8 @@ N For move 24, villains. Joe points at the woman in the Book 1 epilogue as a may
 = tessblunder|710|Tess's blunder, out of rage and grief
 J B-0990 "Whatever it is, it's out of rage and grief."
 S* B-0783@3 Webb kills Leta
-N What it is isn't said. On the board it is move 28, squad, per the Book 3 thread.
+P* B-1031@3 Tess could take the ring and hits him first
+N At move 26, squad. Joe took the whole half (B-1031).
 = squadking
 J B-0993 "center the protesters as the pressure point"
 S B-0975@3 nobody leaves
@@ -1228,7 +1229,7 @@ J B-0992 "then the whole team wipeout threat should happen then"
 S B-0793@3 on its last move, 26
 R B-1029@3 the five go down or nearly
 P* B-1031@3 winding the five suits back about a minute
-N Joe took both moves as shown (B-1029, B-1031). Diana isn't seen, and nobody knows. Halves for moves 25, villains and 26 aren't coded yet.
+N Joe took both moves as shown (B-1029, B-1031). Diana isn't seen, and nobody knows. Shown at move 25, villains and move 26, squad.
 = dadunmask
 J B-0994 "We can, sure. But look around. . . dad."
 S* B-0666 Kain, Whitford and the Secretary do not know who the squad are
@@ -1275,13 +1276,13 @@ N Move 24, squad opens it. The moment Gloom Girl unmasks still has no move of it
 J B-1006 "The fear and pain that Eidolon blankets the city in."
 S* B-0985@3 victims of Eidolon's final rage fear
 P* B-1006@3 Eidolon blankets the city in fear and pain
-N In the final confrontation. No move set.
+N Shown at move 25, villains (B-1029).
 = kainnopain
 J B-1006 "this clone he made specifically without pain receptors"
 S* B-0888@3 it is a clone
 S* B-0900@3 another clone
 P* B-1006@3 standing unperturbed, because he is a clone
-N Joe's words. No half has shown Kain making this clone, and no move is set.
+N Joe's words. Shown at move 25, villains (B-1029). No half shows Kain making this clone.
 = squadprotections
 J B-1007 "could only manage basic protections, nothing that's impervious"
 S* B-0188 The Go Squad are not immune or resistant to Eidolon

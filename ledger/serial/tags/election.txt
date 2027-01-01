@@ -51,3 +51,5 @@
 47 | seen | B-1008 B-1009 B-1010 | Kain, with the whole country watching, sends supporters at the march. Gloom Girl takes his hair on camera, and he has the cameras turned off, so the country doesn't see the squad land. | "He shouts for the cameras to be turned off, and they are. All over the country the picture goes."
 48 | names | B-1026 | Kain sends the Brutes at the march through Kain's own supporters, and talks about them as votes. The cameras are off, so the country doesn't see it. | "Those are our voters, sir" | "Who else are they going to vote for?"
 49 | seen | B-1029 | Kain's own front rows pull over with the march to let the Brutes past. Caledonia sees it; the cameras are off. | "Kain's own front rows pull over with them."
+50 | names | B-1029 B-1006 | Kain stands among Kain's own people, who are all down, and counts them as votes. Nobody outside Caledonia sees it. | "They can still vote"
+51 | none

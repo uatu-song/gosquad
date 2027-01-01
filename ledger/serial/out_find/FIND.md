@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2397 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2399 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -591,6 +591,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Kain shows the Secretary the burned lab, and what's left of Eidolon goes into a canister |  | 920-P247 | book3/things/920-P247_Event_Kain_shows_the_Secretary_the_burned_lab_and_.md |
 | Event: Kain spends thirty years mapping federal money and never meets CADENS |  | 920-122 | book1/things/920-122_Event_Kain_spends_thirty_years_mapping_federal_mon.md |
 | Event: Kain squeezes her; Firas drives into him |  | 920-195 | book1/things/920-195_Event_Kain_squeezes_her_Firas_drives_into_him.md |
+| Event: Kain strikes the ring, Eidolon blankets the city, and the five go down with everybody else |  | 920-P258 | book3/things/920-P258_Event_Kain_strikes_the_ring_Eidolon_blankets_the_c.md |
 | Event: Kain takes the Heart into his chest |  | 920-174 | book1/things/920-174_Event_Kain_takes_the_Heart_into_his_chest.md |
 | Event: Kain takes the pieces back; the four men die |  | 920-198 | book1/things/920-198_Event_Kain_takes_the_pieces_back_the_four_men_die.md; book2/things/920-198_Event_Kain_takes_the_pieces_back_the_four_men_die.md |
 | Event: Kain tells the cameras he was nowhere near downtown |  | 920-217 | book1/things/920-217_Event_Kain_tells_the_cameras_he_was_nowhere_near_d.md |
@@ -823,6 +824,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: The squad's street rescues that month: the bodega, a cousin, the nephew |  | 920-160 | book1/things/920-160_Event_The_squad_s_street_rescues_that_month_the_bo.md |
 | Event: The stampede; Ben calls a sniper; the rig is empty |  | 920-P48 | book2/things/920-P48_Event_The_stampede_Ben_calls_a_sniper_the_rig_is_e.md |
 | Event: The suit, the visor, the panic button and the mask |  | 920-101 | book1/things/920-101_Event_The_suit_the_visor_the_panic_button_and_the_.md |
+| Event: The suits come back for about a minute; Tess could take Kain's ring, and hits Kain first |  | 920-P259 | book3/things/920-P259_Event_The_suits_come_back_for_about_a_minute_Tess_.md |
 | Event: The Tank breaks the squad; Ruth draws him off |  | 920-140 | book1/things/920-140_Event_The_Tank_breaks_the_squad_Ruth_draws_him_off.md |
 | Event: The tear falls; the squad turns on Firas for what he said |  | 920-73 | book1/things/920-73_Event_The_tear_falls_the_squad_turns_on_Firas_for_.md |
 | Event: The tearing: Bellatrix pulls the fear thread out of the whole being |  | 920-P9 | book2/things/920-P9_Event_The_tearing_Bellatrix_pulls_the_fear_thread_.md |
