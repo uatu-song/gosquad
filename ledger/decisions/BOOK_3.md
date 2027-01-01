@@ -1257,3 +1257,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 10, squad: to make up for lying to him, Victor takes Korede on a mission: kid friendly, a little risky, an act of revenge (for what was taken at the courthouse steps) but also fun.
 
 **Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE; amends B-0871
+
+## 2026-12-31: Move 10, squad: Victor as himself, not as Sable (B-0874)
+
+**Joe, verbatim:** "As himself, yeah, not as sable"
+
+**Ruled:** Asked whether Victor takes Korede on the mission as himself, with Korede still not knowing he is Go Squad: as himself, not as Sable.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE; amends B-0872
