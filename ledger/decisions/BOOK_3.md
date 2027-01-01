@@ -2042,3 +2042,35 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** After Korede says "Leta Owolowo." and kills the stream, cut to the city marching in force, with signs that say Leta Owolowo next to signs with the name Isaiah Bennett. Placed by the thread straight after the stream, since Joe sent it one minute after that note.
 
 **Filed:** ARCS:CHR-KOREDE, ARCS:CHR-LETA; amends B-0973
+
+## 2027-01-01: the march after Korede's stream: nobody leaves (B-0975)
+
+**Joe, verbatim:** "The new leader of the movement, random unnamed citizen, stops the march, tells them this is the time to get off the march because anyone going forward will likely be arrested, risk injury, maybe death. Unlike book 1, nobody leaves."
+
+**Ruled:** On the march with the two names, the new leader of the movement, a random unnamed citizen, stops it and says this is the time to get off, because anyone going forward will likely be arrested, risk injury, maybe death. Unlike Book 1, nobody leaves.
+
+**Filed:** ARCS:CHR-LETA; amends B-0974
+
+## 2027-01-01: treatment polish: Kain campaigning (B-0976)
+
+**Joe, verbatim:** "While they're working, we need to add in the polish stage, scenes of Kain doing politickin', more scenes with Reed as his campaign manager, just one or two scenes that are set around campaigning and anti go squad propaganda, maybe suggesting he's been in and out of Caledonia, just because it's a national thing, so he can't just stay in Caledonia the whole time. Nothing to do now, this is to plan in during treatment polish"
+
+**Ruled:** For the treatment polish stage, not now: one or two scenes of Kain politicking, with Reed as his campaign manager, set around campaigning and anti Go Squad propaganda, maybe suggesting he's been in and out of Caledonia because the race is national.
+
+**Filed:** ARCS:CHR-KAIN
+
+## 2027-01-01: Eidolon and the soldier: whose humanity (B-0977)
+
+**Joe, verbatim:** "If anything, we can keep his humanity characterized not by Eidolon, but by the soldier they did this to. Ben started it with who's your sergeant, son? And that could cause the slightest crack in the eidolon possession"
+
+**Ruled:** Any humanity in that body is the soldier's, the one they did this to, never Eidolon's. Ben started it with "Who's your sergeant, son?" (move 17, villains), and that could cause the slightest crack in the Eidolon possession.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BEN; amends B-0971
+
+## 2027-01-01: Eidolon: the regulator, and Kain's hold on him (B-0978)
+
+**Joe, verbatim:** "The regulator has been destroyed but Kain has a way to recall and control eidolon thanks to Bellatrix. Do with that what you can. We'll keep workshopping it."
+
+**Ruled:** The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0963

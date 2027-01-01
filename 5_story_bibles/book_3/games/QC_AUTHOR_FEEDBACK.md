@@ -325,3 +325,13 @@ less is more for this: 1) before I forget, Stop humanizing Eidolon. He's not bro
 Learn: Eidolon is never shown idle, brooding or domestic; every beat of his is him doing what he is. Korede doesn't put himself in a hostile crowd days after his sister was killed; his place is his channel. Less is more.
 
 Straight after the note on Korede's stream. Joe (Jan 1, 10:05 AM, B-0974): "Cut to the city marching in force, holding signs that say Leta Owolowo next to signs holding the name Isaiah Bennett"
+
+Continuing the march. Joe (Jan 1, 10:06 AM, B-0975): "The new leader of the movement, random unnamed citizen, stops the march, tells them this is the time to get off the march because anyone going forward will likely be arrested, risk injury, maybe death. Unlike book 1, nobody leaves."
+Learn: the movement goes on without a named leader; the payoff is a rhyme with an earlier book, turned over.
+
+Unprompted, for later. Joe (Jan 1, 10:08 AM, B-0976): "While they're working, we need to add in the polish stage, scenes of Kain doing politickin', more scenes with Reed as his campaign manager, just one or two scenes that are set around campaigning and anti go squad propaganda, maybe suggesting he's been in and out of Caledonia, just because it's a national thing, so he can't just stay in Caledonia the whole time. Nothing to do now, this is to plan in during treatment polish"
+
+Shown the players' list of 14 beats that humanize Eidolon, with each changed so he is always already at someone. Joe (Jan 1, 10:11 AM, B-0977): "If anything, we can keep his humanity characterized not by Eidolon, but by the soldier they did this to. Ben started it with who's your sergeant, son? And that could cause the slightest crack in the eidolon possession"
+Learn: two things are in that body. Eidolon is never human. The soldier is, and a human beat is allowed only when it is plainly the soldier coming through, by the slightest crack.
+
+While the Eidolon list is redone. Joe (Jan 1, 10:12 AM, B-0978): "The regulator has been destroyed but Kain has a way to recall and control eidolon thanks to Bellatrix. Do with that what you can. We'll keep workshopping it."
