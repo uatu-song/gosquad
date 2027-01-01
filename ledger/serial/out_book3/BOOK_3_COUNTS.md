@@ -1,8 +1,8 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 346 in force, filed under Book 3. 7 replaced.
-- Filed elsewhere and naming Book 3: 29, listed below and not counted.
+- Rulings coded: 347 in force, filed under Book 3. 7 replaced.
+- Filed elsewhere and naming Book 3: 28, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
 - Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -16,7 +16,7 @@
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 35 | 6 | 9 |
 | 100-3 | Carl Tucker | 1 |  |  |
-| 100-12 | Ahdia Bacchus | 77 | 10 | 49 |
+| 100-12 | Ahdia Bacchus | 78 | 9 | 49 |
 | 100-16 | Ben Bukowski | 29 | 1 |  |
 | 100-19 | Tess Whitford | 95 | 2 | 6 |
 | 100-20 | Victor Hernandez | 21 | 3 | 1 |
@@ -50,7 +50,7 @@
 | 180-4 | TRIOMF and what Kain runs through it, everything | 16 |  | 3 |
 | 180-5 | Regular police officers | 25 |  |  |
 | 180-10 | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | 1 |  |  |
-| 180-12 | Cosmic beings | 13 |  |  |
+| 180-12 | Cosmic beings | 14 |  |  |
 | 180-13 | Kain's copies | 9 |  |  |
 
 ## 190 Groups with no countable members (crowds, squads of police)
@@ -75,7 +75,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 13 | 2 | 41 |
+| 195-8 | Bellatrix | 14 | 1 | 41 |
 | 195-P4 | Eidolon | 49 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
@@ -255,7 +255,7 @@
 | 610-3 | Tess's translocation (by FAERIS) | 3 |  | 2 |
 | 610-5 | Translocation (FAERIS) | 4 |  | 13 |
 | 610-13 | Ruth's callouts | 1 |  |  |
-| 610-21 | Ahdia outside her body, in the hallway of doors | 2 |  |  |
+| 610-21 | Ahdia outside her body, in the hallway of doors | 4 |  |  |
 | 610-P1 | Rewinding time | 2 |  |  |
 | 610-P2 | FAERIS's field adaptive abilities (limited range) | 1 |  | 3 |
 | 610-P6 | How the Brutes are made: genetic modification, steroids, short-term gain | 1 |  |  |
@@ -346,7 +346,7 @@
 | 710-P212 | Ryu's drones take the weapons and give them to the people, and every one burns out: no drones and no translocating after | 1 |  |  |
 | 710-P213 | Diana's line, the last of Book 3: "Don't do that. Trust." | 1 |  |  |
 | 710-P216 | Whitford's speech to Gloom Girl: "You can go home. Right now!" | 1 |  |  |
-| 710-P220 | The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set) | 1 |  |  |
+| 710-P220 | The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set) | 3 |  |  |
 
 ## 720 Story: secrets
 
@@ -799,6 +799,7 @@
 - B-1039: Ahdia burning out is exactly what Bellatrix has been plotting and pushing for through the whole trilogy.
 - B-1045 (changed in part by B-1047): The CR-8 scene, where Ahdia transcends and faces Bellatrix again, is meant for Book 3. Where in Book 3 is not set; nothing is written yet, and Joe is to be shown where it could go first. Joe's own words on the scene are B-1040, B-1042 and B-1043 (filed under Book 2 before B-1044 took it out of Book 2).
 - B-1047: The burnout is in Book 3: she burns out in Book 3 and collapses. Filed as said. Which scene it is, and how it sits with Joe's earlier 'She doesn't collapse, she transcends' (B-1037), is not settled; the treatment thread is settling the scene with Joe. The coordinator's reading (not Joe's words): it is the Book 3 burnout where she collapses now, the night Leta dies.
+- B-1048: Joe's corrected note (edited 1:29 PM; it first read 'book 2' by a slip): Ahdia burning out in Book 1 and Book 3 need to match. She doesn't collapse, she transcends. Bellatrix gets another brief experience with her, but not the same thing again; something more has to happen this time. Which Book 3 scene is not settled.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -853,7 +854,6 @@
 - B-0873: The body is not Eidolon. The vapor (the mist) is. Said of move 10, villains of the Book 3 run, where the players had a burned body in a tank as the thing that wakes and hurts.
 - B-0876: Asked whether 'the liquid thing' is what Victor's vapor plan did to Eidolon in Book 2: yes, that's the liquid thing. So the Book 2 plan that worked on the vapor turns it to liquid, and the Secretary uses the same method in Book 3 to extract and bottle Eidolon (B-0875).
 - B-0979 (filed as Book 3, for the whole series): Series arc, stated during Book 3: Eidolon becomes more and more articulate over several books, until he speaks with the eloquence of extradimensional awareness and wisdom. (Joe wrote 'they' here; B-0511-era ruling has Eidolon as he.)
-- B-1037: Ahdia burning out in Book 1 and Book 2 need to match: she doesn't collapse, she transcends. It is an opportunity for Bellatrix to appear briefly again, but it can't be the same thing again; something more has to happen this time. What that is, is not set. Said in the Book 3 treatment thread.
 - B-1040: A play on Book 1: Ahdia has another auto injector, not CR-7 but Ryu's improvement on it, CR-8 (a play on the word create). Instead of self-sacrifice she injects herself and saves herself, right before she transcends. She goes through the process again and comes face to face with Bellatrix again, but is inexplicably pulled back to Earth because the CR-8 takes a minute. It needs seeding. Said in the Book 3 treatment thread about the burnout scene; the coordinator places it at Geneva's shooting in Book 2.
 - MC-0018: The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.
 - MC-0019: How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.

@@ -1337,10 +1337,11 @@ N No sentence of Book 3 says it. At move 17, villains, Bellatrix sends Eidolon a
 = cr8saves|710|The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set)
 J B-1040 "We need to seed something here."
 J B-1040 "instead of self-sacrifice, she actually injects herself and saves herself"
+J B-1048 "Something more has to happen this time."
 J B-1045 "Yes, Book 3"
 J B-1042 "only get reminded by the reveal of the auto-injector in the leg"
 S* 1:29:141 The autoinjector stood against her with his thumb still on the plunger
 S 1:29:121 Something turned its attention on her.
 P* B-1040@3 pulled back to Earth because the CR-8 takes a minute
 P* B-1042@3 only reminded by the reveal of the auto-injector in her leg
-N NOT IN BOOK 2 (B-1044): Ahdia doesn't transcend in Book 2, and the CR-8 isn't used or introduced there. Joe has it in Book 3 (B-1045). Where isn't set, nothing is written, and it still needs seeding. Joe's own: the CR-8 is Ryu's improvement, Ahdia injects herself right before transcending, comes face to face with Bellatrix again, and is pulled back because it takes a minute; Bellatrix is confused and so is the reader; Firas's battlesuit is slightly too big (B-1040, B-1042, B-1043). The six steps of B-1041 were written for Geneva's shooting, so they have no place now.
+N NOT IN BOOK 2 (B-1044): Ahdia doesn't transcend or burn out in Book 2 (B-1046), and the CR-8 isn't used or introduced there. Joe has it in Book 3 (B-1045). Which scene isn't settled, nothing is written, and it still needs seeding. Joe says both that Ahdia's burning out has to match Book 1, transcending and not collapsing (B-1048), and that Ahdia burns out in Book 3 and collapses (B-1047); how the two fit is being settled with Joe. Joe's own: the CR-8 is Ryu's improvement, Ahdia injects herself right before transcending, comes face to face with Bellatrix again, and is pulled back because it takes a minute; Bellatrix is confused and so is the reader; Firas's battlesuit is slightly too big (B-1040, B-1042, B-1043). The six steps of B-1041 were written for Geneva's shooting, so they have no place now.

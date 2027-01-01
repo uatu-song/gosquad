@@ -1744,7 +1744,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The courthouse | courthouse | 410-P25 | book2/things/410-P25_The_courthouse.md; book3/things/410-P25_The_courthouse.md; book3/run/RUN.md |
 | The CR-7 auto injector Ruth takes | auto injector in | 230-P1 | book2/things/230-P1_The_CR_7_auto_injector_Ruth_takes.md |
 | The CR-7 syringe |  | 230-5 | book1/things/230-5_The_CR_7_syringe.md |
-| The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set) | transcends again, second transcendence, Ahdia saves herself, auto injector, autoinjector | 710-P220 | book2/things/710-P220_The_CR_8_scene_Ahdia_injects_herself_transcends_ag.md; book3/things/710-P220_The_CR_8_scene_Ahdia_injects_herself_transcends_ag.md |
+| The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set) | transcends again, second transcendence, Ahdia saves herself, auto injector, autoinjector, Ahdia burns out in Book 3, burnout scene | 710-P220 | book2/things/710-P220_The_CR_8_scene_Ahdia_injects_herself_transcends_ag.md; book3/things/710-P220_The_CR_8_scene_Ahdia_injects_herself_transcends_ag.md |
 | The craft Ahdia took from the CADENS hangar |  | 240-16 | book1/things/240-16_The_craft_Ahdia_took_from_the_CADENS_hangar.md |
 | The crossed-out page Bourn keeps |  | 330-P5 | book2/things/330-P5_The_crossed_out_page_Bourn_keeps.md |
 | The crowd at Kain's rally |  | 190-P12 | book2/things/190-P12_The_crowd_at_Kain_s_rally.md |
