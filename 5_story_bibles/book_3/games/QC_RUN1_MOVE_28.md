@@ -26,7 +26,7 @@ On what Ryu and Bourn lose: "SecDef's good graces. That little demonstration cos
   3. Ryu is putting tape down on the floor. He hasn't slept in three nights. "It's loud, but only to your bones," he tells the officers, and Mack gets them behind the line.
   4. Kain walks in with three guards, through an arch that wasn't there last week. Ryu's screen gives everybody's age, from their bones. Thirty-four. Forty-one. Twenty-nine. Eleven weeks. Kain has the door written on a slip of paper. He looks at it, looks at the arch, and puts the slip back in his pocket.
   5. "Director. You called on me, so I'm calling on you." "Mr. Kain. You were on television at the time. I watched."
-  6. "One shot, between the eyes, and you took the casing home with you," he says. "That's a professional. I'd like to hear you say it." "Which of you is asking?"
+  6. "One shot, and you took the casing home with you," he says. "That's a professional. I'd like to hear you say it." "Which of you is asking?"
   7. "He's another one," says Ryu. "He's eleven weeks old." Bourn doesn't look round. "The locked cabinet, doctor. All of it." She's refused him three times.
   8. She lets Kain finish first. "When I win, I sign your budget. Leave me alone and you'll keep it." "You'd like a reason," she says. "No. A little to the left, please."
   9. The first one hums. It finds the note a skeleton rings at. The guards' hands come open and their guns go on the floor, and they can't pick them up. Ryu and Bourn are standing closest to it. His nose bleeds. She puts a hand on the wall and takes it off again.
