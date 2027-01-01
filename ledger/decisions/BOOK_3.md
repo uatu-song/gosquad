@@ -1337,3 +1337,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Bourn might know about Diana; who knows how; she is Nick Fury. A 'might', not a fact: B-0793 (nobody knows Diana's moments) stands until Joe says more
 
 **Filed:** ARCS:CHR-BOURN, ARCS:CHR-DIANA
+
+## 2026-12-31: move 12, squad: setting (a guess) (B-0886)
+
+**Joe, verbatim:** "I don't know what she does in move 12. I honestly don't have enough context to give her a location. If I had to guess, it's CADENS HQ"
+
+**Ruled:** Joe does not know what Bourn does in move 12; location, as a guess: CADENS HQ
+
+**Filed:** ARCS:CHR-BOURN
