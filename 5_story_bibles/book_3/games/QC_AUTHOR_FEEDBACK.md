@@ -268,3 +268,5 @@ Told that who says the line wasn't given. Joe (Jan 1, 12:05 AM, B-0943): "Tess i
 Learn: Tess says it. She was there when he let go in Book 2; Ahdia was not.
 Joe (Jan 1, 12:08 AM, B-0944): "I'm of the opinion that the momentum should be kept up. the March was supposed to be the chaos that resulted in Leta's death. It's too orderly to sleep on it and come back--built momentum just to lose steam, then expect to bring it back, it's tedious"
 Learn: no stop at the Academy, no going home to bed, no "first light the next day" reset between the march and Leta's death. Earlier: "I think it's a mistake to break it up unless the break is necessary for some story reason."
+Joe (Jan 1, 12:09 AM, B-0945): "I think the scenes the stewards came up with are cool but I don't think it flows at all"
+Learn: each scene was written as its own set piece from one steward's answer. Nobody was answering for how one leads into the next. The scenes may be kept; the order and joins are what fail.

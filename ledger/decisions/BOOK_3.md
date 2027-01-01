@@ -1801,3 +1801,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The march is the chaos that results in Leta's death. No sleeping on it and coming back: the run from the march to her death keeps its momentum with no orderly break. Answers the open question on move 18 running as one long affair (with B-0921 to B-0927).
 
 **Filed:** book-level
+
+## 2027-01-01: moves 15 to 18: the scenes don't flow (B-0945)
+
+**Joe, verbatim:** "I think the scenes the stewards came up with are cool but I don't think it flows at all"
+
+**Ruled:** The stewards' scenes are cool, but the sequence does not flow at all.
+
+**Filed:** book-level; amends B-0944
