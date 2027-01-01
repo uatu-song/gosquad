@@ -22,7 +22,7 @@ On Ahdia and the island: "Ahdia should casually say stuff like, I'll be right ba
 - **Does:** she talks them down it, and watches what they've left behind.
 
 **How it lands**
-  1. Leah's got the bridge on one screen and the hall on another. There's a screen by her elbow with the island on it. It's all the same drone, and it's on the island, minding them. It can look at a lot of things at once, a long way off. To carry anybody, or to keep anything off them, it has to be there. She's asked it. It'd be a quarter of an hour, and nobody'd be watching the general. Her leg's up on a stool, where Victor put it.
+  1. Leah's got the bridge on one screen and the hall on another. There's a screen by her elbow with the island on it. It's all the same drone, and it's on the island. The bridge is outside its field. All it can do from there is look. It can't carry anybody, and it can't keep anything off them. Her leg's up on a stool, where Victor put it.
   2. Ahdia's hand is up. She's looking at Ruth, and waiting. "No," says Ruth. Her lip's bleeding from the last one. "Climb." Ahdia puts it down. She's relieved, and she's ashamed that she is. Leah hears the whole thing.
   3. They go over the rail on the dark side. Leah can see the steel, and they can't. "Pipe, left hand. Next one's wet, skip it. Flat of your foot." She's always one hold ahead. So this is what Ahdia did, all last year. Ruth goes first, and puts her own weight on every one before she lets anybody else have it. Ben's last, and he says it again for whoever's in front.
   4. Nobody up on the bridge is coming down after them. Leah looks at that for a second. Then she looks at the other screen. The line in front of the hall hasn't moved. Leta's in there, and Korede, and forty people who can't get up. There are four ambulances at the bottom of the hill, with a police car across the road in front of them. She turns the switch so that only Ruth can hear. If Tess hears it, she'll let go. "They've turned round," she says. "The ones at the hall. They had their backs to it. Now they're facing in." She tells her about the ambulances. Ruth's stopped with one foot on the steel. "Keep them moving," she says. Nobody notices Leah's voice.
@@ -53,7 +53,7 @@ On Ahdia and the island: "Ahdia should casually say stuff like, I'll be right ba
 - **Rests on:** Leah in that chair at the end of Book 2; the taxi across the roof, at move 16; four years of doing this with no powers; the pool hall, at move 9; the general, and the island, from move 2 on; Firas.
 - **Leads to:** one of them can't get a whole breath, and there's somebody on the bank.
 - **Invented for this half:** the holds, the switch, the stool, the ambulances, the clean shirt and the empty table, Ben saying Victor's line.
-- **Picked, not settled by the author:** that this half is told from Leah's chair; that it's Victor who gets stuck; that the drone's on the island, and too far off to carry them or keep Eidolon off them; that Ruth tells Tess about Leta here.
+- **Picked, not settled by the author:** that this half is told from Leah's chair; that it's Victor who gets stuck; that the drone's on the island, and the bridge and the bank are outside its field, so it can't carry them or keep Eidolon off them; that Ruth tells Tess about Leta here.
 - **Cut from the old version:** Leah's climb, the van and the coffee cup, and Ben telling Ruth about Kain's foundation and Isaiah, which doesn't have a place yet.
 
 **Done over** at the author's word about Leah.
