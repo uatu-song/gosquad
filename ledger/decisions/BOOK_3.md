@@ -1649,3 +1649,27 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** She takes her mask off to hold Leta in her arms and wail in tears. (Filed as Tess: Joe's earlier words were 'Tess removes her mask'.)
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-LETA; amends B-0922
+
+## 2026-12-31: move 18, villains: Leah out of costume (B-0926)
+
+**Joe, verbatim:** "I think it works as her out of costume. But is anyone there as Go Squad?"
+
+**Ruled:** Leah is at the hall out of costume, as Leah Turner (Joe: I think it works).
+
+**Filed:** ARCS:CHR-LEAH; amends B-0922
+
+## 2026-12-31: move 18, villains: Whitford's order (B-0927)
+
+**Joe, verbatim:** "Whitford orders, "No live ammunition.""
+
+**Ruled:** Whitford orders: No live ammunition. (replaces the stewards' 'Nobody fires.')
+
+**Filed:** ARCS:CHR-WHITFORD; amends B-0922
+
+## 2026-12-31: What Eidolon is held in (B-0928)
+
+**Joe, verbatim:** "Change bottle to something less weird. I meant the verb to bottle, not in an actual bottle. Canister? some kind of gas container."
+
+**Ruled:** Not an actual bottle. Joe meant the verb 'to bottle'. Something less weird: a canister, some kind of gas container.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0878

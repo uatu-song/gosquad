@@ -219,3 +219,18 @@ Joe (11:29 PM, B-0923): "Also, Webb is without empathy. don't humanize him. And 
 Learn: the stewards' Webb said good morning, meant it, and shot out of fear. That is out. No kindness, no fear to excuse him, no inner life that softens him. The beating is a later move, a few nights on: Tess as Gloom Girl, Ben trailing her and stopping her.
 Asked whether only Korede sees her face or the cops and marchers too (11:30 PM, B-0924): "only korede"
 Joe (11:31 PM, B-0925): "she takes her mask off to hold Leta in her arms and wail in tears" (read as Tess, from "Tess removes her mask").
+Asked whether Leah is in her mask at the hall too (11:33 PM): "I don't know. maybe not? depends on her state of being during these events. Did she come as Battlea or as Leah Turner?"
+Learn: not set. A "maybe not". It depends on Leah's state that night; her steward answers it and it is marked as picked.
+Joe (11:34 PM, B-0926): "I think it works as her out of costume. But is anyone there as Go Squad?"
+Joe (11:35 PM), on move 18, squad ending at the Academy: "I think a bench at the Academy is slop; the academy happens to be near by?"
+Learn: the Academy as where they end up reads to Joe as convenient. Told him it is not near (most of an hour on foot) and was Ruth's steward's pick. What replaces it is not set.
+Joe (11:36 PM): "no that's fine if it took them time and effort. That then makes sense. But why the break in the story flow? Why not just keep it one long affair?"
+Learn: the Academy stands. Joe's question is about the squad getting home and resting before the shooting happens somewhere else: he sees a break where it could run as one long affair.
+Joe (11:38 PM, B-0927): "Whitford orders, "No live ammunition.""
+Learn: Joe's line, replacing the stewards' "Nobody fires." Whitford sending the police stays.
+Joe (11:39 PM): "I think it's a mistake to break it up unless the break is necessary for some story reason. Otherwise, explain why Tess and Leah go to the church"
+Learn: a rest in the middle of a running night needs a story reason. As written, Tess and Leah reach the hall by a note and a coffee run; told Joe so.
+
+## The bottle (Joe, Dec 31 2026, 11:42 PM, B-0928)
+"Change bottle to something less weird. I meant the verb to bottle, not in an actual bottle. Canister? some kind of gas container."
+Learn: "bottled" was a verb. The players built a literal bottle of black water with a tap and a steel sleeve. It becomes a canister, some kind of gas container. "Canister?" carries Joe's question mark.
