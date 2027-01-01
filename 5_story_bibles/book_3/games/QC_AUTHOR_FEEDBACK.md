@@ -158,3 +158,9 @@ Learn: to Kain, and to the public, Tess is Whitford's daughter the stripper (the
 ## Would Kain know Leah's face (Joe, Dec 31 2026, 9:45 PM)
 Asked whether this Kain would know Leah's face from the mansion in Book 1: "probably"
 Learn: he probably would. Joe has NOT said he sees her or recognizes her at any move. Keep him from looking at her on the page, as moves 13 and 14 do now, until Joe places it. No steward decides this.
+
+## Move 15, squad (Joe, Dec 31 2026, 9:52 PM)
+"Ahdia Tess and Leta are on a streak together seemingly" / "okay so I assume it's the same location"
+Asked what they take from the Secretary: "whatever he was using to shackle eidolon"
+Learn: the squad's best gain is also what lets Eidolon go. Asked Joe whether Eidolon is loose from here; not answered yet. How three people at the church get at it is not set.
+Asked "So Eidolon is loose from this move on?": "why not" (9:52 PM, B-0910). Eidolon is loose from move 15, squad.

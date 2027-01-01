@@ -1505,3 +1505,27 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Probably. Asked: would this Kain know Leah's face from the mansion in Book 1; Joe: probably. Whether and when he sees her is not set
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-LEAH
+
+## 2026-12-31: move 15, squad: setting (B-0908)
+
+**Joe, verbatim:** "okay so I assume it's the same location"
+
+**Ruled:** Joe assumes the same location as move 14, squad: the knocked-down church
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA
+
+## 2026-12-31: move 15, squad: what they take from the Secretary (B-0909)
+
+**Joe, verbatim:** "whatever he was using to shackle eidolon"
+
+**Ruled:** Whatever the Secretary was using to shackle Eidolon
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA, ARCS:CHR-EIDOLON
+
+## 2026-12-31: Eidolon loose from move 15 (B-0910)
+
+**Joe, verbatim:** "why not"
+
+**Ruled:** Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not
+
+**Filed:** ARCS:CHR-EIDOLON

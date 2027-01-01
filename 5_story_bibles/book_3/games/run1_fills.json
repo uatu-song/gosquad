@@ -2894,9 +2894,114 @@
    "\"They get there, Leta is beside herself. Kain is there and confronts Ahdia. Recognizes her and says something about their confrontation in book 1.\"",
    "\"he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalist. Doesn't know what to make of it immediately.\""
   ],
-  "open": [
-   "How much of Book 1 does this Kain remember? He remembers Ahdia. Would he know Leah's face?"
-  ],
+  "open": [],
   "later": []
+ },
+ "28": {
+  "fixed": "Kain's piece goes one square deeper and takes the piece Ryu and Bourn share. The second squad piece gone in two turns. Still a serious mistake for them: it's now a long way from its own side. A taking move.",
+  "beat": [
+   [
+    "That evening, in the unmarked garage that leads into CADENS. Bourn gives Mack one of two coffees. \"The dressing room. It was me.\" \"Next time, ma'am, I drive.\" Ryu is taping a line on the floor for the officers. \"It's loud, but only to your bones.\"",
+    "Joe: \"Ryu was ready for Kain\" and \"involve the NPC officers too\".",
+    [
+     "Bourn",
+     "Ryu",
+     "Mack"
+    ]
+   ],
+   [
+    "Kain walks in with three guards, through an arch that wasn't there last week. Ryu's screen gives everybody's age, from their bones. Thirty-four. Forty-one. Twenty-nine. Eleven weeks.",
+    "Joe: \"using tech to determine that he's another clone\". Skill low: he doesn't look at the arch.",
+    [
+     "Kain",
+     "Bourn",
+     "Ryu"
+    ]
+   ],
+   [
+    "\"Director. You called on me, so I'm calling on you.\" \"You were on television at the time. I watched.\" \"He's eleven weeks old,\" says Ryu. \"The locked cabinet, doctor. All of it.\" She lets Kain finish first. \"When I win, I sign your budget. Leave me alone and you'll keep it.\" \"No. A little to the left, please.\"",
+    "Joe: \"Kain tries to confront Bourn about her assassination attempt.\" Insight low: he thinks a professional will want terms.",
+    [
+     "Kain",
+     "Bourn",
+     "Ryu"
+    ]
+   ],
+   [
+    "The first one hums at the note a skeleton rings at, and the guards can't hold their guns. The second is a lamp, and whoever's in it feels everything half a second late. An officer steps into it, and Mack walks them back by the belt. Kain looks at the third, interested. \"What does that one do?\"",
+    "Joe: \"weapons she had previously not allowed for how... weird they are\". Nerve high.",
+    [
+     "Kain",
+     "Bourn",
+     "Ryu"
+    ]
+   ],
+   [
+    "It makes a body live the years it skipped. His own hair grows in and lifts the false hair off. He gets old, and sags, and starts to run, and he keeps asking Bourn why. \"I said instant. It isn't instant.\" \"Director, he's still talking.\" Forty seconds. Mack has put his coffee down.",
+    "Cost very low: there are more of him. Ryu and Bourn both come out lower.",
+    [
+     "Kain",
+     "Bourn",
+     "Ryu"
+    ]
+   ],
+   [
+    "Inside the hour the Secretary rings. Mr. Kain is at dinner. \"Do I know what you keep down there? I thought I did. That little demonstration cost eleven million dollars.\" \"Put the figure in writing.\" \"Will I? I don't believe I'll have to.\" He's always let her spending through unread. He won't now.",
+    "Joe: \"SecDef's good graces. That little demonstration cost X\". The board: their piece is taken.",
+    [
+     "Secretary of Defense",
+     "Bourn"
+    ]
+   ]
+  ],
+  "rests_on": "Bourn shooting the double. \"Do not stop at one.\" The Secretary's two calls.",
+  "rests_why": "Moves 12 and 13; moves 4 and 5, villains.",
+  "honors_to": "CADENS has lost the man who looked the other way, and Kain's piece is a long way in with nobody near it.",
+  "honors_to_why": "The board: the piece is exposed where it stands.",
+  "present": [
+   "Mack",
+   "Four CADENS officers",
+   "Kain's three guards"
+  ],
+  "rulings": [
+   "\"Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he's another clone, bourn authorized him to test out some weapons she had previously not allowed for how... weird they are.\"",
+   "\"SecDef's good graces. That little demonstration cost X\"",
+   "\"involve the NPC officers too\""
+  ],
+  "open": [],
+  "later": []
+ },
+ "_next": {
+  "title": "move 15, squad",
+  "rows": [
+   [
+    "Who",
+    "Ahdia, Tess and Leta, the same piece for the third move running."
+   ],
+   [
+    "What the move is for",
+    "Their piece takes the Secretary and Eidolon's piece. It is the first thing the squad has taken from that side, and their best single gain of the book so far. The price comes straight after: Whitford's piece takes theirs back, so Ahdia, Tess and Leta's piece is gone too."
+   ],
+   [
+    "Hanging from the last scene",
+    "Hundreds are back on the street outside the knocked-down church, and nobody is going home. Kain looked from Tess to Ahdia and said nothing. Leta still has the key. At CADENS, Ryu's weapons killed another clone, and the Secretary rang Bourn: \"That little demonstration cost eleven million dollars.\""
+   ],
+   [
+    "Where each was last",
+    [
+     "Ahdia: at the church, white, with the rib hurting. She said \"No\" when Tess asked if she was okay.",
+     "Tess: sitting in the bricks next to Leta. She blames herself for bringing Ahdia.",
+     "Leta: \"I don't know where to tell them to go.\""
+    ]
+   ],
+   [
+    "Who doesn't know what",
+    "Ahdia and Tess don't know about the shot at Tess, Bourn's visit to the studio, or tonight at CADENS. Leta doesn't know what Tess and Ben found about Isaiah. Ahdia hasn't been told Leta knows who they are."
+   ],
+   [
+    "The other side right now",
+    "The Secretary has Eidolon bottled at a government facility and has just turned on Bourn. Whitford's piece is the one that takes back after this move. Kain's piece is deep in the squad's side with nobody near it, and is taken at move 16."
+   ]
+  ]
  }
 }
