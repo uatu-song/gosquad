@@ -1953,3 +1953,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Eidolon standing outside the hospital is out. Instead he is recalled by Kain: he inexplicably stops attacking everyone and flies (he is a machine with that capability) to TRIOMF. This was part of Kain's plan: get the Secretary of Defense to do the expensive revival of Eidolon for him. When he is recalled is not given.
 
 **Filed:** ARCS:CHR-EIDOLON
+
+## 2027-01-01: moves 19 villains to 22 villains, and the recall: taken (B-0964)
+
+**Joe, verbatim:** "Yes to all pending"
+
+**Ruled:** Yes to all pending: Eidolon's recall placed at the hall just after Leah goes down (he goes straight up and flies to TRIOMF); move 19, villains; moves 20, 21 and 22, both halves, as written (halves 38 to 44), including the changed beats in 36 and 37.
+
+**Filed:** book-level; amends B-0963
