@@ -2667,3 +2667,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Series note. The line stays 'By what divination?' with 'By what future?' as what it means underneath ('Exactly'). It foreshadows the Ahdia timelines that Bellatrix keeps experiencing. Diana may be branching new timelines (Joe's 'may be'), but Bellatrix, being who and what she is, is fully aware of it.
 
 **Filed:** ARCS:CHR-BELLATRIX; amends B-1052
+
+## 2027-01-01: the CR-8 is slow on purpose (B-1055)
+
+**Joe, verbatim:** "Card 'Which CR-8 plant goes into Book 2?' (Ryu makes a note about slowing the uptake, with no name on it. Book 3's line changes so it's slow on purpose.): Only "No more buttons""
+
+**Ruled:** In Book 3 the CR-8 is slow on purpose: Ryu slowed the uptake (planted by his note in Book 2, B-1054). This replaces the treatment's 'It's slow, though, and he hasn't worked out why.' Joe's words: the plant links Ryu's Geneva observation to why CR-8 works differently and why it's slow when he hands it to Ahdia in Book 3.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-1050

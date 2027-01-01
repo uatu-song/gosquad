@@ -2850,3 +2850,19 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Ahdia doesn't ever burn out in Book 2, so there is no place in Book 2 for the transcending or the CR-8 scene.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-1044, B-1037
+
+## 2027-01-01: the CR-8 plant in Book 2: Ryu's note about slowing the uptake (B-1054)
+
+**Joe, verbatim:** "In No more buttons (the scientific spark): Right after Ryu gets excited explaining the Geneva rewind to Ruth—"And she loses the same amount whether she does it or not. It was going anyway. Isn’t that strange?"—he adds one quiet, distracted follow-up to himself, or jots a note on his tablet about slowing the uptake down. That links his Geneva observation directly to why CR-8 works differently—and why it’s "slow" when he hands it to Ahdia in Book 3. Card 'Which CR-8 plant goes into Book 2?' (Ryu makes a note about slowing the uptake, with no name on it. Book 3's line changes so it's slow on purpose.): Only "No more buttons""
+
+**Ruled:** The one CR-8 plant in Book 2 (Joe's own proposal, picked on a card): in 'No more buttons', right after Ryu tells Ruth about the Geneva rewind ('It was going anyway. Isn't that strange?'), he makes a distracted note on his tablet about slowing the uptake down, with no name on it. The CR-8 is not named and nobody picks up on it. Joe's other proposed plant, the unlabeled injector in 'u up?', is NOT used. Everything else in Book 2 stays reverted (B-1044).
+
+**Filed:** ARCS:CHR-AHDIA; amends B-1044
+
+## 2027-01-01: the first plant, in 'u up?': the problem mentioned in natural conversation (B-1056)
+
+**Joe, verbatim:** "But for the first one, just make it something that even mentions the problem at all within natural conversation. That's enough for me"
+
+**Ruled:** For the first plant (the 'u up?' scene, where Ryu lines up the CR-7 injectors): something that even mentions the problem at all within natural conversation is enough. The coordinator's reading, not Joe's words: no unlabeled injector is shown. Joe did not spell out 'the problem' here; his proposal called the other plant 'the exact moment he realizes CR-7 isn't enough'.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-1054
