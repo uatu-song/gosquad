@@ -2146,3 +2146,92 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** Ben says "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." and it doesn't get through: it isn't effective enough, just another drop in the bucket of appeal. Asked "Do you mean the line comes out, or that Ben says it and it doesn't get through?" Joe said: "the latter".
 
 **Filed:** ARCS:CHR-BEN, ARCS:CHR-EIDOLON; amends B-0984
+
+## 2027-01-01: move 24, squad: what Tess takes (suggestion) (B-0988)
+
+**Joe, verbatim:** "* 24, squad: Tess's piece takes Kain's. Nothing was guarding it.
+
+Tess is sharper, more proficient, more unpredictable than ever to taking Kain's Eidolon ring (suggestion. subject to change to whatever is more important than that to Kain).
+
+* 24, villains: A piece Kain shares with Bellatrix threatens the whole squad.
+
+Bellatrix's access to Kain needs to be explained here. Who was the woman in the epilogue of book 1? Maybe there's something there.
+
+* 25, squad: The whole squad steps out of the threat.
+
+What's the threat? Steps out? Are they about to get wiped out? How?
+
+* 25, villains: Bellatrix and Eidolon's piece moves.
+
+This is unhelpful.
+
+* 26, squad: Ahdia, Ruth, Tess and Ben's piece moves. Diana acts unseen.
+* 26, villains: Their side takes Victor and Korede's piece.
+
+I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief."
+
+**Ruled:** Joe's suggestion, subject to change: at move 24, squad, Tess, sharper, more proficient and more unpredictable than ever, takes Kain's Eidolon ring, or whatever is more important than that to Kain.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-KAIN
+
+## 2027-01-01: move 24, villains: Bellatrix's access to Kain (B-0989)
+
+**Joe, verbatim:** "* 24, squad: Tess's piece takes Kain's. Nothing was guarding it.
+
+Tess is sharper, more proficient, more unpredictable than ever to taking Kain's Eidolon ring (suggestion. subject to change to whatever is more important than that to Kain).
+
+* 24, villains: A piece Kain shares with Bellatrix threatens the whole squad.
+
+Bellatrix's access to Kain needs to be explained here. Who was the woman in the epilogue of book 1? Maybe there's something there.
+
+* 25, squad: The whole squad steps out of the threat.
+
+What's the threat? Steps out? Are they about to get wiped out? How?
+
+* 25, villains: Bellatrix and Eidolon's piece moves.
+
+This is unhelpful.
+
+* 26, squad: Ahdia, Ruth, Tess and Ben's piece moves. Diana acts unseen.
+* 26, villains: Their side takes Victor and Korede's piece.
+
+I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief."
+
+**Ruled:** Bellatrix's access to Kain needs to be explained at move 24, villains. Joe points at the unnamed woman in the Book 1 epilogue as a maybe; not settled.
+
+**Filed:** ARCS:CHR-KAIN
+
+## 2027-01-01: Tess's blunder: out of rage and grief (B-0990)
+
+**Joe, verbatim:** "* 24, squad: Tess's piece takes Kain's. Nothing was guarding it.
+
+Tess is sharper, more proficient, more unpredictable than ever to taking Kain's Eidolon ring (suggestion. subject to change to whatever is more important than that to Kain).
+
+* 24, villains: A piece Kain shares with Bellatrix threatens the whole squad.
+
+Bellatrix's access to Kain needs to be explained here. Who was the woman in the epilogue of book 1? Maybe there's something there.
+
+* 25, squad: The whole squad steps out of the threat.
+
+What's the threat? Steps out? Are they about to get wiped out? How?
+
+* 25, villains: Bellatrix and Eidolon's piece moves.
+
+This is unhelpful.
+
+* 26, squad: Ahdia, Ruth, Tess and Ben's piece moves. Diana acts unseen.
+* 26, villains: Their side takes Victor and Korede's piece.
+
+I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief."
+
+**Ruled:** Wherever Tess's blunder falls (on the board it is move 28, squad, the last squad move, not 26), whatever it is, it's out of rage and grief.
+
+**Filed:** ARCS:CHR-TESS
+
+## 2027-01-01: Eidolon rewrites and move 23, both sides: taken (B-0991)
+
+**Joe, verbatim:** "yes"
+
+**Ruled:** Yes to both: the Eidolon rewrites in halves 29 to 45 (move 15, squad to move 23, squad) as written on the plan, and move 23 on both sides (halves 45 and 46) as changed at Joe's word.
+
+**Filed:** book-level; amends B-0983

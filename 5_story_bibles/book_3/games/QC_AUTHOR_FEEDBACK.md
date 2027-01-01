@@ -358,3 +358,28 @@ Joe (Jan 1, 10:22 AM, B-0986): "Instead of killing the non-convertible voters li
 
 On his own line for Ben. Joe (Jan 1, 10:23 AM, B-0987): "This isn't effective enough, just another drop in the bucket of appeal." Asked whether the line comes out or Ben says it and it doesn't get through: "the latter"
 Learn: appeals to what's in that body pile up and fail; one good line doesn't turn him.
+
+Given ten-word board steps for moves 23 to 26. Joe (Jan 1, 10:31 AM, B-0988 to B-0990):
+* 24, squad: Tess's piece takes Kain's. Nothing was guarding it.
+
+Tess is sharper, more proficient, more unpredictable than ever to taking Kain's Eidolon ring (suggestion. subject to change to whatever is more important than that to Kain).
+
+* 24, villains: A piece Kain shares with Bellatrix threatens the whole squad.
+
+Bellatrix's access to Kain needs to be explained here. Who was the woman in the epilogue of book 1? Maybe there's something there.
+
+* 25, squad: The whole squad steps out of the threat.
+
+What's the threat? Steps out? Are they about to get wiped out? How?
+
+* 25, villains: Bellatrix and Eidolon's piece moves.
+
+This is unhelpful.
+
+* 26, squad: Ahdia, Ruth, Tess and Ben's piece moves. Diana acts unseen.
+* 26, villains: Their side takes Victor and Korede's piece.
+
+I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
+Learn: a bare board step ("their piece moves", "steps out of the threat") is unhelpful; say what the threat is, whether it's deadly, and how. Never give him a step without its meaning.
+
+Asked "Do you take both: the Eidolon rewrites, and move 23 on both sides?" Joe (Jan 1, 10:32 AM, B-0991): "yes"
