@@ -450,3 +450,9 @@ Learn: a quiet beat of the team together belongs before the spectacle, indoors.
 
 Joe (Jan 1, 11:34 AM, B-1015): "The scene where Tess is brutalizing Webb. In the middle of it, she senses someone behind her. She reacts ready to defend herself. It's Ben. She's about to yell in protest anticipating him to tell her to stop. But he doesn't say anything. She doesn't say anything. And she goes back to pummeling him. The cliche is that he would tell her not to kill him, it's not going to solve anything. He doesn't. He witnesses."
 Learn: avoid the cliche of the friend who says stop; a silent witness is stronger.
+
+Asked whether she stops herself. Joe (Jan 1, 11:36 AM, B-1016): "He did stop her but by being a witness. He wouldn't have judged either way, but simply having him there gave her enough consciousness not to take it further. When she's done, she walks away past Ben who stares at her with something like recognition, not judgement, not approval."
+Learn: 'stopped by Ben' meant his presence, not his hand.
+
+Joe (Jan 1, 11:36 AM, B-1017), after the ending of Tess and Ben at Webb: "Wordless."
+Learn: no line between them, start to finish.
