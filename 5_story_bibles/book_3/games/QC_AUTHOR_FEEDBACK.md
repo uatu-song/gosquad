@@ -335,3 +335,6 @@ Shown the players' list of 14 beats that humanize Eidolon, with each changed so 
 Learn: two things are in that body. Eidolon is never human. The soldier is, and a human beat is allowed only when it is plainly the soldier coming through, by the slightest crack.
 
 While the Eidolon list is redone. Joe (Jan 1, 10:12 AM, B-0978): "The regulator has been destroyed but Kain has a way to recall and control eidolon thanks to Bellatrix. Do with that what you can. We'll keep workshopping it."
+
+Joe (Jan 1, 10:13 AM, B-0979): "Eidolon will become more and more articulate, until they speak with the eloquence from extradimensional awareness and wisdom across several books of growth."
+Learn: his few words now are the low end of a climb that takes several books; don't make him eloquent early.
