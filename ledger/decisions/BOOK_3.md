@@ -1857,3 +1857,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Leah is suited up with the squad that night. She is a tough as nails derby girl; she is limping, but that is not enough to sideline her, despite how much Victor wishes she would sit out. Replaces 'injured, non-combatant' (B-0950) and changes 'out of costume' at the hall (B-0926).
 
 **Filed:** ARCS:CHR-LEAH, ARCS:CHR-VICTOR; replaces B-0950
+
+## 2027-01-01: Leah on the night of the march (B-0952)
+
+**Joe, verbatim:** "I take it back. Leah is sidelined because of Victor. She's alone at the penthouse, watching in the MCC through FAERIS feeds. She sacrifices herself protecting Tess dramatically by appearing to fly from the sky to push her out of the way; the CADENS battle wing suits. She can't sit and watch too long so she suits up and jumps off the roof."
+
+**Ruled:** Leah is sidelined because of Victor. She is alone at the penthouse, watching in the MCC through FAERIS feeds. She can't sit and watch for long, so she suits up (the CADENS battle wing suit) and jumps off the roof. She sacrifices herself protecting Tess by appearing to fly out of the sky and pushing her out of the way. Replaces 'suited up with the squad' (B-0951).
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-VICTOR, ARCS:CHR-TESS; replaces B-0951
