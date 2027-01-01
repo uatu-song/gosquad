@@ -4718,6 +4718,16 @@
      "Webb",
      "Kain"
     ]
+   ],
+   [
+    "\"That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!\" She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. \"You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat.\" She walks away with her middle finger up over her shoulder.",
+    "Joe's own words, for as she's walking away. Who shouts is open.",
+    [
+     "Ruth",
+     "Kain",
+     "Webb",
+     "Korede"
+    ]
    ]
   ],
   "rests_on": "\"What do you want?\" \"Say his name.\" \"Just drive.\" The folding chair. The cleaner's.",
@@ -4735,10 +4745,12 @@
    "\"Kain chooses next\"",
    "\"No, just make it so reed first alerts kain that Webb woke\"",
    "\"No, she brutalized him. She's done. Maybe Ruth as her champion\"",
-   "\"She goes not in costume.\""
+   "\"She goes not in costume.\"",
+   "A moment as she's walking away. \"That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!\" She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. \"You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat.\" She walks away with her middle finger up over her shoulder."
   ],
   "open": [
-   "What Tess's other thing is, and when she says it."
+   "What Tess's other thing is, and when she says it.",
+   "Who shouts at Ruth as she walks away."
   ],
   "later": []
  }
