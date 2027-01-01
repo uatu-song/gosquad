@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 320 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 321 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -16,7 +16,7 @@
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 32 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 69 | 8 | 49 |
-| 100-16 | Ben Bukowski | 21 | 1 |  |
+| 100-16 | Ben Bukowski | 22 | 1 |  |
 | 100-19 | Tess Whitford | 86 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
@@ -193,7 +193,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 440-P1 | The MCC | 3 |  | 3 |
+| 440-P1 | The MCC | 4 |  | 3 |
 | 440-P4 | The clone lab, Kain's clone factory | 1 |  |  |
 
 ## 450 Places: Kain's sites
@@ -213,7 +213,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 46 | 3 | 10 |
+| 510-1 | The Go Squad | 47 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -310,11 +310,12 @@
 | 710-P195 | Kain wins the election: the loss in Book 3 | 5 |  |  |
 | 710-P196 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) | 1 |  |  |
 | 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 2 |  |  |
-| 710-P198 | The final confrontation: moves 24 to 28, at the march | 14 |  |  |
+| 710-P198 | The final confrontation: moves 24 to 28, at the march | 15 |  |  |
 | 710-P199 | Eidolon blankets the city in fear and pain | 2 |  |  |
 | 710-P200 | Kain calls supporters in from across the country and incites a riot | 1 |  |  |
 | 710-P201 | Ahdia stands in front of Kain's cameras and says nothing | 1 |  |  |
 | 710-P202 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose | 3 |  |  |
+| 710-P203 | The team's last exchange in the MCC, and Ben's speech | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -691,13 +692,14 @@
 - B-1004 (changed in part by B-1008): Asked whether they are still in the final confrontation at move 24, squad: it's all part of the final confrontation, just the start of it. So moves 24 to 28 are one confrontation, at the march, and move 24, squad opens it.
 - B-1005 (changed in part by B-1009): Not the ring. At move 24, squad Tess takes something else of Kain's; it can even be his attention, or something to distract him. Kain keeps the ring.
 - B-1006 (changed in part by B-1007): In the final confrontation Eidolon blankets the city in fear and pain. Kain is in it too, bleeding from his nose and eyes, but standing unperturbed, because he is a clone, and this clone he made specifically without pain receptors.
-- B-1007 (changed in part by B-1011): The team game planned for Eidolon's blanket, but could only manage basic protections, nothing that's impervious. The confrontation has many moving parts that need to be kept track of.
+- B-1007 (changed in part by B-1014): The team game planned for Eidolon's blanket, but could only manage basic protections, nothing that's impervious. The confrontation has many moving parts that need to be kept track of.
 - B-1008: At the start of the final confrontation Kain is inviting his supporters from across the country and inciting a riot, January 6 style. This replaces the stewards' line where he waits for the march to do something ugly first.
 - B-1009 (changed in part by B-1010): Gloom Girl hooks Kain's fake hair off with two fingers, on camera. Joe's answer to that beat of the stewards' version. He has not yet said yes to the rest of move 24, squad.
 - B-1010: Ahdia appears in front of the camera, using her powers. She says nothing and lets Kain go on and on trying to egg her on; she just stares. Behind him, Gloom Girl steals his hair. They both blink out of sight. Replaces the stewards' beats 2 and 3 (Tess alone, gone by herself).
 - B-1011 (changed in part by B-1012): The squad wear CADENS battle suits and arrive in formation by wingsuit. Joe has not said at which point of move 24 they arrive.
 - B-1012 (changed in part by B-1013): The squad crop-dust the crowd with smoke, their signature, in a circle that obscures everyone in a donut, and finish by landing coordinated in a hero pose in the center, ready to go.
 - B-1013: The squad's smoke-ring arrival comes after Ahdia and Tess blink out with Kain's hair, not before.
+- B-1014: Before they go to execute their plan the team has a last-minute exchange in the MCC, dark and intimate, not on the roof. Joe raised it as a Captain America style motivational speech from Ben.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

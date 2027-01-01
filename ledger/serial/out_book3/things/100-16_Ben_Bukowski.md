@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (21)
+## Rulings (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-16.3.r00.900.019 | B-0984, changed in part by B-0987 | Ruled | Joe's own line for Ben, said to Eidolon: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." Placed by the thread as Ben's second reach to the soldier, at move 22, squad, in place of the repeated "son"; Joe did not name the move. | Eidolon, The soldier whose body Eidolon is put in, a dispensable grunt, The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession |
 | 100-16.3.r00.900.020 | B-0987 | Ruled | Ben says "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." and it doesn't get through: it isn't effective enough, just another drop in the bucket of appeal. Asked "Do you mean the line comes out, or that Ben says it and it doesn't get through?" Joe said: "the latter". | Eidolon, The soldier whose body Eidolon is put in, a dispensable grunt, The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession |
 | 100-16.3.r00.900.021 | B-0992 | Ruled | The threat of the whole team being wiped out falls where Diana acts (move 26, squad, her fourth hidden moment, B-0793). The squad stepping out of the threat at move 25, squad has to be something less dramatic than that. | Ahdia Bacchus, Ruth Carter, Tess Whitford, The Go Squad, Diana (Ahdia Prime), The whole squad nearly wiped out, where Diana acts |
+| 100-16.3.r00.900.022 | B-1014 | Ruled | Before they go to execute their plan the team has a last-minute exchange in the MCC, dark and intimate, not on the roof. Joe raised it as a Captain America style motivational speech from Ben. | The MCC, The Go Squad, The team's last exchange in the MCC, and Ben's speech, The final confrontation: moves 24 to 28, at the march |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

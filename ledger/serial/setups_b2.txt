@@ -1292,3 +1292,8 @@ R B-0948@3 Go Squad's signature move is smoke bombs
 P* B-1012@3 crop-dust the crowd with smoke, their signature
 P* B-1011@3 arrive in formation by wingsuit
 N At move 24, squad, after Ahdia and Tess blink out with Kain's hair (B-1013).
+= benspeech
+J B-1014 "In the MCC, dark, intimate."
+S* B-1007@3 The team game planned for Eidolon's blanket
+P* B-1014@3 the team has a last-minute exchange in the MCC
+N Before they go, at move 24, squad. Joe asked about "A captain America style motivational speech? From Ben?" and then gave the place. What Ben says isn't set.
