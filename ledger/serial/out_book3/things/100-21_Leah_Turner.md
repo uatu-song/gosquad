@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (9)
+## Rulings (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-21.3.r00.900.007 | B-0832 | Ruled | Leah was at the community center all along, having come with Victor from the penthouse meeting. She does community service work (Joe: 'idk') while she lets the boys talk in move 3, squad. Then she is all done, ready to go, and offers Korede a ride (move 4, squad). Replaces her appearing at the center in B-0826. | Victor Hernandez, Korede Owolowo, Ahdia's penthouse, The community center, Old Caledonia |
 | 100-21.3.r00.900.008 | B-0835 | Ruled | Move 6, squad: Leah, coming from her moment with Leta and Korede, in her Beetle driving. A maybe of Joe's: she is feeling PTSD from being detained and abused, which Joe calls legitimate. How it ties to Eidolon is left to the agent to try. | Eidolon, Korede Owolowo, Leta Owolowo, Leah is rounded up and held, Leah's old Beetle |
 | 100-21.3.r00.900.009 | B-0842 | Ruled | Setting for move 7, squad (7 d3). Korede needs a place to stay: no parents, it is just him and Leta. Leah, who lives at the penthouse, invites him when they are last together to come over whenever he wants. He takes her up on it sooner than she expects and no one is home. The TV won't play anything but is blinking or signaling. He fixes it, and it is Bourn and Ryu expecting Ahdia. An awkward moment built for cringe and laughs, which also continues seeding Korede's Go Squad membership, not in this book, longer down the line. | Korede Owolowo, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, Director Harriet Bourn, Dr. Ryu Matsuda, Leta Owolowo, The penthouse TV |
+| 100-21.3.r00.900.010 | B-0871, changed in part by B-0872 | Ruled | Setting for move 10, squad (10 gxf4): Victor comes to the penthouse looking for Leah and finds Korede. Victor feels bad about lying to him (move 3, squad: that he missed the vigil) and wants to make up for it. What they do about what was taken at the courthouse steps is not yet said. | Victor Hernandez, Korede Owolowo, Ahdia's penthouse, The courthouse, The vigil outside the courthouse |
 
 ## Filed elsewhere and naming Book 3 (4, not counted here)
 

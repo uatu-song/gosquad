@@ -861,6 +861,7 @@ J B-0550 "they go with an untested idea of a plan, that's the best they got"
 J B-0544 "they come up with a guess that since it's a vapor, they deal with it like a vapor"
 S* B-0544 since it is a vapor, they deal with it like a vapor
 P* B-0637 the untested vapor plan from the Academy
+P* B-0876@3 the Secretary uses the same method in Book 3 to extract and bottle Eidolon
 N Placed in move 23, tried at 27. It only wounds Eidolon there, held until Joe rules (B-0644). Ben can offer the soldier's drill for gas and vapor (B-0547), and Ruth calls it too dangerous (B-0549). No ratified beat yet.
 = protestdanger|710|The protesters are in harm's way, and the squad go because of it
 J B-0557 "They have to go face certain doom because people are in danger"
@@ -1030,3 +1031,14 @@ N The fire is the one Kain sets at the end of Book 2. Joe was imagining the revi
 J B-0860 "that has to be saved for when we start writing prose"
 S* B-0859 what Ruth said to make Eidolon let go
 N Saved for the prose stage at ledger/drafts/RUTH_ON_WHAT_SHE_SAID_TO_EIDOLON.md. The words are a Ruth player's, not Joe's, and not ratified wording.
+= secdefedge|710|The Secretary holds Eidolon bottled, and Kain bides his time
+J B-0878 "This gives SecDef an edge over Kain but Kain only bears it to bide his time"
+S* B-0870@3 He sees the benefit of weaponizing fear
+S* B-0877@3 bottled, and taken to a secret government science facility
+S* B-0878@3 Kain only bears it to bide his time
+N No payoff is named. What comes back is something worse that Kain doesn't control (B-0865, B-0877).
+= vigillie|710|Victor lied to Korede about missing the vigil, and makes up for it
+J B-0871 "Victor feels bad about lying to him, wants to make up for it"
+S* B-0871@3 feels bad about lying to him
+P* B-0872@3 to make up for lying to him, Victor takes Korede on a mission
+N He goes as himself, not as Sable (B-0874), so the lie is not told.

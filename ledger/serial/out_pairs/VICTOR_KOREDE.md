@@ -34,6 +34,9 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 - [Book 3] B-0815: That talk can be the start of a mentoring relationship between them. Joe: "this can be the start of a mentoring relationship between them"
 - [Book 3] B-0826 (changed in part by B-0832): Leah finds the two of them talking. Joe: "Let's say because the move before had Victor talking to Korede, Leah appears and says she's going to "save him from Victor" and asks if he needs a ride anywhere. She drives a shitty old Beetle so Victor's joke is somethi..."
 - [Book 3] [the squad] B-0842: The TV call keeps seeding his joining the squad, not in this book, longer down the line. Joe: "How about: Korede needs a place to stay (no parents, it's just the two of them). Leah, who lives at the penthouse, invites him to come over whenever he wants when they're last together, he's welcome. He takes her up on i..."
+- [Book 3] B-0871 (changed in part by B-0872): Victor finds him at the penthouse, feels bad about lying to him, and wants to make up for it. Joe: "Victor comes to the penthouse looking for Leah, finds Korede. Victor feels bad about lying to him, wants to make up for it. What did the opposition take at the courthouse steps?"
+- [Book 3] B-0872 (changed in part by B-0874): To make up for the lie, he takes Korede on a mission: kid friendly, a little risky, an act of revenge, but fun. Joe: "So to make up for lying to him, he takes Korede on a mission, kid friendly, a little risky, as an act of revenge but also fun."
+- [Book 3] B-0874: He goes as himself, not as Sable; Korede still doesn't know. Joe: "As himself, yeah, not as sable"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
@@ -51,6 +54,15 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 - (not ratified) RUN move 3, squad, sentence 5: Korede Owolowo trusts him because of the lie
 - (not ratified) RUN move 3, squad, sentence 5: Victor Hernandez says "Okay" to the rice
 - (not ratified) RUN move 3, squad, sentence 6: Korede Owolowo leaves and says he'll be back for the rest
+- (not ratified) RUN move 10, squad, sentence 1: Victor Hernandez comes to the penthouse looking for Leah and finds Korede
+- (not ratified) RUN move 10, squad, sentence 1: Korede Owolowo tells him the fence came up short and they had to park a van
+- (not ratified) RUN move 10, squad, sentence 2: Korede Owolowo half expects him to have somewhere else to be
+- (not ratified) RUN move 10, squad, sentence 2: Victor Hernandez "I'm all yours." Takes him out for the night, as himself and not as Sable
+- (not ratified) RUN move 10, squad, sentence 2: Victor Hernandez wants to make up for the lie with a good night
+- (not ratified) RUN move 10, squad, sentence 7: Korede Owolowo vouches for him to the old man: "He missed the vigil. He's here now."
+- (not ratified) RUN move 10, squad, sentence 7: Victor Hernandez says "Yeah" and lets the lie stand
+- (not ratified) RUN move 10, squad, sentence 7: Victor Hernandez the kid has vouched for the lie he came to pay off
+- (not ratified) RUN move 10, squad, sentence 7: Korede Owolowo laughing, and proud to have him there
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

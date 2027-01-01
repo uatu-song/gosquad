@@ -179,11 +179,13 @@ Story time T5.2920.010 (provisional, not on the timeline). Cleared: quality boar
    Known by: Secretary of Defense, Whitford.
 4. He picked the staff, and doesn't tell Whitford.
    Known by: Secretary of Defense.
-5. He thinks a grant can be cancelled, but an office with people in it tends to stay.
+5. The first thing the new staff ask the police for is the head count from every march this year, on one page.
+   Known by: Secretary of Defense, Whitford.
+6. He thinks a grant can be cancelled, but an office with people in it tends to stay.
    Known by: Secretary of Defense.
-6. Whitford asks the aide what was said about Kain and who chose the staff, and gets no answer to either. He doesn't push. He clears the floor and tells his command staff it's only the grant's paperwork.
+7. Whitford asks the aide what was said about Kain and who chose the staff, and gets no answer to either. He doesn't push. He clears the floor and tells his command staff it's only the grant's paperwork.
    Known by: Whitford.
-7. Whitford thinks the price is fair if Tess says yes.
+8. Whitford thinks the price is fair if Tess says yes.
    Known by: Whitford.
 
 | Code | Who | What kind | What | With |
@@ -196,7 +198,9 @@ Story time T5.2920.010 (provisional, not on the timeline). Cleared: quality boar
 | 520-1.3.p02.200.001 | Caledonia Police (CCPD) | Fact | a federal office with a multi-year lease sits in its headquarters; the terms never say what the office may do |  |
 | 100-76.3.p02.600.007 | The Secretary of Defense | Acts | picked the office's staff and doesn't tell him | 100-32 Chief John Whitford |
 | 100-76.3.p02.500.002 | The Secretary of Defense | Relationship | keeps from him who chose the staff | 100-32 Chief John Whitford |
-| 100-76.3.p02.240.001 | The Secretary of Defense | Mind | thinks a grant can be cancelled but an office with people in it tends to stay |  |
+| 100-76.3.p02.600.008 | The Secretary of Defense | Acts | has the new staff ask the police for the head count from every march this year, on one page | 520-1 Caledonia Police (CCPD) |
+| 100-76.3.p02.240.001 | The Secretary of Defense | Mind | saw what fear did to those marches |  |
+| 100-76.3.p02.240.002 | The Secretary of Defense | Mind | thinks a grant can be cancelled but an office with people in it tends to stay |  |
 | 100-76.3.p02.630.001 | The Secretary of Defense | Setup planted | the office stays inside police headquarters (the fills file: it is still there later) | 520-1 Caledonia Police (CCPD) |
 | 100-32.3.p02.600.007 | Chief John Whitford | Acts | asks the aide what was said about Kain and who chose the staff; gets no answer and doesn't push | 100-76 The Secretary of Defense |
 | 100-32.3.p02.500.004 | Chief John Whitford | Relationship | gets no answer from his side and doesn't push | 100-76 The Secretary of Defense |
@@ -260,13 +264,13 @@ Story time T5.2920.020 (provisional, not on the timeline). Cleared: stands under
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-76.3.p03.600.008 | The Secretary of Defense | Acts | sits with him and hints that men with something on file get looked after; never mentions the pulled shift | 100-P34 The police lieutenant whose shift was pulled off the hall |
+| 100-76.3.p03.600.009 | The Secretary of Defense | Acts | sits with him and hints that men with something on file get looked after; never mentions the pulled shift | 100-P34 The police lieutenant whose shift was pulled off the hall |
 | 100-P34.3.p03.100.001 | The police lieutenant whose shift was pulled off the hall | On the page | the police lieutenant whose whole shift was pulled off the convention hall hours before Geneva Windrow was shot | 720-P16 The chief's office swapped the police shift off the hall |
 | 100-76.3.p03.100.002 | The Secretary of Defense | On the page | after hours in the new federal office at police headquarters |  |
 | 100-P34.3.p03.600.001 | The police lieutenant whose shift was pulled off the hall | Acts | brings it up himself and signs, for his pension and his safety | 100-P35 The staffer who takes the lieutenant's sealed statement |
 | 100-P34.3.p03.500.001 | The police lieutenant whose shift was pulled off the hall | Relationship | doesn't like him; signs anyway | 100-76 The Secretary of Defense |
 | 100-P35.3.p03.600.001 | The staffer who takes the lieutenant's sealed statement | Acts | takes his sworn statement and seals it | 100-P34 The police lieutenant whose shift was pulled off the hall |
-| 100-76.3.p03.600.009 | The Secretary of Defense | Acts | a staffer takes and seals the lieutenant's sworn statement that the order came from the chief's office; the Secretary's name is on none of it | 100-32 Chief John Whitford |
+| 100-76.3.p03.600.010 | The Secretary of Defense | Acts | a staffer takes and seals the lieutenant's sworn statement that the order came from the chief's office; the Secretary's name is on none of it | 100-32 Chief John Whitford |
 | 100-32.3.p03.200.001 | Chief John Whitford | Fact | a sealed statement says the order that pulled the shift came from the chief's office; it doesn't say who gave it |  |
 | 100-76.3.p03.500.003 | The Secretary of Defense | Relationship | holds something that would hurt him first | 100-32 Chief John Whitford |
 | 100-P34.3.p03.200.001 | The police lieutenant whose shift was pulled off the hall | Fact | has a desk behind the federal guards; the office protects him and his statement protects the office |  |
@@ -323,27 +327,27 @@ Story time T5.2910.030 (provisional, not on the timeline). Cleared: passed the b
 
 Story time T5.2920.030 (provisional, not on the timeline). Cleared: passed the board; Joe: "it passed, no? Move onto 5" (B-0834), not ratified; the march is still fresh.
 
-1. The Secretary calls Bourn himself, on the direct line only he has. He asks after her agency and brings up the frightened crowd at the march.
+1. The Secretary calls Bourn himself, on the direct line only he has. He asks after her agency and brings up the frightened crowd at the march. Did anybody give an order? No, he says, nobody did.
    Known by: Secretary of Defense, Bourn.
 2. He implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office. He means to hint, and as good as announces it.
    Known by: Secretary of Defense, Bourn.
 3. Bourn confirms nothing and asks for it in writing. He won't. She asks how many were hurt, and he hears that the crowd troubles her too. Mack is in the room and hears it all.
    Known by: Secretary of Defense, Bourn, Mack.
-4. He's struck by what fear did to thousands of people with nobody giving an order. He thinks it was a crowd panicking.
+4. He's struck by what fear did to thousands of people with nobody giving an order. For weeks half the marchers stayed home, and nobody had to send them. He doesn't know yet if anybody could rely on it.
    Known by: Secretary of Defense.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-76.3.p04.600.010 | The Secretary of Defense | Acts | calls her on the direct line and brings up the frightened crowd at the march | 100-55 Director Harriet Bourn |
-| 100-76.3.p04.600.011 | The Secretary of Defense | Acts | implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office; means to hint and as good as announces it | 100-55 Director Harriet Bourn |
+| 100-76.3.p04.600.011 | The Secretary of Defense | Acts | calls her on the direct line and brings up the frightened crowd at the march; says nobody gave an order | 100-55 Director Harriet Bourn |
+| 100-76.3.p04.600.012 | The Secretary of Defense | Acts | implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office; means to hint and as good as announces it | 100-55 Director Harriet Bourn |
 | 520-5.3.p04.200.001 | CADENS | Fact | the Secretary as good as announces he may shut it before he leaves office | 100-76 The Secretary of Defense |
 | 100-76.3.p04.500.004 | The Secretary of Defense | Relationship | threatens her agency | 100-55 Director Harriet Bourn |
 | 100-55.3.p04.600.001 | Director Harriet Bourn | Acts | confirms nothing, asks for it in writing, and asks how many were hurt | 100-76 The Secretary of Defense |
 | 100-55.3.p04.500.001 | Director Harriet Bourn | Relationship | gives him nothing | 100-76 The Secretary of Defense |
-| 100-76.3.p04.600.012 | The Secretary of Defense | Acts | won't put it in writing | 100-55 Director Harriet Bourn |
-| 100-76.3.p04.620.010 | The Secretary of Defense | Knows | hears that the crowd troubles her too | 100-55 Director Harriet Bourn |
+| 100-76.3.p04.600.013 | The Secretary of Defense | Acts | won't put it in writing | 100-55 Director Harriet Bourn |
+| 100-76.3.p04.620.011 | The Secretary of Defense | Knows | hears that the crowd troubles her too | 100-55 Director Harriet Bourn |
 | 100-56.3.p04.600.001 | Colonel Bentley Mack | Acts | is in the room and hears it all | 100-55 Director Harriet Bourn |
-| 100-76.3.p04.240.002 | The Secretary of Defense | Mind | struck by what fear did to thousands of people with nobody giving an order; thinks it was a crowd panicking |  |
+| 100-76.3.p04.240.003 | The Secretary of Defense | Mind | struck by what fear did to thousands of people with nobody giving an order, and doesn't know yet if anybody could rely on it |  |
 | 100-76.3.p04.200.001 | The Secretary of Defense | Fact | doesn't know Eidolon exists | 195-P4 Eidolon |
 
 ## Move 5, squad: cleared, not ratified
@@ -390,21 +394,26 @@ Story time T5.2910.040 (provisional, not on the timeline). Cleared: passed the b
 | 100-19.3.p05.600.009 | Tess Whitford | Acts | puts her palm over the lens of a customer filming Ahdia's slippers, and asks for ID | 100-12 Ahdia Bacchus |
 | 100-19.3.p05.500.010 | Tess Whitford | Relationship | covers the lens for her | 100-12 Ahdia Bacchus |
 
-## Move 5, villains: thrown out by Joe, to be rewritten
+## Move 5, villains: cleared, not ratified
 
-Story time T5.2910.045 (provisional, not on the timeline). Cleared: rewritten after Joe threw out the first version (B-0856); passed the board, Joe has not read it, not ratified; closing time, the same night as Tess and Ahdia at the club door.
+Story time T5.2920.035 (provisional, not on the timeline). Cleared: third version, for the Secretary after Joe took Eidolon out (B-0866); passed the board, not ratified; after his first call to Bourn, the day isn't stated.
 
-1. ~~Closing time at the club door. Something with no body comes up the street. The last customers stiffen as it goes by. It closes on Tess's back, fast. She turns round and sees a street.~~
-   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-2. ~~She looks at Leta's name on her phone. That's the fear. Her hand starts to shake, and then it burns, as if she'd picked up a hot pan. Then one of the dancers wants walking to her car. The burning stops at once. There's no mark. Tess puts the phone and the hand in her pocket and goes to work.~~
-   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-3. ~~So he picks the dancer, and goes straight for the hurt. There's a pain between her shoulder blades, like a point being pushed in. She knows the steps behind her are Tess's, and she walks faster anyway. She gets in and locks the car, and won't look at Tess through the glass.~~
-   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-4. ~~Tess bolts the club door, then checks the bolt. He's across the street, facing it, and a little higher off the ground than when he came.~~
-   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+1. Bourn rings him back on the direct line. Will he put it in writing? He won't. Is there a hurry? No, he says, there isn't, and he lets his deadline go.
+   Known by: Secretary of Defense, Bourn.
+2. To get off the subject, he tells her how many were hurt at the march. She says he has the wrong crowd. The worst of it was at the vigil, and most of those went down on the courthouse steps, packed in, with no way out.
+   Known by: Secretary of Defense, Bourn.
+3. He thanks her, and doesn't ask how any of them are. He writes down one word. Steps.
+   Known by: Secretary of Defense.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
+| 100-55.3.p05.600.002 | Director Harriet Bourn | Acts | rings back on the direct line and asks again if he will put it in writing | 100-76 The Secretary of Defense |
+| 100-76.3.p05.600.014 | The Secretary of Defense | Acts | won't, says there's no hurry, and lets his deadline go | 100-55 Director Harriet Bourn |
+| 100-76.3.p05.500.005 | The Secretary of Defense | Relationship | backs off the threat to her agency | 100-55 Director Harriet Bourn |
+| 520-5.3.p05.200.002 | CADENS | Fact | the Secretary's deadline on it is let go | 100-76 The Secretary of Defense |
+| 100-55.3.p05.600.003 | Director Harriet Bourn | Acts | corrects him: the worst was at the vigil, and most went down on the courthouse steps, packed in | 100-76 The Secretary of Defense |
+| 410-P25.3.p05.200.001 | The courthouse | Fact | most of the worst-hurt went down on its steps | 710-P139 The vigil outside the courthouse |
+| 100-76.3.p05.600.015 | The Secretary of Defense | Acts | writes down one word: Steps. Doesn't ask how any of them are | 410-P25 The courthouse |
 
 ## Move 6, squad: cleared, not ratified
 
@@ -445,23 +454,28 @@ Story time T5.2910.035 (provisional, not on the timeline). Cleared: passed the b
 | 100-P9.3.p06.500.001 | Diana (Ahdia Prime) | Relationship | helps her in secret | 100-21 Leah Turner |
 | 100-21.3.p06.600.011 | Leah Turner | Acts | finds the phone still in her shoe and leaves it there | 330-21 Leah's phone |
 
-## Move 6, villains: thrown out by Joe, to be rewritten
+## Move 6, villains: cleared, not ratified
 
-Story time T5.2920.040 (provisional, not on the timeline). Cleared: rewritten after Joe threw out the first version (B-0856); passed the board, Joe has not read it, not ratified; after Leah's evening in the Beetle, the day isn't stated.
+Story time T5.2920.040 (provisional, not on the timeline). Cleared: third version, for the Secretary after Joe took Eidolon out (B-0866); passed the board, not ratified; a night while the candles are still on the courthouse steps.
 
-1. ~~Leah's derby team at practice. She's in shoes, walking the others through a drill. The pack closes round her and she drops. Her fear is being held down with nobody coming. Her knee hurts the way it did the day it was wrecked, and her ribs hurt as if somebody were standing on them.~~
-   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-2. ~~A teammate reaches down for her, and he takes her too. Her fear is that she has just wrecked Leah's knee again. The nearer her hand gets to Leah, the more it hurts. She pulls it back. So now nobody is coming.~~
-   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-3. ~~One song ends, and another plays all the way through. The rest stay where they are, waiting for the one who's nearest.~~
-   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-4. ~~Leah gets up in stages, alone. He puts everything into her and it isn't enough, and the pain stops. The teammate still can't touch her. She pushes Leah's bag across to her with a skate.~~
-   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-5. ~~He sinks in under the benches, and fills the whole length of them. He waits. Nobody sits there to unlace.~~
-   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+1. After hours, in his office at police headquarters. Only the lieutenant is still at his desk. The Secretary sits down at an empty one and phones his aide. If Bourn rings the direct line, let it ring. Until he says. And he wants the number of emergency calls in the city on the day of the vigil and the march, hour by hour, on one page.
+   Known by: Secretary of Defense, The lieutenant, The aide.
+2. He stays there in the dark in his overcoat. The heat is off. Down the street a few people are minding candles and Isaiah Bennett's photograph on the courthouse steps. He watches them for a long time. He counts them. Later he counts them again. Nobody has gone home.
+   Known by: Secretary of Defense.
+3. The fear didn't wear off that night. It stopped, all over the city at once. He doesn't know why, and he can't leave it alone.
+   Known by: Secretary of Defense.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
+| 100-76.3.p06.100.003 | The Secretary of Defense | On the page | after hours at an empty desk in his office at police headquarters | 520-1 Caledonia Police (CCPD) |
+| 100-P34.3.p06.100.002 | The police lieutenant whose shift was pulled off the hall | On the page | the only one still at his desk | 100-76 The Secretary of Defense |
+| 100-76.3.p06.600.016 | The Secretary of Defense | Acts | tells his aide to let Bourn's calls on the direct line ring | 100-P47 The Secretary of Defense's aide |
+| 100-76.3.p06.500.006 | The Secretary of Defense | Relationship | stops taking her calls | 100-55 Director Harriet Bourn |
+| 100-76.3.p06.600.017 | The Secretary of Defense | Acts | asks for the city's emergency calls on the day of the vigil and the march, hour by hour, on one page | 100-P47 The Secretary of Defense's aide |
+| 330-P23.3.p06.100.001 | The Secretary's page of emergency calls | On the page | asked for | 100-76 The Secretary of Defense |
+| 100-76.3.p06.600.018 | The Secretary of Defense | Acts | watches the people minding candles on the courthouse steps and counts them twice | 410-P25 The courthouse |
+| 330-P22.3.p06.100.001 | Isaiah Bennett's photograph from the courthouse steps | On the page | on the courthouse steps with the candles | 100-P3 Isaiah Bennett |
+| 100-76.3.p06.620.019 | The Secretary of Defense | Knows | the fear stopped all over the city at once; he doesn't know why | 195-P4 Eidolon |
 
 ## Move 7, squad: cleared, not ratified
 
@@ -502,11 +516,11 @@ Story time T5.2910.040 (provisional, not on the timeline). Cleared: passed the b
 | 100-66.3.p07.620.001 | Dr. Ryu Matsuda | Knows | sees her slippers are gone: she went out and didn't tell him | 100-12 Ahdia Bacchus |
 | 100-66.3.p07.500.002 | Dr. Ryu Matsuda | Relationship | flustered at being asked if he's the boyfriend; stung that she went out without telling him | 100-12 Ahdia Bacchus |
 | 340-P4.3.p07.100.001 | Ahdia's bathrobe and slippers | On the page | the slippers are gone from the penthouse | 100-12 Ahdia Bacchus |
-| 100-55.3.p07.600.002 | Director Harriet Bourn | Acts | "No message." | 100-P1 Korede Owolowo |
+| 100-55.3.p07.600.004 | Director Harriet Bourn | Acts | "No message." | 100-P1 Korede Owolowo |
 | 100-66.3.p07.600.004 | Dr. Ryu Matsuda | Acts | leaves a message anyway and won't give his name: somebody called, she'll know who | 100-P1 Korede Owolowo |
 | 100-66.3.p07.500.003 | Dr. Ryu Matsuda | Relationship | won't give his name | 100-P1 Korede Owolowo |
 | 100-66.3.p07.600.005 | Dr. Ryu Matsuda | Acts | thinks he's hung up and asks if his tie was straight | 100-55 Director Harriet Bourn |
-| 100-55.3.p07.600.003 | Director Harriet Bourn | Acts | tells him it was straight and he's still on, then ends the call herself | 100-66 Dr. Ryu Matsuda |
+| 100-55.3.p07.600.005 | Director Harriet Bourn | Acts | tells him it was straight and he's still on, then ends the call herself | 100-66 Dr. Ryu Matsuda |
 | 340-45.3.p07.100.001 | Ryu's tie | On the page | straight, for the call | 100-66 Dr. Ryu Matsuda |
 | 100-P1.3.p07.600.014 | Korede Owolowo | Acts | gives him a thumbs-up | 100-66 Dr. Ryu Matsuda |
 | 100-P1.3.p07.600.015 | Korede Owolowo | Acts | puts every screw back and leaves her a note; it doesn't say he fixed anything | 100-12 Ahdia Bacchus |
@@ -601,21 +615,28 @@ Story time T5.2910.050 (provisional, not on the timeline). Cleared: passed the b
 | 100-2.3.p08.600.010 | Ruth Carter | Acts | is the last to turn up: "Four. I came out here to be by myself." | 510-1 The Go Squad |
 | 100-2.3.p08.600.011 | Ruth Carter | Acts | "Let's go." Nobody has an answer | 510-1 The Go Squad |
 
-## Move 8, villains: thrown out by Joe, to be rewritten
+## Move 8, villains: cleared, not ratified
 
-Story time T5.2920.050 (provisional, not on the timeline). Cleared: rewritten after Joe threw out the first version (B-0856); passed the board, Joe has not read it, not ratified; eleven at night until light, which night isn't stated.
+Story time T5.2910.051 (provisional, not on the timeline). Cleared: third version, for Bellatrix after Joe took Eidolon out (B-0866); passed the board, not ratified; minutes after the squad walk off from the truck spot.
 
-1. ~~A ground-floor apartment, eleven at night. A father locks up and turns away. Something is already inside, behind him. He checks the lock again, then the windows, then the lock. In between he stands and listens, and his ears begin to ache. Every night he's afraid somebody will get in and get at his girl.~~
-   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-2. ~~By three the father's hands are shaking, and every small sound hurts. He gets a hammer and searches the rooms. He goes back to look at his daughter once more, and her bed is empty. There's a step behind him. He swings round with the hammer up.~~
-   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-3. ~~It's her, with a glass of water. "Dad?" The arm stops. Nobody is touched. She runs to the bathroom and locks it.~~
-   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-4. ~~He puts the hammer down in the hall and shuts himself in his room, away from her. Now he's afraid of himself, and she's afraid of him. Neither was there at eleven. The arm that held the hammer hurts from the shoulder to the fingers. Her head is sore, where nothing touched her. Eidolon feeds on both until it gets light. Neither door opens.~~
-   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+1. The street near city hall, minutes after the squad walk off. A girl comes out of a corner shop on her own with a carton of milk. The dead payphone outside starts to ring. She answers it.
+   Known by: The girl.
+2. A flat voice tells her that her mother has gone. No, the girl says, she's across the road. She's letting me do it by myself.
+   Known by: The girl.
+3. "She should stand farther away." Then there's nothing on the line.
+   Known by: The girl.
+4. Her mother crosses over and sees that the cord is cut. She takes the girl's hand, and doesn't let go of it.
+   Known by: The girl, Her mother.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
+| 100-P45.3.p08.600.001 | The girl who answers the dead payphone | Acts | answers a dead payphone that rings outside a corner shop | 350-P28 The dead payphone near city hall |
+| 350-P28.3.p08.100.001 | The dead payphone near city hall | On the page | near city hall; its cord is cut | 410-P26 City hall |
+| 195-8.3.p08.100.001 | Bellatrix | On the page | the voice on the line; came to see Ahdia, who has just left; the page doesn't say whose voice it is | 100-12 Ahdia Bacchus |
+| 195-8.3.p08.600.001 | Bellatrix | Acts | tells her, wrongly, that her mother has gone | 100-P45 The girl who answers the dead payphone |
+| 100-P45.3.p08.600.002 | The girl who answers the dead payphone | Acts | says she's across the road, letting her do it by herself | 100-P46 The mother of the girl who answers the dead payphone |
+| 195-8.3.p08.600.002 | Bellatrix | Acts | "She should stand farther away." | 100-P45 The girl who answers the dead payphone |
+| 100-P46.3.p08.600.001 | The mother of the girl who answers the dead payphone | Acts | sees the cord is cut, takes the girl's hand and doesn't let go | 100-P45 The girl who answers the dead payphone |
 
 ## Move 9, squad: cleared, not ratified
 
@@ -687,21 +708,23 @@ Story time T5.2920.060 (provisional, not on the timeline). Cleared: passed the b
    Known by: Leta, Ruth, Victor, Leah.
 6. At the lot there aren't any cameras, and nobody walks past. They all blame Whitford.
    Known by: Leta, Ruth, Victor, Leah.
+7. A count is sent to him. Most went home, and some walked the whole two miles. Those will be back, and he'll need another fence. Whatever was in this city before needed none of that. He'd like to know whose it was.
+   Known by: Secretary of Defense.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-76.3.p09.100.003 | The Secretary of Defense | On the page | at the Montclair clubhouse | 410-32 Montclair Country Club |
+| 100-76.3.p09.100.004 | The Secretary of Defense | On the page | at the Montclair clubhouse | 410-32 Montclair Country Club |
 | 100-32.3.p09.100.002 | Chief John Whitford | On the page | at the Montclair clubhouse | 410-32 Montclair Country Club |
-| 100-76.3.p09.600.013 | The Secretary of Defense | Acts | gets him to close the courthouse square, for safety, and lets him think it was his own idea | 100-32 Chief John Whitford |
+| 100-76.3.p09.600.019 | The Secretary of Defense | Acts | gets him to close the courthouse square, for safety, and lets him think it was his own idea | 100-32 Chief John Whitford |
 | 100-32.3.p09.200.002 | Chief John Whitford | Fact | thinks closing the square was his own idea | 100-76 The Secretary of Defense |
-| 100-76.3.p09.240.003 | The Secretary of Defense | Mind | wants them off the streets before Kain has them killed, and thinks of it as mercy | 100-23 Harding Kain |
+| 100-76.3.p09.240.004 | The Secretary of Defense | Mind | wants them off the streets before Kain has them killed, and thinks of it as mercy | 100-23 Harding Kain |
 | 190-P30.3.p09.200.001 | The oversight office's guards at the courthouse | Fact | come from the oversight office, so there won't be a cop to shout at | 100-76 The Secretary of Defense |
 | 100-P2.3.p09.600.015 | Leta Owolowo | Acts | brings people to the courthouse steps at dusk because of Webb | 100-P8 Officer Webb |
 | 410-P25.3.p09.100.001 | The courthouse | On the page | fenced off, in the rain | 100-P2 Leta Owolowo |
 | 350-P26.3.p09.100.001 | The fence around the courthouse square | On the page | around the square | 410-P25 The courthouse |
 | 190-P31.3.p09.100.001 | The people Leta brings to the courthouse steps | On the page | come with Leta | 100-P2 Leta Owolowo |
 | 190-P30.3.p09.600.001 | The oversight office's guards at the courthouse | Acts | politely point them to a lot past the docks, two miles off | 100-P2 Leta Owolowo |
-| 330-P22.3.p09.100.001 | Isaiah Bennett's photograph from the courthouse steps | On the page | already boxed up | 100-P3 Isaiah Bennett |
+| 330-P22.3.p09.100.002 | Isaiah Bennett's photograph from the courthouse steps | On the page | already boxed up | 100-P3 Isaiah Bennett |
 | 330-P21.3.p09.100.001 | The box of candles and Isaiah's photograph | On the page | a guard hands it to Leta | 100-P2 Leta Owolowo |
 | 100-21.3.p09.600.013 | Leah Turner | Acts | shakes the fence until her palms split | 350-P26 The fence around the courthouse square |
 | 100-21.3.p09.230.002 | Leah Turner | Body | her palms split |  |
@@ -712,6 +735,116 @@ Story time T5.2920.060 (provisional, not on the timeline). Cleared: passed the b
 | 410-P32.3.p09.100.001 | The lot past the docks | On the page | no cameras, and nobody walks past | 100-P2 Leta Owolowo |
 | 510-1.3.p09.200.002 | The Go Squad | Fact | they all blame Whitford; nobody asks whose guards they are | 100-32 Chief John Whitford |
 | 100-P2.3.p09.200.001 | Leta Owolowo | Fact | blames Whitford; doesn't know it was the Secretary | 100-76 The Secretary of Defense |
+| 100-76.3.p09.620.023 | The Secretary of Defense | Knows | is sent a count: most went home, some walked the whole way; expects to need another fence |  |
+| 100-76.3.p09.240.005 | The Secretary of Defense | Mind | wants to know whose it was, whatever was in this city before | 195-P4 Eidolon |
+
+## Move 10, squad: cleared, not ratified
+
+Story time T5.2910.070 (provisional, not on the timeline). Cleared: quality board 7.7; passed (B-0834), not ratified; an evening after the courthouse steps are closed, the exact day isn't stated.
+
+1. Victor comes to the penthouse looking for Leah, and finds Korede eating over the sink. The box from the steps is on Korede and Leta's kitchen table, and nobody eats there. He's been drying out the candles, and one stub is in his pocket. "They ran out of fence, though. They had to park a van." "What kind of van?" "Vans have a door on both sides."
+   Known by: Korede, Victor.
+2. "If you have to be somewhere, say now." "I'm all yours." Victor hurries him out. "Boss gets the doors."
+   Known by: Korede, Victor.
+3. Korede stops to admire the fence. "Somebody good did this." The clamps face inward, where hands can't get at them.
+   Known by: Korede, Victor, Two guards, People in the square.
+4. Victor asks the guard the way to the lot. The guard gets it wrong, and Victor, who has walked it, has to stand there and agree. Nobody has locked the van. Korede slides the near door open, then the far one, and the roof light comes on with him under it. There's a lit doorway in the middle of the fence. Everybody turns round.
+   Known by: Korede, Victor, Two guards, People in the square.
+5. He takes out the last four screws with everybody watching, so neither door will shut. "It's open." Nobody moves. He puts the stub on the top step himself and asks if anybody has a light.
+   Known by: Korede, Victor, Two guards, People in the square.
+6. The old man Victor walked to the lot has a light. He climbs through. "Mind your step, sir," says the guard, before he can stop himself. Then they all come, one at a time. Somebody thanks the guard.
+   Known by: Korede, Victor, Two guards, People in the square.
+7. On the steps Korede is laughing. "He missed the vigil," he tells the old man, about Victor. "He's here now." This is the square where Victor was beaten. "Yeah," Victor says.
+   Known by: Korede, Victor, Two guards, People in the square.
+8. They walk back. The penthouse door is open a hand's width, with the key still in it and the lights on. Nobody's there, and nothing's been touched. "I locked it," Korede says. He hadn't.
+   Known by: Korede, Victor.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-20.3.p10.600.013 | Victor Hernandez | Acts | comes to the penthouse looking for Leah and finds Korede | 100-P1 Korede Owolowo |
+| 100-20.3.p10.100.003 | Victor Hernandez | On the page | at the penthouse | 420-2 Ahdia's penthouse |
+| 100-P1.3.p10.100.003 | Korede Owolowo | On the page | eating over the sink at the penthouse | 420-2 Ahdia's penthouse |
+| 330-P21.3.p10.200.001 | The box of candles and Isaiah's photograph | Fact | on Korede and Leta's kitchen table; he has been drying out the candles | 100-P1 Korede Owolowo |
+| 100-P1.3.p10.600.016 | Korede Owolowo | Acts | tells him the fence came up short and they had to park a van | 100-20 Victor Hernandez |
+| 100-P1.3.p10.500.005 | Korede Owolowo | Relationship | half expects him to have somewhere else to be | 100-20 Victor Hernandez |
+| 100-20.3.p10.600.014 | Victor Hernandez | Acts | "I'm all yours." Takes him out for the night, as himself and not as Sable | 100-P1 Korede Owolowo |
+| 100-20.3.p10.500.008 | Victor Hernandez | Relationship | wants to make up for the lie with a good night | 100-P1 Korede Owolowo |
+| 350-P26.3.p10.100.002 | The fence around the courthouse square | On the page | clamps facing inward, where hands can't get at them | 410-P25 The courthouse |
+| 100-P1.3.p10.600.017 | Korede Owolowo | Acts | stops to admire the fence | 350-P26 The fence around the courthouse square |
+| 100-20.3.p10.600.015 | Victor Hernandez | Acts | keeps a guard talking by asking the way to the lot | 190-P30 The oversight office's guards at the courthouse |
+| 240-P8.3.p10.100.001 | The van parked in the gap in the fence | On the page | unlocked, filling the gap in the fence | 350-P26 The fence around the courthouse square |
+| 100-P1.3.p10.600.018 | Korede Owolowo | Acts | opens the near door and then the far one, and the roof light shows him to everybody | 240-P8 The van parked in the gap in the fence |
+| 100-P1.3.p10.600.019 | Korede Owolowo | Acts | takes out four screws so neither door will shut: "It's open." | 240-P8 The van parked in the gap in the fence |
+| 100-P1.3.p10.600.020 | Korede Owolowo | Acts | puts a candle stub on the top step himself | 410-P25 The courthouse |
+| 100-P40.3.p10.600.001 | The old man Victor helps on the walk to the docks | Acts | has a light, and climbs through first | 100-P1 Korede Owolowo |
+| 190-P31.3.p10.600.001 | The people Leta brings to the courthouse steps | Acts | come through the van one at a time | 410-P25 The courthouse |
+| 190-P30.3.p10.600.002 | The oversight office's guards at the courthouse | Acts | one says "Mind your step, sir" before he can stop himself | 100-P40 The old man Victor helps on the walk to the docks |
+| 100-P1.3.p10.600.021 | Korede Owolowo | Acts | vouches for him to the old man: "He missed the vigil. He's here now." | 100-20 Victor Hernandez |
+| 100-20.3.p10.600.016 | Victor Hernandez | Acts | says "Yeah" and lets the lie stand | 100-P1 Korede Owolowo |
+| 100-20.3.p10.500.009 | Victor Hernandez | Relationship | the kid has vouched for the lie he came to pay off | 100-P1 Korede Owolowo |
+| 100-P1.3.p10.500.006 | Korede Owolowo | Relationship | laughing, and proud to have him there | 100-20 Victor Hernandez |
+| 330-P18.3.p10.100.002 | Leah's spare key to the penthouse | On the page | left in the open penthouse door | 100-P1 Korede Owolowo |
+| 100-P1.3.p10.200.002 | Korede Owolowo | Fact | says he locked the door; he hadn't | 420-2 Ahdia's penthouse |
+| 420-2.3.p10.630.001 | Ahdia's penthouse | Setup planted | its door stood open all evening, lights on, nothing touched; who opened it is undecided | 100-P1 Korede Owolowo |
+
+## Move 10, villains: cleared, not ratified
+
+Story time T5.2920.070 (provisional, not on the timeline). Cleared: quality board 8.0; passed (B-0834), not ratified; a few nights after the fence, late.
+
+1. A few nights after the fence, late, in the burned lab under the TRIOMF building. The Secretary has worked out whom to ask. Every week the city got worse, Kain did better. Kain makes him ask twice. The Secretary comes down carrying a fire extinguisher, and stands it by the elevator. Nobody mentions it.
+   Known by: Kain, Secretary of Defense.
+2. The Secretary lays down his page of emergency calls. They climb all day, drop once in the evening, climb again, and late that night they stop. Kain lays his poll numbers beside it. They go flat the same night. "It was a gift," Kain says. "It broke." He doesn't say who gave it.
+   Known by: Kain, Secretary of Defense.
+3. There's a tank with a man's shape in it, burned black. There's still what looks like smoke from the fire, along the floor at the back. Kain moves two fingers. Reed, his aide, comes smiling and puts his hand on the tank's rail. Everybody watches the body. Behind them the smoke comes across the floor, against the fans, and goes up Reed's sleeve.
+   Known by: Kain, Secretary of Defense, Reed, Two scientists.
+4. Reed goes down on his knees. He says his hand is burning. Each time he cries out, there's more of it, up to Kain's belt. Kain doesn't step back. He's delighted. Then, "Enough." He raps the tank with his ring. He's talking to the body.
+   Known by: Kain, Secretary of Defense, Reed, Two scientists.
+5. The Secretary lets off the extinguisher into the smoke. It flinches, and comes down on the concrete as black water. The water runs to Reed. They hold a glass bottle in the way until the floor is dry.
+   Known by: Kain, Secretary of Defense, Reed, Two scientists.
+6. Kain asks where he got that. Whitford's people saw it done, in the street, the night of the march. A man in a mask. They both know that means the Go Squad, and neither knows who. Kain knows there were masks in this room that same night. He doesn't mention it.
+   Known by: Kain, Secretary of Defense.
+7. The Secretary doesn't ask if he can take it. Kain looks at the bottle, and at the burned room he'd have to keep it in. He turns his ring half a turn. "Go ahead," he says, pleasantly. When the Secretary reaches for the empty extinguisher, Kain's hand is already on it. "Leave that."
+   Known by: Kain, Secretary of Defense, Reed, Two scientists.
+8. The bottle is the size of a wine bottle, and Reed needs both arms. In the car the road is flat, and the water stands higher on the side by his bad hand. The Secretary asks Reed if he could march on a foot that felt like that. No, Reed says. They stop at a gate with no sign on it, and somebody takes it inside. Reed unwraps his hand. There isn't a mark on it. It's still burning.
+   Known by: Secretary of Defense, Reed.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-76.3.p10.100.005 | The Secretary of Defense | On the page | in the burned lab under the TRIOMF building | 440-P4 The clone lab, Kain's clone factory |
+| 100-23.3.p10.100.001 | Harding Kain | On the page | in the burned lab; he makes the Secretary ask twice | 440-P4 The clone lab, Kain's clone factory |
+| 100-76.3.p10.620.026 | The Secretary of Defense | Knows | has worked out whom to ask: every week the city got worse, Kain did better | 100-23 Harding Kain |
+| 350-P29.3.p10.100.001 | The Secretary's fire extinguisher | On the page | the Secretary carries it down and stands it by the elevator (an extinguisher is the players' choice) | 100-76 The Secretary of Defense |
+| 100-76.3.p10.600.020 | The Secretary of Defense | Acts | lays down the page of emergency calls | 100-23 Harding Kain |
+| 330-P23.3.p10.610.001 | The Secretary's page of emergency calls | Used | they climb all day, drop once, climb again, and late that night they stop | 100-76 The Secretary of Defense |
+| 100-23.3.p10.600.001 | Harding Kain | Acts | lays his poll numbers beside it; they go flat the same night | 100-76 The Secretary of Defense |
+| 100-23.3.p10.600.002 | Harding Kain | Acts | "It was a gift. It broke." Doesn't say who gave it | 100-76 The Secretary of Defense |
+| 100-23.3.p10.500.001 | Harding Kain | Relationship | sore that her gift broke | 195-8 Bellatrix |
+| 730-P15.3.p10.100.001 | Eidolon's human body | On the page | burned black, in a tank; everybody watches it | 195-P4 Eidolon |
+| 100-23.3.p10.600.003 | Harding Kain | Acts | calls Reed over to the tank, the one man there who is afraid, to wake it | 100-73 Reed, Kain's aide |
+| 195-P6.3.p10.100.001 | Eidolon as a mist, what FAERIS can detect | On the page | looks like smoke along the floor | 195-P4 Eidolon |
+| 195-P4.3.p10.600.001 | Eidolon | Acts | comes across the floor against the fans and goes up his sleeve | 100-73 Reed, Kain's aide |
+| 100-73.3.p10.230.001 | Reed, Kain's aide | Body | down on his knees; says his hand is burning |  |
+| 730-P17.3.p10.100.001 | Eidolon feeds on pain as well as fear, and inflicts it | On the page | each time Reed cries out there is more of him, up to Kain's belt | 100-73 Reed, Kain's aide |
+| 195-P4.3.p10.600.002 | Eidolon | Acts | grows on his pain | 100-73 Reed, Kain's aide |
+| 100-23.3.p10.240.001 | Harding Kain | Mind | delighted; doesn't step back | 195-P4 Eidolon |
+| 100-23.3.p10.200.001 | Harding Kain | Fact | says "Enough" to the body, which is the wrong thing to talk to; he doesn't control it | 195-P4 Eidolon |
+| 100-23.3.p10.500.002 | Harding Kain | Relationship | can't command him | 195-P4 Eidolon |
+| 100-76.3.p10.600.021 | The Secretary of Defense | Acts | lets off the extinguisher into the smoke, and it comes down as black water | 195-P4 Eidolon |
+| 350-P29.3.p10.610.001 | The Secretary's fire extinguisher | Used | turns the vapor to liquid, as in Book 2 (B-0876) | 195-P4 Eidolon |
+| 350-P27.3.p10.100.001 | The bottle Eidolon is held in, as liquid | On the page | a glass bottle held in the way until the floor is dry | 195-P4 Eidolon |
+| 100-76.3.p10.620.027 | The Secretary of Defense | Knows | Whitford's people saw a man in a mask do it in the street the night of the march | 100-20 Victor Hernandez |
+| 100-76.3.p10.200.002 | The Secretary of Defense | Fact | knows it means the Go Squad, not who | 510-1 The Go Squad |
+| 100-23.3.p10.200.002 | Harding Kain | Fact | knows it means the Go Squad, not who | 510-1 The Go Squad |
+| 100-23.3.p10.600.004 | Harding Kain | Acts | doesn't tell him there were masks in this room that same night | 100-76 The Secretary of Defense |
+| 100-23.3.p10.500.003 | Harding Kain | Relationship | keeps that from him | 100-76 The Secretary of Defense |
+| 100-23.3.p10.600.005 | Harding Kain | Acts | "Go ahead," pleasantly, and lets him take the bottle; keeps the empty extinguisher: "Leave that." | 100-76 The Secretary of Defense |
+| 100-23.3.p10.630.001 | Harding Kain | Setup planted | only bears it to bide his time (B-0878) | 100-76 The Secretary of Defense |
+| 100-76.3.p10.500.007 | The Secretary of Defense | Relationship | thinks Kain doesn't mind much | 100-23 Harding Kain |
+| 100-73.3.p10.600.001 | Reed, Kain's aide | Acts | carries the bottle in both arms to the car | 350-P27 The bottle Eidolon is held in, as liquid |
+| 350-P27.3.p10.100.002 | The bottle Eidolon is held in, as liquid | On the page | the water stands higher on the side by Reed's bad hand; taken in at a gate with no sign | 410-P34 The secret government science facility |
+| 100-76.3.p10.600.022 | The Secretary of Defense | Acts | asks him if he could march on a foot that felt like that; no, Reed says | 100-73 Reed, Kain's aide |
+| 100-73.3.p10.230.002 | Reed, Kain's aide | Body | no mark on his hand, and it's still burning |  |
+| 100-76.3.p10.500.008 | The Secretary of Defense | Relationship | asks about the pain as a use for it | 100-73 Reed, Kain's aide |
 
 ## Not coded
 

@@ -173,10 +173,13 @@
 100	P38	dryowner		The dry cleaner's owner who serves Webb
 100	P39	housekeeper		The hotel housekeeper folding a sheet on the back step (scene thrown out by Joe; number retired)
 100	P40	oldman3		The old man Victor helps on the walk to the docks
-100	P41	clubdancer		The dancer Tess walks to her car
-100	P42	derbymate		The derby teammate who can't touch Leah
-100	P43	lockdaughter		The daughter of the father who keeps checking the lock
-100	P44	lockfather		The father who keeps checking the lock
+100	P41	clubdancer		The dancer Tess walks to her car (scene thrown out by Joe; number retired)
+100	P42	derbymate		The derby teammate who can't touch Leah (scene thrown out by Joe; number retired)
+100	P43	lockdaughter		The daughter of the father who keeps checking the lock (scene thrown out by Joe; number retired)
+100	P44	lockfather		The father who keeps checking the lock (scene thrown out by Joe; number retired)
+100	P45	milkgirl		The girl who answers the dead payphone
+100	P46	milkmother		The mother of the girl who answers the dead payphone
+100	P47	secdefaide		The Secretary of Defense's aide
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -358,6 +361,7 @@
 240	P5	kaincar		The car Kain steals (cut)
 240	P6	ordtruck		The truck full of ordnance
 240	P7	beetle		Leah's old Beetle
+240	P8	fencevan		The van parked in the gap in the fence
 250	1	phoneclips		Phone footage and posts about the Go Squad
 250	2	scanner	ITM-FIRAS-POLICE-SCANNER	Police scanner
 250	3	radio	ITM-HAM-RADIOS ITM-RUTH-RADIO	The squad's ham radios
@@ -448,7 +452,7 @@
 313	10	armrests	ITM-CHAIR-ARMRESTS	The chair armrests
 313	11	newstaff		Victor's collapsible staff
 313	P1	riotbatons		Riot batons
-313	P2	fatherhammer		The father's hammer
+313	P2	fatherhammer		The father's hammer (scene thrown out by Joe; number retired)
 314	1	smoke1	ITM-SMOKE-GRENADES	Smoke grenades
 314	2	flashbang	ITM-POLICE-FLASHBANGS	Flashbang
 314	3	smoke2		Smoke canisters at the docks
@@ -519,6 +523,7 @@
 330	P20	tienote		Korede's note about the TV call
 330	P21	candlebox		The box of candles and Isaiah's photograph
 330	P22	isaiahphoto		Isaiah Bennett's photograph from the courthouse steps
+330	P23	callspage		The Secretary's page of emergency calls
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -740,6 +745,9 @@
 350	P24	marchsigns		The marchers' signs
 350	P25	squadtowel		The towel Tess holds on Victor
 350	P26	courtfence		The fence around the courthouse square
+350	P27	eidolonbottle		The bottle Eidolon is held in, as liquid
+350	P28	deadpayphone		The dead payphone near city hall
+350	P29	extinguisher		The Secretary's fire extinguisher
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -849,6 +857,7 @@
 410	P31	laundromat		The all-night laundromat (scene moved to the hotel's back step; number retired)
 410	P32	docklot		The lot past the docks
 410	P33	hotelstep		The back step of the hotel where the cabs wait (scene thrown out by Joe; number retired)
+410	P34	sciencefacility		The secret government science facility
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -1292,6 +1301,8 @@
 710	P148	dinnertext		Tess leaves her father's dinner text unanswered
 710	P149	eidolonfury		Eidolon comes back with a fury, wanting pain as well as fear
 710	P150	eidolonrevive		Kain has his scientists revive Eidolon, and what revives is worse
+710	P151	secdefedge		The Secretary holds Eidolon bottled, and Kain bides his time
+710	P152	vigillie		Victor lied to Korede about missing the vigil, and makes up for it
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

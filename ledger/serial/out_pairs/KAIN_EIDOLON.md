@@ -19,7 +19,13 @@ On record between the two themselves: 0 lines from Book 1's pages, 9 from Joe's 
 - [Book 3] B-0861 (changed in part by B-0865): What brings him back with a fury is something Kain does. Joe: "what bring Eidolon back with a fury? I think it has to be something that Kain does"
 - [Book 3] B-0862 (changed in part by B-0863): His body burned in the lab fire Kain set; now he wants pain as well as fear. Joe: "the body burned. Eidolon understands pain in addition to fear and now he wants both."
 - [Book 3] B-0865 (changed in part by B-0866): His scientists revive him, maybe over flat poll numbers; what revives is worse, and Kain doesn't control it. Joe: "I'm just imagining that Kain got his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to. But what revives is something else, something worse, and he doesn't control it."
-- [Book 3] B-0866: Gone, hunting nobody, until Kain's scientists bring him back. Joe: "yes, just start over with him"
+- [Book 3] B-0866 (changed in part by B-0867): Gone, hunting nobody, until Kain's scientists bring him back. Joe: "yes, just start over with him"
+- [Book 3] B-0867 (changed in part by B-0870): At move 10, villains, Kain has him revived; what revives is worse, and Kain doesn't control it. Joe answered "sure" to wording put to him.
+- [Book 3] B-0877 (changed in part by B-0878): What comes back is something worse that Kain doesn't control. Joe: "I don't know make it the scene, does that break anything"
+
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 10, villains, sentence 4: Harding Kain can't command him
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

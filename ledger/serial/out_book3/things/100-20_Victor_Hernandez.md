@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (11)
+## Rulings (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,10 +17,15 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-20.3.r00.900.009 | B-0827, changed in part by B-0834 | Ruled | Joe cleared move 3 after reading move 3, squad (Victor and Korede at the community center) with its five rater notes, and answered none of the notes. Move 3, villains stands under B-0803 without Joe reading it. Joe also asked to be asked the locations of the next several scenes ahead of time, with who is in each and what the board says. | The community center, Old Caledonia, Korede Owolowo |
 | 100-20.3.r00.900.010 | B-0831 | Ruled | Victor does not snap at Leah. The players' invention of him snapping at her at the penthouse, telling Korede he bit her head off, and the missed apology at the curb is out of moves 2, 3 and 4, squad. | Leah Turner, Ahdia's penthouse, Korede Owolowo |
 | 100-20.3.r00.900.011 | B-0832 | Ruled | Leah was at the community center all along, having come with Victor from the penthouse meeting. She does community service work (Joe: 'idk') while she lets the boys talk in move 3, squad. Then she is all done, ready to go, and offers Korede a ride (move 4, squad). Replaces her appearing at the center in B-0826. | Leah Turner, Korede Owolowo, Ahdia's penthouse, The community center, Old Caledonia |
+| 100-20.3.r00.900.012 | B-0871, changed in part by B-0872 | Ruled | Setting for move 10, squad (10 gxf4): Victor comes to the penthouse looking for Leah and finds Korede. Victor feels bad about lying to him (move 3, squad: that he missed the vigil) and wants to make up for it. What they do about what was taken at the courthouse steps is not yet said. | Korede Owolowo, Ahdia's penthouse, Leah Turner, The courthouse, The vigil outside the courthouse |
+| 100-20.3.r00.900.013 | B-0872, changed in part by B-0874 | Ruled | Move 10, squad: to make up for lying to him, Victor takes Korede on a mission: kid friendly, a little risky, an act of revenge (for what was taken at the courthouse steps) but also fun. | Korede Owolowo, The courthouse |
+| 100-20.3.r00.900.014 | B-0874 | Ruled | Asked whether Victor takes Korede on the mission as himself, with Korede still not knowing he is Go Squad: as himself, not as Sable. | Korede Owolowo, The Go Squad |
+| 100-20.3.r00.900.015 | B-0875, changed in part by B-0877 | Ruled | The Secretary of Defense does the thing that worked in Book 2, 'the liquid thing' (Claude's reading: what Victor's vapor plan did at move 27 of Book 2). They extract Eidolon that way, bottled in liquid form, and take it with them to a secret government science facility. Whether this is the move 10, villains scene or a later move is being asked. | Eidolon, The Secretary of Defense, Eidolon as a mist, what FAERIS can detect, The bottle Eidolon is held in, as liquid, The secret government science facility |
 
-## Filed elsewhere and naming Book 3 (2, not counted here)
+## Filed elsewhere and naming Book 3 (3, not counted here)
 
 - B-0152: Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death.
 - B-0189: Move 21, Eidolon's bait: Victor saves Leah by going through citizens. It is a cost the community director pays to prove to Leah that they won't lose each other. It eats him up afterwards and can follow him into Book 3.
+- B-0876: Asked whether 'the liquid thing' is what Victor's vapor plan did to Eidolon in Book 2: yes, that's the liquid thing. So the Book 2 plan that worked on the vapor turns it to liquid, and the Secretary uses the same method in Book 3 to extract and bottle Eidolon (B-0875).
 
 1 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

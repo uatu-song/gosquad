@@ -33,8 +33,8 @@ On record between the two themselves: 1 lines from Book 1's pages, 4 from Joe's 
 - (not ratified) RUN move 2, villains, sentence 2: The Secretary of Defense has an aide tell him about the grant
 - (not ratified) RUN move 2, villains, sentence 4: The Secretary of Defense picked the office's staff and doesn't tell him
 - (not ratified) RUN move 2, villains, sentence 4: The Secretary of Defense keeps from him who chose the staff
-- (not ratified) RUN move 2, villains, sentence 6: Chief John Whitford asks the aide what was said about Kain and who chose the staff; gets no answer and doesn't push
-- (not ratified) RUN move 2, villains, sentence 6: Chief John Whitford gets no answer from his side and doesn't push
+- (not ratified) RUN move 2, villains, sentence 7: Chief John Whitford asks the aide what was said about Kain and who chose the staff; gets no answer and doesn't push
+- (not ratified) RUN move 2, villains, sentence 7: Chief John Whitford gets no answer from his side and doesn't push
 - (not ratified) RUN move 3, villains, sentence 2: The Secretary of Defense a staffer takes and seals the lieutenant's sworn statement that the order came from the chief's office; the Secretary's name is on none of it
 - (not ratified) RUN move 3, villains, sentence 2: The Secretary of Defense holds something that would hurt him first
 - (not ratified) RUN move 9, villains, sentence 1: The Secretary of Defense gets him to close the courthouse square, for safety, and lets him think it was his own idea

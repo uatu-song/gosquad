@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (13)
+## Rulings (17)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,8 +17,12 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-23.3.r00.900.009 | B-0861, changed in part by B-0865 | Ruled | Open question for Book 3: what brings Eidolon back with a fury. Joe thinks it has to be something that Kain does. What it is is not decided. | Eidolon |
 | 100-23.3.r00.900.010 | B-0862, changed in part by B-0863 | Ruled | What brings Eidolon back: his body burned in the lab fire at the end of Book 2 (Kain's burn). Eidolon now understands pain in addition to fear, and he wants both. | Eidolon, Eidolon feeds on pain as well as fear, and inflicts it, The clone lab, Kain's clone factory |
 | 100-23.3.r00.900.011 | B-0865, changed in part by B-0866 | Ruled | Joe imagining ('I'm just imagining'): Kain got his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to. But what revives is something else, something worse, and Kain doesn't control it. This is the something Kain does (B-0861). When in the game it happens, and whether Eidolon is absent before it, is being asked. | Eidolon, Kain's scientists, Kain has his scientists revive Eidolon, and what revives is worse |
-| 100-23.3.r00.900.012 | B-0866 | Ruled | Asked whether Eidolon is gone, hunting nobody, from the lab fire until Kain's scientists bring him back: yes, start over with him. So he is not in the Book 3 run before the revival. The villains' halves at moves 5, 6 and 8 that had him hunting (club door, derby rink, father and hammer, with or without pain) are out; other villains who share those pieces take those moves. The dice and board stand (B-0746). When the revival falls is not yet said. | Eidolon, Kain's scientists, Kain has his scientists revive Eidolon, and what revives is worse |
-| 100-23.3.r00.900.013 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
+| 100-23.3.r00.900.012 | B-0866, changed in part by B-0867 | Ruled | Asked whether Eidolon is gone, hunting nobody, from the lab fire until Kain's scientists bring him back: yes, start over with him. So he is not in the Book 3 run before the revival. The villains' halves at moves 5, 6 and 8 that had him hunting (club door, derby rink, father and hammer, with or without pain) are out; other villains who share those pieces take those moves. The dice and board stand (B-0746). When the revival falls is not yet said. | Eidolon, Kain's scientists, Kain has his scientists revive Eidolon, and what revives is worse |
+| 100-23.3.r00.900.013 | B-0867, changed in part by B-0870 | Ruled | Asked whether having Eidolon revived is what Kain does at move 10, villains (10...Bg4, Kain's first move in the book): sure. So move 10, villains is Kain getting his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to; what revives is something else, something worse, and he doesn't control it (B-0865). | Eidolon, Kain's scientists, Kain has his scientists revive Eidolon, and what revives is worse |
+| 100-23.3.r00.900.014 | B-0870, changed in part by B-0875 | Ruled | The Secretary of Defense is edited to be part of reviving Eidolon. He sees the benefit of weaponizing fear. Internal reference for who he is: Donald Rumsfeld. | Eidolon, The Secretary of Defense |
+| 100-23.3.r00.900.015 | B-0877, changed in part by B-0878 | Ruled | Asked whether the Secretary bottling Eidolon in liquid form is the move 10, villains scene itself or comes after: make it the scene (Joe's 'I don't know'). So move 10, villains is: Kain, poll numbers flat, and the Secretary, who wants fear as a weapon, have Eidolon (the vapor) extracted with the liquid method that worked in Book 2, bottled, and taken to a secret government science facility. What comes back is something worse that Kain doesn't control. | Eidolon, Eidolon as a mist, what FAERIS can detect, The bottle Eidolon is held in, as liquid, The secret government science facility, The Secretary of Defense |
+| 100-23.3.r00.900.016 | B-0878 | Ruled | The Secretary taking the bottled Eidolon gives him an edge over Kain, but Kain only bears it to bide his time. | Eidolon, The bottle Eidolon is held in, as liquid, The Secretary of Defense |
+| 100-23.3.r00.900.017 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

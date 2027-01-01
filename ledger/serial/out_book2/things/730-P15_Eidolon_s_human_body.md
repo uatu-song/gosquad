@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (10)
+## Rulings (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,5 +14,6 @@ Beats and rulings, not finished pages.
 | 730-P15.2.r00.900.006 | B-0601 | Ruled | Most of the mist scenes stay intact. In his human vessel Eidolon remains largely stationary, almost unmoving; a human vessel does not mean he behaves like a human. All the vessel affords is speech, and an eventual physical appearance to have a showdown against. SETUP: the body exists and is still; PAYOFF: the physical showdown (move not placed). With speech available, the need for communication without words (B-0564) and Ryu's interface (B-0565, B-0584) is not withdrawn here; how they fit is open. | Eidolon, Dr. Ryu Matsuda, Eidolon as a mist, what FAERIS can detect |
 | 730-P15.2.r00.900.007 | B-0607, series | Ruled | MECHANIC: Bellatrix does not simply appear in person in the third dimension because that is not how interdimensional existence works. The only way to inhabit a third-dimensional environment is through avatar vessel embodiment. Applies to Bellatrix (Geneva was her avatar) and to Eidolon (the human vessel, B-0597). | Bellatrix, Geneva Windrow, Eidolon, Interdimensional beings can only be here in an avatar body |
 | 730-P15.2.r00.900.008 | B-0612 | Ruled | Bellatrix provided Eidolon to Kain. Eidolon's human vessel and Kain's clones presumably come from the same clone lab ('presumably': holding, not fixed). | Harding Kain, Eidolon, Bellatrix, Kain has copies of himself, The clone lab, Kain's clone factory |
-| 730-P15.2.r00.900.009 | CF-0755, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima). | Bellatrix, Naima Bacchus, The Conclave |
-| 730-P15.2.r00.900.010 | CF-0756, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar. | Faraz Bacchus, The Conclave |
+| 730-P15.2.r00.900.009 | B-0873, series | Ruled | The body is not Eidolon. The vapor (the mist) is. Said of move 10, villains of the Book 3 run, where the players had a burned body in a tank as the thing that wakes and hurts. | Eidolon, Eidolon as a mist, what FAERIS can detect |
+| 730-P15.2.r00.900.010 | CF-0755, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima). | Bellatrix, Naima Bacchus, The Conclave |
+| 730-P15.2.r00.900.011 | CF-0756, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar. | Faraz Bacchus, The Conclave |

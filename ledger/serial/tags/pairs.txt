@@ -451,3 +451,17 @@ B-0861 EIDOLON KAIN >3 | What brings him back with a fury is something Kain does
 B-0862 EIDOLON KAIN >3 | His body burned in the lab fire Kain set; now he wants pain as well as fear.
 B-0865 EIDOLON KAIN >3 | His scientists revive him, maybe over flat poll numbers; what revives is worse, and Kain doesn't control it.
 B-0866 EIDOLON KAIN >3 | Gone, hunting nobody, until Kain's scientists bring him back.
+B-0867 EIDOLON KAIN >3 | At move 10, villains, Kain has him revived; what revives is worse, and Kain doesn't control it.
+B-0868 BEN RUTH >3 | His Barrett line to her is a character line and foreshadows nothing.
+B-0870 EIDOLON SECDEF >3 | The Secretary is part of reviving him and sees the benefit of weaponizing fear.
+B-0871 KOREDE VICTOR >3 | Victor finds him at the penthouse, feels bad about lying to him, and wants to make up for it.
+B-0871 LEAH VICTOR >3 | He comes to the penthouse looking for her.
+B-0872 KOREDE VICTOR >3 | To make up for the lie, he takes Korede on a mission: kid friendly, a little risky, an act of revenge, but fun.
+B-0874 KOREDE VICTOR >3 | He goes as himself, not as Sable; Korede still doesn't know.
+B-0875 EIDOLON SECDEF >3 | The Secretary has him extracted, bottled in liquid form, and taken to a secret government science facility.
+B-0876 EIDOLON VICTOR | Victor's vapor plan is what turned him to liquid.
+B-0876 EIDOLON SECDEF >3 | The Secretary uses the same method on him.
+B-0877 EIDOLON SECDEF >3 | The bottling is the move 10, villains scene; he wants fear as a weapon.
+B-0877 KAIN SECDEF >3 | They have Eidolon extracted together.
+B-0877 EIDOLON KAIN >3 | What comes back is something worse that Kain doesn't control.
+B-0878 KAIN SECDEF >3 | The bottled Eidolon gives the Secretary an edge; Kain bears it only to bide his time.

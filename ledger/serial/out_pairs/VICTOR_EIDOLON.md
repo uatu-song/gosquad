@@ -1,6 +1,6 @@
 # Victor Hernandez and Eidolon
 
-On record between the two themselves: 0 lines from Book 1's pages, 5 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 0 in Book 1, 1 in Book 2's first draft. Old files: 0.
+On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 0 in Book 1, 1 in Book 2's first draft. Old files: 0.
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 
@@ -9,6 +9,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 5 from Joe's 
 - B-0644 (holding idea): The strike only wounds him (holding). Joe: "Can you honestly not see for yourself?"
 - B-0675: The strike finishes Victor. Joe answered "sure why not." to wording put to him.
 - B-0544 (changed in part by B-0550): On first seeing him: "Looks like a fart cloud." Joe: "They have to have some kind of plan to neutralize Eidolon. "Looks like a fart cloud. Are we actually worried about silent but deadly over there?" Victor says. "Makes sense it's a vapor," Ruth says, hopelessly, but still ..."
+- B-0876: Victor's vapor plan is what turned him to liquid. Joe: "yeah that's the liquid thing"
 
 ## Said of the whole squad, so true of these two only as part of it
 

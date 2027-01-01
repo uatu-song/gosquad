@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (17)
+## Rulings (18)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,10 +19,11 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-2.3.r00.900.011 | B-0812 | Ruled | In move 2, squad Tess comes to Ahdia's defense a little: she did the same thing, and got Ruth hurt. Ruth probably counters with the difference (Tess's was one act; Ahdia's was months of secret work). Nobody else brings it up. Ryu is not in the room. Replaces B-0811's dropping of the note. | Tess Whitford, Ahdia Bacchus, Dr. Ryu Matsuda |
 | 100-2.3.r00.900.012 | B-0818, changed in part by B-0819 | Ruled | After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett? Joe's draft wording ('something like'), kept exactly; the word 'do' after 'what we would' is Claude's reading of a dropped word. | Ben Bukowski |
 | 100-2.3.r00.900.013 | B-0819, changed in part by B-0820 | Ruled | After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? Joe edited the message twice; this is the final wording and replaces B-0818's. | Ben Bukowski |
-| 100-2.3.r00.900.014 | B-0820 | Ruled | After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording. | Ben Bukowski, Ahdia's penthouse, Exile Island, The disappearing dictators, Yasser Arafat, Saddam Hussein, Barrett rifle, in Ben's line |
-| 100-2.3.r00.900.015 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
-| 100-2.3.r00.900.016 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
-| 100-2.3.r00.900.017 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
+| 100-2.3.r00.900.014 | B-0820, changed in part by B-0868 | Ruled | After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording. | Ben Bukowski, Ahdia's penthouse, Exile Island, The disappearing dictators, Yasser Arafat, Saddam Hussein, Barrett rifle, in Ben's line |
+| 100-2.3.r00.900.015 | B-0868 | Ruled | Ben's Barrett line to Ruth after the penthouse meeting is a character line. It is not supposed to foreshadow anything, and is not an open thread to be picked up. | Ben Bukowski, Ahdia's penthouse, Barrett rifle, in Ben's line |
+| 100-2.3.r00.900.016 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
+| 100-2.3.r00.900.017 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
+| 100-2.3.r00.900.018 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
 
 ## Filed elsewhere and naming Book 3 (6, not counted here)
 

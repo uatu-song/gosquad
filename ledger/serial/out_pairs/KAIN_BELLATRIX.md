@@ -29,6 +29,10 @@ On record between the two themselves: 2 lines from Book 1's pages, 11 from Joe's
 - [Book 3] B-0853 (changed in part by B-0854, holding idea): An idea: the hit on Isaiah Bennett does her bidding, if indirectly, to create a rift that brings her to Earth. Joe: "we may need to seed it a bit harder in book 2. I think book 3 can bring Ben some much needed heft. His investigation could tie Bennett's death as a targeted hit commissioned by the man himself to counter the renewable fu..."
 - [Book 3] B-0854: He is her stooge. Joe: "yes, bellatrix's stooge"
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 10, villains, sentence 2: Harding Kain sore that her gift broke
+
 ## The old 19-chapter Book 2 draft, since set aside
 
 - 02:1001: RL-0166, Harding Kain's side: He reports to her; she treats him as a tool.

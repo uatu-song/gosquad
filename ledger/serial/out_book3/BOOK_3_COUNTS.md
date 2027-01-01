@@ -1,8 +1,8 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 185 in force, filed under Book 3. 0 replaced.
-- Filed elsewhere and naming Book 3: 24, listed below and not counted.
+- Rulings coded: 195 in force, filed under Book 3. 0 replaced.
+- Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
 - Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -14,19 +14,19 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 17 | 6 | 9 |
+| 100-2 | Ruth Carter | 18 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 42 | 8 | 49 |
-| 100-16 | Ben Bukowski | 8 | 1 |  |
+| 100-16 | Ben Bukowski | 9 | 1 |  |
 | 100-19 | Tess Whitford | 38 | 2 | 5 |
-| 100-20 | Victor Hernandez | 11 | 2 | 1 |
-| 100-21 | Leah Turner | 9 | 4 | 3 |
+| 100-20 | Victor Hernandez | 15 | 3 | 1 |
+| 100-21 | Leah Turner | 10 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 13 | 2 | 12 |
+| 100-23 | Harding Kain | 17 | 2 | 12 |
 | 100-32 | Chief John Whitford | 8 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 3 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda | 7 | 1 | 8 |
-| 100-76 | The Secretary of Defense | 8 |  | 1 |
-| 100-P1 | Korede Owolowo | 10 | 4 | 6 |
+| 100-76 | The Secretary of Defense | 12 |  | 1 |
+| 100-P1 | Korede Owolowo | 13 | 4 | 6 |
 | 100-P2 | Leta Owolowo | 16 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 4 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
@@ -48,14 +48,15 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 190-9 | The people of Caledonia | 1 |  |  |
-| 190-P32 | Kain's scientists | 2 |  |  |
+| 190-P32 | Kain's scientists | 3 |  |  |
 
 ## 195 Beings that are not people
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 3 |  | 41 |
-| 195-P4 | Eidolon | 10 | 5 | 23 |
+| 195-P4 | Eidolon | 15 | 7 | 24 |
+| 195-P6 | Eidolon as a mist, what FAERIS can detect | 2 | 2 | 1 |
 
 ## 210 Tech: FAERIS and its parts
 
@@ -93,7 +94,13 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 311-P2 | Barrett rifle, in Ben's line | 1 |  |  |
+| 311-P2 | Barrett rifle, in Ben's line | 2 |  |  |
+
+## 350 Props: personal and household
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 350-P27 | The bottle Eidolon is held in, as liquid | 3 |  |  |
 
 ## 410 Places: city and public
 
@@ -102,15 +109,16 @@
 | 410-1 | Caledonia | 2 | 1 |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
-| 410-P25 | The courthouse | 3 |  |  |
+| 410-P25 | The courthouse | 5 |  |  |
 | 410-P27 | The strip club where Tess works | 2 |  |  |
 | 410-P28 | The pool hall | 1 |  |  |
+| 410-P34 | The secret government science facility | 2 |  |  |
 
 ## 420 Places: homes
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 14 |  | 2 |
+| 420-2 | Ahdia's penthouse | 16 |  | 2 |
 
 ## 440 Places: CADENS sites
 
@@ -128,7 +136,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 18 | 3 | 10 |
+| 510-1 | The Go Squad | 19 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -161,7 +169,8 @@
 | 710-P54 | Kain suddenly escalates |  | 1 |  |
 | 710-P72 | Leah is rounded up and held | 1 |  |  |
 | 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 |  | 1 |
-| 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 2 |  |  |
+| 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
+| 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 3 |  |  |
 
 ## 720 Story: secrets
 
@@ -324,7 +333,7 @@
 - B-0817 (changed in part by B-0818): At the penthouse meeting Ben shows no reaction to what Ahdia did. It could be that he actually agrees with her and thinks he would maybe do the same or more in her shoes. Joe's 'could be', so a likely reading and not locked.
 - B-0818 (changed in part by B-0819): After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett? Joe's draft wording ('something like'), kept exactly; the word 'do' after 'what we would' is Claude's reading of a dropped word.
 - B-0819 (changed in part by B-0820): After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? Joe edited the message twice; this is the final wording and replaces B-0818's.
-- B-0820: After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording.
+- B-0820 (changed in part by B-0868): After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording.
 - B-0821: At the penthouse meeting it makes sense that the team focuses on Ahdia's lying and not on the ethics of what she did. The island's camera crew: she is using FAERIS' field adaptive capabilities in unconventional ways. Whether she explains that in the scene is not ruled; Joe asked whether she does, and in the draft she does not.
 - B-0822: At the penthouse meeting someone asks Ahdia: "Where'd you get the spare FAERIS? We could have used one last night!" Ryu is like the FAERIS wrangler: he smuggled her one, but it does little to excuse it. Who says the line is not given.
 - B-0823 (changed in part by B-0824): The squad backs Tess by being the family she wants, not the family she has. Tess is not going to dinner and is not even answering her father. She wants nothing to do with him; the only thing she does with him is try to gather intel, and even that she doesn't want to do. Victor's roof plan, invented by a player, is out (Claude's reading, told to Joe), as is any scheme built on her going near her father.
@@ -337,7 +346,7 @@
 - B-0830: Two lines of Joe's for move 5, squad at the strip club: "I thought you were a dancer." "That was just for Page Six, for dad." Speakers read by Claude as Ahdia, then Tess.
 - B-0831: Victor does not snap at Leah. The players' invention of him snapping at her at the penthouse, telling Korede he bit her head off, and the missed apology at the curb is out of moves 2, 3 and 4, squad.
 - B-0832: Leah was at the community center all along, having come with Victor from the penthouse meeting. She does community service work (Joe: 'idk') while she lets the boys talk in move 3, squad. Then she is all done, ready to go, and offers Korede a ride (move 4, squad). Replaces her appearing at the center in B-0826.
-- B-0833 (changed in part by B-0836): The first seven moves or so of Book 3, before conflict starts, are slice of life: slowing down for personal vignettes of the team. Joe: probably a good idea, and it means that when conflict does break the ice, it has to be good.
+- B-0833 (changed in part by B-0869): The first seven moves or so of Book 3, before conflict starts, are slice of life: slowing down for personal vignettes of the team. Joe: probably a good idea, and it means that when conflict does break the ice, it has to be good.
 - B-0834: Move 4 stands because it passed. A half-move that passes the board moves on without waiting for Joe to clear it; Joe reads it and changes what they want. The next one is put on deck as Joe moves to each.
 - B-0835: Move 6, squad: Leah, coming from her moment with Leta and Korede, in her Beetle driving. A maybe of Joe's: she is feeling PTSD from being detained and abused, which Joe calls legitimate. How it ties to Eidolon is left to the agent to try.
 - B-0836 (changed in part by B-0837): Joe thinks the chess game potentially isn't the strongest in the beginning, but sees real opportunity to succeed in the slice-of-life aspect of the opening, kind of like Chainsaw Man scenes.
@@ -364,7 +373,17 @@
 - B-0863 (changed in part by B-0864): Eidolon is tweaked for Book 3. That he feeds on fear is not something Joe made up, but since it is all over the words it is kept. Now he also feeds on pain: not to kill people but to inflict pain, and whatever that emits from people feeds him and turns him into a horrible entity that is growing and needs more. By the end of the book everybody in Caledonia is experiencing excruciating pain, until the Exile Island streaming (which is what undercuts him, B-0168, B-0349).
 - B-0864: Asked whether Eidolon turns up pain already there or can put pain into someone who has none: it doesn't matter, whatever mechanism is ratified will be worked with. The mechanism: the fear centers of the brain can now also impact the pain centers.
 - B-0865 (changed in part by B-0866): Joe imagining ('I'm just imagining'): Kain got his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to. But what revives is something else, something worse, and Kain doesn't control it. This is the something Kain does (B-0861). When in the game it happens, and whether Eidolon is absent before it, is being asked.
-- B-0866: Asked whether Eidolon is gone, hunting nobody, from the lab fire until Kain's scientists bring him back: yes, start over with him. So he is not in the Book 3 run before the revival. The villains' halves at moves 5, 6 and 8 that had him hunting (club door, derby rink, father and hammer, with or without pain) are out; other villains who share those pieces take those moves. The dice and board stand (B-0746). When the revival falls is not yet said.
+- B-0866 (changed in part by B-0867): Asked whether Eidolon is gone, hunting nobody, from the lab fire until Kain's scientists bring him back: yes, start over with him. So he is not in the Book 3 run before the revival. The villains' halves at moves 5, 6 and 8 that had him hunting (club door, derby rink, father and hammer, with or without pain) are out; other villains who share those pieces take those moves. The dice and board stand (B-0746). When the revival falls is not yet said.
+- B-0867 (changed in part by B-0870): Asked whether having Eidolon revived is what Kain does at move 10, villains (10...Bg4, Kain's first move in the book): sure. So move 10, villains is Kain getting his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to; what revives is something else, something worse, and he doesn't control it (B-0865).
+- B-0868: Ben's Barrett line to Ruth after the penthouse meeting is a character line. It is not supposed to foreshadow anything, and is not an open thread to be picked up.
+- B-0869: On Claude calling moves 10 to 12 'still quiet' because nothing is taken: it is only quiet if it is interpreted that way. A move doesn't have to be loud; it can still be foreboding, and it can still build something.
+- B-0870 (changed in part by B-0875): The Secretary of Defense is edited to be part of reviving Eidolon. He sees the benefit of weaponizing fear. Internal reference for who he is: Donald Rumsfeld.
+- B-0871 (changed in part by B-0872): Setting for move 10, squad (10 gxf4): Victor comes to the penthouse looking for Leah and finds Korede. Victor feels bad about lying to him (move 3, squad: that he missed the vigil) and wants to make up for it. What they do about what was taken at the courthouse steps is not yet said.
+- B-0872 (changed in part by B-0874): Move 10, squad: to make up for lying to him, Victor takes Korede on a mission: kid friendly, a little risky, an act of revenge (for what was taken at the courthouse steps) but also fun.
+- B-0874: Asked whether Victor takes Korede on the mission as himself, with Korede still not knowing he is Go Squad: as himself, not as Sable.
+- B-0875 (changed in part by B-0877): The Secretary of Defense does the thing that worked in Book 2, 'the liquid thing' (Claude's reading: what Victor's vapor plan did at move 27 of Book 2). They extract Eidolon that way, bottled in liquid form, and take it with them to a secret government science facility. Whether this is the move 10, villains scene or a later move is being asked.
+- B-0877 (changed in part by B-0878): Asked whether the Secretary bottling Eidolon in liquid form is the move 10, villains scene itself or comes after: make it the scene (Joe's 'I don't know'). So move 10, villains is: Kain, poll numbers flat, and the Secretary, who wants fear as a weapon, have Eidolon (the vapor) extracted with the liquid method that worked in Book 2, bottled, and taken to a secret government science facility. What comes back is something worse that Kain doesn't control.
+- B-0878: The Secretary taking the bottled Eidolon gives him an edge over Kain, but Kain only bears it to bide his time.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -416,6 +435,8 @@
 - B-0801: A move is both sides' turns, 28 in Book 3's game. Each half is named by move and side: move 1, squad; move 1, villains. Claude's choice of wording, at Joe's word to pick one and keep to it.
 - B-0855: Eidolon is the scariest thing in the series. The Book 3 run's villains' halves at moves 5, 6 and 8 (he backs off, stops feeding, is drawn to strangers laughing over a fitted sheet) turned him into what Joe calls a neutered android, and Joe rejects that as the wrong call. What replaces those three halves is not ruled yet.
 - B-0859: The problem behind the Book 3 Eidolon misreading: nobody knows what Ruth said to make Eidolon let go at the lab at the end of Book 2. It is to be written now. Joe asked for the Ruth player to say what she thinks she said. Nothing is decided yet.
+- B-0873: The body is not Eidolon. The vapor (the mist) is. Said of move 10, villains of the Book 3 run, where the players had a burned body in a tank as the thing that wakes and hurts.
+- B-0876: Asked whether 'the liquid thing' is what Victor's vapor plan did to Eidolon in Book 2: yes, that's the liquid thing. So the Book 2 plan that worked on the vapor turns it to liquid, and the Secretary uses the same method in Book 3 to extract and bottle Eidolon (B-0875).
 - MC-0018: The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.
 - MC-0019: How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.
 - OG-0019: Book 3: Ruth tells the team Ahdia's secret.
@@ -466,8 +487,9 @@ About method, tone or the book as a whole.
 - B-0794 (changed in part by B-0802): The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
 - B-0802 (changed in part by B-0813): The thread Joe is in works one move at a time with him and runs nothing ahead while he is on a move. Replaces the part of B-0794 that had the next move started in the same thread.
 - B-0813: While Joe is on a move, the next two are prepared in the background. Claude's reading, told to Joe: the next two unwritten half-moves (both halves of move 3 while Joe is on move 2).
-- B-0833 (changed in part by B-0836): The first seven moves or so of Book 3, before conflict starts, are slice of life: slowing down for personal vignettes of the team. Joe: probably a good idea, and it means that when conflict does break the ice, it has to be good.
+- B-0833 (changed in part by B-0869): The first seven moves or so of Book 3, before conflict starts, are slice of life: slowing down for personal vignettes of the team. Joe: probably a good idea, and it means that when conflict does break the ice, it has to be good.
 - B-0834: Move 4 stands because it passed. A half-move that passes the board moves on without waiting for Joe to clear it; Joe reads it and changes what they want. The next one is put on deck as Joe moves to each.
+- B-0869: On Claude calling moves 10 to 12 'still quiet' because nothing is taken: it is only quiet if it is interpreted that way. A move doesn't have to be loud; it can still be foreboding, and it can still build something.
 
 ## Entries that only record beats being proposed, not counted
 

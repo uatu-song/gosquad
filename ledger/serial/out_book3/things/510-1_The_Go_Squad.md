@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (18)
+## Rulings (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 510-1.3.r00.900.016 | B-0842 | Ruled | Setting for move 7, squad (7 d3). Korede needs a place to stay: no parents, it is just him and Leta. Leah, who lives at the penthouse, invites him when they are last together to come over whenever he wants. He takes her up on it sooner than she expects and no one is home. The TV won't play anything but is blinking or signaling. He fixes it, and it is Bourn and Ryu expecting Ahdia. An awkward moment built for cringe and laughs, which also continues seeding Korede's Go Squad membership, not in this book, longer down the line. | Korede Owolowo, Ahdia Bacchus, Ahdia's penthouse, Leah Turner, Director Harriet Bourn, Dr. Ryu Matsuda, Leta Owolowo, The penthouse TV |
 | 510-1.3.r00.900.017 | B-0843, changed in part by B-0844 | Ruled | For move 8, squad (8 Nd2), Joe's maybe: the squad are finally talking about the truck night and how they all suddenly got their powers back. Diana is in the scene only that way: she is what they are talking about without knowing it, she is not named in the narrative, and she does not do anything in this scene. Where, when and who is talking are not given yet. | Diana (Ahdia Prime), The truck full of ordnance |
 | 510-1.3.r00.900.018 | B-0848, changed in part by B-0851 | Ruled | Joe edited the message: Leta says she knows WHO they are, and she needs them more than ever. Rest as B-0847: they are discussing that Webb is being reinstated and that they can't stop fighting; she asks if anyone has seen Tess, whom she hasn't seen since the truck night and thinks is avoiding her; Tess is. Changes B-0396 (Leta did not know who the squad are) and goes past move 4's hint: here she says it. | Leta Owolowo, Tess Whitford, Officer Webb, The truck full of ordnance |
+| 510-1.3.r00.900.019 | B-0874 | Ruled | Asked whether Victor takes Korede on the mission as himself, with Korede still not knowing he is Go Squad: as himself, not as Sable. | Victor Hernandez, Korede Owolowo |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 

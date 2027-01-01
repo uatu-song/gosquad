@@ -412,11 +412,15 @@ isaiahphoto|330|Isaiah Bennett's photograph from the courthouse steps||
 candlebox|330|The box of candles and Isaiah's photograph||
 docklot|410|The lot past the docks||
 courtfence|350|The fence around the courthouse square||
-clubdancer|100|The dancer Tess walks to her car||
-derbymate|100|The derby teammate who can't touch Leah||
-lockfather|100|The father who keeps checking the lock||
-lockdaughter|100|The daughter of the father who keeps checking the lock||
-fatherhammer|313|The father's hammer||
 eidolonpain|730|Eidolon feeds on pain as well as fear, and inflicts it||feeds on pain/understands pain/pain centers
 kainscientists|190|Kain's scientists||his scientists/Kain's scientists
 eidolonrevive|710|Kain has his scientists revive Eidolon, and what revives is worse||revive Eidolon/revives him/the revival
+secdefaide|100|The Secretary of Defense's aide||
+milkgirl|100|The girl who answers the dead payphone||
+milkmother|100|The mother of the girl who answers the dead payphone||
+callspage|330|The Secretary's page of emergency calls||
+deadpayphone|350|The dead payphone near city hall||
+fencevan|240|The van parked in the gap in the fence||
+extinguisher|350|The Secretary's fire extinguisher||
+eidolonbottle|350|The bottle Eidolon is held in, as liquid||bottled
+sciencefacility|410|The secret government science facility||science facility

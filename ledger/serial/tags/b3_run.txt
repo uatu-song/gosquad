@@ -105,13 +105,15 @@ cleared 4 | T5.2920.010 | quality board 7.2; stands under B-0803, not ratified; 
 4.3 ccpd fact | a federal office with a multi-year lease sits in its headquarters; the terms never say what the office may do
 4.4 secdef act | picked the office's staff and doesn't tell him | whitford
 4.4 secdef bond | keeps from him who chose the staff | whitford
-4.5 secdef feel | thinks a grant can be cancelled but an office with people in it tends to stay
-4.5 secdef setup | the office stays inside police headquarters (the fills file: it is still there later) | ccpd
-4.6 whitford act | asks the aide what was said about Kain and who chose the staff; gets no answer and doesn't push | secdef
-4.6 whitford bond | gets no answer from his side and doesn't push | secdef
-4.6 whitford act | clears the floor and tells his command staff it is only paperwork | ccpd
-4.7 whitford feel | thinks the price is fair if Tess says yes | tess
-4.7 whitford bond | would pay the price for her yes | tess
+4.5 secdef act | has the new staff ask the police for the head count from every march this year, on one page | ccpd
+4.5 secdef feel | saw what fear did to those marches
+4.6 secdef feel | thinks a grant can be cancelled but an office with people in it tends to stay
+4.6 secdef setup | the office stays inside police headquarters (the fills file: it is still there later) | ccpd
+4.7 whitford act | asks the aide what was said about Kain and who chose the staff; gets no answer and doesn't push | secdef
+4.7 whitford bond | gets no answer from his side and doesn't push | secdef
+4.7 whitford act | clears the floor and tells his command staff it is only paperwork | ccpd
+4.8 whitford feel | thinks the price is fair if Tess says yes | tess
+4.8 whitford bond | would pay the price for her yes | tess
 cleared 5 | T5.2910.020 | cleared by Joe after reading it (B-0827: "Move 3 is cleared"); Joe answered none of the raters' notes and did not say ratified; late the same day as the penthouse meeting
 5.1 korede act | waits for him to talk | victor
 5.1 leah act | comes from the penthouse with him, then helps out in another part of the building | victor
@@ -175,7 +177,7 @@ cleared 7 | T5.2910.030 | passed the board; Joe: "it passed, no? Move onto 5" (B
 7.7 leah bond | welcomes him to the penthouse and gives him her key | korede
 7.4 churchhall on | Leta thanks the marchers there | leta
 cleared 8 | T5.2920.030 | passed the board; Joe: "it passed, no? Move onto 5" (B-0834), not ratified; the march is still fresh
-8.1 secdef act | calls her on the direct line and brings up the frightened crowd at the march | bourn
+8.1 secdef act | calls her on the direct line and brings up the frightened crowd at the march; says nobody gave an order | bourn
 8.2 secdef act | implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office; means to hint and as good as announces it | bourn
 8.2 cadens fact | the Secretary as good as announces he may shut it before he leaves office | secdef
 8.2 secdef bond | threatens her agency | bourn
@@ -184,7 +186,7 @@ cleared 8 | T5.2920.030 | passed the board; Joe: "it passed, no? Move onto 5" (B
 8.3 secdef act | won't put it in writing | bourn
 8.3 secdef know | hears that the crowd troubles her too | bourn
 8.3 mack act | is in the room and hears it all | bourn
-8.4 secdef feel | struck by what fear did to thousands of people with nobody giving an order; thinks it was a crowd panicking
+8.4 secdef feel | struck by what fear did to thousands of people with nobody giving an order, and doesn't know yet if anybody could rely on it
 8.4 secdef fact | doesn't know Eidolon exists | eidolon
 cleared 9 | T5.2910.040 | passed the board (B-0834), not ratified; the same night as the TV call, by the players' placing, not Joe's; the exact night isn't stated
 9.1 tess on | on the door of the strip club, at night | stripclub
@@ -209,17 +211,14 @@ cleared 9 | T5.2910.040 | passed the board (B-0834), not ratified; the same nigh
 9.6 tess bond | doesn't believe "Fine" either | ahdia
 9.7 tess act | puts her palm over the lens of a customer filming Ahdia's slippers, and asks for ID | ahdia
 9.7 tess bond | covers the lens for her | ahdia
-cleared 10 | T5.2910.045 | rewritten after Joe threw out the first version (B-0856); passed the board, Joe has not read it, not ratified; closing time, the same night as Tess and Ahdia at the club door
-10.1 eidolon act | with no body, closes fast on Tess's back at closing time | tess
-10.1 tess act | turns round and sees a street | eidolon
-10.1 stripclub on | the last customers stiffen as he goes by | eidolon
-10.2 tess feel | looks at Leta's name on her phone; that is the fear, and her hand starts to shake | leta
-10.2 tess act | puts the phone and the hand in her pocket and walks a dancer to her car | clubdancer
-10.2 eidolon fact | only gets the hand; his hold goes down when she goes to work | tess
-10.3 eidolon act | drops Tess and picks the dancer | clubdancer
-10.3 clubdancer act | walks faster though she knows the steps are Tess's; locks the car and won't look at her | tess
-10.4 tess act | bolts the club door, then checks the bolt | stripclub
-10.4 eidolon on | across the street, facing the door | stripclub
+cleared 10 | T5.2920.035 | third version, for the Secretary after Joe took Eidolon out (B-0866); passed the board, not ratified; after his first call to Bourn, the day isn't stated
+10.1 bourn act | rings back on the direct line and asks again if he will put it in writing | secdef
+10.1 secdef act | won't, says there's no hurry, and lets his deadline go | bourn
+10.1 secdef bond | backs off the threat to her agency | bourn
+10.1 cadens fact | the Secretary's deadline on it is let go | secdef
+10.2 bourn act | corrects him: the worst was at the vigil, and most went down on the courthouse steps, packed in | secdef
+10.2 courthouse fact | most of the worst-hurt went down on its steps | vigil
+10.3 secdef act | writes down one word: Steps. Doesn't ask how any of them are | courthouse
 cleared 11 | T5.2910.035 | passed the board (B-0834), not ratified; the same evening, after the church hall
 11.1 leah on | driving off alone, stopped at a red light behind an idling bus | beetle
 11.1 beetle on | exhaust comes up through the rust hole
@@ -238,19 +237,16 @@ cleared 11 | T5.2910.035 | passed the board (B-0834), not ratified; the same eve
 11.6 diana act | makes the car start first try, within yards of Leah; the page doesn't show it and no other character knows | leah
 11.6 diana bond | helps her in secret | leah
 11.7 leah act | finds the phone still in her shoe and leaves it there | leahphone
-cleared 12 | T5.2920.040 | rewritten after Joe threw out the first version (B-0856); passed the board, Joe has not read it, not ratified; after Leah's evening in the Beetle, the day isn't stated
-12.1 leah on | at practice, in shoes, walking her derby team through a drill | derby
-12.1 leah body | drops and can't get a breath when the pack closes round her
-12.1 leah feel | her fear is being held down with nobody coming | eidolon
-12.1 eidolon act | turns her fear up and wants her on the floor | leah
-12.2 derbymate feel | afraid she has just wrecked Leah's knee again; pulls her hand back | leah
-12.2 eidolon act | takes the teammate too, so nobody is coming | derbymate
-12.2 eidolon fact | thinks, wrongly, that being left alone will finish her | leah
-12.3 derby act | stay where they are for more than a song, waiting for the one who's nearest | leah
-12.4 leah act | gets up in stages, alone, though he puts everything into her
-12.4 leah know | knows what this is and takes it for the arena | eidolon
-12.4 derbymate act | still can't touch her; pushes her bag across with a skate | leah
-12.5 eidolon act | sinks in under the benches, and waits | derby
+cleared 12 | T5.2920.040 | third version, for the Secretary after Joe took Eidolon out (B-0866); passed the board, not ratified; a night while the candles are still on the courthouse steps
+12.1 secdef on | after hours at an empty desk in his office at police headquarters | ccpd
+12.1 lieutenant on | the only one still at his desk | secdef
+12.1 secdef act | tells his aide to let Bourn's calls on the direct line ring | secdefaide
+12.1 secdef bond | stops taking her calls | bourn
+12.1 secdef act | asks for the city's emergency calls on the day of the vigil and the march, hour by hour, on one page | secdefaide
+12.1 callspage on | asked for | secdef
+12.2 secdef act | watches the people minding candles on the courthouse steps and counts them twice | courthouse
+12.2 isaiahphoto on | on the courthouse steps with the candles | isaiah
+12.3 secdef know | the fear stopped all over the city at once; he doesn't know why | eidolon
 cleared 13 | T5.2910.040 | passed the board (B-0834), not ratified; the same night as the strip club scene, by the players' placing, not Joe's
 13.1 korede on | takes the bus to the penthouse; nobody's home | penthouse
 13.1 dogguard on | with a rifle, minding somebody's dog outside a shop | triomf
@@ -322,19 +318,14 @@ cleared 15 | T5.2910.050 | passed the board (B-0834), not ratified; an evening a
 15.9 diana fact | she is the cause they talk around: not named, and she does nothing (B-0843); nobody there knows
 15.5 ruth act | is the last to turn up: "Four. I came out here to be by myself." | squad
 15.10 ruth act | "Let's go." Nobody has an answer | squad
-cleared 16 | T5.2920.050 | rewritten after Joe threw out the first version (B-0856); passed the board, Joe has not read it, not ratified; eleven at night until light, which night isn't stated
-16.1 lockfather feel | afraid every night that somebody will get in and get at his girl | lockdaughter
-16.1 lockfather act | checks the lock, the windows, then the lock again | eidolon
-16.1 eidolon on | already inside the apartment, behind him, starving | lockfather
-16.2 lockfather body | his hands are shaking by three
-16.2 lockfather act | searches the rooms with a hammer, finds her bed empty, and swings round with it raised | lockdaughter
-16.2 fatherhammer on | raised in the father's hand | lockfather
-16.3 lockdaughter act | "Dad?", with a glass of water; runs and locks herself in the bathroom | lockfather
-16.3 lockfather act | the arm stops; nobody is touched | lockdaughter
-16.4 lockfather feel | now afraid of himself; shuts himself away from her | lockdaughter
-16.4 lockdaughter feel | now afraid of him | lockfather
-16.4 eidolon act | feeds on both until it gets light | lockfather
-16.4 eidolon fact | can't make a fear; a man he was holding made two
+cleared 16 | T5.2910.051 | third version, for Bellatrix after Joe took Eidolon out (B-0866); passed the board, not ratified; minutes after the squad walk off from the truck spot
+16.1 milkgirl act | answers a dead payphone that rings outside a corner shop | deadpayphone
+16.1 deadpayphone on | near city hall; its cord is cut | cityhall
+16.1 bellatrix on | the voice on the line; came to see Ahdia, who has just left; the page doesn't say whose voice it is | ahdia
+16.2 bellatrix act | tells her, wrongly, that her mother has gone | milkgirl
+16.2 milkgirl act | says she's across the road, letting her do it by herself | milkmother
+16.3 bellatrix act | "She should stand farther away." | milkgirl
+16.4 milkmother act | sees the cord is cut, takes the girl's hand and doesn't let go | milkgirl
 cleared 17 | T5.2910.060 | passed the board (B-0834), not ratified; the night before the courthouse steps are closed, the exact day isn't stated
 17.1 leta act | asks them out to an old pool hall | squad
 17.1 poolhall on | half empty, with coin tables | leta
@@ -389,16 +380,67 @@ cleared 18 | T5.2920.060 | passed the board (B-0834), not ratified; the night af
 18.6 docklot on | no cameras, and nobody walks past | leta
 18.6 squad fact | they all blame Whitford; nobody asks whose guards they are | whitford
 18.6 leta fact | blames Whitford; doesn't know it was the Secretary | secdef
-withdrawn 10.1 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-withdrawn 10.2 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-withdrawn 10.3 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-withdrawn 10.4 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-withdrawn 12.1 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-withdrawn 12.2 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-withdrawn 12.3 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-withdrawn 12.4 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-withdrawn 12.5 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-withdrawn 16.1 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-withdrawn 16.2 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-withdrawn 16.3 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
-withdrawn 16.4 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+18.7 secdef know | is sent a count: most went home, some walked the whole way; expects to need another fence
+18.7 secdef feel | wants to know whose it was, whatever was in this city before | eidolon
+cleared 19 | T5.2910.070 | quality board 7.7; passed (B-0834), not ratified; an evening after the courthouse steps are closed, the exact day isn't stated
+19.1 victor act | comes to the penthouse looking for Leah and finds Korede | korede
+19.1 victor on | at the penthouse | penthouse
+19.1 korede on | eating over the sink at the penthouse | penthouse
+19.1 candlebox fact | on Korede and Leta's kitchen table; he has been drying out the candles | korede
+19.1 korede act | tells him the fence came up short and they had to park a van | victor
+19.2 korede bond | half expects him to have somewhere else to be | victor
+19.2 victor act | "I'm all yours." Takes him out for the night, as himself and not as Sable | korede
+19.2 victor bond | wants to make up for the lie with a good night | korede
+19.3 courtfence on | clamps facing inward, where hands can't get at them | courthouse
+19.3 korede act | stops to admire the fence | courtfence
+19.4 victor act | keeps a guard talking by asking the way to the lot | courtguards
+19.4 fencevan on | unlocked, filling the gap in the fence | courtfence
+19.4 korede act | opens the near door and then the far one, and the roof light shows him to everybody | fencevan
+19.5 korede act | takes out four screws so neither door will shut: "It's open." | fencevan
+19.5 korede act | puts a candle stub on the top step himself | courthouse
+19.6 oldman3 act | has a light, and climbs through first | korede
+19.6 marchers3 act | come through the van one at a time | courthouse
+19.6 courtguards act | one says "Mind your step, sir" before he can stop himself | oldman3
+19.7 korede act | vouches for him to the old man: "He missed the vigil. He's here now." | victor
+19.7 victor act | says "Yeah" and lets the lie stand | korede
+19.7 victor bond | the kid has vouched for the lie he came to pay off | korede
+19.7 korede bond | laughing, and proud to have him there | victor
+19.8 leahkey on | left in the open penthouse door | korede
+19.8 korede fact | says he locked the door; he hadn't | penthouse
+19.8 penthouse setup | its door stood open all evening, lights on, nothing touched; who opened it is undecided | korede
+cleared 20 | T5.2920.070 | quality board 8.0; passed (B-0834), not ratified; a few nights after the fence, late
+20.1 secdef on | in the burned lab under the TRIOMF building | clonelab
+20.1 kain on | in the burned lab; he makes the Secretary ask twice | clonelab
+20.1 secdef know | has worked out whom to ask: every week the city got worse, Kain did better | kain
+20.1 extinguisher on | the Secretary carries it down and stands it by the elevator (an extinguisher is the players' choice) | secdef
+20.2 secdef act | lays down the page of emergency calls | kain
+20.2 callspage use | they climb all day, drop once, climb again, and late that night they stop | secdef
+20.2 kain act | lays his poll numbers beside it; they go flat the same night | secdef
+20.2 kain act | "It was a gift. It broke." Doesn't say who gave it | secdef
+20.2 kain bond | sore that her gift broke | bellatrix
+20.3 eidolonbody on | burned black, in a tank; everybody watches it | eidolon
+20.3 kain act | calls Reed over to the tank, the one man there who is afraid, to wake it | reed
+20.3 eidolonmist on | looks like smoke along the floor | eidolon
+20.3 eidolon act | comes across the floor against the fans and goes up his sleeve | reed
+20.4 reed body | down on his knees; says his hand is burning
+20.4 eidolonpain on | each time Reed cries out there is more of him, up to Kain's belt | reed
+20.4 eidolon act | grows on his pain | reed
+20.4 kain feel | delighted; doesn't step back | eidolon
+20.4 kain fact | says "Enough" to the body, which is the wrong thing to talk to; he doesn't control it | eidolon
+20.4 kain bond | can't command him | eidolon
+20.5 secdef act | lets off the extinguisher into the smoke, and it comes down as black water | eidolon
+20.5 extinguisher use | turns the vapor to liquid, as in Book 2 (B-0876) | eidolon
+20.5 eidolonbottle on | a glass bottle held in the way until the floor is dry | eidolon
+20.6 secdef know | Whitford's people saw a man in a mask do it in the street the night of the march | victor
+20.6 secdef fact | knows it means the Go Squad, not who | squad
+20.6 kain fact | knows it means the Go Squad, not who | squad
+20.6 kain act | doesn't tell him there were masks in this room that same night | secdef
+20.6 kain bond | keeps that from him | secdef
+20.7 kain act | "Go ahead," pleasantly, and lets him take the bottle; keeps the empty extinguisher: "Leave that." | secdef
+20.7 kain setup | only bears it to bide his time (B-0878) | secdef
+20.7 secdef bond | thinks Kain doesn't mind much | kain
+20.8 reed act | carries the bottle in both arms to the car | eidolonbottle
+20.8 eidolonbottle on | the water stands higher on the side by Reed's bad hand; taken in at a gate with no sign | sciencefacility
+20.8 secdef act | asks him if he could march on a foot that felt like that; no, Reed says | reed
+20.8 reed body | no mark on his hand, and it's still burning
+20.8 secdef bond | asks about the pain as a use for it | reed

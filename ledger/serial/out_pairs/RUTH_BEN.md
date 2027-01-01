@@ -112,7 +112,8 @@ On record between the two themselves: 7 lines from Book 1's pages, 3 from Joe's 
 
 - [Book 3] B-0787 (changed in part by B-0788): Their piece totals in Book 3 are split so she has more moves and he has more points. Joe: "Can we split Ruth's totals with Ben so that she has more moves than him but fewer points?"
 - [Book 3] [the squad] B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
-- [Book 3] B-0820: After the penthouse meeting she presses him; he tells her how his unit talked about getting near a dictator, and thinks Ahdia's dictators are getting off easy. Joe: "Ruth talks to Ben after the meeting "What's on your mind, Ben?" Shrugs. She presses him. He says something like do you know how many times in the sticks we would talk about what we would do to get within two miles of Ara..."
+- [Book 3] B-0820 (changed in part by B-0868): After the penthouse meeting she presses him; he tells her how his unit talked about getting near a dictator, and thinks Ahdia's dictators are getting off easy. Joe: "Ruth talks to Ben after the meeting "What's on your mind, Ben?" Shrugs. She presses him. He says something like do you know how many times in the sticks we would talk about what we would do to get within two miles of Ara..."
+- [Book 3] B-0868: His Barrett line to her is a character line and foreshadows nothing. Joe: "It's a character line. It's not supposed to foreshadow anything"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

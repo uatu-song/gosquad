@@ -11,12 +11,17 @@ On record between the two themselves: 0 lines from Book 1's pages, 4 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 4, villains, sentence 1: The Secretary of Defense calls her on the direct line and brings up the frightened crowd at the march
+- (not ratified) RUN move 4, villains, sentence 1: The Secretary of Defense calls her on the direct line and brings up the frightened crowd at the march; says nobody gave an order
 - (not ratified) RUN move 4, villains, sentence 2: The Secretary of Defense implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office; means to hint and as good as announces it
 - (not ratified) RUN move 4, villains, sentence 2: The Secretary of Defense threatens her agency
 - (not ratified) RUN move 4, villains, sentence 3: Director Harriet Bourn confirms nothing, asks for it in writing, and asks how many were hurt
 - (not ratified) RUN move 4, villains, sentence 3: Director Harriet Bourn gives him nothing
 - (not ratified) RUN move 4, villains, sentence 3: The Secretary of Defense won't put it in writing
+- (not ratified) RUN move 5, villains, sentence 1: Director Harriet Bourn rings back on the direct line and asks again if he will put it in writing
+- (not ratified) RUN move 5, villains, sentence 1: The Secretary of Defense won't, says there's no hurry, and lets his deadline go
+- (not ratified) RUN move 5, villains, sentence 1: The Secretary of Defense backs off the threat to her agency
+- (not ratified) RUN move 5, villains, sentence 2: Director Harriet Bourn corrects him: the worst was at the vigil, and most went down on the courthouse steps, packed in
+- (not ratified) RUN move 6, villains, sentence 1: The Secretary of Defense stops taking her calls
 
 ## The Book 3 test run only. NOT the book, not counted
 
