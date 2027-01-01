@@ -87,6 +87,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - (not ratified) RUN move 15, villains, sentence 5: Tess Whitford takes her hand when the car has gone
 - (not ratified) RUN move 15, villains, sentence 5: Leta Owolowo takes a second to close her own hand
 - (not ratified) RUN move 17, squad, sentence 7: Tess Whitford keeps it from her still
+- (not ratified) RUN move 18, squad, sentence 3: Tess Whitford "I let go of her hand. Sleeve. Whatever."
 
 ## The Book 3 test run only. NOT the book, not counted
 

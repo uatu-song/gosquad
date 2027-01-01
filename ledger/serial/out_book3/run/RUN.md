@@ -1570,8 +1570,84 @@ Story time T5.2920.126 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-2.3.p17.600.037 | Ruth Carter | Acts | "Keep talking. All of you." | 510-1 The Go Squad |
 | 100-32.3.p17.600.032 | Chief John Whitford | Acts | up on the bridge, his cars are turning round | 410-24 Frederick Douglass Bridge |
 | 100-12.3.p17.600.032 | Ahdia Bacchus | Acts | her hand is up, and she looks for Ruth's face and can't find it | 100-2 Ruth Carter |
-| 100-12.3.p17.630.001 | Ahdia Bacchus | Setup planted | her hand is up and nobody can see to tell her no; what she does is set for move 18, squad (B-0920), not written yet | 195-P4 Eidolon |
+| 100-12.3.p17.630.001 | Ahdia Bacchus | Setup planted | her hand is up and nobody can see to tell her no; at move 18, squad Ruth says yes | 195-P4 Eidolon |
+
+## Move 18, squad: cleared, not ratified
+
+Story time T5.2920.128 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: Ruth's steward's answer, taken whole (B-0920): "Ahdia. Yes.", everything stops but the six, by the elbows in a line, over the bridge past Tess's father and his cars, held to the Academy door, grey on the mats with blood on her lip, the houses groaning again. The players' picks: Ryu at the Academy, the dose, his wrong guess about the powers, the CADENS log, and the rest; the same minute, most of an hour for the six, then the Academy a few hours before light.
+
+1. Ruth can't see Ahdia in the fog. She knows what it takes off her. "Ahdia. Yes." Ahdia's hand is closed before Ruth's finished the word. She's glad, and it frightens her how glad. Everything stops but the six of them.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
+2. They go by the elbows, in a line, up out of the fog. Leah hops, with her bad knee against Victor's good side. "Three good legs," he says. "We've had worse." Ahdia goes over the general's order out loud, to keep hold of it. "Two beef and cheddars. Curly fries. No horsey sauce, he's particular about it. And the DVD has to be widescreen." Once she loses her place. "They had a parade when he disappeared. Now there's three of him." Then she starts again.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
+3. The bridge. An officer's stopped halfway out of his car, in their way. "Excuse us," says Victor. Tess stops at her father's window. He looks as if he's waiting up for somebody. Leta's bullhorn is on the seat next to him, and she leaves it there. "He walked over, and I let go of her hand. Sleeve. Whatever." Ruth hears it. She's watching Ahdia's lip, where the blood's just started.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
+4. Past the cars Ahdia looks back, once. It's quiet over there. It's only quiet because she's holding it. "Two beef and cheddars," she says. Every one of the other five knows Leta knows who they are, and nobody tells her. She'd lose her place.
+   Known by: Ruth, Ben, Victor, Tess, Leah.
+5. The Academy. Ahdia lets go, and goes down on the mats, grey, with blood on her lip. Ruth's hands open, all at once. Across the river the houses start up again. "I heard them before," says Victor. "I thought it was just the neighborhood." Nobody says anything. Ruth goes to the door. Everybody thinks she's going to shut it, and she leaves it open.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
+6. In that same minute Ryu's at the spot where the truck stopped, with his compass. It's said north every night. It swings round and stays there. He goes where it's pointing.
+   Known by: Ryu.
+7. He comes in a few minutes after them. "Don't tell me she's sleepy," says Ruth. "Tell me her numbers." He tells her. "It was Eidolon," says Ruth. "He hurts people now. I tried what worked before, and it didn't." He carries one dose. "You can't hold a needle. I can. Tell me if I do it wrong." She watches him do it. He doesn't do it wrong.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah, Ryu.
+8. "Is it still north?" says Ahdia. "It's not north. It's you." She looks at his collar. "No tie." "It's not a call. I was going to call when it isn't—" The injector clicks.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah, Ryu.
+9. Tess waits till Ahdia's had some water and kept it down. Then she goes home. She thinks Leta's there. Victor's gone to find ice. Leah's on the bench along the far wall with her leg up, by herself.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah, Ryu.
+10. The compass has jammed. Ryu thinks he's got his answer: it was Ahdia at the truck, too, asleep. He writes it down, and underlines it. At CADENS a line's gone into the log by itself. Nobody reads it before he does. He hasn't decided what he'll put next to it.
+   Known by: Ryu.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-2.3.p18.600.038 | Ruth Carter | Acts | "Ahdia. Yes." | 100-12 Ahdia Bacchus |
+| 100-2.3.p18.500.008 | Ruth Carter | Relationship | trusts her with it, knowing what it takes off her | 100-12 Ahdia Bacchus |
+| 100-12.3.p18.600.033 | Ahdia Bacchus | Acts | closes her hand before Ruth has finished the word; everything stops but the six | 510-1 The Go Squad |
+| 610-1.3.p18.610.001 | Time power | Used | stops everything but the six of them | 100-12 Ahdia Bacchus |
+| 100-12.3.p18.240.002 | Ahdia Bacchus | Mind | glad, and frightened by how glad |  |
+| 195-P8.3.p18.100.002 | Eidolon as fog coming down the bank | On the page | hangs still while they walk out of it | 510-1 The Go Squad |
+| 100-20.3.p18.600.021 | Victor Hernandez | Acts | "Three good legs. We've had worse." | 100-21 Leah Turner |
+| 100-21.3.p18.500.010 | Leah Turner | Relationship | hops with her bad knee against his good side | 100-20 Victor Hernandez |
+| 100-12.3.p18.600.034 | Ahdia Bacchus | Acts | says the general's order out loud to keep hold of the stop | 100-P59 The general on Exile Island, the one who gets the Arby's |
+| 350-P33.3.p18.100.001 | The general's order: two beef and cheddars, curly fries, no horsey sauce, a widescreen DVD | On the page | recited on the walk | 100-12 Ahdia Bacchus |
+| 750-P17.3.p18.100.002 | Ahdia's errands for the dictators, said as if they're nothing | On the page | the general's Arby's | 100-P59 The general on Exile Island, the one who gets the Arby's |
+| 740-P7.3.p18.100.002 | Arby's | On the page | two beef and cheddars, curly fries | 100-P59 The general on Exile Island, the one who gets the Arby's |
+| 460-P1.3.p18.100.003 | Exile Island | On the page | the recurring bit | 100-12 Ahdia Bacchus |
+| 710-P165.3.p18.100.003 | The power vacuums left by the missing dictators | On the page | "Now there's three of him." | 100-12 Ahdia Bacchus |
+| 410-24.3.p18.100.002 | Frederick Douglass Bridge | On the page | they walk back over it past the stopped cars | 520-1 Caledonia Police (CCPD) |
+| 100-20.3.p18.600.022 | Victor Hernandez | Acts | "Excuse us," to an officer stopped halfway out of a car | 520-1 Caledonia Police (CCPD) |
+| 100-32.3.p18.100.004 | Chief John Whitford | On the page | stopped, in his car, as if he's waiting up for somebody | 100-19 Tess Whitford |
+| 100-19.3.p18.600.036 | Tess Whitford | Acts | stops at his window | 100-32 Chief John Whitford |
+| 250-P8.3.p18.100.003 | Leta's bullhorn | On the page | on the seat next to him; she leaves it there | 100-19 Tess Whitford |
+| 100-19.3.p18.600.037 | Tess Whitford | Acts | "I let go of her hand. Sleeve. Whatever." | 100-P2 Leta Owolowo |
+| 100-2.3.p18.620.053 | Ruth Carter | Knows | Tess let go of Leta when her father walked over | 100-19 Tess Whitford |
+| 100-12.3.p18.230.005 | Ahdia Bacchus | Body | the blood starts on her lip |  |
+| 100-12.3.p18.600.035 | Ahdia Bacchus | Acts | looks back at the quiet, which lasts only as long as she holds it | 410-P38 The houses above the river bank |
+| 510-1.3.p18.200.003 | The Go Squad | Fact | nobody tells her that Leta knows who they are | 100-12 Ahdia Bacchus |
+| 810-P5.3.p18.100.004 | Judgement on Ahdia, passed by the scenes and not by everyone in them | On the page | nobody says it | 100-12 Ahdia Bacchus |
+| 430-P1.3.p18.100.001 | The mats at the Academy | On the page | she goes down on them | 100-12 Ahdia Bacchus |
+| 100-12.3.p18.230.006 | Ahdia Bacchus | Body | grey, with blood on her lip |  |
+| 710-7.3.p18.100.001 | Freezing time costs Ahdia something | On the page | she goes down when she lets go | 100-12 Ahdia Bacchus |
+| 100-2.3.p18.230.003 | Ruth Carter | Body | her hands open, all at once |  |
+| 410-P38.3.p18.100.002 | The houses above the river bank | On the page | the groaning starts up again across the river | 195-P4 Eidolon |
+| 100-2.3.p18.600.039 | Ruth Carter | Acts | goes to the door and leaves it open | 410-P38 The houses above the river bank |
+| 330-P19.3.p18.610.002 | Ryu's compass | Used | swings round and stays | 100-12 Ahdia Bacchus |
+| 100-66.3.p18.600.011 | Dr. Ryu Matsuda | Acts | follows it on foot from the spot where the truck stopped | 100-12 Ahdia Bacchus |
+| 100-2.3.p18.600.040 | Ruth Carter | Acts | "Don't tell me she's sleepy. Tell me her numbers." | 100-66 Dr. Ryu Matsuda |
+| 100-66.3.p18.600.012 | Dr. Ryu Matsuda | Acts | tells her | 100-2 Ruth Carter |
+| 100-66.3.p18.620.023 | Dr. Ryu Matsuda | Knows | it was Eidolon, and he hurts people now | 195-P4 Eidolon |
+| 100-66.3.p18.600.013 | Dr. Ryu Matsuda | Acts | "You can't hold a needle. I can. Tell me if I do it wrong." | 100-2 Ruth Carter |
+| 100-2.3.p18.500.009 | Ruth Carter | Relationship | lets him do it, and watches | 100-66 Dr. Ryu Matsuda |
+| 230-P2.3.p18.610.001 | The one dose Ryu carries for Ahdia | Used | his one dose | 100-12 Ahdia Bacchus |
+| 100-12.3.p18.600.036 | Ahdia Bacchus | Acts | "Is it still north?" "No tie." | 100-66 Dr. Ryu Matsuda |
+| 100-66.3.p18.600.014 | Dr. Ryu Matsuda | Acts | "It's not north. It's you." Starts the same sentence again and doesn't finish it | 100-12 Ahdia Bacchus |
+| 100-66.3.p18.500.005 | Dr. Ryu Matsuda | Relationship | the sentence from move 8, still not finished | 100-12 Ahdia Bacchus |
+| 100-19.3.p18.600.038 | Tess Whitford | Acts | waits till she has kept water down, then goes home | 100-12 Ahdia Bacchus |
+| 100-19.3.p18.200.008 | Tess Whitford | Fact | thinks Leta is at home | 100-P2 Leta Owolowo |
+| 100-21.3.p18.100.005 | Leah Turner | On the page | on the bench along the far wall with her leg up, by herself | 430-1 The parkour school (the Academy) |
+| 330-P19.3.p18.100.001 | Ryu's compass | On the page | jammed, so he can't check it | 100-66 Dr. Ryu Matsuda |
+| 100-66.3.p18.200.002 | Dr. Ryu Matsuda | Fact | decides, wrongly, that Ahdia gave them their powers back at the truck in her sleep | 100-12 Ahdia Bacchus |
+| 330-P33.3.p18.100.001 | The log at CADENS that only Ryu reads | On the page | a line goes in by itself | 520-5 CADENS |
+| 100-66.3.p18.630.001 | Dr. Ryu Matsuda | Setup planted | hasn't decided what he'll write next to the line in the log; not settled yet | 330-P33 The log at CADENS that only Ryu reads |
 
 ## Not coded
 
-- Move 18, squad: written, not coded yet (coded when the Book 3 thread sends it).

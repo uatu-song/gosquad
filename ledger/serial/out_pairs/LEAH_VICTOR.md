@@ -155,6 +155,8 @@ On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe'
 - (not ratified) RUN move 16, squad, sentence 6: Leah Turner goes up by his hands
 - (not ratified) RUN move 17, squad, sentence 3: Victor Hernandez "You called a taxi, señorita?" Carries her
 - (not ratified) RUN move 17, villains, sentence 3: Victor Hernandez closes her hand on his collar: "Hang on to that."
+- (not ratified) RUN move 18, squad, sentence 2: Victor Hernandez "Three good legs. We've had worse."
+- (not ratified) RUN move 18, squad, sentence 2: Leah Turner hops with her bad knee against his good side
 
 ## The old 19-chapter Book 2 draft, since set aside
 

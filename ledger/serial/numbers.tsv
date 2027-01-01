@@ -361,6 +361,7 @@
 230	22	autoinj		The eight autoinjectors
 230	23	sling		Victor's sling
 230	P1	cr7inj		The CR-7 auto injector Ruth takes
+230	P2	ryudose		The one dose Ryu carries for Ahdia
 240	1	truck1	ITM-U-S-ARMY-TRUCK	The Army truck
 240	2	truck2	ITM-KIDNAPPERS-TRUCK	The truck at the museum
 240	3	squadcar		The squad car
@@ -565,6 +566,7 @@
 330	P30	mainfuse		The main fuse from the church hall
 330	P31	hallkey		Leta's key to the church hall
 330	P32	doorslip		Kain's slip of paper with the CADENS door on it
+330	P33	cadenslog		The log at CADENS that only Ryu reads
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -794,6 +796,7 @@
 350	P30	earprotectors		The machine driver's ear protectors
 350	P31	palletstrap		The pallet strapping that ties Kain at the docks
 350	P32	leahcup		The coffee cup with LEAH on it in marker
+350	P33	generalorder		The general's order: two beef and cheddars, curly fries, no horsey sauce, a widescreen DVD
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -927,6 +930,7 @@
 430	3	climbwall		The Academy climbing wall
 430	4	acadroof		The Academy roof
 430	5	upstairsroom		The room over the Academy office
+430	P1	academymats		The mats at the Academy
 440	1	opscenter	LOC-CADENS-HQ	CADENS operations center
 440	2	cadenshq		The CADENS facility as a whole
 440	3	confroom		CADENS conference room

@@ -883,4 +883,54 @@ cleared 34 | T5.2920.126 | shown to Joe, who has not ratified it; all of it is t
 34.7 ruth act | "Keep talking. All of you." | squad
 34.7 whitford act | up on the bridge, his cars are turning round | bridge
 34.7 ahdia act | her hand is up, and she looks for Ruth's face and can't find it | ruth
-34.7 ahdia setup | her hand is up and nobody can see to tell her no; what she does is set for move 18, squad (B-0920), not written yet | eidolon
+34.7 ahdia setup | her hand is up and nobody can see to tell her no; at move 18, squad Ruth says yes | eidolon
+cleared 35 | T5.2920.128 | shown to Joe, who has not ratified it. What Joe ruled: Ruth's steward's answer, taken whole (B-0920): "Ahdia. Yes.", everything stops but the six, by the elbows in a line, over the bridge past Tess's father and his cars, held to the Academy door, grey on the mats with blood on her lip, the houses groaning again. The players' picks: Ryu at the Academy, the dose, his wrong guess about the powers, the CADENS log, and the rest; the same minute, most of an hour for the six, then the Academy a few hours before light
+35.1 ruth act | "Ahdia. Yes." | ahdia
+35.1 ruth bond | trusts her with it, knowing what it takes off her | ahdia
+35.1 ahdia act | closes her hand before Ruth has finished the word; everything stops but the six | squad
+35.1 timepower use | stops everything but the six of them | ahdia
+35.1 ahdia feel | glad, and frightened by how glad
+35.2 eidolonfog on | hangs still while they walk out of it | squad
+35.2 victor act | "Three good legs. We've had worse." | leah
+35.2 leah bond | hops with her bad knee against his good side | victor
+35.2 ahdia act | says the general's order out loud to keep hold of the stop | thegeneral
+35.2 generalorder on | recited on the walk | ahdia
+35.2 islanderrands on | the general's Arby's | thegeneral
+35.2 arbys on | two beef and cheddars, curly fries | thegeneral
+35.2 exile on | the recurring bit | ahdia
+35.2 powervacuums on | "Now there's three of him." | ahdia
+35.3 bridge on | they walk back over it past the stopped cars | ccpd
+35.3 victor act | "Excuse us," to an officer stopped halfway out of a car | ccpd
+35.3 whitford on | stopped, in his car, as if he's waiting up for somebody | tess
+35.3 tess act | stops at his window | whitford
+35.3 bullhorn on | on the seat next to him; she leaves it there | tess
+35.3 tess act | "I let go of her hand. Sleeve. Whatever." | leta
+35.3 ruth know | Tess let go of Leta when her father walked over | tess
+35.3 ahdia body | the blood starts on her lip
+35.4 ahdia act | looks back at the quiet, which lasts only as long as she holds it | bankhouses
+35.4 squad fact | nobody tells her that Leta knows who they are | ahdia
+35.4 ahdiajudged on | nobody says it | ahdia
+35.5 academymats on | she goes down on them | ahdia
+35.5 ahdia body | grey, with blood on her lip
+35.5 powercost on | she goes down when she lets go | ahdia
+35.5 ruth body | her hands open, all at once
+35.5 bankhouses on | the groaning starts up again across the river | eidolon
+35.5 ruth act | goes to the door and leaves it open | bankhouses
+35.6 ryucompass use | swings round and stays | ahdia
+35.6 ryu act | follows it on foot from the spot where the truck stopped | ahdia
+35.7 ruth act | "Don't tell me she's sleepy. Tell me her numbers." | ryu
+35.7 ryu act | tells her | ruth
+35.7 ryu know | it was Eidolon, and he hurts people now | eidolon
+35.7 ryu act | "You can't hold a needle. I can. Tell me if I do it wrong." | ruth
+35.7 ruth bond | lets him do it, and watches | ryu
+35.7 ryudose use | his one dose | ahdia
+35.8 ahdia act | "Is it still north?" "No tie." | ryu
+35.8 ryu act | "It's not north. It's you." Starts the same sentence again and doesn't finish it | ahdia
+35.8 ryu bond | the sentence from move 8, still not finished | ahdia
+35.9 tess act | waits till she has kept water down, then goes home | ahdia
+35.9 tess fact | thinks Leta is at home | leta
+35.9 leah on | on the bench along the far wall with her leg up, by herself | academy
+35.10 ryucompass on | jammed, so he can't check it | ryu
+35.10 ryu fact | decides, wrongly, that Ahdia gave them their powers back at the truck in her sleep | ahdia
+35.10 cadenslog on | a line goes in by itself | cadens
+35.10 ryu setup | hasn't decided what he'll write next to the line in the log; not settled yet | cadenslog
