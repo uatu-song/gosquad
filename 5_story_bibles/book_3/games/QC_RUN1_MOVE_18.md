@@ -34,7 +34,9 @@ Insight high (+5). Charisma high (+5). Luck high (+4). Notice low (-6). Skill a 
 - **What the reader sees of him:** two glasses, and a hand sliding a coaster over a wet ring. Then the fence.
 - **Takes away:** nobody was hurt, so he thinks he was right.
 - **Who knows what:** Whitford knows whose guards they are. The marchers and the squad don't. The Secretary knows Leta as the woman from the news who leads the marches, and the others only as strangers' faces on pictures from the fence. He learns nothing about the squad.
-- **Rests on:** the crowd at the courthouse in Book 2, waiting on the Webb ruling, and the people hurt there; Kain wanting the protesters killed, which was a step too far for him and Whitford; the oversight office and its guards at move 2; Webb; what Leta said at the pool hall.
+- **Rests on:** what Bourn told him about the steps at move 5, villains, and the evening he sat and watched them at move 6, villains; the crowd at the courthouse in Book 2, waiting on the Webb ruling, and the people hurt there; Kain wanting the protesters killed, which was a step too far for him and Whitford; the oversight office and its guards at move 2; Webb; what Leta said at the pool hall.
 - **Present:** Whitford at the club. The guards and the marchers at the fence.
-- **Invented for this half:** the fence, the lot by the docks, the box, the photograph and candles, the old man, the rain.
+- **Invented for this half:** the fence, the lot by the docks, the box, the old man, the rain.
 **Corrected after rating (facts only):** Victor can't lift a rice sack at move 3, squad, so he doesn't carry a man here. What the Secretary sees of the marchers is now said one way.
+
+**Added later (facts only):** moves 5 and 6, villains, were written again after this was rated, and this now rests on them. The photograph and candles are first seen there.

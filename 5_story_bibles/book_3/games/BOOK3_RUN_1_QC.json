@@ -843,7 +843,7 @@
    }
   ]
  },
- "10": {
+ "_10_hunt_out": {
   "Theme": [
    {
     "score": 7.0,
@@ -905,7 +905,7 @@
    }
   ]
  },
- "12": {
+ "_12_hunt_out": {
   "Theme": [
    {
     "score": 7.0,
@@ -971,7 +971,7 @@
    }
   ]
  },
- "16": {
+ "_16_hunt_out": {
   "Theme": [
    {
     "score": 8.0,
@@ -1030,6 +1030,120 @@
    {
     "score": 7.0,
     "reasons": "Luck pays him now. Feeding until morning is large for a plain high, and nerve has no step of its own."
+   }
+  ]
+ },
+ "10": {
+  "Theme": [
+   {
+    "score": 7.0,
+    "reasons": "She means care and he hears control. Nothing recalls what he saw fear do to a crowd."
+   }
+  ],
+  "Originality": [
+   {
+    "score": 7.0,
+    "reasons": "Her correction becomes the seed of the closed square. Same two people on the same line as move 4, and a word on a pad is stock."
+   }
+  ],
+  "Character consistency": [
+   {
+    "score": 7.5,
+    "reasons": "A man who implies and won't write it down. Bourn hands a declared enemy a detail he didn't ask for."
+   }
+  ],
+  "Continuity": [
+   {
+    "score": 7.5,
+    "reasons": "Follows from his call. His figure was for the march and her answer for the vigil; corrected."
+   }
+  ],
+  "Fits the board": [
+   {
+    "score": 7.5,
+    "reasons": "One step back without letting go. It's Bourn who pushes him, and she isn't on the piece that chases."
+   }
+  ],
+  "Fits the dice": [
+   {
+    "score": 7.5,
+    "reasons": "All read at about the right size. Skill and notice land on nearly the same moment."
+   }
+  ]
+ },
+ "12": {
+  "Theme": [
+   {
+    "score": 7.5,
+    "reasons": "Real care against care that takes people's choice away. Why he wants them gone, which is Kain, isn't said here."
+   }
+  ],
+  "Originality": [
+   {
+    "score": 7.0,
+    "reasons": "The danger comes out of pity. A powerful man at a dark window is familiar, and the thought repeats move 5."
+   }
+  ],
+  "Character consistency": [
+   {
+    "score": 7.5,
+    "reasons": "Implies, and never writes it down. Two polite calls are thin cause for a man of conviction to let go."
+   }
+  ],
+  "Continuity": [
+   {
+    "score": 7.5,
+    "reasons": "The chain holds. Wanting CADENS closed starts in Book 2, and his guards were missing; both corrected. Where headquarters stands is new; softened."
+   }
+  ],
+  "Fits the board": [
+   {
+    "score": 7.5,
+    "reasons": "He settles out of reach. Nobody pushes him in this half."
+   }
+  ],
+  "Fits the dice": [
+   {
+    "score": 6.5,
+    "reasons": "High cost is paid with a deadline he'd already let go. Skill rests on an older call."
+   }
+  ]
+ },
+ "16": {
+  "Theme": [
+   {
+    "score": 8.0,
+    "reasons": "She asks what a mother's love is, gets the answer, and takes the wrong half of it. The link to Ahdia is only in the plan."
+   }
+  ],
+  "Originality": [
+   {
+    "score": 6.5,
+    "reasons": "A dead phone ringing for a child is known from The Black Phone. Her answer about standing farther away is new."
+   }
+  ],
+  "Character consistency": [
+   {
+    "score": 7.5,
+    "reasons": "The flat voice from Book 1, and she reacts. She's confirming an old belief, and that was overstated; corrected."
+   }
+  ],
+  "Continuity": [
+   {
+    "score": 7.5,
+    "reasons": "Fits the street and the evening. Whether she knows Diana is here isn't on record; taken out."
+   }
+  ],
+  "Fits the board": [
+   {
+    "score": 7.0,
+    "reasons": "A first small appearance, and nothing touched. She ends with a belief more than a better place."
+   }
+  ],
+  "Fits the dice": [
+   {
+    "score": 7.0,
+    "reasons": "Insight and timing fit. Skill's aim wasn't in her want; corrected."
    }
   ]
  }

@@ -1,41 +1,34 @@
-# Book 3, actual run. Move 6, villains: 6... Bb6 (Eidolon, with the Secretary of Defense)
+# Book 3, actual run. Move 6, villains: 6... Bb6 (the Secretary of Defense; Eidolon shares the piece and isn't in the book yet)
 
-File numbers count halves. Earlier: `QC_RUN1_MOVE_10.md` is move 5, villains (Eidolon at the club door); `QC_RUN1_MOVE_11.md` is move 6, squad (Leah alone in the Beetle). This is a rewrite. The first version is out.
+File numbers count halves. Earlier: `QC_RUN1_MOVE_10.md` is move 5, villains (Bourn rings him back); `QC_RUN1_MOVE_11.md` is move 6, squad (Leah alone in the Beetle).
 
 ## The board
-Black's f8 bishop, chased a second time, steps back from a5 to b6 and settles. Their best move. Nothing is touched or taken. Leads to: it sits on b6 for nine moves and is taken there at 15. Eidolon acts; the Secretary shares the piece.
+Black's f8 bishop, chased a second time, steps back from a5 to b6 and settles. Their best move. Nothing is touched or taken. Leads to: it sits on b6 for nine moves and is taken there at 15. The Secretary acts.
 
-## The dice (every result is read)
-Regard for the Secretary very low (-9). Cost high (+5). Notice low (-5). Insight low (-4). Luck low (-4). Skill a little high (+3, from his power). Nerve a little high (+3). Charisma a little low (-1). Trust in the Secretary a little high (+1). Timing even. Changes: Eidolon's power drops 2; his regard for the Secretary drops 2.
+## The dice (every result that's his is read)
+Cost high (+5). Notice low (-5). Insight low (-4). Luck low (-4). Skill a little high (+3). Nerve a little high (+3). Charisma a little low (-1). Timing even. The dice between Eidolon and him, and the changes to Eidolon's numbers that came with them, aren't read, because Eidolon is gone until Kain brings him back.
 
 ## The story reading
-- **Want:** Eidolon wants somebody down on the floor and hurting. Two tastes at the club door weren't enough. He comes for Leah because Tess had work to shut him out with, and Leah's fear is raw and right at the surface.
-- **Where and when:** the rink where the Caledonia Roller Derby team practices, a night or two after the club door. It's days after Leah's evening in the Beetle. It's bright, loud and full of people.
+- **Want:** the Secretary wants to stop losing to Bourn, and to wait out his last weeks where nobody can push him.
+- **Where and when:** his oversight office inside police headquarters in Caledonia, after hours, a few nights after Bourn's call. He's in town for golf.
 - **Does:**
-  1. The view comes across the rink floor among the wheels. Each skater stiffens as it goes by, and doesn't know why.
-  2. Leah can't skate on that knee. She's in shoes, walking the others through a drill. The pack closes round her, and he takes her. Her fear is being held down with nobody coming. She drops. Her knee hurts the way it did the day it was wrecked, and her ribs hurt as if somebody were standing on them. She can't get a breath.
-  3. A teammate reaches down for her, and he takes her too. Her fear is that she's the one who has just wrecked Leah's knee again. The hand she's reaching with hurts as if a door had been slammed on it, and the nearer it gets to Leah the worse it is. She pulls it back. So now nobody is coming.
-  4. It goes on far too long. One song ends, and another plays all the way through. The teammate stands over her with the hand held against her own chest. The rest stay where they are, waiting for the one who's nearest.
-  5. He stays on Leah and puts in everything he has. It hurts more than the day it happened, and she still doesn't break. Nobody coming is a thing she has already done. She gets up in stages, alone, on that knee, with nobody helping. He's empty, and both holds drop. Her ribs stop hurting. The knee goes back to its ordinary ache. The teammate's hand stops too.
-  6. The teammate opens and shuts the hand. There's nothing wrong with it, and she still can't touch Leah. She pushes Leah's bag across the floor to her with a skate. He sinks in under the benches, and he fills the whole length of them. The others sit down on the floor to unlace.
-- **Skill, a little high:** two people hurting at once, and one's pain keeps help from the other.
-- **Nerve, a little high:** he won't let go when it stops paying.
-- **Insight, low:** he thinks pain and being left alone will finish her.
-- **Luck, low:** he has picked somebody who has been hurt and left before.
-- **Cost, high, and his power drops 2:** he's emptied. He puts in more than he gets, because Leah won't break and he won't stop.
-- **Charisma, a little low:** the rest are only uneasy. He gets nothing from them.
-- **Notice, low:** they see Leah having a bad turn.
-- **Timing, even:** he gets there as the pack closes.
-- **Regard for the Secretary, very low, and dropping 2:** he doesn't know the man exists. Somebody who shows that little fear isn't worth crossing a street for, and least of all when he's starving.
-- **Trust in the Secretary, a little high:** that kind stays where he's put.
-- **What the reader sees:** wheels, a woman down, a hand pulled back as if it had been hit, a song too many, the bag sliding over, and a row of benches nobody sits on.
-- **What stands at the end:** he lost the kill and he's starving. He's weaker than he was at the club door, and there's more of him to fill. What he had there wouldn't be a mouthful now. Leah walks out on her own. His push is gone from the teammate, but she did leave Leah lying there, so that fear is true now. He waits under the benches. Nobody gets at him because nobody knows to look, and the two drones that could have seen him, Tess's and Ryu's, are burned out. The spare is on the island.
-- **Who knows what:** Leah takes it for the arena, and the pain for the knee. It's the same fear she had in the Beetle with nobody behind it, only worse. The teammate thinks she jammed her hand and didn't notice when. Nobody suspects him. He learns no name and no secret.
-- **Rests on:** Leah on that team, in Book 1; the roundup, the call nobody answered, the knee, and the drones burning out, in Book 2; move 6, squad.
-- **Present:** the team.
-- **Invented for this half:** the practice, the teammate and what she's afraid of, the songs, the bag, the benches, and the others sitting on the floor.
+  1. His guard on the door lets him in and doesn't say anything. Only the lieutenant is still at his desk.
+  2. He takes an empty desk by the window and phones his aide in Washington. If Bourn rings the direct line, let it ring. The aide asks for how long. Until he says.
+  3. He hangs up and stays where he is, in the dark, in his overcoat.
+  4. Down the street, a few blocks off, a few people are minding candles and Isaiah Bennett's photograph on the courthouse steps. He watches them for a long time. He thinks they look cold.
+- **Cost, high:** he has wanted her agency closed since before Geneva died. The direct line is the one thing he has that nobody else does, and he's letting it ring.
+- **Notice, low:** nobody upstairs knows he's in the building.
+- **Insight, low:** they chose to be there. He sees people nobody has sent home.
+- **Luck, low:** the heat is off for the night.
+- **Skill, a little high:** he never put the threat in writing, so there's nothing to take back.
+- **Nerve, a little high:** he sits in Whitford's own building and doesn't tell him.
+- **Charisma, a little low:** the lieutenant nods, and goes back to work.
+- **Timing, even:** nothing hurries him.
+- **What the reader sees:** a man makes a short call, then sits by a dark window in his coat, looking at candles.
+- **What stands at the end:** CADENS is left alone. He's behind his own guards, facing the steps, and he has no plan.
+- **Who knows what:** the aide knows not to put Bourn through, and not why. The guard and the lieutenant know he came. The lieutenant still hasn't been given a name. Bourn, Whitford and Kain know nothing. He learns nothing about the squad.
+- **Rests on:** both calls with Bourn; the office, its guards and the aide at move 2, villains; the lieutenant at move 3, villains; the vigil in Book 2, and what Bourn told him about the steps; golf at Montclair.
+- **Present:** the lieutenant, a guard, and the aide on the phone. The people with the candles are strangers to him.
+- **Invented for this half:** the visit, the order to the aide, the heat, the people with the candles, and being able to see the courthouse steps from headquarters.
 
-**Corrected after rating (fact only):** the line on the drones, which forgot the spare.
-
-**Revised after rating:** pain is in it now, on the author's word that his body burned and he wants pain as well as fear. What happens is the same.
-His size isn't his power number. He grows because the author has him growing; the dice didn't roll it.
+**Corrected after rating (facts only):** his own guards are there; when he began to want CADENS closed; the direct line; the steps are a few blocks off and not across from headquarters.
