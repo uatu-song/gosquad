@@ -2255,7 +2255,7 @@
     ]
    ],
    [
-    "The Secretary lets off the extinguisher into the smoke. It flinches, and comes down on the concrete as black water. The water runs to Reed. They hold a glass bottle in the way until the floor is dry.",
+    "The Secretary lets off the extinguisher into the smoke. It flinches, and comes down on the concrete as black water. The water runs to Reed. They hold the open valve of a steel gas canister down in it, and it goes up in, hissing, until the floor is dry.",
     "Joe: \"Secdef does the thing that worked in book 2, the liquid thing. They extract eidolon that way, bottled in liquid form\". Luck high: the one man who could stop it is in the room.",
     [
      "Kain",
@@ -2273,7 +2273,7 @@
     ]
    ],
    [
-    "The Secretary doesn't ask if he can take it. Kain looks at the bottle, and at the burned room he'd have to keep it in. He turns his ring half a turn. \"Go ahead,\" he says, pleasantly. When the Secretary reaches for the empty extinguisher, Kain's hand is already on it. \"Leave that.\"",
+    "The Secretary doesn't ask if he can take it. Kain looks at the canister, and at the burned room he'd have to keep it in. He turns his ring half a turn. \"Go ahead,\" he says, pleasantly. When the Secretary reaches for the empty extinguisher, Kain's hand is already on it. \"Leave that.\"",
     "Joe: \"This gives SecDef an edge over Kain but Kain only bears it to bide his time.\" Charisma high: he's so pleasant about it that the Secretary thinks he doesn't mind much. Trust in Bellatrix high: he's sure the thing is worth waiting for.",
     [
      "Kain",
@@ -2283,8 +2283,8 @@
     ]
    ],
    [
-    "The bottle is the size of a wine bottle, and Reed needs both arms. In the car the road is flat, and the water stands higher on the side by his bad hand. The Secretary asks Reed if he could march on a foot that felt like that. No, Reed says. They stop at a gate with no sign on it, and somebody takes it inside. Reed unwraps his hand. There isn't a mark on it. It's still burning.",
-    "Joe: \"take it with them to secret government science facility.\" \"The fear centers of the brain can now also impact the pain centers.\" Cost a little low: an aide's hand, and the bottle, for now.",
+    "The canister's the size you'd put on a camping stove, and Reed needs both arms. There's a gauge on the valve. In the car the needle climbs whenever his bad hand's on it. The Secretary asks Reed if he could march on a foot that felt like that. No, Reed says. They stop at a gate with no sign on it, and somebody takes it inside. Reed unwraps his hand. There isn't a mark on it. It's still burning.",
+    "Joe: \"take it with them to secret government science facility.\" \"The fear centers of the brain can now also impact the pain centers.\" Cost a little low: an aide's hand, and the canister, for now.",
     [
      "Secretary of Defense",
      "Reed"
@@ -2987,7 +2987,7 @@
   "fixed": "Ahdia, Tess and Leta's piece takes the piece the Secretary and Eidolon share. It's the best move there is, the squad's best single gain so far, and the first thing bigger than a pawn they've taken from that side. A taking move.",
   "beat": [
    [
-    "That night, still at the church. A polite man in a plain coat walks out to the middle of the street with a steel bottle. It has a tap, and a slot down the side. The black water in it leans toward the crowd. He opens the tap and starts counting to sixty. Everybody near him takes hold of the place that was already sore, and then they start to run.",
+    "That night, still at the church. A polite man in a plain coat walks out to the middle of the street with a steel gas canister. The closer he gets to the crowd, the higher the needle goes on the gauge. He opens the valve and starts counting to sixty. What comes out is black, and thin as smoke, and it goes along the ground. Everybody near him takes hold of the place that was already sore, and then they start to run.",
     "Joe: \"okay so I assume it's the same location\" and \"whatever he was using to shackle eidolon\".",
     [
      "Ahdia",
@@ -3014,7 +3014,7 @@
     ]
    ],
    [
-    "Ahdia puts her hand on the handle, next to the man's. It hurts, and she stays. \"What happens at sixty?\" He doesn't know. \"Then give it to me.\" He lets go. She turns the tap the wrong way, and it opens all the way. When she's got it back there's nothing in the slot. \"It's empty. It's done.\"",
+    "Ahdia puts her hand on the handle, next to the man's. It hurts, and she stays. \"What happens at sixty?\" He doesn't know. \"Then give it to me.\" He lets go. She turns the valve the wrong way, and it opens all the way. When she's got it back the needle's lying on zero. \"It's empty. It's done.\"",
     "Charisma a little high. Skill a little low. Trust in what's in it a little high: it stops hurting, so she believes it's gone.",
     [
      "Ahdia",
@@ -3023,7 +3023,7 @@
     ]
    ],
    [
-    "\"I don't do 'stay there,'\" says Leta, and puts the key in her pocket. Tess covers the thing with her hoodie. She's looking at people's shoes, and they're wet. \"Where'd it go?\" Once Leta's over with Korede: \"That was like the march. I'm not sure. I'm telling you anyway.\" \"It stopped,\" says Ahdia. \"I felt it stop.\"",
+    "\"I don't do 'stay there,'\" says Leta, and puts the key in her pocket. Tess covers the thing with her hoodie. There's the last of something black round people's shoes, and then she can't see it. \"Where'd it go?\" Once Leta's over with Korede: \"That was like the march. I'm not sure. I'm telling you anyway.\" \"It stopped,\" says Ahdia. \"I felt it stop.\"",
     "All three gain morale. Insight a little low: Ahdia doesn't take it up.",
     [
      "Ahdia",
@@ -3038,14 +3038,14 @@
     ]
    ],
    [
-    "It's late when the street lets go. The black water has been lying low among their feet all this time. When they leave, it leaves with them. A man who was only ever frightened is limping, and can't say when he hurt his leg.",
+    "It's late when the street lets go. It's been lying low among their feet all this time, too thin to see. When they leave, it leaves with them. A man who was only ever frightened is limping, and can't say when he hurt his leg.",
     "Joe, asked if Eidolon is loose from this move on: \"why not\".",
     [
      "Eidolon"
     ]
    ]
   ],
-  "rests_on": "The bottle, and the water that leans. The fence and its polite guards. The street filling up after the church came down. The march.",
+  "rests_on": "The canister, and the needle. The fence and its polite guards. The street filling up after the church came down. The march.",
   "rests_why": "Moves 9 and 10, villains; move 14, squad; Book 2.",
   "honors_to": "He's loose, and he's gone home with them. The piece that did it has nothing covering it.",
   "honors_to_why": "The board: it's taken straight back, next half.",
@@ -3511,7 +3511,7 @@
     ]
    ]
   ],
-  "rests_on": "The bottle. The man who went home limping. \"Say it out loud.\" \"No. Climb.\" Ruth and Eidolon in the lab.",
+  "rests_on": "The canister. The man who went home limping. \"Say it out loud.\" \"No. Climb.\" Ruth and Eidolon in the lab.",
   "rests_why": "Moves 15, 16 and 17; Book 2.",
   "honors_to": "Ahdia's hand is up, and nobody can see to tell her no.",
   "honors_to_why": "The board: two of the villains' pieces are on them, and it's their move.",

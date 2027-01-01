@@ -1,6 +1,6 @@
 # Book 3, actual run. Move 17, villains: 17... Ng4+ (Bellatrix and Eidolon, at the squad on the river bank)
 
-File numbers count halves. Earlier: `QC_RUN1_MOVE_33.md` is move 17, squad (off the bridge, minutes before); `QC_RUN1_MOVE_29.md` is move 15, squad (the bottle); `QC_RUN1_MOVE_31.md` is the docks, where she looked for Ahdia.
+File numbers count halves. Earlier: `QC_RUN1_MOVE_33.md` is move 17, squad (off the bridge, minutes before); `QC_RUN1_MOVE_29.md` is move 15, squad (the canister); `QC_RUN1_MOVE_31.md` is the docks, where she looked for Ahdia.
 
 **When:** the same night, minutes later. The far bank, under the bridge.
 
@@ -48,9 +48,9 @@ Nothing set for this half. On Eidolon: "the scariest thing in the series"; "supp
 
 - **The board in the story:** they stepped out of Whitford's way and into this. He's still on the bridge above them, and he's turning his cars round. Now there's trouble from two sides.
 - **What the reader sees:** they do exactly what Ruth asked. They say it out loud, every one of them, and it's the sound of everybody being hurt at once.
-- **On Ahdia, without anybody saying it:** she opened the tap. It's been in those houses for two nights. She worried about a general's dinner.
+- **On Ahdia, without anybody saying it:** she opened the valve. It's been in those houses for two nights. She worried about a general's dinner.
 - **Who knows what:** the squad know it's Eidolon, and that he's loose, and that he hurts people now. Ahdia knows she let him out, and has said so. She hasn't said what's under the rib. She's only ever heard what he is from the others. Nobody knows about Bellatrix. Eidolon knows which of them she wants. Tess has said "I let go of her," and nobody's asked. Whitford's up on the bridge with an empty van, and can't see any of this. Bellatrix was Geneva, and Ahdia's mother before that. Nobody on the bank knows either, and she doesn't say so. Nothing about who they are goes anywhere.
-- **Rests on:** the bottle and the man who went home limping, at move 15, squad; "If something old starts hurting, say it out loud. Don't be brave at me," at move 16; "No. Climb."; Leah's knee and her being tied up, Book 2; Victor's arm, and her fist in his collar, Book 1; Geneva at the convention, Book 2; Leta's sleeve, at move 15, villains; Ruth and Eidolon in the lab, Book 2; Firas's hands, Book 1; the dogs, when she tore Eidolon out.
+- **Rests on:** the canister and the man who went home limping, at move 15, squad; "If something old starts hurting, say it out loud. Don't be brave at me," at move 16; "No. Climb."; Leah's knee and her being tied up, Book 2; Victor's arm, and her fist in his collar, Book 1; Geneva at the convention, Book 2; Leta's sleeve, at move 15, villains; Ruth and Eidolon in the lab, Book 2; Firas's hands, Book 1; the dogs, when she tore Eidolon out.
 - **Leads to:** they have to get out of it, and it's their move. Ahdia's hand is up, and nobody can see to tell her no.
 - **Takes away:** he's had all six of them.
 - **What it does to the six of them:** none of them has a change in the numbers, so none of it lasts. How bad it is tonight comes from the board and from the author's words on Eidolon. Bellatrix's own rolls are mostly low.
@@ -59,3 +59,5 @@ Nothing set for this half. On Eidolon: "the scariest thing in the series"; "supp
 - **Held back:** what Ruth said to him in the lab. The author has saved it for the prose, so it isn't quoted here.
 
 **Corrected once after rating:** what's behind Ahdia's rib; she says she let it out; the dogs, and Bellatrix not understanding them or Ben's grief; the chief's headlights; Tess at the march. The rest is notes.
+
+**Changed at the author's word (B-0928):** the bottle is a gas canister.

@@ -21,7 +21,7 @@ Nothing set for this half. "Serviceable for now is good and we'll tweak retroact
 **How it lands**
   1. Past midnight. Most of them have gone home. A few dozen won't. A police car turns into the end of the street and stops. Whitford's in the back of it. Last night he had the men to finish this march, and he called them off. They've left the side street open. "Short," he says.
   2. Tess has just come back, from seeing Korede home. She sits down in the bricks between Leta and Ahdia, and gets hold of Leta's sleeve.
-  3. The sound cannon. Everybody in the street goes down with their hands over their ears. Ahdia goes down curled round the bottle, on the bad rib. Nobody's trampled. There aren't enough people left for that.
+  3. The sound cannon. Everybody in the street goes down with their hands over their ears. Ahdia goes down curled round the canister, on the bad rib. Nobody's trampled. There aren't enough people left for that.
   4. He's out of the car and walking before he sees who's sitting there.
   5. Tess sees who's coming, and she lets go of Leta's sleeve. She sits there like somebody who happens to be next to her. Leta feels it. She doesn't look round, so he won't either.
   6. He holds out his hand for the bullhorn. "You stopped a stampede tonight. Stop this. Next time it won't be my people who come."
@@ -40,7 +40,7 @@ Nothing set for this half. "Serviceable for now is good and we'll tweak retroact
 - **Notice, high:** his officers see all of it, and so does his daughter.
 - **Timing, low:** ten minutes earlier and she wouldn't have been in it.
 - **Nerve, a little low:** "Keep your blinds shut" is as near as he gets to telling her somebody shot at her. And he can't say the name, even alone in the car.
-- **Insight, a little low:** he takes the man with the bottle for Kain's. Nobody has told him it was one of the guards from the fence. He thinks Tess is looking at him because she wants to.
+- **Insight, a little low:** he takes the man with the canister for Kain's. Nobody has told him it was one of the guards from the fence. He thinks Tess is looking at him because she wants to.
 - **Charisma, a little high:** he talks to them low, and nobody throws anything.
 - **Cost, a little low:** no arrests. Tess saw who gave the order.
 - **Regard for Tess, a little low:** he's just had her knocked down, and what he says is "I called you."
@@ -52,11 +52,13 @@ Nothing set for this half. "Serviceable for now is good and we'll tweak retroact
 
 - **The board in the story:** they came out to take something, and it left them where he could reach them. It's the first time this piece has moved.
 - **What the reader sees:** he believes he's saved their lives, and he may have. He's done it with the thing that hurt them the last time.
-- **Who knows what:** Whitford thinks Kain will have these people killed, and he says it so it sounds like a threat. Leta takes it as one. Nobody told him to come, and he hasn't told Kain. Tess thinks the blinds mean he's had somebody watching the apartment, and that he's seen her and Leta. She's frightened, and she's got the reason wrong. She still doesn't know anybody shot at her window. He still doesn't know about her and Leta. The two cars that watched the church come down have been there since, and that's how he knows about the man with the bottle and the stampede. He didn't ask what Ahdia was holding. He knows nothing about who the squad are. Leta heard "I called you," and doesn't ask.
+- **Who knows what:** Whitford thinks Kain will have these people killed, and he says it so it sounds like a threat. Leta takes it as one. Nobody told him to come, and he hasn't told Kain. Tess thinks the blinds mean he's had somebody watching the apartment, and that he's seen her and Leta. She's frightened, and she's got the reason wrong. She still doesn't know anybody shot at her window. He still doesn't know about her and Leta. The two cars that watched the church come down have been there since, and that's how he knows about the man with the canister and the stampede. He didn't ask what Ahdia was holding. He knows nothing about who the squad are. Leta heard "I called you," and doesn't ask.
 - **Rests on:** Isaiah Bennett, and Webb back at work; the sound cannon at the demonstration in Book 2; Kain wanting the marchers dead, which was too far for Whitford; the march he let stand, and "I'll be outside, sir," at move 12, villains; the casing and the shot at move 11; her father's calls since move 1; the key and the bricks at move 14.
-- **Leads to:** Leta has no march, and nothing left to hold but a key. Ahdia and Tess still have the bottle, and it's empty. Tess has told her it was like the march, and Ahdia doesn't agree. Whitford has moved now, and there's no moving back.
+- **Leads to:** Leta has no march, and nothing left to hold but a key. Ahdia and Tess still have the canister, and it's empty. Tess has told her it was like the march, and Ahdia doesn't agree. Whitford has moved now, and there's no moving back.
 - **Takes away:** Whitford gets to speak to his daughter, for the first time since the ball.
 - **Invented for this half:** all of it.
 - **Picked, not settled by the author:** everything here is the four stewards' choice. The ones that matter later: that the march ends tonight; that Tess is under it this time when her father gives the order; that he tells her to keep her blinds shut, and she misreads it; that Tess lets go of Leta in front of him; that Whitford won't say Isaiah Bennett's name.
 
 **Corrected once after rating (facts, and two reasons put on the page):** how long he's let the march stand; how he knows what happened; Leta being relieved when they go; Ahdia having had somebody to ask last time. What happens is the same.
+
+**Changed at the author's word (B-0928):** the bottle is a gas canister.
