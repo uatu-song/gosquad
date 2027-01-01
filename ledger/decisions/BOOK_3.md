@@ -1217,3 +1217,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked whether having Eidolon revived is what Kain does at move 10, villains (10...Bg4, Kain's first move in the book): sure. So move 10, villains is Kain getting his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to; what revives is something else, something worse, and he doesn't control it (B-0865).
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-EIDOLON; amends B-0866
+
+## 2026-12-31: Ben's Barrett line is a character line (B-0868)
+
+**Joe, verbatim:** "It's a character line. It's not supposed to foreshadow anything"
+
+**Ruled:** Ben's Barrett line to Ruth after the penthouse meeting is a character line. It is not supposed to foreshadow anything, and is not an open thread to be picked up.
+
+**Filed:** ARCS:CHR-BEN; amends B-0820
