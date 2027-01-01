@@ -548,3 +548,4 @@ chiefmic|250|The microphone Whitford gets two words into||
 kainring|340|Kain's ring, rapped for Eidolon||
 webbcell|330|Webb's phone||
 wristhairtie|340|The hair tie on Tess's wrist, not hers||
+hospmics|250|The microphones in front of the hospital||

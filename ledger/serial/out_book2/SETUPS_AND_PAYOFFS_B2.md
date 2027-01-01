@@ -220,7 +220,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 
 | Setup | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|
-| 710-P178 Beating Webb spoils the one thing the squad won | nothing planted yet | **ruling B-0960** "stalking Webb and beating him with her bare hands" [Book 3] | **ruling B-0962** "Tess has spoiled the one thing the squad won" [Book 3] | Move 22, villains; no beats yet. The players' pick, and Joe said yes to it. Whitford says an officer fired, and it was Webb, an hour after the picture of Webb's face is out. |
+| 710-P178 Beating Webb spoils the one thing the squad won | nothing planted yet | **ruling B-0960** "stalking Webb and beating him with her bare hands" [Book 3] | **ruling B-0962** "Tess has spoiled the one thing the squad won" [Book 3] | Move 22, villains; written, cleared and not ratified. The players' pick, and Joe said yes to it. Whitford says an officer fired, and it was Webb, an hour after the picture of Webb's face is out. |
 
 ### Pays off in a first-draft beat that was only holding a place (4)
 

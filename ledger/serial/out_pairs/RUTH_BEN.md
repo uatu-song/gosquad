@@ -129,6 +129,7 @@ On record between the two themselves: 7 lines from Book 1's pages, 3 from Joe's 
 - (not ratified) RUN move 21, squad, sentence 6: Ruth Carter doesn't look to see who's got it
 - (not ratified) RUN move 21, squad, sentence 8: Ben Bukowski straps her arm across her with his belt
 - (not ratified) RUN move 21, squad, sentence 8: Ruth Carter "Thank you for that."
+- (not ratified) RUN move 22, villains, sentence 14: Ben Bukowski "She went for Webb. I was there. I watched."
 
 ## The old 19-chapter Book 2 draft, since set aside
 

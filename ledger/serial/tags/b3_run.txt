@@ -1274,3 +1274,47 @@ cleared 43 | T5.2950.020 | not seen by Joe yet, and not ratified. What Joe ruled
 43.10 webbcell setup | the line's open, and somebody's going to come | webb
 43.10 tess body | she can't shut her hands | webb
 43.10 wristhairtie on | on her wrist and not hers; she gets her sleeve down over it with her teeth. Whose it is isn't said | tess
+cleared 44 | T5.2950.030 | not seen by Joe yet, and not ratified. What Joe ruled: yes to the ending (B-0962): the same night Webb is found, Whitford, alone, without Kain, says an officer fired and it was Webb, an hour after the picture of Webb's face, and Kain holds it up, "Look what they do." The players' picks: the hospital and the microphones, Whitford saying he put Webb in the line and let people be told nobody fired, his having another name and not saying it, Ben telling Ruth he watched, Tess saying she knew, the Secretary remembering the lieutenant, and all the other lines; from about two in the morning until it's nearly light
+44.1 webbpicture on | blown up on a board, an hour before the chief speaks | webb
+44.1 kain act | "He did his duty, and this is his face now. Look what they do." | squad
+44.1 webbspoils on | the picture is out first | tess
+44.2 kain act | "Tonight they told me to get out from in front of him. Well, here I am." | webb
+44.2 kain fact | has no answer to "Told you where?" | triomftanks
+44.3 kain act | "Find out who took those men off his door." It was him | reed
+44.3 reed act | was standing next to him when he did it, and writes it down | kainsmen3
+44.4 ruth know | reads the picture: one person, bare hands, and then it stops all at once | webbpicture
+44.4 ruth act | "He's alive." | webb
+44.4 ruth act | tears up a pillowcase for her | tess
+44.4 victor act | takes the other end of it | ruth
+44.5 candlebox on | on the kitchen table | korede
+44.5 korede feel | thinks of Tess first, and hopes it isn't; it doesn't make him feel any better | tess
+44.6 webb body | not awake; one hand on top of the blanket with not a mark on it | whitford
+44.6 linelist on | he writes his own name at the bottom | whitford
+44.6 whitford act | leaves Kain's two men at the door and goes out by himself | kainsmen3
+44.7 hospmics on | the same ones Kain used | whitford
+44.7 whitford act | "An officer of mine fired twice in that hall. It was Webb. Leta Owolowo's dead." | webb
+44.7 whitford act | "I put him in that line. And I let you be told that nobody fired." | webb
+44.7 whitford pay | an officer fired, and it was Webb (B-0962); what the squad asked for on the bridge (move 21, squad) | squadmessage
+44.7 webbpicture on | leaning on the wall beside him | whitford
+44.8 whitford setup | there's another name; he shakes his head. Whether he ever says Isaiah Bennett's name, and when, is open | isaiah
+44.9 victor act | plays it again, and waits at the end in case | whitford
+44.9 leah fact | the second shot hit her, and nobody in public knows | webbgun
+44.10 secdef act | "Where's the lieutenant?" | lieutenant
+44.10 lieutenant on | nobody's guarding him; the Secretary took the guards off himself | secdef
+44.10 secdef bond | John's always rung first, and this time he didn't | whitford
+44.10 lieutenant setup | there's a lieutenant nobody's watching; no payoff yet | secdef
+44.11 korede act | plays back the part with her name in it | leta
+44.11 korede act | stands the phone up against the box and plays it again | candlebox
+44.12 upstairsroom on | the two of them, a radio and a bucket of ice | tess
+44.12 ben act | holds her hands in a bucket of ice | tess
+44.12 tess act | "I knew he was going to." | whitford
+44.12 ben know | she knew her father was going to say it; he doesn't ask how | tess
+44.13 korede act | "Tell me when you're home." | tess
+44.13 leta on | it's what she used to ask everybody | korede
+44.14 ben act | "She went for Webb. I was there. I watched." | ruth
+44.14 ruth know | Tess went for Webb, and Ben stood and watched | webbambush
+44.14 ruth act | gets down by the bucket: "Give me the left one." | tess
+44.15 whitford act | lets it ring | kain
+44.15 bridge on | he's walking home over it | whitford
+44.16 kain act | "Just drive." | triomfhq
+44.16 kain feel | can't think of anywhere to go | triomfhq

@@ -2193,5 +2193,88 @@ Story time T5.2950.020 (provisional, not on the timeline). Cleared: not seen by 
 | 100-19.3.p22.230.002 | Tess Whitford | Body | she can't shut her hands | 100-P8 Officer Webb |
 | 340-P21.3.p22.100.001 | The hair tie on Tess's wrist, not hers | On the page | on her wrist and not hers; she gets her sleeve down over it with her teeth. Whose it is isn't said | 100-19 Tess Whitford |
 
+## Move 22, villains: cleared, not ratified
+
+Story time T5.2950.030 (provisional, not on the timeline). Cleared: not seen by Joe yet, and not ratified. What Joe ruled: yes to the ending (B-0962): the same night Webb is found, Whitford, alone, without Kain, says an officer fired and it was Webb, an hour after the picture of Webb's face, and Kain holds it up, "Look what they do." The players' picks: the hospital and the microphones, Whitford saying he put Webb in the line and let people be told nobody fired, his having another name and not saying it, Ben telling Ruth he watched, Tess saying she knew, the Secretary remembering the lieutenant, and all the other lines; from about two in the morning until it's nearly light.
+
+1. About two in the morning, in front of the hospital. Kain's got a picture of Webb's face, blown up, on a board. "He did his duty, and this is his face now. Look what they do."
+   Known by: Kain, Whitford, Ruth, Ahdia, Victor, Ben, Tess, Korede, Secretary of Defense.
+2. "Tonight they told me to get out from in front of him. Well, here I am." "Told you where?" somebody calls out. He puts the picture up higher.
+   Known by: Kain.
+3. "Find out who took those men off his door," he tells Reed. Reed was standing next to him when he did it. Reed writes it down.
+   Known by: Kain.
+4. Ruth reads the picture. One person, with bare hands, and then it stops all at once. "He's alive." She starts tearing up a pillowcase. "Who's that for?" "Tess." Victor takes the other end and holds it tight.
+   Known by: Ruth, Ahdia, Victor.
+5. Korede's at the kitchen table, with the box from the fence. He thinks of Tess first, and hopes it isn't. It doesn't make him feel any better.
+   Known by: Korede.
+6. Whitford looks in at Webb. There's one hand on top of the blanket, and there's not a mark on it. He gets the list out, and writes his own name at the bottom. He leaves Kain's two men at the door, and goes out by himself.
+   Known by: Whitford.
+7. About three, at the same microphones. "An officer of mine fired twice in that hall. It was Webb. Leta Owolowo's dead. I put him in that line. And I let you be told that nobody fired." The picture's leaning on the wall beside him.
+   Known by: Kain, Whitford, Ruth, Ahdia, Victor, Ben, Tess, Korede, Secretary of Defense.
+8. "Anything else, Chief?" There's another name. He has it, and he shakes his head. He walks off down the ramp.
+   Known by: Whitford.
+9. Victor's got the phone against his knee. "Twice," says the chief, and then there's one name. Victor plays it again, and waits a bit at the end, in case.
+   Known by: Victor.
+10. The Secretary's up, in his overcoat. John's always rung first. "Where's the lieutenant?" he says, into the phone.
+   Known by: Secretary of Defense.
+11. Korede plays back the part with her name in it. Then he stands the phone up against the box, and plays it again.
+   Known by: Korede.
+12. The room over the Academy office. Ben's holding Tess's hands in a bucket of ice, and there's a radio. "I knew he was going to," says Tess. Ben doesn't ask her how.
+   Known by: Ben, Tess.
+13. Her phone lights up. It's from Korede. "Tell me when you're home."
+   Known by: Korede, Tess, Ben.
+14. Ruth comes up the stairs with her bag. "She went for Webb," says Ben. "I was there. I watched." She gets down by the bucket. "Give me the left one."
+   Known by: Ben, Ruth, Tess.
+15. Whitford's walking home over the bridge, and his phone's ringing. It's Kain. He lets it ring.
+   Known by: Whitford.
+16. In the back of a car Kain can't think of anywhere to go. "Just drive."
+   Known by: Kain.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 330-P40.3.p22.100.001 | The picture of Webb's face after Tess beats him | On the page | blown up on a board, an hour before the chief speaks | 100-P8 Officer Webb |
+| 100-23.3.p22.600.033 | Harding Kain | Acts | "He did his duty, and this is his face now. Look what they do." | 510-1 The Go Squad |
+| 710-P178.3.p22.100.001 | Beating Webb spoils the one thing the squad won | On the page | the picture is out first | 100-19 Tess Whitford |
+| 100-23.3.p22.600.034 | Harding Kain | Acts | "Tonight they told me to get out from in front of him. Well, here I am." | 100-P8 Officer Webb |
+| 100-23.3.p22.200.004 | Harding Kain | Fact | has no answer to "Told you where?" | 250-P24 Kain's tanks under TRIOMF |
+| 100-23.3.p22.600.035 | Harding Kain | Acts | "Find out who took those men off his door." It was him | 100-73 Reed, Kain's aide |
+| 100-73.3.p22.600.004 | Reed, Kain's aide | Acts | was standing next to him when he did it, and writes it down | 190-P43 The two men Kain puts outside Webb's door |
+| 100-2.3.p22.620.083 | Ruth Carter | Knows | reads the picture: one person, bare hands, and then it stops all at once | 330-P40 The picture of Webb's face after Tess beats him |
+| 100-2.3.p22.600.045 | Ruth Carter | Acts | "He's alive." | 100-P8 Officer Webb |
+| 100-2.3.p22.600.046 | Ruth Carter | Acts | tears up a pillowcase for her | 100-19 Tess Whitford |
+| 100-20.3.p22.600.032 | Victor Hernandez | Acts | takes the other end of it | 100-2 Ruth Carter |
+| 330-P21.3.p22.100.002 | The box of candles and Isaiah's photograph | On the page | on the kitchen table | 100-P1 Korede Owolowo |
+| 100-P1.3.p22.240.002 | Korede Owolowo | Mind | thinks of Tess first, and hopes it isn't; it doesn't make him feel any better | 100-19 Tess Whitford |
+| 100-P8.3.p22.230.002 | Officer Webb | Body | not awake; one hand on top of the blanket with not a mark on it | 100-32 Chief John Whitford |
+| 330-P41.3.p22.100.006 | Whitford's list of who was in the line | On the page | he writes his own name at the bottom | 100-32 Chief John Whitford |
+| 100-32.3.p22.600.047 | Chief John Whitford | Acts | leaves Kain's two men at the door and goes out by himself | 190-P43 The two men Kain puts outside Webb's door |
+| 250-P27.3.p22.100.001 | The microphones in front of the hospital | On the page | the same ones Kain used | 100-32 Chief John Whitford |
+| 100-32.3.p22.600.048 | Chief John Whitford | Acts | "An officer of mine fired twice in that hall. It was Webb. Leta Owolowo's dead." | 100-P8 Officer Webb |
+| 100-32.3.p22.600.049 | Chief John Whitford | Acts | "I put him in that line. And I let you be told that nobody fired." | 100-P8 Officer Webb |
+| 100-32.3.p22.640.003 | Chief John Whitford | Pays off | an officer fired, and it was Webb (B-0962); what the squad asked for on the bridge (move 21, squad) | 710-P177 The squad answer Leta's death: a message to each of them, and nobody shot |
+| 330-P40.3.p22.100.002 | The picture of Webb's face after Tess beats him | On the page | leaning on the wall beside him | 100-32 Chief John Whitford |
+| 100-32.3.p22.630.003 | Chief John Whitford | Setup planted | there's another name; he shakes his head. Whether he ever says Isaiah Bennett's name, and when, is open | 100-P3 Isaiah Bennett |
+| 100-20.3.p22.600.033 | Victor Hernandez | Acts | plays it again, and waits at the end in case | 100-32 Chief John Whitford |
+| 100-21.3.p22.200.002 | Leah Turner | Fact | the second shot hit her, and nobody in public knows | 311-P6 Officer Webb's gun |
+| 100-76.3.p22.600.033 | The Secretary of Defense | Acts | "Where's the lieutenant?" | 100-P34 The police lieutenant whose shift was pulled off the hall |
+| 100-P34.3.p22.100.003 | The police lieutenant whose shift was pulled off the hall | On the page | nobody's guarding him; the Secretary took the guards off himself | 100-76 The Secretary of Defense |
+| 100-76.3.p22.500.010 | The Secretary of Defense | Relationship | John's always rung first, and this time he didn't | 100-32 Chief John Whitford |
+| 100-P34.3.p22.630.001 | The police lieutenant whose shift was pulled off the hall | Setup planted | there's a lieutenant nobody's watching; no payoff yet | 100-76 The Secretary of Defense |
+| 100-P1.3.p22.600.036 | Korede Owolowo | Acts | plays back the part with her name in it | 100-P2 Leta Owolowo |
+| 100-P1.3.p22.600.037 | Korede Owolowo | Acts | stands the phone up against the box and plays it again | 330-P21 The box of candles and Isaiah's photograph |
+| 430-5.3.p22.100.001 | The room over the Academy office | On the page | the two of them, a radio and a bucket of ice | 100-19 Tess Whitford |
+| 100-16.3.p22.600.032 | Ben Bukowski | Acts | holds her hands in a bucket of ice | 100-19 Tess Whitford |
+| 100-19.3.p22.600.058 | Tess Whitford | Acts | "I knew he was going to." | 100-32 Chief John Whitford |
+| 100-16.3.p22.620.067 | Ben Bukowski | Knows | she knew her father was going to say it; he doesn't ask how | 100-19 Tess Whitford |
+| 100-P1.3.p22.600.038 | Korede Owolowo | Acts | "Tell me when you're home." | 100-19 Tess Whitford |
+| 100-P2.3.p22.100.002 | Leta Owolowo | On the page | it's what she used to ask everybody | 100-P1 Korede Owolowo |
+| 100-16.3.p22.600.033 | Ben Bukowski | Acts | "She went for Webb. I was there. I watched." | 100-2 Ruth Carter |
+| 100-2.3.p22.620.084 | Ruth Carter | Knows | Tess went for Webb, and Ben stood and watched | 710-P168 Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
+| 100-2.3.p22.600.047 | Ruth Carter | Acts | gets down by the bucket: "Give me the left one." | 100-19 Tess Whitford |
+| 100-32.3.p22.600.050 | Chief John Whitford | Acts | lets it ring | 100-23 Harding Kain |
+| 410-24.3.p22.100.004 | Frederick Douglass Bridge | On the page | he's walking home over it | 100-32 Chief John Whitford |
+| 100-23.3.p22.600.036 | Harding Kain | Acts | "Just drive." | 450-P2 TRIOMF headquarters, the tower at the end of the street |
+| 100-23.3.p22.240.006 | Harding Kain | Mind | can't think of anywhere to go | 450-P2 TRIOMF headquarters, the tower at the end of the street |
+
 ## Not coded
 

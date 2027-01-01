@@ -90,6 +90,7 @@ On record between the two themselves: 8 lines from Book 1's pages, 5 from Joe's 
 - (not ratified) RUN move 21, villains, sentence 2: Harding Kain a hand on his shoulder, and gets in front of him
 - (not ratified) RUN move 21, villains, sentence 3: Harding Kain it works, and somebody claps
 - (not ratified) RUN move 21, villains, sentence 3: Chief John Whitford is behind him, nodding, before he's decided to
+- (not ratified) RUN move 22, villains, sentence 15: Chief John Whitford lets it ring
 
 ## The Book 3 test run only. NOT the book, not counted
 

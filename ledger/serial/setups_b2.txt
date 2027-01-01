@@ -1142,7 +1142,7 @@ N Moves 20 to 22, squad, after an "A few days later..." card; moves 20, 21 and 2
 = webbspoils|710|Beating Webb spoils the one thing the squad won
 R B-0960@3 stalking Webb and beating him with her bare hands
 P B-0962@3 Tess has spoiled the one thing the squad won
-N Move 22, villains; no beats yet. The players' pick, and Joe said yes to it. Whitford says an officer fired, and it was Webb, an hour after the picture of Webb's face is out.
+N Move 22, villains; written, cleared and not ratified. The players' pick, and Joe said yes to it. Whitford says an officer fired, and it was Webb, an hour after the picture of Webb's face is out.
 = eidolonrecall|710|Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan
 J B-0963 "he is recalled by Kain"
 S* B-0878@3 Kain only bears it to bide his time

@@ -41,6 +41,7 @@ On record between the two themselves: 1 lines from Book 1's pages, 4 from Joe's 
 - (not ratified) RUN move 20, villains, sentence 4: The Secretary of Defense "Who are they, John?"
 - (not ratified) RUN move 20, villains, sentence 4: The Secretary of Defense asks if his people have picked up a big man, hurt, who might not talk
 - (not ratified) RUN move 20, villains, sentence 4: Chief John Whitford "One of yours?" He gets no answer
+- (not ratified) RUN move 22, villains, sentence 10: The Secretary of Defense John's always rung first, and this time he didn't
 
 ## The Book 3 test run only. NOT the book, not counted
 

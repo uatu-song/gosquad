@@ -58,6 +58,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - RUN move 19, squad, sentence 2: Korede Owolowo shifts over so that she's the one next to Leta
 - RUN move 19, squad, sentence 2: Korede Owolowo makes room for her
 - RUN move 19, squad, sentence 9: Korede Owolowo keeps Tess out of it
+- (not ratified) RUN move 22, villains, sentence 13: Korede Owolowo "Tell me when you're home."
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

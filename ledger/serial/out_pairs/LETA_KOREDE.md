@@ -49,6 +49,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 - RUN move 18, villains, sentence 10: Korede Owolowo has put his coat over her, as if she might be cold; his hands are where the police can see them
 - RUN move 19, squad, sentence 1: Korede Owolowo has sat with her all night
 - RUN move 19, squad, sentence 9: Korede Owolowo says who shot her, from behind her, with her hands empty
+- (not ratified) RUN move 22, villains, sentence 11: Korede Owolowo plays back the part with her name in it
 
 ## The old 19-chapter Book 2 draft, since set aside
 
