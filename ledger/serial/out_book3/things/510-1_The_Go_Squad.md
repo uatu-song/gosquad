@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (47)
+## Rulings (48)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -53,6 +53,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 510-1.3.r00.900.045 | B-1012, changed in part by B-1013 | Ruled | The squad crop-dust the crowd with smoke, their signature, in a circle that obscures everyone in a donut, and finish by landing coordinated in a hero pose in the center, ready to go. | Smoke and infrared, the trademark move, Smoke grenades, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, The final confrontation: moves 24 to 28, at the march, The marchers |
 | 510-1.3.r00.900.046 | B-1013 | Ruled | The squad's smoke-ring arrival comes after Ahdia and Tess blink out with Kain's hair, not before. | Ahdia Bacchus, Tess Whitford, Harding Kain, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, Kain's hair, which comes off, The final confrontation: moves 24 to 28, at the march |
 | 510-1.3.r00.900.047 | B-1014 | Ruled | Before they go to execute their plan the team has a last-minute exchange in the MCC, dark and intimate, not on the roof. Joe raised it as a Captain America style motivational speech from Ben. | Ben Bukowski, The MCC, The team's last exchange in the MCC, and Ben's speech, The final confrontation: moves 24 to 28, at the march |
+| 510-1.3.r00.900.048 | B-1019 | Ruled | No dialogue, no jokes. Title card, a few months later. Opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a coma, Leah's hand moves in the other room. Night, the roof, raining. Ahdia breaks down in a silent scream, remembers Geneva, remembers briefly turning back time, and tries to do it again. Diana knocks her down, stands over her, and says the line. The End. | Carl Tucker, Ahdia Bacchus, Ahdia's penthouse, Leah Turner, Harding Kain, Korede Owolowo, Geneva Windrow, Diana (Ahdia Prime), Event: The last night of Book 3: Carl Tucker reports Kain's win, the team and Korede sit in the penthouse, Ahdia leaves quietly, and Leah's hand moves, Event: End of Book 3: on the penthouse roof, at night in the rain, Ahdia tries to time travel and Diana knocks her down, stands over her and says the line, Event: The election: Kain wins it, The roof of Ahdia's penthouse, Geneva's assassination, Rewinding time, Kain's run for president, Kain wins the election: the loss in Book 3, The ending of Book 3: Kain's win on TV, and Ahdia on the roof, Leah's hand moves while she's in a coma, Ahdia Prime exists, Leah sacrifices herself for Tess |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 

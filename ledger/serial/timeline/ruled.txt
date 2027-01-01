@@ -34,8 +34,12 @@ e r_t5letdie T5.2010.095 ruled | Ours: Diana lets Geneva die and stops Ahdia fro
  b TM-0009
 e r_exilefound T5.2900.010 ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
  b Y-0075
-e r_primeknocks T5.2990.010 ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down |
- b Y-0077
+e r_b3lastnight T5.2990.005 ruled | The last night of Book 3: Carl Tucker reports Kain's win, the team and Korede sit in the penthouse, Ahdia leaves quietly, and Leah's hand moves | a few months after the final confrontation
+ b B-1019
+ w ahdia,korede,leah
+e r_primeknocks T5.2990.010 ruled | End of Book 3: on the penthouse roof, at night in the rain, Ahdia tries to time travel and Diana knocks her down, stands over her and says the line |
+ b Y-0077 B-0022 B-1019
+ w ahdia,diana
 e r_primestands T5.3000.010 ruled | Book 4 opens on Prime standing over Ahdia |
  b Y-0078
 e r_decoy T5.2040.020~2050.010 span | Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island | the night of move 12, kept from the reader until Book 3
@@ -178,8 +182,8 @@ e r_b3m46 T5.2960.020 ruled | Kain owns up that Webb shot Leta; Korede says her 
 e r_b3final T5.2980.010 ruled | The final confrontation: Gloom Girl unmasks to her father, and the people are saved | moves 24 to 28 are the confrontation (B-1004), no half of it is written yet and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
  b B-0993 B-0994 B-0995 B-0996 B-0999 B-1000 B-1004
  w tess,whitford,marchers,ccpd
-e r_b3election T5.2980.020~3000.000 span | The election: Kain wins it | a few months after the final confrontation (B-1003); no date is ruled, nor whether it falls before or after the end of Book 3
- b B-0997 B-0998 B-0999 B-1003
+e r_b3election T5.2980.020~2989.900 span | The election: Kain wins it | a few months after the final confrontation (B-1003), and before the last scene, where it's on TV (B-1019); no date is ruled
+ b B-0997 B-0998 B-0999 B-1003 B-1019
  w kain
 e r_b3headline T5.2980.015~3000.000 span | The news says Tess faces charges for assaulting Webb | after Tess unmasks; where it falls isn't said
  b B-1001 B-1002

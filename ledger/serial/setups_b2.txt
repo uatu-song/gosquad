@@ -394,6 +394,7 @@ N Joe wants it in plain sight and missed. The clues themselves have not been cho
 J? LOG "hints that time travel could be possible. Only a seed, nothing overt"
 S W:2 It goes the other way
 P B-0022@3 tries to time travel
+P* B-1019@3 remembers briefly turning back time, and tries to do it again
 N Joe called the message brainstorming. The rewind itself is ruled and in the beats.
 = bengig
 J B-0315 "this can be where we inject a reason for go squad to be at the convention"
@@ -731,6 +732,7 @@ J B-0660 "Leah is blind, doesn't see, and we readers never see her either"
 J B-0775 "Her moves can be impactful, mysterious, and add to the eventual final reveal"
 S* B-0535 unseen help the squad take for Ahdia
 P* B-0022@3 knocked down by herself, Ahdia Prime
+P* B-1019@3 Diana knocks her down, stands over her
 R* B-0659 Ahdia-Prime's unseen help at the climax (B-0535) is at the truck
 R* B-0775@3 Her moves can be impactful, mysterious, and add to the eventual final reveal
 R* B-0792@3 doing things without anyone knowing ## four moments, not eight (B-0793)
@@ -1298,3 +1300,16 @@ J B-1014 "In the MCC, dark, intimate."
 S* B-1007@3 The team game planned for Eidolon's blanket
 P* B-1014@3 the team has a last-minute exchange in the MCC
 N Before they go, at move 24, squad. Joe asked about "A captain America style motivational speech? From Ben?" and then gave the place. What Ben says isn't set.
+= book3ending
+J B-1019 "Ahdia leaves quietly."
+S* B-0997@3 The loss in Book 3 is the election results
+S* B-0179 Ahdia rewinds time to try to save Geneva
+S* B-0719@3 She tries rewinding time as a result of losing
+P* B-1019@3 Opens with Carl Tucker joyfully reporting Kain's win
+P* B-1019@3 remembers Geneva, remembers briefly turning back time
+N Joe's own beats, in order; no dialogue and no jokes until Diana's line. What the line is isn't confirmed yet.
+= leahhand
+J B-1019 "Still in a coma, Leah's hand moves in the other room."
+S* B-0780@3 incapacitated, in a coma
+P* B-1019@3 Leah's hand moves in the other room
+N Whether and when she wakes isn't said.

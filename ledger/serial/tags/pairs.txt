@@ -585,3 +585,5 @@ B-1015 TESS WEBB >3 | Ben's arrival doesn't stop her; she goes back to pummeling
 B-1016 TESS BEN >3 | He stops her by being a witness: having him there is enough for her not to take it further. She walks away past him, and he looks at her with something like recognition, not judgement, not approval.
 B-1017 TESS BEN >3 | What passes between them there is wordless.
 B-1018 TESS BEN >3 | As taken: he comes across, nobody speaks, her fist doesn't come down, she walks away past him, and he follows her.
+B-1019 AHDIA PRIME >3 | Ahdia tries to turn back time again, and she knocks her down, stands over her and says the line.
+B-1019 AHDIA GENEVA >3 | On the roof, breaking down, she remembers Geneva.

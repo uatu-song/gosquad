@@ -13881,15 +13881,16 @@
 },
 {
 "code": "920-P225",
-"at": "T5.2980.020~3000.000",
+"at": "T5.2980.020~2989.900",
 "how": "span",
 "title": "The election: Kain wins it",
-"why": "a few months after the final confrontation (B-1003); no date is ruled, nor whether it falls before or after the end of Book 3",
+"why": "a few months after the final confrontation (B-1003), and before the last scene, where it's on TV (B-1019); no date is ruled",
 "by": [
 "B-0997",
 "B-0998",
 "B-0999",
-"B-1003"
+"B-1003",
+"B-1019"
 ],
 "part": [
 "100-23"
@@ -13897,15 +13898,36 @@
 "seen": []
 },
 {
+"code": "920-P227",
+"at": "T5.2990.005",
+"how": "ruled",
+"title": "The last night of Book 3: Carl Tucker reports Kain's win, the team and Korede sit in the penthouse, Ahdia leaves quietly, and Leah's hand moves",
+"why": "a few months after the final confrontation",
+"by": [
+"B-1019"
+],
+"part": [
+"100-12",
+"100-P1",
+"100-21"
+],
+"seen": []
+},
+{
 "code": "920-P61",
 "at": "T5.2990.010",
 "how": "ruled",
-"title": "End of Book 3: Ahdia tries to time travel and Prime knocks her down",
+"title": "End of Book 3: on the penthouse roof, at night in the rain, Ahdia tries to time travel and Diana knocks her down, stands over her and says the line",
 "why": "",
 "by": [
-"Y-0077"
+"Y-0077",
+"B-0022",
+"B-1019"
 ],
-"part": [],
+"part": [
+"100-12",
+"100-P9"
+],
 "seen": []
 },
 {
@@ -14461,6 +14483,10 @@
 "100-P33": [
 "The marcher who goes down in the crush",
 ""
+],
+"100-P9": [
+"Diana (Ahdia Prime)",
+"CHR-DIANA CHR-AHDIA-PRIME"
 ],
 "520-1": [
 "Caledonia Police (CCPD)",

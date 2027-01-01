@@ -584,3 +584,6 @@ ahdiastare|710|Ahdia stands in front of Kain's cameras and says nothing||
 squadlands|710|The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose||
 benspeech|710|The team's last exchange in the MCC, and Ben's speech||
 benwitness|710|Ben watches Tess beat Webb and says nothing||
+book3ending|710|The ending of Book 3: Kain's win on TV, and Ahdia on the roof||
+leahhand|710|Leah's hand moves while she's in a coma||
+penthouseroof|420|The roof of Ahdia's penthouse||

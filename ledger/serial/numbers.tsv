@@ -996,6 +996,7 @@
 420	P1	bathroom		The bathroom mirror
 420	P2	ahdiaroom		Ahdia's room
 420	P3	letaplace		Leta and Korede's place
+420	P4	penthouseroof		The roof of Ahdia's penthouse
 430	1	academy	LOC-ACADEMY ITM-ACADEMY	The parkour school (the Academy)
 430	2	academyoffice		Firas's office at the Academy
 430	3	climbwall		The Academy climbing wall
@@ -1485,6 +1486,8 @@
 710	P202	squadlands		The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose
 710	P203	benspeech		The team's last exchange in the MCC, and Ben's speech
 710	P204	benwitness		Ben watches Tess beat Webb and says nothing
+710	P205	book3ending		The ending of Book 3: Kain's win on TV, and Ahdia on the roof
+710	P206	leahhand		Leah's hand moves while she's in a coma
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2257,7 +2260,7 @@
 920	P58	b_caseseized		Event: The chief takes the hall; Ruth sees it on the screens, Tess through a window
 920	P59	b_jericho		Event: Jericho explains that only the drones could do it
 920	P60	b_sayit		Event: On a night roof run Ruth tells the squad what Jericho said and nobody buys it against Tess
-920	P61	r_primeknocks		Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down
+920	P61	r_primeknocks		Event: End of Book 3: on the penthouse roof, at night in the rain, Ahdia tries to time travel and Diana knocks her down, stands over her and says the line
 920	P62	r_primestands		Event: Book 4 opens on Prime standing over Ahdia
 920	P63	b_roofjump		Event: Ruth jumps off the roof; the others watch from the edge
 920	P64	b_badge		Event: Ryu gives Ruth a time and a door from Overseer
@@ -2423,6 +2426,7 @@
 920	P224	r_b3final		Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved
 920	P225	r_b3election		Event: The election: Kain wins it
 920	P226	r_b3headline		Event: The news says Tess faces charges for assaulting Webb
+920	P227	r_b3lastnight		Event: The last night of Book 3: Carl Tucker reports Kain's win, the team and Korede sit in the penthouse, Ahdia leaves quietly, and Leah's hand moves
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

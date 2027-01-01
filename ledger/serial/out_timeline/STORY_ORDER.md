@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 37 | 35 | 72 |
+| ruling only |  |  | 37 | 36 | 73 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2113,15 +2113,21 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-1001, B-1002
 - Part of it, off the page: Tess Whitford, Officer Webb
 
-**T5.2980.020~3000.000** The election: Kain wins it (920-P225; somewhere between)
-- Placed by: a few months after the final confrontation (B-1003); no date is ruled, nor whether it falls before or after the end of Book 3
-- Rulings: B-0997, B-0998, B-0999, B-1003
+**T5.2980.020~2989.900** The election: Kain wins it (920-P225; somewhere between)
+- Placed by: a few months after the final confrontation (B-1003), and before the last scene, where it's on TV (B-1019); no date is ruled
+- Rulings: B-0997, B-0998, B-0999, B-1003, B-1019
 - Part of it, off the page: Harding Kain
 
 ## T5.2990
 
-**T5.2990.010** End of Book 3: Ahdia tries to time travel and Prime knocks her down (920-P61; ruled)
-- Rulings: Y-0077
+**T5.2990.005** The last night of Book 3: Carl Tucker reports Kain's win, the team and Korede sit in the penthouse, Ahdia leaves quietly, and Leah's hand moves (920-P227; ruled)
+- Placed by: a few months after the final confrontation
+- Rulings: B-1019
+- Part of it, off the page: Ahdia Bacchus, Korede Owolowo, Leah Turner
+
+**T5.2990.010** End of Book 3: on the penthouse roof, at night in the rain, Ahdia tries to time travel and Diana knocks her down, stands over her and says the line (920-P61; ruled)
+- Rulings: Y-0077, B-0022, B-1019
+- Part of it, off the page: Ahdia Bacchus, Diana (Ahdia Prime)
 
 ## T5.3000
 

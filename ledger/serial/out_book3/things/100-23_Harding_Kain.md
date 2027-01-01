@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (54)
+## Rulings (55)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -59,7 +59,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-23.3.r00.900.051 | B-1009, changed in part by B-1010 | Ruled | Gloom Girl hooks Kain's fake hair off with two fingers, on camera. Joe's answer to that beat of the stewards' version. He has not yet said yes to the rest of move 24, squad. | Tess Whitford, Kain's hair, which comes off, Tess takes Kain's hair in front of the cameras (move 24, squad), The final confrontation: moves 24 to 28, at the march |
 | 100-23.3.r00.900.052 | B-1010 | Ruled | Ahdia appears in front of the camera, using her powers. She says nothing and lets Kain go on and on trying to egg her on; she just stares. Behind him, Gloom Girl steals his hair. They both blink out of sight. Replaces the stewards' beats 2 and 3 (Tess alone, gone by herself). | Ahdia Bacchus, Tess Whitford, Kain's hair, which comes off, Tess takes Kain's hair in front of the cameras (move 24, squad), Ahdia stands in front of Kain's cameras and says nothing, The press cameras, The final confrontation: moves 24 to 28, at the march |
 | 100-23.3.r00.900.053 | B-1013 | Ruled | The squad's smoke-ring arrival comes after Ahdia and Tess blink out with Kain's hair, not before. | Ahdia Bacchus, The Go Squad, Tess Whitford, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, Kain's hair, which comes off, The final confrontation: moves 24 to 28, at the march |
-| 100-23.3.r00.900.054 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
+| 100-23.3.r00.900.054 | B-1019 | Ruled | No dialogue, no jokes. Title card, a few months later. Opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a coma, Leah's hand moves in the other room. Night, the roof, raining. Ahdia breaks down in a silent scream, remembers Geneva, remembers briefly turning back time, and tries to do it again. Diana knocks her down, stands over her, and says the line. The End. | Carl Tucker, Ahdia Bacchus, Ahdia's penthouse, Leah Turner, Korede Owolowo, Geneva Windrow, Diana (Ahdia Prime), Event: The last night of Book 3: Carl Tucker reports Kain's win, the team and Korede sit in the penthouse, Ahdia leaves quietly, and Leah's hand moves, Event: End of Book 3: on the penthouse roof, at night in the rain, Ahdia tries to time travel and Diana knocks her down, stands over her and says the line, Event: The election: Kain wins it, The Go Squad, The roof of Ahdia's penthouse, Geneva's assassination, Rewinding time, Kain's run for president, Kain wins the election: the loss in Book 3, The ending of Book 3: Kain's win on TV, and Ahdia on the roof, Leah's hand moves while she's in a coma, Ahdia Prime exists, Leah sacrifices herself for Tess |
+| 100-23.3.r00.900.055 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

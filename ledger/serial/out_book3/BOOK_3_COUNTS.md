@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 325 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 326 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,13 +15,14 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 32 | 6 | 9 |
-| 100-12 | Ahdia Bacchus | 69 | 8 | 49 |
+| 100-3 | Carl Tucker | 1 |  |  |
+| 100-12 | Ahdia Bacchus | 70 | 8 | 49 |
 | 100-16 | Ben Bukowski | 26 | 1 |  |
 | 100-19 | Tess Whitford | 90 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
-| 100-21 | Leah Turner | 22 | 4 | 3 |
+| 100-21 | Leah Turner | 23 | 4 | 3 |
 | 100-22 | Dr. Jericho | 2 |  | 20 |
-| 100-23 | Harding Kain | 54 | 2 | 13 |
+| 100-23 | Harding Kain | 55 | 2 | 13 |
 | 100-32 | Chief John Whitford | 20 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 16 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
@@ -29,12 +30,12 @@
 | 100-73 | Reed, Kain's aide | 2 |  |  |
 | 100-76 | The Secretary of Defense | 21 |  | 1 |
 | 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 1 |  |  |
-| 100-P1 | Korede Owolowo | 21 | 4 | 6 |
+| 100-P1 | Korede Owolowo | 22 | 4 | 6 |
 | 100-P2 | Leta Owolowo | 44 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 6 |  | 1 |
-| 100-P6 | Geneva Windrow | 1 | 1 | 25 |
+| 100-P6 | Geneva Windrow | 2 | 1 | 25 |
 | 100-P8 | Officer Webb | 23 |  |  |
-| 100-P9 | Diana (Ahdia Prime) | 16 |  | 19 |
+| 100-P9 | Diana (Ahdia Prime) | 17 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
 | 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 6 |  |  |
 | 100-P70 | The new leader of the movement, an unnamed citizen | 1 |  |  |
@@ -182,7 +183,8 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 18 |  | 2 |
+| 420-2 | Ahdia's penthouse | 19 |  | 2 |
+| 420-P4 | The roof of Ahdia's penthouse | 1 |  |  |
 
 ## 430 Places: the Academy
 
@@ -214,7 +216,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 47 | 3 | 10 |
+| 510-1 | The Go Squad | 48 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -237,6 +239,7 @@
 | 610-1 | Time power | 2 |  | 4 |
 | 610-5 | Translocation (FAERIS) | 1 |  | 13 |
 | 610-13 | Ruth's callouts | 1 |  |  |
+| 610-P1 | Rewinding time | 1 |  |  |
 | 610-P2 | FAERIS's field adaptive abilities (limited range) | 1 |  | 3 |
 
 ## 620 Abilities: trained skills
@@ -257,11 +260,11 @@
 | 710-26 | Victor and Leah | 2 | 1 |  |
 | 710-P1 | The march | 1 |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1 |  |  |
-| 710-P7 | Geneva's assassination | 1 | 2 | 4 |
+| 710-P7 | Geneva's assassination | 2 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
 | 710-P15 | The election | 3 |  |  |
 | 710-P19 | Ahdia and Ryu's crush | 1 |  |  |
-| 710-P20 | Kain's run for president | 6 |  |  |
+| 710-P20 | Kain's run for president | 7 |  |  |
 | 710-P25 | Ahdia's CR-7 treatment with Ryu | 2 |  |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
 | 710-P35 | Ahdia iterations | 1 |  | 8 |
@@ -275,7 +278,7 @@
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
 | 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 5 |  |  |
 | 710-P153 | Webb kills Leta | 11 | 1 |  |
-| 710-P156 | Leah sacrifices herself for Tess | 8 |  |  |
+| 710-P156 | Leah sacrifices herself for Tess | 9 |  |  |
 | 710-P157 | Kain puts a hit on Tess, and the bullet disappears | 4 |  |  |
 | 710-P158 | Bourn kills Kain up close, and it's a clone | 3 |  |  |
 | 710-P159 | Ahdia brings Tess and Leta back together | 5 |  |  |
@@ -308,7 +311,7 @@
 | 710-P192 | The whole squad nearly wiped out, where Diana acts | 1 |  |  |
 | 710-P193 | Gloom Girl unmasks to her father: "look around. . . dad." | 4 |  |  |
 | 710-P194 | Whitford comes with cops, the National Guard, the crowd weapons and jets | 1 |  |  |
-| 710-P195 | Kain wins the election: the loss in Book 3 | 5 |  |  |
+| 710-P195 | Kain wins the election: the loss in Book 3 | 6 |  |  |
 | 710-P196 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) | 1 |  |  |
 | 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 2 |  |  |
 | 710-P198 | The final confrontation: moves 24 to 28, at the march | 15 |  |  |
@@ -318,6 +321,8 @@
 | 710-P202 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose | 3 |  |  |
 | 710-P203 | The team's last exchange in the MCC, and Ben's speech | 1 |  |  |
 | 710-P204 | Ben watches Tess beat Webb and says nothing | 4 |  |  |
+| 710-P205 | The ending of Book 3: Kain's win on TV, and Ahdia on the roof | 1 |  |  |
+| 710-P206 | Leah's hand moves while she's in a coma | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -326,6 +331,7 @@
 | 720-27 | Kain has copies of himself | 4 |  | 4 |
 | 720-P5 | Ahdia secret campaign | 1 |  |  |
 | 720-P11 | Ahdia prime exists | 2 |  |  |
+| 720-P37 | Ahdia Prime exists | 1 |  |  |
 | 720-P42 | Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") | 2 |  |  |
 | 720-P44 | Leta has always known who Tess is | 3 |  |  |
 | 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 1 |  |  |
@@ -382,7 +388,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 920-P61 | Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down | 1 |  |  |
+| 920-P61 | Event: End of Book 3: on the penthouse roof, at night in the rain, Ahdia tries to time travel and Diana knocks her down, stands over her and says the line | 3 |  |  |
 | 920-P73 | Event: Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island | 1 |  |  |
 | 920-P206 | Event: Eidolon comes down on the march in a soldier's body; Ahdia, Tess and Leta switch off what was holding him | 4 |  |  |
 | 920-P207 | Event: Whitford shuts the street and uses the sound cannon; Leta's march ends and the hurt are carried into the hall | 2 |  |  |
@@ -403,8 +409,9 @@
 | 920-P222 | Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all | 6 |  |  |
 | 920-P223 | Event: Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves | 4 |  |  |
 | 920-P224 | Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved | 7 |  |  |
-| 920-P225 | Event: The election: Kain wins it | 4 |  |  |
+| 920-P225 | Event: The election: Kain wins it | 5 |  |  |
 | 920-P226 | Event: The news says Tess faces charges for assaulting Webb | 2 |  |  |
+| 920-P227 | Event: The last night of Book 3: Carl Tucker reports Kain's win, the team and Korede sit in the penthouse, Ahdia leaves quietly, and Leah's hand moves | 1 |  |  |
 
 ## Every ruling filed under Book 3
 
@@ -706,6 +713,7 @@
 - B-1016 (changed in part by B-1017): Ben stops her by being a witness, not by touching or speaking. He wouldn't have judged either way; having him there gave her enough consciousness not to take it further. When she's done she walks away past Ben, who stares at her with something like recognition, not judgement, not approval.
 - B-1017 (changed in part by B-1018): What passes between Tess and Ben at the beating of Webb, through her walking away past him, is wordless.
 - B-1018: Joe takes the redone Webb scene from where Ben comes in (beats 29 to 35): Ben comes across, she turns with fists up, nobody speaks, she goes back to it, her fist doesn't come down, she walks away past him, he rolls Webb over, rings the ambulance and follows her. The line about Ben's swelling arm goes from move 22, villains.
+- B-1019: No dialogue, no jokes. Title card, a few months later. Opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a coma, Leah's hand moves in the other room. Night, the roof, raining. Ahdia breaks down in a silent scream, remembers Geneva, remembers briefly turning back time, and tries to do it again. Diana knocks her down, stands over her, and says the line. The End.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

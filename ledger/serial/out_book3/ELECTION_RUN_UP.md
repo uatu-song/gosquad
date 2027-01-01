@@ -4,6 +4,7 @@ Moves 1 to 23 as written so far, then the rulings that aren't in a written half 
 
 ## Where it stands
 
+- **The result:** Kain wins. Carl Tucker reports it at the start of the last scene (B-1019).
 - **When the election is:** a few months after the last confrontation. Joe: "A few months later. It doesn't matter." (B-1003) No date is ruled, and none is needed.
 - **How long until election day:** no half says. It falls after the last move; moves 24 to 28 are the last confrontation (B-1004).
 - **Of the 46 halves:** 3 name the run or the poll numbers, 4 only look ahead to the present administration ending or Kain taking over, without saying how soon, 5 show Kain in public without the election coming up, and 34 have nothing.
@@ -93,6 +94,7 @@ Moves 1 to 23 as written so far, then the rulings that aren't in a written half 
 - The news after Tess unmasks: "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer" Webb. It doesn't name the election. (B-1001)
 - The same news uses an unflattering image of Leta. (B-1002)
 - Election day is a few months after the last confrontation. How long exactly doesn't matter. (B-1003)
+- THE RESULT. The ending of the book opens, a few months later, with Carl Tucker joyfully reporting Kain's win. The team and Korede are in the penthouse living room. (B-1019)
 
 ## Older plans, not in the lists above
 
