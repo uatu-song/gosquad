@@ -1697,3 +1697,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Emptying it on purpose is worse. The fumble should be something non-mechanical: a fumble in strategy.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-0930
+
+## 2026-12-31: move 15, squad: the count to sixty is out (B-0932)
+
+**Joe, verbatim:** "That's not technical nor realistic. Count to 60? Do I have to get into the nitty gritty of this? I'm starting to feel like I do"
+
+**Ruled:** A man counting to sixty with the canister is not technical nor realistic. Out. The release has to be technical and realistic. Joe does not want to have to supply the nitty gritty himself.
+
+**Filed:** book-level; amends B-0931

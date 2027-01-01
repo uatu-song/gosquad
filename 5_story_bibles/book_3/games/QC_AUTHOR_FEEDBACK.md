@@ -242,3 +242,5 @@ Joe (11:44 PM, B-0930): "She can fumble, just not because she doesn't know right
 Learn: a fumble is allowed. The wrong-way valve is what's out.
 Ahdia's steward answered: "I emptied it on purpose. If I just shut it, the next guy opens it on them again..." Joe (11:45 PM, B-0931): "This is actually worse. the fumble should something non-mechanical, but in strategy."
 Learn: not her hands and not a deliberate release. Her mistake is a strategic one: a call that is wrong about the situation, and Eidolon gets out because of it.
+Ahdia's steward's second answer leaned on the man counting to sixty (already in the half). Joe (11:47 PM, B-0932): "That's not technical nor realistic. Count to 60? Do I have to get into the nitty gritty of this? I'm starting to feel like I do"
+Learn: the count is out. How a defense secretary's people would deploy a contained agent on a crowd has to read as technical and realistic: equipment, procedure, people who know what they're doing. Joe should not have to design it. The thread reading the halves must stop answers that fail this before they reach him.
