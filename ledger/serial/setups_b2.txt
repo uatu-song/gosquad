@@ -1199,10 +1199,10 @@ J B-0986 "he changes his approach to make them mindless"
 S* B-0618 Kain wants to kill the protesters
 P* B-0986@3 he has Eidolon make them mindless
 N Set up in Book 2, where he wants them dead because they can still vote (B-0618, B-0620); in Book 3 he changes his approach. It's what Eidolon's final rage fear is for (B-0985). No move set.
-= tessring|710|Tess takes Kain's Eidolon ring, or whatever matters more to Kain
-J B-0988 "Tess is sharper, more proficient, more unpredictable than ever"
+= tessring|710|Tess takes something of Kain's that isn't the ring (move 24, squad)
+J B-1005 "I think it has to be something else of Kain's."
 S B-0983@3 Kain controls Eidolon by his ring
-N Joe's suggestion for move 24, squad, "subject to change to whatever is more important than that to Kain". Not settled.
+N Joe first suggested the ring (B-0988, replaced by B-1005). Now Kain keeps it, and what Tess takes isn't settled: "Even his attention or something to distract him." B-0988 also called Tess "sharper, more proficient, more unpredictable than ever"; Joe hasn't taken that back.
 = bellatrixaccess|720|How Bellatrix has access to Kain
 J B-0989 "Bellatrix's access to Kain needs to be explained here."
 S B-0603 She gives him a tool

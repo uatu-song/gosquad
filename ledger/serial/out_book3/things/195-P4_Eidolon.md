@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (45)
+## Rulings (44)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -49,8 +49,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 195-P4.3.r00.900.041 | B-0985, changed in part by B-0993 | Ruled | The marchers who don't leave (B-0975) are the victims of Eidolon's final rage fear, which threatens to kill everyone or leave them as zombie husks. Kain thinks that will help his polling numbers. Which moves this falls on is not said; the Exile Island stream is what ends Eidolon as a weapon (B-0168, B-0980). | Harding Kain, The marchers, Exile Island, The city marches in force with Leta's name and Isaiah Bennett's, Eidolon's final rage fear, on the march that persists, The Exile Island show streamed on every screen, which neutralizes Eidolon |
 | 195-P4.3.r00.900.042 | B-0986 | Ruled | In Book 2 Kain wanted to kill the voters he couldn't convert. In Book 3 he changes his approach: he has Eidolon make them mindless. | Harding Kain, The marchers, The city marches in force with Leta's name and Isaiah Bennett's, Eidolon's final rage fear, on the march that persists, Kain changes from killing the voters he can't convert to making them mindless |
 | 195-P4.3.r00.900.043 | B-0987 | Ruled | Ben says "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." and it doesn't get through: it isn't effective enough, just another drop in the bucket of appeal. Asked "Do you mean the line comes out, or that Ben says it and it doesn't get through?" Joe said: "the latter". | Ben Bukowski, The soldier whose body Eidolon is put in, a dispensable grunt, The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession |
-| 195-P4.3.r00.900.044 | B-0988, Joe suggests it, subject to change | Ruled | Joe's suggestion, subject to change: at move 24, squad, Tess, sharper, more proficient and more unpredictable than ever, takes Kain's Eidolon ring, or whatever is more important than that to Kain. | Tess Whitford, Harding Kain, Kain's rings, Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift, Tess takes Kain's Eidolon ring, or whatever matters more to Kain |
-| 195-P4.3.r00.900.045 | B-0991 | Ruled | Yes to both: the Eidolon rewrites in halves 29 to 45 (move 15, squad to move 23, squad) as written on the plan, and move 23 on both sides (halves 45 and 46) as changed at Joe's word. | Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all, Event: Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves |
+| 195-P4.3.r00.900.044 | B-0991 | Ruled | Yes to both: the Eidolon rewrites in halves 29 to 45 (move 15, squad to move 23, squad) as written on the plan, and move 23 on both sides (halves 45 and 46) as changed at Joe's word. | Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all, Event: Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves |
 
 ## Filed elsewhere and naming Book 3 (8, not counted here)
 

@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 312 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 312 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -68,7 +68,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 8 |  | 41 |
-| 195-P4 | Eidolon | 45 | 8 | 25 |
+| 195-P4 | Eidolon | 44 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -295,7 +295,7 @@
 | 710-P186 | The Exile Island show streamed on every screen, which neutralizes Eidolon | 2 |  | 1 |
 | 710-P187 | Eidolon's final rage fear, on the march that persists | 3 |  |  |
 | 710-P188 | Kain changes from killing the voters he can't convert to making them mindless | 1 |  |  |
-| 710-P189 | Tess takes Kain's Eidolon ring, or whatever matters more to Kain | 1 |  |  |
+| 710-P189 | Tess takes something of Kain's that isn't the ring (move 24, squad) | 1 |  |  |
 | 710-P190 | Tess's blunder, out of rage and grief | 1 |  |  |
 | 710-P191 | The protesters stand as the squad's king in the final confrontation | 4 |  |  |
 | 710-P192 | The whole squad nearly wiped out, where Diana acts | 1 |  |  |
@@ -304,7 +304,7 @@
 | 710-P195 | Kain wins the election: the loss in Book 3 | 5 |  |  |
 | 710-P196 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) | 1 |  |  |
 | 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 2 |  |  |
-| 710-P198 | The final confrontation: moves 24 to 28, at the march | 5 |  |  |
+| 710-P198 | The final confrontation: moves 24 to 28, at the march | 6 |  |  |
 
 ## 720 Story: secrets
 
@@ -315,7 +315,7 @@
 | 720-P11 | Ahdia prime exists | 2 |  |  |
 | 720-P42 | Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") | 2 |  |  |
 | 720-P44 | Leta has always known who Tess is | 3 |  |  |
-| 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 2 |  |  |
+| 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 1 |  |  |
 | 720-P46 | How Bellatrix has access to Kain | 1 |  |  |
 | 720-P47 | Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version | 1 |  |  |
 
@@ -663,7 +663,6 @@
 - B-0985 (changed in part by B-0993): The marchers who don't leave (B-0975) are the victims of Eidolon's final rage fear, which threatens to kill everyone or leave them as zombie husks. Kain thinks that will help his polling numbers. Which moves this falls on is not said; the Exile Island stream is what ends Eidolon as a weapon (B-0168, B-0980).
 - B-0986: In Book 2 Kain wanted to kill the voters he couldn't convert. In Book 3 he changes his approach: he has Eidolon make them mindless.
 - B-0987: Ben says "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." and it doesn't get through: it isn't effective enough, just another drop in the bucket of appeal. Asked "Do you mean the line comes out, or that Ben says it and it doesn't get through?" Joe said: "the latter".
-- B-0988: Joe's suggestion, subject to change: at move 24, squad, Tess, sharper, more proficient and more unpredictable than ever, takes Kain's Eidolon ring, or whatever is more important than that to Kain.
 - B-0989: Bellatrix's access to Kain needs to be explained at move 24, villains. Joe points at the unnamed woman in the Book 1 epilogue as a maybe; not settled.
 - B-0990: Wherever Tess's blunder falls (on the board it is move 28, squad, the last squad move, not 26), whatever it is, it's out of rage and grief.
 - B-0991: Yes to both: the Eidolon rewrites in halves 29 to 45 (move 15, squad to move 23, squad) as written on the plan, and move 23 on both sides (halves 45 and 46) as changed at Joe's word.
@@ -680,6 +679,7 @@
 - B-1002: In the same news item as the Tess headline, the press uses an unflattering image of Leta (beside Tess's reused Page Six picture and Webb's family photo).
 - B-1003: Election day is a few months after the last confrontation. The exact length doesn't matter.
 - B-1004: Asked whether they are still in the final confrontation at move 24, squad: it's all part of the final confrontation, just the start of it. So moves 24 to 28 are one confrontation, at the march, and move 24, squad opens it.
+- B-1005: Not the ring. At move 24, squad Tess takes something else of Kain's; it can even be his attention, or something to distract him. Kain keeps the ring.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -801,3 +801,4 @@ About method, tone or the book as a whole.
 - B-0928: Not an actual bottle. Joe meant the verb 'to bottle'. Something less weird: a canister, some kind of gas container. (replaced by B-0938)
 - B-0950: Asked 'Is Leah masked at the hall?': no. Leah is injured, a non-combatant. (replaced by B-0951)
 - B-0951: Leah is suited up with the squad that night. She is a tough as nails derby girl; she is limping, but that is not enough to sideline her, despite how much Victor wishes she would sit out. Replaces 'injured, non-combatant' (B-0950) and changes 'out of costume' at the hall (B-0926). (replaced by B-0952)
+- B-0988: Joe's suggestion, subject to change: at move 24, squad, Tess, sharper, more proficient and more unpredictable than ever, takes Kain's Eidolon ring, or whatever is more important than that to Kain. (replaced by B-1005)
