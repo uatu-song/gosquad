@@ -2122,3 +2122,11 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** Joe's own line for Ben, said to Eidolon: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." Placed by the thread as Ben's second reach to the soldier, at move 22, squad, in place of the repeated "son"; Joe did not name the move.
 
 **Filed:** ARCS:CHR-BEN, ARCS:CHR-EIDOLON; amends B-0982
+
+## 2027-01-01: the march that persists is Eidolon's final target (B-0985)
+
+**Joe, verbatim:** "The march that persists, they're the ones who are the victims of Eidolon's final rage fear that threatens to kill everyone or leave them as zombie husks that Kain thinks will help his polling numbers"
+
+**Ruled:** The marchers who don't leave (B-0975) are the victims of Eidolon's final rage fear, which threatens to kill everyone or leave them as zombie husks. Kain thinks that will help his polling numbers. Which moves this falls on is not said; the Exile Island stream is what ends Eidolon as a weapon (B-0168, B-0980).
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0975
