@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 218 in force, filed under Book 3. 1 replaced.
+- Rulings coded: 219 in force, filed under Book 3. 2 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,14 +15,14 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 18 | 6 | 9 |
-| 100-12 | Ahdia Bacchus | 46 | 8 | 49 |
+| 100-12 | Ahdia Bacchus | 47 | 8 | 49 |
 | 100-16 | Ben Bukowski | 13 | 1 |  |
-| 100-19 | Tess Whitford | 50 | 2 | 5 |
+| 100-19 | Tess Whitford | 51 | 2 | 5 |
 | 100-20 | Victor Hernandez | 15 | 3 | 1 |
 | 100-21 | Leah Turner | 12 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 25 | 2 | 12 |
-| 100-32 | Chief John Whitford | 9 | 1 | 1 |
+| 100-23 | Harding Kain | 26 | 2 | 12 |
+| 100-32 | Chief John Whitford | 10 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 12 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 10 | 1 | 8 |
@@ -38,7 +38,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 18 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 19 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 3 |  | 3 |
 | 180-5 | Regular police officers | 7 |  |  |
 | 180-12 | Cosmic beings | 3 |  |  |
@@ -424,6 +424,7 @@
 - B-0901: The Secretary of Defense's good graces. A line for it: 'That little demonstration cost X' (X is a placeholder for the figure)
 - B-0902 (changed in part by B-0903): Involve the NPC officers too (asked Joe: CADENS's, like Mack?)
 - B-0903: The NPC officers to involve are CADENS's, like Mack. Joe answered 'yes' to: The NPC officers are CADENS's, like Mack?
+- B-0905: Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalist (one: Ahdia). He doesn't know what to make of it immediately. Joe edited 'temporalists' to 'temporalist'
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -539,3 +540,4 @@ About method, tone or the book as a whole.
 ## Replaced rulings, not counted
 
 - B-0892: Webb kills Leta. Placement is Claude's reading, told to Joe: move 18, villains (the only half Webb's piece acts in), Leta killed first, then Leah's sacrifice for Tess in the same event (replaced by B-0893)
+- B-0904: Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalists. He doesn't know what to make of it immediately (replaced by B-0905)

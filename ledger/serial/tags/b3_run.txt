@@ -608,7 +608,7 @@ cleared 26 | T5.2920.099 | shown to Joe, who has not ratified it. What Joe appro
 26.7 kain act | has the engine turned off and sits looking at the gap; one isn't plenty any more | churchhall
 26.7 rings on | the signet starts to turn on his finger | kain
 26.7 kain bond | has her place knocked down in front of her | leta
-cleared 27 | T5.2920.100 | shown to Joe, who has not ratified it; revised once. What Joe ruled: Tess calls Ahdia to the destroyed church, Leta is beside herself, and Kain is there, confronts Ahdia, recognizes her and speaks of their confrontation in Book 1 (B-0898). The players' picks: which Book 1 moment and Kain's words, Kain walking past Leta, Ahdia's "No," Korede being there, and the street filling to hundreds; the same day, an hour or so after the wall came down
+cleared 27 | T5.2920.100 | shown to Joe, who has not ratified it; revised once. What Joe ruled: Tess calls Ahdia to the destroyed church, Leta is beside herself, and Kain is there, confronts Ahdia, recognizes her and speaks of their confrontation in Book 1 (B-0898); and Kain notes Whitford's daughter with the temporalist (B-0905). The players' picks: which Book 1 moment and Kain's words, Kain walking past Leta, Ahdia's "No," Korede being there, and the street filling to hundreds; the same day, an hour or so after the wall came down
 27.1 leta fact | has been calm the whole time, until she is asked what time they're meeting tonight
 27.1 hallkey on | in her hand | leta
 27.1 tess act | rings her: "Can you come to the church? Something terrible happened." | ahdia
@@ -628,6 +628,8 @@ cleared 27 | T5.2920.100 | shown to Joe, who has not ratified it; revised once. 
 27.4 kain act | says out loud, for the street, that it wasn't him downtown
 27.4 ahdia act | "I get that a lot." "Thought that wasn't you." | kain
 27.4 ahdia bond | answers him back | kain
+27.4 kain know | notes that John's daughter, the one he paid to have shot, is standing with Ahdia; doesn't know what to make of it yet (B-0905) | tess
+27.4 kain act | looks from her to Ahdia and says nothing | tess
 27.5 ahdia act | tells her, "He thinks I'm somebody." | leta
 27.5 tess know | he knew her, and Tess put her right in front of him | kain
 27.5 tess act | asks if she's okay | ahdia

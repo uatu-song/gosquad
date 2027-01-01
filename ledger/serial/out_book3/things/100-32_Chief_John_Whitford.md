@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (9)
+## Rulings (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-32.3.r00.900.007 | B-0823, changed in part by B-0824 | Ruled | The squad backs Tess by being the family she wants, not the family she has. Tess is not going to dinner and is not even answering her father. She wants nothing to do with him; the only thing she does with him is try to gather intel, and even that she doesn't want to do. Victor's roof plan, invented by a player, is out (Claude's reading, told to Joe), as is any scheme built on her going near her father. | Tess Whitford, The Go Squad, Team and chosen family |
 | 100-32.3.r00.900.008 | B-0830 | Ruled | Two lines of Joe's for move 5, squad at the strip club: "I thought you were a dancer." "That was just for Page Six, for dad." Speakers read by Claude as Ahdia, then Tess. | Tess Whitford, Ahdia Bacchus, The strip club where Tess works, Page Six |
 | 100-32.3.r00.900.009 | B-0882 | Ruled | Tess's computer in her apartment; she is blocking Kain from digitally being able to trace Ben; Kain putting a hit on Tess is also antagonizing Whitford | Tess Whitford, Harding Kain, Ben Bukowski, Kain puts a hit on Tess, and the bullet disappears |
+| 100-32.3.r00.900.010 | B-0905 | Ruled | Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalist (one: Ahdia). He doesn't know what to make of it immediately. Joe edited 'temporalists' to 'temporalist' | Harding Kain, Tess Whitford, Ahdia Bacchus |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

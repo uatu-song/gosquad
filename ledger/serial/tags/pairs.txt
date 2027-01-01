@@ -501,3 +501,7 @@ B-0900 KAIN RYU >3 | Ryu is ready for him, tells by tech that he is another clon
 B-0900 BOURN RYU >3 | She authorizes him to test weapons she had not allowed before.
 B-0901 RYU SECDEF >3 | Ryu loses the Secretary's good graces.
 B-0901 BOURN SECDEF >3 | She loses the Secretary's good graces: "That little demonstration cost X."
+B-0905 KAIN TESS >3 | He probably makes note that she, whom he tried to kill, is hanging with the temporalist, Ahdia. He doesn't know what to make of it.
+B-0905 AHDIA KAIN >3 | To him she is the temporalist.
+B-0905 KAIN WHITFORD >3 | Whitford is his stooge, whose daughter he tried to kill.
+B-0905 AHDIA TESS >3 | Kain has seen them together.

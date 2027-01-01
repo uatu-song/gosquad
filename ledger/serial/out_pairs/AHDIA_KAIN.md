@@ -44,6 +44,7 @@ On record between the two themselves: 6 lines from Book 1's pages, 4 from Joe's 
 - [Book 3] B-0147: Book 3 reveals she tried to take him and got a decoy that melted. Joe: "the reveal in book 3 being that Ahdia attempted to abscond Kain, but it turned out to be a decoy that melts into a puddle when taken to the island."
 - [Book 3] AR-0805: She reveals she tried to take him and he melted. Joe: "Ahdia reveals that she tried taking Kain but when she brought him to the island, he melted"
 - [Book 3] B-0898: At the destroyed church he confronts her, recognizes her, and says something about their confrontation in Book 1. Joe: "So they're coming off of Kain's destruction of the church. Add a note, add or swap out some previous locations for this church so that it's destruction feels more impactful. Ahdia gets a call from Tess saying meet at the..."
+- [Book 3] B-0905: To him she is the temporalist. Joe: "he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalist. Doesn't know what to make of it immediately."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

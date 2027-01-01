@@ -111,6 +111,7 @@ On record between the two themselves: 8 lines from Book 1's pages, 3 from Joe's 
 - [Book 3] B-0889: She brings Tess and Leta back together. Joe: "move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta"
 - [Book 3] B-0897: Ahdia bringing her and Leta back together needs better setup in earlier scenes. Joe: "add a note, Ahdia facilitating this has to be better setup in previous scenes somehow"
 - [Book 3] B-0898: Tess calls her to the church: something terrible happened. Joe: "So they're coming off of Kain's destruction of the church. Add a note, add or swap out some previous locations for this church so that it's destruction feels more impactful. Ahdia gets a call from Tess saying meet at the..."
+- [Book 3] B-0905: Kain has seen them together. Joe: "he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalist. Doesn't know what to make of it immediately."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

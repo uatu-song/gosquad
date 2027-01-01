@@ -1130,7 +1130,7 @@ Story time T5.2920.099 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Move 14, squad: cleared, not ratified
 
-Story time T5.2920.100 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; revised once. What Joe ruled: Tess calls Ahdia to the destroyed church, Leta is beside herself, and Kain is there, confronts Ahdia, recognizes her and speaks of their confrontation in Book 1 (B-0898). The players' picks: which Book 1 moment and Kain's words, Kain walking past Leta, Ahdia's "No," Korede being there, and the street filling to hundreds; the same day, an hour or so after the wall came down.
+Story time T5.2920.100 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; revised once. What Joe ruled: Tess calls Ahdia to the destroyed church, Leta is beside herself, and Kain is there, confronts Ahdia, recognizes her and speaks of their confrontation in Book 1 (B-0898); and Kain notes Whitford's daughter with the temporalist (B-0905). The players' picks: which Book 1 moment and Kain's words, Kain walking past Leta, Ahdia's "No," Korede being there, and the street filling to hundreds; the same day, an hour or so after the wall came down.
 
 1. An hour or so after the wall came down. Leta has been calm the whole time. A marcher who came late asks her what time they're meeting tonight, and the hall key is already in her hand. Tess rings Ahdia. "Can you come to the church? Something terrible happened. They're okay. Just come."
    Known by: Tess, Leta, Ahdia.
@@ -1138,7 +1138,7 @@ Story time T5.2920.100 (provisional, not on the timeline). Cleared: shown to Joe
    Known by: Tess, Leta, Ahdia.
 3. Tess has everybody back from the loose wall and Leta turned away from the phones, and nobody notices they're being moved. Kain crosses the street among his guards, smiling. Leta holds the key out to him. "Here. You bought it." He walks past it.
    Known by: Tess, Leta, Kain.
-4. He stops just short of Ahdia. "You're the girl who should be dead." "I get that a lot." "You were barefoot." Then, loud, for the street, "That wasn't me downtown, of course. I've said so." Low again. "I had you in my hand. I asked you twice what you are." "Thought that wasn't you." "Thank you for coming," he says, and goes.
+4. He stops just short of Ahdia. "You're the girl who should be dead." "I get that a lot." "You were barefoot." Then, loud, for the street, "That wasn't me downtown, of course. I've said so." Low again. "I had you in my hand. I asked you twice what you are." "Thought that wasn't you." "Thank you for coming," he says. As he turns he sees John's daughter a few steps off. He looks from her to Ahdia, and says nothing.
    Known by: Kain, Ahdia.
 5. "He thinks I'm somebody," Ahdia tells Leta. Her hands are in her pockets. "He knew you," says Tess. "I rang you. I put you right in front of him. Are you okay?" Ahdia doesn't say "Fine." She says, "No."
    Known by: Tess, Ahdia.
@@ -1166,6 +1166,8 @@ Story time T5.2920.100 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-23.3.p14.600.019 | Harding Kain | Acts | says out loud, for the street, that it wasn't him downtown |  |
 | 100-12.3.p14.600.015 | Ahdia Bacchus | Acts | "I get that a lot." "Thought that wasn't you." | 100-23 Harding Kain |
 | 100-12.3.p14.500.007 | Ahdia Bacchus | Relationship | answers him back | 100-23 Harding Kain |
+| 100-23.3.p14.620.024 | Harding Kain | Knows | notes that John's daughter, the one he paid to have shot, is standing with Ahdia; doesn't know what to make of it yet (B-0905) | 100-19 Tess Whitford |
+| 100-23.3.p14.600.020 | Harding Kain | Acts | looks from her to Ahdia and says nothing | 100-19 Tess Whitford |
 | 100-12.3.p14.600.016 | Ahdia Bacchus | Acts | tells her, "He thinks I'm somebody." | 100-P2 Leta Owolowo |
 | 100-19.3.p14.620.045 | Tess Whitford | Knows | he knew her, and Tess put her right in front of him | 100-23 Harding Kain |
 | 100-19.3.p14.600.022 | Tess Whitford | Acts | asks if she's okay | 100-12 Ahdia Bacchus |
