@@ -1281,3 +1281,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked whether the Secretary bottling Eidolon in liquid form is the move 10, villains scene itself or comes after: make it the scene (Joe's 'I don't know'). So move 10, villains is: Kain, poll numbers flat, and the Secretary, who wants fear as a weapon, have Eidolon (the vapor) extracted with the liquid method that worked in Book 2, bottled, and taken to a secret government science facility. What comes back is something worse that Kain doesn't control.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0875
+
+## 2026-12-31: The Secretary has the edge; Kain bides his time (B-0878)
+
+**Joe, verbatim:** "This gives SecDef an edge over Kain but Kain only bears it to bide his time."
+
+**Ruled:** The Secretary taking the bottled Eidolon gives him an edge over Kain, but Kain only bears it to bide his time.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0877
