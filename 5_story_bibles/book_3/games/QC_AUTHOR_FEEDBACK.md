@@ -277,3 +277,5 @@ Asked "Do they slip away and come back masked with the rest for the entrance?" J
 Learn: smoke bombs are the squad's signature. Ahdia and Tess change on the spot under the smoke when Ruth arrives; Ahdia's powers make it look instant.
 Asked whether the rest of the night runs: Whitford turns on them and shuts the bridge, they get out under it and leave the marchers behind, his mist finds them on the bank, Ahdia stops it and they head back, then the hall. Joe (Jan 1, 12:14 AM, B-0949): "Yeah, and everything after 16 up to 18 happen in rapid succession. Not over the course of hours"
 Learn: minutes, not hours. No "most of an hour" in the fog, no "a few hours before light", no stop anywhere.
+Asked "Is Leah masked at the hall?" Joe (Jan 1, 12:15 AM, B-0950): "No, Leah is injured, non-combatant"
+Learn: Leah is not in the fight that night. The injury on record is her knee (fence at move 9, villains; gone again at move 13, villains). She is at the hall as herself.

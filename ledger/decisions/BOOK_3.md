@@ -1841,3 +1841,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe took the line for the night: after the squad's entrance at move 16, Whitford turns on them and shuts the bridge; they get out under it and leave the marchers behind; Eidolon's mist finds them on the bank; Ahdia stops it and they head back; then the hall. Everything after 16 up to 18 happens in rapid succession, not over hours. The docks and tanks scene and the Academy stop drop out.
 
 **Filed:** book-level; amends B-0946
+
+## 2027-01-01: Leah on the night of the march (B-0950)
+
+**Joe, verbatim:** "No, Leah is injured, non-combatant"
+
+**Ruled:** Asked 'Is Leah masked at the hall?': no. Leah is injured, a non-combatant.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0926
