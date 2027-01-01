@@ -1393,3 +1393,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Webb kills Leta. Placement is Claude's reading, told to Joe: move 18, villains (the only half Webb's piece acts in), Leta killed first, then Leah's sacrifice for Tess in the same event
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-WEBB, ARCS:CHR-LEAH; amends B-0891
+
+## 2026-12-31: Leta's death and Leah's sacrifice: the move (B-0893)
+
+**Joe, verbatim:** "WEBB KILLS LETA / THEN LEAH SACRIFICES HERSELF FOR TESS. How many times do I need to explain this? / So you fucking tell me what moves those are / how is that not set?"
+
+**Ruled:** SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it)
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-WEBB, ARCS:CHR-LEAH, ARCS:CHR-TESS; replaces B-0892
