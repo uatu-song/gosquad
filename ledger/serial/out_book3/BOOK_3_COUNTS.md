@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 275 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 277 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,10 +14,10 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 25 | 6 | 9 |
+| 100-2 | Ruth Carter | 27 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 66 | 8 | 49 |
 | 100-16 | Ben Bukowski | 15 | 1 |  |
-| 100-19 | Tess Whitford | 73 | 2 | 6 |
+| 100-19 | Tess Whitford | 75 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -32,7 +32,7 @@
 | 100-P2 | Leta Owolowo | 39 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 5 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
-| 100-P8 | Officer Webb | 15 |  |  |
+| 100-P8 | Officer Webb | 16 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 14 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
 | 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 1 |  |  |
@@ -41,9 +41,9 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 32 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 33 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 7 |  | 3 |
-| 180-5 | Regular police officers | 16 |  |  |
+| 180-5 | Regular police officers | 17 |  |  |
 | 180-12 | Cosmic beings | 5 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
@@ -153,7 +153,7 @@
 | 410-24 | Frederick Douglass Bridge | 4 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
-| 410-P25 | The courthouse | 8 |  |  |
+| 410-P25 | The courthouse | 9 |  |  |
 | 410-P27 | The strip club where Tess works | 5 |  | 1 |
 | 410-P28 | The pool hall | 2 |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 9 |  |  |
@@ -198,7 +198,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 32 | 3 | 10 |
+| 510-1 | The Go Squad | 33 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -262,7 +262,7 @@
 | 710-P163 | Eidolon is loose | 5 |  |  |
 | 710-P165 | The power vacuums left by the missing dictators | 1 |  |  |
 | 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 4 |  |  |
-| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 3 |  |  |
+| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 4 |  |  |
 | 710-P169 | Eidolon speaks, through Ryu's interface | 2 |  |  |
 | 710-P170 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | 1 |  |  |
 | 710-P172 | Go Squad arrive at the march in style | 3 |  |  |
@@ -272,7 +272,7 @@
 | 710-P177 | The squad answer Leta's death: a message to each of them, and nobody shot | 1 |  |  |
 | 710-P178 | Beating Webb spoils the one thing the squad won | 1 |  |  |
 | 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 3 |  |  |
-| 710-P180 | Kain puts Webb at the top of the courthouse steps to say it himself | 2 |  |  |
+| 710-P180 | Kain puts Webb at the top of the courthouse steps to say it himself | 4 |  |  |
 
 ## 720 Story: secrets
 
@@ -599,6 +599,8 @@
 - B-0964: Yes to all pending: Eidolon's recall placed at the hall just after Leah goes down (he goes straight up and flies to TRIOMF); move 19, villains; moves 20, 21 and 22, both halves, as written (halves 38 to 44), including the changed beats in 36 and 37.
 - B-0965: Kain's steward picks what Kain does next, and that sets where Tess's move 23 happens. Joe confirmed that reading with "Yes" (8:49 AM).
 - B-0966: Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick.
+- B-0967: Tess does not go to Webb as herself: she brutalized him, she's done. Joe's idea, given as a maybe: Ruth as her champion. The thread's answer to the maybe: it works (the piece stays Tess's, Ruth acts for her; it follows Ruth's 'Get out from in front of Webb').
+- B-0968: Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

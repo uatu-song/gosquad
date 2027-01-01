@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (32)
+## Rulings (33)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -38,6 +38,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 510-1.3.r00.900.030 | B-0960, changed in part by B-0961 | Ruled | Yes to Ruth's steward's answer (20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks), with changes: Leah didn't call it on the night, she was just watching from the MCC; Ahdia was the one who typically called it. Victor is on the field. Nobody needs to be in the MCC to call it, because it is so well planned and they are all so motivated. The visit to Kain is followed by Tess stalking Webb and beating him with her bare hands (with B-0923: stopped by Ben). | Ruth Carter, Victor Hernandez, Tess Whitford, Leah Turner, Officer Webb, Ahdia Bacchus, Ben Bukowski, Harding Kain, Chief John Whitford, The MCC, Event: A few days later, the squad walk through the Secretary's guards and ask the soldier's name, Event: The squad shut Whitford in on the bridge: "An officer fired. Say so.", Event: Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb, Event: The squad wake Kain beside his tanks; then Tess beats Webb nearly to death and Ben stops her, The Secretary of Defense, The compound the squad hit, a few days after Leta's death, Frederick Douglass Bridge, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her, The squad answer Leta's death: a message to each of them, and nobody shot |
 | 510-1.3.r00.900.031 | B-0961 | Ruled | Asked whether Leah talking to them and calling the holds on the night of the march comes out: no. Joe was only saying that calling it from the MCC is not what Leah normally does (Ahdia typically called it). The night as written stands. | Leah Turner, Ahdia Bacchus, The MCC, Moves 15 to 18 run as one unbroken night |
 | 510-1.3.r00.900.032 | B-0962 | Ruled | Yes to the players' pick: the same night Webb is found, Whitford stands up alone, without Kain, and says an officer fired and it was Webb. It comes an hour after the picture of Webb's face; Kain holds the picture up ('Look what they do'). Tess has spoiled the one thing the squad won. | Chief John Whitford, Officer Webb, Tess Whitford, Harding Kain, THE POLICE, everything, Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb, The police say no officer fired, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her, The picture of Webb's face after Tess beats him, Beating Webb spoils the one thing the squad won |
+| 510-1.3.r00.900.033 | B-0968 | Ruled | Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are. | Ruth Carter, Tess Whitford, The courthouse, Kain puts Webb at the top of the courthouse steps to say it himself |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 

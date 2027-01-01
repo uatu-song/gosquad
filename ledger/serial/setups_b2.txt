@@ -1152,4 +1152,6 @@ N Joe said yes to the players' timing (B-0964): he goes at the end of move 18, v
 J B-0965 "Kain chooses next"
 J B-0966 "No, just make it so reed first alerts kain that Webb woke"
 S B-0966@3 put in a wheelchair at the top of the courthouse steps
-N The setting for move 23, squad; the scene isn't written yet. Only Reed first alerting Kain that Webb woke is Joe's own. The rest is Kain's steward's ten lines, which the Book 3 thread read Joe's message as taking. What Webb says is for Webb's steward.
+J B-0967 "she brutalized him. She's done. Maybe Ruth as her champion"
+J B-0968 "She goes not in costume."
+N The setting for move 23, squad; the scene isn't written yet. Only Reed first alerting Kain that Webb woke is Joe's own. The rest is Kain's steward's ten lines, which the Book 3 thread read Joe's message as taking. Tess doesn't go; Ruth goes up the steps for her, as herself, not in costume, and nothing in the scene plays on anyone recognizing her (B-0967, B-0968). What Webb says is for Webb's steward. Ruth taking his pulse and her four questions are the players' picks; the Book 3 thread reads Joe's no to the costume as leaving them standing.

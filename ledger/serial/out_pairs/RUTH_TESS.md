@@ -152,6 +152,7 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 - [Book 3] B-0812: Tess says she got Ruth hurt; Ruth probably counters with how the two differ. Joe: "6. One second thought, in principle it's the same, right? I think it's murky enough to bring up but I can't imagine anyone bringing it up besides Tess to come to Ahdia's defense a little, being like, hey I did the same t..."
 - [Book 3] [the squad] B-0823 (changed in part by B-0824): They back her by being the family she wants, not the family she has. Joe: "They are backing Tess by virtue of being the family she wants not the family she has. Also, Tess is not going to dinner, not even answering him. She wants nothing to do with him and the only thing that she does do with h..."
 - [Book 3] B-0957 (changed in part by B-0958): The steward's words: "I told them to switch it off. I was sure." Joe: "provisionally, yes"
+- [Book 3] B-0967 (its maybe taken by Joe in B-0968): Ruth goes up the steps for her, as her champion. Joe gave it as a maybe, and took it in B-0968. Joe: "No, she brutalized him. She's done. Maybe Ruth as her champion"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

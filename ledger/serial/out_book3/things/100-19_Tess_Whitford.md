@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (73)
+## Rulings (75)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -78,7 +78,9 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-19.3.r00.900.070 | B-0962 | Ruled | Yes to the players' pick: the same night Webb is found, Whitford stands up alone, without Kain, and says an officer fired and it was Webb. It comes an hour after the picture of Webb's face; Kain holds the picture up ('Look what they do'). Tess has spoiled the one thing the squad won. | Chief John Whitford, Officer Webb, The Go Squad, Harding Kain, THE POLICE, everything, Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb, The police say no officer fired, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her, The picture of Webb's face after Tess beats him, Beating Webb spoils the one thing the squad won |
 | 100-19.3.r00.900.071 | B-0965 | Ruled | Kain's steward picks what Kain does next, and that sets where Tess's move 23 happens. Joe confirmed that reading with "Yes" (8:49 AM). | Harding Kain, Officer Webb, Kain puts Webb at the top of the courthouse steps to say it himself |
 | 100-19.3.r00.900.072 | B-0966 | Ruled | Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick. | Harding Kain, Officer Webb, Reed, Kain's aide, The courthouse, Kain puts Webb at the top of the courthouse steps to say it himself, The wheelchair Kain puts Webb in, The two men Kain puts outside Webb's door |
-| 100-19.3.r00.900.073 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.073 | B-0967, its maybe taken by Joe in B-0968 | Ruled | Tess does not go to Webb as herself: she brutalized him, she's done. Joe's idea, given as a maybe: Ruth as her champion. The thread's answer to the maybe: it works (the piece stays Tess's, Ruth acts for her; it follows Ruth's 'Get out from in front of Webb'). | Ruth Carter, Officer Webb, Kain puts Webb at the top of the courthouse steps to say it himself, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
+| 100-19.3.r00.900.074 | B-0968 | Ruled | Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are. | Ruth Carter, The Go Squad, The courthouse, Kain puts Webb at the top of the courthouse steps to say it himself |
+| 100-19.3.r00.900.075 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

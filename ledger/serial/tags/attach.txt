@@ -113,3 +113,5 @@ B-0865 eidolonrecall
 B-0867 eidolonrecall
 B-0965 kain tess webb webbsteps
 B-0966 kain webb reed tess courthouse webbsteps webbwheelchair kainsmen3
+B-0967 tess webb ruth webbsteps webbambush
+B-0968 ruth courthouse webbsteps
