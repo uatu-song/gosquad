@@ -468,3 +468,4 @@ doorslip|330|Kain's slip of paper with the CADENS door on it||
 bottleman|100|The man in the plain coat who opens the bottle on the crowd||
 limpingman|100|The marcher who goes home limping||
 tesshoodie|340|Tess's hoodie||
+powervacuums|710|The power vacuums left by the missing dictators||power vacuums

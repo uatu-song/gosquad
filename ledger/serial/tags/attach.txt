@@ -59,3 +59,4 @@ B-0907 mansion
 B-0908 churchhall
 B-0909 secdef
 B-0911 docks warehouse -ahdia
+B-0914 exile dictators powervacuums

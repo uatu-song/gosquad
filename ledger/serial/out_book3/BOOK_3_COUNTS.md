@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 226 in force, filed under Book 3. 2 replaced.
+- Rulings coded: 227 in force, filed under Book 3. 2 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -149,7 +149,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 460-P1 | Exile Island | 14 |  | 7 |
+| 460-P1 | Exile Island | 15 |  | 7 |
 
 ## 510 Organizations: squad and community
 
@@ -197,6 +197,7 @@
 | 710-P159 | Ahdia brings Tess and Leta back together | 3 |  |  |
 | 710-P160 | Kain buys Leta's church hall and has it knocked down | 3 |  |  |
 | 710-P163 | Eidolon is loose | 1 |  |  |
+| 710-P165 | The power vacuums left by the missing dictators | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -212,7 +213,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 730-P2 | Eidolon's fear amplification |  | 1 | 1 |
-| 730-P3 | The disappearing dictators | 1 |  | 3 |
+| 730-P3 | The disappearing dictators | 2 |  | 3 |
 | 730-P9 | Time travel and timeline erasure |  | 2 | 7 |
 | 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 3 |  |  |
 
@@ -441,7 +442,8 @@
 - B-0910: Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not
 - B-0911: The docks (Kain's lot where the warehouse burned down), as Ahdia's steward answered when Joe said 'ask ahdia where the location is'. Joe took the docks; the night, the masks and the machine being kept there are the steward's, not ruled.
 - B-0912 (changed in part by B-0913): Joe confirms the gap: the island is in no half after move 2, squad. Joe's note on earlier drafts: the squad is pushed to the brink and retreats to Exile Island. Not yet placed in this run; asked.
-- B-0913: Asked whether the squad retreats to the island in this run, Joe: idk; the point is the island is not being used. The retreat is not set. The island should be in use in the halves.
+- B-0913 (changed in part by B-0914): Asked whether the squad retreats to the island in this run, Joe: idk; the point is the island is not being used. The retreat is not set. The island should be in use in the halves.
+- B-0914: A point of discussion and a recurring bit. Maybe the world is actually happier; but power vacuums form even bigger problems.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

@@ -1,4 +1,4 @@
-# 710-P164 Exile Island is set up early in Book 3 and not used after: Book 2 so far
+# 710-P164 Exile Island is set up early in Book 3 and has to come back through the book: Book 2 so far
 
 Beats and rulings, not finished pages.
 
