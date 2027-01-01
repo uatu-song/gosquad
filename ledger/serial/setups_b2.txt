@@ -1242,9 +1242,17 @@ S* B-0986@3 has Eidolon make them mindless
 S* B-0998@3 Tess unmasking herself gave Kain everything they needed
 P* B-0997@3 The loss in Book 3 is the election results
 P* B-0999@3 They still vote in numbers for Kain
-N That it comes months after the unmasking, and because of it, is Joe's maybe (B-0998). No election day is set. The whole run-up is in out_book3/ELECTION_RUN_UP.md.
+N It comes a few months after the last confrontation (B-1003). That it's because of the unmasking is Joe's maybe (B-0998). No date is set. The whole run-up is in out_book3/ELECTION_RUN_UP.md.
 = whoknowsfinal
 J B-1000 "the rest of the country are subject to Kain's propaganda about what happened"
 S* B-0976@3 anti Go Squad propaganda
 S* B-0999@3 The whole country was watching Caledonia
 N Joe's words. No scene shows it yet, and how Kain's version differs isn't said.
+= tessheadline
+J B-1001 "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer"
+S* B-0830@3 That was just for Page Six, for dad.
+S* B-0923@3 beats him nearly to death
+S* B-0994@3 She unmasks to him
+P* B-1001@3 The Page Six picture of Tess is reused, while a family photo of Webb is used
+P* B-1002@3 the press uses an unflattering image of Leta
+N Joe's words. Joe left Webb's first name blank. Where it falls isn't said.

@@ -147,3 +147,6 @@ B-0997 kain kainrun electionloss -march
 B-0998 tess kain kainrun electionloss dadunmask
 B-0999 kain kainrun electionloss ccpd stepsfans marchers
 B-1000 kain marchers whoknowsfinal electionloss
+B-1001 tess webb whitford tessheadline pagesix pagesixphoto webbfamilyphoto webbambush
+B-1002 leta tessheadline letabadphoto
+B-1003 kainrun electionloss

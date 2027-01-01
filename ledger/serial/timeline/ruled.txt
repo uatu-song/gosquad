@@ -178,6 +178,9 @@ e r_b3m46 T5.2960.020 ruled | Kain owns up that Webb shot Leta; Korede says her 
 e r_b3final T5.2980.010 ruled | The final confrontation: Gloom Girl unmasks to her father, and the people are saved | no half written yet and no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
  b B-0993 B-0994 B-0995 B-0996 B-0999 B-1000
  w tess,whitford,marchers,ccpd
-e r_b3election T5.2980.020~3000.000 span | The election: Kain wins it | after the final confrontation, maybe months later (B-0998, a maybe); no date is ruled, nor whether it falls before or after the end of Book 3
- b B-0997 B-0998 B-0999
+e r_b3election T5.2980.020~3000.000 span | The election: Kain wins it | a few months after the final confrontation (B-1003); no date is ruled, nor whether it falls before or after the end of Book 3
+ b B-0997 B-0998 B-0999 B-1003
  w kain
+e r_b3headline T5.2980.015~3000.000 span | The news says Tess faces charges for assaulting Webb | after Tess unmasks; where it falls isn't said
+ b B-1001 B-1002
+ w tess,webb

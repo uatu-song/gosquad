@@ -612,6 +612,9 @@
 330	P42	soldiername		The piece of paper with the soldier's name on it
 330	P43	webbcell		Webb's phone
 330	P44	kainphone		Kain's pocket phone (half rewritten; number retired)
+330	P45	pagesixphoto		The Page Six picture of Tess, used again in the news
+330	P46	webbfamilyphoto		The family photo of Webb in the news
+330	P47	letabadphoto		The unflattering picture of Leta in the news
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -1470,6 +1473,7 @@
 710	P194	forcearrives		Whitford comes with cops, the National Guard, the crowd weapons and jets
 710	P195	electionloss		Kain wins the election: the loss in Book 3
 710	P196	gearswap		The weapons and riot gear swapped into the protesters' hands, who put them down (an idea)
+710	P197	tessheadline		The headline that calls Tess an exotic dancer facing charges for assaulting Webb
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2407,6 +2411,7 @@
 920	P223	r_b3m46		Event: Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves
 920	P224	r_b3final		Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved
 920	P225	r_b3election		Event: The election: Kain wins it
+920	P226	r_b3headline		Event: The news says Tess faces charges for assaulting Webb
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

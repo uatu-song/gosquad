@@ -4,11 +4,10 @@ Moves 1 to 23 as written so far, then the rulings with no move yet. Joe, B-0997:
 
 ## Where it stands
 
-- **When the election is:** no ruling gives a date, or says how long after Book 2 it is.
-- **How long until election day:** no half says.
-- **When it lands:** after the last confrontation, maybe months later (B-0998, a maybe). It isn't placed on a move.
+- **When the election is:** a few months after the last confrontation. Joe: "A few months later. It doesn't matter." (B-1003) No date is ruled, and none is needed.
+- **How long until election day:** no half says. It isn't placed on a move.
 - **Of the 46 halves:** 3 name the run or the poll numbers, 5 only say how long the present administration has left, or that Kain is about to take over, 5 show Kain in public without the election coming up, and 33 have nothing.
-- **The five about the time left don't sit with B-0998.** They were written as if the change of president is weeks away. None says the vote has happened. Joe hasn't ruled on them.
+- **The five about the time left don't sit with B-1003.** They were written as if the change of president is weeks away. None says the vote has happened. Their wording is being changed.
 
 ## What Book 2 leaves
 
@@ -88,9 +87,12 @@ Moves 1 to 23 as written so far, then the rulings with no move yet. Joe, B-0997:
 - Kain no longer wants the voters who can't be converted dead. Eidolon is to make them mindless. (B-0986)
 - Whitford delivers the win to Kain. (B-0779)
 - The loss is the election results. (B-0997)
-- A maybe of Joe's: the loss isn't instant. Tess unmasking herself gives Kain everything needed to win, months later. (B-0998)
+- A maybe of Joe's: Tess unmasking herself gives Kain everything needed to win. (B-0998)
 - The people are saved. The cops and Kain's followers don't learn from the grace they were shown, and they still vote in numbers for Kain. The whole country was watching Caledonia. (B-0999)
 - Caledonia knows what happened. The rest of the country gets Kain's propaganda about it. (B-1000)
+- The news after Tess unmasks: "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer" Webb. It doesn't name the election. (B-1001)
+- The same news uses an unflattering image of Leta. (B-1002)
+- Election day is a few months after the last confrontation. How long exactly doesn't matter. (B-1003)
 
 ## Older plans, not in the lists above
 

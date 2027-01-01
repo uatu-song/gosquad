@@ -569,3 +569,7 @@ jets|240|The jets flying over the final confrontation||
 gearswap|710|The weapons and riot gear swapped into the protesters' hands, who put them down (an idea)||
 electionloss|710|Kain wins the election: the loss in Book 3||
 whoknowsfinal|720|Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version||
+tessheadline|710|The headline that calls Tess an exotic dancer facing charges for assaulting Webb||
+letabadphoto|330|The unflattering picture of Leta in the news||
+webbfamilyphoto|330|The family photo of Webb in the news||
+pagesixphoto|330|The Page Six picture of Tess, used again in the news||

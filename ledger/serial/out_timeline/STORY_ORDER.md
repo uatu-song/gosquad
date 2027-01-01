@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 36 | 35 | 71 |
+| ruling only |  |  | 37 | 35 | 72 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2108,9 +2108,14 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-0993, B-0994, B-0995, B-0996, B-0999, B-1000
 - Part of it, off the page: Tess Whitford, Chief John Whitford, The marchers, Caledonia Police (CCPD)
 
+**T5.2980.015~3000.000** The news says Tess faces charges for assaulting Webb (920-P226; somewhere between)
+- Placed by: after Tess unmasks; where it falls isn't said
+- Rulings: B-1001, B-1002
+- Part of it, off the page: Tess Whitford, Officer Webb
+
 **T5.2980.020~3000.000** The election: Kain wins it (920-P225; somewhere between)
-- Placed by: after the final confrontation, maybe months later (B-0998, a maybe); no date is ruled, nor whether it falls before or after the end of Book 3
-- Rulings: B-0997, B-0998, B-0999
+- Placed by: a few months after the final confrontation (B-1003); no date is ruled, nor whether it falls before or after the end of Book 3
+- Rulings: B-0997, B-0998, B-0999, B-1003
 - Part of it, off the page: Harding Kain
 
 ## T5.2990

@@ -13859,15 +13859,32 @@
 "seen": []
 },
 {
+"code": "920-P226",
+"at": "T5.2980.015~3000.000",
+"how": "span",
+"title": "The news says Tess faces charges for assaulting Webb",
+"why": "after Tess unmasks; where it falls isn't said",
+"by": [
+"B-1001",
+"B-1002"
+],
+"part": [
+"100-19",
+"100-P8"
+],
+"seen": []
+},
+{
 "code": "920-P225",
 "at": "T5.2980.020~3000.000",
 "how": "span",
 "title": "The election: Kain wins it",
-"why": "after the final confrontation, maybe months later (B-0998, a maybe); no date is ruled, nor whether it falls before or after the end of Book 3",
+"why": "a few months after the final confrontation (B-1003); no date is ruled, nor whether it falls before or after the end of Book 3",
 "by": [
 "B-0997",
 "B-0998",
-"B-0999"
+"B-0999",
+"B-1003"
 ],
 "part": [
 "100-23"

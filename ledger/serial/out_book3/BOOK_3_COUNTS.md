@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 308 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 311 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -17,12 +17,12 @@
 | 100-2 | Ruth Carter | 32 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 67 | 8 | 49 |
 | 100-16 | Ben Bukowski | 21 | 1 |  |
-| 100-19 | Tess Whitford | 81 | 2 | 6 |
+| 100-19 | Tess Whitford | 83 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
 | 100-22 | Dr. Jericho | 2 |  | 20 |
 | 100-23 | Harding Kain | 49 | 2 | 13 |
-| 100-32 | Chief John Whitford | 19 | 1 | 1 |
+| 100-32 | Chief John Whitford | 20 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 16 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 14 | 1 | 8 |
@@ -30,10 +30,10 @@
 | 100-76 | The Secretary of Defense | 21 |  | 1 |
 | 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 1 |  |  |
 | 100-P1 | Korede Owolowo | 21 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 43 | 7 | 4 |
+| 100-P2 | Leta Owolowo | 44 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 6 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
-| 100-P8 | Officer Webb | 17 |  |  |
+| 100-P8 | Officer Webb | 19 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 16 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
 | 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 6 |  |  |
@@ -43,9 +43,9 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 39 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 41 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 9 |  | 3 |
-| 180-5 | Regular police officers | 19 |  |  |
+| 180-5 | Regular police officers | 21 |  |  |
 | 180-12 | Cosmic beings | 8 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
@@ -136,6 +136,9 @@
 |---|---|---|---|---|
 | 330-P1 | Korede's phone and stream | 3 |  |  |
 | 330-P40 | The picture of Webb's face after Tess beats him | 1 |  |  |
+| 330-P45 | The Page Six picture of Tess, used again in the news | 1 |  |  |
+| 330-P46 | The family photo of Webb in the news | 1 |  |  |
+| 330-P47 | The unflattering picture of Leta in the news | 1 |  |  |
 
 ## 340 Props: clothing and worn items
 
@@ -155,7 +158,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 410-1 | Caledonia | 6 | 1 |  |
+| 410-1 | Caledonia | 7 | 1 |  |
 | 410-16 | The docks, Caledonia Harbor | 2 |  |  |
 | 410-24 | Frederick Douglass Bridge | 4 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
@@ -211,7 +214,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 520-1 | Caledonia Police (CCPD) | 4 |  |  |
+| 520-1 | Caledonia Police (CCPD) | 5 |  |  |
 | 520-5 | CADENS | 6 |  | 20 |
 | 520-10 | The National Guard | 1 |  |  |
 
@@ -249,9 +252,9 @@
 | 710-P2 | Webb's killing of Isaiah Bennett | 1 |  |  |
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
-| 710-P15 | The election | 2 |  |  |
+| 710-P15 | The election | 3 |  |  |
 | 710-P19 | Ahdia and Ryu's crush | 1 |  |  |
-| 710-P20 | Kain's run for president | 4 |  |  |
+| 710-P20 | Kain's run for president | 5 |  |  |
 | 710-P25 | Ahdia's CR-7 treatment with Ryu | 2 |  |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
 | 710-P35 | Ahdia iterations | 1 |  | 8 |
@@ -261,7 +264,7 @@
 | 710-P54 | Kain suddenly escalates |  | 1 |  |
 | 710-P72 | Leah is rounded up and held | 1 |  |  |
 | 710-P78 | Leah's knee puts her out | 1 |  |  |
-| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 5 |  | 1 |
+| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 6 |  | 1 |
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
 | 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 5 |  |  |
 | 710-P153 | Webb kills Leta | 11 | 1 |  |
@@ -273,7 +276,7 @@
 | 710-P163 | Eidolon is loose | 5 |  |  |
 | 710-P165 | The power vacuums left by the missing dictators | 1 |  |  |
 | 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 4 |  |  |
-| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 4 |  |  |
+| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 5 |  |  |
 | 710-P169 | Eidolon speaks, through Ryu's interface | 3 |  | 1 |
 | 710-P170 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | 1 |  |  |
 | 710-P172 | Go Squad arrive at the march in style | 3 |  |  |
@@ -298,8 +301,9 @@
 | 710-P192 | The whole squad nearly wiped out, where Diana acts | 1 |  |  |
 | 710-P193 | Gloom Girl unmasks to her father: "look around. . . dad." | 4 |  |  |
 | 710-P194 | Whitford comes with cops, the National Guard, the crowd weapons and jets | 1 |  |  |
-| 710-P195 | Kain wins the election: the loss in Book 3 | 4 |  |  |
+| 710-P195 | Kain wins the election: the loss in Book 3 | 5 |  |  |
 | 710-P196 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) | 1 |  |  |
+| 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 2 |  |  |
 
 ## 720 Story: secrets
 
@@ -335,7 +339,7 @@
 | 740-P2 | Nick Fury (Bourn as the stand-in) | 1 |  | 1 |
 | 740-P3 | Yasser Arafat | 1 |  |  |
 | 740-P4 | Saddam Hussein | 1 |  |  |
-| 740-P5 | Page Six | 1 |  |  |
+| 740-P5 | Page Six | 3 |  |  |
 | 740-P6 | Chainsaw Man | 1 |  |  |
 | 740-P7 | Arby's | 1 |  |  |
 
@@ -385,7 +389,8 @@
 | 920-P222 | Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all | 6 |  |  |
 | 920-P223 | Event: Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves | 4 |  |  |
 | 920-P224 | Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved | 6 |  |  |
-| 920-P225 | Event: The election: Kain wins it | 3 |  |  |
+| 920-P225 | Event: The election: Kain wins it | 4 |  |  |
+| 920-P226 | Event: The news says Tess faces charges for assaulting Webb | 2 |  |  |
 
 ## Every ruling filed under Book 3
 
@@ -667,9 +672,12 @@
 - B-0995: Whitford's appearance in the final confrontation is with force: Caledonia cops and the national guard, all the unethical weapons the Secretary of Defense has authorized for use against the civilian population, jets flying overhead loudly.
 - B-0996 (changed in part by B-0997): Whatever dramatic thing Go Squad does after Tess's line is sort of desperate and double edged. The people are saved and the police force rendered harmless. Joe's imagining, not settled ('Just my imagination right now'): Diana secretly swaps all the weapons and riot gear into the hands of the people being abused; the cops cower and surrender, expecting brutality; instead the civilians put down the weapons and take off the gear. What losing looks like was asked as a question and is not answered by Joe here.
 - B-0997 (changed in part by B-0998): The loss in Book 3 is the election results. The march to election day needs to be tracked from the start of the book to the end.
-- B-0998 (changed in part by B-0999): Joe's maybe: the loss isn't an instant one. Tess unmasking herself gave Kain everything they needed to win the election, months later. The thread told Joe it works: her unmasking is the catastrophic last squad move, and Whitford, who delivers the win, is the one she unmasks to.
+- B-0998 (changed in part by B-1003): Joe's maybe: the loss isn't an instant one. Tess unmasking herself gave Kain everything they needed to win the election, months later. The thread told Joe it works: her unmasking is the catastrophic last squad move, and Whitford, who delivers the win, is the one she unmasks to.
 - B-0999 (changed in part by B-1000): The people are saved. What it cost: all those cops and Kain followers still don't learn their lesson despite the eminent grace and empathy they were shown. They still vote in numbers for Kain. The whole country was watching Caledonia.
 - B-1000: Caledonia knows what happened. The rest of the country are subject to Kain's propaganda about what happened.
+- B-1001 (changed in part by B-1002): A news item after Tess unmasks: "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer [first name] Webb", with smaller text "Daughter of Caledonia Police Chief John Whitford". It shows how the press is biased against minorities and women; it can be made worse. The Page Six picture of Tess is reused, while a family photo of Webb is used. Webb's first name per the files is Marcus. Which move or where after the game it falls is not said.
+- B-1002: In the same news item as the Tess headline, the press uses an unflattering image of Leta (beside Tess's reused Page Six picture and Webb's family photo).
+- B-1003: Election day is a few months after the last confrontation. The exact length doesn't matter.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

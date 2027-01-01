@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (6)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 410-1.3.r00.900.004 | B-0995 | Ruled | Whitford's appearance in the final confrontation is with force: Caledonia cops and the national guard, all the unethical weapons the Secretary of Defense has authorized for use against the civilian population, jets flying overhead loudly. | Chief John Whitford, The Secretary of Defense, THE POLICE, everything, Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved, Caledonia Police (CCPD), The National Guard, The marchers, Whitford comes with cops, the National Guard, the crowd weapons and jets, The jets flying over the final confrontation, Gloom Girl unmasks to her father: "look around. . . dad.", The protesters stand as the squad's king in the final confrontation |
 | 410-1.3.r00.900.005 | B-0999, changed in part by B-1000 | Ruled | The people are saved. What it cost: all those cops and Kain followers still don't learn their lesson despite the eminent grace and empathy they were shown. They still vote in numbers for Kain. The whole country was watching Caledonia. | Harding Kain, THE POLICE, everything, Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved, Event: The election: Kain wins it, Kain's run for president, Kain wins the election: the loss in Book 3, Caledonia Police (CCPD), Kain's followers on the courthouse steps, The marchers |
 | 410-1.3.r00.900.006 | B-1000 | Ruled | Caledonia knows what happened. The rest of the country are subject to Kain's propaganda about what happened. | Harding Kain, Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved, The marchers, Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version, Kain wins the election: the loss in Book 3 |
+| 410-1.3.r00.900.007 | B-1001, changed in part by B-1002 | Ruled | A news item after Tess unmasks: "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer [first name] Webb", with smaller text "Daughter of Caledonia Police Chief John Whitford". It shows how the press is biased against minorities and women; it can be made worse. The Page Six picture of Tess is reused, while a family photo of Webb is used. Webb's first name per the files is Marcus. Which move or where after the game it falls is not said. | Tess Whitford, Officer Webb, Chief John Whitford, Caledonia Police (CCPD), THE POLICE, everything, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Page Six, Event: The news says Tess faces charges for assaulting Webb, The headline that calls Tess an exotic dancer facing charges for assaulting Webb, The Page Six picture of Tess, used again in the news, The family photo of Webb in the news, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 
