@@ -254,3 +254,5 @@ Joe (11:54 PM, B-0936): "no, make it happen. When I say maybe, I'm trying to get
 Learn: it is set. And when Joe says "maybe", tell him plainly whether it works with what's written; don't just label it an idea.
 Asked "Is the biology a living soldier they put him into?" Joe (11:56 PM, B-0937): "Yeah, I think so. We can retcon if needed but for now, just a grunt dispensible."
 Learn: the flesh is a nobody, a soldier the Secretary can spend. No name or story for him unless Joe gives one.
+Joe (11:59 PM, B-0938): "instead of canister of gas, an airdropped vessel that eidolon appears out of. very dramatic."
+Learn: the canister is gone everywhere. At the church he arrives in a vessel dropped from the air and steps out of it in his body. It is an entrance.

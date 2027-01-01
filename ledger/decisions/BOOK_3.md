@@ -1745,3 +1745,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked 'Is the biology a living soldier they put him into?': yes for now, a dispensable grunt. May be retconned if needed.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0934
+
+## 2026-12-31: move 15, squad: how Eidolon arrives (B-0938)
+
+**Joe, verbatim:** "instead of canister of gas, an airdropped vessel that eidolon appears out of. very dramatic."
+
+**Ruled:** No canister of gas. An airdropped vessel that Eidolon, embodied, appears out of. Very dramatic.
+
+**Filed:** ARCS:CHR-EIDOLON; replaces B-0928
