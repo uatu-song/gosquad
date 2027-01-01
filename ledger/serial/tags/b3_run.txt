@@ -1362,3 +1362,27 @@ cleared 45 | T5.2960.010 | not seen by Joe yet, and not ratified. What Joe ruled
 45.14 ruth act | "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." (Joe's words, B-0969) | kain
 45.14 ruth act | walks away with her middle finger up over her shoulder (B-0969) | kain
 45.14 squad on | he calls her one of them, and gives no proof | kain
+cleared 46 | T5.2960.020 | not seen by Joe yet, and not ratified. Nothing in it is Joe's words: everything is the players' picks, including that it's the same steps a few minutes later, that Bellatrix rings, that Kain owns up to it and isn't sorry, that he says it to Korede, and that Korede only says her name. It follows Joe's setting and ending for move 23, squad; about twenty past seven, the same morning
+46.1 webb act | goes off in the ambulance | kain
+46.1 kainphone on | rings, though he'd switched it off | kain
+46.2 bellatrix act | "You are hiding, Mr. Kain. They will stand there until one of you says it." | kain
+46.2 bellatrix act | means it as a fact, and he hears permission | kain
+46.2 bellatrix feel | wants to see what it does to the brother | korede
+46.3 kain act | "All right. He shot her. So what? She kept this city up every night. And last night you slept." | leta
+46.3 letadies on | Kain owns up that Webb shot her | kain
+46.3 webbsteps on | he comes down off the top, into the crowd | kain
+46.4 kain act | "You're not sorry. Neither am I." They clap | stepsfans
+46.4 stepsfans act | clap, a lot of them, all at once | kain
+46.5 hatwoman act | isn't clapping; goes off down the side, and four or five go after her | kain
+46.6 kain act | stops a foot away, one step up: "I told you all to go home." | korede
+46.6 kain act | waits for him to shout, or swing | korede
+46.7 korede act | takes his hands out of his pockets, with nothing in them, and says "Leta Owolowo." | leta
+46.7 korede act | doesn't step back | kain
+46.7 leta on | her name, and nobody says it after him | korede
+46.7 stepsoldman act | unfolds his chair and sits down | korede
+46.7 stepschair on | put down on the sidewalk next to him | korede
+46.8 bellatrix act | is still looking at the brother | korede
+46.9 kain feel | doesn't like having the clapping behind him | stepsfans
+46.9 kain fact | there's nothing up there when he turns round | webbsteps
+45.11 stepsoldman act | says it too | isaiah
+37.6 stepsoldman act | tells her about something that went straight up last night | ruth

@@ -10,4 +10,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 13, villains, sentence 3: Harding Kain watches him go in: "The boy can carry out some chairs. I'm not an animal."
+- (not ratified) RUN move 23, villains, sentence 6: Harding Kain stops a foot away, one step up: "I told you all to go home."
+- (not ratified) RUN move 23, villains, sentence 6: Harding Kain waits for him to shout, or swing
+- (not ratified) RUN move 23, villains, sentence 7: Korede Owolowo doesn't step back
 

@@ -200,6 +200,8 @@
 100	P65	watchwoman		The woman dressed as a night watchman who holds Eidolon's regulator
 100	P66	truckkain		The Kain who comes with the truck
 100	P67	deskguard		The guard at the desk with nine screens
+100	P68	hatwoman		The woman in Kain's hat on the courthouse steps
+100	P69	stepsoldman		The old man on the courthouse steps with the folding chair
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -298,6 +300,7 @@
 190	P42	compguards		The guards at the Secretary's compound
 190	P43	kainsmen3		The two men Kain puts outside Webb's door
 190	P44	podcrew		The two people in hard hats who collect the pod
+190	P45	stepsfans		Kain's followers on the courthouse steps
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -606,6 +609,7 @@
 330	P41	linelist		Whitford's list of who was in the line
 330	P42	soldiername		The piece of paper with the soldier's name on it
 330	P43	webbcell		Webb's phone
+330	P44	kainphone		Kain's pocket phone
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -849,6 +853,7 @@
 350	P37	ammobag		The bag for the live magazines
 350	P38	webbgum		Webb's chewing gum
 350	P39	parachute		The parachute Eidolon's pod came down on
+350	P40	stepschair		The old man's folding chair at the courthouse
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route

@@ -33,6 +33,7 @@
 | 100-P65 | The woman dressed as a night watchman who holds Eidolon's regulator | 3 |  |  |  | 3 |  |  |  |  |  |  |
 | 100-P66 | The Kain who comes with the truck | 3 |  | 1 |  | 2 |  |  |  |  |  |  |
 | 100-P67 | The guard at the desk with nine screens | 1 |  |  |  | 1 |  |  |  |  |  |  |
+| 100-P69 | The old man on the courthouse steps with the folding chair | 1 |  |  |  | 1 |  |  |  |  |  |  |
 
 ## 190
 

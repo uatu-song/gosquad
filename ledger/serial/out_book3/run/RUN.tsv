@@ -1703,6 +1703,7 @@ code	thing	concept	source	what	with
 720-P18.3.b19.100.001	Tess and Leta are together, and her father doesn't know	On the page	RUN move 19, squad, sentence 10	said to the whole city	100-19 Tess Whitford
 100-19.3.b19.600.046	Tess Whitford	Acts	RUN move 19, squad, sentence 10	says the name Leta didn't get to finish	100-P3 Isaiah Bennett
 100-P3.3.b19.100.004	Isaiah Bennett	On the page	RUN move 19, squad, sentence 10	his name; nobody shouts it back	190-P31 The people Leta brings to the courthouse steps
+100-P69.3.b19.600.001	The old man on the courthouse steps with the folding chair	Acts	RUN move 19, squad, sentence 6	tells her about something that went straight up last night	100-2 Ruth Carter
 100-P1.3.b19.620.050	Korede Owolowo	Knows	RUN move 19, squad, sentence 1	First light. Korede's been with Leta all night, with her phone. She'd told everybody to let her know when they got in, and it keeps lighting up. "Home safe." Leah's at CADENS. Ruth got the bullet out, and she isn't waking up, and Victor won't leave her. Ryu does up Ahdia's shoes, because her hands won't.	
 100-66.3.b19.620.029	Dr. Ryu Matsuda	Knows	RUN move 19, squad, sentence 1	First light. Korede's been with Leta all night, with her phone. She'd told everybody to let her know when they got in, and it keeps lighting up. "Home safe." Leah's at CADENS. Ruth got the bullet out, and she isn't waking up, and Victor won't leave her. Ryu does up Ahdia's shoes, because her hands won't.	
 100-12.3.b19.620.057	Ahdia Bacchus	Knows	RUN move 19, squad, sentence 1	First light. Korede's been with Leta all night, with her phone. She'd told everybody to let her know when they got in, and it keeps lighting up. "Home safe." Leah's at CADENS. Ruth got the bullet out, and she isn't waking up, and Victor won't leave her. Ryu does up Ahdia's shoes, because her hands won't.	
@@ -2162,6 +2163,7 @@ code	thing	concept	source	what	with
 100-2.3.p23.600.053	Ruth Carter	Acts	RUN move 23, squad, sentence 14	"You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." (Joe's words, B-0969)	100-23 Harding Kain
 100-2.3.p23.600.054	Ruth Carter	Acts	RUN move 23, squad, sentence 14	walks away with her middle finger up over her shoulder (B-0969)	100-23 Harding Kain
 510-1.3.p23.100.001	The Go Squad	On the page	RUN move 23, squad, sentence 14	he calls her one of them, and gives no proof	100-23 Harding Kain
+100-P69.3.p23.600.002	The old man on the courthouse steps with the folding chair	Acts	RUN move 23, squad, sentence 11	says it too	100-P3 Isaiah Bennett
 100-23.3.p23.620.055	Harding Kain	Knows	RUN move 23, squad, sentence 1	It's getting light, and Kain's still in the car. "Webb's awake, sir," says Reed. "He's talking." "To who?" says Kain. "Get him before John does."	
 100-23.3.p23.620.056	Harding Kain	Knows	RUN move 23, squad, sentence 2	A doctor at the hospital says Webb can't be moved. Kain's men move him.	
 100-P8.3.p23.620.016	Officer Webb	Knows	RUN move 23, squad, sentence 2	A doctor at the hospital says Webb can't be moved. Kain's men move him.	
@@ -2211,3 +2213,39 @@ code	thing	concept	source	what	with
 100-P1.3.p23.620.067	Korede Owolowo	Knows	RUN move 23, squad, sentence 14	She's walking away. Kain: "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." She walks away with her middle finger up over her shoulder.	
 100-19.3.p23.620.124	Tess Whitford	Knows	RUN move 23, squad, sentence 14	She's walking away. Kain: "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." She walks away with her middle finger up over her shoulder.	
 100-16.3.p23.620.081	Ben Bukowski	Knows	RUN move 23, squad, sentence 14	She's walking away. Kain: "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." She walks away with her middle finger up over her shoulder.	
+100-P8.3.p23.600.018	Officer Webb	Acts	RUN move 23, villains, sentence 1	goes off in the ambulance	100-23 Harding Kain
+330-P44.3.p23.100.001	Kain's pocket phone	On the page	RUN move 23, villains, sentence 1	rings, though he'd switched it off	100-23 Harding Kain
+195-8.3.p23.600.006	Bellatrix	Acts	RUN move 23, villains, sentence 2	"You are hiding, Mr. Kain. They will stand there until one of you says it."	100-23 Harding Kain
+195-8.3.p23.600.007	Bellatrix	Acts	RUN move 23, villains, sentence 2	means it as a fact, and he hears permission	100-23 Harding Kain
+195-8.3.p23.240.001	Bellatrix	Mind	RUN move 23, villains, sentence 2	wants to see what it does to the brother	100-P1 Korede Owolowo
+100-23.3.p23.600.044	Harding Kain	Acts	RUN move 23, villains, sentence 3	"All right. He shot her. So what? She kept this city up every night. And last night you slept."	100-P2 Leta Owolowo
+710-P153.3.p23.100.004	Webb kills Leta	On the page	RUN move 23, villains, sentence 3	Kain owns up that Webb shot her	100-23 Harding Kain
+710-P180.3.p23.100.002	Kain puts Webb at the top of the courthouse steps to say it himself	On the page	RUN move 23, villains, sentence 3	he comes down off the top, into the crowd	100-23 Harding Kain
+100-23.3.p23.600.045	Harding Kain	Acts	RUN move 23, villains, sentence 4	"You're not sorry. Neither am I." They clap	190-P45 Kain's followers on the courthouse steps
+190-P45.3.p23.600.001	Kain's followers on the courthouse steps	Acts	RUN move 23, villains, sentence 4	clap, a lot of them, all at once	100-23 Harding Kain
+100-P68.3.p23.600.001	The woman in Kain's hat on the courthouse steps	Acts	RUN move 23, villains, sentence 5	isn't clapping; goes off down the side, and four or five go after her	100-23 Harding Kain
+100-23.3.p23.600.046	Harding Kain	Acts	RUN move 23, villains, sentence 6	stops a foot away, one step up: "I told you all to go home."	100-P1 Korede Owolowo
+100-23.3.p23.600.047	Harding Kain	Acts	RUN move 23, villains, sentence 6	waits for him to shout, or swing	100-P1 Korede Owolowo
+100-P1.3.p23.600.040	Korede Owolowo	Acts	RUN move 23, villains, sentence 7	takes his hands out of his pockets, with nothing in them, and says "Leta Owolowo."	100-P2 Leta Owolowo
+100-P1.3.p23.600.041	Korede Owolowo	Acts	RUN move 23, villains, sentence 7	doesn't step back	100-23 Harding Kain
+100-P2.3.p23.100.003	Leta Owolowo	On the page	RUN move 23, villains, sentence 7	her name, and nobody says it after him	100-P1 Korede Owolowo
+100-P69.3.p23.600.003	The old man on the courthouse steps with the folding chair	Acts	RUN move 23, villains, sentence 7	unfolds his chair and sits down	100-P1 Korede Owolowo
+350-P40.3.p23.100.001	The old man's folding chair at the courthouse	On the page	RUN move 23, villains, sentence 7	put down on the sidewalk next to him	100-P1 Korede Owolowo
+195-8.3.p23.600.008	Bellatrix	Acts	RUN move 23, villains, sentence 8	is still looking at the brother	100-P1 Korede Owolowo
+100-23.3.p23.240.007	Harding Kain	Mind	RUN move 23, villains, sentence 9	doesn't like having the clapping behind him	190-P45 Kain's followers on the courthouse steps
+100-23.3.p23.200.006	Harding Kain	Fact	RUN move 23, villains, sentence 9	there's nothing up there when he turns round	710-P180 Kain puts Webb at the top of the courthouse steps to say it himself
+100-23.3.p23.620.064	Harding Kain	Knows	RUN move 23, villains, sentence 1	Webb goes off in the ambulance. Nobody's gone home, and nobody's making a sound. Kain's phone rings. He'd switched it off.	
+100-P1.3.p23.620.068	Korede Owolowo	Knows	RUN move 23, villains, sentence 1	Webb goes off in the ambulance. Nobody's gone home, and nobody's making a sound. Kain's phone rings. He'd switched it off.	
+100-23.3.p23.620.065	Harding Kain	Knows	RUN move 23, villains, sentence 2	"He said it, and they are still here. You are hiding, Mr. Kain. They will stand there until one of you says it."	
+195-8.3.p23.620.005	Bellatrix	Knows	RUN move 23, villains, sentence 2	"He said it, and they are still here. You are hiding, Mr. Kain. They will stand there until one of you says it."	
+100-23.3.p23.620.066	Harding Kain	Knows	RUN move 23, villains, sentence 3	He goes down the steps, into the thick of them. "All right. He shot her. So what? She kept this city up every night. And last night you slept."	
+100-P1.3.p23.620.069	Korede Owolowo	Knows	RUN move 23, villains, sentence 3	He goes down the steps, into the thick of them. "All right. He shot her. So what? She kept this city up every night. And last night you slept."	
+100-23.3.p23.620.067	Harding Kain	Knows	RUN move 23, villains, sentence 4	"You're not sorry. Neither am I." They clap, a lot of them, all at once.	
+100-P1.3.p23.620.070	Korede Owolowo	Knows	RUN move 23, villains, sentence 4	"You're not sorry. Neither am I." They clap, a lot of them, all at once.	
+100-P1.3.p23.620.071	Korede Owolowo	Knows	RUN move 23, villains, sentence 5	The woman in one of his hats isn't clapping. She goes off down the side, and four or five people go after her.	
+100-23.3.p23.620.068	Harding Kain	Knows	RUN move 23, villains, sentence 6	He stops a foot away from Korede, one step up. "I told you all to go home." He waits for him to shout, or swing.	
+100-P1.3.p23.620.072	Korede Owolowo	Knows	RUN move 23, villains, sentence 6	He stops a foot away from Korede, one step up. "I told you all to go home." He waits for him to shout, or swing.	
+100-23.3.p23.620.069	Harding Kain	Knows	RUN move 23, villains, sentence 7	Korede takes his hands out of his pockets, and there's nothing in them. "Leta Owolowo," he says. He doesn't step back. There are three hundred people there, and nobody says it after him. The old man unfolds his chair and sits down.	
+100-P1.3.p23.620.073	Korede Owolowo	Knows	RUN move 23, villains, sentence 7	Korede takes his hands out of his pockets, and there's nothing in them. "Leta Owolowo," he says. He doesn't step back. There are three hundred people there, and nobody says it after him. The old man unfolds his chair and sits down.	
+195-8.3.p23.620.006	Bellatrix	Knows	RUN move 23, villains, sentence 8	Nobody's on the phone any more. Bellatrix is still looking at the brother.	
+100-23.3.p23.620.070	Harding Kain	Knows	RUN move 23, villains, sentence 9	Kain turns round to go back up, and there's nothing up there. The clapping's behind him, and he doesn't like having it behind him.	

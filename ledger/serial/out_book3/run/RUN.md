@@ -1834,6 +1834,7 @@ Story time T5.2930.010 (on the timeline). Ratified By Joe on 2027-01-01 (B-0958,
 | 720-P18.3.b19.100.001 | Tess and Leta are together, and her father doesn't know | On the page | said to the whole city | 100-19 Tess Whitford |
 | 100-19.3.b19.600.046 | Tess Whitford | Acts | says the name Leta didn't get to finish | 100-P3 Isaiah Bennett |
 | 100-P3.3.b19.100.004 | Isaiah Bennett | On the page | his name; nobody shouts it back | 190-P31 The people Leta brings to the courthouse steps |
+| 100-P69.3.b19.600.001 | The old man on the courthouse steps with the folding chair | Acts | tells her about something that went straight up last night | 100-2 Ruth Carter |
 
 ## Move 19, villains: ratified
 
@@ -2354,6 +2355,54 @@ Story time T5.2960.010 (provisional, not on the timeline). Cleared: not seen by 
 | 100-2.3.p23.600.053 | Ruth Carter | Acts | "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." (Joe's words, B-0969) | 100-23 Harding Kain |
 | 100-2.3.p23.600.054 | Ruth Carter | Acts | walks away with her middle finger up over her shoulder (B-0969) | 100-23 Harding Kain |
 | 510-1.3.p23.100.001 | The Go Squad | On the page | he calls her one of them, and gives no proof | 100-23 Harding Kain |
+| 100-P69.3.p23.600.002 | The old man on the courthouse steps with the folding chair | Acts | says it too | 100-P3 Isaiah Bennett |
+
+## Move 23, villains: cleared, not ratified
+
+Story time T5.2960.020 (provisional, not on the timeline). Cleared: not seen by Joe yet, and not ratified. Nothing in it is Joe's words: everything is the players' picks, including that it's the same steps a few minutes later, that Bellatrix rings, that Kain owns up to it and isn't sorry, that he says it to Korede, and that Korede only says her name. It follows Joe's setting and ending for move 23, squad; about twenty past seven, the same morning.
+
+1. Webb goes off in the ambulance. Nobody's gone home, and nobody's making a sound. Kain's phone rings. He'd switched it off.
+   Known by: Kain, Korede.
+2. "He said it, and they are still here. You are hiding, Mr. Kain. They will stand there until one of you says it."
+   Known by: Kain, Bellatrix.
+3. He goes down the steps, into the thick of them. "All right. He shot her. So what? She kept this city up every night. And last night you slept."
+   Known by: Kain, Korede, everyone (public).
+4. "You're not sorry. Neither am I." They clap, a lot of them, all at once.
+   Known by: Kain, Korede, everyone (public).
+5. The woman in one of his hats isn't clapping. She goes off down the side, and four or five people go after her.
+   Known by: Korede.
+6. He stops a foot away from Korede, one step up. "I told you all to go home." He waits for him to shout, or swing.
+   Known by: Kain, Korede, everyone (public).
+7. Korede takes his hands out of his pockets, and there's nothing in them. "Leta Owolowo," he says. He doesn't step back. There are three hundred people there, and nobody says it after him. The old man unfolds his chair and sits down.
+   Known by: Kain, Korede, everyone (public).
+8. Nobody's on the phone any more. Bellatrix is still looking at the brother.
+   Known by: Bellatrix.
+9. Kain turns round to go back up, and there's nothing up there. The clapping's behind him, and he doesn't like having it behind him.
+   Known by: Kain.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-P8.3.p23.600.018 | Officer Webb | Acts | goes off in the ambulance | 100-23 Harding Kain |
+| 330-P44.3.p23.100.001 | Kain's pocket phone | On the page | rings, though he'd switched it off | 100-23 Harding Kain |
+| 195-8.3.p23.600.006 | Bellatrix | Acts | "You are hiding, Mr. Kain. They will stand there until one of you says it." | 100-23 Harding Kain |
+| 195-8.3.p23.600.007 | Bellatrix | Acts | means it as a fact, and he hears permission | 100-23 Harding Kain |
+| 195-8.3.p23.240.001 | Bellatrix | Mind | wants to see what it does to the brother | 100-P1 Korede Owolowo |
+| 100-23.3.p23.600.044 | Harding Kain | Acts | "All right. He shot her. So what? She kept this city up every night. And last night you slept." | 100-P2 Leta Owolowo |
+| 710-P153.3.p23.100.004 | Webb kills Leta | On the page | Kain owns up that Webb shot her | 100-23 Harding Kain |
+| 710-P180.3.p23.100.002 | Kain puts Webb at the top of the courthouse steps to say it himself | On the page | he comes down off the top, into the crowd | 100-23 Harding Kain |
+| 100-23.3.p23.600.045 | Harding Kain | Acts | "You're not sorry. Neither am I." They clap | 190-P45 Kain's followers on the courthouse steps |
+| 190-P45.3.p23.600.001 | Kain's followers on the courthouse steps | Acts | clap, a lot of them, all at once | 100-23 Harding Kain |
+| 100-P68.3.p23.600.001 | The woman in Kain's hat on the courthouse steps | Acts | isn't clapping; goes off down the side, and four or five go after her | 100-23 Harding Kain |
+| 100-23.3.p23.600.046 | Harding Kain | Acts | stops a foot away, one step up: "I told you all to go home." | 100-P1 Korede Owolowo |
+| 100-23.3.p23.600.047 | Harding Kain | Acts | waits for him to shout, or swing | 100-P1 Korede Owolowo |
+| 100-P1.3.p23.600.040 | Korede Owolowo | Acts | takes his hands out of his pockets, with nothing in them, and says "Leta Owolowo." | 100-P2 Leta Owolowo |
+| 100-P1.3.p23.600.041 | Korede Owolowo | Acts | doesn't step back | 100-23 Harding Kain |
+| 100-P2.3.p23.100.003 | Leta Owolowo | On the page | her name, and nobody says it after him | 100-P1 Korede Owolowo |
+| 100-P69.3.p23.600.003 | The old man on the courthouse steps with the folding chair | Acts | unfolds his chair and sits down | 100-P1 Korede Owolowo |
+| 350-P40.3.p23.100.001 | The old man's folding chair at the courthouse | On the page | put down on the sidewalk next to him | 100-P1 Korede Owolowo |
+| 195-8.3.p23.600.008 | Bellatrix | Acts | is still looking at the brother | 100-P1 Korede Owolowo |
+| 100-23.3.p23.240.007 | Harding Kain | Mind | doesn't like having the clapping behind him | 190-P45 Kain's followers on the courthouse steps |
+| 100-23.3.p23.200.006 | Harding Kain | Fact | there's nothing up there when he turns round | 710-P180 Kain puts Webb at the top of the courthouse steps to say it himself |
 
 ## Not coded
 

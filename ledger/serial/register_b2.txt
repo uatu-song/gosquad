@@ -550,3 +550,8 @@ webbcell|330|Webb's phone||
 wristhairtie|340|The hair tie on Tess's wrist, not hers||
 hospmics|250|The microphones in front of the hospital||
 webbwheelchair|240|The wheelchair Kain puts Webb in||
+kainphone|330|Kain's pocket phone||
+stepsoldman|100|The old man on the courthouse steps with the folding chair||
+stepschair|350|The old man's folding chair at the courthouse||
+hatwoman|100|The woman in Kain's hat on the courthouse steps||
+stepsfans|190|Kain's followers on the courthouse steps||

@@ -38,6 +38,8 @@ On record between the two themselves: 2 lines from Book 1's pages, 11 from Joe's
 - (not ratified) RUN move 13, villains, sentence 1: Harding Kain pushes back that one is plenty
 - (not ratified) RUN move 14, villains, sentence 1: Bellatrix gives him the door to CADENS
 - (not ratified) RUN move 14, villains, sentence 1: Harding Kain goes on her word and doesn't ask how she knows
+- (not ratified) RUN move 23, villains, sentence 2: Bellatrix "You are hiding, Mr. Kain. They will stand there until one of you says it."
+- (not ratified) RUN move 23, villains, sentence 2: Bellatrix means it as a fact, and he hears permission
 
 ## The old 19-chapter Book 2 draft, since set aside
 
