@@ -215,3 +215,18 @@ Asked whether to set it or which of Ahdia, Ruth, Tess and Ben to ask: "Tess"
 Joe asked what Webb does and where he came from, then: "It has to be an army of cops, in riot gear"
 Asked "so Webb is one of an army of cops in riot gear at the hall, and not alone?": "no, not alone, he's one of many, it's meant to be cruel irony, the man that wasn't indicted killing Leta. Korede was also meant to be there. Her death is when Tess removes her mask and Korede sees it's tess"
 Learn: the stewards made it small and accidental: one kind cop on a night shift, Tess and Leah as civilians, Korede at home. Joe means it large: an army in riot gear, Webb one face among them, Tess there in her mask, Korede there to see it come off. The unmasking is Joe's to bring, and he has brought it.
+Joe (11:29 PM, B-0923): "Also, Webb is without empathy. don't humanize him. And later on, a few nights later, Tess stalks him as Gloom Girl and ambushes him, beats him nearly to death, only stopped by Ben who was trailing her, knowing what she was getting into."
+Learn: the stewards' Webb said good morning, meant it, and shot out of fear. That is out. No kindness, no fear to excuse him, no inner life that softens him. The beating is a later move, a few nights on: Tess as Gloom Girl, Ben trailing her and stopping her.
+Asked whether only Korede sees her face or the cops and marchers too (11:30 PM, B-0924): "only korede"
+Joe (11:31 PM, B-0925): "she takes her mask off to hold Leta in her arms and wail in tears" (read as Tess, from "Tess removes her mask").
+Asked whether Leah is in her mask at the hall too (11:33 PM): "I don't know. maybe not? depends on her state of being during these events. Did she come as Battlea or as Leah Turner?"
+Learn: not set. A "maybe not". It depends on Leah's state that night; her steward answers it and it is marked as picked.
+Joe (11:34 PM, B-0926): "I think it works as her out of costume. But is anyone there as Go Squad?"
+Joe (11:35 PM), on move 18, squad ending at the Academy: "I think a bench at the Academy is slop; the academy happens to be near by?"
+Learn: the Academy as where they end up reads to Joe as convenient. Told him it is not near (most of an hour on foot) and was Ruth's steward's pick. What replaces it is not set.
+Joe (11:36 PM): "no that's fine if it took them time and effort. That then makes sense. But why the break in the story flow? Why not just keep it one long affair?"
+Learn: the Academy stands. Joe's question is about the squad getting home and resting before the shooting happens somewhere else: he sees a break where it could run as one long affair.
+Joe (11:38 PM, B-0927): "Whitford orders, "No live ammunition.""
+Learn: Joe's line, replacing the stewards' "Nobody fires." Whitford sending the police stays.
+Joe (11:39 PM): "I think it's a mistake to break it up unless the break is necessary for some story reason. Otherwise, explain why Tess and Leah go to the church"
+Learn: a rest in the middle of a running night needs a story reason. As written, Tess and Leah reach the hall by a note and a coffee run; told Joe so.
