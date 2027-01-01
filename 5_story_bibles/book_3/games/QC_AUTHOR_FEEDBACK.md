@@ -355,3 +355,6 @@ Joe (Jan 1, 10:21 AM, B-0985): "The march that persists, they're the ones who ar
 Learn: the march that stays is the stake of the ending; Kain sends Eidolon at it for his numbers.
 
 Joe (Jan 1, 10:22 AM, B-0986): "Instead of killing the non-convertible voters like he wanted to in book 2, he changes his approach to make them mindless."
+
+On his own line for Ben. Joe (Jan 1, 10:23 AM, B-0987): "This isn't effective enough, just another drop in the bucket of appeal." Asked whether the line comes out or Ben says it and it doesn't get through: "the latter"
+Learn: appeals to what's in that body pile up and fail; one good line doesn't turn him.

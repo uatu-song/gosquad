@@ -2138,3 +2138,11 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** In Book 2 Kain wanted to kill the voters he couldn't convert. In Book 3 he changes his approach: he has Eidolon make them mindless.
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-EIDOLON; amends B-0985
+
+## 2027-01-01: Ben's line to Eidolon doesn't get through (B-0987)
+
+**Joe, verbatim:** "This isn't effective enough, just another drop in the bucket of appeal."
+
+**Ruled:** Ben says "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." and it doesn't get through: it isn't effective enough, just another drop in the bucket of appeal. Asked "Do you mean the line comes out, or that Ben says it and it doesn't get through?" Joe said: "the latter".
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-EIDOLON; amends B-0984
