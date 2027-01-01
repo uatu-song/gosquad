@@ -2010,3 +2010,27 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** Kain is the one who shouts "That's right, run home to your little gang, the go squad..." at her as she walks away from the steps.
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-RUTH; amends B-0969
+
+## 2027-01-01: Eidolon: how he is shown (B-0971)
+
+**Joe, verbatim:** "less is more for this: 1) before I forget, Stop humanizing Eidolon. He's not brooding, he's not standing idle. He's not fucking folding laundry. Do better."
+
+**Ruled:** Stop humanizing Eidolon. He is not brooding, not standing idle, not doing household things. Applies to every half.
+
+**Filed:** ARCS:CHR-EIDOLON
+
+## 2027-01-01: move 23: Korede at the courthouse steps (B-0972)
+
+**Joe, verbatim:** "2) Korede is not there. He wouldn't stand in the middle of a hostile crowd at this time. Ruth is different."
+
+**Ruled:** Korede is not at the courthouse steps at move 23, either half. He wouldn't stand in the middle of a hostile crowd at this time. Ruth being there is different.
+
+**Filed:** ARCS:CHR-KOREDE, ARCS:CHR-RUTH
+
+## 2027-01-01: move 23, villains: the ending (B-0973)
+
+**Joe, verbatim:** "3) At the end of whatever Kain's doing, transition to a YouTube stream, view counter climbing. It's a recording. then it cuts and it's Korede's face. It's his channel. He looks like he's been crying. He's the one that caught Go Squad on video at the beginning of book 2 so people are tuning in. The chat window is going nuts, people are saying his sister was the one Webb killed. After being silent for an uncomfortable amount of time. He says one thing. "Leta Owolowo." Then kills the stream."
+
+**Ruled:** At the end of whatever Kain is doing, it turns out to be a recording on a YouTube stream with the view counter climbing. It cuts to Korede's face on his own channel; he looks like he's been crying. People tune in because he caught Go Squad on video at the start of Book 2. The chat says his sister was the one Webb killed. After a long silence he says one thing, "Leta Owolowo.", and kills the stream.
+
+**Filed:** ARCS:CHR-KOREDE, ARCS:CHR-KAIN
