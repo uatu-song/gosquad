@@ -14,7 +14,8 @@ Timing high (+6). Luck high (+5). Charisma high (+4). Nerve low (-5). Skill a li
 "fierce, terrifying, and dead-eyed in their focus" "Just given a message."
 "Victor is on the field. No one needs to be in the MCC to call it, because it's so well planned and they're all so motivated. Follow up the visit to Kain with Tess stalking Webb. Beating the ever loving shit out of him with her bare hands."
 "Webb is without empathy. don't humanize him. And later on, a few nights later, Tess stalks him as Gloom Girl and ambushes him, beats him nearly to death, only stopped by Ben who was trailing her, knowing what she was getting into."
-What Ben says to him, word for word: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." And whether it gets through: "This isn't effective enough, just another drop in the bucket of appeal."
+On Ben and Tess at the end of it: "In the middle of it, she senses someone behind her. She reacts ready to defend herself. It's Ben. She's about to yell in protest anticipating him to tell her to stop. But he doesn't say anything. She doesn't say anything. And she goes back to pummeling him. The cliche is that he would tell her not to kill him, it's not going to solve anything. He doesn't. He witnesses." Then: "He did stop her but by being a witness. He wouldn't have judged either way, but simply having him there gave her enough consciousness not to take it further. When she's done, she walks away past Ben who stares at her with something like recognition, not judgement, not approval." And: "Wordless."
+What Ben says to Eidolon, word for word: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." And whether it gets through: "This isn't effective enough, just another drop in the bucket of appeal."
 On Ruth's steward's answer, which has Kain asleep beside his tanks, two fingers on his wrist, and "It's going fast. So this one matters to you.": "Yes"
 
 ## The story reading
@@ -51,12 +52,12 @@ On Ruth's steward's answer, which has Kain asleep beside his tanks, two fingers 
   26. She was taught a dozen ways to finish it in one. She doesn't use any of them. She just hits him. It isn't clever, and it goes on. The mask stays on, and it's got her breath in it. "What do you want?" he says. It's how he'd say it over a counter. He only asks once.
   27. "Say his name," says Gloom Girl.
   28. He's down by then. He isn't sorry, and he isn't frightened. He looks past her, up the street, to see if there's anybody coming. So she hits him again. "Say his name." He gets a hand round her ankle and pulls. He's still trying to put her on the ground. Then the hand comes open.
-  29. There's a man standing in a doorway on the other side of the street. He isn't late. He's been there since the shutter. He told himself she could have a few. He was counting, and he's stopped. The light's on what there is of her face. He thought she'd be angry. She's terrified.
-  30. If she stops, then this is all there is. She's still saying it. There's nobody to answer. Webb's hands have quit coming up.
-  31. That's what moves him. He puts two fingers on her wrist, and she doesn't feel it. So Ben gets down on his knees and lays his own arm across Webb's face. She hits that. She hits it again. Then she sees whose it is.
-  32. "It's me," says Ben.
-  33. She can hear somebody breathing, very loud, and it's her.
-  34. He rolls Webb on his side, so he won't choke. Webb's stopped breathing. Then he does it again, once, with a lot of blood in it, and it's a long time till the next one. A few more and there wouldn't have been one. He finds Webb's phone, and rings for an ambulance, and doesn't say anything into it, and leaves it on the sidewalk with the line open. The gum's next to it. He doesn't look at Webb for any longer than that takes. Then he gets her up.
+  29. There's a man standing in a doorway on the other side of the street. He's been there since the shutter. He comes across.
+  30. There's somebody behind her. She comes round off her knees with her fists up, ready to go through whoever it is. It's Ben. The light's on what there is of her face. She's got her mouth open to yell at him, before he can tell her to stop. He doesn't say anything. She's terrified, and he can see it. She doesn't say anything. She turns round and goes back to it.
+  31. She isn't saying it any more. Webb's hands have quit coming up. Ben stands there, and he doesn't look away.
+  32. She's got her fist back for the next one. She can hear somebody breathing, very loud, and it's her. It doesn't come down.
+  33. She gets up. It takes her two goes. She walks away past Ben, close enough to touch him. He looks at her, and it's something like recognition. She keeps walking.
+  34. He rolls Webb on his side, so he won't choke. Webb's stopped breathing. Then he does it again, once, with a lot of blood in it, and it's a long time till the next one. A few more and there wouldn't have been one. He finds Webb's phone, and rings for an ambulance, and doesn't say anything into it, and leaves it on the sidewalk with the line open. The gum's next to it. He doesn't look at Webb for any longer than that takes. Then he goes the way she went.
   35. She can't shut her hands. There's a hair tie on her wrist, and it isn't hers. She gets her sleeve down over it with her teeth, so she won't have to see what's on it.
 
 **How the dice read (Tess)**
@@ -64,11 +65,11 @@ On Ruth's steward's answer, which has Kain asleep beside his tanks, two fingers 
 - **Timing, high:** Kain took the men off that door this morning, and she hears it tonight.
 - **Luck, high:** he stayed up for a movie and ran out of gum, and there's nobody on that street.
 - **Charisma, high:** "I'm gonna go sleep." A doctor and a soldier, and it gets past one of them.
-- **Nerve, low:** it isn't nerve that gets her up off Kain's floor. She wants Webb. And later Ben can see it from across the road. She's afraid that she'll stop, and it'll still be the same. So she can't stop.
+- **Nerve, low:** it isn't nerve that gets her up off Kain's floor. She wants Webb. And later Ben can see it on her. She's afraid that she'll stop, and it'll still be the same. So she can't stop, till he's there.
 - **Skill, a little high:** she's half his size, and he's done it for a living, and she's the one who's still up.
 - **Insight, a little high:** she sees exactly what's there. There isn't anything.
 - **Cost, a little high:** Kain's floor, and a hand that won't shut. Then her ribs, and both hands. The rest of it hasn't come in yet.
-- **Notice, a little high:** somebody's standing across the street the whole time. He's on her side.
+- **Notice, a little high:** somebody's watching the whole time. He's on her side.
 - **Regard for Ben, a little high, and trust, a little low:** she squeezes his arm, and she doesn't tell him.
 - **Regard for Ruth, a little high, and trust, a little high:** there's a hand on Ruth's back, for a second. She nearly tells her.
 
@@ -77,9 +78,9 @@ On Ruth's steward's answer, which has Kain asleep beside his tanks, two fingers 
 - **What the reader sees:** for three nights they never laid a finger on anybody they didn't have to. Then there's this. It doesn't look like the same people.
 - **On Ben, and the boy:** he says it, and it doesn't get through. It's the second time he's tried. The author: "just another drop in the bucket of appeal." Nobody in there remarks on it.
 - **Both on the same night:** he tells the boy you still always have a choice. Then Tess makes hers, and he stands in a doorway and makes his. Nobody says so.
-- **On Ben:** he knew where she was going, and he stood there. When he'd stopped other people he'd always been quick.
+- **On Ben:** he knew where she was going, and he stood there. He doesn't say anything, and he doesn't touch her. The author: "He did stop her but by being a witness." And how he looks at her: "something like recognition, not judgement, not approval." When he'd stopped other people he'd always been quick.
 - **On Webb:** he gives her nothing. He isn't hiding it. She finds out that it can't be got out of him by hitting.
-- **On the ambulance:** Ben rings for one before he does anything else, for the man who shot them. Leta's was held at the bottom of the hill. Last night was about exactly that.
+- **On the ambulance:** Ben rings for one before he goes after her, for the man who shot them. Leta's was held at the bottom of the hill. Last night was about exactly that.
 - **Webb, lower in morale and health:** the second one's plain. The first's only this: he looked up the street, and there's always been somebody coming.
 - **Eidolon, lower in both:** he shared that knight with Webb, and it's gone, and Webb was the one he always went round. That's the health. Being stopped dead by a ring, in the middle of it, is the morale. He's still got the other knight, right up against the squad, and he's as much use to Kain as he ever was.
 - **Not in the roll:** how the raid goes, what Ruth and Kain say, and what the stop costs Ahdia. That's her one, and it was promised.
@@ -88,11 +89,13 @@ On Ruth's steward's answer, which has Kain asleep beside his tanks, two fingers 
 - **Rests on:** "Say his—", at move 18, villains, and "Say his name!" in the first march, Book 2; the way the fog went round Webb, the same night; the clock, and two fingers on her wrist, at move 20; "There were two," and "You sleeping?" at move 21; the two men who aren't on the door, and the gum, this evening; "Arm," and the stop, at moves 17 and 18; "Who's your sergeant, son?" at move 17; the ring, at move 19, villains; Kain looking at Ahdia's feet, at move 14; Bourn in the dressing room, at move 12; the ambulances, at moves 18 and 21.
 - **Leads to:** there's a phone on the sidewalk with the line open, and somebody's going to come.
 - **Takes away:** Tess got to do it, and it's the same.
-- **Invented for this half:** the flashlight; what Eidolon tells her; "I already have"; "I'm gonna go sleep"; how the fight goes; Ben's arm; the phone; the hair tie; the ring turned in; all the lines except Ruth's first two, and what Ben says to him.
+- **Invented for this half:** the flashlight; what Eidolon tells her; "I already have"; "I'm gonna go sleep"; how the fight goes; the fist that doesn't come down; that it takes her two goes to get up; the phone; the hair tie; the ring turned in; all the lines except Ruth's first two, and what Ben says to him.
 - **Picked, not settled by the author:** that it's the same night as Kain. What Eidolon says to Tess. That she says "Say his name." That Ben was there from the start, and waited. That he rings for the ambulance.
 
 **Corrected once after rating:** how close to dead he is; Ahdia by name; what Eidolon's waiting for; the white breath comes after "I'm sorry," and not after the beating; what Kain makes of them vanishing (Bourn's people, leaving the way she does); Tess nearly tells Ruth about her father; what Ben sees in her face; the time of night; what isn't in the roll.
 
-**Changed at the author's word (B-0971, B-0977, B-0978, B-0983 and after):** beats 4 to 18. Eidolon's guarding that room, and he's on all of them. Ben says the author's line to him, and nothing comes back. The white breath's out. From the roof on it's word for word as it was.
+**Changed at the author's word (B-0971, B-0977, B-0978, B-0983 and after):** beats 4 to 18. Eidolon's guarding that room, and he's on all of them. Ben says the author's line to him, and nothing comes back. The white breath's out. From the roof to beat 28 it's word for word as it was.
+
+**Changed at the author's word (Jan 1, 11:34 to 11:37 AM, "take it"):** beats 29 to 35. Ben's arm across Webb's face and "It's me" are out. He comes across, and nobody says anything, and she stops with him there and walks past him.
 
 **The new beats, corrected once after rating:** why Ruth gets past him; Tess and Victor already moving; what gets Tess up; his hand on her wrist; why Kain can't just say it; the doorways first; who was guarding what; what Eidolon loses.

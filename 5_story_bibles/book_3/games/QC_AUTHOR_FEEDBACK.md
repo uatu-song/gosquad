@@ -456,3 +456,5 @@ Learn: 'stopped by Ben' meant his presence, not his hand.
 
 Joe (Jan 1, 11:36 AM, B-1017), after the ending of Tess and Ben at Webb: "Wordless."
 Learn: no line between them, start to finish.
+
+Shown the redone Webb scene, beats 29 to 35. Joe (Jan 1, 11:37 AM, B-1018): "take it"
