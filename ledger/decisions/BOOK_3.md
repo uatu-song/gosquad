@@ -1193,3 +1193,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked whether Eidolon turns up pain already there or can put pain into someone who has none: it doesn't matter, whatever mechanism is ratified will be worked with. The mechanism: the fear centers of the brain can now also impact the pain centers.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0863
+
+## 2026-12-31: Kain has his scientists revive Eidolon; what revives is worse (B-0865)
+
+**Joe, verbatim:** "I'm just imagining that Kain got his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to. But what revives is something else, something worse, and he doesn't control it."
+
+**Ruled:** Joe imagining ('I'm just imagining'): Kain got his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to. But what revives is something else, something worse, and Kain doesn't control it. This is the something Kain does (B-0861). When in the game it happens, and whether Eidolon is absent before it, is being asked.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0861
