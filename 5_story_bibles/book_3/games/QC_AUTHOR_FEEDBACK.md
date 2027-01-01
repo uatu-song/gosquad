@@ -350,3 +350,6 @@ Learn: don't make a callback by repeating a line or a word of it. Each time, a f
 Asked "Do you take this plan?" of the Eidolon plan (ring, regulator destroyed at move 15, guard under TRIOMF, the soldier twice through Ben). Joe (Jan 1, 10:19 AM, B-0983), after saying not to repeat Ben's line: "other than that, yes"
 
 After saying Ben's sergeant line shouldn't repeat. Joe (Jan 1, 10:20 AM, B-0984): For Ben to Eidolon: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice."
+
+Joe (Jan 1, 10:21 AM, B-0985): "The march that persists, they're the ones who are the victims of Eidolon's final rage fear that threatens to kill everyone or leave them as zombie husks that Kain thinks will help his polling numbers"
+Learn: the march that stays is the stake of the ending; Kain sends Eidolon at it for his numbers.
