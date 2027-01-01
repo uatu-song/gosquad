@@ -1889,3 +1889,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Leta tells Leah and Ruth: "I want her to tell me." Where it is said is not given by Joe (players' pick: the pool hall, move 9, squad).
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-LEAH, ARCS:CHR-RUTH; amends B-0954
+
+## 2027-01-01: moves 15 to 18: the night is taken (B-0956)
+
+**Joe, verbatim:** "yes"
+
+**Ruled:** Asked in the treatment thread 'Is that your yes on 15 to 18?': yes. Moves 15 to 18, both halves, as rewritten for one night (with Leta's last words, B-0953 to B-0955), are Joe's yes.
+
+**Filed:** book-level; amends B-0949
