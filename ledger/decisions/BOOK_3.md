@@ -1473,3 +1473,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Involve the NPC officers too (asked Joe: CADENS's, like Mack?)
 
 **Filed:** ARCS:CHR-BOURN, ARCS:CHR-RYU
+
+## 2026-12-31: move 14, villains: the NPC officers (B-0903)
+
+**Joe, verbatim:** "yes"
+
+**Ruled:** The NPC officers to involve are CADENS's, like Mack. Joe answered 'yes' to: The NPC officers are CADENS's, like Mack?
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-MACK; amends B-0902
