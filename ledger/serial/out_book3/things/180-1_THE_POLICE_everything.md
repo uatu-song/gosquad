@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (30)
+## Rulings (32)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -35,7 +35,9 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 180-1.3.r00.900.027 | B-0959, changed in part by B-0960, its maybe taken by Joe in B-0960 | Ruled | After a 'A few days later...' card, open on the quiet of a compound. Go Squad fierce, terrifying, dead-eyed in their focus: a wave of ninjas sweeping away guards, obstacles and heads of organizations with frightening skill, efficiency and ingenuity. The reader is never in the room for the planning, only a witness to the execution. What they take and their goals are NOT set: ask Ruth what they target in response to Leta's death. Maybe the Secretary of Defense, Chief Whitford, or both, and Kain; all three, each at the specific nerve, pressure point or leverage, at their most vulnerable. Like the end of The Godfather, but nobody is shot: each is just given a message. | Chief John Whitford |
 | 180-1.3.r00.900.028 | B-0960, changed in part by B-0961 | Ruled | Yes to Ruth's steward's answer (20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks), with changes: Leah didn't call it on the night, she was just watching from the MCC; Ahdia was the one who typically called it. Victor is on the field. Nobody needs to be in the MCC to call it, because it is so well planned and they are all so motivated. The visit to Kain is followed by Tess stalking Webb and beating him with her bare hands (with B-0923: stopped by Ben). | Officer Webb, Chief John Whitford, Regular police officers |
 | 180-1.3.r00.900.029 | B-0962 | Ruled | Yes to the players' pick: the same night Webb is found, Whitford stands up alone, without Kain, and says an officer fired and it was Webb. It comes an hour after the picture of Webb's face; Kain holds the picture up ('Look what they do'). Tess has spoiled the one thing the squad won. | Chief John Whitford, Officer Webb, Tess Whitford, The Go Squad, Harding Kain, Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb, The police say no officer fired, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her, The picture of Webb's face after Tess beats him, Beating Webb spoils the one thing the squad won |
-| 180-1.3.r00.900.030 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.030 | B-0965 | Ruled | Kain's steward picks what Kain does next, and that sets where Tess's move 23 happens. Joe confirmed that reading with "Yes" (8:49 AM). | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.031 | B-0966 | Ruled | Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.032 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

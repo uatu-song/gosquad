@@ -1,12 +1,12 @@
 # Setups and payoffs, Book 2 so far
 
-167 setups. Joe's own: 133. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
+168 setups. Joe's own: 134. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
-| No payoff yet | 14 |  | 7 | 21 |
+| No payoff yet | 15 |  | 7 | 22 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
 | Pays off in a later book | 40 |  | 1 | 41 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
@@ -19,9 +19,9 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (133)
+## Joe's own (134)
 
-### No payoff yet (14)
+### No payoff yet (15)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -39,6 +39,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P148 Tess leaves her father's dinner text unanswered | "Flag it as potential setup" (B-0742) | **ruling B-0742** "Tess ignores her father's text" [Book 3] | **ruling B-0797** "her father texts and she ignores it" [Book 3] [reader's pick]<br>**ruling B-0823** "Tess is not going to dinner and is not even answering her father" [Book 3] [reader's pick] | open | Joe flagged it as a potential setup at move 1, squad, of Book 3. No payoff is named. |
 | 720-P43 What Ruth said to make Eidolon let go | "that has to be saved for when we start writing prose" (B-0860) | **ruling B-0859** "what Ruth said to make Eidolon let go" |  | open | Saved for the prose stage at ledger/drafts/RUTH_ON_WHAT_SHE_SAID_TO_EIDOLON.md. The words are a Ruth player's, not Joe's, and not ratified wording. |
 | 710-P165 The power vacuums left by the missing dictators | "maybe the world is actually happier, but there are also power vacuums that form even bigger problems" (B-0914) | **ruling B-0914** "power vacuums form even bigger problems" [Book 3] |  | open | In no half of the run yet: the old move 16, squad that used it was rewritten and it's out. The world being happier is a maybe of Joe's. What the bigger problems are is not set. |
+| 710-P180 Kain puts Webb at the top of the courthouse steps to say it himself | "Kain chooses next" (B-0965)<br>"No, just make it so reed first alerts kain that Webb woke" (B-0966) | **ruling B-0966** "put in a wheelchair at the top of the courthouse steps" [Book 3] [reader's pick] |  | open | The setting for move 23, squad; the scene isn't written yet. Only Reed first alerting Kain that Webb woke is Joe's own. The rest is Kain's steward's ten lines, which the Book 3 thread read Joe's message as taking. What Webb says is for Webb's steward. |
 
 ### Payoff ruled, no beat yet (40)
 

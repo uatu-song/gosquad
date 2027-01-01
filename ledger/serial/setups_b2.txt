@@ -1148,3 +1148,8 @@ J B-0963 "he is recalled by Kain"
 S* B-0878@3 Kain only bears it to bide his time
 P* B-0963@3 get the Secretary of Defense to do the expensive revival of Eidolon for him
 N Joe said yes to the players' timing (B-0964): he goes at the end of move 18, villains, just after Leah goes down, and Kain has him under TRIOMF at move 19, villains. He stops attacking everyone and flies to TRIOMF. B-0865 and B-0867 say Kain doesn't control what was revived, and they still stand. The coordinator's reading, not Joe's: both can be true, because Joe has said Kain recalls him and not that Kain controls him; at move 10 he was vapor and didn't obey, and now he has a body with machines in it.
+= webbsteps|710|Kain puts Webb at the top of the courthouse steps to say it himself
+J B-0965 "Kain chooses next"
+J B-0966 "No, just make it so reed first alerts kain that Webb woke"
+S B-0966@3 put in a wheelchair at the top of the courthouse steps
+N The setting for move 23, squad; the scene isn't written yet. Only Reed first alerting Kain that Webb woke is Joe's own. The rest is Kain's steward's ten lines, which the Book 3 thread read Joe's message as taking. What Webb says is for Webb's steward.

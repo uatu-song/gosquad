@@ -546,3 +546,4 @@ B-0962 KAIN WHITFORD >3 | Whitford stands up without him.
 B-0962 TESS WEBB >3 | Kain holds up the picture of his face: "Look what they do."
 B-0963 KAIN EIDOLON >3 | Kain recalls him, and he stops attacking everyone and flies to TRIOMF.
 B-0963 KAIN SECDEF >3 | Kain's plan was to get the Secretary to do the expensive revival of Eidolon for him.
+B-0966 KAIN WEBB >3 | Reed alerts Kain that Webb woke, and Kain has him taken out of the hospital and put at the top of the courthouse steps to say it himself. Only Reed's alert is Joe's own; the rest is Kain's steward's.

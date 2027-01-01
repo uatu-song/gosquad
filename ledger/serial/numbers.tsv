@@ -407,6 +407,7 @@
 240	P13	kaintruck		The truck Kain sends to the street for Eidolon
 240	P14	bridgeambulance		The ambulance that comes over the bridge
 240	P15	whitfordcar		Whitford's car
+240	P16	webbwheelchair		The wheelchair Kain puts Webb in
 250	1	phoneclips		Phone footage and posts about the Go Squad
 250	2	scanner	ITM-FIRAS-POLICE-SCANNER	Police scanner
 250	3	radio	ITM-HAM-RADIOS ITM-RUTH-RADIO	The squad's ham radios
@@ -1444,6 +1445,7 @@
 710	P177	squadmessage		The squad answer Leta's death: a message to each of them, and nobody shot
 710	P178	webbspoils		Beating Webb spoils the one thing the squad won
 710	P179	eidolonrecall		Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan
+710	P180	webbsteps		Kain puts Webb at the top of the courthouse steps to say it himself
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

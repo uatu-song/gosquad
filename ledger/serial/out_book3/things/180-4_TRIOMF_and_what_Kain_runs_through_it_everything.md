@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (6)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 180-4.3.r00.900.003 | B-0907, holding idea | Ruled | Probably. Asked: would this Kain know Leah's face from the mansion in Book 1; Joe: probably. Whether and when he sees her is not set | Kain's mansion |
 | 180-4.3.r00.900.004 | B-0963, changed in part by B-0964 | Ruled | Eidolon standing outside the hospital is out. Instead he is recalled by Kain: he inexplicably stops attacking everyone and flies (he is a machine with that capability) to TRIOMF. This was part of Kain's plan: get the Secretary of Defense to do the expensive revival of Eidolon for him. When he is recalled is not given. | Eidolon, Harding Kain, TRIOMF, The Secretary of Defense, Event: Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess, Event: Whitford faces the cameras; Kain puts two men and a lawyer on Webb, and calls Eidolon down under TRIOMF, Event: The Secretary sends for Whitford; Eidolon gets out and stands by Kain's cot, TRIOMF headquarters, the tower at the end of the street, Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan, Kain has his scientists revive Eidolon, and what revives is worse, Eidolon is loose, Eidolon's new body in Book 3, a Frankenstein of tech and biology |
 | 180-4.3.r00.900.005 | B-0964 | Ruled | Yes to all pending: Eidolon's recall placed at the hall just after Leah goes down (he goes straight up and flies to TRIOMF); move 19, villains; moves 20, 21 and 22, both halves, as written (halves 38 to 44), including the changed beats in 36 and 37. | Leah Turner, TRIOMF, Eidolon, Event: Whitford faces the cameras; Kain puts two men and a lawyer on Webb, and calls Eidolon down under TRIOMF, Event: A few days later, the squad walk through the Secretary's guards and ask the soldier's name, Event: The Secretary sends for Whitford; Eidolon gets out and stands by Kain's cot, Event: The squad shut Whitford in on the bridge: "An officer fired. Say so.", Event: Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb, Event: The squad wake Kain beside his tanks; then Tess beats Webb nearly to death and Ben stops her, Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb |
-| 180-4.3.r00.900.006 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Kain's copies |
+| 180-4.3.r00.900.006 | B-0966 | Ruled | Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick. | Reed, Kain's aide |
+| 180-4.3.r00.900.007 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Kain's copies |
 
 3 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

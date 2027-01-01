@@ -111,3 +111,5 @@ B-0962 whitford webb kain tess squad policeword webbambush webbpicture webbspoil
 B-0963 eidolon kain secdef triomf triomfhq eidolonrecall eidolonrevive eidolonloose eidolonbody3
 B-0865 eidolonrecall
 B-0867 eidolonrecall
+B-0965 kain tess webb webbsteps
+B-0966 kain webb reed tess courthouse webbsteps webbwheelchair kainsmen3

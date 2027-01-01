@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 273 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 275 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -17,21 +17,22 @@
 | 100-2 | Ruth Carter | 25 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 66 | 8 | 49 |
 | 100-16 | Ben Bukowski | 15 | 1 |  |
-| 100-19 | Tess Whitford | 71 | 2 | 6 |
+| 100-19 | Tess Whitford | 73 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 32 | 2 | 13 |
+| 100-23 | Harding Kain | 34 | 2 | 13 |
 | 100-32 | Chief John Whitford | 16 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 15 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 12 | 1 | 8 |
+| 100-73 | Reed, Kain's aide | 1 |  |  |
 | 100-76 | The Secretary of Defense | 20 |  | 1 |
 | 100-P1 | Korede Owolowo | 17 | 4 | 6 |
 | 100-P2 | Leta Owolowo | 39 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 5 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
-| 100-P8 | Officer Webb | 13 |  |  |
+| 100-P8 | Officer Webb | 15 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 14 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
 | 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 1 |  |  |
@@ -40,9 +41,9 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 30 | 1 | 5 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 6 |  | 3 |
-| 180-5 | Regular police officers | 14 |  |  |
+| 180-1 | THE POLICE, everything | 32 | 1 | 5 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 7 |  | 3 |
+| 180-5 | Regular police officers | 16 |  |  |
 | 180-12 | Cosmic beings | 5 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
@@ -57,6 +58,7 @@
 | 190-P31 | The people Leta brings to the courthouse steps | 3 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
 | 190-P33 | The strippers at Tess's club, all friends of Tess and Leta | 1 |  |  |
+| 190-P43 | The two men Kain puts outside Webb's door | 1 |  |  |
 
 ## 195 Beings that are not people
 
@@ -96,6 +98,7 @@
 | 240-P7 | Leah's old Beetle | 2 |  |  |
 | 240-P10 | The van the squad left on the bridge (the first version of moves 16 and 17; in the new version they have no vehicle) | 1 |  |  |
 | 240-P11 | The airdropped vessel Eidolon appears out of | 1 |  |  |
+| 240-P16 | The wheelchair Kain puts Webb in | 1 |  |  |
 
 ## 250 Tech: surveillance and communications
 
@@ -150,7 +153,7 @@
 | 410-24 | Frederick Douglass Bridge | 4 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
-| 410-P25 | The courthouse | 7 |  |  |
+| 410-P25 | The courthouse | 8 |  |  |
 | 410-P27 | The strip club where Tess works | 5 |  | 1 |
 | 410-P28 | The pool hall | 2 |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 9 |  |  |
@@ -269,6 +272,7 @@
 | 710-P177 | The squad answer Leta's death: a message to each of them, and nobody shot | 1 |  |  |
 | 710-P178 | Beating Webb spoils the one thing the squad won | 1 |  |  |
 | 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 3 |  |  |
+| 710-P180 | Kain puts Webb at the top of the courthouse steps to say it himself | 2 |  |  |
 
 ## 720 Story: secrets
 
@@ -593,6 +597,8 @@
 - B-0962: Yes to the players' pick: the same night Webb is found, Whitford stands up alone, without Kain, and says an officer fired and it was Webb. It comes an hour after the picture of Webb's face; Kain holds the picture up ('Look what they do'). Tess has spoiled the one thing the squad won.
 - B-0963 (changed in part by B-0964): Eidolon standing outside the hospital is out. Instead he is recalled by Kain: he inexplicably stops attacking everyone and flies (he is a machine with that capability) to TRIOMF. This was part of Kain's plan: get the Secretary of Defense to do the expensive revival of Eidolon for him. When he is recalled is not given.
 - B-0964: Yes to all pending: Eidolon's recall placed at the hall just after Leah goes down (he goes straight up and flies to TRIOMF); move 19, villains; moves 20, 21 and 22, both halves, as written (halves 38 to 44), including the changed beats in 36 and 37.
+- B-0965: Kain's steward picks what Kain does next, and that sets where Tess's move 23 happens. Joe confirmed that reading with "Yes" (8:49 AM).
+- B-0966: Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
