@@ -453,3 +453,6 @@ Learn: avoid the cliche of the friend who says stop; a silent witness is stronge
 
 Asked whether she stops herself. Joe (Jan 1, 11:36 AM, B-1016): "He did stop her but by being a witness. He wouldn't have judged either way, but simply having him there gave her enough consciousness not to take it further. When she's done, she walks away past Ben who stares at her with something like recognition, not judgement, not approval."
 Learn: 'stopped by Ben' meant his presence, not his hand.
+
+Joe (Jan 1, 11:36 AM, B-1017), after the ending of Tess and Ben at Webb: "Wordless."
+Learn: no line between them, start to finish.

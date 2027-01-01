@@ -2435,3 +2435,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Ben stops her by being a witness, not by touching or speaking. He wouldn't have judged either way; having him there gave her enough consciousness not to take it further. When she's done she walks away past Ben, who stares at her with something like recognition, not judgement, not approval.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-BEN; amends B-1015
+
+## 2027-01-01: move 22, squad: Tess and Ben at the beating (B-1017)
+
+**Joe, verbatim:** "Wordless."
+
+**Ruled:** What passes between Tess and Ben at the beating of Webb, through her walking away past him, is wordless.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-BEN; amends B-1016
