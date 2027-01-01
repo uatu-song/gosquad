@@ -5,7 +5,7 @@ File numbers count halves. Earlier: `QC_RUN1_MOVE_44.md` is move 22, villains (t
 **When:** the same morning, from when it starts to get light till a bit after seven.
 
 ## The board
-The squad's first pawn, the one that opened the game, hasn't moved since. It takes one step and hits two things at once: the villains' king, and Kain's rook, the one that got in front of everybody at move 21. It's check. It's a good move (+5.3 on a win-chance scale). Nothing is taken yet, and nothing can take it: two of the squad's pieces are guarding it, one that Ruth shares and one that Korede shares. Tess holds this piece by herself, and the dice are hers.
+The squad's first pawn, the one that opened the game, hasn't moved since. It takes one step and hits two things at once: the villains' king, and Kain's rook, the one that got in front of everybody at move 21. It's check. It's a good move (+5.3 on a win-chance scale). Nothing is taken yet, and nothing can take it for free: two of the squad's pieces are guarding it, one that Ruth shares and one that Korede shares. Tess holds this piece by herself, and the dice are hers.
 
 ## The dice (every result is read; Tess's)
 Skill very high (+8). Charisma very high (+8). Timing a little high (+2). Luck a little high (+1). Notice a little low (-3). Insight a little low (-2). Nerve a little low (-1). Cost a little low (-1). Changes: Tess's intelligence goes up 1, and so does her charisma.
