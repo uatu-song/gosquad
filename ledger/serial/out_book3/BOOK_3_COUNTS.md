@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 238 in force, filed under Book 3. 2 replaced.
+- Rulings coded: 241 in force, filed under Book 3. 2 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -19,10 +19,10 @@
 | 100-16 | Ben Bukowski | 14 | 1 |  |
 | 100-19 | Tess Whitford | 58 | 2 | 6 |
 | 100-20 | Victor Hernandez | 17 | 3 | 1 |
-| 100-21 | Leah Turner | 16 | 4 | 3 |
+| 100-21 | Leah Turner | 17 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 28 | 2 | 13 |
-| 100-32 | Chief John Whitford | 11 | 1 | 1 |
+| 100-32 | Chief John Whitford | 12 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 13 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 10 | 1 | 8 |
@@ -38,9 +38,9 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 24 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 25 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 5 |  | 3 |
-| 180-5 | Regular police officers | 10 |  |  |
+| 180-5 | Regular police officers | 11 |  |  |
 | 180-12 | Cosmic beings | 4 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
@@ -51,7 +51,7 @@
 | 190-9 | The people of Caledonia | 1 |  | 1 |
 | 190-18 | CADENS operatives by codename | 2 |  |  |
 | 190-P1 | The marchers | 2 |  |  |
-| 190-P2 | The riot police at the march | 1 |  |  |
+| 190-P2 | The riot police at the march | 2 |  |  |
 | 190-P31 | The people Leta brings to the courthouse steps | 1 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
 | 190-P33 | The strippers at Tess's club, all friends of Tess and Leta | 1 |  |  |
@@ -61,7 +61,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 4 |  | 41 |
-| 195-P4 | Eidolon | 18 | 7 | 24 |
+| 195-P4 | Eidolon | 19 | 7 | 24 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 2 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -97,7 +97,6 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 250-P4 | The penthouse TV | 1 |  |  |
-| 250-P16 | What the Secretary uses to shackle Eidolon | 1 |  |  |
 
 ## 260 Tech: other devices
 
@@ -115,13 +114,13 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 340-5 | The squad's masks | 3 |  |  |
+| 340-5 | The squad's masks | 4 |  |  |
 
 ## 350 Props: personal and household
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 350-P27 | The bottle Eidolon is held in, as liquid | 3 |  |  |
+| 350-P27 | The gas canister Eidolon is held in | 5 |  |  |
 
 ## 410 Places: city and public
 
@@ -135,7 +134,7 @@
 | 410-P25 | The courthouse | 5 |  |  |
 | 410-P27 | The strip club where Tess works | 3 |  | 1 |
 | 410-P28 | The pool hall | 1 |  |  |
-| 410-P29 | The church hall where Leta thanks the marchers | 6 |  |  |
+| 410-P29 | The church hall where Leta thanks the marchers | 7 |  |  |
 | 410-P34 | The secret government science facility | 2 |  |  |
 | 410-P37 | The far bank of the river, under the bridge | 1 |  |  |
 | 410-P38 | The houses above the river bank | 1 |  |  |
@@ -181,6 +180,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 520-1 | Caledonia Police (CCPD) | 1 |  |  |
 | 520-5 | CADENS | 5 |  | 20 |
 
 ## 610 Abilities: powers
@@ -214,8 +214,8 @@
 | 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 |  | 1 |
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
 | 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 3 |  |  |
-| 710-P153 | Webb kills Leta | 7 | 1 |  |
-| 710-P156 | Leah sacrifices herself for Tess | 6 |  |  |
+| 710-P153 | Webb kills Leta | 8 | 1 |  |
+| 710-P156 | Leah sacrifices herself for Tess | 7 |  |  |
 | 710-P157 | Kain puts a hit on Tess, and the bullet disappears | 4 |  |  |
 | 710-P158 | Bourn kills Kain up close, and it's a clone | 3 |  |  |
 | 710-P159 | Ahdia brings Tess and Leta back together | 3 |  |  |
@@ -447,7 +447,7 @@
 - B-0874: Asked whether Victor takes Korede on the mission as himself, with Korede still not knowing he is Go Squad: as himself, not as Sable.
 - B-0875 (changed in part by B-0877): The Secretary of Defense does the thing that worked in Book 2, 'the liquid thing' (Claude's reading: what Victor's vapor plan did at move 27 of Book 2). They extract Eidolon that way, bottled in liquid form, and take it with them to a secret government science facility. Whether this is the move 10, villains scene or a later move is being asked.
 - B-0877 (changed in part by B-0878): Asked whether the Secretary bottling Eidolon in liquid form is the move 10, villains scene itself or comes after: make it the scene (Joe's 'I don't know'). So move 10, villains is: Kain, poll numbers flat, and the Secretary, who wants fear as a weapon, have Eidolon (the vapor) extracted with the liquid method that worked in Book 2, bottled, and taken to a secret government science facility. What comes back is something worse that Kain doesn't control.
-- B-0878: The Secretary taking the bottled Eidolon gives him an edge over Kain, but Kain only bears it to bide his time.
+- B-0878 (changed in part by B-0928): The Secretary taking the bottled Eidolon gives him an edge over Kain, but Kain only bears it to bide his time.
 - B-0880: Ben is running an investigation; he is no tech whiz, Tess is; Tess is the one blocking Kain from seeing what Ben is doing; Ben uncovers the link to Kain and Bennett
 - B-0881: something like a hitman, a sniper bullet that mysteriously disappears (Diana)
 - B-0882: Tess's computer in her apartment; she is blocking Kain from digitally being able to trace Ben; Kain putting a hit on Tess is also antagonizing Whitford
@@ -487,10 +487,13 @@
 - B-0919: Ruth's steward's answer, taken by Joe: over the side and under the deck along the steel to the bank, Ruth first calling every hold; Ahdia could stop the whole bridge and Ruth tells her 'No. Climb.'; Leah climbs on her knee and when it goes Victor carries her on his ribs; all six get down; the van is left behind.
 - B-0920: Ruth's steward's answer, taken by Joe: Ruth says 'Ahdia. Yes.'; Ahdia's hand closes and everything stops but the six; they go by the elbows in a line up the bank and back over the bridge past Whitford and his cars; she holds it to the Academy door, then is on the mats, grey, blood on her lip; the houses start groaning again behind them. Same night, a few hours before light. Ruth doesn't ring Bourn.
 - B-0921: Bellatrix's steward's answer, taken by Joe: the church hall with no front wall, the last hour before light; marchers came back and are standing in it, Leta with them; those who love her go where she is; Eidolon is hungry and they are all in one place. Bellatrix only watches.
-- B-0922 (changed in part by B-0925): An army of cops in riot gear; Webb is one of many, not alone; cruel irony: the man who wasn't indicted kills Leta. Korede is there. At Leta's death Tess removes her mask and Korede sees it's Tess. Replaces the stewards' version (Webb alone on a night shift, Korede at home, Tess and Leah there as themselves).
+- B-0922 (changed in part by B-0927): An army of cops in riot gear; Webb is one of many, not alone; cruel irony: the man who wasn't indicted kills Leta. Korede is there. At Leta's death Tess removes her mask and Korede sees it's Tess. Replaces the stewards' version (Webb alone on a night shift, Korede at home, Tess and Leah there as themselves).
 - B-0923: Webb is without empathy; don't humanize him. A few nights after Leta's death, Tess stalks him as Gloom Girl, ambushes him and beats him nearly to death; only stopped by Ben, who was trailing her, knowing what she was getting into.
 - B-0924: Only Korede sees Tess's face when she takes the mask off; not the cops, not the marchers.
 - B-0925: She takes her mask off to hold Leta in her arms and wail in tears. (Filed as Tess: Joe's earlier words were 'Tess removes her mask'.)
+- B-0926: Leah is at the hall out of costume, as Leah Turner (Joe: I think it works).
+- B-0927: Whitford orders: No live ammunition. (replaces the stewards' 'Nobody fires.')
+- B-0928: Not an actual bottle. Joe meant the verb 'to bottle'. Something less weird: a canister, some kind of gas container.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

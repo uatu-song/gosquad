@@ -422,7 +422,7 @@ callspage|330|The Secretary's page of emergency calls||
 deadpayphone|350|The dead payphone near city hall||
 fencevan|240|The van parked in the gap in the fence||
 extinguisher|350|The Secretary's fire extinguisher||
-eidolonbottle|350|The bottle Eidolon is held in, as liquid||bottled
+eidolonbottle|350|The gas canister Eidolon is held in||bottled/using to shackle/some kind of gas container
 sciencefacility|410|The secret government science facility||science facility
 hitontess|710|Kain puts a hit on Tess, and the bullet disappears||hit on Tess/assassination attempt/sniper bullet
 bournhits|710|Bourn kills Kain up close, and it's a clone||not a snipe: up close/snipes Kain
@@ -454,7 +454,6 @@ mainfuse|330|The main fuse from the church hall||
 machinedriver|100|The driver of the machine at the church hall||
 weirdweapons|220|The weird CADENS weapons Ryu gets to test||test out some weapons
 hallkey|330|Leta's key to the church hall||
-shackle|250|What the Secretary uses to shackle Eidolon||using to shackle
 eidolonloose|710|Eidolon is loose||Eidolon is loose
 cadensgarage|440|The unmarked garage that leads into CADENS||
 garagekain|100|The Kain copy, eleven weeks old, who goes to CADENS||
@@ -465,7 +464,7 @@ weaponhum|220|The weapon that hums at the note a skeleton rings at||
 weaponlamp|220|The lamp that makes a body feel everything half a second late||
 weaponyears|220|The weapon that makes a body live the years it skipped||
 doorslip|330|Kain's slip of paper with the CADENS door on it||
-bottleman|100|The man in the plain coat who opens the bottle on the crowd||
+bottleman|100|The man in the plain coat who opens the canister on the crowd||
 limpingman|100|The marcher who goes home limping||
 tesshoodie|340|Tess's hoodie||
 powervacuums|710|The power vacuums left by the missing dictators||power vacuums

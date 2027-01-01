@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (6)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,3 +12,4 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 710-P156.3.r00.900.004 | B-0891, changed in part by B-0892 | Ruled | Same event. Leta dies first; Leah's sacrifice to save Tess comes after. Leta's death is before move 18's blow, not on it | Leta Owolowo, Leah Turner, Tess Whitford, Webb kills Leta |
 | 710-P156.3.r00.900.005 | B-0893 | Ruled | SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it) | Leta Owolowo, Officer Webb, Leah Turner, Tess Whitford, Webb kills Leta |
 | 710-P156.3.r00.900.006 | B-0921 | Ruled | Bellatrix's steward's answer, taken by Joe: the church hall with no front wall, the last hour before light; marchers came back and are standing in it, Leta with them; those who love her go where she is; Eidolon is hungry and they are all in one place. Bellatrix only watches. | Leta Owolowo, Leah Turner, Tess Whitford, Officer Webb, Bellatrix, Eidolon, The marchers, The church hall where Leta thanks the marchers, The people Leta brings to the courthouse steps |
+| 710-P156.3.r00.900.007 | B-0926 | Ruled | Leah is at the hall out of costume, as Leah Turner (Joe: I think it works). | Leah Turner, The church hall where Leta thanks the marchers, The squad's masks |

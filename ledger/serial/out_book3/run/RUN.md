@@ -799,13 +799,13 @@ Story time T5.2920.070 (provisional, not on the timeline). Cleared: quality boar
    Known by: Kain, Secretary of Defense, Reed, Two scientists.
 4. Reed goes down on his knees. He says his hand is burning. Each time he cries out, there's more of it, up to Kain's belt. Kain doesn't step back. He's delighted. Then, "Enough." He raps the tank with his ring. He's talking to the body.
    Known by: Kain, Secretary of Defense, Reed, Two scientists.
-5. The Secretary lets off the extinguisher into the smoke. It flinches, and comes down on the concrete as black water. The water runs to Reed. They hold a glass bottle in the way until the floor is dry.
+5. The Secretary lets off the extinguisher into the smoke. It flinches, and comes down on the concrete as black water. The water runs to Reed. They hold the open valve of a steel gas canister down in it, and it goes up in, hissing, until the floor is dry.
    Known by: Kain, Secretary of Defense, Reed, Two scientists.
 6. Kain asks where he got that. Whitford's people saw it done, in the street, the night of the march. A man in a mask. They both know that means the Go Squad, and neither knows who. Kain knows there were masks in this room that same night. He doesn't mention it.
    Known by: Kain, Secretary of Defense.
-7. The Secretary doesn't ask if he can take it. Kain looks at the bottle, and at the burned room he'd have to keep it in. He turns his ring half a turn. "Go ahead," he says, pleasantly. When the Secretary reaches for the empty extinguisher, Kain's hand is already on it. "Leave that."
+7. The Secretary doesn't ask if he can take it. Kain looks at the canister, and at the burned room he'd have to keep it in. He turns his ring half a turn. "Go ahead," he says, pleasantly. When the Secretary reaches for the empty extinguisher, Kain's hand is already on it. "Leave that."
    Known by: Kain, Secretary of Defense, Reed, Two scientists.
-8. The bottle is the size of a wine bottle, and Reed needs both arms. In the car the road is flat, and the water stands higher on the side by his bad hand. The Secretary asks Reed if he could march on a foot that felt like that. No, Reed says. They stop at a gate with no sign on it, and somebody takes it inside. Reed unwraps his hand. There isn't a mark on it. It's still burning.
+8. The canister's the size you'd put on a camping stove, and Reed needs both arms. There's a gauge on the valve. In the car the needle climbs whenever his bad hand's on it. The Secretary asks Reed if he could march on a foot that felt like that. No, Reed says. They stop at a gate with no sign on it, and somebody takes it inside. Reed unwraps his hand. There isn't a mark on it. It's still burning.
    Known by: Secretary of Defense, Reed.
 
 | Code | Who | What kind | What | With |
@@ -831,17 +831,17 @@ Story time T5.2920.070 (provisional, not on the timeline). Cleared: quality boar
 | 100-23.3.p10.500.002 | Harding Kain | Relationship | can't command him | 195-P4 Eidolon |
 | 100-76.3.p10.600.021 | The Secretary of Defense | Acts | lets off the extinguisher into the smoke, and it comes down as black water | 195-P4 Eidolon |
 | 350-P29.3.p10.610.001 | The Secretary's fire extinguisher | Used | turns the vapor to liquid, as in Book 2 (B-0876) | 195-P4 Eidolon |
-| 350-P27.3.p10.100.001 | The bottle Eidolon is held in, as liquid | On the page | a glass bottle held in the way until the floor is dry | 195-P4 Eidolon |
+| 350-P27.3.p10.100.001 | The gas canister Eidolon is held in | On the page | the open valve of a steel gas canister held down in the water until the floor is dry | 195-P4 Eidolon |
 | 100-76.3.p10.620.027 | The Secretary of Defense | Knows | Whitford's people saw a man in a mask do it in the street the night of the march | 100-20 Victor Hernandez |
 | 100-76.3.p10.200.002 | The Secretary of Defense | Fact | knows it means the Go Squad, not who | 510-1 The Go Squad |
 | 100-23.3.p10.200.002 | Harding Kain | Fact | knows it means the Go Squad, not who | 510-1 The Go Squad |
 | 100-23.3.p10.600.004 | Harding Kain | Acts | doesn't tell him there were masks in this room that same night | 100-76 The Secretary of Defense |
 | 100-23.3.p10.500.003 | Harding Kain | Relationship | keeps that from him | 100-76 The Secretary of Defense |
-| 100-23.3.p10.600.005 | Harding Kain | Acts | "Go ahead," pleasantly, and lets him take the bottle; keeps the empty extinguisher: "Leave that." | 100-76 The Secretary of Defense |
+| 100-23.3.p10.600.005 | Harding Kain | Acts | "Go ahead," pleasantly, and lets him take the canister; keeps the empty extinguisher: "Leave that." | 100-76 The Secretary of Defense |
 | 100-23.3.p10.630.001 | Harding Kain | Setup planted | only bears it to bide his time (B-0878) | 100-76 The Secretary of Defense |
 | 100-76.3.p10.500.007 | The Secretary of Defense | Relationship | thinks Kain doesn't mind much | 100-23 Harding Kain |
-| 100-73.3.p10.600.001 | Reed, Kain's aide | Acts | carries the bottle in both arms to the car | 350-P27 The bottle Eidolon is held in, as liquid |
-| 350-P27.3.p10.100.002 | The bottle Eidolon is held in, as liquid | On the page | the water stands higher on the side by Reed's bad hand; taken in at a gate with no sign | 410-P34 The secret government science facility |
+| 100-73.3.p10.600.001 | Reed, Kain's aide | Acts | carries the canister in both arms to the car | 350-P27 The gas canister Eidolon is held in |
+| 350-P27.3.p10.100.002 | The gas canister Eidolon is held in | On the page | the needle on its gauge climbs whenever Reed's bad hand is on it; taken in at a gate with no sign | 410-P34 The secret government science facility |
 | 100-76.3.p10.600.022 | The Secretary of Defense | Acts | asks him if he could march on a foot that felt like that; no, Reed says | 100-73 Reed, Kain's aide |
 | 100-73.3.p10.230.002 | Reed, Kain's aide | Body | no mark on his hand, and it's still burning |  |
 | 100-76.3.p10.500.008 | The Secretary of Defense | Relationship | asks about the pain as a use for it | 100-73 Reed, Kain's aide |
@@ -1239,51 +1239,51 @@ Story time T5.2920.105 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Move 15, squad: cleared, not ratified
 
-Story time T5.2920.110 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910). The players' picks: the Secretary sending a man to open the bottle on the crowd, Ahdia emptying it by mistake, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church.
+Story time T5.2920.110 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910). The players' picks: the Secretary sending a man to open the canister on the crowd, Ahdia emptying it by mistake, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church.
 
-1. That night, still at the church. A polite man in a plain coat walks out to the middle of the street with a steel bottle. It has a tap, and a slot down the side. The black water in it leans toward the crowd. He opens the tap and starts counting to sixty. Everybody near him takes hold of the place that was already sore, and then they start to run.
+1. That night, still at the church. A polite man in a plain coat walks out to the middle of the street with a steel gas canister. The closer he gets to the crowd, the higher the needle goes on the gauge. He opens the valve and starts counting to sixty. What comes out is black, and thin as smoke, and it goes along the ground. Everybody near him takes hold of the place that was already sore, and then they start to run.
    Known by: Ahdia, Tess, Leta, Korede.
 2. Ahdia's rib has her bent over. There are phones everywhere. She gets up and walks, against everybody leaving. "Get them back," she says to Tess, without looking round. "Stay there," she tells Leta.
    Known by: Ahdia, Tess, Leta.
 3. Leta gets out in front of the people running, and walks, so they have to slow down. "Up on the curb. Hold on to somebody." Tess takes the rest up the side street. A man's holding a knee that nobody touched. She's seen this before. At the march it was fear.
    Known by: Tess, Leta.
-4. Ahdia puts her hand on the handle, next to the man's. It hurts, and she stays. "What happens at sixty?" He doesn't know. "Then give it to me." He lets go. She turns the tap the wrong way, and it opens all the way. When she's got it back there's nothing in the slot. "It's empty. It's done."
+4. Ahdia puts her hand on the handle, next to the man's. It hurts, and she stays. "What happens at sixty?" He doesn't know. "Then give it to me." He lets go. She turns the valve the wrong way, and it opens all the way. When she's got it back the needle's lying on zero. "It's empty. It's done."
    Known by: Ahdia, Tess, Leta.
-5. "I don't do 'stay there,'" says Leta, and puts the key in her pocket. Tess covers the thing with her hoodie. She's looking at people's shoes, and they're wet. "Where'd it go?" Once Leta's over with Korede: "That was like the march. I'm not sure. I'm telling you anyway." "It stopped," says Ahdia. "I felt it stop."
+5. "I don't do 'stay there,'" says Leta, and puts the key in her pocket. Tess covers the thing with her hoodie. There's the last of something black round people's shoes, and then she can't see it. "Where'd it go?" Once Leta's over with Korede: "That was like the march. I'm not sure. I'm telling you anyway." "It stopped," says Ahdia. "I felt it stop."
    Known by: Ahdia, Tess.
 6. The Secretary, on the phone at a dark window. "Did it work?" Three women, the man thinks. "Does anybody know it was ours? No. Then it wasn't." He puts the phone down, and he's still at the window when it gets light.
    Known by: Secretary of Defense.
-7. It's late when the street lets go. The black water has been lying low among their feet all this time. When they leave, it leaves with them. A man who was only ever frightened is limping, and can't say when he hurt his leg.
+7. It's late when the street lets go. It's been lying low among their feet all this time, too thin to see. When they leave, it leaves with them. A man who was only ever frightened is limping, and can't say when he hurt his leg.
    Known by: Eidolon.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-P55.3.p15.600.001 | The man in the plain coat who opens the bottle on the crowd | Acts | opens the tap on the crowd and counts to sixty | 190-P31 The people Leta brings to the courthouse steps |
-| 250-P16.3.p15.100.001 | What the Secretary uses to shackle Eidolon | On the page | a steel bottle with a tap and a slot down the side | 100-P55 The man in the plain coat who opens the bottle on the crowd |
-| 195-P4.3.p15.100.001 | Eidolon | On the page | black water in the bottle, leaning toward the crowd | 410-P29 The church hall where Leta thanks the marchers |
+| 100-P55.3.p15.600.001 | The man in the plain coat who opens the canister on the crowd | Acts | opens the valve on the crowd and counts to sixty | 190-P31 The people Leta brings to the courthouse steps |
+| 350-P27.3.p15.100.003 | The gas canister Eidolon is held in | On the page | a steel gas canister; the needle on its gauge climbs the closer it gets to the crowd | 100-P55 The man in the plain coat who opens the canister on the crowd |
+| 195-P4.3.p15.100.001 | Eidolon | On the page | comes out black, thin as smoke, along the ground | 410-P29 The church hall where Leta thanks the marchers |
 | 730-P17.3.p15.100.002 | Eidolon feeds on pain as well as fear, and inflicts it | On the page | everybody near takes hold of the place that was already sore | 190-P31 The people Leta brings to the courthouse steps |
 | 190-P31.3.p15.600.004 | The people Leta brings to the courthouse steps | Acts | start to run |  |
 | 100-12.3.p15.230.002 | Ahdia Bacchus | Body | her rib has her bent over |  |
-| 100-12.3.p15.600.018 | Ahdia Bacchus | Acts | walks toward the man against everybody leaving | 100-P55 The man in the plain coat who opens the bottle on the crowd |
+| 100-12.3.p15.600.018 | Ahdia Bacchus | Acts | walks toward the man against everybody leaving | 100-P55 The man in the plain coat who opens the canister on the crowd |
 | 100-12.3.p15.600.019 | Ahdia Bacchus | Acts | "Get them back." | 100-19 Tess Whitford |
 | 100-12.3.p15.500.009 | Ahdia Bacchus | Relationship | gives her the crowd without looking round | 100-19 Tess Whitford |
 | 100-12.3.p15.600.020 | Ahdia Bacchus | Acts | "Stay there." | 100-P2 Leta Owolowo |
 | 100-P2.3.p15.600.029 | Leta Owolowo | Acts | gets out in front of the people running and walks, so they slow down | 190-P31 The people Leta brings to the courthouse steps |
 | 100-19.3.p15.600.024 | Tess Whitford | Acts | takes the rest up the side street | 190-P31 The people Leta brings to the courthouse steps |
 | 100-19.3.p15.620.051 | Tess Whitford | Knows | has seen this before; at the march it was fear | 195-P4 Eidolon |
-| 100-12.3.p15.600.021 | Ahdia Bacchus | Acts | puts her hand on the handle next to his and asks him to give it to her | 100-P55 The man in the plain coat who opens the bottle on the crowd |
-| 100-P55.3.p15.600.002 | The man in the plain coat who opens the bottle on the crowd | Acts | lets go | 100-12 Ahdia Bacchus |
-| 100-12.3.p15.600.022 | Ahdia Bacchus | Acts | turns the tap the wrong way and empties it | 250-P16 What the Secretary uses to shackle Eidolon |
+| 100-12.3.p15.600.021 | Ahdia Bacchus | Acts | puts her hand on the handle next to his and asks him to give it to her | 100-P55 The man in the plain coat who opens the canister on the crowd |
+| 100-P55.3.p15.600.002 | The man in the plain coat who opens the canister on the crowd | Acts | lets go | 100-12 Ahdia Bacchus |
+| 100-12.3.p15.600.022 | Ahdia Bacchus | Acts | turns the valve the wrong way and empties it | 350-P27 The gas canister Eidolon is held in |
 | 100-12.3.p15.200.002 | Ahdia Bacchus | Fact | believes it's gone: "It's empty. It's done." | 195-P4 Eidolon |
-| 710-P163.3.p15.100.001 | Eidolon is loose | On the page | out of the bottle, by her mistake | 100-12 Ahdia Bacchus |
+| 710-P163.3.p15.100.001 | Eidolon is loose | On the page | out of the canister, by her mistake | 100-12 Ahdia Bacchus |
 | 100-P2.3.p15.600.030 | Leta Owolowo | Acts | "I don't do 'stay there.'" Puts the key in her pocket | 100-12 Ahdia Bacchus |
 | 330-P31.3.p15.100.003 | Leta's key to the church hall | On the page | into her pocket | 100-P2 Leta Owolowo |
-| 340-P14.3.p15.610.001 | Tess's hoodie | Used | dropped over the empty bottle | 250-P16 What the Secretary uses to shackle Eidolon |
-| 100-19.3.p15.600.025 | Tess Whitford | Acts | sees their shoes are wet and asks where it went |  |
+| 340-P14.3.p15.610.001 | Tess's hoodie | Used | dropped over the empty canister | 350-P27 The gas canister Eidolon is held in |
+| 100-19.3.p15.600.025 | Tess Whitford | Acts | sees the last of something black round people's shoes and asks where it went |  |
 | 100-19.3.p15.600.026 | Tess Whitford | Acts | tells her, low, out of Leta's hearing, that it was like the march | 100-12 Ahdia Bacchus |
 | 100-19.3.p15.500.020 | Tess Whitford | Relationship | isn't sure and tells her anyway | 100-12 Ahdia Bacchus |
 | 100-12.3.p15.200.003 | Ahdia Bacchus | Fact | doesn't take it up: "I felt it stop." | 100-19 Tess Whitford |
-| 100-76.3.p15.600.025 | The Secretary of Defense | Acts | asks on the phone if it worked, and decides nobody will know it was theirs | 100-P55 The man in the plain coat who opens the bottle on the crowd |
+| 100-76.3.p15.600.025 | The Secretary of Defense | Acts | asks on the phone if it worked, and decides nobody will know it was theirs | 100-P55 The man in the plain coat who opens the canister on the crowd |
 | 100-76.3.p15.200.003 | The Secretary of Defense | Fact | has lost what he had over Kain | 100-23 Harding Kain |
 | 195-P4.3.p15.600.003 | Eidolon | Acts | goes home with the crowd, low among their feet | 190-P31 The people Leta brings to the courthouse steps |
 | 100-P56.3.p15.230.001 | The marcher who goes home limping | Body | was only frightened, and is limping, and can't say when he hurt his leg |  |
@@ -1324,7 +1324,7 @@ Story time T5.2920.112 (provisional, not on the timeline). Cleared: shown to Joe
 | 250-P8.3.p15.100.001 | Leta's bullhorn | On the page | she sets it down on the bricks and he picks it up | 100-32 Chief John Whitford |
 | 100-32.3.p15.600.022 | Chief John Whitford | Acts | "I called you." "Keep your blinds shut." | 100-19 Tess Whitford |
 | 100-19.3.p15.600.028 | Tess Whitford | Acts | "I know." Stares at him so he won't look at what Ahdia has in her lap | 100-32 Chief John Whitford |
-| 250-P16.3.p15.100.002 | What the Secretary uses to shackle Eidolon | On the page | in Ahdia's lap, and he doesn't ask about it | 100-12 Ahdia Bacchus |
+| 350-P27.3.p15.100.004 | The gas canister Eidolon is held in | On the page | in Ahdia's lap, and he doesn't ask about it | 100-12 Ahdia Bacchus |
 | 100-32.3.p15.500.010 | Chief John Whitford | Relationship | thinks her look is for him | 100-19 Tess Whitford |
 | 100-32.3.p15.600.023 | Chief John Whitford | Acts | "You stay away from her." | 100-12 Ahdia Bacchus |
 | 100-12.3.p15.600.023 | Ahdia Bacchus | Acts | "She called me," too loud | 100-32 Chief John Whitford |
@@ -1649,37 +1649,6 @@ Story time T5.2920.128 (provisional, not on the timeline). Cleared: shown to Joe
 | 330-P33.3.p18.100.001 | The log at CADENS that only Ryu reads | On the page | a line goes in by itself | 520-5 CADENS |
 | 100-66.3.p18.630.001 | Dr. Ryu Matsuda | Setup planted | hasn't decided what he'll write next to the line in the log; not settled yet | 330-P33 The log at CADENS that only Ryu reads |
 
-## Move 18, villains: thrown out by Joe, to be rewritten
-
-Story time T5.2920.130 (provisional, not on the timeline). Cleared: this version no longer stands and a new one is not written yet. Still set by Joe: Webb kills Leta, then Leah sacrifices herself for Tess in the same event and ends up in a coma (B-0780, B-0781, B-0783, B-0893), the hall with no front wall in the last hour before light (B-0921), and how the shooting goes, with Webb without empathy and only Korede seeing Tess's face (B-0922 to B-0925).
-
-1. ~~Nobody called it. The marchers came back to the hall with no front wall, and Leta came down to send them home, and picked up a broom. It's nearly morning, and there are about forty. Two men are arguing about soup.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-2. ~~At the Academy Leah's got her car keys. "Coffee run. The hall." "On that?" says Victor. "It's a clutch, not a marathon." At the hall she stands the flask on a stack of Korede's chairs and starts putting names on cups.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-3. ~~Tess finds a note at home, up against Isaiah's photograph. "At the hall. This beats a towel. Bring coffee." She goes straight back out, over the roofs, because it's quicker, and because she feels like it.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-4. ~~Officer Webb's near the end of his shift, by himself. He stops to see if they're all right. "Good morning." Leah says it back without looking up. Then she looks up. "You don't get one," she says. He tells them kindly to go home. Nobody leaves. "Let's have those hands out where I can see them, folks, and we'll all get home." He opens the strap on his holster. He does it at every stop. Leta puts the broom down and walks up to him. "There's no door. You can still knock."~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-5. ~~Eidolon comes in low over the rubble. People wake up shouting. Leta goes to each of them with her hand out and talks them down. Leah's the only one who knows what it is. "It's my knee," she says, in a whisper, and nobody hears. It gets to Webb last. It hurts him, and that's all it does. His left palm's out, and it's shaking. His right hand's on the gun, where he put it.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-6. ~~He's hurting, and he's the next one. She's known who he is the whole time. She'll make him say Isaiah's name when he can breathe. "It hurts. I know it does. Breathe out." She puts her hand out to take his, and looks back over her shoulder. "Can somebody get him a chair, he's—" Leah picks one up. He fires, once. Leta drops.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-7. ~~"She reached for me," says Webb, in the voice he'd use for a report. Forty people saw it. He knows how this goes. He's been through it once. His hands have stopped shaking.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-8. ~~Tess saw it from the street. She's running, and she's only looking at Leta. He sees somebody coming at him. He brings the gun round. Leah's two steps off, carrying the chair. She plants the bad leg and hits Tess hip and shoulder, the way she'd do it on skates. She doesn't make a sound. There's the chair going over, and there's the second shot.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-9. ~~Leah's face down across Tess's legs, breathing, and she isn't waking up. Tess presses one hand where she's bleeding. With the other she can just reach Leta's sleeve, and she takes hold of it. Leta's gone. "Hey, hon," says Tess. Nothing else comes.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-10. ~~Tess looks at Webb, once. He's still got the gun up. To get to him she'd have to let go of one of them.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-11. ~~Bellatrix has watched all of it. It isn't what she wanted. Ahdia isn't here. It's been spent on no one. The broom's on the floor. Nobody picks it up. It's getting light, and Eidolon goes out into the city.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-12. ~~People come with blankets. They take over Leah. "You can let go now, honey," somebody says. Tess doesn't.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-
-| Code | Who | What kind | What | With |
-|---|---|---|---|---|
-
 ## Not coded
 
+- Move 18, villains: written, not coded yet (coded when the Book 3 thread sends it).

@@ -72,3 +72,7 @@ B-0922 webbirony tessunmasks riotpolice leta korede webb tess squadmasks churchh
 B-0923 webbempathy webbambush webb tess ben
 B-0924 tessunmasks squadmasks korede tess
 B-0925 tessunmasks squadmasks leta tess letadies
+B-0928 eidolonbottle eidolon
+B-0926 leah churchhall squadmasks leahsaves
+B-0927 whitford ccpd riotpolice letadies
+B-0926 -leahrescue

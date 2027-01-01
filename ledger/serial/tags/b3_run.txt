@@ -430,17 +430,17 @@ cleared 20 | T5.2920.070 | quality board 8.0; passed (B-0834), not ratified; a f
 20.4 kain bond | can't command him | eidolon
 20.5 secdef act | lets off the extinguisher into the smoke, and it comes down as black water | eidolon
 20.5 extinguisher use | turns the vapor to liquid, as in Book 2 (B-0876) | eidolon
-20.5 eidolonbottle on | a glass bottle held in the way until the floor is dry | eidolon
+20.5 eidolonbottle on | the open valve of a steel gas canister held down in the water until the floor is dry | eidolon
 20.6 secdef know | Whitford's people saw a man in a mask do it in the street the night of the march | victor
 20.6 secdef fact | knows it means the Go Squad, not who | squad
 20.6 kain fact | knows it means the Go Squad, not who | squad
 20.6 kain act | doesn't tell him there were masks in this room that same night | secdef
 20.6 kain bond | keeps that from him | secdef
-20.7 kain act | "Go ahead," pleasantly, and lets him take the bottle; keeps the empty extinguisher: "Leave that." | secdef
+20.7 kain act | "Go ahead," pleasantly, and lets him take the canister; keeps the empty extinguisher: "Leave that." | secdef
 20.7 kain setup | only bears it to bide his time (B-0878) | secdef
 20.7 secdef bond | thinks Kain doesn't mind much | kain
-20.8 reed act | carries the bottle in both arms to the car | eidolonbottle
-20.8 eidolonbottle on | the water stands higher on the side by Reed's bad hand; taken in at a gate with no sign | sciencefacility
+20.8 reed act | carries the canister in both arms to the car | eidolonbottle
+20.8 eidolonbottle on | the needle on its gauge climbs whenever Reed's bad hand is on it; taken in at a gate with no sign | sciencefacility
 20.8 secdef act | asks him if he could march on a foot that felt like that; no, Reed says | reed
 20.8 reed body | no mark on his hand, and it's still burning
 20.8 secdef bond | asks about the pain as a use for it | reed
@@ -677,10 +677,10 @@ cleared 28 | T5.2920.105 | shown to Joe, who has not ratified it. What Joe ruled
 28.7 secdef act | "I don't believe I'll have to." | bourn
 28.7 secdef bond | she has lost his good graces | bourn
 28.7 cadens fact | has lost the Secretary's good graces; he now has a reason to go after it | secdef
-cleared 29 | T5.2920.110 | shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910). The players' picks: the Secretary sending a man to open the bottle on the crowd, Ahdia emptying it by mistake, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church
-29.1 bottleman act | opens the tap on the crowd and counts to sixty | marchers3
-29.1 shackle on | a steel bottle with a tap and a slot down the side | bottleman
-29.1 eidolon on | black water in the bottle, leaning toward the crowd | churchhall
+cleared 29 | T5.2920.110 | shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910). The players' picks: the Secretary sending a man to open the canister on the crowd, Ahdia emptying it by mistake, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church
+29.1 bottleman act | opens the valve on the crowd and counts to sixty | marchers3
+29.1 eidolonbottle on | a steel gas canister; the needle on its gauge climbs the closer it gets to the crowd | bottleman
+29.1 eidolon on | comes out black, thin as smoke, along the ground | churchhall
 29.1 eidolonpain on | everybody near takes hold of the place that was already sore | marchers3
 29.1 marchers3 act | start to run
 29.2 ahdia body | her rib has her bent over
@@ -693,13 +693,13 @@ cleared 29 | T5.2920.110 | shown to Joe, who has not ratified it. What Joe ruled
 29.3 tess know | has seen this before; at the march it was fear | eidolon
 29.4 ahdia act | puts her hand on the handle next to his and asks him to give it to her | bottleman
 29.4 bottleman act | lets go | ahdia
-29.4 ahdia act | turns the tap the wrong way and empties it | shackle
+29.4 ahdia act | turns the valve the wrong way and empties it | eidolonbottle
 29.4 ahdia fact | believes it's gone: "It's empty. It's done." | eidolon
-29.4 eidolonloose on | out of the bottle, by her mistake | ahdia
+29.4 eidolonloose on | out of the canister, by her mistake | ahdia
 29.5 leta act | "I don't do 'stay there.'" Puts the key in her pocket | ahdia
 29.5 hallkey on | into her pocket | leta
-29.5 tesshoodie use | dropped over the empty bottle | shackle
-29.5 tess act | sees their shoes are wet and asks where it went
+29.5 tesshoodie use | dropped over the empty canister | eidolonbottle
+29.5 tess act | sees the last of something black round people's shoes and asks where it went
 29.5 tess act | tells her, low, out of Leta's hearing, that it was like the march | ahdia
 29.5 tess bond | isn't sure and tells her anyway | ahdia
 29.5 ahdia fact | doesn't take it up: "I felt it stop." | tess
@@ -725,7 +725,7 @@ cleared 30 | T5.2920.112 | shown to Joe, who has not ratified it; all of it is t
 30.3 bullhorn on | she sets it down on the bricks and he picks it up | whitford
 30.4 whitford act | "I called you." "Keep your blinds shut." | tess
 30.4 tess act | "I know." Stares at him so he won't look at what Ahdia has in her lap | whitford
-30.4 shackle on | in Ahdia's lap, and he doesn't ask about it | ahdia
+30.4 eidolonbottle on | in Ahdia's lap, and he doesn't ask about it | ahdia
 30.4 whitford bond | thinks her look is for him | tess
 30.4 whitford act | "You stay away from her." | ahdia
 30.4 ahdia act | "She called me," too loud | whitford
@@ -934,65 +934,3 @@ cleared 35 | T5.2920.128 | shown to Joe, who has not ratified it. What Joe ruled
 35.10 ryu fact | decides, wrongly, that Ahdia gave them their powers back at the truck in her sleep | ahdia
 35.10 cadenslog on | a line goes in by itself | cadens
 35.10 ryu setup | hasn't decided what he'll write next to the line in the log; not settled yet | cadenslog
-cleared 36 | T5.2920.130 | this version no longer stands and a new one is not written yet. Still set by Joe: Webb kills Leta, then Leah sacrifices herself for Tess in the same event and ends up in a coma (B-0780, B-0781, B-0783, B-0893), the hall with no front wall in the last hour before light (B-0921), and how the shooting goes, with Webb without empathy and only Korede seeing Tess's face (B-0922 to B-0925)
-36.1 churchhall on | no front wall; about forty marchers have come back | marchers3
-36.1 leta act | came down to send them home, and picked up a broom | marchers3
-36.1 hallbroom use | she sweeps with it | leta
-36.2 leah act | "Coffee run. The hall." | victor
-36.2 victor act | "On that?" about her knee | leah
-36.2 leah act | puts names on cups at the hall | hallcups
-36.2 hallchairs on | her flask stands on a stack of them | leah
-36.3 letanote on | left at home against Isaiah's photograph | tess
-36.3 isaiahphoto on | the note is up against it | letanote
-36.3 tess act | goes straight back out to her, over the roofs | leta
-36.4 webb act | says good morning and tells them kindly to go home | marchers3
-36.4 leah act | "You don't get one." | webb
-36.4 webb act | asks for their hands and opens the strap on his holster before anything else comes in | marchers3
-36.4 webbgun on | the strap is opened, as he does at every stop | webb
-36.4 leta act | "There's no door. You can still knock." | webb
-36.5 eidolon act | comes in low over the rubble | churchhall
-36.5 eidolonpain on | people wake up shouting | marchers3
-36.5 leta act | goes to each of them with her hand out and talks them down | marchers3
-36.5 leah know | the only one there who knows what it is | eidolon
-36.5 leah act | "It's my knee," in a whisper nobody hears
-36.5 eidolon act | gets to him last; it hurts him, and that's all it does | webb
-36.5 webb fact | what he thinks of the people in that room was there when he walked up | marchers3
-36.6 leta know | has known who he is the whole time, and means to make him say Isaiah's name | webb
-36.6 leta act | "It hurts. I know it does. Breathe out." Puts her hand out and asks for a chair for him | webb
-36.6 webb act | fires once and kills her | leta
-36.6 webbgun use | the first shot | leta
-36.6 letadies on | the last hour before light | churchhall
-36.6 leta body | dead; one shot | webb
-36.6 leah act | picks up a chair because Leta asked | hallchairs
-36.7 webb act | "She reached for me," in the voice he'd use for a report | marchers3
-36.7 marchers3 know | forty people saw him shoot her | webb
-36.8 tess act | runs to her and looks at nothing else | leta
-36.8 webb act | brings the gun round on her | tess
-36.8 leah act | knocks her clear with a derby hit, off the bad leg | tess
-36.8 leahsaves on | she is where Tess was for the second shot | tess
-36.8 webbgun use | the second shot | leah
-36.8 webb act | the second shot, meant for somebody else, hits her | leah
-36.9 leah body | shot, and her head hit the floor; breathing and not waking up | webb
-36.9 tess act | presses one hand where she's bleeding | leah
-36.9 tess act | takes hold of her sleeve with the other: "Hey, hon." | leta
-36.9 letasleeve on | in Tess's hand | tess
-36.10 tess act | looks at him once, and would have to let go of one of them to get to him | webb
-36.11 bellatrix feel | it isn't what she wanted; Ahdia isn't there | ahdia
-36.11 bellatrix act | has watched all of it | churchhall
-36.11 hallbroom on | on the floor, and nobody picks it up | leta
-36.11 eidolon act | goes out into the city as it gets light | public
-36.12 tess act | told she can let go now, and doesn't | leta
-36.12 tess pay | the sleeve she let go of at move 15, villains; she holds on to it here (the players' link) | leta
-36.12 letasleeve on | still in Tess's hand | tess
-withdrawn 36.1 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-withdrawn 36.2 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-withdrawn 36.3 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-withdrawn 36.4 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-withdrawn 36.5 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-withdrawn 36.6 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-withdrawn 36.7 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-withdrawn 36.8 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-withdrawn 36.9 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-withdrawn 36.10 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-withdrawn 36.11 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
-withdrawn 36.12 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)

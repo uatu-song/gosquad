@@ -19,7 +19,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] B-0877 (changed in part by B-0878): They have Eidolon extracted together. Joe: "I don't know make it the scene, does that break anything"
-- [Book 3] B-0878: The bottled Eidolon gives the Secretary an edge; Kain bears it only to bide his time. Joe: "This gives SecDef an edge over Kain but Kain only bears it to bide his time."
+- [Book 3] B-0878 (changed in part by B-0928): The bottled Eidolon gives the Secretary an edge; Kain bears it only to bide his time. Joe: "This gives SecDef an edge over Kain but Kain only bears it to bide his time."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
@@ -30,7 +30,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 - (not ratified) RUN move 10, villains, sentence 2: Harding Kain "It was a gift. It broke." Doesn't say who gave it
 - (not ratified) RUN move 10, villains, sentence 6: Harding Kain doesn't tell him there were masks in this room that same night
 - (not ratified) RUN move 10, villains, sentence 6: Harding Kain keeps that from him
-- (not ratified) RUN move 10, villains, sentence 7: Harding Kain "Go ahead," pleasantly, and lets him take the bottle; keeps the empty extinguisher: "Leave that."
+- (not ratified) RUN move 10, villains, sentence 7: Harding Kain "Go ahead," pleasantly, and lets him take the canister; keeps the empty extinguisher: "Leave that."
 - (not ratified) RUN move 10, villains, sentence 7: The Secretary of Defense thinks Kain doesn't mind much
 
 ## The Book 3 test run only. NOT the book, not counted

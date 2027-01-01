@@ -187,7 +187,7 @@
 100	P52	clubroxanne		Roxanne, a dancer at Tess's club
 100	P53	machinedriver		The driver of the machine at the church hall
 100	P54	garagekain		The Kain copy, eleven weeks old, who goes to CADENS
-100	P55	bottleman		The man in the plain coat who opens the bottle on the crowd
+100	P55	bottleman		The man in the plain coat who opens the canister on the crowd
 100	P56	limpingman		The marcher who goes home limping
 100	P57	dockkain		The Kain sitting with the tanks at the docks
 100	P58	lotofficer		The officer Whitford leaves on Kain's lot
@@ -438,7 +438,7 @@
 250	P13	insidecomms		Ruth and Tess's comms inside CADENS, through the drone
 250	P14	eidolonreading		The CADENS reading over Caledonia since the shooting
 250	P15	ryuinterface		The interface Ryu builds to Eidolon (held)
-250	P16	shackle		What the Secretary uses to shackle Eidolon
+250	P16	shackle		Retired, same thing as 350-P27 The gas canister Eidolon is held in
 250	P17	bonearch		The arch that reads age from bones
 250	P18	dockcamera		The camera Tess films the tanks with
 250	P19	docktanks		The tanks for Kain's next bodies, at the docks
@@ -793,7 +793,7 @@
 350	P24	marchsigns		The marchers' signs
 350	P25	squadtowel		The towel Tess holds on Victor
 350	P26	courtfence		The fence around the courthouse square
-350	P27	eidolonbottle		The bottle Eidolon is held in, as liquid
+350	P27	eidolonbottle		The gas canister Eidolon is held in
 350	P28	deadpayphone		The dead payphone near city hall
 350	P29	extinguisher		The Secretary's fire extinguisher
 350	P30	earprotectors		The machine driver's ear protectors

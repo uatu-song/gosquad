@@ -1047,7 +1047,7 @@ S* B-0877@3 bottled, and taken to a secret government science facility
 S* B-0878@3 Kain only bears it to bide his time
 P* B-0909@3 Whatever the Secretary was using to shackle Eidolon ## the squad take it at move 15
 P* B-0910@3 Eidolon is loose from move 15, squad on
-N What he was using to shackle Eidolon isn't said. What comes back is something worse that Kain doesn't control (B-0865, B-0877).
+N He is held in a canister, some kind of gas container (B-0928). That he's liquid under pressure and comes out as vapor is the players' pick. What comes back is something worse that Kain doesn't control (B-0865, B-0877).
 = vigillie|710|Victor lied to Korede about missing the vigil, and makes up for it
 J B-0871 "Victor feels bad about lying to him, wants to make up for it"
 S* B-0871@3 feels bad about lying to him
