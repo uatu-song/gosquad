@@ -2501,7 +2501,7 @@
     ]
    ],
    [
-    "He reports it like any other call. One shot, from the roof across from his daughter's building. No glass, no bullet. \"Was she hurt, John?\" \"No, sir. She doesn't know.\"",
+    "He reports it like any other call. A forced roof door, across from his daughter's building. One casing, so one shot. No broken glass, no bullet. \"Was she hurt, John?\" \"No, sir. She doesn't know.\"",
     "Joe: \"Kain putting a hit on Tess is also antagonizing whitford\".",
     [
      "Whitford",
@@ -2534,7 +2534,7 @@
    ],
    [
     "\"Whatever's next, my people are right behind you.\" Kain goes out. Whitford follows half a step back, his fist still shut.",
-    "Charisma a little low: it sounds like begging. Cost a little high: Kain knows he can shoot at the man's daughter and keep the man.",
+    "Charisma a little low: it comes out stiff, and Kain doesn't answer it. Cost a little high: he has shown Kain what he found and got nothing for it.",
     [
      "Whitford",
      "Kain"
@@ -2543,13 +2543,76 @@
   ],
   "rests_on": "The shot at Tess's window, and Whitford going round Kain at the end of Book 2.",
   "rests_why": "Move 11, squad, and Book 2.",
-  "honors_to": "Kain's next strike goes with the police at its back. Whitford has promised that before he knows what it is.",
+  "honors_to": "Kain's next strike goes with the police at its back. Whitford has promised that without asking what it is.",
   "honors_to_why": "The board: both pieces point the same way, and Kain's takes at 13.",
   "present": [
    "A guard at the door"
   ],
   "rulings": [
    "\"Kain putting a hit on Tess is also antagonizing whitford\""
+  ],
+  "open": [],
+  "later": []
+ },
+ "23": {
+  "fixed": "A big piece moves for the first time, alone, one step into the lane Victor and Korede's piece left open. It has a clear line at Kain's piece and doesn't get it, because it's guarded. The squad's first big mistake: it leaves a capture open beside it. A thinking move.",
+  "beat": [
+   [
+    "Bourn's office at CADENS HQ, late evening. Mack reads her a report. A rifleman is telling people he fired at Tess Whitford's window, for Kain's money, and nothing arrived. \"No hole. No bullet. He went back and counted his rounds.\" Bourn looks at it a beat too long. \"Something you recognize, ma'am?\" \"Turn the page, Colonel.\"",
+    "Joe: \"through her spy network/resources, she learns of the assassination attempt on Tess\". Insight a little high: she thinks of Geneva.",
+    [
+     "Bourn",
+     "Mack"
+    ]
+   ],
+   [
+    "\"I'll put in for authorization.\" \"It takes fourteen hours.\" He offers a team. \"No.\" He offers himself. \"Good night, Colonel.\" She takes a pistol and silencer from the drawer, moves Geneva's page to fit it in her jacket, and tells the drone where.",
+    "Charisma low: she brings nobody along and doesn't say why.",
+    [
+     "Bourn"
+    ]
+   ],
+   [
+    "She lands in a wardrobe in a TV studio dressing room, among eleven of the same suit. Through the gap: Kain in a makeup chair, paper bib on, no hair. She waits. The makeup woman goes to fetch his hair, and shuts the door behind her.",
+    "Skill and timing a little low: the wardrobe, and a minute early. Luck high: he's alone with the door shut.",
+    [
+     "Bourn"
+    ]
+   ],
+   [
+    "She steps out. He finds her in the mirror and turns the chair round. \"Hair?\" \"No.\" One shot, right between the eyes.",
+    "Joe: \"Bourn herself. And change it from snipe to up close silencer translocate in and out via FAERIS\". Nerve high.",
+    [
+     "Bourn"
+    ]
+   ],
+   [
+    "He starts to run, from the edges in, like a candle. The rings drop one at a time. \"Confirmed kill?\" she asks nobody. On the wall monitor, marked LIVE, Kain laughs at the host's joke. His hair is perfect.",
+    "Joe: \"It's a clone.\" Cost a little high: her one surprise went on a copy.",
+    [
+     "Bourn"
+    ]
+   ],
+   [
+    "Mack is back in her office with two coffees. He looks at her cuff. It's wet. \"Where were you?\" \"Out.\" She shuts the report. The top page is Tess's address. She doesn't look at it, and nobody has been sent there.",
+    "The board: a capture is left open beside her, and she doesn't see it.",
+    [
+     "Bourn"
+    ]
+   ]
+  ],
+  "rests_on": "The shot at Tess's window. The clone that melted, and Geneva's shooting, in Book 2.",
+  "rests_why": "Move 11, squad, and Book 2.",
+  "honors_to": "Kain knows somebody can reach him in a closed room, and nobody is guarding what she left open.",
+  "honors_to_why": "The board: the capture beside her is open.",
+  "present": [
+   "Mack",
+   "Kain's double",
+   "A makeup woman"
+  ],
+  "rulings": [
+   "\"She snipes him, right between the eyes. It's a clone.\"",
+   "\"Bourn herself. And change it from snipe to up close silencer translocate in and out via FAERIS\""
   ],
   "open": [],
   "later": []
