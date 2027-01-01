@@ -133,3 +133,7 @@ Learn: this is the register Joe wants from a villain: polite, legal-looking, in 
 ## Note on move 13, squad (Joe, Dec 31 2026, 9:33 PM)
 "add a note, Ahdia facilitating this has to be better setup in previous scenes somehow"
 Learn: owed to earlier scenes, not fixed yet. Which scenes and how is Joe's to say. Move 5, squad (Tess and Ahdia at the club door, about Leta) is the only earlier scene that touches it.
+
+## Move 14, squad, and a note on the church (Joe, Dec 31 2026, 9:38 PM)
+"So they're coming off of Kain's destruction of the church. Add a note, add or swap out some previous locations for this church so that it's destruction feels more impactful. Ahdia gets a call from Tess saying meet at the church something terrible happened. They get there, Leta is beside herself. Kain is there and confronts Ahdia. Recognizes her and says something about their confrontation in book 1."
+Learn: Joe calls it the church. A place has to have been lived in by the reader before it is destroyed. Kain recognizing Ahdia is Joe's own turn; no steward or thread adds to it (who else he recognizes, what he concludes) beyond these words.
