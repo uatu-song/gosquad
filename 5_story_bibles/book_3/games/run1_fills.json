@@ -3656,5 +3656,131 @@
   ],
   "open": [],
   "later": []
+ },
+ "36": {
+  "fixed": "Webb's piece takes Leah's, and it's the last one Leah has. On the numbers it's a poor move for the villains' side. Joe: \"Webb kills Leta\"; \"THEN LEAH SACRIFICES HERSELF FOR TESS\".",
+  "beat": [
+   [
+    "Nobody called it. The marchers came back to the hall with no front wall, and Leta came down to send them home, and picked up a broom. It's nearly morning, and there are about forty. Two men are arguing about soup.",
+    "Bellatrix's setting, which Joe took: \"They came back and stood in it.\"",
+    [
+     "Leta"
+    ]
+   ],
+   [
+    "At the Academy Leah's got her car keys. \"Coffee run. The hall.\" \"On that?\" says Victor. \"It's a clutch, not a marathon.\" At the hall she stands the flask on a stack of Korede's chairs and starts putting names on cups.",
+    "Her steward's pick.",
+    [
+     "Leah",
+     "Victor"
+    ]
+   ],
+   [
+    "Tess finds a note at home, up against Isaiah's photograph. \"At the hall. This beats a towel. Bring coffee.\" She goes over the roofs with it, working out how to tell Leta both things.",
+    "Her steward's pick, and Leta's note.",
+    [
+     "Tess"
+    ]
+   ],
+   [
+    "Officer Webb's near the end of his shift, by himself. He stops to see if they're all right. \"Good morning.\" He tells them kindly that the worst is over, and they should go home. Nobody leaves. Leta puts the broom down and walks up to him. \"There's no door. You can still knock.\"",
+    "Charisma a little high. Nobody sent him.",
+    [
+     "Webb",
+     "Leta",
+     "Leah"
+    ]
+   ],
+   [
+    "Eidolon comes in low over the rubble. People wake up shouting. Leta goes to each of them with her hand out and talks them down. Then it gets into Webb. His left palm's out, asking for calm. His right hand's undone the strap, without him deciding to. It's on the gun.",
+    "Timing and nerve low. Eidolon only turns up what's already there.",
+    [
+     "Webb",
+     "Leta",
+     "Leah",
+     "Eidolon"
+    ]
+   ],
+   [
+    "He's hurting, he's scared, and he's the next one. She's known who he is the whole time. \"It's got all of us. It's not you. Breathe out.\" She puts her hand out to take his, and looks back over her shoulder. \"Can somebody get him a chair, he's—\" He fires, once. She drops.",
+    "\"Webb kills Leta\"",
+    [
+     "Webb",
+     "Leta",
+     "Leah",
+     "Tess",
+     "Eidolon",
+     "Bellatrix"
+    ]
+   ],
+   [
+    "\"She reached for me,\" says Webb, in the voice he'd use for a report. Forty people saw it. He knows how this goes. He's been through it once. His hands have stopped shaking.",
+    "Notice high, cost low.",
+    [
+     "Webb",
+     "Leah",
+     "Tess",
+     "Eidolon",
+     "Bellatrix"
+    ]
+   ],
+   [
+    "Tess saw it from the street. She's running, and she's only looking at Leta. He sees somebody coming at him. He brings the gun round. Leah's two steps off, carrying the chair. She plants the bad leg and hits Tess hip and shoulder, the way she'd do it on skates. She doesn't make a sound. There's the chair going over, and there's the second shot.",
+    "\"THEN LEAH SACRIFICES HERSELF FOR TESS\"",
+    [
+     "Webb",
+     "Leah",
+     "Tess",
+     "Eidolon",
+     "Bellatrix"
+    ]
+   ],
+   [
+    "Leah's face down across Tess's legs, breathing, and she isn't waking up. Tess presses one hand where she's bleeding. With the other she can just reach Leta's sleeve, and she takes hold of it. Leta's gone. \"Hey, hon,\" says Tess. Nothing else comes.",
+    "\"incapacitated, put in a coma\"",
+    [
+     "Tess",
+     "Eidolon",
+     "Bellatrix"
+    ]
+   ],
+   [
+    "Tess looks at Webb, once. He's still got the gun up. To get to him she'd have to let go of one of them.",
+    "\"Tess brutalizing Webb happens later.\"",
+    [
+     "Tess"
+    ]
+   ],
+   [
+    "Bellatrix has watched all of it. It isn't what she wanted. Ahdia isn't here. It's been spent on no one. The broom's on the floor. Nobody picks it up. It's getting light, and Eidolon goes out into the city.",
+    "The board: a poor move for their side.",
+    [
+     "Bellatrix",
+     "Eidolon"
+    ]
+   ],
+   [
+    "People come with blankets. They take over Leah. \"You can let go now, honey,\" somebody says. Tess doesn't.",
+    "The night before, she let go of it so her father wouldn't see.",
+    [
+     "Tess"
+    ]
+   ]
+  ],
+  "rests_on": "Isaiah Bennett. Webb's uniform. The marcher who asked what time. Korede's chairs. The sleeve.",
+  "rests_why": "Book 2; moves 7, 13, 14, 15, 17 and 18, squad.",
+  "honors_to": "Everybody has to be told. Webb's alive and has his story. Leah's out of it. Eidolon's all over the city.",
+  "honors_to_why": "The board: Leah's last piece is gone, and the squad moves next.",
+  "present": [
+   "About forty marchers"
+  ],
+  "rulings": [
+   "\"Webb kills Leta\"",
+   "\"THEN LEAH SACRIFICES HERSELF FOR TESS\"",
+   "\"Ask Bellatrix\"",
+   "\"Yes\""
+  ],
+  "open": [],
+  "later": []
  }
 }
