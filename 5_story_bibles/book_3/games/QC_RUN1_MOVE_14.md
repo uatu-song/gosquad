@@ -1,6 +1,6 @@
 # Book 3, actual run. Move 7, villains: 7... Nc6 (Officer Webb, with Eidolon)
 
-File numbers count halves. Earlier: `QC_RUN1_MOVE_12.md` is move 6, villains (Eidolon at the rink); `QC_RUN1_MOVE_13.md` is move 7, squad (Korede and the TV).
+File numbers count halves. Earlier: `QC_RUN1_MOVE_12.md` is move 6, villains (the Secretary sits and watches the steps); `QC_RUN1_MOVE_13.md` is move 7, squad (Korede and the TV).
 
 ## The board
 Black's b8 knight comes out for the first time, to c6. Black is now well ahead in getting pieces into play. A small slip (-3.6 on a win-chance scale; the other knight first was better). Nothing is touched, taken or threatened. Leads to: this knight takes the lone pawn on b4 at 18, and is taken there at 22. Webb acts; Eidolon shares the piece.

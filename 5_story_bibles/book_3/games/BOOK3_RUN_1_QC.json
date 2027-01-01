@@ -843,7 +843,7 @@
    }
   ]
  },
- "10": {
+ "_10_hunt_out": {
   "Theme": [
    {
     "score": 7.0,
@@ -905,7 +905,7 @@
    }
   ]
  },
- "12": {
+ "_12_hunt_out": {
   "Theme": [
    {
     "score": 7.0,
@@ -971,7 +971,7 @@
    }
   ]
  },
- "16": {
+ "_16_hunt_out": {
   "Theme": [
    {
     "score": 8.0,
@@ -1030,6 +1030,244 @@
    {
     "score": 7.0,
     "reasons": "Luck pays him now. Feeding until morning is large for a plain high, and nerve has no step of its own."
+   }
+  ]
+ },
+ "10": {
+  "Theme": [
+   {
+    "score": 7.0,
+    "reasons": "She means care and he hears control. Nothing recalls what he saw fear do to a crowd."
+   }
+  ],
+  "Originality": [
+   {
+    "score": 7.0,
+    "reasons": "Her correction becomes the seed of the closed square. Same two people on the same line as move 4, and a word on a pad is stock."
+   }
+  ],
+  "Character consistency": [
+   {
+    "score": 7.5,
+    "reasons": "A man who implies and won't write it down. Bourn hands a declared enemy a detail he didn't ask for."
+   }
+  ],
+  "Continuity": [
+   {
+    "score": 7.5,
+    "reasons": "Follows from his call. His figure was for the march and her answer for the vigil; corrected."
+   }
+  ],
+  "Fits the board": [
+   {
+    "score": 7.5,
+    "reasons": "One step back without letting go. It's Bourn who pushes him, and she isn't on the piece that chases."
+   }
+  ],
+  "Fits the dice": [
+   {
+    "score": 7.5,
+    "reasons": "All read at about the right size. Skill and notice land on nearly the same moment."
+   }
+  ]
+ },
+ "12": {
+  "Theme": [
+   {
+    "score": 7.5,
+    "reasons": "Real care against care that takes people's choice away. Why he wants them gone, which is Kain, isn't said here."
+   }
+  ],
+  "Originality": [
+   {
+    "score": 7.0,
+    "reasons": "The danger comes out of pity. A powerful man at a dark window is familiar, and the thought repeats move 5."
+   }
+  ],
+  "Character consistency": [
+   {
+    "score": 7.5,
+    "reasons": "Implies, and never writes it down. Two polite calls are thin cause for a man of conviction to let go."
+   }
+  ],
+  "Continuity": [
+   {
+    "score": 7.5,
+    "reasons": "The chain holds. Wanting CADENS closed starts in Book 2, and his guards were missing; both corrected. Where headquarters stands is new; softened."
+   }
+  ],
+  "Fits the board": [
+   {
+    "score": 7.5,
+    "reasons": "He settles out of reach. Nobody pushes him in this half."
+   }
+  ],
+  "Fits the dice": [
+   {
+    "score": 6.5,
+    "reasons": "High cost is paid with a deadline he'd already let go. Skill rests on an older call."
+   }
+  ]
+ },
+ "16": {
+  "Theme": [
+   {
+    "score": 8.0,
+    "reasons": "She asks what a mother's love is, gets the answer, and takes the wrong half of it. The link to Ahdia is only in the plan."
+   }
+  ],
+  "Originality": [
+   {
+    "score": 6.5,
+    "reasons": "A dead phone ringing for a child is known from The Black Phone. Her answer about standing farther away is new."
+   }
+  ],
+  "Character consistency": [
+   {
+    "score": 7.5,
+    "reasons": "The flat voice from Book 1, and she reacts. She's confirming an old belief, and that was overstated; corrected."
+   }
+  ],
+  "Continuity": [
+   {
+    "score": 7.5,
+    "reasons": "Fits the street and the evening. Whether she knows Diana is here isn't on record; taken out."
+   }
+  ],
+  "Fits the board": [
+   {
+    "score": 7.0,
+    "reasons": "A first small appearance, and nothing touched. She ends with a belief more than a better place."
+   }
+  ],
+  "Fits the dice": [
+   {
+    "score": 7.0,
+    "reasons": "Insight and timing fit. Skill's aim wasn't in her want; corrected."
+   }
+  ]
+ },
+ "20": {
+  "Theme": [
+   {
+    "score": 7.5,
+    "reasons": "People who think they control a thing and can't. Fear becomes pain on the page and the pain feeds him. Nothing in the beats shows him wanting the pain. The Secretary wishing he hadn't touched the rail softens him unearned."
+   },
+   {
+    "score": 8.0,
+    "reasons": "Nobody controls this thing, and it's staged: everybody watches the body while the smoke comes up behind them. He comes for the fear and comes back for the pain. What Reed is afraid of is left vague."
+   },
+   {
+    "score": 8.5,
+    "reasons": "Fear to pain without a speech: could he march on a foot that felt like that. Both men treat the thing as property while the water leans its own way. One extinguisher beats the book's biggest threat within a beat or two of its return."
+   }
+  ],
+  "Originality": [
+   {
+    "score": 7.0,
+    "reasons": "Familiar frame: secret lab, last tank, aide as first victim. The unmarked hand still burning in the elevator is new. The two sheets going flat the same night and the cold rail he doesn't mention are fresh. 'Enough' and the ring on the glass are stock."
+   },
+   {
+    "score": 7.5,
+    "reasons": "The worn scene is turned against itself: everyone watches the wrong thing, and Kain says 'Enough' to a corpse. The unmarked burning hand is fresh. Burned lab, aide as first victim and elevator doors shutting are familiar."
+   },
+   {
+    "score": 7.5,
+    "reasons": "Fresh: the extinguisher carried in openly, the leaning water, the unmarked hand, 'Leave that.' Familiar: burned lab, aide as bait, gate with no sign, a villain who loses politely and waits."
+   }
+  ],
+  "Character consistency": [
+   {
+    "score": 7.5,
+    "reasons": "Kain is on record here: two fingers, one-word orders, a gift that broke. The Secretary holds. Kain lets him in with no price and no dig, though he was moved around at the end of Book 2. Eidolon is a predator, not softened."
+   },
+   {
+    "score": 8.0,
+    "reasons": "Kain makes the Secretary ask twice, which is the pettiness on record. The Secretary is at his best, wondering how many people it can do at once. Eidolon is a hunter with no softness. What Kain knew and didn't has been put right since."
+   },
+   {
+    "score": 8.5,
+    "reasons": "Kain knows he's being robbed and keeps count. The Secretary is at his coldest. Nothing says why Kain's own aide goes along to the Secretary's site."
+   }
+  ],
+  "Continuity": [
+   {
+    "score": 7.5,
+    "reasons": "What it builds on holds. The page of calls missed the evening drop (fixed since). No sign of the grudge between Kain and the Secretary. He has a burned body in a tank, and the feedback file's note says he has no body in Book 3: needs settling."
+   },
+   {
+    "score": 8.0,
+    "reasons": "The page of calls, the grudge and the body now agree with the record. The mist was invisible in Book 2; that it can be seen now is noted since. An older ruling said he needs a made body (B-0607); the author's newer words win."
+   },
+   {
+    "score": 8.0,
+    "reasons": "How the Secretary knows the method is covered (Whitford's people saw it). Kain biding his time fits the record. 'Nobody goes looking' was too strong (fixed since)."
+   }
+  ],
+  "Fits the board": [
+   {
+    "score": 6.5,
+    "reasons": "Something shut away all book comes out and takes nothing. But nothing points at the squad's strongest person, and the mistake (Kain not telling the Secretary that masked people were in that room) isn't read as the slip that lets them off."
+   },
+   {
+    "score": 7.0,
+    "reasons": "What lay at the back crosses the room, and the mistake is on the page. Nothing points at the squad's strongest person."
+   },
+   {
+    "score": 7.5,
+    "reasons": "The threat points at the people the squad stand with, and the mistake reads in Kain's silence about the masks. It isn't aimed at the squad's strongest person."
+   }
+  ],
+  "Fits the dice": [
+   {
+    "score": 7.0,
+    "reasons": "Every result is read, mostly at size. Charisma has little to win since the Secretary arrives wanting it. What wakes him is Kain calling Reed over, and the Skill line doesn't say so. Insight -1 carries a bigger mistake than it should."
+   },
+   {
+    "score": 7.5,
+    "reasons": "Every result read at its size. Skill now rests on something Kain does. Charisma is the softest, since the Secretary arrives wanting it."
+   },
+   {
+    "score": 8.0,
+    "reasons": "Insight is the right size now, and Charisma and trust each have their own job. Cost a little low is the hardest to believe, since Kain knows what he has lost."
+   }
+  ]
+ },
+ "19": {
+  "Theme": [
+   {
+    "score": 8.0,
+    "reasons": "They win by being open and together, not by force. Kindness doesn't pay off the lie: the kid vouches for it. The open door gives the night its price without explaining it. Korede's real change (first time he didn't want to go home) is only in the notes."
+   }
+  ],
+  "Originality": [
+   {
+    "score": 8.0,
+    "reasons": "The van that plugs the fence becomes the way in. The guard gives wrong directions to a man who has walked it. The revenge is a line of people thanking a guard. The screws in order repeat move 7."
+   }
+  ],
+  "Character consistency": [
+   {
+    "score": 7.5,
+    "reasons": "Korede is the boy from move 7. His fear doesn't show in the beats, and neither shows any anger though it's revenge. Victor holds up, but staying silent about 'walk' is a real lapse he never feels afterwards."
+   }
+  ],
+  "Continuity": [
+   {
+    "score": 7.5,
+    "reasons": "Earlier halves carried accurately. Victor was at the fence, so it couldn't be news to him (fixed since). Book 1 has the penthouse behind a keycard elevator and a doorman, so the open door needs somebody who could reach it. Ahdia wasn't accounted for (fixed since)."
+   }
+  ],
+  "Fits the board": [
+   {
+    "score": 8.0,
+    "reasons": "The taking back is exact, on the same steps, and so is the price: their own door. The door is found and tried by the end, so how it stays open for the rest of the game is only in the notes."
+   }
+  ],
+  "Fits the dice": [
+   {
+    "score": 7.0,
+    "reasons": "Notice is played at full size. Trust in Victor reads softer than low. Luck is only a little high but two guards stand by. The Secretary's health loss isn't read."
    }
   ]
  }

@@ -1209,3 +1209,83 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked whether Eidolon is gone, hunting nobody, from the lab fire until Kain's scientists bring him back: yes, start over with him. So he is not in the Book 3 run before the revival. The villains' halves at moves 5, 6 and 8 that had him hunting (club door, derby rink, father and hammer, with or without pain) are out; other villains who share those pieces take those moves. The dice and board stand (B-0746). When the revival falls is not yet said.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0865
+
+## 2026-12-31: Move 10, villains: Kain has Eidolon revived (B-0867)
+
+**Joe, verbatim:** "sure"
+
+**Ruled:** Asked whether having Eidolon revived is what Kain does at move 10, villains (10...Bg4, Kain's first move in the book): sure. So move 10, villains is Kain getting his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to; what revives is something else, something worse, and he doesn't control it (B-0865).
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-EIDOLON; amends B-0866
+
+## 2026-12-31: Ben's Barrett line is a character line (B-0868)
+
+**Joe, verbatim:** "It's a character line. It's not supposed to foreshadow anything"
+
+**Ruled:** Ben's Barrett line to Ruth after the penthouse meeting is a character line. It is not supposed to foreshadow anything, and is not an open thread to be picked up.
+
+**Filed:** ARCS:CHR-BEN; amends B-0820
+
+## 2026-12-31: Moves with nothing taken can still be foreboding (B-0869)
+
+**Joe, verbatim:** "It's only quiet if we interpret it that way. It doesn't have to be loud, it can still be foreboding, it can still build something"
+
+**Ruled:** On Claude calling moves 10 to 12 'still quiet' because nothing is taken: it is only quiet if it is interpreted that way. A move doesn't have to be loud; it can still be foreboding, and it can still build something.
+
+**Filed:** book-level; amends B-0833
+
+## 2026-12-31: The Secretary of Defense is part of reviving Eidolon (B-0870)
+
+**Joe, verbatim:** "Can we edit the SecDef to be part of reviving Eidolon. He sees the benefit of weaponizing fear. He's Donald Rumsfeld."
+
+**Ruled:** The Secretary of Defense is edited to be part of reviving Eidolon. He sees the benefit of weaponizing fear. Internal reference for who he is: Donald Rumsfeld.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0867
+
+## 2026-12-31: Move 10, squad: Victor finds Korede at the penthouse (B-0871)
+
+**Joe, verbatim:** "Victor comes to the penthouse looking for Leah, finds Korede. Victor feels bad about lying to him, wants to make up for it. What did the opposition take at the courthouse steps?"
+
+**Ruled:** Setting for move 10, squad (10 gxf4): Victor comes to the penthouse looking for Leah and finds Korede. Victor feels bad about lying to him (move 3, squad: that he missed the vigil) and wants to make up for it. What they do about what was taken at the courthouse steps is not yet said.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE
+
+## 2026-12-31: Move 10, squad: Victor takes Korede on a mission (B-0872)
+
+**Joe, verbatim:** "So to make up for lying to him, he takes Korede on a mission, kid friendly, a little risky, as an act of revenge but also fun."
+
+**Ruled:** Move 10, squad: to make up for lying to him, Victor takes Korede on a mission: kid friendly, a little risky, an act of revenge (for what was taken at the courthouse steps) but also fun.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE; amends B-0871
+
+## 2026-12-31: Move 10, squad: Victor as himself, not as Sable (B-0874)
+
+**Joe, verbatim:** "As himself, yeah, not as sable"
+
+**Ruled:** Asked whether Victor takes Korede on the mission as himself, with Korede still not knowing he is Go Squad: as himself, not as Sable.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE; amends B-0872
+
+## 2026-12-31: The Secretary extracts Eidolon, bottled in liquid form (B-0875)
+
+**Joe, verbatim:** "Secdef does the thing that worked in book 2, the liquid thing. They extract eidolon that way, bottled in liquid form, take it with them to secret government science facility."
+
+**Ruled:** The Secretary of Defense does the thing that worked in Book 2, 'the liquid thing' (Claude's reading: what Victor's vapor plan did at move 27 of Book 2). They extract Eidolon that way, bottled in liquid form, and take it with them to a secret government science facility. Whether this is the move 10, villains scene or a later move is being asked.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0870
+
+## 2026-12-31: Move 10, villains: the bottling is the scene (B-0877)
+
+**Joe, verbatim:** "I don't know make it the scene, does that break anything"
+
+**Ruled:** Asked whether the Secretary bottling Eidolon in liquid form is the move 10, villains scene itself or comes after: make it the scene (Joe's 'I don't know'). So move 10, villains is: Kain, poll numbers flat, and the Secretary, who wants fear as a weapon, have Eidolon (the vapor) extracted with the liquid method that worked in Book 2, bottled, and taken to a secret government science facility. What comes back is something worse that Kain doesn't control.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0875
+
+## 2026-12-31: The Secretary has the edge; Kain bides his time (B-0878)
+
+**Joe, verbatim:** "This gives SecDef an edge over Kain but Kain only bears it to bide his time."
+
+**Ruled:** The Secretary taking the bottled Eidolon gives him an edge over Kain, but Kain only bears it to bide his time.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0877
