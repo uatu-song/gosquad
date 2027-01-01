@@ -1753,3 +1753,27 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** No canister of gas. An airdropped vessel that Eidolon, embodied, appears out of. Very dramatic.
 
 **Filed:** ARCS:CHR-EIDOLON; replaces B-0928
+
+## 2027-01-01: move 15, squad: the strategic error (B-0939)
+
+**Joe, verbatim:** "yeah, I think that could be the strategic error, too"
+
+**Ruled:** Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose.
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA, ARCS:CHR-EIDOLON; amends B-0931
+
+## 2027-01-01: move 15, squad: what shackles Eidolon (B-0940)
+
+**Joe, verbatim:** "Some kind of remote device, regulator of some kind"
+
+**Ruled:** What shackles him, and what Ahdia, Tess and Leta take: some kind of remote device, a regulator of some kind.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0910
+
+## 2027-01-01: Eidolon in Book 3: body with the mist (B-0941)
+
+**Joe, verbatim:** "yes iyes"
+
+**Ruled:** Asked whether Book 2's ruling still holds in Book 3 ('He can still possess the mist as a sentient invisible vessel that emanates from him.'): yes. He is embodied and the mist still comes off him.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0933
