@@ -1593,3 +1593,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe on the island bit (Ahdia's casual errands): utterly hilarious, and weirdly, peppered into the most terrifying villains.
 
 **Filed:** book-level
+
+## 2026-12-31: move 17, squad: how they get off the bridge (B-0919)
+
+**Joe, verbatim:** "Yes"
+
+**Ruled:** Ruth's steward's answer, taken by Joe: over the side and under the deck along the steel to the bank, Ruth first calling every hold; Ahdia could stop the whole bridge and Ruth tells her 'No. Climb.'; Leah climbs on her knee and when it goes Victor carries her on his ribs; all six get down; the van is left behind.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-AHDIA, ARCS:CHR-LEAH, ARCS:CHR-VICTOR
