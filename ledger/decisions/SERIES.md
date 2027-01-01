@@ -851,3 +851,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Kain, like the rest of the world, thinks Tess is a stripper
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-TESS
+
+## 2027-01-01: books 1, 2 and 3 as moves 1, 2 and 3 of the 17-move series game (B-1060)
+
+**Joe, verbatim:** "Do the 3 books metaphorically fit, say, the first 3 moves? [after the codex thread's answer] That's good, because that was the assumption I was operating under after we discussed it way back when, a couple days ago or something. So book 4, following the end of book 3 as you know it, and looking at the plans for book 4 as they currently are, can you imagine them fitting well as well?"
+
+**Ruled:** Joe's working ASSUMPTION, in his word, not a cemented rule: Books 1, 2 and 3 metaphorically fit the first three moves of the 17-move series game (B-0077). He asked the codex thread whether they fit, and on its answer said 'That's good, because that was the assumption I was operating under'. A QUESTION ONLY, not ruled: whether Book 4, following Book 3's ending and Book 4's current plans, fits as well (move 4). Not in this ruling: which color the squad is in the series game; these messages don't say.
+
+**Filed:** book-level; amends B-0077
