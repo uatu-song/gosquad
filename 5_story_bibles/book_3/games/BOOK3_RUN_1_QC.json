@@ -1600,10 +1600,36 @@
     "reasons": "1. Beats 3 and 6: a screen that gives everyone's age from their bones, and one of them is eleven weeks. A reader has seen scanners find a copy by a glitch or a missing heartbeat, not by its age. 2. Beat 11: making a body live the years it skipped, and his own hair growing in and lifting the false hair off. Somebody ageing to death in seconds is well known from films. The reason for it, and the hair, are new, and the hair carries on from \"Hair?\" at move 12. 3. Beats 12 to 14 refuse the usual fun of trying out strange weapons. \"It isn't instant,\" he keeps asking why, and nobody in the room has anything to say. 4. Beat 16 turns round \"put it in writing\" from moves 4 and 5, villains. It costs Bourn this time, so it's a return. 5. Familiar: the superior ringing afterward to say what it cost, and the real Kain shown to be somewhere else (at dinner; live on television at move 12, beat 12). It's…"
    }
   ],
+  "Character consistency": [
+   {
+    "score": 6.5,
+    "reasons": "1. Blocks it, Bourn, beat 14: \"The guards are let go. They walk out past the wet floor, and they've seen all of it.\" She runs an agency nobody is supposed to know exists. In Book 1 she lifted Ahdia off the street without asking (\"We didn't kidnap you. We relocated you for a conversation\", ch13:47), and she neither confirms nor denies even to the Secretary (move 4, villains). Here she lets three of Kain's men leave knowing her door, her weapons and her people, and gives no reason. The bill at beat 15 seems to come from that. 2. Soft, the Secretary, beat 16: \"He's always let her spending through unread\", and \"the man who looked the other way\". He has wanted her agency gone since Book 2, and said so to her at move 4, villains. Losing his good graces is Joe's (B-0901). What he had been giving her needs to be smaller than goodwill: he'd backed off at move 5, villains, and now he doesn't have …"
+   },
+   {
+    "score": 7.5,
+    "reasons": "1. Beat 15, \"Let them tell him. He can't complain without saying which of him died\", answers the note that blocked it. She has worked out her terms and is wrong about them, as at move 12. 2. The Secretary is right now: \"The last time she told him that, he let it drop\" is move 5, villains, and the false goodwill is gone. 3. Ryu \"knew that was somebody. He didn't let himself think it until it kept asking\" answers the third note (Book 1 ch15:221 to 233). 4. Bellatrix hands over the door in flat statements and Kain goes on her word (ch17: right twice before). \"He spent a vessel on his own grievance\" keeps her want on Ahdia. 5. Soft, Kain, beat 4: \"Right where she said\", out loud in Bourn's garage. At move 13 he tells nobody about the phone, and he holds what he knows for later use (ch17). Here he tells the spymaster a woman sent him, and the notes have Bourn with no idea who gave him the doo…"
+   }
+  ],
+  "Continuity": [
+   {
+    "score": 6.5,
+    "reasons": "1. Beat 5, \"Nobody else travels like that.\" Kain knows somebody else who does. Ahdia got out of his fist in Book 1 (ch 26), and by the notes to move 14, squad he remembers that fist and \"thinks she came for him\". He stood in front of her hours earlier. At move 10, villains he also knows masked people were in his lab. As written, his proof against Bourn points at Ahdia first. What would fix it: a reason he rules Ahdia out, or a different line. On record for why he'd think of CADENS: ch 17, Whitford gives him the name, the title \"Director\", the codename Overseer, and a page headed VULNERABILITIES. The Book 2 draft (M19.14) has him decide after a double was taken that \"the way in and out belongs to one outfit\" and ring the Secretary about Bourn's agency. That shot is draft, and isn't in FEAR_RESPONSE_STORY.md. 2. How he finds the door. Ch 17 calls CADENS \"a federal program with no address\".…"
+   }
+  ],
   "Fits the board": [
    {
     "score": 7.0,
     "reasons": "1. Taken at home, without having gone anywhere: Kain comes to CADENS's own door, and the loss falls on both people who hold the piece, Bourn and Ryu (beats 15 and 16). 2. It's the same piece taking again the same day, as \"Do not stop at one\" promised. 3. Taking and overreaching are both there: he's \"a long way in, with nobody near it\", and the body \"went for nothing he'd asked for.\" 4. Wrong fact in \"The board\": the bishop \"never got to move far.\" It never moved at all. 5. The mistake isn't named. The better move was to save the Secretary's cornered piece (move 14, squad, beat 16: hundreds at his fence, nowhere to send them). He's in this half, on the phone about a bill, and nothing says the fence is being left while he does it. 6. On the board Kain's piece is still standing where it took. On the page that body is gone by beat 14, so what stays in deep is only what he knows now. \"Leads t…"
+   }
+  ],
+  "Fits the dice": [
+   {
+    "score": 6.5,
+    "reasons": "1. Trust in Bellatrix (+8, up 2) ties for the biggest roll and is the biggest change to anything between two people, and no beat has any trace of it. That she gave him the door is only in the list and the picks; beat 5 has him reasoning it out for himself. 2. Three of the changes aren't read: Bellatrix's morale down 1, and Kain's wisdom and confidence down 1 each. \"After\" covers his power and, loosely, his morale. 3. Ryu's and Bourn's health loss isn't caused by this move. His three nights without sleep came before it (beat 2), and hers is that she \"stood there all evening.\" Their morale does land (beats 14, 16), and the lost good graces are ruled (B-0901). 4. Holding: Cost -8 (a Kain is at dinner, beat 15), Insight -7 (he offers terms, 7), Skill -6 (through the arch, 3), Nerve +6 (\"What does that one do?\", 10), and trust in Bourn, +5 and rising (she lets him finish, 7). To reach 7: a be…"
+   },
+   {
+    "score": 8.0,
+    "reasons": "1. Trust in Bellatrix (+8, up 2) is an act now: he writes the door down without asking how she knows and is in the car before she rings off (beat 1), and the rise has its cause in \"Right where she said\" (beat 4). 2. The health loss happens inside the half: the hum goes through Ryu and Bourn (beat 9). Their morale lands at beats 15 and 17. 3. Bellatrix's morale loss is read, with a reason, and Kain's three drops are named together. 4. Small, still list only: Kain being \"less sure of himself\" (this body is gone by beat 13 and the one at dinner isn't shown), and regard for Ryu, -5. 5. Ryu having a copy of himself he calls \"me\" is what his morale loss leans on, and it is in no beat and not under \"Rests on.\""
    }
   ]
  }
