@@ -341,3 +341,5 @@ Learn: his few words now are the low end of a climb that takes several books; do
 
 Joe (Jan 1, 10:15 AM, B-0980): "And remember, he's Kain's biggest weapon until the Exile Island all-screens stream. Ryu's idea, I imagine. Maybe Jericho's influence. Maybe with Bourn's enabling. Last minute idea in a desperate moment."
 Learn: nothing before the stream may weaken Eidolon as Kain's weapon; the soldier's crack and Kain's ring must not make him safer.
+
+Joe (Jan 1, 10:17 AM, B-0981): "For now, the interface allows Eidolon to communicate"

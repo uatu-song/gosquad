@@ -2090,3 +2090,11 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** Eidolon is Kain's biggest weapon until the Exile Island all-screens stream (B-0168). Joe imagines the stream as Ryu's idea, maybe with Jericho's influence, maybe with Bourn's enabling: a last minute idea in a desperate moment. The three names are Joe's 'I imagine' and 'maybe', not settled.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN
+
+## 2027-01-01: Eidolon: how he communicates for now (B-0981)
+
+**Joe, verbatim:** "For now, the interface allows Eidolon to communicate"
+
+**Ruled:** For now, Ryu's interface is what allows Eidolon to communicate (B-0935). 'For now' sits against B-0979: later in the series he grows articulate.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0979
