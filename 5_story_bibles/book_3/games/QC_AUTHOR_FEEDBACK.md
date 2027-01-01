@@ -416,3 +416,5 @@ Adding to the headline. Joe (Jan 1, 10:52 AM, B-1002): "Unflattering image of Le
 
 Asked "How long after the last confrontation is election day?" Joe (Jan 1, 10:53 AM, B-1003): "A few months later. It doesn't matter."
 Learn: don't ask Joe for dates; give the order and a loose distance and move on.
+
+Told move 24, squad is either the last thing before the confrontation or its first beat. Joe (Jan 1, 11:20 AM, B-1004): "I mean, it's all part of the final confrontation, just the start of it"
