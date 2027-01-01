@@ -406,3 +406,5 @@ Learn: the catastrophe can be a brave act whose cost arrives later; the board's 
 
 Joe (Jan 1, 10:48 AM, B-0999): "The people are saved but what it cost are all those cops and Kain followers still not learning their lesson despite the eminent grace and empathy they were shown. They still vote in numbers for Kain. The whole country was watching Caledonia."
 Learn: the ending's loss is moral and national: mercy is shown on camera and it changes no votes.
+
+Joe (Jan 1, 10:48 AM, B-1000): "Caledonia knows, but the rest of the country are subject to Kain's propaganda about what happened."

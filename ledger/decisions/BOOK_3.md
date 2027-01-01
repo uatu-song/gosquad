@@ -2299,3 +2299,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** The people are saved. What it cost: all those cops and Kain followers still don't learn their lesson despite the eminent grace and empathy they were shown. They still vote in numbers for Kain. The whole country was watching Caledonia.
 
 **Filed:** book-level; amends B-0998
+
+## 2027-01-01: the loss: Caledonia knows, the country gets Kain's version (B-1000)
+
+**Joe, verbatim:** "Caledonia knows, but the rest of the country are subject to Kain's propaganda about what happened."
+
+**Ruled:** Caledonia knows what happened. The rest of the country are subject to Kain's propaganda about what happened.
+
+**Filed:** book-level; amends B-0999
