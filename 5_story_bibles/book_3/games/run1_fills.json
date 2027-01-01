@@ -1774,8 +1774,8 @@
     ]
    ],
    [
-    "The table keeps every ball but the white. She picks it up. \"Has anybody seen Tess?\" They're all too slow. \"She's working a lot.\" \"Nights.\" \"She's all right.\" \"The shower's wet when I get home. That's what I get.\"",
-    "Joe: \"she thinks Tess is avoiding her. Tess is.\"",
+    "The table keeps every ball but the white. She picks it up. \"Has anybody seen Tess?\" They're all too slow. \"She's working a lot.\" \"Nights.\" \"She's all right.\" \"The shower's wet when I get home. That's what I get.\" She looks at Leah, and then at Ruth. \"I want her to tell me.\"",
+    "Joe: \"she thinks Tess is avoiding her. Tess is.\" And: \"I want her to tell me,\" Leta tells Leah and Ruth.",
     [
      "Leta",
      "Ruth",
@@ -1801,10 +1801,10 @@
   "present": [],
   "rulings": [
    "\"She says she knows who they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since the truck night and she thinks Tess is avoiding her. Tess is.\"",
-   "\"she invites them to a pool hall\""
+   "\"she invites them to a pool hall\"",
+   "\"I want her to tell me,\" Leta tells Leah and Ruth."
   ],
   "open": [
-   "Whether Leta knows about Tess too. \"All of you here\" leaves it hanging.",
    "Victor told Korede he missed the vigil. Leta was there and knows better now, and it doesn't come up.",
    "It shows how much she needs them more plainly than it shows she won't stop, with them or without them.",
    "Ruth said nobody could have kept their faces. She doesn't react to being wrong."
@@ -3430,11 +3430,12 @@
     ]
    ],
    [
-    "Tess isn't listening to any of it. She's looking up the hill, at the line across the front of the hall. \"I'm going back up.\"",
+    "Tess isn't listening to any of it. She's looking up the hill, at the line across the front of the hall. \"I'm going back up.\" Ruth doesn't say anything. \"I want her to tell me,\" Leta said, weeks ago.",
     "The board: they've stepped the wrong way. Leta's at the top of the hill, with the police.",
     [
      "Tess",
-     "Leah"
+     "Leah",
+     "Ruth"
     ]
    ],
    [
@@ -3446,7 +3447,7 @@
     ]
    ]
   ],
-  "rests_on": "Leah in that chair, Book 2. The taxi across the roof. Firas. The general.",
+  "rests_on": "Leah in that chair, Book 2. The taxi across the roof. \"I want her to tell me.\" Firas. The general.",
   "rests_why": "Books 1 and 2; moves 2, 9 and 16.",
   "honors_to": "They're at the bottom of the hill, and the police are at the top, with Leta.",
   "honors_to_why": "The board: another piece comes at them straight away.",

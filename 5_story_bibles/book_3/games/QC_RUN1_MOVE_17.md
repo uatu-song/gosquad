@@ -14,6 +14,7 @@ Nerve low (-5). Skill high (+4). Insight a little high (+3). Charisma a little h
 "Leta's concern: the issues won't trend forever. It's popular now to be socially just. Then it will become an easy punching bag again. She's determined not to let that happen; she pays for it. Webb kills her eventually as we know."
 "They're discussing the fact that Webb is being reinstated and that they can't stop fighting. She says she knows who they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since the truck night and she thinks Tess is avoiding her. Tess is."
 "she invites them to a pool hall"
+"I want her to tell me," Leta tells Leah and Ruth.
 
 ## The story reading
 1. An old pool hall, half empty, with coin tables. Leta has asked them out and has got the one at the back. It's her and Victor against Ruth and Leah. Ruth looks after the quarters, stacked on the rail. Leta passes Victor the bridge so he won't have to stretch his ribs, and he takes it without a joke. She drags a stool over for Leah, who won't sit on it.
@@ -26,13 +27,13 @@ Nerve low (-5). Skill high (+4). Insight a little high (+3). Charisma a little h
 8. Leta takes the shot anyway. The eight drops, and the white goes in after it. She's lost. Nobody cheers, not even Leah.
 9. "I need you more than ever. I hate that." All she asks is that they don't stop. She doesn't say how. Victor talks to the table. "I walked for Isaiah as me. No mask." Ruth puts her cue down and stays where she is. Leah turns to Ruth and owns up. "I knew. Since the church."
 10. The table keeps every ball but the white. That one rolls back out by itself, and Leta picks it up. "Has anybody seen Tess?"
-11. They're all too slow. "She's working a lot," Leah says. "Nights," says Victor. "She's all right," says Ruth. "The shower's wet when I get home," Leta says. "That's what I get."
+11. They're all too slow. "She's working a lot," Leah says. "Nights," says Victor. "She's all right," says Ruth. "The shower's wet when I get home," Leta says. "That's what I get." She looks at Leah, and then at Ruth. "I want her to tell me." None of them asks what.
 12. Ruth feeds in the quarters, and the balls come down. She racks them and holds out her hand for the white. Leta keeps hold of it.
 
 **How the dice read (Leta)**
 - **Skill, high:** she runs the table, and she has thought out how to say it, on a night when their hands are busy.
 - **Nerve, low:** the cue ticking, and her voice.
-- **Insight, a little high:** she sees that Leah already knew, and what the silence about Tess means.
+- **Insight, a little high:** she sees that Leah already knew, and that the three of them are covering for Tess.
 - **Charisma, a little high:** cues go down one at a time, and nobody leaves.
 - **Luck, a little low:** the white goes in.
 - **Cost, a little high:** she can't go back to being somebody they march beside who doesn't know. They've seen how much she needs them.
@@ -42,9 +43,10 @@ Nerve low (-5). Skill high (+4). Insight a little high (+3). Charisma a little h
 - **Trust in Ruth, a little high, and regard, a little low:** she trusts her with it. "Engineer" doesn't win her over.
 
 **The board in the story:** she pushes the thing into the middle of the table, where it can be taken. What she offers up is not knowing. That was cover for her as much as for them.
-**What stands at the end:** Leta has said it, and nobody has promised her anything. She knows they're keeping something from her about Tess. Each of them answered her with something true that wasn't an answer.
-**Who knows what:** Leta knows who Ruth, Victor and Leah are, and has told them so. They know she knows. Ruth and Victor know that Leah had known since the church hall. Whether Leta means Tess too isn't said; "all of you here" leaves it hanging, and nobody picks it up. How she kept their faces when nobody else could isn't asked or explained. Nobody else in the hall hears, and Korede isn't there. Tess isn't told anything here.
+**What stands at the end:** Leta has said it, and nobody has promised her anything. She knows about Tess too, and she wants to hear it from Tess. Each of them answered her with something true that wasn't an answer, and she's let them know she noticed.
+**Who knows what:** Leta knows who Ruth, Victor and Leah are, and has told them so. They know she knows. Ruth and Victor know that Leah had known since the church hall. She knows about Tess as well. Ruth, Victor and Leah know that she does, and that she wants Tess to be the one to tell her. So they keep it from Tess, because she's asked them to. How she kept their faces when nobody else could isn't asked or explained. Nobody else in the hall hears, and Korede isn't there. Tess isn't told anything here, or later.
 **Rests on:** Leta stepping in front of Ruth, and the masks coming off; "and for last night" at move 4; Ruth's line about the engineer in Book 2's argument, and Leah wanting both sides to be right in the same one; Victor held after marching as himself; Webb and his uniform at move 7; Tess at the club door at move 5, afraid that Leta knows and is waiting for her to say so.
 **Present:** a few people at other tables.
 **Invented for this half:** the hall and the game, how each of them plays, the wet shower, and that Ruth hadn't thanked her before.
 **Corrected after rating (facts only):** the note on Victor said he doesn't deny it. He starts to.
+**Changed at the author's word:** "I want her to tell me." Where it goes in the scene is a pick.

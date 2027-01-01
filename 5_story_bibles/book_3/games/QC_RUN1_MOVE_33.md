@@ -31,7 +31,7 @@ On Ahdia and the island: "Ahdia should casually say stuff like, I'll be right ba
   7. Ahdia's closest to him. She feels it start in her chest, cold, by itself. Ruth's looking back up at her. She lets it go, and climbs back, and gets hold of his boot. Ruth's got the other one. He opens his hands.
   8. He comes down on Ben's back. "You called a taxi?" says Ben. Victor can't laugh. Leah puts her hand over her mouth, and keeps the other one on the switch.
   9. The bank. Nobody sits down. "It hurts, jefe," says Victor. Ruth's strapping his ribs while he walks. "That was my call," she says. Ahdia's got her shoulder under his arm. "What time is it?" she says. "I have to get DVDs and Arby's to the general tonight. Good behavior. I can't let him down. It's a whole thing." On the screen by Leah's elbow there's a man in a clean shirt, sitting at an empty table, looking at the door.
-  10. Tess isn't listening to any of it. She's looking up the hill. They're still there, all across the front of it. She can see what Leah saw. "I'm going back up," she says.
+  10. Tess isn't listening to any of it. She's looking up the hill. They're still there, all across the front of it. She can see what Leah saw. "I'm going back up," she says. Ruth's right next to her. "I want her to tell me," Leta said, weeks ago. So Ruth doesn't say anything.
   11. Leah sees him first. "Ruth. Somebody's on the bank. No flashlight. Not a cop." From that far off the drone can't tell her any more than that. Close to, it would have known him.
 
 **How the dice read (Leah)**
@@ -49,8 +49,8 @@ On Ahdia and the island: "Ahdia should casually say stuff like, I'll be right ba
 - **The board in the story:** they get out from in front of him, and there were better ways to do it. One was Ahdia, and Ruth said no to it. They're at the bottom of the hill now, and the police are at the top, with Leta. It's a serious mistake.
 - **What the reader sees:** the one who can see everything is the one who can't do anything about it.
 - **On Ahdia, without anybody saying it:** there's a man on an island waiting for his dinner, and she's worried about being late.
-- **Who knows what:** Ruth and Leah know the line at the hall has turned to face it, and Tess can see it from the bank. Ruth knows the ambulances have been stopped. Whitford thinks they're still on the bridge. Tess doesn't know that Leta knows, and neither does Ahdia. Ruth, Victor and Leah do, and haven't said.
-- **Rests on:** Leah in that chair at the end of Book 2; the taxi across the roof, at move 16; four years of doing this with no powers; the general, and the island, from move 2 on; Firas.
+- **Who knows what:** Ruth and Leah know the line at the hall has turned to face it, and Tess can see it from the bank. Ruth knows the ambulances have been stopped. Whitford thinks they're still on the bridge. Tess doesn't know that Leta knows, and neither does Ahdia. Ruth, Victor and Leah do, and haven't said, because Leta asked them not to.
+- **Rests on:** Leah in that chair at the end of Book 2; the taxi across the roof, at move 16; "I want her to tell me," at move 9; four years of doing this with no powers; the general, and the island, from move 2 on; Firas.
 - **Leads to:** one of them can't get a whole breath, and there's somebody on the bank.
 - **Invented for this half:** the holds, the switch, the stool, the ambulances, the clean shirt and the empty table, Ben saying Victor's line.
 - **Picked, not settled by the author:** that this half is told from Leah's chair; that it's Victor who gets stuck; that the drone's on the island, and the bridge and the bank are outside its field, so it can't carry them or keep Eidolon off them.
@@ -58,6 +58,6 @@ On Ahdia and the island: "Ahdia should casually say stuff like, I'll be right ba
 
 **Done over** at the author's word about Leah.
 
-**Changed at the author's word:** Ruth doesn't tell Tess that Leta knows.
+**Changed at the author's word:** Ruth doesn't tell Tess that Leta knows, because Leta wanted to hear it from her.
 
 **Corrected once after rating:** where the drone is, and why it can't carry them; what Leah sees at the hall; Victor gets stuck, and nobody falls; the ambulances; how big the mistake is.
