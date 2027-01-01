@@ -24,6 +24,7 @@ On record between the two themselves: 6 lines from Book 1's pages, 0 from Joe's 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 12, squad, sentence 5: Director Harriet Bourn tried to kill him and got a copy
+- (not ratified) RUN move 14, villains, sentence 4: Harding Kain wants terms from her
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

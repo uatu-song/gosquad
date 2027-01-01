@@ -456,3 +456,12 @@ weirdweapons|220|The weird CADENS weapons Ryu gets to test||test out some weapon
 hallkey|330|Leta's key to the church hall||
 shackle|250|What the Secretary uses to shackle Eidolon||using to shackle
 eidolonloose|710|Eidolon is loose||Eidolon is loose
+cadensgarage|440|The unmarked garage that leads into CADENS||
+garagekain|100|The Kain copy, eleven weeks old, who goes to CADENS||
+garageguards|190|Kain's three guards in the CADENS garage||
+cadensofficers|190|The four CADENS officers in the garage||
+bonearch|250|The arch that reads age from bones||
+weaponhum|220|The weapon that hums at the note a skeleton rings at||
+weaponlamp|220|The lamp that makes a body feel everything half a second late||
+weaponyears|220|The weapon that makes a body live the years it skipped||
+doorslip|330|Kain's slip of paper with the CADENS door on it||

@@ -640,3 +640,40 @@ cleared 27 | T5.2920.100 | shown to Joe, who has not ratified it; revised once. 
 27.6 tess act | sits down in the bricks next to her and doesn't go anywhere | leta
 27.6 tess bond | stays | leta
 27.6 marchers3 act | the street fills from a few dozen to hundreds, and nobody goes home | churchhall
+cleared 28 | T5.2920.105 | shown to Joe, who has not ratified it. What Joe ruled: Kain tries to confront Bourn, Ryu is ready and detects that he's a clone, Bourn allows the weird weapons, CADENS's officers are involved, and it costs them the Secretary's good graces, "That little demonstration cost X" (B-0900 to B-0903). The players' picks: the garage and the evening, what the three weapons are, eleven million, Bellatrix giving Kain the door, Bourn letting the guards go; the evening of the day the church hall is destroyed
+28.1 credphone on | rings with no line in it | bellatrix
+28.1 bellatrix act | gives him the door to CADENS | kain
+28.1 kain know | where CADENS is: four hundred feet below a government office building | cadenshq
+28.1 kain bond | goes on her word and doesn't ask how she knows | bellatrix
+28.2 bourn act | gives him a coffee and owns up: "The dressing room. It was me." | mack
+28.2 mack act | "Next time, ma'am, I drive." | bourn
+28.2 mack bond | told the truth this time, he drinks the coffee | bourn
+28.2 coffeecups on | two; she gives him one | mack
+28.2 ryu act | tapes a line on the floor for the officers | cadensofficers
+28.3 garagekain act | walks in with three guards and checks the door against a slip of paper | cadensgarage
+28.3 doorslip use | he looks at it and puts it back in his pocket | garagekain
+28.3 bonearch use | reads everybody's age: eleven weeks for him | garagekain
+28.3 ryu know | he's another clone, eleven weeks old | garagekain
+28.4 garagekain act | "You called on me, so I'm calling on you." Offers to sign her budget if she leaves him alone | bourn
+28.4 kain bond | wants terms from her | bourn
+28.4 ryu act | tells her he's eleven weeks old | bourn
+28.4 bourn act | "The locked cabinet, doctor. All of it." | ryu
+28.4 bourn bond | lets him use what she had refused him | ryu
+28.4 bourn act | turns the offer down: "No. A little to the left, please." | garagekain
+28.5 weirdweapons use | Ryu tests them, one after another | ryu
+28.5 weaponhum use | the guards can't hold their guns | garageguards
+28.5 ryu body | his nose bleeds from the hum | weaponhum
+28.5 weaponlamp use | an officer steps into it by mistake | cadensofficers
+28.5 mack act | walks the officer back by the belt | cadensofficers
+28.5 garagekain act | asks what the third one does | weaponyears
+28.6 weaponyears use | he ages, sags and starts to run; it takes forty seconds | garagekain
+28.6 garagekain act | keeps asking her why | bourn
+28.6 ryu act | "I said instant. It isn't instant." | garagekain
+28.6 mack act | puts his coffee down and tells her the guards saw all of it | bourn
+28.6 bourn act | lets the guards go and tell Kain | garageguards
+28.7 secdef act | rings her: "That little demonstration cost eleven million dollars." | bourn
+28.7 secdef know | a Kain died at CADENS while a Kain was at dinner | kain
+28.7 bourn act | "Put the figure in writing." | secdef
+28.7 secdef act | "I don't believe I'll have to." | bourn
+28.7 secdef bond | she has lost his good graces | bourn
+28.7 cadens fact | has lost the Secretary's good graces; he now has a reason to go after it | secdef

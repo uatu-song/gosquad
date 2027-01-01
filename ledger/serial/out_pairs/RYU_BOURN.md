@@ -46,6 +46,9 @@ On record between the two themselves: 6 lines from Book 1's pages, 2 from Joe's 
 
 - (not ratified) RUN move 7, squad, sentence 7: Dr. Ryu Matsuda thinks he's hung up and asks if his tie was straight
 - (not ratified) RUN move 7, squad, sentence 7: Director Harriet Bourn tells him it was straight and he's still on, then ends the call herself
+- (not ratified) RUN move 14, villains, sentence 4: Dr. Ryu Matsuda tells her he's eleven weeks old
+- (not ratified) RUN move 14, villains, sentence 4: Director Harriet Bourn "The locked cabinet, doctor. All of it."
+- (not ratified) RUN move 14, villains, sentence 4: Director Harriet Bourn lets him use what she had refused him
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

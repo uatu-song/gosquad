@@ -36,6 +36,8 @@ On record between the two themselves: 2 lines from Book 1's pages, 11 from Joe's
 - (not ratified) RUN move 13, villains, sentence 1: Bellatrix gives him orders, and calls him a vessel
 - (not ratified) RUN move 13, villains, sentence 1: Harding Kain "One's plenty."
 - (not ratified) RUN move 13, villains, sentence 1: Harding Kain pushes back that one is plenty
+- (not ratified) RUN move 14, villains, sentence 1: Bellatrix gives him the door to CADENS
+- (not ratified) RUN move 14, villains, sentence 1: Harding Kain goes on her word and doesn't ask how she knows
 
 ## The old 19-chapter Book 2 draft, since set aside
 

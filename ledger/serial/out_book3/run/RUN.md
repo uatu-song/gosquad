@@ -1179,6 +1179,63 @@ Story time T5.2920.100 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-19.3.p14.500.019 | Tess Whitford | Relationship | stays | 100-P2 Leta Owolowo |
 | 190-P31.3.p14.600.003 | The people Leta brings to the courthouse steps | Acts | the street fills from a few dozen to hundreds, and nobody goes home | 410-P29 The church hall where Leta thanks the marchers |
 
+## Move 14, villains: cleared, not ratified
+
+Story time T5.2920.105 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: Kain tries to confront Bourn, Ryu is ready and detects that he's a clone, Bourn allows the weird weapons, CADENS's officers are involved, and it costs them the Secretary's good graces, "That little demonstration cost X" (B-0900 to B-0903). The players' picks: the garage and the evening, what the three weapons are, eleven million, Bellatrix giving Kain the door, Bourn letting the guards go; the evening of the day the church hall is destroyed.
+
+1. Late afternoon, in Kain's office. The phone with no line in it rings. "CADENS is four hundred feet below a government office building. I will give you the door." He doesn't ask her how she knows.
+   Known by: Bellatrix, Kain.
+2. That evening, in the unmarked garage that leads into CADENS. Bourn gives Mack one of two coffees. "The dressing room. It was me." "Next time, ma'am, I drive." Ryu is taping a line on the floor for the officers. "It's loud, but only to your bones."
+   Known by: Bourn, Ryu, Mack.
+3. Kain walks in with three guards, through an arch that wasn't there last week. Ryu's screen gives everybody's age, from their bones. Thirty-four. Forty-one. Twenty-nine. Eleven weeks. He checks the door against a slip of paper and puts it back in his pocket.
+   Known by: Kain, Bourn, Ryu.
+4. "Director. You called on me, so I'm calling on you." "You were on television at the time. I watched." "He's eleven weeks old," says Ryu. "The locked cabinet, doctor. All of it." She lets Kain finish first. "When I win, I sign your budget. Leave me alone and you'll keep it." "No. A little to the left, please."
+   Known by: Kain, Bourn, Ryu.
+5. The first one hums at the note a skeleton rings at, and the guards can't hold their guns. Ryu's nose bleeds. The second is a lamp, and whoever's in it feels everything half a second late. An officer steps into it, and Mack walks them back by the belt. Kain looks at the third, interested. "What does that one do?"
+   Known by: Kain, Bourn, Ryu.
+6. It makes a body live the years it skipped. His own hair grows in and lifts the false hair off. He gets old, and sags, and starts to run, and he keeps asking Bourn why. "I said instant. It isn't instant." "Director, he's still talking." Forty seconds. Mack has put his coffee down. "They saw all of it, ma'am," he says, about the guards. "Let them tell him. He can't complain without saying which of him died."
+   Known by: Kain, Bourn, Ryu.
+7. Inside the hour the Secretary rings, with the courthouse holding on the other line. Three guards say they watched Mr. Kain die. Mr. Kain is at dinner. "Do I know what you keep down there? I thought I did. That little demonstration cost eleven million dollars." "Put the figure in writing." "Will I? I don't believe I'll have to." The last time she told him that, he let it drop.
+   Known by: Secretary of Defense, Bourn.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 330-18.3.p14.100.002 | Kain's credenza phone | On the page | rings with no line in it | 195-8 Bellatrix |
+| 195-8.3.p14.600.004 | Bellatrix | Acts | gives him the door to CADENS | 100-23 Harding Kain |
+| 100-23.3.p14.620.027 | Harding Kain | Knows | where CADENS is: four hundred feet below a government office building | 440-2 The CADENS facility as a whole |
+| 100-23.3.p14.500.008 | Harding Kain | Relationship | goes on her word and doesn't ask how she knows | 195-8 Bellatrix |
+| 100-55.3.p14.600.009 | Director Harriet Bourn | Acts | gives him a coffee and owns up: "The dressing room. It was me." | 100-56 Colonel Bentley Mack |
+| 100-56.3.p14.600.005 | Colonel Bentley Mack | Acts | "Next time, ma'am, I drive." | 100-55 Director Harriet Bourn |
+| 100-56.3.p14.500.002 | Colonel Bentley Mack | Relationship | told the truth this time, he drinks the coffee | 100-55 Director Harriet Bourn |
+| 350-42.3.p14.100.002 | Mack's coffee cups | On the page | two; she gives him one | 100-56 Colonel Bentley Mack |
+| 100-66.3.p14.600.008 | Dr. Ryu Matsuda | Acts | tapes a line on the floor for the officers | 190-P35 The four CADENS officers in the garage |
+| 100-P54.3.p14.600.001 | The Kain copy, eleven weeks old, who goes to CADENS | Acts | walks in with three guards and checks the door against a slip of paper | 440-P5 The unmarked garage that leads into CADENS |
+| 330-P32.3.p14.610.001 | Kain's slip of paper with the CADENS door on it | Used | he looks at it and puts it back in his pocket | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
+| 250-P17.3.p14.610.001 | The arch that reads age from bones | Used | reads everybody's age: eleven weeks for him | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
+| 100-66.3.p14.620.017 | Dr. Ryu Matsuda | Knows | he's another clone, eleven weeks old | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
+| 100-P54.3.p14.600.002 | The Kain copy, eleven weeks old, who goes to CADENS | Acts | "You called on me, so I'm calling on you." Offers to sign her budget if she leaves him alone | 100-55 Director Harriet Bourn |
+| 100-23.3.p14.500.009 | Harding Kain | Relationship | wants terms from her | 100-55 Director Harriet Bourn |
+| 100-66.3.p14.600.009 | Dr. Ryu Matsuda | Acts | tells her he's eleven weeks old | 100-55 Director Harriet Bourn |
+| 100-55.3.p14.600.010 | Director Harriet Bourn | Acts | "The locked cabinet, doctor. All of it." | 100-66 Dr. Ryu Matsuda |
+| 100-55.3.p14.500.004 | Director Harriet Bourn | Relationship | lets him use what she had refused him | 100-66 Dr. Ryu Matsuda |
+| 100-55.3.p14.600.011 | Director Harriet Bourn | Acts | turns the offer down: "No. A little to the left, please." | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
+| 220-P8.3.p14.610.001 | The weird CADENS weapons Ryu gets to test | Used | Ryu tests them, one after another | 100-66 Dr. Ryu Matsuda |
+| 220-P9.3.p14.610.001 | The weapon that hums at the note a skeleton rings at | Used | the guards can't hold their guns | 190-P36 Kain's three guards in the CADENS garage |
+| 100-66.3.p14.230.001 | Dr. Ryu Matsuda | Body | his nose bleeds from the hum | 220-P9 The weapon that hums at the note a skeleton rings at |
+| 220-P10.3.p14.610.001 | The lamp that makes a body feel everything half a second late | Used | an officer steps into it by mistake | 190-P35 The four CADENS officers in the garage |
+| 100-56.3.p14.600.006 | Colonel Bentley Mack | Acts | walks the officer back by the belt | 190-P35 The four CADENS officers in the garage |
+| 100-P54.3.p14.600.003 | The Kain copy, eleven weeks old, who goes to CADENS | Acts | asks what the third one does | 220-P11 The weapon that makes a body live the years it skipped |
+| 220-P11.3.p14.610.001 | The weapon that makes a body live the years it skipped | Used | he ages, sags and starts to run; it takes forty seconds | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
+| 100-P54.3.p14.600.004 | The Kain copy, eleven weeks old, who goes to CADENS | Acts | keeps asking her why | 100-55 Director Harriet Bourn |
+| 100-66.3.p14.600.010 | Dr. Ryu Matsuda | Acts | "I said instant. It isn't instant." | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
+| 100-56.3.p14.600.007 | Colonel Bentley Mack | Acts | puts his coffee down and tells her the guards saw all of it | 100-55 Director Harriet Bourn |
+| 100-55.3.p14.600.012 | Director Harriet Bourn | Acts | lets the guards go and tell Kain | 190-P36 Kain's three guards in the CADENS garage |
+| 100-76.3.p14.600.023 | The Secretary of Defense | Acts | rings her: "That little demonstration cost eleven million dollars." | 100-55 Director Harriet Bourn |
+| 100-76.3.p14.620.036 | The Secretary of Defense | Knows | a Kain died at CADENS while a Kain was at dinner | 100-23 Harding Kain |
+| 100-55.3.p14.600.013 | Director Harriet Bourn | Acts | "Put the figure in writing." | 100-76 The Secretary of Defense |
+| 100-76.3.p14.600.024 | The Secretary of Defense | Acts | "I don't believe I'll have to." | 100-55 Director Harriet Bourn |
+| 100-76.3.p14.500.009 | The Secretary of Defense | Relationship | she has lost his good graces | 100-55 Director Harriet Bourn |
+| 520-5.3.p14.200.003 | CADENS | Fact | has lost the Secretary's good graces; he now has a reason to go after it | 100-76 The Secretary of Defense |
+
 ## Not coded
 
-- Move 14, villains: written, not coded yet (coded when the Book 3 thread sends it).

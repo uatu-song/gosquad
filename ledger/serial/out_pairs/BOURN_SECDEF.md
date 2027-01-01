@@ -26,6 +26,10 @@ On record between the two themselves: 0 lines from Book 1's pages, 4 from Joe's 
 - (not ratified) RUN move 5, villains, sentence 1: The Secretary of Defense backs off the threat to her agency
 - (not ratified) RUN move 5, villains, sentence 2: Director Harriet Bourn corrects him: the worst was at the vigil, and most went down on the courthouse steps, packed in
 - (not ratified) RUN move 6, villains, sentence 1: The Secretary of Defense stops taking her calls
+- (not ratified) RUN move 14, villains, sentence 7: The Secretary of Defense rings her: "That little demonstration cost eleven million dollars."
+- (not ratified) RUN move 14, villains, sentence 7: Director Harriet Bourn "Put the figure in writing."
+- (not ratified) RUN move 14, villains, sentence 7: The Secretary of Defense "I don't believe I'll have to."
+- (not ratified) RUN move 14, villains, sentence 7: The Secretary of Defense she has lost his good graces
 
 ## The Book 3 test run only. NOT the book, not counted
 

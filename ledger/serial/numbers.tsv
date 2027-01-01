@@ -186,6 +186,7 @@
 100	P51	clubdee		Dee, a dancer at Tess's club
 100	P52	clubroxanne		Roxanne, a dancer at Tess's club
 100	P53	machinedriver		The driver of the machine at the church hall
+100	P54	garagekain		The Kain copy, eleven weeks old, who goes to CADENS
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -274,6 +275,8 @@
 190	P32	kainscientists		Kain's scientists
 190	P33	strippers		The strippers at Tess's club, all friends of Tess and Leta
 190	P34	isaiahtails		The two men paid to follow Isaiah Bennett
+190	P35	cadensofficers		The four CADENS officers in the garage
+190	P36	garageguards		Kain's three guards in the CADENS garage
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -323,6 +326,9 @@
 220	P6	suitauth		The authorization circuitry in the CADENS battle suit
 220	P7	tacgear		The squad's tactical gear, taken off at the unmasking
 220	P8	weirdweapons		The weird CADENS weapons Ryu gets to test
+220	P9	weaponhum		The weapon that hums at the note a skeleton rings at
+220	P10	weaponlamp		The lamp that makes a body feel everything half a second late
+220	P11	weaponyears		The weapon that makes a body live the years it skipped
 230	1	medgloves		Ruth's medical gloves
 230	2	scissors		Ruth's scissors
 230	3	tweezers		Ruth's tweezers and bowl
@@ -423,6 +429,7 @@
 250	P14	eidolonreading		The CADENS reading over Caledonia since the shooting
 250	P15	ryuinterface		The interface Ryu builds to Eidolon (held)
 250	P16	shackle		What the Secretary uses to shackle Eidolon
+250	P17	bonearch		The arch that reads age from bones
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
@@ -546,6 +553,7 @@
 330	P29	jailkey		The key to Kain's cell
 330	P30	mainfuse		The main fuse from the church hall
 330	P31	hallkey		Leta's key to the church hall
+330	P32	doorslip		Kain's slip of paper with the CADENS door on it
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -929,6 +937,7 @@
 440	P2	glasslab		The glass-sided lab where Jericho works
 440	P3	oldlab		Ruth's old lab at CADENS
 440	P4	clonelab		The clone lab, Kain's clone factory
+440	P5	cadensgarage		The unmarked garage that leads into CADENS
 450	1	warehouse	ITM-KAIN-WAREHOUSE	Kain's dockside warehouse
 450	2	skylight		The dockside warehouse's roof windows
 450	3	catwalk		The dockside warehouse catwalk
