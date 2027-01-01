@@ -157,8 +157,6 @@ On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe'
 - (not ratified) RUN move 17, villains, sentence 3: Victor Hernandez closes her hand on his collar: "Hang on to that."
 - (not ratified) RUN move 18, squad, sentence 2: Victor Hernandez "Three good legs. We've had worse."
 - (not ratified) RUN move 18, squad, sentence 2: Leah Turner hops with her bad knee against his good side
-- (not ratified) RUN move 18, villains, sentence 2: Leah Turner "Coffee run. The hall."
-- (not ratified) RUN move 18, villains, sentence 2: Victor Hernandez "On that?" about her knee
 
 ## The old 19-chapter Book 2 draft, since set aside
 

@@ -493,9 +493,10 @@ generalorder|350|The general's order: two beef and cheddars, curly fries, no hor
 cadenslog|330|The log at CADENS that only Ryu reads||
 academymats|430|The mats at the Academy||
 webbgun|311|Officer Webb's gun||
-letashot|710|Webb kills Leta in the church hall||
 hallchairs|350|Korede's chairs from the church hall||
 hallbroom|350|The broom Leta sweeps the hall with||
 letanote|330|Leta's note to Tess: "At the hall. This beats a towel. Bring coffee."||
 hallcups|350|The cups Leah puts names on at the hall||
 letasleeve|340|Leta's sleeve||
+webbirony|750|Cruel irony: the man who wasn't indicted kills Leta||cruel irony
+tessunmasks|710|Tess takes off her mask when Leta dies, and Korede sees it's her||Tess removes her mask

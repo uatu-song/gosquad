@@ -1,0 +1,9 @@
+# 750-P18 Cruel irony: the man who wasn't indicted kills Leta: Book 3 so far
+
+Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
+
+## Rulings (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 750-P18.3.r00.900.001 | B-0922 | Ruled | An army of cops in riot gear; Webb is one of many, not alone; cruel irony: the man who wasn't indicted kills Leta. Korede is there. At Leta's death Tess removes her mask and Korede sees it's Tess. Replaces the stewards' version (Webb alone on a night shift, Korede at home, Tess and Leah there as themselves). | Officer Webb, Leta Owolowo, Korede Owolowo, Tess Whitford, Leah Turner, THE POLICE, everything, The riot police at the march, Webb kills Leta, Tess takes off her mask when Leta dies, and Korede sees it's her, The squad's masks, The church hall where Leta thanks the marchers |

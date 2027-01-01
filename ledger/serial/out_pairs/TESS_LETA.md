@@ -52,6 +52,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - [Book 3] B-0889: Ahdia facilitates a reconciliation between them. Joe: "move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta"
 - [Book 3] B-0890: They kiss and make up at the strip club. Joe: "the strip club again, why not. Ahdia brings Leta there. The strippers are all friends of theirs, so they all support it too, when they kiss and make up, they clap and some cry"
 - [Book 3] B-0898: Tess calls for help when Leta's church is destroyed. Joe: "So they're coming off of Kain's destruction of the church. Add a note, add or swap out some previous locations for this church so that it's destruction feels more impactful. Ahdia gets a call from Tess saying meet at the..."
+- [Book 3] B-0922: She takes her mask off when Leta dies. Joe: "It has to be an army of cops, in riot gear / no, not alone, he's one of many, it's meant to be cruel irony, the man that wasn't indicted killing Leta. Korede was also meant to be there. Her death is when Tess removes her..."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
@@ -88,10 +89,6 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - (not ratified) RUN move 15, villains, sentence 5: Leta Owolowo takes a second to close her own hand
 - (not ratified) RUN move 17, squad, sentence 7: Tess Whitford keeps it from her still
 - (not ratified) RUN move 18, squad, sentence 3: Tess Whitford "I let go of her hand. Sleeve. Whatever."
-- (not ratified) RUN move 18, villains, sentence 3: Tess Whitford goes straight back out to her, over the roofs
-- (not ratified) RUN move 18, villains, sentence 8: Tess Whitford runs to her and looks at nothing else
-- (not ratified) RUN move 18, villains, sentence 9: Tess Whitford takes hold of her sleeve with the other: "Hey, hon."
-- (not ratified) RUN move 18, villains, sentence 12: Tess Whitford told she can let go now, and doesn't
 
 ## The Book 3 test run only. NOT the book, not counted
 

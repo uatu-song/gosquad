@@ -1379,7 +1379,8 @@
 710	P163	eidolonloose		Eidolon is loose
 710	P164	islandunused		Exile Island is set up early in Book 3 and has to come back through the book
 710	P165	powervacuums		The power vacuums left by the missing dictators
-710	P166	letashot		Webb kills Leta in the church hall
+710	P166	letashot		Retired, same as 710-P153 Webb kills Leta
+710	P167	tessunmasks		Tess takes off her mask when Leta dies, and Korede sees it's her
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1711,6 +1712,7 @@
 750	P15	tuckerback		The Carl Tucker show opens Book 1 and can come back in Book 2
 750	P16	outfitjoke		Ahdia brings the squad a change of outfits, and it's pajamas
 750	P17	islanderrands		Ahdia's errands for the dictators, said as if they're nothing
+750	P18	webbirony		Cruel irony: the man who wasn't indicted kills Leta
 810	1	ordinary	THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT	Ordinary people choosing to act
 810	2	instfail	THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE	Institutions fail the people they serve
 810	3	hope	THM-HOPE-AND-WHAT-SUSTAINS-IT	Hope and what sustains it

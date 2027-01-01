@@ -516,6 +516,7 @@ R B-0800@3 Tess wonders what Leta saw when she unmasked near her
 R B-0826@3 Leta hints that she remembers ## Joe: she doesn't come out and say it but she hints at it; Leah catches it and Korede does not
 R* B-0848@3 Leta says she knows WHO they are ## B-0848 changes B-0396 for Leta only; Korede still does not know
 P* B-0108@3 at least who Tess is, when his sister Leta dies in Book 3
+P* B-0922@3 At Leta's death Tess removes her mask and Korede sees it's Tess
 S* B-0842@3 continues seeding Korede's Go Squad membership
 P* B-0107@later He will eventually join the squad
 = isaiahkilling
@@ -530,6 +531,7 @@ R* B-0848@3 Webb is being reinstated
 P* B-0846@3 Webb kills her eventually
 P* B-0783@3 Webb kills Leta
 P* B-0893@3 Webb kills Leta, then Leah sacrifices herself for Tess, in the same event
+P* B-0922@3 cruel irony: the man who wasn't indicted kills Leta
 N The march has no ratified beat. The trial itself is tracked as its own setup.
 = isaiahengineer|720|Isaiah was the engineer behind the mini sun
 J B-0164 "Isaiah is the engineer that did designed and built the mini sun tech pivotal in future books"

@@ -68,3 +68,4 @@ B-0918 exile islanderrands ahdia
 B-0919 bridge squad ruth ahdia leah victor callouts squadvan3
 B-0920 academy bridge squad ruth ahdia whitford timepower powercost bankhouses eidolonfog riverbank
 B-0921 churchhall eidolon bellatrix leta marchers3 leahsaves
+B-0922 webbirony tessunmasks riotpolice leta korede webb tess squadmasks churchhall

@@ -1649,86 +1649,37 @@ Story time T5.2920.128 (provisional, not on the timeline). Cleared: shown to Joe
 | 330-P33.3.p18.100.001 | The log at CADENS that only Ryu reads | On the page | a line goes in by itself | 520-5 CADENS |
 | 100-66.3.p18.630.001 | Dr. Ryu Matsuda | Setup planted | hasn't decided what he'll write next to the line in the log; not settled yet | 330-P33 The log at CADENS that only Ryu reads |
 
-## Move 18, villains: cleared, not ratified
+## Move 18, villains: thrown out by Joe, to be rewritten
 
-Story time T5.2920.130 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: Webb kills Leta, then Leah sacrifices herself for Tess in the same event and ends up in a coma (B-0780, B-0781, B-0783, B-0893), and the hall with no front wall in the last hour before light, Bellatrix's steward's answer, taken by Joe (B-0921). The players' picks: how Webb kills her and that nobody and nothing is behind it but him, that Leta is trying to help him, Leah's derby hit and the chair, that neither is masked, and the rest.
+Story time T5.2920.130 (provisional, not on the timeline). Cleared: this version no longer stands and a new one is not written yet. Still set by Joe: Webb kills Leta, then Leah sacrifices herself for Tess in the same event and ends up in a coma (B-0780, B-0781, B-0783, B-0893), the hall with no front wall in the last hour before light (B-0921), and how the shooting goes (B-0922).
 
-1. Nobody called it. The marchers came back to the hall with no front wall, and Leta came down to send them home, and picked up a broom. It's nearly morning, and there are about forty. Two men are arguing about soup.
-   Known by: Leta.
-2. At the Academy Leah's got her car keys. "Coffee run. The hall." "On that?" says Victor. "It's a clutch, not a marathon." At the hall she stands the flask on a stack of Korede's chairs and starts putting names on cups.
-   Known by: Leah, Victor.
-3. Tess finds a note at home, up against Isaiah's photograph. "At the hall. This beats a towel. Bring coffee." She goes straight back out, over the roofs, because it's quicker, and because she feels like it.
-   Known by: Tess.
-4. Officer Webb's near the end of his shift, by himself. He stops to see if they're all right. "Good morning." Leah says it back without looking up. Then she looks up. "You don't get one," she says. He tells them kindly to go home. Nobody leaves. "Let's have those hands out where I can see them, folks, and we'll all get home." He opens the strap on his holster. He does it at every stop. Leta puts the broom down and walks up to him. "There's no door. You can still knock."
-   Known by: Webb, Leta, Leah.
-5. Eidolon comes in low over the rubble. People wake up shouting. Leta goes to each of them with her hand out and talks them down. Leah's the only one who knows what it is. "It's my knee," she says, in a whisper, and nobody hears. It gets to Webb last. It hurts him, and that's all it does. His left palm's out, and it's shaking. His right hand's on the gun, where he put it.
-   Known by: Webb, Leta, Leah, Eidolon.
-6. He's hurting, and he's the next one. She's known who he is the whole time. She'll make him say Isaiah's name when he can breathe. "It hurts. I know it does. Breathe out." She puts her hand out to take his, and looks back over her shoulder. "Can somebody get him a chair, he's—" Leah picks one up. He fires, once. Leta drops.
-   Known by: Webb, Leta, Leah, Tess, Eidolon, Bellatrix.
-7. "She reached for me," says Webb, in the voice he'd use for a report. Forty people saw it. He knows how this goes. He's been through it once. His hands have stopped shaking.
-   Known by: Webb, Leah, Tess, Eidolon, Bellatrix.
-8. Tess saw it from the street. She's running, and she's only looking at Leta. He sees somebody coming at him. He brings the gun round. Leah's two steps off, carrying the chair. She plants the bad leg and hits Tess hip and shoulder, the way she'd do it on skates. She doesn't make a sound. There's the chair going over, and there's the second shot.
-   Known by: Webb, Leah, Tess, Eidolon, Bellatrix.
-9. Leah's face down across Tess's legs, breathing, and she isn't waking up. Tess presses one hand where she's bleeding. With the other she can just reach Leta's sleeve, and she takes hold of it. Leta's gone. "Hey, hon," says Tess. Nothing else comes.
-   Known by: Tess, Eidolon, Bellatrix.
-10. Tess looks at Webb, once. He's still got the gun up. To get to him she'd have to let go of one of them.
-   Known by: Tess.
-11. Bellatrix has watched all of it. It isn't what she wanted. Ahdia isn't here. It's been spent on no one. The broom's on the floor. Nobody picks it up. It's getting light, and Eidolon goes out into the city.
-   Known by: Bellatrix, Eidolon.
-12. People come with blankets. They take over Leah. "You can let go now, honey," somebody says. Tess doesn't.
-   Known by: Tess.
+1. ~~Nobody called it. The marchers came back to the hall with no front wall, and Leta came down to send them home, and picked up a broom. It's nearly morning, and there are about forty. Two men are arguing about soup.~~
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+2. ~~At the Academy Leah's got her car keys. "Coffee run. The hall." "On that?" says Victor. "It's a clutch, not a marathon." At the hall she stands the flask on a stack of Korede's chairs and starts putting names on cups.~~
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+3. ~~Tess finds a note at home, up against Isaiah's photograph. "At the hall. This beats a towel. Bring coffee." She goes straight back out, over the roofs, because it's quicker, and because she feels like it.~~
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+4. ~~Officer Webb's near the end of his shift, by himself. He stops to see if they're all right. "Good morning." Leah says it back without looking up. Then she looks up. "You don't get one," she says. He tells them kindly to go home. Nobody leaves. "Let's have those hands out where I can see them, folks, and we'll all get home." He opens the strap on his holster. He does it at every stop. Leta puts the broom down and walks up to him. "There's no door. You can still knock."~~
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+5. ~~Eidolon comes in low over the rubble. People wake up shouting. Leta goes to each of them with her hand out and talks them down. Leah's the only one who knows what it is. "It's my knee," she says, in a whisper, and nobody hears. It gets to Webb last. It hurts him, and that's all it does. His left palm's out, and it's shaking. His right hand's on the gun, where he put it.~~
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+6. ~~He's hurting, and he's the next one. She's known who he is the whole time. She'll make him say Isaiah's name when he can breathe. "It hurts. I know it does. Breathe out." She puts her hand out to take his, and looks back over her shoulder. "Can somebody get him a chair, he's—" Leah picks one up. He fires, once. Leta drops.~~
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+7. ~~"She reached for me," says Webb, in the voice he'd use for a report. Forty people saw it. He knows how this goes. He's been through it once. His hands have stopped shaking.~~
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+8. ~~Tess saw it from the street. She's running, and she's only looking at Leta. He sees somebody coming at him. He brings the gun round. Leah's two steps off, carrying the chair. She plants the bad leg and hits Tess hip and shoulder, the way she'd do it on skates. She doesn't make a sound. There's the chair going over, and there's the second shot.~~
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+9. ~~Leah's face down across Tess's legs, breathing, and she isn't waking up. Tess presses one hand where she's bleeding. With the other she can just reach Leta's sleeve, and she takes hold of it. Leta's gone. "Hey, hon," says Tess. Nothing else comes.~~
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+10. ~~Tess looks at Webb, once. He's still got the gun up. To get to him she'd have to let go of one of them.~~
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+11. ~~Bellatrix has watched all of it. It isn't what she wanted. Ahdia isn't here. It's been spent on no one. The broom's on the floor. Nobody picks it up. It's getting light, and Eidolon goes out into the city.~~
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+12. ~~People come with blankets. They take over Leah. "You can let go now, honey," somebody says. Tess doesn't.~~
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 410-P29.3.p18.100.004 | The church hall where Leta thanks the marchers | On the page | no front wall; about forty marchers have come back | 190-P31 The people Leta brings to the courthouse steps |
-| 100-P2.3.p18.600.033 | Leta Owolowo | Acts | came down to send them home, and picked up a broom | 190-P31 The people Leta brings to the courthouse steps |
-| 350-P34.3.p18.610.001 | The broom Leta sweeps the hall with | Used | she sweeps with it | 100-P2 Leta Owolowo |
-| 100-21.3.p18.600.019 | Leah Turner | Acts | "Coffee run. The hall." | 100-20 Victor Hernandez |
-| 100-20.3.p18.600.023 | Victor Hernandez | Acts | "On that?" about her knee | 100-21 Leah Turner |
-| 100-21.3.p18.600.020 | Leah Turner | Acts | puts names on cups at the hall | 350-P36 The cups Leah puts names on at the hall |
-| 350-P35.3.p18.100.001 | Korede's chairs from the church hall | On the page | her flask stands on a stack of them | 100-21 Leah Turner |
-| 330-P34.3.p18.100.001 | Leta's note to Tess: "At the hall. This beats a towel. Bring coffee." | On the page | left at home against Isaiah's photograph | 100-19 Tess Whitford |
-| 330-P22.3.p18.100.005 | Isaiah Bennett's photograph from the courthouse steps | On the page | the note is up against it | 330-P34 Leta's note to Tess: "At the hall. This beats a towel. Bring coffee." |
-| 100-19.3.p18.600.039 | Tess Whitford | Acts | goes straight back out to her, over the roofs | 100-P2 Leta Owolowo |
-| 100-P8.3.p18.600.004 | Officer Webb | Acts | says good morning and tells them kindly to go home | 190-P31 The people Leta brings to the courthouse steps |
-| 100-21.3.p18.600.021 | Leah Turner | Acts | "You don't get one." | 100-P8 Officer Webb |
-| 100-P8.3.p18.600.005 | Officer Webb | Acts | asks for their hands and opens the strap on his holster before anything else comes in | 190-P31 The people Leta brings to the courthouse steps |
-| 311-P6.3.p18.100.001 | Officer Webb's gun | On the page | the strap is opened, as he does at every stop | 100-P8 Officer Webb |
-| 100-P2.3.p18.600.034 | Leta Owolowo | Acts | "There's no door. You can still knock." | 100-P8 Officer Webb |
-| 195-P4.3.p18.600.008 | Eidolon | Acts | comes in low over the rubble | 410-P29 The church hall where Leta thanks the marchers |
-| 730-P17.3.p18.100.004 | Eidolon feeds on pain as well as fear, and inflicts it | On the page | people wake up shouting | 190-P31 The people Leta brings to the courthouse steps |
-| 100-P2.3.p18.600.035 | Leta Owolowo | Acts | goes to each of them with her hand out and talks them down | 190-P31 The people Leta brings to the courthouse steps |
-| 100-21.3.p18.620.075 | Leah Turner | Knows | the only one there who knows what it is | 195-P4 Eidolon |
-| 100-21.3.p18.600.022 | Leah Turner | Acts | "It's my knee," in a whisper nobody hears |  |
-| 195-P4.3.p18.600.009 | Eidolon | Acts | gets to him last; it hurts him, and that's all it does | 100-P8 Officer Webb |
-| 100-P8.3.p18.200.004 | Officer Webb | Fact | what he thinks of the people in that room was there when he walked up | 190-P31 The people Leta brings to the courthouse steps |
-| 100-P2.3.p18.620.044 | Leta Owolowo | Knows | has known who he is the whole time, and means to make him say Isaiah's name | 100-P8 Officer Webb |
-| 100-P2.3.p18.600.036 | Leta Owolowo | Acts | "It hurts. I know it does. Breathe out." Puts her hand out and asks for a chair for him | 100-P8 Officer Webb |
-| 100-P8.3.p18.600.006 | Officer Webb | Acts | fires once and kills her | 100-P2 Leta Owolowo |
-| 311-P6.3.p18.610.001 | Officer Webb's gun | Used | the first shot | 100-P2 Leta Owolowo |
-| 710-P166.3.p18.100.001 | Webb kills Leta in the church hall | On the page | the last hour before light | 410-P29 The church hall where Leta thanks the marchers |
-| 100-P2.3.p18.230.001 | Leta Owolowo | Body | dead; one shot | 100-P8 Officer Webb |
-| 100-21.3.p18.600.023 | Leah Turner | Acts | picks up a chair because Leta asked | 350-P35 Korede's chairs from the church hall |
-| 100-P8.3.p18.600.007 | Officer Webb | Acts | "She reached for me," in the voice he'd use for a report | 190-P31 The people Leta brings to the courthouse steps |
-| 190-P31.3.p18.620.006 | The people Leta brings to the courthouse steps | Knows | forty people saw him shoot her | 100-P8 Officer Webb |
-| 100-19.3.p18.600.040 | Tess Whitford | Acts | runs to her and looks at nothing else | 100-P2 Leta Owolowo |
-| 100-P8.3.p18.600.008 | Officer Webb | Acts | brings the gun round on her | 100-19 Tess Whitford |
-| 100-21.3.p18.600.024 | Leah Turner | Acts | knocks her clear with a derby hit, off the bad leg | 100-19 Tess Whitford |
-| 710-P156.3.p18.100.001 | Leah sacrifices herself for Tess | On the page | she is where Tess was for the second shot | 100-19 Tess Whitford |
-| 311-P6.3.p18.610.002 | Officer Webb's gun | Used | the second shot | 100-21 Leah Turner |
-| 100-P8.3.p18.600.009 | Officer Webb | Acts | the second shot, meant for somebody else, hits her | 100-21 Leah Turner |
-| 100-21.3.p18.230.008 | Leah Turner | Body | shot, and her head hit the floor; breathing and not waking up | 100-P8 Officer Webb |
-| 100-19.3.p18.600.041 | Tess Whitford | Acts | presses one hand where she's bleeding | 100-21 Leah Turner |
-| 100-19.3.p18.600.042 | Tess Whitford | Acts | takes hold of her sleeve with the other: "Hey, hon." | 100-P2 Leta Owolowo |
-| 340-P15.3.p18.100.001 | Leta's sleeve | On the page | in Tess's hand | 100-19 Tess Whitford |
-| 100-19.3.p18.600.043 | Tess Whitford | Acts | looks at him once, and would have to let go of one of them to get to him | 100-P8 Officer Webb |
-| 195-8.3.p18.240.001 | Bellatrix | Mind | it isn't what she wanted; Ahdia isn't there | 100-12 Ahdia Bacchus |
-| 195-8.3.p18.600.006 | Bellatrix | Acts | has watched all of it | 410-P29 The church hall where Leta thanks the marchers |
-| 350-P34.3.p18.100.001 | The broom Leta sweeps the hall with | On the page | on the floor, and nobody picks it up | 100-P2 Leta Owolowo |
-| 195-P4.3.p18.600.010 | Eidolon | Acts | goes out into the city as it gets light | 190-9 The people of Caledonia |
-| 100-19.3.p18.600.044 | Tess Whitford | Acts | told she can let go now, and doesn't | 100-P2 Leta Owolowo |
-| 100-19.3.p18.640.001 | Tess Whitford | Pays off | the sleeve she let go of at move 15, villains; she holds on to it here (the players' link) | 100-P2 Leta Owolowo |
-| 340-P15.3.p18.100.002 | Leta's sleeve | On the page | still in Tess's hand | 100-19 Tess Whitford |
 
 ## Not coded
 

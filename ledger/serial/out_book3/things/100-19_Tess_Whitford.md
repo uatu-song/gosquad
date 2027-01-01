@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (54)
+## Rulings (55)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -59,7 +59,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-19.3.r00.900.051 | B-0908 | Ruled | Joe assumes the same location as move 14, squad: the knocked-down church | Ahdia Bacchus, Leta Owolowo, The church hall where Leta thanks the marchers |
 | 100-19.3.r00.900.052 | B-0909 | Ruled | Whatever the Secretary was using to shackle Eidolon | Ahdia Bacchus, Leta Owolowo, Eidolon, What the Secretary uses to shackle Eidolon, The Secretary of Defense |
 | 100-19.3.r00.900.053 | B-0921 | Ruled | Bellatrix's steward's answer, taken by Joe: the church hall with no front wall, the last hour before light; marchers came back and are standing in it, Leta with them; those who love her go where she is; Eidolon is hungry and they are all in one place. Bellatrix only watches. | Leta Owolowo, Leah Turner, Officer Webb, Bellatrix, Eidolon, The marchers, The church hall where Leta thanks the marchers, The people Leta brings to the courthouse steps, Leah sacrifices herself for Tess |
-| 100-19.3.r00.900.054 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.054 | B-0922 | Ruled | An army of cops in riot gear; Webb is one of many, not alone; cruel irony: the man who wasn't indicted kills Leta. Korede is there. At Leta's death Tess removes her mask and Korede sees it's Tess. Replaces the stewards' version (Webb alone on a night shift, Korede at home, Tess and Leah there as themselves). | Officer Webb, Leta Owolowo, Korede Owolowo, Leah Turner, THE POLICE, everything, The riot police at the march, Webb kills Leta, Cruel irony: the man who wasn't indicted kills Leta, Tess takes off her mask when Leta dies, and Korede sees it's her, The squad's masks, The church hall where Leta thanks the marchers |
+| 100-19.3.r00.900.055 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

@@ -514,3 +514,5 @@ B-0916 VICTOR AHDIA >3 | he tells her she's still morally dubious, and to turn t
 B-0919 RUTH AHDIA >3 | Ahdia could stop the whole bridge, and Ruth tells her: "No. Climb."
 B-0919 VICTOR LEAH >3 | he carries her when her knee goes, on his bad ribs
 B-0920 RUTH AHDIA >3 | "Ahdia. Yes." She trusts her with it, after telling her no on the bridge
+B-0922 TESS LETA >3 | She takes her mask off when Leta dies.
+B-0922 TESS KOREDE >3 | He sees that it's Tess when she takes off her mask.
