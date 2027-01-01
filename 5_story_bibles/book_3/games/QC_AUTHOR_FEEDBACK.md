@@ -264,3 +264,5 @@ Asked: in Book 2 you had him in a body with the mist still coming off him ("He c
 Learn: body and mist both. The fog in moves 16 to 18 can stay as what comes off him; the body has to be somewhere in each of those scenes or accounted for.
 Joe (Jan 1, 12:04 AM, B-0942): "the logic can be that "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled." The logic is that if they just do what they did last time, he'll chill out. This is not the same entity. This one has tasted fire and pain."
 Learn: the squad's mistake is mercy built on Book 2's ending. They free him expecting the one who let go. The line in quotes is Joe's.
+Told that who says the line wasn't given. Joe (Jan 1, 12:05 AM, B-0943): "Tess is the most likely one because Ahdia wasn't there"
+Learn: Tess says it. She was there when he let go in Book 2; Ahdia was not.

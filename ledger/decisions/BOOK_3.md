@@ -1785,3 +1785,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Their logic: he is not bad, he is being controlled; if they do what they did last time he will calm down. They are wrong: this is not the same entity, this one has tasted fire and pain.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA; amends B-0939
+
+## 2027-01-01: move 15, squad: who says the line (B-0943)
+
+**Joe, verbatim:** "Tess is the most likely one because Ahdia wasn't there"
+
+**Ruled:** Tess is the most likely one to say "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled.", because Ahdia wasn't there at the end of Book 2.
+
+**Filed:** ARCS:CHR-TESS; amends B-0942
