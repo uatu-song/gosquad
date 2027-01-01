@@ -2283,3 +2283,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** The loss in Book 3 is the election results. The march to election day needs to be tracked from the start of the book to the end.
 
 **Filed:** book-level; amends B-0996
+
+## 2027-01-01: the loss: not instant; Tess's unmasking gives Kain the election (B-0998)
+
+**Joe, verbatim:** "Maybe the loss isn't an instant one. But Tess unmasking herself gave Kain everything they needed to win the election (months later)?"
+
+**Ruled:** Joe's maybe: the loss isn't an instant one. Tess unmasking herself gave Kain everything they needed to win the election, months later. The thread told Joe it works: her unmasking is the catastrophic last squad move, and Whitford, who delivers the win, is the one she unmasks to.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-KAIN, ARCS:CHR-WHITFORD; amends B-0997
