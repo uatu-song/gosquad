@@ -2,7 +2,7 @@
 
 Joe, Jan 1: "Anytime you have to look something up, make it a rule that you check the codex first. And if it's not there, then you look at raw text or source material." (B-1028)
 
-Rulings are in through B-1050.
+Rulings are in through B-1051.
 
 1. Search FIND.md for your word: `grep -i "teleport" /mnt/project-files/codex/FIND.md`. It lists every thing, the other words for it, and its pages.
 2. Nothing there? Search all the pages: `grep -ril "your word" /mnt/project-files/codex/book*`

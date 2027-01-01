@@ -225,7 +225,7 @@ e r_b3m34 T5.2920.120 ruled | Eidolon finds the squad on the river bank, and wha
  b B-0956 B-0942
  w eidolon,bellatrix,ruth,tess,ahdia,ben,victor,leah,whitford
 e r_cr8scene T5.2920.123 ruled | A street short of the hall Ahdia injects CR-8, transcends, comes face to face with Bellatrix, is pulled back and falls in the road | Book 3, move 17 into 18, squad; in the treatment only, the written half isn't changed
- b B-1040 B-1042 B-1043 B-1045 B-1047 B-1048 B-1049 B-1050
+ b B-1040 B-1042 B-1043 B-1045 B-1047 B-1048 B-1049 B-1050 B-1051
  w ahdia,bellatrix,ryu
 e r_b3m35 T5.2920.122 ruled | Ahdia stops everything and they walk up the hill; she goes down a street short, and Leah jumps off the roof | Book 3, move 18, squad; ratified
  b B-0956 B-0920 B-0952
