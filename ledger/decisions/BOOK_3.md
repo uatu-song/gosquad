@@ -1457,3 +1457,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he is another clone; Bourn authorized him to test out some weapons she had previously not allowed for how weird they are
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-BOURN, ARCS:CHR-RYU
+
+## 2026-12-31: move 14, villains: what Ryu and Bourn lose (B-0901)
+
+**Joe, verbatim:** "SecDef's good graces. That little demonstration cost X"
+
+**Ruled:** The Secretary of Defense's good graces. A line for it: 'That little demonstration cost X' (X is a placeholder for the figure)
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-RYU
+
+## 2026-12-31: move 14, villains: who else (B-0902)
+
+**Joe, verbatim:** "involve the NPC officers too"
+
+**Ruled:** Involve the NPC officers too (asked Joe: CADENS's, like Mack?)
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-RYU

@@ -141,3 +141,8 @@ Learn: Joe calls it the church. A place has to have been lived in by the reader 
 ## Move 14, villains (Joe, Dec 31 2026, 9:41 PM)
 "Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he's another clone, bourn authorized him to test out some weapons she had previously not allowed for how... weird they are."
 Learn: Kain now knows it was Bourn (this replaces the stewards' pick at moves 12 and 13 that he had no name and no address). Ryu's weapons are weird: play that. What Ryu and Bourn lose (the board takes their piece) is asked, not answered.
+
+## Move 14, villains, the cost (Joe, Dec 31 2026, 9:42 PM)
+Asked what Ryu and Bourn lose: "SecDef's good graces. That little demonstration cost X"
+"involve the NPC officers too"
+Learn: the loss is standing with the Secretary, said as a bill. X is Joe's placeholder; leave the figure as X or mark a pick. "NPC officers" read as CADENS's, like Mack; asked, not confirmed.
