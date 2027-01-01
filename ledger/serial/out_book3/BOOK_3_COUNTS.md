@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 261 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 262 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -17,7 +17,7 @@
 | 100-2 | Ruth Carter | 21 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 64 | 8 | 49 |
 | 100-16 | Ben Bukowski | 14 | 1 |  |
-| 100-19 | Tess Whitford | 64 | 2 | 6 |
+| 100-19 | Tess Whitford | 65 | 2 | 6 |
 | 100-20 | Victor Hernandez | 18 | 3 | 1 |
 | 100-21 | Leah Turner | 18 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -28,7 +28,7 @@
 | 100-66 | Dr. Ryu Matsuda | 12 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 17 |  | 1 |
 | 100-P1 | Korede Owolowo | 15 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 33 | 7 | 4 |
+| 100-P2 | Leta Owolowo | 34 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 4 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 10 |  |  |
@@ -145,9 +145,9 @@
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
 | 410-P25 | The courthouse | 5 |  |  |
-| 410-P27 | The strip club where Tess works | 3 |  | 1 |
+| 410-P27 | The strip club where Tess works | 4 |  | 1 |
 | 410-P28 | The pool hall | 1 |  |  |
-| 410-P29 | The church hall where Leta thanks the marchers | 8 |  |  |
+| 410-P29 | The church hall where Leta thanks the marchers | 9 |  |  |
 | 410-P34 | The secret government science facility | 2 |  |  |
 | 410-P37 | The river bank under the bridge | 2 |  |  |
 | 410-P38 | The houses above the river bank | 1 |  |  |
@@ -224,6 +224,7 @@
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
 | 710-P19 | Ahdia and Ryu's crush | 1 |  |  |
+| 710-P25 | Ahdia's CR-7 treatment with Ryu | 1 |  |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
 | 710-P35 | Ahdia iterations | 1 |  | 8 |
 | 710-P46 | Ahdia and time travel | 4 |  |  |
@@ -235,15 +236,15 @@
 | 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 |  | 1 |
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
 | 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 3 |  |  |
-| 710-P153 | Webb kills Leta | 9 | 1 |  |
+| 710-P153 | Webb kills Leta | 10 | 1 |  |
 | 710-P156 | Leah sacrifices herself for Tess | 8 |  |  |
 | 710-P157 | Kain puts a hit on Tess, and the bullet disappears | 4 |  |  |
 | 710-P158 | Bourn kills Kain up close, and it's a clone | 3 |  |  |
-| 710-P159 | Ahdia brings Tess and Leta back together | 3 |  |  |
+| 710-P159 | Ahdia brings Tess and Leta back together | 4 |  |  |
 | 710-P160 | Kain buys Leta's church hall and has it knocked down | 3 |  |  |
 | 710-P163 | Eidolon is loose | 4 |  |  |
 | 710-P165 | The power vacuums left by the missing dictators | 1 |  |  |
-| 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 3 |  |  |
+| 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 4 |  |  |
 | 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 1 |  |  |
 | 710-P169 | Eidolon speaks, through Ryu's interface | 2 |  |  |
 | 710-P170 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | 1 |  |  |
@@ -259,6 +260,7 @@
 | 720-P5 | Ahdia secret campaign | 1 |  |  |
 | 720-P11 | Ahdia prime exists | 2 |  |  |
 | 720-P42 | Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") | 2 |  |  |
+| 720-P44 | Leta has always known who Tess is | 1 |  |  |
 
 ## 730 Story: lore and world history
 
@@ -516,7 +518,7 @@
 - B-0922 (changed in part by B-0927): An army of cops in riot gear; Webb is one of many, not alone; cruel irony: the man who wasn't indicted kills Leta. Korede is there. At Leta's death Tess removes her mask and Korede sees it's Tess. Replaces the stewards' version (Webb alone on a night shift, Korede at home, Tess and Leah there as themselves).
 - B-0923: Webb is without empathy; don't humanize him. A few nights after Leta's death, Tess stalks him as Gloom Girl, ambushes him and beats him nearly to death; only stopped by Ben, who was trailing her, knowing what she was getting into.
 - B-0924: Only Korede sees Tess's face when she takes the mask off; not the cops, not the marchers.
-- B-0925: She takes her mask off to hold Leta in her arms and wail in tears. (Filed as Tess: Joe's earlier words were 'Tess removes her mask'.)
+- B-0925 (changed in part by B-0953): She takes her mask off to hold Leta in her arms and wail in tears. (Filed as Tess: Joe's earlier words were 'Tess removes her mask'.)
 - B-0926 (changed in part by B-0952): Leah is at the hall out of costume, as Leah Turner (Joe: I think it works).
 - B-0927: Whitford orders: No live ammunition. (replaces the stewards' 'Nobody fires.')
 - B-0929 (changed in part by B-0930): Ahdia turning the valve the wrong way and emptying it is too incompetent; it needs to be different. What replaces it is not set.
@@ -541,6 +543,7 @@
 - B-0948: Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant.
 - B-0949: Joe took the line for the night: after the squad's entrance at move 16, Whitford turns on them and shuts the bridge; they get out under it and leave the marchers behind; Eidolon's mist finds them on the bank; Ahdia stops it and they head back; then the hall. Everything after 16 up to 18 happens in rapid succession, not over hours. The docks and tanks scene and the Academy stop drop out.
 - B-0952: Leah is sidelined because of Victor. She is alone at the penthouse, watching in the MCC through FAERIS feeds. She can't sit and watch for long, so she suits up (the CADENS battle wing suit) and jumps off the roof. She sacrifices herself protecting Tess by appearing to fly out of the sky and pushing her out of the way. Replaces 'suited up with the squad' (B-0951).
+- B-0953: Leta is still alive when Tess takes the mask off. After Tess's "It's me, hon", Leta, trying to smile through the gagging breaths, says "I know. I've always known you..." and expires. Joe: it would hit harder if Leta and Tess never reconciled beforehand, Leta knowing, Tess too ashamed to come clean until then. Whether the strip club reconciliation (move 13, squad, B-0889) comes out is being asked in the treatment thread.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

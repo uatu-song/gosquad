@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (8)
+## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,3 +14,4 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 410-P29.3.r00.900.006 | B-0922, changed in part by B-0927 | Ruled | An army of cops in riot gear; Webb is one of many, not alone; cruel irony: the man who wasn't indicted kills Leta. Korede is there. At Leta's death Tess removes her mask and Korede sees it's Tess. Replaces the stewards' version (Webb alone on a night shift, Korede at home, Tess and Leah there as themselves). | Officer Webb, Leta Owolowo, Korede Owolowo, Tess Whitford, Leah Turner, THE POLICE, everything, The riot police at the march, Webb kills Leta, Cruel irony: the man who wasn't indicted kills Leta, Tess takes off her mask when Leta dies, and Korede sees it's her, The squad's masks |
 | 410-P29.3.r00.900.007 | B-0926, changed in part by B-0952 | Ruled | Leah is at the hall out of costume, as Leah Turner (Joe: I think it works). | Leah Turner, The squad's masks, Leah sacrifices herself for Tess |
 | 410-P29.3.r00.900.008 | B-0949 | Ruled | Joe took the line for the night: after the squad's entrance at move 16, Whitford turns on them and shuts the bridge; they get out under it and leave the marchers behind; Eidolon's mist finds them on the bank; Ahdia stops it and they head back; then the hall. Everything after 16 up to 18 happens in rapid succession, not over hours. The docks and tanks scene and the Academy stop drop out. | Ahdia Bacchus, The Go Squad, The parkour school (the Academy), The docks, Caledonia Harbor, Chief John Whitford, Eidolon, The marchers, Moves 15 to 18 run as one unbroken night, Go Squad arrive at the march in style, Frederick Douglass Bridge, Eidolon as a mist, what FAERIS can detect, The river bank under the bridge, The people Leta brings to the courthouse steps |
+| 410-P29.3.r00.900.009 | B-0953 | Ruled | Leta is still alive when Tess takes the mask off. After Tess's "It's me, hon", Leta, trying to smile through the gagging breaths, says "I know. I've always known you..." and expires. Joe: it would hit harder if Leta and Tess never reconciled beforehand, Leta knowing, Tess too ashamed to come clean until then. Whether the strip club reconciliation (move 13, squad, B-0889) comes out is being asked in the treatment thread. | Leta Owolowo, Tess Whitford, Ahdia's CR-7 treatment with Ryu, The strip club where Tess works, Ahdia brings Tess and Leta back together, Leta has always known who Tess is, Webb kills Leta, Tess takes off her mask when Leta dies, and Korede sees it's her |

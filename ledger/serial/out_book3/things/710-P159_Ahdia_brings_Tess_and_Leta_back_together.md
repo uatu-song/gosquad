@@ -2,10 +2,11 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (3)
+## Rulings (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P159.3.r00.900.001 | B-0889 | Ruled | Ahdia facilitates a reconciliation between Tess and Leta | Ahdia Bacchus, Tess Whitford, Leta Owolowo |
 | 710-P159.3.r00.900.002 | B-0890 | Ruled | The strip club again; Ahdia brings Leta there; the strippers are all friends of theirs and support it; when Tess and Leta kiss and make up, they clap and some cry | Ahdia Bacchus, Tess Whitford, Leta Owolowo, The strip club where Tess works, The strippers at Tess's club, all friends of Tess and Leta |
 | 710-P159.3.r00.900.003 | B-0897 | Ruled | Ahdia facilitating the Tess and Leta reconciliation has to be better set up in previous scenes somehow. Open: which scenes, and how | Ahdia Bacchus, Tess Whitford, Leta Owolowo |
+| 710-P159.3.r00.900.004 | B-0953 | Ruled | Leta is still alive when Tess takes the mask off. After Tess's "It's me, hon", Leta, trying to smile through the gagging breaths, says "I know. I've always known you..." and expires. Joe: it would hit harder if Leta and Tess never reconciled beforehand, Leta knowing, Tess too ashamed to come clean until then. Whether the strip club reconciliation (move 13, squad, B-0889) comes out is being asked in the treatment thread. | Leta Owolowo, Tess Whitford, Ahdia's CR-7 treatment with Ryu, The strip club where Tess works, Leta has always known who Tess is, Webb kills Leta, Tess takes off her mask when Leta dies, and Korede sees it's her, The church hall where Leta thanks the marchers |
