@@ -2531,3 +2531,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Any time something has to be looked up, check the codex first. Only if it is not there, look at the raw text or source material.
 
 **Filed:** book-level
+
+## 2027-01-01: move 25, both sides: taken (B-1029)
+
+**Joe, verbatim:** "Card 'Take move 25, both sides, as shown?': Take it"
+
+**Ruled:** Joe takes move 25, both sides as shown: Ruth's 'Ambulance!', the march pulls over and keeps walking, the Brutes run up an empty road; Kain strikes the ring, Eidolon comes in and blankets the city, the suits hold about a minute, the five go down or nearly, Kain stands bleeding ('They can still vote'), Eidolon: 'More.'
+
+**Filed:** book-level; amends B-1026

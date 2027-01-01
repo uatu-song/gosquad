@@ -489,3 +489,5 @@ Learn: keep a running page of power limits; check each new half against it.
 
 Joe (Jan 1, 12:28 PM, B-1028, standing): "let me just reiterate endlessly here. Anytime you have to look something up, make it a rule that you check the codex first. And if it's not there, then you look at raw text or source material."
 Learn: codex first, by what the thing is and by every name it might have; pages second; tell the codex thread when a look-up misses.
+
+Move 25, both sides (packets/move_25_answer.md). Joe (Jan 1, 12:28 PM, card, B-1029): "Take it"
