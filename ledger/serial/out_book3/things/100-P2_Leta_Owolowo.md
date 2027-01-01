@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (22)
+## Rulings (23)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P2.3.r00.900.020 | B-0893 | Ruled | SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it) | Officer Webb, Leah Turner, Tess Whitford, Leah sacrifices herself for Tess, Webb kills Leta |
 | 100-P2.3.r00.900.021 | B-0896 | Ruled | Kain's answer to Bourn is the Kain steward's idea, taken by Joe: he buys Leta's church hall before breakfast and has a machine through its front wall by noon, in daylight, after his man asks everyone to step outside; nobody is hurt | Harding Kain, Director Harriet Bourn, The church hall where Leta thanks the marchers, Kain buys Leta's church hall and has it knocked down |
 | 100-P2.3.r00.900.022 | B-0897 | Ruled | Ahdia facilitating the Tess and Leta reconciliation has to be better set up in previous scenes somehow. Open: which scenes, and how | Ahdia Bacchus, Tess Whitford, Ahdia brings Tess and Leta back together |
+| 100-P2.3.r00.900.023 | B-0898 | Ruled | Coming off Kain's destruction of the church. Ahdia gets a call from Tess: meet at the church, something terrible happened. They get there; Leta is beside herself. Kain is there and confronts Ahdia; he recognizes her and says something about their confrontation in Book 1 | Ahdia Bacchus, Tess Whitford, Harding Kain, The church hall where Leta thanks the marchers, Kain buys Leta's church hall and has it knocked down |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

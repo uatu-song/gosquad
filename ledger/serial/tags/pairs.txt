@@ -492,3 +492,7 @@ B-0896 BOURN KAIN >3 | His answer to her is to knock down Leta's church hall.
 B-0896 KAIN LETA >3 | He buys her church hall and puts a machine through its front wall, after asking everyone to step outside; nobody is hurt.
 B-0897 AHDIA TESS >3 | Ahdia bringing her and Leta back together needs better setup in earlier scenes.
 B-0897 AHDIA LETA >3 | Ahdia bringing her and Tess back together needs better setup in earlier scenes.
+B-0898 AHDIA KAIN >3 | At the destroyed church he confronts her, recognizes her, and says something about their confrontation in Book 1.
+B-0898 AHDIA TESS >3 | Tess calls her to the church: something terrible happened.
+B-0898 KAIN LETA >3 | He has destroyed her church, and she is beside herself.
+B-0898 LETA TESS >3 | Tess calls for help when Leta's church is destroyed.

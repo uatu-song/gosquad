@@ -11,6 +11,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] B-0896: He buys her church hall and puts a machine through its front wall, after asking everyone to step outside; nobody is hurt. Joe: "that's a good idea. It's appalling. tell them good job"
+- [Book 3] B-0898: He has destroyed her church, and she is beside herself. Joe: "So they're coming off of Kain's destruction of the church. Add a note, add or swap out some previous locations for this church so that it's destruction feels more impactful. Ahdia gets a call from Tess saying meet at the..."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

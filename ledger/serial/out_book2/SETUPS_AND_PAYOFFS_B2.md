@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 2 so far
 
-155 setups. Joe's own: 122. Worded by Claude and approved by Joe: 5. A reader's picks: 28. The three kinds are in separate parts of this page.
+157 setups. Joe's own: 124. Worded by Claude and approved by Joe: 5. A reader's picks: 28. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
@@ -8,7 +8,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 |---|---|---|---|---|
 | No payoff yet | 14 |  | 7 | 21 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
-| Pays off in a later book | 29 |  |  | 29 |
+| Pays off in a later book | 31 |  |  | 31 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -19,7 +19,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (122)
+## Joe's own (124)
 
 ### No payoff yet (14)
 
@@ -85,7 +85,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P146 The squad's powers come back at the truck, and they think it is Ahdia | "they suddenly have all their powers and they say "Ahdia, it's her, she's back!"" (B-0660) | **ruling B-0660** "the squad's powers depending on Ahdia"<br>**ruling B-0660** "Ruth's realization that together they are unbeatable" | **ruling B-0843** "the squad are finally talking about the truck night" [Book 3] | **ruling B-0660** "the coordinated stop"<br>**ruling B-0660** "the joy that turns when Ruth finds Ahdia out cold in front of the island show" | No beat. It is Ahdia Prime, and nobody sees her. |
 | 710-P147 Korede's stream is why Tess kills the cameras | "no videos. Tess kills every camera" (B-0669)<br>Joe's answer: "agree" (B-0671) | **ruling B-0671** "Korede's million views" | **ruling B-0669** "Tess cuts the cameras at the arena"<br>**ruling B-0808** "Tess reminds them she blinded all the cameras" [Book 3] | **ruling B-0669** "the unmasking at 31 to 32 leaves no record" | Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking. |
 
-### Pays off in a later book (29)
+### Pays off in a later book (31)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -118,6 +118,8 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P152 Victor lied to Korede about missing the vigil, and makes up for it | "Victor feels bad about lying to him, wants to make up for it" (B-0871) | **ruling B-0871** "feels bad about lying to him" [Book 3] |  | **ruling B-0872** "to make up for lying to him, Victor takes Korede on a mission" [Book 3] | He goes as himself, not as Sable (B-0874), so the lie is not told. |
 | 710-P154 Kain's hit on Tess, Bourn's answer, and Kain's answer to her | "She retaliates with her own" (B-0887)<br>"Kain retaliates in turn and that's the taking of the piece" (B-0888) | **ruling B-0882** "Kain putting a hit on Tess is also antagonizing Whitford" [Book 3]<br>**ruling B-0881** "a sniper bullet that mysteriously disappears (Diana)" [Book 3] |  | **ruling B-0888** "up close, silencer, translocates in and out via FAERIS; it is a clone" [Book 3]<br>**ruling B-0888** "Kain retaliates in turn and that is the taking of the piece" [Book 3]<br>**ruling B-0896** "he buys Leta's church hall before breakfast and has a machine through its front wall by noon" [Book 3] | Kain puts the hit on Tess at move 11, Bourn answers at 12, Kain answers her at 13. Nobody knows about Diana and the bullet; that Bourn might is only a maybe (B-0885). |
 | 710-P155 Tess avoids Leta, and Ahdia brings them back together | "Ahdia facilitates a reconciliation between Tess and Leta" (B-0889)<br>"Ahdia facilitating this has to be better setup in previous scenes somehow" (B-0897) | **ruling B-0847** "thinks Tess is avoiding her" [Book 3] |  | **ruling B-0889** "Ahdia facilitates a reconciliation between Tess and Leta" [Book 3]<br>**ruling B-0890** "when Tess and Leta kiss and make up, they clap and some cry" [Book 3] | SETUP STILL NEEDS WORK in earlier scenes. (B-0897). No scene is named. Move 13, at the strip club; Leta dies at move 18 (B-0893). |
+| 710-P161 Leta's church has to matter before Kain destroys it | "add or swap out some previous locations for this church so that it's destruction feels more impactful" (B-0899) | **ruling B-0899** "Add or swap out some previous locations for the church" [Book 3] |  | **ruling B-0896** "a machine through its front wall by noon" [Book 3]<br>**ruling B-0898** "Leta is beside herself" [Book 3] | SETUP STILL NEEDS WORK in earlier scenes (B-0899). No scene is named. So far it is only at move 4, squad, where Leta thanks the marchers, a place the players picked. It is destroyed at move 13, villains. |
+| 710-P162 Kain recognizes Ahdia from their confrontation in Book 1 | "Recognizes her and says something about their confrontation in book 1" (B-0898) | nothing planted yet |  | **ruling B-0898** "he recognizes her and says something about their confrontation in Book 1" [Book 3] | Move 14, squad, not written yet. The plant is the confrontation in Book 1; what Kain says is not decided. |
 
 ### Pays off in a first-draft beat that was only holding a place (5)
 

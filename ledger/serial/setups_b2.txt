@@ -1062,3 +1062,13 @@ S* B-0847@3 thinks Tess is avoiding her
 P* B-0889@3 Ahdia facilitates a reconciliation between Tess and Leta
 P* B-0890@3 when Tess and Leta kiss and make up, they clap and some cry
 N SETUP STILL NEEDS WORK in earlier scenes. (B-0897). No scene is named. Move 13, at the strip club; Leta dies at move 18 (B-0893).
+= churchmatters|710|Leta's church has to matter before Kain destroys it
+J B-0899 "add or swap out some previous locations for this church so that it's destruction feels more impactful"
+S* B-0899@3 Add or swap out some previous locations for the church
+P* B-0896@3 a machine through its front wall by noon
+P* B-0898@3 Leta is beside herself
+N SETUP STILL NEEDS WORK in earlier scenes (B-0899). No scene is named. So far it is only at move 4, squad, where Leta thanks the marchers, a place the players picked. It is destroyed at move 13, villains.
+= kainrecognizes|710|Kain recognizes Ahdia from their confrontation in Book 1
+J B-0898 "Recognizes her and says something about their confrontation in book 1"
+P* B-0898@3 he recognizes her and says something about their confrontation in Book 1
+N Move 14, squad, not written yet. The plant is the confrontation in Book 1; what Kain says is not decided.

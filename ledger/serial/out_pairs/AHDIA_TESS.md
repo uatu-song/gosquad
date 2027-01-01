@@ -110,6 +110,7 @@ On record between the two themselves: 8 lines from Book 1's pages, 3 from Joe's 
 - [Book 3] [the squad] B-0843 (changed in part by B-0844): A maybe: they finally talk about the truck night and how they all suddenly got their powers back. Joe: "move 8--the question is to justify Diana in this scene and the trick being she's not mentioned in the narrative. Maybe they're finally talking about the truck night and how they all suddenly got their powers back. So in ..."
 - [Book 3] B-0889: She brings Tess and Leta back together. Joe: "move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta"
 - [Book 3] B-0897: Ahdia bringing her and Leta back together needs better setup in earlier scenes. Joe: "add a note, Ahdia facilitating this has to be better setup in previous scenes somehow"
+- [Book 3] B-0898: Tess calls her to the church: something terrible happened. Joe: "So they're coming off of Kain's destruction of the church. Add a note, add or swap out some previous locations for this church so that it's destruction feels more impactful. Ahdia gets a call from Tess saying meet at the..."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

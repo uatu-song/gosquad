@@ -51,6 +51,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - [Book 3] [the squad] B-0851: She invites them to a pool hall. Joe: "idk. she invites them to a pool hall"
 - [Book 3] B-0889: Ahdia facilitates a reconciliation between them. Joe: "move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta"
 - [Book 3] B-0890: They kiss and make up at the strip club. Joe: "the strip club again, why not. Ahdia brings Leta there. The strippers are all friends of theirs, so they all support it too, when they kiss and make up, they clap and some cry"
+- [Book 3] B-0898: Tess calls for help when Leta's church is destroyed. Joe: "So they're coming off of Kain's destruction of the church. Add a note, add or swap out some previous locations for this church so that it's destruction feels more impactful. Ahdia gets a call from Tess saying meet at the..."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
