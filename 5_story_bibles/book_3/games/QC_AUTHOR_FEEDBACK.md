@@ -250,3 +250,5 @@ Asked which of the three ways. Joe (11:52 PM, B-0934): "I think some kind of Fra
 Learn: the Secretary's people build him a body out of machinery and flesh. Whose flesh is not said yet.
 Joe (11:53 PM, B-0935): "The interface Ryu invented also being used so that Eidolon now speaks. It's shocking, not least of which SecDef was able to get his hands on the tech. Maybe that's what they lose (Ryu and bourn) that results in this."
 Learn: Eidolon has a voice now, through Ryu's interface in the Secretary's hands. The loss of it as what Ryu and Bourn lose is a maybe. Their piece is taken at move 14, villains, where Joe earlier gave the loss as "SecDef's good graces".
+Joe (11:54 PM, B-0936): "no, make it happen. When I say maybe, I'm trying to get a sense of whether it works or not from you. Sounds like it does and it's better"
+Learn: it is set. And when Joe says "maybe", tell him plainly whether it works with what's written; don't just label it an idea.

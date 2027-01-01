@@ -1729,3 +1729,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The interface Ryu invented (Book 2) is part of Eidolon's new body, so he now speaks. It is shocking, not least that the Secretary of Defense got the tech. IDEA, 'maybe': the interface is what Ryu and Bourn lose (their piece is taken at move 14, villains), and that results in this.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0934
+
+## 2026-12-31: move 14, villains: Ryu and Bourn lose the interface (B-0936)
+
+**Joe, verbatim:** "no, make it happen. When I say maybe, I'm trying to get a sense of whether it works or not from you. Sounds like it does and it's better"
+
+**Ruled:** SET: what Ryu and Bourn lose at move 14, villains is Ryu's interface. The Secretary of Defense gets the tech, and it is used so that Eidolon speaks. Also Joe on his own 'maybe': he is asking whether it works; answer that.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0935
