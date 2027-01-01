@@ -22,7 +22,7 @@ Asked "So Eidolon is loose from this move on?": "why not"
 - **Does:** she walks up to him and takes it out of his hand.
 
 **How it lands**
-  1. Hundreds of people, and nobody going home. A polite man in a plain coat walks out to the middle of the street. He stood at the fence last week, saying thank you. He's carrying the bottle in a steel sleeve, with a handle and a tap. Through a slot down the side you can see the water, and it's leaning toward the crowd.
+  1. Hundreds of people, and nobody going home. A polite man in a plain coat walks out to the middle of the street. He's one of the guards from the courthouse fence. He's carrying the bottle in a steel sleeve, with a handle and a tap. Through a slot down the side you can see the water, and it's leaning toward the crowd.
   2. He opens the tap, and starts counting under his breath. He's been told sixty, and not to let go whatever his hand feels like. It feels like it's burning.
   3. The woman nearest him grabs her wrist. Then the man behind her grabs his back. Then the next one, and the next. Everybody's taking hold of the place that was already sore. Then they start to run.
   4. Ahdia's rib has her bent over on the bricks. She could stop the whole street. There are phones everywhere. She gets up and walks, against everybody leaving. "Get them back," she says to Tess, without looking round. Tess is already doing it. "Stay there," she tells Leta.
