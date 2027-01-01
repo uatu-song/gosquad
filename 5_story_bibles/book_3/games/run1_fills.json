@@ -4594,5 +4594,152 @@
     "After her move, the thing their side depends on steps aside again."
    ]
   ]
+ },
+ "45": {
+  "fixed": "The squad's first piece, the one that made the first move in the book, takes one step and hits two things at once: what they've all been standing behind, and Kain. It's a good move. Nothing's taken yet.",
+  "beat": [
+   [
+    "It's getting light, and Kain's still in the car. \"Webb's awake, sir,\" says Reed. \"He's talking.\" \"To who?\" says Kain. \"Get him before John does.\"",
+    "Joe: \"just make it so reed first alerts kain that Webb woke\"",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "A doctor at the hospital says Webb can't be moved. Kain's men move him.",
+    "Kain's steward's setting, taken by Joe.",
+    [
+     "Kain",
+     "Webb"
+    ]
+   ],
+   [
+    "The room over the Academy office. \"I'll go,\" says Tess, and she can't pick up her hoodie. \"I wasn't sleeping,\" she tells Ruth. \"I was across the street from his place. Every night.\"",
+    "Joe: \"she brutalized him. She's done.\" Nerve a little low.",
+    [
+     "Tess",
+     "Ruth",
+     "Ben"
+    ]
+   ],
+   [
+    "\"He's not hiding it. I don't think anybody's ever asked him. You just ask him what he did, and then don't say anything. He'll tell you.\" \"Can you go? I can't.\"",
+    "Skill very high, and it's brains. Charisma very high.",
+    [
+     "Tess",
+     "Ruth",
+     "Ben"
+    ]
+   ],
+   [
+    "\"There's another thing,\" says Tess. \"After.\" \"After,\" says Ruth.",
+    "She hasn't said what it is.",
+    [
+     "Tess",
+     "Ruth",
+     "Ben"
+    ]
+   ],
+   [
+    "Seven, at the top of the courthouse steps. Webb's in a wheelchair, and Kain's got one hand on the back. \"Now hear it from him. Go on, son. Tell them.\" \"I did my duty,\" says Webb, and stops.",
+    "Kain's steward's setting, taken by Joe.",
+    [
+     "Kain",
+     "Webb",
+     "Ruth",
+     "Korede",
+     "Tess",
+     "Ben"
+    ]
+   ],
+   [
+    "\"Excuse me. I'm a doctor. Has he got one?\" \"Let the doctor through,\" says Kain.",
+    "Joe: \"Maybe Ruth as her champion\". \"She goes not in costume.\" Luck a little high.",
+    [
+     "Kain",
+     "Webb",
+     "Ruth",
+     "Korede",
+     "Tess",
+     "Ben"
+    ]
+   ],
+   [
+    "\"Who brought you here?\" \"His guys. The doctor said no.\"",
+    "The first of the two things.",
+    [
+     "Kain",
+     "Webb",
+     "Ruth",
+     "Korede",
+     "Tess",
+     "Ben"
+    ]
+   ],
+   [
+    "\"What did you do in the hall?\" \"We were in a line. She got up and stood in front of me. I shot her.\" Her hands were empty. \"What was she saying?\" \"Isaiah Bennett. Say his name.\" \"So why did you?\" \"She was talking.\"",
+    "The second. Joe: \"Webb is without empathy. don't humanize him.\"",
+    [
+     "Kain",
+     "Webb",
+     "Ruth",
+     "Korede",
+     "Tess",
+     "Ben"
+    ]
+   ],
+   [
+    "Kain's hand comes off the chair. He's a foot further back than he was.",
+    "It's going out live.",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "Korede isn't shaking any more. \"Isaiah Bennett,\" he says, not loud. The old man says it too.",
+    "It's what you do when somebody says it.",
+    [
+     "Korede"
+    ]
+   ],
+   [
+    "Tess is watching on a phone, with Ben. She'd hit him till he couldn't talk, and he never said it. Somebody asks him, and he just says it.",
+    "\"Say his name,\" last night.",
+    [
+     "Tess",
+     "Ben"
+    ]
+   ],
+   [
+    "Ruth folds up her coat and puts it behind Webb's neck, and rings for an ambulance. \"There's a uniform at the cleaner's,\" says Webb. \"Can somebody get it?\"",
+    "He's still a patient. He doesn't know he's said anything.",
+    [
+     "Ruth",
+     "Webb",
+     "Kain"
+    ]
+   ]
+  ],
+  "rests_on": "\"What do you want?\" \"Say his name.\" \"Just drive.\" The folding chair. The cleaner's.",
+  "rests_why": "Moves 19 to 22.",
+  "honors_to": "It's been said, by the man who did it, with Kain standing there. He can go back, or he can come forward.",
+  "honors_to_why": "The board: it's check, and the other side moves next.",
+  "present": [
+   "Reed",
+   "Kain's two men",
+   "the old man with the folding chair",
+   "Kain's followers",
+   "cameras"
+  ],
+  "rulings": [
+   "\"Kain chooses next\"",
+   "\"No, just make it so reed first alerts kain that Webb woke\"",
+   "\"No, she brutalized him. She's done. Maybe Ruth as her champion\"",
+   "\"She goes not in costume.\""
+  ],
+  "open": [
+   "What Tess's other thing is, and when she says it."
+  ],
+  "later": []
  }
 }
