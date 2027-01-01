@@ -1849,3 +1849,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked 'Is Leah masked at the hall?': no. Leah is injured, a non-combatant.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0926
+
+## 2027-01-01: Leah on the night of the march (B-0951)
+
+**Joe, verbatim:** "Actually, let's have her suited up. She's a tough as nails derby girl. she's limping but that's not enough to sideline her, despite how much Victor wishes she would"
+
+**Ruled:** Leah is suited up with the squad that night. She is a tough as nails derby girl; she is limping, but that is not enough to sideline her, despite how much Victor wishes she would sit out. Replaces 'injured, non-combatant' (B-0950) and changes 'out of costume' at the hall (B-0926).
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-VICTOR; replaces B-0950
