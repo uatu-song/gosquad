@@ -5778,5 +5778,118 @@
   "later": [
    "Victor's hand on the strap."
   ]
+ },
+ "56": {
+  "fixed": "Mate. Nothing's taken. The king's alive, and it's got nowhere left to go, and the squad have more left than the other side.",
+  "beat": [
+   [
+    "\"That's your girl, John,\" says Kain. John's hand is still up. He's got nothing in the other one.",
+    "He's watched John's face, and he's got what he needs.",
+    [
+     "Kain",
+     "Whitford",
+     "Tess"
+    ]
+   ],
+   [
+    "What the rest of the country gets is a picture. The police are on their knees, and there's a crowd all round them holding their guns. The chief's daughter's in the middle of it with a mask in her hand. Kain's on his feet with blood down his face. \"They took the guns off our police. I stood there, and I bled for you.\" It stops a minute before the guns go down.",
+    "Joe: \"the rest of the country are subject to Kain's propaganda about what happened.\"",
+    [
+     "Kain",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Then the headline: \"Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer Marcus Webb.\" Smaller: \"Daughter of Caledonia Police Chief John Whitford.\" There's the old picture of her from Page Six, and Webb with his family, and an unflattering one of Leta.",
+    "Joe's.",
+    [
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Title card, a few months later, opens with Carl Tucker joyfully reporting Kain's win.",
+    "Joe's, word for word.",
+    [
+     "everyone (public)"
+    ]
+   ],
+   [
+    "The team sits in the living room of the penthouse, Korede present.",
+    "Joe's, word for word.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor",
+     "Korede"
+    ]
+   ],
+   [
+    "Ahdia leaves quietly.",
+    "Joe's, word for word.",
+    [
+     "Ahdia"
+    ]
+   ],
+   [
+    "Still in a coma, Leah's hand moves in the other room.",
+    "Joe's, word for word.",
+    [
+     "Leah"
+    ]
+   ],
+   [
+    "It's night. It's on the roof. Raining. She breaks down in a silent scream.",
+    "Joe's, word for word.",
+    [
+     "Ahdia"
+    ]
+   ],
+   [
+    "And then remembers Geneva. And then remembers briefly turning back time.",
+    "Joe's, word for word.",
+    [
+     "Ahdia"
+    ]
+   ],
+   [
+    "She tries to do it again.",
+    "Joe's, word for word.",
+    [
+     "Ahdia"
+    ]
+   ],
+   [
+    "Diana knocks her down. Stands over her. \"Don't do that. Trust.\"",
+    "Joe's, word for word.",
+    [
+     "Ahdia",
+     "Diana"
+    ]
+   ],
+   [
+    "The End.",
+    "Joe's, word for word.",
+    []
+   ]
+  ],
+  "rests_on": "\"Look what they do.\" \"That was just for Page Six, for dad.\" \"They can still vote.\" Geneva, and the one time Ahdia turned it back. Carl Tucker.",
+  "rests_why": "Books 1 and 2, and moves 5, 22 and 25.",
+  "honors_to": "Book 4.",
+  "honors_to_why": "The board: it's over.",
+  "present": [
+   "the country"
+  ],
+  "rulings": [
+   "\"The loss is the election results.\"",
+   "\"Caledonia knows, but the rest of the country are subject to Kain's propaganda about what happened.\"",
+   "The ending, and \"Don't do that. Trust.\", word for word."
+  ],
+  "open": [
+   "How Korede comes to be there.",
+   "Whether Victor's quit by that night."
+  ],
+  "later": []
  }
 }
