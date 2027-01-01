@@ -4,7 +4,7 @@ import re,json,glob,collections
 T={'S':630,'R':635,'P':640}
 OUT=['## Read and left out','','- Jericho being Faraz: Joe withdrew it (B-0266).','- The shooter being an Ahdia from another timeline: Joe left it undecided, and the later ruling is Jericho.',
      '- Ruth having to choose between Korede and Leta: a maybe, and it moved to Book 3 with Leta\'s death.','- The scene of Ahdia as a child obsessed with time travel, and Tess brutalizing Webb: later scenes with nothing tied to Book 2 yet.',
-     '- Ahdia stopping time to turn Ruth around at moves 25 and 26: Joe called it a direction and not the specifics.','- Kain\'s followers standing in front of him by choice at the end (B-0621, B-0622): Joe dropped it (B-0663).','- CR-8, and Kain\'s orders about Ahdia: ideas with no ruling.','']
+     '- Ahdia stopping time to turn Ruth around at moves 25 and 26: Joe called it a direction and not the specifics.','- Kain\'s followers standing in front of him by choice at the end (B-0621, B-0622): Joe dropped it (B-0663).','- Kain\'s orders about Ahdia: an idea with no ruling. (CR-8 is ruled now, B-1040, and is above.)','']
 def z(s):
     for a,b in(('’',"'"),('‘',"'"),('“','"'),('”','"'),('\u00a0',' ')):s=s.replace(a,b)
     return re.sub(r'\s+',' ',s.replace('**','')).lower()

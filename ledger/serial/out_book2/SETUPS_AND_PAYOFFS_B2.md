@@ -1,13 +1,13 @@
 # Setups and payoffs, Book 2 so far
 
-198 setups. Joe's own: 164. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
+199 setups. Joe's own: 165. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
 | No payoff yet | 20 |  | 7 | 27 |
-| Payoff ruled, no beat yet | 41 | 4 | 1 | 46 |
+| Payoff ruled, no beat yet | 42 | 4 | 1 | 47 |
 | Pays off in a later book | 64 |  | 1 | 65 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
@@ -19,7 +19,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (164)
+## Joe's own (165)
 
 ### No payoff yet (20)
 
@@ -46,7 +46,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P191 The protesters stand as the squad's king in the final confrontation | "center the protesters as the pressure point" (B-0993) | **ruling B-0975** "nobody leaves" [Book 3] [reader's pick] |  | open | Joe's "at least for this purpose". Moves 24 to 28, all written and taken. |
 | 720-P47 Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version | "the rest of the country are subject to Kain's propaganda about what happened" (B-1000) | **ruling B-0976** "anti Go Squad propaganda" [Book 3]<br>**ruling B-0999** "The whole country was watching Caledonia" [Book 3] |  | open | Joe's words. Shown at move 28, villains: a picture cut a minute before the guns go down. What's in the picture is the players' pick, taken with the whole. |
 
-### Payoff ruled, no beat yet (41)
+### Payoff ruled, no beat yet (42)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -90,7 +90,8 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P144 The clone lab is proof, and the squad give it up to save people | "they don't want to destroy the clone lab, they want to prove its existence, preserve it" (B-0653)<br>"if they choose to try to stop the burn instead, they'd be choosing to fail the city" (B-0656) | **ruling B-0653** "the clone the squad took at 18"<br>**ruling B-0656** "Tess on the laptops (Book 1)" | **ruling B-0661** "Tess already saw clones in the TRIOMF garage at 19" | **ruling B-0656** "the choice between the proof and the people"<br>**ruling B-0653** "Kain wins the election because the proof is gone" | The lab is under TRIOMF (B-0661). Joe worded the turned ending as "almost like", so parts of it are held (B-0653). No beat. |
 | 710-P146 The squad's powers come back at the truck, and they think it is Ahdia | "they suddenly have all their powers and they say "Ahdia, it's her, she's back!"" (B-0660) | **ruling B-0660** "the squad's powers depending on Ahdia"<br>**ruling B-0660** "Ruth's realization that together they are unbeatable" | **ruling B-0843** "the squad are finally talking about the truck night" [Book 3] | **ruling B-0660** "the coordinated stop"<br>**ruling B-0660** "the joy that turns when Ruth finds Ahdia out cold in front of the island show" | No beat. It is Ahdia Prime, and nobody sees her. |
 | 710-P147 Korede's stream is why Tess kills the cameras | "no videos. Tess kills every camera" (B-0669)<br>Joe's answer: "agree" (B-0671) | **ruling B-0671** "Korede's million views" | **ruling B-0669** "Tess cuts the cameras at the arena"<br>**ruling B-0808** "Tess reminds them she blinded all the cameras" [Book 3] | **ruling B-0669** "the unmasking at 31 to 32 leaves no record" | Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking. |
-| 710-P219 Ahdia transcends at Geneva's shooting, as in Book 1, and doesn't collapse | "She doesn't collapse, she transcends." (B-1037)<br>"Yes, in Book 2" (B-1038) | **Book 1 29:113** "every one of them was lit a different color" [reader's pick]<br>**Book 1 29:121** "Something turned its attention on her." [reader's pick] | **Book 1 30:425** "She transcended. Briefly." [reader's pick] | **ruling B-1038** "collapse becomes a transcendence, like the one in Book 1" | What more happens with Bellatrix this time is open; Joe says it can't be the same thing again (B-1037). The first-draft shots still have Ahdia go down in the aisle (shot 9 of the second try, move 7) and in bed afterward (move 8), and neither is changed yet. |
+| 710-P219 Ahdia transcends at Geneva's shooting, as in Book 1, and doesn't collapse | "She doesn't collapse, she transcends." (B-1037)<br>"Yes, in Book 2" (B-1038) | **Book 1 29:113** "every one of them was lit a different color" [reader's pick]<br>**Book 1 29:121** "Something turned its attention on her." [reader's pick] | **Book 1 30:425** "She transcended. Briefly." [reader's pick]<br>**ruling B-1040** "comes face to face with Bellatrix again" | **ruling B-1038** "collapse becomes a transcendence, like the one in Book 1" | Ahdia injects CR-8 right before, meets Bellatrix again, and is pulled back (B-1040). What happens between the two isn't set; Joe says it can't be the same thing again (B-1037). The first-draft shots still have Ahdia go down in the aisle (shot 9 of the second try, move 7) and in bed afterward (move 8), and neither is changed yet. |
+| 710-P220 Ahdia injects herself with CR-8 before she transcends, and it pulls her back to Earth | "We need to seed something here." (B-1040)<br>"instead of self-sacrifice, she actually injects herself and saves herself" (B-1040) | **Book 1 29:141** "The autoinjector stood against her with his thumb still on the plunger" |  | **ruling B-1040** "pulled back to Earth because the CR-8 takes a minute" | SETUP STILL NEEDED: Joe says it needs seeding, and no scene is named. That CR-8 exists, that Ryu made it, and that Ahdia carries one aren't in any draft shot. The name is a play on the word create. |
 
 ### Pays off in a later book (64)
 
@@ -291,5 +292,5 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - The scene of Ahdia as a child obsessed with time travel, and Tess brutalizing Webb: later scenes with nothing tied to Book 2 yet.
 - Ahdia stopping time to turn Ruth around at moves 25 and 26: Joe called it a direction and not the specifics.
 - Kain's followers standing in front of him by choice at the end (B-0621, B-0622): Joe dropped it (B-0663).
-- CR-8, and Kain's orders about Ahdia: ideas with no ruling.
+- Kain's orders about Ahdia: an idea with no ruling. (CR-8 is ruled now, B-1040, and is above.)
 

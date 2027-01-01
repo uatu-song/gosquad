@@ -1456,9 +1456,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Shown: Book 2 hall afterward 5 (The shooter, no face shown)
 
 **T5.2010.101~2010.109** Ahdia transcends at Geneva's shooting, as at the end of Book 1, and doesn't collapse (920-P265; somewhere between)
-- Placed by: after the second shot is the codex's placing; what more happens with Bellatrix is open
-- Rulings: B-1037, B-1038
-- Part of it, off the page: Ahdia Bacchus
+- Placed by: Ahdia injects CR-8 right before, comes face to face with Bellatrix, and is pulled back; after the second shot is the codex's placing
+- Rulings: B-1037, B-1038, B-1040
+- Part of it, off the page: Ahdia Bacchus, Bellatrix
 
 **T5.2010.110** The stampede; Ben calls a sniper; the rig is empty (920-P48; before/after only; Book 2 first draft, not ratified)
 - Placed by: A 1 to 4

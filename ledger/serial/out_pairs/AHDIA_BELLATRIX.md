@@ -27,8 +27,9 @@ On record between the two themselves: 3 lines from Book 1's pages, 7 from Joe's 
 - [Book 4] B-0028 (filed before the split: Book 4 or 5): Ahdia is stranded in The Between as Bellatrix comes through a rift. Joe: "book 4 opens with Ahdia prime standing over Ahdia... by the end of book 4, she's been stranded in the between, where Bellatrix emerges from a dimensional rift caused by a TRIOMF funded mini-sun--right?"
 - [Book 4] MC-0040 (series): Bellatrix emerges from a rift while Ahdia is stranded in The Between. Joe: "she's been stranded in the between, where Bellatrix emerges from a dimensional rift caused by a TRIOMF funded mini-sun"
 - [Book 2] B-1037 (changed in part by B-1038): When Ahdia transcends again at Geneva's shooting, Bellatrix can appear briefly, and something more has to happen than last time. What, isn't set. Joe: "One plot hole that needs covering. Ahdia burning out in book 1 and book 2 need to match. She doesn't collapse, she transcends. This is an opportunity for Bellatrix to make another brief experience but it can't just be th..."
-- [Book 2] B-1038: Ahdia's transcendence in Book 2 is ruled. What more happens with Bellatrix is open. Joe answered "Yes, in Book 2" to wording put to him.
+- [Book 2] B-1038 (changed in part by B-1040): Ahdia's transcendence in Book 2 is ruled. What more happens with Bellatrix is open. Joe answered "Yes, in Book 2" to wording put to him.
 - [Book 3] B-1039: Ahdia burning out is exactly what Bellatrix has been plotting and pushing for the whole trilogy. Joe: "Ahdia burning out is EXACTLY what Bellatrix has been plotting/pushing for the whole trilogy."
+- [Book 2] B-1040: She comes face to face with Bellatrix again when she transcends, and the CR-8 pulls her back to Earth. Joe: "We need to seed something here. I meant to add this somewhere, but it's a play on book 1. She has another auto injector but it's not CR-7. It's Ryu's improvement on it, CR-8 (a play on the word create). And instead of se..."
 
 ## The old 19-chapter Book 2 draft, since set aside
 

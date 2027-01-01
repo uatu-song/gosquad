@@ -19,8 +19,9 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 195-8.3.r00.900.011 | B-1036 | Ruled | The Bellatrix payphone scene at move 8, villains is thrown out. Recorded from the coordinator's report of Joe's card tap at 12:45 PM in the project chat; this thread did not see the card. | The girl who answers the dead payphone (scene thrown out by Joe), The mother of the girl who answers the dead payphone (scene thrown out by Joe), The dead payphone near city hall (scene thrown out by Joe) |
 | 195-8.3.r00.900.012 | B-1039 | Ruled | Ahdia burning out is exactly what Bellatrix has been plotting and pushing for through the whole trilogy. | Ahdia Bacchus, Ahdia outside her body, in the hallway of doors, Ahdia burning out is what Bellatrix has been pushing for the whole trilogy |
 
-## Filed elsewhere and naming Book 3 (1, not counted here)
+## Filed elsewhere and naming Book 3 (2, not counted here)
 
 - B-1037: Ahdia burning out in Book 1 and Book 2 need to match: she doesn't collapse, she transcends. It is an opportunity for Bellatrix to appear briefly again, but it can't be the same thing again; something more has to happen this time. What that is, is not set. Said in the Book 3 treatment thread.
+- B-1040: A play on Book 1: Ahdia has another auto injector, not CR-7 but Ryu's improvement on it, CR-8 (a play on the word create). Instead of self-sacrifice she injects herself and saves herself, right before she transcends. She goes through the process again and comes face to face with Bellatrix again, but is inexplicably pulled back to Earth because the CR-8 takes a minute. It needs seeding. Said in the Book 3 treatment thread about the burnout scene; the coordinator places it at Geneva's shooting in Book 2.
 
 41 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

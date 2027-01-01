@@ -29,7 +29,7 @@ Beats and rulings, not finished pages.
 | 710-P7.2.b00.610.015 | move 19 6 | Used |  |  |
 | 710-P7.2.b00.610.016 | move 19 9a | Used | since that night |  |
 
-## Rulings (34)
+## Rulings (35)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -53,20 +53,21 @@ Beats and rulings, not finished pages.
 | 710-P7.2.r00.900.018 | B-0369, changed in part by B-0370, part of it a maybe | Ruled | As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there). | Ruth Carter, The Go Squad, The parkour school (the Academy), Director Harriet Bourn, Geneva Windrow, The people of Caledonia crying over Geneva's death, The news broadcast playing in Firas's office |
 | 710-P7.2.r00.900.019 | B-0370 | Ruled | The news broadcast about Windrow's death that Ruth hears from the Academy office is Bourn's doing, to get her attention. | Director Harriet Bourn, Ruth Carter, The parkour school (the Academy), Geneva Windrow |
 | 710-P7.2.r00.900.020 | B-1037, changed in part by B-1038 | Ruled | Ahdia burning out in Book 1 and Book 2 need to match: she doesn't collapse, she transcends. It is an opportunity for Bellatrix to appear briefly again, but it can't be the same thing again; something more has to happen this time. What that is, is not set. Said in the Book 3 treatment thread. | Ahdia Bacchus, Bellatrix, Event: Ahdia transcends at Geneva's shooting, as at the end of Book 1, and doesn't collapse, Ahdia outside her body, in the hallway of doors, Ahdia's sidelining |
-| 710-P7.2.r00.900.021 | B-1038 | Ruled | In Book 2, at Geneva's shooting, Ahdia's collapse becomes a transcendence, like the one in Book 1. What more happens with Bellatrix this time is still open. | Ahdia Bacchus, Bellatrix, Geneva Windrow, Event: Ahdia transcends at Geneva's shooting, as at the end of Book 1, and doesn't collapse, Ahdia outside her body, in the hallway of doors, Ahdia's sidelining |
-| 710-P7.2.r00.900.022 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Ahdia Bacchus, Geneva Windrow |
-| 710-P7.2.r00.900.023 | TM-0003, series | Ruled | Geneva's assassination was not Bellatrix's plan. | Bellatrix, Geneva Windrow |
-| 710-P7.2.r00.900.024 | K-0500 | Ruled | READER: learns. Revealed in the assassination scene. | Ahdia teleports in from the MCC |
-| 710-P7.2.r00.900.025 | T-0604 | Ruled | She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, The MCC |
-| 710-P7.2.r00.900.026 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, Tess Whitford, FAERIS |
-| 710-P7.2.r00.900.027 | T-0606 | Ruled | The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, Ahdia Bacchus |
-| 710-P7.2.r00.900.028 | T-0608 | Ruled | Fixed: it happens, early in Book 2. |  |
-| 710-P7.2.r00.900.029 | T-0609 | Ruled | Earlier Ahdias stopped it and got utopias that failed. In this timeline it is not stopped. Where the reader learns this is not ruled. |  |
-| 710-P7.2.r00.900.030 | T-0654, series | Ruled | In our timeline the death stands because Diana chooses to let it. | Diana (Ahdia Prime) |
-| 710-P7.2.r00.900.031 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Bellatrix, Geneva Windrow |
-| 710-P7.2.r00.900.032 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Dr. Jericho, CADENS, FAERIS, The shooter, no face shown |
-| 710-P7.2.r00.900.033 | T-0695, series | Ruled | Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant. | Ahdia Bacchus, The Hyper Seed |
-| 710-P7.2.r00.900.034 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva Windrow, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
+| 710-P7.2.r00.900.021 | B-1038, changed in part by B-1040 | Ruled | In Book 2, at Geneva's shooting, Ahdia's collapse becomes a transcendence, like the one in Book 1. What more happens with Bellatrix this time is still open. | Ahdia Bacchus, Bellatrix, Geneva Windrow, Event: Ahdia transcends at Geneva's shooting, as at the end of Book 1, and doesn't collapse, Ahdia outside her body, in the hallway of doors, Ahdia's sidelining |
+| 710-P7.2.r00.900.022 | B-1040 | Ruled | A play on Book 1: Ahdia has another auto injector, not CR-7 but Ryu's improvement on it, CR-8 (a play on the word create). Instead of self-sacrifice she injects herself and saves herself, right before she transcends. She goes through the process again and comes face to face with Bellatrix again, but is inexplicably pulled back to Earth because the CR-8 takes a minute. It needs seeding. Said in the Book 3 treatment thread about the burnout scene; the coordinator places it at Geneva's shooting in Book 2. | Ahdia Bacchus, CR-7, Dr. Ryu Matsuda, Bellatrix, Geneva Windrow, CR-8, Ryu's improvement on CR-7, Event: Ahdia transcends at Geneva's shooting, as at the end of Book 1, and doesn't collapse, Ahdia injects herself with CR-8 before she transcends, and it pulls her back to Earth, Ahdia outside her body, in the hallway of doors, Ahdia transcends at Geneva's shooting, as in Book 1, and doesn't collapse |
+| 710-P7.2.r00.900.023 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Ahdia Bacchus, Geneva Windrow |
+| 710-P7.2.r00.900.024 | TM-0003, series | Ruled | Geneva's assassination was not Bellatrix's plan. | Bellatrix, Geneva Windrow |
+| 710-P7.2.r00.900.025 | K-0500 | Ruled | READER: learns. Revealed in the assassination scene. | Ahdia teleports in from the MCC |
+| 710-P7.2.r00.900.026 | T-0604 | Ruled | She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, The MCC |
+| 710-P7.2.r00.900.027 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, Tess Whitford, FAERIS |
+| 710-P7.2.r00.900.028 | T-0606 | Ruled | The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, Ahdia Bacchus |
+| 710-P7.2.r00.900.029 | T-0608 | Ruled | Fixed: it happens, early in Book 2. |  |
+| 710-P7.2.r00.900.030 | T-0609 | Ruled | Earlier Ahdias stopped it and got utopias that failed. In this timeline it is not stopped. Where the reader learns this is not ruled. |  |
+| 710-P7.2.r00.900.031 | T-0654, series | Ruled | In our timeline the death stands because Diana chooses to let it. | Diana (Ahdia Prime) |
+| 710-P7.2.r00.900.032 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Bellatrix, Geneva Windrow |
+| 710-P7.2.r00.900.033 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Dr. Jericho, CADENS, FAERIS, The shooter, no face shown |
+| 710-P7.2.r00.900.034 | T-0695, series | Ruled | Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant. | Ahdia Bacchus, The Hyper Seed |
+| 710-P7.2.r00.900.035 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva Windrow, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 
 ## First draft, only holding a place, counted apart (5)
 

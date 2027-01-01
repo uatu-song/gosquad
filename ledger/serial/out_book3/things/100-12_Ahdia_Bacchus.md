@@ -82,7 +82,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-12.3.r00.900.074 | Y-0076 | Ruled | Book 3 covers the same period as Book 2, from Ahdia's side |  |
 | 100-12.3.r00.900.075 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Diana (Ahdia Prime), Event: End of Book 3: on the penthouse roof, at night in the rain, Ahdia tries to time travel and Diana knocks her down, stands over her and says the line |
 
-## Filed elsewhere and naming Book 3 (9, not counted here)
+## Filed elsewhere and naming Book 3 (10, not counted here)
 
 - B-0131: Ahdia's withdrawal after Geneva's death is a red herring. Book 3 shows she was more motivated than ever after it, on a global political cleansing crusade.
 - B-0168: Eidolon is not removed in Book 2; his presence lingers. He is only neutralized by Ahdia's dictator show airing on all screens during the climax of Book 3.
@@ -90,6 +90,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 - B-0217: Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating.
 - B-0339: The most important thing to foster up to the Book 4 cliffhanger where Ahdia is lost is a will-they-won't-they dynamic between Ahdia and Ryu. (Reading: 'that plotline' and 'that point' are the losing of Ahdia that ends the first half of Book 4, so this covers Books 2, 3 and the first half of Book 4.)
 - B-1037: Ahdia burning out in Book 1 and Book 2 need to match: she doesn't collapse, she transcends. It is an opportunity for Bellatrix to appear briefly again, but it can't be the same thing again; something more has to happen this time. What that is, is not set. Said in the Book 3 treatment thread.
+- B-1040: A play on Book 1: Ahdia has another auto injector, not CR-7 but Ryu's improvement on it, CR-8 (a play on the word create). Instead of self-sacrifice she injects herself and saves herself, right before she transcends. She goes through the process again and comes face to face with Bellatrix again, but is inexplicably pulled back to Earth because the CR-8 takes a minute. It needs seeding. Said in the Book 3 treatment thread about the burnout scene; the coordinator places it at Geneva's shooting in Book 2.
 - MC-0018: The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.
 - MC-0019: How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.
 - OG-0019: Book 3: Ruth tells the team Ahdia's secret.

@@ -389,6 +389,7 @@
 230	23	sling		Victor's sling
 230	P1	cr7inj		The CR-7 auto injector Ruth takes
 230	P2	ryudose		The one dose Ryu carries for Ahdia (half rewritten; number retired)
+230	P3	cr8		CR-8, Ryu's improvement on CR-7
 240	1	truck1	ITM-U-S-ARMY-TRUCK	The Army truck
 240	2	truck2	ITM-KIDNAPPERS-TRUCK	The truck at the museum
 240	3	squadcar		The squad car
@@ -1524,6 +1525,7 @@
 710	P217	policekneel		The police on their knees, and nobody's told them to
 710	P218	kainpicture		Kain's picture for the country: the police on their knees and the crowd with the guns, cut a minute before they're put down
 710	P219	transcend2		Ahdia transcends at Geneva's shooting, as in Book 1, and doesn't collapse
+710	P220	cr8saves		Ahdia injects herself with CR-8 before she transcends, and it pulls her back to Earth
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

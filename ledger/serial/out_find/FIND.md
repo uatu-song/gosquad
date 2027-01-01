@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2429 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2431 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -75,6 +75,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ahdia fixes things for people without being seen |  | 710-5 | book1/things/710-5_Ahdia_fixes_things_for_people_without_being_seen.md |
 | Ahdia hides how bad she is | brave face, hiding deep pain | 720-P3 | book2/things/720-P3_Ahdia_hides_how_bad_she_is.md |
 | Ahdia in the alley |  | 750-58 | book1/things/750-58_Ahdia_in_the_alley.md |
+| Ahdia injects herself with CR-8 before she transcends, and it pulls her back to Earth | Ahdia saves herself, auto injector, autoinjector | 710-P220 | book2/things/710-P220_Ahdia_injects_herself_with_CR_8_before_she_transce.md |
 | Ahdia is alive |  | 720-11 | book1/things/720-11_Ahdia_is_alive.md |
 | Ahdia is believed dead |  | 710-19 | book1/things/710-19_Ahdia_is_believed_dead.md |
 | Ahdia is not where the squad thinks she is |  | 720-P22 | book2/things/720-P22_Ahdia_is_not_where_the_squad_thinks_she_is.md |
@@ -346,6 +347,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | CR-7 only works if Ahdia stops using the power |  | 710-63 | book1/things/710-63_CR_7_only_works_if_Ahdia_stops_using_the_power.md |
 | CR-7 Temporal Variant |  | 230-19 | book1/things/230-19_CR_7_Temporal_Variant.md |
 | CR-7 tested on Firas |  | 710-9 | book1/things/710-9_CR_7_tested_on_Firas.md |
+| CR-8, Ryu's improvement on CR-7 | CR-8, CR8, second auto injector, new injector, improved CR-7, create | 230-P3 | book2/things/230-P3_CR_8_Ryu_s_improvement_on_CR_7.md; book3/things/230-P3_CR_8_Ryu_s_improvement_on_CR_7.md |
 | Crate and Barrel ("Crate and Shallow Burial") |  | 740-53 | book1/things/740-53_Crate_and_Barrel_Crate_and_Shallow_Burial.md |
 | Crawl |  | 630-19 | book1/things/630-19_Crawl.md |
 | Crime movies |  | 740-22 | book1/things/740-22_Crime_movies.md |

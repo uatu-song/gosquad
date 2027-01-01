@@ -2,7 +2,7 @@
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
 - Rulings coded: 344 in force, filed under Book 3. 7 replaced.
-- Filed elsewhere and naming Book 3: 28, listed below and not counted.
+- Filed elsewhere and naming Book 3: 29, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
 - Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -16,7 +16,7 @@
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 35 | 6 | 9 |
 | 100-3 | Carl Tucker | 1 |  |  |
-| 100-12 | Ahdia Bacchus | 75 | 9 | 49 |
+| 100-12 | Ahdia Bacchus | 75 | 10 | 49 |
 | 100-16 | Ben Bukowski | 29 | 1 |  |
 | 100-19 | Tess Whitford | 95 | 2 | 6 |
 | 100-20 | Victor Hernandez | 21 | 3 | 1 |
@@ -26,14 +26,14 @@
 | 100-32 | Chief John Whitford | 23 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 17 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
-| 100-66 | Dr. Ryu Matsuda | 16 | 1 | 8 |
+| 100-66 | Dr. Ryu Matsuda | 16 | 2 | 8 |
 | 100-73 | Reed, Kain's aide | 3 |  |  |
 | 100-76 | The Secretary of Defense | 22 |  | 1 |
 | 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 2 |  |  |
 | 100-P1 | Korede Owolowo | 23 | 4 | 6 |
 | 100-P2 | Leta Owolowo | 44 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 6 |  | 1 |
-| 100-P6 | Geneva Windrow | 3 | 1 | 25 |
+| 100-P6 | Geneva Windrow | 3 | 2 | 25 |
 | 100-P8 | Officer Webb | 23 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 19 |  | 19 |
 | 100-P45 | The girl who answers the dead payphone (scene thrown out by Joe) | 1 |  |  |
@@ -75,7 +75,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 12 | 1 | 41 |
+| 195-8 | Bellatrix | 12 | 2 | 41 |
 | 195-P4 | Eidolon | 49 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
@@ -101,7 +101,8 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 230-4 | CR-7 | 1 |  | 2 |
+| 230-4 | CR-7 | 1 | 1 | 2 |
+| 230-P3 | CR-8, Ryu's improvement on CR-7 |  | 1 |  |
 
 ## 240 Tech: vehicles
 
@@ -850,6 +851,7 @@
 - B-0876: Asked whether 'the liquid thing' is what Victor's vapor plan did to Eidolon in Book 2: yes, that's the liquid thing. So the Book 2 plan that worked on the vapor turns it to liquid, and the Secretary uses the same method in Book 3 to extract and bottle Eidolon (B-0875).
 - B-0979 (filed as Book 3, for the whole series): Series arc, stated during Book 3: Eidolon becomes more and more articulate over several books, until he speaks with the eloquence of extradimensional awareness and wisdom. (Joe wrote 'they' here; B-0511-era ruling has Eidolon as he.)
 - B-1037: Ahdia burning out in Book 1 and Book 2 need to match: she doesn't collapse, she transcends. It is an opportunity for Bellatrix to appear briefly again, but it can't be the same thing again; something more has to happen this time. What that is, is not set. Said in the Book 3 treatment thread.
+- B-1040: A play on Book 1: Ahdia has another auto injector, not CR-7 but Ryu's improvement on it, CR-8 (a play on the word create). Instead of self-sacrifice she injects herself and saves herself, right before she transcends. She goes through the process again and comes face to face with Bellatrix again, but is inexplicably pulled back to Earth because the CR-8 takes a minute. It needs seeding. Said in the Book 3 treatment thread about the burnout scene; the coordinator places it at Geneva's shooting in Book 2.
 - MC-0018: The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.
 - MC-0019: How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.
 - OG-0019: Book 3: Ruth tells the team Ahdia's secret.
