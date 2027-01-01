@@ -418,3 +418,6 @@ Asked "How long after the last confrontation is election day?" Joe (Jan 1, 10:53
 Learn: don't ask Joe for dates; give the order and a loose distance and move on.
 
 Told move 24, squad is either the last thing before the confrontation or its first beat. Joe (Jan 1, 11:20 AM, B-1004): "I mean, it's all part of the final confrontation, just the start of it"
+
+Asked whether Tess takes Kain's ring at move 24, squad. Joe (Jan 1, 11:21 AM, B-1005): "I don't think so. I think it has to be something else of Kain's. Even his attention or something to distract him."
+Learn: a capture on the board doesn't have to be an object changing hands; it can be a man's attention.

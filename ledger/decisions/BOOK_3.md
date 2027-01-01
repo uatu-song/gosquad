@@ -2339,3 +2339,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Asked whether they are still in the final confrontation at move 24, squad: it's all part of the final confrontation, just the start of it. So moves 24 to 28 are one confrontation, at the march, and move 24, squad opens it.
 
 **Filed:** book-level; amends B-0993
+
+## 2027-01-01: move 24, squad: what Tess takes (B-1005)
+
+**Joe, verbatim:** "I don't think so. I think it has to be something else of Kain's. Even his attention or something to distract him."
+
+**Ruled:** Not the ring. At move 24, squad Tess takes something else of Kain's; it can even be his attention, or something to distract him. Kain keeps the ring.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-KAIN; replaces B-0988
