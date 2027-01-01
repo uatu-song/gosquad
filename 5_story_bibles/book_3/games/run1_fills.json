@@ -4826,5 +4826,185 @@
    "When Korede goes live."
   ],
   "later": []
+ },
+ "47": {
+  "fixed": "The small piece that moved this morning takes another step, and this time it takes something: what Kain gets in front of people with. Nobody's guarding it. It's the best move there is.",
+  "beat": [
+   [
+    "The MCC, with the lights off and the masks off. They've planned for Eidolon. What they've got will slow him down, and it won't stop him.",
+    "Joe: \"In the MCC, dark, intimate.\" \"basic protections, nothing that's impervious\"",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "Nobody's taken Leah's seat. Victor's on the floor with his back against it. Ahdia turns her phone's ringer all the way up, shows him, and puts it on the seat.",
+    "\"If she wakes up, ring me,\" at move 19.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "Tess can't do up her own gloves. She holds a hand out to Ben, and he does the strap. Then she gives him the other one. \"Somebody tell me if I look good,\" says Victor.",
+    "The stewards' own. He said it to Leah at move 16.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "Ruth goes round them in the dark, a hand on each shoulder, counting. The last thing she puts her hand on is the back of Leah's seat. \"Six,\" she says.",
+    "Ruth's steward's.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "Ben: \"They told everybody out there to go home, and nobody did. They know who's waiting at that courthouse, and they're walking at it in sneakers. We can't cover all of them. I've counted it every way there is. The night of the hall, I counted who stayed behind, and I kept walking. I'm not walking past anybody tonight. You see somebody go down, you get them up, and then you get the next one. If it's you on the ground, put your hand up, and I'll have it. On your feet. No better place than here.\"",
+    "Joe: \"A captain America style motivational speech? From Ben?\" The words are Ben's steward's.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "\"No better time than now.\" He holds his arm out to Tess. He puts his mask on, and goes and holds the door.",
+    "The squad's own call, from Book 1.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "The courthouse, that evening. Thousands of Kain's people, from all over the country. \"They're coming up that road right now. You came all this way. Go and meet them.\"",
+    "Joe: \"He's inviting his supporters from across the country. Inciting a riot. Jan. 6 style.\"",
+    [
+     "Kain",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Ahdia's in front of the camera, masked. She wasn't there a second ago. \"Well, look at this. They sent one.\" He goes on and on, trying to get her to do something, and she just stares.",
+    "Joe: \"Doesn't say anything, let's him go on and on trying to egg her on. Ahdia just stares.\"",
+    [
+     "Kain",
+     "Ahdia",
+     "Tess",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Behind him, Gloom Girl's hanging upside down from the ledge, with her arms folded. He smooths his hair down for the nearest camera, and she lets him finish.",
+    "Nerve a little high.",
+    [
+     "Tess",
+     "Ahdia",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "\"I've got all night, sweetheart. I've got the whole country right behind me, and you've got a mask and a\". She hooks his hair off with two fingers, every camera on him. They both blink out of sight.",
+    "Joe: \"Love this\" \"They both blink out of sight.\" Skill very high.",
+    [
+     "Kain",
+     "Ahdia",
+     "Tess",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Both his hands go to his head. Somebody in his own crowd laughs, and then it isn't only one. The front rows have already gone down the road.",
+    "Charisma a little high. Timing a little low.",
+    [
+     "Kain",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "He shouts for the cameras to be turned off, and they are. All over the country the picture goes.",
+    "A pick.",
+    [
+     "Kain",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "A roof. Tess is holding Ahdia up, and her nose is bleeding under the mask. The five of them jump.",
+    "What it costs is Ahdia's.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "All five come over the roofs in formation, by wingsuit, in CADENS battle suits. They crop-dust the crowd with smoke till it's a ring. They land together in the clear middle of it, hero pose, ready to go.",
+    "Joe's.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor",
+     "Kain",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Some of his people are laughing at him, and the rest can't see their hands. The cameras are off. He's got the ring.",
+    "Kain loses morale and health.",
+    [
+     "Kain"
+    ]
+   ]
+  ],
+  "rests_on": "\"So what?\" \"Look what they do.\" \"His hair is perfect.\" \"If she wakes up, ring me.\" \"Half of them stayed.\" The squad's call.",
+  "rests_why": "Book 1, and moves 12 to 23.",
+  "honors_to": "He's been laughed at, and he's had the cameras turned off, and he's got the ring on.",
+  "honors_to_why": "The board: their last rook moves next, for the first time.",
+  "present": [
+   "Kain's guards",
+   "Kain's followers",
+   "cameras"
+  ],
+  "rulings": [
+   "\"I mean, it's all part of the final confrontation, just the start of it\"",
+   "\"I think it has to be something else of Kain's. Even his attention or something to distract him.\"",
+   "\"He's inviting his supporters from across the country. Inciting a riot. Jan. 6 style.\"",
+   "\"Love this\"",
+   "\"CADENS battle suits. They arrive in formation by wingsuit.\"",
+   "\"Not on the roof. In the MCC, dark, intimate.\"",
+   "Ahdia silent in front of the camera, Tess behind him, and both blinking out; the smoke ring, and the hero pose in the middle, after that. Joe took the whole half: \"yes\""
+  ],
+  "open": [
+   "Whether the battle suits are the \"basic protections\"."
+  ],
+  "later": [
+   "What using her powers twice in a day costs Ahdia.",
+   "Why everybody in the MCC was counting Leah."
+  ]
  }
 }
