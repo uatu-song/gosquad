@@ -426,3 +426,6 @@ Joe (Jan 1, 11:23 AM, B-1006): "The fear and pain that Eidolon blankets the city
 
 Joe (Jan 1, 11:23 AM, B-1007): "The team game planned for this, but could only manage basic protections, nothing that's impervious. Lots of moving parts here we need to keep track of."
 Learn: keep one page of every moving part of the ending, in his words, with what's unset marked.
+
+On the stewards' line 1 for move 24, squad ("They're coming here. Let's be here." He wants the march to do something ugly first). Joe (Jan 1, 11:25 AM, B-1008): "He's inviting his supporters from across the country. Inciting a riot. Jan. 6 style."
+Learn: Kain doesn't wait for the other side to look bad; he brings his own mob and sets it off.

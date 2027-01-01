@@ -2363,3 +2363,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** The team game planned for Eidolon's blanket, but could only manage basic protections, nothing that's impervious. The confrontation has many moving parts that need to be kept track of.
 
 **Filed:** book-level; amends B-1006
+
+## 2027-01-01: move 24, squad: what Kain is doing on the steps (B-1008)
+
+**Joe, verbatim:** "He's inviting his supporters from across the country. Inciting a riot. Jan. 6 style."
+
+**Ruled:** At the start of the final confrontation Kain is inviting his supporters from across the country and inciting a riot, January 6 style. This replaces the stewards' line where he waits for the march to do something ugly first.
+
+**Filed:** ARCS:CHR-KAIN; amends B-1004
