@@ -204,3 +204,6 @@ Learn: Joe took it whole. Ruth's yes answers her no; Ahdia pays for it; the stre
 
 ## Move 18, villains (Joe, Dec 31 2026, 11:06 PM)
 Asked where and when Webb kills Leta and Leah sacrifices herself for Tess: "Ask Bellatrix"
+Bellatrix's steward answered: "The church hall with no front wall. The last hour before light. I said the marchers would be broken if the room was broken. They came back and stood in it. The one who makes them calm is there, and those who love her go where she is. There is no door left to close. He is hungry, and they are all in one place. I do not understand why they came back."
+Asked "Do you take it?", Joe (11:08 PM, B-0921): "Yes"
+Learn: Joe took the place and hour. What happens there was already his: Webb kills Leta, then Leah sacrifices herself for Tess.
