@@ -224,3 +224,5 @@ Learn: not set. A "maybe not". It depends on Leah's state that night; her stewar
 Joe (11:34 PM, B-0926): "I think it works as her out of costume. But is anyone there as Go Squad?"
 Joe (11:35 PM), on move 18, squad ending at the Academy: "I think a bench at the Academy is slop; the academy happens to be near by?"
 Learn: the Academy as where they end up reads to Joe as convenient. Told him it is not near (most of an hour on foot) and was Ruth's steward's pick. What replaces it is not set.
+Joe (11:36 PM): "no that's fine if it took them time and effort. That then makes sense. But why the break in the story flow? Why not just keep it one long affair?"
+Learn: the Academy stands. Joe's question is about the squad getting home and resting before the shooting happens somewhere else: he sees a break where it could run as one long affair.
