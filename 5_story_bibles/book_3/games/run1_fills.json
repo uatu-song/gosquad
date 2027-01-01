@@ -3739,5 +3739,116 @@
   ],
   "open": [],
   "later": []
+ },
+ "37": {
+  "fixed": "The piece Ahdia, Ruth, Tess and Ben share hasn't moved all book. It goes the whole length of the board and takes a piece nobody but Jericho holds. It's the best move, and a good one. A taking move.",
+  "beat": [
+   [
+    "First light. Korede's been with Leta all night, with her phone. She'd told everybody to let her know when they got in, and it keeps lighting up. \"Home safe.\" Leah's at CADENS. Ruth got the bullet out, and she isn't waking up, and Victor won't leave her. Ryu does up Ahdia's shoes, because her hands won't.",
+    "Skill a little low.",
+    [
+     "Korede",
+     "Ryu",
+     "Ahdia",
+     "Leah",
+     "Victor"
+    ]
+   ],
+   [
+    "Tess comes up the street with her hair wet, and they all see her come. \"Where were you?\" \"Not here. I should've been.\" Korede shifts over, so that she's the one next to Leta.",
+    "Joe, on Tess's steward's answer: \"provisionally, yes.\" They have to see her come too late, so nobody puts her in that room.",
+    [
+     "Tess",
+     "Korede"
+    ]
+   ],
+   [
+    "The examiner's people take Leta across town, to the courthouse square. Korede and Tess walk behind her. People come out on their steps to see, and go back in for their shoes. Ben's been standing at the bottom of the street since two, where Korede could see somebody was there.",
+    "Joe, on Tess's steward's answer: \"provisionally, yes.\"",
+    [
+     "Korede",
+     "Tess",
+     "Ben",
+     "Ruth"
+    ]
+   ],
+   [
+    "Ahdia's falling behind. \"Go back,\" says Ben, and offers his arm. He's the one who counted, and kept walking. She pulls away. Two women she's never met take an arm each, and don't ask who she is, and walk her back up to the front.",
+    "Luck very high. Regard for Ben low. Cost high.",
+    [
+     "Ahdia",
+     "Ben"
+    ]
+   ],
+   [
+    "\"I told them to switch it off,\" says Tess. \"I was sure.\" \"So was I,\" says Ruth. \"I took us down that hill.\" \"It was my thumb,\" says Ahdia, and puts the remote in Ruth's hand.",
+    "Joe, on Tess's steward's answer: \"provisionally, yes.\" Regard and trust for Ruth high, and rising.",
+    [
+     "Tess",
+     "Ruth",
+     "Ahdia"
+    ]
+   ],
+   [
+    "Across the road from the hospital where they took the forty, the private's standing dead still, breathing out, and looking at the doors.",
+    "He goes where people hurt.",
+    [
+     "Eidolon"
+    ]
+   ],
+   [
+    "A side door shuts behind Leta, and there's nowhere left to walk to. \"She knew about you,\" says Ruth. \"She said, 'I want her to tell me.' I was right next to you on the bank, and I didn't say it.\" \"Say it again,\" says Tess. She gets hold of Ruth's sleeve.",
+    "Joe: \"I want her to tell me,\" Leta tells Leah and Ruth.",
+    [
+     "Ruth",
+     "Tess"
+    ]
+   ],
+   [
+    "There's still a van parked in the gap in the fence. Korede tries the door, and it slides. He took the screws out of it himself. They all go through after him. Ahdia gets as far as the bottom step, and sits down. Her legs have finished.",
+    "Move 10. Ahdia loses four of her health.",
+    [
+     "Korede",
+     "Ahdia",
+     "Ruth",
+     "Ben"
+    ]
+   ],
+   [
+    "\"I'm Korede Owolowo. Leta Owolowo's my sister. I was standing behind her. Her hands were empty. She was saying Isaiah Bennett's name, and he shot her before she finished. It was on his vest. Webb. You let him off in there.\" \"What about the ones in the masks?\" \"It went dark. I heard two. I saw one. I'm telling you about Webb.\"",
+    "The board: what's taken is a policeman's word, which nobody's ever touched.",
+    [
+     "Korede"
+    ]
+   ],
+   [
+    "\"Her name's Leta Owolowo. I'm Tess. She's my girlfriend.\" Then, \"Isaiah Bennett.\" Leta didn't get to finish. They say it back, all the way to the other side of the square.",
+    "Joe, on Tess's steward's answer: \"provisionally, yes.\"",
+    [
+     "Tess",
+     "Korede"
+    ]
+   ]
+  ],
+  "rests_on": "Webb let off. The van in the fence. The wet shower, and \"I want her to tell me.\" \"How did he get loose?\" \"Say his—\"",
+  "rests_why": "Book 2; moves 9, 10, 16 and 18.",
+  "honors_to": "Webb's been named, and he's still in uniform. Somebody has to answer for him.",
+  "honors_to_why": "The board: the piece stops next to another one just like it, and the other side's king has to move.",
+  "present": [
+   "The old man with the folding chair",
+   "Two women on the walk",
+   "Hundreds of people"
+  ],
+  "rulings": [
+   "\"provisionally, yes\"",
+   "\"I want her to tell me,\" Leta tells Leah and Ruth.",
+   "\"only korede\""
+  ],
+  "open": [
+   "Where Leah is.",
+   "Ruth has the remote now.",
+   "Ben still hasn't told anybody about Isaiah."
+  ],
+  "later": []
  }
 }
