@@ -1321,3 +1321,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Tess is on the phone with Ben, who is on his own computer getting tech support from her; she teases him on his poor cybersecurity
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-BEN
+
+## 2026-12-31: move 11, squad: Ben on the call (B-0884)
+
+**Joe, verbatim:** "He can take that teasing while he explains what he was trying to do and what he's found out in his search"
+
+**Ruled:** Ben takes the teasing while he explains what he was trying to do and what he has found out in his search
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-TESS

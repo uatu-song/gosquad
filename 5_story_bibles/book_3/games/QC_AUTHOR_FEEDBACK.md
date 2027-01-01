@@ -95,3 +95,7 @@ Learn: the setting is Tess at her computer at home. The Whitford line is Joe's o
 ## Move 11, squad, the scene (Joe, Dec 31 2026, 8:08 PM)
 "She's on the phone with Ben, who's on his own computer getting tech support from her. She teases him on his poor cybersecurity."
 Learn: the danger sits under an ordinary, funny phone call. Joe gives the human activity; write that, not the threat.
+
+## Move 11, squad, Ben on the call (Joe, Dec 31 2026, 8:09 PM)
+"He can take that teasing while he explains what he was trying to do and what he's found out in his search"
+Learn: the reader learns Ben's findings through the call, in dialogue, under the teasing. What he has found so far is not set beyond Joe's earlier words on Kain and Bennett.
