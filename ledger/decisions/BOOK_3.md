@@ -1953,3 +1953,27 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Eidolon standing outside the hospital is out. Instead he is recalled by Kain: he inexplicably stops attacking everyone and flies (he is a machine with that capability) to TRIOMF. This was part of Kain's plan: get the Secretary of Defense to do the expensive revival of Eidolon for him. When he is recalled is not given.
 
 **Filed:** ARCS:CHR-EIDOLON
+
+## 2027-01-01: moves 19 villains to 22 villains, and the recall: taken (B-0964)
+
+**Joe, verbatim:** "Yes to all pending"
+
+**Ruled:** Yes to all pending: Eidolon's recall placed at the hall just after Leah goes down (he goes straight up and flies to TRIOMF); move 19, villains; moves 20, 21 and 22, both halves, as written (halves 38 to 44), including the changed beats in 36 and 37.
+
+**Filed:** book-level; amends B-0963
+
+## 2027-01-01: move 23, squad: how its setting is reached (B-0965)
+
+**Joe, verbatim:** "Kain chooses next"
+
+**Ruled:** Kain's steward picks what Kain does next, and that sets where Tess's move 23 happens. Joe confirmed that reading with "Yes" (8:49 AM).
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-TESS
+
+## 2027-01-01: move 23, squad: setting (B-0966)
+
+**Joe, verbatim:** "No, just make it so reed first alerts kain that Webb woke"
+
+**Ruled:** Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-WEBB, ARCS:CHR-TESS
