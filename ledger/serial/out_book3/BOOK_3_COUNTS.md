@@ -102,7 +102,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 230-4 | CR-7 | 2 | 2 | 2 |
+| 230-4 | CR-7 | 1 | 2 | 2 |
 | 230-P3 | CR-8, Ryu's improvement on CR-7 | 4 | 1 |  |
 
 ## 240 Tech: vehicles
@@ -284,7 +284,7 @@
 | 710-P15 | The election | 3 |  |  |
 | 710-P19 | Ahdia and Ryu's crush | 1 |  |  |
 | 710-P20 | Kain's run for president | 7 |  |  |
-| 710-P25 | Ahdia's CR-7 treatment with Ryu | 8 | 1 |  |
+| 710-P25 | Ahdia's CR-7 treatment with Ryu | 7 | 1 |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
 | 710-P35 | Ahdia iterations | 2 |  | 8 |
 | 710-P46 | Ahdia and time travel | 4 |  |  |
