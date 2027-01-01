@@ -51,9 +51,9 @@ On record between the two themselves: 6 lines from Book 1's pages, 4 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 14, squad, sentence 4: Harding Kain confronts her: "You're the girl who should be dead." "You were barefoot."
-- (not ratified) RUN move 14, squad, sentence 4: Ahdia Bacchus "I get that a lot." "Thought that wasn't you."
-- (not ratified) RUN move 14, squad, sentence 4: Ahdia Bacchus answers him back
+- RUN move 14, squad, sentence 4: Harding Kain confronts her: "You're the girl who should be dead." "You were barefoot."
+- RUN move 14, squad, sentence 4: Ahdia Bacchus "I get that a lot." "Thought that wasn't you."
+- RUN move 14, squad, sentence 4: Ahdia Bacchus answers him back
 - RUN move 24, squad, sentence 8: Ahdia Bacchus in front of the camera, masked; she just stares and says nothing
 - RUN move 24, squad, sentence 8: Harding Kain "Well, look at this. They sent one." Goes on and on, trying to get her to do something
 - RUN move 24, squad, sentence 10: Harding Kain "I've got the whole country right behind me, and you've got a mask and a"

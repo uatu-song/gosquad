@@ -64,24 +64,24 @@ On record between the two themselves: 8 lines from Book 1's pages, 5 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 1, villains, sentence 1: Chief John Whitford keeps the board off Kain's money and has not told Kain
-- (not ratified) RUN move 11, villains, sentence 2: Chief John Whitford reports it like any other call: a forced roof door, one casing, no broken glass, no bullet
-- (not ratified) RUN move 11, villains, sentence 2: Harding Kain "Was she hurt, John?"
-- (not ratified) RUN move 11, villains, sentence 3: Chief John Whitford says his man was off that corner for the hour, and stops short of accusing him
-- (not ratified) RUN move 11, villains, sentence 3: Harding Kain "An hour," and waits for him to go on
-- (not ratified) RUN move 11, villains, sentence 4: Chief John Whitford brings his coat and steps in behind him
-- (not ratified) RUN move 11, villains, sentence 5: Harding Kain asks the glass what's in his hand
-- (not ratified) RUN move 11, villains, sentence 5: Chief John Whitford "Nothing, sir."
-- (not ratified) RUN move 11, villains, sentence 6: Chief John Whitford "Whatever's next, my people are right behind you."
-- (not ratified) RUN move 11, villains, sentence 6: Chief John Whitford stands behind him, with the casing still shut in his fist
-- (not ratified) RUN move 11, villains, sentence 6: Harding Kain knows he can shoot at the man's daughter and keep the man
-- (not ratified) RUN move 12, villains, sentence 1: Chief John Whitford walks him in past a shut door
-- (not ratified) RUN move 12, villains, sentence 2: Harding Kain "You've put me in a cell, John."
-- (not ratified) RUN move 12, villains, sentence 2: Harding Kain "She does my hair, John." Doesn't believe it, and doesn't correct him
-- (not ratified) RUN move 12, villains, sentence 2: Harding Kain lets him go on being wrong
-- (not ratified) RUN move 12, villains, sentence 4: Chief John Whitford locks him in, clips the only key to his belt and sits down against the door
-- (not ratified) RUN move 12, villains, sentence 4: Chief John Whitford afraid to be in the room with the man who had his daughter shot at, and guards him
-- (not ratified) RUN move 13, villains, sentence 1: Chief John Whitford lets him out of the cell in the morning
+- RUN move 1, villains, sentence 1: Chief John Whitford keeps the board off Kain's money and has not told Kain
+- RUN move 11, villains, sentence 2: Chief John Whitford reports it like any other call: a forced roof door, one casing, no broken glass, no bullet
+- RUN move 11, villains, sentence 2: Harding Kain "Was she hurt, John?"
+- RUN move 11, villains, sentence 3: Chief John Whitford says his man was off that corner for the hour, and stops short of accusing him
+- RUN move 11, villains, sentence 3: Harding Kain "An hour," and waits for him to go on
+- RUN move 11, villains, sentence 4: Chief John Whitford brings his coat and steps in behind him
+- RUN move 11, villains, sentence 5: Harding Kain asks the glass what's in his hand
+- RUN move 11, villains, sentence 5: Chief John Whitford "Nothing, sir."
+- RUN move 11, villains, sentence 6: Chief John Whitford "Whatever's next, my people are right behind you."
+- RUN move 11, villains, sentence 6: Chief John Whitford stands behind him, with the casing still shut in his fist
+- RUN move 11, villains, sentence 6: Harding Kain knows he can shoot at the man's daughter and keep the man
+- RUN move 12, villains, sentence 1: Chief John Whitford walks him in past a shut door
+- RUN move 12, villains, sentence 2: Harding Kain "You've put me in a cell, John."
+- RUN move 12, villains, sentence 2: Harding Kain "She does my hair, John." Doesn't believe it, and doesn't correct him
+- RUN move 12, villains, sentence 2: Harding Kain lets him go on being wrong
+- RUN move 12, villains, sentence 4: Chief John Whitford locks him in, clips the only key to his belt and sits down against the door
+- RUN move 12, villains, sentence 4: Chief John Whitford afraid to be in the room with the man who had his daughter shot at, and guards him
+- RUN move 13, villains, sentence 1: Chief John Whitford lets him out of the cell in the morning
 - RUN move 16, villains, sentence 3: Chief John Whitford "Yes, sir," and goes after the masks
 - RUN move 18, villains, sentence 1: Harding Kain "I'm sending my own."
 - RUN move 18, villains, sentence 1: Chief John Whitford "No, sir. Mine."

@@ -125,16 +125,16 @@ On record between the two themselves: 35 lines from Book 1's pages, 15 from Joe'
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 2, squad, sentence 2: Ahdia Bacchus gives him up as the one who knew; nobody is surprised
-- (not ratified) RUN move 2, squad, sentence 2: Ahdia Bacchus gives him up to the team
-- (not ratified) RUN move 2, squad, sentence 4: Dr. Ryu Matsuda smuggled her the spare FAERIS
-- (not ratified) RUN move 2, squad, sentence 4: Dr. Ryu Matsuda smuggled her the spare FAERIS; it does little to excuse it
-- (not ratified) RUN move 7, squad, sentence 5: Dr. Ryu Matsuda flustered at being asked if he's the boyfriend; stung that she went out without telling him
-- (not ratified) RUN move 8, squad, sentence 2: Ahdia Bacchus turns up and gives him Korede's note word for word
-- (not ratified) RUN move 8, squad, sentence 2: Ahdia Bacchus "So this one's just for me." She takes hold of the knot
-- (not ratified) RUN move 8, squad, sentence 2: Ahdia Bacchus flirts with him over the tie
-- (not ratified) RUN move 8, squad, sentence 2: Dr. Ryu Matsuda "I could also call when it isn't—" and doesn't finish
-- (not ratified) RUN move 8, squad, sentence 2: Dr. Ryu Matsuda starts to ask if he can call for no reason
+- RUN move 2, squad, sentence 2: Ahdia Bacchus gives him up as the one who knew; nobody is surprised
+- RUN move 2, squad, sentence 2: Ahdia Bacchus gives him up to the team
+- RUN move 2, squad, sentence 4: Dr. Ryu Matsuda smuggled her the spare FAERIS
+- RUN move 2, squad, sentence 4: Dr. Ryu Matsuda smuggled her the spare FAERIS; it does little to excuse it
+- RUN move 7, squad, sentence 5: Dr. Ryu Matsuda flustered at being asked if he's the boyfriend; stung that she went out without telling him
+- RUN move 8, squad, sentence 2: Ahdia Bacchus turns up and gives him Korede's note word for word
+- RUN move 8, squad, sentence 2: Ahdia Bacchus "So this one's just for me." She takes hold of the knot
+- RUN move 8, squad, sentence 2: Ahdia Bacchus flirts with him over the tie
+- RUN move 8, squad, sentence 2: Dr. Ryu Matsuda "I could also call when it isn't—" and doesn't finish
+- RUN move 8, squad, sentence 2: Dr. Ryu Matsuda starts to ask if he can call for no reason
 - RUN move 18, squad, sentence 4: Dr. Ryu Matsuda gets her head before it hits the road
 - RUN move 18, squad, sentence 4: Ahdia Bacchus "Is it still north?"
 - RUN move 18, squad, sentence 4: Dr. Ryu Matsuda "It's not north. It's you."

@@ -245,11 +245,11 @@ On record between the two themselves: 85 lines from Book 1's pages, 11 from Joe'
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 2, squad, sentence 1: Ruth Carter makes her tell the rest
-- (not ratified) RUN move 2, squad, sentence 8: Ruth Carter holds the months of "Fine" against her
-- (not ratified) RUN move 5, squad, sentence 3: Ruth Carter told her what Leta did at the march
-- (not ratified) RUN move 8, squad, sentence 9: Ruth Carter "Okay," the way she says it to patients who've quit smoking; takes Ahdia's drink
-- (not ratified) RUN move 8, squad, sentence 9: Ruth Carter still doesn't believe her, and is easy with her anyway
+- RUN move 2, squad, sentence 1: Ruth Carter makes her tell the rest
+- RUN move 2, squad, sentence 8: Ruth Carter holds the months of "Fine" against her
+- RUN move 5, squad, sentence 3: Ruth Carter told her what Leta did at the march
+- RUN move 8, squad, sentence 9: Ruth Carter "Okay," the way she says it to patients who've quit smoking; takes Ahdia's drink
+- RUN move 8, squad, sentence 9: Ruth Carter still doesn't believe her, and is easy with her anyway
 - RUN move 17, squad, sentence 1: Ahdia Bacchus her hand is up; she waits for Ruth's word
 - RUN move 17, squad, sentence 1: Ruth Carter "No. Climb."
 - RUN move 17, squad, sentence 1: Ruth Carter would rather have her than what she can do

@@ -105,8 +105,8 @@ On record between the two themselves: 4 lines from Book 1's pages, 5 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 8, squad, sentence 4: Ben Bukowski goes over the rail one-handed, scoops up the compass and walks him in on the traffic side
-- (not ratified) RUN move 8, squad, sentence 4: Ben Bukowski takes the side the cars are on
+- RUN move 8, squad, sentence 4: Ben Bukowski goes over the rail one-handed, scoops up the compass and walks him in on the traffic side
+- RUN move 8, squad, sentence 4: Ben Bukowski takes the side the cars are on
 - RUN move 17, squad, sentence 4: Ben Bukowski takes him on his back
 - RUN move 18, squad, sentence 6: Victor Hernandez sends him on after Tess and follows along the wall
 

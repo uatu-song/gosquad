@@ -34,13 +34,13 @@ On record between the two themselves: 2 lines from Book 1's pages, 11 from Joe's
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 10, villains, sentence 2: Harding Kain sore that her gift broke
-- (not ratified) RUN move 13, villains, sentence 1: Bellatrix calls: "You lost a vessel. You are still here." Says the one who calms the crowd is no use. "Do not stop at one."
-- (not ratified) RUN move 13, villains, sentence 1: Bellatrix gives him orders, and calls him a vessel
-- (not ratified) RUN move 13, villains, sentence 1: Harding Kain "One's plenty."
-- (not ratified) RUN move 13, villains, sentence 1: Harding Kain pushes back that one is plenty
-- (not ratified) RUN move 14, villains, sentence 1: Bellatrix gives him the door to CADENS
-- (not ratified) RUN move 14, villains, sentence 1: Harding Kain goes on her word and doesn't ask how she knows
+- RUN move 10, villains, sentence 2: Harding Kain sore that her gift broke
+- RUN move 13, villains, sentence 1: Bellatrix calls: "You lost a vessel. You are still here." Says the one who calms the crowd is no use. "Do not stop at one."
+- RUN move 13, villains, sentence 1: Bellatrix gives him orders, and calls him a vessel
+- RUN move 13, villains, sentence 1: Harding Kain "One's plenty."
+- RUN move 13, villains, sentence 1: Harding Kain pushes back that one is plenty
+- RUN move 14, villains, sentence 1: Bellatrix gives him the door to CADENS
+- RUN move 14, villains, sentence 1: Harding Kain goes on her word and doesn't ask how she knows
 
 ## The old 19-chapter Book 2 draft, since set aside
 

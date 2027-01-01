@@ -145,13 +145,13 @@ On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe'
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 2, squad, sentence 7: Leah Turner tells him to sit down, he can't stand up straight
-- (not ratified) RUN move 2, squad, sentence 7: Leah Turner tells him to sit down
-- (not ratified) RUN move 2, squad, sentence 7: Victor Hernandez makes a joke nobody laughs at, and sits
-- (not ratified) RUN move 2, squad, sentence 7: Victor Hernandez sits because she is the one asking
-- (not ratified) RUN move 3, squad, sentence 1: Leah Turner comes from the penthouse with him, then helps out in another part of the building
-- (not ratified) RUN move 4, squad, sentence 2: Victor Hernandez jokes: out of the frying pan, into the emissions violation
-- (not ratified) RUN move 6, squad, sentence 5: Leah Turner he would come if she called, and that's a comfort; she doesn't call
+- RUN move 2, squad, sentence 7: Leah Turner tells him to sit down, he can't stand up straight
+- RUN move 2, squad, sentence 7: Leah Turner tells him to sit down
+- RUN move 2, squad, sentence 7: Victor Hernandez makes a joke nobody laughs at, and sits
+- RUN move 2, squad, sentence 7: Victor Hernandez sits because she is the one asking
+- RUN move 3, squad, sentence 1: Leah Turner comes from the penthouse with him, then helps out in another part of the building
+- RUN move 4, squad, sentence 2: Victor Hernandez jokes: out of the frying pan, into the emissions violation
+- RUN move 6, squad, sentence 5: Leah Turner he would come if she called, and that's a comfort; she doesn't call
 - RUN move 16, squad, sentence 1: Victor Hernandez carries her across the roof to the command center
 - RUN move 16, squad, sentence 1: Victor Hernandez "Be my eyes? Please."
 - RUN move 16, squad, sentence 1: Leah Turner "Fine. But I'm going to be so annoying."

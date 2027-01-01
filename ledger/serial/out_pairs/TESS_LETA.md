@@ -62,33 +62,33 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 1, squad, sentence 1: Tess Whitford shares the apartment; they were both at the protest
-- (not ratified) RUN move 1, squad, sentence 1: Leta Owolowo out working the night Tess sits alone
-- (not ratified) RUN move 1, squad, sentence 3: Tess Whitford wonders what she saw when Tess unmasked near her
-- (not ratified) RUN move 5, squad, sentence 4: Tess Whitford afraid she knows about the lie
-- (not ratified) RUN move 9, squad, sentence 7: Leta Owolowo "Has anybody seen Tess?"
-- (not ratified) RUN move 9, squad, sentence 7: Leta Owolowo thinks Tess is avoiding her
-- (not ratified) RUN move 11, squad, sentence 8: Tess Whitford sees Leta coming, turns the shower on while she finds her shoes, and leaves
-- (not ratified) RUN move 11, squad, sentence 8: Tess Whitford gets out before she comes in
-- (not ratified) RUN move 11, squad, sentence 8: Leta Owolowo comes home to a wet shower and nobody there
-- (not ratified) RUN move 13, squad, sentence 2: Leta Owolowo "Do I need ID?"
-- (not ratified) RUN move 13, squad, sentence 2: Tess Whitford "Everybody needs ID." Reads it too long: "It says you live at my place."
-- (not ratified) RUN move 13, squad, sentence 3: Tess Whitford "I've been hiding from you."
-- (not ratified) RUN move 13, squad, sentence 3: Tess Whitford says it bare and stays where she is
-- (not ratified) RUN move 13, squad, sentence 4: Leta Owolowo "Is there something you want to tell me?" (Joe's line, B-0954)
-- (not ratified) RUN move 13, squad, sentence 4: Tess Whitford "I... I'm... sorry I haven't been home." (Joe's line, B-0954)
-- (not ratified) RUN move 13, squad, sentence 4: Leta Owolowo asks once, and lets her off
-- (not ratified) RUN move 13, squad, sentence 4: Tess Whitford "Yeah. I'm coming home."
-- (not ratified) RUN move 13, squad, sentence 5: Leta Owolowo holds her face and kisses her
-- (not ratified) RUN move 13, squad, sentence 5: Leta Owolowo kisses her and makes up
-- (not ratified) RUN move 13, squad, sentence 5: Tess Whitford they kiss and make up
-- (not ratified) RUN move 13, squad, sentence 6: Leta Owolowo "She said you missed me." "Come on." Takes her hand
-- (not ratified) RUN move 13, squad, sentence 7: Leta Owolowo "You've been looking at him. I thought it was just me, still." Kisses the top of her head
-- (not ratified) RUN move 13, squad, sentence 7: Leta Owolowo kisses her for caring about Isaiah
-- (not ratified) RUN move 14, squad, sentence 2: Tess Whitford angry with her for a second over Korede being in there, and ashamed of it
-- (not ratified) RUN move 14, squad, sentence 3: Tess Whitford moves everybody back and turns Leta away from the phones without anyone noticing
-- (not ratified) RUN move 14, squad, sentence 6: Tess Whitford sits down in the bricks next to her and doesn't go anywhere
-- (not ratified) RUN move 14, squad, sentence 6: Tess Whitford stays
+- RUN move 1, squad, sentence 1: Tess Whitford shares the apartment; they were both at the protest
+- RUN move 1, squad, sentence 1: Leta Owolowo out working the night Tess sits alone
+- RUN move 1, squad, sentence 3: Tess Whitford wonders what she saw when Tess unmasked near her
+- RUN move 5, squad, sentence 4: Tess Whitford afraid she knows about the lie
+- RUN move 9, squad, sentence 7: Leta Owolowo "Has anybody seen Tess?"
+- RUN move 9, squad, sentence 7: Leta Owolowo thinks Tess is avoiding her
+- RUN move 11, squad, sentence 8: Tess Whitford sees Leta coming, turns the shower on while she finds her shoes, and leaves
+- RUN move 11, squad, sentence 8: Tess Whitford gets out before she comes in
+- RUN move 11, squad, sentence 8: Leta Owolowo comes home to a wet shower and nobody there
+- RUN move 13, squad, sentence 2: Leta Owolowo "Do I need ID?"
+- RUN move 13, squad, sentence 2: Tess Whitford "Everybody needs ID." Reads it too long: "It says you live at my place."
+- RUN move 13, squad, sentence 3: Tess Whitford "I've been hiding from you."
+- RUN move 13, squad, sentence 3: Tess Whitford says it bare and stays where she is
+- RUN move 13, squad, sentence 4: Leta Owolowo "Is there something you want to tell me?" (Joe's line, B-0954)
+- RUN move 13, squad, sentence 4: Tess Whitford "I... I'm... sorry I haven't been home." (Joe's line, B-0954)
+- RUN move 13, squad, sentence 4: Leta Owolowo asks once, and lets her off
+- RUN move 13, squad, sentence 4: Tess Whitford "Yeah. I'm coming home."
+- RUN move 13, squad, sentence 5: Leta Owolowo holds her face and kisses her
+- RUN move 13, squad, sentence 5: Leta Owolowo kisses her and makes up
+- RUN move 13, squad, sentence 5: Tess Whitford they kiss and make up
+- RUN move 13, squad, sentence 6: Leta Owolowo "She said you missed me." "Come on." Takes her hand
+- RUN move 13, squad, sentence 7: Leta Owolowo "You've been looking at him. I thought it was just me, still." Kisses the top of her head
+- RUN move 13, squad, sentence 7: Leta Owolowo kisses her for caring about Isaiah
+- RUN move 14, squad, sentence 2: Tess Whitford angry with her for a second over Korede being in there, and ashamed of it
+- RUN move 14, squad, sentence 3: Tess Whitford moves everybody back and turns Leta away from the phones without anyone noticing
+- RUN move 14, squad, sentence 6: Tess Whitford sits down in the bricks next to her and doesn't go anywhere
+- RUN move 14, squad, sentence 6: Tess Whitford stays
 - RUN move 15, villains, sentence 4: Tess Whitford sees who's coming up the hill and lets go of her
 - RUN move 15, villains, sentence 4: Leta Owolowo feels her let go
 - RUN move 16, villains, sentence 4: Tess Whitford "She's still up there."

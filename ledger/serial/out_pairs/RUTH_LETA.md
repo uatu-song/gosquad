@@ -20,11 +20,11 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 9, squad, sentence 2: Leta Owolowo "And if he wasn't an engineer?"
-- (not ratified) RUN move 9, squad, sentence 2: Ruth Carter "Then he's still dead." A beat late
-- (not ratified) RUN move 9, squad, sentence 5: Ruth Carter says neither yes nor no, because the others aren't hers to give
-- (not ratified) RUN move 9, squad, sentence 7: Leta Owolowo "I want her to tell me." To Leah and Ruth (Joe's line, B-0955)
-- (not ratified) RUN move 9, squad, sentence 8: Ruth Carter racks again and holds out her hand for the white
-- (not ratified) RUN move 9, squad, sentence 8: Leta Owolowo keeps hold of the white; nobody has promised her anything
+- RUN move 9, squad, sentence 2: Leta Owolowo "And if he wasn't an engineer?"
+- RUN move 9, squad, sentence 2: Ruth Carter "Then he's still dead." A beat late
+- RUN move 9, squad, sentence 5: Ruth Carter says neither yes nor no, because the others aren't hers to give
+- RUN move 9, squad, sentence 7: Leta Owolowo "I want her to tell me." To Leah and Ruth (Joe's line, B-0955)
+- RUN move 9, squad, sentence 8: Ruth Carter racks again and holds out her hand for the white
+- RUN move 9, squad, sentence 8: Leta Owolowo keeps hold of the white; nobody has promised her anything
 - RUN move 17, squad, sentence 6: Ruth Carter keeps it because she asked her to
 

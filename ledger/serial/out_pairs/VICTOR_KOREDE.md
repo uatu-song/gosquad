@@ -40,29 +40,29 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 3, squad, sentence 1: Korede Owolowo waits for him to talk
-- (not ratified) RUN move 3, squad, sentence 2: Victor Hernandez gives him rice sacks to carry and walks beside him, without asking what's wrong
-- (not ratified) RUN move 3, squad, sentence 2: Victor Hernandez tells him he wasn't at the vigil; he was there, masked, being beaten
-- (not ratified) RUN move 3, squad, sentence 2: Victor Hernandez lies to him about the vigil
-- (not ratified) RUN move 3, squad, sentence 3: Korede Owolowo tells him he cried until he couldn't stand and has wanted out since the first march
-- (not ratified) RUN move 3, squad, sentence 3: Victor Hernandez tells him no, he isn't a fake
-- (not ratified) RUN move 3, squad, sentence 4: Victor Hernandez teaches him how to move someone who is stuck
-- (not ratified) RUN move 3, squad, sentence 4: Korede Owolowo teaches him that the wall is where the police want you
-- (not ratified) RUN move 3, squad, sentence 4: Korede Owolowo asks what you do if the person isn't stuck but won't leave; Victor has no answer
-- (not ratified) RUN move 3, squad, sentence 4: Victor Hernandez starts mentoring him
-- (not ratified) RUN move 3, squad, sentence 5: Korede Owolowo says he's glad Victor wasn't there, and forgives him for missing it
-- (not ratified) RUN move 3, squad, sentence 5: Korede Owolowo trusts him because of the lie
-- (not ratified) RUN move 3, squad, sentence 5: Victor Hernandez says "Okay" to the rice
-- (not ratified) RUN move 3, squad, sentence 6: Korede Owolowo leaves and says he'll be back for the rest
-- (not ratified) RUN move 10, squad, sentence 1: Victor Hernandez comes to the penthouse looking for Leah and finds Korede
-- (not ratified) RUN move 10, squad, sentence 1: Korede Owolowo tells him the fence came up short and they had to park a van
-- (not ratified) RUN move 10, squad, sentence 2: Korede Owolowo half expects him to have somewhere else to be
-- (not ratified) RUN move 10, squad, sentence 2: Victor Hernandez "I'm all yours." Takes him out for the night, as himself and not as Sable
-- (not ratified) RUN move 10, squad, sentence 2: Victor Hernandez wants to make up for the lie with a good night
-- (not ratified) RUN move 10, squad, sentence 7: Korede Owolowo vouches for him to the old man: "He missed the vigil. He's here now."
-- (not ratified) RUN move 10, squad, sentence 7: Victor Hernandez says "Yeah" and lets the lie stand
-- (not ratified) RUN move 10, squad, sentence 7: Victor Hernandez the kid has vouched for the lie he came to pay off
-- (not ratified) RUN move 10, squad, sentence 7: Korede Owolowo laughing, and proud to have him there
+- RUN move 3, squad, sentence 1: Korede Owolowo waits for him to talk
+- RUN move 3, squad, sentence 2: Victor Hernandez gives him rice sacks to carry and walks beside him, without asking what's wrong
+- RUN move 3, squad, sentence 2: Victor Hernandez tells him he wasn't at the vigil; he was there, masked, being beaten
+- RUN move 3, squad, sentence 2: Victor Hernandez lies to him about the vigil
+- RUN move 3, squad, sentence 3: Korede Owolowo tells him he cried until he couldn't stand and has wanted out since the first march
+- RUN move 3, squad, sentence 3: Victor Hernandez tells him no, he isn't a fake
+- RUN move 3, squad, sentence 4: Victor Hernandez teaches him how to move someone who is stuck
+- RUN move 3, squad, sentence 4: Korede Owolowo teaches him that the wall is where the police want you
+- RUN move 3, squad, sentence 4: Korede Owolowo asks what you do if the person isn't stuck but won't leave; Victor has no answer
+- RUN move 3, squad, sentence 4: Victor Hernandez starts mentoring him
+- RUN move 3, squad, sentence 5: Korede Owolowo says he's glad Victor wasn't there, and forgives him for missing it
+- RUN move 3, squad, sentence 5: Korede Owolowo trusts him because of the lie
+- RUN move 3, squad, sentence 5: Victor Hernandez says "Okay" to the rice
+- RUN move 3, squad, sentence 6: Korede Owolowo leaves and says he'll be back for the rest
+- RUN move 10, squad, sentence 1: Victor Hernandez comes to the penthouse looking for Leah and finds Korede
+- RUN move 10, squad, sentence 1: Korede Owolowo tells him the fence came up short and they had to park a van
+- RUN move 10, squad, sentence 2: Korede Owolowo half expects him to have somewhere else to be
+- RUN move 10, squad, sentence 2: Victor Hernandez "I'm all yours." Takes him out for the night, as himself and not as Sable
+- RUN move 10, squad, sentence 2: Victor Hernandez wants to make up for the lie with a good night
+- RUN move 10, squad, sentence 7: Korede Owolowo vouches for him to the old man: "He missed the vigil. He's here now."
+- RUN move 10, squad, sentence 7: Victor Hernandez says "Yeah" and lets the lie stand
+- RUN move 10, squad, sentence 7: Victor Hernandez the kid has vouched for the lie he came to pay off
+- RUN move 10, squad, sentence 7: Korede Owolowo laughing, and proud to have him there
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

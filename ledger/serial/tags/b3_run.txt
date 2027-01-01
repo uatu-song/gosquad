@@ -4,7 +4,7 @@
 file ../../5_story_bibles/book_3/games/run1_fills.json
 # cleared MOVE | story time | how it cleared = passed the quality board, Joe has not ratified it.   ratified MOVE | ... = Joe said yes.
 # Then MOVE.SENTENCE key word | what | with   (words as in b3_test.txt)
-cleared 1 | T5.2900.015 | quality board 7.0; Joe still has the raters' notes to answer; same night Book 2 ends, not quite morning
+ratified 1 | T5.2900.015 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: quality board 7.0; same night Book 2 ends, not quite morning
 1.1 tess on | alone at the apartment she shares with Leta
 1.1 leta act | out working as an organizer tonight; not at the apartment
 1.1 tess bond | shares the apartment; they were both at the protest | leta
@@ -23,7 +23,7 @@ cleared 1 | T5.2900.015 | quality board 7.0; Joe still has the raters' notes to 
 1.8 ruth act | texts the team to come to the penthouse now | tess
 1.8 tess act | answers at once and goes | ruth
 1.8 tess bond | answers her at once, where her father got nothing | ruth
-cleared 2 | T5.2900.014 | quality board 7.0; Joe is leaving it as written for now (B-0803) and has not said ratified; sentences 1 and 2 are late the same night Book 2 ends, sentences 3 and 4 early the next morning (T5.2910.005)
+ratified 2 | T5.2900.014 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: quality board 7.0; Joe is leaving it as written for now (B-0803); sentences 1 and 2 are late the same night Book 2 ends, sentences 3 and 4 early the next morning (T5.2910.005)
 2.1 whitford on | at the Montclair Country Club | montclair
 2.1 secdef on | at the Montclair Country Club | montclair
 2.1 whitford act | tells him the plan: a civilian board to hear complaints against his police, able to hear everything and decide nothing | secdef
@@ -41,7 +41,7 @@ cleared 2 | T5.2900.014 | quality board 7.0; Joe is leaving it as written for no
 2.5 whitford feel | believes the board bought him his daughter
 2.5 whitford bond | misreads why she came to the ball | tess
 2.6 tess fact | only came to the ball to spy | whitford
-cleared 3 | T5.2910.010 | quality board 7.5, on Joe's rulings B-0804 to B-0825; Joe said "Moving on" without reading the final text, so not ratified; the morning after Book 2 ends
+ratified 3 | T5.2910.010 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: quality board 7.5, on Joe's rulings B-0804 to B-0825; Joe said "Moving on" without reading the final text; the morning after Book 2 ends
 3.1 penthouse on | the whole team meets here
 3.1 ruth act | tells the team what she found: Ahdia out cold in front of the missing dictators on an island | squad
 3.1 ruth act | makes her tell the rest | ahdia
@@ -96,7 +96,7 @@ cleared 3 | T5.2910.010 | quality board 7.5, on Joe's rulings B-0804 to B-0825; 
 3.12 ruth act | presses him afterward about what's on his mind | ben
 3.12 ben act | shrugs, then gives her the Barrett line | ruth
 3.12 ben bond | tells her what he didn't tell the room | ruth
-cleared 4 | T5.2920.010 | quality board 7.2; stands under B-0803, not ratified; soon after the police board is announced
+ratified 4 | T5.2920.010 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: quality board 7.2; stands under B-0803; soon after the police board is announced
 4.1 secdef act | releases the promised money as an ordinary grant from another department | whitford
 4.2 secdef act | goes around him entirely | kain
 4.2 secdef bond | goes around him entirely | kain
@@ -114,7 +114,7 @@ cleared 4 | T5.2920.010 | quality board 7.2; stands under B-0803, not ratified; 
 4.7 whitford act | clears the floor and tells his command staff it is only paperwork | ccpd
 4.8 whitford feel | thinks the price is fair if Tess says yes | tess
 4.8 whitford bond | would pay the price for her yes | tess
-cleared 5 | T5.2910.020 | cleared by Joe after reading it (B-0827: "Move 3 is cleared"); Joe answered none of the raters' notes and did not say ratified; late the same day as the penthouse meeting
+ratified 5 | T5.2910.020 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: cleared by Joe after reading it (B-0827: "Move 3 is cleared"); Joe answered none of the raters' notes; late the same day as the penthouse meeting
 5.1 korede act | waits for him to talk | victor
 5.1 leah act | comes from the penthouse with him, then helps out in another part of the building | victor
 5.1 leah on | at the community center all along | commcenter
@@ -138,7 +138,7 @@ cleared 5 | T5.2910.020 | cleared by Joe after reading it (B-0827: "Move 3 is cl
 5.5 victor act | says "Okay" to the rice | korede
 5.6 korede act | leaves and says he'll be back for the rest | victor
 5.6 victor body | alone, can't lift a sack; sits down on it holding his side
-cleared 6 | T5.2920.020 | stands under B-0803, not read by Joe and not ratified; an evening and the next morning, once the federal office is in
+ratified 6 | T5.2920.020 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: stands under B-0803, not read by Joe; an evening and the next morning, once the federal office is in
 6.1 secdef act | sits with him and hints that men with something on file get looked after; never mentions the pulled shift | lieutenant
 6.1 lieutenant on | the police lieutenant whose whole shift was pulled off the convention hall hours before Geneva Windrow was shot | shiftswap
 6.1 secdef on | after hours in the new federal office at police headquarters
@@ -152,7 +152,7 @@ cleared 6 | T5.2920.020 | stands under B-0803, not read by Joe and not ratified;
 6.3 ccpd fact | the lieutenant now has a desk behind the federal guards; all anyone sees is a man carrying a box
 6.2 shiftswap fact | the lieutenant whose shift was pulled swears to where the order came from | secdef
 6.3 secdef setup | the sealed statement stays in the office (the fills file: he holds something that would hurt Whitford first) | whitford
-cleared 7 | T5.2910.030 | passed the board; Joe: "it passed, no? Move onto 5" (B-0834), not ratified; the same evening, straight after the talk at the community center
+ratified 7 | T5.2910.030 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board; Joe: "it passed, no? Move onto 5" (B-0834); the same evening, straight after the talk at the community center
 7.1 leah act | tells him she's going to save him from Victor, and offers him a ride | korede
 7.1 korede act | asks her to take him to Leta | leah
 7.1 leah on | at the community center, done and ready to go | commcenter
@@ -176,7 +176,7 @@ cleared 7 | T5.2910.030 | passed the board; Joe: "it passed, no? Move onto 5" (B
 7.7 leahkey on | from Leah to Korede | korede
 7.7 leah bond | welcomes him to the penthouse and gives him her key | korede
 7.4 churchhall on | Leta thanks the marchers there | leta
-cleared 8 | T5.2920.030 | passed the board; Joe: "it passed, no? Move onto 5" (B-0834), not ratified; the march is still fresh
+ratified 8 | T5.2920.030 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board; Joe: "it passed, no? Move onto 5" (B-0834); the march is still fresh
 8.1 secdef act | calls her on the direct line and brings up the frightened crowd at the march; says nobody gave an order | bourn
 8.2 secdef act | implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office; means to hint and as good as announces it | bourn
 8.2 cadens fact | the Secretary as good as announces he may shut it before he leaves office | secdef
@@ -188,7 +188,7 @@ cleared 8 | T5.2920.030 | passed the board; Joe: "it passed, no? Move onto 5" (B
 8.3 mack act | is in the room and hears it all | bourn
 8.4 secdef feel | struck by what fear did to thousands of people with nobody giving an order, and doesn't know yet if anybody could rely on it
 8.4 secdef fact | doesn't know Eidolon exists | eidolon
-cleared 9 | T5.2910.040 | passed the board (B-0834), not ratified; the same night as the TV call, by the players' placing, not Joe's; the exact night isn't stated
+ratified 9 | T5.2910.040 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); the same night as the TV call, by the players' placing, not Joe's; the exact night isn't stated
 9.1 tess on | on the door of the strip club, at night | stripclub
 9.1 ahdia on | turns up at the strip club in a coat and slippers | stripclub
 9.1 ahdia body | her hands shake until she gets them into her pockets
@@ -211,7 +211,7 @@ cleared 9 | T5.2910.040 | passed the board (B-0834), not ratified; the same nigh
 9.6 tess bond | doesn't believe "Fine" either | ahdia
 9.7 tess act | puts her palm over the lens of a customer filming Ahdia's slippers, and asks for ID | ahdia
 9.7 tess bond | covers the lens for her | ahdia
-cleared 10 | T5.2920.035 | third version, for the Secretary after Joe took Eidolon out (B-0866); passed the board, not ratified; after his first call to Bourn, the day isn't stated
+ratified 10 | T5.2920.035 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: third version, for the Secretary after Joe took Eidolon out (B-0866); passed the board; after his first call to Bourn, the day isn't stated
 10.1 bourn act | rings back on the direct line and asks again if he will put it in writing | secdef
 10.1 secdef act | won't, says there's no hurry, and lets his deadline go | bourn
 10.1 secdef bond | backs off the threat to her agency | bourn
@@ -219,7 +219,7 @@ cleared 10 | T5.2920.035 | third version, for the Secretary after Joe took Eidol
 10.2 bourn act | corrects him: the worst was at the vigil, and most went down on the courthouse steps, packed in | secdef
 10.2 courthouse fact | most of the worst-hurt went down on its steps | vigil
 10.3 secdef act | writes down one word: Steps. Doesn't ask how any of them are | courthouse
-cleared 11 | T5.2910.035 | passed the board (B-0834), not ratified; the same evening, after the church hall
+ratified 11 | T5.2910.035 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); the same evening, after the church hall
 11.1 leah on | driving off alone, stopped at a red light behind an idling bus | beetle
 11.1 beetle on | exhaust comes up through the rust hole
 11.1 leah feel | she's back in the arena, waiting for the punch, wrists together on the wheel as if tied | punchcop
@@ -237,7 +237,7 @@ cleared 11 | T5.2910.035 | passed the board (B-0834), not ratified; the same eve
 11.6 diana act | makes the car start first try, within yards of Leah; the page doesn't show it and no other character knows | leah
 11.6 diana bond | helps her in secret | leah
 11.7 leah act | finds the phone still in her shoe and leaves it there | leahphone
-cleared 12 | T5.2920.040 | third version, for the Secretary after Joe took Eidolon out (B-0866); passed the board, not ratified; a night while the candles are still on the courthouse steps
+ratified 12 | T5.2920.040 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: third version, for the Secretary after Joe took Eidolon out (B-0866); passed the board; a night while the candles are still on the courthouse steps
 12.1 secdef on | after hours at an empty desk in his office at police headquarters | ccpd
 12.1 lieutenant on | the only one still at his desk | secdef
 12.1 secdef act | tells his aide to let Bourn's calls on the direct line ring | secdefaide
@@ -247,7 +247,7 @@ cleared 12 | T5.2920.040 | third version, for the Secretary after Joe took Eidol
 12.2 secdef act | watches the people minding candles on the courthouse steps and counts them twice | courthouse
 12.2 isaiahphoto on | on the courthouse steps with the candles | isaiah
 12.3 secdef know | the fear stopped all over the city at once; he doesn't know why | eidolon
-cleared 13 | T5.2910.040 | passed the board (B-0834), not ratified; the same night as the strip club scene, by the players' placing, not Joe's
+ratified 13 | T5.2910.040 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); the same night as the strip club scene, by the players' placing, not Joe's
 13.1 korede on | takes the bus to the penthouse; nobody's home | penthouse
 13.1 dogguard on | with a rifle, minding somebody's dog outside a shop | triomf
 13.1 leta on | at a meeting that night
@@ -274,7 +274,7 @@ cleared 13 | T5.2910.040 | passed the board (B-0834), not ratified; the same nig
 13.8 korede act | puts every screw back and leaves her a note; it doesn't say he fixed anything | ahdia
 13.8 tienote on | "Somebody called. You'll know who. Tie was straight." | ahdia
 13.8 korede setup | seeds his joining the squad (Joe: "not this book, longer down the line") | squad
-cleared 14 | T5.2920.045 | passed the board (B-0834), not ratified; a few mornings after the march
+ratified 14 | T5.2920.045 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); a few mornings after the march
 14.1 webb on | at the dry cleaner's for his uniform, there since before his leave | drycleaner
 14.1 triomf on | rifles on the corner outside | drycleaner
 14.2 drycustomers act | one steps aside and finds something to read on the wall | webb
@@ -285,7 +285,7 @@ cleared 14 | T5.2920.045 | passed the board (B-0834), not ratified; a few mornin
 14.4 webb act | pins his nameplate on at her mirror; the reader gets it backwards: WEBB
 14.4 nameplate on | read backwards in the mirror | webb
 14.5 webb act | holds the door for the next customer, who waits until he's gone | drycustomers
-cleared 15 | T5.2910.050 | passed the board (B-0834), not ratified; an evening after the TV call, the exact day isn't stated
+ratified 15 | T5.2910.050 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); an evening after the TV call, the exact day isn't stated
 15.1 ryu on | on a street near city hall, at the spot where the truck stopped | cityhall
 15.1 ryucompass use | laid on the asphalt; says north, every time | ryu
 15.2 ahdia act | turns up and gives him Korede's note word for word | ryu
@@ -318,7 +318,7 @@ cleared 15 | T5.2910.050 | passed the board (B-0834), not ratified; an evening a
 15.9 diana fact | she is the cause they talk around: not named, and she does nothing (B-0843); nobody there knows
 15.5 ruth act | is the last to turn up: "Four. I came out here to be by myself." | squad
 15.10 ruth act | "Let's go." Nobody has an answer | squad
-cleared 16 | T5.2910.051 | third version, for Bellatrix after Joe took Eidolon out (B-0866); passed the board, not ratified; minutes after the squad walk off from the truck spot
+cleared 16 | T5.2910.051 | third version, for Bellatrix after Joe took Eidolon out (B-0866); passed the board, not ratified; minutes after the squad walk off from the truck spot. NOT covered by "yes to everything" (B-1030): the payphone scene is being asked about separately
 16.1 milkgirl act | answers a dead payphone that rings outside a corner shop | deadpayphone
 16.1 deadpayphone on | near city hall; its cord is cut | cityhall
 16.1 bellatrix on | the voice on the line; came to see Ahdia, who has just left; the page doesn't say whose voice it is | ahdia
@@ -326,7 +326,7 @@ cleared 16 | T5.2910.051 | third version, for Bellatrix after Joe took Eidolon o
 16.2 milkgirl act | says she's across the road, letting her do it by herself | milkmother
 16.3 bellatrix act | "She should stand farther away." | milkgirl
 16.4 milkmother act | sees the cord is cut, takes the girl's hand and doesn't let go | milkgirl
-cleared 17 | T5.2910.060 | passed the board (B-0834), not ratified; the night before the courthouse steps are closed, the exact day isn't stated. One line changed since: Joe's "I want her to tell me," to Leah and Ruth (B-0955); that it's said here is the players' pick
+ratified 17 | T5.2910.060 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); the night before the courthouse steps are closed, the exact day isn't stated. One line changed since: Joe's "I want her to tell me," to Leah and Ruth (B-0955); that it's said here is the players' pick
 17.1 leta act | asks them out to an old pool hall | squad
 17.1 poolhall on | half empty, with coin tables | leta
 17.1 leta act | passes him the bridge so he won't stretch his ribs | victor
@@ -364,7 +364,7 @@ cleared 17 | T5.2910.060 | passed the board (B-0834), not ratified; the night be
 17.7 tess fact | is avoiding her (B-0848) | leta
 17.8 ruth act | racks again and holds out her hand for the white | leta
 17.8 leta act | keeps hold of the white; nobody has promised her anything | ruth
-cleared 18 | T5.2920.060 | passed the board (B-0834), not ratified; the night after the pool hall
+ratified 18 | T5.2920.060 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); the night after the pool hall
 18.1 secdef on | at the Montclair clubhouse | montclair
 18.1 whitford on | at the Montclair clubhouse | montclair
 18.1 secdef act | gets him to close the courthouse square, for safety, and lets him think it was his own idea | whitford
@@ -389,7 +389,7 @@ cleared 18 | T5.2920.060 | passed the board (B-0834), not ratified; the night af
 18.6 leta fact | blames Whitford; doesn't know it was the Secretary | secdef
 18.7 secdef know | is sent a count: most went home, some walked the whole way; expects to need another fence
 18.7 secdef feel | wants to know whose it was, whatever was in this city before | eidolon
-cleared 19 | T5.2920.065 | quality board 7.7; passed (B-0834), not ratified; an evening after the courthouse steps are closed, the exact day isn't stated
+ratified 19 | T5.2920.065 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: quality board 7.7; passed (B-0834); an evening after the courthouse steps are closed, the exact day isn't stated
 19.1 victor act | comes to the penthouse looking for Leah and finds Korede | korede
 19.1 victor on | at the penthouse | penthouse
 19.1 korede on | eating over the sink at the penthouse | penthouse
@@ -415,7 +415,7 @@ cleared 19 | T5.2920.065 | quality board 7.7; passed (B-0834), not ratified; an 
 19.8 leahkey on | left in the open penthouse door | korede
 19.8 korede fact | says he locked the door; he hadn't | penthouse
 19.8 penthouse setup | its door stood open all evening, lights on, nothing touched; who opened it is undecided | korede
-cleared 20 | T5.2920.070 | quality board 8.0; passed (B-0834), not ratified; a few nights after the fence, late
+ratified 20 | T5.2920.070 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: quality board 8.0; passed (B-0834); a few nights after the fence, late
 20.1 secdef on | in the burned lab under the TRIOMF building | clonelab
 20.1 kain on | in the burned lab; he makes the Secretary ask twice | clonelab
 20.1 secdef know | has worked out whom to ask: every week the city got worse, Kain did better | kain
@@ -451,7 +451,7 @@ cleared 20 | T5.2920.070 | quality board 8.0; passed (B-0834), not ratified; a f
 20.8 secdef act | asks him if he could march on a foot that felt like that; no, Reed says | reed
 20.8 reed body | no mark on his hand, and it's still burning
 20.8 secdef bond | asks about the pain as a use for it | reed
-cleared 21 | T5.2920.080 | shown to Joe, who has not ratified it; revised once after Joe first saw it. What Joe ruled: the call, the tech support and teasing, Tess blocking Kain, Ben's link between Kain and Bennett, the sniper bullet that vanishes (B-0880 to B-0884). The rest is the players' picks; late, a few nights after the fence comes open
+ratified 21 | T5.2920.080 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe; revised once after Joe first saw it. What Joe ruled: the call, the tech support and teasing, Tess blocking Kain, Ben's link between Kain and Bennett, the sniper bullet that vanishes (B-0880 to B-0884). The rest is the players' picks; late, a few nights after the fence comes open
 21.1 tess on | at her window on her night off, on the phone | laptoptess
 21.1 ben act | rings her for help because his computer has been slow all week | tess
 21.1 ruth act | told him to ring Tess before he touches anything | ben
@@ -488,7 +488,7 @@ cleared 21 | T5.2920.080 | shown to Joe, who has not ratified it; revised once a
 21.8 tess bond | gets out before she comes in | leta
 21.8 leta act | comes home to a wet shower and nobody there | tess
 21.8 ben act | asks if that is water | tess
-cleared 22 | T5.2920.085 | shown to Joe, who has not ratified it; the details are all the players' picks, resting on Joe's "Kain putting a hit on Tess is also antagonizing whitford" (B-0882); night, a few days after the shot
+ratified 22 | T5.2920.085 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe; the details are all the players' picks, resting on Joe's "Kain putting a hit on Tess is also antagonizing whitford" (B-0882); night, a few days after the shot
 22.1 whitford on | in Kain's office with one minute of his time | kainoffice
 22.1 whitford act | dug the casing out of a roof gutter himself | gunmancasing
 22.1 gunmancasing on | in his closed hand | whitford
@@ -508,7 +508,7 @@ cleared 22 | T5.2920.085 | shown to Joe, who has not ratified it; the details ar
 22.6 whitford setup | has promised the police for Kain's next strike before he knows what it is | kain
 22.6 kain bond | knows he can shoot at the man's daughter and keep the man | whitford
 22.6 ccpd fact | promised to Kain's next strike | kain
-cleared 23 | T5.2920.090 | shown to Joe, who has not ratified it. What Joe ruled: Bourn learns of the attempt through her network and goes herself, up close, silencer, in and out via FAERIS, right between the eyes, and it's a clone (B-0887, B-0888). The rest is the players' picks; late evening, after the shot at Tess
+ratified 23 | T5.2920.090 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe. What Joe ruled: Bourn learns of the attempt through her network and goes herself, up close, silencer, in and out via FAERIS, right between the eyes, and it's a clone (B-0887, B-0888). The rest is the players' picks; late evening, after the shot at Tess
 23.1 bourn on | in her office at CADENS HQ | bournoffice
 23.1 mack act | reads her the report on the shot | bourn
 23.1 shotreport on | says a rifleman fired at Tess for Kain's money and nothing arrived | tess
@@ -539,7 +539,7 @@ cleared 23 | T5.2920.090 | shown to Joe, who has not ratified it. What Joe ruled
 23.6 coffeecups on | he brings two and takes both away | mack
 23.6 bourn fact | doesn't read the address with two names on it; nobody has been sent there | tess
 23.6 leta fact | her name is on that page too; she is unwarned and unguarded | bourn
-cleared 24 | T5.2920.095 | shown to Joe, who has not ratified it; all the players' picks; the night after the TV show
+ratified 24 | T5.2920.095 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe; all the players' picks; the night after the TV show
 24.1 kain on | climbs down from a police wagon at the old jail | oldjail
 24.1 whitford act | walks him in past a shut door | kain
 24.1 makeupwoman on | held behind a shut door, crying | oldjail
@@ -555,7 +555,7 @@ cleared 24 | T5.2920.095 | shown to Joe, who has not ratified it; all the player
 24.4 jailkey on | the only one | whitford
 24.4 whitford bond | afraid to be in the room with the man who had his daughter shot at, and guards him | kain
 24.4 whitford fact | guards a door against somebody who never used the stairs | bourn
-cleared 25 | T5.2920.098 | shown to Joe, who has not ratified it. What Joe ruled: Ahdia brings Leta to the strip club and facilitates the reconciliation, the strippers are their friends, and when the two kiss and make up they clap and some cry (B-0889, B-0890). Also Joe's: they make up and Tess doesn't admit it, "Is there something you want to tell me?" "I... I'm... sorry I haven't been home." (B-0954). The rest is the players' picks; a slow weeknight, a week or so after Tess's call with Ben and after move 12
+ratified 25 | T5.2920.098 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe. What Joe ruled: Ahdia brings Leta to the strip club and facilitates the reconciliation, the strippers are their friends, and when the two kiss and make up they clap and some cry (B-0889, B-0890). Also Joe's: they make up and Tess doesn't admit it, "Is there something you want to tell me?" "I... I'm... sorry I haven't been home." (B-0954). The rest is the players' picks; a slow weeknight, a week or so after Tess's call with Ben and after move 12
 25.1 tess on | on the club door | stripclub
 25.1 ahdia act | brings Leta to her: "I brought you somebody." | tess
 25.1 ahdia act | says she only told Leta that Tess was at work | tess
@@ -587,7 +587,7 @@ cleared 25 | T5.2920.098 | shown to Joe, who has not ratified it. What Joe ruled
 25.7 leta bond | kisses her for caring about Isaiah | tess
 25.7 tess fact | knows who paid to have Isaiah followed and doesn't say so; "It's not just you." | leta
 25.7 tess setup | Leta still hasn't been told what Ben found about Isaiah; Ruth is to hear it first | isaiah
-cleared 26 | T5.2920.099 | shown to Joe, who has not ratified it. What Joe approved: Kain buys the church hall before breakfast, his man asks everyone to step outside, and a machine goes through the front wall by noon, with nobody hurt (B-0896). The players' picks, not Joe's: that three people are still inside at noon, Bellatrix's call, the police cars and the rest; corrected once after it was shown; the morning after Tess and Leta make up
+ratified 26 | T5.2920.099 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe. What Joe approved: Kain buys the church hall before breakfast, his man asks everyone to step outside, and a machine goes through the front wall by noon, with nobody hurt (B-0896). The players' picks, not Joe's: that three people are still inside at noon, Bellatrix's call, the police cars and the rest; corrected once after it was shown; the morning after Tess and Leta make up
 26.1 whitford act | lets him out of the cell in the morning | kain
 26.1 kain act | pays the hall's owner three times what it's worth, before breakfast | churchhall
 26.1 credphone on | rings with no line in it | bellatrix
@@ -621,7 +621,7 @@ cleared 26 | T5.2920.099 | shown to Joe, who has not ratified it. What Joe appro
 26.7 kain act | has the engine turned off and sits looking at the gap; one isn't plenty any more | churchhall
 26.7 rings on | the signet starts to turn on his finger | kain
 26.7 kain bond | has her place knocked down in front of her | leta
-cleared 27 | T5.2920.100 | shown to Joe, who has not ratified it; revised once. What Joe ruled: Tess calls Ahdia to the destroyed church, Leta is beside herself, and Kain is there, confronts Ahdia, recognizes her and speaks of their confrontation in Book 1 (B-0898); and Kain notes Whitford's daughter with the temporalist (B-0905). The players' picks: which Book 1 moment and Kain's words, Kain walking past Leta, Ahdia's "No," Korede being there, and the street filling to hundreds; the same day, an hour or so after the wall came down
+ratified 27 | T5.2920.100 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe; revised once. What Joe ruled: Tess calls Ahdia to the destroyed church, Leta is beside herself, and Kain is there, confronts Ahdia, recognizes her and speaks of their confrontation in Book 1 (B-0898); and Kain notes Whitford's daughter with the temporalist (B-0905). The players' picks: which Book 1 moment and Kain's words, Kain walking past Leta, Ahdia's "No," Korede being there, and the street filling to hundreds; the same day, an hour or so after the wall came down
 27.1 leta fact | has been calm the whole time, until she is asked what time they're meeting tonight
 27.1 hallkey on | in her hand | leta
 27.1 tess act | rings her: "Can you come to the church? Something terrible happened." | ahdia
@@ -653,7 +653,7 @@ cleared 27 | T5.2920.100 | shown to Joe, who has not ratified it; revised once. 
 27.6 tess act | sits down in the bricks next to her and doesn't go anywhere | leta
 27.6 tess bond | stays | leta
 27.6 marchers3 act | the street fills from a few dozen to hundreds, and nobody goes home | churchhall
-cleared 28 | T5.2920.105 | shown to Joe, who has not ratified it. What Joe ruled: Kain tries to confront Bourn, Ryu is ready and detects that he's a clone, Bourn allows the weird weapons, CADENS's officers are involved, and it costs them the Secretary's good graces, "That little demonstration cost X" (B-0900 to B-0903), and that what Ryu and Bourn lose is the interface, and the Secretary gets it (B-0935, B-0936). The players' picks: how he gets it, that it still works and Ryu keeps quiet about it, the garage and the evening, what the three weapons are, eleven million, Bellatrix giving Kain the door, Bourn letting the guards go; the evening of the day the church hall is destroyed
+ratified 28 | T5.2920.105 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe. What Joe ruled: Kain tries to confront Bourn, Ryu is ready and detects that he's a clone, Bourn allows the weird weapons, CADENS's officers are involved, and it costs them the Secretary's good graces, "That little demonstration cost X" (B-0900 to B-0903), and that what Ryu and Bourn lose is the interface, and the Secretary gets it (B-0935, B-0936). The players' picks: how he gets it, that it still works and Ryu keeps quiet about it, the garage and the evening, what the three weapons are, eleven million, Bellatrix giving Kain the door, Bourn letting the guards go; the evening of the day the church hall is destroyed
 28.1 credphone on | rings with no line in it | bellatrix
 28.1 bellatrix act | gives him the door to CADENS | kain
 28.1 kain know | where CADENS is: four hundred feet below a government office building | cadenshq

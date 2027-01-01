@@ -116,27 +116,27 @@ On record between the two themselves: 8 lines from Book 1's pages, 3 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 2, squad, sentence 8: Tess Whitford defends her a little: she did the same thing, and Ruth got hurt
-- (not ratified) RUN move 2, squad, sentence 8: Tess Whitford defends her a little
-- (not ratified) RUN move 5, squad, sentence 2: Ahdia Bacchus "I thought you were a dancer." (Joe's line; who says it is Claude's reading)
-- (not ratified) RUN move 5, squad, sentence 2: Tess Whitford "That was just for Page Six, for dad." (Joe's line; who says it is Claude's reading)
-- (not ratified) RUN move 5, squad, sentence 3: Ahdia Bacchus says thank you, and asks about Leta
-- (not ratified) RUN move 5, squad, sentence 5: Ahdia Bacchus says it stung that Tess stood up for her and still didn't believe her
-- (not ratified) RUN move 5, squad, sentence 5: Tess Whitford still doesn't believe her; is sorry it stung and doesn't take it back
-- (not ratified) RUN move 5, squad, sentence 6: Tess Whitford asks about her hands
-- (not ratified) RUN move 5, squad, sentence 6: Ahdia Bacchus "Fine"
-- (not ratified) RUN move 5, squad, sentence 6: Tess Whitford doesn't believe "Fine" either
-- (not ratified) RUN move 5, squad, sentence 7: Tess Whitford puts her palm over the lens of a customer filming Ahdia's slippers, and asks for ID
-- (not ratified) RUN move 5, squad, sentence 7: Tess Whitford covers the lens for her
-- (not ratified) RUN move 13, squad, sentence 1: Ahdia Bacchus brings Leta to her: "I brought you somebody."
-- (not ratified) RUN move 13, squad, sentence 1: Ahdia Bacchus says she only told Leta that Tess was at work
-- (not ratified) RUN move 13, squad, sentence 1: Tess Whitford doesn't believe that's all she said
-- (not ratified) RUN move 13, squad, sentence 6: Tess Whitford catches her out: that wasn't all she said
-- (not ratified) RUN move 14, squad, sentence 1: Tess Whitford rings her: "Can you come to the church? Something terrible happened."
-- (not ratified) RUN move 14, squad, sentence 1: Tess Whitford she's the one she calls
-- (not ratified) RUN move 14, squad, sentence 5: Tess Whitford asks if she's okay
-- (not ratified) RUN move 14, squad, sentence 5: Ahdia Bacchus says "No," where she used to say "Fine"
-- (not ratified) RUN move 14, squad, sentence 5: Ahdia Bacchus tells her the truth about how she is
+- RUN move 2, squad, sentence 8: Tess Whitford defends her a little: she did the same thing, and Ruth got hurt
+- RUN move 2, squad, sentence 8: Tess Whitford defends her a little
+- RUN move 5, squad, sentence 2: Ahdia Bacchus "I thought you were a dancer." (Joe's line; who says it is Claude's reading)
+- RUN move 5, squad, sentence 2: Tess Whitford "That was just for Page Six, for dad." (Joe's line; who says it is Claude's reading)
+- RUN move 5, squad, sentence 3: Ahdia Bacchus says thank you, and asks about Leta
+- RUN move 5, squad, sentence 5: Ahdia Bacchus says it stung that Tess stood up for her and still didn't believe her
+- RUN move 5, squad, sentence 5: Tess Whitford still doesn't believe her; is sorry it stung and doesn't take it back
+- RUN move 5, squad, sentence 6: Tess Whitford asks about her hands
+- RUN move 5, squad, sentence 6: Ahdia Bacchus "Fine"
+- RUN move 5, squad, sentence 6: Tess Whitford doesn't believe "Fine" either
+- RUN move 5, squad, sentence 7: Tess Whitford puts her palm over the lens of a customer filming Ahdia's slippers, and asks for ID
+- RUN move 5, squad, sentence 7: Tess Whitford covers the lens for her
+- RUN move 13, squad, sentence 1: Ahdia Bacchus brings Leta to her: "I brought you somebody."
+- RUN move 13, squad, sentence 1: Ahdia Bacchus says she only told Leta that Tess was at work
+- RUN move 13, squad, sentence 1: Tess Whitford doesn't believe that's all she said
+- RUN move 13, squad, sentence 6: Tess Whitford catches her out: that wasn't all she said
+- RUN move 14, squad, sentence 1: Tess Whitford rings her: "Can you come to the church? Something terrible happened."
+- RUN move 14, squad, sentence 1: Tess Whitford she's the one she calls
+- RUN move 14, squad, sentence 5: Tess Whitford asks if she's okay
+- RUN move 14, squad, sentence 5: Ahdia Bacchus says "No," where she used to say "Fine"
+- RUN move 14, squad, sentence 5: Ahdia Bacchus tells her the truth about how she is
 - RUN move 15, squad, sentence 5: Tess Whitford "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled." (Joe's line)
 - RUN move 15, squad, sentence 5: Ahdia Bacchus takes her word for it
 - RUN move 24, squad, sentence 13: Tess Whitford holds Ahdia up

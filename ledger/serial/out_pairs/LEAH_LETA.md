@@ -17,12 +17,12 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 4, squad, sentence 5: Leta Owolowo thanks her for the ride "and for last night", the same thanks everyone there has had
-- (not ratified) RUN move 4, squad, sentence 5: Leta Owolowo thanks her with a hint
-- (not ratified) RUN move 4, squad, sentence 6: Leah Turner says goodnight a little too quickly
-- (not ratified) RUN move 4, squad, sentence 6: Leah Turner leaves quickly after the hint
-- (not ratified) RUN move 9, squad, sentence 1: Leta Owolowo drags over a stool for her
-- (not ratified) RUN move 9, squad, sentence 5: Leta Owolowo sees Leah isn't surprised, and doesn't give her away
+- RUN move 4, squad, sentence 5: Leta Owolowo thanks her for the ride "and for last night", the same thanks everyone there has had
+- RUN move 4, squad, sentence 5: Leta Owolowo thanks her with a hint
+- RUN move 4, squad, sentence 6: Leah Turner says goodnight a little too quickly
+- RUN move 4, squad, sentence 6: Leah Turner leaves quickly after the hint
+- RUN move 9, squad, sentence 1: Leta Owolowo drags over a stool for her
+- RUN move 9, squad, sentence 5: Leta Owolowo sees Leah isn't surprised, and doesn't give her away
 
 ## The old 19-chapter Book 2 draft, since set aside
 

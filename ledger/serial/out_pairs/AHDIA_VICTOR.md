@@ -91,12 +91,12 @@ On record between the two themselves: 4 lines from Book 1's pages, 0 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 2, squad, sentence 3: Victor Hernandez berates her: they covered for her and worried while she put dictators on a television show
-- (not ratified) RUN move 2, squad, sentence 3: Victor Hernandez berates her; sees that the lie worked because they cared about her
-- (not ratified) RUN move 2, squad, sentence 4: Victor Hernandez asks where she got the spare FAERIS; they could have used one last night (Joe gave the line, not the speaker)
-- (not ratified) RUN move 2, squad, sentence 6: Victor Hernandez takes her answer for one more lie
-- (not ratified) RUN move 8, squad, sentence 9: Victor Hernandez leaves a hand on her shoulder a second longer than he needs
-- (not ratified) RUN move 8, squad, sentence 9: Victor Hernandez still doesn't believe her, and leaves the hand there
+- RUN move 2, squad, sentence 3: Victor Hernandez berates her: they covered for her and worried while she put dictators on a television show
+- RUN move 2, squad, sentence 3: Victor Hernandez berates her; sees that the lie worked because they cared about her
+- RUN move 2, squad, sentence 4: Victor Hernandez asks where she got the spare FAERIS; they could have used one last night (Joe gave the line, not the speaker)
+- RUN move 2, squad, sentence 6: Victor Hernandez takes her answer for one more lie
+- RUN move 8, squad, sentence 9: Victor Hernandez leaves a hand on her shoulder a second longer than he needs
+- RUN move 8, squad, sentence 9: Victor Hernandez still doesn't believe her, and leaves the hand there
 - RUN move 22, squad, sentence 1: Victor Hernandez "Arm." He's holding Ahdia up
 - RUN move 22, squad, sentence 1: Ahdia Bacchus "Rib."
 - RUN move 24, squad, sentence 2: Ahdia Bacchus turns the ringer up and shows him that she has

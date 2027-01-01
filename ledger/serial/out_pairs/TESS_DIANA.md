@@ -16,6 +16,6 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 11, squad, sentence 6: Diana (Ahdia Prime) the bullet disappears: her doing (B-0881); the page doesn't show it and no character knows
-- (not ratified) RUN move 11, squad, sentence 6: Diana (Ahdia Prime) saves her in secret
+- RUN move 11, squad, sentence 6: Diana (Ahdia Prime) the bullet disappears: her doing (B-0881); the page doesn't show it and no character knows
+- RUN move 11, squad, sentence 6: Diana (Ahdia Prime) saves her in secret
 

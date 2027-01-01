@@ -122,12 +122,12 @@ On record between the two themselves: 5 lines from Book 1's pages, 4 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 11, squad, sentence 1: Ben Bukowski rings her for help because his computer has been slow all week
-- (not ratified) RUN move 11, squad, sentence 2: Tess Whitford teases him for breaking in and signing in as himself
-- (not ratified) RUN move 11, squad, sentence 3: Tess Whitford lies to him: "You're a ghost."
-- (not ratified) RUN move 11, squad, sentence 5: Tess Whitford starts to lie, then tells him somebody's looking for him and to pull the plug
-- (not ratified) RUN move 11, squad, sentence 5: Tess Whitford "I did that to Ruth. I'm not doing it to you."
-- (not ratified) RUN move 11, squad, sentence 8: Ben Bukowski asks if that is water
+- RUN move 11, squad, sentence 1: Ben Bukowski rings her for help because his computer has been slow all week
+- RUN move 11, squad, sentence 2: Tess Whitford teases him for breaking in and signing in as himself
+- RUN move 11, squad, sentence 3: Tess Whitford lies to him: "You're a ghost."
+- RUN move 11, squad, sentence 5: Tess Whitford starts to lie, then tells him somebody's looking for him and to pull the plug
+- RUN move 11, squad, sentence 5: Tess Whitford "I did that to Ruth. I'm not doing it to you."
+- RUN move 11, squad, sentence 8: Ben Bukowski asks if that is water
 - RUN move 18, villains, sentence 8: Ben Bukowski "Gloomy. I need your hands. Here."
 - RUN move 20, squad, sentence 6: Ben Bukowski two fingers on her wrist; she lets go
 - RUN move 22, squad, sentence 7: Ben Bukowski puts his phone back without ringing her, and goes after her

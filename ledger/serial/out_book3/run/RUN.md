@@ -2,9 +2,9 @@
 
 Moves as they clear. Slot `pNN` = cleared to go on (moves 1 to 10 by the quality board; from move 11, with no board score) and Joe has not ratified it, so it may change; `bNN` = ratified by Joe, counted in RATIFIED_COUNTS.md and on the timeline. Cleared moves are in no total and not on the timeline. Built by testrun.py run.
 
-## Move 1, squad: cleared, not ratified
+## Move 1, squad: ratified
 
-Story time T5.2900.015 (provisional, not on the timeline). Cleared: quality board 7.0; Joe still has the raters' notes to answer; same night Book 2 ends, not quite morning.
+Story time T5.2900.015 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: quality board 7.0; same night Book 2 ends, not quite morning.
 
 1. The same night Book 2 ends, not quite morning. Tess is at the apartment she shares with Leta, alone with her thoughts. They were both at the protest, and Leta, an organizer, is out working tonight.
    Known by: Tess, Leta.
@@ -25,28 +25,28 @@ Story time T5.2900.015 (provisional, not on the timeline). Cleared: quality boar
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-19.3.p01.100.001 | Tess Whitford | On the page | alone at the apartment she shares with Leta |  |
-| 100-P2.3.p01.600.001 | Leta Owolowo | Acts | out working as an organizer tonight; not at the apartment |  |
-| 100-19.3.p01.500.001 | Tess Whitford | Relationship | shares the apartment; they were both at the protest | 100-P2 Leta Owolowo |
-| 100-P2.3.p01.500.001 | Leta Owolowo | Relationship | out working the night Tess sits alone | 100-19 Tess Whitford |
-| 100-19.3.p01.240.001 | Tess Whitford | Mind | needs to be alone to digest all that craziness |  |
-| 100-19.3.p01.620.001 | Tess Whitford | Knows | knows sitting alone is the going-it-alone she owned up to in Book 2 |  |
-| 100-19.3.p01.240.002 | Tess Whitford | Mind | wonders what Leta saw when she unmasked near her tonight | 100-P2 Leta Owolowo |
-| 100-19.3.p01.500.002 | Tess Whitford | Relationship | wonders what she saw when Tess unmasked near her | 100-P2 Leta Owolowo |
-| 100-19.3.p01.240.003 | Tess Whitford | Mind | goes round in circles and works nothing out |  |
-| 100-19.3.p01.200.001 | Tess Whitford | Fact | there is ice cream in the freezer at home (the mundane lucky break) |  |
-| 100-32.3.p01.600.001 | Chief John Whitford | Acts | texts her about the dinner he mentioned at the ball | 100-19 Tess Whitford |
-| 100-19.3.p01.620.002 | Tess Whitford | Knows | watched him direct the police a few hours earlier; his text doesn't touch that | 100-32 Chief John Whitford |
-| 100-19.3.p01.600.001 | Tess Whitford | Acts | ignores the text | 100-32 Chief John Whitford |
-| 100-19.3.p01.500.003 | Tess Whitford | Relationship | leaves his text unanswered | 100-32 Chief John Whitford |
-| 100-19.3.p01.630.001 | Tess Whitford | Setup planted | she ignores her father's text (Joe: "Flag it as potential setup"); no payoff named | 100-32 Chief John Whitford |
-| 100-2.3.p01.600.001 | Ruth Carter | Acts | texts the team to come to the penthouse now | 100-19 Tess Whitford |
-| 100-19.3.p01.600.002 | Tess Whitford | Acts | answers at once and goes | 100-2 Ruth Carter |
-| 100-19.3.p01.500.004 | Tess Whitford | Relationship | answers her at once, where her father got nothing | 100-2 Ruth Carter |
+| 100-19.3.b01.100.001 | Tess Whitford | On the page | alone at the apartment she shares with Leta |  |
+| 100-P2.3.b01.600.001 | Leta Owolowo | Acts | out working as an organizer tonight; not at the apartment |  |
+| 100-19.3.b01.500.001 | Tess Whitford | Relationship | shares the apartment; they were both at the protest | 100-P2 Leta Owolowo |
+| 100-P2.3.b01.500.001 | Leta Owolowo | Relationship | out working the night Tess sits alone | 100-19 Tess Whitford |
+| 100-19.3.b01.240.001 | Tess Whitford | Mind | needs to be alone to digest all that craziness |  |
+| 100-19.3.b01.620.001 | Tess Whitford | Knows | knows sitting alone is the going-it-alone she owned up to in Book 2 |  |
+| 100-19.3.b01.240.002 | Tess Whitford | Mind | wonders what Leta saw when she unmasked near her tonight | 100-P2 Leta Owolowo |
+| 100-19.3.b01.500.002 | Tess Whitford | Relationship | wonders what she saw when Tess unmasked near her | 100-P2 Leta Owolowo |
+| 100-19.3.b01.240.003 | Tess Whitford | Mind | goes round in circles and works nothing out |  |
+| 100-19.3.b01.200.001 | Tess Whitford | Fact | there is ice cream in the freezer at home (the mundane lucky break) |  |
+| 100-32.3.b01.600.001 | Chief John Whitford | Acts | texts her about the dinner he mentioned at the ball | 100-19 Tess Whitford |
+| 100-19.3.b01.620.002 | Tess Whitford | Knows | watched him direct the police a few hours earlier; his text doesn't touch that | 100-32 Chief John Whitford |
+| 100-19.3.b01.600.001 | Tess Whitford | Acts | ignores the text | 100-32 Chief John Whitford |
+| 100-19.3.b01.500.003 | Tess Whitford | Relationship | leaves his text unanswered | 100-32 Chief John Whitford |
+| 100-19.3.b01.630.001 | Tess Whitford | Setup planted | she ignores her father's text (Joe: "Flag it as potential setup"); no payoff named | 100-32 Chief John Whitford |
+| 100-2.3.b01.600.001 | Ruth Carter | Acts | texts the team to come to the penthouse now | 100-19 Tess Whitford |
+| 100-19.3.b01.600.002 | Tess Whitford | Acts | answers at once and goes | 100-2 Ruth Carter |
+| 100-19.3.b01.500.004 | Tess Whitford | Relationship | answers her at once, where her father got nothing | 100-2 Ruth Carter |
 
-## Move 1, villains: cleared, not ratified
+## Move 1, villains: ratified
 
-Story time T5.2900.014 (provisional, not on the timeline). Cleared: quality board 7.0; Joe is leaving it as written for now (B-0803) and has not said ratified; sentences 1 and 2 are late the same night Book 2 ends, sentences 3 and 4 early the next morning (T5.2910.005).
+Story time T5.2900.014 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: quality board 7.0; Joe is leaving it as written for now (B-0803); sentences 1 and 2 are late the same night Book 2 ends, sentences 3 and 4 early the next morning (T5.2910.005).
 
 1. Montclair Country Club, late the same night Book 2 ends. Whitford tells the Secretary his plan: a civilian board to hear complaints against his police, one that can hear everything and decide nothing, with a seat left open for Tess. He asks for federal money, so it doesn't run on Kain's.
    Known by: Whitford, Secretary of Defense.
@@ -63,27 +63,27 @@ Story time T5.2900.014 (provisional, not on the timeline). Cleared: quality boar
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-32.3.p01.100.001 | Chief John Whitford | On the page | at the Montclair Country Club | 410-32 Montclair Country Club |
-| 100-76.3.p01.100.001 | The Secretary of Defense | On the page | at the Montclair Country Club | 410-32 Montclair Country Club |
-| 100-32.3.p01.600.002 | Chief John Whitford | Acts | tells him the plan: a civilian board to hear complaints against his police, able to hear everything and decide nothing | 100-76 The Secretary of Defense |
-| 100-32.3.p01.600.003 | Chief John Whitford | Acts | asks for federal money so the board does not run on Kain's | 100-76 The Secretary of Defense |
-| 100-32.3.p01.500.001 | Chief John Whitford | Relationship | trusts him with the plan | 100-76 The Secretary of Defense |
-| 100-32.3.p01.500.002 | Chief John Whitford | Relationship | keeps the board off Kain's money and has not told Kain | 100-23 Harding Kain |
-| 100-32.3.p01.600.004 | Chief John Whitford | Acts | leaves a seat on the board open for her | 100-19 Tess Whitford |
-| 100-76.3.p01.600.001 | The Secretary of Defense | Acts | says the money can be found, from some other office | 100-32 Chief John Whitford |
-| 100-76.3.p01.600.002 | The Secretary of Defense | Acts | on Kain, says neither yes nor no | 100-32 Chief John Whitford |
-| 100-32.3.p01.600.005 | Chief John Whitford | Acts | announces the board; does not deny the seat is for his daughter when a reporter asks | 100-19 Tess Whitford |
-| 520-1.3.p01.500.001 | Caledonia Police (CCPD) | Relationship | take the board as betrayal | 100-32 Chief John Whitford |
-| 100-32.3.p01.600.006 | Chief John Whitford | Acts | leaves her a message offering the seat, which reaches her before the squad meets that morning | 100-19 Tess Whitford |
-| 100-19.3.p01.600.003 | Tess Whitford | Acts | has not answered; the offer stands | 100-32 Chief John Whitford |
-| 100-19.3.p01.630.002 | Tess Whitford | Setup planted | the offered seat stands unanswered; the fills file says the board and the open seat are still there later | 100-32 Chief John Whitford |
-| 100-32.3.p01.240.001 | Chief John Whitford | Mind | believes the board bought him his daughter |  |
-| 100-32.3.p01.500.003 | Chief John Whitford | Relationship | misreads why she came to the ball | 100-19 Tess Whitford |
-| 100-19.3.p01.200.002 | Tess Whitford | Fact | only came to the ball to spy | 100-32 Chief John Whitford |
+| 100-32.3.b01.100.001 | Chief John Whitford | On the page | at the Montclair Country Club | 410-32 Montclair Country Club |
+| 100-76.3.b01.100.001 | The Secretary of Defense | On the page | at the Montclair Country Club | 410-32 Montclair Country Club |
+| 100-32.3.b01.600.002 | Chief John Whitford | Acts | tells him the plan: a civilian board to hear complaints against his police, able to hear everything and decide nothing | 100-76 The Secretary of Defense |
+| 100-32.3.b01.600.003 | Chief John Whitford | Acts | asks for federal money so the board does not run on Kain's | 100-76 The Secretary of Defense |
+| 100-32.3.b01.500.001 | Chief John Whitford | Relationship | trusts him with the plan | 100-76 The Secretary of Defense |
+| 100-32.3.b01.500.002 | Chief John Whitford | Relationship | keeps the board off Kain's money and has not told Kain | 100-23 Harding Kain |
+| 100-32.3.b01.600.004 | Chief John Whitford | Acts | leaves a seat on the board open for her | 100-19 Tess Whitford |
+| 100-76.3.b01.600.001 | The Secretary of Defense | Acts | says the money can be found, from some other office | 100-32 Chief John Whitford |
+| 100-76.3.b01.600.002 | The Secretary of Defense | Acts | on Kain, says neither yes nor no | 100-32 Chief John Whitford |
+| 100-32.3.b01.600.005 | Chief John Whitford | Acts | announces the board; does not deny the seat is for his daughter when a reporter asks | 100-19 Tess Whitford |
+| 520-1.3.b01.500.001 | Caledonia Police (CCPD) | Relationship | take the board as betrayal | 100-32 Chief John Whitford |
+| 100-32.3.b01.600.006 | Chief John Whitford | Acts | leaves her a message offering the seat, which reaches her before the squad meets that morning | 100-19 Tess Whitford |
+| 100-19.3.b01.600.003 | Tess Whitford | Acts | has not answered; the offer stands | 100-32 Chief John Whitford |
+| 100-19.3.b01.630.002 | Tess Whitford | Setup planted | the offered seat stands unanswered; the fills file says the board and the open seat are still there later | 100-32 Chief John Whitford |
+| 100-32.3.b01.240.001 | Chief John Whitford | Mind | believes the board bought him his daughter |  |
+| 100-32.3.b01.500.003 | Chief John Whitford | Relationship | misreads why she came to the ball | 100-19 Tess Whitford |
+| 100-19.3.b01.200.002 | Tess Whitford | Fact | only came to the ball to spy | 100-32 Chief John Whitford |
 
-## Move 2, squad: cleared, not ratified
+## Move 2, squad: ratified
 
-Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality board 7.5, on Joe's rulings B-0804 to B-0825; Joe said "Moving on" without reading the final text, so not ratified; the morning after Book 2 ends.
+Story time T5.2910.010 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: quality board 7.5, on Joe's rulings B-0804 to B-0825; Joe said "Moving on" without reading the final text; the morning after Book 2 ends.
 
 1. The penthouse, the morning after. Ruth tells the team what she found: she went to thank Ahdia for the truck and found her out cold, with the missing dictators on her television, on an island. Then she makes Ahdia tell the rest.
    Known by: Ruth, Ahdia, Tess, Victor, Leah, Ben.
@@ -112,64 +112,64 @@ Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality boar
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 420-2.3.p02.100.001 | Ahdia's penthouse | On the page | the whole team meets here |  |
-| 100-2.3.p02.600.002 | Ruth Carter | Acts | tells the team what she found: Ahdia out cold in front of the missing dictators on an island | 510-1 The Go Squad |
-| 100-2.3.p02.600.003 | Ruth Carter | Acts | makes her tell the rest | 100-12 Ahdia Bacchus |
-| 100-2.3.p02.640.001 | Ruth Carter | Pays off | does not keep Ahdia's secret from the team this time | 100-12 Ahdia Bacchus |
-| 100-12.3.p02.100.001 | Ahdia Bacchus | On the page | at the penthouse, confronted |  |
-| 100-19.3.p02.100.002 | Tess Whitford | On the page | at the penthouse |  |
-| 100-21.3.p02.100.001 | Leah Turner | On the page | at the penthouse |  |
-| 100-20.3.p02.100.001 | Victor Hernandez | On the page | at the penthouse |  |
-| 100-16.3.p02.100.001 | Ben Bukowski | On the page | at the penthouse |  |
-| 460-P1.3.p02.200.001 | Exile Island | Fact | Ruth tells the team about it |  |
-| 100-12.3.p02.600.001 | Ahdia Bacchus | Acts | makes herself the punchline; owns up to the dictators and the island | 510-1 The Go Squad |
-| 730-P3.3.p02.200.001 | The disappearing dictators | Fact | Ahdia took them and put them on the island |  |
-| 710-P53.3.p02.640.001 | Ahdia tries to take Kain and gets a decoy | Pays off | she tells the team she tried it on Kain, got a decoy, and it melted | 100-23 Harding Kain |
-| 100-12.3.p02.600.002 | Ahdia Bacchus | Acts | gives him up as the one who knew; nobody is surprised | 100-66 Dr. Ryu Matsuda |
-| 100-12.3.p02.500.001 | Ahdia Bacchus | Relationship | gives him up to the team | 100-66 Dr. Ryu Matsuda |
-| 100-20.3.p02.600.001 | Victor Hernandez | Acts | berates her: they covered for her and worried while she put dictators on a television show | 100-12 Ahdia Bacchus |
-| 100-20.3.p02.500.001 | Victor Hernandez | Relationship | berates her; sees that the lie worked because they cared about her | 100-12 Ahdia Bacchus |
-| 100-20.3.p02.600.002 | Victor Hernandez | Acts | asks where she got the spare FAERIS; they could have used one last night (Joe gave the line, not the speaker) | 100-12 Ahdia Bacchus |
-| 210-P5.3.p02.610.001 | The spare FAERIS Ryu smuggled to Ahdia | Used | films the island show | 460-P1 Exile Island |
-| 100-66.3.p02.600.001 | Dr. Ryu Matsuda | Acts | smuggled her the spare FAERIS | 100-12 Ahdia Bacchus |
-| 100-66.3.p02.500.001 | Dr. Ryu Matsuda | Relationship | smuggled her the spare FAERIS; it does little to excuse it | 100-12 Ahdia Bacchus |
-| 100-21.3.p02.600.001 | Leah Turner | Acts | says, as settled, that Ahdia sent them to the arena for her | 100-12 Ahdia Bacchus |
-| 100-21.3.p02.500.001 | Leah Turner | Relationship | believed Ahdia sent help for her; learns Ahdia won't claim it | 100-12 Ahdia Bacchus |
-| 100-2.3.p02.600.004 | Ruth Carter | Acts | says the arena tip was anonymous (the speaker is not Joe's pick) |  |
-| 720-P23.3.p02.630.001 | The anonymous call to the squad is Ryu | Setup planted | the tip was anonymous and Ahdia doesn't claim it; the caller is still not named |  |
-| 510-1.3.p02.600.001 | The Go Squad | Acts | asks how she did the powers at the truck if she was asleep | 100-12 Ahdia Bacchus |
-| 100-12.3.p02.600.003 | Ahdia Bacchus | Acts | is confused and says it wasn't her | 510-1 The Go Squad |
-| 510-1.3.p02.500.001 | The Go Squad | Relationship | none of them believe her; each trusts her one step less | 100-12 Ahdia Bacchus |
-| 100-12.3.p02.500.002 | Ahdia Bacchus | Relationship | still trusts them | 510-1 The Go Squad |
-| 100-20.3.p02.500.002 | Victor Hernandez | Relationship | takes her answer for one more lie | 100-12 Ahdia Bacchus |
-| 100-P9.3.p02.630.001 | Diana (Ahdia Prime) | Setup planted | Ahdia's true answer, that the truck wasn't her, is not believed | 100-12 Ahdia Bacchus |
-| 100-21.3.p02.600.002 | Leah Turner | Acts | tells him to sit down, he can't stand up straight | 100-20 Victor Hernandez |
-| 100-21.3.p02.500.002 | Leah Turner | Relationship | tells him to sit down | 100-20 Victor Hernandez |
-| 100-20.3.p02.600.003 | Victor Hernandez | Acts | makes a joke nobody laughs at, and sits | 100-21 Leah Turner |
-| 100-20.3.p02.500.003 | Victor Hernandez | Relationship | sits because she is the one asking | 100-21 Leah Turner |
-| 100-20.3.p02.230.001 | Victor Hernandez | Body | can't stand up straight |  |
-| 100-19.3.p02.600.004 | Tess Whitford | Acts | defends her a little: she did the same thing, and Ruth got hurt | 100-12 Ahdia Bacchus |
-| 100-19.3.p02.500.005 | Tess Whitford | Relationship | defends her a little | 100-12 Ahdia Bacchus |
-| 100-2.3.p02.600.005 | Ruth Carter | Acts | counters: one bad call owned the next day, against months of "Fine" | 100-19 Tess Whitford |
-| 100-2.3.p02.500.001 | Ruth Carter | Relationship | tells Tess's one bad call apart from Ahdia's months | 100-19 Tess Whitford |
-| 100-2.3.p02.500.002 | Ruth Carter | Relationship | holds the months of "Fine" against her | 100-12 Ahdia Bacchus |
-| 100-2.3.p02.240.001 | Ruth Carter | Mind | thinks people that frightened keep the feeling and lose the details |  |
-| 100-19.3.p02.600.005 | Tess Whitford | Acts | reminds them she blinded every camera | 510-1 The Go Squad |
-| 510-1.3.p02.200.001 | The Go Squad | Fact | a whole march saw their faces; nobody is sure they are in the clear, so masks stay on |  |
-| 100-19.3.p02.600.006 | Tess Whitford | Acts | isn't going to dinner and isn't answering him | 100-32 Chief John Whitford |
-| 100-19.3.p02.500.006 | Tess Whitford | Relationship | not answering him, on dinner or the board seat | 100-32 Chief John Whitford |
-| 100-21.3.p02.600.003 | Leah Turner | Acts | turns off the news about the police board | 100-19 Tess Whitford |
-| 510-1.3.p02.500.002 | The Go Squad | Relationship | back her by being the family she wants; nobody makes anything of the seat | 100-19 Tess Whitford |
-| 100-20.3.p02.240.001 | Victor Hernandez | Mind | likes Leta a little less for wanting Tess at the ball, and says nothing | 100-P2 Leta Owolowo |
-| 100-20.3.p02.500.004 | Victor Hernandez | Relationship | likes her a little less for wanting Tess at the ball | 100-P2 Leta Owolowo |
-| 100-16.3.p02.240.001 | Ben Bukowski | Mind | thinks the dictators are getting off easy | 730-P3 The disappearing dictators |
-| 100-2.3.p02.600.006 | Ruth Carter | Acts | presses him afterward about what's on his mind | 100-16 Ben Bukowski |
-| 100-16.3.p02.600.001 | Ben Bukowski | Acts | shrugs, then gives her the Barrett line | 100-2 Ruth Carter |
-| 100-16.3.p02.500.001 | Ben Bukowski | Relationship | tells her what he didn't tell the room | 100-2 Ruth Carter |
+| 420-2.3.b02.100.001 | Ahdia's penthouse | On the page | the whole team meets here |  |
+| 100-2.3.b02.600.002 | Ruth Carter | Acts | tells the team what she found: Ahdia out cold in front of the missing dictators on an island | 510-1 The Go Squad |
+| 100-2.3.b02.600.003 | Ruth Carter | Acts | makes her tell the rest | 100-12 Ahdia Bacchus |
+| 100-2.3.b02.640.001 | Ruth Carter | Pays off | does not keep Ahdia's secret from the team this time | 100-12 Ahdia Bacchus |
+| 100-12.3.b02.100.001 | Ahdia Bacchus | On the page | at the penthouse, confronted |  |
+| 100-19.3.b02.100.002 | Tess Whitford | On the page | at the penthouse |  |
+| 100-21.3.b02.100.001 | Leah Turner | On the page | at the penthouse |  |
+| 100-20.3.b02.100.001 | Victor Hernandez | On the page | at the penthouse |  |
+| 100-16.3.b02.100.001 | Ben Bukowski | On the page | at the penthouse |  |
+| 460-P1.3.b02.200.001 | Exile Island | Fact | Ruth tells the team about it |  |
+| 100-12.3.b02.600.001 | Ahdia Bacchus | Acts | makes herself the punchline; owns up to the dictators and the island | 510-1 The Go Squad |
+| 730-P3.3.b02.200.001 | The disappearing dictators | Fact | Ahdia took them and put them on the island |  |
+| 710-P53.3.b02.640.001 | Ahdia tries to take Kain and gets a decoy | Pays off | she tells the team she tried it on Kain, got a decoy, and it melted | 100-23 Harding Kain |
+| 100-12.3.b02.600.002 | Ahdia Bacchus | Acts | gives him up as the one who knew; nobody is surprised | 100-66 Dr. Ryu Matsuda |
+| 100-12.3.b02.500.001 | Ahdia Bacchus | Relationship | gives him up to the team | 100-66 Dr. Ryu Matsuda |
+| 100-20.3.b02.600.001 | Victor Hernandez | Acts | berates her: they covered for her and worried while she put dictators on a television show | 100-12 Ahdia Bacchus |
+| 100-20.3.b02.500.001 | Victor Hernandez | Relationship | berates her; sees that the lie worked because they cared about her | 100-12 Ahdia Bacchus |
+| 100-20.3.b02.600.002 | Victor Hernandez | Acts | asks where she got the spare FAERIS; they could have used one last night (Joe gave the line, not the speaker) | 100-12 Ahdia Bacchus |
+| 210-P5.3.b02.610.001 | The spare FAERIS Ryu smuggled to Ahdia | Used | films the island show | 460-P1 Exile Island |
+| 100-66.3.b02.600.001 | Dr. Ryu Matsuda | Acts | smuggled her the spare FAERIS | 100-12 Ahdia Bacchus |
+| 100-66.3.b02.500.001 | Dr. Ryu Matsuda | Relationship | smuggled her the spare FAERIS; it does little to excuse it | 100-12 Ahdia Bacchus |
+| 100-21.3.b02.600.001 | Leah Turner | Acts | says, as settled, that Ahdia sent them to the arena for her | 100-12 Ahdia Bacchus |
+| 100-21.3.b02.500.001 | Leah Turner | Relationship | believed Ahdia sent help for her; learns Ahdia won't claim it | 100-12 Ahdia Bacchus |
+| 100-2.3.b02.600.004 | Ruth Carter | Acts | says the arena tip was anonymous (the speaker is not Joe's pick) |  |
+| 720-P23.3.b02.630.001 | The anonymous call to the squad is Ryu | Setup planted | the tip was anonymous and Ahdia doesn't claim it; the caller is still not named |  |
+| 510-1.3.b02.600.001 | The Go Squad | Acts | asks how she did the powers at the truck if she was asleep | 100-12 Ahdia Bacchus |
+| 100-12.3.b02.600.003 | Ahdia Bacchus | Acts | is confused and says it wasn't her | 510-1 The Go Squad |
+| 510-1.3.b02.500.001 | The Go Squad | Relationship | none of them believe her; each trusts her one step less | 100-12 Ahdia Bacchus |
+| 100-12.3.b02.500.002 | Ahdia Bacchus | Relationship | still trusts them | 510-1 The Go Squad |
+| 100-20.3.b02.500.002 | Victor Hernandez | Relationship | takes her answer for one more lie | 100-12 Ahdia Bacchus |
+| 100-P9.3.b02.630.001 | Diana (Ahdia Prime) | Setup planted | Ahdia's true answer, that the truck wasn't her, is not believed | 100-12 Ahdia Bacchus |
+| 100-21.3.b02.600.002 | Leah Turner | Acts | tells him to sit down, he can't stand up straight | 100-20 Victor Hernandez |
+| 100-21.3.b02.500.002 | Leah Turner | Relationship | tells him to sit down | 100-20 Victor Hernandez |
+| 100-20.3.b02.600.003 | Victor Hernandez | Acts | makes a joke nobody laughs at, and sits | 100-21 Leah Turner |
+| 100-20.3.b02.500.003 | Victor Hernandez | Relationship | sits because she is the one asking | 100-21 Leah Turner |
+| 100-20.3.b02.230.001 | Victor Hernandez | Body | can't stand up straight |  |
+| 100-19.3.b02.600.004 | Tess Whitford | Acts | defends her a little: she did the same thing, and Ruth got hurt | 100-12 Ahdia Bacchus |
+| 100-19.3.b02.500.005 | Tess Whitford | Relationship | defends her a little | 100-12 Ahdia Bacchus |
+| 100-2.3.b02.600.005 | Ruth Carter | Acts | counters: one bad call owned the next day, against months of "Fine" | 100-19 Tess Whitford |
+| 100-2.3.b02.500.001 | Ruth Carter | Relationship | tells Tess's one bad call apart from Ahdia's months | 100-19 Tess Whitford |
+| 100-2.3.b02.500.002 | Ruth Carter | Relationship | holds the months of "Fine" against her | 100-12 Ahdia Bacchus |
+| 100-2.3.b02.240.001 | Ruth Carter | Mind | thinks people that frightened keep the feeling and lose the details |  |
+| 100-19.3.b02.600.005 | Tess Whitford | Acts | reminds them she blinded every camera | 510-1 The Go Squad |
+| 510-1.3.b02.200.001 | The Go Squad | Fact | a whole march saw their faces; nobody is sure they are in the clear, so masks stay on |  |
+| 100-19.3.b02.600.006 | Tess Whitford | Acts | isn't going to dinner and isn't answering him | 100-32 Chief John Whitford |
+| 100-19.3.b02.500.006 | Tess Whitford | Relationship | not answering him, on dinner or the board seat | 100-32 Chief John Whitford |
+| 100-21.3.b02.600.003 | Leah Turner | Acts | turns off the news about the police board | 100-19 Tess Whitford |
+| 510-1.3.b02.500.002 | The Go Squad | Relationship | back her by being the family she wants; nobody makes anything of the seat | 100-19 Tess Whitford |
+| 100-20.3.b02.240.001 | Victor Hernandez | Mind | likes Leta a little less for wanting Tess at the ball, and says nothing | 100-P2 Leta Owolowo |
+| 100-20.3.b02.500.004 | Victor Hernandez | Relationship | likes her a little less for wanting Tess at the ball | 100-P2 Leta Owolowo |
+| 100-16.3.b02.240.001 | Ben Bukowski | Mind | thinks the dictators are getting off easy | 730-P3 The disappearing dictators |
+| 100-2.3.b02.600.006 | Ruth Carter | Acts | presses him afterward about what's on his mind | 100-16 Ben Bukowski |
+| 100-16.3.b02.600.001 | Ben Bukowski | Acts | shrugs, then gives her the Barrett line | 100-2 Ruth Carter |
+| 100-16.3.b02.500.001 | Ben Bukowski | Relationship | tells her what he didn't tell the room | 100-2 Ruth Carter |
 
-## Move 2, villains: cleared, not ratified
+## Move 2, villains: ratified
 
-Story time T5.2920.010 (provisional, not on the timeline). Cleared: quality board 7.2; stands under B-0803, not ratified; soon after the police board is announced.
+Story time T5.2920.010 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: quality board 7.2; stands under B-0803; soon after the police board is announced.
 
 1. Soon after the board is announced, the Secretary releases the money he promised, as an ordinary grant from another department. The city signs, and the filing draws little comment.
    Known by: everyone (public filing).
@@ -190,27 +190,27 @@ Story time T5.2920.010 (provisional, not on the timeline). Cleared: quality boar
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-76.3.p02.600.003 | The Secretary of Defense | Acts | releases the promised money as an ordinary grant from another department | 100-32 Chief John Whitford |
-| 100-76.3.p02.600.004 | The Secretary of Defense | Acts | goes around him entirely | 100-23 Harding Kain |
-| 100-76.3.p02.500.001 | The Secretary of Defense | Relationship | goes around him entirely | 100-23 Harding Kain |
-| 100-76.3.p02.600.005 | The Secretary of Defense | Acts | has an aide tell him about the grant | 100-32 Chief John Whitford |
-| 100-76.3.p02.600.006 | The Secretary of Defense | Acts | plants a permanent federal oversight office, with its own guards, on an empty floor of police headquarters | 520-1 Caledonia Police (CCPD) |
-| 520-1.3.p02.200.001 | Caledonia Police (CCPD) | Fact | a federal office with a multi-year lease sits in its headquarters; the terms never say what the office may do |  |
-| 100-76.3.p02.600.007 | The Secretary of Defense | Acts | picked the office's staff and doesn't tell him | 100-32 Chief John Whitford |
-| 100-76.3.p02.500.002 | The Secretary of Defense | Relationship | keeps from him who chose the staff | 100-32 Chief John Whitford |
-| 100-76.3.p02.600.008 | The Secretary of Defense | Acts | has the new staff ask the police for the head count from every march this year, on one page | 520-1 Caledonia Police (CCPD) |
-| 100-76.3.p02.240.001 | The Secretary of Defense | Mind | saw what fear did to those marches |  |
-| 100-76.3.p02.240.002 | The Secretary of Defense | Mind | thinks a grant can be cancelled but an office with people in it tends to stay |  |
-| 100-76.3.p02.630.001 | The Secretary of Defense | Setup planted | the office stays inside police headquarters (the fills file: it is still there later) | 520-1 Caledonia Police (CCPD) |
-| 100-32.3.p02.600.007 | Chief John Whitford | Acts | asks the aide what was said about Kain and who chose the staff; gets no answer and doesn't push | 100-76 The Secretary of Defense |
-| 100-32.3.p02.500.004 | Chief John Whitford | Relationship | gets no answer from his side and doesn't push | 100-76 The Secretary of Defense |
-| 100-32.3.p02.600.008 | Chief John Whitford | Acts | clears the floor and tells his command staff it is only paperwork | 520-1 Caledonia Police (CCPD) |
-| 100-32.3.p02.240.002 | Chief John Whitford | Mind | thinks the price is fair if Tess says yes | 100-19 Tess Whitford |
-| 100-32.3.p02.500.005 | Chief John Whitford | Relationship | would pay the price for her yes | 100-19 Tess Whitford |
+| 100-76.3.b02.600.003 | The Secretary of Defense | Acts | releases the promised money as an ordinary grant from another department | 100-32 Chief John Whitford |
+| 100-76.3.b02.600.004 | The Secretary of Defense | Acts | goes around him entirely | 100-23 Harding Kain |
+| 100-76.3.b02.500.001 | The Secretary of Defense | Relationship | goes around him entirely | 100-23 Harding Kain |
+| 100-76.3.b02.600.005 | The Secretary of Defense | Acts | has an aide tell him about the grant | 100-32 Chief John Whitford |
+| 100-76.3.b02.600.006 | The Secretary of Defense | Acts | plants a permanent federal oversight office, with its own guards, on an empty floor of police headquarters | 520-1 Caledonia Police (CCPD) |
+| 520-1.3.b02.200.001 | Caledonia Police (CCPD) | Fact | a federal office with a multi-year lease sits in its headquarters; the terms never say what the office may do |  |
+| 100-76.3.b02.600.007 | The Secretary of Defense | Acts | picked the office's staff and doesn't tell him | 100-32 Chief John Whitford |
+| 100-76.3.b02.500.002 | The Secretary of Defense | Relationship | keeps from him who chose the staff | 100-32 Chief John Whitford |
+| 100-76.3.b02.600.008 | The Secretary of Defense | Acts | has the new staff ask the police for the head count from every march this year, on one page | 520-1 Caledonia Police (CCPD) |
+| 100-76.3.b02.240.001 | The Secretary of Defense | Mind | saw what fear did to those marches |  |
+| 100-76.3.b02.240.002 | The Secretary of Defense | Mind | thinks a grant can be cancelled but an office with people in it tends to stay |  |
+| 100-76.3.b02.630.001 | The Secretary of Defense | Setup planted | the office stays inside police headquarters (the fills file: it is still there later) | 520-1 Caledonia Police (CCPD) |
+| 100-32.3.b02.600.007 | Chief John Whitford | Acts | asks the aide what was said about Kain and who chose the staff; gets no answer and doesn't push | 100-76 The Secretary of Defense |
+| 100-32.3.b02.500.004 | Chief John Whitford | Relationship | gets no answer from his side and doesn't push | 100-76 The Secretary of Defense |
+| 100-32.3.b02.600.008 | Chief John Whitford | Acts | clears the floor and tells his command staff it is only paperwork | 520-1 Caledonia Police (CCPD) |
+| 100-32.3.b02.240.002 | Chief John Whitford | Mind | thinks the price is fair if Tess says yes | 100-19 Tess Whitford |
+| 100-32.3.b02.500.005 | Chief John Whitford | Relationship | would pay the price for her yes | 100-19 Tess Whitford |
 
-## Move 3, squad: cleared, not ratified
+## Move 3, squad: ratified
 
-Story time T5.2910.020 (provisional, not on the timeline). Cleared: cleared by Joe after reading it (B-0827: "Move 3 is cleared"); Joe answered none of the raters' notes and did not say ratified; late the same day as the penthouse meeting.
+Story time T5.2910.020 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: cleared by Joe after reading it (B-0827: "Move 3 is cleared"); Joe answered none of the raters' notes; late the same day as the penthouse meeting.
 
 1. Late the same day. Victor and Leah come from the penthouse together, and she goes off to help out in another part of the building. Korede is waiting. Victor guesses it's about the borrowed tux. It isn't.
    Known by: Victor, Korede.
@@ -227,33 +227,33 @@ Story time T5.2910.020 (provisional, not on the timeline). Cleared: cleared by J
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-P1.3.p03.600.001 | Korede Owolowo | Acts | waits for him to talk | 100-20 Victor Hernandez |
-| 100-21.3.p03.600.004 | Leah Turner | Acts | comes from the penthouse with him, then helps out in another part of the building | 100-20 Victor Hernandez |
-| 100-21.3.p03.100.002 | Leah Turner | On the page | at the community center all along | 410-27 The community center, Old Caledonia |
-| 100-P1.3.p03.100.001 | Korede Owolowo | On the page | at the community center | 410-27 The community center, Old Caledonia |
-| 100-20.3.p03.100.002 | Victor Hernandez | On the page | at the community center | 410-27 The community center, Old Caledonia |
-| 100-20.3.p03.240.002 | Victor Hernandez | Mind | guesses wrongly that it is about the borrowed tux | 100-P1 Korede Owolowo |
-| 100-20.3.p03.600.004 | Victor Hernandez | Acts | gives him rice sacks to carry and walks beside him, without asking what's wrong | 100-P1 Korede Owolowo |
-| 100-20.3.p03.600.005 | Victor Hernandez | Acts | tells him he wasn't at the vigil; he was there, masked, being beaten | 100-P1 Korede Owolowo |
-| 100-20.3.p03.500.005 | Victor Hernandez | Relationship | lies to him about the vigil | 100-P1 Korede Owolowo |
-| 100-20.3.p03.630.001 | Victor Hernandez | Setup planted | the mentoring starts on this lie, and the kid trusts him because of it; no payoff named | 100-P1 Korede Owolowo |
-| 100-P1.3.p03.600.002 | Korede Owolowo | Acts | tells him he cried until he couldn't stand and has wanted out since the first march | 100-20 Victor Hernandez |
-| 100-P1.3.p03.240.001 | Korede Owolowo | Mind | goes to the marches because Leta organizes them; asks if that makes him a fake | 100-P2 Leta Owolowo |
-| 100-P1.3.p03.500.001 | Korede Owolowo | Relationship | goes because she organizes them | 100-P2 Leta Owolowo |
-| 100-20.3.p03.600.006 | Victor Hernandez | Acts | tells him no, he isn't a fake | 100-P1 Korede Owolowo |
-| 100-20.3.p03.600.007 | Victor Hernandez | Acts | teaches him how to move someone who is stuck | 100-P1 Korede Owolowo |
-| 100-P1.3.p03.600.003 | Korede Owolowo | Acts | teaches him that the wall is where the police want you | 100-20 Victor Hernandez |
-| 100-P1.3.p03.600.004 | Korede Owolowo | Acts | asks what you do if the person isn't stuck but won't leave; Victor has no answer | 100-20 Victor Hernandez |
-| 100-20.3.p03.500.006 | Victor Hernandez | Relationship | starts mentoring him | 100-P1 Korede Owolowo |
-| 100-P1.3.p03.600.005 | Korede Owolowo | Acts | says he's glad Victor wasn't there, and forgives him for missing it | 100-20 Victor Hernandez |
-| 100-P1.3.p03.500.002 | Korede Owolowo | Relationship | trusts him because of the lie | 100-20 Victor Hernandez |
-| 100-20.3.p03.600.008 | Victor Hernandez | Acts | says "Okay" to the rice | 100-P1 Korede Owolowo |
-| 100-P1.3.p03.600.006 | Korede Owolowo | Acts | leaves and says he'll be back for the rest | 100-20 Victor Hernandez |
-| 100-20.3.p03.230.002 | Victor Hernandez | Body | alone, can't lift a sack; sits down on it holding his side |  |
+| 100-P1.3.b03.600.001 | Korede Owolowo | Acts | waits for him to talk | 100-20 Victor Hernandez |
+| 100-21.3.b03.600.004 | Leah Turner | Acts | comes from the penthouse with him, then helps out in another part of the building | 100-20 Victor Hernandez |
+| 100-21.3.b03.100.002 | Leah Turner | On the page | at the community center all along | 410-27 The community center, Old Caledonia |
+| 100-P1.3.b03.100.001 | Korede Owolowo | On the page | at the community center | 410-27 The community center, Old Caledonia |
+| 100-20.3.b03.100.002 | Victor Hernandez | On the page | at the community center | 410-27 The community center, Old Caledonia |
+| 100-20.3.b03.240.002 | Victor Hernandez | Mind | guesses wrongly that it is about the borrowed tux | 100-P1 Korede Owolowo |
+| 100-20.3.b03.600.004 | Victor Hernandez | Acts | gives him rice sacks to carry and walks beside him, without asking what's wrong | 100-P1 Korede Owolowo |
+| 100-20.3.b03.600.005 | Victor Hernandez | Acts | tells him he wasn't at the vigil; he was there, masked, being beaten | 100-P1 Korede Owolowo |
+| 100-20.3.b03.500.005 | Victor Hernandez | Relationship | lies to him about the vigil | 100-P1 Korede Owolowo |
+| 100-20.3.b03.630.001 | Victor Hernandez | Setup planted | the mentoring starts on this lie, and the kid trusts him because of it; no payoff named | 100-P1 Korede Owolowo |
+| 100-P1.3.b03.600.002 | Korede Owolowo | Acts | tells him he cried until he couldn't stand and has wanted out since the first march | 100-20 Victor Hernandez |
+| 100-P1.3.b03.240.001 | Korede Owolowo | Mind | goes to the marches because Leta organizes them; asks if that makes him a fake | 100-P2 Leta Owolowo |
+| 100-P1.3.b03.500.001 | Korede Owolowo | Relationship | goes because she organizes them | 100-P2 Leta Owolowo |
+| 100-20.3.b03.600.006 | Victor Hernandez | Acts | tells him no, he isn't a fake | 100-P1 Korede Owolowo |
+| 100-20.3.b03.600.007 | Victor Hernandez | Acts | teaches him how to move someone who is stuck | 100-P1 Korede Owolowo |
+| 100-P1.3.b03.600.003 | Korede Owolowo | Acts | teaches him that the wall is where the police want you | 100-20 Victor Hernandez |
+| 100-P1.3.b03.600.004 | Korede Owolowo | Acts | asks what you do if the person isn't stuck but won't leave; Victor has no answer | 100-20 Victor Hernandez |
+| 100-20.3.b03.500.006 | Victor Hernandez | Relationship | starts mentoring him | 100-P1 Korede Owolowo |
+| 100-P1.3.b03.600.005 | Korede Owolowo | Acts | says he's glad Victor wasn't there, and forgives him for missing it | 100-20 Victor Hernandez |
+| 100-P1.3.b03.500.002 | Korede Owolowo | Relationship | trusts him because of the lie | 100-20 Victor Hernandez |
+| 100-20.3.b03.600.008 | Victor Hernandez | Acts | says "Okay" to the rice | 100-P1 Korede Owolowo |
+| 100-P1.3.b03.600.006 | Korede Owolowo | Acts | leaves and says he'll be back for the rest | 100-20 Victor Hernandez |
+| 100-20.3.b03.230.002 | Victor Hernandez | Body | alone, can't lift a sack; sits down on it holding his side |  |
 
-## Move 3, villains: cleared, not ratified
+## Move 3, villains: ratified
 
-Story time T5.2920.020 (provisional, not on the timeline). Cleared: stands under B-0803, not read by Joe and not ratified; an evening and the next morning, once the federal office is in.
+Story time T5.2920.020 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: stands under B-0803, not read by Joe; an evening and the next morning, once the federal office is in.
 
 1. The Secretary, after hours in his new office at police headquarters, sits with the police lieutenant whose whole shift was pulled off the convention hall hours before Geneva Windrow was shot. He never mentions it. He remarks that men with something on file get looked after.
    Known by: Secretary of Defense, Lieutenant.
@@ -264,23 +264,23 @@ Story time T5.2920.020 (provisional, not on the timeline). Cleared: stands under
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-76.3.p03.600.009 | The Secretary of Defense | Acts | sits with him and hints that men with something on file get looked after; never mentions the pulled shift | 100-P34 The police lieutenant whose shift was pulled off the hall |
-| 100-P34.3.p03.100.001 | The police lieutenant whose shift was pulled off the hall | On the page | the police lieutenant whose whole shift was pulled off the convention hall hours before Geneva Windrow was shot | 720-P16 The chief's office swapped the police shift off the hall |
-| 100-76.3.p03.100.002 | The Secretary of Defense | On the page | after hours in the new federal office at police headquarters |  |
-| 100-P34.3.p03.600.001 | The police lieutenant whose shift was pulled off the hall | Acts | brings it up himself and signs, for his pension and his safety | 100-P35 The staffer who takes the lieutenant's sealed statement |
-| 100-P34.3.p03.500.001 | The police lieutenant whose shift was pulled off the hall | Relationship | doesn't like him; signs anyway | 100-76 The Secretary of Defense |
-| 100-P35.3.p03.600.001 | The staffer who takes the lieutenant's sealed statement | Acts | takes his sworn statement and seals it | 100-P34 The police lieutenant whose shift was pulled off the hall |
-| 100-76.3.p03.600.010 | The Secretary of Defense | Acts | a staffer takes and seals the lieutenant's sworn statement that the order came from the chief's office; the Secretary's name is on none of it | 100-32 Chief John Whitford |
-| 100-32.3.p03.200.001 | Chief John Whitford | Fact | a sealed statement says the order that pulled the shift came from the chief's office; it doesn't say who gave it |  |
-| 100-76.3.p03.500.003 | The Secretary of Defense | Relationship | holds something that would hurt him first | 100-32 Chief John Whitford |
-| 100-P34.3.p03.200.001 | The police lieutenant whose shift was pulled off the hall | Fact | has a desk behind the federal guards; the office protects him and his statement protects the office |  |
-| 520-1.3.p03.200.002 | Caledonia Police (CCPD) | Fact | the lieutenant now has a desk behind the federal guards; all anyone sees is a man carrying a box |  |
-| 720-P16.3.p03.200.001 | The chief's office swapped the police shift off the hall | Fact | the lieutenant whose shift was pulled swears to where the order came from | 100-76 The Secretary of Defense |
-| 100-76.3.p03.630.002 | The Secretary of Defense | Setup planted | the sealed statement stays in the office (the fills file: he holds something that would hurt Whitford first) | 100-32 Chief John Whitford |
+| 100-76.3.b03.600.009 | The Secretary of Defense | Acts | sits with him and hints that men with something on file get looked after; never mentions the pulled shift | 100-P34 The police lieutenant whose shift was pulled off the hall |
+| 100-P34.3.b03.100.001 | The police lieutenant whose shift was pulled off the hall | On the page | the police lieutenant whose whole shift was pulled off the convention hall hours before Geneva Windrow was shot | 720-P16 The chief's office swapped the police shift off the hall |
+| 100-76.3.b03.100.002 | The Secretary of Defense | On the page | after hours in the new federal office at police headquarters |  |
+| 100-P34.3.b03.600.001 | The police lieutenant whose shift was pulled off the hall | Acts | brings it up himself and signs, for his pension and his safety | 100-P35 The staffer who takes the lieutenant's sealed statement |
+| 100-P34.3.b03.500.001 | The police lieutenant whose shift was pulled off the hall | Relationship | doesn't like him; signs anyway | 100-76 The Secretary of Defense |
+| 100-P35.3.b03.600.001 | The staffer who takes the lieutenant's sealed statement | Acts | takes his sworn statement and seals it | 100-P34 The police lieutenant whose shift was pulled off the hall |
+| 100-76.3.b03.600.010 | The Secretary of Defense | Acts | a staffer takes and seals the lieutenant's sworn statement that the order came from the chief's office; the Secretary's name is on none of it | 100-32 Chief John Whitford |
+| 100-32.3.b03.200.001 | Chief John Whitford | Fact | a sealed statement says the order that pulled the shift came from the chief's office; it doesn't say who gave it |  |
+| 100-76.3.b03.500.003 | The Secretary of Defense | Relationship | holds something that would hurt him first | 100-32 Chief John Whitford |
+| 100-P34.3.b03.200.001 | The police lieutenant whose shift was pulled off the hall | Fact | has a desk behind the federal guards; the office protects him and his statement protects the office |  |
+| 520-1.3.b03.200.002 | Caledonia Police (CCPD) | Fact | the lieutenant now has a desk behind the federal guards; all anyone sees is a man carrying a box |  |
+| 720-P16.3.b03.200.001 | The chief's office swapped the police shift off the hall | Fact | the lieutenant whose shift was pulled swears to where the order came from | 100-76 The Secretary of Defense |
+| 100-76.3.b03.630.002 | The Secretary of Defense | Setup planted | the sealed statement stays in the office (the fills file: he holds something that would hurt Whitford first) | 100-32 Chief John Whitford |
 
-## Move 4, squad: cleared, not ratified
+## Move 4, squad: ratified
 
-Story time T5.2910.030 (provisional, not on the timeline). Cleared: passed the board; Joe: "it passed, no? Move onto 5" (B-0834), not ratified; the same evening, straight after the talk at the community center.
+Story time T5.2910.030 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board; Joe: "it passed, no? Move onto 5" (B-0834); the same evening, straight after the talk at the community center.
 
 1. Leah has been at the center all along. Now she's all done and ready to go. She tells Korede she's going to save him from Victor, and asks if he needs a ride anywhere. He asks her to take him to Leta.
    Known by: Korede, Leah, Victor.
@@ -299,33 +299,33 @@ Story time T5.2910.030 (provisional, not on the timeline). Cleared: passed the b
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-21.3.p04.600.005 | Leah Turner | Acts | tells him she's going to save him from Victor, and offers him a ride | 100-P1 Korede Owolowo |
-| 100-P1.3.p04.600.007 | Korede Owolowo | Acts | asks her to take him to Leta | 100-21 Leah Turner |
-| 100-21.3.p04.100.003 | Leah Turner | On the page | at the community center, done and ready to go | 410-27 The community center, Old Caledonia |
-| 240-P7.3.p04.100.001 | Leah's old Beetle | On the page | Leah's shitty old car |  |
-| 100-20.3.p04.600.009 | Victor Hernandez | Acts | jokes: out of the frying pan, into the emissions violation | 100-21 Leah Turner |
-| 100-P1.3.p04.620.007 | Korede Owolowo | Knows | works out there is something between Victor and Leah, and says nothing | 710-26 Victor and Leah |
-| 100-P1.3.p04.600.008 | Korede Owolowo | Acts | goes in through the car window in one move because the door sticks | 240-P7 Leah's old Beetle |
-| 240-P7.3.p04.200.001 | Leah's old Beetle | Fact | the passenger door sticks and there is a rust hole in the floor on that side |  |
-| 100-P1.3.p04.500.003 | Korede Owolowo | Relationship | rides with his feet up, holding the strap | 100-21 Leah Turner |
-| 100-P2.3.p04.600.002 | Leta Owolowo | Acts | goes round the marchers in a church hall, thanking them for last night |  |
-| 100-P1.3.p04.600.009 | Korede Owolowo | Acts | goes straight to her and doesn't tell her what he told Victor | 100-P2 Leta Owolowo |
-| 100-P1.3.p04.500.004 | Korede Owolowo | Relationship | goes straight to her, and keeps from her what he told Victor | 100-P2 Leta Owolowo |
-| 100-P2.3.p04.600.003 | Leta Owolowo | Acts | thanks her for the ride "and for last night", the same thanks everyone there has had | 100-21 Leah Turner |
-| 100-21.3.p04.620.013 | Leah Turner | Knows | takes it that Leta remembers; Leta only hints (Joe: "she doesn't come out and say it but she hints at it") | 100-P2 Leta Owolowo |
-| 100-P2.3.p04.630.001 | Leta Owolowo | Setup planted | hints that she remembers; nobody but Leah catches it | 100-21 Leah Turner |
-| 100-P2.3.p04.500.002 | Leta Owolowo | Relationship | thanks her with a hint | 100-21 Leah Turner |
-| 100-P1.3.p04.200.001 | Korede Owolowo | Fact | slapping rust off his jeans, he misses the hint | 100-P2 Leta Owolowo |
-| 100-21.3.p04.600.006 | Leah Turner | Acts | says goodnight a little too quickly | 100-P2 Leta Owolowo |
-| 100-21.3.p04.500.003 | Leah Turner | Relationship | leaves quickly after the hint | 100-P2 Leta Owolowo |
-| 100-21.3.p04.600.007 | Leah Turner | Acts | tells him to come by the penthouse whenever he wants, and gives him her spare key (the key is the players', not Joe's) | 100-P1 Korede Owolowo |
-| 330-P18.3.p04.100.001 | Leah's spare key to the penthouse | On the page | from Leah to Korede | 100-P1 Korede Owolowo |
-| 100-21.3.p04.500.004 | Leah Turner | Relationship | welcomes him to the penthouse and gives him her key | 100-P1 Korede Owolowo |
-| 410-P29.3.p04.100.001 | The church hall where Leta thanks the marchers | On the page | Leta thanks the marchers there | 100-P2 Leta Owolowo |
+| 100-21.3.b04.600.005 | Leah Turner | Acts | tells him she's going to save him from Victor, and offers him a ride | 100-P1 Korede Owolowo |
+| 100-P1.3.b04.600.007 | Korede Owolowo | Acts | asks her to take him to Leta | 100-21 Leah Turner |
+| 100-21.3.b04.100.003 | Leah Turner | On the page | at the community center, done and ready to go | 410-27 The community center, Old Caledonia |
+| 240-P7.3.b04.100.001 | Leah's old Beetle | On the page | Leah's shitty old car |  |
+| 100-20.3.b04.600.009 | Victor Hernandez | Acts | jokes: out of the frying pan, into the emissions violation | 100-21 Leah Turner |
+| 100-P1.3.b04.620.007 | Korede Owolowo | Knows | works out there is something between Victor and Leah, and says nothing | 710-26 Victor and Leah |
+| 100-P1.3.b04.600.008 | Korede Owolowo | Acts | goes in through the car window in one move because the door sticks | 240-P7 Leah's old Beetle |
+| 240-P7.3.b04.200.001 | Leah's old Beetle | Fact | the passenger door sticks and there is a rust hole in the floor on that side |  |
+| 100-P1.3.b04.500.003 | Korede Owolowo | Relationship | rides with his feet up, holding the strap | 100-21 Leah Turner |
+| 100-P2.3.b04.600.002 | Leta Owolowo | Acts | goes round the marchers in a church hall, thanking them for last night |  |
+| 100-P1.3.b04.600.009 | Korede Owolowo | Acts | goes straight to her and doesn't tell her what he told Victor | 100-P2 Leta Owolowo |
+| 100-P1.3.b04.500.004 | Korede Owolowo | Relationship | goes straight to her, and keeps from her what he told Victor | 100-P2 Leta Owolowo |
+| 100-P2.3.b04.600.003 | Leta Owolowo | Acts | thanks her for the ride "and for last night", the same thanks everyone there has had | 100-21 Leah Turner |
+| 100-21.3.b04.620.013 | Leah Turner | Knows | takes it that Leta remembers; Leta only hints (Joe: "she doesn't come out and say it but she hints at it") | 100-P2 Leta Owolowo |
+| 100-P2.3.b04.630.001 | Leta Owolowo | Setup planted | hints that she remembers; nobody but Leah catches it | 100-21 Leah Turner |
+| 100-P2.3.b04.500.002 | Leta Owolowo | Relationship | thanks her with a hint | 100-21 Leah Turner |
+| 100-P1.3.b04.200.001 | Korede Owolowo | Fact | slapping rust off his jeans, he misses the hint | 100-P2 Leta Owolowo |
+| 100-21.3.b04.600.006 | Leah Turner | Acts | says goodnight a little too quickly | 100-P2 Leta Owolowo |
+| 100-21.3.b04.500.003 | Leah Turner | Relationship | leaves quickly after the hint | 100-P2 Leta Owolowo |
+| 100-21.3.b04.600.007 | Leah Turner | Acts | tells him to come by the penthouse whenever he wants, and gives him her spare key (the key is the players', not Joe's) | 100-P1 Korede Owolowo |
+| 330-P18.3.b04.100.001 | Leah's spare key to the penthouse | On the page | from Leah to Korede | 100-P1 Korede Owolowo |
+| 100-21.3.b04.500.004 | Leah Turner | Relationship | welcomes him to the penthouse and gives him her key | 100-P1 Korede Owolowo |
+| 410-P29.3.b04.100.001 | The church hall where Leta thanks the marchers | On the page | Leta thanks the marchers there | 100-P2 Leta Owolowo |
 
-## Move 4, villains: cleared, not ratified
+## Move 4, villains: ratified
 
-Story time T5.2920.030 (provisional, not on the timeline). Cleared: passed the board; Joe: "it passed, no? Move onto 5" (B-0834), not ratified; the march is still fresh.
+Story time T5.2920.030 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board; Joe: "it passed, no? Move onto 5" (B-0834); the march is still fresh.
 
 1. The Secretary calls Bourn himself, on the direct line only he has. He asks after her agency and brings up the frightened crowd at the march. Did anybody give an order? No, he says, nobody did.
    Known by: Secretary of Defense, Bourn.
@@ -338,21 +338,21 @@ Story time T5.2920.030 (provisional, not on the timeline). Cleared: passed the b
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-76.3.p04.600.011 | The Secretary of Defense | Acts | calls her on the direct line and brings up the frightened crowd at the march; says nobody gave an order | 100-55 Director Harriet Bourn |
-| 100-76.3.p04.600.012 | The Secretary of Defense | Acts | implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office; means to hint and as good as announces it | 100-55 Director Harriet Bourn |
-| 520-5.3.p04.200.001 | CADENS | Fact | the Secretary as good as announces he may shut it before he leaves office | 100-76 The Secretary of Defense |
-| 100-76.3.p04.500.004 | The Secretary of Defense | Relationship | threatens her agency | 100-55 Director Harriet Bourn |
-| 100-55.3.p04.600.001 | Director Harriet Bourn | Acts | confirms nothing, asks for it in writing, and asks how many were hurt | 100-76 The Secretary of Defense |
-| 100-55.3.p04.500.001 | Director Harriet Bourn | Relationship | gives him nothing | 100-76 The Secretary of Defense |
-| 100-76.3.p04.600.013 | The Secretary of Defense | Acts | won't put it in writing | 100-55 Director Harriet Bourn |
-| 100-76.3.p04.620.011 | The Secretary of Defense | Knows | hears that the crowd troubles her too | 100-55 Director Harriet Bourn |
-| 100-56.3.p04.600.001 | Colonel Bentley Mack | Acts | is in the room and hears it all | 100-55 Director Harriet Bourn |
-| 100-76.3.p04.240.003 | The Secretary of Defense | Mind | struck by what fear did to thousands of people with nobody giving an order, and doesn't know yet if anybody could rely on it |  |
-| 100-76.3.p04.200.001 | The Secretary of Defense | Fact | doesn't know Eidolon exists | 195-P4 Eidolon |
+| 100-76.3.b04.600.011 | The Secretary of Defense | Acts | calls her on the direct line and brings up the frightened crowd at the march; says nobody gave an order | 100-55 Director Harriet Bourn |
+| 100-76.3.b04.600.012 | The Secretary of Defense | Acts | implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office; means to hint and as good as announces it | 100-55 Director Harriet Bourn |
+| 520-5.3.b04.200.001 | CADENS | Fact | the Secretary as good as announces he may shut it before he leaves office | 100-76 The Secretary of Defense |
+| 100-76.3.b04.500.004 | The Secretary of Defense | Relationship | threatens her agency | 100-55 Director Harriet Bourn |
+| 100-55.3.b04.600.001 | Director Harriet Bourn | Acts | confirms nothing, asks for it in writing, and asks how many were hurt | 100-76 The Secretary of Defense |
+| 100-55.3.b04.500.001 | Director Harriet Bourn | Relationship | gives him nothing | 100-76 The Secretary of Defense |
+| 100-76.3.b04.600.013 | The Secretary of Defense | Acts | won't put it in writing | 100-55 Director Harriet Bourn |
+| 100-76.3.b04.620.011 | The Secretary of Defense | Knows | hears that the crowd troubles her too | 100-55 Director Harriet Bourn |
+| 100-56.3.b04.600.001 | Colonel Bentley Mack | Acts | is in the room and hears it all | 100-55 Director Harriet Bourn |
+| 100-76.3.b04.240.003 | The Secretary of Defense | Mind | struck by what fear did to thousands of people with nobody giving an order, and doesn't know yet if anybody could rely on it |  |
+| 100-76.3.b04.200.001 | The Secretary of Defense | Fact | doesn't know Eidolon exists | 195-P4 Eidolon |
 
-## Move 5, squad: cleared, not ratified
+## Move 5, squad: ratified
 
-Story time T5.2910.040 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; the same night as the TV call, by the players' placing, not Joe's; the exact night isn't stated.
+Story time T5.2910.040 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); the same night as the TV call, by the players' placing, not Joe's; the exact night isn't stated.
 
 1. The strip club, at night, with Tess on the door. Ahdia turns up in a coat and slippers, and people stare. Her hands shake until she gets them into her pockets.
    Known by: Ahdia, Tess.
@@ -371,32 +371,32 @@ Story time T5.2910.040 (provisional, not on the timeline). Cleared: passed the b
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-19.3.p05.100.003 | Tess Whitford | On the page | on the door of the strip club, at night | 410-P27 The strip club where Tess works |
-| 100-12.3.p05.100.002 | Ahdia Bacchus | On the page | turns up at the strip club in a coat and slippers | 410-P27 The strip club where Tess works |
-| 100-12.3.p05.230.001 | Ahdia Bacchus | Body | her hands shake until she gets them into her pockets |  |
-| 100-12.3.p05.600.004 | Ahdia Bacchus | Acts | "I thought you were a dancer." (Joe's line; who says it is Claude's reading) | 100-19 Tess Whitford |
-| 100-19.3.p05.600.007 | Tess Whitford | Acts | "That was just for Page Six, for dad." (Joe's line; who says it is Claude's reading) | 100-12 Ahdia Bacchus |
-| 740-P5.3.p05.100.001 | Page Six | On the page | named in Tess's line | 100-19 Tess Whitford |
-| 100-19.3.p05.200.003 | Tess Whitford | Fact | the dancing was only for Page Six, for him | 100-32 Chief John Whitford |
-| 100-12.3.p05.600.005 | Ahdia Bacchus | Acts | says thank you, and asks about Leta | 100-19 Tess Whitford |
-| 100-12.3.p05.620.011 | Ahdia Bacchus | Knows | Ruth told her what Leta did at the march | 100-P2 Leta Owolowo |
-| 100-2.3.p05.600.007 | Ruth Carter | Acts | told her what Leta did at the march | 100-12 Ahdia Bacchus |
-| 100-12.3.p05.500.003 | Ahdia Bacchus | Relationship | would trust anyone who does that for a stranger | 100-P2 Leta Owolowo |
-| 100-19.3.p05.200.004 | Tess Whitford | Fact | doesn't know what Leta saw, and hasn't asked | 100-P2 Leta Owolowo |
-| 100-19.3.p05.240.004 | Tess Whitford | Mind | scared Leta already knows she's been lied to and is waiting to see if she'll say so | 100-P2 Leta Owolowo |
-| 100-19.3.p05.500.007 | Tess Whitford | Relationship | afraid she knows about the lie | 100-P2 Leta Owolowo |
-| 100-12.3.p05.200.001 | Ahdia Bacchus | Fact | takes it, wrongly, for fear of being caught | 100-19 Tess Whitford |
-| 100-12.3.p05.600.006 | Ahdia Bacchus | Acts | says it stung that Tess stood up for her and still didn't believe her | 100-19 Tess Whitford |
-| 100-19.3.p05.500.008 | Tess Whitford | Relationship | still doesn't believe her; is sorry it stung and doesn't take it back | 100-12 Ahdia Bacchus |
-| 100-19.3.p05.600.008 | Tess Whitford | Acts | asks about her hands | 100-12 Ahdia Bacchus |
-| 100-12.3.p05.600.007 | Ahdia Bacchus | Acts | "Fine" | 100-19 Tess Whitford |
-| 100-19.3.p05.500.009 | Tess Whitford | Relationship | doesn't believe "Fine" either | 100-12 Ahdia Bacchus |
-| 100-19.3.p05.600.009 | Tess Whitford | Acts | puts her palm over the lens of a customer filming Ahdia's slippers, and asks for ID | 100-12 Ahdia Bacchus |
-| 100-19.3.p05.500.010 | Tess Whitford | Relationship | covers the lens for her | 100-12 Ahdia Bacchus |
+| 100-19.3.b05.100.003 | Tess Whitford | On the page | on the door of the strip club, at night | 410-P27 The strip club where Tess works |
+| 100-12.3.b05.100.002 | Ahdia Bacchus | On the page | turns up at the strip club in a coat and slippers | 410-P27 The strip club where Tess works |
+| 100-12.3.b05.230.001 | Ahdia Bacchus | Body | her hands shake until she gets them into her pockets |  |
+| 100-12.3.b05.600.004 | Ahdia Bacchus | Acts | "I thought you were a dancer." (Joe's line; who says it is Claude's reading) | 100-19 Tess Whitford |
+| 100-19.3.b05.600.007 | Tess Whitford | Acts | "That was just for Page Six, for dad." (Joe's line; who says it is Claude's reading) | 100-12 Ahdia Bacchus |
+| 740-P5.3.b05.100.001 | Page Six | On the page | named in Tess's line | 100-19 Tess Whitford |
+| 100-19.3.b05.200.003 | Tess Whitford | Fact | the dancing was only for Page Six, for him | 100-32 Chief John Whitford |
+| 100-12.3.b05.600.005 | Ahdia Bacchus | Acts | says thank you, and asks about Leta | 100-19 Tess Whitford |
+| 100-12.3.b05.620.011 | Ahdia Bacchus | Knows | Ruth told her what Leta did at the march | 100-P2 Leta Owolowo |
+| 100-2.3.b05.600.007 | Ruth Carter | Acts | told her what Leta did at the march | 100-12 Ahdia Bacchus |
+| 100-12.3.b05.500.003 | Ahdia Bacchus | Relationship | would trust anyone who does that for a stranger | 100-P2 Leta Owolowo |
+| 100-19.3.b05.200.004 | Tess Whitford | Fact | doesn't know what Leta saw, and hasn't asked | 100-P2 Leta Owolowo |
+| 100-19.3.b05.240.004 | Tess Whitford | Mind | scared Leta already knows she's been lied to and is waiting to see if she'll say so | 100-P2 Leta Owolowo |
+| 100-19.3.b05.500.007 | Tess Whitford | Relationship | afraid she knows about the lie | 100-P2 Leta Owolowo |
+| 100-12.3.b05.200.001 | Ahdia Bacchus | Fact | takes it, wrongly, for fear of being caught | 100-19 Tess Whitford |
+| 100-12.3.b05.600.006 | Ahdia Bacchus | Acts | says it stung that Tess stood up for her and still didn't believe her | 100-19 Tess Whitford |
+| 100-19.3.b05.500.008 | Tess Whitford | Relationship | still doesn't believe her; is sorry it stung and doesn't take it back | 100-12 Ahdia Bacchus |
+| 100-19.3.b05.600.008 | Tess Whitford | Acts | asks about her hands | 100-12 Ahdia Bacchus |
+| 100-12.3.b05.600.007 | Ahdia Bacchus | Acts | "Fine" | 100-19 Tess Whitford |
+| 100-19.3.b05.500.009 | Tess Whitford | Relationship | doesn't believe "Fine" either | 100-12 Ahdia Bacchus |
+| 100-19.3.b05.600.009 | Tess Whitford | Acts | puts her palm over the lens of a customer filming Ahdia's slippers, and asks for ID | 100-12 Ahdia Bacchus |
+| 100-19.3.b05.500.010 | Tess Whitford | Relationship | covers the lens for her | 100-12 Ahdia Bacchus |
 
-## Move 5, villains: cleared, not ratified
+## Move 5, villains: ratified
 
-Story time T5.2920.035 (provisional, not on the timeline). Cleared: third version, for the Secretary after Joe took Eidolon out (B-0866); passed the board, not ratified; after his first call to Bourn, the day isn't stated.
+Story time T5.2920.035 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: third version, for the Secretary after Joe took Eidolon out (B-0866); passed the board; after his first call to Bourn, the day isn't stated.
 
 1. Bourn rings him back on the direct line. Will he put it in writing? He won't. Is there a hurry? No, he says, there isn't, and he lets his deadline go.
    Known by: Secretary of Defense, Bourn.
@@ -407,17 +407,17 @@ Story time T5.2920.035 (provisional, not on the timeline). Cleared: third versio
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-55.3.p05.600.002 | Director Harriet Bourn | Acts | rings back on the direct line and asks again if he will put it in writing | 100-76 The Secretary of Defense |
-| 100-76.3.p05.600.014 | The Secretary of Defense | Acts | won't, says there's no hurry, and lets his deadline go | 100-55 Director Harriet Bourn |
-| 100-76.3.p05.500.005 | The Secretary of Defense | Relationship | backs off the threat to her agency | 100-55 Director Harriet Bourn |
-| 520-5.3.p05.200.002 | CADENS | Fact | the Secretary's deadline on it is let go | 100-76 The Secretary of Defense |
-| 100-55.3.p05.600.003 | Director Harriet Bourn | Acts | corrects him: the worst was at the vigil, and most went down on the courthouse steps, packed in | 100-76 The Secretary of Defense |
-| 410-P25.3.p05.200.001 | The courthouse | Fact | most of the worst-hurt went down on its steps | 710-P139 The vigil outside the courthouse |
-| 100-76.3.p05.600.015 | The Secretary of Defense | Acts | writes down one word: Steps. Doesn't ask how any of them are | 410-P25 The courthouse |
+| 100-55.3.b05.600.002 | Director Harriet Bourn | Acts | rings back on the direct line and asks again if he will put it in writing | 100-76 The Secretary of Defense |
+| 100-76.3.b05.600.014 | The Secretary of Defense | Acts | won't, says there's no hurry, and lets his deadline go | 100-55 Director Harriet Bourn |
+| 100-76.3.b05.500.005 | The Secretary of Defense | Relationship | backs off the threat to her agency | 100-55 Director Harriet Bourn |
+| 520-5.3.b05.200.002 | CADENS | Fact | the Secretary's deadline on it is let go | 100-76 The Secretary of Defense |
+| 100-55.3.b05.600.003 | Director Harriet Bourn | Acts | corrects him: the worst was at the vigil, and most went down on the courthouse steps, packed in | 100-76 The Secretary of Defense |
+| 410-P25.3.b05.200.001 | The courthouse | Fact | most of the worst-hurt went down on its steps | 710-P139 The vigil outside the courthouse |
+| 100-76.3.b05.600.015 | The Secretary of Defense | Acts | writes down one word: Steps. Doesn't ask how any of them are | 410-P25 The courthouse |
 
-## Move 6, squad: cleared, not ratified
+## Move 6, squad: ratified
 
-Story time T5.2910.035 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; the same evening, after the church hall.
+Story time T5.2910.035 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); the same evening, after the church hall.
 
 1. The same evening, after the church hall. Leah drives off alone and stops at a red light behind an idling bus. The exhaust comes up through the rust hole, and she's back in the arena, waiting for the punch, with her wrists together on the wheel as if they were tied.
    Known by: Leah.
@@ -436,27 +436,27 @@ Story time T5.2910.035 (provisional, not on the timeline). Cleared: passed the b
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-21.3.p06.100.004 | Leah Turner | On the page | driving off alone, stopped at a red light behind an idling bus | 240-P7 Leah's old Beetle |
-| 240-P7.3.p06.100.002 | Leah's old Beetle | On the page | exhaust comes up through the rust hole |  |
-| 100-21.3.p06.240.001 | Leah Turner | Mind | she's back in the arena, waiting for the punch, wrists together on the wheel as if tied | 100-P31 The cop who takes Leah's phone and punches her |
-| 410-P22.3.p06.100.001 | The arena parking structure | On the page | in her flashback | 100-21 Leah Turner |
-| 100-21.3.p06.230.001 | Leah Turner | Body | her bad knee gives and the car stalls | 240-P7 Leah's old Beetle |
-| 330-21.3.p06.100.001 | Leah's phone | On the page | down in her shoe, where she had it the day she was arrested; she doesn't remember putting it there | 100-21 Leah Turner |
-| 100-21.3.p06.600.008 | Leah Turner | Acts | pulls one hand off the wheel, then the other, and cranks the window down | 240-P7 Leah's old Beetle |
-| 100-21.3.p06.200.001 | Leah Turner | Fact | nobody is turning this fear up in her; this one is hers | 195-P4 Eidolon |
-| 100-21.3.p06.600.009 | Leah Turner | Acts | says "Your mom" to an empty car, what she said to the cop before he hit her in Book 2 | 100-P31 The cop who takes Leah's phone and punches her |
-| 100-21.3.p06.500.005 | Leah Turner | Relationship | he would come if she called, and that's a comfort; she doesn't call | 100-20 Victor Hernandez |
-| 100-21.3.p06.240.002 | Leah Turner | Mind | the last time she called for help, it rang and rang | 100-12 Ahdia Bacchus |
-| 100-21.3.p06.500.006 | Leah Turner | Relationship | her last call for help, to her, went unanswered | 100-12 Ahdia Bacchus |
-| 240-P7.3.p06.200.002 | Leah's old Beetle | Fact | always needs three tries to start; this time it catches on the first |  |
-| 100-21.3.p06.600.010 | Leah Turner | Acts | pats the dash, drives on and never thinks about it again | 240-P7 Leah's old Beetle |
-| 100-P9.3.p06.600.001 | Diana (Ahdia Prime) | Acts | makes the car start first try, within yards of Leah; the page doesn't show it and no other character knows | 100-21 Leah Turner |
-| 100-P9.3.p06.500.001 | Diana (Ahdia Prime) | Relationship | helps her in secret | 100-21 Leah Turner |
-| 100-21.3.p06.600.011 | Leah Turner | Acts | finds the phone still in her shoe and leaves it there | 330-21 Leah's phone |
+| 100-21.3.b06.100.004 | Leah Turner | On the page | driving off alone, stopped at a red light behind an idling bus | 240-P7 Leah's old Beetle |
+| 240-P7.3.b06.100.002 | Leah's old Beetle | On the page | exhaust comes up through the rust hole |  |
+| 100-21.3.b06.240.001 | Leah Turner | Mind | she's back in the arena, waiting for the punch, wrists together on the wheel as if tied | 100-P31 The cop who takes Leah's phone and punches her |
+| 410-P22.3.b06.100.001 | The arena parking structure | On the page | in her flashback | 100-21 Leah Turner |
+| 100-21.3.b06.230.001 | Leah Turner | Body | her bad knee gives and the car stalls | 240-P7 Leah's old Beetle |
+| 330-21.3.b06.100.001 | Leah's phone | On the page | down in her shoe, where she had it the day she was arrested; she doesn't remember putting it there | 100-21 Leah Turner |
+| 100-21.3.b06.600.008 | Leah Turner | Acts | pulls one hand off the wheel, then the other, and cranks the window down | 240-P7 Leah's old Beetle |
+| 100-21.3.b06.200.001 | Leah Turner | Fact | nobody is turning this fear up in her; this one is hers | 195-P4 Eidolon |
+| 100-21.3.b06.600.009 | Leah Turner | Acts | says "Your mom" to an empty car, what she said to the cop before he hit her in Book 2 | 100-P31 The cop who takes Leah's phone and punches her |
+| 100-21.3.b06.500.005 | Leah Turner | Relationship | he would come if she called, and that's a comfort; she doesn't call | 100-20 Victor Hernandez |
+| 100-21.3.b06.240.002 | Leah Turner | Mind | the last time she called for help, it rang and rang | 100-12 Ahdia Bacchus |
+| 100-21.3.b06.500.006 | Leah Turner | Relationship | her last call for help, to her, went unanswered | 100-12 Ahdia Bacchus |
+| 240-P7.3.b06.200.002 | Leah's old Beetle | Fact | always needs three tries to start; this time it catches on the first |  |
+| 100-21.3.b06.600.010 | Leah Turner | Acts | pats the dash, drives on and never thinks about it again | 240-P7 Leah's old Beetle |
+| 100-P9.3.b06.600.001 | Diana (Ahdia Prime) | Acts | makes the car start first try, within yards of Leah; the page doesn't show it and no other character knows | 100-21 Leah Turner |
+| 100-P9.3.b06.500.001 | Diana (Ahdia Prime) | Relationship | helps her in secret | 100-21 Leah Turner |
+| 100-21.3.b06.600.011 | Leah Turner | Acts | finds the phone still in her shoe and leaves it there | 330-21 Leah's phone |
 
-## Move 6, villains: cleared, not ratified
+## Move 6, villains: ratified
 
-Story time T5.2920.040 (provisional, not on the timeline). Cleared: third version, for the Secretary after Joe took Eidolon out (B-0866); passed the board, not ratified; a night while the candles are still on the courthouse steps.
+Story time T5.2920.040 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: third version, for the Secretary after Joe took Eidolon out (B-0866); passed the board; a night while the candles are still on the courthouse steps.
 
 1. After hours, in his office at police headquarters. Only the lieutenant is still at his desk. The Secretary sits down at an empty one and phones his aide. If Bourn rings the direct line, let it ring. Until he says. And he wants the number of emergency calls in the city on the day of the vigil and the march, hour by hour, on one page.
    Known by: Secretary of Defense, The lieutenant, The aide.
@@ -467,19 +467,19 @@ Story time T5.2920.040 (provisional, not on the timeline). Cleared: third versio
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-76.3.p06.100.003 | The Secretary of Defense | On the page | after hours at an empty desk in his office at police headquarters | 520-1 Caledonia Police (CCPD) |
-| 100-P34.3.p06.100.002 | The police lieutenant whose shift was pulled off the hall | On the page | the only one still at his desk | 100-76 The Secretary of Defense |
-| 100-76.3.p06.600.016 | The Secretary of Defense | Acts | tells his aide to let Bourn's calls on the direct line ring | 100-P47 The Secretary of Defense's aide |
-| 100-76.3.p06.500.006 | The Secretary of Defense | Relationship | stops taking her calls | 100-55 Director Harriet Bourn |
-| 100-76.3.p06.600.017 | The Secretary of Defense | Acts | asks for the city's emergency calls on the day of the vigil and the march, hour by hour, on one page | 100-P47 The Secretary of Defense's aide |
-| 330-P23.3.p06.100.001 | The Secretary's page of emergency calls | On the page | asked for | 100-76 The Secretary of Defense |
-| 100-76.3.p06.600.018 | The Secretary of Defense | Acts | watches the people minding candles on the courthouse steps and counts them twice | 410-P25 The courthouse |
-| 330-P22.3.p06.100.001 | Isaiah Bennett's photograph from the courthouse steps | On the page | on the courthouse steps with the candles | 100-P3 Isaiah Bennett |
-| 100-76.3.p06.620.019 | The Secretary of Defense | Knows | the fear stopped all over the city at once; he doesn't know why | 195-P4 Eidolon |
+| 100-76.3.b06.100.003 | The Secretary of Defense | On the page | after hours at an empty desk in his office at police headquarters | 520-1 Caledonia Police (CCPD) |
+| 100-P34.3.b06.100.002 | The police lieutenant whose shift was pulled off the hall | On the page | the only one still at his desk | 100-76 The Secretary of Defense |
+| 100-76.3.b06.600.016 | The Secretary of Defense | Acts | tells his aide to let Bourn's calls on the direct line ring | 100-P47 The Secretary of Defense's aide |
+| 100-76.3.b06.500.006 | The Secretary of Defense | Relationship | stops taking her calls | 100-55 Director Harriet Bourn |
+| 100-76.3.b06.600.017 | The Secretary of Defense | Acts | asks for the city's emergency calls on the day of the vigil and the march, hour by hour, on one page | 100-P47 The Secretary of Defense's aide |
+| 330-P23.3.b06.100.001 | The Secretary's page of emergency calls | On the page | asked for | 100-76 The Secretary of Defense |
+| 100-76.3.b06.600.018 | The Secretary of Defense | Acts | watches the people minding candles on the courthouse steps and counts them twice | 410-P25 The courthouse |
+| 330-P22.3.b06.100.001 | Isaiah Bennett's photograph from the courthouse steps | On the page | on the courthouse steps with the candles | 100-P3 Isaiah Bennett |
+| 100-76.3.b06.620.019 | The Secretary of Defense | Knows | the fear stopped all over the city at once; he doesn't know why | 195-P4 Eidolon |
 
-## Move 7, squad: cleared, not ratified
+## Move 7, squad: ratified
 
-Story time T5.2910.040 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; the same night as the strip club scene, by the players' placing, not Joe's.
+Story time T5.2910.040 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); the same night as the strip club scene, by the players' placing, not Joe's.
 
 1. The night Ahdia is out at the club. Leta is at a meeting and Tess is at work, so Korede takes the bus to the penthouse. On the way, a TRIOMF guard with a rifle is minding somebody's dog outside a shop. Nobody's home.
    Known by: Korede.
@@ -500,36 +500,36 @@ Story time T5.2910.040 (provisional, not on the timeline). Cleared: passed the b
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-P1.3.p07.100.002 | Korede Owolowo | On the page | takes the bus to the penthouse; nobody's home | 420-2 Ahdia's penthouse |
-| 100-P37.3.p07.100.001 | The TRIOMF guard minding somebody's dog | On the page | with a rifle, minding somebody's dog outside a shop | 530-2 TRIOMF |
-| 100-P2.3.p07.100.001 | Leta Owolowo | On the page | at a meeting that night |  |
-| 100-19.3.p07.100.004 | Tess Whitford | On the page | at work that night | 410-P27 The strip club where Tess works |
-| 250-P4.3.p07.200.001 | The penthouse TV | Fact | black, with a light blinking |  |
-| 100-P1.3.p07.600.010 | Korede Owolowo | Acts | opens the TV up, puts the screws in a saucer in order, and fixes it | 250-P4 The penthouse TV |
-| 100-66.3.p07.600.002 | Dr. Ryu Matsuda | Acts | "Hi. You look tired. In a good way." He is expecting Ahdia | 100-P1 Korede Owolowo |
-| 100-55.3.p07.100.001 | Director Harriet Bourn | On the page | on the call behind Ryu | 250-P4 The penthouse TV |
-| 100-P1.3.p07.600.011 | Korede Owolowo | Acts | tells him nobody's home but the call's fixed; it was ringing, not broken | 100-66 Dr. Ryu Matsuda |
-| 100-66.3.p07.200.001 | Dr. Ryu Matsuda | Fact | takes him for a repairman | 100-P1 Korede Owolowo |
-| 100-P1.3.p07.600.012 | Korede Owolowo | Acts | asks if Bourn is his mom | 100-66 Dr. Ryu Matsuda |
-| 100-P1.3.p07.600.013 | Korede Owolowo | Acts | asks if he is the boyfriend | 100-66 Dr. Ryu Matsuda |
-| 100-66.3.p07.600.003 | Dr. Ryu Matsuda | Acts | "No." Too fast. "It hasn't been discussed." | 100-P1 Korede Owolowo |
-| 100-66.3.p07.620.001 | Dr. Ryu Matsuda | Knows | sees her slippers are gone: she went out and didn't tell him | 100-12 Ahdia Bacchus |
-| 100-66.3.p07.500.002 | Dr. Ryu Matsuda | Relationship | flustered at being asked if he's the boyfriend; stung that she went out without telling him | 100-12 Ahdia Bacchus |
-| 340-P4.3.p07.100.001 | Ahdia's bathrobe and slippers | On the page | the slippers are gone from the penthouse | 100-12 Ahdia Bacchus |
-| 100-55.3.p07.600.004 | Director Harriet Bourn | Acts | "No message." | 100-P1 Korede Owolowo |
-| 100-66.3.p07.600.004 | Dr. Ryu Matsuda | Acts | leaves a message anyway and won't give his name: somebody called, she'll know who | 100-P1 Korede Owolowo |
-| 100-66.3.p07.500.003 | Dr. Ryu Matsuda | Relationship | won't give his name | 100-P1 Korede Owolowo |
-| 100-66.3.p07.600.005 | Dr. Ryu Matsuda | Acts | thinks he's hung up and asks if his tie was straight | 100-55 Director Harriet Bourn |
-| 100-55.3.p07.600.005 | Director Harriet Bourn | Acts | tells him it was straight and he's still on, then ends the call herself | 100-66 Dr. Ryu Matsuda |
-| 340-45.3.p07.100.001 | Ryu's tie | On the page | straight, for the call | 100-66 Dr. Ryu Matsuda |
-| 100-P1.3.p07.600.014 | Korede Owolowo | Acts | gives him a thumbs-up | 100-66 Dr. Ryu Matsuda |
-| 100-P1.3.p07.600.015 | Korede Owolowo | Acts | puts every screw back and leaves her a note; it doesn't say he fixed anything | 100-12 Ahdia Bacchus |
-| 330-P20.3.p07.100.001 | Korede's note about the TV call | On the page | "Somebody called. You'll know who. Tie was straight." | 100-12 Ahdia Bacchus |
-| 100-P1.3.p07.630.001 | Korede Owolowo | Setup planted | seeds his joining the squad (Joe: "not this book, longer down the line") | 510-1 The Go Squad |
+| 100-P1.3.b07.100.002 | Korede Owolowo | On the page | takes the bus to the penthouse; nobody's home | 420-2 Ahdia's penthouse |
+| 100-P37.3.b07.100.001 | The TRIOMF guard minding somebody's dog | On the page | with a rifle, minding somebody's dog outside a shop | 530-2 TRIOMF |
+| 100-P2.3.b07.100.001 | Leta Owolowo | On the page | at a meeting that night |  |
+| 100-19.3.b07.100.004 | Tess Whitford | On the page | at work that night | 410-P27 The strip club where Tess works |
+| 250-P4.3.b07.200.001 | The penthouse TV | Fact | black, with a light blinking |  |
+| 100-P1.3.b07.600.010 | Korede Owolowo | Acts | opens the TV up, puts the screws in a saucer in order, and fixes it | 250-P4 The penthouse TV |
+| 100-66.3.b07.600.002 | Dr. Ryu Matsuda | Acts | "Hi. You look tired. In a good way." He is expecting Ahdia | 100-P1 Korede Owolowo |
+| 100-55.3.b07.100.001 | Director Harriet Bourn | On the page | on the call behind Ryu | 250-P4 The penthouse TV |
+| 100-P1.3.b07.600.011 | Korede Owolowo | Acts | tells him nobody's home but the call's fixed; it was ringing, not broken | 100-66 Dr. Ryu Matsuda |
+| 100-66.3.b07.200.001 | Dr. Ryu Matsuda | Fact | takes him for a repairman | 100-P1 Korede Owolowo |
+| 100-P1.3.b07.600.012 | Korede Owolowo | Acts | asks if Bourn is his mom | 100-66 Dr. Ryu Matsuda |
+| 100-P1.3.b07.600.013 | Korede Owolowo | Acts | asks if he is the boyfriend | 100-66 Dr. Ryu Matsuda |
+| 100-66.3.b07.600.003 | Dr. Ryu Matsuda | Acts | "No." Too fast. "It hasn't been discussed." | 100-P1 Korede Owolowo |
+| 100-66.3.b07.620.001 | Dr. Ryu Matsuda | Knows | sees her slippers are gone: she went out and didn't tell him | 100-12 Ahdia Bacchus |
+| 100-66.3.b07.500.002 | Dr. Ryu Matsuda | Relationship | flustered at being asked if he's the boyfriend; stung that she went out without telling him | 100-12 Ahdia Bacchus |
+| 340-P4.3.b07.100.001 | Ahdia's bathrobe and slippers | On the page | the slippers are gone from the penthouse | 100-12 Ahdia Bacchus |
+| 100-55.3.b07.600.004 | Director Harriet Bourn | Acts | "No message." | 100-P1 Korede Owolowo |
+| 100-66.3.b07.600.004 | Dr. Ryu Matsuda | Acts | leaves a message anyway and won't give his name: somebody called, she'll know who | 100-P1 Korede Owolowo |
+| 100-66.3.b07.500.003 | Dr. Ryu Matsuda | Relationship | won't give his name | 100-P1 Korede Owolowo |
+| 100-66.3.b07.600.005 | Dr. Ryu Matsuda | Acts | thinks he's hung up and asks if his tie was straight | 100-55 Director Harriet Bourn |
+| 100-55.3.b07.600.005 | Director Harriet Bourn | Acts | tells him it was straight and he's still on, then ends the call herself | 100-66 Dr. Ryu Matsuda |
+| 340-45.3.b07.100.001 | Ryu's tie | On the page | straight, for the call | 100-66 Dr. Ryu Matsuda |
+| 100-P1.3.b07.600.014 | Korede Owolowo | Acts | gives him a thumbs-up | 100-66 Dr. Ryu Matsuda |
+| 100-P1.3.b07.600.015 | Korede Owolowo | Acts | puts every screw back and leaves her a note; it doesn't say he fixed anything | 100-12 Ahdia Bacchus |
+| 330-P20.3.b07.100.001 | Korede's note about the TV call | On the page | "Somebody called. You'll know who. Tie was straight." | 100-12 Ahdia Bacchus |
+| 100-P1.3.b07.630.001 | Korede Owolowo | Setup planted | seeds his joining the squad (Joe: "not this book, longer down the line") | 510-1 The Go Squad |
 
-## Move 7, villains: cleared, not ratified
+## Move 7, villains: ratified
 
-Story time T5.2920.045 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; a few mornings after the march.
+Story time T5.2920.045 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); a few mornings after the march.
 
 1. A few mornings after the march, at a dry cleaner's that's just opening. TRIOMF rifles on the corner outside. A man has come for his uniform. It has hung there since before his leave.
    Known by: Webb, Shop owner, Customers.
@@ -544,20 +544,20 @@ Story time T5.2920.045 (provisional, not on the timeline). Cleared: passed the b
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-P8.3.p07.100.001 | Officer Webb | On the page | at the dry cleaner's for his uniform, there since before his leave | 410-P30 The dry cleaner's |
-| 530-2.3.p07.100.001 | TRIOMF | On the page | rifles on the corner outside | 410-P30 The dry cleaner's |
-| 190-P29.3.p07.600.001 | The customers at the dry cleaner's | Acts | one steps aside and finds something to read on the wall | 100-P8 Officer Webb |
-| 100-P38.3.p07.600.001 | The dry cleaner's owner who serves Webb | Acts | doesn't ask his name or for his ticket, and charges him nothing | 100-P8 Officer Webb |
-| 100-P8.3.p07.200.001 | Officer Webb | Fact | takes fear for good service | 100-P38 The dry cleaner's owner who serves Webb |
-| 100-P8.3.p07.600.001 | Officer Webb | Acts | tells her, kindly, that the bad nights are over, and checks every pocket in front of her | 100-P38 The dry cleaner's owner who serves Webb |
-| 100-P38.3.p07.230.001 | The dry cleaner's owner who serves Webb | Body | keeps both hands flat on the counter |  |
-| 100-P8.3.p07.600.002 | Officer Webb | Acts | pins his nameplate on at her mirror; the reader gets it backwards: WEBB |  |
-| 340-P12.3.p07.100.001 | Webb's nameplate | On the page | read backwards in the mirror | 100-P8 Officer Webb |
-| 100-P8.3.p07.600.003 | Officer Webb | Acts | holds the door for the next customer, who waits until he's gone | 190-P29 The customers at the dry cleaner's |
+| 100-P8.3.b07.100.001 | Officer Webb | On the page | at the dry cleaner's for his uniform, there since before his leave | 410-P30 The dry cleaner's |
+| 530-2.3.b07.100.001 | TRIOMF | On the page | rifles on the corner outside | 410-P30 The dry cleaner's |
+| 190-P29.3.b07.600.001 | The customers at the dry cleaner's | Acts | one steps aside and finds something to read on the wall | 100-P8 Officer Webb |
+| 100-P38.3.b07.600.001 | The dry cleaner's owner who serves Webb | Acts | doesn't ask his name or for his ticket, and charges him nothing | 100-P8 Officer Webb |
+| 100-P8.3.b07.200.001 | Officer Webb | Fact | takes fear for good service | 100-P38 The dry cleaner's owner who serves Webb |
+| 100-P8.3.b07.600.001 | Officer Webb | Acts | tells her, kindly, that the bad nights are over, and checks every pocket in front of her | 100-P38 The dry cleaner's owner who serves Webb |
+| 100-P38.3.b07.230.001 | The dry cleaner's owner who serves Webb | Body | keeps both hands flat on the counter |  |
+| 100-P8.3.b07.600.002 | Officer Webb | Acts | pins his nameplate on at her mirror; the reader gets it backwards: WEBB |  |
+| 340-P12.3.b07.100.001 | Webb's nameplate | On the page | read backwards in the mirror | 100-P8 Officer Webb |
+| 100-P8.3.b07.600.003 | Officer Webb | Acts | holds the door for the next customer, who waits until he's gone | 190-P29 The customers at the dry cleaner's |
 
-## Move 8, squad: cleared, not ratified
+## Move 8, squad: ratified
 
-Story time T5.2910.050 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; an evening after the TV call, the exact day isn't stated.
+Story time T5.2910.050 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); an evening after the TV call, the exact day isn't stated.
 
 1. A street near city hall. The spot where the truck stopped is out in the roadway, so you can only stand on it while the light lets you. Ryu lays a compass on the asphalt and hurries back to the kerb. It says north, every time.
    Known by: Ryu.
@@ -582,42 +582,42 @@ Story time T5.2910.050 (provisional, not on the timeline). Cleared: passed the b
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-66.3.p08.100.001 | Dr. Ryu Matsuda | On the page | on a street near city hall, at the spot where the truck stopped | 410-P26 City hall |
-| 330-P19.3.p08.610.001 | Ryu's compass | Used | laid on the asphalt; says north, every time | 100-66 Dr. Ryu Matsuda |
-| 100-12.3.p08.600.008 | Ahdia Bacchus | Acts | turns up and gives him Korede's note word for word | 100-66 Dr. Ryu Matsuda |
-| 330-P20.3.p08.100.002 | Korede's note about the TV call | On the page | she knows it by heart | 100-12 Ahdia Bacchus |
-| 340-45.3.p08.100.002 | Ryu's tie | On the page | crooked tonight | 100-66 Dr. Ryu Matsuda |
-| 100-12.3.p08.600.009 | Ahdia Bacchus | Acts | "So this one's just for me." She takes hold of the knot | 100-66 Dr. Ryu Matsuda |
-| 100-12.3.p08.500.004 | Ahdia Bacchus | Relationship | flirts with him over the tie | 100-66 Dr. Ryu Matsuda |
-| 100-66.3.p08.600.006 | Dr. Ryu Matsuda | Acts | "I could also call when it isn't—" and doesn't finish | 100-12 Ahdia Bacchus |
-| 100-66.3.p08.500.004 | Dr. Ryu Matsuda | Relationship | starts to ask if he can call for no reason | 100-12 Ahdia Bacchus |
-| 100-16.3.p08.600.002 | Ben Bukowski | Acts | interrupts: "You lost, man?" | 100-12 Ahdia Bacchus |
-| 100-16.3.p08.600.003 | Ben Bukowski | Acts | shakes his hand, a beat short | 100-66 Dr. Ryu Matsuda |
-| 100-16.3.p08.500.002 | Ben Bukowski | Relationship | a beat short with him | 100-66 Dr. Ryu Matsuda |
-| 100-20.3.p08.230.003 | Victor Hernandez | Body | his ribs won't let him hurry |  |
-| 100-16.3.p08.600.004 | Ben Bukowski | Acts | goes over the rail one-handed, scoops up the compass and walks him in on the traffic side | 100-20 Victor Hernandez |
-| 100-16.3.p08.500.003 | Ben Bukowski | Relationship | takes the side the cars are on | 100-20 Victor Hernandez |
-| 100-16.3.p08.600.005 | Ben Bukowski | Acts | crouches on the spot the way he used to jump, and hops the usual couple of feet: "Shoe." |  |
-| 100-66.3.p08.600.007 | Dr. Ryu Matsuda | Acts | glances at Ahdia and says nothing | 100-16 Ben Bukowski |
-| 100-16.3.p08.200.001 | Ben Bukowski | Fact | decides, wrongly, that Ryu is laughing at him | 100-66 Dr. Ryu Matsuda |
-| 100-16.3.p08.500.004 | Ben Bukowski | Relationship | trusts him less | 100-66 Dr. Ryu Matsuda |
-| 100-2.3.p08.200.001 | Ruth Carter | Fact | never had a power to get back |  |
-| 100-2.3.p08.600.008 | Ruth Carter | Acts | goes first: "I just heard all of you sound like yourselves." | 510-1 The Go Squad |
-| 100-12.3.p08.600.010 | Ahdia Bacchus | Acts | says she was asleep and missed it, and asks what it was like | 510-1 The Go Squad |
-| 100-16.3.p08.240.002 | Ben Bukowski | Mind | "You know when you miss a stair? It was that, backwards. The stair was there." |  |
-| 100-20.3.p08.240.003 | Victor Hernandez | Mind | "Nothing hurt. That whole day, and then nothing hurt." |  |
-| 100-12.3.p08.600.011 | Ahdia Bacchus | Acts | "I'd love the credit. It wasn't me." | 510-1 The Go Squad |
-| 100-2.3.p08.600.009 | Ruth Carter | Acts | "Okay," the way she says it to patients who've quit smoking; takes Ahdia's drink | 100-12 Ahdia Bacchus |
-| 100-2.3.p08.500.003 | Ruth Carter | Relationship | still doesn't believe her, and is easy with her anyway | 100-12 Ahdia Bacchus |
-| 100-20.3.p08.600.010 | Victor Hernandez | Acts | leaves a hand on her shoulder a second longer than he needs | 100-12 Ahdia Bacchus |
-| 100-20.3.p08.500.007 | Victor Hernandez | Relationship | still doesn't believe her, and leaves the hand there | 100-12 Ahdia Bacchus |
-| 100-P9.3.p08.200.001 | Diana (Ahdia Prime) | Fact | she is the cause they talk around: not named, and she does nothing (B-0843); nobody there knows |  |
-| 100-2.3.p08.600.010 | Ruth Carter | Acts | is the last to turn up: "Four. I came out here to be by myself." | 510-1 The Go Squad |
-| 100-2.3.p08.600.011 | Ruth Carter | Acts | "Let's go." Nobody has an answer | 510-1 The Go Squad |
+| 100-66.3.b08.100.001 | Dr. Ryu Matsuda | On the page | on a street near city hall, at the spot where the truck stopped | 410-P26 City hall |
+| 330-P19.3.b08.610.001 | Ryu's compass | Used | laid on the asphalt; says north, every time | 100-66 Dr. Ryu Matsuda |
+| 100-12.3.b08.600.008 | Ahdia Bacchus | Acts | turns up and gives him Korede's note word for word | 100-66 Dr. Ryu Matsuda |
+| 330-P20.3.b08.100.002 | Korede's note about the TV call | On the page | she knows it by heart | 100-12 Ahdia Bacchus |
+| 340-45.3.b08.100.002 | Ryu's tie | On the page | crooked tonight | 100-66 Dr. Ryu Matsuda |
+| 100-12.3.b08.600.009 | Ahdia Bacchus | Acts | "So this one's just for me." She takes hold of the knot | 100-66 Dr. Ryu Matsuda |
+| 100-12.3.b08.500.004 | Ahdia Bacchus | Relationship | flirts with him over the tie | 100-66 Dr. Ryu Matsuda |
+| 100-66.3.b08.600.006 | Dr. Ryu Matsuda | Acts | "I could also call when it isn't—" and doesn't finish | 100-12 Ahdia Bacchus |
+| 100-66.3.b08.500.004 | Dr. Ryu Matsuda | Relationship | starts to ask if he can call for no reason | 100-12 Ahdia Bacchus |
+| 100-16.3.b08.600.002 | Ben Bukowski | Acts | interrupts: "You lost, man?" | 100-12 Ahdia Bacchus |
+| 100-16.3.b08.600.003 | Ben Bukowski | Acts | shakes his hand, a beat short | 100-66 Dr. Ryu Matsuda |
+| 100-16.3.b08.500.002 | Ben Bukowski | Relationship | a beat short with him | 100-66 Dr. Ryu Matsuda |
+| 100-20.3.b08.230.003 | Victor Hernandez | Body | his ribs won't let him hurry |  |
+| 100-16.3.b08.600.004 | Ben Bukowski | Acts | goes over the rail one-handed, scoops up the compass and walks him in on the traffic side | 100-20 Victor Hernandez |
+| 100-16.3.b08.500.003 | Ben Bukowski | Relationship | takes the side the cars are on | 100-20 Victor Hernandez |
+| 100-16.3.b08.600.005 | Ben Bukowski | Acts | crouches on the spot the way he used to jump, and hops the usual couple of feet: "Shoe." |  |
+| 100-66.3.b08.600.007 | Dr. Ryu Matsuda | Acts | glances at Ahdia and says nothing | 100-16 Ben Bukowski |
+| 100-16.3.b08.200.001 | Ben Bukowski | Fact | decides, wrongly, that Ryu is laughing at him | 100-66 Dr. Ryu Matsuda |
+| 100-16.3.b08.500.004 | Ben Bukowski | Relationship | trusts him less | 100-66 Dr. Ryu Matsuda |
+| 100-2.3.b08.200.001 | Ruth Carter | Fact | never had a power to get back |  |
+| 100-2.3.b08.600.008 | Ruth Carter | Acts | goes first: "I just heard all of you sound like yourselves." | 510-1 The Go Squad |
+| 100-12.3.b08.600.010 | Ahdia Bacchus | Acts | says she was asleep and missed it, and asks what it was like | 510-1 The Go Squad |
+| 100-16.3.b08.240.002 | Ben Bukowski | Mind | "You know when you miss a stair? It was that, backwards. The stair was there." |  |
+| 100-20.3.b08.240.003 | Victor Hernandez | Mind | "Nothing hurt. That whole day, and then nothing hurt." |  |
+| 100-12.3.b08.600.011 | Ahdia Bacchus | Acts | "I'd love the credit. It wasn't me." | 510-1 The Go Squad |
+| 100-2.3.b08.600.009 | Ruth Carter | Acts | "Okay," the way she says it to patients who've quit smoking; takes Ahdia's drink | 100-12 Ahdia Bacchus |
+| 100-2.3.b08.500.003 | Ruth Carter | Relationship | still doesn't believe her, and is easy with her anyway | 100-12 Ahdia Bacchus |
+| 100-20.3.b08.600.010 | Victor Hernandez | Acts | leaves a hand on her shoulder a second longer than he needs | 100-12 Ahdia Bacchus |
+| 100-20.3.b08.500.007 | Victor Hernandez | Relationship | still doesn't believe her, and leaves the hand there | 100-12 Ahdia Bacchus |
+| 100-P9.3.b08.200.001 | Diana (Ahdia Prime) | Fact | she is the cause they talk around: not named, and she does nothing (B-0843); nobody there knows |  |
+| 100-2.3.b08.600.010 | Ruth Carter | Acts | is the last to turn up: "Four. I came out here to be by myself." | 510-1 The Go Squad |
+| 100-2.3.b08.600.011 | Ruth Carter | Acts | "Let's go." Nobody has an answer | 510-1 The Go Squad |
 
 ## Move 8, villains: cleared, not ratified
 
-Story time T5.2910.051 (provisional, not on the timeline). Cleared: third version, for Bellatrix after Joe took Eidolon out (B-0866); passed the board, not ratified; minutes after the squad walk off from the truck spot.
+Story time T5.2910.051 (provisional, not on the timeline). Cleared: third version, for Bellatrix after Joe took Eidolon out (B-0866); passed the board, not ratified; minutes after the squad walk off from the truck spot. NOT covered by "yes to everything" (B-1030): the payphone scene is being asked about separately.
 
 1. The street near city hall, minutes after the squad walk off. A girl comes out of a corner shop on her own with a carton of milk. The dead payphone outside starts to ring. She answers it.
    Known by: The girl.
@@ -638,9 +638,9 @@ Story time T5.2910.051 (provisional, not on the timeline). Cleared: third versio
 | 195-8.3.p08.600.002 | Bellatrix | Acts | "She should stand farther away." | 100-P45 The girl who answers the dead payphone |
 | 100-P46.3.p08.600.001 | The mother of the girl who answers the dead payphone | Acts | sees the cord is cut, takes the girl's hand and doesn't let go | 100-P45 The girl who answers the dead payphone |
 
-## Move 9, squad: cleared, not ratified
+## Move 9, squad: ratified
 
-Story time T5.2910.060 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; the night before the courthouse steps are closed, the exact day isn't stated. One line changed since: Joe's "I want her to tell me," to Leah and Ruth (B-0955); that it's said here is the players' pick.
+Story time T5.2910.060 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); the night before the courthouse steps are closed, the exact day isn't stated. One line changed since: Joe's "I want her to tell me," to Leah and Ruth (B-0955); that it's said here is the players' pick.
 
 1. An old pool hall, half empty, with coin tables. Leta has asked them out. She and Victor play Ruth and Leah. She passes Victor the bridge so he won't stretch his ribs, and drags over a stool for Leah, who won't sit on it.
    Known by: Leta, Ruth, Victor, Leah.
@@ -661,47 +661,47 @@ Story time T5.2910.060 (provisional, not on the timeline). Cleared: passed the b
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-P2.3.p09.600.004 | Leta Owolowo | Acts | asks them out to an old pool hall | 510-1 The Go Squad |
-| 410-P28.3.p09.100.001 | The pool hall | On the page | half empty, with coin tables | 100-P2 Leta Owolowo |
-| 100-P2.3.p09.600.005 | Leta Owolowo | Acts | passes him the bridge so he won't stretch his ribs | 100-20 Victor Hernandez |
-| 100-P2.3.p09.600.006 | Leta Owolowo | Acts | drags over a stool for her | 100-21 Leah Turner |
-| 100-20.3.p09.230.004 | Victor Hernandez | Body | ribs still not healed |  |
-| 100-P2.3.p09.600.007 | Leta Owolowo | Acts | "They gave him his job back." | 100-P8 Officer Webb |
-| 100-P8.3.p09.200.002 | Officer Webb | Fact | has been given his job back |  |
-| 100-2.3.p09.600.012 | Ruth Carter | Acts | "He wasn't some junkie or ex-con. The man was an engineer." | 100-P3 Isaiah Bennett |
-| 100-P2.3.p09.600.008 | Leta Owolowo | Acts | "And if he wasn't an engineer?" | 100-2 Ruth Carter |
-| 100-2.3.p09.600.013 | Ruth Carter | Acts | "Then he's still dead." A beat late | 100-P2 Leta Owolowo |
-| 100-P3.3.p09.200.001 | Isaiah Bennett | Fact | he was an engineer | 100-2 Ruth Carter |
-| 100-P2.3.p09.240.001 | Leta Owolowo | Mind | "Right now it's nice to care. Give it a year. I've been the punchline. They'll want it back." |  |
-| 100-P2.3.p09.600.009 | Leta Owolowo | Acts | "I know who you are. All of you here." | 510-1 The Go Squad |
-| 100-P2.3.p09.620.007 | Leta Owolowo | Knows | knows who Ruth, Victor and Leah are | 510-1 The Go Squad |
-| 100-20.3.p09.600.011 | Victor Hernandez | Acts | starts "I'm just a director at a—" and can't finish | 100-P2 Leta Owolowo |
-| 100-2.3.p09.600.014 | Ruth Carter | Acts | says neither yes nor no, because the others aren't hers to give | 100-P2 Leta Owolowo |
-| 100-P2.3.p09.600.010 | Leta Owolowo | Acts | "I never thanked you." | 100-20 Victor Hernandez |
-| 100-P2.3.p09.500.003 | Leta Owolowo | Relationship | thanks him | 100-20 Victor Hernandez |
-| 100-P2.3.p09.500.004 | Leta Owolowo | Relationship | sees Leah isn't surprised, and doesn't give her away | 100-21 Leah Turner |
-| 100-P2.3.p09.600.011 | Leta Owolowo | Acts | sinks the eight, the white follows it in, and she loses |  |
-| 100-P2.3.p09.600.012 | Leta Owolowo | Acts | "I need you more than ever. I hate that." All she asks is that they don't stop | 510-1 The Go Squad |
-| 100-P2.3.p09.500.005 | Leta Owolowo | Relationship | needs them more than ever, and hates it | 510-1 The Go Squad |
-| 100-21.3.p09.600.012 | Leah Turner | Acts | "I knew. Since the church." (the players' line) | 100-2 Ruth Carter |
-| 100-21.3.p09.500.007 | Leah Turner | Relationship | owns up that she knew and hadn't said | 100-2 Ruth Carter |
-| 100-P2.3.p09.600.013 | Leta Owolowo | Acts | "Has anybody seen Tess?" | 100-19 Tess Whitford |
-| 100-P2.3.p09.240.002 | Leta Owolowo | Mind | "The shower's wet when I get home. That's what I get." | 100-19 Tess Whitford |
-| 100-P2.3.p09.500.006 | Leta Owolowo | Relationship | thinks Tess is avoiding her | 100-19 Tess Whitford |
-| 100-P2.3.p09.600.014 | Leta Owolowo | Acts | "I want her to tell me." To Leah and Ruth (Joe's line, B-0955) | 100-2 Ruth Carter |
-| 720-P44.3.p09.100.001 | Leta has always known who Tess is | On the page | she knows about Tess by now at the latest | 100-19 Tess Whitford |
-| 100-P2.3.p09.620.008 | Leta Owolowo | Knows | who Tess is | 100-19 Tess Whitford |
-| 100-2.3.p09.620.020 | Ruth Carter | Knows | Leta knows about Tess and wants to hear it from her | 100-P2 Leta Owolowo |
-| 100-21.3.p09.620.027 | Leah Turner | Knows | Leta knows about Tess and wants to hear it from her | 100-P2 Leta Owolowo |
-| 100-20.3.p09.620.029 | Victor Hernandez | Knows | Leta knows about Tess and wants to hear it from her | 100-P2 Leta Owolowo |
-| 100-P2.3.p09.630.002 | Leta Owolowo | Setup planted | she's waiting for Tess to tell her; Tess does at move 18, villains | 100-19 Tess Whitford |
-| 100-19.3.p09.200.005 | Tess Whitford | Fact | is avoiding her (B-0848) | 100-P2 Leta Owolowo |
-| 100-2.3.p09.600.015 | Ruth Carter | Acts | racks again and holds out her hand for the white | 100-P2 Leta Owolowo |
-| 100-P2.3.p09.600.015 | Leta Owolowo | Acts | keeps hold of the white; nobody has promised her anything | 100-2 Ruth Carter |
+| 100-P2.3.b09.600.004 | Leta Owolowo | Acts | asks them out to an old pool hall | 510-1 The Go Squad |
+| 410-P28.3.b09.100.001 | The pool hall | On the page | half empty, with coin tables | 100-P2 Leta Owolowo |
+| 100-P2.3.b09.600.005 | Leta Owolowo | Acts | passes him the bridge so he won't stretch his ribs | 100-20 Victor Hernandez |
+| 100-P2.3.b09.600.006 | Leta Owolowo | Acts | drags over a stool for her | 100-21 Leah Turner |
+| 100-20.3.b09.230.004 | Victor Hernandez | Body | ribs still not healed |  |
+| 100-P2.3.b09.600.007 | Leta Owolowo | Acts | "They gave him his job back." | 100-P8 Officer Webb |
+| 100-P8.3.b09.200.002 | Officer Webb | Fact | has been given his job back |  |
+| 100-2.3.b09.600.012 | Ruth Carter | Acts | "He wasn't some junkie or ex-con. The man was an engineer." | 100-P3 Isaiah Bennett |
+| 100-P2.3.b09.600.008 | Leta Owolowo | Acts | "And if he wasn't an engineer?" | 100-2 Ruth Carter |
+| 100-2.3.b09.600.013 | Ruth Carter | Acts | "Then he's still dead." A beat late | 100-P2 Leta Owolowo |
+| 100-P3.3.b09.200.001 | Isaiah Bennett | Fact | he was an engineer | 100-2 Ruth Carter |
+| 100-P2.3.b09.240.001 | Leta Owolowo | Mind | "Right now it's nice to care. Give it a year. I've been the punchline. They'll want it back." |  |
+| 100-P2.3.b09.600.009 | Leta Owolowo | Acts | "I know who you are. All of you here." | 510-1 The Go Squad |
+| 100-P2.3.b09.620.007 | Leta Owolowo | Knows | knows who Ruth, Victor and Leah are | 510-1 The Go Squad |
+| 100-20.3.b09.600.011 | Victor Hernandez | Acts | starts "I'm just a director at a—" and can't finish | 100-P2 Leta Owolowo |
+| 100-2.3.b09.600.014 | Ruth Carter | Acts | says neither yes nor no, because the others aren't hers to give | 100-P2 Leta Owolowo |
+| 100-P2.3.b09.600.010 | Leta Owolowo | Acts | "I never thanked you." | 100-20 Victor Hernandez |
+| 100-P2.3.b09.500.003 | Leta Owolowo | Relationship | thanks him | 100-20 Victor Hernandez |
+| 100-P2.3.b09.500.004 | Leta Owolowo | Relationship | sees Leah isn't surprised, and doesn't give her away | 100-21 Leah Turner |
+| 100-P2.3.b09.600.011 | Leta Owolowo | Acts | sinks the eight, the white follows it in, and she loses |  |
+| 100-P2.3.b09.600.012 | Leta Owolowo | Acts | "I need you more than ever. I hate that." All she asks is that they don't stop | 510-1 The Go Squad |
+| 100-P2.3.b09.500.005 | Leta Owolowo | Relationship | needs them more than ever, and hates it | 510-1 The Go Squad |
+| 100-21.3.b09.600.012 | Leah Turner | Acts | "I knew. Since the church." (the players' line) | 100-2 Ruth Carter |
+| 100-21.3.b09.500.007 | Leah Turner | Relationship | owns up that she knew and hadn't said | 100-2 Ruth Carter |
+| 100-P2.3.b09.600.013 | Leta Owolowo | Acts | "Has anybody seen Tess?" | 100-19 Tess Whitford |
+| 100-P2.3.b09.240.002 | Leta Owolowo | Mind | "The shower's wet when I get home. That's what I get." | 100-19 Tess Whitford |
+| 100-P2.3.b09.500.006 | Leta Owolowo | Relationship | thinks Tess is avoiding her | 100-19 Tess Whitford |
+| 100-P2.3.b09.600.014 | Leta Owolowo | Acts | "I want her to tell me." To Leah and Ruth (Joe's line, B-0955) | 100-2 Ruth Carter |
+| 720-P44.3.b09.100.001 | Leta has always known who Tess is | On the page | she knows about Tess by now at the latest | 100-19 Tess Whitford |
+| 100-P2.3.b09.620.008 | Leta Owolowo | Knows | who Tess is | 100-19 Tess Whitford |
+| 100-2.3.b09.620.020 | Ruth Carter | Knows | Leta knows about Tess and wants to hear it from her | 100-P2 Leta Owolowo |
+| 100-21.3.b09.620.027 | Leah Turner | Knows | Leta knows about Tess and wants to hear it from her | 100-P2 Leta Owolowo |
+| 100-20.3.b09.620.029 | Victor Hernandez | Knows | Leta knows about Tess and wants to hear it from her | 100-P2 Leta Owolowo |
+| 100-P2.3.b09.630.002 | Leta Owolowo | Setup planted | she's waiting for Tess to tell her; Tess does at move 18, villains | 100-19 Tess Whitford |
+| 100-19.3.b09.200.005 | Tess Whitford | Fact | is avoiding her (B-0848) | 100-P2 Leta Owolowo |
+| 100-2.3.b09.600.015 | Ruth Carter | Acts | racks again and holds out her hand for the white | 100-P2 Leta Owolowo |
+| 100-P2.3.b09.600.015 | Leta Owolowo | Acts | keeps hold of the white; nobody has promised her anything | 100-2 Ruth Carter |
 
-## Move 9, villains: cleared, not ratified
+## Move 9, villains: ratified
 
-Story time T5.2920.060 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; the night after the pool hall.
+Story time T5.2920.060 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); the night after the pool hall.
 
 1. Two glasses at the Montclair clubhouse. The Secretary gets Whitford to close the courthouse square, for safety. Whitford thinks it was his own idea. The guards come from the oversight office, so there won't be a cop for anybody to shout at.
    Known by: Secretary of Defense, Whitford.
@@ -720,34 +720,34 @@ Story time T5.2920.060 (provisional, not on the timeline). Cleared: passed the b
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-76.3.p09.100.004 | The Secretary of Defense | On the page | at the Montclair clubhouse | 410-32 Montclair Country Club |
-| 100-32.3.p09.100.002 | Chief John Whitford | On the page | at the Montclair clubhouse | 410-32 Montclair Country Club |
-| 100-76.3.p09.600.019 | The Secretary of Defense | Acts | gets him to close the courthouse square, for safety, and lets him think it was his own idea | 100-32 Chief John Whitford |
-| 100-32.3.p09.200.002 | Chief John Whitford | Fact | thinks closing the square was his own idea | 100-76 The Secretary of Defense |
-| 100-76.3.p09.240.004 | The Secretary of Defense | Mind | wants them off the streets before Kain has them killed, and thinks of it as mercy | 100-23 Harding Kain |
-| 190-P30.3.p09.200.001 | The oversight office's guards at the courthouse | Fact | come from the oversight office, so there won't be a cop to shout at | 100-76 The Secretary of Defense |
-| 100-P2.3.p09.600.016 | Leta Owolowo | Acts | brings people to the courthouse steps at dusk because of Webb | 100-P8 Officer Webb |
-| 410-P25.3.p09.100.001 | The courthouse | On the page | fenced off, in the rain | 100-P2 Leta Owolowo |
-| 350-P26.3.p09.100.001 | The fence around the courthouse square | On the page | around the square | 410-P25 The courthouse |
-| 190-P31.3.p09.100.001 | The people Leta brings to the courthouse steps | On the page | come with Leta | 100-P2 Leta Owolowo |
-| 190-P30.3.p09.600.001 | The oversight office's guards at the courthouse | Acts | politely point them to a lot past the docks, two miles off | 100-P2 Leta Owolowo |
-| 330-P22.3.p09.100.002 | Isaiah Bennett's photograph from the courthouse steps | On the page | already boxed up | 100-P3 Isaiah Bennett |
-| 330-P21.3.p09.100.001 | The box of candles and Isaiah's photograph | On the page | a guard hands it to Leta | 100-P2 Leta Owolowo |
-| 100-21.3.p09.600.013 | Leah Turner | Acts | shakes the fence until her palms split | 350-P26 The fence around the courthouse square |
-| 100-21.3.p09.230.002 | Leah Turner | Body | her palms split |  |
-| 100-P2.3.p09.600.017 | Leta Owolowo | Acts | carries the box the two miles and hears the crowd peel away behind her | 330-P21 The box of candles and Isaiah's photograph |
-| 100-20.3.p09.600.012 | Victor Hernandez | Acts | gives an old man his shoulder, on ribs that haven't healed | 100-P40 The old man Victor helps on the walk to the docks |
-| 100-2.3.p09.230.001 | Ruth Carter | Body | warms other people's hands until her own won't close |  |
-| 100-21.3.p09.230.003 | Leah Turner | Body | limps the whole way |  |
-| 410-P32.3.p09.100.001 | The lot past the docks | On the page | no cameras, and nobody walks past | 100-P2 Leta Owolowo |
-| 510-1.3.p09.200.002 | The Go Squad | Fact | they all blame Whitford; nobody asks whose guards they are | 100-32 Chief John Whitford |
-| 100-P2.3.p09.200.001 | Leta Owolowo | Fact | blames Whitford; doesn't know it was the Secretary | 100-76 The Secretary of Defense |
-| 100-76.3.p09.620.023 | The Secretary of Defense | Knows | is sent a count: most went home, some walked the whole way; expects to need another fence |  |
-| 100-76.3.p09.240.005 | The Secretary of Defense | Mind | wants to know whose it was, whatever was in this city before | 195-P4 Eidolon |
+| 100-76.3.b09.100.004 | The Secretary of Defense | On the page | at the Montclair clubhouse | 410-32 Montclair Country Club |
+| 100-32.3.b09.100.002 | Chief John Whitford | On the page | at the Montclair clubhouse | 410-32 Montclair Country Club |
+| 100-76.3.b09.600.019 | The Secretary of Defense | Acts | gets him to close the courthouse square, for safety, and lets him think it was his own idea | 100-32 Chief John Whitford |
+| 100-32.3.b09.200.002 | Chief John Whitford | Fact | thinks closing the square was his own idea | 100-76 The Secretary of Defense |
+| 100-76.3.b09.240.004 | The Secretary of Defense | Mind | wants them off the streets before Kain has them killed, and thinks of it as mercy | 100-23 Harding Kain |
+| 190-P30.3.b09.200.001 | The oversight office's guards at the courthouse | Fact | come from the oversight office, so there won't be a cop to shout at | 100-76 The Secretary of Defense |
+| 100-P2.3.b09.600.016 | Leta Owolowo | Acts | brings people to the courthouse steps at dusk because of Webb | 100-P8 Officer Webb |
+| 410-P25.3.b09.100.001 | The courthouse | On the page | fenced off, in the rain | 100-P2 Leta Owolowo |
+| 350-P26.3.b09.100.001 | The fence around the courthouse square | On the page | around the square | 410-P25 The courthouse |
+| 190-P31.3.b09.100.001 | The people Leta brings to the courthouse steps | On the page | come with Leta | 100-P2 Leta Owolowo |
+| 190-P30.3.b09.600.001 | The oversight office's guards at the courthouse | Acts | politely point them to a lot past the docks, two miles off | 100-P2 Leta Owolowo |
+| 330-P22.3.b09.100.002 | Isaiah Bennett's photograph from the courthouse steps | On the page | already boxed up | 100-P3 Isaiah Bennett |
+| 330-P21.3.b09.100.001 | The box of candles and Isaiah's photograph | On the page | a guard hands it to Leta | 100-P2 Leta Owolowo |
+| 100-21.3.b09.600.013 | Leah Turner | Acts | shakes the fence until her palms split | 350-P26 The fence around the courthouse square |
+| 100-21.3.b09.230.002 | Leah Turner | Body | her palms split |  |
+| 100-P2.3.b09.600.017 | Leta Owolowo | Acts | carries the box the two miles and hears the crowd peel away behind her | 330-P21 The box of candles and Isaiah's photograph |
+| 100-20.3.b09.600.012 | Victor Hernandez | Acts | gives an old man his shoulder, on ribs that haven't healed | 100-P40 The old man Victor helps on the walk to the docks |
+| 100-2.3.b09.230.001 | Ruth Carter | Body | warms other people's hands until her own won't close |  |
+| 100-21.3.b09.230.003 | Leah Turner | Body | limps the whole way |  |
+| 410-P32.3.b09.100.001 | The lot past the docks | On the page | no cameras, and nobody walks past | 100-P2 Leta Owolowo |
+| 510-1.3.b09.200.002 | The Go Squad | Fact | they all blame Whitford; nobody asks whose guards they are | 100-32 Chief John Whitford |
+| 100-P2.3.b09.200.001 | Leta Owolowo | Fact | blames Whitford; doesn't know it was the Secretary | 100-76 The Secretary of Defense |
+| 100-76.3.b09.620.023 | The Secretary of Defense | Knows | is sent a count: most went home, some walked the whole way; expects to need another fence |  |
+| 100-76.3.b09.240.005 | The Secretary of Defense | Mind | wants to know whose it was, whatever was in this city before | 195-P4 Eidolon |
 
-## Move 10, squad: cleared, not ratified
+## Move 10, squad: ratified
 
-Story time T5.2920.065 (provisional, not on the timeline). Cleared: quality board 7.7; passed (B-0834), not ratified; an evening after the courthouse steps are closed, the exact day isn't stated.
+Story time T5.2920.065 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: quality board 7.7; passed (B-0834); an evening after the courthouse steps are closed, the exact day isn't stated.
 
 1. Victor comes to the penthouse looking for Leah, and finds Korede eating over the sink. The box from the steps is on Korede and Leta's kitchen table, and nobody eats there. He's been drying out the candles, and one stub is in his pocket. "They ran out of fence, though. They had to park a van." "What kind of van?" "Vans have a door on both sides."
    Known by: Korede, Victor.
@@ -768,35 +768,35 @@ Story time T5.2920.065 (provisional, not on the timeline). Cleared: quality boar
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-20.3.p10.600.013 | Victor Hernandez | Acts | comes to the penthouse looking for Leah and finds Korede | 100-P1 Korede Owolowo |
-| 100-20.3.p10.100.003 | Victor Hernandez | On the page | at the penthouse | 420-2 Ahdia's penthouse |
-| 100-P1.3.p10.100.003 | Korede Owolowo | On the page | eating over the sink at the penthouse | 420-2 Ahdia's penthouse |
-| 330-P21.3.p10.200.001 | The box of candles and Isaiah's photograph | Fact | on Korede and Leta's kitchen table; he has been drying out the candles | 100-P1 Korede Owolowo |
-| 100-P1.3.p10.600.016 | Korede Owolowo | Acts | tells him the fence came up short and they had to park a van | 100-20 Victor Hernandez |
-| 100-P1.3.p10.500.005 | Korede Owolowo | Relationship | half expects him to have somewhere else to be | 100-20 Victor Hernandez |
-| 100-20.3.p10.600.014 | Victor Hernandez | Acts | "I'm all yours." Takes him out for the night, as himself and not as Sable | 100-P1 Korede Owolowo |
-| 100-20.3.p10.500.008 | Victor Hernandez | Relationship | wants to make up for the lie with a good night | 100-P1 Korede Owolowo |
-| 350-P26.3.p10.100.002 | The fence around the courthouse square | On the page | clamps facing inward, where hands can't get at them | 410-P25 The courthouse |
-| 100-P1.3.p10.600.017 | Korede Owolowo | Acts | stops to admire the fence | 350-P26 The fence around the courthouse square |
-| 100-20.3.p10.600.015 | Victor Hernandez | Acts | keeps a guard talking by asking the way to the lot | 190-P30 The oversight office's guards at the courthouse |
-| 240-P8.3.p10.100.001 | The van parked in the gap in the fence | On the page | unlocked, filling the gap in the fence | 350-P26 The fence around the courthouse square |
-| 100-P1.3.p10.600.018 | Korede Owolowo | Acts | opens the near door and then the far one, and the roof light shows him to everybody | 240-P8 The van parked in the gap in the fence |
-| 100-P1.3.p10.600.019 | Korede Owolowo | Acts | takes out four screws so neither door will shut: "It's open." | 240-P8 The van parked in the gap in the fence |
-| 100-P1.3.p10.600.020 | Korede Owolowo | Acts | puts a candle stub on the top step himself | 410-P25 The courthouse |
-| 100-P40.3.p10.600.001 | The old man Victor helps on the walk to the docks | Acts | has a light, and climbs through first | 100-P1 Korede Owolowo |
-| 190-P31.3.p10.600.001 | The people Leta brings to the courthouse steps | Acts | come through the van one at a time | 410-P25 The courthouse |
-| 190-P30.3.p10.600.002 | The oversight office's guards at the courthouse | Acts | one says "Mind your step, sir" before he can stop himself | 100-P40 The old man Victor helps on the walk to the docks |
-| 100-P1.3.p10.600.021 | Korede Owolowo | Acts | vouches for him to the old man: "He missed the vigil. He's here now." | 100-20 Victor Hernandez |
-| 100-20.3.p10.600.016 | Victor Hernandez | Acts | says "Yeah" and lets the lie stand | 100-P1 Korede Owolowo |
-| 100-20.3.p10.500.009 | Victor Hernandez | Relationship | the kid has vouched for the lie he came to pay off | 100-P1 Korede Owolowo |
-| 100-P1.3.p10.500.006 | Korede Owolowo | Relationship | laughing, and proud to have him there | 100-20 Victor Hernandez |
-| 330-P18.3.p10.100.002 | Leah's spare key to the penthouse | On the page | left in the open penthouse door | 100-P1 Korede Owolowo |
-| 100-P1.3.p10.200.002 | Korede Owolowo | Fact | says he locked the door; he hadn't | 420-2 Ahdia's penthouse |
-| 420-2.3.p10.630.001 | Ahdia's penthouse | Setup planted | its door stood open all evening, lights on, nothing touched; who opened it is undecided | 100-P1 Korede Owolowo |
+| 100-20.3.b10.600.013 | Victor Hernandez | Acts | comes to the penthouse looking for Leah and finds Korede | 100-P1 Korede Owolowo |
+| 100-20.3.b10.100.003 | Victor Hernandez | On the page | at the penthouse | 420-2 Ahdia's penthouse |
+| 100-P1.3.b10.100.003 | Korede Owolowo | On the page | eating over the sink at the penthouse | 420-2 Ahdia's penthouse |
+| 330-P21.3.b10.200.001 | The box of candles and Isaiah's photograph | Fact | on Korede and Leta's kitchen table; he has been drying out the candles | 100-P1 Korede Owolowo |
+| 100-P1.3.b10.600.016 | Korede Owolowo | Acts | tells him the fence came up short and they had to park a van | 100-20 Victor Hernandez |
+| 100-P1.3.b10.500.005 | Korede Owolowo | Relationship | half expects him to have somewhere else to be | 100-20 Victor Hernandez |
+| 100-20.3.b10.600.014 | Victor Hernandez | Acts | "I'm all yours." Takes him out for the night, as himself and not as Sable | 100-P1 Korede Owolowo |
+| 100-20.3.b10.500.008 | Victor Hernandez | Relationship | wants to make up for the lie with a good night | 100-P1 Korede Owolowo |
+| 350-P26.3.b10.100.002 | The fence around the courthouse square | On the page | clamps facing inward, where hands can't get at them | 410-P25 The courthouse |
+| 100-P1.3.b10.600.017 | Korede Owolowo | Acts | stops to admire the fence | 350-P26 The fence around the courthouse square |
+| 100-20.3.b10.600.015 | Victor Hernandez | Acts | keeps a guard talking by asking the way to the lot | 190-P30 The oversight office's guards at the courthouse |
+| 240-P8.3.b10.100.001 | The van parked in the gap in the fence | On the page | unlocked, filling the gap in the fence | 350-P26 The fence around the courthouse square |
+| 100-P1.3.b10.600.018 | Korede Owolowo | Acts | opens the near door and then the far one, and the roof light shows him to everybody | 240-P8 The van parked in the gap in the fence |
+| 100-P1.3.b10.600.019 | Korede Owolowo | Acts | takes out four screws so neither door will shut: "It's open." | 240-P8 The van parked in the gap in the fence |
+| 100-P1.3.b10.600.020 | Korede Owolowo | Acts | puts a candle stub on the top step himself | 410-P25 The courthouse |
+| 100-P40.3.b10.600.001 | The old man Victor helps on the walk to the docks | Acts | has a light, and climbs through first | 100-P1 Korede Owolowo |
+| 190-P31.3.b10.600.001 | The people Leta brings to the courthouse steps | Acts | come through the van one at a time | 410-P25 The courthouse |
+| 190-P30.3.b10.600.002 | The oversight office's guards at the courthouse | Acts | one says "Mind your step, sir" before he can stop himself | 100-P40 The old man Victor helps on the walk to the docks |
+| 100-P1.3.b10.600.021 | Korede Owolowo | Acts | vouches for him to the old man: "He missed the vigil. He's here now." | 100-20 Victor Hernandez |
+| 100-20.3.b10.600.016 | Victor Hernandez | Acts | says "Yeah" and lets the lie stand | 100-P1 Korede Owolowo |
+| 100-20.3.b10.500.009 | Victor Hernandez | Relationship | the kid has vouched for the lie he came to pay off | 100-P1 Korede Owolowo |
+| 100-P1.3.b10.500.006 | Korede Owolowo | Relationship | laughing, and proud to have him there | 100-20 Victor Hernandez |
+| 330-P18.3.b10.100.002 | Leah's spare key to the penthouse | On the page | left in the open penthouse door | 100-P1 Korede Owolowo |
+| 100-P1.3.b10.200.002 | Korede Owolowo | Fact | says he locked the door; he hadn't | 420-2 Ahdia's penthouse |
+| 420-2.3.b10.630.001 | Ahdia's penthouse | Setup planted | its door stood open all evening, lights on, nothing touched; who opened it is undecided | 100-P1 Korede Owolowo |
 
-## Move 10, villains: cleared, not ratified
+## Move 10, villains: ratified
 
-Story time T5.2920.070 (provisional, not on the timeline). Cleared: quality board 8.0; passed (B-0834), not ratified; a few nights after the fence, late.
+Story time T5.2920.070 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: quality board 8.0; passed (B-0834); a few nights after the fence, late.
 
 1. A few nights after the fence, late, in the burned lab under the TRIOMF building. The Secretary has worked out whom to ask. Every week the city got worse, Kain did better. Kain makes him ask twice. The Secretary comes down carrying a fire extinguisher, and stands it by the elevator. Nobody mentions it.
    Known by: Kain, Secretary of Defense.
@@ -817,47 +817,47 @@ Story time T5.2920.070 (provisional, not on the timeline). Cleared: quality boar
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-76.3.p10.100.005 | The Secretary of Defense | On the page | in the burned lab under the TRIOMF building | 440-P4 The clone lab, Kain's clone factory |
-| 100-23.3.p10.100.001 | Harding Kain | On the page | in the burned lab; he makes the Secretary ask twice | 440-P4 The clone lab, Kain's clone factory |
-| 100-76.3.p10.620.026 | The Secretary of Defense | Knows | has worked out whom to ask: every week the city got worse, Kain did better | 100-23 Harding Kain |
-| 350-P29.3.p10.100.001 | The Secretary's fire extinguisher | On the page | the Secretary carries it down and stands it by the elevator (an extinguisher is the players' choice) | 100-76 The Secretary of Defense |
-| 100-76.3.p10.600.020 | The Secretary of Defense | Acts | lays down the page of emergency calls | 100-23 Harding Kain |
-| 330-P23.3.p10.610.001 | The Secretary's page of emergency calls | Used | they climb all day, drop once, climb again, and late that night they stop | 100-76 The Secretary of Defense |
-| 100-23.3.p10.600.001 | Harding Kain | Acts | lays his poll numbers beside it; they go flat the same night | 100-76 The Secretary of Defense |
-| 100-23.3.p10.600.002 | Harding Kain | Acts | "It was a gift. It broke." Doesn't say who gave it | 100-76 The Secretary of Defense |
-| 100-23.3.p10.500.001 | Harding Kain | Relationship | sore that her gift broke | 195-8 Bellatrix |
-| 730-P15.3.p10.100.001 | Eidolon's human body | On the page | burned black, in a tank; everybody watches it | 195-P4 Eidolon |
-| 100-23.3.p10.600.003 | Harding Kain | Acts | calls Reed over to the tank, the one man there who is afraid, to wake it | 100-73 Reed, Kain's aide |
-| 195-P6.3.p10.100.001 | Eidolon as a mist, what FAERIS can detect | On the page | looks like smoke along the floor | 195-P4 Eidolon |
-| 195-P4.3.p10.600.001 | Eidolon | Acts | comes across the floor against the fans and goes up his sleeve | 100-73 Reed, Kain's aide |
-| 100-73.3.p10.230.001 | Reed, Kain's aide | Body | down on his knees; says his hand is burning |  |
-| 730-P17.3.p10.100.001 | Eidolon feeds on pain as well as fear, and inflicts it | On the page | each time Reed cries out there is more of him, up to Kain's belt | 100-73 Reed, Kain's aide |
-| 195-P4.3.p10.600.002 | Eidolon | Acts | grows on his pain | 100-73 Reed, Kain's aide |
-| 100-23.3.p10.240.001 | Harding Kain | Mind | delighted; doesn't step back | 195-P4 Eidolon |
-| 100-23.3.p10.200.001 | Harding Kain | Fact | says "Enough" to the body, which is the wrong thing to talk to; he doesn't control it | 195-P4 Eidolon |
-| 100-23.3.p10.500.002 | Harding Kain | Relationship | can't command him | 195-P4 Eidolon |
-| 100-76.3.p10.600.021 | The Secretary of Defense | Acts | lets off the extinguisher into the smoke, and it comes down as black water | 195-P4 Eidolon |
-| 350-P29.3.p10.610.001 | The Secretary's fire extinguisher | Used | turns the vapor to liquid, as in Book 2 (B-0876) | 195-P4 Eidolon |
-| 350-P27.3.p10.100.001 | The gas canister Eidolon is held in | On the page | the open valve of a steel gas canister held down in the water until the floor is dry | 195-P4 Eidolon |
-| 100-76.3.p10.620.027 | The Secretary of Defense | Knows | Whitford's people saw a man in a mask do it in the street the night of the march | 100-20 Victor Hernandez |
-| 100-76.3.p10.200.002 | The Secretary of Defense | Fact | knows it means the Go Squad, not who | 510-1 The Go Squad |
-| 100-23.3.p10.200.002 | Harding Kain | Fact | knows it means the Go Squad, not who | 510-1 The Go Squad |
-| 100-23.3.p10.600.004 | Harding Kain | Acts | doesn't tell him there were masks in this room that same night | 100-76 The Secretary of Defense |
-| 100-23.3.p10.500.003 | Harding Kain | Relationship | keeps that from him | 100-76 The Secretary of Defense |
-| 100-23.3.p10.600.005 | Harding Kain | Acts | "Go ahead," pleasantly, and lets him take the canister; keeps the empty extinguisher: "Leave that." | 100-76 The Secretary of Defense |
-| 100-23.3.p10.630.001 | Harding Kain | Setup planted | only bears it to bide his time (B-0878) | 100-76 The Secretary of Defense |
-| 100-76.3.p10.500.007 | The Secretary of Defense | Relationship | thinks Kain doesn't mind much | 100-23 Harding Kain |
-| 100-73.3.p10.600.001 | Reed, Kain's aide | Acts | carries the canister in both arms to the car | 350-P27 The gas canister Eidolon is held in |
-| 350-P27.3.p10.100.002 | The gas canister Eidolon is held in | On the page | the needle on its gauge climbs whenever Reed's bad hand is on it; taken in at a gate with no sign | 410-P34 The secret government science facility |
-| 100-76.3.p10.600.022 | The Secretary of Defense | Acts | asks him if he could march on a foot that felt like that; no, Reed says | 100-73 Reed, Kain's aide |
-| 100-73.3.p10.230.002 | Reed, Kain's aide | Body | no mark on his hand, and it's still burning |  |
-| 100-76.3.p10.500.008 | The Secretary of Defense | Relationship | asks about the pain as a use for it | 100-73 Reed, Kain's aide |
-| 340-10.3.p10.610.001 | Kain's rings | Used | raps the tank with it: "Enough." | 195-P4 Eidolon |
-| 340-10.3.p10.100.001 | Kain's rings | On the page | turned half a turn before "Go ahead" | 100-76 The Secretary of Defense |
+| 100-76.3.b10.100.005 | The Secretary of Defense | On the page | in the burned lab under the TRIOMF building | 440-P4 The clone lab, Kain's clone factory |
+| 100-23.3.b10.100.001 | Harding Kain | On the page | in the burned lab; he makes the Secretary ask twice | 440-P4 The clone lab, Kain's clone factory |
+| 100-76.3.b10.620.026 | The Secretary of Defense | Knows | has worked out whom to ask: every week the city got worse, Kain did better | 100-23 Harding Kain |
+| 350-P29.3.b10.100.001 | The Secretary's fire extinguisher | On the page | the Secretary carries it down and stands it by the elevator (an extinguisher is the players' choice) | 100-76 The Secretary of Defense |
+| 100-76.3.b10.600.020 | The Secretary of Defense | Acts | lays down the page of emergency calls | 100-23 Harding Kain |
+| 330-P23.3.b10.610.001 | The Secretary's page of emergency calls | Used | they climb all day, drop once, climb again, and late that night they stop | 100-76 The Secretary of Defense |
+| 100-23.3.b10.600.001 | Harding Kain | Acts | lays his poll numbers beside it; they go flat the same night | 100-76 The Secretary of Defense |
+| 100-23.3.b10.600.002 | Harding Kain | Acts | "It was a gift. It broke." Doesn't say who gave it | 100-76 The Secretary of Defense |
+| 100-23.3.b10.500.001 | Harding Kain | Relationship | sore that her gift broke | 195-8 Bellatrix |
+| 730-P15.3.b10.100.001 | Eidolon's human body | On the page | burned black, in a tank; everybody watches it | 195-P4 Eidolon |
+| 100-23.3.b10.600.003 | Harding Kain | Acts | calls Reed over to the tank, the one man there who is afraid, to wake it | 100-73 Reed, Kain's aide |
+| 195-P6.3.b10.100.001 | Eidolon as a mist, what FAERIS can detect | On the page | looks like smoke along the floor | 195-P4 Eidolon |
+| 195-P4.3.b10.600.001 | Eidolon | Acts | comes across the floor against the fans and goes up his sleeve | 100-73 Reed, Kain's aide |
+| 100-73.3.b10.230.001 | Reed, Kain's aide | Body | down on his knees; says his hand is burning |  |
+| 730-P17.3.b10.100.001 | Eidolon feeds on pain as well as fear, and inflicts it | On the page | each time Reed cries out there is more of him, up to Kain's belt | 100-73 Reed, Kain's aide |
+| 195-P4.3.b10.600.002 | Eidolon | Acts | grows on his pain | 100-73 Reed, Kain's aide |
+| 100-23.3.b10.240.001 | Harding Kain | Mind | delighted; doesn't step back | 195-P4 Eidolon |
+| 100-23.3.b10.200.001 | Harding Kain | Fact | says "Enough" to the body, which is the wrong thing to talk to; he doesn't control it | 195-P4 Eidolon |
+| 100-23.3.b10.500.002 | Harding Kain | Relationship | can't command him | 195-P4 Eidolon |
+| 100-76.3.b10.600.021 | The Secretary of Defense | Acts | lets off the extinguisher into the smoke, and it comes down as black water | 195-P4 Eidolon |
+| 350-P29.3.b10.610.001 | The Secretary's fire extinguisher | Used | turns the vapor to liquid, as in Book 2 (B-0876) | 195-P4 Eidolon |
+| 350-P27.3.b10.100.001 | The gas canister Eidolon is held in | On the page | the open valve of a steel gas canister held down in the water until the floor is dry | 195-P4 Eidolon |
+| 100-76.3.b10.620.027 | The Secretary of Defense | Knows | Whitford's people saw a man in a mask do it in the street the night of the march | 100-20 Victor Hernandez |
+| 100-76.3.b10.200.002 | The Secretary of Defense | Fact | knows it means the Go Squad, not who | 510-1 The Go Squad |
+| 100-23.3.b10.200.002 | Harding Kain | Fact | knows it means the Go Squad, not who | 510-1 The Go Squad |
+| 100-23.3.b10.600.004 | Harding Kain | Acts | doesn't tell him there were masks in this room that same night | 100-76 The Secretary of Defense |
+| 100-23.3.b10.500.003 | Harding Kain | Relationship | keeps that from him | 100-76 The Secretary of Defense |
+| 100-23.3.b10.600.005 | Harding Kain | Acts | "Go ahead," pleasantly, and lets him take the canister; keeps the empty extinguisher: "Leave that." | 100-76 The Secretary of Defense |
+| 100-23.3.b10.630.001 | Harding Kain | Setup planted | only bears it to bide his time (B-0878) | 100-76 The Secretary of Defense |
+| 100-76.3.b10.500.007 | The Secretary of Defense | Relationship | thinks Kain doesn't mind much | 100-23 Harding Kain |
+| 100-73.3.b10.600.001 | Reed, Kain's aide | Acts | carries the canister in both arms to the car | 350-P27 The gas canister Eidolon is held in |
+| 350-P27.3.b10.100.002 | The gas canister Eidolon is held in | On the page | the needle on its gauge climbs whenever Reed's bad hand is on it; taken in at a gate with no sign | 410-P34 The secret government science facility |
+| 100-76.3.b10.600.022 | The Secretary of Defense | Acts | asks him if he could march on a foot that felt like that; no, Reed says | 100-73 Reed, Kain's aide |
+| 100-73.3.b10.230.002 | Reed, Kain's aide | Body | no mark on his hand, and it's still burning |  |
+| 100-76.3.b10.500.008 | The Secretary of Defense | Relationship | asks about the pain as a use for it | 100-73 Reed, Kain's aide |
+| 340-10.3.b10.610.001 | Kain's rings | Used | raps the tank with it: "Enough." | 195-P4 Eidolon |
+| 340-10.3.b10.100.001 | Kain's rings | On the page | turned half a turn before "Go ahead" | 100-76 The Secretary of Defense |
 
-## Move 11, squad: cleared, not ratified
+## Move 11, squad: ratified
 
-Story time T5.2920.080 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; revised once after Joe first saw it. What Joe ruled: the call, the tech support and teasing, Tess blocking Kain, Ben's link between Kain and Bennett, the sniper bullet that vanishes (B-0880 to B-0884). The rest is the players' picks; late, a few nights after the fence comes open.
+Story time T5.2920.080 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe; revised once after Joe first saw it. What Joe ruled: the call, the tech support and teasing, Tess blocking Kain, Ben's link between Kain and Bennett, the sniper bullet that vanishes (B-0880 to B-0884). The rest is the players' picks; late, a few nights after the fence comes open.
 
 1. Late, at Tess's window. Ben's on speaker, eating. His computer's been slow all week. "Ruth said ring you before I touch anything." "She says you're the best man she knows, and not to let you near a computer." "She nearly asked Ryu." "Why didn't she?" "She made a face."
    Known by: Tess, Ben.
@@ -878,46 +878,46 @@ Story time T5.2920.080 (provisional, not on the timeline). Cleared: shown to Joe
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-19.3.p11.100.005 | Tess Whitford | On the page | at her window on her night off, on the phone | 330-13 Tess's laptop |
-| 100-16.3.p11.600.006 | Ben Bukowski | Acts | rings her for help because his computer has been slow all week | 100-19 Tess Whitford |
-| 100-2.3.p11.600.016 | Ruth Carter | Acts | told him to ring Tess before he touches anything | 100-16 Ben Bukowski |
-| 100-2.3.p11.500.004 | Ruth Carter | Relationship | says he's the best man she knows, and not to let him near a computer | 100-16 Ben Bukowski |
-| 100-2.3.p11.500.005 | Ruth Carter | Relationship | nearly asked him, and made a face | 100-66 Dr. Ryu Matsuda |
-| 100-16.3.p11.600.007 | Ben Bukowski | Acts | has been signing in to Kain's company every night with his old login | 530-2 TRIOMF |
-| 330-P26.3.p11.610.001 | Ben's old TRIOMF login | Used | TRIOMF took his jacket back and forgot it | 100-16 Ben Bukowski |
-| 100-19.3.p11.600.010 | Tess Whitford | Acts | teases him for breaking in and signing in as himself | 100-16 Ben Bukowski |
-| 100-19.3.p11.600.011 | Tess Whitford | Acts | has wiped his name off behind him every night this week, which is why it's slow | 330-P26 Ben's old TRIOMF login |
-| 100-19.3.p11.600.012 | Tess Whitford | Acts | lies to him: "You're a ghost." | 100-16 Ben Bukowski |
-| 330-P24.3.p11.200.001 | Ben's computer | Fact | slow because Tess is wiping his tracks | 100-19 Tess Whitford |
-| 100-16.3.p11.620.022 | Ben Bukowski | Knows | Kain's foundation paid two men to follow Isaiah Bennett for a month; they were pulled off the day before Webb killed him | 100-P3 Isaiah Bennett |
-| 530-3.3.p11.200.001 | Kain's foundation | Fact | paid to have Isaiah Bennett followed | 190-P34 The two men paid to follow Isaiah Bennett |
-| 190-P34.3.p11.200.001 | The two men paid to follow Isaiah Bennett | Fact | pulled off early, the day before Webb killed him | 100-P3 Isaiah Bennett |
-| 330-P25.3.p11.610.001 | Ben's handwritten copy of what he found | Used | reads what he found off it | 100-16 Ben Bukowski |
-| 100-19.3.p11.620.030 | Tess Whitford | Knows | it's the hall again: guards pulled before a killing | 710-P7 Geneva's assassination |
-| 100-19.3.p11.600.013 | Tess Whitford | Acts | "Webb works for my dad." | 100-32 Chief John Whitford |
-| 100-P8.3.p11.200.003 | Officer Webb | Fact | the two men following Isaiah were pulled off the day before he killed him | 100-P3 Isaiah Bennett |
-| 330-13.3.p11.100.001 | Tess's laptop | On the page | a picture of Ben's ceiling and chin opens on it, and Tess didn't open it | 100-16 Ben Bukowski |
-| 100-19.3.p11.600.014 | Tess Whitford | Acts | starts to lie, then tells him somebody's looking for him and to pull the plug | 100-16 Ben Bukowski |
-| 100-19.3.p11.500.011 | Tess Whitford | Relationship | "I did that to Ruth. I'm not doing it to you." | 100-16 Ben Bukowski |
-| 100-16.3.p11.600.008 | Ben Bukowski | Acts | pulls every plug, the lamp too | 330-P24 Ben's computer |
-| 100-P48.3.p11.600.001 | The man on the roof who shoots at Tess | Acts | fires at her from a roof across the way, looks at the glass, and goes | 100-19 Tess Whitford |
-| 311-P4.3.p11.610.001 | The rifle of the man on the roof | Used | it kicks, and there's no hole in the window | 100-P48 The man on the roof who shoots at Tess |
-| 100-P9.3.p11.600.002 | Diana (Ahdia Prime) | Acts | the bullet disappears: her doing (B-0881); the page doesn't show it and no character knows | 100-19 Tess Whitford |
-| 100-P9.3.p11.500.002 | Diana (Ahdia Prime) | Relationship | saves her in secret | 100-19 Tess Whitford |
-| 100-23.3.p11.600.006 | Harding Kain | Acts | the shot is his hit on her (B-0882) | 100-19 Tess Whitford |
-| 100-16.3.p11.600.009 | Ben Bukowski | Acts | owns up to saying the cops were doing their jobs; "Maybe he was," Tess says of Webb | 100-P8 Officer Webb |
-| 330-P22.3.p11.100.003 | Isaiah Bennett's photograph from the courthouse steps | On the page | on the table by her; she turns it to face her | 100-19 Tess Whitford |
-| 100-2.3.p11.600.017 | Ruth Carter | Acts | texts to ask if Ben rang | 100-19 Tess Whitford |
-| 100-2.3.p11.200.002 | Ruth Carter | Fact | it takes her three goes to send "Good." | 100-19 Tess Whitford |
-| 100-19.3.p11.200.006 | Tess Whitford | Fact | dodges when Ben asks if she'll tell Leta | 100-P2 Leta Owolowo |
-| 100-19.3.p11.600.015 | Tess Whitford | Acts | sees Leta coming, turns the shower on while she finds her shoes, and leaves | 100-P2 Leta Owolowo |
-| 100-19.3.p11.500.012 | Tess Whitford | Relationship | gets out before she comes in | 100-P2 Leta Owolowo |
-| 100-P2.3.p11.600.018 | Leta Owolowo | Acts | comes home to a wet shower and nobody there | 100-19 Tess Whitford |
-| 100-16.3.p11.600.010 | Ben Bukowski | Acts | asks if that is water | 100-19 Tess Whitford |
+| 100-19.3.b11.100.005 | Tess Whitford | On the page | at her window on her night off, on the phone | 330-13 Tess's laptop |
+| 100-16.3.b11.600.006 | Ben Bukowski | Acts | rings her for help because his computer has been slow all week | 100-19 Tess Whitford |
+| 100-2.3.b11.600.016 | Ruth Carter | Acts | told him to ring Tess before he touches anything | 100-16 Ben Bukowski |
+| 100-2.3.b11.500.004 | Ruth Carter | Relationship | says he's the best man she knows, and not to let him near a computer | 100-16 Ben Bukowski |
+| 100-2.3.b11.500.005 | Ruth Carter | Relationship | nearly asked him, and made a face | 100-66 Dr. Ryu Matsuda |
+| 100-16.3.b11.600.007 | Ben Bukowski | Acts | has been signing in to Kain's company every night with his old login | 530-2 TRIOMF |
+| 330-P26.3.b11.610.001 | Ben's old TRIOMF login | Used | TRIOMF took his jacket back and forgot it | 100-16 Ben Bukowski |
+| 100-19.3.b11.600.010 | Tess Whitford | Acts | teases him for breaking in and signing in as himself | 100-16 Ben Bukowski |
+| 100-19.3.b11.600.011 | Tess Whitford | Acts | has wiped his name off behind him every night this week, which is why it's slow | 330-P26 Ben's old TRIOMF login |
+| 100-19.3.b11.600.012 | Tess Whitford | Acts | lies to him: "You're a ghost." | 100-16 Ben Bukowski |
+| 330-P24.3.b11.200.001 | Ben's computer | Fact | slow because Tess is wiping his tracks | 100-19 Tess Whitford |
+| 100-16.3.b11.620.022 | Ben Bukowski | Knows | Kain's foundation paid two men to follow Isaiah Bennett for a month; they were pulled off the day before Webb killed him | 100-P3 Isaiah Bennett |
+| 530-3.3.b11.200.001 | Kain's foundation | Fact | paid to have Isaiah Bennett followed | 190-P34 The two men paid to follow Isaiah Bennett |
+| 190-P34.3.b11.200.001 | The two men paid to follow Isaiah Bennett | Fact | pulled off early, the day before Webb killed him | 100-P3 Isaiah Bennett |
+| 330-P25.3.b11.610.001 | Ben's handwritten copy of what he found | Used | reads what he found off it | 100-16 Ben Bukowski |
+| 100-19.3.b11.620.030 | Tess Whitford | Knows | it's the hall again: guards pulled before a killing | 710-P7 Geneva's assassination |
+| 100-19.3.b11.600.013 | Tess Whitford | Acts | "Webb works for my dad." | 100-32 Chief John Whitford |
+| 100-P8.3.b11.200.003 | Officer Webb | Fact | the two men following Isaiah were pulled off the day before he killed him | 100-P3 Isaiah Bennett |
+| 330-13.3.b11.100.001 | Tess's laptop | On the page | a picture of Ben's ceiling and chin opens on it, and Tess didn't open it | 100-16 Ben Bukowski |
+| 100-19.3.b11.600.014 | Tess Whitford | Acts | starts to lie, then tells him somebody's looking for him and to pull the plug | 100-16 Ben Bukowski |
+| 100-19.3.b11.500.011 | Tess Whitford | Relationship | "I did that to Ruth. I'm not doing it to you." | 100-16 Ben Bukowski |
+| 100-16.3.b11.600.008 | Ben Bukowski | Acts | pulls every plug, the lamp too | 330-P24 Ben's computer |
+| 100-P48.3.b11.600.001 | The man on the roof who shoots at Tess | Acts | fires at her from a roof across the way, looks at the glass, and goes | 100-19 Tess Whitford |
+| 311-P4.3.b11.610.001 | The rifle of the man on the roof | Used | it kicks, and there's no hole in the window | 100-P48 The man on the roof who shoots at Tess |
+| 100-P9.3.b11.600.002 | Diana (Ahdia Prime) | Acts | the bullet disappears: her doing (B-0881); the page doesn't show it and no character knows | 100-19 Tess Whitford |
+| 100-P9.3.b11.500.002 | Diana (Ahdia Prime) | Relationship | saves her in secret | 100-19 Tess Whitford |
+| 100-23.3.b11.600.006 | Harding Kain | Acts | the shot is his hit on her (B-0882) | 100-19 Tess Whitford |
+| 100-16.3.b11.600.009 | Ben Bukowski | Acts | owns up to saying the cops were doing their jobs; "Maybe he was," Tess says of Webb | 100-P8 Officer Webb |
+| 330-P22.3.b11.100.003 | Isaiah Bennett's photograph from the courthouse steps | On the page | on the table by her; she turns it to face her | 100-19 Tess Whitford |
+| 100-2.3.b11.600.017 | Ruth Carter | Acts | texts to ask if Ben rang | 100-19 Tess Whitford |
+| 100-2.3.b11.200.002 | Ruth Carter | Fact | it takes her three goes to send "Good." | 100-19 Tess Whitford |
+| 100-19.3.b11.200.006 | Tess Whitford | Fact | dodges when Ben asks if she'll tell Leta | 100-P2 Leta Owolowo |
+| 100-19.3.b11.600.015 | Tess Whitford | Acts | sees Leta coming, turns the shower on while she finds her shoes, and leaves | 100-P2 Leta Owolowo |
+| 100-19.3.b11.500.012 | Tess Whitford | Relationship | gets out before she comes in | 100-P2 Leta Owolowo |
+| 100-P2.3.b11.600.018 | Leta Owolowo | Acts | comes home to a wet shower and nobody there | 100-19 Tess Whitford |
+| 100-16.3.b11.600.010 | Ben Bukowski | Acts | asks if that is water | 100-19 Tess Whitford |
 
-## Move 11, villains: cleared, not ratified
+## Move 11, villains: ratified
 
-Story time T5.2920.085 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; the details are all the players' picks, resting on Joe's "Kain putting a hit on Tess is also antagonizing whitford" (B-0882); night, a few days after the shot.
+Story time T5.2920.085 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe; the details are all the players' picks, resting on Joe's "Kain putting a hit on Tess is also antagonizing whitford" (B-0882); night, a few days after the shot.
 
 1. Kain's office, at night, a few days after the shot. Kain is on his feet, about to leave. Whitford has one minute, and a rifle casing in his closed hand. He dug it out of a roof gutter himself.
    Known by: Whitford, Kain.
@@ -934,29 +934,29 @@ Story time T5.2920.085 (provisional, not on the timeline). Cleared: shown to Joe
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-32.3.p11.100.003 | Chief John Whitford | On the page | in Kain's office with one minute of his time | 450-6 Kain's office over the city |
-| 100-32.3.p11.600.009 | Chief John Whitford | Acts | dug the casing out of a roof gutter himself | 311-P3 The casing from the shot at Tess's window |
-| 311-P3.3.p11.100.001 | The casing from the shot at Tess's window | On the page | in his closed hand | 100-32 Chief John Whitford |
-| 100-32.3.p11.600.010 | Chief John Whitford | Acts | reports it like any other call: a forced roof door, one casing, no broken glass, no bullet | 100-23 Harding Kain |
-| 100-23.3.p11.600.007 | Harding Kain | Acts | "Was she hurt, John?" | 100-32 Chief John Whitford |
-| 100-32.3.p11.620.012 | Chief John Whitford | Knows | one shot was fired at his daughter's window; she doesn't know | 100-19 Tess Whitford |
-| 100-32.3.p11.600.011 | Chief John Whitford | Acts | says his man was off that corner for the hour, and stops short of accusing him | 100-23 Harding Kain |
-| 100-32.3.p11.620.013 | Chief John Whitford | Knows | knows what the empty post means: it was Kain | 100-23 Harding Kain |
-| 100-23.3.p11.600.008 | Harding Kain | Acts | "An hour," and waits for him to go on | 100-32 Chief John Whitford |
-| 340-P13.3.p11.100.001 | Kain's coat | On the page | Whitford takes it off the chair and holds it for him | 100-23 Harding Kain |
-| 100-32.3.p11.600.012 | Chief John Whitford | Acts | brings his coat and steps in behind him | 100-23 Harding Kain |
-| 100-23.3.p11.600.009 | Harding Kain | Acts | asks the glass what's in his hand | 100-32 Chief John Whitford |
-| 100-32.3.p11.600.013 | Chief John Whitford | Acts | "Nothing, sir." | 100-23 Harding Kain |
-| 100-23.3.p11.620.008 | Harding Kain | Knows | sees the fist, and knows that he knows | 100-32 Chief John Whitford |
-| 100-32.3.p11.600.014 | Chief John Whitford | Acts | "Whatever's next, my people are right behind you." | 100-23 Harding Kain |
-| 100-32.3.p11.500.006 | Chief John Whitford | Relationship | stands behind him, with the casing still shut in his fist | 100-23 Harding Kain |
-| 100-32.3.p11.630.001 | Chief John Whitford | Setup planted | has promised the police for Kain's next strike before he knows what it is | 100-23 Harding Kain |
-| 100-23.3.p11.500.004 | Harding Kain | Relationship | knows he can shoot at the man's daughter and keep the man | 100-32 Chief John Whitford |
-| 520-1.3.p11.200.003 | Caledonia Police (CCPD) | Fact | promised to Kain's next strike | 100-23 Harding Kain |
+| 100-32.3.b11.100.003 | Chief John Whitford | On the page | in Kain's office with one minute of his time | 450-6 Kain's office over the city |
+| 100-32.3.b11.600.009 | Chief John Whitford | Acts | dug the casing out of a roof gutter himself | 311-P3 The casing from the shot at Tess's window |
+| 311-P3.3.b11.100.001 | The casing from the shot at Tess's window | On the page | in his closed hand | 100-32 Chief John Whitford |
+| 100-32.3.b11.600.010 | Chief John Whitford | Acts | reports it like any other call: a forced roof door, one casing, no broken glass, no bullet | 100-23 Harding Kain |
+| 100-23.3.b11.600.007 | Harding Kain | Acts | "Was she hurt, John?" | 100-32 Chief John Whitford |
+| 100-32.3.b11.620.012 | Chief John Whitford | Knows | one shot was fired at his daughter's window; she doesn't know | 100-19 Tess Whitford |
+| 100-32.3.b11.600.011 | Chief John Whitford | Acts | says his man was off that corner for the hour, and stops short of accusing him | 100-23 Harding Kain |
+| 100-32.3.b11.620.013 | Chief John Whitford | Knows | knows what the empty post means: it was Kain | 100-23 Harding Kain |
+| 100-23.3.b11.600.008 | Harding Kain | Acts | "An hour," and waits for him to go on | 100-32 Chief John Whitford |
+| 340-P13.3.b11.100.001 | Kain's coat | On the page | Whitford takes it off the chair and holds it for him | 100-23 Harding Kain |
+| 100-32.3.b11.600.012 | Chief John Whitford | Acts | brings his coat and steps in behind him | 100-23 Harding Kain |
+| 100-23.3.b11.600.009 | Harding Kain | Acts | asks the glass what's in his hand | 100-32 Chief John Whitford |
+| 100-32.3.b11.600.013 | Chief John Whitford | Acts | "Nothing, sir." | 100-23 Harding Kain |
+| 100-23.3.b11.620.008 | Harding Kain | Knows | sees the fist, and knows that he knows | 100-32 Chief John Whitford |
+| 100-32.3.b11.600.014 | Chief John Whitford | Acts | "Whatever's next, my people are right behind you." | 100-23 Harding Kain |
+| 100-32.3.b11.500.006 | Chief John Whitford | Relationship | stands behind him, with the casing still shut in his fist | 100-23 Harding Kain |
+| 100-32.3.b11.630.001 | Chief John Whitford | Setup planted | has promised the police for Kain's next strike before he knows what it is | 100-23 Harding Kain |
+| 100-23.3.b11.500.004 | Harding Kain | Relationship | knows he can shoot at the man's daughter and keep the man | 100-32 Chief John Whitford |
+| 520-1.3.b11.200.003 | Caledonia Police (CCPD) | Fact | promised to Kain's next strike | 100-23 Harding Kain |
 
-## Move 12, squad: cleared, not ratified
+## Move 12, squad: ratified
 
-Story time T5.2920.090 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: Bourn learns of the attempt through her network and goes herself, up close, silencer, in and out via FAERIS, right between the eyes, and it's a clone (B-0887, B-0888). The rest is the players' picks; late evening, after the shot at Tess.
+Story time T5.2920.090 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe. What Joe ruled: Bourn learns of the attempt through her network and goes herself, up close, silencer, in and out via FAERIS, right between the eyes, and it's a clone (B-0887, B-0888). The rest is the players' picks; late evening, after the shot at Tess.
 
 1. Bourn's office at CADENS HQ, late evening. Mack reads her a report. A rifleman is telling people he fired at Tess Whitford's window, for Kain's money, and nothing arrived. "No hole. No bullet. He went back and counted his rounds." Bourn looks at it a beat too long. "Something you recognize, ma'am?" "Turn the page, Colonel."
    Known by: Bourn, Mack.
@@ -973,40 +973,40 @@ Story time T5.2920.090 (provisional, not on the timeline). Cleared: shown to Joe
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-55.3.p12.100.002 | Director Harriet Bourn | On the page | in her office at CADENS HQ | 440-22 Bourn's office |
-| 100-56.3.p12.600.002 | Colonel Bentley Mack | Acts | reads her the report on the shot | 100-55 Director Harriet Bourn |
-| 330-P28.3.p12.100.001 | The report on the shot at Tess | On the page | says a rifleman fired at Tess for Kain's money and nothing arrived | 100-19 Tess Whitford |
-| 100-55.3.p12.620.011 | Director Harriet Bourn | Knows | Kain paid for a shot at Tess, and the bullet vanished | 100-23 Harding Kain |
-| 100-P48.3.p12.600.002 | The man on the roof who shoots at Tess | Acts | is telling people about it, and went back to count his rounds |  |
-| 100-55.3.p12.600.006 | Director Harriet Bourn | Acts | "Turn the page, Colonel." Won't say what she recognizes | 100-56 Colonel Bentley Mack |
-| 100-56.3.p12.600.003 | Colonel Bentley Mack | Acts | offers a team, then himself | 100-55 Director Harriet Bourn |
-| 100-55.3.p12.600.007 | Director Harriet Bourn | Acts | turns him down and doesn't say why | 100-56 Colonel Bentley Mack |
-| 100-55.3.p12.500.002 | Director Harriet Bourn | Relationship | keeps him out of it | 100-56 Colonel Bentley Mack |
-| 100-55.3.p12.200.001 | Director Harriet Bourn | Fact | goes without authorization; the last one came fourteen hours late |  |
-| 330-P27.3.p12.100.001 | Geneva's crossed-out page, carried by Bourn | On the page | moved to fit the pistol in her jacket | 100-55 Director Harriet Bourn |
-| 311-P5.3.p12.100.001 | Bourn's pistol and silencer | On the page | taken from her drawer | 100-55 Director Harriet Bourn |
-| 210-2.3.p12.610.001 | FAERIS | Used | she tells the drone where to take her | 100-55 Director Harriet Bourn |
-| 100-55.3.p12.100.003 | Director Harriet Bourn | On the page | translocates into a wardrobe in a dressing room | 410-P36 The TV studio dressing room |
-| 100-P50.3.p12.600.001 | Kain's makeup woman | Acts | goes to fetch his hair and shuts the door without seeing Bourn | 100-P49 The Kain copy Bourn shoots |
-| 340-P22.3.p12.100.001 | Kain's fake hair | On the page | the double sits without it, and the makeup woman goes to fetch it | 100-P49 The Kain copy Bourn shoots |
-| 100-P49.3.p12.600.001 | The Kain copy Bourn shoots | Acts | "Hair?" | 100-55 Director Harriet Bourn |
-| 340-P22.3.p12.100.002 | Kain's fake hair | On the page | "Hair?" | 100-P49 The Kain copy Bourn shoots |
-| 100-55.3.p12.600.008 | Director Harriet Bourn | Acts | "No." One shot, right between the eyes | 100-P49 The Kain copy Bourn shoots |
-| 311-P5.3.p12.610.001 | Bourn's pistol and silencer | Used | one shot, up close | 100-P49 The Kain copy Bourn shoots |
-| 100-P49.3.p12.230.001 | The Kain copy Bourn shoots | Body | runs like a candle, and the rings drop one at a time |  |
-| 720-27.3.p12.200.001 | Kain has copies of himself | Fact | the one she shot is a copy | 100-P49 The Kain copy Bourn shoots |
-| 100-23.3.p12.100.002 | Harding Kain | On the page | live on a monitor, laughing at the host's joke | 410-P36 The TV studio dressing room |
-| 100-55.3.p12.620.012 | Director Harriet Bourn | Knows | the real one is alive and on the air | 100-23 Harding Kain |
-| 100-55.3.p12.500.003 | Director Harriet Bourn | Relationship | tried to kill him and got a copy | 100-23 Harding Kain |
-| 100-56.3.p12.600.004 | Colonel Bentley Mack | Acts | sees her wet cuff, asks where she was, and takes both coffees with him | 100-55 Director Harriet Bourn |
-| 100-56.3.p12.500.001 | Colonel Bentley Mack | Relationship | gets "Out" and no more | 100-55 Director Harriet Bourn |
-| 350-42.3.p12.100.001 | Mack's coffee cups | On the page | he brings two and takes both away | 100-56 Colonel Bentley Mack |
-| 100-55.3.p12.200.002 | Director Harriet Bourn | Fact | doesn't read the address with two names on it; nobody has been sent there | 100-19 Tess Whitford |
-| 100-P2.3.p12.200.002 | Leta Owolowo | Fact | her name is on that page too; she is unwarned and unguarded | 100-55 Director Harriet Bourn |
+| 100-55.3.b12.100.002 | Director Harriet Bourn | On the page | in her office at CADENS HQ | 440-22 Bourn's office |
+| 100-56.3.b12.600.002 | Colonel Bentley Mack | Acts | reads her the report on the shot | 100-55 Director Harriet Bourn |
+| 330-P28.3.b12.100.001 | The report on the shot at Tess | On the page | says a rifleman fired at Tess for Kain's money and nothing arrived | 100-19 Tess Whitford |
+| 100-55.3.b12.620.011 | Director Harriet Bourn | Knows | Kain paid for a shot at Tess, and the bullet vanished | 100-23 Harding Kain |
+| 100-P48.3.b12.600.002 | The man on the roof who shoots at Tess | Acts | is telling people about it, and went back to count his rounds |  |
+| 100-55.3.b12.600.006 | Director Harriet Bourn | Acts | "Turn the page, Colonel." Won't say what she recognizes | 100-56 Colonel Bentley Mack |
+| 100-56.3.b12.600.003 | Colonel Bentley Mack | Acts | offers a team, then himself | 100-55 Director Harriet Bourn |
+| 100-55.3.b12.600.007 | Director Harriet Bourn | Acts | turns him down and doesn't say why | 100-56 Colonel Bentley Mack |
+| 100-55.3.b12.500.002 | Director Harriet Bourn | Relationship | keeps him out of it | 100-56 Colonel Bentley Mack |
+| 100-55.3.b12.200.001 | Director Harriet Bourn | Fact | goes without authorization; the last one came fourteen hours late |  |
+| 330-P27.3.b12.100.001 | Geneva's crossed-out page, carried by Bourn | On the page | moved to fit the pistol in her jacket | 100-55 Director Harriet Bourn |
+| 311-P5.3.b12.100.001 | Bourn's pistol and silencer | On the page | taken from her drawer | 100-55 Director Harriet Bourn |
+| 210-2.3.b12.610.001 | FAERIS | Used | she tells the drone where to take her | 100-55 Director Harriet Bourn |
+| 100-55.3.b12.100.003 | Director Harriet Bourn | On the page | translocates into a wardrobe in a dressing room | 410-P36 The TV studio dressing room |
+| 100-P50.3.b12.600.001 | Kain's makeup woman | Acts | goes to fetch his hair and shuts the door without seeing Bourn | 100-P49 The Kain copy Bourn shoots |
+| 340-P22.3.b12.100.001 | Kain's fake hair | On the page | the double sits without it, and the makeup woman goes to fetch it | 100-P49 The Kain copy Bourn shoots |
+| 100-P49.3.b12.600.001 | The Kain copy Bourn shoots | Acts | "Hair?" | 100-55 Director Harriet Bourn |
+| 340-P22.3.b12.100.002 | Kain's fake hair | On the page | "Hair?" | 100-P49 The Kain copy Bourn shoots |
+| 100-55.3.b12.600.008 | Director Harriet Bourn | Acts | "No." One shot, right between the eyes | 100-P49 The Kain copy Bourn shoots |
+| 311-P5.3.b12.610.001 | Bourn's pistol and silencer | Used | one shot, up close | 100-P49 The Kain copy Bourn shoots |
+| 100-P49.3.b12.230.001 | The Kain copy Bourn shoots | Body | runs like a candle, and the rings drop one at a time |  |
+| 720-27.3.b12.200.001 | Kain has copies of himself | Fact | the one she shot is a copy | 100-P49 The Kain copy Bourn shoots |
+| 100-23.3.b12.100.002 | Harding Kain | On the page | live on a monitor, laughing at the host's joke | 410-P36 The TV studio dressing room |
+| 100-55.3.b12.620.012 | Director Harriet Bourn | Knows | the real one is alive and on the air | 100-23 Harding Kain |
+| 100-55.3.b12.500.003 | Director Harriet Bourn | Relationship | tried to kill him and got a copy | 100-23 Harding Kain |
+| 100-56.3.b12.600.004 | Colonel Bentley Mack | Acts | sees her wet cuff, asks where she was, and takes both coffees with him | 100-55 Director Harriet Bourn |
+| 100-56.3.b12.500.001 | Colonel Bentley Mack | Relationship | gets "Out" and no more | 100-55 Director Harriet Bourn |
+| 350-42.3.b12.100.001 | Mack's coffee cups | On the page | he brings two and takes both away | 100-56 Colonel Bentley Mack |
+| 100-55.3.b12.200.002 | Director Harriet Bourn | Fact | doesn't read the address with two names on it; nobody has been sent there | 100-19 Tess Whitford |
+| 100-P2.3.b12.200.002 | Leta Owolowo | Fact | her name is on that page too; she is unwarned and unguarded | 100-55 Director Harriet Bourn |
 
-## Move 12, villains: cleared, not ratified
+## Move 12, villains: ratified
 
-Story time T5.2920.095 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; all the players' picks; the night after the TV show.
+Story time T5.2920.095 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe; all the players' picks; the night after the TV show.
 
 1. The night after the TV show. The old city jail, shut for years, where Caledonia's two rivers meet. Two decoy cars have gone out by the front. A police wagon backs up and Kain climbs down from it, rings on, hair perfect. Whitford walks him in past a shut door. A woman is crying behind it. Neither man slows.
    Known by: Whitford, Kain.
@@ -1019,25 +1019,25 @@ Story time T5.2920.095 (provisional, not on the timeline). Cleared: shown to Joe
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-23.3.p12.100.003 | Harding Kain | On the page | climbs down from a police wagon at the old jail | 410-P35 The old city jail where the two rivers meet |
-| 100-32.3.p12.600.015 | Chief John Whitford | Acts | walks him in past a shut door | 100-23 Harding Kain |
-| 100-P50.3.p12.100.001 | Kain's makeup woman | On the page | held behind a shut door, crying | 410-P35 The old city jail where the two rivers meet |
-| 100-32.3.p12.240.003 | Chief John Whitford | Mind | thinks, wrongly, it was an inside job by the makeup woman or somebody she let in | 100-P50 Kain's makeup woman |
-| 100-23.3.p12.600.010 | Harding Kain | Acts | "You've put me in a cell, John." | 100-32 Chief John Whitford |
-| 100-23.3.p12.600.011 | Harding Kain | Acts | "She does my hair, John." Doesn't believe it, and doesn't correct him | 100-32 Chief John Whitford |
-| 340-P22.3.p12.100.003 | Kain's fake hair | On the page | "She does my hair, John." | 100-23 Harding Kain |
-| 100-23.3.p12.500.005 | Harding Kain | Relationship | lets him go on being wrong | 100-32 Chief John Whitford |
-| 100-32.3.p12.600.016 | Chief John Whitford | Acts | calls off the men he has two streets from Leta's march and sends everybody to the bridge | 520-1 Caledonia Police (CCPD) |
-| 100-32.3.p12.500.007 | Chief John Whitford | Relationship | could finish her march tonight and leaves it | 100-P2 Leta Owolowo |
-| 520-1.3.p12.600.001 | Caledonia Police (CCPD) | Acts | leave the march alone on the night it could be finished | 190-9 The people of Caledonia |
-| 100-32.3.p12.600.017 | Chief John Whitford | Acts | locks him in, clips the only key to his belt and sits down against the door | 100-23 Harding Kain |
-| 330-P29.3.p12.100.001 | The key to Kain's cell | On the page | the only one | 100-32 Chief John Whitford |
-| 100-32.3.p12.500.008 | Chief John Whitford | Relationship | afraid to be in the room with the man who had his daughter shot at, and guards him | 100-23 Harding Kain |
-| 100-32.3.p12.200.003 | Chief John Whitford | Fact | guards a door against somebody who never used the stairs | 100-55 Director Harriet Bourn |
+| 100-23.3.b12.100.003 | Harding Kain | On the page | climbs down from a police wagon at the old jail | 410-P35 The old city jail where the two rivers meet |
+| 100-32.3.b12.600.015 | Chief John Whitford | Acts | walks him in past a shut door | 100-23 Harding Kain |
+| 100-P50.3.b12.100.001 | Kain's makeup woman | On the page | held behind a shut door, crying | 410-P35 The old city jail where the two rivers meet |
+| 100-32.3.b12.240.003 | Chief John Whitford | Mind | thinks, wrongly, it was an inside job by the makeup woman or somebody she let in | 100-P50 Kain's makeup woman |
+| 100-23.3.b12.600.010 | Harding Kain | Acts | "You've put me in a cell, John." | 100-32 Chief John Whitford |
+| 100-23.3.b12.600.011 | Harding Kain | Acts | "She does my hair, John." Doesn't believe it, and doesn't correct him | 100-32 Chief John Whitford |
+| 340-P22.3.b12.100.003 | Kain's fake hair | On the page | "She does my hair, John." | 100-23 Harding Kain |
+| 100-23.3.b12.500.005 | Harding Kain | Relationship | lets him go on being wrong | 100-32 Chief John Whitford |
+| 100-32.3.b12.600.016 | Chief John Whitford | Acts | calls off the men he has two streets from Leta's march and sends everybody to the bridge | 520-1 Caledonia Police (CCPD) |
+| 100-32.3.b12.500.007 | Chief John Whitford | Relationship | could finish her march tonight and leaves it | 100-P2 Leta Owolowo |
+| 520-1.3.b12.600.001 | Caledonia Police (CCPD) | Acts | leave the march alone on the night it could be finished | 190-9 The people of Caledonia |
+| 100-32.3.b12.600.017 | Chief John Whitford | Acts | locks him in, clips the only key to his belt and sits down against the door | 100-23 Harding Kain |
+| 330-P29.3.b12.100.001 | The key to Kain's cell | On the page | the only one | 100-32 Chief John Whitford |
+| 100-32.3.b12.500.008 | Chief John Whitford | Relationship | afraid to be in the room with the man who had his daughter shot at, and guards him | 100-23 Harding Kain |
+| 100-32.3.b12.200.003 | Chief John Whitford | Fact | guards a door against somebody who never used the stairs | 100-55 Director Harriet Bourn |
 
-## Move 13, squad: cleared, not ratified
+## Move 13, squad: ratified
 
-Story time T5.2920.098 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: Ahdia brings Leta to the strip club and facilitates the reconciliation, the strippers are their friends, and when the two kiss and make up they clap and some cry (B-0889, B-0890). Also Joe's: they make up and Tess doesn't admit it, "Is there something you want to tell me?" "I... I'm... sorry I haven't been home." (B-0954). The rest is the players' picks; a slow weeknight, a week or so after Tess's call with Ben and after move 12.
+Story time T5.2920.098 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe. What Joe ruled: Ahdia brings Leta to the strip club and facilitates the reconciliation, the strippers are their friends, and when the two kiss and make up they clap and some cry (B-0889, B-0890). Also Joe's: they make up and Tess doesn't admit it, "Is there something you want to tell me?" "I... I'm... sorry I haven't been home." (B-0954). The rest is the players' picks; a slow weeknight, a week or so after Tess's call with Ben and after move 12.
 
 1. A slow weeknight on the club door. Ahdia walks Leta up to Tess. "I brought you somebody." Tess looks at Ahdia first. "I said you were at work. That's all I said." Tess doesn't believe her. "I'll be over there, not listening."
    Known by: Tess, Leta, Ahdia.
@@ -1056,41 +1056,41 @@ Story time T5.2920.098 (provisional, not on the timeline). Cleared: shown to Joe
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-19.3.p13.100.006 | Tess Whitford | On the page | on the club door | 410-P27 The strip club where Tess works |
-| 100-12.3.p13.600.012 | Ahdia Bacchus | Acts | brings Leta to her: "I brought you somebody." | 100-19 Tess Whitford |
-| 100-12.3.p13.600.013 | Ahdia Bacchus | Acts | says she only told Leta that Tess was at work | 100-19 Tess Whitford |
-| 100-19.3.p13.500.013 | Tess Whitford | Relationship | doesn't believe that's all she said | 100-12 Ahdia Bacchus |
-| 100-12.3.p13.500.005 | Ahdia Bacchus | Relationship | brought her to Tess | 100-P2 Leta Owolowo |
-| 100-P2.3.p13.600.019 | Leta Owolowo | Acts | "Do I need ID?" | 100-19 Tess Whitford |
-| 100-19.3.p13.600.016 | Tess Whitford | Acts | "Everybody needs ID." Reads it too long: "It says you live at my place." | 100-P2 Leta Owolowo |
-| 100-19.3.p13.600.017 | Tess Whitford | Acts | "I've been hiding from you." | 100-P2 Leta Owolowo |
-| 100-19.3.p13.500.014 | Tess Whitford | Relationship | says it bare and stays where she is | 100-P2 Leta Owolowo |
-| 100-P2.3.p13.600.020 | Leta Owolowo | Acts | "Is there something you want to tell me?" (Joe's line, B-0954) | 100-19 Tess Whitford |
-| 100-19.3.p13.600.018 | Tess Whitford | Acts | "I... I'm... sorry I haven't been home." (Joe's line, B-0954) | 100-P2 Leta Owolowo |
-| 100-19.3.p13.200.007 | Tess Whitford | Fact | doesn't admit she's in the squad | 100-P2 Leta Owolowo |
-| 720-P44.3.p13.100.002 | Leta has always known who Tess is | On the page | she looks at her a second longer than that needs | 100-19 Tess Whitford |
-| 100-P2.3.p13.500.007 | Leta Owolowo | Relationship | asks once, and lets her off | 100-19 Tess Whitford |
-| 100-19.3.p13.600.019 | Tess Whitford | Acts | "Yeah. I'm coming home." | 100-P2 Leta Owolowo |
-| 100-P2.3.p13.600.021 | Leta Owolowo | Acts | holds her face and kisses her | 100-19 Tess Whitford |
-| 100-P2.3.p13.500.008 | Leta Owolowo | Relationship | kisses her and makes up | 100-19 Tess Whitford |
-| 100-19.3.p13.500.015 | Tess Whitford | Relationship | they kiss and make up | 100-P2 Leta Owolowo |
-| 100-P51.3.p13.600.001 | Dee, a dancer at Tess's club | Acts | claps first, and tells Leta Tess has been tragic | 100-P2 Leta Owolowo |
-| 100-P52.3.p13.600.001 | Roxanne, a dancer at Tess's club | Acts | cries, and isn't the only one | 100-P2 Leta Owolowo |
-| 190-P33.3.p13.600.001 | The strippers at Tess's club, all friends of Tess and Leta | Acts | clap, and some cry | 100-19 Tess Whitford |
-| 100-P51.3.p13.600.002 | Dee, a dancer at Tess's club | Acts | takes the door so she can go | 100-19 Tess Whitford |
-| 100-19.3.p13.600.020 | Tess Whitford | Acts | pockets a call or text from Leah unanswered | 100-21 Leah Turner |
-| 100-P2.3.p13.600.022 | Leta Owolowo | Acts | "She said you missed me." "Come on." Takes her hand | 100-19 Tess Whitford |
-| 100-19.3.p13.500.016 | Tess Whitford | Relationship | catches her out: that wasn't all she said | 100-12 Ahdia Bacchus |
-| 100-19.3.p13.100.007 | Tess Whitford | On the page | at home with Leta, the box on the table between the plates | 330-P21 The box of candles and Isaiah's photograph |
-| 330-P22.3.p13.100.004 | Isaiah Bennett's photograph from the courthouse steps | On the page | turned to Tess's chair | 100-19 Tess Whitford |
-| 100-P2.3.p13.600.023 | Leta Owolowo | Acts | "You've been looking at him. I thought it was just me, still." Kisses the top of her head | 100-19 Tess Whitford |
-| 100-P2.3.p13.500.009 | Leta Owolowo | Relationship | kisses her for caring about Isaiah | 100-19 Tess Whitford |
-| 100-19.3.p13.200.008 | Tess Whitford | Fact | knows who paid to have Isaiah followed and doesn't say so; "It's not just you." | 100-P2 Leta Owolowo |
-| 100-19.3.p13.630.003 | Tess Whitford | Setup planted | Leta still hasn't been told what Ben found about Isaiah; Ruth is to hear it first | 100-P3 Isaiah Bennett |
+| 100-19.3.b13.100.006 | Tess Whitford | On the page | on the club door | 410-P27 The strip club where Tess works |
+| 100-12.3.b13.600.012 | Ahdia Bacchus | Acts | brings Leta to her: "I brought you somebody." | 100-19 Tess Whitford |
+| 100-12.3.b13.600.013 | Ahdia Bacchus | Acts | says she only told Leta that Tess was at work | 100-19 Tess Whitford |
+| 100-19.3.b13.500.013 | Tess Whitford | Relationship | doesn't believe that's all she said | 100-12 Ahdia Bacchus |
+| 100-12.3.b13.500.005 | Ahdia Bacchus | Relationship | brought her to Tess | 100-P2 Leta Owolowo |
+| 100-P2.3.b13.600.019 | Leta Owolowo | Acts | "Do I need ID?" | 100-19 Tess Whitford |
+| 100-19.3.b13.600.016 | Tess Whitford | Acts | "Everybody needs ID." Reads it too long: "It says you live at my place." | 100-P2 Leta Owolowo |
+| 100-19.3.b13.600.017 | Tess Whitford | Acts | "I've been hiding from you." | 100-P2 Leta Owolowo |
+| 100-19.3.b13.500.014 | Tess Whitford | Relationship | says it bare and stays where she is | 100-P2 Leta Owolowo |
+| 100-P2.3.b13.600.020 | Leta Owolowo | Acts | "Is there something you want to tell me?" (Joe's line, B-0954) | 100-19 Tess Whitford |
+| 100-19.3.b13.600.018 | Tess Whitford | Acts | "I... I'm... sorry I haven't been home." (Joe's line, B-0954) | 100-P2 Leta Owolowo |
+| 100-19.3.b13.200.007 | Tess Whitford | Fact | doesn't admit she's in the squad | 100-P2 Leta Owolowo |
+| 720-P44.3.b13.100.002 | Leta has always known who Tess is | On the page | she looks at her a second longer than that needs | 100-19 Tess Whitford |
+| 100-P2.3.b13.500.007 | Leta Owolowo | Relationship | asks once, and lets her off | 100-19 Tess Whitford |
+| 100-19.3.b13.600.019 | Tess Whitford | Acts | "Yeah. I'm coming home." | 100-P2 Leta Owolowo |
+| 100-P2.3.b13.600.021 | Leta Owolowo | Acts | holds her face and kisses her | 100-19 Tess Whitford |
+| 100-P2.3.b13.500.008 | Leta Owolowo | Relationship | kisses her and makes up | 100-19 Tess Whitford |
+| 100-19.3.b13.500.015 | Tess Whitford | Relationship | they kiss and make up | 100-P2 Leta Owolowo |
+| 100-P51.3.b13.600.001 | Dee, a dancer at Tess's club | Acts | claps first, and tells Leta Tess has been tragic | 100-P2 Leta Owolowo |
+| 100-P52.3.b13.600.001 | Roxanne, a dancer at Tess's club | Acts | cries, and isn't the only one | 100-P2 Leta Owolowo |
+| 190-P33.3.b13.600.001 | The strippers at Tess's club, all friends of Tess and Leta | Acts | clap, and some cry | 100-19 Tess Whitford |
+| 100-P51.3.b13.600.002 | Dee, a dancer at Tess's club | Acts | takes the door so she can go | 100-19 Tess Whitford |
+| 100-19.3.b13.600.020 | Tess Whitford | Acts | pockets a call or text from Leah unanswered | 100-21 Leah Turner |
+| 100-P2.3.b13.600.022 | Leta Owolowo | Acts | "She said you missed me." "Come on." Takes her hand | 100-19 Tess Whitford |
+| 100-19.3.b13.500.016 | Tess Whitford | Relationship | catches her out: that wasn't all she said | 100-12 Ahdia Bacchus |
+| 100-19.3.b13.100.007 | Tess Whitford | On the page | at home with Leta, the box on the table between the plates | 330-P21 The box of candles and Isaiah's photograph |
+| 330-P22.3.b13.100.004 | Isaiah Bennett's photograph from the courthouse steps | On the page | turned to Tess's chair | 100-19 Tess Whitford |
+| 100-P2.3.b13.600.023 | Leta Owolowo | Acts | "You've been looking at him. I thought it was just me, still." Kisses the top of her head | 100-19 Tess Whitford |
+| 100-P2.3.b13.500.009 | Leta Owolowo | Relationship | kisses her for caring about Isaiah | 100-19 Tess Whitford |
+| 100-19.3.b13.200.008 | Tess Whitford | Fact | knows who paid to have Isaiah followed and doesn't say so; "It's not just you." | 100-P2 Leta Owolowo |
+| 100-19.3.b13.630.003 | Tess Whitford | Setup planted | Leta still hasn't been told what Ben found about Isaiah; Ruth is to hear it first | 100-P3 Isaiah Bennett |
 
-## Move 13, villains: cleared, not ratified
+## Move 13, villains: ratified
 
-Story time T5.2920.099 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe approved: Kain buys the church hall before breakfast, his man asks everyone to step outside, and a machine goes through the front wall by noon, with nobody hurt (B-0896). The players' picks, not Joe's: that three people are still inside at noon, Bellatrix's call, the police cars and the rest; corrected once after it was shown; the morning after Tess and Leta make up.
+Story time T5.2920.099 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe. What Joe approved: Kain buys the church hall before breakfast, his man asks everyone to step outside, and a machine goes through the front wall by noon, with nobody hurt (B-0896). The players' picks, not Joe's: that three people are still inside at noon, Bellatrix's call, the police cars and the rest; corrected once after it was shown; the morning after Tess and Leta make up.
 
 1. The morning after Tess and Leta make up. Whitford lets Kain out of the cell. Before breakfast Kain pays the owner of the church hall three times what it's worth. In his office, the phone with no line in it rings. "You lost a vessel. You are still here." "One of them makes the crowd calm. That is no use. The rest will get up again." "One's plenty," says Kain. "Do not stop at one."
    Known by: Kain, Bellatrix.
@@ -1109,44 +1109,44 @@ Story time T5.2920.099 (provisional, not on the timeline). Cleared: shown to Joe
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-32.3.p13.600.018 | Chief John Whitford | Acts | lets him out of the cell in the morning | 100-23 Harding Kain |
-| 100-23.3.p13.600.012 | Harding Kain | Acts | pays the hall's owner three times what it's worth, before breakfast | 410-P29 The church hall where Leta thanks the marchers |
-| 330-18.3.p13.100.001 | Kain's credenza phone | On the page | rings with no line in it | 195-8 Bellatrix |
-| 195-8.3.p13.600.003 | Bellatrix | Acts | calls: "You lost a vessel. You are still here." Says the one who calms the crowd is no use. "Do not stop at one." | 100-23 Harding Kain |
-| 195-8.3.p13.500.001 | Bellatrix | Relationship | gives him orders, and calls him a vessel | 100-23 Harding Kain |
-| 100-23.3.p13.600.013 | Harding Kain | Acts | "One's plenty." | 195-8 Bellatrix |
-| 100-23.3.p13.500.006 | Harding Kain | Relationship | pushes back that one is plenty | 195-8 Bellatrix |
-| 410-P29.3.p13.100.002 | The church hall where Leta thanks the marchers | On the page | Leah is pouring coffee there with the marchers | 100-21 Leah Turner |
-| 100-73.3.p13.600.002 | Reed, Kain's aide | Acts | knocks, one hand bandaged, and asks them all to step outside: Mr. Kain owns the building now | 100-P2 Leta Owolowo |
-| 100-P2.3.p13.600.024 | Leta Owolowo | Acts | "Go home, or come stand with me." | 190-P31 The people Leta brings to the courthouse steps |
-| 520-1.3.p13.100.001 | Caledonia Police (CCPD) | On the page | two cars at the end of the street, and nobody gets out | 410-P29 The church hall where Leta thanks the marchers |
-| 100-P1.3.p13.600.022 | Korede Owolowo | Acts | goes back in for the chairs, then to the fuse box, because nobody has shut anything off | 410-P29 The church hall where Leta thanks the marchers |
-| 100-23.3.p13.600.014 | Harding Kain | Acts | watches him go in: "The boy can carry out some chairs. I'm not an animal." | 100-P1 Korede Owolowo |
-| 240-9.3.p13.100.001 | Kain's father's armored cars | On the page | Kain watches from one | 100-23 Harding Kain |
-| 100-21.3.p13.600.014 | Leah Turner | Acts | goes in after him: "Leave the chairs, Korede." | 100-P1 Korede Owolowo |
-| 100-21.3.p13.500.008 | Leah Turner | Relationship | goes in after him | 100-P1 Korede Owolowo |
-| 100-P2.3.p13.600.025 | Leta Owolowo | Acts | counts heads, is two short, and goes in | 410-P29 The church hall where Leta thanks the marchers |
-| 240-P9.3.p13.600.001 | The machine that goes through the church hall's wall | Acts | goes through the front wall at noon | 410-P29 The church hall where Leta thanks the marchers |
-| 100-21.3.p13.600.015 | Leah Turner | Acts | shouts that there are people in here, and shuts her mouth on a bigger yell behind it | 240-P9 The machine that goes through the church hall's wall |
-| 100-P2.3.p13.600.026 | Leta Owolowo | Acts | has him by the jacket at the back door and puts her back to the wall coming down | 100-P1 Korede Owolowo |
-| 100-P2.3.p13.500.010 | Leta Owolowo | Relationship | puts herself between him and it | 100-P1 Korede Owolowo |
-| 100-21.3.p13.230.004 | Leah Turner | Body | her bad knee gives out short of the door; nobody is hurt |  |
-| 100-P1.3.p13.600.023 | Korede Owolowo | Acts | gets her out, turning sideways the way Victor showed him with a rice sack | 100-21 Leah Turner |
-| 100-P1.3.p13.500.007 | Korede Owolowo | Relationship | goes back for her | 100-21 Leah Turner |
-| 100-20.3.p13.630.002 | Victor Hernandez | Setup planted | what he taught Korede about moving someone pays off here (move 3, squad; the players' link) | 100-P1 Korede Owolowo |
-| 100-P2.3.p13.600.027 | Leta Owolowo | Acts | goes round everybody, one at a time: "Who's missing?" | 190-P31 The people Leta brings to the courthouse steps |
-| 330-P30.3.p13.100.001 | The main fuse from the church hall | On the page | in Korede's hand: "I turned it off. I left the chairs." | 100-P1 Korede Owolowo |
-| 100-P53.3.p13.200.001 | The driver of the machine at the church hall | Fact | had ear protectors on and never heard Leah shout | 100-21 Leah Turner |
-| 100-23.3.p13.600.015 | Harding Kain | Acts | "Now it's a lot. They can go home." | 100-P2 Leta Owolowo |
-| 190-P31.3.p13.600.002 | The people Leta brings to the courthouse steps | Acts | don't go home | 100-23 Harding Kain |
-| 100-23.3.p13.600.016 | Harding Kain | Acts | has the engine turned off and sits looking at the gap; one isn't plenty any more | 410-P29 The church hall where Leta thanks the marchers |
-| 340-10.3.p13.100.002 | Kain's rings | On the page | the signet starts to turn on his finger | 100-23 Harding Kain |
-| 100-23.3.p13.500.007 | Harding Kain | Relationship | has her place knocked down in front of her | 100-P2 Leta Owolowo |
-| 340-10.3.p13.100.003 | Kain's rings | On the page | the signet starts to turn on his finger | 100-23 Harding Kain |
+| 100-32.3.b13.600.018 | Chief John Whitford | Acts | lets him out of the cell in the morning | 100-23 Harding Kain |
+| 100-23.3.b13.600.012 | Harding Kain | Acts | pays the hall's owner three times what it's worth, before breakfast | 410-P29 The church hall where Leta thanks the marchers |
+| 330-18.3.b13.100.001 | Kain's credenza phone | On the page | rings with no line in it | 195-8 Bellatrix |
+| 195-8.3.b13.600.003 | Bellatrix | Acts | calls: "You lost a vessel. You are still here." Says the one who calms the crowd is no use. "Do not stop at one." | 100-23 Harding Kain |
+| 195-8.3.b13.500.001 | Bellatrix | Relationship | gives him orders, and calls him a vessel | 100-23 Harding Kain |
+| 100-23.3.b13.600.013 | Harding Kain | Acts | "One's plenty." | 195-8 Bellatrix |
+| 100-23.3.b13.500.006 | Harding Kain | Relationship | pushes back that one is plenty | 195-8 Bellatrix |
+| 410-P29.3.b13.100.002 | The church hall where Leta thanks the marchers | On the page | Leah is pouring coffee there with the marchers | 100-21 Leah Turner |
+| 100-73.3.b13.600.002 | Reed, Kain's aide | Acts | knocks, one hand bandaged, and asks them all to step outside: Mr. Kain owns the building now | 100-P2 Leta Owolowo |
+| 100-P2.3.b13.600.024 | Leta Owolowo | Acts | "Go home, or come stand with me." | 190-P31 The people Leta brings to the courthouse steps |
+| 520-1.3.b13.100.001 | Caledonia Police (CCPD) | On the page | two cars at the end of the street, and nobody gets out | 410-P29 The church hall where Leta thanks the marchers |
+| 100-P1.3.b13.600.022 | Korede Owolowo | Acts | goes back in for the chairs, then to the fuse box, because nobody has shut anything off | 410-P29 The church hall where Leta thanks the marchers |
+| 100-23.3.b13.600.014 | Harding Kain | Acts | watches him go in: "The boy can carry out some chairs. I'm not an animal." | 100-P1 Korede Owolowo |
+| 240-9.3.b13.100.001 | Kain's father's armored cars | On the page | Kain watches from one | 100-23 Harding Kain |
+| 100-21.3.b13.600.014 | Leah Turner | Acts | goes in after him: "Leave the chairs, Korede." | 100-P1 Korede Owolowo |
+| 100-21.3.b13.500.008 | Leah Turner | Relationship | goes in after him | 100-P1 Korede Owolowo |
+| 100-P2.3.b13.600.025 | Leta Owolowo | Acts | counts heads, is two short, and goes in | 410-P29 The church hall where Leta thanks the marchers |
+| 240-P9.3.b13.600.001 | The machine that goes through the church hall's wall | Acts | goes through the front wall at noon | 410-P29 The church hall where Leta thanks the marchers |
+| 100-21.3.b13.600.015 | Leah Turner | Acts | shouts that there are people in here, and shuts her mouth on a bigger yell behind it | 240-P9 The machine that goes through the church hall's wall |
+| 100-P2.3.b13.600.026 | Leta Owolowo | Acts | has him by the jacket at the back door and puts her back to the wall coming down | 100-P1 Korede Owolowo |
+| 100-P2.3.b13.500.010 | Leta Owolowo | Relationship | puts herself between him and it | 100-P1 Korede Owolowo |
+| 100-21.3.b13.230.004 | Leah Turner | Body | her bad knee gives out short of the door; nobody is hurt |  |
+| 100-P1.3.b13.600.023 | Korede Owolowo | Acts | gets her out, turning sideways the way Victor showed him with a rice sack | 100-21 Leah Turner |
+| 100-P1.3.b13.500.007 | Korede Owolowo | Relationship | goes back for her | 100-21 Leah Turner |
+| 100-20.3.b13.630.002 | Victor Hernandez | Setup planted | what he taught Korede about moving someone pays off here (move 3, squad; the players' link) | 100-P1 Korede Owolowo |
+| 100-P2.3.b13.600.027 | Leta Owolowo | Acts | goes round everybody, one at a time: "Who's missing?" | 190-P31 The people Leta brings to the courthouse steps |
+| 330-P30.3.b13.100.001 | The main fuse from the church hall | On the page | in Korede's hand: "I turned it off. I left the chairs." | 100-P1 Korede Owolowo |
+| 100-P53.3.b13.200.001 | The driver of the machine at the church hall | Fact | had ear protectors on and never heard Leah shout | 100-21 Leah Turner |
+| 100-23.3.b13.600.015 | Harding Kain | Acts | "Now it's a lot. They can go home." | 100-P2 Leta Owolowo |
+| 190-P31.3.b13.600.002 | The people Leta brings to the courthouse steps | Acts | don't go home | 100-23 Harding Kain |
+| 100-23.3.b13.600.016 | Harding Kain | Acts | has the engine turned off and sits looking at the gap; one isn't plenty any more | 410-P29 The church hall where Leta thanks the marchers |
+| 340-10.3.b13.100.002 | Kain's rings | On the page | the signet starts to turn on his finger | 100-23 Harding Kain |
+| 100-23.3.b13.500.007 | Harding Kain | Relationship | has her place knocked down in front of her | 100-P2 Leta Owolowo |
+| 340-10.3.b13.100.003 | Kain's rings | On the page | the signet starts to turn on his finger | 100-23 Harding Kain |
 
-## Move 14, squad: cleared, not ratified
+## Move 14, squad: ratified
 
-Story time T5.2920.100 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; revised once. What Joe ruled: Tess calls Ahdia to the destroyed church, Leta is beside herself, and Kain is there, confronts Ahdia, recognizes her and speaks of their confrontation in Book 1 (B-0898); and Kain notes Whitford's daughter with the temporalist (B-0905). The players' picks: which Book 1 moment and Kain's words, Kain walking past Leta, Ahdia's "No," Korede being there, and the street filling to hundreds; the same day, an hour or so after the wall came down.
+Story time T5.2920.100 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe; revised once. What Joe ruled: Tess calls Ahdia to the destroyed church, Leta is beside herself, and Kain is there, confronts Ahdia, recognizes her and speaks of their confrontation in Book 1 (B-0898); and Kain notes Whitford's daughter with the temporalist (B-0905). The players' picks: which Book 1 moment and Kain's words, Kain walking past Leta, Ahdia's "No," Korede being there, and the street filling to hundreds; the same day, an hour or so after the wall came down.
 
 1. An hour or so after the wall came down. Leta has been calm the whole time. A marcher who came late asks her what time they're meeting tonight, and the hall key is already in her hand. Tess rings Ahdia. "Can you come to the church? Something terrible happened. They're okay. Just come."
    Known by: Tess, Leta, Ahdia.
@@ -1163,41 +1163,41 @@ Story time T5.2920.100 (provisional, not on the timeline). Cleared: shown to Joe
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-P2.3.p14.200.003 | Leta Owolowo | Fact | has been calm the whole time, until she is asked what time they're meeting tonight |  |
-| 330-P31.3.p14.100.001 | Leta's key to the church hall | On the page | in her hand | 100-P2 Leta Owolowo |
-| 100-19.3.p14.600.021 | Tess Whitford | Acts | rings her: "Can you come to the church? Something terrible happened." | 100-12 Ahdia Bacchus |
-| 100-19.3.p14.500.017 | Tess Whitford | Relationship | she's the one she calls | 100-12 Ahdia Bacchus |
-| 100-P2.3.p14.240.003 | Leta Owolowo | Mind | sobbing, looking in the bricks for the door her key fits | 410-P29 The church hall where Leta thanks the marchers |
-| 100-P2.3.p14.600.028 | Leta Owolowo | Acts | pulls bricks off the heap with her bare hands | 410-P29 The church hall where Leta thanks the marchers |
-| 100-12.3.p14.600.014 | Ahdia Bacchus | Acts | stands against her shoulder and stays there | 100-P2 Leta Owolowo |
-| 100-12.3.p14.500.006 | Ahdia Bacchus | Relationship | stays right by her | 100-P2 Leta Owolowo |
-| 100-P1.3.p14.200.003 | Korede Owolowo | Fact | he was inside when the wall came down | 410-P29 The church hall where Leta thanks the marchers |
-| 100-19.3.p14.500.018 | Tess Whitford | Relationship | angry with her for a second over Korede being in there, and ashamed of it | 100-P2 Leta Owolowo |
-| 100-19.3.p14.600.022 | Tess Whitford | Acts | moves everybody back and turns Leta away from the phones without anyone noticing | 100-P2 Leta Owolowo |
-| 100-23.3.p14.100.004 | Harding Kain | On the page | crosses the street among his guards, smiling | 410-P29 The church hall where Leta thanks the marchers |
-| 100-P2.3.p14.600.029 | Leta Owolowo | Acts | holds the key out to him: "Here. You bought it." | 100-23 Harding Kain |
-| 100-23.3.p14.600.017 | Harding Kain | Acts | walks past it | 100-P2 Leta Owolowo |
-| 100-23.3.p14.600.018 | Harding Kain | Acts | confronts her: "You're the girl who should be dead." "You were barefoot." | 100-12 Ahdia Bacchus |
-| 100-23.3.p14.620.023 | Harding Kain | Knows | recognizes her from Book 1, when he had her in his hand and asked twice what she is | 100-12 Ahdia Bacchus |
-| 100-23.3.p14.600.019 | Harding Kain | Acts | says out loud, for the street, that it wasn't him downtown |  |
-| 100-12.3.p14.600.015 | Ahdia Bacchus | Acts | "I get that a lot." "Thought that wasn't you." | 100-23 Harding Kain |
-| 100-12.3.p14.500.007 | Ahdia Bacchus | Relationship | answers him back | 100-23 Harding Kain |
-| 100-23.3.p14.620.024 | Harding Kain | Knows | notes that John's daughter, the one he paid to have shot, is standing with Ahdia; doesn't know what to make of it yet (B-0905) | 100-19 Tess Whitford |
-| 100-23.3.p14.600.020 | Harding Kain | Acts | looks from her to Ahdia and says nothing | 100-19 Tess Whitford |
-| 100-12.3.p14.600.016 | Ahdia Bacchus | Acts | tells her, "He thinks I'm somebody." | 100-P2 Leta Owolowo |
-| 100-19.3.p14.620.045 | Tess Whitford | Knows | he knew her, and Tess put her right in front of him | 100-23 Harding Kain |
-| 100-19.3.p14.600.023 | Tess Whitford | Acts | asks if she's okay | 100-12 Ahdia Bacchus |
-| 100-12.3.p14.600.017 | Ahdia Bacchus | Acts | says "No," where she used to say "Fine" | 100-19 Tess Whitford |
-| 100-12.3.p14.500.008 | Ahdia Bacchus | Relationship | tells her the truth about how she is | 100-19 Tess Whitford |
-| 100-P2.3.p14.240.004 | Leta Owolowo | Mind | doesn't know where to tell them to go | 190-P31 The people Leta brings to the courthouse steps |
-| 330-P31.3.p14.100.002 | Leta's key to the church hall | On the page | still in her hand | 100-P2 Leta Owolowo |
-| 100-19.3.p14.600.024 | Tess Whitford | Acts | sits down in the bricks next to her and doesn't go anywhere | 100-P2 Leta Owolowo |
-| 100-19.3.p14.500.019 | Tess Whitford | Relationship | stays | 100-P2 Leta Owolowo |
-| 190-P31.3.p14.600.003 | The people Leta brings to the courthouse steps | Acts | the street fills from a few dozen to hundreds, and nobody goes home | 410-P29 The church hall where Leta thanks the marchers |
+| 100-P2.3.b14.200.003 | Leta Owolowo | Fact | has been calm the whole time, until she is asked what time they're meeting tonight |  |
+| 330-P31.3.b14.100.001 | Leta's key to the church hall | On the page | in her hand | 100-P2 Leta Owolowo |
+| 100-19.3.b14.600.021 | Tess Whitford | Acts | rings her: "Can you come to the church? Something terrible happened." | 100-12 Ahdia Bacchus |
+| 100-19.3.b14.500.017 | Tess Whitford | Relationship | she's the one she calls | 100-12 Ahdia Bacchus |
+| 100-P2.3.b14.240.003 | Leta Owolowo | Mind | sobbing, looking in the bricks for the door her key fits | 410-P29 The church hall where Leta thanks the marchers |
+| 100-P2.3.b14.600.028 | Leta Owolowo | Acts | pulls bricks off the heap with her bare hands | 410-P29 The church hall where Leta thanks the marchers |
+| 100-12.3.b14.600.014 | Ahdia Bacchus | Acts | stands against her shoulder and stays there | 100-P2 Leta Owolowo |
+| 100-12.3.b14.500.006 | Ahdia Bacchus | Relationship | stays right by her | 100-P2 Leta Owolowo |
+| 100-P1.3.b14.200.003 | Korede Owolowo | Fact | he was inside when the wall came down | 410-P29 The church hall where Leta thanks the marchers |
+| 100-19.3.b14.500.018 | Tess Whitford | Relationship | angry with her for a second over Korede being in there, and ashamed of it | 100-P2 Leta Owolowo |
+| 100-19.3.b14.600.022 | Tess Whitford | Acts | moves everybody back and turns Leta away from the phones without anyone noticing | 100-P2 Leta Owolowo |
+| 100-23.3.b14.100.004 | Harding Kain | On the page | crosses the street among his guards, smiling | 410-P29 The church hall where Leta thanks the marchers |
+| 100-P2.3.b14.600.029 | Leta Owolowo | Acts | holds the key out to him: "Here. You bought it." | 100-23 Harding Kain |
+| 100-23.3.b14.600.017 | Harding Kain | Acts | walks past it | 100-P2 Leta Owolowo |
+| 100-23.3.b14.600.018 | Harding Kain | Acts | confronts her: "You're the girl who should be dead." "You were barefoot." | 100-12 Ahdia Bacchus |
+| 100-23.3.b14.620.023 | Harding Kain | Knows | recognizes her from Book 1, when he had her in his hand and asked twice what she is | 100-12 Ahdia Bacchus |
+| 100-23.3.b14.600.019 | Harding Kain | Acts | says out loud, for the street, that it wasn't him downtown |  |
+| 100-12.3.b14.600.015 | Ahdia Bacchus | Acts | "I get that a lot." "Thought that wasn't you." | 100-23 Harding Kain |
+| 100-12.3.b14.500.007 | Ahdia Bacchus | Relationship | answers him back | 100-23 Harding Kain |
+| 100-23.3.b14.620.024 | Harding Kain | Knows | notes that John's daughter, the one he paid to have shot, is standing with Ahdia; doesn't know what to make of it yet (B-0905) | 100-19 Tess Whitford |
+| 100-23.3.b14.600.020 | Harding Kain | Acts | looks from her to Ahdia and says nothing | 100-19 Tess Whitford |
+| 100-12.3.b14.600.016 | Ahdia Bacchus | Acts | tells her, "He thinks I'm somebody." | 100-P2 Leta Owolowo |
+| 100-19.3.b14.620.045 | Tess Whitford | Knows | he knew her, and Tess put her right in front of him | 100-23 Harding Kain |
+| 100-19.3.b14.600.023 | Tess Whitford | Acts | asks if she's okay | 100-12 Ahdia Bacchus |
+| 100-12.3.b14.600.017 | Ahdia Bacchus | Acts | says "No," where she used to say "Fine" | 100-19 Tess Whitford |
+| 100-12.3.b14.500.008 | Ahdia Bacchus | Relationship | tells her the truth about how she is | 100-19 Tess Whitford |
+| 100-P2.3.b14.240.004 | Leta Owolowo | Mind | doesn't know where to tell them to go | 190-P31 The people Leta brings to the courthouse steps |
+| 330-P31.3.b14.100.002 | Leta's key to the church hall | On the page | still in her hand | 100-P2 Leta Owolowo |
+| 100-19.3.b14.600.024 | Tess Whitford | Acts | sits down in the bricks next to her and doesn't go anywhere | 100-P2 Leta Owolowo |
+| 100-19.3.b14.500.019 | Tess Whitford | Relationship | stays | 100-P2 Leta Owolowo |
+| 190-P31.3.b14.600.003 | The people Leta brings to the courthouse steps | Acts | the street fills from a few dozen to hundreds, and nobody goes home | 410-P29 The church hall where Leta thanks the marchers |
 
-## Move 14, villains: cleared, not ratified
+## Move 14, villains: ratified
 
-Story time T5.2920.105 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: Kain tries to confront Bourn, Ryu is ready and detects that he's a clone, Bourn allows the weird weapons, CADENS's officers are involved, and it costs them the Secretary's good graces, "That little demonstration cost X" (B-0900 to B-0903), and that what Ryu and Bourn lose is the interface, and the Secretary gets it (B-0935, B-0936). The players' picks: how he gets it, that it still works and Ryu keeps quiet about it, the garage and the evening, what the three weapons are, eleven million, Bellatrix giving Kain the door, Bourn letting the guards go; the evening of the day the church hall is destroyed.
+Story time T5.2920.105 (on the timeline). Ratified By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: shown to Joe. What Joe ruled: Kain tries to confront Bourn, Ryu is ready and detects that he's a clone, Bourn allows the weird weapons, CADENS's officers are involved, and it costs them the Secretary's good graces, "That little demonstration cost X" (B-0900 to B-0903), and that what Ryu and Bourn lose is the interface, and the Secretary gets it (B-0935, B-0936). The players' picks: how he gets it, that it still works and Ryu keeps quiet about it, the garage and the evening, what the three weapons are, eleven million, Bellatrix giving Kain the door, Bourn letting the guards go; the evening of the day the church hall is destroyed.
 
 1. Late afternoon, in Kain's office. The phone with no line in it rings. "CADENS is four hundred feet below a government office building. I will give you the door." He doesn't ask her how she knows.
    Known by: Bellatrix, Kain.
@@ -1224,58 +1224,58 @@ Story time T5.2920.105 (provisional, not on the timeline). Cleared: shown to Joe
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 330-18.3.p14.100.002 | Kain's credenza phone | On the page | rings with no line in it | 195-8 Bellatrix |
-| 195-8.3.p14.600.004 | Bellatrix | Acts | gives him the door to CADENS | 100-23 Harding Kain |
-| 100-23.3.p14.620.027 | Harding Kain | Knows | where CADENS is: four hundred feet below a government office building | 440-2 The CADENS facility as a whole |
-| 100-23.3.p14.500.008 | Harding Kain | Relationship | goes on her word and doesn't ask how she knows | 195-8 Bellatrix |
-| 100-55.3.p14.600.009 | Director Harriet Bourn | Acts | gives him a coffee and owns up: "The dressing room. It was me." | 100-56 Colonel Bentley Mack |
-| 100-56.3.p14.600.005 | Colonel Bentley Mack | Acts | "Next time, ma'am, I drive." | 100-55 Director Harriet Bourn |
-| 100-56.3.p14.500.002 | Colonel Bentley Mack | Relationship | told the truth this time, he drinks the coffee | 100-55 Director Harriet Bourn |
-| 350-42.3.p14.100.002 | Mack's coffee cups | On the page | two; she gives him one | 100-56 Colonel Bentley Mack |
-| 100-66.3.p14.600.008 | Dr. Ryu Matsuda | Acts | tapes a line on the floor for the officers | 190-P35 The four CADENS officers in the garage |
-| 100-P54.3.p14.600.001 | The Kain copy, eleven weeks old, who goes to CADENS | Acts | walks in with three guards and checks the door against a slip of paper | 440-P5 The unmarked garage that leads into CADENS |
-| 330-P32.3.p14.610.001 | Kain's slip of paper with the CADENS door on it | Used | he looks at it and puts it back in his pocket | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
-| 250-P17.3.p14.610.001 | The arch that reads age from bones | Used | reads everybody's age: eleven weeks for him | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
-| 100-66.3.p14.620.017 | Dr. Ryu Matsuda | Knows | he's another clone, eleven weeks old | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
-| 100-P54.3.p14.600.002 | The Kain copy, eleven weeks old, who goes to CADENS | Acts | "You called on me, so I'm calling on you." Offers to sign her budget if she leaves him alone | 100-55 Director Harriet Bourn |
-| 100-23.3.p14.500.009 | Harding Kain | Relationship | wants terms from her | 100-55 Director Harriet Bourn |
-| 100-66.3.p14.600.009 | Dr. Ryu Matsuda | Acts | tells her he's eleven weeks old | 100-55 Director Harriet Bourn |
-| 100-55.3.p14.600.010 | Director Harriet Bourn | Acts | "The locked cabinet, doctor. All of it." | 100-66 Dr. Ryu Matsuda |
-| 100-55.3.p14.500.004 | Director Harriet Bourn | Relationship | lets him use what she had refused him | 100-66 Dr. Ryu Matsuda |
-| 100-55.3.p14.600.011 | Director Harriet Bourn | Acts | turns the offer down: "No. A little to the left, please." | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
-| 220-P8.3.p14.610.001 | The weird CADENS weapons Ryu gets to test | Used | Ryu tests them, one after another | 100-66 Dr. Ryu Matsuda |
-| 220-P9.3.p14.610.001 | The weapon that hums at the note a skeleton rings at | Used | the guards can't hold their guns | 190-P36 Kain's three guards in the CADENS garage |
-| 100-66.3.p14.230.001 | Dr. Ryu Matsuda | Body | his nose bleeds from the hum | 220-P9 The weapon that hums at the note a skeleton rings at |
-| 220-P10.3.p14.610.001 | The lamp that makes a body feel everything half a second late | Used | an officer steps into it by mistake | 190-P35 The four CADENS officers in the garage |
-| 100-56.3.p14.600.006 | Colonel Bentley Mack | Acts | walks the officer back by the belt | 190-P35 The four CADENS officers in the garage |
-| 100-P54.3.p14.600.003 | The Kain copy, eleven weeks old, who goes to CADENS | Acts | asks what the third one does | 220-P11 The weapon that makes a body live the years it skipped |
-| 220-P11.3.p14.610.001 | The weapon that makes a body live the years it skipped | Used | he ages, sags and starts to run; it takes forty seconds | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
-| 100-P54.3.p14.600.004 | The Kain copy, eleven weeks old, who goes to CADENS | Acts | keeps asking her why | 100-55 Director Harriet Bourn |
-| 100-66.3.p14.600.010 | Dr. Ryu Matsuda | Acts | "I said instant. It isn't instant." | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
-| 100-56.3.p14.600.007 | Colonel Bentley Mack | Acts | puts his coffee down and tells her the guards saw all of it | 100-55 Director Harriet Bourn |
-| 100-55.3.p14.600.012 | Director Harriet Bourn | Acts | lets the guards go and tell Kain | 190-P36 Kain's three guards in the CADENS garage |
-| 100-76.3.p14.600.023 | The Secretary of Defense | Acts | rings her: "That little demonstration cost eleven million dollars." | 100-55 Director Harriet Bourn |
-| 100-76.3.p14.620.036 | The Secretary of Defense | Knows | a Kain died at CADENS while a Kain was at dinner | 100-23 Harding Kain |
-| 100-55.3.p14.600.013 | Director Harriet Bourn | Acts | "Put the figure in writing." | 100-76 The Secretary of Defense |
-| 100-76.3.p14.600.024 | The Secretary of Defense | Acts | "I don't believe I'll have to." | 100-55 Director Harriet Bourn |
-| 100-76.3.p14.500.009 | The Secretary of Defense | Relationship | she has lost his good graces | 100-55 Director Harriet Bourn |
-| 520-5.3.p14.200.003 | CADENS | Fact | has lost the Secretary's good graces; he now has a reason to go after it | 100-76 The Secretary of Defense |
-| 100-76.3.p14.600.025 | The Secretary of Defense | Acts | sends for everything she has spent, and finds Ryu's page in a write-off | 100-55 Director Harriet Bourn |
-| 330-P36.3.p14.610.001 | Ryu's one page on the interface: "Contact made. Not language. Both units lost." | Used | he reads it twice | 100-76 The Secretary of Defense |
-| 100-76.3.p14.620.037 | The Secretary of Defense | Knows | something was reached, without language, the night the fear stopped, and Ryu built what reached it | 250-P15 The interface Ryu builds to Eidolon (held) |
-| 100-76.3.p14.200.003 | The Secretary of Defense | Fact | has something behind a gate that he can't give an order to | 195-P4 Eidolon |
-| 190-P38.3.p14.600.001 | The Pentagon accident team that collects the weapons and the interface | Acts | come for the weapons the same evening | 520-5 CADENS |
-| 330-P35.3.p14.610.001 | The order the Secretary signs to collect the weapons | Used | signed in his own name, and he doesn't sign things | 100-76 The Secretary of Defense |
-| 100-55.3.p14.600.014 | Director Harriet Bourn | Acts | "He found a pen." Lets them in so they won't stay and look at everything | 100-76 The Secretary of Defense |
-| 100-55.3.p14.600.015 | Director Harriet Bourn | Acts | "Colonel, show them where it is." | 100-56 Colonel Bentley Mack |
-| 250-P15.3.p14.100.001 | The interface Ryu builds to Eidolon (held) | On the page | two glass discs facing each other on a steel plate with a toolbox handle, one scorched; taken as "associated equipment" | 190-P38 The Pentagon accident team that collects the weapons and the interface |
-| 100-66.3.p14.600.011 | Dr. Ryu Matsuda | Acts | "That isn't a weapon. It's for talking." "Keep it level." | 190-P38 The Pentagon accident team that collects the weapons and the interface |
-| 710-P170.3.p14.100.001 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | On the page | the order covers it | 100-76 The Secretary of Defense |
-| 100-55.3.p14.200.003 | Director Harriet Bourn | Fact | thinks, wrongly, that it's her drones the Secretary is after | 100-76 The Secretary of Defense |
-| 100-55.3.p14.600.016 | Director Harriet Bourn | Acts | "Can you build another?" and doesn't wait for him to answer | 100-66 Dr. Ryu Matsuda |
-| 100-66.3.p14.620.018 | Dr. Ryu Matsuda | Knows | the interface isn't broken, and needs a drone at each end | 250-P15 The interface Ryu builds to Eidolon (held) |
-| 100-66.3.p14.500.005 | Dr. Ryu Matsuda | Relationship | keeps two things from her: it still works, and who "an operator" was | 100-55 Director Harriet Bourn |
-| 100-66.3.p14.630.001 | Dr. Ryu Matsuda | Setup planted | nobody else knows the interface still works, or that it needs a drone at each end; not picked up yet | 250-P15 The interface Ryu builds to Eidolon (held) |
+| 330-18.3.b14.100.002 | Kain's credenza phone | On the page | rings with no line in it | 195-8 Bellatrix |
+| 195-8.3.b14.600.004 | Bellatrix | Acts | gives him the door to CADENS | 100-23 Harding Kain |
+| 100-23.3.b14.620.027 | Harding Kain | Knows | where CADENS is: four hundred feet below a government office building | 440-2 The CADENS facility as a whole |
+| 100-23.3.b14.500.008 | Harding Kain | Relationship | goes on her word and doesn't ask how she knows | 195-8 Bellatrix |
+| 100-55.3.b14.600.009 | Director Harriet Bourn | Acts | gives him a coffee and owns up: "The dressing room. It was me." | 100-56 Colonel Bentley Mack |
+| 100-56.3.b14.600.005 | Colonel Bentley Mack | Acts | "Next time, ma'am, I drive." | 100-55 Director Harriet Bourn |
+| 100-56.3.b14.500.002 | Colonel Bentley Mack | Relationship | told the truth this time, he drinks the coffee | 100-55 Director Harriet Bourn |
+| 350-42.3.b14.100.002 | Mack's coffee cups | On the page | two; she gives him one | 100-56 Colonel Bentley Mack |
+| 100-66.3.b14.600.008 | Dr. Ryu Matsuda | Acts | tapes a line on the floor for the officers | 190-P35 The four CADENS officers in the garage |
+| 100-P54.3.b14.600.001 | The Kain copy, eleven weeks old, who goes to CADENS | Acts | walks in with three guards and checks the door against a slip of paper | 440-P5 The unmarked garage that leads into CADENS |
+| 330-P32.3.b14.610.001 | Kain's slip of paper with the CADENS door on it | Used | he looks at it and puts it back in his pocket | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
+| 250-P17.3.b14.610.001 | The arch that reads age from bones | Used | reads everybody's age: eleven weeks for him | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
+| 100-66.3.b14.620.017 | Dr. Ryu Matsuda | Knows | he's another clone, eleven weeks old | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
+| 100-P54.3.b14.600.002 | The Kain copy, eleven weeks old, who goes to CADENS | Acts | "You called on me, so I'm calling on you." Offers to sign her budget if she leaves him alone | 100-55 Director Harriet Bourn |
+| 100-23.3.b14.500.009 | Harding Kain | Relationship | wants terms from her | 100-55 Director Harriet Bourn |
+| 100-66.3.b14.600.009 | Dr. Ryu Matsuda | Acts | tells her he's eleven weeks old | 100-55 Director Harriet Bourn |
+| 100-55.3.b14.600.010 | Director Harriet Bourn | Acts | "The locked cabinet, doctor. All of it." | 100-66 Dr. Ryu Matsuda |
+| 100-55.3.b14.500.004 | Director Harriet Bourn | Relationship | lets him use what she had refused him | 100-66 Dr. Ryu Matsuda |
+| 100-55.3.b14.600.011 | Director Harriet Bourn | Acts | turns the offer down: "No. A little to the left, please." | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
+| 220-P8.3.b14.610.001 | The weird CADENS weapons Ryu gets to test | Used | Ryu tests them, one after another | 100-66 Dr. Ryu Matsuda |
+| 220-P9.3.b14.610.001 | The weapon that hums at the note a skeleton rings at | Used | the guards can't hold their guns | 190-P36 Kain's three guards in the CADENS garage |
+| 100-66.3.b14.230.001 | Dr. Ryu Matsuda | Body | his nose bleeds from the hum | 220-P9 The weapon that hums at the note a skeleton rings at |
+| 220-P10.3.b14.610.001 | The lamp that makes a body feel everything half a second late | Used | an officer steps into it by mistake | 190-P35 The four CADENS officers in the garage |
+| 100-56.3.b14.600.006 | Colonel Bentley Mack | Acts | walks the officer back by the belt | 190-P35 The four CADENS officers in the garage |
+| 100-P54.3.b14.600.003 | The Kain copy, eleven weeks old, who goes to CADENS | Acts | asks what the third one does | 220-P11 The weapon that makes a body live the years it skipped |
+| 220-P11.3.b14.610.001 | The weapon that makes a body live the years it skipped | Used | he ages, sags and starts to run; it takes forty seconds | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
+| 100-P54.3.b14.600.004 | The Kain copy, eleven weeks old, who goes to CADENS | Acts | keeps asking her why | 100-55 Director Harriet Bourn |
+| 100-66.3.b14.600.010 | Dr. Ryu Matsuda | Acts | "I said instant. It isn't instant." | 100-P54 The Kain copy, eleven weeks old, who goes to CADENS |
+| 100-56.3.b14.600.007 | Colonel Bentley Mack | Acts | puts his coffee down and tells her the guards saw all of it | 100-55 Director Harriet Bourn |
+| 100-55.3.b14.600.012 | Director Harriet Bourn | Acts | lets the guards go and tell Kain | 190-P36 Kain's three guards in the CADENS garage |
+| 100-76.3.b14.600.023 | The Secretary of Defense | Acts | rings her: "That little demonstration cost eleven million dollars." | 100-55 Director Harriet Bourn |
+| 100-76.3.b14.620.036 | The Secretary of Defense | Knows | a Kain died at CADENS while a Kain was at dinner | 100-23 Harding Kain |
+| 100-55.3.b14.600.013 | Director Harriet Bourn | Acts | "Put the figure in writing." | 100-76 The Secretary of Defense |
+| 100-76.3.b14.600.024 | The Secretary of Defense | Acts | "I don't believe I'll have to." | 100-55 Director Harriet Bourn |
+| 100-76.3.b14.500.009 | The Secretary of Defense | Relationship | she has lost his good graces | 100-55 Director Harriet Bourn |
+| 520-5.3.b14.200.003 | CADENS | Fact | has lost the Secretary's good graces; he now has a reason to go after it | 100-76 The Secretary of Defense |
+| 100-76.3.b14.600.025 | The Secretary of Defense | Acts | sends for everything she has spent, and finds Ryu's page in a write-off | 100-55 Director Harriet Bourn |
+| 330-P36.3.b14.610.001 | Ryu's one page on the interface: "Contact made. Not language. Both units lost." | Used | he reads it twice | 100-76 The Secretary of Defense |
+| 100-76.3.b14.620.037 | The Secretary of Defense | Knows | something was reached, without language, the night the fear stopped, and Ryu built what reached it | 250-P15 The interface Ryu builds to Eidolon (held) |
+| 100-76.3.b14.200.003 | The Secretary of Defense | Fact | has something behind a gate that he can't give an order to | 195-P4 Eidolon |
+| 190-P38.3.b14.600.001 | The Pentagon accident team that collects the weapons and the interface | Acts | come for the weapons the same evening | 520-5 CADENS |
+| 330-P35.3.b14.610.001 | The order the Secretary signs to collect the weapons | Used | signed in his own name, and he doesn't sign things | 100-76 The Secretary of Defense |
+| 100-55.3.b14.600.014 | Director Harriet Bourn | Acts | "He found a pen." Lets them in so they won't stay and look at everything | 100-76 The Secretary of Defense |
+| 100-55.3.b14.600.015 | Director Harriet Bourn | Acts | "Colonel, show them where it is." | 100-56 Colonel Bentley Mack |
+| 250-P15.3.b14.100.001 | The interface Ryu builds to Eidolon (held) | On the page | two glass discs facing each other on a steel plate with a toolbox handle, one scorched; taken as "associated equipment" | 190-P38 The Pentagon accident team that collects the weapons and the interface |
+| 100-66.3.b14.600.011 | Dr. Ryu Matsuda | Acts | "That isn't a weapon. It's for talking." "Keep it level." | 190-P38 The Pentagon accident team that collects the weapons and the interface |
+| 710-P170.3.b14.100.001 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | On the page | the order covers it | 100-76 The Secretary of Defense |
+| 100-55.3.b14.200.003 | Director Harriet Bourn | Fact | thinks, wrongly, that it's her drones the Secretary is after | 100-76 The Secretary of Defense |
+| 100-55.3.b14.600.016 | Director Harriet Bourn | Acts | "Can you build another?" and doesn't wait for him to answer | 100-66 Dr. Ryu Matsuda |
+| 100-66.3.b14.620.018 | Dr. Ryu Matsuda | Knows | the interface isn't broken, and needs a drone at each end | 250-P15 The interface Ryu builds to Eidolon (held) |
+| 100-66.3.b14.500.005 | Dr. Ryu Matsuda | Relationship | keeps two things from her: it still works, and who "an operator" was | 100-55 Director Harriet Bourn |
+| 100-66.3.b14.630.001 | Dr. Ryu Matsuda | Setup planted | nobody else knows the interface still works, or that it needs a drone at each end; not picked up yet | 250-P15 The interface Ryu builds to Eidolon (held) |
 
 ## Move 15, squad: ratified
 
@@ -2535,3 +2535,5 @@ Story time T5.2970.010 (on the timeline). Ratified By Joe on 2027-01-01, the who
 
 ## Not coded
 
+- Move 24, villains: written, not coded yet (coded when the Book 3 thread sends it).
+- Move 25, squad: written, not coded yet (coded when the Book 3 thread sends it).

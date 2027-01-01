@@ -14,6 +14,6 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 10, villains, sentence 5: The Secretary of Defense lets off the extinguisher into the smoke, and it comes down as black water
+- RUN move 10, villains, sentence 5: The Secretary of Defense lets off the extinguisher into the smoke, and it comes down as black water
 - RUN move 15, squad, sentence 9: The Secretary of Defense "Put him back in the box." Then: "Well, it's Kain's lot."
 

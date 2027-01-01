@@ -56,8 +56,8 @@ On record between the two themselves: 1 lines from Book 1's pages, 2 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 11, squad, sentence 6: Harding Kain the shot is his hit on her (B-0882)
-- (not ratified) RUN move 14, squad, sentence 4: Harding Kain looks from her to Ahdia and says nothing
+- RUN move 11, squad, sentence 6: Harding Kain the shot is his hit on her (B-0882)
+- RUN move 14, squad, sentence 4: Harding Kain looks from her to Ahdia and says nothing
 - RUN move 24, squad, sentence 9: Tess Whitford hanging upside down behind him with her arms folded; lets him finish
 - RUN move 24, squad, sentence 10: Tess Whitford hooks his hair off with two fingers
 

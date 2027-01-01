@@ -117,11 +117,11 @@ On record between the two themselves: 7 lines from Book 1's pages, 3 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 2, squad, sentence 12: Ruth Carter presses him afterward about what's on his mind
-- (not ratified) RUN move 2, squad, sentence 12: Ben Bukowski shrugs, then gives her the Barrett line
-- (not ratified) RUN move 2, squad, sentence 12: Ben Bukowski tells her what he didn't tell the room
-- (not ratified) RUN move 11, squad, sentence 1: Ruth Carter told him to ring Tess before he touches anything
-- (not ratified) RUN move 11, squad, sentence 1: Ruth Carter says he's the best man she knows, and not to let him near a computer
+- RUN move 2, squad, sentence 12: Ruth Carter presses him afterward about what's on his mind
+- RUN move 2, squad, sentence 12: Ben Bukowski shrugs, then gives her the Barrett line
+- RUN move 2, squad, sentence 12: Ben Bukowski tells her what he didn't tell the room
+- RUN move 11, squad, sentence 1: Ruth Carter told him to ring Tess before he touches anything
+- RUN move 11, squad, sentence 1: Ruth Carter says he's the best man she knows, and not to let him near a computer
 - RUN move 20, squad, sentence 7: Ruth Carter points at a door
 - RUN move 20, squad, sentence 7: Ben Bukowski goes through it without checking, and stands so nobody can hurry her
 - RUN move 20, squad, sentence 10: Ben Bukowski looks at her: "Later."

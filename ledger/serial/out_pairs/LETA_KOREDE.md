@@ -38,11 +38,11 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 3, squad, sentence 3: Korede Owolowo goes because she organizes them
-- (not ratified) RUN move 4, squad, sentence 4: Korede Owolowo goes straight to her and doesn't tell her what he told Victor
-- (not ratified) RUN move 4, squad, sentence 4: Korede Owolowo goes straight to her, and keeps from her what he told Victor
-- (not ratified) RUN move 13, villains, sentence 5: Leta Owolowo has him by the jacket at the back door and puts her back to the wall coming down
-- (not ratified) RUN move 13, villains, sentence 5: Leta Owolowo puts herself between him and it
+- RUN move 3, squad, sentence 3: Korede Owolowo goes because she organizes them
+- RUN move 4, squad, sentence 4: Korede Owolowo goes straight to her and doesn't tell her what he told Victor
+- RUN move 4, squad, sentence 4: Korede Owolowo goes straight to her, and keeps from her what he told Victor
+- RUN move 13, villains, sentence 5: Leta Owolowo has him by the jacket at the back door and puts her back to the wall coming down
+- RUN move 13, villains, sentence 5: Leta Owolowo puts herself between him and it
 - RUN move 15, villains, sentence 6: Leta Owolowo "You left some chairs in there." "Go home."
 - RUN move 15, villains, sentence 6: Korede Owolowo "Which end?" and picks up his side
 - RUN move 16, squad, sentence 5: Leta Owolowo keeps him from looking that way: "Hold him."

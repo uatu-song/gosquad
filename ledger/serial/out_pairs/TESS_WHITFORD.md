@@ -66,18 +66,18 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 1, squad, sentence 6: Chief John Whitford texts her about the dinner he mentioned at the ball
-- (not ratified) RUN move 1, squad, sentence 7: Tess Whitford ignores the text
-- (not ratified) RUN move 1, squad, sentence 7: Tess Whitford leaves his text unanswered
-- (not ratified) RUN move 1, villains, sentence 1: Chief John Whitford leaves a seat on the board open for her
-- (not ratified) RUN move 1, villains, sentence 3: Chief John Whitford announces the board; does not deny the seat is for his daughter when a reporter asks
-- (not ratified) RUN move 1, villains, sentence 4: Chief John Whitford leaves her a message offering the seat, which reaches her before the squad meets that morning
-- (not ratified) RUN move 1, villains, sentence 4: Tess Whitford has not answered; the offer stands
-- (not ratified) RUN move 1, villains, sentence 5: Chief John Whitford misreads why she came to the ball
-- (not ratified) RUN move 2, squad, sentence 10: Tess Whitford isn't going to dinner and isn't answering him
-- (not ratified) RUN move 2, squad, sentence 10: Tess Whitford not answering him, on dinner or the board seat
-- (not ratified) RUN move 2, villains, sentence 8: Chief John Whitford would pay the price for her yes
-- (not ratified) RUN move 11, squad, sentence 4: Tess Whitford "Webb works for my dad."
+- RUN move 1, squad, sentence 6: Chief John Whitford texts her about the dinner he mentioned at the ball
+- RUN move 1, squad, sentence 7: Tess Whitford ignores the text
+- RUN move 1, squad, sentence 7: Tess Whitford leaves his text unanswered
+- RUN move 1, villains, sentence 1: Chief John Whitford leaves a seat on the board open for her
+- RUN move 1, villains, sentence 3: Chief John Whitford announces the board; does not deny the seat is for his daughter when a reporter asks
+- RUN move 1, villains, sentence 4: Chief John Whitford leaves her a message offering the seat, which reaches her before the squad meets that morning
+- RUN move 1, villains, sentence 4: Tess Whitford has not answered; the offer stands
+- RUN move 1, villains, sentence 5: Chief John Whitford misreads why she came to the ball
+- RUN move 2, squad, sentence 10: Tess Whitford isn't going to dinner and isn't answering him
+- RUN move 2, squad, sentence 10: Tess Whitford not answering him, on dinner or the board seat
+- RUN move 2, villains, sentence 8: Chief John Whitford would pay the price for her yes
+- RUN move 11, squad, sentence 4: Tess Whitford "Webb works for my dad."
 - RUN move 15, villains, sentence 4: Tess Whitford hides the two of them from her father
 - RUN move 16, villains, sentence 5: Tess Whitford "He did this to the street."
 - RUN move 18, squad, sentence 3: Tess Whitford says it at her father's window

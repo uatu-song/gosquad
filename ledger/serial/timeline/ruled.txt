@@ -125,6 +125,87 @@ e r_whitfordlooks T5.2110.2055~2899.9855 span | Police come to the march with Wh
  b B-0666 B-0668 B-0672
  w whitford,ruth,tess,victor,ben,leah
 # Book 3, moves Joe has ratified (B-0956). The sentences are on book3/run/RUN.md
+e r_b3m1 T5.2900.015 ruled | Tess sits alone, ignores her father's text, and answers Ruth's | Book 3, move 1, squad; ratified
+ b B-1030
+ w tess,leta,whitford,ruth
+e r_b3m2 T5.2900.014 ruled | Whitford gets federal money for a police board and offers Tess a seat | Book 3, move 1, villains; ratified
+ b B-1030
+ w whitford,secdef,tess
+e r_b3m3 T5.2910.010 ruled | Ahdia owns up to the island, and nobody believes she wasn't at the truck | Book 3, move 2, squad; ratified
+ b B-1030
+ w ahdia,ruth,tess,victor,leah,ben
+e r_b3m4 T5.2920.010 ruled | The Secretary puts a federal office inside police headquarters | Book 3, move 2, villains; ratified
+ b B-1030
+ w secdef,whitford
+e r_b3m5 T5.2910.020 ruled | Korede tells Victor what happened to Korede at the march | Book 3, move 3, squad; ratified
+ b B-1030
+ w korede,victor
+e r_b3m6 T5.2920.020 ruled | The police lieutenant gives the Secretary's office a sworn statement | Book 3, move 3, villains; ratified
+ b B-1030
+ w secdef
+e r_b3m7 T5.2910.030 ruled | Leah drives Korede to Leta's church hall and invites Korede to the penthouse | Book 3, move 4, squad; ratified
+ b B-1030
+ w leah,korede,leta,victor
+e r_b3m8 T5.2920.030 ruled | The Secretary calls Bourn and hints at shutting CADENS | Book 3, move 4, villains; ratified
+ b B-1030
+ w secdef,bourn,mack
+e r_b3m9 T5.2910.040 ruled | Ahdia thanks Tess at the strip club, and they talk about Leta | Book 3, move 5, squad; ratified
+ b B-1030
+ w ahdia,tess
+e r_b3m10 T5.2920.035 ruled | Bourn rings the Secretary back, and the Secretary writes down one word: Steps | Book 3, move 5, villains; ratified
+ b B-1030
+ w bourn,secdef
+e r_b3m11 T5.2910.035 ruled | Leah gets the stalled Beetle going alone at a red light | Book 3, move 6, squad; ratified
+ b B-1030
+ w leah,diana
+e r_b3m12 T5.2920.040 ruled | The Secretary works out that the fear didn't wear off, it stopped | Book 3, move 6, villains; ratified
+ b B-1030
+ w secdef
+e r_b3m13 T5.2910.040 ruled | Korede fixes the penthouse TV and gets Ryu and Bourn on it | Book 3, move 7, squad; ratified
+ b B-1030
+ w korede,ryu,bourn
+e r_b3m14 T5.2920.045 ruled | Webb picks up the uniform from the dry cleaner's | Book 3, move 7, villains; ratified
+ b B-1030
+ w webb
+e r_b3m15 T5.2910.050 ruled | The squad meet at the spot where the truck stopped, and nobody can say how the powers came back | Book 3, move 8, squad; ratified
+ b B-1030
+ w ahdia,ben,ruth,ryu,victor
+e r_b3m17 T5.2910.060 ruled | Leta plays pool with Victor, Ruth and Leah, and says what Leta wants from Tess | Book 3, move 9, squad; ratified
+ b B-1030
+ w leta,victor,ruth,leah
+e r_b3m18 T5.2920.060 ruled | The courthouse steps are fenced, and Leta's people are walked two miles out | Book 3, move 9, villains; ratified
+ b B-1030
+ w secdef,whitford,leta,leah,ruth,victor
+e r_b3m19 T5.2920.065 ruled | Korede takes the screws out of the courthouse fence | Book 3, move 10, squad; ratified
+ b B-1030
+ w korede,victor
+e r_b3m20 T5.2920.070 ruled | Kain shows the Secretary the burned lab, and what's left of Eidolon goes into a canister | Book 3, move 10, villains; ratified
+ b B-1030
+ w kain,secdef,reed,eidolon
+e r_b3m21 T5.2920.080 ruled | Somebody shoots at Tess through the window, and the bullet isn't there | Book 3, move 11, squad; ratified
+ b B-1030
+ w tess,ben,leta
+e r_b3m22 T5.2920.085 ruled | Whitford reports the shot at Tess's building to Kain | Book 3, move 11, villains; ratified
+ b B-1030
+ w whitford,kain
+e r_b3m23 T5.2920.090 ruled | Bourn shoots Kain, and it's a clone | Book 3, move 12, squad; ratified
+ b B-1030
+ w bourn,mack,kain
+e r_b3m24 T5.2920.095 ruled | Whitford hides Kain in the old city jail | Book 3, move 12, villains; ratified
+ b B-1030
+ w whitford,kain
+e r_b3m25 T5.2920.098 ruled | Ahdia brings Leta to the club, and Tess and Leta make up | Book 3, move 13, squad; ratified
+ b B-1030
+ w ahdia,leta,tess
+e r_b3m26 T5.2920.099 ruled | Kain buys the church hall and knocks it down | Book 3, move 13, villains; ratified
+ b B-1030
+ w kain,leah,korede,leta,bellatrix
+e r_b3m27 T5.2920.100 ruled | Kain recognizes Ahdia at the wrecked hall | Book 3, move 14, squad; ratified
+ b B-1030
+ w kain,ahdia,tess,leta
+e r_b3m28 T5.2920.105 ruled | Kain goes to CADENS and dies there, a clone, and it costs CADENS the interface | Book 3, move 14, villains; ratified
+ b B-1030
+ w kain,bourn,ryu,mack,secdef
 e r_b3m29 T5.2920.110 ruled | Eidolon comes down on the march in a soldier's body; Ahdia, Tess and Leta switch off what was holding him | Book 3, move 15, squad; ratified
  b B-0956 B-0910 B-0938 B-0940
  w ahdia,tess,leta,korede,eidolon,secdef,ruth

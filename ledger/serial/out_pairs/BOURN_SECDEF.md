@@ -16,23 +16,23 @@ On record between the two themselves: 0 lines from Book 1's pages, 4 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 4, villains, sentence 1: The Secretary of Defense calls her on the direct line and brings up the frightened crowd at the march; says nobody gave an order
-- (not ratified) RUN move 4, villains, sentence 2: The Secretary of Defense implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office; means to hint and as good as announces it
-- (not ratified) RUN move 4, villains, sentence 2: The Secretary of Defense threatens her agency
-- (not ratified) RUN move 4, villains, sentence 3: Director Harriet Bourn confirms nothing, asks for it in writing, and asks how many were hurt
-- (not ratified) RUN move 4, villains, sentence 3: Director Harriet Bourn gives him nothing
-- (not ratified) RUN move 4, villains, sentence 3: The Secretary of Defense won't put it in writing
-- (not ratified) RUN move 5, villains, sentence 1: Director Harriet Bourn rings back on the direct line and asks again if he will put it in writing
-- (not ratified) RUN move 5, villains, sentence 1: The Secretary of Defense won't, says there's no hurry, and lets his deadline go
-- (not ratified) RUN move 5, villains, sentence 1: The Secretary of Defense backs off the threat to her agency
-- (not ratified) RUN move 5, villains, sentence 2: Director Harriet Bourn corrects him: the worst was at the vigil, and most went down on the courthouse steps, packed in
-- (not ratified) RUN move 6, villains, sentence 1: The Secretary of Defense stops taking her calls
-- (not ratified) RUN move 14, villains, sentence 7: The Secretary of Defense rings her: "That little demonstration cost eleven million dollars."
-- (not ratified) RUN move 14, villains, sentence 7: Director Harriet Bourn "Put the figure in writing."
-- (not ratified) RUN move 14, villains, sentence 7: The Secretary of Defense "I don't believe I'll have to."
-- (not ratified) RUN move 14, villains, sentence 7: The Secretary of Defense she has lost his good graces
-- (not ratified) RUN move 14, villains, sentence 8: The Secretary of Defense sends for everything she has spent, and finds Ryu's page in a write-off
-- (not ratified) RUN move 14, villains, sentence 9: Director Harriet Bourn "He found a pen." Lets them in so they won't stay and look at everything
+- RUN move 4, villains, sentence 1: The Secretary of Defense calls her on the direct line and brings up the frightened crowd at the march; says nobody gave an order
+- RUN move 4, villains, sentence 2: The Secretary of Defense implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office; means to hint and as good as announces it
+- RUN move 4, villains, sentence 2: The Secretary of Defense threatens her agency
+- RUN move 4, villains, sentence 3: Director Harriet Bourn confirms nothing, asks for it in writing, and asks how many were hurt
+- RUN move 4, villains, sentence 3: Director Harriet Bourn gives him nothing
+- RUN move 4, villains, sentence 3: The Secretary of Defense won't put it in writing
+- RUN move 5, villains, sentence 1: Director Harriet Bourn rings back on the direct line and asks again if he will put it in writing
+- RUN move 5, villains, sentence 1: The Secretary of Defense won't, says there's no hurry, and lets his deadline go
+- RUN move 5, villains, sentence 1: The Secretary of Defense backs off the threat to her agency
+- RUN move 5, villains, sentence 2: Director Harriet Bourn corrects him: the worst was at the vigil, and most went down on the courthouse steps, packed in
+- RUN move 6, villains, sentence 1: The Secretary of Defense stops taking her calls
+- RUN move 14, villains, sentence 7: The Secretary of Defense rings her: "That little demonstration cost eleven million dollars."
+- RUN move 14, villains, sentence 7: Director Harriet Bourn "Put the figure in writing."
+- RUN move 14, villains, sentence 7: The Secretary of Defense "I don't believe I'll have to."
+- RUN move 14, villains, sentence 7: The Secretary of Defense she has lost his good graces
+- RUN move 14, villains, sentence 8: The Secretary of Defense sends for everything she has spent, and finds Ryu's page in a write-off
+- RUN move 14, villains, sentence 9: Director Harriet Bourn "He found a pen." Lets them in so they won't stay and look at everything
 
 ## The Book 3 test run only. NOT the book, not counted
 

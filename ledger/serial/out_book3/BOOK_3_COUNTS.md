@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 336 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 337 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -427,6 +427,33 @@
 | 920-P226 | Event: The news says Tess faces charges for assaulting Webb | 2 |  |  |
 | 920-P227 | Event: The last night of Book 3: Carl Tucker reports Kain's win, the team and Korede sit in the penthouse, Ahdia leaves quietly, and Leah's hand moves | 1 |  |  |
 | 920-P228 | Event: The squad in the MCC and Ben's speech; then the courthouse, where Ahdia stares, Gloom Girl takes Kain's hair, and the five land in a ring of smoke | 9 |  |  |
+| 920-P229 | Event: Tess sits alone, ignores her father's text, and answers Ruth's | 1 |  |  |
+| 920-P230 | Event: Whitford gets federal money for a police board and offers Tess a seat | 1 |  |  |
+| 920-P231 | Event: Ahdia owns up to the island, and nobody believes she wasn't at the truck | 1 |  |  |
+| 920-P232 | Event: The Secretary puts a federal office inside police headquarters | 1 |  |  |
+| 920-P233 | Event: Korede tells Victor what happened to Korede at the march | 1 |  |  |
+| 920-P234 | Event: The police lieutenant gives the Secretary's office a sworn statement | 1 |  |  |
+| 920-P235 | Event: Leah drives Korede to Leta's church hall and invites Korede to the penthouse | 1 |  |  |
+| 920-P236 | Event: The Secretary calls Bourn and hints at shutting CADENS | 1 |  |  |
+| 920-P237 | Event: Ahdia thanks Tess at the strip club, and they talk about Leta | 1 |  |  |
+| 920-P238 | Event: Bourn rings the Secretary back, and the Secretary writes down one word: Steps | 1 |  |  |
+| 920-P239 | Event: Leah gets the stalled Beetle going alone at a red light | 1 |  |  |
+| 920-P240 | Event: The Secretary works out that the fear didn't wear off, it stopped | 1 |  |  |
+| 920-P241 | Event: Korede fixes the penthouse TV and gets Ryu and Bourn on it | 1 |  |  |
+| 920-P242 | Event: Webb picks up the uniform from the dry cleaner's | 1 |  |  |
+| 920-P243 | Event: The squad meet at the spot where the truck stopped, and nobody can say how the powers came back | 1 |  |  |
+| 920-P244 | Event: Leta plays pool with Victor, Ruth and Leah, and says what Leta wants from Tess | 1 |  |  |
+| 920-P245 | Event: The courthouse steps are fenced, and Leta's people are walked two miles out | 1 |  |  |
+| 920-P246 | Event: Korede takes the screws out of the courthouse fence | 1 |  |  |
+| 920-P247 | Event: Kain shows the Secretary the burned lab, and what's left of Eidolon goes into a canister | 1 |  |  |
+| 920-P248 | Event: Somebody shoots at Tess through the window, and the bullet isn't there | 1 |  |  |
+| 920-P249 | Event: Whitford reports the shot at Tess's building to Kain | 1 |  |  |
+| 920-P250 | Event: Bourn shoots Kain, and it's a clone | 1 |  |  |
+| 920-P251 | Event: Whitford hides Kain in the old city jail | 1 |  |  |
+| 920-P252 | Event: Ahdia brings Leta to the club, and Tess and Leta make up | 1 |  |  |
+| 920-P253 | Event: Kain buys the church hall and knocks it down | 1 |  |  |
+| 920-P254 | Event: Kain recognizes Ahdia at the wrecked hall | 1 |  |  |
+| 920-P255 | Event: Kain goes to CADENS and dies there, a clone, and it costs CADENS the interface | 1 |  |  |
 
 ## Every ruling filed under Book 3
 
@@ -739,6 +766,7 @@
 - B-1027: Working rule, a perhaps: there is only one consciousness, not split. When Kain creates a clone, only one of them has his consciousness; the Brutes have his genetics but are fairly brainless. The rule is slightly different for extra-dimensional beings like Bellatrix. Not cemented: this, translocating and Ahdia's time powers are to be monitored, tweaked, and then cemented.
 - B-1028: Any time something has to be looked up, check the codex first. Only if it is not there, look at the raw text or source material.
 - B-1029: Joe takes move 25, both sides as shown: Ruth's 'Ambulance!', the march pulls over and keeps walking, the Brutes run up an empty road; Kain strikes the ring, Eidolon comes in and blankets the city, the suits hold about a minute, the five go down or nearly, Kain stands bleeding ('They can still vote'), Eidolon: 'More.'
+- B-1030: Joe says yes to everything, answering that moves 1 to 14 had not had the same yes as moves 15 on. After the run: move on to treatment polish; shut down and archive the story engine; have an agent generate a timestamped log of the development from the notes, for a separate non-fiction book on the method and challenges of writing books this way. Whether the engine stops before or after moves 26 to 28 is asked of Joe on a card.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

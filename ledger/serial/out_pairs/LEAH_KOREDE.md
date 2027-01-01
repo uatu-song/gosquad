@@ -27,13 +27,13 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 4, squad, sentence 1: Leah Turner tells him she's going to save him from Victor, and offers him a ride
-- (not ratified) RUN move 4, squad, sentence 1: Korede Owolowo asks her to take him to Leta
-- (not ratified) RUN move 4, squad, sentence 3: Korede Owolowo rides with his feet up, holding the strap
-- (not ratified) RUN move 4, squad, sentence 7: Leah Turner tells him to come by the penthouse whenever he wants, and gives him her spare key (the key is the players', not Joe's)
-- (not ratified) RUN move 4, squad, sentence 7: Leah Turner welcomes him to the penthouse and gives him her key
-- (not ratified) RUN move 13, villains, sentence 3: Leah Turner goes in after him: "Leave the chairs, Korede."
-- (not ratified) RUN move 13, villains, sentence 3: Leah Turner goes in after him
-- (not ratified) RUN move 13, villains, sentence 5: Korede Owolowo gets her out, turning sideways the way Victor showed him with a rice sack
-- (not ratified) RUN move 13, villains, sentence 5: Korede Owolowo goes back for her
+- RUN move 4, squad, sentence 1: Leah Turner tells him she's going to save him from Victor, and offers him a ride
+- RUN move 4, squad, sentence 1: Korede Owolowo asks her to take him to Leta
+- RUN move 4, squad, sentence 3: Korede Owolowo rides with his feet up, holding the strap
+- RUN move 4, squad, sentence 7: Leah Turner tells him to come by the penthouse whenever he wants, and gives him her spare key (the key is the players', not Joe's)
+- RUN move 4, squad, sentence 7: Leah Turner welcomes him to the penthouse and gives him her key
+- RUN move 13, villains, sentence 3: Leah Turner goes in after him: "Leave the chairs, Korede."
+- RUN move 13, villains, sentence 3: Leah Turner goes in after him
+- RUN move 13, villains, sentence 5: Korede Owolowo gets her out, turning sideways the way Victor showed him with a rice sack
+- RUN move 13, villains, sentence 5: Korede Owolowo goes back for her
 

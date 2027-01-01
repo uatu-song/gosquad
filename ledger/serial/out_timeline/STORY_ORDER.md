@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 37 | 37 | 74 |
+| ruling only |  |  | 37 | 64 | 101 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2001,7 +2001,144 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2900.010** End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on (920-P27; ruled)
 - Rulings: Y-0075
 
+**T5.2900.014** Whitford gets federal money for a police board and offers Tess a seat (920-P230; ruled)
+- Placed by: Book 3, move 1, villains; ratified
+- Rulings: B-1030
+- Part of it, off the page: Chief John Whitford, The Secretary of Defense, Tess Whitford
+
+**T5.2900.015** Tess sits alone, ignores her father's text, and answers Ruth's (920-P229; ruled)
+- Placed by: Book 3, move 1, squad; ratified
+- Rulings: B-1030
+- Part of it, off the page: Tess Whitford, Leta Owolowo, Chief John Whitford, Ruth Carter
+
+## T5.2910
+
+**T5.2910.010** Ahdia owns up to the island, and nobody believes she wasn't at the truck (920-P231; ruled)
+- Placed by: Book 3, move 2, squad; ratified
+- Rulings: B-1030
+- Part of it, off the page: Ahdia Bacchus, Ruth Carter, Tess Whitford, Victor Hernandez, Leah Turner, Ben Bukowski
+
+**T5.2910.020** Korede tells Victor what happened to Korede at the march (920-P233; ruled)
+- Placed by: Book 3, move 3, squad; ratified
+- Rulings: B-1030
+- Part of it, off the page: Korede Owolowo, Victor Hernandez
+
+**T5.2910.030** Leah drives Korede to Leta's church hall and invites Korede to the penthouse (920-P235; ruled)
+- Placed by: Book 3, move 4, squad; ratified
+- Rulings: B-1030
+- Part of it, off the page: Leah Turner, Korede Owolowo, Leta Owolowo, Victor Hernandez
+
+**T5.2910.035** Leah gets the stalled Beetle going alone at a red light (920-P239; ruled)
+- Placed by: Book 3, move 6, squad; ratified
+- Rulings: B-1030
+- Part of it, off the page: Leah Turner, Diana (Ahdia Prime)
+
+**T5.2910.040** Ahdia thanks Tess at the strip club, and they talk about Leta (920-P237; ruled)
+- Placed by: Book 3, move 5, squad; ratified
+- Rulings: B-1030
+- Part of it, off the page: Ahdia Bacchus, Tess Whitford
+
+**T5.2910.040** Korede fixes the penthouse TV and gets Ryu and Bourn on it (920-P241; ruled)
+- Placed by: Book 3, move 7, squad; ratified
+- Rulings: B-1030
+- Part of it, off the page: Korede Owolowo, Dr. Ryu Matsuda, Director Harriet Bourn
+
+**T5.2910.050** The squad meet at the spot where the truck stopped, and nobody can say how the powers came back (920-P243; ruled)
+- Placed by: Book 3, move 8, squad; ratified
+- Rulings: B-1030
+- Part of it, off the page: Ahdia Bacchus, Ben Bukowski, Ruth Carter, Dr. Ryu Matsuda, Victor Hernandez
+
+**T5.2910.060** Leta plays pool with Victor, Ruth and Leah, and says what Leta wants from Tess (920-P244; ruled)
+- Placed by: Book 3, move 9, squad; ratified
+- Rulings: B-1030
+- Part of it, off the page: Leta Owolowo, Victor Hernandez, Ruth Carter, Leah Turner
+
 ## T5.2920
+
+**T5.2920.010** The Secretary puts a federal office inside police headquarters (920-P232; ruled)
+- Placed by: Book 3, move 2, villains; ratified
+- Rulings: B-1030
+- Part of it, off the page: The Secretary of Defense, Chief John Whitford
+
+**T5.2920.020** The police lieutenant gives the Secretary's office a sworn statement (920-P234; ruled)
+- Placed by: Book 3, move 3, villains; ratified
+- Rulings: B-1030
+- Part of it, off the page: The Secretary of Defense
+
+**T5.2920.030** The Secretary calls Bourn and hints at shutting CADENS (920-P236; ruled)
+- Placed by: Book 3, move 4, villains; ratified
+- Rulings: B-1030
+- Part of it, off the page: The Secretary of Defense, Director Harriet Bourn, Colonel Bentley Mack
+
+**T5.2920.035** Bourn rings the Secretary back, and the Secretary writes down one word: Steps (920-P238; ruled)
+- Placed by: Book 3, move 5, villains; ratified
+- Rulings: B-1030
+- Part of it, off the page: Director Harriet Bourn, The Secretary of Defense
+
+**T5.2920.040** The Secretary works out that the fear didn't wear off, it stopped (920-P240; ruled)
+- Placed by: Book 3, move 6, villains; ratified
+- Rulings: B-1030
+- Part of it, off the page: The Secretary of Defense
+
+**T5.2920.045** Webb picks up the uniform from the dry cleaner's (920-P242; ruled)
+- Placed by: Book 3, move 7, villains; ratified
+- Rulings: B-1030
+- Part of it, off the page: Officer Webb
+
+**T5.2920.060** The courthouse steps are fenced, and Leta's people are walked two miles out (920-P245; ruled)
+- Placed by: Book 3, move 9, villains; ratified
+- Rulings: B-1030
+- Part of it, off the page: The Secretary of Defense, Chief John Whitford, Leta Owolowo, Leah Turner, Ruth Carter, Victor Hernandez
+
+**T5.2920.065** Korede takes the screws out of the courthouse fence (920-P246; ruled)
+- Placed by: Book 3, move 10, squad; ratified
+- Rulings: B-1030
+- Part of it, off the page: Korede Owolowo, Victor Hernandez
+
+**T5.2920.070** Kain shows the Secretary the burned lab, and what's left of Eidolon goes into a canister (920-P247; ruled)
+- Placed by: Book 3, move 10, villains; ratified
+- Rulings: B-1030
+- Part of it, off the page: Harding Kain, The Secretary of Defense, Reed, Kain's aide, Eidolon
+
+**T5.2920.080** Somebody shoots at Tess through the window, and the bullet isn't there (920-P248; ruled)
+- Placed by: Book 3, move 11, squad; ratified
+- Rulings: B-1030
+- Part of it, off the page: Tess Whitford, Ben Bukowski, Leta Owolowo
+
+**T5.2920.085** Whitford reports the shot at Tess's building to Kain (920-P249; ruled)
+- Placed by: Book 3, move 11, villains; ratified
+- Rulings: B-1030
+- Part of it, off the page: Chief John Whitford, Harding Kain
+
+**T5.2920.090** Bourn shoots Kain, and it's a clone (920-P250; ruled)
+- Placed by: Book 3, move 12, squad; ratified
+- Rulings: B-1030
+- Part of it, off the page: Director Harriet Bourn, Colonel Bentley Mack, Harding Kain
+
+**T5.2920.095** Whitford hides Kain in the old city jail (920-P251; ruled)
+- Placed by: Book 3, move 12, villains; ratified
+- Rulings: B-1030
+- Part of it, off the page: Chief John Whitford, Harding Kain
+
+**T5.2920.098** Ahdia brings Leta to the club, and Tess and Leta make up (920-P252; ruled)
+- Placed by: Book 3, move 13, squad; ratified
+- Rulings: B-1030
+- Part of it, off the page: Ahdia Bacchus, Leta Owolowo, Tess Whitford
+
+**T5.2920.099** Kain buys the church hall and knocks it down (920-P253; ruled)
+- Placed by: Book 3, move 13, villains; ratified
+- Rulings: B-1030
+- Part of it, off the page: Harding Kain, Leah Turner, Korede Owolowo, Leta Owolowo, Bellatrix
+
+**T5.2920.100** Kain recognizes Ahdia at the wrecked hall (920-P254; ruled)
+- Placed by: Book 3, move 14, squad; ratified
+- Rulings: B-1030
+- Part of it, off the page: Harding Kain, Ahdia Bacchus, Tess Whitford, Leta Owolowo
+
+**T5.2920.105** Kain goes to CADENS and dies there, a clone, and it costs CADENS the interface (920-P255; ruled)
+- Placed by: Book 3, move 14, villains; ratified
+- Rulings: B-1030
+- Part of it, off the page: Harding Kain, Director Harriet Bourn, Dr. Ryu Matsuda, Colonel Bentley Mack, The Secretary of Defense
 
 **T5.2920.110** Eidolon comes down on the march in a soldier's body; Ahdia, Tess and Leta switch off what was holding him (920-P206; ruled)
 - Placed by: Book 3, move 15, squad; ratified

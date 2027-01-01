@@ -24,15 +24,15 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 2, villains, sentence 2: The Secretary of Defense goes around him entirely
-- (not ratified) RUN move 2, villains, sentence 2: The Secretary of Defense goes around him entirely
-- (not ratified) RUN move 10, villains, sentence 2: The Secretary of Defense lays down the page of emergency calls
-- (not ratified) RUN move 10, villains, sentence 2: Harding Kain lays his poll numbers beside it; they go flat the same night
-- (not ratified) RUN move 10, villains, sentence 2: Harding Kain "It was a gift. It broke." Doesn't say who gave it
-- (not ratified) RUN move 10, villains, sentence 6: Harding Kain doesn't tell him there were masks in this room that same night
-- (not ratified) RUN move 10, villains, sentence 6: Harding Kain keeps that from him
-- (not ratified) RUN move 10, villains, sentence 7: Harding Kain "Go ahead," pleasantly, and lets him take the canister; keeps the empty extinguisher: "Leave that."
-- (not ratified) RUN move 10, villains, sentence 7: The Secretary of Defense thinks Kain doesn't mind much
+- RUN move 2, villains, sentence 2: The Secretary of Defense goes around him entirely
+- RUN move 2, villains, sentence 2: The Secretary of Defense goes around him entirely
+- RUN move 10, villains, sentence 2: The Secretary of Defense lays down the page of emergency calls
+- RUN move 10, villains, sentence 2: Harding Kain lays his poll numbers beside it; they go flat the same night
+- RUN move 10, villains, sentence 2: Harding Kain "It was a gift. It broke." Doesn't say who gave it
+- RUN move 10, villains, sentence 6: Harding Kain doesn't tell him there were masks in this room that same night
+- RUN move 10, villains, sentence 6: Harding Kain keeps that from him
+- RUN move 10, villains, sentence 7: Harding Kain "Go ahead," pleasantly, and lets him take the canister; keeps the empty extinguisher: "Leave that."
+- RUN move 10, villains, sentence 7: The Secretary of Defense thinks Kain doesn't mind much
 - RUN move 19, villains, sentence 8: Harding Kain got the Secretary to pay for him
 - RUN move 20, villains, sentence 3: Harding Kain "They were in the room? And they just covered him up?"
 

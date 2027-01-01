@@ -28,20 +28,20 @@ On record between the two themselves: 1 lines from Book 1's pages, 4 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 1, villains, sentence 1: Chief John Whitford tells him the plan: a civilian board to hear complaints against his police, able to hear everything and decide nothing
-- (not ratified) RUN move 1, villains, sentence 1: Chief John Whitford asks for federal money so the board does not run on Kain's
-- (not ratified) RUN move 1, villains, sentence 1: Chief John Whitford trusts him with the plan
-- (not ratified) RUN move 1, villains, sentence 2: The Secretary of Defense says the money can be found, from some other office
-- (not ratified) RUN move 1, villains, sentence 2: The Secretary of Defense on Kain, says neither yes nor no
-- (not ratified) RUN move 2, villains, sentence 1: The Secretary of Defense releases the promised money as an ordinary grant from another department
-- (not ratified) RUN move 2, villains, sentence 2: The Secretary of Defense has an aide tell him about the grant
-- (not ratified) RUN move 2, villains, sentence 4: The Secretary of Defense picked the office's staff and doesn't tell him
-- (not ratified) RUN move 2, villains, sentence 4: The Secretary of Defense keeps from him who chose the staff
-- (not ratified) RUN move 2, villains, sentence 7: Chief John Whitford asks the aide what was said about Kain and who chose the staff; gets no answer and doesn't push
-- (not ratified) RUN move 2, villains, sentence 7: Chief John Whitford gets no answer from his side and doesn't push
-- (not ratified) RUN move 3, villains, sentence 2: The Secretary of Defense a staffer takes and seals the lieutenant's sworn statement that the order came from the chief's office; the Secretary's name is on none of it
-- (not ratified) RUN move 3, villains, sentence 2: The Secretary of Defense holds something that would hurt him first
-- (not ratified) RUN move 9, villains, sentence 1: The Secretary of Defense gets him to close the courthouse square, for safety, and lets him think it was his own idea
+- RUN move 1, villains, sentence 1: Chief John Whitford tells him the plan: a civilian board to hear complaints against his police, able to hear everything and decide nothing
+- RUN move 1, villains, sentence 1: Chief John Whitford asks for federal money so the board does not run on Kain's
+- RUN move 1, villains, sentence 1: Chief John Whitford trusts him with the plan
+- RUN move 1, villains, sentence 2: The Secretary of Defense says the money can be found, from some other office
+- RUN move 1, villains, sentence 2: The Secretary of Defense on Kain, says neither yes nor no
+- RUN move 2, villains, sentence 1: The Secretary of Defense releases the promised money as an ordinary grant from another department
+- RUN move 2, villains, sentence 2: The Secretary of Defense has an aide tell him about the grant
+- RUN move 2, villains, sentence 4: The Secretary of Defense picked the office's staff and doesn't tell him
+- RUN move 2, villains, sentence 4: The Secretary of Defense keeps from him who chose the staff
+- RUN move 2, villains, sentence 7: Chief John Whitford asks the aide what was said about Kain and who chose the staff; gets no answer and doesn't push
+- RUN move 2, villains, sentence 7: Chief John Whitford gets no answer from his side and doesn't push
+- RUN move 3, villains, sentence 2: The Secretary of Defense a staffer takes and seals the lieutenant's sworn statement that the order came from the chief's office; the Secretary's name is on none of it
+- RUN move 3, villains, sentence 2: The Secretary of Defense holds something that would hurt him first
+- RUN move 9, villains, sentence 1: The Secretary of Defense gets him to close the courthouse square, for safety, and lets him think it was his own idea
 - RUN move 20, villains, sentence 4: The Secretary of Defense "Who are they, John?"
 - RUN move 20, villains, sentence 4: The Secretary of Defense asks if his people have picked up a big man, hurt, who might not talk
 - RUN move 20, villains, sentence 4: Chief John Whitford "One of yours?" He gets no answer

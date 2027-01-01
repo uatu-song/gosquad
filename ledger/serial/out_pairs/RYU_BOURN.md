@@ -44,13 +44,13 @@ On record between the two themselves: 6 lines from Book 1's pages, 2 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 7, squad, sentence 7: Dr. Ryu Matsuda thinks he's hung up and asks if his tie was straight
-- (not ratified) RUN move 7, squad, sentence 7: Director Harriet Bourn tells him it was straight and he's still on, then ends the call herself
-- (not ratified) RUN move 14, villains, sentence 4: Dr. Ryu Matsuda tells her he's eleven weeks old
-- (not ratified) RUN move 14, villains, sentence 4: Director Harriet Bourn "The locked cabinet, doctor. All of it."
-- (not ratified) RUN move 14, villains, sentence 4: Director Harriet Bourn lets him use what she had refused him
-- (not ratified) RUN move 14, villains, sentence 11: Director Harriet Bourn "Can you build another?" and doesn't wait for him to answer
-- (not ratified) RUN move 14, villains, sentence 11: Dr. Ryu Matsuda keeps two things from her: it still works, and who "an operator" was
+- RUN move 7, squad, sentence 7: Dr. Ryu Matsuda thinks he's hung up and asks if his tie was straight
+- RUN move 7, squad, sentence 7: Director Harriet Bourn tells him it was straight and he's still on, then ends the call herself
+- RUN move 14, villains, sentence 4: Dr. Ryu Matsuda tells her he's eleven weeks old
+- RUN move 14, villains, sentence 4: Director Harriet Bourn "The locked cabinet, doctor. All of it."
+- RUN move 14, villains, sentence 4: Director Harriet Bourn lets him use what she had refused him
+- RUN move 14, villains, sentence 11: Director Harriet Bourn "Can you build another?" and doesn't wait for him to answer
+- RUN move 14, villains, sentence 11: Dr. Ryu Matsuda keeps two things from her: it still works, and who "an operator" was
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

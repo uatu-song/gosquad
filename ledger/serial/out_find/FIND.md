@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2364 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2391 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -425,6 +425,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Ahdia asks Ruth not to tell "him"; the page does not name him |  | 920-154 | book1/things/920-154_Event_Ahdia_asks_Ruth_not_to_tell_him_the_page_doe.md |
 | Event: Ahdia at the command center glass with Ryu |  | 920-208 | book1/things/920-208_Event_Ahdia_at_the_command_center_glass_with_Ryu.md |
 | Event: Ahdia bonds with the Seed, in every timeline |  | 920-P23 | book2/things/920-P23_Event_Ahdia_bonds_with_the_Seed_in_every_timeline.md |
+| Event: Ahdia brings Leta to the club, and Tess and Leta make up |  | 920-P252 | book3/things/920-P252_Event_Ahdia_brings_Leta_to_the_club_and_Tess_and_L.md |
 | Event: Ahdia closes her door; nobody sees |  | 920-P31 | book2/things/920-P31_Event_Ahdia_closes_her_door_nobody_sees.md |
 | Event: Ahdia collapses; Ruth works out that the powers were hers |  | 920-144 | book1/things/920-144_Event_Ahdia_collapses_Ruth_works_out_that_the_powe.md |
 | Event: Ahdia comes in with a bag and they decide to go on |  | 920-215 | book1/things/920-215_Event_Ahdia_comes_in_with_a_bag_and_they_decide_to.md |
@@ -436,6 +437,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Ahdia is not in her room |  | 920-P111 | book2/things/920-P111_Event_Ahdia_is_not_in_her_room.md |
 | Event: Ahdia on her floor texts "u up?" |  | 920-P32 | book2/things/920-P32_Event_Ahdia_on_her_floor_texts_u_up.md |
 | Event: Ahdia overhears Faraz on the phone with the person who sent them |  | 920-14 | book1/things/920-14_Event_Ahdia_overhears_Faraz_on_the_phone_with_the_.md |
+| Event: Ahdia owns up to the island, and nobody believes she wasn't at the truck |  | 920-P231 | book3/things/920-P231_Event_Ahdia_owns_up_to_the_island_and_nobody_belie.md |
 | Event: Ahdia Prime is present where Geneva is shot |  | 920-P179 | book2/things/920-P179_Event_Ahdia_Prime_is_present_where_Geneva_is_shot.md |
 | Event: Ahdia promises Leah she can always be counted on |  | 920-P98 | book2/things/920-P98_Event_Ahdia_promises_Leah_she_can_always_be_counte.md |
 | Event: Ahdia runs home, stopping time around her without knowing it |  | 920-89 | book1/things/920-89_Event_Ahdia_runs_home_stopping_time_around_her_wit.md |
@@ -449,6 +451,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Ahdia surfaces, asks when she can deploy, and goes under again |  | 920-183 | book1/things/920-183_Event_Ahdia_surfaces_asks_when_she_can_deploy_and_.md |
 | Event: Ahdia takes a first-aid course as a teenager |  | 920-24 | book1/things/920-24_Event_Ahdia_takes_a_first_aid_course_as_a_teenager.md |
 | Event: Ahdia takes the machine out of a hangar |  | 920-221 | book1/things/920-221_Event_Ahdia_takes_the_machine_out_of_a_hangar.md; book2/things/920-221_Event_Ahdia_takes_the_machine_out_of_a_hangar.md |
+| Event: Ahdia thanks Tess at the strip club, and they talk about Leta |  | 920-P237 | book3/things/920-P237_Event_Ahdia_thanks_Tess_at_the_strip_club_and_they.md |
 | Event: Ahdia tries to freeze a mug |  | 920-91 | book1/things/920-91_Event_Ahdia_tries_to_freeze_a_mug.md |
 | Event: Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island |  | 920-P73 | book2/things/920-P73_Event_Ahdia_tries_to_take_Kain_and_gets_a_decoy_wh.md; book3/things/920-P73_Event_Ahdia_tries_to_take_Kain_and_gets_a_decoy_wh.md |
 | Event: Ahdia turns the hall back and has nothing left |  | 920-P45 | book2/things/920-P45_Event_Ahdia_turns_the_hall_back_and_has_nothing_le.md |
@@ -486,6 +489,8 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Bourn offers her the badge; she leaves it |  | 920-210 | book1/things/920-210_Event_Bourn_offers_her_the_badge_she_leaves_it.md |
 | Event: Bourn on her knees, then she gives Ben the order |  | 920-P50 | book2/things/920-P50_Event_Bourn_on_her_knees_then_she_gives_Ben_the_or.md |
 | Event: Bourn puts the news of Geneva's death on in Firas's office to get Ruth's attention |  | 920-P72 | book2/things/920-P72_Event_Bourn_puts_the_news_of_Geneva_s_death_on_in_.md |
+| Event: Bourn rings the Secretary back, and the Secretary writes down one word: Steps |  | 920-P238 | book3/things/920-P238_Event_Bourn_rings_the_Secretary_back_and_the_Secre.md |
+| Event: Bourn shoots Kain, and it's a clone |  | 920-P250 | book3/things/920-P250_Event_Bourn_shoots_Kain_and_it_s_a_clone.md |
 | Event: Bourn tells Ruth that Ahdia is asking to deploy |  | 920-182 | book1/things/920-182_Event_Bourn_tells_Ruth_that_Ahdia_is_asking_to_dep.md |
 | Event: Bourn tells Ruth to say hello to Ms. Whitford: she knows Tess is listening |  | 920-P78 | book2/things/920-P78_Event_Bourn_tells_Ruth_to_say_hello_to_Ms_Whitford.md |
 | Event: Bourn tells Ryu that Ahdia faked the eighth dose, and that Kain walks free |  | 920-216 | book1/things/920-216_Event_Bourn_tells_Ryu_that_Ahdia_faked_the_eighth_.md |
@@ -560,12 +565,14 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Jericho explains that only the drones could do it |  | 920-P59 | book2/things/920-P59_Event_Jericho_explains_that_only_the_drones_could_.md |
 | Event: Jericho names Eidolon to Ruth |  | 920-P149 | book2/things/920-P149_Event_Jericho_names_Eidolon_to_Ruth.md |
 | Event: Jericho works on the Heart for Kain |  | 920-167 | book1/things/920-167_Event_Jericho_works_on_the_Heart_for_Kain.md |
+| Event: Kain buys the church hall and knocks it down |  | 920-P253 | book3/things/920-P253_Event_Kain_buys_the_church_hall_and_knocks_it_down.md |
 | Event: Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods |  | 920-P152 | book2/things/920-P152_Event_Kain_calls_the_Secretary_of_Defense_about_Bo.md |
 | Event: Kain cuts the Heart and puts pieces of it in four officers |  | 920-142 | book1/things/920-142_Event_Kain_cuts_the_Heart_and_puts_pieces_of_it_in.md |
 | Event: Kain fires the rocket launcher |  | 920-55 | book1/things/920-55_Event_Kain_fires_the_rocket_launcher.md |
 | Event: Kain gets hold of the Hyper Seed |  | 920-96 | book1/things/920-96_Event_Kain_gets_hold_of_the_Hyper_Seed.md |
 | Event: Kain gets Whitford to agree to extreme measures against the protesters |  | 920-P189 | book2/things/920-P189_Event_Kain_gets_Whitford_to_agree_to_extreme_measu.md |
 | Event: Kain gives a press conference about the warehouse |  | 920-58 | book1/things/920-58_Event_Kain_gives_a_press_conference_about_the_ware.md |
+| Event: Kain goes to CADENS and dies there, a clone, and it costs CADENS the interface |  | 920-P255 | book3/things/920-P255_Event_Kain_goes_to_CADENS_and_dies_there_a_clone_a.md |
 | Event: Kain grows on Main Street; the squad fights him and the four Tanks |  | 920-185 | book1/things/920-185_Event_Kain_grows_on_Main_Street_the_squad_fights_h.md |
 | Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb |  | 920-P221 | book3/things/920-P221_Event_Kain_holds_up_the_picture_of_Webb_s_face_and.md |
 | Event: Kain is in the TRIOMF building all through the march |  | 920-P204 | book2/things/920-P204_Event_Kain_is_in_the_TRIOMF_building_all_through_t.md |
@@ -574,9 +581,11 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all |  | 920-P222 | book3/things/920-P222_Event_Kain_puts_Webb_on_the_courthouse_steps_to_sa.md |
 | Event: Kain questions and strikes Ruth; Ahdia lies on the floor |  | 920-52 | book1/things/920-52_Event_Kain_questions_and_strikes_Ruth_Ahdia_lies_o.md |
 | Event: Kain questions Jericho at the docks; Firas sees the thing in the box |  | 920-45 | book1/things/920-45_Event_Kain_questions_Jericho_at_the_docks_Firas_se.md |
+| Event: Kain recognizes Ahdia at the wrecked hall |  | 920-P254 | book3/things/920-P254_Event_Kain_recognizes_Ahdia_at_the_wrecked_hall.md |
 | Event: Kain says the police have failed the city; his security takes the corners |  | 920-P138 | book2/things/920-P138_Event_Kain_says_the_police_have_failed_the_city_hi.md |
 | Event: Kain sends Jericho out of the room |  | 920-166 | book1/things/920-166_Event_Kain_sends_Jericho_out_of_the_room.md |
 | Event: Kain shows Leah the Heart; she takes him down; they copy the files |  | 920-169 | book1/things/920-169_Event_Kain_shows_Leah_the_Heart_she_takes_him_down.md |
+| Event: Kain shows the Secretary the burned lab, and what's left of Eidolon goes into a canister |  | 920-P247 | book3/things/920-P247_Event_Kain_shows_the_Secretary_the_burned_lab_and_.md |
 | Event: Kain spends thirty years mapping federal money and never meets CADENS |  | 920-122 | book1/things/920-122_Event_Kain_spends_thirty_years_mapping_federal_mon.md |
 | Event: Kain squeezes her; Firas drives into him |  | 920-195 | book1/things/920-195_Event_Kain_squeezes_her_Firas_drives_into_him.md |
 | Event: Kain takes the Heart into his chest |  | 920-174 | book1/things/920-174_Event_Kain_takes_the_Heart_into_his_chest.md |
@@ -596,12 +605,17 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony |  | 920-P100 | book2/things/920-P100_Event_Kain_the_chief_and_the_Secretary_go_upstairs.md |
 | Event: Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta |  | 920-P214 | book3/things/920-P214_Event_Korede_and_Tess_walk_behind_Leta_across_the_.md |
 | Event: Korede at the mirror; Leta waits |  | 920-P1 | book2/things/920-P1_Event_Korede_at_the_mirror_Leta_waits.md |
+| Event: Korede fixes the penthouse TV and gets Ryu and Bourn on it |  | 920-P241 | book3/things/920-P241_Event_Korede_fixes_the_penthouse_TV_and_gets_Ryu_a.md |
 | Event: Korede shows Leta a million views |  | 920-P7 | book2/things/920-P7_Event_Korede_shows_Leta_a_million_views.md |
+| Event: Korede takes the screws out of the courthouse fence |  | 920-P246 | book3/things/920-P246_Event_Korede_takes_the_screws_out_of_the_courthous.md |
+| Event: Korede tells Victor what happened to Korede at the march |  | 920-P233 | book3/things/920-P233_Event_Korede_tells_Victor_what_happened_to_Korede_.md |
 | Event: Leah and hundreds of others are held at the arena parking structure, unbooked |  | 920-P127 | book2/things/920-P127_Event_Leah_and_hundreds_of_others_are_held_at_the_.md |
 | Event: Leah and Tess make a plan; Leah transfers to a shop near the convention center |  | 920-P86 | book2/things/920-P86_Event_Leah_and_Tess_make_a_plan_Leah_transfers_to_.md |
 | Event: Leah bails Victor out; they walk a block holding hands |  | 920-P36 | book2/things/920-P36_Event_Leah_bails_Victor_out_they_walk_a_block_hold.md |
 | Event: Leah crosses the roofs with the coffees |  | 920-P81 | book2/things/920-P81_Event_Leah_crosses_the_roofs_with_the_coffees.md |
+| Event: Leah drives Korede to Leta's church hall and invites Korede to the penthouse |  | 920-P235 | book3/things/920-P235_Event_Leah_drives_Korede_to_Leta_s_church_hall_and.md |
 | Event: Leah gets a call out to Ahdia's phone; it rings on an empty bed until the cops take hers |  | 920-P109 | book2/things/920-P109_Event_Leah_gets_a_call_out_to_Ahdia_s_phone_it_rin.md |
+| Event: Leah gets the stalled Beetle going alone at a red light |  | 920-P239 | book3/things/920-P239_Event_Leah_gets_the_stalled_Beetle_going_alone_at_.md |
 | Event: Leah is cornered at the construction site; Victor gets her out |  | 920-64 | book1/things/920-64_Event_Leah_is_cornered_at_the_construction_site_Vi.md |
 | Event: Leah is punched for her answer |  | 920-P128 | book2/things/920-P128_Event_Leah_is_punched_for_her_answer.md |
 | Event: Leah steps in between a cop and someone on the ground, and is stomped and taken with the rest |  | 920-P126 | book2/things/920-P126_Event_Leah_steps_in_between_a_cop_and_someone_on_t.md |
@@ -613,6 +627,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Leta and Tess at the apartment |  | 920-P151 | book2/things/920-P151_Event_Leta_and_Tess_at_the_apartment.md |
 | Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and does not know why |  | 920-P174 | book2/things/920-P174_Event_Leta_is_petrified_and_Korede_cries_hysterica.md |
 | Event: Leta marches with half the crowd; people cross the road |  | 920-P83 | book2/things/920-P83_Event_Leta_marches_with_half_the_crowd_people_cros.md |
+| Event: Leta plays pool with Victor, Ruth and Leah, and says what Leta wants from Tess |  | 920-P244 | book3/things/920-P244_Event_Leta_plays_pool_with_Victor_Ruth_and_Leah_an.md |
 | Event: Leta steps in front of the people turning on Ruth, and they back off |  | 920-P171 | book2/things/920-P171_Event_Leta_steps_in_front_of_the_people_turning_on.md |
 | Event: Leta stops the march a mile out; most go |  | 920-P4 | book2/things/920-P4_Event_Leta_stops_the_march_a_mile_out_most_go.md |
 | Event: Life in the house in the suburbs before Montana |  | 920-8 | book1/things/920-8_Event_Life_in_the_house_in_the_suburbs_before_Mont.md |
@@ -694,6 +709,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: She runs for the stage; Ben turns to the noise |  | 920-P46 | book2/things/920-P46_Event_She_runs_for_the_stage_Ben_turns_to_the_nois.md |
 | Event: She takes the doses in fifteen seconds and goes |  | 920-188 | book1/things/920-188_Event_She_takes_the_doses_in_fifteen_seconds_and_g.md |
 | Event: She turns the four Tanks into each other, and empties the gun |  | 920-194 | book1/things/920-194_Event_She_turns_the_four_Tanks_into_each_other_and.md |
+| Event: Somebody shoots at Tess through the window, and the bullet isn't there |  | 920-P248 | book3/things/920-P248_Event_Somebody_shoots_at_Tess_through_the_window_a.md |
 | Event: Sunset: Ruth's speech on the highest roof |  | 920-219 | book1/things/920-219_Event_Sunset_Ruth_s_speech_on_the_highest_roof.md |
 | Event: SWAT corner Leah and Victor on a roof; the guns do not fire, the punches land |  | 920-68 | book1/things/920-68_Event_SWAT_corner_Leah_and_Victor_on_a_roof_the_gu.md |
 | Event: Tess and her FAERIS reach CADENS after Ruth is gone; it detects Eidolon, records it and takes Tess home |  | 920-P167 | book2/things/920-P167_Event_Tess_and_her_FAERIS_reach_CADENS_after_Ruth_.md |
@@ -714,6 +730,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Tess posts the footage that night |  | 920-113 | book1/things/920-113_Event_Tess_posts_the_footage_that_night.md |
 | Event: Tess realizes she is responsible for Ruth's state of mind |  | 920-P187 | book2/things/920-P187_Event_Tess_realizes_she_is_responsible_for_Ruth_s_.md |
 | Event: Tess records her message |  | 920-155 | book1/things/920-155_Event_Tess_records_her_message.md |
+| Event: Tess sits alone, ignores her father's text, and answers Ruth's |  | 920-P229 | book3/things/920-P229_Event_Tess_sits_alone_ignores_her_father_s_text_an.md |
 | Event: Tess tells the squad what she got; Ben decides to face Kain |  | 920-P103 | book2/things/920-P103_Event_Tess_tells_the_squad_what_she_got_Ben_decide.md |
 | Event: Tess uses the codenames in a few posts |  | 920-137 | book1/things/920-137_Event_Tess_uses_the_codenames_in_a_few_posts.md |
 | Event: Tess's FAERIS teleports her out of the garage before she wants to leave, worried about Ruth |  | 920-P166 | book2/things/920-P166_Event_Tess_s_FAERIS_teleports_her_out_of_the_garag.md |
@@ -729,6 +746,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: The city waits on the Webb ruling, and the crowd outside the courthouse is a vigil; Eidolon works it |  | 920-P197 | book2/things/920-P197_Event_The_city_waits_on_the_Webb_ruling_and_the_cr.md |
 | Event: The clearance arrives, fourteen hours after it was over |  | 920-218 | book1/things/920-218_Event_The_clearance_arrives_fourteen_hours_after_i.md |
 | Event: The corridor of doors; something looks at her |  | 920-205 | book1/things/920-205_Event_The_corridor_of_doors_something_looks_at_her.md |
+| Event: The courthouse steps are fenced, and Leta's people are walked two miles out |  | 920-P245 | book3/things/920-P245_Event_The_courthouse_steps_are_fenced_and_Leta_s_p.md |
 | Event: The drone waits outside her window at three in the morning, and finds her twice more |  | 920-72 | book1/things/920-72_Event_The_drone_waits_outside_her_window_at_three_.md |
 | Event: The drones begin making the effect without Ahdia |  | 920-151 | book1/things/920-151_Event_The_drones_begin_making_the_effect_without_A.md |
 | Event: The eighth dose goes nowhere; she hides it in her fist |  | 920-189 | book1/things/920-189_Event_The_eighth_dose_goes_nowhere_she_hides_it_in.md |
@@ -756,14 +774,18 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: The parents are declared dead; the inheritance and insurance come |  | 920-19 | book1/things/920-19_Event_The_parents_are_declared_dead_the_inheritanc.md |
 | Event: The phones and shoes are taken and the two who helped are hauled off |  | 920-P144 | book2/things/920-P144_Event_The_phones_and_shoes_are_taken_and_the_two_w.md |
 | Event: The planned march rolls as soon as the ruling lands, and Kain's counter-protesters come out against it |  | 920-P196 | book2/things/920-P196_Event_The_planned_march_rolls_as_soon_as_the_rulin.md |
+| Event: The police lieutenant gives the Secretary's office a sworn statement |  | 920-P234 | book3/things/920-P234_Event_The_police_lieutenant_gives_the_Secretary_s_.md |
 | Event: The police round up a demonstration with a sound cannon and tear gas |  | 920-P125 | book2/things/920-P125_Event_The_police_round_up_a_demonstration_with_a_s.md |
 | Event: The policeman's ball: the dance, Korede among the cops, Kain takes the empty chair |  | 920-P99 | book2/things/920-P99_Event_The_policeman_s_ball_the_dance_Korede_among_.md |
 | Event: The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to |  | 920-P25 | book2/things/920-P25_Event_The_recall_Faraz_and_Naima_are_taken_back_th.md |
 | Event: The scan: the Seed is replacing her |  | 920-99 | book1/things/920-99_Event_The_scan_the_Seed_is_replacing_her.md |
+| Event: The Secretary calls Bourn and hints at shutting CADENS |  | 920-P236 | book3/things/920-P236_Event_The_Secretary_calls_Bourn_and_hints_at_shutt.md |
 | Event: The Secretary of Defense and Whitford step in and move without Kain, because he wants the protesters killed and they do not |  | 920-P176 | book2/things/920-P176_Event_The_Secretary_of_Defense_and_Whitford_step_i.md |
 | Event: The Secretary of Defense suspends Bourn's agency |  | 920-P185 | book2/things/920-P185_Event_The_Secretary_of_Defense_suspends_Bourn_s_ag.md |
 | Event: The Secretary of Defense tells Whitford about CADENS over golf |  | 920-123 | book1/things/920-123_Event_The_Secretary_of_Defense_tells_Whitford_abou.md |
+| Event: The Secretary puts a federal office inside police headquarters |  | 920-P232 | book3/things/920-P232_Event_The_Secretary_puts_a_federal_office_inside_p.md |
 | Event: The Secretary sends for Whitford; Eidolon, put in with the tanks as a guard, feeds on Kain in his sleep |  | 920-P217 | book3/things/920-P217_Event_The_Secretary_sends_for_Whitford_Eidolon_put.md |
+| Event: The Secretary works out that the fear didn't wear off, it stopped |  | 920-P240 | book3/things/920-P240_Event_The_Secretary_works_out_that_the_fear_didn_t.md |
 | Event: The Seeds are laid down before the world has cooled |  | 920-224 | book1/things/920-224_Event_The_Seeds_are_laid_down_before_the_world_has.md |
 | Event: The shooter's view goes out; nobody climbs down |  | 920-P49 | book2/things/920-P49_Event_The_shooter_s_view_goes_out_nobody_climbs_do.md |
 | Event: The squad argues from the landing to the penthouse |  | 920-P28 | book2/things/920-P28_Event_The_squad_argues_from_the_landing_to_the_pen.md |
@@ -777,6 +799,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: The squad is inside the Academy among Firas's things |  | 920-P68 | book2/things/920-P68_Event_The_squad_is_inside_the_Academy_among_Firas_.md |
 | Event: The squad leave the proof and run across the city on foot to catch the truck, with Leah unable to see for them |  | 920-P194 | book2/things/920-P194_Event_The_squad_leave_the_proof_and_run_across_the.md |
 | Event: The squad leaves the Academy; Ruth stays behind and follows a news broadcast into the office |  | 920-P71 | book2/things/920-P71_Event_The_squad_leaves_the_Academy_Ruth_stays_behi.md |
+| Event: The squad meet at the spot where the truck stopped, and nobody can say how the powers came back |  | 920-P243 | book3/things/920-P243_Event_The_squad_meet_at_the_spot_where_the_truck_s.md |
 | Event: The squad meets Ahdia and learns that Ruth lied |  | 920-191 | book1/things/920-191_Event_The_squad_meets_Ahdia_and_learns_that_Ruth_l.md |
 | Event: The squad meets at the Academy, trades real names, and Firas says his sister was already dead inside |  | 920-69 | book1/things/920-69_Event_The_squad_meets_at_the_Academy_trades_real_n.md |
 | Event: The squad plans the gala job |  | 920-157 | book1/things/920-157_Event_The_squad_plans_the_gala_job.md |
@@ -823,8 +846,12 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Victor's group sues over the money paid to the Kain Foundation |  | 920-213 | book1/things/920-213_Event_Victor_s_group_sues_over_the_money_paid_to_t.md |
 | Event: Victor, already beaten that morning, goes down in the street after his strike on Eidolon, and Whitford's side closes in |  | 920-P200 | book2/things/920-P200_Event_Victor_already_beaten_that_morning_goes_down.md |
 | Event: Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess |  | 920-P213 | book3/things/920-P213_Event_Webb_kills_Leta_Tess_takes_off_her_mask_Leah.md |
+| Event: Webb picks up the uniform from the dry cleaner's |  | 920-P242 | book3/things/920-P242_Event_Webb_picks_up_the_uniform_from_the_dry_clean.md |
 | Event: Whitford draws the squad onto the bridge and shuts both ends; half his line stays at the hall |  | 920-P209 | book3/things/920-P209_Event_Whitford_draws_the_squad_onto_the_bridge_and.md |
 | Event: Whitford faces the cameras; Kain puts two men and a lawyer on Webb, and calls Eidolon down under TRIOMF |  | 920-P215 | book3/things/920-P215_Event_Whitford_faces_the_cameras_Kain_puts_two_men.md |
+| Event: Whitford gets federal money for a police board and offers Tess a seat |  | 920-P230 | book3/things/920-P230_Event_Whitford_gets_federal_money_for_a_police_boa.md |
+| Event: Whitford hides Kain in the old city jail |  | 920-P251 | book3/things/920-P251_Event_Whitford_hides_Kain_in_the_old_city_jail.md |
+| Event: Whitford reports the shot at Tess's building to Kain |  | 920-P249 | book3/things/920-P249_Event_Whitford_reports_the_shot_at_Tess_s_building.md |
 | Event: Whitford shuts the street and uses the sound cannon; Leta's march ends and the hurt are carried into the hall |  | 920-P207 | book3/things/920-P207_Event_Whitford_shuts_the_street_and_uses_the_sound.md |
 | Event: Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb |  | 920-P219 | book3/things/920-P219_Event_Whitford_starts_to_say_it_and_Kain_gets_in_f.md |
 | Every dog barking |  | 750-P8 | book2/things/750-P8_Every_dog_barking.md |

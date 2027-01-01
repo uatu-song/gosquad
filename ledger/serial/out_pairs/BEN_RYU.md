@@ -27,8 +27,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 8, squad, sentence 3: Ben Bukowski shakes his hand, a beat short
-- (not ratified) RUN move 8, squad, sentence 3: Ben Bukowski a beat short with him
-- (not ratified) RUN move 8, squad, sentence 6: Dr. Ryu Matsuda glances at Ahdia and says nothing
-- (not ratified) RUN move 8, squad, sentence 6: Ben Bukowski trusts him less
+- RUN move 8, squad, sentence 3: Ben Bukowski shakes his hand, a beat short
+- RUN move 8, squad, sentence 3: Ben Bukowski a beat short with him
+- RUN move 8, squad, sentence 6: Dr. Ryu Matsuda glances at Ahdia and says nothing
+- RUN move 8, squad, sentence 6: Ben Bukowski trusts him less
 

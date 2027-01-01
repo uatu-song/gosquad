@@ -19,6 +19,6 @@ On record between the two themselves: 0 lines from Book 1's pages, 1 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 6, squad, sentence 6: Diana (Ahdia Prime) makes the car start first try, within yards of Leah; the page doesn't show it and no other character knows
-- (not ratified) RUN move 6, squad, sentence 6: Diana (Ahdia Prime) helps her in secret
+- RUN move 6, squad, sentence 6: Diana (Ahdia Prime) makes the car start first try, within yards of Leah; the page doesn't show it and no other character knows
+- RUN move 6, squad, sentence 6: Diana (Ahdia Prime) helps her in secret
 

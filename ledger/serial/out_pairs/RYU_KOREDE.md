@@ -8,12 +8,12 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 7, squad, sentence 3: Dr. Ryu Matsuda "Hi. You look tired. In a good way." He is expecting Ahdia
-- (not ratified) RUN move 7, squad, sentence 3: Korede Owolowo tells him nobody's home but the call's fixed; it was ringing, not broken
-- (not ratified) RUN move 7, squad, sentence 4: Korede Owolowo asks if Bourn is his mom
-- (not ratified) RUN move 7, squad, sentence 5: Korede Owolowo asks if he is the boyfriend
-- (not ratified) RUN move 7, squad, sentence 5: Dr. Ryu Matsuda "No." Too fast. "It hasn't been discussed."
-- (not ratified) RUN move 7, squad, sentence 6: Dr. Ryu Matsuda leaves a message anyway and won't give his name: somebody called, she'll know who
-- (not ratified) RUN move 7, squad, sentence 6: Dr. Ryu Matsuda won't give his name
-- (not ratified) RUN move 7, squad, sentence 7: Korede Owolowo gives him a thumbs-up
+- RUN move 7, squad, sentence 3: Dr. Ryu Matsuda "Hi. You look tired. In a good way." He is expecting Ahdia
+- RUN move 7, squad, sentence 3: Korede Owolowo tells him nobody's home but the call's fixed; it was ringing, not broken
+- RUN move 7, squad, sentence 4: Korede Owolowo asks if Bourn is his mom
+- RUN move 7, squad, sentence 5: Korede Owolowo asks if he is the boyfriend
+- RUN move 7, squad, sentence 5: Dr. Ryu Matsuda "No." Too fast. "It hasn't been discussed."
+- RUN move 7, squad, sentence 6: Dr. Ryu Matsuda leaves a message anyway and won't give his name: somebody called, she'll know who
+- RUN move 7, squad, sentence 6: Dr. Ryu Matsuda won't give his name
+- RUN move 7, squad, sentence 7: Korede Owolowo gives him a thumbs-up
 

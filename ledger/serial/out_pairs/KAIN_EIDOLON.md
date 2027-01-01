@@ -32,7 +32,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 9 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 10, villains, sentence 4: Harding Kain can't command him
+- RUN move 10, villains, sentence 4: Harding Kain can't command him
 - RUN move 16, squad, sentence 2: Harding Kain wants him back, and uses hurt people to bring him
 - RUN move 19, villains, sentence 8: Eidolon goes, straight away
 - RUN move 20, villains, sentence 7: Eidolon bends down by his cot when there's nothing left in the guards, and feeds until it's light
