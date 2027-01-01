@@ -589,6 +589,7 @@
 330	P37	kainaskpage		The Secretary's page of what he was going to ask Kain for
 330	P38	medicalhold		The soldier's "medical hold" form
 330	P39	letaphone		Leta's phone
+330	P40	webbpicture		The picture of Webb's face after Tess beats him
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -1419,6 +1420,7 @@
 710	P175	citywalk		The walk behind Leta across the city to the courthouse
 710	P176	policeword		The police say no officer fired
 710	P177	squadmessage		The squad answer Leta's death: a message to each of them, and nobody shot
+710	P178	webbspoils		Beating Webb spoils the one thing the squad won
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

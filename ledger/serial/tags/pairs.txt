@@ -541,3 +541,6 @@ B-0960 SQUAD SECDEF >3 | Move 20, squad: they reach him at his compound.
 B-0960 SQUAD WHITFORD >3 | Move 21, squad: they reach him on the bridge.
 B-0960 SQUAD KAIN >3 | Move 22, squad: they reach him beside his tanks.
 B-0960 TESS WEBB >3 | Straight after the visit to Kain she stalks him and beats him with her bare hands.
+B-0962 WHITFORD WEBB >3 | The same night, alone, Whitford says an officer fired and it was Webb.
+B-0962 KAIN WHITFORD >3 | Whitford stands up without him.
+B-0962 TESS WEBB >3 | Kain holds up the picture of his face: "Look what they do."

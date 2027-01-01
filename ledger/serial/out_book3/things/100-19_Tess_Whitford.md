@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (70)
+## Rulings (71)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -75,7 +75,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-19.3.r00.900.067 | B-0957, changed in part by B-0958 | Ruled | Provisional yes to Tess's steward's answer: at first light Tess goes back up as herself and sits with Korede; when Leta is taken they walk to the courthouse, people joining; she tells Ruth on the way 'I told them to switch it off. I was sure.'; on the steps where Webb was let off, Korede says who shot her; Tess says 'Her name's Leta Owolowo. I'm Tess. She's my girlfriend.' and then Isaiah Bennett's name. The words are the steward's, not Joe's. | Korede Owolowo, Ruth Carter, Leta Owolowo, Officer Webb, Isaiah Bennett, The courthouse, Event: Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta, The remote regulator that shackles Eidolon |
 | 100-19.3.r00.900.068 | B-0958 | Ruled | Joe takes move 19, squad as written (half 37). | Event: Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta, Korede Owolowo, The courthouse |
 | 100-19.3.r00.900.069 | B-0960, changed in part by B-0961 | Ruled | Yes to Ruth's steward's answer (20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks), with changes: Leah didn't call it on the night, she was just watching from the MCC; Ahdia was the one who typically called it. Victor is on the field. Nobody needs to be in the MCC to call it, because it is so well planned and they are all so motivated. The visit to Kain is followed by Tess stalking Webb and beating him with her bare hands (with B-0923: stopped by Ben). | Ruth Carter, Victor Hernandez, Leah Turner, Officer Webb, Ahdia Bacchus, Ben Bukowski, Harding Kain, Chief John Whitford, The MCC, The Secretary of Defense, The Go Squad, The compound the squad hit, a few days after Leta's death, Frederick Douglass Bridge, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her, The squad answer Leta's death: a message to each of them, and nobody shot |
-| 100-19.3.r00.900.070 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.070 | B-0962 | Ruled | Yes to the players' pick: the same night Webb is found, Whitford stands up alone, without Kain, and says an officer fired and it was Webb. It comes an hour after the picture of Webb's face; Kain holds the picture up ('Look what they do'). Tess has spoiled the one thing the squad won. | Chief John Whitford, Officer Webb, The Go Squad, Harding Kain, THE POLICE, everything, The police say no officer fired, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her, The picture of Webb's face after Tess beats him, Beating Webb spoils the one thing the squad won |
+| 100-19.3.r00.900.071 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

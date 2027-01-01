@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (13)
+## Rulings (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,4 +18,5 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 180-5.3.r00.900.010 | B-0927 | Ruled | Whitford orders: No live ammunition. (replaces the stewards' 'Nobody fires.') | The riot police at the march |
 | 180-5.3.r00.900.011 | B-0957, changed in part by B-0958 | Ruled | Provisional yes to Tess's steward's answer: at first light Tess goes back up as herself and sits with Korede; when Leta is taken they walk to the courthouse, people joining; she tells Ruth on the way 'I told them to switch it off. I was sure.'; on the steps where Webb was let off, Korede says who shot her; Tess says 'Her name's Leta Owolowo. I'm Tess. She's my girlfriend.' and then Isaiah Bennett's name. The words are the steward's, not Joe's. | Officer Webb |
 | 180-5.3.r00.900.012 | B-0960, changed in part by B-0961 | Ruled | Yes to Ruth's steward's answer (20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks), with changes: Leah didn't call it on the night, she was just watching from the MCC; Ahdia was the one who typically called it. Victor is on the field. Nobody needs to be in the MCC to call it, because it is so well planned and they are all so motivated. The visit to Kain is followed by Tess stalking Webb and beating him with her bare hands (with B-0923: stopped by Ben). | Officer Webb |
-| 180-5.3.r00.900.013 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 180-5.3.r00.900.013 | B-0962 | Ruled | Yes to the players' pick: the same night Webb is found, Whitford stands up alone, without Kain, and says an officer fired and it was Webb. It comes an hour after the picture of Webb's face; Kain holds the picture up ('Look what they do'). Tess has spoiled the one thing the squad won. | Officer Webb |
+| 180-5.3.r00.900.014 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |

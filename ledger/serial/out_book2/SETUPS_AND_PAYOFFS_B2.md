@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 2 so far
 
-165 setups. Joe's own: 132. Worded by Claude and approved by Joe: 5. A reader's picks: 28. The three kinds are in separate parts of this page.
+166 setups. Joe's own: 132. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
@@ -8,7 +8,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 |---|---|---|---|---|
 | No payoff yet | 14 |  | 7 | 21 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
-| Pays off in a later book | 39 |  |  | 39 |
+| Pays off in a later book | 39 |  | 1 | 40 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -195,7 +195,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 |---|---|---|---|---|---|
 | 710-P58 The squad is confident too early | Joe's answer: "I think that works" (B-0163) | **draft move 13 4** "They put it together fast" [reader's pick]<br>**draft move 14 5** "they are sure" [reader's pick] |  | **draft move 16 7** "Nobody says they were sure yesterday" [reader's pick] |  |
 
-## A reader's picks, not stated by Joe (28)
+## A reader's picks, not stated by Joe (29)
 
 ### No payoff yet (7)
 
@@ -214,6 +214,12 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | Setup | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|
 | 710-P122 Leta is petrified at the march, then steps in front of a mob | **draft move 21 8** "Leta is petrified" | **draft move 21 11** "around Leta, who has not moved" | **ruling B-0526** "Leta steps in front of the people turning on Ruth" | Joe ruled both halves; putting them together is Claude's reading. What brings Leta out of it, and how she stops them, are not decided. |
+
+### Pays off in a later book (1)
+
+| Setup | Planted | Returns | Pays off | Not set yet |
+|---|---|---|---|---|
+| 710-P178 Beating Webb spoils the one thing the squad won | nothing planted yet | **ruling B-0960** "stalking Webb and beating him with her bare hands" [Book 3] | **ruling B-0962** "Tess has spoiled the one thing the squad won" [Book 3] | Move 22, villains; no beats yet. The players' pick, and Joe said yes to it. Whitford says an officer fired, and it was Webb, an hour after the picture of Webb's face is out. |
 
 ### Pays off in a first-draft beat that was only holding a place (4)
 

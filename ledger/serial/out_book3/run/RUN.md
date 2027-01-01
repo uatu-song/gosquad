@@ -1835,3 +1835,5 @@ Story time T5.2930.010 (on the timeline). Ratified by Joe on 2027-01-01 (B-0958,
 
 ## Not coded
 
+- Move 19, villains: written, not coded yet (coded when the Book 3 thread sends it).
+- Move 20, squad: written, not coded yet (coded when the Book 3 thread sends it).

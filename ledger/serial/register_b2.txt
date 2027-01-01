@@ -527,3 +527,4 @@ policeword|710|The police say no officer fired||
 compound|410|The compound the squad hit, a few days after Leta's death||quiet of a compound
 fewdays|750|The "A few days later..." card||A few days later
 noplanning|750|The reader is never in the room for the planning, only a witness||never in the room for the planning
+webbpicture|330|The picture of Webb's face after Tess beats him||
