@@ -1329,3 +1329,9 @@ R B-1006@3 made specifically without pain receptors
 P* B-1021@3 Kain sends Brutes
 P* B-1024@3 The head Kain, the clone standing at the courthouse, is also a Brute
 N Kain sends them at the march at move 24, villains. At move 25, squad the march pulls over and they run on past. "No heart piece" (B-1022), so they aren't the Tanks of Book 1, who carried pieces of the Heart. That they're oversized and can't feel pain is Claude's description, taken by Joe (B-1021).
+= transcend2|710|Ahdia transcends at Geneva's shooting, as in Book 1, and doesn't collapse
+J B-1037 "She doesn't collapse, she transcends."
+J B-1038 "Yes, in Book 2"
+S* 1:29:117 TBD
+P* B-1038 collapse becomes a transcendence, like the one in Book 1
+N What more happens with Bellatrix this time is open; Joe says it can't be the same thing again (B-1037). The first-draft shots still have Ahdia go down in the aisle (shot 9 of the second try, move 7) and in bed afterward (move 8), and neither is changed yet.

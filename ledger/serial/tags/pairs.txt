@@ -603,3 +603,5 @@ B-1032 TESS WHITFORD >3 | He says his speech to Gloom Girl over a loudhailer, no
 B-1033 TESS WHITFORD >3 | She unmasks to him.
 B-1034 AHDIA DIANA >3 | The line she says over Ahdia at the end is "Don't do that. Trust."
 B-1035 TESS WHITFORD >3 | She says the squad's call to him: "No better place than here. No better time than now."
+B-1037 AHDIA BELLATRIX >2 | When Ahdia transcends again at Geneva's shooting, Bellatrix can appear briefly, and something more has to happen than last time. What, isn't set.
+B-1038 AHDIA BELLATRIX >2 | Ahdia's transcendence in Book 2 is ruled. What more happens with Bellatrix is open.
