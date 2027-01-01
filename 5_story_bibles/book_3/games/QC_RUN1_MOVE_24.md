@@ -25,7 +25,7 @@ Insight very low (-9). Nerve low (-6). Skill high (+5). Timing low (-5). Luck a 
   7. "Your guards stay across the bridge. It's only my people here."
   8. His radio asks about Leta Owolowo's march. It's down to a few dozen, and the men he has two streets off could finish it tonight. "Leave them. Everybody to the bridge."
   9. Kain sits down on the bed. "Leave the light on."
-  10. "I'll be outside, sir." He's through the door before he's finished saying it. He turns the key and looks at it. The man who had his daughter shot at, and the only key. He clips it to his belt and sits down against the door, facing the stairs. Behind him, the lamp shows an empty corner of the cell.
+  10. "I'll be outside, sir." He's through the door before he's finished saying it. He turns the key and looks at it. The man who had his daughter shot at, and the only key. He clips it to his belt and sits down against the door, facing the stairs. Behind him, inside the locked cell with Kain, the lamp lights an empty corner, big enough for somebody to appear in.
 
 **How the dice read**
 - **Insight, very low:** he guards a door against somebody who never used one. He stood in the garage in Book 2 while Kain raged that one of his had been taken, and it doesn't cross his mind.
@@ -39,7 +39,7 @@ Insight very low (-9). Nerve low (-6). Skill high (+5). Timing low (-5). Luck a 
 - **Wisdom drops:** he was right about one empty post, so now every answer is an inside job.
 
 - **What the reader sees:** they've just watched how the killer came and went. Now they watch him guard the stairs.
-- **Who knows what:** Whitford and his officers know where Kain is. Whitford suspects an innocent woman, and doesn't suspect his daughter or the vigilantes. Kain doesn't believe the inside job. He thinks nobody walks out of a shut room, and he has lost one before to somebody who came and went like that. He keeps that to himself and lets John go on thinking it. He takes the cell because it's the best offer he's had: one door, top floor, one night. Neither of them knows who it was.
+- **Who knows what:** Whitford and his officers know where Kain is. Whitford suspects an innocent woman, and doesn't suspect his daughter or the vigilantes. Kain doesn't believe the inside job. He thinks nobody walks out of a shut room, and he has lost one before to somebody who came and went like that. He's had CADENS's name and what it can do on his desk since Book 1, and whether he thinks of it here isn't shown. He keeps his doubts to himself and lets John go on thinking it. He takes the cell because it's the best offer he's had: one door, top floor, one night. Neither of them knows who it was.
 - **Rests on:** the double's death at move 12, squad; the garage, Book 2; the empty post at move 11, villains; the fence at move 9, villains.
 - **Leads to:** Kain is out of reach and still running for president. The police are now his wall, and he'll remember who turned the key. Leta's march is still standing.
 - **Takes away:** Whitford thinks he's finally necessary. He had the man who shot at Tess behind a door only he could open, and he used it to keep him safe.
