@@ -1334,7 +1334,7 @@ J B-1039 "EXACTLY what Bellatrix has been plotting"
 S* B-0256 She wanted Ahdia to transcend
 P* B-1039@3 exactly what Bellatrix has been plotting
 N No sentence of Book 3 says it. At move 17, villains, Bellatrix sends Eidolon at the five and says "She is among them."
-= cr8saves|710|The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set)
+= cr8saves|710|The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3, the night Leta dies)
 J B-1040 "We need to seed something here."
 J B-1040 "instead of self-sacrifice, she actually injects herself and saves herself"
 J B-1048 "Something more has to happen this time."
@@ -1342,9 +1342,12 @@ J B-1045 "Yes, Book 3"
 J B-1042 "only get reminded by the reveal of the auto-injector in the leg"
 S* 1:29:141 The autoinjector stood against her with his thumb still on the plunger
 S 1:29:121 Something turned its attention on her.
+S* B-1050@3 Ryu gives Ahdia the untested, slow CR-8
+R* B-1050@3 she changes into Firas's battlesuit, slightly too big
+P* B-1050@3 Ryu finds the empty injector in her leg
 P* B-1040@3 pulled back to Earth because the CR-8 takes a minute
 P* B-1042@3 only reminded by the reveal of the auto-injector in her leg
-N NOT IN BOOK 2 (B-1044): Ahdia doesn't transcend or burn out in Book 2 (B-1046), and the CR-8 isn't used or introduced there. Joe has it in Book 3 (B-1045). Which scene isn't settled, nothing is written, and it still needs seeding. Joe says both that Ahdia's burning out has to match Book 1, transcending and not collapsing (B-1048), and that Ahdia burns out in Book 3 and collapses (B-1047); how the two fit is being settled with Joe. Joe's own: the CR-8 is Ryu's improvement, Ahdia injects herself right before transcending, comes face to face with Bellatrix again, and is pulled back because it takes a minute; Bellatrix is confused and so is the reader; Firas's battlesuit is slightly too big (B-1040, B-1042, B-1043). The six steps of B-1041 were written for Geneva's shooting, so they have no place now.
+N Placed by B-1050, in three scenes of the treatment: move 8, squad; move 16, squad; and a street short of the hall, move 17 into 18, squad. The written halves aren't changed, so no sentence has it. The places are the treatment thread's, taken by Joe. Joe's own: the CR-8 is Ryu's improvement, Ahdia injects herself right before transcending, comes face to face with Bellatrix again, and is pulled back because it takes a minute; Bellatrix is confused and so is the reader; Firas's battlesuit is slightly too big; and "At long last..." (B-1040, B-1042, B-1043, B-1050). Bellatrix's other lines aren't coded until Joe settles them. None of it is in Book 2 (B-1044, B-1046).
 = bellatrixtender|720|Bellatrix is tender with Ahdia, it reads as menace, and later it turns out to be genuine
 J B-1049 "eerily and creepily tender that plays as menacing to the reader, even though we'll later learn it's genuine"
 S* B-1049@3 eerily and creepily tender, playing as menacing to the reader

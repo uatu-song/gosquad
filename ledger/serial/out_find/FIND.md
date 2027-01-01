@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2430 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2431 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -424,6 +424,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: A guard holds them up; Ruth takes him down; Ahdia is shot |  | 920-50 | book1/things/920-50_Event_A_guard_holds_them_up_Ruth_takes_him_down_Ah.md |
 | Event: A guard is put on the lighting rig |  | 920-P43 | book2/things/920-P43_Event_A_guard_is_put_on_the_lighting_rig.md |
 | Event: A moon forms over the early Earth, seen in the bonding vision |  | 920-78 | book1/things/920-78_Event_A_moon_forms_over_the_early_Earth_seen_in_th.md |
+| Event: A street short of the hall Ahdia injects CR-8, transcends, comes face to face with Bellatrix, is pulled back and falls in the road |  | 920-P266 | book2/things/920-P266_Event_A_street_short_of_the_hall_Ahdia_injects_CR_.md; book3/things/920-P266_Event_A_street_short_of_the_hall_Ahdia_injects_CR_.md |
 | Event: After nine: Tess watches the feeds from the parking structure |  | 920-159 | book1/things/920-159_Event_After_nine_Tess_watches_the_feeds_from_the_p.md |
 | Event: Ahdia alone watches the same speech with the sound off |  | 920-P77 | book2/things/920-P77_Event_Ahdia_alone_watches_the_same_speech_with_the.md |
 | Event: Ahdia and Firas fight; she walks out |  | 920-47 | book1/things/920-47_Event_Ahdia_and_Firas_fight_she_walks_out.md |
@@ -906,7 +907,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Firas's apartment |  | 420-3 | book1/things/420-3_Firas_s_apartment.md |
 | Firas's bandages |  | 230-21 | book1/things/230-21_Firas_s_bandages.md |
 | Firas's binoculars | binocs | 250-4 | book1/things/250-4_Firas_s_binoculars.md |
-| Firas's black tactical body armor | Firas's battlesuit, her brother's battlesuit, Firas's suit, the suit Ahdia wears at the end of Book 1 | 220-1 | book1/things/220-1_Firas_s_black_tactical_body_armor.md; book2/things/220-1_Firas_s_black_tactical_body_armor.md |
+| Firas's black tactical body armor | Firas's battlesuit, her brother's battlesuit, Firas's suit, the suit Ahdia wears at the end of Book 1 | 220-1 | book1/things/220-1_Firas_s_black_tactical_body_armor.md; book2/things/220-1_Firas_s_black_tactical_body_armor.md; book3/things/220-1_Firas_s_black_tactical_body_armor.md |
 | Firas's filing cabinet |  | 350-39 | book1/things/350-39_Firas_s_filing_cabinet.md; book2/things/350-39_Firas_s_filing_cabinet.md |
 | Firas's gloves |  | 340-3 | book1/things/340-3_Firas_s_gloves.md |
 | Firas's go-bag |  | 350-126 | book1/things/350-126_Firas_s_go_bag.md |
@@ -1745,7 +1746,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The courthouse | courthouse | 410-P25 | book2/things/410-P25_The_courthouse.md; book3/things/410-P25_The_courthouse.md; book3/run/RUN.md |
 | The CR-7 auto injector Ruth takes | auto injector in | 230-P1 | book2/things/230-P1_The_CR_7_auto_injector_Ruth_takes.md |
 | The CR-7 syringe |  | 230-5 | book1/things/230-5_The_CR_7_syringe.md |
-| The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set) | transcends again, second transcendence, Ahdia saves herself, auto injector, autoinjector, Ahdia burns out in Book 3, burnout scene | 710-P220 | book2/things/710-P220_The_CR_8_scene_Ahdia_injects_herself_transcends_ag.md; book3/things/710-P220_The_CR_8_scene_Ahdia_injects_herself_transcends_ag.md |
+| The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3, the night Leta dies) | transcends again, second transcendence, Ahdia saves herself, auto injector, autoinjector, Ahdia burns out in Book 3, burnout scene | 710-P220 | book2/things/710-P220_The_CR_8_scene_Ahdia_injects_herself_transcends_ag.md; book3/things/710-P220_The_CR_8_scene_Ahdia_injects_herself_transcends_ag.md |
 | The craft Ahdia took from the CADENS hangar |  | 240-16 | book1/things/240-16_The_craft_Ahdia_took_from_the_CADENS_hangar.md |
 | The crossed-out page Bourn keeps |  | 330-P5 | book2/things/330-P5_The_crossed_out_page_Bourn_keeps.md |
 | The crowd at Kain's rally |  | 190-P12 | book2/things/190-P12_The_crowd_at_Kain_s_rally.md |

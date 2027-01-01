@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 38 | 72 | 110 |
+| ruling only |  |  | 38 | 73 | 111 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2174,6 +2174,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: Book 3, move 18, squad; ratified
 - Rulings: B-0956, B-0920, B-0952
 - Part of it, off the page: Ahdia Bacchus, Ruth Carter, Tess Whitford, Ben Bukowski, Victor Hernandez, Dr. Ryu Matsuda, Leah Turner
+
+**T5.2920.123** A street short of the hall Ahdia injects CR-8, transcends, comes face to face with Bellatrix, is pulled back and falls in the road (920-P266; ruled)
+- Placed by: Book 3, move 17 into 18, squad; in the treatment only, the written half isn't changed
+- Rulings: B-1040, B-1042, B-1043, B-1045, B-1047, B-1048, B-1049, B-1050
+- Part of it, off the page: Ahdia Bacchus, Bellatrix, Dr. Ryu Matsuda
 
 **T5.2920.124** Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess (920-P213; ruled)
 - Placed by: Book 3, move 18, villains; ratified

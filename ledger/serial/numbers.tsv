@@ -1525,7 +1525,7 @@
 710	P217	policekneel		The police on their knees, and nobody's told them to
 710	P218	kainpicture		Kain's picture for the country: the police on their knees and the crowd with the guns, cut a minute before they're put down
 710	P219	transcend2		Ahdia transcends at Geneva's shooting, as in Book 1, and doesn't collapse
-710	P220	cr8saves		The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set)
+710	P220	cr8saves		The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3, the night Leta dies)
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2508,6 +2508,7 @@
 920	P263	r_b3m55		Event: Tess unmasks to her father; Ryu's drones take the weapons off the police and burn out, and the people lay them down
 920	P264	r_b3m56		Event: Kain shows the country the police on their knees, cut a minute before the guns go down
 920	P265	r_transcend2		Event: Ahdia injects CR-8, transcends, comes face to face with Bellatrix and is pulled back to the hall floor
+920	P266	r_cr8scene		Event: A street short of the hall Ahdia injects CR-8, transcends, comes face to face with Bellatrix, is pulled back and falls in the road
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

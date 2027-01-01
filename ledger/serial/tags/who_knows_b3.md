@@ -23,6 +23,7 @@ For each secret, who has it when the book stops, and the move where they got it.
 | Ahdia has no powers left | The other four (move 27, villains) | Everybody else. Ahdia tries again alone in the ending. |
 | Diana | Ahdia, and only on the roof at the very end | Everybody else. Bourn might know something (B-0885, Joe's "might"). |
 | How the squad's powers came back at the truck | Diana. The reader can work it out at the end. | The squad still think it was Ahdia, or that Ahdia's lying. |
+| Ahdia transcended again, and faced Bellatrix (in the treatment only, B-1050) | Ahdia and Bellatrix. Ryu finds the empty injector, and Ahdia doesn't say where she's been. | Everybody else. Bellatrix doesn't know what pulled Ahdia back. |
 | The suits at move 26 | Nobody. The squad think they came back by themselves. It's in the notes only. | |
 | Victor was at the vigil, in a mask | The squad | Korede still thinks Victor missed it. |
 | The soldier's name | The Secretary (move 20, villains) | The squad, and the reader |

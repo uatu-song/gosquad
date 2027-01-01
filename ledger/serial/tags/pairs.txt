@@ -610,3 +610,5 @@ B-1042 AHDIA BELLATRIX >3 | When Ahdia is pulled back, Bellatrix is confused. Bo
 B-1045 AHDIA BELLATRIX >3 | The CR-8 scene, where Ahdia transcends and faces Bellatrix again, is meant for Book 3.
 B-1048 AHDIA BELLATRIX >3 | Ahdia's burning out in Book 3 has to match Book 1: she transcends, and Bellatrix can appear briefly again, with something more happening than last time.
 B-1049 AHDIA BELLATRIX >3 | Thinking the plan to get Ahdia is complete, Bellatrix speaks to Ahdia with an eerie tenderness that reads as menacing; it's genuine, which the reader learns later.
+B-1050 AHDIA RYU >3 | He gives her the untested CR-8 at the spot where the truck stopped, and finds the empty injector in her leg the night Leta dies (the treatment thread's, taken by Joe).
+B-1050 AHDIA BELLATRIX >3 | They come face to face a street short of the hall, the night Leta dies. Joe's line: "At long last..." Her other lines aren't settled.

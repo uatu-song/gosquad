@@ -5,7 +5,7 @@
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
 - Rulings coded: 836 in force (569 for Book 2, 267 for the series). 32 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
-- Not here: 419 rulings filed under another book.
+- Not here: 420 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
 - Setups and payoffs, side by side: SETUPS_AND_PAYOFFS_B2.md.
@@ -719,7 +719,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-P200 | Kain calls supporters in from across the country and incites a riot |  |  |  |  |  |  |  |  |  |  |
 | 710-P202 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose |  |  |  |  |  |  |  |  |  |  |
 | 710-P205 | The ending of Book 3: Kain's win on TV, and Ahdia on the roof |  |  |  |  |  |  |  |  |  |  |
-| 710-P220 | The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set) |  |  | 6 |  |  |  |  |  |  |  |
+| 710-P220 | The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3, the night Leta dies) |  |  | 6 |  |  |  |  |  |  |  |
 
 ## 720 Story: secrets
 
@@ -1131,6 +1131,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 920-P204 | Event: Kain is in the TRIOMF building all through the march |  |  | 1 |  |  |  |  |  |  |
 | 920-P205 | Event: Police come to the march with Whitford, looking for the Go Squad, and never pick them out of the crowd |  |  | 3 |  |  |  |  |  |  |
 | 920-P261 | Event: The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain |  |  | 1 |  |  |  |  |  |  |
+| 920-P266 | Event: A street short of the hall Ahdia injects CR-8, transcends, comes face to face with Bellatrix, is pulled back and falls in the road |  |  | 3 |  |  |  |  |  |  |
 
 ## 930 Chess: the pieces of each book's game
 

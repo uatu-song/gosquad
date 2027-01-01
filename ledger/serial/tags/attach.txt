@@ -202,3 +202,4 @@ B-1046 transcend cr8saves ahdia
 B-1047 cr8saves ahdia transcend
 B-1048 cr8saves transcend ahdia bellatrix
 B-1049 bellatrix ahdia cr8saves bellatrixplot bellatrixtender transcend
+B-1050 cr8 cr8saves transcend ahdia ryu bellatrix bellatrixtender armor1 firas timepower -battlesuits
