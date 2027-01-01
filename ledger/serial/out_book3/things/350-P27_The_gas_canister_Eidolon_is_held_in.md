@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (5)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,3 +11,5 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 350-P27.3.r00.900.003 | B-0878, changed in part by B-0928 | Ruled | The Secretary taking the bottled Eidolon gives him an edge over Kain, but Kain only bears it to bide his time. | Harding Kain, Eidolon, The Secretary of Defense |
 | 350-P27.3.r00.900.004 | B-0909 | Ruled | Whatever the Secretary was using to shackle Eidolon | Ahdia Bacchus, Tess Whitford, Leta Owolowo, Eidolon, The Secretary of Defense |
 | 350-P27.3.r00.900.005 | B-0928 | Ruled | Not an actual bottle. Joe meant the verb 'to bottle'. Something less weird: a canister, some kind of gas container. | Eidolon |
+| 350-P27.3.r00.900.006 | B-0929, changed in part by B-0930 | Ruled | Ahdia turning the valve the wrong way and emptying it is too incompetent; it needs to be different. What replaces it is not set. | Ahdia Bacchus |
+| 350-P27.3.r00.900.007 | B-0930 | Ruled | She can fumble, just not because she doesn't know righty tighty lefty loosey. | Ahdia Bacchus |

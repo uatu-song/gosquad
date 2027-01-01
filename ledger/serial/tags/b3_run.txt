@@ -677,7 +677,7 @@ cleared 28 | T5.2920.105 | shown to Joe, who has not ratified it. What Joe ruled
 28.7 secdef act | "I don't believe I'll have to." | bourn
 28.7 secdef bond | she has lost his good graces | bourn
 28.7 cadens fact | has lost the Secretary's good graces; he now has a reason to go after it | secdef
-cleared 29 | T5.2920.110 | shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910). The players' picks: the Secretary sending a man to open the canister on the crowd, Ahdia emptying it by mistake, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church
+cleared 29 | T5.2920.110 | shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910), and that Ahdia may fumble it but not by turning the valve the wrong way (B-0929, B-0930). The players' picks: the Secretary sending a man to open the canister on the crowd, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church
 29.1 bottleman act | opens the valve on the crowd and counts to sixty | marchers3
 29.1 eidolonbottle on | a steel gas canister; the needle on its gauge climbs the closer it gets to the crowd | bottleman
 29.1 eidolon on | comes out black, thin as smoke, along the ground | churchhall
@@ -934,3 +934,4 @@ cleared 35 | T5.2920.128 | shown to Joe, who has not ratified it. What Joe ruled
 35.10 ryu fact | decides, wrongly, that Ahdia gave them their powers back at the truck in her sleep | ahdia
 35.10 cadenslog on | a line goes in by itself | cadens
 35.10 ryu setup | hasn't decided what he'll write next to the line in the log; not settled yet | cadenslog
+withdrawn 29.4 | Ahdia emptying it by turning the valve the wrong way is out: too incompetent (B-0929); she may fumble, just not that way (B-0930). What replaces it isn't written yet

@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 241 in force, filed under Book 3. 2 replaced.
+- Rulings coded: 243 in force, filed under Book 3. 2 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,7 +15,7 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 20 | 6 | 9 |
-| 100-12 | Ahdia Bacchus | 55 | 8 | 49 |
+| 100-12 | Ahdia Bacchus | 57 | 8 | 49 |
 | 100-16 | Ben Bukowski | 14 | 1 |  |
 | 100-19 | Tess Whitford | 58 | 2 | 6 |
 | 100-20 | Victor Hernandez | 17 | 3 | 1 |
@@ -120,7 +120,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 350-P27 | The gas canister Eidolon is held in | 5 |  |  |
+| 350-P27 | The gas canister Eidolon is held in | 7 |  |  |
 
 ## 410 Places: city and public
 
@@ -494,6 +494,8 @@
 - B-0926: Leah is at the hall out of costume, as Leah Turner (Joe: I think it works).
 - B-0927: Whitford orders: No live ammunition. (replaces the stewards' 'Nobody fires.')
 - B-0928: Not an actual bottle. Joe meant the verb 'to bottle'. Something less weird: a canister, some kind of gas container.
+- B-0929 (changed in part by B-0930): Ahdia turning the valve the wrong way and emptying it is too incompetent; it needs to be different. What replaces it is not set.
+- B-0930: She can fumble, just not because she doesn't know righty tighty lefty loosey.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

@@ -76,3 +76,5 @@ B-0928 eidolonbottle eidolon
 B-0926 leah churchhall squadmasks leahsaves
 B-0927 whitford ccpd riotpolice letadies
 B-0926 -leahrescue
+B-0929 eidolonbottle ahdia
+B-0930 eidolonbottle ahdia

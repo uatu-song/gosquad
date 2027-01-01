@@ -1239,7 +1239,7 @@ Story time T5.2920.105 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Move 15, squad: cleared, not ratified
 
-Story time T5.2920.110 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910). The players' picks: the Secretary sending a man to open the canister on the crowd, Ahdia emptying it by mistake, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church.
+Story time T5.2920.110 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910), and that Ahdia may fumble it but not by turning the valve the wrong way (B-0929, B-0930). The players' picks: the Secretary sending a man to open the canister on the crowd, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church.
 
 1. That night, still at the church. A polite man in a plain coat walks out to the middle of the street with a steel gas canister. The closer he gets to the crowd, the higher the needle goes on the gauge. He opens the valve and starts counting to sixty. What comes out is black, and thin as smoke, and it goes along the ground. Everybody near him takes hold of the place that was already sore, and then they start to run.
    Known by: Ahdia, Tess, Leta, Korede.
@@ -1247,8 +1247,8 @@ Story time T5.2920.110 (provisional, not on the timeline). Cleared: shown to Joe
    Known by: Ahdia, Tess, Leta.
 3. Leta gets out in front of the people running, and walks, so they have to slow down. "Up on the curb. Hold on to somebody." Tess takes the rest up the side street. A man's holding a knee that nobody touched. She's seen this before. At the march it was fear.
    Known by: Tess, Leta.
-4. Ahdia puts her hand on the handle, next to the man's. It hurts, and she stays. "What happens at sixty?" He doesn't know. "Then give it to me." He lets go. She turns the valve the wrong way, and it opens all the way. When she's got it back the needle's lying on zero. "It's empty. It's done."
-   Known by: Ahdia, Tess, Leta.
+4. ~~Ahdia puts her hand on the handle, next to the man's. It hurts, and she stays. "What happens at sixty?" He doesn't know. "Then give it to me." He lets go. She turns the valve the wrong way, and it opens all the way. When she's got it back the needle's lying on zero. "It's empty. It's done."~~
+   WITHDRAWN: Ahdia emptying it by turning the valve the wrong way is out: too incompetent (B-0929); she may fumble, just not that way (B-0930). What replaces it isn't written yet
 5. "I don't do 'stay there,'" says Leta, and puts the key in her pocket. Tess covers the thing with her hoodie. There's the last of something black round people's shoes, and then she can't see it. "Where'd it go?" Once Leta's over with Korede: "That was like the march. I'm not sure. I'm telling you anyway." "It stopped," says Ahdia. "I felt it stop."
    Known by: Ahdia, Tess.
 6. The Secretary, on the phone at a dark window. "Did it work?" Three women, the man thinks. "Does anybody know it was ours? No. Then it wasn't." He puts the phone down, and he's still at the window when it gets light.
@@ -1271,18 +1271,13 @@ Story time T5.2920.110 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-P2.3.p15.600.029 | Leta Owolowo | Acts | gets out in front of the people running and walks, so they slow down | 190-P31 The people Leta brings to the courthouse steps |
 | 100-19.3.p15.600.024 | Tess Whitford | Acts | takes the rest up the side street | 190-P31 The people Leta brings to the courthouse steps |
 | 100-19.3.p15.620.051 | Tess Whitford | Knows | has seen this before; at the march it was fear | 195-P4 Eidolon |
-| 100-12.3.p15.600.021 | Ahdia Bacchus | Acts | puts her hand on the handle next to his and asks him to give it to her | 100-P55 The man in the plain coat who opens the canister on the crowd |
-| 100-P55.3.p15.600.002 | The man in the plain coat who opens the canister on the crowd | Acts | lets go | 100-12 Ahdia Bacchus |
-| 100-12.3.p15.600.022 | Ahdia Bacchus | Acts | turns the valve the wrong way and empties it | 350-P27 The gas canister Eidolon is held in |
-| 100-12.3.p15.200.002 | Ahdia Bacchus | Fact | believes it's gone: "It's empty. It's done." | 195-P4 Eidolon |
-| 710-P163.3.p15.100.001 | Eidolon is loose | On the page | out of the canister, by her mistake | 100-12 Ahdia Bacchus |
 | 100-P2.3.p15.600.030 | Leta Owolowo | Acts | "I don't do 'stay there.'" Puts the key in her pocket | 100-12 Ahdia Bacchus |
 | 330-P31.3.p15.100.003 | Leta's key to the church hall | On the page | into her pocket | 100-P2 Leta Owolowo |
 | 340-P14.3.p15.610.001 | Tess's hoodie | Used | dropped over the empty canister | 350-P27 The gas canister Eidolon is held in |
 | 100-19.3.p15.600.025 | Tess Whitford | Acts | sees the last of something black round people's shoes and asks where it went |  |
 | 100-19.3.p15.600.026 | Tess Whitford | Acts | tells her, low, out of Leta's hearing, that it was like the march | 100-12 Ahdia Bacchus |
 | 100-19.3.p15.500.020 | Tess Whitford | Relationship | isn't sure and tells her anyway | 100-12 Ahdia Bacchus |
-| 100-12.3.p15.200.003 | Ahdia Bacchus | Fact | doesn't take it up: "I felt it stop." | 100-19 Tess Whitford |
+| 100-12.3.p15.200.002 | Ahdia Bacchus | Fact | doesn't take it up: "I felt it stop." | 100-19 Tess Whitford |
 | 100-76.3.p15.600.025 | The Secretary of Defense | Acts | asks on the phone if it worked, and decides nobody will know it was theirs | 100-P55 The man in the plain coat who opens the canister on the crowd |
 | 100-76.3.p15.200.003 | The Secretary of Defense | Fact | has lost what he had over Kain | 100-23 Harding Kain |
 | 195-P4.3.p15.600.003 | Eidolon | Acts | goes home with the crowd, low among their feet | 190-P31 The people Leta brings to the courthouse steps |
@@ -1327,7 +1322,7 @@ Story time T5.2920.112 (provisional, not on the timeline). Cleared: shown to Joe
 | 350-P27.3.p15.100.004 | The gas canister Eidolon is held in | On the page | in Ahdia's lap, and he doesn't ask about it | 100-12 Ahdia Bacchus |
 | 100-32.3.p15.500.010 | Chief John Whitford | Relationship | thinks her look is for him | 100-19 Tess Whitford |
 | 100-32.3.p15.600.023 | Chief John Whitford | Acts | "You stay away from her." | 100-12 Ahdia Bacchus |
-| 100-12.3.p15.600.023 | Ahdia Bacchus | Acts | "She called me," too loud | 100-32 Chief John Whitford |
+| 100-12.3.p15.600.021 | Ahdia Bacchus | Acts | "She called me," too loud | 100-32 Chief John Whitford |
 | 100-12.3.p15.230.003 | Ahdia Bacchus | Body | her ears are hurt by the blast | 260-P2 The sound cannon (LRAD) |
 | 100-19.3.p15.600.029 | Tess Whitford | Acts | takes her hand when the car has gone | 100-P2 Leta Owolowo |
 | 100-P2.3.p15.500.012 | Leta Owolowo | Relationship | takes a second to close her own hand | 100-19 Tess Whitford |
@@ -1362,12 +1357,12 @@ Story time T5.2920.120 (provisional, not on the timeline). Cleared: shown to Joe
 | 420-2.3.p16.100.002 | Ahdia's penthouse | On the page | the island show is on |  |
 | 460-P1.3.p16.100.001 | Exile Island | On the page | on TV, and argued over; nobody settles it | 100-12 Ahdia Bacchus |
 | 100-20.3.p16.600.017 | Victor Hernandez | Acts | "You're still morally dubious. Turn it up." (Joe's line) | 100-12 Ahdia Bacchus |
-| 100-12.3.p16.600.024 | Ahdia Bacchus | Acts | on people dancing where a dictator ruled: "See? Happy." Turns the TV off | 100-20 Victor Hernandez |
+| 100-12.3.p16.600.022 | Ahdia Bacchus | Acts | on people dancing where a dictator ruled: "See? Happy." Turns the TV off | 100-20 Victor Hernandez |
 | 710-P165.3.p16.100.001 | The power vacuums left by the missing dictators | On the page | one missing general has become three, says Victor | 100-20 Victor Hernandez |
 | 100-2.3.p16.600.018 | Ruth Carter | Acts | "You took it out. Nobody closed." | 100-12 Ahdia Bacchus |
 | 100-2.3.p16.500.006 | Ruth Carter | Relationship | doesn't scold her, and doesn't know that she'd put him back | 100-12 Ahdia Bacchus |
 | 810-P5.3.p16.100.001 | Judgement on Ahdia, passed by the scenes and not by everyone in them | On the page | the news answers her, and nobody lectures | 100-12 Ahdia Bacchus |
-| 100-12.3.p16.600.025 | Ahdia Bacchus | Acts | "Let's go to his." | 100-23 Harding Kain |
+| 100-12.3.p16.600.023 | Ahdia Bacchus | Acts | "Let's go to his." | 100-23 Harding Kain |
 | 100-2.3.p16.600.019 | Ruth Carter | Acts | says yes, rubbing her wrist; all six go | 510-1 The Go Squad |
 | 100-2.3.p16.600.020 | Ruth Carter | Acts | tells them to say it out loud if something old starts hurting | 510-1 The Go Squad |
 | 100-2.3.p16.630.001 | Ruth Carter | Setup planted | tells Tess she's got one too, "After"; said at move 17, squad | 100-19 Tess Whitford |
@@ -1394,10 +1389,10 @@ Story time T5.2920.120 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-23.3.p16.200.003 | Harding Kain | Fact | loses the tanks for his next bodies | 250-P19 The tanks for Kain's next bodies, at the docks |
 | 350-P31.3.p16.100.001 | The pallet strapping that ties Kain at the docks | On the page | round his wrist | 100-P57 The Kain sitting with the tanks at the docks |
 | 100-2.3.p16.600.025 | Ruth Carter | Acts | checks it isn't too tight; nobody checked hers | 100-P57 The Kain sitting with the tanks at the docks |
-| 100-12.3.p16.600.026 | Ahdia Bacchus | Acts | watches her do it, and then looks somewhere else | 100-2 Ruth Carter |
+| 100-12.3.p16.600.024 | Ahdia Bacchus | Acts | watches her do it, and then looks somewhere else | 100-2 Ruth Carter |
 | 810-P5.3.p16.100.002 | Judgement on Ahdia, passed by the scenes and not by everyone in them | On the page | it's shown and nobody says it | 100-12 Ahdia Bacchus |
 | 100-2.3.p16.600.026 | Ruth Carter | Acts | counts out loud: "Six." | 510-1 The Go Squad |
-| 100-12.3.p16.620.041 | Ahdia Bacchus | Knows | the one they tied up isn't the one from the church | 100-P57 The Kain sitting with the tanks at the docks |
+| 100-12.3.p16.620.040 | Ahdia Bacchus | Knows | the one they tied up isn't the one from the church | 100-P57 The Kain sitting with the tanks at the docks |
 | 100-16.3.p16.600.011 | Ben Bukowski | Acts | "It's the empty chairs I don't like. Somebody always sits down." | 460-P1 Exile Island |
 | 710-P165.3.p16.100.002 | The power vacuums left by the missing dictators | On the page | the empty chairs, from Ben | 100-16 Ben Bukowski |
 | 100-16.3.p16.630.001 | Ben Bukowski | Setup planted | "I've got something for you. Tonight." Said at move 17, squad; what he found about Isaiah Bennett at move 11 | 100-2 Ruth Carter |
@@ -1440,7 +1435,7 @@ Story time T5.2920.122 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-32.3.p16.600.028 | Chief John Whitford | Acts | leaves him tied, with one officer, and goes after the masks | 100-P57 The Kain sitting with the tanks at the docks |
 | 100-P58.3.p16.100.001 | The officer Whitford leaves on Kain's lot | On the page | left on the lot | 100-P57 The Kain sitting with the tanks at the docks |
 | 410-24.3.p16.100.001 | Frederick Douglass Bridge | On the page | the van is halfway over when both ends light up | 510-1 The Go Squad |
-| 100-12.3.p16.600.027 | Ahdia Bacchus | Acts | is turned round watching the lights on the lot where they left him | 100-P57 The Kain sitting with the tanks at the docks |
+| 100-12.3.p16.600.025 | Ahdia Bacchus | Acts | is turned round watching the lights on the lot where they left him | 100-P57 The Kain sitting with the tanks at the docks |
 | 100-32.3.p16.600.029 | Chief John Whitford | Acts | "That's both ends," through the bullhorn, a long way off | 510-1 The Go Squad |
 | 250-P8.3.p16.610.001 | Leta's bullhorn | Used | Tess knows it: "That's Leta's." | 100-19 Tess Whitford |
 | 100-2.3.p16.600.027 | Ruth Carter | Acts | has Leah kill the lights, and counts six of them by touch | 100-21 Leah Turner |
@@ -1477,7 +1472,7 @@ Story time T5.2920.124 (provisional, not on the timeline). Cleared: shown to Joe
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
 | 240-P10.3.p17.100.003 | The van the squad take to the docks | On the page | dark, in the middle of the bridge | 410-24 Frederick Douglass Bridge |
-| 100-12.3.p17.600.028 | Ahdia Bacchus | Acts | has a hand up and waits for Ruth's word; she could stop the whole bridge | 100-2 Ruth Carter |
+| 100-12.3.p17.600.026 | Ahdia Bacchus | Acts | has a hand up and waits for Ruth's word; she could stop the whole bridge | 100-2 Ruth Carter |
 | 100-2.3.p17.600.029 | Ruth Carter | Acts | "No. Climb." | 100-12 Ahdia Bacchus |
 | 100-2.3.p17.500.007 | Ruth Carter | Relationship | would rather have her than anything she can do | 100-12 Ahdia Bacchus |
 | 100-12.3.p17.240.001 | Ahdia Bacchus | Mind | relieved, and ashamed that she is | 100-2 Ruth Carter |
@@ -1489,7 +1484,7 @@ Story time T5.2920.124 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-32.3.p17.600.030 | Chief John Whitford | Acts | talks through the bullhorn to an empty van | 510-1 The Go Squad |
 | 250-P8.3.p17.610.002 | Leta's bullhorn | Used | Whitford talks through it | 100-32 Chief John Whitford |
 | 100-21.3.p17.230.005 | Leah Turner | Body | her good foot slips and the bad knee folds |  |
-| 100-12.3.p17.600.029 | Ahdia Bacchus | Acts | feels it start in her chest, lets it go, and holds Leah's boot on the steel | 100-21 Leah Turner |
+| 100-12.3.p17.600.027 | Ahdia Bacchus | Acts | feels it start in her chest, lets it go, and holds Leah's boot on the steel | 100-21 Leah Turner |
 | 610-1.3.p17.100.001 | Time power | On the page | starts by itself, and she doesn't use it | 100-12 Ahdia Bacchus |
 | 100-20.3.p17.600.019 | Victor Hernandez | Acts | "You called a taxi, señorita?" Carries her | 100-21 Leah Turner |
 | 100-20.3.p17.230.005 | Victor Hernandez | Body | carries her on his hurt ribs | 100-21 Leah Turner |
@@ -1499,7 +1494,7 @@ Story time T5.2920.124 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-2.3.p17.600.031 | Ruth Carter | Acts | does Leah's knee by feel | 100-21 Leah Turner |
 | 100-2.3.p17.600.032 | Ruth Carter | Acts | does his ribs | 100-20 Victor Hernandez |
 | 100-2.3.p17.600.033 | Ruth Carter | Acts | counts six: "That was my call." | 510-1 The Go Squad |
-| 100-12.3.p17.600.030 | Ahdia Bacchus | Acts | "I have to get DVDs and Arby's to the general tonight." (Joe's line, B-0917) | 100-21 Leah Turner |
+| 100-12.3.p17.600.028 | Ahdia Bacchus | Acts | "I have to get DVDs and Arby's to the general tonight." (Joe's line, B-0917) | 100-21 Leah Turner |
 | 750-P17.3.p17.100.001 | Ahdia's errands for the dictators, said as if they're nothing | On the page | DVDs and Arby's, for good behavior | 100-P59 The general on Exile Island, the one who gets the Arby's |
 | 740-P7.3.p17.100.001 | Arby's | On the page | for the general | 100-P59 The general on Exile Island, the one who gets the Arby's |
 | 460-P1.3.p17.100.002 | Exile Island | On the page | the recurring bit, on the river bank | 100-12 Ahdia Bacchus |
@@ -1508,7 +1503,7 @@ Story time T5.2920.124 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-19.3.p17.600.034 | Tess Whitford | Acts | "It's after." | 100-2 Ruth Carter |
 | 100-2.3.p17.640.002 | Ruth Carter | Pays off | tells her Leta knows; she should have weeks ago (kept since move 9; "After" at move 16, squad) | 100-19 Tess Whitford |
 | 100-2.3.p17.600.034 | Ruth Carter | Acts | won't look at her while she says it | 100-19 Tess Whitford |
-| 100-19.3.p17.620.072 | Tess Whitford | Knows | Leta knows about Ruth, Victor and Leah, and probably her | 100-P2 Leta Owolowo |
+| 100-19.3.p17.620.071 | Tess Whitford | Knows | Leta knows about Ruth, Victor and Leah, and probably her | 100-P2 Leta Owolowo |
 | 100-19.3.p17.600.035 | Tess Whitford | Acts | gives her the cup | 100-21 Leah Turner |
 | 100-16.3.p17.640.001 | Ben Bukowski | Pays off | tells her Kain's foundation had Isaiah Bennett followed, and the men were pulled off the day before Webb killed him (found at move 11; "Tonight" at move 16, squad) | 100-2 Ruth Carter |
 | 100-2.3.p17.620.042 | Ruth Carter | Knows | Kain's foundation had Isaiah Bennett followed | 100-P3 Isaiah Bennett |
@@ -1516,7 +1511,7 @@ Story time T5.2920.124 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-21.3.p17.620.055 | Leah Turner | Knows | Kain's foundation had Isaiah Bennett followed | 100-P3 Isaiah Bennett |
 | 190-P34.3.p17.100.001 | The two men paid to follow Isaiah Bennett | On the page | pulled off the day before | 100-P3 Isaiah Bennett |
 | 100-19.3.p17.500.022 | Tess Whitford | Relationship | keeps it from her still | 100-P2 Leta Owolowo |
-| 100-12.3.p17.200.004 | Ahdia Bacchus | Fact | comes back to a silence, and nobody tells her either thing | 510-1 The Go Squad |
+| 100-12.3.p17.200.003 | Ahdia Bacchus | Fact | comes back to a silence, and nobody tells her either thing | 510-1 The Go Squad |
 | 100-32.3.p17.600.031 | Chief John Whitford | Acts | opens the van door himself and finds it empty | 240-P10 The van the squad take to the docks |
 
 ## Move 17, villains: cleared, not ratified
@@ -1554,11 +1549,11 @@ Story time T5.2920.126 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-20.3.p17.230.006 | Victor Hernandez | Body | an arm that healed long ago hurts again | 730-P17 Eidolon feeds on pain as well as fear, and inflicts it |
 | 100-20.3.p17.600.020 | Victor Hernandez | Acts | closes her hand on his collar: "Hang on to that." | 100-21 Leah Turner |
 | 100-12.3.p17.230.004 | Ahdia Bacchus | Body | her rib | 730-P17 Eidolon feeds on pain as well as fear, and inflicts it |
-| 100-12.3.p17.600.031 | Ahdia Bacchus | Acts | "It's the thing from the street. I let it out." | 510-1 The Go Squad |
-| 100-12.3.p17.200.005 | Ahdia Bacchus | Fact | doesn't say what is under the rib: it broke minutes before Firas died in place of her | 100-1 Firas Bacchus |
+| 100-12.3.p17.600.029 | Ahdia Bacchus | Acts | "It's the thing from the street. I let it out." | 510-1 The Go Squad |
+| 100-12.3.p17.200.004 | Ahdia Bacchus | Fact | doesn't say what is under the rib: it broke minutes before Firas died in place of her | 100-1 Firas Bacchus |
 | 100-16.3.p17.230.001 | Ben Bukowski | Body | his shoulders: "It's the convention." | 710-P7 Geneva's assassination |
 | 100-19.3.p17.230.001 | Tess Whitford | Body | under her breastbone: "I let go of her." Nobody asks who | 100-P2 Leta Owolowo |
-| 100-19.3.p17.620.079 | Tess Whitford | Knows | sure now that it's him | 195-P4 Eidolon |
+| 100-19.3.p17.620.078 | Tess Whitford | Knows | sure now that it's him | 195-P4 Eidolon |
 | 195-P3.3.p17.100.001 | The city's dogs | On the page | every dog along the river starts barking, all at once, and then stops | 195-8 Bellatrix |
 | 195-8.3.p17.200.001 | Bellatrix | Fact | doesn't know why the dogs barked, and doesn't understand Ben's grief | 100-16 Ben Bukowski |
 | 100-2.3.p17.230.002 | Ruth Carter | Body | her hands have shut and won't open | 730-P17 Eidolon feeds on pain as well as fear, and inflicts it |
@@ -1569,7 +1564,7 @@ Story time T5.2920.126 (provisional, not on the timeline). Cleared: shown to Joe
 | 195-P4.3.p17.500.002 | Eidolon | Relationship | what worked between them once doesn't work now | 100-2 Ruth Carter |
 | 100-2.3.p17.600.037 | Ruth Carter | Acts | "Keep talking. All of you." | 510-1 The Go Squad |
 | 100-32.3.p17.600.032 | Chief John Whitford | Acts | up on the bridge, his cars are turning round | 410-24 Frederick Douglass Bridge |
-| 100-12.3.p17.600.032 | Ahdia Bacchus | Acts | her hand is up, and she looks for Ruth's face and can't find it | 100-2 Ruth Carter |
+| 100-12.3.p17.600.030 | Ahdia Bacchus | Acts | her hand is up, and she looks for Ruth's face and can't find it | 100-2 Ruth Carter |
 | 100-12.3.p17.630.001 | Ahdia Bacchus | Setup planted | her hand is up and nobody can see to tell her no; at move 18, squad Ruth says yes | 195-P4 Eidolon |
 
 ## Move 18, squad: cleared, not ratified
@@ -1601,13 +1596,13 @@ Story time T5.2920.128 (provisional, not on the timeline). Cleared: shown to Joe
 |---|---|---|---|---|
 | 100-2.3.p18.600.038 | Ruth Carter | Acts | "Ahdia. Yes." | 100-12 Ahdia Bacchus |
 | 100-2.3.p18.500.008 | Ruth Carter | Relationship | trusts her with it, knowing what it takes off her | 100-12 Ahdia Bacchus |
-| 100-12.3.p18.600.033 | Ahdia Bacchus | Acts | closes her hand before Ruth has finished the word; everything stops but the six | 510-1 The Go Squad |
+| 100-12.3.p18.600.031 | Ahdia Bacchus | Acts | closes her hand before Ruth has finished the word; everything stops but the six | 510-1 The Go Squad |
 | 610-1.3.p18.610.001 | Time power | Used | stops everything but the six of them | 100-12 Ahdia Bacchus |
 | 100-12.3.p18.240.002 | Ahdia Bacchus | Mind | glad, and frightened by how glad |  |
 | 195-P8.3.p18.100.002 | Eidolon as fog coming down the bank | On the page | hangs still while they walk out of it | 510-1 The Go Squad |
 | 100-20.3.p18.600.021 | Victor Hernandez | Acts | "Three good legs. We've had worse." | 100-21 Leah Turner |
 | 100-21.3.p18.500.010 | Leah Turner | Relationship | hops with her bad knee against his good side | 100-20 Victor Hernandez |
-| 100-12.3.p18.600.034 | Ahdia Bacchus | Acts | says the general's order out loud to keep hold of the stop | 100-P59 The general on Exile Island, the one who gets the Arby's |
+| 100-12.3.p18.600.032 | Ahdia Bacchus | Acts | says the general's order out loud to keep hold of the stop | 100-P59 The general on Exile Island, the one who gets the Arby's |
 | 350-P33.3.p18.100.001 | The general's order: two beef and cheddars, curly fries, no horsey sauce, a widescreen DVD | On the page | recited on the walk | 100-12 Ahdia Bacchus |
 | 750-P17.3.p18.100.002 | Ahdia's errands for the dictators, said as if they're nothing | On the page | the general's Arby's | 100-P59 The general on Exile Island, the one who gets the Arby's |
 | 740-P7.3.p18.100.002 | Arby's | On the page | two beef and cheddars, curly fries | 100-P59 The general on Exile Island, the one who gets the Arby's |
@@ -1621,7 +1616,7 @@ Story time T5.2920.128 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-19.3.p18.600.037 | Tess Whitford | Acts | "I let go of her hand. Sleeve. Whatever." | 100-P2 Leta Owolowo |
 | 100-2.3.p18.620.053 | Ruth Carter | Knows | Tess let go of Leta when her father walked over | 100-19 Tess Whitford |
 | 100-12.3.p18.230.005 | Ahdia Bacchus | Body | the blood starts on her lip |  |
-| 100-12.3.p18.600.035 | Ahdia Bacchus | Acts | looks back at the quiet, which lasts only as long as she holds it | 410-P38 The houses above the river bank |
+| 100-12.3.p18.600.033 | Ahdia Bacchus | Acts | looks back at the quiet, which lasts only as long as she holds it | 410-P38 The houses above the river bank |
 | 510-1.3.p18.200.003 | The Go Squad | Fact | nobody tells her that Leta knows who they are | 100-12 Ahdia Bacchus |
 | 810-P5.3.p18.100.004 | Judgement on Ahdia, passed by the scenes and not by everyone in them | On the page | nobody says it | 100-12 Ahdia Bacchus |
 | 430-P1.3.p18.100.001 | The mats at the Academy | On the page | she goes down on them | 100-12 Ahdia Bacchus |
@@ -1638,7 +1633,7 @@ Story time T5.2920.128 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-66.3.p18.600.013 | Dr. Ryu Matsuda | Acts | "You can't hold a needle. I can. Tell me if I do it wrong." | 100-2 Ruth Carter |
 | 100-2.3.p18.500.009 | Ruth Carter | Relationship | lets him do it, and watches | 100-66 Dr. Ryu Matsuda |
 | 230-P2.3.p18.610.001 | The one dose Ryu carries for Ahdia | Used | his one dose | 100-12 Ahdia Bacchus |
-| 100-12.3.p18.600.036 | Ahdia Bacchus | Acts | "Is it still north?" "No tie." | 100-66 Dr. Ryu Matsuda |
+| 100-12.3.p18.600.034 | Ahdia Bacchus | Acts | "Is it still north?" "No tie." | 100-66 Dr. Ryu Matsuda |
 | 100-66.3.p18.600.014 | Dr. Ryu Matsuda | Acts | "It's not north. It's you." Starts the same sentence again and doesn't finish it | 100-12 Ahdia Bacchus |
 | 100-66.3.p18.500.005 | Dr. Ryu Matsuda | Relationship | the sentence from move 8, still not finished | 100-12 Ahdia Bacchus |
 | 100-19.3.p18.600.038 | Tess Whitford | Acts | waits till she has kept water down, then goes home | 100-12 Ahdia Bacchus |
