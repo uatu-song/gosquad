@@ -63,6 +63,16 @@ On record between the two themselves: 8 lines from Book 1's pages, 5 from Joe's 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 1, villains, sentence 1: Chief John Whitford keeps the board off Kain's money and has not told Kain
+- (not ratified) RUN move 11, villains, sentence 2: Chief John Whitford reports the shot like any other call: no glass, no bullet
+- (not ratified) RUN move 11, villains, sentence 2: Harding Kain "Was she hurt, John?"
+- (not ratified) RUN move 11, villains, sentence 3: Chief John Whitford says his man was off that corner for the hour, and stops short of accusing him
+- (not ratified) RUN move 11, villains, sentence 3: Harding Kain "An hour," and waits for him to go on
+- (not ratified) RUN move 11, villains, sentence 4: Chief John Whitford brings his coat and steps in behind him
+- (not ratified) RUN move 11, villains, sentence 5: Harding Kain asks the glass what's in his hand
+- (not ratified) RUN move 11, villains, sentence 5: Chief John Whitford "Nothing, sir."
+- (not ratified) RUN move 11, villains, sentence 6: Chief John Whitford "Whatever's next, my people are right behind you."
+- (not ratified) RUN move 11, villains, sentence 6: Chief John Whitford stands behind him, with the casing still shut in his fist
+- (not ratified) RUN move 11, villains, sentence 6: Harding Kain knows he can shoot at the man's daughter and keep the man
 
 ## The Book 3 test run only. NOT the book, not counted
 

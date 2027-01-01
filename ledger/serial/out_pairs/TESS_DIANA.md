@@ -14,3 +14,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 - [Book 3] [the squad] B-0843 (changed in part by B-0844): She is what they talk about without knowing it; not named, and she does nothing. Joe: "move 8--the question is to justify Diana in this scene and the trick being she's not mentioned in the narrative. Maybe they're finally talking about the truck night and how they all suddenly got their powers back. So in ..."
 - [Book 3] B-0881: The sniper bullet mysteriously disappears: Diana's doing, and nobody knows. Joe: "Okay. I guess it can be something like a hitman, a sniper bullet that mysteriously disappears (Diana)."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 11, squad, sentence 6: Diana (Ahdia Prime) the bullet disappears: her doing (B-0881); the page doesn't show it and no character knows
+- (not ratified) RUN move 11, squad, sentence 6: Diana (Ahdia Prime) saves her in secret
+

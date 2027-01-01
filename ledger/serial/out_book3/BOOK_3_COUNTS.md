@@ -1,8 +1,8 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 208 in force, filed under Book 3. 1 replaced.
-- Filed elsewhere and naming Book 3: 27, listed below and not counted.
+- Rulings coded: 209 in force, filed under Book 3. 1 replaced.
+- Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
 - Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -404,6 +404,7 @@
 - B-0890: The strip club again; Ahdia brings Leta there; the strippers are all friends of theirs and support it; when Tess and Leta kiss and make up, they clap and some cry
 - B-0891 (changed in part by B-0892): Same event. Leta dies first; Leah's sacrifice to save Tess comes after. Leta's death is before move 18's blow, not on it
 - B-0893: SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it)
+- B-0894: Raters reinstated, as lasting independent threads instead of ephemeral agents
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -457,7 +458,6 @@
 - B-0859: The problem behind the Book 3 Eidolon misreading: nobody knows what Ruth said to make Eidolon let go at the lab at the end of Book 2. It is to be written now. Joe asked for the Ruth player to say what she thinks she said. Nothing is decided yet.
 - B-0873: The body is not Eidolon. The vapor (the mist) is. Said of move 10, villains of the Book 3 run, where the players had a burned body in a tank as the thing that wakes and hurts.
 - B-0876: Asked whether 'the liquid thing' is what Victor's vapor plan did to Eidolon in Book 2: yes, that's the liquid thing. So the Book 2 plan that worked on the vapor turns it to liquid, and the Secretary uses the same method in Book 3 to extract and bottle Eidolon (B-0875).
-- B-0879: The rater phase is killed: no quality control board, no six raters, no scores, no bar of seven holding a move back. Joe wrote 'it's usefull'; read as useless, from his messages just before ('They're just bullshitting', 'How is that useful given that they need to measure continuity'). Reverses B-0729. From here a half goes from its player to the Book 3 thread, which reads it in full against the Book 2 story, the dossiers and Joe's words before Joe sees it.
 - MC-0018: The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.
 - MC-0019: How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.
 - OG-0019: Book 3: Ruth tells the team Ahdia's secret.
@@ -511,6 +511,7 @@ About method, tone or the book as a whole.
 - B-0833 (changed in part by B-0869): The first seven moves or so of Book 3, before conflict starts, are slice of life: slowing down for personal vignettes of the team. Joe: probably a good idea, and it means that when conflict does break the ice, it has to be good.
 - B-0834: Move 4 stands because it passed. A half-move that passes the board moves on without waiting for Joe to clear it; Joe reads it and changes what they want. The next one is put on deck as Joe moves to each.
 - B-0869: On Claude calling moves 10 to 12 'still quiet' because nothing is taken: it is only quiet if it is interpreted that way. A move doesn't have to be loud; it can still be foreboding, and it can still build something.
+- B-0894: Raters reinstated, as lasting independent threads instead of ephemeral agents
 
 ## Entries that only record beats being proposed, not counted
 

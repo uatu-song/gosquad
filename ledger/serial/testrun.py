@@ -28,7 +28,7 @@ PEO={}   # names as the played-moves file writes them
 for f in('out/NAMED_CODES.md','out_book2/NAMED_CODES_B2.md'):
     for m in re.finditer(r'\| CHR-(\S+) \| (\S+) \| (.+?) \|',open(f).read()):PEO[m[1].title()]=(m[2],m[3])
 PEO['Secretary of Defense']=NO['secdef']
-for k,ns in(('lieutenant',('Lieutenant','The lieutenant')),('sealstaffer',('Staffer','The staffer')),('dryowner',('Shop owner',)),('drycustomers',('Customers',)),('secdefaide',('The aide',)),('milkgirl',('The girl',)),('milkmother',('Her mother',)),('courtguards',('Two guards',)),('marchers3',('People in the square',)),('kainscientists',('Two scientists',))):
+for k,ns in(('lieutenant',('Lieutenant','The lieutenant')),('sealstaffer',('Staffer','The staffer')),('dryowner',('Shop owner',)),('drycustomers',('Customers',)),('secdefaide',('The aide',)),('milkgirl',('The girl',)),('milkmother',('Her mother',)),('courtguards',('Two guards',)),('marchers3',('People in the square',)),('kainscientists',('Two scientists',)),('roofgunman',('The man on the roof',))):
     if k in NO:PEO.update({x:NO[k] for x in ns})   # people with no named code, as the played-moves file writes them
 clr=collections.OrderedDict();SL={};held=[];rows=[];n=collections.Counter();bad=[]
 def half(k):   # B-0801: a move is both sides' turns. Keys in the played-moves file count halves: 1 = move 1, squad; 2 = move 1, villains
@@ -72,7 +72,7 @@ if 'who' in sys.argv:
     sys.exit()
 if bad:print('\n'.join('! '+b for b in bad));sys.exit(1)
 O='out_book3/'+DIR;os.makedirs(O,exist_ok=True);open(O+f'/{OUT}.tsv','w').write('code\tthing\tconcept\tsource\twhat\twith\n'+''.join('\t'.join(r)+'\n' for r in rows))
-t=['# Book 3, the actual run','','Moves as they clear. Slot `pNN` = cleared the quality board and Joe has not ratified it, so it may change; `bNN` = ratified by Joe. In no total and not on the timeline yet. Built by testrun.py run.',''] if RUN else ['# Book 3 test run','','A TEST, not the book. In no total, not canon. Built by testrun.py. Joe chose the test scene for move 1 for the actual run too (B-0797); that version is coded on the page for the actual run once it clears.','']
+t=['# Book 3, the actual run','','Moves as they clear. Slot `pNN` = cleared to go on (moves 1 to 10 by the quality board; move 11 with no board) and Joe has not ratified it, so it may change; `bNN` = ratified by Joe. In no total and not on the timeline yet. Built by testrun.py run.',''] if RUN else ['# Book 3 test run','','A TEST, not the book. In no total, not canon. Built by testrun.py. Joe chose the test scene for move 1 for the actual run too (B-0797); that version is coded on the page for the actual run once it clears.','']
 for mv,(at,how) in clr.items():
     t+=[f'## Move {half(mv)}: '+('thrown out by Joe, to be rewritten' if all((mv,i) in WD for i in range(1,len(F[mv]['beat'])+1)) else 'ratified' if SL[mv]=='b' else 'cleared, not ratified') if RUN else f'## Test move {half(mv)}','',f"Story time {at} ({'provisional' if RUN else 'test only'}, not on the timeline). Cleared: {how}.",'']
     for i,b in enumerate(F[mv]['beat'],1):t+=[f"{i}. ~~{b[0]}~~",f"   WITHDRAWN: {WD[mv,i]}"] if (mv,i) in WD else [f"{i}. {b[0]}",f"   Known by: {', '.join(b[2])}." if len(b)>2 else '   Known by: not listed yet.']

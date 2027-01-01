@@ -444,3 +444,60 @@ cleared 20 | T5.2920.070 | quality board 8.0; passed (B-0834), not ratified; a f
 20.8 secdef act | asks him if he could march on a foot that felt like that; no, Reed says | reed
 20.8 reed body | no mark on his hand, and it's still burning
 20.8 secdef bond | asks about the pain as a use for it | reed
+cleared 21 | T5.2920.080 | shown to Joe, who has not ratified it; revised once after Joe first saw it. What Joe ruled: the call, the tech support and teasing, Tess blocking Kain, Ben's link between Kain and Bennett, the sniper bullet that vanishes (B-0880 to B-0884). The rest is the players' picks; late, a few nights after the fence comes open
+21.1 tess on | at her window on her night off, on the phone | laptoptess
+21.1 ben act | rings her for help because his computer has been slow all week | tess
+21.1 ruth act | told him to ring Tess before he touches anything | ben
+21.1 ruth bond | says he's the best man she knows, and not to let him near a computer | ben
+21.1 ruth bond | nearly asked him, and made a face | ryu
+21.2 ben act | has been signing in to Kain's company every night with his old login | triomf
+21.2 benlogin use | TRIOMF took his jacket back and forgot it | ben
+21.2 tess act | teases him for breaking in and signing in as himself | ben
+21.3 tess act | has wiped his name off behind him every night this week, which is why it's slow | benlogin
+21.3 tess act | lies to him: "You're a ghost." | ben
+21.3 bencomputer fact | slow because Tess is wiping his tracks | tess
+21.4 ben know | Kain's foundation paid two men to follow Isaiah Bennett for a month; they were pulled off the day before Webb killed him | isaiah
+21.4 kainpac fact | paid to have Isaiah Bennett followed | isaiahtails
+21.4 isaiahtails fact | pulled off early, the day before Webb killed him | isaiah
+21.4 bencopy use | reads what he found off it | ben
+21.4 tess know | it's the hall again: guards pulled before a killing | genevashot
+21.4 tess act | "Webb works for my dad." | whitford
+21.4 webb fact | the two men following Isaiah were pulled off the day before he killed him | isaiah
+21.5 laptoptess on | a picture of Ben's ceiling and chin opens on it, and Tess didn't open it | ben
+21.5 tess act | starts to lie, then tells him somebody's looking for him and to pull the plug | ben
+21.5 tess bond | "I did that to Ruth. I'm not doing it to you." | ben
+21.5 ben act | pulls every plug, the lamp too | bencomputer
+21.6 roofgunman act | fires at her from a roof across the way, looks at the glass, and goes | tess
+21.6 gunmanrifle use | it kicks, and there's no hole in the window | roofgunman
+21.6 diana act | the bullet disappears: her doing (B-0881); the page doesn't show it and no character knows | tess
+21.6 diana bond | saves her in secret | tess
+21.6 kain act | the shot is his hit on her (B-0882) | tess
+21.7 ben act | owns up to saying the cops were doing their jobs; "Maybe he was," Tess says of Webb | webb
+21.7 isaiahphoto on | on the table by her; she turns it to face her | tess
+21.7 ruth act | texts to ask if Ben rang | tess
+21.7 ruth fact | it takes her three goes to send "Good." | tess
+21.7 tess fact | dodges when Ben asks if she'll tell Leta | leta
+21.8 tess act | sees Leta coming, turns the shower on while she finds her shoes, and leaves | leta
+21.8 tess bond | gets out before she comes in | leta
+21.8 leta act | comes home to a wet shower and nobody there | tess
+21.8 ben act | asks if that is water | tess
+cleared 22 | T5.2920.085 | shown to Joe, who has not ratified it; the details are all the players' picks, resting on Joe's "Kain putting a hit on Tess is also antagonizing whitford" (B-0882); night, a few days after the shot
+22.1 whitford on | in Kain's office with one minute of his time | kainoffice
+22.1 whitford act | dug the casing out of a roof gutter himself | gunmancasing
+22.1 gunmancasing on | in his closed hand | whitford
+22.2 whitford act | reports the shot like any other call: no glass, no bullet | kain
+22.2 kain act | "Was she hurt, John?" | whitford
+22.2 whitford know | one shot was fired at his daughter's window; she doesn't know | tess
+22.3 whitford act | says his man was off that corner for the hour, and stops short of accusing him | kain
+22.3 whitford know | knows what the empty post means: it was Kain | kain
+22.3 kain act | "An hour," and waits for him to go on | whitford
+22.4 kaincoat on | Whitford takes it off the chair and holds it for him | kain
+22.4 whitford act | brings his coat and steps in behind him | kain
+22.5 kain act | asks the glass what's in his hand | whitford
+22.5 whitford act | "Nothing, sir." | kain
+22.5 kain know | sees the fist, and knows that he knows | whitford
+22.6 whitford act | "Whatever's next, my people are right behind you." | kain
+22.6 whitford bond | stands behind him, with the casing still shut in his fist | kain
+22.6 whitford setup | has promised the police for Kain's next strike before he knows what it is | kain
+22.6 kain bond | knows he can shoot at the man's daughter and keep the man | whitford
+22.6 ccpd fact | promised to Kain's next strike | kain

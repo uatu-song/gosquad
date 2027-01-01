@@ -180,6 +180,7 @@
 100	P45	milkgirl		The girl who answers the dead payphone
 100	P46	milkmother		The mother of the girl who answers the dead payphone
 100	P47	secdefaide		The Secretary of Defense's aide
+100	P48	roofgunman		The man on the roof who shoots at Tess
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -267,6 +268,7 @@
 190	P31	marchers3		The people Leta brings to the courthouse steps
 190	P32	kainscientists		Kain's scientists
 190	P33	strippers		The strippers at Tess's club, all friends of Tess and Leta
+190	P34	isaiahtails		The two men paid to follow Isaiah Bennett
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -437,6 +439,8 @@
 311	15	opsguns		The operatives' long guns
 311	P1	regcopgun		The cop's holstered gun at the counter
 311	P2	barrett		Barrett rifle, in Ben's line
+311	P3	gunmancasing		The casing from the shot at Tess's window
+311	P4	gunmanrifle		The rifle of the man on the roof
 312	1	knife1	ITM-NIGHT-KNIGHT-COMBAT-KNIFE	Night Knight's combat knife
 312	2	moved: dagger		(moved off this shelf) The dagger on Firas's filing cabinet
 312	3	knife2		The mansion guard's knife
@@ -525,6 +529,9 @@
 330	P21	candlebox		The box of candles and Isaiah's photograph
 330	P22	isaiahphoto		Isaiah Bennett's photograph from the courthouse steps
 330	P23	callspage		The Secretary's page of emergency calls
+330	P24	bencomputer		Ben's computer
+330	P25	bencopy		Ben's handwritten copy of what he found
+330	P26	benlogin		Ben's old TRIOMF login
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -586,6 +593,7 @@
 340	P10	changeclothes		The clothes Ahdia would have brought the squad (replaced)
 340	P11	tshirts		The t-shirts under the squad's gear
 340	P12	nameplate		Webb's nameplate
+340	P13	kaincoat		Kain's coat
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags

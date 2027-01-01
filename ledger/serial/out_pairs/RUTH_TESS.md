@@ -159,6 +159,7 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 - (not ratified) RUN move 1, squad, sentence 8: Tess Whitford answers her at once, where her father got nothing
 - (not ratified) RUN move 2, squad, sentence 8: Ruth Carter counters: one bad call owned the next day, against months of "Fine"
 - (not ratified) RUN move 2, squad, sentence 8: Ruth Carter tells Tess's one bad call apart from Ahdia's months
+- (not ratified) RUN move 11, squad, sentence 7: Ruth Carter texts to ask if Ben rang
 
 ## The Book 3 test run only. NOT the book, not counted
 

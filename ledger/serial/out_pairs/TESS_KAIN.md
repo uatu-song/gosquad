@@ -46,3 +46,7 @@ On record between the two themselves: 1 lines from Book 1's pages, 2 from Joe's 
 - [Book 3] B-0881: He sends something like a hitman; the bullet disappears. Joe: "Okay. I guess it can be something like a hitman, a sniper bullet that mysteriously disappears (Diana)."
 - [Book 3] B-0882: He puts a hit on her. Joe: "I don't know man. Her computer in her apartment? She's blocking Kain from digitally being able to trace Ben. Kain putting a hit on Tess is also antagonizing whitford"
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 11, squad, sentence 6: Harding Kain the shot is his hit on her (B-0882)
+

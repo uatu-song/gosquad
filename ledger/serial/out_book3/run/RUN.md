@@ -1,6 +1,6 @@
 # Book 3, the actual run
 
-Moves as they clear. Slot `pNN` = cleared the quality board and Joe has not ratified it, so it may change; `bNN` = ratified by Joe. In no total and not on the timeline yet. Built by testrun.py run.
+Moves as they clear. Slot `pNN` = cleared to go on (moves 1 to 10 by the quality board; move 11 with no board) and Joe has not ratified it, so it may change; `bNN` = ratified by Joe. In no total and not on the timeline yet. Built by testrun.py run.
 
 ## Move 1, squad: cleared, not ratified
 
@@ -845,6 +845,105 @@ Story time T5.2920.070 (provisional, not on the timeline). Cleared: quality boar
 | 100-76.3.p10.600.022 | The Secretary of Defense | Acts | asks him if he could march on a foot that felt like that; no, Reed says | 100-73 Reed, Kain's aide |
 | 100-73.3.p10.230.002 | Reed, Kain's aide | Body | no mark on his hand, and it's still burning |  |
 | 100-76.3.p10.500.008 | The Secretary of Defense | Relationship | asks about the pain as a use for it | 100-73 Reed, Kain's aide |
+
+## Move 11, squad: cleared, not ratified
+
+Story time T5.2920.080 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; revised once after Joe first saw it. What Joe ruled: the call, the tech support and teasing, Tess blocking Kain, Ben's link between Kain and Bennett, the sniper bullet that vanishes (B-0880 to B-0884). The rest is the players' picks; late, a few nights after the fence comes open.
+
+1. Late, at Tess's window. Ben's on speaker, eating. His computer's been slow all week. "Ruth said ring you before I touch anything." "She says you're the best man she knows, and not to let you near a computer." "She nearly asked Ryu." "Why didn't she?" "She made a face."
+   Known by: Tess, Ben.
+2. TRIOMF took his jacket back and forgot his login. He's been in there every night. "So you broke into Kain's company. And you signed in." "You have to sign in." "As you." "It's my login."
+   Known by: Tess, Ben.
+3. "Nobody's noticed," he says. She has wiped his name off behind him every night this week. That's why it's slow. "No," she says. "You're a ghost."
+   Known by: Tess.
+4. Ben reads what he found. Kain's foundation paid two men to follow Isaiah Bennett for a month. They were pulled off early, the day before Webb killed him. "That's the hall again," Tess says. "So that's twice." "Twice that I know of." "Webb works for my dad." "I know," says Ben.
+   Known by: Tess, Ben.
+5. A picture opens on her screen: Ben's ceiling, and half of Ben's chin. She didn't open it. "Put your thumb over it." "I'm holding a sandwich." "Then use the sandwich." She starts to lie to him about it, and hears herself. "Somebody's looking for you. I did that to Ruth. I'm not doing it to you. Pull the plug. All of them." "Was one of those the lamp?" "Yeah," says Ben, in the dark. She laughs, and her head goes back.
+   Known by: Tess, Ben.
+6. Across the way a man on a roof fires. The rifle kicks. There's no hole in the window. She's still laughing. He looks at the glass again, and goes.
+   Known by: The man on the roof.
+7. "That night on the roof, I said they were doing their jobs," Ben says. She turns Isaiah's photograph to face her. "Maybe he was." Ruth texts. "Did he ring?" "He rang." It takes her three goes to send "Good." "You going to tell Leta?" "She's busy. We're both, like, busy."
+   Known by: Tess, Ben.
+8. Leta comes round the corner. Tess shuts the laptop and turns the shower on while she finds her shoes. "Is that water?" "You're breaking up. Don't plug anything in." "Wasn't going to." When Leta gets in, the shower's wet and there's nobody home.
+   Known by: Tess, Ben.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-19.3.p11.100.005 | Tess Whitford | On the page | at her window on her night off, on the phone | 330-13 Tess's laptop |
+| 100-16.3.p11.600.006 | Ben Bukowski | Acts | rings her for help because his computer has been slow all week | 100-19 Tess Whitford |
+| 100-2.3.p11.600.016 | Ruth Carter | Acts | told him to ring Tess before he touches anything | 100-16 Ben Bukowski |
+| 100-2.3.p11.500.004 | Ruth Carter | Relationship | says he's the best man she knows, and not to let him near a computer | 100-16 Ben Bukowski |
+| 100-2.3.p11.500.005 | Ruth Carter | Relationship | nearly asked him, and made a face | 100-66 Dr. Ryu Matsuda |
+| 100-16.3.p11.600.007 | Ben Bukowski | Acts | has been signing in to Kain's company every night with his old login | 530-2 TRIOMF |
+| 330-P26.3.p11.610.001 | Ben's old TRIOMF login | Used | TRIOMF took his jacket back and forgot it | 100-16 Ben Bukowski |
+| 100-19.3.p11.600.010 | Tess Whitford | Acts | teases him for breaking in and signing in as himself | 100-16 Ben Bukowski |
+| 100-19.3.p11.600.011 | Tess Whitford | Acts | has wiped his name off behind him every night this week, which is why it's slow | 330-P26 Ben's old TRIOMF login |
+| 100-19.3.p11.600.012 | Tess Whitford | Acts | lies to him: "You're a ghost." | 100-16 Ben Bukowski |
+| 330-P24.3.p11.200.001 | Ben's computer | Fact | slow because Tess is wiping his tracks | 100-19 Tess Whitford |
+| 100-16.3.p11.620.022 | Ben Bukowski | Knows | Kain's foundation paid two men to follow Isaiah Bennett for a month; they were pulled off the day before Webb killed him | 100-P3 Isaiah Bennett |
+| 530-3.3.p11.200.001 | Kain's foundation | Fact | paid to have Isaiah Bennett followed | 190-P34 The two men paid to follow Isaiah Bennett |
+| 190-P34.3.p11.200.001 | The two men paid to follow Isaiah Bennett | Fact | pulled off early, the day before Webb killed him | 100-P3 Isaiah Bennett |
+| 330-P25.3.p11.610.001 | Ben's handwritten copy of what he found | Used | reads what he found off it | 100-16 Ben Bukowski |
+| 100-19.3.p11.620.030 | Tess Whitford | Knows | it's the hall again: guards pulled before a killing | 710-P7 Geneva's assassination |
+| 100-19.3.p11.600.013 | Tess Whitford | Acts | "Webb works for my dad." | 100-32 Chief John Whitford |
+| 100-P8.3.p11.200.003 | Officer Webb | Fact | the two men following Isaiah were pulled off the day before he killed him | 100-P3 Isaiah Bennett |
+| 330-13.3.p11.100.001 | Tess's laptop | On the page | a picture of Ben's ceiling and chin opens on it, and Tess didn't open it | 100-16 Ben Bukowski |
+| 100-19.3.p11.600.014 | Tess Whitford | Acts | starts to lie, then tells him somebody's looking for him and to pull the plug | 100-16 Ben Bukowski |
+| 100-19.3.p11.500.011 | Tess Whitford | Relationship | "I did that to Ruth. I'm not doing it to you." | 100-16 Ben Bukowski |
+| 100-16.3.p11.600.008 | Ben Bukowski | Acts | pulls every plug, the lamp too | 330-P24 Ben's computer |
+| 100-P48.3.p11.600.001 | The man on the roof who shoots at Tess | Acts | fires at her from a roof across the way, looks at the glass, and goes | 100-19 Tess Whitford |
+| 311-P4.3.p11.610.001 | The rifle of the man on the roof | Used | it kicks, and there's no hole in the window | 100-P48 The man on the roof who shoots at Tess |
+| 100-P9.3.p11.600.002 | Diana (Ahdia Prime) | Acts | the bullet disappears: her doing (B-0881); the page doesn't show it and no character knows | 100-19 Tess Whitford |
+| 100-P9.3.p11.500.002 | Diana (Ahdia Prime) | Relationship | saves her in secret | 100-19 Tess Whitford |
+| 100-23.3.p11.600.006 | Harding Kain | Acts | the shot is his hit on her (B-0882) | 100-19 Tess Whitford |
+| 100-16.3.p11.600.009 | Ben Bukowski | Acts | owns up to saying the cops were doing their jobs; "Maybe he was," Tess says of Webb | 100-P8 Officer Webb |
+| 330-P22.3.p11.100.003 | Isaiah Bennett's photograph from the courthouse steps | On the page | on the table by her; she turns it to face her | 100-19 Tess Whitford |
+| 100-2.3.p11.600.017 | Ruth Carter | Acts | texts to ask if Ben rang | 100-19 Tess Whitford |
+| 100-2.3.p11.200.002 | Ruth Carter | Fact | it takes her three goes to send "Good." | 100-19 Tess Whitford |
+| 100-19.3.p11.200.006 | Tess Whitford | Fact | dodges when Ben asks if she'll tell Leta | 100-P2 Leta Owolowo |
+| 100-19.3.p11.600.015 | Tess Whitford | Acts | sees Leta coming, turns the shower on while she finds her shoes, and leaves | 100-P2 Leta Owolowo |
+| 100-19.3.p11.500.012 | Tess Whitford | Relationship | gets out before she comes in | 100-P2 Leta Owolowo |
+| 100-P2.3.p11.600.017 | Leta Owolowo | Acts | comes home to a wet shower and nobody there | 100-19 Tess Whitford |
+| 100-16.3.p11.600.010 | Ben Bukowski | Acts | asks if that is water | 100-19 Tess Whitford |
+
+## Move 11, villains: cleared, not ratified
+
+Story time T5.2920.085 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; the details are all the players' picks, resting on Joe's "Kain putting a hit on Tess is also antagonizing whitford" (B-0882); night, a few days after the shot.
+
+1. Kain's office, at night, a few days after the shot. Kain is on his feet, about to leave. Whitford has one minute, and a rifle casing in his closed hand. He dug it out of a roof gutter himself.
+   Known by: Whitford, Kain.
+2. He reports it like any other call. One shot, from the roof across from his daughter's building. No glass, no bullet. "Was she hurt, John?" "No, sir. She doesn't know."
+   Known by: Whitford, Kain.
+3. "Your man was off that corner. Just for the hour." "An hour," says Kain, and waits for him to go on. Whitford doesn't.
+   Known by: Whitford, Kain.
+4. Kain holds his arms a little out and turns round, without looking to see who'll bring the coat. Whitford takes it off the chair and steps in behind him. Both of them face the dark window.
+   Known by: Whitford, Kain.
+5. "What's in your hand?" Kain says to the glass, doing up a button. "Nothing, sir." He finishes the button.
+   Known by: Whitford, Kain.
+6. "Whatever's next, my people are right behind you." Kain goes out. Whitford follows half a step back, his fist still shut.
+   Known by: Whitford, Kain.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-32.3.p11.100.003 | Chief John Whitford | On the page | in Kain's office with one minute of his time | 450-6 Kain's office over the city |
+| 100-32.3.p11.600.009 | Chief John Whitford | Acts | dug the casing out of a roof gutter himself | 311-P3 The casing from the shot at Tess's window |
+| 311-P3.3.p11.100.001 | The casing from the shot at Tess's window | On the page | in his closed hand | 100-32 Chief John Whitford |
+| 100-32.3.p11.600.010 | Chief John Whitford | Acts | reports the shot like any other call: no glass, no bullet | 100-23 Harding Kain |
+| 100-23.3.p11.600.007 | Harding Kain | Acts | "Was she hurt, John?" | 100-32 Chief John Whitford |
+| 100-32.3.p11.620.012 | Chief John Whitford | Knows | one shot was fired at his daughter's window; she doesn't know | 100-19 Tess Whitford |
+| 100-32.3.p11.600.011 | Chief John Whitford | Acts | says his man was off that corner for the hour, and stops short of accusing him | 100-23 Harding Kain |
+| 100-32.3.p11.620.013 | Chief John Whitford | Knows | knows what the empty post means: it was Kain | 100-23 Harding Kain |
+| 100-23.3.p11.600.008 | Harding Kain | Acts | "An hour," and waits for him to go on | 100-32 Chief John Whitford |
+| 340-P13.3.p11.100.001 | Kain's coat | On the page | Whitford takes it off the chair and holds it for him | 100-23 Harding Kain |
+| 100-32.3.p11.600.012 | Chief John Whitford | Acts | brings his coat and steps in behind him | 100-23 Harding Kain |
+| 100-23.3.p11.600.009 | Harding Kain | Acts | asks the glass what's in his hand | 100-32 Chief John Whitford |
+| 100-32.3.p11.600.013 | Chief John Whitford | Acts | "Nothing, sir." | 100-23 Harding Kain |
+| 100-23.3.p11.620.008 | Harding Kain | Knows | sees the fist, and knows that he knows | 100-32 Chief John Whitford |
+| 100-32.3.p11.600.014 | Chief John Whitford | Acts | "Whatever's next, my people are right behind you." | 100-23 Harding Kain |
+| 100-32.3.p11.500.006 | Chief John Whitford | Relationship | stands behind him, with the casing still shut in his fist | 100-23 Harding Kain |
+| 100-32.3.p11.630.001 | Chief John Whitford | Setup planted | has promised the police for Kain's next strike before he knows what it is | 100-23 Harding Kain |
+| 100-23.3.p11.500.004 | Harding Kain | Relationship | knows he can shoot at the man's daughter and keep the man | 100-32 Chief John Whitford |
+| 520-1.3.p11.200.003 | Caledonia Police (CCPD) | Fact | promised to Kain's next strike | 100-23 Harding Kain |
 
 ## Not coded
 

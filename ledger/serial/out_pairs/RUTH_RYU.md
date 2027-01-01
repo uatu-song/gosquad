@@ -63,6 +63,10 @@ On record between the two themselves: 10 lines from Book 1's pages, 7 from Joe's
 
 - [Book 3] [the squad] B-0809: No one is surprised that he knew. Joe: "3. There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised / 4. She doesn't say anything because the call eventually led to the squad getting ripped off. Leah may just assume that's how it..."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 11, squad, sentence 1: Ruth Carter nearly asked him, and made a face
+
 ## The old 19-chapter Book 2 draft, since set aside
 
 - 03:151: RL-0172, Dr. Ryu Matsuda's side: Ryu respects Dr. Carter's work.

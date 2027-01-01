@@ -115,6 +115,15 @@ On record between the two themselves: 5 lines from Book 1's pages, 4 from Joe's 
 - [Book 3] B-0883: She gives him tech support by phone and teases him on his poor cybersecurity. Joe: "She's on the phone with Ben, who's on his own computer getting tech support from her. She teases him on his poor cybersecurity."
 - [Book 3] B-0884: He takes the teasing while he explains what he has found. Joe: "He can take that teasing while he explains what he was trying to do and what he's found out in his search"
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 11, squad, sentence 1: Ben Bukowski rings her for help because his computer has been slow all week
+- (not ratified) RUN move 11, squad, sentence 2: Tess Whitford teases him for breaking in and signing in as himself
+- (not ratified) RUN move 11, squad, sentence 3: Tess Whitford lies to him: "You're a ghost."
+- (not ratified) RUN move 11, squad, sentence 5: Tess Whitford starts to lie, then tells him somebody's looking for him and to pull the plug
+- (not ratified) RUN move 11, squad, sentence 5: Tess Whitford "I did that to Ruth. I'm not doing it to you."
+- (not ratified) RUN move 11, squad, sentence 8: Ben Bukowski asks if that is water
+
 ## The Book 3 test run only. NOT the book, not counted
 
 - B-0720 (for the Book 3 test run only, not the book): She carries the move that costs the squad the game. Joe: "Let's put that on Tess for this beta test run"

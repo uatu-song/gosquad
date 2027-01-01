@@ -60,6 +60,9 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - (not ratified) RUN move 5, squad, sentence 4: Tess Whitford afraid she knows about the lie
 - (not ratified) RUN move 9, squad, sentence 7: Leta Owolowo "Has anybody seen Tess?"
 - (not ratified) RUN move 9, squad, sentence 7: Leta Owolowo thinks Tess is avoiding her
+- (not ratified) RUN move 11, squad, sentence 8: Tess Whitford sees Leta coming, turns the shower on while she finds her shoes, and leaves
+- (not ratified) RUN move 11, squad, sentence 8: Tess Whitford gets out before she comes in
+- (not ratified) RUN move 11, squad, sentence 8: Leta Owolowo comes home to a wet shower and nobody there
 
 ## The Book 3 test run only. NOT the book, not counted
 

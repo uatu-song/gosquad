@@ -430,3 +430,11 @@ strippers|190|The strippers at Tess's club, all friends of Tess and Leta||stripp
 reconcile|710|Ahdia brings Tess and Leta back together||reconciliation/kiss and make up
 leahsaves|710|Leah sacrifices herself for Tess||Leah's sacrifice/Leah sacrifices herself
 letadies|710|Webb kills Leta||Webb kills Leta/Leta's death/Leta killed
+roofgunman|100|The man on the roof who shoots at Tess||
+isaiahtails|190|The two men paid to follow Isaiah Bennett||
+gunmanrifle|311|The rifle of the man on the roof||
+gunmancasing|311|The casing from the shot at Tess's window||
+benlogin|330|Ben's old TRIOMF login||
+bencopy|330|Ben's handwritten copy of what he found||
+bencomputer|330|Ben's computer||
+kaincoat|340|Kain's coat||
