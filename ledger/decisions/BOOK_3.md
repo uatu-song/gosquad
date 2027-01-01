@@ -2387,3 +2387,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Ahdia appears in front of the camera, using her powers. She says nothing and lets Kain go on and on trying to egg her on; she just stares. Behind him, Gloom Girl steals his hair. They both blink out of sight. Replaces the stewards' beats 2 and 3 (Tess alone, gone by herself).
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-KAIN; amends B-1009
+
+## 2027-01-01: the final confrontation: how the squad arrives (B-1011)
+
+**Joe, verbatim:** "CADENS battle suits. They arrive in formation by wingsuit."
+
+**Ruled:** The squad wear CADENS battle suits and arrive in formation by wingsuit. Joe has not said at which point of move 24 they arrive.
+
+**Filed:** book-level; amends B-1007

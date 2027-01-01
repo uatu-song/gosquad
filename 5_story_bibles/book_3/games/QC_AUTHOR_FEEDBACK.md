@@ -435,3 +435,6 @@ Learn: a small, exact, physical humiliation with no words lands for Tess against
 
 On beats 2 and 3 of move 24, squad. Joe (Jan 1, 11:28 AM, B-1010): "Adjust this. Ahdia appears in front of camera (using her powers). Doesn't say anything, let's him go on and on trying to egg her on. Ahdia just stares. Behind him, Gloom Girl does the thing to steal his hair. They both blink out of sight."
 Learn: the squad works in pairs; a silent stare in front while the move happens behind.
+
+On move 24, squad. Joe (Jan 1, 11:29 AM, B-1011): "CADENS battle suits. They arrive in formation by wingsuit."
+Learn: the squad's entrances are staged and uniform; ask when, not how.
