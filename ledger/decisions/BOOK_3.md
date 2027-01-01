@@ -2042,3 +2042,11 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** After Korede says "Leta Owolowo." and kills the stream, cut to the city marching in force, with signs that say Leta Owolowo next to signs with the name Isaiah Bennett. Placed by the thread straight after the stream, since Joe sent it one minute after that note.
 
 **Filed:** ARCS:CHR-KOREDE, ARCS:CHR-LETA; amends B-0973
+
+## 2027-01-01: the march after Korede's stream: nobody leaves (B-0975)
+
+**Joe, verbatim:** "The new leader of the movement, random unnamed citizen, stops the march, tells them this is the time to get off the march because anyone going forward will likely be arrested, risk injury, maybe death. Unlike book 1, nobody leaves."
+
+**Ruled:** On the march with the two names, the new leader of the movement, a random unnamed citizen, stops it and says this is the time to get off, because anyone going forward will likely be arrested, risk injury, maybe death. Unlike Book 1, nobody leaves.
+
+**Filed:** ARCS:CHR-LETA; amends B-0974

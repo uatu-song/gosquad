@@ -325,3 +325,6 @@ less is more for this: 1) before I forget, Stop humanizing Eidolon. He's not bro
 Learn: Eidolon is never shown idle, brooding or domestic; every beat of his is him doing what he is. Korede doesn't put himself in a hostile crowd days after his sister was killed; his place is his channel. Less is more.
 
 Straight after the note on Korede's stream. Joe (Jan 1, 10:05 AM, B-0974): "Cut to the city marching in force, holding signs that say Leta Owolowo next to signs holding the name Isaiah Bennett"
+
+Continuing the march. Joe (Jan 1, 10:06 AM, B-0975): "The new leader of the movement, random unnamed citizen, stops the march, tells them this is the time to get off the march because anyone going forward will likely be arrested, risk injury, maybe death. Unlike book 1, nobody leaves."
+Learn: the movement goes on without a named leader; the payoff is a rhyme with an earlier book, turned over.
