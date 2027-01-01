@@ -1681,3 +1681,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ahdia turning the valve the wrong way and emptying it is too incompetent; it needs to be different. What replaces it is not set.
 
 **Filed:** ARCS:CHR-AHDIA
+
+## 2026-12-31: move 15, squad: Ahdia may fumble (B-0930)
+
+**Joe, verbatim:** "She can fumble, just not because she doesn't know righty tighty lefty loosely."
+
+**Ruled:** She can fumble, just not because she doesn't know righty tighty lefty loosey.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0929
