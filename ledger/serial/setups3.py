@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""setups_b3.txt + the halves' sentences -> out_book3/SETUPS_AND_PAYOFFS_B3.md. Stops on a quote that isn't in its sentence or a ruling that is missing or replaced."""
+"""tags/setups_read_b3.txt + the halves' sentences -> out_book3/SETUPS_AND_PAYOFFS_B3.md. Stops on a quote that isn't in its sentence or a ruling that is missing or replaced."""
 import re,os,json
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 d=json.load(open('../../5_story_bibles/book_3/games/run1_fills.json'));d=d.get('moves',d)
@@ -7,7 +7,7 @@ nz=lambda s:re.sub(r'\s+',' ',s.replace('’',"'").replace('“','"').replace('�
 R={r['id']:r for r in map(json.loads,open('../BOOKS.jsonl')) if r.get('id')}
 nm=lambda k:f"move {(k+1)//2}, {'squad' if k%2 else 'villains'}"
 E=[];err=[]
-for l in open('setups_b3.txt'):
+for l in open('tags/setups_read_b3.txt'):
     l=l.rstrip('\n')
     if not l or l[0]=='#':continue
     if l[0]=='=':

@@ -301,3 +301,8 @@ Joe: "check the codex first. And if it's not there, then you look at raw text or
 - `find.py` writes `START_HERE.md` and `FIND.md` at the top of the published codex: every thing, the other words for it, its number and its pages. `publish.sh "message"` builds, commits, pushes and publishes everything, this included.
 - When a lookup comes up empty, add the word to `tags/also_called.txt` the same turn, and add the thing if it isn't coded.
 - The limits on clones, translocating and Ahdia's time powers are on one page, `book3/notes/POWER_LIMITS_WORKING.md`, kept with the main Book 3 thread. Don't make a second one. Each new half's uses, with what they cost, go on it.
+
+## Book 3's setups and who knows what
+
+- `tags/setups_read_b3.txt` holds each Book 3 setup, whether it's in, in part, not in, or for a later book, with the sentences that show it. `setups3.py` checks every quote against its sentence and writes book3/SETUPS_AND_PAYOFFS_B3.md. When a sentence is reworded at the polish, it stops and names the quote.
+- `tags/who_knows_b3.md` is written by hand and copied to book3/WHO_KNOWS_AT_THE_END.md. Change it whenever a secret moves to somebody new.
