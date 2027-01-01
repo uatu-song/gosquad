@@ -294,3 +294,10 @@ Left out on purpose: things that exist only as a figure of speech ("like a truck
 ## The run-up to the election (added 2027-01-01, B-0997)
 
 `out_book3/ELECTION_RUN_UP.md` is the one list, move 1 to the end. Source: `tags/election.txt`, one line for every coded half, `none` included. `testrun.py run` rebuilds it and prints `! election:` if a coded half has no line, if quoted words aren't in the half's file, or if a ruling names the election and isn't on the list (add it in `election.py`).
+
+## Being found (B-1028)
+
+Joe: "check the codex first. And if it's not there, then you look at raw text or source material." So people look here without knowing the codex's names for things.
+- `find.py` writes `START_HERE.md` and `FIND.md` at the top of the published codex: every thing, the other words for it, its number and its pages. `publish.sh "message"` builds, commits, pushes and publishes everything, this included.
+- When a lookup comes up empty, add the word to `tags/also_called.txt` the same turn, and add the thing if it isn't coded.
+- The limits on clones, translocating and Ahdia's time powers are on one page, `book3/notes/POWER_LIMITS_WORKING.md`, kept with the main Book 3 thread. Don't make a second one. Each new half's uses, with what they cost, go on it.

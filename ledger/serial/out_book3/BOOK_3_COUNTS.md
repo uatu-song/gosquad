@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 331 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 336 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,26 +14,26 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 33 | 6 | 9 |
+| 100-2 | Ruth Carter | 34 | 6 | 9 |
 | 100-3 | Carl Tucker | 1 |  |  |
-| 100-12 | Ahdia Bacchus | 71 | 8 | 49 |
-| 100-16 | Ben Bukowski | 27 | 1 |  |
+| 100-12 | Ahdia Bacchus | 72 | 8 | 49 |
+| 100-16 | Ben Bukowski | 28 | 1 |  |
 | 100-19 | Tess Whitford | 91 | 2 | 6 |
 | 100-20 | Victor Hernandez | 20 | 3 | 1 |
 | 100-21 | Leah Turner | 23 | 4 | 3 |
 | 100-22 | Dr. Jericho | 2 |  | 20 |
-| 100-23 | Harding Kain | 60 | 2 | 13 |
+| 100-23 | Harding Kain | 64 | 2 | 13 |
 | 100-32 | Chief John Whitford | 20 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 16 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 14 | 1 | 8 |
-| 100-73 | Reed, Kain's aide | 2 |  |  |
+| 100-73 | Reed, Kain's aide | 3 |  |  |
 | 100-76 | The Secretary of Defense | 21 |  | 1 |
-| 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 1 |  |  |
+| 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 2 |  |  |
 | 100-P1 | Korede Owolowo | 22 | 4 | 6 |
 | 100-P2 | Leta Owolowo | 44 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 6 |  | 1 |
-| 100-P6 | Geneva Windrow | 2 | 1 | 25 |
+| 100-P6 | Geneva Windrow | 3 | 1 | 25 |
 | 100-P8 | Officer Webb | 23 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 17 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
@@ -45,11 +45,11 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 46 | 1 | 5 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 13 |  | 3 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 16 |  | 3 |
 | 180-5 | Regular police officers | 25 |  |  |
 | 180-10 | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | 1 |  |  |
-| 180-12 | Cosmic beings | 8 |  |  |
-| 180-13 | Kain's copies | 7 |  |  |
+| 180-12 | Cosmic beings | 10 |  |  |
+| 180-13 | Kain's copies | 9 |  |  |
 
 ## 190 Groups with no countable members (crowds, squads of police)
 
@@ -57,24 +57,24 @@
 |---|---|---|---|---|
 | 190-9 | The people of Caledonia | 1 |  | 1 |
 | 190-18 | CADENS operatives by codename | 2 |  |  |
-| 190-P1 | The marchers | 15 |  |  |
+| 190-P1 | The marchers | 17 |  |  |
 | 190-P2 | The riot police at the march | 3 |  |  |
 | 190-P31 | The people Leta brings to the courthouse steps | 3 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
 | 190-P33 | The strippers at Tess's club, all friends of Tess and Leta | 1 |  |  |
 | 190-P43 | The two men Kain puts outside Webb's door | 1 |  |  |
 | 190-P45 | Kain's followers on the courthouse steps | 1 |  |  |
-| 190-P46 | The Kain clone made without pain receptors | 4 |  |  |
+| 190-P46 | The Kain clone made without pain receptors | 5 |  |  |
 | 190-P47 | Kain's supporters from across the country | 1 |  |  |
-| 190-P48 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | 4 |  |  |
-| 190-P49 | The head Kain at the courthouse: a Brute with his mental faculties | 1 |  |  |
+| 190-P48 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | 7 |  |  |
+| 190-P49 | The head Kain at the courthouse: a Brute with his mental faculties | 3 |  |  |
 
 ## 195 Beings that are not people
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 8 |  | 41 |
-| 195-P4 | Eidolon | 46 | 8 | 25 |
+| 195-8 | Bellatrix | 10 |  | 41 |
+| 195-P4 | Eidolon | 47 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -92,7 +92,7 @@
 | 220-14 | The squad's wings | 2 |  |  |
 | 220-P2 | The squad's battle suits | 2 |  |  |
 | 220-P8 | The weird CADENS weapons Ryu gets to test | 1 |  |  |
-| 220-P12 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | 1 |  |  |
+| 220-P12 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | 2 |  |  |
 
 ## 230 Tech: medical
 
@@ -160,7 +160,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 340-5 | The squad's masks | 5 |  |  |
-| 340-10 | Kain's rings | 2 |  |  |
+| 340-10 | Kain's rings | 3 |  |  |
 | 340-P22 | Kain's fake hair | 4 |  |  |
 
 ## 350 Props: personal and household
@@ -179,7 +179,7 @@
 | 410-24 | Frederick Douglass Bridge | 4 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
-| 410-P25 | The courthouse | 13 |  |  |
+| 410-P25 | The courthouse | 14 |  |  |
 | 410-P27 | The strip club where Tess works | 5 |  | 1 |
 | 410-P28 | The pool hall | 2 |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 9 |  |  |
@@ -225,7 +225,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 49 | 3 | 10 |
+| 510-1 | The Go Squad | 51 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -245,8 +245,9 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 610-1 | Time power | 2 |  | 4 |
-| 610-5 | Translocation (FAERIS) | 1 |  | 13 |
+| 610-1 | Time power | 4 |  | 4 |
+| 610-3 | Tess's translocation (by FAERIS) | 2 |  | 2 |
+| 610-5 | Translocation (FAERIS) | 3 |  | 13 |
 | 610-13 | Ruth's callouts | 1 |  |  |
 | 610-P1 | Rewinding time | 1 |  |  |
 | 610-P2 | FAERIS's field adaptive abilities (limited range) | 1 |  | 3 |
@@ -268,7 +269,7 @@
 | 710-7 | Freezing time costs Ahdia something | 1 |  |  |
 | 710-13 | Kain collects artifacts | 1 |  |  |
 | 710-26 | Victor and Leah | 2 | 1 |  |
-| 710-P1 | The march | 1 |  |  |
+| 710-P1 | The march | 3 |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1 |  |  |
 | 710-P7 | Geneva's assassination | 2 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
@@ -324,8 +325,8 @@
 | 710-P195 | Kain wins the election: the loss in Book 3 | 6 |  |  |
 | 710-P196 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) | 1 |  |  |
 | 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 2 |  |  |
-| 710-P198 | The final confrontation: moves 24 to 28, at the march | 18 |  |  |
-| 710-P199 | Eidolon blankets the city in fear and pain | 2 |  |  |
+| 710-P198 | The final confrontation: moves 24 to 28, at the march | 20 |  |  |
+| 710-P199 | Eidolon blankets the city in fear and pain | 3 |  |  |
 | 710-P200 | Kain calls supporters in from across the country and incites a riot | 2 |  |  |
 | 710-P201 | Ahdia stands in front of Kain's cameras and says nothing | 2 |  |  |
 | 710-P202 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose | 4 |  |  |
@@ -333,20 +334,23 @@
 | 710-P204 | Ben watches Tess beat Webb and says nothing | 4 |  |  |
 | 710-P205 | The ending of Book 3: Kain's win on TV, and Ahdia on the roof | 1 |  |  |
 | 710-P206 | Leah's hand moves while she's in a coma | 1 |  |  |
+| 710-P209 | Kain strikes the ring and Eidolon blankets the city (move 25, villains) | 1 |  |  |
 
 ## 720 Story: secrets
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 720-27 | Kain has copies of himself | 7 |  | 4 |
+| 720-27 | Kain has copies of himself | 9 |  | 4 |
 | 720-P5 | Ahdia secret campaign | 1 |  |  |
 | 720-P11 | Ahdia prime exists | 2 |  |  |
 | 720-P37 | Ahdia Prime exists | 1 |  |  |
 | 720-P42 | Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") | 2 |  |  |
 | 720-P44 | Leta has always known who Tess is | 3 |  |  |
-| 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 1 |  |  |
-| 720-P46 | How Bellatrix has access to Kain | 1 |  |  |
+| 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 2 |  |  |
+| 720-P46 | How Bellatrix has access to Kain | 2 |  |  |
 | 720-P47 | Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version | 1 |  |  |
+| 720-P48 | The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md) | 2 |  | 4 |
+| 720-P49 | One consciousness, not split: only one Kain clone has Kain's mind (working rule, not cemented) | 1 |  |  |
 
 ## 730 Story: lore and world history
 
@@ -694,7 +698,7 @@
 - B-0985 (changed in part by B-0993): The marchers who don't leave (B-0975) are the victims of Eidolon's final rage fear, which threatens to kill everyone or leave them as zombie husks. Kain thinks that will help his polling numbers. Which moves this falls on is not said; the Exile Island stream is what ends Eidolon as a weapon (B-0168, B-0980).
 - B-0986: In Book 2 Kain wanted to kill the voters he couldn't convert. In Book 3 he changes his approach: he has Eidolon make them mindless.
 - B-0987: Ben says "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." and it doesn't get through: it isn't effective enough, just another drop in the bucket of appeal. Asked "Do you mean the line comes out, or that Ben says it and it doesn't get through?" Joe said: "the latter".
-- B-0989: Bellatrix's access to Kain needs to be explained at move 24, villains. Joe points at the unnamed woman in the Book 1 epilogue as a maybe; not settled.
+- B-0989 (changed in part by B-1025): Bellatrix's access to Kain needs to be explained at move 24, villains. Joe points at the unnamed woman in the Book 1 epilogue as a maybe; not settled.
 - B-0990: Wherever Tess's blunder falls (on the board it is move 28, squad, the last squad move, not 26), whatever it is, it's out of rage and grief.
 - B-0991: Yes to both: the Eidolon rewrites in halves 29 to 45 (move 15, squad to move 23, squad) as written on the plan, and move 23 on both sides (halves 45 and 46) as changed at Joe's word.
 - B-0992: The threat of the whole team being wiped out falls where Diana acts (move 26, squad, her fourth hidden moment, B-0793). The squad stepping out of the threat at move 25, squad has to be something less dramatic than that.
@@ -729,7 +733,12 @@
 - B-1021 (changed in part by B-1022): Kain sends Brutes. A Brute is an oversized Kain clone grown around a piece of a stored Tamois Heart and made without pain receptors. The description is Claude's, taken by Joe on a card; Joe's own words: 'I think Kain sends some Brutes from book 1? Maybe?' and 'let's imagine what a Brute would be'.
 - B-1022 (changed in part by B-1023): A Brute has no piece of a Tamois Heart in it. What stands: an oversized Kain clone made without pain receptors.
 - B-1023 (changed in part by B-1024): The Brutes are just genetically modified, with steroids and untold unethical short-term-gain methods. No Heart piece.
-- B-1024: The head Kain, the clone standing at the courthouse, is also a Brute, but with his mental faculties, unlike the Brutes he sends as foot soldiers. So the Brutes are Kain's own clones.
+- B-1024 (changed in part by B-1026): The head Kain, the clone standing at the courthouse, is also a Brute, but with his mental faculties, unlike the Brutes he sends as foot soldiers. So the Brutes are Kain's own clones.
+- B-1025 (changed in part by B-1027): For now, the mysterious woman who spoke with Kain in Book 1 is Geneva, not a body Bellatrix uses. Translocating, stopping time and making new clones must be used judiciously, or it becomes a question of why they aren't used all the time. Why Bellatrix doesn't just make a new clone needs a rational reason, not yet given.
+- B-1026 (changed in part by B-1029): Joe takes move 24, villains as six beats: Kain asks for a hat; the courthouse doors open on five Brutes with his face; he sends them in a straight line at the march, through his own people; Reed's 'Those are our voters, sir'; they pass through the squad, Ben can't stop one; they come out on the road facing the march. The woman is not in it.
+- B-1027: Working rule, a perhaps: there is only one consciousness, not split. When Kain creates a clone, only one of them has his consciousness; the Brutes have his genetics but are fairly brainless. The rule is slightly different for extra-dimensional beings like Bellatrix. Not cemented: this, translocating and Ahdia's time powers are to be monitored, tweaked, and then cemented.
+- B-1028: Any time something has to be looked up, check the codex first. Only if it is not there, look at the raw text or source material.
+- B-1029: Joe takes move 25, both sides as shown: Ruth's 'Ambulance!', the march pulls over and keeps walking, the Brutes run up an empty road; Kain strikes the ring, Eidolon comes in and blankets the city, the suits hold about a minute, the five go down or nearly, Kain stands bleeding ('They can still vote'), Eidolon: 'More.'
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -839,6 +848,7 @@ About method, tone or the book as a whole.
 - B-0869: On Claude calling moves 10 to 12 'still quiet' because nothing is taken: it is only quiet if it is interpreted that way. A move doesn't have to be loud; it can still be foreboding, and it can still build something.
 - B-0894: Raters reinstated, as lasting independent threads instead of ephemeral agents
 - B-0895: Each character's steward is to be its own individual lasting thread, not a throwaway agent; this is what Joe meant from the start
+- B-1028: Any time something has to be looked up, check the codex first. Only if it is not there, look at the raw text or source material.
 
 ## Entries that only record beats being proposed, not counted
 

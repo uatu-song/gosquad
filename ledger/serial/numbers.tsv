@@ -1497,6 +1497,7 @@
 710	P206	leahhand		Leah's hand moves while she's in a coma
 710	P207	camerasoff		Kain has the cameras turned off, so the country stops seeing
 710	P208	countsix		Ruth counts the squad: "Six," with Leah counted
+710	P209	citybroken		Kain strikes the ring and Eidolon blankets the city (move 25, villains)
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1577,6 +1578,8 @@
 720	P45	ringcontrol		Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift
 720	P46	bellatrixaccess		How Bellatrix has access to Kain
 720	P47	whoknowsfinal		Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version
+720	P48	powerlimits		The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md)
+720	P49	oneconsciousness		One consciousness, not split: only one Kain clone has Kain's mind (working rule, not cemented)
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend

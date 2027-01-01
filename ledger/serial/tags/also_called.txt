@@ -1,0 +1,26 @@
+# Words people search for that aren't the codex's own name for the thing. key | words. When a lookup comes up empty, add the word here.
+c_tank | Brute, Brutes (Book 1), enhanced cops, enhanced officers, Heart soldiers
+brutes | giant clones, big Kains, super soldiers
+translocation | teleport, teleporting, teleportation, blink, blink out, jump
+teleport | Tess's teleporting, Tess's power
+timepower | freeze time, stop time, time stop, time freeze, Ahdia's powers, temporal powers
+rewind | turn back time, reverse time, time travel
+kainclones | clone, clones, copies, decoys, avatars, vessels, lookalikes, doubles
+clonelab | clone factory, vats, tank room, lab
+caller | mysterious woman, mystery woman, epilogue woman, the unnamed woman, Kain's handler, woman in white, white coat
+powerlimits | power rules, overpowered, why don't they just use it
+oneconsciousness | mind, consciousness, which Kain is real
+kainhair | wig, toupee, hairpiece, hat
+tessring | stealing the hair, wig gag
+rings | Kain's ring, Kain's rings, jewelry
+finalconfront | climax, final battle, last battle, showdown, finale
+kaininvites | January 6, Jan 6, insurrection
+benspeech | pep talk, motivational speech, Captain America speech
+squadlands | superhero landing, hero pose, entrance
+electionloss | Kain wins, election results, loses the election
+book3ending | last scene, ending, The End
+secondmarch | riot, protest
+letamarch | protest, march for Leta
+ccpd | police, cops
+faeris | drone, drones
+mcc | command center, control room, Ahdia's chair

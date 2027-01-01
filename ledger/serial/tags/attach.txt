@@ -174,3 +174,14 @@ B-1021 kain brutes kainclones c_tank kainnopain marchers finalconfront
 B-1022 kain brutes kainclones heart kainnopain
 B-1023 kain brutes brutemaking heart
 B-1024 kain brutes headkain kainclones kainnopain finalconfront
+B-1025 caller geneva kain bellatrix bellatrixaccess powerlimits translocation timepower kainclones
+B-1026 kain brutes headkain courthouse marchers ben finalconfront reed
+B-1027 powerlimits oneconsciousness kain kainclones brutes bellatrix translocation timepower ahdia
+B-1029 squad ruth marchers brutes kain rings ringcontrol eidolon citywidefear citybroken squadprotections kainnopain headkain finalconfront
+B-0159 powerlimits
+B-0180 powerlimits
+B-0467 powerlimits
+B-0480 powerlimits
+B-0607 powerlimits
+B-0613 powerlimits
+B-0657 powerlimits
