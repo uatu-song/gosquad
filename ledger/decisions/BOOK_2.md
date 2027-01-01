@@ -2826,3 +2826,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** When Ahdia is pulled back, Bellatrix is confused. The reader should be confused as well, and is only reminded by the reveal of the auto-injector in her leg. Ahdia is wearing her brother's battlesuit, as at the end of Book 1.
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-BELLATRIX; amends B-1041
+
+## 2027-01-01: the CR-8 scene: Firas's battlesuit under her hoodie, slightly too big (B-1043)
+
+**Joe, verbatim:** "Replying to the treatment thread's 'I suggested she wears the suit under her hoodie, since she's hiding at the back of the hall.': yeah that works. The suit is slightly too big for her, that's an important detail"
+
+**Ruled:** Ahdia wears her brother's battlesuit under her hoodie (the treatment thread's suggestion, since she's hiding at the back of the hall; Joe: 'yeah that works'). Joe's own: the suit is slightly too big for her, and that is an important detail.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-1042
