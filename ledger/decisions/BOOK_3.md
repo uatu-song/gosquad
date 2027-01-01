@@ -1761,3 +1761,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose.
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA, ARCS:CHR-EIDOLON; amends B-0931
+
+## 2027-01-01: move 15, squad: what shackles Eidolon (B-0940)
+
+**Joe, verbatim:** "Some kind of remote device, regulator of some kind"
+
+**Ruled:** What shackles him, and what Ahdia, Tess and Leta take: some kind of remote device, a regulator of some kind.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0910

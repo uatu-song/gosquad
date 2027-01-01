@@ -258,3 +258,5 @@ Joe (11:59 PM, B-0938): "instead of canister of gas, an airdropped vessel that e
 Learn: the canister is gone everywhere. At the church he arrives in a vessel dropped from the air and steps out of it in his body. It is an entrance.
 Asked "Do Ahdia, Tess and Leta still take what shackles him at the church?" Joe (Jan 1, 12:00 AM, B-0939): "yeah, I think that could be the strategic error, too"
 Learn: the fumble is the choice to take the shackle. Nothing slips and nobody is clumsy. They do it well and it is the wrong thing to do.
+Told that what the shackle is wasn't given. Joe (Jan 1, 12:02 AM, B-0940): "Some kind of remote device, regulator of some kind"
+Learn: the shackle is a remote regulator on the body. It is what the three take.
