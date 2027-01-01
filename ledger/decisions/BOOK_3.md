@@ -1753,3 +1753,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** No canister of gas. An airdropped vessel that Eidolon, embodied, appears out of. Very dramatic.
 
 **Filed:** ARCS:CHR-EIDOLON; replaces B-0928
+
+## 2027-01-01: move 15, squad: the strategic error (B-0939)
+
+**Joe, verbatim:** "yeah, I think that could be the strategic error, too"
+
+**Ruled:** Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose.
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA, ARCS:CHR-EIDOLON; amends B-0931
