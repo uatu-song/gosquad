@@ -2587,3 +2587,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Tess says the squad's call to her father: "No better place than here. No better time than now." Corrects the line as first typed ("There's no place than here.").
 
 **Filed:** ARCS:CHR-TESS; amends B-0994
+
+## 2027-01-01: move 8, villains: the payphone scene (B-1036)
+
+**Joe, verbatim:** "Card in the project chat, as reported by the coordinator: Joe threw out the payphone scene (move 8, villains)"
+
+**Ruled:** The Bellatrix payphone scene at move 8, villains is thrown out. Recorded from the coordinator's report of Joe's card tap at 12:45 PM in the project chat; this thread did not see the card.
+
+**Filed:** book-level
