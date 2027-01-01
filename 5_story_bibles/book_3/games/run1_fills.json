@@ -4632,7 +4632,7 @@
      "Kain",
      "Webb",
      "Ruth",
-     "Korede",
+     "everyone (public)",
      "Tess",
      "Ben"
     ]
@@ -4644,7 +4644,7 @@
      "Kain",
      "Webb",
      "Ruth",
-     "Korede",
+     "everyone (public)",
      "Tess",
      "Ben"
     ]
@@ -4656,7 +4656,7 @@
      "Kain",
      "Webb",
      "Ruth",
-     "Korede",
+     "everyone (public)",
      "Tess",
      "Ben"
     ]
@@ -4668,7 +4668,7 @@
      "Kain",
      "Webb",
      "Ruth",
-     "Korede",
+     "everyone (public)",
      "Tess",
      "Ben"
     ]
@@ -4678,13 +4678,6 @@
     "It's going out live.",
     [
      "Kain"
-    ]
-   ],
-   [
-    "Korede isn't shaking any more. \"Isaiah Bennett,\" he says, not loud. The old man says it too.",
-    "It's what you do when somebody says it.",
-    [
-     "Korede"
     ]
    ],
    [
@@ -4711,7 +4704,7 @@
      "Ruth",
      "Kain",
      "Webb",
-     "Korede",
+     "everyone (public)",
      "Tess",
      "Ben"
     ]
@@ -4724,7 +4717,6 @@
   "present": [
    "Reed",
    "Kain's two men",
-   "the old man with the folding chair",
    "Kain's followers",
    "cameras"
   ],
@@ -4734,7 +4726,8 @@
    "\"No, she brutalized him. She's done. Maybe Ruth as her champion\"",
    "\"She goes not in costume.\"",
    "A moment as she's walking away. \"That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!\" She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. \"You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat.\" She walks away with her middle finger up over her shoulder.",
-   "Kain"
+   "Kain",
+   "Korede is not there. He wouldn't stand in the middle of a hostile crowd at this time. Ruth is different."
   ],
   "open": [
    "What Tess's other thing is, and when she says it."
@@ -4745,91 +4738,68 @@
   "fixed": "What they've all been standing behind has just been hit. It could go back, and it comes forward, right beside the piece Victor and Korede share. It's the best there is, and it's still a little worse for them. Nothing's taken.",
   "beat": [
    [
-    "Webb goes off in the ambulance. Nobody's gone home, and nobody's making a sound. Kain's phone rings. He'd switched it off.",
-    "Notice high. Timing a little high.",
+    "Webb's gone off in the ambulance. Nobody's gone home, and nobody's making a sound. Kain goes down the steps into the middle of them. \"All right. He shot her. So what? She kept this city up every night. And last night you slept.\"",
+    "The board: it could go back, and it comes forward. Nerve high.",
     [
      "Kain",
-     "Korede"
+     "everyone (public)"
     ]
    ],
    [
-    "\"He said it, and they are still here. You are hiding, Mr. Kain. They will stand there until one of you says it.\"",
-    "Insight high. Skill a little low: she means it as a fact, and he hears permission. She wants to hear it out of another mouth, and see what it does to the brother.",
+    "\"You're not sorry. Neither am I.\" It gets very loud.",
+    "Insight high.",
     [
      "Kain",
-     "Bellatrix"
+     "everyone (public)"
     ]
    ],
    [
-    "He goes down the steps, into the thick of them. \"All right. He shot her. So what? She kept this city up every night. And last night you slept.\"",
-    "The board: it could go back, and it comes forward.",
+    "All of that's been a YouTube stream, and the view counter's climbing. It's a recording. Then it cuts, and it's Korede's face. It's his channel. He looks like he's been crying.",
+    "Joe: \"He's the one that caught Go Squad on video at the beginning of book 2 so people are tuning in.\" Notice high.",
     [
-     "Kain",
      "Korede",
      "everyone (public)"
     ]
    ],
    [
-    "\"You're not sorry. Neither am I.\" They clap, a lot of them, all at once.",
-    "They've been waiting for somebody to tell them it was all right.",
+    "The chat window's going nuts. People are saying his sister was the one Webb killed. He's silent for an uncomfortable amount of time.",
+    "Joe's words.",
     [
-     "Kain",
      "Korede",
      "everyone (public)"
     ]
    ],
    [
-    "The woman in one of his hats isn't clapping. She goes off down the side, and four or five people go after her.",
-    "Not everybody.",
+    "\"Leta Owolowo.\" Then he kills the stream.",
+    "Joe: \"He says one thing.\"",
     [
-     "Korede"
-    ]
-   ],
-   [
-    "He stops a foot away from Korede, one step up. \"I told you all to go home.\" He waits for him to shout, or swing.",
-    "The board: it's right beside Korede's piece.",
-    [
-     "Kain",
      "Korede",
      "everyone (public)"
     ]
    ],
    [
-    "Korede takes his hands out of his pockets, and there's nothing in them. \"Leta Owolowo,\" he says. He doesn't step back. There are three hundred people there, and nobody says it after him. The old man unfolds his chair and sits down.",
-    "Leta's hands were empty.",
+    "Cut to the city marching in force, holding signs that say Leta Owolowo next to signs holding the name Isaiah Bennett.",
+    "Joe's words.",
     [
-     "Kain",
-     "Korede",
      "everyone (public)"
-    ]
-   ],
-   [
-    "Nobody's on the phone any more. Bellatrix is still looking at the brother.",
-    "She reacts. She doesn't plan.",
-    [
-     "Bellatrix"
-    ]
-   ],
-   [
-    "Kain turns round to go back up, and there's nothing up there. The clapping's behind him, and he doesn't like having it behind him.",
-    "Cost a little high.",
-    [
-     "Kain"
     ]
    ]
   ],
-  "rests_on": "Everything Webb said. \"I let you be told that nobody fired.\" The phone with no line in it.",
-  "rests_why": "Moves 13, 22 and 23.",
-  "honors_to": "Kain's said it himself, with his own face, and there isn't anybody in front of him.",
+  "rests_on": "Everything Webb said. \"I let you be told that nobody fired.\" Korede's video of Go Squad.",
+  "rests_why": "Moves 22 and 23, and the beginning of Book 2.",
+  "honors_to": "Kain's said it himself now, with his own face, and there isn't anybody in front of him. The city's on the move.",
   "honors_to_why": "The board: his piece is still under attack, and nobody's guarding it.",
   "present": [
-   "the old man with the folding chair",
    "Kain's followers",
-   "Kain's two men",
-   "cameras"
+   "the city"
   ],
-  "rulings": [],
-  "open": [],
+  "rulings": [
+   "\"less is more for this\" \"Korede is not there. He wouldn't stand in the middle of a hostile crowd at this time. Ruth is different.\" \"At the end of whatever Kain's doing, transition to a YouTube stream, view counter climbing. It's a recording. then it cuts and it's Korede's face. It's his channel. He looks like he's been crying. He's the one that caught Go Squad on video at the beginning of book 2 so people are tuning in. The chat window is going nuts, people are saying his sister was the one Webb killed. After being silent for an uncomfortable amount of time. He says one thing. \"Leta Owolowo.\" Then kills the stream.\"",
+   "Cut to the city marching in force, holding signs that say Leta Owolowo next to signs holding the name Isaiah Bennett"
+  ],
+  "open": [
+   "When Korede goes live."
+  ],
   "later": []
  }
 }
