@@ -2539,3 +2539,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Joe takes move 25, both sides as shown: Ruth's 'Ambulance!', the march pulls over and keeps walking, the Brutes run up an empty road; Kain strikes the ring, Eidolon comes in and blankets the city, the suits hold about a minute, the five go down or nearly, Kain stands bleeding ('They can still vote'), Eidolon: 'More.'
 
 **Filed:** book-level; amends B-1026
+
+## 2027-01-01: moves 1 to 14 taken; what comes after the run (B-1030)
+
+**Joe, verbatim:** "yes to everything. We move on to treatment polish, shutdown and archive the story engine, have an agent generate a log based on notes, using timestamps, on the development, for the purpose of recounting in a non-fiction book separately that describes the method and challenges of writing books this way."
+
+**Ruled:** Joe says yes to everything, answering that moves 1 to 14 had not had the same yes as moves 15 on. After the run: move on to treatment polish; shut down and archive the story engine; have an agent generate a timestamped log of the development from the notes, for a separate non-fiction book on the method and challenges of writing books this way. Whether the engine stops before or after moves 26 to 28 is asked of Joe on a card.
+
+**Filed:** book-level
