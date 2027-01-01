@@ -11,8 +11,8 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 100-2 | Ruth Carter | 114 | 1 |  | 4 | 37 |  | 64 |  | 4 | 1 | 3 |
 | 100-12 | Ahdia Bacchus | 62 |  |  | 2 | 15 |  | 38 | 1 |  | 1 | 5 |
-| 100-16 | Ben Bukowski | 84 |  |  | 1 | 25 |  | 54 | 1 | 2 |  | 1 |
-| 100-19 | Tess Whitford | 127 |  | 3 | 1 | 38 |  | 75 | 4 | 1 | 1 | 4 |
+| 100-16 | Ben Bukowski | 86 |  |  | 1 | 27 |  | 54 | 1 | 2 |  | 1 |
+| 100-19 | Tess Whitford | 131 |  | 3 | 1 | 42 |  | 75 | 4 | 1 | 1 | 4 |
 | 100-20 | Victor Hernandez | 56 |  | 1 |  | 18 |  | 32 |  | 2 | 1 | 2 |
 | 100-21 | Leah Turner | 35 | 1 |  | 1 | 9 |  | 20 | 1 |  | 1 | 2 |
 | 100-23 | Harding Kain | 72 |  | 5 | 2 | 27 |  | 32 |  | 1 | 3 | 2 |
@@ -237,7 +237,7 @@
 | 710-P156 | Leah sacrifices herself for Tess | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P163 | Eidolon is loose | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 3 | 3 |  |  |  |  |  |  |  |  |  |
 | 710-P169 | Eidolon speaks, through Ryu's interface | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P172 | Go Squad arrive at the march in style | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P173 | Moves 15 to 18 run as one unbroken night | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -251,6 +251,7 @@
 | 710-P181 | Korede's stream after Kain on the steps: "Leta Owolowo." | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 2 | 1 |  |  |  |  |  | 1 |  |  |  |
 | 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 710-P204 | Ben watches Tess beat Webb and says nothing | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 720
 

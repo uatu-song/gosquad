@@ -2079,9 +2079,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-0964, B-0960
 - Part of it, off the page: Harding Kain, Chief John Whitford, Officer Webb, Tess Whitford, Eidolon, Reed, Kain's aide
 
-**T5.2950.020** The squad wake Kain beside his tanks; then Tess beats Webb nearly to death and Ben stops her (920-P220; ruled)
+**T5.2950.020** The squad wake Kain beside his tanks; then Tess beats Webb nearly to death, and stops because Ben is there watching (920-P220; ruled)
 - Placed by: Book 3, move 22, squad; ratified
-- Rulings: B-0964, B-0923, B-0960
+- Rulings: B-0964, B-0923, B-0960, B-1015, B-1016, B-1017, B-1018
 - Part of it, off the page: Ruth Carter, Tess Whitford, Ben Bukowski, Victor Hernandez, Ahdia Bacchus, Harding Kain, Eidolon, Officer Webb
 
 **T5.2950.030** Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb (920-P221; ruled)

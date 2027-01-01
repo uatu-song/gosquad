@@ -2134,7 +2134,7 @@ Story time T5.2950.010 (on the timeline). Ratified The Eidolon rewrites, on the 
 
 ## Move 22, squad: ratified
 
-Story time T5.2950.020 (on the timeline). Ratified BEING REDONE at Joe's word (B-1015, B-1016): Ben says nothing and witnesses, and that is what stops her. Sentences 9 to 11 are still the older version, where he puts his arm in the way, until the new one comes. The Eidolon rewrites, on the plan Joe took (B-0983), are in sentences 1 to 6, except Kain's and Ruth's lines and Ahdia's stop, which are as Joe took them; Ben's line in sentence 3 is Joe's own (B-0984, B-0987); Joe took them as written on 2027-01-01 (B-0991). By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: the order, Kain and then Tess stalking Webb, with her bare hands (B-0960); nearly to death, stopped only by Ben, who was trailing her (B-0923); fierce and dead-eyed, just given a message (B-0959); and yes to Ruth's steward's two fingers on Kain's wrist (B-0960). The players' picks, which Joe accepted with the whole: that it's the same night as Kain, what Eidolon says to Tess, "Say his name," that Ben was there from the start and waited, and that he rings for the ambulance; that night, into the small hours.
+Story time T5.2950.020 (on the timeline). Ratified Sentences 10 and 11 were redone at Joe's word, and Joe took them on 2027-01-01 (B-1015 to B-1018): Ben says nothing and doesn't touch her, and she stops because he's there. The Eidolon rewrites, on the plan Joe took (B-0983), are in sentences 1 to 6, except Kain's and Ruth's lines and Ahdia's stop, which are as Joe took them; Ben's line in sentence 3 is Joe's own (B-0984, B-0987); Joe took them as written on 2027-01-01 (B-0991). By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: the order, Kain and then Tess stalking Webb, with her bare hands (B-0960); nearly to death, stopped only by Ben, who was trailing her (B-0923), by being a witness (B-1016), wordless (B-1017); fierce and dead-eyed, just given a message (B-0959); and yes to Ruth's steward's two fingers on Kain's wrist (B-0960). The players' picks, which Joe accepted with the whole: that it's the same night as Kain, what Eidolon says to Tess, "Say his name," that Ben was there from the start and waited, and that he rings for the ambulance; that night, into the small hours.
 
 1. Under TRIOMF, the third night. There are more guards, and it takes less time. They come round the last tank, and Kain's put Eidolon there, and told him nobody goes by. He's got all five of them before anybody can say so. Ruth's hands shut. Tess goes down, and he turns round to her, and Ruth goes on to the cot. "Arm," says Victor, holding Ahdia up. "Rib," says Ahdia.
    Known by: Ruth, Ben, Tess, Victor, Ahdia, Eidolon.
@@ -2154,9 +2154,9 @@ Story time T5.2950.020 (on the timeline). Ratified BEING REDONE at Joe's word (B
    Known by: Victor, Ruth, Ahdia.
 9. Webb's coming back along the sidewalk, trying to open a packet of gum. Gloom Girl hits him in the mouth. He puts her into a shutter, and goes to work on her ribs. She gets up, and comes back. "What do you want?" "Say his name." He isn't sorry, and he isn't frightened. She keeps hitting him.
    Known by: Tess, Webb.
-10. Ben's in a doorway across the street. He's been there since it started. He told himself she could have a few. He thought she'd be angry, and she's terrified. He puts his own arm across Webb's face, and she hits that. "It's me," says Ben.
+10. Ben's in a doorway across the street. He's been there since it started, and he comes across. She comes round with her fists up. It's Ben. She's got her mouth open to yell at him, and he doesn't say anything. She's terrified. She turns round and goes back to it. He stands there. She's got her fist back for the next one, and it doesn't come down. She gets up, and walks away past him, and he looks at her.
    Known by: Ben, Tess, Webb.
-11. Webb's stopped breathing. Then he does it again, once. Ben rings for an ambulance on Webb's phone, and leaves it on the sidewalk with the line open. She can't shut her hands. There's a hair tie on her wrist, and it isn't hers. She gets her sleeve down over it with her teeth.
+11. Webb's stopped breathing. Then he does it again, once. Ben rings for an ambulance on Webb's phone, and leaves it on the sidewalk with the line open. He goes the way she went. She can't shut her hands. There's a hair tie on her wrist, and it isn't hers. She gets her sleeve down over it with her teeth.
    Known by: Ben, Tess.
 
 | Code | Who | What kind | What | With |
@@ -2185,12 +2185,20 @@ Story time T5.2950.020 (on the timeline). Ratified BEING REDONE at Joe's word (B
 | 100-19.3.b22.600.057 | Tess Whitford | Acts | "Say his name." | 100-P3 Isaiah Bennett |
 | 730-P18.3.b22.100.003 | Webb is without empathy | On the page | he isn't sorry, and he isn't frightened | 100-P8 Officer Webb |
 | 710-P168.3.b22.100.001 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | On the page | with her bare hands | 100-19 Tess Whitford |
-| 100-16.3.b22.600.030 | Ben Bukowski | Acts | has been in a doorway since it started, and told himself she could have a few | 100-19 Tess Whitford |
-| 100-19.3.b22.240.006 | Tess Whitford | Mind | terrified, and he'd thought she'd be angry | 100-16 Ben Bukowski |
-| 100-16.3.b22.600.031 | Ben Bukowski | Acts | puts his own arm across Webb's face, and she hits that: "It's me." | 100-19 Tess Whitford |
-| 100-16.3.b22.640.002 | Ben Bukowski | Pays off | stops her (B-0923) | 710-P168 Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
+| 100-16.3.b22.600.030 | Ben Bukowski | Acts | has been in a doorway since it started, and comes across | 100-19 Tess Whitford |
+| 100-19.3.b22.600.058 | Tess Whitford | Acts | comes round with her fists up, and it's him; her mouth's open to yell, and she doesn't say anything | 100-16 Ben Bukowski |
+| 100-16.3.b22.600.031 | Ben Bukowski | Acts | says nothing | 100-19 Tess Whitford |
+| 100-19.3.b22.240.006 | Tess Whitford | Mind | terrified | 100-16 Ben Bukowski |
+| 100-19.3.b22.600.059 | Tess Whitford | Acts | turns round and goes back to it | 100-P8 Officer Webb |
+| 710-P168.3.b22.100.002 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | On the page | with Ben standing there | 100-16 Ben Bukowski |
+| 710-P204.3.b22.100.001 | Ben watches Tess beat Webb and says nothing | On the page | he stands there and watches, and nobody speaks | 100-19 Tess Whitford |
+| 100-16.3.b22.640.002 | Ben Bukowski | Pays off | stops her by being there as a witness (B-0923, B-1016) | 710-P168 Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
+| 100-19.3.b22.600.060 | Tess Whitford | Acts | her fist is back for the next one, and it doesn't come down | 100-P8 Officer Webb |
+| 100-19.3.b22.600.061 | Tess Whitford | Acts | gets up and walks away past him | 100-16 Ben Bukowski |
+| 100-16.3.b22.600.032 | Ben Bukowski | Acts | looks at her as she passes; Joe: "something like recognition, not judgement, not approval" | 100-19 Tess Whitford |
 | 100-P8.3.b22.230.001 | Officer Webb | Body | stops breathing, then does it again, once | 100-19 Tess Whitford |
 | 330-P43.3.b22.610.001 | Webb's phone | Used | rings for an ambulance and leaves it on the sidewalk with the line open | 100-16 Ben Bukowski |
+| 100-16.3.b22.600.033 | Ben Bukowski | Acts | goes the way she went | 100-19 Tess Whitford |
 | 330-P43.3.b22.630.001 | Webb's phone | Setup planted | the line's open, and somebody's going to come | 100-P8 Officer Webb |
 | 100-19.3.b22.230.002 | Tess Whitford | Body | she can't shut her hands | 100-P8 Officer Webb |
 | 340-P21.3.b22.100.001 | The hair tie on Tess's wrist, not hers | On the page | on her wrist and not hers; she gets her sleeve down over it with her teeth. Whose it is isn't said | 100-19 Tess Whitford |
@@ -2207,10 +2215,10 @@ Story time T5.2950.020 (on the timeline). Ratified BEING REDONE at Joe's word (B
 | 730-P18.3.b22.100.004 | Webb is without empathy | On the page | told to her by Eidolon | 100-P8 Officer Webb |
 | 100-19.3.b22.620.100 | Tess Whitford | Knows | Webb wasn't afraid when he shot Leta | 100-P8 Officer Webb |
 | 100-19.3.b22.240.007 | Tess Whitford | Mind | believes him | 195-P4 Eidolon |
-| 100-16.3.b22.600.032 | Ben Bukowski | Acts | "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." (Joe's words, B-0984) | 195-P4 Eidolon |
+| 100-16.3.b22.600.034 | Ben Bukowski | Acts | "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." (Joe's words, B-0984) | 195-P4 Eidolon |
 | 100-P61.3.b22.100.002 | The soldier whose body Eidolon is put in, a dispensable grunt | On the page | nothing comes back (B-0987) | 100-16 Ben Bukowski |
 | 710-P183.3.b22.100.002 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | On the page | said, and it doesn't get through | 100-16 Ben Bukowski |
-| 100-16.3.b22.600.033 | Ben Bukowski | Acts | pulls his fingers off her wrist and walks her past | 100-19 Tess Whitford |
+| 100-16.3.b22.600.035 | Ben Bukowski | Acts | pulls his fingers off her wrist and walks her past | 100-19 Tess Whitford |
 | 340-10.3.b22.100.005 | Kain's rings | On the page | on the hand Ruth's got hold of; he turns it in toward his palm and doesn't pull | 100-2 Ruth Carter |
 | 720-P45.3.b22.100.003 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | On the page | she doesn't know what she's holding | 100-2 Ruth Carter |
 | 195-P4.3.b22.600.019 | Eidolon | Acts | starts on the guards in the doorways | 450-P2 TRIOMF headquarters, the tower at the end of the street |
@@ -2288,12 +2296,12 @@ Story time T5.2950.030 (on the timeline). Ratified Its sentences are as Joe took
 | 100-P1.3.b22.600.036 | Korede Owolowo | Acts | plays back the part with her name in it | 100-P2 Leta Owolowo |
 | 100-P1.3.b22.600.037 | Korede Owolowo | Acts | stands the phone up against the box and plays it again | 330-P21 The box of candles and Isaiah's photograph |
 | 430-5.3.b22.100.001 | The room over the Academy office | On the page | the two of them, a radio and a bucket of ice | 100-19 Tess Whitford |
-| 100-16.3.b22.600.034 | Ben Bukowski | Acts | holds her hands in a bucket of ice | 100-19 Tess Whitford |
-| 100-19.3.b22.600.058 | Tess Whitford | Acts | "I knew he was going to." | 100-32 Chief John Whitford |
+| 100-16.3.b22.600.036 | Ben Bukowski | Acts | holds her hands in a bucket of ice | 100-19 Tess Whitford |
+| 100-19.3.b22.600.062 | Tess Whitford | Acts | "I knew he was going to." | 100-32 Chief John Whitford |
 | 100-16.3.b22.620.068 | Ben Bukowski | Knows | she knew her father was going to say it; he doesn't ask how | 100-19 Tess Whitford |
 | 100-P1.3.b22.600.038 | Korede Owolowo | Acts | "Tell me when you're home." | 100-19 Tess Whitford |
 | 100-P2.3.b22.100.002 | Leta Owolowo | On the page | it's what she used to ask everybody | 100-P1 Korede Owolowo |
-| 100-16.3.b22.600.035 | Ben Bukowski | Acts | "She went for Webb. I was there. I watched." | 100-2 Ruth Carter |
+| 100-16.3.b22.600.037 | Ben Bukowski | Acts | "She went for Webb. I was there. I watched." | 100-2 Ruth Carter |
 | 100-2.3.b22.620.084 | Ruth Carter | Knows | Tess went for Webb, and Ben stood and watched | 710-P168 Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
 | 100-2.3.b22.600.047 | Ruth Carter | Acts | gets down by the bucket: "Give me the left one." | 100-19 Tess Whitford |
 | 100-32.3.b22.600.050 | Chief John Whitford | Acts | lets it ring | 100-23 Harding Kain |
@@ -2338,14 +2346,14 @@ Story time T5.2960.010 (on the timeline). Ratified By Joe on 2027-01-01, as chan
 | 100-23.3.b23.600.039 | Harding Kain | Acts | "Get him before John does." | 100-73 Reed, Kain's aide |
 | 100-P8.3.b23.100.002 | Officer Webb | On the page | awake, and talking | 100-23 Harding Kain |
 | 100-23.3.b23.600.040 | Harding Kain | Acts | has his men move him when a doctor says he can't be moved | 100-P8 Officer Webb |
-| 100-19.3.b23.600.059 | Tess Whitford | Acts | "I'll go," and she can't pick up her hoodie | 100-P8 Officer Webb |
+| 100-19.3.b23.600.063 | Tess Whitford | Acts | "I'll go," and she can't pick up her hoodie | 100-P8 Officer Webb |
 | 100-19.3.b23.230.004 | Tess Whitford | Body | her hands won't hold anything | 100-P8 Officer Webb |
-| 100-19.3.b23.600.060 | Tess Whitford | Acts | "I wasn't sleeping. I was across the street from his place. Every night." | 100-2 Ruth Carter |
+| 100-19.3.b23.600.064 | Tess Whitford | Acts | "I wasn't sleeping. I was across the street from his place. Every night." | 100-2 Ruth Carter |
 | 100-2.3.b23.640.005 | Ruth Carter | Pays off | she'd thought Tess was sleeping (move 21, squad) | 100-19 Tess Whitford |
-| 100-19.3.b23.600.061 | Tess Whitford | Acts | tells her how: ask him what he did, and then don't say anything | 100-2 Ruth Carter |
+| 100-19.3.b23.600.065 | Tess Whitford | Acts | tells her how: ask him what he did, and then don't say anything | 100-2 Ruth Carter |
 | 100-19.3.b23.620.115 | Tess Whitford | Knows | he just doesn't care | 100-P8 Officer Webb |
 | 730-P18.3.b23.100.005 | Webb is without empathy | On the page | "He just doesn't care." | 100-19 Tess Whitford |
-| 100-19.3.b23.600.062 | Tess Whitford | Acts | "Can you go? I can't." | 100-2 Ruth Carter |
+| 100-19.3.b23.600.066 | Tess Whitford | Acts | "Can you go? I can't." | 100-2 Ruth Carter |
 | 100-19.3.b23.630.007 | Tess Whitford | Setup planted | "There's another thing. After." She hasn't said what it is | 100-2 Ruth Carter |
 | 710-P180.3.b23.100.001 | Kain puts Webb at the top of the courthouse steps to say it himself | On the page | seven in the morning, at the top | 100-23 Harding Kain |
 | 410-P25.3.b23.100.005 | The courthouse | On the page | the steps | 100-P8 Officer Webb |
@@ -2366,7 +2374,7 @@ Story time T5.2960.010 (on the timeline). Ratified By Joe on 2027-01-01, as chan
 | 730-P18.3.b23.100.006 | Webb is without empathy | On the page | he says why without it meaning anything to him | 100-2 Ruth Carter |
 | 100-23.3.b23.600.044 | Harding Kain | Acts | takes his hand off the chair, and is a foot further back | 240-P16 The wheelchair Kain puts Webb in |
 | 100-19.3.b23.620.116 | Tess Whitford | Knows | he never said it when she hit him, and says it when somebody asks | 100-P8 Officer Webb |
-| 710-P168.3.b23.100.002 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | On the page | what she couldn't get with her fists | 100-19 Tess Whitford |
+| 710-P168.3.b23.100.003 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | On the page | what she couldn't get with her fists | 100-19 Tess Whitford |
 | 100-2.3.b23.600.051 | Ruth Carter | Acts | puts her folded coat behind his neck and rings for an ambulance | 100-P8 Officer Webb |
 | 100-P8.3.b23.600.017 | Officer Webb | Acts | "There's a uniform at the cleaner's. Can somebody get it?" | 100-2 Ruth Carter |
 | 340-P19.3.b23.100.002 | Webb's uniform | On the page | still at the cleaner's | 410-P30 The dry cleaner's |

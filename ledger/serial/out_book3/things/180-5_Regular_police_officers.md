@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (24)
+## Rulings (25)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -28,5 +28,6 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 180-5.3.r00.900.020 | B-1002 | Ruled | In the same news item as the Tess headline, the press uses an unflattering image of Leta (beside Tess's reused Page Six picture and Webb's family photo). | Officer Webb |
 | 180-5.3.r00.900.021 | B-1015, changed in part by B-1016 | Ruled | In the middle of the beating Tess senses someone behind her and turns ready to defend herself. It's Ben. She's about to yell, expecting him to tell her to stop. He says nothing, she says nothing, and she goes back to pummeling Webb. Ben does not tell her to stop; he witnesses. Changes the taken half (move 22, squad) where Ben stops her. What ends the beating is not said here. | Officer Webb |
 | 180-5.3.r00.900.022 | B-1016, changed in part by B-1017 | Ruled | Ben stops her by being a witness, not by touching or speaking. He wouldn't have judged either way; having him there gave her enough consciousness not to take it further. When she's done she walks away past Ben, who stares at her with something like recognition, not judgement, not approval. | Officer Webb |
-| 180-5.3.r00.900.023 | B-1017 | Ruled | What passes between Tess and Ben at the beating of Webb, through her walking away past him, is wordless. | Officer Webb |
-| 180-5.3.r00.900.024 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 180-5.3.r00.900.023 | B-1017, changed in part by B-1018 | Ruled | What passes between Tess and Ben at the beating of Webb, through her walking away past him, is wordless. | Officer Webb |
+| 180-5.3.r00.900.024 | B-1018 | Ruled | Joe takes the redone Webb scene from where Ben comes in (beats 29 to 35): Ben comes across, she turns with fists up, nobody speaks, she goes back to it, her fist doesn't come down, she walks away past him, he rolls Webb over, rings the ambulance and follows her. The line about Ben's swelling arm goes from move 22, villains. | Officer Webb |
+| 180-5.3.r00.900.025 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |

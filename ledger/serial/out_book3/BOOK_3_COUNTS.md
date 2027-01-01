@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 324 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 325 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -16,8 +16,8 @@
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 32 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 69 | 8 | 49 |
-| 100-16 | Ben Bukowski | 25 | 1 |  |
-| 100-19 | Tess Whitford | 89 | 2 | 6 |
+| 100-16 | Ben Bukowski | 26 | 1 |  |
+| 100-19 | Tess Whitford | 90 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
 | 100-22 | Dr. Jericho | 2 |  | 20 |
@@ -33,7 +33,7 @@
 | 100-P2 | Leta Owolowo | 44 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 6 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
-| 100-P8 | Officer Webb | 22 |  |  |
+| 100-P8 | Officer Webb | 23 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 16 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
 | 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 6 |  |  |
@@ -43,9 +43,9 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 44 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 45 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 10 |  | 3 |
-| 180-5 | Regular police officers | 24 |  |  |
+| 180-5 | Regular police officers | 25 |  |  |
 | 180-12 | Cosmic beings | 8 |  |  |
 | 180-13 | Kain's copies | 4 |  |  |
 
@@ -140,6 +140,7 @@
 |---|---|---|---|---|
 | 330-P1 | Korede's phone and stream | 3 |  |  |
 | 330-P40 | The picture of Webb's face after Tess beats him | 1 |  |  |
+| 330-P43 | Webb's phone | 1 |  |  |
 | 330-P45 | The Page Six picture of Tess, used again in the news | 1 |  |  |
 | 330-P46 | The family photo of Webb in the news | 1 |  |  |
 | 330-P47 | The unflattering picture of Leta in the news | 1 |  |  |
@@ -282,7 +283,7 @@
 | 710-P163 | Eidolon is loose | 5 |  |  |
 | 710-P165 | The power vacuums left by the missing dictators | 1 |  |  |
 | 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 4 |  |  |
-| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 8 |  |  |
+| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 9 |  |  |
 | 710-P169 | Eidolon speaks, through Ryu's interface | 3 |  | 1 |
 | 710-P170 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | 1 |  |  |
 | 710-P172 | Go Squad arrive at the march in style | 3 |  |  |
@@ -316,7 +317,7 @@
 | 710-P201 | Ahdia stands in front of Kain's cameras and says nothing | 1 |  |  |
 | 710-P202 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose | 3 |  |  |
 | 710-P203 | The team's last exchange in the MCC, and Ben's speech | 1 |  |  |
-| 710-P204 | Ben watches Tess beat Webb and says nothing | 3 |  |  |
+| 710-P204 | Ben watches Tess beat Webb and says nothing | 4 |  |  |
 
 ## 720 Story: secrets
 
@@ -397,7 +398,7 @@
 | 920-P217 | Event: The Secretary sends for Whitford; Eidolon, put in with the tanks as a guard, feeds on Kain in his sleep | 2 |  |  |
 | 920-P218 | Event: The squad shut Whitford in on the bridge: "An officer fired. Say so." | 3 |  |  |
 | 920-P219 | Event: Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb | 2 |  |  |
-| 920-P220 | Event: The squad wake Kain beside his tanks; then Tess beats Webb nearly to death and Ben stops her | 3 |  |  |
+| 920-P220 | Event: The squad wake Kain beside his tanks; then Tess beats Webb nearly to death, and stops because Ben is there watching | 7 |  |  |
 | 920-P221 | Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb | 2 |  |  |
 | 920-P222 | Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all | 6 |  |  |
 | 920-P223 | Event: Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves | 4 |  |  |
@@ -703,7 +704,8 @@
 - B-1014: Before they go to execute their plan the team has a last-minute exchange in the MCC, dark and intimate, not on the roof. Joe raised it as a Captain America style motivational speech from Ben.
 - B-1015 (changed in part by B-1016): In the middle of the beating Tess senses someone behind her and turns ready to defend herself. It's Ben. She's about to yell, expecting him to tell her to stop. He says nothing, she says nothing, and she goes back to pummeling Webb. Ben does not tell her to stop; he witnesses. Changes the taken half (move 22, squad) where Ben stops her. What ends the beating is not said here.
 - B-1016 (changed in part by B-1017): Ben stops her by being a witness, not by touching or speaking. He wouldn't have judged either way; having him there gave her enough consciousness not to take it further. When she's done she walks away past Ben, who stares at her with something like recognition, not judgement, not approval.
-- B-1017: What passes between Tess and Ben at the beating of Webb, through her walking away past him, is wordless.
+- B-1017 (changed in part by B-1018): What passes between Tess and Ben at the beating of Webb, through her walking away past him, is wordless.
+- B-1018: Joe takes the redone Webb scene from where Ben comes in (beats 29 to 35): Ben comes across, she turns with fists up, nobody speaks, she goes back to it, her fist doesn't come down, she walks away past him, he rolls Webb over, rings the ambulance and follows her. The line about Ben's swelling arm goes from move 22, villains.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

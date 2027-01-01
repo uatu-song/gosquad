@@ -117,7 +117,8 @@ On record between the two themselves: 5 lines from Book 1's pages, 4 from Joe's 
 - [Book 3] B-0923: He trails her, knowing what she's getting into, and is the only thing that stops her beating Webb to death (by being a witness, B-1016). Joe: "Also, Webb is without empathy. don't humanize him. And later on, a few nights later, Tess stalks him as Gloom Girl and ambushes him, beats him nearly to death, only stopped by Ben who was trailing her, knowing what she w..."
 - [Book 3] B-1015 (changed in part by B-1016): She turns on him mid-beating, expecting him to tell her to stop. Neither says anything, and she goes back to it. He witnesses. Joe: "The scene where Tess is brutalizing Webb. In the middle of it, she senses someone behind her. She reacts ready to defend herself. It's Ben. She's about to yell in protest anticipating him to tell her to stop. But he does..."
 - [Book 3] B-1016 (changed in part by B-1017): He stops her by being a witness: having him there is enough for her not to take it further. She walks away past him, and he looks at her with something like recognition, not judgement, not approval. Joe: "He did stop her but by being a witness. He wouldn't have judged either way, but simply having him there gave her enough consciousness not to take it further. When she's done, she walks away past Ben who stares at her wit..."
-- [Book 3] B-1017: What passes between them there is wordless. Joe answered "Wordless." to wording put to him.
+- [Book 3] B-1017 (changed in part by B-1018): What passes between them there is wordless. Joe answered "Wordless." to wording put to him.
+- [Book 3] B-1018: As taken: he comes across, nobody speaks, her fist doesn't come down, she walks away past him, and he follows her. Joe answered "take it" to wording put to him.
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
@@ -130,8 +131,12 @@ On record between the two themselves: 5 lines from Book 1's pages, 4 from Joe's 
 - RUN move 18, villains, sentence 8: Ben Bukowski "Gloomy. I need your hands. Here."
 - RUN move 20, squad, sentence 6: Ben Bukowski two fingers on her wrist; she lets go
 - RUN move 22, squad, sentence 7: Ben Bukowski puts his phone back without ringing her, and goes after her
-- RUN move 22, squad, sentence 10: Ben Bukowski has been in a doorway since it started, and told himself she could have a few
-- RUN move 22, squad, sentence 10: Ben Bukowski puts his own arm across Webb's face, and she hits that: "It's me."
+- RUN move 22, squad, sentence 10: Ben Bukowski has been in a doorway since it started, and comes across
+- RUN move 22, squad, sentence 10: Tess Whitford comes round with her fists up, and it's him; her mouth's open to yell, and she doesn't say anything
+- RUN move 22, squad, sentence 10: Ben Bukowski says nothing
+- RUN move 22, squad, sentence 10: Tess Whitford gets up and walks away past him
+- RUN move 22, squad, sentence 10: Ben Bukowski looks at her as she passes; Joe: "something like recognition, not judgement, not approval"
+- RUN move 22, squad, sentence 11: Ben Bukowski goes the way she went
 - RUN move 22, squad, sentence 3: Ben Bukowski pulls his fingers off her wrist and walks her past
 - RUN move 22, villains, sentence 12: Ben Bukowski holds her hands in a bucket of ice
 

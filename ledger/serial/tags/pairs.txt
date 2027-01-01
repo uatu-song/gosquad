@@ -584,3 +584,4 @@ B-1015 TESS BEN >3 | She turns on him mid-beating, expecting him to tell her to 
 B-1015 TESS WEBB >3 | Ben's arrival doesn't stop her; she goes back to pummeling him.
 B-1016 TESS BEN >3 | He stops her by being a witness: having him there is enough for her not to take it further. She walks away past him, and he looks at her with something like recognition, not judgement, not approval.
 B-1017 TESS BEN >3 | What passes between them there is wordless.
+B-1018 TESS BEN >3 | As taken: he comes across, nobody speaks, her fist doesn't come down, she walks away past him, and he follows her.

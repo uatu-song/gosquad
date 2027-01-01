@@ -163,8 +163,8 @@ e r_b3m41 T5.2940.030 ruled | The squad shut Whitford in on the bridge: "An offi
 e r_b3m42 T5.2950.010 ruled | Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb | Book 3, move 21, villains; ratified
  b B-0964 B-0960
  w kain,whitford,webb,tess,eidolon,reed
-e r_b3m43 T5.2950.020 ruled | The squad wake Kain beside his tanks; then Tess beats Webb nearly to death and Ben stops her | Book 3, move 22, squad; ratified
- b B-0964 B-0923 B-0960
+e r_b3m43 T5.2950.020 ruled | The squad wake Kain beside his tanks; then Tess beats Webb nearly to death, and stops because Ben is there watching | Book 3, move 22, squad; ratified
+ b B-0964 B-0923 B-0960 B-1015 B-1016 B-1017 B-1018
  w ruth,tess,ben,victor,ahdia,kain,eidolon,webb
 e r_b3m44 T5.2950.030 ruled | Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb | Book 3, move 22, villains; ratified
  b B-0964 B-0962
