@@ -444,3 +444,6 @@ Learn: the smoke is the squad's signature; the arrival is a staged picture.
 
 Asked whether the arrival comes before Ahdia at the camera or after she and Tess blink out. Joe (Jan 1, 11:30 AM, B-1013): "After"
 Learn: the prank comes first, the full entrance second.
+
+Joe (Jan 1, 11:32 AM, B-1014): "Does the team have a last minute exchange before they go to execute their plan? A captain America style motivational speech? From Ben?" Asked if he wants it on the roof before the jump: "Not on the roof. In the MCC, dark, intimate."
+Learn: a quiet beat of the team together belongs before the spectacle, indoors.

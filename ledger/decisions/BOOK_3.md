@@ -2411,3 +2411,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** The squad's smoke-ring arrival comes after Ahdia and Tess blink out with Kain's hair, not before.
 
 **Filed:** book-level; amends B-1012
+
+## 2027-01-01: move 24, squad: the team's last exchange before the plan (B-1014)
+
+**Joe, verbatim:** "Does the team have a last minute exchange before they go to execute their plan? A captain America style motivational speech? From Ben? ... Not on the roof. In the MCC, dark, intimate."
+
+**Ruled:** Before they go to execute their plan the team has a last-minute exchange in the MCC, dark and intimate, not on the roof. Joe raised it as a Captain America style motivational speech from Ben.
+
+**Filed:** ARCS:CHR-BEN; amends B-1007
