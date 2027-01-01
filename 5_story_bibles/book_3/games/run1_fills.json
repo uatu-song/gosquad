@@ -4197,10 +4197,10 @@
   "later": []
  },
  "42": {
-  "fixed": "Kain's piece gets in the way of the check, and covers the king. It leaves Webb's piece with nobody, straight in front of the squad's. It's a serious mistake. Nothing's taken.",
+  "fixed": "Kain's piece gets in the way of the check, and covers the king. Webb's own piece could have come back and done it, and been safe. It's left where it is, with nobody guarding it. It's a serious mistake. Nothing's taken.",
   "beat": [
    [
-    "Whitford's at the microphone, with the list folded in his jacket. \"An officer of mine fired twice in that hall, and Leta Owolowo's dead.\" That's what he's going to say. He rang Kain and told him he'd be saying something.",
+    "Whitford's at the microphone, with the list folded in his jacket. \"An officer of mine fired twice in that hall, and Leta Owolowo's dead.\" That's what he's going to say. He rang Kain and told him he'd be saying something, and about the bridge.",
     "The bridge, last night.",
     [
      "Whitford"
@@ -4238,17 +4238,25 @@
     ]
    ],
    [
-    "Whitford gets in the back, between them. \"Yes, sir.\" He keeps his arm down over his jacket the whole way.",
+    "Whitford gets in the back, between them. \"Yes, sir.\" He keeps his arm down over his jacket the whole way. \"He shot her before she finished,\" the boy said. Whitford got two words out.",
     "The list.",
     [
      "Whitford"
     ]
    ],
    [
-    "In the evening there's nobody in Webb's hallway. He takes it that it's all over. Across the street there's somebody in the bus shelter, in a gray hood. A bus comes, and it goes. He's out of gum.",
+    "In the evening there's nobody in Webb's hallway. He takes it that it's all over. Across the street there's somebody in the bus shelter, in a gray hood. A bus comes, and it goes. He's out of gum. He'll go after the movie.",
     "Joe: \"Tess stalking Webb\". Nobody remarks on it.",
     [
      "Webb"
+    ]
+   ],
+   [
+    "Kain's on the cot by eight, with the lamps on. It's dark at the end, past the last tank. There are eleven of him standing along that wall, and he doesn't count them. There are twelve people standing there.",
+    "He's been there since last night.",
+    [
+     "Kain",
+     "Eidolon"
     ]
    ]
   ],
@@ -4268,7 +4276,7 @@
   "fixed": "The piece Ahdia, Ruth, Tess and Ben share takes the one Webb and Eidolon share. Nobody's guarding it. It's a serious mistake, because Whitford's strongest piece was there to be won, and they walk past it again.",
   "beat": [
    [
-    "Under TRIOMF, the third night. There are more guards, and it takes less time. They come round the last tank, and Eidolon's against the wall, with his eyes open. Ruth opens her hand and shuts it. It works. She goes on.",
+    "Under TRIOMF, the third night. There are more guards, and it takes less time. They come round the last tank, and Eidolon's against the wall, with his eyes open, watching the cot. Ruth opens her hand and shuts it. It works. She goes on.",
     "Joe: \"fierce, terrifying, and dead-eyed in their focus\".",
     [
      "Ruth",
@@ -4312,15 +4320,15 @@
     ]
    ],
    [
-    "Eidolon's come out of the line. He's standing between Kain and the door. Kain brings his ring down on the rail. \"Enough.\" The body stops. It doesn't go back.",
-    "He can call him, and he can't command him.",
+    "The boy in gray breathes out, and it's white, like anybody's on a cold night. His hand closes. Then the next one's black, and there's less of it. He comes and stands between Kain and the door. Kain brings his ring down on the rail. \"Enough.\" The body stops. It doesn't go back.",
+    "Eidolon loses morale and health. Kain can call him, and can't command him.",
     [
      "Kain",
      "Eidolon"
     ]
    ],
    [
-    "A roof. Ahdia's down. \"I'm gonna go sleep,\" says Tess. \"Good,\" says Ruth. Ben gets his phone out, with Ruth's name on it, and puts it back, and goes after her. Ruth looks up, and counts three.",
+    "A roof. Ahdia's down. \"The chief got two words out,\" says Ben. Tess knows what the rest was, and she nearly says it. \"I'm gonna go sleep,\" she says. \"Good,\" says Ruth. Ben gets his phone out, with Ruth's name on it, and puts it back, and goes after her. Ruth looks up, and counts three.",
     "Charisma high. Trust in Ben a little low.",
     [
      "Tess",
@@ -4348,7 +4356,7 @@
     ]
    ],
    [
-    "Ben's in a doorway across the street. He's been there since it started. He told himself she could have a few. He puts his own arm across Webb's face, and she hits that. \"It's me,\" says Ben.",
+    "Ben's in a doorway across the street. He's been there since it started. He told himself she could have a few. He thought she'd be angry, and she's terrified. He puts his own arm across Webb's face, and she hits that. \"It's me,\" says Ben.",
     "Joe: \"only stopped by Ben who was trailing her, knowing what she was getting into.\"",
     [
      "Ben",
@@ -4357,18 +4365,11 @@
     ]
    ],
    [
-    "He rings for an ambulance on Webb's phone, and leaves it on the sidewalk with the line open. She can't shut her hands. There's a hair tie on her wrist, and it isn't hers. She gets her sleeve down over it with her teeth.",
+    "Webb's stopped breathing. Then he does it again, once. Ben rings for an ambulance on Webb's phone, and leaves it on the sidewalk with the line open. She can't shut her hands. There's a hair tie on her wrist, and it isn't hers. She gets her sleeve down over it with her teeth.",
     "Cost a little high.",
     [
      "Ben",
      "Tess"
-    ]
-   ],
-   [
-    "Under TRIOMF the boy in gray breathes out, and it's white, like anybody's on a cold night. He closes his hand. Then the next one's black.",
-    "Eidolon loses morale and health with Webb.",
-    [
-     "Eidolon"
     ]
    ]
   ],
