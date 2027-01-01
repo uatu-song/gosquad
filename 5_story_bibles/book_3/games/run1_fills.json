@@ -4386,5 +4386,161 @@
   ],
   "open": [],
   "later": []
+ },
+ "44": {
+  "fixed": "The thing they've all been standing behind could go back toward home, and it takes a step further out instead. It was the only thing guarding Kain's piece, and now that's by itself. It's a serious mistake. Nothing's taken.",
+  "beat": [
+   [
+    "About two in the morning, in front of the hospital. Kain's got a picture of Webb's face, blown up, on a board. \"He did his duty, and this is his face now. Look what they do.\"",
+    "Joe: \"yes\". Insight high. Notice high. Luck high.",
+    [
+     "Kain",
+     "Whitford",
+     "Ruth",
+     "Ahdia",
+     "Victor",
+     "Ben",
+     "Tess",
+     "Korede",
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "\"Tonight they told me to get out from in front of him. Well, here I am.\" \"Told you where?\" somebody calls out. He puts the picture up higher.",
+    "Skill a little low. Charisma a little low.",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "\"Find out who took those men off his door,\" he tells Reed. Reed was standing next to him when he did it. Reed writes it down.",
+    "Move 21, villains.",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "Ruth reads the picture. One person, with bare hands, and then it stops all at once. \"He's alive.\" She starts tearing up a pillowcase. \"Who's that for?\" \"Tess.\" Victor takes the other end and holds it tight.",
+    "She's a doctor.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Victor"
+    ]
+   ],
+   [
+    "Korede's at the kitchen table, with the box from the fence. He thinks of Tess first, and hopes it isn't. It doesn't make him feel any better.",
+    "He's the one who knows who Gloom Girl is.",
+    [
+     "Korede"
+    ]
+   ],
+   [
+    "Whitford looks in at Webb. There's one hand on top of the blanket, and there's not a mark on it. He gets the list out, and writes his own name at the bottom. He leaves Kain's two men at the door, and goes out by himself.",
+    "He needed Kain to let him, this morning.",
+    [
+     "Whitford"
+    ]
+   ],
+   [
+    "About three, at the same microphones. \"An officer of mine fired twice in that hall. It was Webb. Leta Owolowo's dead. I put him in that line. And I let you be told that nobody fired.\" The picture's leaning on the wall beside him.",
+    "Joe: \"yes\". An hour too late.",
+    [
+     "Kain",
+     "Whitford",
+     "Ruth",
+     "Ahdia",
+     "Victor",
+     "Ben",
+     "Tess",
+     "Korede",
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "\"Anything else, Chief?\" There's another name. He has it, and he shakes his head. He walks off down the ramp.",
+    "Players' pick.",
+    [
+     "Whitford"
+    ]
+   ],
+   [
+    "Victor's got the phone against his knee. \"Twice,\" says the chief, and then there's one name. Victor plays it again, and waits a bit at the end, in case.",
+    "The second one hit Leah. Nobody in public knows that.",
+    [
+     "Victor"
+    ]
+   ],
+   [
+    "The Secretary's up, in his overcoat. John's always rung first. \"Where's the lieutenant?\" he says, into the phone.",
+    "Move 3, villains. He took the guards off that hallway himself.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "Korede plays back the part with her name in it. Then he stands the phone up against the box, and plays it again.",
+    "\"Webb. You let him off.\"",
+    [
+     "Korede"
+    ]
+   ],
+   [
+    "The room over the Academy office. Ben's holding Tess's hands in a bucket of ice, and there's a radio. \"I knew he was going to,\" says Tess. Ben doesn't ask her how.",
+    "She heard her father on the bridge.",
+    [
+     "Ben",
+     "Tess"
+    ]
+   ],
+   [
+    "Her phone lights up. It's from Korede. \"Tell me when you're home.\"",
+    "It's what Leta used to ask everybody.",
+    [
+     "Korede",
+     "Tess",
+     "Ben"
+    ]
+   ],
+   [
+    "Ruth comes up the stairs with her bag. \"She went for Webb,\" says Ben. \"I was there. I watched.\" She gets down by the bucket. \"Give me the left one.\"",
+    "He said he wouldn't sit on things any more.",
+    [
+     "Ben",
+     "Ruth",
+     "Tess"
+    ]
+   ],
+   [
+    "Whitford's walking home over the bridge, and his phone's ringing. It's Kain. He lets it ring.",
+    "\"Yes, sir,\" all through.",
+    [
+     "Whitford"
+    ]
+   ],
+   [
+    "In the back of a car Kain can't think of anywhere to go. \"Just drive.\"",
+    "The board: one more step out into the open.",
+    [
+     "Kain"
+    ]
+   ]
+  ],
+  "rests_on": "\"An officer,\" and the hand. \"An officer fired. Say so.\" The list. \"It's me.\"",
+  "rests_why": "Moves 18 to 22.",
+  "honors_to": "Kain's by himself, and the rest of it isn't covered up any more. There's a lieutenant nobody's watching.",
+  "honors_to_why": "The board: one of the squad's pawns is close enough to hit both of them.",
+  "present": [
+   "Reed",
+   "reporters",
+   "Webb, who isn't awake"
+  ],
+  "rulings": [
+   "\"yes\""
+  ],
+  "open": [
+   "Whether Whitford ever says Isaiah Bennett's name, and when."
+  ],
+  "later": []
  }
 }
