@@ -322,6 +322,7 @@
 220	P5	squadcomms		The squad's communicators
 220	P6	suitauth		The authorization circuitry in the CADENS battle suit
 220	P7	tacgear		The squad's tactical gear, taken off at the unmasking
+220	P8	weirdweapons		The weird CADENS weapons Ryu gets to test
 230	1	medgloves		Ruth's medical gloves
 230	2	scissors		Ruth's scissors
 230	3	tweezers		Ruth's tweezers and bowl

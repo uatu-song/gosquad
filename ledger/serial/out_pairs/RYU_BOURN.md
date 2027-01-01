@@ -38,6 +38,10 @@ On record between the two themselves: 6 lines from Book 1's pages, 2 from Joe's 
 - T5.2010.060 Geneva's speech, up to the turn toward the wings (Book 2, H:1-7)
 - T5.2010.100 Geneva is shot, and this time it holds (Book 2, W:8-9)
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] B-0900: She authorizes him to test weapons she had not allowed before. Joe: "Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he's another clone, bourn authorized him to test out some weapons she had previously not allowed for how...."
+
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 7, squad, sentence 7: Dr. Ryu Matsuda thinks he's hung up and asks if his tie was straight

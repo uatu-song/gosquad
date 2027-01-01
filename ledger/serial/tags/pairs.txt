@@ -496,3 +496,8 @@ B-0898 AHDIA KAIN >3 | At the destroyed church he confronts her, recognizes her,
 B-0898 AHDIA TESS >3 | Tess calls her to the church: something terrible happened.
 B-0898 KAIN LETA >3 | He has destroyed her church, and she is beside herself.
 B-0898 LETA TESS >3 | Tess calls for help when Leta's church is destroyed.
+B-0900 BOURN KAIN >3 | He tries to confront her about her attempt to kill him.
+B-0900 KAIN RYU >3 | Ryu is ready for him, tells by tech that he is another clone, and tests weird weapons on him.
+B-0900 BOURN RYU >3 | She authorizes him to test weapons she had not allowed before.
+B-0901 RYU SECDEF >3 | Ryu loses the Secretary's good graces.
+B-0901 BOURN SECDEF >3 | She loses the Secretary's good graces: "That little demonstration cost X."

@@ -38,9 +38,9 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 - Ryu and Diana: 2 old-file lines
 - Ryu and Leta: nothing anywhere
 - Ryu and Korede: 1 for later books
-- Ryu and Kain: nothing anywhere
+- Ryu and Kain: 1 for later books
 - Ryu and Whitford: nothing anywhere
-- Ryu and SecDef: nothing anywhere
+- Ryu and SecDef: 1 for later books
 - Ryu and Bellatrix: nothing anywhere
 - Diana and Leta: nothing anywhere
 - Diana and Korede: nothing anywhere
@@ -181,10 +181,10 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Ryu and Diana](RYU_DIANA.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | [Ryu and Leta](RYU_LETA.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Ryu and Korede](RYU_KOREDE.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
-| [Ryu and Bourn](RYU_BOURN.md) | 6 | 2 | 0 | 1 | 6 | 3 | 0 | 14 |
-| [Ryu and Kain](RYU_KAIN.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Ryu and Bourn](RYU_BOURN.md) | 6 | 2 | 0 | 1 | 6 | 3 | 1 | 14 |
+| [Ryu and Kain](RYU_KAIN.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | [Ryu and Whitford](RYU_WHITFORD.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Ryu and SecDef](RYU_SECDEF.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Ryu and SecDef](RYU_SECDEF.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | [Ryu and Eidolon](RYU_EIDOLON.md) | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Ryu and Bellatrix](RYU_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Ryu and Jericho](RYU_JERICHO.md) | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 8 |
@@ -212,9 +212,9 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Korede and Eidolon](KOREDE_EIDOLON.md) | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Korede and Bellatrix](KOREDE_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Korede and Jericho](KOREDE_JERICHO.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Bourn and Kain](BOURN_KAIN.md) | 6 | 0 | 0 | 0 | 0 | 0 | 3 | 3 |
+| [Bourn and Kain](BOURN_KAIN.md) | 6 | 0 | 0 | 0 | 0 | 0 | 4 | 3 |
 | [Bourn and Whitford](BOURN_WHITFORD.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Bourn and SecDef](BOURN_SECDEF.md) | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Bourn and SecDef](BOURN_SECDEF.md) | 0 | 4 | 0 | 0 | 0 | 0 | 1 | 0 |
 | [Bourn and Eidolon](BOURN_EIDOLON.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Bourn and Bellatrix](BOURN_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Bourn and Jericho](BOURN_JERICHO.md) | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 3 |

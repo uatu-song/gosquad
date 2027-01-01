@@ -9,6 +9,10 @@ On record between the two themselves: 0 lines from Book 1's pages, 4 from Joe's 
 - B-0591 (changed in part by B-0592): The secretary wants to get rid of CADENS, her agency. Joe: "SecDef wants to get rid of CADENS because..."
 - B-0540 (about the first draft, no longer standing): First draft: the secretary suspends her agency. Joe answered "ratify" to wording put to him.
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] B-0901: She loses the Secretary's good graces: "That little demonstration cost X." Joe: "SecDef's good graces. That little demonstration cost X"
+
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 4, villains, sentence 1: The Secretary of Defense calls her on the direct line and brings up the frightened crowd at the march; says nobody gave an order

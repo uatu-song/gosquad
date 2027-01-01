@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (24)
+## Rulings (25)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -29,7 +29,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-23.3.r00.900.021 | B-0888 | Ruled | Bourn herself; not a snipe: up close, silencer, translocates in and out via FAERIS; it is a clone. Kain retaliates in turn and that is the taking of the piece | Director Harriet Bourn, FAERIS, Bourn kills Kain up close, and it's a clone, Kain puts a hit on Tess, and the bullet disappears |
 | 100-23.3.r00.900.022 | B-0896 | Ruled | Kain's answer to Bourn is the Kain steward's idea, taken by Joe: he buys Leta's church hall before breakfast and has a machine through its front wall by noon, in daylight, after his man asks everyone to step outside; nobody is hurt | Leta Owolowo, Director Harriet Bourn, The church hall where Leta thanks the marchers, Kain buys Leta's church hall and has it knocked down |
 | 100-23.3.r00.900.023 | B-0898 | Ruled | Coming off Kain's destruction of the church. Ahdia gets a call from Tess: meet at the church, something terrible happened. They get there; Leta is beside herself. Kain is there and confronts Ahdia; he recognizes her and says something about their confrontation in Book 1 | Ahdia Bacchus, Tess Whitford, Leta Owolowo, The church hall where Leta thanks the marchers, Kain buys Leta's church hall and has it knocked down |
-| 100-23.3.r00.900.024 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
+| 100-23.3.r00.900.024 | B-0900 | Ruled | Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he is another clone; Bourn authorized him to test out some weapons she had previously not allowed for how weird they are | Director Harriet Bourn, Dr. Ryu Matsuda, The weird CADENS weapons Ryu gets to test, Bourn kills Kain up close, and it's a clone |
+| 100-23.3.r00.900.025 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

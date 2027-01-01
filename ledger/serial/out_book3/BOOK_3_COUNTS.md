@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 214 in force, filed under Book 3. 1 replaced.
+- Rulings coded: 217 in force, filed under Book 3. 1 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -21,11 +21,12 @@
 | 100-20 | Victor Hernandez | 15 | 3 | 1 |
 | 100-21 | Leah Turner | 12 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 24 | 2 | 12 |
+| 100-23 | Harding Kain | 25 | 2 | 12 |
 | 100-32 | Chief John Whitford | 9 | 1 | 1 |
-| 100-55 | Director Harriet Bourn | 8 |  | 2 |
-| 100-66 | Dr. Ryu Matsuda | 7 | 1 | 8 |
-| 100-76 | The Secretary of Defense | 12 |  | 1 |
+| 100-55 | Director Harriet Bourn | 11 |  | 2 |
+| 100-56 | Colonel Bentley Mack | 1 |  |  |
+| 100-66 | Dr. Ryu Matsuda | 10 | 1 | 8 |
+| 100-76 | The Secretary of Defense | 13 |  | 1 |
 | 100-P1 | Korede Owolowo | 13 | 4 | 6 |
 | 100-P2 | Leta Owolowo | 23 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 4 |  | 1 |
@@ -48,6 +49,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 190-9 | The people of Caledonia | 1 |  |  |
+| 190-18 | CADENS operatives by codename | 1 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
 | 190-P33 | The strippers at Tess's club, all friends of Tess and Leta | 1 |  |  |
 
@@ -65,6 +67,12 @@
 |---|---|---|---|---|
 | 210-2 | FAERIS | 3 |  | 21 |
 | 210-P5 | The spare FAERIS Ryu smuggled to Ahdia | 1 |  |  |
+
+## 220 Tech: suits and powered gear
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 220-P8 | The weird CADENS weapons Ryu gets to test | 1 |  |  |
 
 ## 230 Tech: medical
 
@@ -144,7 +152,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 520-5 | CADENS | 3 |  | 20 |
+| 520-5 | CADENS | 4 |  | 20 |
 
 ## 610 Abilities: powers
 
@@ -176,7 +184,7 @@
 | 710-P153 | Webb kills Leta | 4 | 1 |  |
 | 710-P156 | Leah sacrifices herself for Tess | 5 |  |  |
 | 710-P157 | Kain puts a hit on Tess, and the bullet disappears | 4 |  |  |
-| 710-P158 | Bourn kills Kain up close, and it's a clone | 2 |  |  |
+| 710-P158 | Bourn kills Kain up close, and it's a clone | 3 |  |  |
 | 710-P159 | Ahdia brings Tess and Leta back together | 3 |  |  |
 | 710-P160 | Kain buys Leta's church hall and has it knocked down | 3 |  |  |
 
@@ -412,6 +420,9 @@
 - B-0897: Ahdia facilitating the Tess and Leta reconciliation has to be better set up in previous scenes somehow. Open: which scenes, and how
 - B-0898: Coming off Kain's destruction of the church. Ahdia gets a call from Tess: meet at the church, something terrible happened. They get there; Leta is beside herself. Kain is there and confronts Ahdia; he recognizes her and says something about their confrontation in Book 1
 - B-0899: Add or swap out some previous locations for the church so that its destruction feels more impactful. Open: which earlier scenes
+- B-0900: Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he is another clone; Bourn authorized him to test out some weapons she had previously not allowed for how weird they are
+- B-0901: The Secretary of Defense's good graces. A line for it: 'That little demonstration cost X' (X is a placeholder for the figure)
+- B-0902: Involve the NPC officers too (asked Joe: CADENS's, like Mack?)
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
