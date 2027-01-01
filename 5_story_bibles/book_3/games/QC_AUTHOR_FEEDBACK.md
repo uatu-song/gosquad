@@ -470,3 +470,6 @@ Answered from the Book 1 pages: the four were officers carrying fragments of the
 Joe (Jan 1, 12:21 PM, not a ruling): "Okay, the tanks then, I couldn't remember. Then, maybe, let's imagine what a Brute would be"
 
 Card: "Take the Brute as an oversized, painless Kain clone with a Heart piece?" Joe (Jan 1, 12:21 PM, B-1021): "Take it"
+
+On the Brute as taken. Joe (Jan 1, 12:21 PM, B-1022): "No heart piece"
+Learn: the Hearts stay out of Book 3's Brutes.

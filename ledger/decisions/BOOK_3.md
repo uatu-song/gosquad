@@ -2475,3 +2475,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Kain sends Brutes. A Brute is an oversized Kain clone grown around a piece of a stored Tamois Heart and made without pain receptors. The description is Claude's, taken by Joe on a card; Joe's own words: 'I think Kain sends some Brutes from book 1? Maybe?' and 'let's imagine what a Brute would be'.
 
 **Filed:** ARCS:CHR-KAIN
+
+## 2027-01-01: the Brutes: no Heart piece (B-1022)
+
+**Joe, verbatim:** "No heart piece"
+
+**Ruled:** A Brute has no piece of a Tamois Heart in it. What stands: an oversized Kain clone made without pain receptors.
+
+**Filed:** ARCS:CHR-KAIN; amends B-1021
