@@ -49,7 +49,7 @@ On record between the two themselves: 6 lines from Book 1's pages, 4 from Joe's 
 - [Book 3] [the squad] B-0960 (changed in part by B-0961): Move 22, squad: they reach him beside his tanks. Joe: "Yes but Leah didn't call it. She was just watching from the MCC. Ahdia was the one who typically called it. Victor is on the field. No one needs to be in the MCC to call it, because it's so well planned and they're all s..."
 - [Book 3] B-1010: She appears in front of the camera and only stares while he tries to egg her on. Joe: "Adjust this. Ahdia appears in front of camera (using her powers). Doesn't say anything, let's him go on and on trying to egg her on. Ahdia just stares. Behind him, Gloom Girl does the thing to steal his hair. They both b..."
 - [Book 3] B-1020: She stands in front of his cameras and only stares while he tries to egg her on. Joe answered "yes" to wording put to him.
-- [Book 3] B-1031: Once the suits come back, she goes for him with Ruth and Tess. Joe answered "Take it" to wording put to him.
+- [Book 3] B-1031 (changed in part by B-1032): Once the suits come back, she goes for him with Ruth and Tess. Joe answered "Take it" to wording put to him.
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

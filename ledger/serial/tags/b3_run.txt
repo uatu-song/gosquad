@@ -1609,3 +1609,27 @@ ratified 51 | T5.2970.050 | By Joe on 2027-01-01, the whole half with "Take it" 
 51.8 squadprotections on | the suits stop | squad
 51.8 tess body | goes down at his feet | kain
 51.8 womanonarm on | the elbow's still hooked | tess
+
+ratified 52 | T5.2970.060 | By Joe on 2027-01-01, beats 1 to 9 with "Take it" (B-1031). What Joe ruled: Kain is bleeding but stands unperturbed (B-1006); the march is the squad's "king" here (B-0993); and Kain comes down into the road and takes the church hall fuse from Korede's hand, and Victor can't reach them (B-1031). The players' picks, which Joe accepted with the whole: the breathing together; going round the three of them; Korede pulling himself to one side; what's said; his pocket; and that Korede has carried the fuse since move 13. Straight after the suits stop
+52.1 breathingtogether on | thousands of people, in and out, at the same time | marchers
+52.1 mindless on | the ones who've gone quiet | marchers
+52.1 eidolon fact | they're on his breath; nothing human in it | marchers
+52.2 kain act | comes down the steps into the middle of it, and goes round the three of them | squad
+52.3 koredecorner on | the mouth of the side street, still open; nobody can get up to use it | korede
+52.3 korede act | has dragged himself over to one side, so it's still open | marchers
+52.4 kain act | stops over him | korede
+52.4 victor act | crawling across the road, and isn't going to get there | korede
+52.4 squadprotections on | Victor's suit has quit | victor
+52.5 kain act | "You're the boy with the chairs." | korede
+52.5 kain pay | watched Korede go back in for the chairs (move 13, villains) | korede
+52.6 mainfuse on | shut in his fist | korede
+52.6 korede act | "I turned it off." Word for word what was said on the sidewalk | kain
+52.6 mainfuse pay | in Korede's hand since the hall came down (move 13, villains) | korede
+52.7 kain act | "I bought that hall." Opens his fingers one at a time and takes it | korede
+52.7 mainfuse on | in Kain's pocket now | kain
+52.7 churchhall on | he bought it | kain
+52.8 korede act | "You're bleeding." | kain
+52.8 kainnopain on | he doesn't put a hand up to check | kain
+52.9 kain fact | the only one on his feet, out in the open, with his hat on | marchers
+52.9 rings setup | hanging where anybody on the ground could reach it | kain
+52.9 reedhat on | still on his head | kain

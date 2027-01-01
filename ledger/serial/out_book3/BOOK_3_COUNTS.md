@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 338 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 341 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -16,26 +16,26 @@
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 35 | 6 | 9 |
 | 100-3 | Carl Tucker | 1 |  |  |
-| 100-12 | Ahdia Bacchus | 73 | 8 | 49 |
-| 100-16 | Ben Bukowski | 28 | 1 |  |
-| 100-19 | Tess Whitford | 92 | 2 | 6 |
+| 100-12 | Ahdia Bacchus | 74 | 8 | 49 |
+| 100-16 | Ben Bukowski | 29 | 1 |  |
+| 100-19 | Tess Whitford | 94 | 2 | 6 |
 | 100-20 | Victor Hernandez | 21 | 3 | 1 |
 | 100-21 | Leah Turner | 23 | 4 | 3 |
-| 100-22 | Dr. Jericho | 2 |  | 20 |
-| 100-23 | Harding Kain | 65 | 2 | 13 |
-| 100-32 | Chief John Whitford | 20 | 1 | 1 |
-| 100-55 | Director Harriet Bourn | 16 |  | 2 |
+| 100-22 | Dr. Jericho | 3 |  | 20 |
+| 100-23 | Harding Kain | 67 | 2 | 13 |
+| 100-32 | Chief John Whitford | 22 | 1 | 1 |
+| 100-55 | Director Harriet Bourn | 17 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
-| 100-66 | Dr. Ryu Matsuda | 14 | 1 | 8 |
+| 100-66 | Dr. Ryu Matsuda | 16 | 1 | 8 |
 | 100-73 | Reed, Kain's aide | 3 |  |  |
-| 100-76 | The Secretary of Defense | 21 |  | 1 |
+| 100-76 | The Secretary of Defense | 22 |  | 1 |
 | 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 2 |  |  |
 | 100-P1 | Korede Owolowo | 23 | 4 | 6 |
 | 100-P2 | Leta Owolowo | 44 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 6 |  | 1 |
 | 100-P6 | Geneva Windrow | 3 | 1 | 25 |
 | 100-P8 | Officer Webb | 23 |  |  |
-| 100-P9 | Diana (Ahdia Prime) | 18 |  | 19 |
+| 100-P9 | Diana (Ahdia Prime) | 19 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
 | 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 6 |  |  |
 | 100-P70 | The new leader of the movement, an unnamed citizen | 1 |  |  |
@@ -44,7 +44,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 46 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 48 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 16 |  | 3 |
 | 180-5 | Regular police officers | 25 |  |  |
 | 180-10 | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | 1 |  |  |
@@ -57,7 +57,7 @@
 |---|---|---|---|---|
 | 190-9 | The people of Caledonia | 1 |  | 1 |
 | 190-18 | CADENS operatives by codename | 2 |  |  |
-| 190-P1 | The marchers | 17 |  |  |
+| 190-P1 | The marchers | 19 |  |  |
 | 190-P2 | The riot police at the march | 3 |  |  |
 | 190-P31 | The people Leta brings to the courthouse steps | 3 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
@@ -74,7 +74,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 10 |  | 41 |
-| 195-P4 | Eidolon | 48 | 8 | 25 |
+| 195-P4 | Eidolon | 49 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -83,6 +83,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 210-2 | FAERIS | 4 |  | 21 |
+| 210-P4 | The FAERIS drones as a flock | 1 |  | 1 |
 | 210-P5 | The spare FAERIS Ryu smuggled to Ahdia | 1 |  |  |
 
 ## 220 Tech: suits and powered gear
@@ -109,7 +110,7 @@
 | 240-P10 | The van the squad left on the bridge (the first version of moves 16 and 17; in the new version they have no vehicle) | 1 |  |  |
 | 240-P11 | The airdropped vessel Eidolon appears out of | 1 |  |  |
 | 240-P16 | The wheelchair Kain puts Webb in | 1 |  |  |
-| 240-P17 | The jets flying over the final confrontation | 1 |  |  |
+| 240-P17 | The jets flying over the final confrontation | 2 |  |  |
 
 ## 250 Tech: surveillance and communications
 
@@ -160,7 +161,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 340-5 | The squad's masks | 5 |  |  |
+| 340-5 | The squad's masks | 6 |  |  |
 | 340-10 | Kain's rings | 4 |  |  |
 | 340-P22 | Kain's fake hair | 4 |  |  |
 
@@ -220,21 +221,21 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 460-P1 | Exile Island | 21 |  | 7 |
+| 460-P1 | Exile Island | 23 |  | 7 |
 
 ## 510 Organizations: squad and community
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 51 | 3 | 10 |
+| 510-1 | The Go Squad | 53 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 520-1 | Caledonia Police (CCPD) | 5 |  |  |
+| 520-1 | Caledonia Police (CCPD) | 7 |  |  |
 | 520-5 | CADENS | 7 |  | 20 |
-| 520-10 | The National Guard | 1 |  |  |
+| 520-10 | The National Guard | 2 |  |  |
 
 ## 530 Organizations: business, politics, crime
 
@@ -247,8 +248,8 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 610-1 | Time power | 4 |  | 4 |
-| 610-3 | Tess's translocation (by FAERIS) | 2 |  | 2 |
-| 610-5 | Translocation (FAERIS) | 3 |  | 13 |
+| 610-3 | Tess's translocation (by FAERIS) | 3 |  | 2 |
+| 610-5 | Translocation (FAERIS) | 4 |  | 13 |
 | 610-13 | Ruth's callouts | 1 |  |  |
 | 610-P1 | Rewinding time | 2 |  |  |
 | 610-P2 | FAERIS's field adaptive abilities (limited range) | 1 |  | 3 |
@@ -270,7 +271,7 @@
 | 710-7 | Freezing time costs Ahdia something | 1 |  |  |
 | 710-13 | Kain collects artifacts | 1 |  |  |
 | 710-26 | Victor and Leah | 2 | 1 |  |
-| 710-P1 | The march | 3 |  |  |
+| 710-P1 | The march | 4 |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1 |  |  |
 | 710-P7 | Geneva's assassination | 2 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
@@ -314,29 +315,31 @@
 | 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 5 |  |  |
 | 710-P184 | Kain politicking, with Reed as his campaign manager (for the treatment polish) | 1 |  |  |
 | 710-P185 | Eidolon becomes more and more articulate across the books | 1 |  | 1 |
-| 710-P186 | The Exile Island show streamed on every screen, which neutralizes Eidolon | 2 |  | 1 |
+| 710-P186 | The Exile Island show streamed on every screen, which neutralizes Eidolon | 4 |  | 1 |
 | 710-P187 | Eidolon's final rage fear, on the march that persists | 4 |  |  |
 | 710-P188 | Kain changes from killing the voters he can't convert to making them mindless | 1 |  |  |
 | 710-P189 | Tess takes Kain's hair in front of the cameras (move 24, squad) | 4 |  |  |
 | 710-P190 | Tess's blunder, out of rage and grief | 1 |  |  |
 | 710-P191 | The protesters stand as the squad's king in the final confrontation | 4 |  |  |
 | 710-P192 | The whole squad nearly wiped out, where Diana acts | 2 |  |  |
-| 710-P193 | Gloom Girl unmasks to her father: "look around. . . dad." | 4 |  |  |
-| 710-P194 | Whitford comes with cops, the National Guard, the crowd weapons and jets | 1 |  |  |
+| 710-P193 | Gloom Girl unmasks to her father: "look around. . . dad." | 6 |  |  |
+| 710-P194 | Whitford comes with cops, the National Guard, the crowd weapons and jets | 2 |  |  |
 | 710-P195 | Kain wins the election: the loss in Book 3 | 6 |  |  |
-| 710-P196 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) | 1 |  |  |
-| 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 2 |  |  |
-| 710-P198 | The final confrontation: moves 24 to 28, at the march | 21 |  |  |
+| 710-P196 | The weapons and riot gear go from the police into the protesters' hands, who put them down | 2 |  |  |
+| 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 3 |  |  |
+| 710-P198 | The final confrontation: moves 24 to 28, at the march | 23 |  |  |
 | 710-P199 | Eidolon blankets the city in fear and pain | 3 |  |  |
 | 710-P200 | Kain calls supporters in from across the country and incites a riot | 2 |  |  |
 | 710-P201 | Ahdia stands in front of Kain's cameras and says nothing | 2 |  |  |
 | 710-P202 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose | 4 |  |  |
 | 710-P203 | The team's last exchange in the MCC, and Ben's speech | 2 |  |  |
 | 710-P204 | Ben watches Tess beat Webb and says nothing | 4 |  |  |
-| 710-P205 | The ending of Book 3: Kain's win on TV, and Ahdia on the roof | 1 |  |  |
+| 710-P205 | The ending of Book 3: Kain's win on TV, and Ahdia on the roof | 3 |  |  |
 | 710-P206 | Leah's hand moves while she's in a coma | 1 |  |  |
 | 710-P209 | Kain strikes the ring and Eidolon blankets the city (move 25, villains) | 1 |  |  |
 | 710-P211 | Diana, unseen, winds the five suits back about a minute (move 26, squad); nobody knows | 1 |  |  |
+| 710-P212 | Ryu's drones take the weapons and give them to the people, and every one burns out: no drones and no translocating after | 1 |  |  |
+| 710-P213 | Diana's line, the last of Book 3: "Don't do that. Trust." | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -350,8 +353,8 @@
 | 720-P44 | Leta has always known who Tess is | 3 |  |  |
 | 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 3 |  |  |
 | 720-P46 | How Bellatrix has access to Kain | 2 |  |  |
-| 720-P47 | Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version | 1 |  |  |
-| 720-P48 | The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md) | 3 |  | 4 |
+| 720-P47 | Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version | 2 |  |  |
+| 720-P48 | The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md) | 4 |  | 4 |
 | 720-P49 | One consciousness, not split: only one Kain clone has Kain's mind (working rule, not cemented) | 1 |  |  |
 
 ## 730 Story: lore and world history
@@ -365,6 +368,7 @@
 | 730-P18 | Webb is without empathy | 1 |  |  |
 | 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 7 |  |  |
 | 730-P20 | Eidolon is not to be humanized: not brooding, not standing idle | 3 |  |  |
+| 730-P21 | Eidolon's blanket comes down as black rain, and he locks | 1 |  |  |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
@@ -460,6 +464,7 @@
 | 920-P257 | Event: Ruth yells "Ambulance!", the march pulls over, and the Brutes run up an empty road | 3 |  |  |
 | 920-P258 | Event: Kain strikes the ring, Eidolon blankets the city, and the five go down with everybody else | 5 |  |  |
 | 920-P259 | Event: The suits come back for about a minute; Tess could take Kain's ring, and hits Kain first | 1 |  |  |
+| 920-P260 | Event: Kain walks down into the road and takes the church hall fuse out of Korede's hand | 1 |  |  |
 
 ## Every ruling filed under Book 3
 
@@ -761,7 +766,7 @@
 - B-1016 (changed in part by B-1017): Ben stops her by being a witness, not by touching or speaking. He wouldn't have judged either way; having him there gave her enough consciousness not to take it further. When she's done she walks away past Ben, who stares at her with something like recognition, not judgement, not approval.
 - B-1017 (changed in part by B-1018): What passes between Tess and Ben at the beating of Webb, through her walking away past him, is wordless.
 - B-1018: Joe takes the redone Webb scene from where Ben comes in (beats 29 to 35): Ben comes across, she turns with fists up, nobody speaks, she goes back to it, her fist doesn't come down, she walks away past him, he rolls Webb over, rings the ambulance and follows her. The line about Ben's swelling arm goes from move 22, villains.
-- B-1019: No dialogue, no jokes. Title card, a few months later. Opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a coma, Leah's hand moves in the other room. Night, the roof, raining. Ahdia breaks down in a silent scream, remembers Geneva, remembers briefly turning back time, and tries to do it again. Diana knocks her down, stands over her, and says the line. The End.
+- B-1019 (changed in part by B-1034): No dialogue, no jokes. Title card, a few months later. Opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a coma, Leah's hand moves in the other room. Night, the roof, raining. Ahdia breaks down in a silent scream, remembers Geneva, remembers briefly turning back time, and tries to do it again. Diana knocks her down, stands over her, and says the line. The End.
 - B-1020: Joe takes move 24, squad as shown: the MCC scene (beats a to h, Ben's speech ending on the squad's call) and the 11 courthouse beats (Kain inciting his crowd, Ahdia silent at the camera, Gloom Girl takes his hair, both blink out, cameras off, the smoke ring and the five landing in the center).
 - B-1021 (changed in part by B-1022): Kain sends Brutes. A Brute is an oversized Kain clone grown around a piece of a stored Tamois Heart and made without pain receptors. The description is Claude's, taken by Joe on a card; Joe's own words: 'I think Kain sends some Brutes from book 1? Maybe?' and 'let's imagine what a Brute would be'.
 - B-1022 (changed in part by B-1023): A Brute has no piece of a Tamois Heart in it. What stands: an oversized Kain clone made without pain receptors.
@@ -773,7 +778,10 @@
 - B-1028: Any time something has to be looked up, check the codex first. Only if it is not there, look at the raw text or source material.
 - B-1029 (changed in part by B-1031): Joe takes move 25, both sides as shown: Ruth's 'Ambulance!', the march pulls over and keeps walking, the Brutes run up an empty road; Kain strikes the ring, Eidolon comes in and blankets the city, the suits hold about a minute, the five go down or nearly, Kain stands bleeding ('They can still vote'), Eidolon: 'More.'
 - B-1030: Joe says yes to everything, answering that moves 1 to 14 had not had the same yes as moves 15 on. After the run: move on to treatment polish; shut down and archive the story engine; have an agent generate a timestamped log of the development from the notes, for a separate non-fiction book on the method and challenges of writing books this way. Whether the engine stops before or after moves 26 to 28 is asked of Joe on a card.
-- B-1031: Joe takes move 26, both sides as shown, with Diana, unseen, winding the five suits back about a minute (suits only, no people; nobody knows). Squad: suits return, Ruth, Ahdia and Tess go for Kain, he strikes the ring, Tess could take the ring and hits him first, the suits stop. Villains: Kain comes down into the road and takes the church hall fuse from Korede's hand; Victor can't reach them.
+- B-1031 (changed in part by B-1032): Joe takes move 26, both sides as shown, with Diana, unseen, winding the five suits back about a minute (suits only, no people; nobody knows). Squad: suits return, Ruth, Ahdia and Tess go for Kain, he strikes the ring, Tess could take the ring and hits him first, the suits stop. Villains: Kain comes down into the road and takes the church hall fuse from Korede's hand; Victor can't reach them.
+- B-1032 (changed in part by B-1033): Joe takes move 27, both sides as shown. Squad: the Exile Island show comes up on every screen (Ryu, with Bourn's code; Jericho turns on the first set, off the page), people laugh, Eidolon's blanket comes down as black rain and he locks; Ben goes round Kain to reach somebody. Villains: the Secretary signs for it, Whitford arrives with the police, the Guard, jets and the weapons, cuts the five off from the march, and says Joe's speech to Gloom Girl over a loudhailer left on.
+- B-1033: Joe takes move 28, both sides as shown, with Ryu's drones taking the weapons and gear off the police and giving them to the people; every drone burns out doing it, the island goes off the screens, and the squad has no drones and no translocating after. Squad: Joe's lines, Tess unmasks to her father, the people put the weapons down. Villains: Kain's picture for the country, the headline, then Joe's ending. Whether no translocating holds for good or only to the end of this book is not said.
+- B-1034: The line Diana says at the very end of Book 3 is "Don't do that. Trust.", the first line of Joe's draft monologue, and nothing more.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

@@ -222,7 +222,7 @@ for i,(id,ch,scope,v,ks,am,lb) in enumerate(rul):
     if id=='B-0980':hold=', whose idea it is a maybe'
     if id=='B-0988':hold=', Joe suggests it, subject to change'
     if id=='B-0994':hold=', who says the first speech a maybe'
-    if id=='B-0996':hold=', the gear swap and Diana doing it an idea'
+    if id=='B-0996':hold=', Diana doing the swap was an idea, replaced by B-1033'
     if id=='B-0998':hold=', a maybe'
     if id=='B-0989':hold=', the epilogue woman a maybe'
     if id=='B-0981':hold=', for now'

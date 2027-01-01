@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2402 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2407 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -357,6 +357,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Depression and isolation |  | 810-8 | book1/things/810-8_Depression_and_isolation.md; book2/things/810-8_Depression_and_isolation.md |
 | Diamond miners and strikers |  | 190-23 | book1/things/190-23_Diamond_miners_and_strikers.md |
 | Diana (Ahdia Prime) | Diana, Ahdia Prime, Ahdia-Prime, Prime | 100-P9 | book2/things/100-P9_Diana_Ahdia_Prime.md; book3/things/100-P9_Diana_Ahdia_Prime.md; book4/things/100-P9_Diana_Ahdia_Prime.md; book5/things/100-P9_Diana_Ahdia_Prime.md; book3/run/RUN.md |
+| Diana's line, the last of Book 3: "Don't do that. Trust." | Don't do that. Trust | 710-P213 | book3/things/710-P213_Diana_s_line_the_last_of_Book_3_Don_t_do_that_Trus.md |
 | Diana, unseen, winds the five suits back about a minute (move 26, squad); nobody knows | winding the five suits back | 710-P211 | book3/things/710-P211_Diana_unseen_winds_the_five_suits_back_about_a_min.md; book3/run/RUN.md |
 | Direct thought |  | 830-10 | book1/things/830-10_Direct_thought.md |
 | Director Harriet Bourn | Bourn, Overseer | 100-55 | book1/things/100-55_Director_Harriet_Bourn.md; book2/things/100-55_Director_Harriet_Bourn.md; book3/things/100-55_Director_Harriet_Bourn.md; book3/run/RUN.md |
@@ -393,6 +394,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Eidolon speaks, through Ryu's interface | he now speaks, Eidolon speaks | 710-P169 | book2/things/710-P169_Eidolon_speaks_through_Ryu_s_interface.md; book3/things/710-P169_Eidolon_speaks_through_Ryu_s_interface.md; book3/run/RUN.md |
 | Eidolon targets Ruth | Eidolon targets her, affecting Ruth, affect Ruth, latest to succumb, beginning of her fear state | 710-P89 | book2/things/710-P89_Eidolon_targets_Ruth.md |
 | Eidolon wants to be whole again |  | 720-P40 | book2/things/720-P40_Eidolon_wants_to_be_whole_again.md |
+| Eidolon's blanket comes down as black rain, and he locks |  | 730-P21 | book3/things/730-P21_Eidolon_s_blanket_comes_down_as_black_rain_and_he_.md |
 | Eidolon's fear amplification |  | 730-P2 | book2/things/730-P2_Eidolon_s_fear_amplification.md; book3/things/730-P2_Eidolon_s_fear_amplification.md |
 | Eidolon's final rage fear, on the march that persists |  | 710-P187 | book3/things/710-P187_Eidolon_s_final_rage_fear_on_the_march_that_persis.md; book3/run/RUN.md |
 | Eidolon's human body | a human avatar, human vessel, made body, With the body | 730-P15 | book2/things/730-P15_Eidolon_s_human_body.md; book3/run/RUN.md |
@@ -597,6 +599,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Kain tells the cameras he was nowhere near downtown |  | 920-217 | book1/things/920-217_Event_Kain_tells_the_cameras_he_was_nowhere_near_d.md |
 | Event: Kain tells Whitford he will test the Heart |  | 920-131 | book1/things/920-131_Event_Kain_tells_Whitford_he_will_test_the_Heart.md |
 | Event: Kain throws the win away out of pettiness, after Whitford and the secretary moved without him |  | 920-P193 | book2/things/920-P193_Event_Kain_throws_the_win_away_out_of_pettiness_af.md |
+| Event: Kain walks down into the road and takes the church hall fuse out of Korede's hand |  | 920-P260 | book3/things/920-P260_Event_Kain_walks_down_into_the_road_and_takes_the_.md |
 | Event: Kain walks Leah round the house |  | 920-165 | book1/things/920-165_Event_Kain_walks_Leah_round_the_house.md |
 | Event: Kain walks out through his own wall |  | 920-176 | book1/things/920-176_Event_Kain_walks_out_through_his_own_wall.md |
 | Event: Kain's copies are grown in the tank room |  | 920-223 | book1/things/920-223_Event_Kain_s_copies_are_grown_in_the_tank_room.md |
@@ -1364,6 +1367,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ryu's box of tissues | tissues | 350-77 | book1/things/350-77_Ryu_s_box_of_tissues.md |
 | Ryu's compass |  | 330-P19 | book3/run/RUN.md |
 | Ryu's copy inside the visor |  | 750-60 | book1/things/750-60_Ryu_s_copy_inside_the_visor.md |
+| Ryu's drones take the weapons and give them to the people, and every one burns out: no drones and no translocating after | burn out, burned out drones, no more teleporting | 710-P212 | book3/things/710-P212_Ryu_s_drones_take_the_weapons_and_give_them_to_the.md |
 | Ryu's FAERIS handling and science |  | 620-12 | book1/things/620-12_Ryu_s_FAERIS_handling_and_science.md |
 | Ryu's glasses |  | 340-23 | book1/things/340-23_Ryu_s_glasses.md |
 | Ryu's handgun |  | 311-9 | book1/things/311-9_Ryu_s_handgun.md |
@@ -1787,7 +1791,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The Exile Island show streamed on every screen, which neutralizes Eidolon |  | 710-P186 | book2/things/710-P186_The_Exile_Island_show_streamed_on_every_screen_whi.md; book3/things/710-P186_The_Exile_Island_show_streamed_on_every_screen_whi.md |
 | The expensive watch | expensive watch | 350-50 | book1/things/350-50_The_expensive_watch.md |
 | The FAERIS drone at the docks extraction |  | 210-6 | book1/things/210-6_The_FAERIS_drone_at_the_docks_extraction.md |
-| The FAERIS drones as a flock | a flock | 210-P4 | book2/things/210-P4_The_FAERIS_drones_as_a_flock.md |
+| The FAERIS drones as a flock | a flock | 210-P4 | book2/things/210-P4_The_FAERIS_drones_as_a_flock.md; book3/things/210-P4_The_FAERIS_drones_as_a_flock.md |
 | The FAERIS recording and analysis of Eidolon | recording and analysis | 330-P17 | book2/things/330-P17_The_FAERIS_recording_and_analysis_of_Eidolon.md |
 | The FAERIS recording of Eidolon teaches the team about it |  | 710-P120 | book2/things/710-P120_The_FAERIS_recording_of_Eidolon_teaches_the_team_a.md |
 | The FAERIS unit in the test chamber |  | 210-7 | book1/things/210-7_The_FAERIS_unit_in_the_test_chamber.md |
@@ -2037,6 +2041,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The people of Caledonia |  | 190-9 | book1/things/190-9_The_people_of_Caledonia.md; book2/things/190-9_The_people_of_Caledonia.md; book3/things/190-9_The_people_of_Caledonia.md |
 | The people of Caledonia crying over Geneva's death | people sobbing | 190-P10 | book2/things/190-P10_The_people_of_Caledonia_crying_over_Geneva_s_death.md |
 | The people Victor meets in holding |  | 190-P4 | book2/things/190-P4_The_people_Victor_meets_in_holding.md |
+| The people who've gone quiet breathe together, in and out |  | 710-P214 | book3/run/RUN.md |
 | The person awake at the window |  | 100-P5 | book2/things/100-P5_The_person_awake_at_the_window.md |
 | The person beaten in the park |  | 100-17 | book1/things/100-17_The_person_beaten_in_the_park.md |
 | The person in black who carries the two teenagers off |  | 100-124 | book1/things/100-124_The_person_in_black_who_carries_the_two_teenagers_.md |
@@ -2280,7 +2285,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The waterfront ambush site | waterfront | 410-29 | book1/things/410-29_The_waterfront_ambush_site.md |
 | The weapon that hums at the note a skeleton rings at |  | 220-P9 | book3/run/RUN.md |
 | The weapon that makes a body live the years it skipped |  | 220-P11 | book3/run/RUN.md |
-| The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) |  | 710-P196 | book2/things/710-P196_The_weapons_and_riot_gear_swapped_into_the_protest.md; book3/things/710-P196_The_weapons_and_riot_gear_swapped_into_the_protest.md |
+| The weapons and riot gear go from the police into the protesters' hands, who put them down | weapon swap, role reversal, disarm | 710-P196 | book2/things/710-P196_The_weapons_and_riot_gear_go_from_the_police_into_.md; book3/things/710-P196_The_weapons_and_riot_gear_go_from_the_police_into_.md |
 | The weight machine |  | 350-75 | book1/things/350-75_The_weight_machine.md |
 | The weird CADENS weapons Ryu gets to test | test out some weapons | 220-P8 | book3/things/220-P8_The_weird_CADENS_weapons_Ryu_gets_to_test.md; book3/run/RUN.md |
 | The west lawn | west lawn | 450-19 | book1/things/450-19_The_west_lawn.md |

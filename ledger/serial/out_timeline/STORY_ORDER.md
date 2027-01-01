@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 37 | 68 | 105 |
+| ruling only |  |  | 37 | 69 | 106 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2265,10 +2265,15 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-1031
 - Part of it, off the page: Ruth Carter, Ahdia Bacchus, Tess Whitford, Ben Bukowski, Victor Hernandez, Harding Kain, Eidolon
 
+**T5.2970.060** Kain walks down into the road and takes the church hall fuse out of Korede's hand (920-P260; ruled)
+- Placed by: Book 3, move 26, villains; ratified
+- Rulings: B-1031
+- Part of it, off the page: Harding Kain, Korede Owolowo, Victor Hernandez
+
 ## T5.2980
 
 **T5.2980.010** The final confrontation: Gloom Girl unmasks to her father, and the people are saved (920-P224; ruled)
-- Placed by: moves 24 to 28 are the confrontation (B-1004), moves 24 to 26 are taken, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
+- Placed by: moves 24 to 28 are the confrontation (B-1004), moves 24 to 28 are all taken, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
 - Rulings: B-0993, B-0994, B-0995, B-0996, B-0999, B-1000, B-1004
 - Part of it, off the page: Tess Whitford, Chief John Whitford, The marchers, Caledonia Police (CCPD)
 

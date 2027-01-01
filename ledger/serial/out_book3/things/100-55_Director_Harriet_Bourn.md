@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (16)
+## Rulings (17)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,5 +22,6 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-55.3.r00.900.014 | B-0935, changed in part by B-0936 | Ruled | The interface Ryu invented (Book 2) is part of Eidolon's new body, so he now speaks. It is shocking, not least that the Secretary of Defense got the tech. IDEA, 'maybe': the interface is what Ryu and Bourn lose (their piece is taken at move 14, villains), and that results in this. | Eidolon, Dr. Ryu Matsuda, The Secretary of Defense, The interface Ryu builds to Eidolon (held), Eidolon speaks, through Ryu's interface, Eidolon's new body in Book 3, a Frankenstein of tech and biology |
 | 100-55.3.r00.900.015 | B-0936 | Ruled | SET: what Ryu and Bourn lose at move 14, villains is Ryu's interface. The Secretary of Defense gets the tech, and it is used so that Eidolon speaks. Also Joe on his own 'maybe': he is asking whether it works; answer that. | Eidolon, Dr. Ryu Matsuda, The Secretary of Defense, The Secretary gets Ryu's interface, and Ryu and Bourn lose it, Eidolon speaks, through Ryu's interface, The interface Ryu builds to Eidolon (held) |
 | 100-55.3.r00.900.016 | B-0980, whose idea it is a maybe | Ruled | Eidolon is Kain's biggest weapon until the Exile Island all-screens stream (B-0168). Joe imagines the stream as Ryu's idea, maybe with Jericho's influence, maybe with Bourn's enabling: a last minute idea in a desperate moment. The three names are Joe's 'I imagine' and 'maybe', not settled. | Eidolon, Harding Kain, Dr. Jericho, Dr. Ryu Matsuda, Exile Island, The Exile Island show streamed on every screen, which neutralizes Eidolon |
+| 100-55.3.r00.900.017 | B-1032, changed in part by B-1033 | Ruled | Joe takes move 27, both sides as shown. Squad: the Exile Island show comes up on every screen (Ryu, with Bourn's code; Jericho turns on the first set, off the page), people laugh, Eidolon's blanket comes down as black rain and he locks; Ben goes round Kain to reach somebody. Villains: the Secretary signs for it, Whitford arrives with the police, the Guard, jets and the weapons, cuts the five off from the march, and says Joe's speech to Gloom Girl over a loudhailer left on. | Ben Bukowski, Tess Whitford, Harding Kain, Dr. Jericho, Chief John Whitford, Dr. Ryu Matsuda, THE POLICE, everything, Eidolon, The march, Exile Island, The Exile Island show streamed on every screen, which neutralizes Eidolon, Eidolon's blanket comes down as black rain, and he locks, The Secretary of Defense, Caledonia Police (CCPD), The National Guard, The jets flying over the final confrontation, Whitford comes with cops, the National Guard, the crowd weapons and jets, Gloom Girl unmasks to her father: "look around. . . dad.", The Go Squad, The marchers, The final confrontation: moves 24 to 28, at the march |
 
 2 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

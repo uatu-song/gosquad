@@ -53,3 +53,4 @@
 49 | seen | B-1029 | Kain's own front rows pull over with the march to let the Brutes past. Caledonia sees it; the cameras are off. | "Kain's own front rows pull over with them."
 50 | names | B-1029 B-1006 | Kain stands among Kain's own people, who are all down, and counts them as votes. Nobody outside Caledonia sees it. | "They can still vote"
 51 | none
+52 | none

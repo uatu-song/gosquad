@@ -597,3 +597,8 @@ B-1031 RUTH KAIN >3 | Once the suits come back, she goes for him with Ahdia and 
 B-1031 AHDIA KAIN >3 | Once the suits come back, she goes for him with Ruth and Tess.
 B-1031 KAIN KOREDE >3 | He comes down into the road and takes the church hall fuse out of Korede's hand.
 B-1031 VICTOR KOREDE >3 | Victor can't reach Korede when Kain gets there.
+B-1032 BEN KAIN >3 | Ben goes round him, to reach somebody on the ground.
+B-1032 RYU BOURN >3 | The show goes up on every screen by Ryu's hand, with Bourn's code.
+B-1032 TESS WHITFORD >3 | He says his speech to Gloom Girl over a loudhailer, not knowing who she is.
+B-1033 TESS WHITFORD >3 | She unmasks to him.
+B-1034 AHDIA DIANA >3 | The line she says over Ahdia at the end is "Don't do that. Trust."

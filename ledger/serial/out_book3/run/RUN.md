@@ -2741,5 +2741,53 @@ Story time T5.2970.050 (on the timeline). Ratified By Joe on 2027-01-01, the who
 | 100-19.3.b26.230.006 | Tess Whitford | Body | goes down at his feet | 100-23 Harding Kain |
 | 100-P72.3.b26.100.003 | The marcher Tess holds on to by the elbow when Eidolon comes in | On the page | the elbow's still hooked | 100-19 Tess Whitford |
 
+## Move 26, villains: ratified
+
+Story time T5.2970.060 (on the timeline). Ratified By Joe on 2027-01-01, beats 1 to 9 with "Take it" (B-1031). What Joe ruled: Kain is bleeding but stands unperturbed (B-1006); the march is the squad's "king" here (B-0993); and Kain comes down into the road and takes the church hall fuse from Korede's hand, and Victor can't reach them (B-1031). The players' picks, which Joe accepted with the whole: the breathing together; going round the three of them; Korede pulling himself to one side; what's said; his pocket; and that Korede has carried the fuse since move 13. Straight after the suits stop.
+
+1. All down the road, the ones who've gone quiet have started breathing together. It's thousands of people, in and out, at the same time.
+   Known by: Eidolon, everyone (public).
+2. Kain comes down the steps into the middle of it. He goes round the three of them, so he doesn't tread on anybody.
+   Known by: Kain, Ahdia, Ruth, Tess.
+3. Korede's on his corner. He's gone down across the mouth of the side street, and he's dragged himself over to one side of it, so it's still open. Nobody can get up to use it.
+   Known by: Korede.
+4. Kain stops over him. Across the road, Victor's suit's quit, and he's crawling. He isn't going to get there.
+   Known by: Victor, Kain, Korede.
+5. "You're the boy with the chairs," says Kain. Korede's got his fist shut on something. "What's that?"
+   Known by: Kain, Korede.
+6. It's the main fuse out of the church hall. "I turned it off," says Korede.
+   Known by: Korede, Kain.
+7. "I bought that hall." Kain bends down, and opens his fingers one at a time, and takes it. It isn't any use to him. He puts it in his pocket.
+   Known by: Kain, Korede.
+8. Korede's looking up at his face. "You're bleeding," he says. Kain doesn't put a hand up to check.
+   Known by: Korede, Kain.
+9. He stands there, with his hat on, in the middle of the road. He's the only one on his feet, and the hand with the ring's hanging where anybody on the ground could reach it.
+   Known by: Kain.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 710-P214.3.b26.100.001 | The people who've gone quiet breathe together, in and out | On the page | thousands of people, in and out, at the same time | 190-P1 The marchers |
+| 710-P188.3.b26.100.003 | Kain changes from killing the voters he can't convert to making them mindless | On the page | the ones who've gone quiet | 190-P1 The marchers |
+| 195-P4.3.b26.200.002 | Eidolon | Fact | they're on his breath; nothing human in it | 190-P1 The marchers |
+| 100-23.3.b26.600.058 | Harding Kain | Acts | comes down the steps into the middle of it, and goes round the three of them | 510-1 The Go Squad |
+| 420-P6.3.b26.100.002 | Korede's corner and the side street that goes all the way through | On the page | the mouth of the side street, still open; nobody can get up to use it | 100-P1 Korede Owolowo |
+| 100-P1.3.b26.600.043 | Korede Owolowo | Acts | has dragged himself over to one side, so it's still open | 190-P1 The marchers |
+| 100-23.3.b26.600.059 | Harding Kain | Acts | stops over him | 100-P1 Korede Owolowo |
+| 100-20.3.b26.600.042 | Victor Hernandez | Acts | crawling across the road, and isn't going to get there | 100-P1 Korede Owolowo |
+| 220-P12.3.b26.100.006 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | On the page | Victor's suit has quit | 100-20 Victor Hernandez |
+| 100-23.3.b26.600.060 | Harding Kain | Acts | "You're the boy with the chairs." | 100-P1 Korede Owolowo |
+| 100-23.3.b26.640.002 | Harding Kain | Pays off | watched Korede go back in for the chairs (move 13, villains) | 100-P1 Korede Owolowo |
+| 330-P30.3.b26.100.002 | The main fuse from the church hall | On the page | shut in his fist | 100-P1 Korede Owolowo |
+| 100-P1.3.b26.600.044 | Korede Owolowo | Acts | "I turned it off." Word for word what was said on the sidewalk | 100-23 Harding Kain |
+| 330-P30.3.b26.640.001 | The main fuse from the church hall | Pays off | in Korede's hand since the hall came down (move 13, villains) | 100-P1 Korede Owolowo |
+| 100-23.3.b26.600.061 | Harding Kain | Acts | "I bought that hall." Opens his fingers one at a time and takes it | 100-P1 Korede Owolowo |
+| 330-P30.3.b26.100.003 | The main fuse from the church hall | On the page | in Kain's pocket now | 100-23 Harding Kain |
+| 410-P29.3.b26.100.004 | The church hall where Leta thanks the marchers | On the page | he bought it | 100-23 Harding Kain |
+| 100-P1.3.b26.600.045 | Korede Owolowo | Acts | "You're bleeding." | 100-23 Harding Kain |
+| 190-P46.3.b26.100.003 | The Kain clone made without pain receptors | On the page | he doesn't put a hand up to check | 100-23 Harding Kain |
+| 100-23.3.b26.200.006 | Harding Kain | Fact | the only one on his feet, out in the open, with his hat on | 190-P1 The marchers |
+| 340-10.3.b26.630.002 | Kain's rings | Setup planted | hanging where anybody on the ground could reach it | 100-23 Harding Kain |
+| 340-P24.3.b26.100.003 | Reed's hat, which Kain puts on | On the page | still on his head | 100-23 Harding Kain |
+
 ## Not coded
 

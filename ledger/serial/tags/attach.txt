@@ -186,3 +186,6 @@ B-0607 powerlimits
 B-0613 powerlimits
 B-0657 powerlimits
 B-1031 diana suitrewind rewind battlesuits powerlimits ruth ahdia tess kain rings ringcontrol eidolon victor korede mainfuse churchhall finalconfront wipeout
+B-1032 exile allscreens ryu bourn jericho eidolon blackrain ben kain secdef whitford ccpd nationalguard jets forcearrives dadunmask tess squad marchers finalconfront
+B-1033 ryu faerisflock dronesburnout gearswap translocation powerlimits exile allscreens tess whitford dadunmask squadmasks marchers ccpd kain whoknowsfinal tessheadline book3ending finalconfront
+B-1034 diana ahdia dianasline book3ending

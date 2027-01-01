@@ -41,6 +41,7 @@ On record between the two themselves: 6 lines from Book 1's pages, 2 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] B-0900: She authorizes him to test weapons she had not allowed before. Joe: "Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he's another clone, bourn authorized him to test out some weapons she had previously not allowed for how...."
+- [Book 3] B-1032 (changed in part by B-1033): The show goes up on every screen by Ryu's hand, with Bourn's code. Joe answered "Take it" to wording put to him.
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

@@ -54,7 +54,7 @@ On record between the two themselves: 1 lines from Book 1's pages, 2 from Joe's 
 - [Book 3] B-1009 (changed in part by B-1010): She hooks his hair off with two fingers, on camera. Joe answered "Love this" to wording put to him.
 - [Book 3] B-1010: She steals his hair from behind him. Joe: "Adjust this. Ahdia appears in front of camera (using her powers). Doesn't say anything, let's him go on and on trying to egg her on. Ahdia just stares. Behind him, Gloom Girl does the thing to steal his hair. They both b..."
 - [Book 3] B-1020: She hooks his hair off with two fingers, every camera on him. Joe answered "yes" to wording put to him.
-- [Book 3] B-1031: She could take his ring, and hits him first. Joe answered "Take it" to wording put to him.
+- [Book 3] B-1031 (changed in part by B-1032): She could take his ring, and hits him first. Joe answered "Take it" to wording put to him.
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

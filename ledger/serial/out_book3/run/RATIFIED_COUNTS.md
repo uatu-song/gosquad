@@ -1,6 +1,6 @@
 # Book 3: counts from the moves Joe has ratified
 
-- Ratified: move 1, squad; move 1, villains; move 2, squad; move 2, villains; move 3, squad; move 3, villains; move 4, squad; move 4, villains; move 5, squad; move 5, villains; move 6, squad; move 6, villains; move 7, squad; move 7, villains; move 8, squad; move 9, squad; move 9, villains; move 10, squad; move 10, villains; move 11, squad; move 11, villains; move 12, squad; move 12, villains; move 13, squad; move 13, villains; move 14, squad; move 14, villains; move 15, squad; move 15, villains; move 16, squad; move 16, villains; move 17, squad; move 17, villains; move 18, squad; move 18, villains; move 19, squad; move 19, villains; move 20, squad; move 20, villains; move 21, squad; move 21, villains; move 22, squad; move 22, villains; move 23, squad; move 23, villains; move 24, squad; move 24, villains; move 25, squad; move 25, villains; move 26, squad.
+- Ratified: move 1, squad; move 1, villains; move 2, squad; move 2, villains; move 3, squad; move 3, villains; move 4, squad; move 4, villains; move 5, squad; move 5, villains; move 6, squad; move 6, villains; move 7, squad; move 7, villains; move 8, squad; move 9, squad; move 9, villains; move 10, squad; move 10, villains; move 11, squad; move 11, villains; move 12, squad; move 12, villains; move 13, squad; move 13, villains; move 14, squad; move 14, villains; move 15, squad; move 15, villains; move 16, squad; move 16, villains; move 17, squad; move 17, villains; move 18, squad; move 18, villains; move 19, squad; move 19, villains; move 20, squad; move 20, villains; move 21, squad; move 21, villains; move 22, squad; move 22, villains; move 23, squad; move 23, villains; move 24, squad; move 24, villains; move 25, squad; move 25, villains; move 26, squad; move 26, villains.
 - Counted from the sentences of those halves, not from finished pages. Every other half is in no total here.
 - "Knows" counts the sentences a person has been shown, plus what they are tagged as learning.
 - The rows behind each number are in RUN.tsv: search the code and `.3.b`.
@@ -9,20 +9,20 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 100-2 | Ruth Carter | 203 | 1 | 1 | 10 | 59 |  | 119 |  | 5 | 3 | 5 |
-| 100-12 | Ahdia Bacchus | 159 | 2 |  | 10 | 38 |  | 97 | 1 | 1 | 2 | 8 |
+| 100-2 | Ruth Carter | 204 | 1 | 1 | 10 | 59 |  | 120 |  | 5 | 3 | 5 |
+| 100-12 | Ahdia Bacchus | 160 | 2 |  | 10 | 38 |  | 98 | 1 | 1 | 2 | 8 |
 | 100-16 | Ben Bukowski | 166 | 1 | 2 | 5 | 46 |  | 103 | 2 | 5 | 1 | 1 |
-| 100-19 | Tess Whitford | 287 | 7 | 7 | 21 | 74 |  | 154 | 7 | 2 | 9 | 6 |
-| 100-20 | Victor Hernandez | 173 | 3 | 4 | 10 | 41 |  | 103 | 2 | 3 | 1 | 6 |
+| 100-19 | Tess Whitford | 288 | 7 | 7 | 21 | 74 |  | 155 | 7 | 2 | 9 | 6 |
+| 100-20 | Victor Hernandez | 175 | 3 | 4 | 10 | 42 |  | 104 | 2 | 3 | 1 | 6 |
 | 100-21 | Leah Turner | 113 | 5 | 2 | 9 | 24 |  | 64 | 1 |  | 2 | 6 |
-| 100-23 | Harding Kain | 174 | 4 | 8 | 12 | 57 |  | 83 | 1 | 1 | 5 | 3 |
+| 100-23 | Harding Kain | 187 | 4 | 8 | 12 | 61 |  | 90 | 1 | 2 | 6 | 3 |
 | 100-32 | Chief John Whitford | 140 | 4 | 5 | 8 | 50 |  | 60 | 3 | 3 | 7 |  |
 | 100-55 | Director Harriet Bourn | 52 | 3 |  | 4 | 16 |  | 26 |  |  | 3 |  |
 | 100-56 | Colonel Bentley Mack | 18 |  |  | 2 | 7 |  | 9 |  |  |  |  |
 | 100-66 | Dr. Ryu Matsuda | 53 | 1 |  | 5 | 14 |  | 29 | 1 | 1 | 1 | 1 |
 | 100-73 | Reed, Kain's aide | 16 | 1 |  |  | 7 |  | 5 |  |  | 1 | 2 |
 | 100-76 | The Secretary of Defense | 113 | 5 | 6 | 10 | 33 |  | 51 | 2 | 1 | 5 |  |
-| 100-P1 | Korede Owolowo | 130 | 4 | 2 | 10 | 42 |  | 66 | 1 | 1 | 3 | 1 |
+| 100-P1 | Korede Owolowo | 139 | 4 | 2 | 10 | 45 |  | 72 | 1 | 1 | 3 | 1 |
 | 100-P2 | Leta Owolowo | 119 | 4 | 4 | 11 | 40 |  | 52 | 2 | 1 | 5 |  |
 | 100-P3 | Isaiah Bennett | 6 | 5 |  |  |  |  |  |  |  | 1 |  |
 | 100-P8 | Officer Webb | 48 | 2 |  |  | 17 |  | 22 |  |  | 5 | 2 |
@@ -73,7 +73,7 @@
 | 190-P43 | The two men Kain puts outside Webb's door | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 190-P44 | The two people in hard hats who collect the pod | 1 |  |  |  | 1 |  |  |  |  |  |  |
 | 190-P45 | Kain's followers on the courthouse steps | 1 |  |  |  | 1 |  |  |  |  |  |  |
-| 190-P46 | The Kain clone made without pain receptors | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 190-P46 | The Kain clone made without pain receptors | 3 | 3 |  |  |  |  |  |  |  |  |  |
 | 190-P47 | Kain's supporters from across the country | 8 | 4 |  |  | 2 |  |  | 1 |  |  | 1 |
 | 190-P48 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | 9 | 2 |  |  | 4 |  |  | 1 |  | 2 |  |
 | 190-P49 | The head Kain at the courthouse: a Brute with his mental faculties | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -83,7 +83,7 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 195-8 | Bellatrix | 8 |  |  | 1 | 3 |  | 4 |  |  |  |  |
-| 195-P4 | Eidolon | 52 | 3 |  | 1 | 23 |  | 24 |  |  | 1 |  |
+| 195-P4 | Eidolon | 54 | 3 |  | 1 | 23 |  | 25 |  |  | 2 |  |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 7 | 7 |  |  |  |  |  |  |  |  |  |
 | 195-P8 | Eidolon as fog coming down the bank | 3 | 3 |  |  |  |  |  |  |  |  |  |
 
@@ -105,7 +105,7 @@
 | 220-P9 | The weapon that hums at the note a skeleton rings at | 1 |  |  |  |  | 1 |  |  |  |  |  |
 | 220-P10 | The lamp that makes a body feel everything half a second late | 1 |  |  |  |  | 1 |  |  |  |  |  |
 | 220-P11 | The weapon that makes a body live the years it skipped | 1 |  |  |  |  | 1 |  |  |  |  |  |
-| 220-P12 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | 5 | 5 |  |  |  |  |  |  |  |  |  |
+| 220-P12 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | 6 | 6 |  |  |  |  |  |  |  |  |  |
 
 ## 240
 
@@ -176,7 +176,7 @@
 | 330-P27 | Geneva's crossed-out page, carried by Bourn | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 330-P28 | The report on the shot at Tess | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 330-P29 | The key to Kain's cell | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 330-P30 | The main fuse from the church hall | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 330-P30 | The main fuse from the church hall | 4 | 3 |  |  |  |  |  |  | 1 |  |  |
 | 330-P31 | Leta's key to the church hall | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 330-P32 | Kain's slip of paper with the CADENS door on it | 1 |  |  |  |  | 1 |  |  |  |  |  |
 | 330-P35 | The order the Secretary signs to collect the weapons | 1 |  |  |  |  | 1 |  |  |  |  |  |
@@ -194,7 +194,7 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 340-5 | The squad's masks | 4 | 4 |  |  |  |  |  |  |  |  |  |
-| 340-10 | Kain's rings | 13 | 6 |  |  |  | 6 |  | 1 |  |  |  |
+| 340-10 | Kain's rings | 14 | 6 |  |  |  | 6 |  | 2 |  |  |  |
 | 340-45 | Ryu's tie | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 340-47 | Leah's skating pads | 2 | 1 |  |  |  | 1 |  |  |  |  |  |
 | 340-P4 | Ahdia's bathrobe and slippers | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -208,7 +208,7 @@
 | 340-P21 | The hair tie on Tess's wrist, not hers | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 340-P22 | Kain's fake hair | 7 | 6 |  |  |  |  |  |  | 1 |  |  |
 | 340-P23 | Tess's gloves, which she can't do up herself | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 340-P24 | Reed's hat, which Kain puts on | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 340-P24 | Reed's hat, which Kain puts on | 3 | 3 |  |  |  |  |  |  |  |  |  |
 
 ## 350
 
@@ -242,7 +242,7 @@
 | 410-P22 | The arena parking structure | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 410-P25 | The courthouse | 8 | 7 |  |  |  |  |  |  |  | 1 |  |
 | 410-P28 | The pool hall | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 410-P29 | The church hall where Leta thanks the marchers | 3 | 3 |  |  |  |  |  |  |  |  |  |
+| 410-P29 | The church hall where Leta thanks the marchers | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | 410-P32 | The lot past the docks | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 410-P37 | The river bank under the bridge | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 410-P40 | The compound the squad hit, a few days after Leta's death | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -253,7 +253,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 420-2 | Ahdia's penthouse | 4 | 3 |  |  |  |  |  | 1 |  |  |  |
 | 420-P5 | The tallest roof across the road from the courthouse | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 420-P6 | Korede's corner and the side street that goes all the way through | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 420-P6 | Korede's corner and the side street that goes all the way through | 2 | 2 |  |  |  |  |  |  |  |  |  |
 
 ## 430
 
@@ -344,7 +344,7 @@
 | 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 2 | 1 |  |  |  |  |  | 1 |  |  |  |
 | 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P187 | Eidolon's final rage fear, on the march that persists | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 710-P188 | Kain changes from killing the voters he can't convert to making them mindless | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 710-P188 | Kain changes from killing the voters he can't convert to making them mindless | 3 | 3 |  |  |  |  |  |  |  |  |  |
 | 710-P189 | Tess takes Kain's hair in front of the cameras (move 24, squad) | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P190 | Tess's blunder, out of rage and grief | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P191 | The protesters stand as the squad's king in the final confrontation | 2 | 2 |  |  |  |  |  |  |  |  |  |
@@ -360,6 +360,7 @@
 | 710-P209 | Kain strikes the ring and Eidolon blankets the city (move 25, villains) | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P210 | "Ambulance! Let it through!": the march gets out of the Brutes' way | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P211 | Diana, unseen, winds the five suits back about a minute (move 26, squad); nobody knows | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 710-P214 | The people who've gone quiet breathe together, in and out | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 720
 

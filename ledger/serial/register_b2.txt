@@ -566,7 +566,7 @@ wipeout|710|The whole squad nearly wiped out, where Diana acts||
 dadunmask|710|Gloom Girl unmasks to her father: "look around. . . dad."||
 forcearrives|710|Whitford comes with cops, the National Guard, the crowd weapons and jets||
 jets|240|The jets flying over the final confrontation||
-gearswap|710|The weapons and riot gear swapped into the protesters' hands, who put them down (an idea)||
+gearswap|710|The weapons and riot gear go from the police into the protesters' hands, who put them down||
 electionloss|710|Kain wins the election: the loss in Book 3||
 whoknowsfinal|720|Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version||
 tessheadline|710|The headline that calls Tess an exotic dancer facing charges for assaulting Webb||
@@ -605,3 +605,7 @@ suitrewind|710|Diana, unseen, winds the five suits back about a minute (move 26,
 womanonarm|100|The marcher Tess holds on to by the elbow when Eidolon comes in||
 signwoman|100|The woman in the front row who can't think whose name is on her sign||
 micstand|350|The microphone stand Kain brings the ring down on||
+breathingtogether|710|The people who've gone quiet breathe together, in and out||
+dronesburnout|710|Ryu's drones take the weapons and give them to the people, and every one burns out: no drones and no translocating after||
+dianasline|710|Diana's line, the last of Book 3: "Don't do that. Trust."||Don't do that. Trust
+blackrain|730|Eidolon's blanket comes down as black rain, and he locks||

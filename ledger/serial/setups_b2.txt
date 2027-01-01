@@ -1234,18 +1234,20 @@ N Joe took both moves as shown (B-1029, B-1031). Diana isn't seen, and nobody kn
 J B-0994 "We can, sure. But look around. . . dad."
 S* B-0666 Kain, Whitford and the Secretary do not know who the squad are
 P* B-0994@3 She unmasks to him
-N Joe's own exchange. That it's Whitford who speaks, and to Gloom Girl, is "maybe" and "probably". A dramatic thing follows and isn't said. No move set.
+N Joe's own exchange. That it's Whitford who speaks, and to Gloom Girl, is "maybe" and "probably". As taken (B-1032, B-1033): Whitford says it over a loudhailer at move 27, villains, and Gloom Girl unmasks at move 28, squad. What follows is the drones taking the weapons.
 = forcearrives
 J B-0995 "jets flying overhead loudly"
 S* B-0619 Whitford agrees to crowd weapons
 P* B-0995@3 unethical weapons the Secretary of Defense has authorized
-N Joe's words, for the final confrontation. No move set.
+P* B-1032@3 Whitford arrives with the police, the Guard, jets and the weapons
+N At move 27, villains (B-1032).
 = gearswap
 J B-0996 "the civilians put down the weapons and take off their gear"
 S* B-0619 Whitford agrees to crowd weapons
 S* B-0995@3 unethical weapons the Secretary of Defense has authorized
 P* B-0996@3 The people are saved and the police force rendered harmless
-N That the squad does something desperate and double edged after Tess's line is Joe's ruling. The swap, and Diana doing it, is "just my imagination right now". No move set.
+P* B-1033@3 giving them to the people
+N At move 28, squad. Joe first imagined Diana doing the swap (B-0996). As taken, it's Ryu's drones, and they burn out doing it (B-1033).
 = electionloss
 J B-0997 "The loss is the election results."
 S* B-0289 Kain runs for president as an independent
@@ -1312,7 +1314,8 @@ S* B-0179 Ahdia rewinds time to try to save Geneva
 S* B-0719@3 She tries rewinding time as a result of losing
 P* B-1019@3 Opens with Carl Tucker joyfully reporting Kain's win
 P* B-1019@3 remembers Geneva, remembers briefly turning back time
-N Joe's own beats, in order; no dialogue and no jokes until Diana's line. What the line is isn't confirmed yet.
+J B-1034 "Yes, that line"
+N Joe's own beats, in order; no dialogue and no jokes until Diana's line: "Don't do that. Trust." and nothing more (B-1034).
 = leahhand
 J B-1019 "Still in a coma, Leah's hand moves in the other room."
 S* B-0780@3 incapacitated, in a coma

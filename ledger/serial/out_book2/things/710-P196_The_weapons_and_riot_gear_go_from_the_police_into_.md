@@ -1,4 +1,4 @@
-# 710-P196 The weapons and riot gear swapped into the protesters' hands, who put them down (an idea): Book 2 so far
+# 710-P196 The weapons and riot gear go from the police into the protesters' hands, who put them down: Book 2 so far
 
 Beats and rulings, not finished pages.
 
