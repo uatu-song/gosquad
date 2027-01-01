@@ -1817,3 +1817,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Moves 15 to 18 are to be streamlined.
 
 **Filed:** book-level; amends B-0945
+
+## 2027-01-01: move 16, squad: Go Squad arrives (B-0947)
+
+**Joe, verbatim:** "Have Go Squad arrive, in style and dramatic superhero on move 16."
+
+**Ruled:** At move 16 the Go Squad arrive at the march, in style: a dramatic superhero entrance. Replaces the docks as the setting for move 16, squad.
+
+**Filed:** book-level; replaces B-0911

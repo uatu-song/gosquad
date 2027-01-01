@@ -271,3 +271,5 @@ Learn: no stop at the Academy, no going home to bed, no "first light the next da
 Joe (Jan 1, 12:09 AM, B-0945): "I think the scenes the stewards came up with are cool but I don't think it flows at all"
 Learn: each scene was written as its own set piece from one steward's answer. Nobody was answering for how one leads into the next. The scenes may be kept; the order and joins are what fail.
 Joe (Jan 1, 12:09 AM, B-0946): "we should be streamlining moves 15-18"
+Shown one line for the night (Claude's order). Joe (Jan 1, 12:11 AM, B-0947): "Have Go Squad arrive, in style and dramatic superhero on move 16."
+Learn: move 16, squad is an entrance, and a proud one. Not a stealth job at the docks.
