@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (12)
+## Rulings (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 195-8.3.r00.900.010 | B-1027 | Ruled | Working rule, a perhaps: there is only one consciousness, not split. When Kain creates a clone, only one of them has his consciousness; the Brutes have his genetics but are fairly brainless. The rule is slightly different for extra-dimensional beings like Bellatrix. Not cemented: this, translocating and Ahdia's time powers are to be monitored, tweaked, and then cemented. | Ahdia Bacchus, Harding Kain, Tess's translocation (by FAERIS), Brutes, Kain's oversized clones (not the Tanks of Book 1), Event: Kain opens the courthouse doors on five Brutes with Kain's face and sends them at the march, The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md), One consciousness, not split: only one Kain clone has Kain's mind (working rule, not cemented), Kain has copies of himself, Translocation (FAERIS), Time power |
 | 195-8.3.r00.900.011 | B-1036 | Ruled | The Bellatrix payphone scene at move 8, villains is thrown out. Recorded from the coordinator's report of Joe's card tap at 12:45 PM in the project chat; this thread did not see the card. | The girl who answers the dead payphone (scene thrown out by Joe), The mother of the girl who answers the dead payphone (scene thrown out by Joe), The dead payphone near city hall (scene thrown out by Joe) |
 | 195-8.3.r00.900.012 | B-1039 | Ruled | Ahdia burning out is exactly what Bellatrix has been plotting and pushing for through the whole trilogy. | Ahdia Bacchus, Ahdia outside her body, in the hallway of doors, Ahdia burning out is what Bellatrix has been pushing for the whole trilogy |
+| 195-8.3.r00.900.013 | B-1045, changed in part by B-1047 | Ruled | The CR-8 scene, where Ahdia transcends and faces Bellatrix again, is meant for Book 3. Where in Book 3 is not set; nothing is written yet, and Joe is to be shown where it could go first. Joe's own words on the scene are B-1040, B-1042 and B-1043 (filed under Book 2 before B-1044 took it out of Book 2). | Ahdia Bacchus, CR-8, Ryu's improvement on CR-7, The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set), Ahdia outside her body, in the hallway of doors |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

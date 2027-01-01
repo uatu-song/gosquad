@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 344 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 346 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 29, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -16,7 +16,7 @@
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 35 | 6 | 9 |
 | 100-3 | Carl Tucker | 1 |  |  |
-| 100-12 | Ahdia Bacchus | 75 | 10 | 49 |
+| 100-12 | Ahdia Bacchus | 77 | 10 | 49 |
 | 100-16 | Ben Bukowski | 29 | 1 |  |
 | 100-19 | Tess Whitford | 95 | 2 | 6 |
 | 100-20 | Victor Hernandez | 21 | 3 | 1 |
@@ -31,7 +31,7 @@
 | 100-76 | The Secretary of Defense | 22 |  | 1 |
 | 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 2 |  |  |
 | 100-P1 | Korede Owolowo | 23 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 44 | 7 | 4 |
+| 100-P2 | Leta Owolowo | 45 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 6 |  | 1 |
 | 100-P6 | Geneva Windrow | 3 | 2 | 25 |
 | 100-P8 | Officer Webb | 23 |  |  |
@@ -50,7 +50,7 @@
 | 180-4 | TRIOMF and what Kain runs through it, everything | 16 |  | 3 |
 | 180-5 | Regular police officers | 25 |  |  |
 | 180-10 | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | 1 |  |  |
-| 180-12 | Cosmic beings | 12 |  |  |
+| 180-12 | Cosmic beings | 13 |  |  |
 | 180-13 | Kain's copies | 9 |  |  |
 
 ## 190 Groups with no countable members (crowds, squads of police)
@@ -75,7 +75,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 12 | 2 | 41 |
+| 195-8 | Bellatrix | 13 | 2 | 41 |
 | 195-P4 | Eidolon | 49 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
@@ -102,7 +102,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 230-4 | CR-7 | 1 | 1 | 2 |
-| 230-P3 | CR-8, Ryu's improvement on CR-7 |  | 1 |  |
+| 230-P3 | CR-8, Ryu's improvement on CR-7 | 1 | 1 |  |
 
 ## 240 Tech: vehicles
 
@@ -255,7 +255,7 @@
 | 610-3 | Tess's translocation (by FAERIS) | 3 |  | 2 |
 | 610-5 | Translocation (FAERIS) | 4 |  | 13 |
 | 610-13 | Ruth's callouts | 1 |  |  |
-| 610-21 | Ahdia outside her body, in the hallway of doors | 1 |  |  |
+| 610-21 | Ahdia outside her body, in the hallway of doors | 2 |  |  |
 | 610-P1 | Rewinding time | 2 |  |  |
 | 610-P2 | FAERIS's field adaptive abilities (limited range) | 1 |  | 3 |
 | 610-P6 | How the Brutes are made: genetic modification, steroids, short-term gain | 1 |  |  |
@@ -283,7 +283,7 @@
 | 710-P15 | The election | 3 |  |  |
 | 710-P19 | Ahdia and Ryu's crush | 1 |  |  |
 | 710-P20 | Kain's run for president | 7 |  |  |
-| 710-P25 | Ahdia's CR-7 treatment with Ryu | 2 |  |  |
+| 710-P25 | Ahdia's CR-7 treatment with Ryu | 3 |  |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
 | 710-P35 | Ahdia iterations | 1 |  | 8 |
 | 710-P46 | Ahdia and time travel | 4 |  |  |
@@ -346,6 +346,7 @@
 | 710-P212 | Ryu's drones take the weapons and give them to the people, and every one burns out: no drones and no translocating after | 1 |  |  |
 | 710-P213 | Diana's line, the last of Book 3: "Don't do that. Trust." | 1 |  |  |
 | 710-P216 | Whitford's speech to Gloom Girl: "You can go home. Right now!" | 1 |  |  |
+| 710-P220 | The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set) | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -796,6 +797,8 @@
 - B-1035: Tess says the squad's call to her father: "No better place than here. No better time than now." Corrects the line as first typed ("There's no place than here.").
 - B-1036: The Bellatrix payphone scene at move 8, villains is thrown out. Recorded from the coordinator's report of Joe's card tap at 12:45 PM in the project chat; this thread did not see the card.
 - B-1039: Ahdia burning out is exactly what Bellatrix has been plotting and pushing for through the whole trilogy.
+- B-1045 (changed in part by B-1047): The CR-8 scene, where Ahdia transcends and faces Bellatrix again, is meant for Book 3. Where in Book 3 is not set; nothing is written yet, and Joe is to be shown where it could go first. Joe's own words on the scene are B-1040, B-1042 and B-1043 (filed under Book 2 before B-1044 took it out of Book 2).
+- B-1047: The burnout is in Book 3: she burns out in Book 3 and collapses. Filed as said. Which scene it is, and how it sits with Joe's earlier 'She doesn't collapse, she transcends' (B-1037), is not settled; the treatment thread is settling the scene with Joe. The coordinator's reading (not Joe's words): it is the Book 3 burnout where she collapses now, the night Leta dies.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

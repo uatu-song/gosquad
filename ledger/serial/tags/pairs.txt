@@ -604,7 +604,8 @@ B-1033 TESS WHITFORD >3 | She unmasks to him.
 B-1034 AHDIA DIANA >3 | The line she says over Ahdia at the end is "Don't do that. Trust."
 B-1035 TESS WHITFORD >3 | She says the squad's call to him: "No better place than here. No better time than now."
 B-1039 AHDIA BELLATRIX >3 | Ahdia burning out is exactly what Bellatrix has been plotting and pushing for the whole trilogy.
-B-1037 AHDIA BELLATRIX >3 | When Ahdia transcends again, Bellatrix can appear briefly, and something more has to happen than last time. Not in Book 2 (B-1044); which book isn't said.
-B-1040 AHDIA BELLATRIX >3 | She comes face to face with Bellatrix again when she transcends, and the CR-8 pulls her back. Which book isn't said.
-B-1040 AHDIA RYU >3 | The injector she saves herself with is his: CR-8, his improvement on CR-7. Which book isn't said.
-B-1042 AHDIA BELLATRIX >3 | When Ahdia is pulled back, Bellatrix is confused. Which book isn't said.
+B-1037 AHDIA BELLATRIX >3 | When Ahdia transcends again, Bellatrix can appear briefly, and something more has to happen than last time. Joe has it in Book 3 (B-1045); where isn't set.
+B-1040 AHDIA BELLATRIX >3 | She comes face to face with Bellatrix again when she transcends, and the CR-8 pulls her back. Book 3; where isn't set.
+B-1040 AHDIA RYU >3 | The injector she saves herself with is his: CR-8, his improvement on CR-7. Book 3; where isn't set.
+B-1042 AHDIA BELLATRIX >3 | When Ahdia is pulled back, Bellatrix is confused. Book 3; where isn't set.
+B-1045 AHDIA BELLATRIX >3 | The CR-8 scene, where Ahdia transcends and faces Bellatrix again, is meant for Book 3.

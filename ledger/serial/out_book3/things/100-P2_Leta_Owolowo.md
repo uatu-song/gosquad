@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (44)
+## Rulings (45)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-P2.3.r00.900.042 | B-0975, changed in part by B-0985 | Ruled | On the march with the two names, the new leader of the movement, a random unnamed citizen, stops it and says this is the time to get off, because anyone going forward will likely be arrested, risk injury, maybe death. Unlike Book 1, nobody leaves. | Korede Owolowo, Korede's phone and stream, Event: Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves, The new leader of the movement, an unnamed citizen, The city marches in force with Leta's name and Isaiah Bennett's, The marchers |
 | 100-P2.3.r00.900.043 | B-0990 | Ruled | Wherever Tess's blunder falls (on the board it is move 28, squad, the last squad move, not 26), whatever it is, it's out of rage and grief. | Tess Whitford, Grief and how to carry it, Event: Tess unmasks to her father; Ryu's drones take the weapons off the police and burn out, and the people lay them down, Tess's blunder, out of rage and grief |
 | 100-P2.3.r00.900.044 | B-1002 | Ruled | In the same news item as the Tess headline, the press uses an unflattering image of Leta (beside Tess's reused Page Six picture and Webb's family photo). | Tess Whitford, Officer Webb, Page Six, Event: The news says Tess faces charges for assaulting Webb, The headline that calls Tess an exotic dancer facing charges for assaulting Webb, The unflattering picture of Leta in the news |
+| 100-P2.3.r00.900.045 | B-1047 | Ruled | The burnout is in Book 3: she burns out in Book 3 and collapses. Filed as said. Which scene it is, and how it sits with Joe's earlier 'She doesn't collapse, she transcends' (B-1037), is not settled; the treatment thread is settling the scene with Joe. The coordinator's reading (not Joe's words): it is the Book 3 burnout where she collapses now, the night Leta dies. | Ahdia Bacchus, Ahdia's CR-7 treatment with Ryu |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

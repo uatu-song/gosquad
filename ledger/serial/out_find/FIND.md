@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2431 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2429 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -69,13 +69,12 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ahdia and time travel |  | 710-P46 | book3/things/710-P46_Ahdia_and_time_travel.md |
 | Ahdia Bacchus | Ahdia, Ahdi, Ms. Bacchus, Auerbach | 100-12 | book1/things/100-12_Ahdia_Bacchus.md; book2/things/100-12_Ahdia_Bacchus.md; book3/things/100-12_Ahdia_Bacchus.md; book4/things/100-12_Ahdia_Bacchus.md; book5/things/100-12_Ahdia_Bacchus.md; book6/things/100-12_Ahdia_Bacchus.md; book7/things/100-12_Ahdia_Bacchus.md; book3/run/RUN.md |
 | Ahdia brings Tess and Leta back together | reconciliation, kiss and make up | 710-P159 | book3/things/710-P159_Ahdia_brings_Tess_and_Leta_back_together.md |
-| Ahdia burning out is what Bellatrix has been pushing for the whole trilogy | Bellatrix's plan, Bellatrix's plot, Bellatrix's scheme, burnout, burning out | 720-P50 | book2/things/720-P50_Ahdia_burning_out_is_what_Bellatrix_has_been_pushi.md; book3/things/720-P50_Ahdia_burning_out_is_what_Bellatrix_has_been_pushi.md |
+| Ahdia burning out is what Bellatrix has been pushing for the whole trilogy | Bellatrix's plan, Bellatrix's plot, Bellatrix's scheme, burnout, burning out | 720-P50 | book3/things/720-P50_Ahdia_burning_out_is_what_Bellatrix_has_been_pushi.md |
 | Ahdia caused the squad's "powers" |  | 720-8 | book1/things/720-8_Ahdia_caused_the_squad_s_powers.md; book2/things/720-8_Ahdia_caused_the_squad_s_powers.md |
 | Ahdia drains whether or not she turns time back | drains regardless | 730-P5 | book2/things/730-P5_Ahdia_drains_whether_or_not_she_turns_time_back.md |
 | Ahdia fixes things for people without being seen |  | 710-5 | book1/things/710-5_Ahdia_fixes_things_for_people_without_being_seen.md |
 | Ahdia hides how bad she is | brave face, hiding deep pain | 720-P3 | book2/things/720-P3_Ahdia_hides_how_bad_she_is.md |
 | Ahdia in the alley |  | 750-58 | book1/things/750-58_Ahdia_in_the_alley.md |
-| Ahdia injects herself with CR-8 before she transcends, and it pulls her back to Earth | Ahdia saves herself, auto injector, autoinjector | 710-P220 | book2/things/710-P220_Ahdia_injects_herself_with_CR_8_before_she_transce.md |
 | Ahdia is alive |  | 720-11 | book1/things/720-11_Ahdia_is_alive.md |
 | Ahdia is believed dead |  | 710-19 | book1/things/710-19_Ahdia_is_believed_dead.md |
 | Ahdia is not where the squad thinks she is |  | 720-P22 | book2/things/720-P22_Ahdia_is_not_where_the_squad_thinks_she_is.md |
@@ -102,7 +101,6 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ahdia teleports in from the MCC |  | 720-P7 | book2/things/720-P7_Ahdia_teleports_in_from_the_MCC.md |
 | Ahdia thinks it is a prank |  | 750-21 | book1/things/750-21_Ahdia_thinks_it_is_a_prank.md |
 | Ahdia took CADENS gear at the end of Book 1 | CADENS gear | 710-P29 | book2/things/710-P29_Ahdia_took_CADENS_gear_at_the_end_of_Book_1.md |
-| Ahdia transcends at Geneva's shooting, as in Book 1, and doesn't collapse | transcendence in Book 2, Ahdia's collapse at the convention, burnout | 710-P219 | book2/things/710-P219_Ahdia_transcends_at_Geneva_s_shooting_as_in_Book_1.md |
 | Ahdia tries to take Kain and gets a decoy | tried to take Kain, kidnap Kain, attempt to take Kain, Kain decoy | 710-P53 | book2/things/710-P53_Ahdia_tries_to_take_Kain_and_gets_a_decoy.md; book3/things/710-P53_Ahdia_tries_to_take_Kain_and_gets_a_decoy.md; book3/run/RUN.md |
 | Ahdia walked with no heartbeat |  | 710-35 | book1/things/710-35_Ahdia_walked_with_no_heartbeat.md |
 | Ahdia's alarm |  | 350-7 | book1/things/350-7_Ahdia_s_alarm.md |
@@ -443,7 +441,6 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Ahdia dreams of the street running backward and the hallway of doors |  | 920-186 | book1/things/920-186_Event_Ahdia_dreams_of_the_street_running_backward_.md |
 | Event: Ahdia drops Ryu in a service corridor and does not go home |  | 920-P35 | book2/things/920-P35_Event_Ahdia_drops_Ryu_in_a_service_corridor_and_do.md |
 | Event: Ahdia finds Firas bleeding in her bathroom |  | 920-22 | book1/things/920-22_Event_Ahdia_finds_Firas_bleeding_in_her_bathroom.md |
-| Event: Ahdia injects CR-8, transcends, comes face to face with Bellatrix and is pulled back to the hall floor |  | 920-P265 | book2/things/920-P265_Event_Ahdia_injects_CR_8_transcends_comes_face_to_.md |
 | Event: Ahdia is not in her room |  | 920-P111 | book2/things/920-P111_Event_Ahdia_is_not_in_her_room.md |
 | Event: Ahdia on her floor texts "u up?" |  | 920-P32 | book2/things/920-P32_Event_Ahdia_on_her_floor_texts_u_up.md |
 | Event: Ahdia overhears Faraz on the phone with the person who sent them |  | 920-14 | book1/things/920-14_Event_Ahdia_overhears_Faraz_on_the_phone_with_the_.md |
@@ -1747,6 +1744,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The courthouse | courthouse | 410-P25 | book2/things/410-P25_The_courthouse.md; book3/things/410-P25_The_courthouse.md; book3/run/RUN.md |
 | The CR-7 auto injector Ruth takes | auto injector in | 230-P1 | book2/things/230-P1_The_CR_7_auto_injector_Ruth_takes.md |
 | The CR-7 syringe |  | 230-5 | book1/things/230-5_The_CR_7_syringe.md |
+| The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set) | transcends again, second transcendence, Ahdia saves herself, auto injector, autoinjector | 710-P220 | book2/things/710-P220_The_CR_8_scene_Ahdia_injects_herself_transcends_ag.md; book3/things/710-P220_The_CR_8_scene_Ahdia_injects_herself_transcends_ag.md |
 | The craft Ahdia took from the CADENS hangar |  | 240-16 | book1/things/240-16_The_craft_Ahdia_took_from_the_CADENS_hangar.md |
 | The crossed-out page Bourn keeps |  | 330-P5 | book2/things/330-P5_The_crossed_out_page_Bourn_keeps.md |
 | The crowd at Kain's rally |  | 190-P12 | book2/things/190-P12_The_crowd_at_Kain_s_rally.md |

@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 38 | 73 | 111 |
+| ruling only |  |  | 38 | 72 | 110 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1437,11 +1437,6 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: W 2 to 4
 - Shown: Book 2 rewind 2-4 (Ahdia Bacchus, Dr. Ryu Matsuda)
 - Told: Book 2 move 8 6 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter); Book 2 move 9 4 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
-
-**T5.2010.085** Ahdia injects CR-8, transcends, comes face to face with Bellatrix and is pulled back to the hall floor (920-P265; ruled)
-- Placed by: after the rewind and before the shot that holds (B-1041), which is the treatment thread's order, taken by Joe; it takes a minute; not in the draft shots
-- Rulings: B-1037, B-1038, B-1040, B-1041, B-1042, B-1043
-- Part of it, off the page: Ahdia Bacchus, Bellatrix
 
 **T5.2010.090** She runs for the stage; Ben turns to the noise (920-P46; before/after only; Book 2 first draft, not ratified)
 - Placed by: W 5 to 7. The same seconds as the end of the speech, lived again

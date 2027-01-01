@@ -4,8 +4,8 @@
 - First-draft shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 836 in force (569 for Book 2, 267 for the series). 30 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
-- Not here: 415 rulings filed under another book.
+- Rulings coded: 837 in force (570 for Book 2, 267 for the series). 31 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Not here: 417 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
 - Setups and payoffs, side by side: SETUPS_AND_PAYOFFS_B2.md.
@@ -62,7 +62,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 100-3 | Carl Tucker | move 22 3 | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-10 | Faraz Bacchus |  |  | 23 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-11 | Naima Bacchus |  |  | 17 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-12 | Ahdia Bacchus | 2.2 | 42 | 162 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 14 | 13 | 13 | 1 | 25 |  | 7 | 2 |
+| 100-12 | Ahdia Bacchus | 2.2 | 42 | 163 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 14 | 13 | 13 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 40 | 41 | 4 |  | 2 |  | 7 | 5 | 5 | 3 | 1 |  |  | 16 | 15 | 23 | 7 | 7 | 11 |  | 6 |  |
 | 100-19 | Tess Whitford | 1.11 | 72 | 101 | 7 |  | 3 |  | 7 | 4 | 7 | 13 | 3 | 8 | 1 | 19 | 42 | 47 | 13 | 12 | 24 | 1 | 6 |  |
 | 100-20 | Victor Hernandez | 1.6 | 28 | 59 | 5 |  | 3 | 1 | 2 | 4 | 2 | 1 | 1 |  | 2 | 7 | 15 | 16 | 7 | 3 | 6 |  | 3 |  |
@@ -81,7 +81,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 100-P3 | Isaiah Bennett | 1.4 | 6 | 10 |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  | 6 |  | 1 |  |  |  |
 | 100-P4 | The riot cop kicked half a block | 2.6 | 1 |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-P5 | The person awake at the window | tearing 3 | 2 |  |  |  |  |  |  | 2 |  |  |  |  |  |  |  | 2 |  |  | 2 |  |  |  |
-| 100-P6 | Geneva Windrow | convention 2 | 28 | 69 | 7 |  | 1 | 1 | 2 | 5 |  |  |  |  |  | 6 | 7 | 8 | 9 | 2 | 3 |  | 2 |  |
+| 100-P6 | Geneva Windrow | convention 2 | 28 | 68 | 7 |  | 1 | 1 | 2 | 5 |  |  |  |  |  | 6 | 7 | 8 | 9 | 2 | 3 |  | 2 |  |
 | 100-P7 | The shooter, no face shown | hall afterward 5 | 1 | 8 |  |  |  |  |  |  |  | 1 |  |  |  |  |  | 1 |  |  |  |  |  |  |
 | 100-P8 | Officer Webb | debate 6 | 2 | 14 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |
 | 100-P9 | Diana (Ahdia Prime) |  |  | 29 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -197,7 +197,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 230-10 | Ahdia's biometrics on Ryu's screen | treatment 4 | 2 |  | 1 |  |  |  | 2 |
 | 230-22 | The eight autoinjectors | treatment 3 | 1 |  |  |  |  |  | 1 |
 | 230-P1 | The CR-7 auto injector Ruth takes | move 20 7 | 4 | 2 |  |  |  |  | 4 |
-| 230-P3 | CR-8, Ryu's improvement on CR-7 |  |  | 4 |  |  |  |  |  |
+| 230-P3 | CR-8, Ryu's improvement on CR-7 |  |  | 6 |  |  |  |  |  |
 
 ## 240 Tech: vehicles
 
@@ -569,7 +569,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-P4 | The million views | 1.5 | 7 | 5 |  |  |  | 2 | 1 | 4 | 1 |
 | 710-P5 | Firas's line on fear | 3.5 | 1 | 3 | 1 | 1 |  |  | 1 |  |  |
 | 710-P6 | The tearing: Eidolon's origin | move 19 9 | 11 | 9 |  |  |  | 11 |  |  |  |
-| 710-P7 | Geneva's assassination | convention 2 | 21 | 36 | 5 |  |  | 16 | 3 | 2 | 1 |
+| 710-P7 | Geneva's assassination | convention 2 | 21 | 34 | 5 |  |  | 16 | 3 | 2 | 1 |
 | 710-P8 | The convention and Geneva's speech | treatment 8 | 15 | 11 | 2 |  |  | 15 |  |  |  |
 | 710-P9 | Suspicion falls on Tess |  |  | 6 | 4 |  |  |  |  |  |  |
 | 710-P10 | The policeman's ball | Ruth and Tess confrontation 5 | 6 | 24 |  |  |  | 6 |  |  |  |
@@ -579,7 +579,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-P14 | Jericho's helpful act | move 19 9 | 2 | 1 | 2 |  |  |  |  | 2 |  |
 | 710-P15 | The election | backstage scene 5 | 1 | 3 | 1 |  |  | 1 |  |  |  |
 | 710-P16 | Geneva and Bourn's friendship | backstage scene 2 | 5 | 1 |  |  |  | 5 |  |  |  |
-| 710-P17 | Ahdia's sidelining | rewind 4 | 5 | 3 | 3 |  |  | 2 | 2 | 2 |  |
+| 710-P17 | Ahdia's sidelining | rewind 4 | 5 | 1 | 3 |  |  | 2 | 2 | 2 |  |
 | 710-P18 | Ruth investigates inside CADENS | hall afterward 7 | 4 | 1 | 12 |  |  | 2 | 1 | 1 |  |
 | 710-P19 | Ahdia and Ryu's crush | treatment 2 | 7 | 3 |  |  |  | 7 | 2 | 2 |  |
 | 710-P20 | Kain's run for president | move 21 2 | 1 | 2 | 1 |  |  | 1 |  |  |  |
@@ -587,7 +587,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-P22 | Leah bails Victor out of holding | debate 11 | 3 | 2 | 1 |  |  | 3 |  |  |  |
 | 710-P23 | The Book 1 recap joke | debate 9 | 1 | 3 |  |  |  | 1 |  |  |  |
 | 710-P24 | The squad's days on protest watch | debate 4 | 1 | 1 |  |  |  | 1 |  |  |  |
-| 710-P25 | Ahdia's CR-7 treatment with Ryu | treatment 2 | 7 | 9 |  |  |  | 7 |  |  |  |
+| 710-P25 | Ahdia's CR-7 treatment with Ryu | treatment 2 | 7 | 8 |  |  |  | 7 |  |  |  |
 | 710-P26 | Ben's security job at the convention | convention 1 | 8 | 1 | 1 |  |  | 8 | 1 |  | 2 |
 | 710-P27 | Geneva and Bourn's scene before the speech | convention 6 | 9 | 2 | 1 |  |  | 9 |  |  |  |
 | 710-P28 | Ryu asks Ahdia for a lift | treatment 8 | 5 | 4 |  |  |  | 4 | 2 |  | 2 |
@@ -719,8 +719,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-P200 | Kain calls supporters in from across the country and incites a riot |  |  |  |  |  |  |  |  |  |  |
 | 710-P202 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose |  |  |  |  |  |  |  |  |  |  |
 | 710-P205 | The ending of Book 3: Kain's win on TV, and Ahdia on the roof |  |  |  |  |  |  |  |  |  |  |
-| 710-P219 | Ahdia transcends at Geneva's shooting, as in Book 1, and doesn't collapse |  |  | 4 |  |  |  |  |  |  |  |
-| 710-P220 | Ahdia injects herself with CR-8 before she transcends, and it pulls her back to Earth |  |  | 3 |  |  |  |  |  |  |  |
+| 710-P220 | The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set) |  |  | 6 |  |  |  |  |  |  |  |
 
 ## 720 Story: secrets
 
@@ -779,7 +778,6 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 720-P43 | What Ruth said to make Eidolon let go |  |  |  |  |  |  |  |  |  |  |
 | 720-P46 | How Bellatrix has access to Kain |  |  |  |  |  |  |  |  |  |  |
 | 720-P48 | The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md) |  |  | 7 |  |  |  |  |  |  |  |
-| 720-P50 | Ahdia burning out is what Bellatrix has been pushing for the whole trilogy |  |  |  |  |  |  |  |  |  |  |
 
 ## 730 Story: lore and world history
 
@@ -1133,7 +1131,6 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 920-P204 | Event: Kain is in the TRIOMF building all through the march |  |  | 1 |  |  |  |  |  |  |
 | 920-P205 | Event: Police come to the march with Whitford, looking for the Go Squad, and never pick them out of the crowd |  |  | 3 |  |  |  |  |  |  |
 | 920-P261 | Event: The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain |  |  | 1 |  |  |  |  |  |  |
-| 920-P265 | Event: Ahdia injects CR-8, transcends, comes face to face with Bellatrix and is pulled back to the hall floor |  |  | 6 |  |  |  |  |  |  |
 
 ## 930 Chess: the pieces of each book's game
 
@@ -1333,6 +1330,7 @@ About method, tone or the book as a whole.
 - B-0624: In the chase to the clone factory (B-0623) Kain steals a car. The squad, on foot, keep up because the roads are winding and difficult to drive (big city life), and the cityscape is an extension of the squad, or vice versa. Car against parkour: he is held to the streets, they are not. (replaced by B-0654)
 - B-0646: Chosen by Joe (Claude's option 1): at 28 the secretary's and Whitford's people take Victor. At 29 Ruth and Leah come back and get him out. SETUP: move 18, Victor carrying Leah out of the parking structure. PAYOFF: Leah, still limping (B-0507), coming for him. It is also Ruth going toward the people she is afraid of losing (B-0486), and it answers the cliffhanger of 25 (B-0645). Board: the secretary and Whitford's rook takes Victor's bishop at 28; Ruth's rook takes it at 29. (replaced by B-0675)
 - B-0879: The rater phase is killed: no quality control board, no six raters, no scores, no bar of seven holding a move back. Joe wrote 'it's usefull'; read as useless, from his messages just before ('They're just bullshitting', 'How is that useful given that they need to measure continuity'). Reverses B-0729. From here a half goes from its player to the Book 3 thread, which reads it in full against the Book 2 story, the dossiers and Joe's words before Joe sees it. (replaced by B-0894)
+- B-1038: In Book 2, at Geneva's shooting, Ahdia's collapse becomes a transcendence, like the one in Book 1. What more happens with Bellatrix this time is still open. (replaced by B-1044)
 - AR-0819: He is Faraz; revealed late in the arc. (replaced by B-0266)
 - CF-0751: Dr. Raz Jericho is Faraz, the father. Revealed late in the series. (replaced by B-0266)
 - CF-0752: Faraz returns as Dr. Raz Jericho. (replaced by B-0266)

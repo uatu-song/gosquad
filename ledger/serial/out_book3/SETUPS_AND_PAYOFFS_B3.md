@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 3
 
-Read against every sentence of moves 1 to 28, both sides. 68 on this page: 42 in, 12 in part, 11 not in, 3 for a later book.
+Read against every sentence of moves 1 to 28, both sides. 69 on this page: 42 in, 12 in part, 12 not in, 3 for a later book.
 
 - "Joe" in the second column means a ruling of Joe's is behind it. "Reader" means one reader paired them, and Joe hasn't said it.
 - One reader made this list, so it may not be every one there is. "Not in" is where the page stands. It isn't a verdict, and only Joe calls something a red herring or unimportant.
@@ -72,11 +72,12 @@ Read against every sentence of moves 1 to 28, both sides. 68 on this page: 42 in
 | Ahdia's true answer about the truck | Joe, B-0808 B-0809 | move 2, squad, sentence 6: "It was the true answer." | move 8, squad, sentence 9: "I'd love the credit. It wasn't me." | move 28, villains, sentence 11: "Diana knocks her down." | The reader can work it out when Diana appears. The squad never learn they were wrong not to believe Ahdia. |
 | Kain has seen Tess with Ahdia | Joe, B-0898 B-0905 | move 14, squad, sentence 4: "He looks from her to Ahdia, and says nothing." |  | move 28, villains, sentence 1: "That's your girl, John," says Kain. | Kain sees them together and thinks about it. Kain doesn't act on it in any sentence, and is told who Gloom Girl is by "dad." |
 
-## Not in: nothing on the page answers it, or it was ruled and has no sentence (11)
+## Not in: nothing on the page answers it, or it was ruled and has no sentence (12)
 
 | What | Whose | Planted | Comes back | Pays off | Note |
 |---|---|---|---|---|---|
-| Ahdia burning out is what Bellatrix wants | Joe, B-1039 | move 17, villains, sentence 1: "She is among them." |  |  | Joe: the whole trilogy has been leading there. No sentence in Book 3 says it. Planted in Book 1, and in Book 2 by B-1038. Bellatrix does ask for her at the river. |
+| Ahdia burning out is what Bellatrix wants | Joe, B-1039 | move 17, villains, sentence 1: "She is among them." |  |  | Joe: the whole trilogy has been leading there. No sentence in Book 3 says it. Planted in Book 1. Bellatrix does ask for her at the river. |
+| The CR-8 scene | Joe, B-1040 B-1042 B-1043 B-1045 |  |  |  | Joe's: Ahdia injects herself with Ryu's CR-8 right before transcending, comes face to face with Bellatrix again, and is pulled back because it takes a minute. Bellatrix is confused and so is the reader, until the injector shows in Ahdia's leg. Ahdia has Firas's battlesuit on, slightly too big. Joe says it needs seeding. Where it goes in Book 3 isn't set, and no sentence has the CR-8. |
 | Tess's other thing | Reader | move 23, squad, sentence 5: "There's another thing," says Tess. "After." |  |  | Tess tells Ruth there's another thing, and it's for after. It's never said. The final notes on move 28, squad say it's still owed, and that Ruth hasn't been told what Tess heard on the bridge. |
 | The lieutenant and the sealed statement | Reader | move 3, villains, sentence 2: "takes his sworn statement that the order came from the chief's office, and seals it" | move 22, villains, sentence 10: "Where's the lieutenant?" |  | The Secretary asks where the lieutenant is, and nobody answers. The statement is never opened. |
 | The empty seat on the police board | Reader | move 1, villains, sentence 4: "She hasn't answered, and the offer stands." | move 2, squad, sentence 10: "The chief's police board comes round on the news" |  | The offer stands, and neither the seat nor the board comes up in a sentence after the penthouse. The notes on move 28, squad lean on it. |

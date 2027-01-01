@@ -198,3 +198,4 @@ B-1041 cr8 cr8saves transcend ahdia ryu bellatrix
 B-1042 cr8 cr8saves transcend ahdia bellatrix armor1 firas -battlesuits
 B-1043 cr8saves armor1 dreamhoodie ahdia firas -battlesuits
 B-1044 cr8 cr8saves transcend ahdia genevashot
+B-1045 cr8 cr8saves transcend ahdia bellatrix
