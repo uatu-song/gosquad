@@ -429,3 +429,6 @@ Learn: keep one page of every moving part of the ending, in his words, with what
 
 On the stewards' line 1 for move 24, squad ("They're coming here. Let's be here." He wants the march to do something ugly first). Joe (Jan 1, 11:25 AM, B-1008): "He's inviting his supporters from across the country. Inciting a riot. Jan. 6 style."
 Learn: Kain doesn't wait for the other side to look bad; he brings his own mob and sets it off.
+
+On the beat "She hooks his hair off with two fingers," (move 24, squad). Joe (Jan 1, 11:26 AM, B-1009): "Love this"
+Learn: a small, exact, physical humiliation with no words lands for Tess against Kain.

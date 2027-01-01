@@ -2371,3 +2371,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** At the start of the final confrontation Kain is inviting his supporters from across the country and inciting a riot, January 6 style. This replaces the stewards' line where he waits for the march to do something ugly first.
 
 **Filed:** ARCS:CHR-KAIN; amends B-1004
+
+## 2027-01-01: move 24, squad: what Tess takes from Kain (B-1009)
+
+**Joe, verbatim:** "On the beat 'She hooks his hair off with two fingers,': Love this"
+
+**Ruled:** Gloom Girl hooks Kain's fake hair off with two fingers, on camera. Joe's answer to that beat of the stewards' version. He has not yet said yes to the rest of move 24, squad.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-KAIN; amends B-1005
