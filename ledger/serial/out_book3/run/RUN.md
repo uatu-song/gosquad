@@ -2276,5 +2276,77 @@ Story time T5.2950.030 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to
 | 100-23.3.b22.600.036 | Harding Kain | Acts | "Just drive." | 450-P2 TRIOMF headquarters, the tower at the end of the street |
 | 100-23.3.b22.240.006 | Harding Kain | Mind | can't think of anywhere to go | 450-P2 TRIOMF headquarters, the tower at the end of the street |
 
+## Move 23, squad: cleared, not ratified
+
+Story time T5.2960.010 (provisional, not on the timeline). Cleared: not seen by Joe yet, and not ratified. What Joe ruled: Kain chooses what comes next (B-0965), Reed first alerts Kain that Webb woke (B-0966), Tess doesn't go because she brutalized him and she's done, with Ruth as her champion (B-0967), and Ruth not in costume (B-0968). Kain's steward's picks, as Joe took them (B-0966): the hour, the courthouse steps, the wheelchair, the crowd, and Webb saying it himself. The players' picks: that Tess tells Ruth how and Ruth does it as a doctor, by asking; the questions and answers, Webb saying Isaiah's name when he's asked what she was saying, Korede being there, and Ben staying with Tess; the same morning, from first light until a bit after seven.
+
+1. It's getting light, and Kain's still in the car. "Webb's awake, sir," says Reed. "He's talking." "To who?" says Kain. "Get him before John does."
+   Known by: Kain.
+2. A doctor at the hospital says Webb can't be moved. Kain's men move him.
+   Known by: Kain, Webb.
+3. The room over the Academy office. "I'll go," says Tess, and she can't pick up her hoodie. "I wasn't sleeping," she tells Ruth. "I was across the street from his place. Every night."
+   Known by: Tess, Ruth, Ben.
+4. "He just doesn't care. I don't think anybody's ever asked him. You just ask him what he did, and then don't say anything. He'll tell you." "Can you go? I can't."
+   Known by: Tess, Ruth, Ben.
+5. "There's another thing," says Tess. "After." "After," says Ruth.
+   Known by: Tess, Ruth, Ben.
+6. Seven, at the top of the courthouse steps. Webb's in a wheelchair, and Kain's got one hand on the back. "Now hear it from him. Go on, son. Tell them." "I did my duty," says Webb, and stops.
+   Known by: Kain, Webb, Ruth, Korede, Tess, Ben.
+7. "Excuse me. I'm a doctor. Has he got one?" The cameras are on. "Let the doctor through," says Kain. He can't very well say anything else.
+   Known by: Kain, Webb, Ruth, Korede, Tess, Ben.
+8. "Who brought you here?" "His guys. The doctor said no."
+   Known by: Kain, Webb, Ruth, Korede, Tess, Ben.
+9. "What did you do in the hall?" "We were in a line. She got up and stood in front of me. I shot her." Her hands were empty. "That's enough, now," says Kain. "I'm nearly done," says Ruth. "What was she saying?" "Isaiah Bennett. Say his name." "So why did you?" "She was talking."
+   Known by: Kain, Webb, Ruth, Korede, Tess, Ben.
+10. Kain's hand comes off the chair. He's a foot further back than he was.
+   Known by: Kain.
+11. Korede isn't shaking any more. "Isaiah Bennett," he says, not loud. The old man says it too.
+   Known by: Korede.
+12. Tess is watching on a phone, with Ben. She'd hit him till he couldn't talk, and he never said it. Somebody asks him, and he just says it.
+   Known by: Tess, Ben.
+13. Ruth folds up her coat and puts it behind Webb's neck, and rings for an ambulance. "There's a uniform at the cleaner's," says Webb. "Can somebody get it?"
+   Known by: Ruth, Webb, Kain.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-73.3.p23.600.005 | Reed, Kain's aide | Acts | "Webb's awake, sir. He's talking." | 100-23 Harding Kain |
+| 100-23.3.p23.600.037 | Harding Kain | Acts | "Get him before John does." | 100-73 Reed, Kain's aide |
+| 100-P8.3.p23.100.002 | Officer Webb | On the page | awake, and talking | 100-23 Harding Kain |
+| 100-23.3.p23.600.038 | Harding Kain | Acts | has his men move him when a doctor says he can't be moved | 100-P8 Officer Webb |
+| 100-19.3.p23.600.059 | Tess Whitford | Acts | "I'll go," and she can't pick up her hoodie | 100-P8 Officer Webb |
+| 100-19.3.p23.230.003 | Tess Whitford | Body | her hands won't hold anything | 100-P8 Officer Webb |
+| 100-19.3.p23.600.060 | Tess Whitford | Acts | "I wasn't sleeping. I was across the street from his place. Every night." | 100-2 Ruth Carter |
+| 100-2.3.p23.640.005 | Ruth Carter | Pays off | she'd thought Tess was sleeping (move 21, squad) | 100-19 Tess Whitford |
+| 100-19.3.p23.600.061 | Tess Whitford | Acts | tells her how: ask him what he did, and then don't say anything | 100-2 Ruth Carter |
+| 100-19.3.p23.620.114 | Tess Whitford | Knows | he just doesn't care | 100-P8 Officer Webb |
+| 730-P18.3.p23.100.005 | Webb is without empathy | On the page | "He just doesn't care." | 100-19 Tess Whitford |
+| 100-19.3.p23.600.062 | Tess Whitford | Acts | "Can you go? I can't." | 100-2 Ruth Carter |
+| 100-19.3.p23.630.007 | Tess Whitford | Setup planted | "There's another thing. After." She hasn't said what it is | 100-2 Ruth Carter |
+| 710-P180.3.p23.100.001 | Kain puts Webb at the top of the courthouse steps to say it himself | On the page | seven in the morning, at the top | 100-23 Harding Kain |
+| 410-P25.3.p23.100.005 | The courthouse | On the page | the steps | 100-P8 Officer Webb |
+| 240-P16.3.p23.100.001 | The wheelchair Kain puts Webb in | On the page | Kain has one hand on the back of it | 100-P8 Officer Webb |
+| 100-23.3.p23.600.039 | Harding Kain | Acts | "Now hear it from him. Go on, son. Tell them." | 100-P8 Officer Webb |
+| 100-P8.3.p23.600.012 | Officer Webb | Acts | "I did my duty," and stops | 100-23 Harding Kain |
+| 100-2.3.p23.600.048 | Ruth Carter | Acts | "Excuse me. I'm a doctor. Has he got one?" She's there as herself | 100-P8 Officer Webb |
+| 100-23.3.p23.600.040 | Harding Kain | Acts | "Let the doctor through," with the cameras on | 100-2 Ruth Carter |
+| 100-P8.3.p23.600.013 | Officer Webb | Acts | "His guys. The doctor said no." | 100-23 Harding Kain |
+| 100-23.3.p23.200.005 | Harding Kain | Fact | the city hears that he had Webb moved when a doctor said no | 100-P8 Officer Webb |
+| 100-2.3.p23.600.049 | Ruth Carter | Acts | "What did you do in the hall?" | 100-P8 Officer Webb |
+| 100-P8.3.p23.600.014 | Officer Webb | Acts | "She got up and stood in front of me. I shot her." | 100-P2 Leta Owolowo |
+| 710-P153.3.p23.100.003 | Webb kills Leta | On the page | said out loud by the man who did it; her hands were empty | 100-P8 Officer Webb |
+| 100-23.3.p23.600.041 | Harding Kain | Acts | "That's enough, now." | 100-2 Ruth Carter |
+| 100-2.3.p23.600.050 | Ruth Carter | Acts | "I'm nearly done." | 100-23 Harding Kain |
+| 100-P8.3.p23.600.015 | Officer Webb | Acts | "Isaiah Bennett. Say his name." It's what she was saying | 100-P3 Isaiah Bennett |
+| 100-P8.3.p23.600.016 | Officer Webb | Acts | "She was talking." | 100-P2 Leta Owolowo |
+| 730-P18.3.p23.100.006 | Webb is without empathy | On the page | he says why without it meaning anything to him | 100-2 Ruth Carter |
+| 100-23.3.p23.600.042 | Harding Kain | Acts | takes his hand off the chair, and is a foot further back | 240-P16 The wheelchair Kain puts Webb in |
+| 100-P1.3.p23.600.039 | Korede Owolowo | Acts | says it back, not loud: "Isaiah Bennett." He isn't shaking any more | 100-P3 Isaiah Bennett |
+| 100-P3.3.p23.100.005 | Isaiah Bennett | On the page | his name, said by Korede and then by the old man | 100-P1 Korede Owolowo |
+| 100-19.3.p23.620.115 | Tess Whitford | Knows | he never said it when she hit him, and says it when somebody asks | 100-P8 Officer Webb |
+| 710-P168.3.p23.100.002 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | On the page | what she couldn't get with her fists | 100-19 Tess Whitford |
+| 100-2.3.p23.600.051 | Ruth Carter | Acts | puts her folded coat behind his neck and rings for an ambulance | 100-P8 Officer Webb |
+| 100-P8.3.p23.600.017 | Officer Webb | Acts | "There's a uniform at the cleaner's. Can somebody get it?" | 100-2 Ruth Carter |
+| 340-P19.3.p23.100.002 | Webb's uniform | On the page | still at the cleaner's | 410-P30 The dry cleaner's |
+
 ## Not coded
 

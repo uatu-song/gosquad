@@ -1318,3 +1318,42 @@ ratified 44 | T5.2950.030 | By Joe on 2027-01-01 ("Yes to all pending", B-0964),
 44.15 bridge on | he's walking home over it | whitford
 44.16 kain act | "Just drive." | triomfhq
 44.16 kain feel | can't think of anywhere to go | triomfhq
+cleared 45 | T5.2960.010 | not seen by Joe yet, and not ratified. What Joe ruled: Kain chooses what comes next (B-0965), Reed first alerts Kain that Webb woke (B-0966), Tess doesn't go because she brutalized him and she's done, with Ruth as her champion (B-0967), and Ruth not in costume (B-0968). Kain's steward's picks, as Joe took them (B-0966): the hour, the courthouse steps, the wheelchair, the crowd, and Webb saying it himself. The players' picks: that Tess tells Ruth how and Ruth does it as a doctor, by asking; the questions and answers, Webb saying Isaiah's name when he's asked what she was saying, Korede being there, and Ben staying with Tess; the same morning, from first light until a bit after seven
+45.1 reed act | "Webb's awake, sir. He's talking." | kain
+45.1 kain act | "Get him before John does." | reed
+45.1 webb on | awake, and talking | kain
+45.2 kain act | has his men move him when a doctor says he can't be moved | webb
+45.3 tess act | "I'll go," and she can't pick up her hoodie | webb
+45.3 tess body | her hands won't hold anything | webb
+45.3 tess act | "I wasn't sleeping. I was across the street from his place. Every night." | ruth
+45.3 ruth pay | she'd thought Tess was sleeping (move 21, squad) | tess
+45.4 tess act | tells her how: ask him what he did, and then don't say anything | ruth
+45.4 tess know | he just doesn't care | webb
+45.4 webbempathy on | "He just doesn't care." | tess
+45.4 tess act | "Can you go? I can't." | ruth
+45.5 tess setup | "There's another thing. After." She hasn't said what it is | ruth
+45.6 webbsteps on | seven in the morning, at the top | kain
+45.6 courthouse on | the steps | webb
+45.6 webbwheelchair on | Kain has one hand on the back of it | webb
+45.6 kain act | "Now hear it from him. Go on, son. Tell them." | webb
+45.6 webb act | "I did my duty," and stops | kain
+45.7 ruth act | "Excuse me. I'm a doctor. Has he got one?" She's there as herself | webb
+45.7 kain act | "Let the doctor through," with the cameras on | ruth
+45.8 webb act | "His guys. The doctor said no." | kain
+45.8 kain fact | the city hears that he had Webb moved when a doctor said no | webb
+45.9 ruth act | "What did you do in the hall?" | webb
+45.9 webb act | "She got up and stood in front of me. I shot her." | leta
+45.9 letadies on | said out loud by the man who did it; her hands were empty | webb
+45.9 kain act | "That's enough, now." | ruth
+45.9 ruth act | "I'm nearly done." | kain
+45.9 webb act | "Isaiah Bennett. Say his name." It's what she was saying | isaiah
+45.9 webb act | "She was talking." | leta
+45.9 webbempathy on | he says why without it meaning anything to him | ruth
+45.10 kain act | takes his hand off the chair, and is a foot further back | webbwheelchair
+45.11 korede act | says it back, not loud: "Isaiah Bennett." He isn't shaking any more | isaiah
+45.11 isaiah on | his name, said by Korede and then by the old man | korede
+45.12 tess know | he never said it when she hit him, and says it when somebody asks | webb
+45.12 webbambush on | what she couldn't get with her fists | tess
+45.13 ruth act | puts her folded coat behind his neck and rings for an ambulance | webb
+45.13 webb act | "There's a uniform at the cleaner's. Can somebody get it?" | ruth
+45.13 webbuniform on | still at the cleaner's | drycleaner

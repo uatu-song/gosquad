@@ -52,6 +52,9 @@ On record between the two themselves: 4 lines from Book 1's pages, 4 from Joe's 
 
 - RUN move 22, squad, sentence 3: Ruth Carter two fingers on his wrist: "It's going fast. So this one matters to you."
 - RUN move 22, squad, sentence 3: Ruth Carter "Get out from in front of Webb."
+- (not ratified) RUN move 23, squad, sentence 7: Harding Kain "Let the doctor through," with the cameras on
+- (not ratified) RUN move 23, squad, sentence 9: Harding Kain "That's enough, now."
+- (not ratified) RUN move 23, squad, sentence 9: Ruth Carter "I'm nearly done."
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

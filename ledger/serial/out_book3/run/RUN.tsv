@@ -2119,3 +2119,84 @@ code	thing	concept	source	what	with
 100-19.3.b22.620.113	Tess Whitford	Knows	RUN move 22, villains, sentence 14	Ruth comes up the stairs with her bag. "She went for Webb," says Ben. "I was there. I watched." She gets down by the bucket. "Give me the left one."	
 100-32.3.b22.620.060	Chief John Whitford	Knows	RUN move 22, villains, sentence 15	Whitford's walking home over the bridge, and his phone's ringing. It's Kain. He lets it ring.	
 100-23.3.b22.620.054	Harding Kain	Knows	RUN move 22, villains, sentence 16	In the back of a car Kain can't think of anywhere to go. "Just drive."	
+100-73.3.p23.600.005	Reed, Kain's aide	Acts	RUN move 23, squad, sentence 1	"Webb's awake, sir. He's talking."	100-23 Harding Kain
+100-23.3.p23.600.037	Harding Kain	Acts	RUN move 23, squad, sentence 1	"Get him before John does."	100-73 Reed, Kain's aide
+100-P8.3.p23.100.002	Officer Webb	On the page	RUN move 23, squad, sentence 1	awake, and talking	100-23 Harding Kain
+100-23.3.p23.600.038	Harding Kain	Acts	RUN move 23, squad, sentence 2	has his men move him when a doctor says he can't be moved	100-P8 Officer Webb
+100-19.3.p23.600.059	Tess Whitford	Acts	RUN move 23, squad, sentence 3	"I'll go," and she can't pick up her hoodie	100-P8 Officer Webb
+100-19.3.p23.230.003	Tess Whitford	Body	RUN move 23, squad, sentence 3	her hands won't hold anything	100-P8 Officer Webb
+100-19.3.p23.600.060	Tess Whitford	Acts	RUN move 23, squad, sentence 3	"I wasn't sleeping. I was across the street from his place. Every night."	100-2 Ruth Carter
+100-2.3.p23.640.005	Ruth Carter	Pays off	RUN move 23, squad, sentence 3	she'd thought Tess was sleeping (move 21, squad)	100-19 Tess Whitford
+100-19.3.p23.600.061	Tess Whitford	Acts	RUN move 23, squad, sentence 4	tells her how: ask him what he did, and then don't say anything	100-2 Ruth Carter
+100-19.3.p23.620.114	Tess Whitford	Knows	RUN move 23, squad, sentence 4	he just doesn't care	100-P8 Officer Webb
+730-P18.3.p23.100.005	Webb is without empathy	On the page	RUN move 23, squad, sentence 4	"He just doesn't care."	100-19 Tess Whitford
+100-19.3.p23.600.062	Tess Whitford	Acts	RUN move 23, squad, sentence 4	"Can you go? I can't."	100-2 Ruth Carter
+100-19.3.p23.630.007	Tess Whitford	Setup planted	RUN move 23, squad, sentence 5	"There's another thing. After." She hasn't said what it is	100-2 Ruth Carter
+710-P180.3.p23.100.001	Kain puts Webb at the top of the courthouse steps to say it himself	On the page	RUN move 23, squad, sentence 6	seven in the morning, at the top	100-23 Harding Kain
+410-P25.3.p23.100.005	The courthouse	On the page	RUN move 23, squad, sentence 6	the steps	100-P8 Officer Webb
+240-P16.3.p23.100.001	The wheelchair Kain puts Webb in	On the page	RUN move 23, squad, sentence 6	Kain has one hand on the back of it	100-P8 Officer Webb
+100-23.3.p23.600.039	Harding Kain	Acts	RUN move 23, squad, sentence 6	"Now hear it from him. Go on, son. Tell them."	100-P8 Officer Webb
+100-P8.3.p23.600.012	Officer Webb	Acts	RUN move 23, squad, sentence 6	"I did my duty," and stops	100-23 Harding Kain
+100-2.3.p23.600.048	Ruth Carter	Acts	RUN move 23, squad, sentence 7	"Excuse me. I'm a doctor. Has he got one?" She's there as herself	100-P8 Officer Webb
+100-23.3.p23.600.040	Harding Kain	Acts	RUN move 23, squad, sentence 7	"Let the doctor through," with the cameras on	100-2 Ruth Carter
+100-P8.3.p23.600.013	Officer Webb	Acts	RUN move 23, squad, sentence 8	"His guys. The doctor said no."	100-23 Harding Kain
+100-23.3.p23.200.005	Harding Kain	Fact	RUN move 23, squad, sentence 8	the city hears that he had Webb moved when a doctor said no	100-P8 Officer Webb
+100-2.3.p23.600.049	Ruth Carter	Acts	RUN move 23, squad, sentence 9	"What did you do in the hall?"	100-P8 Officer Webb
+100-P8.3.p23.600.014	Officer Webb	Acts	RUN move 23, squad, sentence 9	"She got up and stood in front of me. I shot her."	100-P2 Leta Owolowo
+710-P153.3.p23.100.003	Webb kills Leta	On the page	RUN move 23, squad, sentence 9	said out loud by the man who did it; her hands were empty	100-P8 Officer Webb
+100-23.3.p23.600.041	Harding Kain	Acts	RUN move 23, squad, sentence 9	"That's enough, now."	100-2 Ruth Carter
+100-2.3.p23.600.050	Ruth Carter	Acts	RUN move 23, squad, sentence 9	"I'm nearly done."	100-23 Harding Kain
+100-P8.3.p23.600.015	Officer Webb	Acts	RUN move 23, squad, sentence 9	"Isaiah Bennett. Say his name." It's what she was saying	100-P3 Isaiah Bennett
+100-P8.3.p23.600.016	Officer Webb	Acts	RUN move 23, squad, sentence 9	"She was talking."	100-P2 Leta Owolowo
+730-P18.3.p23.100.006	Webb is without empathy	On the page	RUN move 23, squad, sentence 9	he says why without it meaning anything to him	100-2 Ruth Carter
+100-23.3.p23.600.042	Harding Kain	Acts	RUN move 23, squad, sentence 10	takes his hand off the chair, and is a foot further back	240-P16 The wheelchair Kain puts Webb in
+100-P1.3.p23.600.039	Korede Owolowo	Acts	RUN move 23, squad, sentence 11	says it back, not loud: "Isaiah Bennett." He isn't shaking any more	100-P3 Isaiah Bennett
+100-P3.3.p23.100.005	Isaiah Bennett	On the page	RUN move 23, squad, sentence 11	his name, said by Korede and then by the old man	100-P1 Korede Owolowo
+100-19.3.p23.620.115	Tess Whitford	Knows	RUN move 23, squad, sentence 12	he never said it when she hit him, and says it when somebody asks	100-P8 Officer Webb
+710-P168.3.p23.100.002	Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her	On the page	RUN move 23, squad, sentence 12	what she couldn't get with her fists	100-19 Tess Whitford
+100-2.3.p23.600.051	Ruth Carter	Acts	RUN move 23, squad, sentence 13	puts her folded coat behind his neck and rings for an ambulance	100-P8 Officer Webb
+100-P8.3.p23.600.017	Officer Webb	Acts	RUN move 23, squad, sentence 13	"There's a uniform at the cleaner's. Can somebody get it?"	100-2 Ruth Carter
+340-P19.3.p23.100.002	Webb's uniform	On the page	RUN move 23, squad, sentence 13	still at the cleaner's	410-P30 The dry cleaner's
+100-23.3.p23.620.055	Harding Kain	Knows	RUN move 23, squad, sentence 1	It's getting light, and Kain's still in the car. "Webb's awake, sir," says Reed. "He's talking." "To who?" says Kain. "Get him before John does."	
+100-23.3.p23.620.056	Harding Kain	Knows	RUN move 23, squad, sentence 2	A doctor at the hospital says Webb can't be moved. Kain's men move him.	
+100-P8.3.p23.620.016	Officer Webb	Knows	RUN move 23, squad, sentence 2	A doctor at the hospital says Webb can't be moved. Kain's men move him.	
+100-19.3.p23.620.116	Tess Whitford	Knows	RUN move 23, squad, sentence 3	The room over the Academy office. "I'll go," says Tess, and she can't pick up her hoodie. "I wasn't sleeping," she tells Ruth. "I was across the street from his place. Every night."	
+100-2.3.p23.620.089	Ruth Carter	Knows	RUN move 23, squad, sentence 3	The room over the Academy office. "I'll go," says Tess, and she can't pick up her hoodie. "I wasn't sleeping," she tells Ruth. "I was across the street from his place. Every night."	
+100-16.3.p23.620.073	Ben Bukowski	Knows	RUN move 23, squad, sentence 3	The room over the Academy office. "I'll go," says Tess, and she can't pick up her hoodie. "I wasn't sleeping," she tells Ruth. "I was across the street from his place. Every night."	
+100-19.3.p23.620.117	Tess Whitford	Knows	RUN move 23, squad, sentence 4	"He just doesn't care. I don't think anybody's ever asked him. You just ask him what he did, and then don't say anything. He'll tell you." "Can you go? I can't."	
+100-2.3.p23.620.090	Ruth Carter	Knows	RUN move 23, squad, sentence 4	"He just doesn't care. I don't think anybody's ever asked him. You just ask him what he did, and then don't say anything. He'll tell you." "Can you go? I can't."	
+100-16.3.p23.620.074	Ben Bukowski	Knows	RUN move 23, squad, sentence 4	"He just doesn't care. I don't think anybody's ever asked him. You just ask him what he did, and then don't say anything. He'll tell you." "Can you go? I can't."	
+100-19.3.p23.620.118	Tess Whitford	Knows	RUN move 23, squad, sentence 5	"There's another thing," says Tess. "After." "After," says Ruth.	
+100-2.3.p23.620.091	Ruth Carter	Knows	RUN move 23, squad, sentence 5	"There's another thing," says Tess. "After." "After," says Ruth.	
+100-16.3.p23.620.075	Ben Bukowski	Knows	RUN move 23, squad, sentence 5	"There's another thing," says Tess. "After." "After," says Ruth.	
+100-23.3.p23.620.057	Harding Kain	Knows	RUN move 23, squad, sentence 6	Seven, at the top of the courthouse steps. Webb's in a wheelchair, and Kain's got one hand on the back. "Now hear it from him. Go on, son. Tell them." "I did my duty," says Webb, and stops.	
+100-P8.3.p23.620.017	Officer Webb	Knows	RUN move 23, squad, sentence 6	Seven, at the top of the courthouse steps. Webb's in a wheelchair, and Kain's got one hand on the back. "Now hear it from him. Go on, son. Tell them." "I did my duty," says Webb, and stops.	
+100-2.3.p23.620.092	Ruth Carter	Knows	RUN move 23, squad, sentence 6	Seven, at the top of the courthouse steps. Webb's in a wheelchair, and Kain's got one hand on the back. "Now hear it from him. Go on, son. Tell them." "I did my duty," says Webb, and stops.	
+100-P1.3.p23.620.062	Korede Owolowo	Knows	RUN move 23, squad, sentence 6	Seven, at the top of the courthouse steps. Webb's in a wheelchair, and Kain's got one hand on the back. "Now hear it from him. Go on, son. Tell them." "I did my duty," says Webb, and stops.	
+100-19.3.p23.620.119	Tess Whitford	Knows	RUN move 23, squad, sentence 6	Seven, at the top of the courthouse steps. Webb's in a wheelchair, and Kain's got one hand on the back. "Now hear it from him. Go on, son. Tell them." "I did my duty," says Webb, and stops.	
+100-16.3.p23.620.076	Ben Bukowski	Knows	RUN move 23, squad, sentence 6	Seven, at the top of the courthouse steps. Webb's in a wheelchair, and Kain's got one hand on the back. "Now hear it from him. Go on, son. Tell them." "I did my duty," says Webb, and stops.	
+100-23.3.p23.620.058	Harding Kain	Knows	RUN move 23, squad, sentence 7	"Excuse me. I'm a doctor. Has he got one?" The cameras are on. "Let the doctor through," says Kain. He can't very well say anything else.	
+100-P8.3.p23.620.018	Officer Webb	Knows	RUN move 23, squad, sentence 7	"Excuse me. I'm a doctor. Has he got one?" The cameras are on. "Let the doctor through," says Kain. He can't very well say anything else.	
+100-2.3.p23.620.093	Ruth Carter	Knows	RUN move 23, squad, sentence 7	"Excuse me. I'm a doctor. Has he got one?" The cameras are on. "Let the doctor through," says Kain. He can't very well say anything else.	
+100-P1.3.p23.620.063	Korede Owolowo	Knows	RUN move 23, squad, sentence 7	"Excuse me. I'm a doctor. Has he got one?" The cameras are on. "Let the doctor through," says Kain. He can't very well say anything else.	
+100-19.3.p23.620.120	Tess Whitford	Knows	RUN move 23, squad, sentence 7	"Excuse me. I'm a doctor. Has he got one?" The cameras are on. "Let the doctor through," says Kain. He can't very well say anything else.	
+100-16.3.p23.620.077	Ben Bukowski	Knows	RUN move 23, squad, sentence 7	"Excuse me. I'm a doctor. Has he got one?" The cameras are on. "Let the doctor through," says Kain. He can't very well say anything else.	
+100-23.3.p23.620.059	Harding Kain	Knows	RUN move 23, squad, sentence 8	"Who brought you here?" "His guys. The doctor said no."	
+100-P8.3.p23.620.019	Officer Webb	Knows	RUN move 23, squad, sentence 8	"Who brought you here?" "His guys. The doctor said no."	
+100-2.3.p23.620.094	Ruth Carter	Knows	RUN move 23, squad, sentence 8	"Who brought you here?" "His guys. The doctor said no."	
+100-P1.3.p23.620.064	Korede Owolowo	Knows	RUN move 23, squad, sentence 8	"Who brought you here?" "His guys. The doctor said no."	
+100-19.3.p23.620.121	Tess Whitford	Knows	RUN move 23, squad, sentence 8	"Who brought you here?" "His guys. The doctor said no."	
+100-16.3.p23.620.078	Ben Bukowski	Knows	RUN move 23, squad, sentence 8	"Who brought you here?" "His guys. The doctor said no."	
+100-23.3.p23.620.060	Harding Kain	Knows	RUN move 23, squad, sentence 9	"What did you do in the hall?" "We were in a line. She got up and stood in front of me. I shot her." Her hands were empty. "That's enough, now," says Kain. "I'm nearly done," says Ruth. "What was she saying?" "Isaiah Bennett. Say his name." "So why did you?" "She was talking."	
+100-P8.3.p23.620.020	Officer Webb	Knows	RUN move 23, squad, sentence 9	"What did you do in the hall?" "We were in a line. She got up and stood in front of me. I shot her." Her hands were empty. "That's enough, now," says Kain. "I'm nearly done," says Ruth. "What was she saying?" "Isaiah Bennett. Say his name." "So why did you?" "She was talking."	
+100-2.3.p23.620.095	Ruth Carter	Knows	RUN move 23, squad, sentence 9	"What did you do in the hall?" "We were in a line. She got up and stood in front of me. I shot her." Her hands were empty. "That's enough, now," says Kain. "I'm nearly done," says Ruth. "What was she saying?" "Isaiah Bennett. Say his name." "So why did you?" "She was talking."	
+100-P1.3.p23.620.065	Korede Owolowo	Knows	RUN move 23, squad, sentence 9	"What did you do in the hall?" "We were in a line. She got up and stood in front of me. I shot her." Her hands were empty. "That's enough, now," says Kain. "I'm nearly done," says Ruth. "What was she saying?" "Isaiah Bennett. Say his name." "So why did you?" "She was talking."	
+100-19.3.p23.620.122	Tess Whitford	Knows	RUN move 23, squad, sentence 9	"What did you do in the hall?" "We were in a line. She got up and stood in front of me. I shot her." Her hands were empty. "That's enough, now," says Kain. "I'm nearly done," says Ruth. "What was she saying?" "Isaiah Bennett. Say his name." "So why did you?" "She was talking."	
+100-16.3.p23.620.079	Ben Bukowski	Knows	RUN move 23, squad, sentence 9	"What did you do in the hall?" "We were in a line. She got up and stood in front of me. I shot her." Her hands were empty. "That's enough, now," says Kain. "I'm nearly done," says Ruth. "What was she saying?" "Isaiah Bennett. Say his name." "So why did you?" "She was talking."	
+100-23.3.p23.620.061	Harding Kain	Knows	RUN move 23, squad, sentence 10	Kain's hand comes off the chair. He's a foot further back than he was.	
+100-P1.3.p23.620.066	Korede Owolowo	Knows	RUN move 23, squad, sentence 11	Korede isn't shaking any more. "Isaiah Bennett," he says, not loud. The old man says it too.	
+100-19.3.p23.620.123	Tess Whitford	Knows	RUN move 23, squad, sentence 12	Tess is watching on a phone, with Ben. She'd hit him till he couldn't talk, and he never said it. Somebody asks him, and he just says it.	
+100-16.3.p23.620.080	Ben Bukowski	Knows	RUN move 23, squad, sentence 12	Tess is watching on a phone, with Ben. She'd hit him till he couldn't talk, and he never said it. Somebody asks him, and he just says it.	
+100-2.3.p23.620.096	Ruth Carter	Knows	RUN move 23, squad, sentence 13	Ruth folds up her coat and puts it behind Webb's neck, and rings for an ambulance. "There's a uniform at the cleaner's," says Webb. "Can somebody get it?"	
+100-P8.3.p23.620.021	Officer Webb	Knows	RUN move 23, squad, sentence 13	Ruth folds up her coat and puts it behind Webb's neck, and rings for an ambulance. "There's a uniform at the cleaner's," says Webb. "Can somebody get it?"	
+100-23.3.p23.620.062	Harding Kain	Knows	RUN move 23, squad, sentence 13	Ruth folds up her coat and puts it behind Webb's neck, and rings for an ambulance. "There's a uniform at the cleaner's," says Webb. "Can somebody get it?"	

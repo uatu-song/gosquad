@@ -177,6 +177,9 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 - RUN move 22, squad, sentence 6: Tess Whitford "I'm gonna go sleep."
 - RUN move 22, villains, sentence 4: Ruth Carter tears up a pillowcase for her
 - RUN move 22, villains, sentence 14: Ruth Carter gets down by the bucket: "Give me the left one."
+- (not ratified) RUN move 23, squad, sentence 3: Tess Whitford "I wasn't sleeping. I was across the street from his place. Every night."
+- (not ratified) RUN move 23, squad, sentence 4: Tess Whitford tells her how: ask him what he did, and then don't say anything
+- (not ratified) RUN move 23, squad, sentence 4: Tess Whitford "Can you go? I can't."
 
 ## The Book 3 test run only. NOT the book, not counted
 
