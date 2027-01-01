@@ -3429,10 +3429,9 @@
     ]
    ],
    [
-    "\"Leta knows, Tess,\" says Ruth. \"She said 'when you're ready,'\" says Tess. She looks up the hill. \"I'm going back up.\"",
+    "Tess isn't listening to any of it. She's looking up the hill, at the line across the front of the hall. \"I'm going back up.\"",
     "The board: they've stepped the wrong way. Leta's at the top of the hill, with the police.",
     [
-     "Ruth",
      "Tess",
      "Leah"
     ]
@@ -3446,7 +3445,7 @@
     ]
    ]
   ],
-  "rests_on": "Leah in that chair, Book 2. The taxi across the roof. Firas. \"When you're ready.\" The general.",
+  "rests_on": "Leah in that chair, Book 2. The taxi across the roof. Firas. The general.",
   "rests_why": "Books 1 and 2; moves 2, 9 and 16.",
   "honors_to": "They're at the bottom of the hill, and the police are at the top, with Leta.",
   "honors_to_why": "The board: another piece comes at them straight away.",
@@ -3662,11 +3661,12 @@
     ]
    ],
    [
-    "The black comes up as high as the roof. Gloom Girl gets Leta into her arms, and pulls her mask off so that Leta can see her. \"It's me, hon.\" She wails. \"Tess?\" says Korede.",
-    "Joe: \"she takes her mask off to hold Leta in her arms and wail in tears\". Who sees: \"only korede\".",
+    "The black comes up as high as the roof. Gloom Girl gets Leta into her arms, and pulls her mask off so that Leta can see her. \"It's me, hon.\" Leta's trying to smile, through the gagging breaths. \"I know. I've always known you...\" And she's gone. Tess wails. \"Tess?\" says Korede.",
+    "Joe: \"Leta, trying to smile through the gagging breaths, says, 'I know. I've always known you...' and expires.\" And: \"she takes her mask off to hold Leta in her arms and wail in tears\". Who sees: \"only korede\".",
     [
      "Tess",
-     "Korede"
+     "Korede",
+     "Leta"
     ]
    ],
    [
