@@ -103,3 +103,8 @@ Learn: the reader learns Ben's findings through the call, in dialogue, under the
 ## Bourn and Diana (Joe, Dec 31 2026, 8:25 PM)
 "Bourn might know about Diana. Who knows how but she's nick fury"
 Learn: Bourn is Nick Fury: she knows things with no explained source. "Might" is Joe's word; do not write her as knowing until Joe says so. Asked Joe whether she acts on it in move 12.
+
+## Move 12, squad (Joe, Dec 31 2026, 8:26 to 8:40 PM)
+"I don't know what she does in move 12. I honestly don't have enough context to give her a location. If I had to guess, it's CADENS HQ"
+"So, through her spy network/resources, she learns of the assassination attempt on Tess. She retaliates with her own. She snipes him, right between the eyes. It's a clone."
+Learn: Bourn answers a hit with a hit. The board's "worst move so far" is that the shot lands and it is a clone. Whether she pulls the trigger herself is asked, not answered.

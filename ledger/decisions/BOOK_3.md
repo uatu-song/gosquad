@@ -1345,3 +1345,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe does not know what Bourn does in move 12; location, as a guess: CADENS HQ
 
 **Filed:** ARCS:CHR-BOURN
+
+## 2026-12-31: move 12, squad: what Bourn does (B-0887)
+
+**Joe, verbatim:** "So, through her spy network/resources, she learns of the assassination attempt on Tess. She retaliates with her own. She snipes him, right between the eyes. It's a clone."
+
+**Ruled:** Through her spy network/resources Bourn learns of the assassination attempt on Tess; she retaliates with her own; she snipes Kain right between the eyes; it is a clone
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-KAIN, ARCS:CHR-TESS
