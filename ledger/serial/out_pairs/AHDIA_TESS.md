@@ -130,6 +130,11 @@ On record between the two themselves: 8 lines from Book 1's pages, 3 from Joe's 
 - (not ratified) RUN move 13, squad, sentence 1: Ahdia Bacchus says she only told Leta that Tess was at work
 - (not ratified) RUN move 13, squad, sentence 1: Tess Whitford doesn't believe that's all she said
 - (not ratified) RUN move 13, squad, sentence 6: Tess Whitford catches her out: that wasn't all she said
+- (not ratified) RUN move 14, squad, sentence 1: Tess Whitford rings her: "Can you come to the church? Something terrible happened."
+- (not ratified) RUN move 14, squad, sentence 1: Tess Whitford she's the one she calls
+- (not ratified) RUN move 14, squad, sentence 5: Tess Whitford asks if she's okay
+- (not ratified) RUN move 14, squad, sentence 5: Ahdia Bacchus says "No," where she used to say "Fine"
+- (not ratified) RUN move 14, squad, sentence 5: Ahdia Bacchus tells her the truth about how she is
 
 ## The Book 3 test run only. NOT the book, not counted
 

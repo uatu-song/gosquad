@@ -608,3 +608,33 @@ cleared 26 | T5.2920.099 | shown to Joe, who has not ratified it. What Joe appro
 26.7 kain act | has the engine turned off and sits looking at the gap; one isn't plenty any more | churchhall
 26.7 rings on | the signet starts to turn on his finger | kain
 26.7 kain bond | has her place knocked down in front of her | leta
+cleared 27 | T5.2920.100 | shown to Joe, who has not ratified it; revised once. What Joe ruled: Tess calls Ahdia to the destroyed church, Leta is beside herself, and Kain is there, confronts Ahdia, recognizes her and speaks of their confrontation in Book 1 (B-0898). The players' picks: which Book 1 moment and Kain's words, Kain walking past Leta, Ahdia's "No," Korede being there, and the street filling to hundreds; the same day, an hour or so after the wall came down
+27.1 leta fact | has been calm the whole time, until she is asked what time they're meeting tonight
+27.1 hallkey on | in her hand | leta
+27.1 tess act | rings her: "Can you come to the church? Something terrible happened." | ahdia
+27.1 tess bond | she's the one she calls | ahdia
+27.2 leta feel | sobbing, looking in the bricks for the door her key fits | churchhall
+27.2 leta act | pulls bricks off the heap with her bare hands | churchhall
+27.2 ahdia act | stands against her shoulder and stays there | leta
+27.2 ahdia bond | stays right by her | leta
+27.2 korede fact | he was inside when the wall came down | churchhall
+27.2 tess bond | angry with her for a second over Korede being in there, and ashamed of it | leta
+27.3 tess act | moves everybody back and turns Leta away from the phones without anyone noticing | leta
+27.3 kain on | crosses the street among his guards, smiling | churchhall
+27.3 leta act | holds the key out to him: "Here. You bought it." | kain
+27.3 kain act | walks past it | leta
+27.4 kain act | confronts her: "You're the girl who should be dead." "You were barefoot." | ahdia
+27.4 kain know | recognizes her from Book 1, when he had her in his hand and asked twice what she is | ahdia
+27.4 kain act | says out loud, for the street, that it wasn't him downtown
+27.4 ahdia act | "I get that a lot." "Thought that wasn't you." | kain
+27.4 ahdia bond | answers him back | kain
+27.5 ahdia act | tells her, "He thinks I'm somebody." | leta
+27.5 tess know | he knew her, and Tess put her right in front of him | kain
+27.5 tess act | asks if she's okay | ahdia
+27.5 ahdia act | says "No," where she used to say "Fine" | tess
+27.5 ahdia bond | tells her the truth about how she is | tess
+27.6 leta feel | doesn't know where to tell them to go | marchers3
+27.6 hallkey on | still in her hand | leta
+27.6 tess act | sits down in the bricks next to her and doesn't go anywhere | leta
+27.6 tess bond | stays | leta
+27.6 marchers3 act | the street fills from a few dozen to hundreds, and nobody goes home | churchhall

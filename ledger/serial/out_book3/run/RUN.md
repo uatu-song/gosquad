@@ -1128,6 +1128,54 @@ Story time T5.2920.099 (provisional, not on the timeline). Cleared: shown to Joe
 | 340-10.3.p13.100.001 | Kain's rings | On the page | the signet starts to turn on his finger | 100-23 Harding Kain |
 | 100-23.3.p13.500.007 | Harding Kain | Relationship | has her place knocked down in front of her | 100-P2 Leta Owolowo |
 
+## Move 14, squad: cleared, not ratified
+
+Story time T5.2920.100 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; revised once. What Joe ruled: Tess calls Ahdia to the destroyed church, Leta is beside herself, and Kain is there, confronts Ahdia, recognizes her and speaks of their confrontation in Book 1 (B-0898). The players' picks: which Book 1 moment and Kain's words, Kain walking past Leta, Ahdia's "No," Korede being there, and the street filling to hundreds; the same day, an hour or so after the wall came down.
+
+1. An hour or so after the wall came down. Leta has been calm the whole time. A marcher who came late asks her what time they're meeting tonight, and the hall key is already in her hand. Tess rings Ahdia. "Can you come to the church? Something terrible happened. They're okay. Just come."
+   Known by: Tess, Leta, Ahdia.
+2. Leta is up in the gap, pulling bricks off the heap with her bare hands, looking for the door the key fits. She's sobbing out loud. "I've still got the key." Ahdia stands right up against her shoulder and stays there. "My brother was in there." For a second Tess is angry with her, and ashamed of it.
+   Known by: Tess, Leta, Ahdia.
+3. Tess has everybody back from the loose wall and Leta turned away from the phones, and nobody notices they're being moved. Kain crosses the street among his guards, smiling. Leta holds the key out to him. "Here. You bought it." He walks past it.
+   Known by: Tess, Leta, Kain.
+4. He stops just short of Ahdia. "You're the girl who should be dead." "I get that a lot." "You were barefoot." Then, loud, for the street, "That wasn't me downtown, of course. I've said so." Low again. "I had you in my hand. I asked you twice what you are." "Thought that wasn't you." "Thank you for coming," he says, and goes.
+   Known by: Kain, Ahdia.
+5. "He thinks I'm somebody," Ahdia tells Leta. Her hands are in her pockets. "He knew you," says Tess. "I rang you. I put you right in front of him. Are you okay?" Ahdia doesn't say "Fine." She says, "No."
+   Known by: Tess, Ahdia.
+6. "I don't know where to tell them to go," says Leta. She still has the key. Tess sits down in the bricks next to her, and doesn't go anywhere. Behind them the street has filled up. It was a few dozen at noon. It's hundreds now, and nobody is going home.
+   Known by: Tess, Leta.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-P2.3.p14.200.003 | Leta Owolowo | Fact | has been calm the whole time, until she is asked what time they're meeting tonight |  |
+| 330-P31.3.p14.100.001 | Leta's key to the church hall | On the page | in her hand | 100-P2 Leta Owolowo |
+| 100-19.3.p14.600.020 | Tess Whitford | Acts | rings her: "Can you come to the church? Something terrible happened." | 100-12 Ahdia Bacchus |
+| 100-19.3.p14.500.017 | Tess Whitford | Relationship | she's the one she calls | 100-12 Ahdia Bacchus |
+| 100-P2.3.p14.240.003 | Leta Owolowo | Mind | sobbing, looking in the bricks for the door her key fits | 410-P29 The church hall where Leta thanks the marchers |
+| 100-P2.3.p14.600.027 | Leta Owolowo | Acts | pulls bricks off the heap with her bare hands | 410-P29 The church hall where Leta thanks the marchers |
+| 100-12.3.p14.600.014 | Ahdia Bacchus | Acts | stands against her shoulder and stays there | 100-P2 Leta Owolowo |
+| 100-12.3.p14.500.006 | Ahdia Bacchus | Relationship | stays right by her | 100-P2 Leta Owolowo |
+| 100-P1.3.p14.200.003 | Korede Owolowo | Fact | he was inside when the wall came down | 410-P29 The church hall where Leta thanks the marchers |
+| 100-19.3.p14.500.018 | Tess Whitford | Relationship | angry with her for a second over Korede being in there, and ashamed of it | 100-P2 Leta Owolowo |
+| 100-19.3.p14.600.021 | Tess Whitford | Acts | moves everybody back and turns Leta away from the phones without anyone noticing | 100-P2 Leta Owolowo |
+| 100-23.3.p14.100.004 | Harding Kain | On the page | crosses the street among his guards, smiling | 410-P29 The church hall where Leta thanks the marchers |
+| 100-P2.3.p14.600.028 | Leta Owolowo | Acts | holds the key out to him: "Here. You bought it." | 100-23 Harding Kain |
+| 100-23.3.p14.600.017 | Harding Kain | Acts | walks past it | 100-P2 Leta Owolowo |
+| 100-23.3.p14.600.018 | Harding Kain | Acts | confronts her: "You're the girl who should be dead." "You were barefoot." | 100-12 Ahdia Bacchus |
+| 100-23.3.p14.620.023 | Harding Kain | Knows | recognizes her from Book 1, when he had her in his hand and asked twice what she is | 100-12 Ahdia Bacchus |
+| 100-23.3.p14.600.019 | Harding Kain | Acts | says out loud, for the street, that it wasn't him downtown |  |
+| 100-12.3.p14.600.015 | Ahdia Bacchus | Acts | "I get that a lot." "Thought that wasn't you." | 100-23 Harding Kain |
+| 100-12.3.p14.500.007 | Ahdia Bacchus | Relationship | answers him back | 100-23 Harding Kain |
+| 100-12.3.p14.600.016 | Ahdia Bacchus | Acts | tells her, "He thinks I'm somebody." | 100-P2 Leta Owolowo |
+| 100-19.3.p14.620.045 | Tess Whitford | Knows | he knew her, and Tess put her right in front of him | 100-23 Harding Kain |
+| 100-19.3.p14.600.022 | Tess Whitford | Acts | asks if she's okay | 100-12 Ahdia Bacchus |
+| 100-12.3.p14.600.017 | Ahdia Bacchus | Acts | says "No," where she used to say "Fine" | 100-19 Tess Whitford |
+| 100-12.3.p14.500.008 | Ahdia Bacchus | Relationship | tells her the truth about how she is | 100-19 Tess Whitford |
+| 100-P2.3.p14.240.004 | Leta Owolowo | Mind | doesn't know where to tell them to go | 190-P31 The people Leta brings to the courthouse steps |
+| 330-P31.3.p14.100.002 | Leta's key to the church hall | On the page | still in her hand | 100-P2 Leta Owolowo |
+| 100-19.3.p14.600.023 | Tess Whitford | Acts | sits down in the bricks next to her and doesn't go anywhere | 100-P2 Leta Owolowo |
+| 100-19.3.p14.500.019 | Tess Whitford | Relationship | stays | 100-P2 Leta Owolowo |
+| 190-P31.3.p14.600.003 | The people Leta brings to the courthouse steps | Acts | the street fills from a few dozen to hundreds, and nobody goes home | 410-P29 The church hall where Leta thanks the marchers |
+
 ## Not coded
 
-- Move 14, squad: written, not coded yet (coded when the Book 3 thread sends it).

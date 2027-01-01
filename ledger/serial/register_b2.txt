@@ -453,3 +453,4 @@ hallmachine|240|The machine that goes through the church hall's wall||
 mainfuse|330|The main fuse from the church hall||
 machinedriver|100|The driver of the machine at the church hall||
 weirdweapons|220|The weird CADENS weapons Ryu gets to test||test out some weapons
+hallkey|330|Leta's key to the church hall||

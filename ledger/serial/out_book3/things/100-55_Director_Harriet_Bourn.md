@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (11)
+## Rulings (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-55.3.r00.900.008 | B-0896 | Ruled | Kain's answer to Bourn is the Kain steward's idea, taken by Joe: he buys Leta's church hall before breakfast and has a machine through its front wall by noon, in daylight, after his man asks everyone to step outside; nobody is hurt | Harding Kain, Leta Owolowo, The church hall where Leta thanks the marchers, Kain buys Leta's church hall and has it knocked down |
 | 100-55.3.r00.900.009 | B-0900 | Ruled | Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he is another clone; Bourn authorized him to test out some weapons she had previously not allowed for how weird they are | Harding Kain, Dr. Ryu Matsuda, The weird CADENS weapons Ryu gets to test, Bourn kills Kain up close, and it's a clone |
 | 100-55.3.r00.900.010 | B-0901 | Ruled | The Secretary of Defense's good graces. A line for it: 'That little demonstration cost X' (X is a placeholder for the figure) | Dr. Ryu Matsuda, The Secretary of Defense |
-| 100-55.3.r00.900.011 | B-0902 | Ruled | Involve the NPC officers too (asked Joe: CADENS's, like Mack?) | Dr. Ryu Matsuda, Colonel Bentley Mack, CADENS, CADENS operatives by codename |
+| 100-55.3.r00.900.011 | B-0902, changed in part by B-0903 | Ruled | Involve the NPC officers too (asked Joe: CADENS's, like Mack?) | Dr. Ryu Matsuda, Colonel Bentley Mack, CADENS, CADENS operatives by codename |
+| 100-55.3.r00.900.012 | B-0903 | Ruled | The NPC officers to involve are CADENS's, like Mack. Joe answered 'yes' to: The NPC officers are CADENS's, like Mack? | Colonel Bentley Mack, CADENS, CADENS operatives by codename |
 
 2 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

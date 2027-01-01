@@ -15,7 +15,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-66.3.r00.900.007 | B-0845 | Ruled | Of Claude's three places for move 8, squad, Joe picked the first: the place where the truck night happened. Claude's wording of it, not Joe's: Ryu goes back to take readings and Ahdia turns up; the others arrive; standing on the spot, they finally talk about the truck night. | Ahdia Bacchus, The truck full of ordnance |
 | 100-66.3.r00.900.008 | B-0900 | Ruled | Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he is another clone; Bourn authorized him to test out some weapons she had previously not allowed for how weird they are | Harding Kain, Director Harriet Bourn, The weird CADENS weapons Ryu gets to test, Bourn kills Kain up close, and it's a clone |
 | 100-66.3.r00.900.009 | B-0901 | Ruled | The Secretary of Defense's good graces. A line for it: 'That little demonstration cost X' (X is a placeholder for the figure) | Director Harriet Bourn, The Secretary of Defense |
-| 100-66.3.r00.900.010 | B-0902 | Ruled | Involve the NPC officers too (asked Joe: CADENS's, like Mack?) | Director Harriet Bourn, Colonel Bentley Mack, CADENS, CADENS operatives by codename |
+| 100-66.3.r00.900.010 | B-0902, changed in part by B-0903 | Ruled | Involve the NPC officers too (asked Joe: CADENS's, like Mack?) | Director Harriet Bourn, Colonel Bentley Mack, CADENS, CADENS operatives by codename |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 
