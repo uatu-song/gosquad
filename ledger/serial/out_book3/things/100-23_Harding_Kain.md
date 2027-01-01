@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (28)
+## Rulings (29)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -33,7 +33,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-23.3.r00.900.025 | B-0905 | Ruled | Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalist (one: Ahdia). He doesn't know what to make of it immediately. Joe edited 'temporalists' to 'temporalist' | Tess Whitford, Ahdia Bacchus, Chief John Whitford |
 | 100-23.3.r00.900.026 | B-0907, holding idea | Ruled | Probably. Asked: would this Kain know Leah's face from the mansion in Book 1; Joe: probably. Whether and when he sees her is not set | Leah Turner, Kain's mansion |
 | 100-23.3.r00.900.027 | B-0911 | Ruled | The docks (Kain's lot where the warehouse burned down), as Ahdia's steward answered when Joe said 'ask ahdia where the location is'. Joe took the docks; the night, the masks and the machine being kept there are the steward's, not ruled. | The docks, Caledonia Harbor, Kain's dockside warehouse |
-| 100-23.3.r00.900.028 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
+| 100-23.3.r00.900.028 | B-0933, changed in part by B-0934 | Ruled | Eidolon as a gas entity does not work. He has to be embodied. How is NOT chosen; Joe named three ways: Kain builds another clone (only Kain has that tech, from Bellatrix; the US government does not); the Secretary uses the tech the government does have ('robocop him, or something'); or a soldier is forced to ingest or inject the liquid and becomes a husk Eidolon inhabits. | Eidolon, Bellatrix, Eidolon's new body in Book 3, a Frankenstein of tech and biology, The Secretary of Defense |
+| 100-23.3.r00.900.029 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

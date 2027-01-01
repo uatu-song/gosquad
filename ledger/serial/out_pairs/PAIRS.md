@@ -40,7 +40,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 - Ryu and Korede: 1 for later books
 - Ryu and Kain: 1 for later books
 - Ryu and Whitford: nothing anywhere
-- Ryu and SecDef: 1 for later books
+- Ryu and SecDef: 2 for later books
 - Ryu and Bellatrix: nothing anywhere
 - Diana and Leta: nothing anywhere
 - Diana and Korede: nothing anywhere
@@ -65,7 +65,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 - Whitford and Eidolon: nothing anywhere
 - Whitford and Bellatrix: nothing anywhere
 - Whitford and Jericho: nothing anywhere
-- SecDef and Eidolon: 6 for later books
+- SecDef and Eidolon: 7 for later books
 - SecDef and Bellatrix: nothing anywhere
 - SecDef and Jericho: nothing anywhere
 
@@ -184,8 +184,8 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Ryu and Bourn](RYU_BOURN.md) | 6 | 2 | 0 | 1 | 6 | 3 | 1 | 14 |
 | [Ryu and Kain](RYU_KAIN.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | [Ryu and Whitford](RYU_WHITFORD.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Ryu and SecDef](RYU_SECDEF.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
-| [Ryu and Eidolon](RYU_EIDOLON.md) | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Ryu and SecDef](RYU_SECDEF.md) | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
+| [Ryu and Eidolon](RYU_EIDOLON.md) | 0 | 4 | 0 | 0 | 0 | 0 | 1 | 0 |
 | [Ryu and Bellatrix](RYU_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Ryu and Jericho](RYU_JERICHO.md) | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 8 |
 | [Diana and Leta](DIANA_LETA.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -214,7 +214,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Korede and Jericho](KOREDE_JERICHO.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Bourn and Kain](BOURN_KAIN.md) | 6 | 0 | 0 | 0 | 0 | 0 | 4 | 3 |
 | [Bourn and Whitford](BOURN_WHITFORD.md) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Bourn and SecDef](BOURN_SECDEF.md) | 0 | 4 | 0 | 0 | 0 | 0 | 1 | 0 |
+| [Bourn and SecDef](BOURN_SECDEF.md) | 0 | 4 | 0 | 0 | 0 | 0 | 2 | 0 |
 | [Bourn and Eidolon](BOURN_EIDOLON.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Bourn and Bellatrix](BOURN_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Bourn and Jericho](BOURN_JERICHO.md) | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 3 |
@@ -227,7 +227,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Whitford and Eidolon](WHITFORD_EIDOLON.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Whitford and Bellatrix](WHITFORD_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Whitford and Jericho](WHITFORD_JERICHO.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [SecDef and Eidolon](SECDEF_EIDOLON.md) | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| [SecDef and Eidolon](SECDEF_EIDOLON.md) | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
 | [SecDef and Bellatrix](SECDEF_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [SecDef and Jericho](SECDEF_JERICHO.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Eidolon and Bellatrix](EIDOLON_BELLATRIX.md) | 0 | 8 | 0 | 1 | 0 | 2 | 0 | 10 |

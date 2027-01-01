@@ -5,7 +5,7 @@
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
 - Rulings coded: 829 in force (563 for Book 2, 266 for the series). 30 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
-- Not here: 309 rulings filed under another book.
+- Not here: 315 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
 - Setups and payoffs, side by side: SETUPS_AND_PAYOFFS_B2.md.
@@ -701,6 +701,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-P147 | Korede's stream is why Tess kills the cameras |  |  |  |  |  |  |  |  |  |  |
 | 710-P153 | Webb kills Leta |  |  | 1 |  |  |  |  |  |  |  |
 | 710-P164 | Exile Island is set up early in Book 3 and has to come back through the book |  |  |  |  |  |  |  |  |  |  |
+| 710-P169 | Eidolon speaks, through Ryu's interface |  |  |  |  |  |  |  |  |  |  |
 
 ## 720 Story: secrets
 

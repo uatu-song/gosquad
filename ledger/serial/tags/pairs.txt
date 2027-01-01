@@ -520,3 +520,7 @@ B-0923 TESS BEN >3 | He trails her, knowing what she's getting into, and is the 
 B-0923 TESS LETA >3 | A few nights after Leta's death she stalks Leta's killer and beats him nearly to death.
 B-0924 TESS KOREDE >3 | Only Korede sees her face when she takes the mask off.
 B-0925 TESS LETA >3 | She takes her mask off to hold Leta in her arms and wail in tears.
+B-0935 RYU EIDOLON >3 | Eidolon speaks through the interface Ryu invented.
+B-0936 RYU SECDEF >3 | The Secretary gets Ryu's interface at move 14, villains.
+B-0936 BOURN SECDEF >3 | Losing the interface to the Secretary is what she and Ryu lose at move 14, villains.
+B-0936 SECDEF EIDOLON >3 | He uses Ryu's interface so that Eidolon speaks.

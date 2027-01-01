@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (19)
+## Rulings (23)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,6 +25,10 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 195-P4.3.r00.900.017 | B-0910 | Ruled | Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not | Eidolon is loose |
 | 195-P4.3.r00.900.018 | B-0921 | Ruled | Bellatrix's steward's answer, taken by Joe: the church hall with no front wall, the last hour before light; marchers came back and are standing in it, Leta with them; those who love her go where she is; Eidolon is hungry and they are all in one place. Bellatrix only watches. | Leta Owolowo, Leah Turner, Tess Whitford, Officer Webb, Bellatrix, The marchers, The church hall where Leta thanks the marchers, The people Leta brings to the courthouse steps, Leah sacrifices herself for Tess |
 | 195-P4.3.r00.900.019 | B-0928 | Ruled | Not an actual bottle. Joe meant the verb 'to bottle'. Something less weird: a canister, some kind of gas container. | The gas canister Eidolon is held in |
+| 195-P4.3.r00.900.020 | B-0933, changed in part by B-0934 | Ruled | Eidolon as a gas entity does not work. He has to be embodied. How is NOT chosen; Joe named three ways: Kain builds another clone (only Kain has that tech, from Bellatrix; the US government does not); the Secretary uses the tech the government does have ('robocop him, or something'); or a soldier is forced to ingest or inject the liquid and becomes a husk Eidolon inhabits. | Harding Kain, Bellatrix, Eidolon's new body in Book 3, a Frankenstein of tech and biology, The Secretary of Defense |
+| 195-P4.3.r00.900.021 | B-0934, changed in part by B-0935 | Ruled | Some kind of Frankenstein of tech and biology. Whose biology is not said. | Eidolon's new body in Book 3, a Frankenstein of tech and biology |
+| 195-P4.3.r00.900.022 | B-0935, changed in part by B-0936 | Ruled | The interface Ryu invented (Book 2) is part of Eidolon's new body, so he now speaks. It is shocking, not least that the Secretary of Defense got the tech. IDEA, 'maybe': the interface is what Ryu and Bourn lose (their piece is taken at move 14, villains), and that results in this. | Director Harriet Bourn, Dr. Ryu Matsuda, The Secretary of Defense, The interface Ryu builds to Eidolon (held), Eidolon speaks, through Ryu's interface, Eidolon's new body in Book 3, a Frankenstein of tech and biology |
+| 195-P4.3.r00.900.023 | B-0936 | Ruled | SET: what Ryu and Bourn lose at move 14, villains is Ryu's interface. The Secretary of Defense gets the tech, and it is used so that Eidolon speaks. Also Joe on his own 'maybe': he is asking whether it works; answer that. | Director Harriet Bourn, Dr. Ryu Matsuda, The Secretary of Defense, The Secretary gets Ryu's interface, and Ryu and Bourn lose it, Eidolon speaks, through Ryu's interface, The interface Ryu builds to Eidolon (held) |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 2 so far
 
-160 setups. Joe's own: 127. Worded by Claude and approved by Joe: 5. A reader's picks: 28. The three kinds are in separate parts of this page.
+161 setups. Joe's own: 128. Worded by Claude and approved by Joe: 5. A reader's picks: 28. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
@@ -8,7 +8,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 |---|---|---|---|---|
 | No payoff yet | 14 |  | 7 | 21 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
-| Pays off in a later book | 34 |  |  | 34 |
+| Pays off in a later book | 35 |  |  | 35 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -19,7 +19,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (127)
+## Joe's own (128)
 
 ### No payoff yet (14)
 
@@ -85,7 +85,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P146 The squad's powers come back at the truck, and they think it is Ahdia | "they suddenly have all their powers and they say "Ahdia, it's her, she's back!"" (B-0660) | **ruling B-0660** "the squad's powers depending on Ahdia"<br>**ruling B-0660** "Ruth's realization that together they are unbeatable" | **ruling B-0843** "the squad are finally talking about the truck night" [Book 3] | **ruling B-0660** "the coordinated stop"<br>**ruling B-0660** "the joy that turns when Ruth finds Ahdia out cold in front of the island show" | No beat. It is Ahdia Prime, and nobody sees her. |
 | 710-P147 Korede's stream is why Tess kills the cameras | "no videos. Tess kills every camera" (B-0669)<br>Joe's answer: "agree" (B-0671) | **ruling B-0671** "Korede's million views" | **ruling B-0669** "Tess cuts the cameras at the arena"<br>**ruling B-0808** "Tess reminds them she blinded all the cameras" [Book 3] | **ruling B-0669** "the unmasking at 31 to 32 leaves no record" | Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking. |
 
-### Pays off in a later book (34)
+### Pays off in a later book (35)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -123,6 +123,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P162 Kain recognizes Ahdia from their confrontation in Book 1 | "Recognizes her and says something about their confrontation in book 1" (B-0898) | nothing planted yet |  | **ruling B-0898** "he recognizes her and says something about their confrontation in Book 1" [Book 3] | Move 14, squad, not written yet. The plant is the confrontation in Book 1; what Kain says is not decided. |
 | 710-P164 Exile Island is set up early in Book 3 and has to come back through the book | "That's a real gap. The dictator island thing is real." (B-0912)<br>"my point is it's not being used" (B-0913)<br>"it should be a point of discussion, recurring bit" (B-0914)<br>"Ahdia should casually say stuff like, I'll be right back" (B-0917) | **ruling B-0013** "ends when Ruth finds her asleep with the Exile Island show on TV" [reader's pick] | **ruling B-0914** "A point of discussion and a recurring bit" [Book 3]<br>**ruling B-0917** "Ahdia casually says things like: I'll be right back" [Book 3]<br>**ruling B-0918** "utterly hilarious, and weirdly, peppered into the most terrifying villains" [Book 3] | **ruling B-0863** "until the Exile Island streaming" [Book 3] | In this run it is in the chapter 2 screenplay (a draft Joe has not ruled on) and the penthouse scene (move 2, squad), in no half from there through move 15, villains, and back at move 16, squad: the squad argue over it with the show on, and Ben on the empty chairs in the van (the players' picks, not ratified). Joe wants it to be a point of discussion and a recurring bit through the book (B-0914). The one later use Joe has named is the streaming at the end of the book (B-0863). The squad retreating to the island is from earlier drafts; asked if it happens in this run, Joe said "idk", so it is not set. |
 | 710-P168 Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | "a few nights later, Tess stalks him as Gloom Girl and ambushes him, beats him nearly to death" (B-0923) | **ruling B-0783** "Webb kills Leta" [Book 3] |  | **ruling B-0923** "beats him nearly to death; only stopped by Ben" [Book 3] | A few nights after move 18, villains. Joe has not named the move. The Book 3 thread says the board has a place for it at move 22, squad; that is not ruled. |
+| 710-P169 Eidolon speaks, through Ryu's interface | "The interface Ryu invented also being used so that Eidolon now speaks" (B-0935)<br>"no, make it happen" (B-0936) | **ruling B-0648** "is what gets through to him"<br>**ruling B-0936** "The Secretary of Defense gets the tech" [Book 3] |  | **ruling B-0935** "so he now speaks" [Book 3] | The interface is from Book 2. The Secretary gets it at move 14, villains, and it's what Ryu and Bourn lose there; that half is waiting on a rewrite. What the biology in his new body is hasn't been settled. |
 
 ### Pays off in a first-draft beat that was only holding a place (5)
 

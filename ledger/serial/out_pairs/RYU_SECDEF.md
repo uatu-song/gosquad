@@ -5,4 +5,5 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] B-0901: Ryu loses the Secretary's good graces. Joe: "SecDef's good graces. That little demonstration cost X"
+- [Book 3] B-0936: The Secretary gets Ryu's interface at move 14, villains. Joe: "no, make it happen."
 

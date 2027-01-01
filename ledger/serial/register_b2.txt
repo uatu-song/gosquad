@@ -501,3 +501,6 @@ webbirony|750|Cruel irony: the man who wasn't indicted kills Leta||cruel irony
 tessunmasks|710|Tess takes off her mask when Leta dies, and Korede sees it's her||Tess removes her mask
 webbempathy|730|Webb is without empathy||without empathy
 webbambush|710|Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her||
+eidolonbody3|730|Eidolon's new body in Book 3, a Frankenstein of tech and biology||Frankenstein of tech
+interfacelost|710|The Secretary gets Ryu's interface, and Ryu and Bourn lose it||lose the interface
+eidolonspeaks|710|Eidolon speaks, through Ryu's interface||he now speaks/Eidolon speaks

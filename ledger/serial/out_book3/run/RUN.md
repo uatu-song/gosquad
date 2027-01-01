@@ -1181,7 +1181,7 @@ Story time T5.2920.100 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Move 14, villains: cleared, not ratified
 
-Story time T5.2920.105 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: Kain tries to confront Bourn, Ryu is ready and detects that he's a clone, Bourn allows the weird weapons, CADENS's officers are involved, and it costs them the Secretary's good graces, "That little demonstration cost X" (B-0900 to B-0903). The players' picks: the garage and the evening, what the three weapons are, eleven million, Bellatrix giving Kain the door, Bourn letting the guards go; the evening of the day the church hall is destroyed.
+Story time T5.2920.105 (provisional, not on the timeline). Cleared: WAITING ON A REWRITE, so this wording will change: the Secretary gets Ryu's interface here, and it's what Ryu and Bourn lose (B-0936). shown to Joe, who has not ratified it. What Joe ruled: Kain tries to confront Bourn, Ryu is ready and detects that he's a clone, Bourn allows the weird weapons, CADENS's officers are involved, and it costs them the Secretary's good graces, "That little demonstration cost X" (B-0900 to B-0903). The players' picks: the garage and the evening, what the three weapons are, eleven million, Bellatrix giving Kain the door, Bourn letting the guards go; the evening of the day the church hall is destroyed.
 
 1. Late afternoon, in Kain's office. The phone with no line in it rings. "CADENS is four hundred feet below a government office building. I will give you the door." He doesn't ask her how she knows.
    Known by: Bellatrix, Kain.
@@ -1239,7 +1239,7 @@ Story time T5.2920.105 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Move 15, squad: cleared, not ratified
 
-Story time T5.2920.110 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910), and that Ahdia may fumble it but not by turning the valve the wrong way (B-0929, B-0930). The players' picks: the Secretary sending a man to open the canister on the crowd, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church.
+Story time T5.2920.110 (provisional, not on the timeline). Cleared: WAITING ON A REWRITE, so this wording will change: Eidolon has to be embodied and not a gas (B-0933 to B-0935), the count to sixty is out (B-0932), and Ahdia's fumble is one of strategy (B-0931). shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910), and that Ahdia may fumble it but not by turning the valve the wrong way (B-0929, B-0930). The players' picks: the Secretary sending a man to open the canister on the crowd, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church.
 
 1. That night, still at the church. A polite man in a plain coat walks out to the middle of the street with a steel gas canister. The closer he gets to the crowd, the higher the needle goes on the gauge. He opens the valve and starts counting to sixty. What comes out is black, and thin as smoke, and it goes along the ground. Everybody near him takes hold of the place that was already sore, and then they start to run.
    Known by: Ahdia, Tess, Leta, Korede.
@@ -1286,7 +1286,7 @@ Story time T5.2920.110 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Move 15, villains: cleared, not ratified
 
-Story time T5.2920.112 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, past midnight, at the rubble of the church hall.
+Story time T5.2920.112 (provisional, not on the timeline). Cleared: WAITING ON A REWRITE where it has the canister: Eidolon has to be embodied and not a gas (B-0933 to B-0935). shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, past midnight, at the rubble of the church hall.
 
 1. Past midnight, at the rubble. A few dozen won't go home. Whitford's in the back of a police car at the end of the street. Last night he had the men to finish this march, and he called them off. "Short," he says. The sound cannon puts everybody on the ground. He's out and walking before he sees who's sitting there.
    Known by: Whitford, Leta, Tess, Ahdia.
@@ -1516,7 +1516,7 @@ Story time T5.2920.124 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Move 17, villains: cleared, not ratified
 
-Story time T5.2920.126 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; minutes after the climb, on the far bank under the bridge.
+Story time T5.2920.126 (provisional, not on the timeline). Cleared: WAITING ON A REWRITE, so this wording will change: Eidolon has to be embodied and not a fog (B-0933 to B-0935). shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; minutes after the climb, on the far bank under the bridge.
 
 1. The houses above the river bank. A woman's sitting up with her wrist in her lap. It healed twenty years ago. It feels as if it broke tonight. Nobody on the street has slept in two nights.
    Known by: Eidolon.
@@ -1569,7 +1569,7 @@ Story time T5.2920.126 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Move 18, squad: cleared, not ratified
 
-Story time T5.2920.128 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: Ruth's steward's answer, taken whole (B-0920): "Ahdia. Yes.", everything stops but the six, by the elbows in a line, over the bridge past Tess's father and his cars, held to the Academy door, grey on the mats with blood on her lip, the houses groaning again. The players' picks: Ryu at the Academy, the dose, his wrong guess about the powers, the CADENS log, and the rest; the same minute, most of an hour for the six, then the Academy a few hours before light.
+Story time T5.2920.128 (provisional, not on the timeline). Cleared: WAITING ON A REWRITE, so this wording will change: Eidolon has to be embodied and not a fog (B-0933 to B-0935). shown to Joe, who has not ratified it. What Joe ruled: Ruth's steward's answer, taken whole (B-0920): "Ahdia. Yes.", everything stops but the six, by the elbows in a line, over the bridge past Tess's father and his cars, held to the Academy door, grey on the mats with blood on her lip, the houses groaning again. The players' picks: Ryu at the Academy, the dose, his wrong guess about the powers, the CADENS log, and the rest; the same minute, most of an hour for the six, then the Academy a few hours before light.
 
 1. Ruth can't see Ahdia in the fog. She knows what it takes off her. "Ahdia. Yes." Ahdia's hand is closed before Ruth's finished the word. She's glad, and it frightens her how glad. Everything stops but the six of them.
    Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.

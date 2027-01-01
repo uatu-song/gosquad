@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (10)
+## Rulings (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,6 +16,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-66.3.r00.900.008 | B-0900 | Ruled | Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he is another clone; Bourn authorized him to test out some weapons she had previously not allowed for how weird they are | Harding Kain, Director Harriet Bourn, The weird CADENS weapons Ryu gets to test, Bourn kills Kain up close, and it's a clone |
 | 100-66.3.r00.900.009 | B-0901 | Ruled | The Secretary of Defense's good graces. A line for it: 'That little demonstration cost X' (X is a placeholder for the figure) | Director Harriet Bourn, The Secretary of Defense |
 | 100-66.3.r00.900.010 | B-0902, changed in part by B-0903 | Ruled | Involve the NPC officers too (asked Joe: CADENS's, like Mack?) | Director Harriet Bourn, Colonel Bentley Mack, CADENS, CADENS operatives by codename |
+| 100-66.3.r00.900.011 | B-0935, changed in part by B-0936 | Ruled | The interface Ryu invented (Book 2) is part of Eidolon's new body, so he now speaks. It is shocking, not least that the Secretary of Defense got the tech. IDEA, 'maybe': the interface is what Ryu and Bourn lose (their piece is taken at move 14, villains), and that results in this. | Eidolon, Director Harriet Bourn, The Secretary of Defense, The interface Ryu builds to Eidolon (held), Eidolon speaks, through Ryu's interface, Eidolon's new body in Book 3, a Frankenstein of tech and biology |
+| 100-66.3.r00.900.012 | B-0936 | Ruled | SET: what Ryu and Bourn lose at move 14, villains is Ryu's interface. The Secretary of Defense gets the tech, and it is used so that Eidolon speaks. Also Joe on his own 'maybe': he is asking whether it works; answer that. | Eidolon, Director Harriet Bourn, The Secretary of Defense, The Secretary gets Ryu's interface, and Ryu and Bourn lose it, Eidolon speaks, through Ryu's interface, The interface Ryu builds to Eidolon (held) |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

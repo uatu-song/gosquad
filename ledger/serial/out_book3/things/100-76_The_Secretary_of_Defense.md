@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (14)
+## Rulings (17)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -20,5 +20,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-76.3.r00.900.012 | B-0878, changed in part by B-0928 | Ruled | The Secretary taking the bottled Eidolon gives him an edge over Kain, but Kain only bears it to bide his time. | Harding Kain, Eidolon, The gas canister Eidolon is held in |
 | 100-76.3.r00.900.013 | B-0901 | Ruled | The Secretary of Defense's good graces. A line for it: 'That little demonstration cost X' (X is a placeholder for the figure) | Director Harriet Bourn, Dr. Ryu Matsuda |
 | 100-76.3.r00.900.014 | B-0909 | Ruled | Whatever the Secretary was using to shackle Eidolon | Ahdia Bacchus, Tess Whitford, Leta Owolowo, Eidolon, The gas canister Eidolon is held in |
+| 100-76.3.r00.900.015 | B-0933, changed in part by B-0934 | Ruled | Eidolon as a gas entity does not work. He has to be embodied. How is NOT chosen; Joe named three ways: Kain builds another clone (only Kain has that tech, from Bellatrix; the US government does not); the Secretary uses the tech the government does have ('robocop him, or something'); or a soldier is forced to ingest or inject the liquid and becomes a husk Eidolon inhabits. | Eidolon, Harding Kain, Bellatrix, Eidolon's new body in Book 3, a Frankenstein of tech and biology |
+| 100-76.3.r00.900.016 | B-0935, changed in part by B-0936 | Ruled | The interface Ryu invented (Book 2) is part of Eidolon's new body, so he now speaks. It is shocking, not least that the Secretary of Defense got the tech. IDEA, 'maybe': the interface is what Ryu and Bourn lose (their piece is taken at move 14, villains), and that results in this. | Eidolon, Director Harriet Bourn, Dr. Ryu Matsuda, The interface Ryu builds to Eidolon (held), Eidolon speaks, through Ryu's interface, Eidolon's new body in Book 3, a Frankenstein of tech and biology |
+| 100-76.3.r00.900.017 | B-0936 | Ruled | SET: what Ryu and Bourn lose at move 14, villains is Ryu's interface. The Secretary of Defense gets the tech, and it is used so that Eidolon speaks. Also Joe on his own 'maybe': he is asking whether it works; answer that. | Eidolon, Director Harriet Bourn, Dr. Ryu Matsuda, The Secretary gets Ryu's interface, and Ryu and Bourn lose it, Eidolon speaks, through Ryu's interface, The interface Ryu builds to Eidolon (held) |
 
 1 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

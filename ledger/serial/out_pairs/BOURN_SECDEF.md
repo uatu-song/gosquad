@@ -12,6 +12,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 4 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] B-0901: She loses the Secretary's good graces: "That little demonstration cost X." Joe: "SecDef's good graces. That little demonstration cost X"
+- [Book 3] B-0936: Losing the interface to the Secretary is what she and Ryu lose at move 14, villains. Joe: "no, make it happen."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

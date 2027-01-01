@@ -640,7 +640,7 @@ cleared 27 | T5.2920.100 | shown to Joe, who has not ratified it; revised once. 
 27.6 tess act | sits down in the bricks next to her and doesn't go anywhere | leta
 27.6 tess bond | stays | leta
 27.6 marchers3 act | the street fills from a few dozen to hundreds, and nobody goes home | churchhall
-cleared 28 | T5.2920.105 | shown to Joe, who has not ratified it. What Joe ruled: Kain tries to confront Bourn, Ryu is ready and detects that he's a clone, Bourn allows the weird weapons, CADENS's officers are involved, and it costs them the Secretary's good graces, "That little demonstration cost X" (B-0900 to B-0903). The players' picks: the garage and the evening, what the three weapons are, eleven million, Bellatrix giving Kain the door, Bourn letting the guards go; the evening of the day the church hall is destroyed
+cleared 28 | T5.2920.105 | WAITING ON A REWRITE, so this wording will change: the Secretary gets Ryu's interface here, and it's what Ryu and Bourn lose (B-0936). shown to Joe, who has not ratified it. What Joe ruled: Kain tries to confront Bourn, Ryu is ready and detects that he's a clone, Bourn allows the weird weapons, CADENS's officers are involved, and it costs them the Secretary's good graces, "That little demonstration cost X" (B-0900 to B-0903). The players' picks: the garage and the evening, what the three weapons are, eleven million, Bellatrix giving Kain the door, Bourn letting the guards go; the evening of the day the church hall is destroyed
 28.1 credphone on | rings with no line in it | bellatrix
 28.1 bellatrix act | gives him the door to CADENS | kain
 28.1 kain know | where CADENS is: four hundred feet below a government office building | cadenshq
@@ -677,7 +677,7 @@ cleared 28 | T5.2920.105 | shown to Joe, who has not ratified it. What Joe ruled
 28.7 secdef act | "I don't believe I'll have to." | bourn
 28.7 secdef bond | she has lost his good graces | bourn
 28.7 cadens fact | has lost the Secretary's good graces; he now has a reason to go after it | secdef
-cleared 29 | T5.2920.110 | shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910), and that Ahdia may fumble it but not by turning the valve the wrong way (B-0929, B-0930). The players' picks: the Secretary sending a man to open the canister on the crowd, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church
+cleared 29 | T5.2920.110 | WAITING ON A REWRITE, so this wording will change: Eidolon has to be embodied and not a gas (B-0933 to B-0935), the count to sixty is out (B-0932), and Ahdia's fumble is one of strategy (B-0931). shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910), and that Ahdia may fumble it but not by turning the valve the wrong way (B-0929, B-0930). The players' picks: the Secretary sending a man to open the canister on the crowd, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church
 29.1 bottleman act | opens the valve on the crowd and counts to sixty | marchers3
 29.1 eidolonbottle on | a steel gas canister; the needle on its gauge climbs the closer it gets to the crowd | bottleman
 29.1 eidolon on | comes out black, thin as smoke, along the ground | churchhall
@@ -708,7 +708,7 @@ cleared 29 | T5.2920.110 | shown to Joe, who has not ratified it. What Joe ruled
 29.7 eidolon act | goes home with the crowd, low among their feet | marchers3
 29.7 limpingman body | was only frightened, and is limping, and can't say when he hurt his leg
 29.7 eidolon setup | loose in the city, and nobody there knows it; he comes back at move 17, villains | public
-cleared 30 | T5.2920.112 | shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, past midnight, at the rubble of the church hall
+cleared 30 | T5.2920.112 | WAITING ON A REWRITE where it has the canister: Eidolon has to be embodied and not a gas (B-0933 to B-0935). shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, past midnight, at the rubble of the church hall
 30.1 whitford act | has the sound cannon used on the last few dozen, from the back of a police car: "Short." | marchers3
 30.1 soundcannon use | one blast puts everybody in the street on the ground | marchers3
 30.1 churchhall on | rubble
@@ -852,7 +852,7 @@ cleared 33 | T5.2920.124 | shown to Joe, who has not ratified it. What Joe ruled
 33.7 tess bond | keeps it from her still | leta
 33.7 ahdia fact | comes back to a silence, and nobody tells her either thing | squad
 33.8 whitford act | opens the van door himself and finds it empty | squadvan3
-cleared 34 | T5.2920.126 | shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; minutes after the climb, on the far bank under the bridge
+cleared 34 | T5.2920.126 | WAITING ON A REWRITE, so this wording will change: Eidolon has to be embodied and not a fog (B-0933 to B-0935). shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; minutes after the climb, on the far bank under the bridge
 34.1 bankhouses on | nobody on the street has slept in two nights | eidolon
 34.1 wristwoman body | a wrist that healed twenty years ago feels as if it broke tonight | eidolonpain
 34.1 eidolon act | has been in these houses since the street let go | bankhouses
@@ -884,7 +884,7 @@ cleared 34 | T5.2920.126 | shown to Joe, who has not ratified it; all of it is t
 34.7 whitford act | up on the bridge, his cars are turning round | bridge
 34.7 ahdia act | her hand is up, and she looks for Ruth's face and can't find it | ruth
 34.7 ahdia setup | her hand is up and nobody can see to tell her no; at move 18, squad Ruth says yes | eidolon
-cleared 35 | T5.2920.128 | shown to Joe, who has not ratified it. What Joe ruled: Ruth's steward's answer, taken whole (B-0920): "Ahdia. Yes.", everything stops but the six, by the elbows in a line, over the bridge past Tess's father and his cars, held to the Academy door, grey on the mats with blood on her lip, the houses groaning again. The players' picks: Ryu at the Academy, the dose, his wrong guess about the powers, the CADENS log, and the rest; the same minute, most of an hour for the six, then the Academy a few hours before light
+cleared 35 | T5.2920.128 | WAITING ON A REWRITE, so this wording will change: Eidolon has to be embodied and not a fog (B-0933 to B-0935). shown to Joe, who has not ratified it. What Joe ruled: Ruth's steward's answer, taken whole (B-0920): "Ahdia. Yes.", everything stops but the six, by the elbows in a line, over the bridge past Tess's father and his cars, held to the Academy door, grey on the mats with blood on her lip, the houses groaning again. The players' picks: Ryu at the Academy, the dose, his wrong guess about the powers, the CADENS log, and the rest; the same minute, most of an hour for the six, then the Academy a few hours before light
 35.1 ruth act | "Ahdia. Yes." | ahdia
 35.1 ruth bond | trusts her with it, knowing what it takes off her | ahdia
 35.1 ahdia act | closes her hand before Ruth has finished the word; everything stops but the six | squad

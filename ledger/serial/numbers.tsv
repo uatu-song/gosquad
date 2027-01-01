@@ -1382,6 +1382,8 @@
 710	P166	letashot		Retired, same as 710-P153 Webb kills Leta
 710	P167	tessunmasks		Tess takes off her mask when Leta dies, and Korede sees it's her
 710	P168	webbambush		Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her
+710	P169	eidolonspeaks		Eidolon speaks, through Ryu's interface
+710	P170	interfacelost		The Secretary gets Ryu's interface, and Ryu and Bourn lose it
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1488,6 +1490,7 @@
 730	P16	avatarvessel		Interdimensional beings can only be here in an avatar body
 730	P17	eidolonpain		Eidolon feeds on pain as well as fear, and inflicts it
 730	P18	webbempathy		Webb is without empathy
+730	P19	eidolonbody3		Eidolon's new body in Book 3, a Frankenstein of tech and biology
 740	1	aref_all		Ahdia's pop culture references, all
 740	2	aref_sj		Ahdia's pop culture references: spoken, a joke
 740	3	aref_sp		Ahdia's pop culture references: spoken, not a joke

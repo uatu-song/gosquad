@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (13)
+## Rulings (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,5 +19,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-55.3.r00.900.011 | B-0902, changed in part by B-0903 | Ruled | Involve the NPC officers too (asked Joe: CADENS's, like Mack?) | Dr. Ryu Matsuda, Colonel Bentley Mack, CADENS, CADENS operatives by codename |
 | 100-55.3.r00.900.012 | B-0903 | Ruled | The NPC officers to involve are CADENS's, like Mack. Joe answered 'yes' to: The NPC officers are CADENS's, like Mack? | Colonel Bentley Mack, CADENS, CADENS operatives by codename |
 | 100-55.3.r00.900.013 | B-0920 | Ruled | Ruth's steward's answer, taken by Joe: Ruth says 'Ahdia. Yes.'; Ahdia's hand closes and everything stops but the six; they go by the elbows in a line up the bank and back over the bridge past Whitford and his cars; she holds it to the Academy door, then is on the mats, grey, blood on her lip; the houses start groaning again behind them. Same night, a few hours before light. Ruth doesn't ring Bourn. | Ruth Carter, Ahdia Bacchus, The parkour school (the Academy), Chief John Whitford, Frederick Douglass Bridge, The Go Squad, Time power, Freezing time costs Ahdia something, The houses above the river bank, Eidolon as fog coming down the bank, The far bank of the river, under the bridge |
+| 100-55.3.r00.900.014 | B-0935, changed in part by B-0936 | Ruled | The interface Ryu invented (Book 2) is part of Eidolon's new body, so he now speaks. It is shocking, not least that the Secretary of Defense got the tech. IDEA, 'maybe': the interface is what Ryu and Bourn lose (their piece is taken at move 14, villains), and that results in this. | Eidolon, Dr. Ryu Matsuda, The Secretary of Defense, The interface Ryu builds to Eidolon (held), Eidolon speaks, through Ryu's interface, Eidolon's new body in Book 3, a Frankenstein of tech and biology |
+| 100-55.3.r00.900.015 | B-0936 | Ruled | SET: what Ryu and Bourn lose at move 14, villains is Ryu's interface. The Secretary of Defense gets the tech, and it is used so that Eidolon speaks. Also Joe on his own 'maybe': he is asking whether it works; answer that. | Eidolon, Dr. Ryu Matsuda, The Secretary of Defense, The Secretary gets Ryu's interface, and Ryu and Bourn lose it, Eidolon speaks, through Ryu's interface, The interface Ryu builds to Eidolon (held) |
 
 2 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

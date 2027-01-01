@@ -1101,3 +1101,10 @@ J B-0923 "a few nights later, Tess stalks him as Gloom Girl and ambushes him, be
 S* B-0783@3 Webb kills Leta
 P* B-0923@3 beats him nearly to death; only stopped by Ben
 N A few nights after move 18, villains. Joe has not named the move. The Book 3 thread says the board has a place for it at move 22, squad; that is not ruled.
+= eidolonspeaks
+J B-0935 "The interface Ryu invented also being used so that Eidolon now speaks"
+J B-0936 "no, make it happen"
+S* B-0648 is what gets through to him
+S* B-0936@3 The Secretary of Defense gets the tech
+P* B-0935@3 so he now speaks
+N The interface is from Book 2. The Secretary gets it at move 14, villains, and it's what Ryu and Bourn lose there; that half is waiting on a rewrite. What the biology in his new body is hasn't been settled.

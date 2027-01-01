@@ -78,3 +78,9 @@ B-0927 whitford ccpd riotpolice letadies
 B-0926 -leahrescue
 B-0929 eidolonbottle ahdia
 B-0930 eidolonbottle ahdia
+B-0931 eidolonbottle ahdia
+B-0932 eidolonbottle eidolonloose bottleman
+B-0933 eidolonbody3 eidolon secdef
+B-0934 eidolonbody3 eidolon
+B-0935 eidolonspeaks eidolonbody3 ryuinterface eidolon secdef ryu
+B-0936 interfacelost ryuinterface eidolonspeaks ryu bourn secdef eidolon

@@ -9,3 +9,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 4 from Joe's 
 - B-0657 (changed in part by B-0674): Reaching him burns the interface and the drones out. Joe: "we can do better than that. FAERIS is needed for the interface--burns it out."
 - B-0554: Ryu would be impacted by CADENS being compromised; how is open. Joe: "We're forgetting about Ryu. If CADENS is that compromised, he'd be impacted"
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] B-0935 (changed in part by B-0936): Eidolon speaks through the interface Ryu invented. Joe: "The interface Ryu invented also being used so that Eidolon now speaks."
+
