@@ -1285,3 +1285,10 @@ J B-1008 "He's inviting his supporters from across the country. Inciting a riot.
 S* B-0289 Kain runs for president as an independent
 P* B-1008@3 inviting his supporters from across the country
 N At move 24, squad, the start of the final confrontation. "Jan. 6 style" is Joe's. No half has shown the invitation yet.
+= squadlands
+J B-1012 "crop dusting the crowd with smoke, their signature, in a circle that obscures everyone in a donut"
+S* B-0423 smoke bombs and infrared, their trademark move
+R B-0948@3 Go Squad's signature move is smoke bombs
+P* B-1012@3 crop-dust the crowd with smoke, their signature
+P* B-1011@3 arrive in formation by wingsuit
+N At move 24, squad. Whether they land before or after Ahdia and Tess blink out isn't answered yet.

@@ -2,8 +2,9 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (1)
+## Rulings (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 620-P1.3.r00.900.001 | B-0948 | Ruled | Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant. | Ahdia Bacchus, Tess Whitford, Ruth Carter, The Go Squad, Smoke grenades, The instant change into costume, by Ahdia's powers, Event: Go Squad arrive out of the sky, and there are five of them when the smoke moves; Leah stays in the command center, Go Squad arrive at the march in style, Time power |
+| 620-P1.3.r00.900.002 | B-1012 | Ruled | The squad crop-dust the crowd with smoke, their signature, in a circle that obscures everyone in a donut, and finish by landing coordinated in a hero pose in the center, ready to go. | The Go Squad, Smoke grenades, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, The final confrontation: moves 24 to 28, at the march, The marchers |

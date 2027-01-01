@@ -160,3 +160,5 @@ B-1007 squad eidolon citywidefear squadprotections finalconfront
 B-1008 kain kaininvites kainsupporters kainrun finalconfront
 B-1009 tess kain kainhair tessring finalconfront
 B-1010 ahdia tess kain kainhair tessring ahdiastare presscams finalconfront
+B-1011 squad battlesuits wingsuits squadlands finalconfront
+B-1012 squad smokesight smoke1 squadlands finalconfront marchers
