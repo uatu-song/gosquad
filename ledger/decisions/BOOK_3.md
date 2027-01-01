@@ -1625,3 +1625,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** An army of cops in riot gear; Webb is one of many, not alone; cruel irony: the man who wasn't indicted kills Leta. Korede is there. At Leta's death Tess removes her mask and Korede sees it's Tess. Replaces the stewards' version (Webb alone on a night shift, Korede at home, Tess and Leah there as themselves).
 
 **Filed:** ARCS:CHR-WEBB, ARCS:CHR-LETA, ARCS:CHR-KOREDE, ARCS:CHR-TESS
+
+## 2026-12-31: Webb has no empathy; Tess ambushes him a few nights later (B-0923)
+
+**Joe, verbatim:** "Also, Webb is without empathy. don't humanize him. And later on, a few nights later, Tess stalks him as Gloom Girl and ambushes him, beats him nearly to death, only stopped by Ben who was trailing her, knowing what she was getting into."
+
+**Ruled:** Webb is without empathy; don't humanize him. A few nights after Leta's death, Tess stalks him as Gloom Girl, ambushes him and beats him nearly to death; only stopped by Ben, who was trailing her, knowing what she was getting into.
+
+**Filed:** ARCS:CHR-WEBB, ARCS:CHR-TESS, ARCS:CHR-BEN
