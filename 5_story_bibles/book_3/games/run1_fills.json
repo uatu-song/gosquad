@@ -4988,5 +4988,157 @@
    "What using her powers twice in a day costs Ahdia.",
    "Why everybody in the MCC was counting Leah."
   ]
+ },
+ "48": {
+  "fixed": "Their last big piece moves for the first time. It goes in one straight line at the march, from as far back as it can, and it looks as bad as anything they've done. It's a mistake, because the march can step out of the way.",
+  "beat": [
+   [
+    "Kain's at the top of the steps with one hand flat on his head. Down in the smoke, somebody's still laughing. \"Hat,\" he says. Reed finds him one of his own.",
+    "A pick. He's still got nothing on his head.",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "\"Open them,\" says Kain. The courthouse doors open behind him. There are five of them, and they have to duck. They've all got his face. They've been pumped full of steroids, and a lot worse, and they're burning out already. They can't feel it. Neither can he. Five's every one that lived.",
+    "Joe: \"Just genetically modified. Steroids. Untold unethical short term gain methods\" \"So the \"head Kain\" is also a brute\"",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "He points down the road. \"Go ahead,\" he says, pleasantly. They run. They go in a dead straight line, and they don't make a sound, only their feet.",
+    "Nerve very high.",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "His own people are in the way. They can't see through the smoke, and nobody tells them. You can hear where the line's got to. \"Those are our voters, sir,\" says Reed. \"Who else are they going to vote for?\" says Kain.",
+    "Cost a little high. Charisma high.",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "They come through into the clear middle, where the five of them have just landed. \"That's a lot of Kain,\" says Victor. Ben gets his shoulder into the first one, with everything the suit's got. It doesn't hit him. It doesn't look at him. He goes backward on his heels for twenty feet, and rolls out from under it. They weren't sent for him.",
+    "It isn't aimed at the squad. Skill a little high.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "They come out of the other side of the smoke, and it's just road. At the end of it there's the front row of the march, with Leta's name and Isaiah's. They can see him coming, five times.",
+    "The board: it's check, from right across the board, and the king is the march. Timing very low.",
+    [
+     "Kain",
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor",
+     "everyone (public)"
+    ]
+   ]
+  ],
+  "rests_on": "The hair, and \"He's got the ring.\" The tanks with his face in them. \"So what?\"",
+  "rests_why": "Book 1, and moves 22 to 24.",
+  "honors_to": "They can't turn. So whoever's in the road only has to get out of it.",
+  "honors_to_why": "The board: the king takes one step to the side next.",
+  "present": [
+   "Kain's followers",
+   "the front of the march"
+  ],
+  "rulings": [
+   "\"No heart piece\" \"Just genetically modified. Steroids. Untold unethical short term gain methods\"",
+   "\"So the \"head Kain\" is also a brute, but just with his mental faculties, unlike the Brutes he sends as foot soldiers.\"",
+   "Joe took the six beats: \"Take it\""
+  ],
+  "open": [
+   "How Bellatrix reaches Kain."
+  ],
+  "later": [
+   "What it does to him that the city's seen five of his face."
+  ]
+ },
+ "49": {
+  "fixed": "The march is in the way of something, and it takes one step to the side. It's as small as a move gets, and it's the best there is.",
+  "beat": [
+   [
+    "The five Brutes are out of the smoke and on the road, and nobody on two feet is going to catch them. \"Ambulance!\" yells Ruth.",
+    "Timing very low.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Ben",
+     "Victor",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "There isn't one. The other four pick it up. \"Ambulance! Let it through!\"",
+    "Charisma high.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "On the night of the hall they were all stopped at the bottom of the hill, behind a police car. Nobody here's stopping one. They pull over to both curbs, all the way back, and they keep walking. Kain's own front rows pull over with them.",
+    "The night of the hall, at moves 15 to 18. Skill a little high.",
+    [
+     "everyone (public)"
+    ]
+   ],
+   [
+    "The Brutes go up the middle of an empty road. They can't turn, and they can't pick anybody out. There's the sound of their feet, and the signs lean over in the wind off them, and that's all.",
+    "They can only go straight. Notice a little high.",
+    [
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Korede's near the back, on a corner, in front of a side street that goes all the way through. He's been keeping it clear all night. Kain's face goes by him, five times. They're still running when he can't see them any more.",
+    "Korede's steward's. Joe had him out of the crowd on the steps, and this is the march.",
+    [
+     "Korede",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "The leader looks up the road and down it, and steps back out into the middle. So does everybody else. Nobody's got off.",
+    "Joe: \"Unlike book 1, nobody leaves.\" The board: one step to the side.",
+    [
+     "everyone (public)"
+    ]
+   ]
+  ],
+  "rests_on": "\"Nobody leaves.\" The night of the hall. \"You see somebody go down, you get them up.\"",
+  "rests_why": "Moves 15 to 18, 23 and 24.",
+  "honors_to": "Kain's watched them miss. Everybody's back in the middle of the road, in one place, and he's still got the ring.",
+  "honors_to_why": "The board: the knight lands right beside the king next.",
+  "present": [
+   "the march",
+   "Kain's front rows",
+   "the leader of the march"
+  ],
+  "rulings": [
+   "\"This \"stepping out of the threat\" has to be something less dramatic than that.\"",
+   "\"center the protesters as the pressure point, the \"king\" for the squad at least for this purpose.\"",
+   "Joe took move 25, both sides: \"Take it\""
+  ],
+  "open": [],
+  "later": [
+   "Korede's side street, which goes all the way through."
+  ]
  }
 }
