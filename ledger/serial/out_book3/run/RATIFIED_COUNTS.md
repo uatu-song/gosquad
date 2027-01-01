@@ -2,6 +2,7 @@
 
 - Ratified: move 15, squad; move 15, villains; move 16, squad; move 16, villains; move 17, squad; move 17, villains; move 18, squad; move 18, villains; move 19, squad; move 19, villains; move 20, squad; move 20, villains; move 21, squad; move 21, villains; move 22, squad; move 22, villains.
 - Counted from the sentences of those halves, not from finished pages. Every other half is in no total here.
+- Counted here but in wording Joe has not seen yet (the heading of each in RUN.md says which sentences): move 15, squad; move 15, villains; move 17, villains; move 18, squad; move 18, villains; move 19, squad; move 19, villains; move 20, villains; move 21, villains; move 22, squad; move 22, villains.
 - "Knows" counts the sentences a person has been shown, plus what they are tagged as learning.
 - The rows behind each number are in RUN.tsv: search the code and `.3.b`.
 
@@ -9,16 +10,16 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 100-2 | Ruth Carter | 96 | 1 |  | 4 | 30 |  | 55 |  | 3 | 1 | 2 |
+| 100-2 | Ruth Carter | 97 | 1 |  | 4 | 30 |  | 55 |  | 3 | 1 | 3 |
 | 100-12 | Ahdia Bacchus | 62 |  |  | 2 | 15 |  | 38 | 1 |  | 1 | 5 |
-| 100-16 | Ben Bukowski | 72 |  |  | 1 | 23 |  | 44 | 1 | 2 |  | 1 |
-| 100-19 | Tess Whitford | 108 |  | 3 | 1 | 34 |  | 63 | 3 | 1 | 1 | 2 |
-| 100-20 | Victor Hernandez | 55 |  | 1 |  | 17 |  | 32 |  | 2 | 1 | 2 |
+| 100-16 | Ben Bukowski | 75 |  |  | 1 | 25 |  | 45 | 1 | 2 |  | 1 |
+| 100-19 | Tess Whitford | 110 |  | 3 | 1 | 34 |  | 64 | 3 | 1 | 1 | 3 |
+| 100-20 | Victor Hernandez | 56 |  | 1 |  | 18 |  | 32 |  | 2 | 1 | 2 |
 | 100-21 | Leah Turner | 35 | 1 |  | 1 | 9 |  | 20 | 1 |  | 1 | 2 |
-| 100-23 | Harding Kain | 49 |  | 5 | 2 | 16 |  | 22 |  | 1 | 2 | 1 |
+| 100-23 | Harding Kain | 51 |  | 5 | 2 | 18 |  | 21 |  | 1 | 2 | 2 |
 | 100-32 | Chief John Whitford | 81 | 1 | 2 |  | 32 |  | 37 | 2 | 3 | 4 |  |
 | 100-66 | Dr. Ryu Matsuda | 7 |  |  |  | 3 |  | 3 |  | 1 |  |  |
-| 100-73 | Reed, Kain's aide | 3 |  |  |  | 2 |  |  |  |  |  | 1 |
+| 100-73 | Reed, Kain's aide | 3 |  |  |  | 2 |  |  |  |  | 1 |  |
 | 100-76 | The Secretary of Defense | 25 |  | 1 | 1 | 8 |  | 12 |  | 1 | 2 |  |
 | 100-P1 | Korede Owolowo | 50 | 1 | 1 | 3 | 15 |  | 29 |  | 1 |  |  |
 | 100-P2 | Leta Owolowo | 33 | 1 |  | 1 | 11 |  | 17 |  | 1 | 2 |  |
@@ -53,8 +54,8 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 195-8 | Bellatrix | 3 |  |  |  | 1 |  | 2 |  |  |  |  |
-| 195-P4 | Eidolon | 43 | 3 |  | 1 | 17 |  | 21 |  |  | 1 |  |
-| 195-P6 | Eidolon as a mist, what FAERIS can detect | 6 | 6 |  |  |  |  |  |  |  |  |  |
+| 195-P4 | Eidolon | 44 | 3 |  | 1 | 18 |  | 21 |  |  | 1 |  |
+| 195-P6 | Eidolon as a mist, what FAERIS can detect | 5 | 5 |  |  |  |  |  |  |  |  |  |
 | 195-P8 | Eidolon as fog coming down the bank | 3 | 3 |  |  |  |  |  |  |  |  |  |
 
 ## 210
@@ -86,12 +87,11 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 250-P8 | Leta's bullhorn | 5 | 3 |  |  |  | 2 |  |  |  |  |  |
 | 250-P15 | The interface Ryu builds to Eidolon (held) | 2 | 1 |  |  |  | 1 |  |  |  |  |  |
-| 250-P16 | The remote regulator that shackles Eidolon | 3 | 2 |  |  |  | 1 |  |  |  |  |  |
+| 250-P16 | The remote regulator that shackles Eidolon | 4 | 3 |  |  |  | 1 |  |  |  |  |  |
 | 250-P20 | The headset Victor gives Leah | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 250-P21 | The empty tank in Kain's truck, the size of a man | 2 | 1 |  |  | 1 |  |  |  |  |  |  |
 | 250-P22 | The nine screens at the Secretary's compound | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 250-P23 | The radio Kain calls Eidolon with | 1 |  |  |  |  | 1 |  |  |  |  |  |
-| 250-P24 | Kain's tanks under TRIOMF | 3 | 3 |  |  |  |  |  |  |  |  |  |
+| 250-P24 | Kain's tanks under TRIOMF | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 250-P25 | Whitford's police radio | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 250-P26 | The microphone Whitford gets two words into | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 250-P27 | The microphones in front of the hospital | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -128,7 +128,7 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 340-5 | The squad's masks | 3 | 3 |  |  |  |  |  |  |  |  |  |
-| 340-10 | Kain's rings | 2 |  |  |  |  | 2 |  |  |  |  |  |
+| 340-10 | Kain's rings | 5 | 2 |  |  |  | 3 |  |  |  |  |  |
 | 340-47 | Leah's skating pads | 2 | 1 |  |  |  | 1 |  |  |  |  |  |
 | 340-P15 | Leta's sleeve | 3 | 3 |  |  |  |  |  |  |  |  |  |
 | 340-P16 | The coat Korede puts over Leta | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -242,6 +242,7 @@
 | 710-P177 | The squad answer Leta's death: a message to each of them, and nobody shot | 3 | 3 |  |  |  |  |  |  |  |  |  |
 | 710-P178 | Beating Webb spoils the one thing the squad won | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 3 | 3 |  |  |  |  |  |  |  |  |  |
+| 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 2 | 2 |  |  |  |  |  |  |  |  |  |
 
 ## 720
 
@@ -250,14 +251,15 @@
 | 720-P18 | Tess and Leta are together, and her father doesn't know | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 720-P43 | What Ruth said to make Eidolon let go | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 720-P44 | Leta has always known who Tess is | 4 | 4 |  |  |  |  |  |  |  |  |  |
+| 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 3 | 3 |  |  |  |  |  |  |  |  |  |
 
 ## 730
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 5 | 5 |  |  |  |  |  |  |  |  |  |
+| 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 6 | 6 |  |  |  |  |  |  |  |  |  |
 | 730-P18 | Webb is without empathy | 4 | 4 |  |  |  |  |  |  |  |  |  |
-| 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 2 | 2 |  |  |  |  |  |  |  |  |  |
 
 ## 740
 

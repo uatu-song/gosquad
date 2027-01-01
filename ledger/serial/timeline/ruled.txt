@@ -154,8 +154,8 @@ e r_b3m38 T5.2930.020 ruled | Whitford faces the cameras; Kain puts two men and 
 e r_b3m39 T5.2940.010 ruled | A few days later, the squad walk through the Secretary's guards and ask the soldier's name | Book 3, move 20, squad; ratified
  b B-0964 B-0959 B-0960
  w ruth,tess,ben,victor,ahdia,secdef
-e r_b3m40 T5.2940.020 ruled | The Secretary sends for Whitford; Eidolon gets out and stands by Kain's cot | Book 3, move 20, villains; ratified
- b B-0964 B-0963
+e r_b3m40 T5.2940.020 ruled | The Secretary sends for Whitford; Eidolon, put in with the tanks as a guard, feeds on Kain in his sleep | Book 3, move 20, villains; ratified
+ b B-0964 B-0983
  w secdef,whitford,kain,eidolon,reed,ben
 e r_b3m41 T5.2940.030 ruled | The squad shut Whitford in on the bridge: "An officer fired. Say so." | Book 3, move 21, squad; ratified
  b B-0964 B-0959 B-0960

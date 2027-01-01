@@ -18,3 +18,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 - [Book 3] B-0984 (changed in part by B-0987): "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." Joe: "For Ben to Eidolon: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice.""
 - [Book 3] B-0987: Ben says it, and it doesn't get through: one more drop in the bucket of appeal. Joe: "This isn't effective enough, just another drop in the bucket of appeal."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- RUN move 22, squad, sentence 3: Ben Bukowski "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." (Joe's words, B-0984)
+

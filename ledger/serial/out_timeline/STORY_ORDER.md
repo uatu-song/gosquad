@@ -2062,9 +2062,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-0964, B-0959, B-0960
 - Part of it, off the page: Ruth Carter, Tess Whitford, Ben Bukowski, Victor Hernandez, Ahdia Bacchus, The Secretary of Defense
 
-**T5.2940.020** The Secretary sends for Whitford; Eidolon gets out and stands by Kain's cot (920-P217; ruled)
+**T5.2940.020** The Secretary sends for Whitford; Eidolon, put in with the tanks as a guard, feeds on Kain in his sleep (920-P217; ruled)
 - Placed by: Book 3, move 20, villains; ratified
-- Rulings: B-0964, B-0963
+- Rulings: B-0964, B-0983
 - Part of it, off the page: The Secretary of Defense, Chief John Whitford, Harding Kain, Eidolon, Reed, Kain's aide, Ben Bukowski
 
 **T5.2940.030** The squad shut Whitford in on the bridge: "An officer fired. Say so." (920-P218; ruled)

@@ -360,7 +360,7 @@
 | 920-P214 | Event: Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta | 2 |  |  |
 | 920-P215 | Event: Whitford faces the cameras; Kain puts two men and a lawyer on Webb, and calls Eidolon down under TRIOMF | 2 |  |  |
 | 920-P216 | Event: A few days later, the squad walk through the Secretary's guards and ask the soldier's name | 3 |  |  |
-| 920-P217 | Event: The Secretary sends for Whitford; Eidolon gets out and stands by Kain's cot | 2 |  |  |
+| 920-P217 | Event: The Secretary sends for Whitford; Eidolon, put in with the tanks as a guard, feeds on Kain in his sleep | 2 |  |  |
 | 920-P218 | Event: The squad shut Whitford in on the bridge: "An officer fired. Say so." | 3 |  |  |
 | 920-P219 | Event: Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb | 2 |  |  |
 | 920-P220 | Event: The squad wake Kain beside his tanks; then Tess beats Webb nearly to death and Ben stops her | 3 |  |  |

@@ -33,12 +33,10 @@ On record between the two themselves: 0 lines from Book 1's pages, 9 from Joe's 
 
 - (not ratified) RUN move 10, villains, sentence 4: Harding Kain can't command him
 - RUN move 16, squad, sentence 2: Harding Kain wants him back, and uses hurt people to bring him
-- RUN move 19, villains, sentence 8: Eidolon goes to the far room when he feels like it
-- RUN move 20, villains, sentence 7: Eidolon bends down by his cot while he sleeps
-- RUN move 21, villains, sentence 8: Eidolon the twelfth, standing in the dark end; the sentence doesn't name him
-- RUN move 22, squad, sentence 1: Eidolon against the wall with his eyes open, watching the cot
-- RUN move 22, squad, sentence 5: Eidolon comes and stands between him and the door
-- RUN move 22, squad, sentence 5: Eidolon stops, and doesn't go back
+- RUN move 19, villains, sentence 8: Eidolon goes, straight away
+- RUN move 20, villains, sentence 7: Eidolon bends down by his cot when there's nothing left in the guards, and feeds until it's light
+- RUN move 20, villains, sentence 7: Harding Kain steps over the three guards in the morning, and doesn't ask
+- RUN move 22, squad, sentence 6: Eidolon stops dead
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

@@ -126,9 +126,10 @@ On record between the two themselves: 5 lines from Book 1's pages, 4 from Joe's 
 - (not ratified) RUN move 11, squad, sentence 8: Ben Bukowski asks if that is water
 - RUN move 18, villains, sentence 8: Ben Bukowski "Gloomy. I need your hands. Here."
 - RUN move 20, squad, sentence 6: Ben Bukowski two fingers on her wrist; she lets go
-- RUN move 22, squad, sentence 6: Ben Bukowski puts his phone back without ringing her, and goes after her
-- RUN move 22, squad, sentence 9: Ben Bukowski has been in a doorway since it started, and told himself she could have a few
-- RUN move 22, squad, sentence 9: Ben Bukowski puts his own arm across Webb's face, and she hits that: "It's me."
+- RUN move 22, squad, sentence 7: Ben Bukowski puts his phone back without ringing her, and goes after her
+- RUN move 22, squad, sentence 10: Ben Bukowski has been in a doorway since it started, and told himself she could have a few
+- RUN move 22, squad, sentence 10: Ben Bukowski puts his own arm across Webb's face, and she hits that: "It's me."
+- RUN move 22, squad, sentence 3: Ben Bukowski pulls his fingers off her wrist and walks her past
 - RUN move 22, villains, sentence 12: Ben Bukowski holds her hands in a bucket of ice
 
 ## The Book 3 test run only. NOT the book, not counted

@@ -529,7 +529,6 @@ noplanning|750|The reader is never in the room for the planning, only a witness|
 webbpicture|330|The picture of Webb's face after Tess beats him||
 linelist|330|Whitford's list of who was in the line||
 parachute|350|The parachute Eidolon's pod came down on||
-kainradio|250|The radio Kain calls Eidolon with||
 webbuniform|340|Webb's uniform||
 podcrew|190|The two people in hard hats who collect the pod||
 kainsmen3|190|The two men Kain puts outside Webb's door||
