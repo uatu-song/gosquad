@@ -221,3 +221,4 @@ Asked whether only Korede sees her face or the cops and marchers too (11:30 PM, 
 Joe (11:31 PM, B-0925): "she takes her mask off to hold Leta in her arms and wail in tears" (read as Tess, from "Tess removes her mask").
 Asked whether Leah is in her mask at the hall too (11:33 PM): "I don't know. maybe not? depends on her state of being during these events. Did she come as Battlea or as Leah Turner?"
 Learn: not set. A "maybe not". It depends on Leah's state that night; her steward answers it and it is marked as picked.
+Joe (11:34 PM, B-0926): "I think it works as her out of costume. But is anyone there as Go Squad?"
