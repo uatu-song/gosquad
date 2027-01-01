@@ -287,3 +287,5 @@ Joe, in the treatment thread (Jan 1, 12:40 AM, B-0953): "It’s me, hon" Leta, t
 Learn: Leta dies in Tess's arms after she answers, not before Tess reaches her. The line is Joe's. Tess has not come clean to Leta before this, so Ruth's "Leta knows, Tess" at move 17, squad comes out.
 Asked in the treatment thread whether the strip club reconciliation comes out completely. Joe (Jan 1, 12:42 AM, B-0954): they make up, there, I don't want to lose that scene. But she doesn't admit it. "Is there something you want to tell me?" "I... I'm... sorry I haven't been home."
 Learn: the scene stays and they make up. Leta gives Tess the opening and Tess ducks it. Both lines are Joe's. Nobody tells Tess that Leta knows before the hall.
+Joe, in the treatment thread (Jan 1, 12:43 AM, B-0955): "I want her to tell me," Leta tells Leah and Ruth.
+Learn: this is why Leah and Ruth never tell Tess that Leta knows. Leta asked them not to. Where she says it isn't Joe's.

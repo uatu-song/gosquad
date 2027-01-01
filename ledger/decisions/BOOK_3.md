@@ -1881,3 +1881,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked whether the strip club reconciliation comes out: no. They make up there; Joe doesn't want to lose the scene. But Tess doesn't admit she's in the squad. Leta: "Is there something you want to tell me?" Tess: "I... I'm... sorry I haven't been home."
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-LETA; amends B-0889
+
+## 2027-01-01: Leta wants Tess to tell her (B-0955)
+
+**Joe, verbatim:** ""I want her to tell me," Leta tells Leah and Ruth."
+
+**Ruled:** Leta tells Leah and Ruth: "I want her to tell me." Where it is said is not given by Joe (players' pick: the pool hall, move 9, squad).
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-LEAH, ARCS:CHR-RUTH; amends B-0954
