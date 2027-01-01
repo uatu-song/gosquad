@@ -467,6 +467,7 @@
 250	P23	kainradio		The radio Kain calls Eidolon with
 250	P24	triomftanks		Kain's tanks under TRIOMF
 250	P25	whitfordradio		Whitford's police radio
+250	P26	chiefmic		The microphone Whitford gets two words into
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
@@ -602,6 +603,7 @@
 330	P40	webbpicture		The picture of Webb's face after Tess beats him
 330	P41	linelist		Whitford's list of who was in the line
 330	P42	soldiername		The piece of paper with the soldier's name on it
+330	P43	webbcell		Webb's phone
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -670,6 +672,8 @@
 340	P17	webbvest		The vest with WEBB on it
 340	P18	soldierboots		The soldier's boots, with a number and no name
 340	P19	webbuniform		Webb's uniform
+340	P20	kainring		Kain's ring, rapped for Eidolon
+340	P21	wristhairtie		The hair tie on Tess's wrist, not hers
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags

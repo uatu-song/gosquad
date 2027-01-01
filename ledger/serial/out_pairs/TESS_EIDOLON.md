@@ -14,4 +14,5 @@ On record between the two themselves: 0 lines from Book 1's pages, 2 from Joe's 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - RUN move 15, squad, sentence 8: Tess Whitford tells him he can let go
+- (not ratified) RUN move 22, squad, sentence 2: Eidolon "The one who shot her wasn't afraid." Nobody else hears it
 

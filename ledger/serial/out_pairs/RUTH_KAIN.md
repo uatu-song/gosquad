@@ -48,6 +48,11 @@ On record between the two themselves: 4 lines from Book 1's pages, 4 from Joe's 
 - [Book 3] [the squad] B-0959 (changed in part by B-0960, its maybe taken by Joe in B-0960): They answer Leta's death with a message, where he's most vulnerable. Joe's maybe; yes to it in B-0960. Joe: "Ask Ruth what they target to respond to the death of Leta."
 - [Book 3] [the squad] B-0960 (changed in part by B-0961): Move 22, squad: they reach him beside his tanks. Joe: "Yes but Leah didn't call it. She was just watching from the MCC. Ahdia was the one who typically called it. Victor is on the field. No one needs to be in the MCC to call it, because it's so well planned and they're all s..."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 22, squad, sentence 3: Ruth Carter two fingers on his wrist: "It's going fast. So this one matters to you."
+- (not ratified) RUN move 22, squad, sentence 3: Ruth Carter "Get out from in front of Webb."
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - canon/characters/Harding_Kain.md:46: RL-0053, Harding Kain's side: "little bird" (ch7);

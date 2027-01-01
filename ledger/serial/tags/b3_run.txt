@@ -1199,3 +1199,78 @@ cleared 41 | T5.2940.030 | not seen by Joe yet, and not ratified. What Joe ruled
 41.8 ruth act | "Thank you for that." | ben
 41.8 tess act | "Yeah," to "You sleeping?" | ruth
 41.8 ruth fact | thinks, wrongly, that quiet's a good sign | tess
+cleared 42 | T5.2950.010 | not seen by Joe yet, and not ratified. What Joe ruled: yes to Ruth's steward's answer, which has Kain getting in front of Whitford because he's the one who'd talk (B-0960). How this half does it is the players' pick: Whitford starting to say it, Kain taking the two men off Webb's door, somebody in the bus shelter, and all the lines; nine the next morning, and then that evening
+42.1 whitford act | is going to say "An officer of mine fired twice in that hall, and Leta Owolowo's dead." | leta
+42.1 chiefmic on | he's at it | whitford
+42.1 linelist on | folded in his jacket | whitford
+42.1 whitford act | rang him to say he'd be saying something, and told him about the bridge | kain
+42.1 kain know | somebody stopped Whitford on a bridge | whitford
+42.1 whitford pay | "An officer fired. Say so." (move 21, squad) | squadmessage
+42.2 whitford act | gets two words out: "An officer" | chiefmic
+42.2 kain act | a hand on his shoulder, and gets in front of him | whitford
+42.2 kain act | "An officer did his duty, on the worst night this city's had." | webb
+42.3 kain act | it works, and somebody claps | whitford
+42.3 whitford act | is behind him, nodding, before he's decided to | kain
+42.4 kain body | his hand won't open, and he lifts it off with the other one | whitford
+42.4 kain feel | frightened, and covering it: "Who do you think's next?" | squadmessage
+42.5 kainsmen3 on | taken off Webb's door and put on the chief | whitford
+42.5 kain act | "He's got a lawyer." | webb
+42.5 webb fact | nobody's guarding him now | kainsmen3
+42.6 whitford act | "Yes, sir." Gets in the back, between the two men | kainsmen3
+42.6 linelist on | he keeps his arm down over it the whole way | whitford
+42.6 whitford feel | "He shot her before she finished," the boy said | korede
+42.7 webb act | sees nobody in his hallway and takes it that it's all over | kainsmen3
+42.7 tess act | in the bus shelter across the street in a gray hood; the sentence doesn't name her | webb
+42.7 webbgum on | he's out of it, and will go after the movie | webb
+42.7 tess setup | stalking him; paid the same night, at move 22, squad | webb
+42.8 triomftanks on | eleven of him along the wall | kain
+42.8 kain act | on the cot by eight, and doesn't count them | triomftanks
+42.8 eidolon act | the twelfth, standing in the dark end; the sentence doesn't name him | kain
+cleared 43 | T5.2950.020 | not seen by Joe yet, and not ratified. What Joe ruled: the order, Kain and then Tess stalking Webb, with her bare hands (B-0960); nearly to death, stopped only by Ben, who was trailing her (B-0923); fierce and dead-eyed, just given a message (B-0959); and yes to Ruth's steward's two fingers on Kain's wrist (B-0960). The players' picks: that it's the same night as Kain, that Eidolon's in that room and what he says, "Say his name," that Ben was there from the start and waited, and that he rings for the ambulance; that night, into the small hours
+43.1 triomftanks on | they come round the last one | squad
+43.1 eidolon act | against the wall with his eyes open, watching the cot | kain
+43.1 ruth act | opens her hand and shuts it, and it works; goes on | eidolon
+43.1 squad know | Kain has Eidolon, and he's loose in that room | eidolon
+43.2 eidolon act | "The one who shot her wasn't afraid." Nobody else hears it | tess
+43.2 webbempathy on | told to her by Eidolon | webb
+43.2 tess know | Webb wasn't afraid when he shot Leta | webb
+43.2 tess feel | believes him | eidolon
+43.3 ruth act | two fingers on his wrist: "It's going fast. So this one matters to you." | kain
+43.3 kain feel | his pulse jumps when he looks past her | eidolon
+43.3 ruth act | "Get out from in front of Webb." | kain
+43.3 kain act | "I already have." | webb
+43.3 tess know | there's nobody in front of Webb now | kain
+43.3 squadmessage on | the third of the three | kain
+43.3 kain pay | the two men came off the door that morning (move 21, villains) | kainsmen3
+43.4 timepower use | her one stop, to walk them out | ahdia
+43.4 ahdia act | "I'm sorry," to the boy whose body it is | gruntsoldier
+43.4 squad act | on the stairs somebody lets go, and they get hold again | timepower
+43.5 gruntsoldier on | breathes out white, like anybody's on a cold night, and his hand closes | ahdia
+43.5 eidolonmist on | then the next breath's black, and there's less of it | eidolon
+43.5 eidolon act | comes and stands between him and the door | kain
+43.5 kainring use | brings it down on the rail: "Enough." | eidolon
+43.5 eidolon act | stops, and doesn't go back | kain
+43.5 kain know | Eidolon isn't where he had him locked up, and doesn't do what he's told | eidolon
+43.6 powercost on | she's down on the roof | ahdia
+43.6 ben act | "The chief got two words out." | whitford
+43.6 tess act | nearly says what the rest was, and doesn't | whitford
+43.6 tess act | "I'm gonna go sleep." | ruth
+43.6 ben act | puts his phone back without ringing her, and goes after her | tess
+43.6 ruth know | counts three: Tess has gone, and Ben after her | ben
+43.7 victor act | "If I go, I won't stop her." Sits down by Ahdia | tess
+43.7 victor feel | it's about Leah | webb
+43.8 webbgum on | he's trying to open the packet | webb
+43.8 tess act | hits him in the mouth, as Gloom Girl, and keeps hitting him | webb
+43.8 webb act | puts her into a shutter and goes to work on her ribs | tess
+43.8 tess act | "Say his name." | isaiah
+43.8 webbempathy on | he isn't sorry, and he isn't frightened | webb
+43.8 webbambush on | with her bare hands | tess
+43.9 ben act | has been in a doorway since it started, and told himself she could have a few | tess
+43.9 tess feel | terrified, and he'd thought she'd be angry | ben
+43.9 ben act | puts his own arm across Webb's face, and she hits that: "It's me." | tess
+43.9 ben pay | stops her (B-0923) | webbambush
+43.10 webb body | stops breathing, then does it again, once | tess
+43.10 webbcell use | rings for an ambulance and leaves it on the sidewalk with the line open | ben
+43.10 webbcell setup | the line's open, and somebody's going to come | webb
+43.10 tess body | she can't shut her hands | webb
+43.10 wristhairtie on | on her wrist and not hers; she gets her sleeve down over it with her teeth. Whose it is isn't said | tess

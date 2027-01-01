@@ -86,6 +86,10 @@ On record between the two themselves: 8 lines from Book 1's pages, 5 from Joe's 
 - RUN move 18, villains, sentence 1: Harding Kain "I'm sending my own."
 - RUN move 18, villains, sentence 1: Chief John Whitford "No, sir. Mine."
 - (not ratified) RUN move 19, villains, sentence 3: Harding Kain keeps it from Whitford that he's looking after Webb
+- (not ratified) RUN move 21, villains, sentence 1: Chief John Whitford rang him to say he'd be saying something, and told him about the bridge
+- (not ratified) RUN move 21, villains, sentence 2: Harding Kain a hand on his shoulder, and gets in front of him
+- (not ratified) RUN move 21, villains, sentence 3: Harding Kain it works, and somebody claps
+- (not ratified) RUN move 21, villains, sentence 3: Chief John Whitford is behind him, nodding, before he's decided to
 
 ## The Book 3 test run only. NOT the book, not counted
 

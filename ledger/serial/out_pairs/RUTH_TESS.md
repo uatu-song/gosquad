@@ -173,6 +173,7 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 - RUN move 19, squad, sentence 5: Ruth Carter "So was I."
 - RUN move 19, squad, sentence 7: Tess Whitford "Say it again." Gets hold of her sleeve
 - (not ratified) RUN move 21, squad, sentence 8: Tess Whitford "Yeah," to "You sleeping?"
+- (not ratified) RUN move 22, squad, sentence 6: Tess Whitford "I'm gonna go sleep."
 
 ## The Book 3 test run only. NOT the book, not counted
 
