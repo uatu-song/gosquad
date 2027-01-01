@@ -15,7 +15,7 @@ Every new half gets checked against this page. Kept by the main Book 3 thread.
 - Move 24, squad: Ahdia appears at the camera, she and Tess "blink out," and she stops everything to get them to the roof. It costs her a nosebleed and Tess holding her up.
 - Move 24, villains: none.
 - Move 25: none (Ahdia closes her hand and nothing happens).
-- Move 26, squad (stewards' version, shown to Joe 12:35 PM): Diana, unseen, winds the five suits back about a minute so they work again. Suits only, no people. Nobody knows.
+- Move 26, squad (taken by Joe 12:34 PM): Diana, unseen, winds the five suits back about a minute so they work again. Suits only, no people. Nobody knows.
 
 ## Where a taken move goes against a working rule
 - One consciousness: move 12, squad, beats 9 to 12. The Kain in the makeup chair speaks to Bourn ("Hair?") while another Kain, marked LIVE on a monitor, laughs at a host's joke. Two with a mind at once. Not changed; for Joe when he tweaks the rule.
