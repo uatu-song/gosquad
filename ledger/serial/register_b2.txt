@@ -445,3 +445,6 @@ shotreport|330|The report on the shot at Tess||
 genevapage|330|Geneva's crossed-out page, carried by Bourn||
 tvstudio|410|The TV studio dressing room||
 oldjail|410|The old city jail where the two rivers meet||
+clubdee|100|Dee, a dancer at Tess's club||
+clubroxanne|100|Roxanne, a dancer at Tess's club||
+jailkey|330|The key to Kain's cell||

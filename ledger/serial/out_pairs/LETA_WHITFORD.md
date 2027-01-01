@@ -8,3 +8,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 - B-0391 (changed in part by B-0392): He has a problem with her. Joe: "Leta laughs. "The man has more of a problem with me than his daughter moonlighting as a stripper. Men.""
 - B-0668: He arrives with the police right after she turns the crowd back. Joe: "police with whitford."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 12, villains, sentence 3: Chief John Whitford could finish her march tonight and leaves it
+

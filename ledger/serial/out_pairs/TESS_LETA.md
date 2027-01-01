@@ -63,6 +63,18 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - (not ratified) RUN move 11, squad, sentence 8: Tess Whitford sees Leta coming, turns the shower on while she finds her shoes, and leaves
 - (not ratified) RUN move 11, squad, sentence 8: Tess Whitford gets out before she comes in
 - (not ratified) RUN move 11, squad, sentence 8: Leta Owolowo comes home to a wet shower and nobody there
+- (not ratified) RUN move 13, squad, sentence 2: Leta Owolowo "Do I need ID?"
+- (not ratified) RUN move 13, squad, sentence 2: Tess Whitford "Everybody needs ID." Reads it too long: "It says you live at my place."
+- (not ratified) RUN move 13, squad, sentence 3: Tess Whitford "I've been hiding from you."
+- (not ratified) RUN move 13, squad, sentence 3: Tess Whitford says it bare and stays where she is
+- (not ratified) RUN move 13, squad, sentence 4: Leta Owolowo asks only if she's coming home
+- (not ratified) RUN move 13, squad, sentence 4: Tess Whitford starts "There's a thing I—" and stops; "I'm coming home."
+- (not ratified) RUN move 13, squad, sentence 4: Leta Owolowo catches the dropped sentence and lets it go
+- (not ratified) RUN move 13, squad, sentence 5: Leta Owolowo holds her face and kisses her
+- (not ratified) RUN move 13, squad, sentence 5: Leta Owolowo kisses her and makes up
+- (not ratified) RUN move 13, squad, sentence 5: Tess Whitford they kiss and make up
+- (not ratified) RUN move 13, squad, sentence 6: Leta Owolowo tells her Ahdia said she missed her: "When you're ready."
+- (not ratified) RUN move 13, squad, sentence 7: Leta Owolowo falls asleep on her shoulder in the cab
 
 ## The Book 3 test run only. NOT the book, not counted
 

@@ -16,4 +16,5 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 5, squad, sentence 3: Ahdia Bacchus would trust anyone who does that for a stranger
+- (not ratified) RUN move 13, squad, sentence 1: Ahdia Bacchus brought her to Tess
 

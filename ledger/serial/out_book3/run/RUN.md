@@ -1,6 +1,6 @@
 # Book 3, the actual run
 
-Moves as they clear. Slot `pNN` = cleared to go on (moves 1 to 10 by the quality board; moves 11 and 12 with no board) and Joe has not ratified it, so it may change; `bNN` = ratified by Joe. In no total and not on the timeline yet. Built by testrun.py run.
+Moves as they clear. Slot `pNN` = cleared to go on (moves 1 to 10 by the quality board; from move 11, with no board score) and Joe has not ratified it, so it may change; `bNN` = ratified by Joe. In no total and not on the timeline yet. Built by testrun.py run.
 
 ## Move 1, squad: cleared, not ratified
 
@@ -997,13 +997,13 @@ Story time T5.2920.090 (provisional, not on the timeline). Cleared: shown to Joe
 
 Story time T5.2920.095 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; all the players' picks; the night after the TV show.
 
-1. The night after the TV show. The old city jail, shut for years, where Caledonia's two rivers meet. A police wagon backs up and Kain climbs down from it, rings on, hair perfect. Whitford walks him in past a shut door. A woman is crying behind it. Neither man slows.
+1. The night after the TV show. The old city jail, shut for years, where Caledonia's two rivers meet. Two decoy cars have gone out by the front. A police wagon backs up and Kain climbs down from it, rings on, hair perfect. Whitford walks him in past a shut door. A woman is crying behind it. Neither man slows.
    Known by: Whitford, Kain.
 2. Top floor, last cell, a barred window over both rivers. "You've put me in a cell, John." "The door was shut. Nobody came in. So they were already in. The makeup girl, or somebody she opened up for." "She does my hair, John."
    Known by: Whitford, Kain.
-3. His radio asks about the line at the courthouse fence. The march is down to a few dozen, and somebody could finish it tonight. "Leave them. Everybody to the bridge."
+3. His radio asks about Leta's march. It's down to a few dozen, and the men he has two streets off could finish it tonight. "Leave them. Everybody to the bridge."
    Known by: Whitford, Kain.
-4. Kain sits down on the bed. "Leave the light on." "I'll be outside, sir." Whitford locks the door and tries it twice. Behind him, the lamp shows an empty corner of the cell.
+4. Kain sits down on the bed. "Leave the light on." "I'll be outside, sir." Whitford is through the door before he's finished saying it. He turns the key and looks at it. The man who had his daughter shot at, and the only key. He clips it to his belt and sits down against the door, facing the stairs. Behind him, the lamp shows an empty corner of the cell.
    Known by: Whitford, Kain.
 
 | Code | Who | What kind | What | With |
@@ -1015,11 +1015,60 @@ Story time T5.2920.095 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-23.3.p12.600.010 | Harding Kain | Acts | "You've put me in a cell, John." | 100-32 Chief John Whitford |
 | 100-23.3.p12.600.011 | Harding Kain | Acts | "She does my hair, John." Doesn't believe it, and doesn't correct him | 100-32 Chief John Whitford |
 | 100-23.3.p12.500.005 | Harding Kain | Relationship | lets him go on being wrong | 100-32 Chief John Whitford |
-| 100-32.3.p12.600.016 | Chief John Whitford | Acts | calls everybody off the march and to the bridge | 520-1 Caledonia Police (CCPD) |
+| 100-32.3.p12.600.016 | Chief John Whitford | Acts | calls off the men he has two streets from Leta's march and sends everybody to the bridge | 520-1 Caledonia Police (CCPD) |
+| 100-32.3.p12.500.007 | Chief John Whitford | Relationship | could finish her march tonight and leaves it | 100-P2 Leta Owolowo |
 | 520-1.3.p12.600.001 | Caledonia Police (CCPD) | Acts | leave the march alone on the night it could be finished | 190-9 The people of Caledonia |
-| 100-32.3.p12.600.017 | Chief John Whitford | Acts | locks him in and tries the door twice | 100-23 Harding Kain |
-| 100-32.3.p12.500.007 | Chief John Whitford | Relationship | is the one holding the key | 100-23 Harding Kain |
-| 100-32.3.p12.200.003 | Chief John Whitford | Fact | guards a door against somebody who never used one | 100-55 Director Harriet Bourn |
+| 100-32.3.p12.600.017 | Chief John Whitford | Acts | locks him in, clips the only key to his belt and sits down against the door | 100-23 Harding Kain |
+| 330-P29.3.p12.100.001 | The key to Kain's cell | On the page | the only one | 100-32 Chief John Whitford |
+| 100-32.3.p12.500.008 | Chief John Whitford | Relationship | afraid to be in the room with the man who had his daughter shot at, and guards him | 100-23 Harding Kain |
+| 100-32.3.p12.200.003 | Chief John Whitford | Fact | guards a door against somebody who never used the stairs | 100-55 Director Harriet Bourn |
+
+## Move 13, squad: cleared, not ratified
+
+Story time T5.2910.080 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: Ahdia brings Leta to the strip club and facilitates the reconciliation, the strippers are their friends, and when the two kiss and make up they clap and some cry (B-0889, B-0890). The rest is the players' picks; a slow weeknight, after the shot nobody there knows about.
+
+1. A slow weeknight on the club door. Ahdia walks Leta up to Tess. "I brought you somebody." Tess looks at Ahdia first. "I said you were at work. That's all I said." Tess doesn't believe her. "I'll be over there, not listening."
+   Known by: Tess, Leta, Ahdia.
+2. "Hey, hon. Remember me? Do I need ID?" "Everybody needs ID." Tess reads it too long. "It says you live at my place." "I live with you, and I have to ask people."
+   Known by: Tess, Leta.
+3. "It's been, like, a lot of—" "Don't tell me nights." "I've been hiding from you." She leaves it there, and stays where she is.
+   Known by: Tess, Leta.
+4. "You left me a wet towel. I've had better letters." "There's a thing I—" says Tess, and stops. "I'm not asking where. I'm asking if you're coming home." "Yeah. I'm coming home."
+   Known by: Tess, Leta.
+5. Leta holds her face and kisses her. Dee claps, and then the rest of the dancers do, and Roxanne isn't the only one crying. "Why are they crying? I'm the one who got stood up." "You didn't have to look at her," says Dee. "She's been tragic."
+   Known by: Tess, Leta, Ahdia.
+6. Dee takes the door. Tess's phone buzzes: Leah. She pockets it. "She said you missed me," says Leta. Tess looks round for Ahdia, who's gone. "When you're ready."
+   Known by: Tess, Leta.
+7. In the cab Leta falls asleep on her shoulder. Tess could finish the sentence now. She doesn't.
+   Known by: Tess.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-19.3.p13.100.006 | Tess Whitford | On the page | on the club door | 410-P27 The strip club where Tess works |
+| 100-12.3.p13.600.012 | Ahdia Bacchus | Acts | brings Leta to her: "I brought you somebody." | 100-19 Tess Whitford |
+| 100-12.3.p13.600.013 | Ahdia Bacchus | Acts | says she only told Leta that Tess was at work | 100-19 Tess Whitford |
+| 100-19.3.p13.500.013 | Tess Whitford | Relationship | doesn't believe that's all she said | 100-12 Ahdia Bacchus |
+| 100-12.3.p13.500.005 | Ahdia Bacchus | Relationship | brought her to Tess | 100-P2 Leta Owolowo |
+| 100-P2.3.p13.600.018 | Leta Owolowo | Acts | "Do I need ID?" | 100-19 Tess Whitford |
+| 100-19.3.p13.600.016 | Tess Whitford | Acts | "Everybody needs ID." Reads it too long: "It says you live at my place." | 100-P2 Leta Owolowo |
+| 100-19.3.p13.600.017 | Tess Whitford | Acts | "I've been hiding from you." | 100-P2 Leta Owolowo |
+| 100-19.3.p13.500.014 | Tess Whitford | Relationship | says it bare and stays where she is | 100-P2 Leta Owolowo |
+| 100-P2.3.p13.600.019 | Leta Owolowo | Acts | asks only if she's coming home | 100-19 Tess Whitford |
+| 100-19.3.p13.600.018 | Tess Whitford | Acts | starts "There's a thing I—" and stops; "I'm coming home." | 100-P2 Leta Owolowo |
+| 100-P2.3.p13.500.007 | Leta Owolowo | Relationship | catches the dropped sentence and lets it go | 100-19 Tess Whitford |
+| 100-P2.3.p13.600.020 | Leta Owolowo | Acts | holds her face and kisses her | 100-19 Tess Whitford |
+| 100-P2.3.p13.500.008 | Leta Owolowo | Relationship | kisses her and makes up | 100-19 Tess Whitford |
+| 100-19.3.p13.500.015 | Tess Whitford | Relationship | they kiss and make up | 100-P2 Leta Owolowo |
+| 100-P51.3.p13.600.001 | Dee, a dancer at Tess's club | Acts | claps first, and tells Leta Tess has been tragic | 100-P2 Leta Owolowo |
+| 100-P52.3.p13.600.001 | Roxanne, a dancer at Tess's club | Acts | cries, and isn't the only one | 100-P2 Leta Owolowo |
+| 190-P33.3.p13.600.001 | The strippers at Tess's club, all friends of Tess and Leta | Acts | clap, and some cry | 100-19 Tess Whitford |
+| 100-P51.3.p13.600.002 | Dee, a dancer at Tess's club | Acts | takes the door so she can go | 100-19 Tess Whitford |
+| 100-19.3.p13.600.019 | Tess Whitford | Acts | pockets a call or text from Leah unanswered | 100-21 Leah Turner |
+| 100-P2.3.p13.600.021 | Leta Owolowo | Acts | tells her Ahdia said she missed her: "When you're ready." | 100-19 Tess Whitford |
+| 100-19.3.p13.500.016 | Tess Whitford | Relationship | catches her out: that wasn't all she said | 100-12 Ahdia Bacchus |
+| 100-P2.3.p13.600.022 | Leta Owolowo | Acts | falls asleep on her shoulder in the cab | 100-19 Tess Whitford |
+| 100-19.3.p13.200.007 | Tess Whitford | Fact | could finish the sentence now, and doesn't | 100-P2 Leta Owolowo |
+| 100-19.3.p13.630.003 | Tess Whitford | Setup planted | goes home with the thing still unsaid | 100-P2 Leta Owolowo |
 
 ## Not coded
 

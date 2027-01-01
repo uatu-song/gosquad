@@ -77,8 +77,8 @@ On record between the two themselves: 8 lines from Book 1's pages, 5 from Joe's 
 - (not ratified) RUN move 12, villains, sentence 2: Harding Kain "You've put me in a cell, John."
 - (not ratified) RUN move 12, villains, sentence 2: Harding Kain "She does my hair, John." Doesn't believe it, and doesn't correct him
 - (not ratified) RUN move 12, villains, sentence 2: Harding Kain lets him go on being wrong
-- (not ratified) RUN move 12, villains, sentence 4: Chief John Whitford locks him in and tries the door twice
-- (not ratified) RUN move 12, villains, sentence 4: Chief John Whitford is the one holding the key
+- (not ratified) RUN move 12, villains, sentence 4: Chief John Whitford locks him in, clips the only key to his belt and sits down against the door
+- (not ratified) RUN move 12, villains, sentence 4: Chief John Whitford afraid to be in the room with the man who had his daughter shot at, and guards him
 
 ## The Book 3 test run only. NOT the book, not counted
 

@@ -124,6 +124,10 @@ On record between the two themselves: 8 lines from Book 1's pages, 3 from Joe's 
 - (not ratified) RUN move 5, squad, sentence 6: Tess Whitford doesn't believe "Fine" either
 - (not ratified) RUN move 5, squad, sentence 7: Tess Whitford puts her palm over the lens of a customer filming Ahdia's slippers, and asks for ID
 - (not ratified) RUN move 5, squad, sentence 7: Tess Whitford covers the lens for her
+- (not ratified) RUN move 13, squad, sentence 1: Ahdia Bacchus brings Leta to her: "I brought you somebody."
+- (not ratified) RUN move 13, squad, sentence 1: Ahdia Bacchus says she only told Leta that Tess was at work
+- (not ratified) RUN move 13, squad, sentence 1: Tess Whitford doesn't believe that's all she said
+- (not ratified) RUN move 13, squad, sentence 6: Tess Whitford catches her out: that wasn't all she said
 
 ## The Book 3 test run only. NOT the book, not counted
 

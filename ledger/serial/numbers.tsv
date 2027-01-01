@@ -183,6 +183,8 @@
 100	P48	roofgunman		The man on the roof who shoots at Tess
 100	P49	kaindouble		The Kain copy Bourn shoots
 100	P50	makeupwoman		Kain's makeup woman
+100	P51	clubdee		Dee, a dancer at Tess's club
+100	P52	clubroxanne		Roxanne, a dancer at Tess's club
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -537,6 +539,7 @@
 330	P26	benlogin		Ben's old TRIOMF login
 330	P27	genevapage		Geneva's crossed-out page, carried by Bourn
 330	P28	shotreport		The report on the shot at Tess
+330	P29	jailkey		The key to Kain's cell
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves

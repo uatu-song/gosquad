@@ -538,8 +538,36 @@ cleared 24 | T5.2920.095 | shown to Joe, who has not ratified it; all the player
 24.2 kain act | "You've put me in a cell, John." | whitford
 24.2 kain act | "She does my hair, John." Doesn't believe it, and doesn't correct him | whitford
 24.2 kain bond | lets him go on being wrong | whitford
-24.3 whitford act | calls everybody off the march and to the bridge | ccpd
+24.3 whitford act | calls off the men he has two streets from Leta's march and sends everybody to the bridge | ccpd
+24.3 whitford bond | could finish her march tonight and leaves it | leta
 24.3 ccpd act | leave the march alone on the night it could be finished | public
-24.4 whitford act | locks him in and tries the door twice | kain
-24.4 whitford bond | is the one holding the key | kain
-24.4 whitford fact | guards a door against somebody who never used one | bourn
+24.4 whitford act | locks him in, clips the only key to his belt and sits down against the door | kain
+24.4 jailkey on | the only one | whitford
+24.4 whitford bond | afraid to be in the room with the man who had his daughter shot at, and guards him | kain
+24.4 whitford fact | guards a door against somebody who never used the stairs | bourn
+cleared 25 | T5.2910.080 | shown to Joe, who has not ratified it. What Joe ruled: Ahdia brings Leta to the strip club and facilitates the reconciliation, the strippers are their friends, and when the two kiss and make up they clap and some cry (B-0889, B-0890). The rest is the players' picks; a slow weeknight, after the shot nobody there knows about
+25.1 tess on | on the club door | stripclub
+25.1 ahdia act | brings Leta to her: "I brought you somebody." | tess
+25.1 ahdia act | says she only told Leta that Tess was at work | tess
+25.1 tess bond | doesn't believe that's all she said | ahdia
+25.1 ahdia bond | brought her to Tess | leta
+25.2 leta act | "Do I need ID?" | tess
+25.2 tess act | "Everybody needs ID." Reads it too long: "It says you live at my place." | leta
+25.3 tess act | "I've been hiding from you." | leta
+25.3 tess bond | says it bare and stays where she is | leta
+25.4 leta act | asks only if she's coming home | tess
+25.4 tess act | starts "There's a thing I—" and stops; "I'm coming home." | leta
+25.4 leta bond | catches the dropped sentence and lets it go | tess
+25.5 leta act | holds her face and kisses her | tess
+25.5 leta bond | kisses her and makes up | tess
+25.5 tess bond | they kiss and make up | leta
+25.5 clubdee act | claps first, and tells Leta Tess has been tragic | leta
+25.5 clubroxanne act | cries, and isn't the only one | leta
+25.5 strippers act | clap, and some cry | tess
+25.6 clubdee act | takes the door so she can go | tess
+25.6 tess act | pockets a call or text from Leah unanswered | leah
+25.6 leta act | tells her Ahdia said she missed her: "When you're ready." | tess
+25.6 tess bond | catches her out: that wasn't all she said | ahdia
+25.7 leta act | falls asleep on her shoulder in the cab | tess
+25.7 tess fact | could finish the sentence now, and doesn't | leta
+25.7 tess setup | goes home with the thing still unsaid | leta

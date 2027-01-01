@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 209 in force, filed under Book 3. 1 replaced.
+- Rulings coded: 210 in force, filed under Book 3. 1 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -405,6 +405,7 @@
 - B-0891 (changed in part by B-0892): Same event. Leta dies first; Leah's sacrifice to save Tess comes after. Leta's death is before move 18's blow, not on it
 - B-0893: SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it)
 - B-0894: Raters reinstated, as lasting independent threads instead of ephemeral agents
+- B-0895: Each character's steward is to be its own individual lasting thread, not a throwaway agent; this is what Joe meant from the start
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -512,6 +513,7 @@ About method, tone or the book as a whole.
 - B-0834: Move 4 stands because it passed. A half-move that passes the board moves on without waiting for Joe to clear it; Joe reads it and changes what they want. The next one is put on deck as Joe moves to each.
 - B-0869: On Claude calling moves 10 to 12 'still quiet' because nothing is taken: it is only quiet if it is interpreted that way. A move doesn't have to be loud; it can still be foreboding, and it can still build something.
 - B-0894: Raters reinstated, as lasting independent threads instead of ephemeral agents
+- B-0895: Each character's steward is to be its own individual lasting thread, not a throwaway agent; this is what Joe meant from the start
 
 ## Entries that only record beats being proposed, not counted
 

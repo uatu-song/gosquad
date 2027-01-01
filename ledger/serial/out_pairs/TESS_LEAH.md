@@ -129,6 +129,7 @@ On record between the two themselves: 12 lines from Book 1's pages, 6 from Joe's
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 2, squad, sentence 10: Leah Turner turns off the news about the police board
+- (not ratified) RUN move 13, squad, sentence 6: Tess Whitford pockets a call or text from Leah unanswered
 
 ## The Book 3 test run only. NOT the book, not counted
 
