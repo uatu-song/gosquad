@@ -1665,3 +1665,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Whitford orders: No live ammunition. (replaces the stewards' 'Nobody fires.')
 
 **Filed:** ARCS:CHR-WHITFORD; amends B-0922
+
+## 2026-12-31: What Eidolon is held in (B-0928)
+
+**Joe, verbatim:** "Change bottle to something less weird. I meant the verb to bottle, not in an actual bottle. Canister? some kind of gas container."
+
+**Ruled:** Not an actual bottle. Joe meant the verb 'to bottle'. Something less weird: a canister, some kind of gas container.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0878

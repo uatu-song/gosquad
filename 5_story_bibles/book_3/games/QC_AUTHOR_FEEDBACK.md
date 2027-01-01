@@ -230,3 +230,7 @@ Joe (11:38 PM, B-0927): "Whitford orders, "No live ammunition.""
 Learn: Joe's line, replacing the stewards' "Nobody fires." Whitford sending the police stays.
 Joe (11:39 PM): "I think it's a mistake to break it up unless the break is necessary for some story reason. Otherwise, explain why Tess and Leah go to the church"
 Learn: a rest in the middle of a running night needs a story reason. As written, Tess and Leah reach the hall by a note and a coffee run; told Joe so.
+
+## The bottle (Joe, Dec 31 2026, 11:42 PM, B-0928)
+"Change bottle to something less weird. I meant the verb to bottle, not in an actual bottle. Canister? some kind of gas container."
+Learn: "bottled" was a verb. The players built a literal bottle of black water with a tap and a steel sleeve. It becomes a canister, some kind of gas container. "Canister?" carries Joe's question mark.
