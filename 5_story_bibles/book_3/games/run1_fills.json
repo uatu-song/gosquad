@@ -3015,5 +3015,86 @@
     "The Secretary has Eidolon bottled at a government facility and has just turned on Bourn. Whitford's piece is the one that takes back after this move. Kain's piece is deep in the squad's side with nobody near it, and is taken at move 16."
    ]
   ]
+ },
+ "29": {
+  "fixed": "Ahdia, Tess and Leta's piece takes the piece the Secretary and Eidolon share. It's the best move there is, the squad's best single gain so far, and the first thing they've taken from that side. A taking move.",
+  "beat": [
+   [
+    "That night, still at the church. A polite man in a plain coat walks out to the middle of the street with a steel bottle. It has a tap, and a slot down the side. The black water in it leans toward the crowd. He opens the tap and starts counting to sixty. Everybody near him takes hold of the place that was already sore, and then they start to run.",
+    "Joe: \"okay so I assume it's the same location\" and \"whatever he was using to shackle eidolon\".",
+    [
+     "Ahdia",
+     "Tess",
+     "Leta",
+     "Korede"
+    ]
+   ],
+   [
+    "Ahdia's rib has her bent over. There are phones everywhere. She gets up and walks, against everybody leaving. \"Get them back,\" she says to Tess, without looking round. \"Stay there,\" she tells Leta.",
+    "Nerve very high. Trust in Tess high. Trust in Leta a little low.",
+    [
+     "Ahdia",
+     "Tess",
+     "Leta"
+    ]
+   ],
+   [
+    "Leta gets out in front of the people running, and walks, so they have to slow down. \"Up on the curb. Hold on to somebody.\" Tess takes the rest up the side street. A man's holding a knee that nobody touched. She's seen this before. At the march it was fear.",
+    "Joe: \"Ahdia Tess and Leta are on a streak together seemingly\".",
+    [
+     "Tess",
+     "Leta"
+    ]
+   ],
+   [
+    "Ahdia puts her hand on the handle, next to the man's. It hurts, and she stays. \"What happens at sixty?\" He doesn't know. \"Then give it to me.\" He lets go. She turns the tap the wrong way, and it opens all the way. When she's got it back there's nothing in the slot. \"It's empty. It's done.\"",
+    "Charisma a little high. Skill a little low. Trust in what's in it a little high: it stops hurting, so she believes it's gone.",
+    [
+     "Ahdia",
+     "Tess",
+     "Leta"
+    ]
+   ],
+   [
+    "\"I don't do 'stay there,'\" says Leta, and puts the key in her pocket. Tess covers the thing with her hoodie. She's looking at people's shoes, and they're wet. \"Where'd it go?\"",
+    "All three gain morale. Insight a little low: nobody answers Tess.",
+    [
+     "Ahdia",
+     "Tess",
+     "Leta"
+    ]
+   ],
+   [
+    "The Secretary, on the phone at a dark window. \"Did it work?\" Three women, the man thinks. \"Does anybody know it was ours? No. Then it wasn't.\" He puts the phone down, and his own hand hurts. There isn't a mark on it.",
+    "He loses morale and health with the piece.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "It's late when the street lets go. The black water has been lying low among their feet all this time. When they leave, it leaves with the ones who hurt.",
+    "Joe, asked if Eidolon is loose from this move on: \"why not\".",
+    [
+     "Eidolon"
+    ]
+   ]
+  ],
+  "rests_on": "The bottle, and the water that leans. The fence and its polite guards. The street filling up after the church came down. The march.",
+  "rests_why": "Moves 9 and 10, villains; move 14, squad; Book 2.",
+  "honors_to": "He's loose, and he's gone home with them. The piece that did it has nothing covering it.",
+  "honors_to_why": "The board: it's taken straight back, next half.",
+  "present": [
+   "Korede",
+   "A man from the Secretary's fence",
+   "Hundreds of marchers"
+  ],
+  "rulings": [
+   "\"Ahdia Tess and Leta are on a streak together seemingly\"",
+   "\"okay so I assume it's the same location\"",
+   "\"whatever he was using to shackle eidolon\"",
+   "\"why not\""
+  ],
+  "open": [],
+  "later": []
  }
 }
