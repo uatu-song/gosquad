@@ -1409,3 +1409,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Raters reinstated, as lasting independent threads instead of ephemeral agents
 
 **Filed:** book-level; replaces B-0879
+
+## 2026-12-31: stewards as lasting threads (B-0895)
+
+**Joe, verbatim:** "I could swear I asked for individual threads for stewards at the start of all this / god, fine, I didn't say threads. I think you can plainly see that's what I meant but whatever, I'm fine with you taking me literally, I just wish you would consistently"
+
+**Ruled:** Each character's steward is to be its own individual lasting thread, not a throwaway agent; this is what Joe meant from the start
+
+**Filed:** book-level
