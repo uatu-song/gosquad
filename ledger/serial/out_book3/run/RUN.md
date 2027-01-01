@@ -1181,7 +1181,7 @@ Story time T5.2920.100 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Move 14, villains: cleared, not ratified
 
-Story time T5.2920.105 (provisional, not on the timeline). Cleared: WAITING ON A REWRITE, so this wording will change: the Secretary gets Ryu's interface here, and it's what Ryu and Bourn lose (B-0936). shown to Joe, who has not ratified it. What Joe ruled: Kain tries to confront Bourn, Ryu is ready and detects that he's a clone, Bourn allows the weird weapons, CADENS's officers are involved, and it costs them the Secretary's good graces, "That little demonstration cost X" (B-0900 to B-0903). The players' picks: the garage and the evening, what the three weapons are, eleven million, Bellatrix giving Kain the door, Bourn letting the guards go; the evening of the day the church hall is destroyed.
+Story time T5.2920.105 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: Kain tries to confront Bourn, Ryu is ready and detects that he's a clone, Bourn allows the weird weapons, CADENS's officers are involved, and it costs them the Secretary's good graces, "That little demonstration cost X" (B-0900 to B-0903), and that what Ryu and Bourn lose is the interface, and the Secretary gets it (B-0935, B-0936). The players' picks: how he gets it, that it still works and Ryu keeps quiet about it, the garage and the evening, what the three weapons are, eleven million, Bellatrix giving Kain the door, Bourn letting the guards go; the evening of the day the church hall is destroyed.
 
 1. Late afternoon, in Kain's office. The phone with no line in it rings. "CADENS is four hundred feet below a government office building. I will give you the door." He doesn't ask her how she knows.
    Known by: Bellatrix, Kain.
@@ -1197,6 +1197,14 @@ Story time T5.2920.105 (provisional, not on the timeline). Cleared: WAITING ON A
    Known by: Kain, Bourn, Ryu, Mack.
 7. Inside the hour the Secretary rings, with the courthouse holding on the other line. Three guards say they watched Mr. Kain die. Mr. Kain is at dinner. "Do I know what you keep down there? I thought I did. That little demonstration cost eleven million dollars." "Put the figure in writing." "Will I? I don't believe I'll have to." The last time she told him that, he let it drop.
    Known by: Secretary of Defense, Bourn.
+8. He sends for everything she's spent this year, to see if it comes to eleven million. In with it there's a write-off. Two drones, burned out, and one page from Ryu. "Contact made. Not language. Both units lost." It's dated the night the fear stopped. He's got something behind a gate that he can't give an order to. He reads the page again.
+   Known by: Secretary of Defense.
+9. It isn't ten yet when there's an accident team from the Pentagon at her door, with an order to collect the weapons. It's got his own name on it, and he doesn't sign things. "He found a pen," says Bourn. She could refuse. Then they'd stay, and look at everything. "Colonel, show them where it is."
+   Known by: Bourn, Mack, Ryu.
+10. "Associated equipment, one." It's been on the shelf over Ryu's monitor since that night. Two glass discs facing each other on a steel plate with a toolbox handle, and one of them's scorched. "That isn't a weapon. It's for talking." The order covers it. "Level, please. Keep it level." It's the only thing he's ever built that somebody answered.
+   Known by: Ryu, Bourn, Mack.
+11. Bourn's read that page too. Whatever answered let go that night, and nobody's heard from it since. So she thinks it's her drones the Secretary's after. "Can you build another?" She doesn't wait for him to answer. There are two things Ryu didn't say. It isn't broken, and it won't do anything without a drone at each end. And he'd written "an operator" for whoever was at the other one. If he tells her the first thing, she'll ask him the second.
+   Known by: Ryu.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
@@ -1236,10 +1244,26 @@ Story time T5.2920.105 (provisional, not on the timeline). Cleared: WAITING ON A
 | 100-76.3.p14.600.024 | The Secretary of Defense | Acts | "I don't believe I'll have to." | 100-55 Director Harriet Bourn |
 | 100-76.3.p14.500.009 | The Secretary of Defense | Relationship | she has lost his good graces | 100-55 Director Harriet Bourn |
 | 520-5.3.p14.200.003 | CADENS | Fact | has lost the Secretary's good graces; he now has a reason to go after it | 100-76 The Secretary of Defense |
+| 100-76.3.p14.600.025 | The Secretary of Defense | Acts | sends for everything she has spent, and finds Ryu's page in a write-off | 100-55 Director Harriet Bourn |
+| 330-P36.3.p14.610.001 | Ryu's one page on the interface: "Contact made. Not language. Both units lost." | Used | he reads it twice | 100-76 The Secretary of Defense |
+| 100-76.3.p14.620.037 | The Secretary of Defense | Knows | something was reached, without language, the night the fear stopped, and Ryu built what reached it | 250-P15 The interface Ryu builds to Eidolon (held) |
+| 100-76.3.p14.200.003 | The Secretary of Defense | Fact | has something behind a gate that he can't give an order to | 195-P4 Eidolon |
+| 190-P38.3.p14.600.001 | The Pentagon accident team that collects the weapons and the interface | Acts | come for the weapons the same evening | 520-5 CADENS |
+| 330-P35.3.p14.610.001 | The order the Secretary signs to collect the weapons | Used | signed in his own name, and he doesn't sign things | 100-76 The Secretary of Defense |
+| 100-55.3.p14.600.014 | Director Harriet Bourn | Acts | "He found a pen." Lets them in so they won't stay and look at everything | 100-76 The Secretary of Defense |
+| 100-55.3.p14.600.015 | Director Harriet Bourn | Acts | "Colonel, show them where it is." | 100-56 Colonel Bentley Mack |
+| 250-P15.3.p14.100.001 | The interface Ryu builds to Eidolon (held) | On the page | two glass discs facing each other on a steel plate with a toolbox handle, one scorched; taken as "associated equipment" | 190-P38 The Pentagon accident team that collects the weapons and the interface |
+| 100-66.3.p14.600.011 | Dr. Ryu Matsuda | Acts | "That isn't a weapon. It's for talking." "Keep it level." | 190-P38 The Pentagon accident team that collects the weapons and the interface |
+| 710-P170.3.p14.100.001 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | On the page | the order covers it | 100-76 The Secretary of Defense |
+| 100-55.3.p14.200.003 | Director Harriet Bourn | Fact | thinks, wrongly, that it's her drones the Secretary is after | 100-76 The Secretary of Defense |
+| 100-55.3.p14.600.016 | Director Harriet Bourn | Acts | "Can you build another?" and doesn't wait for him to answer | 100-66 Dr. Ryu Matsuda |
+| 100-66.3.p14.620.018 | Dr. Ryu Matsuda | Knows | the interface isn't broken, and needs a drone at each end | 250-P15 The interface Ryu builds to Eidolon (held) |
+| 100-66.3.p14.500.005 | Dr. Ryu Matsuda | Relationship | keeps two things from her: it still works, and who "an operator" was | 100-55 Director Harriet Bourn |
+| 100-66.3.p14.630.001 | Dr. Ryu Matsuda | Setup planted | nobody else knows the interface still works, or that it needs a drone at each end; not picked up yet | 250-P15 The interface Ryu builds to Eidolon (held) |
 
 ## Move 15, squad: cleared, not ratified
 
-Story time T5.2920.110 (provisional, not on the timeline). Cleared: WAITING ON A REWRITE, so this wording will change: Eidolon has to be embodied and not a gas (B-0933 to B-0935), the count to sixty is out (B-0932), and Ahdia's fumble is one of strategy (B-0931). shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910), and that Ahdia may fumble it but not by turning the valve the wrong way (B-0929, B-0930). The players' picks: the Secretary sending a man to open the canister on the crowd, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church.
+Story time T5.2920.110 (provisional, not on the timeline). Cleared: WAITING ON A REWRITE, so this wording will change: Eidolon has to be embodied, and he appears out of an airdropped vessel instead of a canister of gas (B-0933 to B-0938), the count to sixty is out (B-0932), and Ahdia's fumble is one of strategy (B-0931). shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910), and that Ahdia may fumble it but not by turning the valve the wrong way (B-0929, B-0930). The players' picks: the Secretary sending a man to open the canister on the crowd, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church.
 
 1. That night, still at the church. A polite man in a plain coat walks out to the middle of the street with a steel gas canister. The closer he gets to the crowd, the higher the needle goes on the gauge. He opens the valve and starts counting to sixty. What comes out is black, and thin as smoke, and it goes along the ground. Everybody near him takes hold of the place that was already sore, and then they start to run.
    Known by: Ahdia, Tess, Leta, Korede.
@@ -1278,15 +1302,15 @@ Story time T5.2920.110 (provisional, not on the timeline). Cleared: WAITING ON A
 | 100-19.3.p15.600.026 | Tess Whitford | Acts | tells her, low, out of Leta's hearing, that it was like the march | 100-12 Ahdia Bacchus |
 | 100-19.3.p15.500.020 | Tess Whitford | Relationship | isn't sure and tells her anyway | 100-12 Ahdia Bacchus |
 | 100-12.3.p15.200.002 | Ahdia Bacchus | Fact | doesn't take it up: "I felt it stop." | 100-19 Tess Whitford |
-| 100-76.3.p15.600.025 | The Secretary of Defense | Acts | asks on the phone if it worked, and decides nobody will know it was theirs | 100-P55 The man in the plain coat who opens the canister on the crowd |
-| 100-76.3.p15.200.003 | The Secretary of Defense | Fact | has lost what he had over Kain | 100-23 Harding Kain |
+| 100-76.3.p15.600.026 | The Secretary of Defense | Acts | asks on the phone if it worked, and decides nobody will know it was theirs | 100-P55 The man in the plain coat who opens the canister on the crowd |
+| 100-76.3.p15.200.004 | The Secretary of Defense | Fact | has lost what he had over Kain | 100-23 Harding Kain |
 | 195-P4.3.p15.600.003 | Eidolon | Acts | goes home with the crowd, low among their feet | 190-P31 The people Leta brings to the courthouse steps |
 | 100-P56.3.p15.230.001 | The marcher who goes home limping | Body | was only frightened, and is limping, and can't say when he hurt his leg |  |
 | 195-P4.3.p15.630.001 | Eidolon | Setup planted | loose in the city, and nobody there knows it; he comes back at move 17, villains | 190-9 The people of Caledonia |
 
 ## Move 15, villains: cleared, not ratified
 
-Story time T5.2920.112 (provisional, not on the timeline). Cleared: WAITING ON A REWRITE where it has the canister: Eidolon has to be embodied and not a gas (B-0933 to B-0935). shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, past midnight, at the rubble of the church hall.
+Story time T5.2920.112 (provisional, not on the timeline). Cleared: WAITING ON A REWRITE where it has the canister: there's no canister of gas at move 15 any more (B-0938). shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, past midnight, at the rubble of the church hall.
 
 1. Past midnight, at the rubble. A few dozen won't go home. Whitford's in the back of a police car at the end of the street. Last night he had the men to finish this march, and he called them off. "Short," he says. The sound cannon puts everybody on the ground. He's out and walking before he sees who's sitting there.
    Known by: Whitford, Leta, Tess, Ahdia.
@@ -1331,7 +1355,7 @@ Story time T5.2920.112 (provisional, not on the timeline). Cleared: WAITING ON A
 
 ## Move 16, squad: cleared, not ratified
 
-Story time T5.2920.120 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: the docks (B-0911), Exile Island as a recurring point of discussion, with power vacuums making bigger problems (B-0912 to B-0914), judgement on Ahdia carried by the scenes (B-0915), Victor's line to Ahdia at the TV (B-0916). The players' picks: the night, all six going, Kain growing copies there, the tanks being Bellatrix's, the lost proof, and every other particular use of the island; the night after the sound cannon.
+Story time T5.2920.120 (provisional, not on the timeline). Cleared: WAITING ON A REWRITE where it has the canister on the table: there's no canister of gas at move 15 any more (B-0938). shown to Joe, who has not ratified it. What Joe ruled: the docks (B-0911), Exile Island as a recurring point of discussion, with power vacuums making bigger problems (B-0912 to B-0914), judgement on Ahdia carried by the scenes (B-0915), Victor's line to Ahdia at the TV (B-0916). The players' picks: the night, all six going, Kain growing copies there, the tanks being Bellatrix's, the lost proof, and every other particular use of the island; the night after the sound cannon.
 
 1. The penthouse, Ahdia's show on. Victor: "You're still morally dubious. Turn it up." Then the news: people dancing in the street where one of them used to rule. "See? Happy," says Ahdia. "Guy at the center danced when his general went missing," says Victor. "Now he's got three generals, and he can't get his mother on the phone." "You took it out," says Ruth. "Nobody closed. I don't know that I'd put him back." Ahdia turns the TV off. It's never off.
    Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
@@ -1626,23 +1650,23 @@ Story time T5.2920.128 (provisional, not on the timeline). Cleared: WAITING ON A
 | 410-P38.3.p18.100.002 | The houses above the river bank | On the page | the groaning starts up again across the river | 195-P4 Eidolon |
 | 100-2.3.p18.600.039 | Ruth Carter | Acts | goes to the door and leaves it open | 410-P38 The houses above the river bank |
 | 330-P19.3.p18.610.002 | Ryu's compass | Used | swings round and stays | 100-12 Ahdia Bacchus |
-| 100-66.3.p18.600.011 | Dr. Ryu Matsuda | Acts | follows it on foot from the spot where the truck stopped | 100-12 Ahdia Bacchus |
+| 100-66.3.p18.600.012 | Dr. Ryu Matsuda | Acts | follows it on foot from the spot where the truck stopped | 100-12 Ahdia Bacchus |
 | 100-2.3.p18.600.040 | Ruth Carter | Acts | "Don't tell me she's sleepy. Tell me her numbers." | 100-66 Dr. Ryu Matsuda |
-| 100-66.3.p18.600.012 | Dr. Ryu Matsuda | Acts | tells her | 100-2 Ruth Carter |
-| 100-66.3.p18.620.023 | Dr. Ryu Matsuda | Knows | it was Eidolon, and he hurts people now | 195-P4 Eidolon |
-| 100-66.3.p18.600.013 | Dr. Ryu Matsuda | Acts | "You can't hold a needle. I can. Tell me if I do it wrong." | 100-2 Ruth Carter |
+| 100-66.3.p18.600.013 | Dr. Ryu Matsuda | Acts | tells her | 100-2 Ruth Carter |
+| 100-66.3.p18.620.027 | Dr. Ryu Matsuda | Knows | it was Eidolon, and he hurts people now | 195-P4 Eidolon |
+| 100-66.3.p18.600.014 | Dr. Ryu Matsuda | Acts | "You can't hold a needle. I can. Tell me if I do it wrong." | 100-2 Ruth Carter |
 | 100-2.3.p18.500.009 | Ruth Carter | Relationship | lets him do it, and watches | 100-66 Dr. Ryu Matsuda |
 | 230-P2.3.p18.610.001 | The one dose Ryu carries for Ahdia | Used | his one dose | 100-12 Ahdia Bacchus |
 | 100-12.3.p18.600.034 | Ahdia Bacchus | Acts | "Is it still north?" "No tie." | 100-66 Dr. Ryu Matsuda |
-| 100-66.3.p18.600.014 | Dr. Ryu Matsuda | Acts | "It's not north. It's you." Starts the same sentence again and doesn't finish it | 100-12 Ahdia Bacchus |
-| 100-66.3.p18.500.005 | Dr. Ryu Matsuda | Relationship | the sentence from move 8, still not finished | 100-12 Ahdia Bacchus |
+| 100-66.3.p18.600.015 | Dr. Ryu Matsuda | Acts | "It's not north. It's you." Starts the same sentence again and doesn't finish it | 100-12 Ahdia Bacchus |
+| 100-66.3.p18.500.006 | Dr. Ryu Matsuda | Relationship | the sentence from move 8, still not finished | 100-12 Ahdia Bacchus |
 | 100-19.3.p18.600.038 | Tess Whitford | Acts | waits till she has kept water down, then goes home | 100-12 Ahdia Bacchus |
 | 100-19.3.p18.200.008 | Tess Whitford | Fact | thinks Leta is at home | 100-P2 Leta Owolowo |
 | 100-21.3.p18.100.005 | Leah Turner | On the page | on the bench along the far wall with her leg up, by herself | 430-1 The parkour school (the Academy) |
 | 330-P19.3.p18.100.001 | Ryu's compass | On the page | jammed, so he can't check it | 100-66 Dr. Ryu Matsuda |
 | 100-66.3.p18.200.002 | Dr. Ryu Matsuda | Fact | decides, wrongly, that Ahdia gave them their powers back at the truck in her sleep | 100-12 Ahdia Bacchus |
 | 330-P33.3.p18.100.001 | The log at CADENS that only Ryu reads | On the page | a line goes in by itself | 520-5 CADENS |
-| 100-66.3.p18.630.001 | Dr. Ryu Matsuda | Setup planted | hasn't decided what he'll write next to the line in the log; not settled yet | 330-P33 The log at CADENS that only Ryu reads |
+| 100-66.3.p18.630.002 | Dr. Ryu Matsuda | Setup planted | hasn't decided what he'll write next to the line in the log; not settled yet | 330-P33 The log at CADENS that only Ryu reads |
 
 ## Not coded
 

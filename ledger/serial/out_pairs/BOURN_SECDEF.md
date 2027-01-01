@@ -31,6 +31,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 4 from Joe's 
 - (not ratified) RUN move 14, villains, sentence 7: Director Harriet Bourn "Put the figure in writing."
 - (not ratified) RUN move 14, villains, sentence 7: The Secretary of Defense "I don't believe I'll have to."
 - (not ratified) RUN move 14, villains, sentence 7: The Secretary of Defense she has lost his good graces
+- (not ratified) RUN move 14, villains, sentence 8: The Secretary of Defense sends for everything she has spent, and finds Ryu's page in a write-off
+- (not ratified) RUN move 14, villains, sentence 9: Director Harriet Bourn "He found a pen." Lets them in so they won't stay and look at everything
 
 ## The Book 3 test run only. NOT the book, not counted
 

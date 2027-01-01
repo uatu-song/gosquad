@@ -640,7 +640,7 @@ cleared 27 | T5.2920.100 | shown to Joe, who has not ratified it; revised once. 
 27.6 tess act | sits down in the bricks next to her and doesn't go anywhere | leta
 27.6 tess bond | stays | leta
 27.6 marchers3 act | the street fills from a few dozen to hundreds, and nobody goes home | churchhall
-cleared 28 | T5.2920.105 | WAITING ON A REWRITE, so this wording will change: the Secretary gets Ryu's interface here, and it's what Ryu and Bourn lose (B-0936). shown to Joe, who has not ratified it. What Joe ruled: Kain tries to confront Bourn, Ryu is ready and detects that he's a clone, Bourn allows the weird weapons, CADENS's officers are involved, and it costs them the Secretary's good graces, "That little demonstration cost X" (B-0900 to B-0903). The players' picks: the garage and the evening, what the three weapons are, eleven million, Bellatrix giving Kain the door, Bourn letting the guards go; the evening of the day the church hall is destroyed
+cleared 28 | T5.2920.105 | shown to Joe, who has not ratified it. What Joe ruled: Kain tries to confront Bourn, Ryu is ready and detects that he's a clone, Bourn allows the weird weapons, CADENS's officers are involved, and it costs them the Secretary's good graces, "That little demonstration cost X" (B-0900 to B-0903), and that what Ryu and Bourn lose is the interface, and the Secretary gets it (B-0935, B-0936). The players' picks: how he gets it, that it still works and Ryu keeps quiet about it, the garage and the evening, what the three weapons are, eleven million, Bellatrix giving Kain the door, Bourn letting the guards go; the evening of the day the church hall is destroyed
 28.1 credphone on | rings with no line in it | bellatrix
 28.1 bellatrix act | gives him the door to CADENS | kain
 28.1 kain know | where CADENS is: four hundred feet below a government office building | cadenshq
@@ -677,7 +677,23 @@ cleared 28 | T5.2920.105 | WAITING ON A REWRITE, so this wording will change: th
 28.7 secdef act | "I don't believe I'll have to." | bourn
 28.7 secdef bond | she has lost his good graces | bourn
 28.7 cadens fact | has lost the Secretary's good graces; he now has a reason to go after it | secdef
-cleared 29 | T5.2920.110 | WAITING ON A REWRITE, so this wording will change: Eidolon has to be embodied and not a gas (B-0933 to B-0935), the count to sixty is out (B-0932), and Ahdia's fumble is one of strategy (B-0931). shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910), and that Ahdia may fumble it but not by turning the valve the wrong way (B-0929, B-0930). The players' picks: the Secretary sending a man to open the canister on the crowd, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church
+28.8 secdef act | sends for everything she has spent, and finds Ryu's page in a write-off | bourn
+28.8 contactpage use | he reads it twice | secdef
+28.8 secdef know | something was reached, without language, the night the fear stopped, and Ryu built what reached it | ryuinterface
+28.8 secdef fact | has something behind a gate that he can't give an order to | eidolon
+28.9 accidentteam act | come for the weapons the same evening | cadens
+28.9 collectorder use | signed in his own name, and he doesn't sign things | secdef
+28.9 bourn act | "He found a pen." Lets them in so they won't stay and look at everything | secdef
+28.9 bourn act | "Colonel, show them where it is." | mack
+28.10 ryuinterface on | two glass discs facing each other on a steel plate with a toolbox handle, one scorched; taken as "associated equipment" | accidentteam
+28.10 ryu act | "That isn't a weapon. It's for talking." "Keep it level." | accidentteam
+28.10 interfacelost on | the order covers it | secdef
+28.11 bourn fact | thinks, wrongly, that it's her drones the Secretary is after | secdef
+28.11 bourn act | "Can you build another?" and doesn't wait for him to answer | ryu
+28.11 ryu know | the interface isn't broken, and needs a drone at each end | ryuinterface
+28.11 ryu bond | keeps two things from her: it still works, and who "an operator" was | bourn
+28.11 ryu setup | nobody else knows the interface still works, or that it needs a drone at each end; not picked up yet | ryuinterface
+cleared 29 | T5.2920.110 | WAITING ON A REWRITE, so this wording will change: Eidolon has to be embodied, and he appears out of an airdropped vessel instead of a canister of gas (B-0933 to B-0938), the count to sixty is out (B-0932), and Ahdia's fumble is one of strategy (B-0931). shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910), and that Ahdia may fumble it but not by turning the valve the wrong way (B-0929, B-0930). The players' picks: the Secretary sending a man to open the canister on the crowd, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church
 29.1 bottleman act | opens the valve on the crowd and counts to sixty | marchers3
 29.1 eidolonbottle on | a steel gas canister; the needle on its gauge climbs the closer it gets to the crowd | bottleman
 29.1 eidolon on | comes out black, thin as smoke, along the ground | churchhall
@@ -708,7 +724,7 @@ cleared 29 | T5.2920.110 | WAITING ON A REWRITE, so this wording will change: Ei
 29.7 eidolon act | goes home with the crowd, low among their feet | marchers3
 29.7 limpingman body | was only frightened, and is limping, and can't say when he hurt his leg
 29.7 eidolon setup | loose in the city, and nobody there knows it; he comes back at move 17, villains | public
-cleared 30 | T5.2920.112 | WAITING ON A REWRITE where it has the canister: Eidolon has to be embodied and not a gas (B-0933 to B-0935). shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, past midnight, at the rubble of the church hall
+cleared 30 | T5.2920.112 | WAITING ON A REWRITE where it has the canister: there's no canister of gas at move 15 any more (B-0938). shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, past midnight, at the rubble of the church hall
 30.1 whitford act | has the sound cannon used on the last few dozen, from the back of a police car: "Short." | marchers3
 30.1 soundcannon use | one blast puts everybody in the street on the ground | marchers3
 30.1 churchhall on | rubble
@@ -734,7 +750,7 @@ cleared 30 | T5.2920.112 | WAITING ON A REWRITE where it has the canister: Eidol
 30.5 leta bond | takes a second to close her own hand | tess
 30.6 whitford act | opens his mouth to say the name, alone, and doesn't | isaiah
 30.6 bullhorn on | on his knees, still switched on; his own breath comes out of it | whitford
-cleared 31 | T5.2920.120 | shown to Joe, who has not ratified it. What Joe ruled: the docks (B-0911), Exile Island as a recurring point of discussion, with power vacuums making bigger problems (B-0912 to B-0914), judgement on Ahdia carried by the scenes (B-0915), Victor's line to Ahdia at the TV (B-0916). The players' picks: the night, all six going, Kain growing copies there, the tanks being Bellatrix's, the lost proof, and every other particular use of the island; the night after the sound cannon
+cleared 31 | T5.2920.120 | WAITING ON A REWRITE where it has the canister on the table: there's no canister of gas at move 15 any more (B-0938). shown to Joe, who has not ratified it. What Joe ruled: the docks (B-0911), Exile Island as a recurring point of discussion, with power vacuums making bigger problems (B-0912 to B-0914), judgement on Ahdia carried by the scenes (B-0915), Victor's line to Ahdia at the TV (B-0916). The players' picks: the night, all six going, Kain growing copies there, the tanks being Bellatrix's, the lost proof, and every other particular use of the island; the night after the sound cannon
 31.1 penthouse on | the island show is on
 31.1 exile on | on TV, and argued over; nobody settles it | ahdia
 31.1 victor act | "You're still morally dubious. Turn it up." (Joe's line) | ahdia

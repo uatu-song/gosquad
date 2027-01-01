@@ -504,3 +504,8 @@ webbambush|710|Tess stalks Webb as Gloom Girl and beats him nearly to death, and
 eidolonbody3|730|Eidolon's new body in Book 3, a Frankenstein of tech and biology||Frankenstein of tech
 interfacelost|710|The Secretary gets Ryu's interface, and Ryu and Bourn lose it||lose the interface
 eidolonspeaks|710|Eidolon speaks, through Ryu's interface||he now speaks/Eidolon speaks
+airdropvessel|240|The airdropped vessel Eidolon appears out of||airdropped vessel
+gruntsoldier|100|The soldier whose body Eidolon is put in, a dispensable grunt||dispensable grunt
+accidentteam|190|The Pentagon accident team that collects the weapons and the interface||
+collectorder|330|The order the Secretary signs to collect the weapons||
+contactpage|330|Ryu's one page on the interface: "Contact made. Not language. Both units lost."||

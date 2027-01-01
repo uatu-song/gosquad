@@ -193,6 +193,7 @@
 100	P58	lotofficer		The officer Whitford leaves on Kain's lot
 100	P59	thegeneral		The general on Exile Island, the one who gets the Arby's
 100	P60	wristwoman		The woman whose healed wrist hurts again
+100	P61	gruntsoldier		The soldier whose body Eidolon is put in, a dispensable grunt
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -284,6 +285,7 @@
 190	P35	cadensofficers		The four CADENS officers in the garage
 190	P36	garageguards		Kain's three guards in the CADENS garage
 190	P37	dockguards		The guards on Kain's lot at the docks
+190	P38	accidentteam		The Pentagon accident team that collects the weapons and the interface
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -388,6 +390,7 @@
 240	P8	fencevan		The van parked in the gap in the fence
 240	P9	hallmachine		The machine that goes through the church hall's wall
 240	P10	squadvan3		The van the squad take to the docks
+240	P11	airdropvessel		The airdropped vessel Eidolon appears out of
 250	1	phoneclips		Phone footage and posts about the Go Squad
 250	2	scanner	ITM-FIRAS-POLICE-SCANNER	Police scanner
 250	3	radio	ITM-HAM-RADIOS ITM-RUTH-RADIO	The squad's ham radios
@@ -569,6 +572,8 @@
 330	P32	doorslip		Kain's slip of paper with the CADENS door on it
 330	P33	cadenslog		The log at CADENS that only Ryu reads
 330	P34	letanote		Leta's note to Tess: "At the hall. This beats a towel. Bring coffee."
+330	P35	collectorder		The order the Secretary signs to collect the weapons
+330	P36	contactpage		Ryu's one page on the interface: "Contact made. Not language. Both units lost."
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
