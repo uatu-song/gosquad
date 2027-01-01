@@ -292,6 +292,8 @@
 190	P37	dockguards		The guards on Kain's lot at the docks (half rewritten; number retired)
 190	P38	accidentteam		The Pentagon accident team that collects the weapons and the interface
 190	P39	truckmen		Kain's men with the truck
+190	P40	examiners		The medical examiner's people
+190	P41	walkwomen		The two women who walk Ahdia back up to Ruth
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -586,6 +588,7 @@
 330	P36	contactpage		Ryu's one page on the interface: "Contact made. Not language. Both units lost."
 330	P37	kainaskpage		The Secretary's page of what he was going to ask Kain for
 330	P38	medicalhold		The soldier's "medical hold" form
+330	P39	letaphone		Leta's phone
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -938,6 +941,7 @@
 410	P36	tvstudio		The TV studio dressing room
 410	P37	riverbank		The river bank under the bridge
 410	P38	bankhouses		The houses above the river bank
+410	P39	hospital3		The hospital where the forty from the hall were taken
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -1411,6 +1415,8 @@
 710	P172	squadarrives		Go Squad arrive at the march in style
 710	P173	onenight		Moves 15 to 18 run as one unbroken night
 710	P174	leahflies		Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky
+710	P175	citywalk		The walk behind Leta across the city to the courthouse
+710	P176	policeword		The police say no officer fired
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

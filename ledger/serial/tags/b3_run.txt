@@ -1006,3 +1006,61 @@ ratified 36 | T5.2920.124 | by Joe on 2027-01-01, moves 15 to 18 together (B-095
 36.10 korede act | has put his coat over her, as if she might be cold; his hands are where the police can see them | leta
 36.10 koredecoat on | over Leta | korede
 36.10 squad fact | nobody in a mask is there when the police can see | riotpolice
+cleared 37 | T5.2930.010 | shown to Joe, who has not ratified it. What Joe took, provisionally (B-0957): Tess's steward's answer: Tess going back up as herself and sitting with Korede, the walk to the courthouse, "I told them to switch it off. I was sure.", Korede saying who shot Leta, and "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." and then Isaiah Bennett's name; the words are the steward's. "I want her to tell me" is Joe's line (B-0955). The players' picks: Leah being at CADENS with CR-7 used on her and not waking, the examiner's building being on the square, where Eidolon goes, that Ruth tells Tess and when, Ahdia owning up with Tess and Ruth holding the remote now, Ben waiting at the bottom of the street, Korede keeping the masks out of it, everybody thinking Tess went down the hill with the rest, the van in the fence still being unlocked, and the department denying that any officer fired; first light, the same morning, five or six hours after the hall
+37.1 korede act | has sat with her all night | leta
+37.1 letaphone on | keeps lighting up: "Home safe." | korede
+37.1 leah on | at CADENS | medbay
+37.1 ruth act | got the bullet out | leah
+37.1 leah body | isn't waking up
+37.1 victor act | won't leave her | leah
+37.1 ryu act | does up her shoes | ahdia
+37.1 ahdia body | her hands won't do it
+37.2 tess act | comes up the street as herself, with her hair wet | korede
+37.2 tess act | "Down the hill. I should've been here." | marchers3
+37.2 marchers3 fact | take it, wrongly, that she went down the hill with everybody else | tess
+37.2 korede act | shifts over so that she's the one next to Leta | tess
+37.2 korede bond | makes room for her | tess
+37.3 examiners act | take her across town to the courthouse square | leta
+37.3 citywalk on | Korede and Tess behind her, and people joining | leta
+37.3 courthouse on | where they're going | citywalk
+37.3 ben act | has stood at the bottom of the street since two, where Korede could see him | korede
+37.3 policeword on | no officer's reported firing a shot; Korede hears it | korede
+37.4 ahdia body | falling behind on the walk | citywalk
+37.4 ben act | "Go back." Offers his arm | ahdia
+37.4 ahdia act | pulls away from him | ben
+37.4 walkwomen act | take an arm each, don't ask who she is, and walk her back up to Ruth | ahdia
+37.5 ahdia act | wipes Leah's blood off her neck | ruth
+37.5 tess act | "Is she awake?" | leah
+37.5 ruth act | "No. She's breathing." | tess
+37.5 tess act | "I told them to switch it off. I was sure." (the steward's words) | ruth
+37.5 tess pay | tells her how he got loose, which she was asked at move 16, squad | ruth
+37.5 ruth know | Tess and Ahdia switched Eidolon loose | eidolonloose
+37.5 ruth act | "So was I." | tess
+37.5 shackle on | Ahdia puts it in Ruth's hand | ruth
+37.5 ahdia act | "My thumb." | ruth
+37.5 ahdia bond | owns up without being caught | ruth
+37.6 eidolon act | stands across the road, breathing out, looking at the doors | hospital3
+37.6 gruntsoldier on | the body, standing dead still | eidolon
+37.6 eidolonmist on | breathed out | hospital3
+37.6 hospital3 on | where the forty are | marchers3
+37.7 courthouse on | a side door shuts behind Leta | leta
+37.7 ruth pay | tells Tess what Leta said: "'I want her to tell me.'" Kept since move 9 | tess
+37.7 letaknew on | Tess hears that Leta wanted it from her | tess
+37.7 tess know | Ruth has known since the pool hall that Leta knew | ruth
+37.7 tess act | "Say it again." Gets hold of her sleeve | ruth
+37.8 fencevan on | still parked in the gap | courtfence
+37.8 korede act | slides its door; he took the screws out of it himself | fencevan
+37.8 korede pay | the screws he took out at move 10, squad | fencevan
+37.8 marchers3 act | all go through after him | korede
+37.8 ahdia body | gets as far as the bottom step and sits down; her legs have finished | courthouse
+37.9 korede act | says who shot her, from behind her, with her hands empty | leta
+37.9 korede act | names him: "Webb. You let him off in there." | webb
+37.9 isaiah on | his name, which she was saying when she was shot | leta
+37.9 webbirony on | said on the steps where he was let off | webb
+37.9 policeword on | Korede says otherwise | korede
+37.9 korede act | asked about the masks: "It went dark. I'm telling you about Webb." | squad
+37.9 korede bond | keeps Tess out of it | tess
+37.10 tess act | "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." (the steward's words) | leta
+37.10 tessleta on | said to the whole city | tess
+37.10 tess act | says the name Leta didn't get to finish | isaiah
+37.10 isaiah on | his name; nobody shouts it back | marchers3

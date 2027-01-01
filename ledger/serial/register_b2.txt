@@ -518,3 +518,9 @@ ammobag|350|The bag for the live magazines||
 webbvest|340|The vest with WEBB on it||
 leahheadset|250|The headset Victor gives Leah||
 koredecoat|340|The coat Korede puts over Leta||
+letaphone|330|Leta's phone||
+examiners|190|The medical examiner's people||
+walkwomen|190|The two women who walk Ahdia back up to Ruth||
+hospital3|410|The hospital where the forty from the hall were taken||
+citywalk|710|The walk behind Leta across the city to the courthouse||
+policeword|710|The police say no officer fired||

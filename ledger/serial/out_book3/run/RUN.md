@@ -1748,5 +1748,90 @@ Story time T5.2920.124 (on the timeline). Ratified by Joe on 2027-01-01, moves 1
 | 340-P16.3.b18.100.001 | The coat Korede puts over Leta | On the page | over Leta | 100-P1 Korede Owolowo |
 | 510-1.3.b18.200.004 | The Go Squad | Fact | nobody in a mask is there when the police can see | 190-P2 The riot police at the march |
 
+## Move 19, squad: cleared, not ratified
+
+Story time T5.2930.010 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe took, provisionally (B-0957): Tess's steward's answer: Tess going back up as herself and sitting with Korede, the walk to the courthouse, "I told them to switch it off. I was sure.", Korede saying who shot Leta, and "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." and then Isaiah Bennett's name; the words are the steward's. "I want her to tell me" is Joe's line (B-0955). The players' picks: Leah being at CADENS with CR-7 used on her and not waking, the examiner's building being on the square, where Eidolon goes, that Ruth tells Tess and when, Ahdia owning up with Tess and Ruth holding the remote now, Ben waiting at the bottom of the street, Korede keeping the masks out of it, everybody thinking Tess went down the hill with the rest, the van in the fence still being unlocked, and the department denying that any officer fired; first light, the same morning, five or six hours after the hall.
+
+1. First light. Korede's been with Leta all night, with her phone. She'd told everybody to let her know when they got in, and it keeps lighting up. "Home safe." Leah's at CADENS. Ruth got the bullet out, and she isn't waking up, and Victor won't leave her. Ryu does up Ahdia's shoes, because her hands won't.
+   Known by: Korede, Ryu, Ahdia, Leah, Victor.
+2. Tess comes up the street with her hair wet, and they all see her come. "Where'd you go? You were right here with her." "Down the hill. I should've been here." So did hundreds of them, and that's what they think she means. Korede shifts over, so that she's the one next to Leta.
+   Known by: Tess, Korede.
+3. The examiner's people take Leta across town, to the courthouse square. Korede and Tess walk behind her. People come out on their steps to see, and go back in for their shoes. Ben's been standing at the bottom of the street since two, where Korede could see somebody was there. The department says no officer's reported firing a shot. Korede hears it.
+   Known by: Korede, Tess, Ben, Ruth.
+4. Ahdia's falling behind. "Go back," says Ben, and offers his arm. He's the one who counted, and kept walking. She pulls away. Two women she's never met take an arm each, and don't ask who she is, and walk her back up to Ruth.
+   Known by: Ahdia, Ben.
+5. Ahdia wipes some blood off Ruth's neck. It's Leah's. "Is she awake?" says Tess. "No. She's breathing." Then, "I told them to switch it off. I was sure." "So was I," says Ruth. Ahdia puts the remote in Ruth's hand. "My thumb."
+   Known by: Tess, Ruth, Ahdia.
+6. Across the road from the hospital where they took the forty, the private's standing dead still, breathing out, and looking at the doors.
+   Known by: Eidolon.
+7. A side door shuts behind Leta, and there's nowhere left to walk to. "'I want her to tell me,'" says Ruth, in Tess's ear. "She said that, about you. I've had it since the pool hall." "Say it again," says Tess. She gets hold of Ruth's sleeve.
+   Known by: Ruth, Tess.
+8. There's still a van parked in the gap in the fence. Korede tries the door, and it slides. He took the screws out of it himself. They all go through after him. Ahdia gets as far as the bottom step, and sits down. Her legs have finished.
+   Known by: Korede, Ahdia, Ruth, Ben.
+9. "I'm Korede Owolowo. Leta Owolowo's my sister. I was standing behind her. Her hands were empty. She was saying Isaiah Bennett's name, and he shot her before she finished. It was on his vest. Webb. You let him off in there." "What about the ones in the masks?" "It went dark. I heard two. I saw one. I'm telling you about Webb."
+   Known by: Korede.
+10. "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." Then, "Isaiah Bennett." Leta didn't get to finish. On the marches they shout it back. Nobody shouts.
+   Known by: Tess, Korede.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-P1.3.p19.600.030 | Korede Owolowo | Acts | has sat with her all night | 100-P2 Leta Owolowo |
+| 330-P39.3.p19.100.001 | Leta's phone | On the page | keeps lighting up: "Home safe." | 100-P1 Korede Owolowo |
+| 100-21.3.p19.100.005 | Leah Turner | On the page | at CADENS | 440-7 CADENS medical bay |
+| 100-2.3.p19.600.029 | Ruth Carter | Acts | got the bullet out | 100-21 Leah Turner |
+| 100-21.3.p19.230.006 | Leah Turner | Body | isn't waking up |  |
+| 100-20.3.p19.600.028 | Victor Hernandez | Acts | won't leave her | 100-21 Leah Turner |
+| 100-66.3.p19.600.014 | Dr. Ryu Matsuda | Acts | does up her shoes | 100-12 Ahdia Bacchus |
+| 100-12.3.p19.230.004 | Ahdia Bacchus | Body | her hands won't do it |  |
+| 100-19.3.p19.600.040 | Tess Whitford | Acts | comes up the street as herself, with her hair wet | 100-P1 Korede Owolowo |
+| 100-19.3.p19.600.041 | Tess Whitford | Acts | "Down the hill. I should've been here." | 190-P31 The people Leta brings to the courthouse steps |
+| 190-P31.3.p19.200.001 | The people Leta brings to the courthouse steps | Fact | take it, wrongly, that she went down the hill with everybody else | 100-19 Tess Whitford |
+| 100-P1.3.p19.600.031 | Korede Owolowo | Acts | shifts over so that she's the one next to Leta | 100-19 Tess Whitford |
+| 100-P1.3.p19.500.009 | Korede Owolowo | Relationship | makes room for her | 100-19 Tess Whitford |
+| 190-P40.3.p19.600.001 | The medical examiner's people | Acts | take her across town to the courthouse square | 100-P2 Leta Owolowo |
+| 710-P175.3.p19.100.001 | The walk behind Leta across the city to the courthouse | On the page | Korede and Tess behind her, and people joining | 100-P2 Leta Owolowo |
+| 410-P25.3.p19.100.002 | The courthouse | On the page | where they're going | 710-P175 The walk behind Leta across the city to the courthouse |
+| 100-16.3.p19.600.018 | Ben Bukowski | Acts | has stood at the bottom of the street since two, where Korede could see him | 100-P1 Korede Owolowo |
+| 710-P176.3.p19.100.001 | The police say no officer fired | On the page | no officer's reported firing a shot; Korede hears it | 100-P1 Korede Owolowo |
+| 100-12.3.p19.230.005 | Ahdia Bacchus | Body | falling behind on the walk | 710-P175 The walk behind Leta across the city to the courthouse |
+| 100-16.3.p19.600.019 | Ben Bukowski | Acts | "Go back." Offers his arm | 100-12 Ahdia Bacchus |
+| 100-12.3.p19.600.026 | Ahdia Bacchus | Acts | pulls away from him | 100-16 Ben Bukowski |
+| 190-P41.3.p19.600.001 | The two women who walk Ahdia back up to Ruth | Acts | take an arm each, don't ask who she is, and walk her back up to Ruth | 100-12 Ahdia Bacchus |
+| 100-12.3.p19.600.027 | Ahdia Bacchus | Acts | wipes Leah's blood off her neck | 100-2 Ruth Carter |
+| 100-19.3.p19.600.042 | Tess Whitford | Acts | "Is she awake?" | 100-21 Leah Turner |
+| 100-2.3.p19.600.030 | Ruth Carter | Acts | "No. She's breathing." | 100-19 Tess Whitford |
+| 100-19.3.p19.600.043 | Tess Whitford | Acts | "I told them to switch it off. I was sure." (the steward's words) | 100-2 Ruth Carter |
+| 100-19.3.p19.640.001 | Tess Whitford | Pays off | tells her how he got loose, which she was asked at move 16, squad | 100-2 Ruth Carter |
+| 100-2.3.p19.620.061 | Ruth Carter | Knows | Tess and Ahdia switched Eidolon loose | 710-P163 Eidolon is loose |
+| 100-2.3.p19.600.031 | Ruth Carter | Acts | "So was I." | 100-19 Tess Whitford |
+| 250-P16.3.p19.100.002 | The remote regulator that shackles Eidolon | On the page | Ahdia puts it in Ruth's hand | 100-2 Ruth Carter |
+| 100-12.3.p19.600.028 | Ahdia Bacchus | Acts | "My thumb." | 100-2 Ruth Carter |
+| 100-12.3.p19.500.010 | Ahdia Bacchus | Relationship | owns up without being caught | 100-2 Ruth Carter |
+| 195-P4.3.p19.600.010 | Eidolon | Acts | stands across the road, breathing out, looking at the doors | 410-P39 The hospital where the forty from the hall were taken |
+| 100-P61.3.p19.100.002 | The soldier whose body Eidolon is put in, a dispensable grunt | On the page | the body, standing dead still | 195-P4 Eidolon |
+| 195-P6.3.p19.100.005 | Eidolon as a mist, what FAERIS can detect | On the page | breathed out | 410-P39 The hospital where the forty from the hall were taken |
+| 410-P39.3.p19.100.001 | The hospital where the forty from the hall were taken | On the page | where the forty are | 190-P31 The people Leta brings to the courthouse steps |
+| 410-P25.3.p19.100.003 | The courthouse | On the page | a side door shuts behind Leta | 100-P2 Leta Owolowo |
+| 100-2.3.p19.640.003 | Ruth Carter | Pays off | tells Tess what Leta said: "'I want her to tell me.'" Kept since move 9 | 100-19 Tess Whitford |
+| 720-P44.3.p19.100.006 | Leta has always known who Tess is | On the page | Tess hears that Leta wanted it from her | 100-19 Tess Whitford |
+| 100-19.3.p19.620.085 | Tess Whitford | Knows | Ruth has known since the pool hall that Leta knew | 100-2 Ruth Carter |
+| 100-19.3.p19.600.044 | Tess Whitford | Acts | "Say it again." Gets hold of her sleeve | 100-2 Ruth Carter |
+| 240-P8.3.p19.100.002 | The van parked in the gap in the fence | On the page | still parked in the gap | 350-P26 The fence around the courthouse square |
+| 100-P1.3.p19.600.032 | Korede Owolowo | Acts | slides its door; he took the screws out of it himself | 240-P8 The van parked in the gap in the fence |
+| 100-P1.3.p19.640.001 | Korede Owolowo | Pays off | the screws he took out at move 10, squad | 240-P8 The van parked in the gap in the fence |
+| 190-P31.3.p19.600.005 | The people Leta brings to the courthouse steps | Acts | all go through after him | 100-P1 Korede Owolowo |
+| 100-12.3.p19.230.006 | Ahdia Bacchus | Body | gets as far as the bottom step and sits down; her legs have finished | 410-P25 The courthouse |
+| 100-P1.3.p19.600.033 | Korede Owolowo | Acts | says who shot her, from behind her, with her hands empty | 100-P2 Leta Owolowo |
+| 100-P1.3.p19.600.034 | Korede Owolowo | Acts | names him: "Webb. You let him off in there." | 100-P8 Officer Webb |
+| 100-P3.3.p19.100.003 | Isaiah Bennett | On the page | his name, which she was saying when she was shot | 100-P2 Leta Owolowo |
+| 750-P18.3.p19.100.002 | Cruel irony: the man who wasn't indicted kills Leta | On the page | said on the steps where he was let off | 100-P8 Officer Webb |
+| 710-P176.3.p19.100.002 | The police say no officer fired | On the page | Korede says otherwise | 100-P1 Korede Owolowo |
+| 100-P1.3.p19.600.035 | Korede Owolowo | Acts | asked about the masks: "It went dark. I'm telling you about Webb." | 510-1 The Go Squad |
+| 100-P1.3.p19.500.010 | Korede Owolowo | Relationship | keeps Tess out of it | 100-19 Tess Whitford |
+| 100-19.3.p19.600.045 | Tess Whitford | Acts | "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." (the steward's words) | 100-P2 Leta Owolowo |
+| 720-P18.3.p19.100.001 | Tess and Leta are together, and her father doesn't know | On the page | said to the whole city | 100-19 Tess Whitford |
+| 100-19.3.p19.600.046 | Tess Whitford | Acts | says the name Leta didn't get to finish | 100-P3 Isaiah Bennett |
+| 100-P3.3.p19.100.004 | Isaiah Bennett | On the page | his name; nobody shouts it back | 190-P31 The people Leta brings to the courthouse steps |
+
 ## Not coded
 
