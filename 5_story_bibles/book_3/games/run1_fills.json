@@ -3432,6 +3432,94 @@
   "open": [],
   "later": []
  },
+ "34": {
+  "fixed": "The piece Bellatrix and Eidolon share comes straight at the squad, with Whitford's already close. Nothing is taken. It's the best move on the board. They have to answer it, and their answer is the next half.",
+  "beat": [
+   [
+    "The houses above the river bank. A woman's sitting up with her wrist in her lap. It healed twenty years ago. It feels as if it broke tonight. Nobody on the street has slept in two nights.",
+    "He went home with them at move 15, squad.",
+    [
+     "Eidolon"
+    ]
+   ],
+   [
+    "Bellatrix has been watching a hand. It was up, on the bridge, and one word took it down. She turns her attention on him, the way she did when she tore him out. \"They are hurt. She is among them.\" He goes to the first half of it.",
+    "Skill and charisma low: she wants him on Ahdia. Luck high: he's close by.",
+    [
+     "Bellatrix",
+     "Eidolon"
+    ]
+   ],
+   [
+    "The groaning from the houses stops, all at once. Fog comes down the bank, against the wind. Leah's first. \"It's the knee. It's breaking again. I'm saying it out loud.\" Victor: \"My arm. From the docks.\" That healed a long time ago. He finds Leah's hand and closes it on his collar. \"Hang on to that.\"",
+    "Joe: \"Eidolon understands pain in addition to fear and now he wants both.\"",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah",
+     "Eidolon"
+    ]
+   ],
+   [
+    "\"My rib,\" says Ahdia. \"It's the thing from the street. I said it stopped.\" Ben: \"Shoulders. It's the convention.\" Tess: \"It's him. I'm sure.\" It's under her breastbone. \"I let go of her,\" she says. Nobody asks who.",
+    "Ruth, at the docks: \"say it out loud. Don't be brave at me.\"",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah",
+     "Eidolon"
+    ]
+   ],
+   [
+    "He's got Ruth's hands. They've shut, and those are what she'd help them with. She sorts them by voice. Loud is breathing. \"Eidolon,\" she says, to him. She tells him what she told him last time. It worked once. He comes in closer, as if she'd lied to him.",
+    "Joe: \"the scariest thing in the series\".",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah",
+     "Eidolon"
+    ]
+   ],
+   [
+    "\"Keep talking. All of you.\" It's up to their chests, and it's still coming. They can't see the river. Ahdia's hand is up. She's looking for Ruth's face, and she can't find it.",
+    "The board: they have to answer this before anything else.",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah",
+     "Eidolon",
+     "Bellatrix"
+    ]
+   ]
+  ],
+  "rests_on": "The bottle. The man who went home limping. \"Say it out loud.\" \"No. Climb.\" Ruth and Eidolon in the lab.",
+  "rests_why": "Moves 15, 16 and 17; Book 2.",
+  "honors_to": "Ahdia's hand is up, and nobody can see to tell her no.",
+  "honors_to_why": "The board: two of the villains' pieces are on them, and it's their move.",
+  "present": [
+   "The people in the houses"
+  ],
+  "rulings": [
+   "\"the scariest thing in the series\"",
+   "\"Eidolon understands pain in addition to fear and now he wants both.\""
+  ],
+  "open": [
+   "What Ahdia does."
+  ],
+  "later": []
+ },
  "_next": {
   "title": "move 18, squad",
   "rows": [
@@ -3446,9 +3534,9 @@
    [
     "Where each was last",
     [
-     "Ruth, Ben, Victor, Ahdia, Tess, Leah: on the far bank under the bridge, on foot, no van, home across the river; Leah's knee and Victor's ribs worse",
-     "Leta, Korede: not with them; don't know where the squad went",
-     "Move 17, villains isn't written yet, so where Bellatrix and Eidolon's piece leaves things is not known"
+     "Ruth, Ben, Victor, Ahdia, Tess, Leah: on the far bank under the bridge, in Eidolon's fog up to their chests, each with an old hurt back; Ahdia's hand is up and she can't find Ruth's face",
+     "Whitford: on the bridge above with the empty van; can't see any of it",
+     "Leta, Korede: not with them"
     ]
    ],
    [
@@ -3459,7 +3547,7 @@
      "Ahdia owes \"the general\" DVDs and Arby's tonight",
      "Webb: back at work, one scene at move 7, nothing since",
      "Leta has no march and no church, only a key",
-     "Eidolon is loose and the squad doesn't know"
+     "The squad now knows Eidolon is loose and hurts people; what Ruth said to him in the lab didn't work a second time"
     ]
    ],
    [
@@ -3473,8 +3561,9 @@
    ],
    [
     "The other side",
-    "Whitford has an empty van. A Kain is loose who is afraid of Kain. Webb's piece takes Leah's next."
+    "Bellatrix sent Eidolon at them and wants Ahdia to spend what she's got. He took all six instead of only her. Whitford is still above them. Webb's piece takes Leah's next."
    ]
-  ]
+  ],
+  "note": "You answered: \"Ruth again\". Her steward is being asked."
  }
 }
