@@ -53,7 +53,7 @@ On Ruth's steward's answer, which has the Secretary first, asleep, his guards ti
 - **Cost, a little low:** nobody's hurt on either side.
 - **Notice, a little high:** somebody sees him every time round. He's nodded at. It's only that he looks like one of them.
 - **Insight, even:** he sees her looking at the clock. He doesn't know yet what it means.
-- **Charisma, even, and luck, even:** he doesn't say a word all night. There's one more man than they'd counted, and they'd left a hand free.
+- **Charisma, even, and luck, even:** he doesn't say a word till they're out of there. There's one more man than they'd counted, and they'd left a hand free.
 - **Confidence, up a step:** he'd counted that place for days, and except for one smoker and one husband he had it right.
 - **Morale:** everybody on the squad's side goes up one. It's the first thing they've done since the hall that's worked. You can see it in how they move, and not in their faces. Everybody on the villains' side goes down one, and for now it's only the Secretary who knows why.
 - **With Jericho, trust low and regard a little low; he loses a little:** the piece that's taken is nobody's but his. He isn't on the page.
