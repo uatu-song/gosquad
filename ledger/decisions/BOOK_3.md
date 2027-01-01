@@ -1905,3 +1905,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Provisional yes to Tess's steward's answer: at first light Tess goes back up as herself and sits with Korede; when Leta is taken they walk to the courthouse, people joining; she tells Ruth on the way 'I told them to switch it off. I was sure.'; on the steps where Webb was let off, Korede says who shot her; Tess says 'Her name's Leta Owolowo. I'm Tess. She's my girlfriend.' and then Isaiah Bennett's name. The words are the steward's, not Joe's.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-KOREDE, ARCS:CHR-RUTH
+
+## 2027-01-01: move 19, squad: taken (B-0958)
+
+**Joe, verbatim:** "Yes take it. Then for the next 3 moves: Go Squad just took their lumps, buried their dead. I'm picturing "A few days later..." card and we open on the quiet of a compound. we are now witnessing Go Squad being fierce, terrifying, and dead-eyed in their focus. It's watching a wave of ninjas sweep away guards, obstacles, and head of organizations with frightening skill, efficiency, and ingenuity. We as readers don't get to be a fly in the room of their planning, just witnesses to their execution. That said, I don't know what they're taking or what their goals are yet. Ask Ruth what they target to respond to the death of Leta. Maybe they reach SecDef or Chief Whitford, or both, and Kain. All three, the specific nerve, pressure point, leverage they have over each of them, at their most vulnerable. Kinda like the end of The Godfather, except noone is shot in the cheek during a massage. Just given a message."
+
+**Ruled:** Joe takes move 19, squad as written (half 37).
+
+**Filed:** book-level; amends B-0957
+
+## 2027-01-01: moves 20 to 22, squad: the setting (B-0959)
+
+**Joe, verbatim:** "Yes take it. Then for the next 3 moves: Go Squad just took their lumps, buried their dead. I'm picturing "A few days later..." card and we open on the quiet of a compound. we are now witnessing Go Squad being fierce, terrifying, and dead-eyed in their focus. It's watching a wave of ninjas sweep away guards, obstacles, and head of organizations with frightening skill, efficiency, and ingenuity. We as readers don't get to be a fly in the room of their planning, just witnesses to their execution. That said, I don't know what they're taking or what their goals are yet. Ask Ruth what they target to respond to the death of Leta. Maybe they reach SecDef or Chief Whitford, or both, and Kain. All three, the specific nerve, pressure point, leverage they have over each of them, at their most vulnerable. Kinda like the end of The Godfather, except noone is shot in the cheek during a massage. Just given a message."
+
+**Ruled:** After a 'A few days later...' card, open on the quiet of a compound. Go Squad fierce, terrifying, dead-eyed in their focus: a wave of ninjas sweeping away guards, obstacles and heads of organizations with frightening skill, efficiency and ingenuity. The reader is never in the room for the planning, only a witness to the execution. What they take and their goals are NOT set: ask Ruth what they target in response to Leta's death. Maybe the Secretary of Defense, Chief Whitford, or both, and Kain; all three, each at the specific nerve, pressure point or leverage, at their most vulnerable. Like the end of The Godfather, but nobody is shot: each is just given a message.
+
+**Filed:** ARCS:CHR-RUTH
