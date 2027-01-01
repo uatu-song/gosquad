@@ -13,7 +13,7 @@ Nerve low (-6). Luck high (+5). Timing high (+5). Cost low (-5). Skill a little 
 - **Where and when:** Washington and Caledonia police headquarters, soon after the board is announced.
 - **Does:** he releases the money he promised, as an ordinary grant from another department. Its terms put a permanent federal oversight office inside police headquarters, with a multi-year lease, its own guards and staff he picked. The first thing the staff ask the police for is the head count from every march this year, on one page.
 - **Nerve, low:** he goes around Kain entirely, and has an aide tell Whitford.
-- **Luck and timing, high:** a floor of the building is empty, and there is year-end money that has to be spent before the administration leaves.
+- **Luck and timing, high:** a floor of the building is empty, and there is year-end money that has to be spent.
 - **Insight, a little high:** he sees that a grant can be cancelled, but an office with people in it tends to stay.
 - **Charisma, a little high:** the city signs readily.
 - **Skill, a little low:** the terms never say what the office may do.
