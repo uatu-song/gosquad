@@ -1171,8 +1171,9 @@ N Move 23, villains, at its end; the new version isn't written yet. Joe ties it 
 J B-0977 "Ben started it with who's your sergeant, son?"
 J B-0984 "I know what it's like. To be used as a weapon."
 S B-0977@3 Ben started it
+J B-0987 "This isn't effective enough, just another drop in the bucket of appeal."
 R B-0984@3 you still always have a choice
-N Joe's idea, worded as one ("If anything", "could"). Any humanity in that body is the soldier's, never Eidolon's. Ben asks it at move 17, villains, once: Joe says not to repeat it (B-0982). Under the plan Joe took (B-0983) the soldier shows twice, both times because of Ben, never speaks, and it doesn't grow. Ben's second try is Joe's line (B-0984), which the Book 3 thread placed at move 22, squad; Joe didn't name the move. Halves 29 to 44 stay coded as they were until each rewritten one is sent.
+N Joe's idea, worded as one ("If anything", "could"). Any humanity in that body is the soldier's, never Eidolon's. Ben asks it at move 17, villains, once: Joe says not to repeat it (B-0982). Under the plan Joe took (B-0983) the soldier shows twice, both times because of Ben, never speaks, and it doesn't grow. Ben's second try is Joe's line (B-0984), which the Book 3 thread placed at move 22, squad; Joe didn't name the move. He says it and it doesn't get through; it's one of several appeals (B-0987). Halves 29 to 44 stay coded as they were until each rewritten one is sent.
 = eidolonspeech
 J B-0979 "Eidolon will become more and more articulate"
 S* B-0979 more and more articulate

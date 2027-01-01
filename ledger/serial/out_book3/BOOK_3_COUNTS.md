@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 294 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 295 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -16,7 +16,7 @@
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 31 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 66 | 8 | 49 |
-| 100-16 | Ben Bukowski | 19 | 1 |  |
+| 100-16 | Ben Bukowski | 20 | 1 |  |
 | 100-19 | Tess Whitford | 75 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
@@ -35,7 +35,7 @@
 | 100-P8 | Officer Webb | 17 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 14 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
-| 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 5 |  |  |
+| 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 6 |  |  |
 | 100-P70 | The new leader of the movement, an unnamed citizen | 1 |  |  |
 
 ## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
@@ -66,7 +66,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 7 |  | 41 |
-| 195-P4 | Eidolon | 42 | 8 | 25 |
+| 195-P4 | Eidolon | 43 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -280,7 +280,7 @@
 | 710-P180 | Kain puts Webb at the top of the courthouse steps to say it himself | 8 |  |  |
 | 710-P181 | Korede's stream after Kain on the steps: "Leta Owolowo." | 2 |  |  |
 | 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 4 |  |  |
-| 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 4 |  |  |
+| 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 5 |  |  |
 | 710-P184 | Kain politicking, with Reed as his campaign manager (for the treatment polish) | 1 |  |  |
 | 710-P185 | Eidolon becomes more and more articulate across the books | 1 |  | 1 |
 | 710-P186 | The Exile Island show streamed on every screen, which neutralizes Eidolon | 2 |  | 1 |
@@ -632,9 +632,10 @@
 - B-0981: For now, Ryu's interface is what allows Eidolon to communicate (B-0935). 'For now' sits against B-0979: later in the series he grows articulate.
 - B-0982 (changed in part by B-0984): Said of "Who's your sergeant, son?": don't repeat it. When Ben reaches the soldier again he does it another way; there are plenty of ways for Ben to try to relate to a fellow soldier.
 - B-0983: Joe takes the Eidolon plan in notes/EIDOLON_HUMANIZED_BEATS.md as shown to him at 10:17 AM, other than Ben repeating his line (B-0982): Kain controls Eidolon by his ring, which came with Bellatrix's gift in Book 2 (new for Book 2); Eidolon destroys the regulator himself at move 15, squad; under TRIOMF he is Kain's guard and the squad must get past him at move 22, with Ruth holding Kain's ring hand; the soldier shows twice, both from Ben, never speaks, and it doesn't grow; his lines run 'Where does it hurt?', 'There.', 'The one who shot her wasn't afraid.' The taken halves from move 15 on are to be rewritten on it.
-- B-0984: Joe's own line for Ben, said to Eidolon: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." Placed by the thread as Ben's second reach to the soldier, at move 22, squad, in place of the repeated "son"; Joe did not name the move.
+- B-0984 (changed in part by B-0987): Joe's own line for Ben, said to Eidolon: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." Placed by the thread as Ben's second reach to the soldier, at move 22, squad, in place of the repeated "son"; Joe did not name the move.
 - B-0985 (changed in part by B-0986): The marchers who don't leave (B-0975) are the victims of Eidolon's final rage fear, which threatens to kill everyone or leave them as zombie husks. Kain thinks that will help his polling numbers. Which moves this falls on is not said; the Exile Island stream is what ends Eidolon as a weapon (B-0168, B-0980).
 - B-0986: In Book 2 Kain wanted to kill the voters he couldn't convert. In Book 3 he changes his approach: he has Eidolon make them mindless.
+- B-0987: Ben says "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." and it doesn't get through: it isn't effective enough, just another drop in the bucket of appeal. Asked "Do you mean the line comes out, or that Ben says it and it doesn't get through?" Joe said: "the latter".
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

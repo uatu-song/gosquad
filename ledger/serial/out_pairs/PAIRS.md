@@ -33,7 +33,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 - Ben and Korede: 4 said of the whole squad, 4 Book 2 draft scenes together, 2 for later books, 10 old-file lines
 - Ben and Whitford: 1 said of the whole squad, 2 for later books
 - Ben and SecDef: 3 for later books
-- Ben and Eidolon: 1 said of the whole squad, 1 Book 2 draft scenes together, 4 for later books
+- Ben and Eidolon: 1 said of the whole squad, 1 Book 2 draft scenes together, 5 for later books
 - Ben and Bellatrix: 1 for later books
 - Ryu and Diana: 2 old-file lines
 - Ryu and Leta: nothing anywhere
@@ -175,7 +175,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Ben and Kain](BEN_KAIN.md) | 2 | 3 | 2 | 1 | 14 | 3 | 4 | 2 |
 | [Ben and Whitford](BEN_WHITFORD.md) | 0 | 0 | 1 | 0 | 0 | 0 | 2 | 0 |
 | [Ben and SecDef](BEN_SECDEF.md) | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 |
-| [Ben and Eidolon](BEN_EIDOLON.md) | 0 | 0 | 1 | 0 | 0 | 1 | 4 | 0 |
+| [Ben and Eidolon](BEN_EIDOLON.md) | 0 | 0 | 1 | 0 | 0 | 1 | 5 | 0 |
 | [Ben and Bellatrix](BEN_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | [Ben and Jericho](BEN_JERICHO.md) | 1 | 0 | 1 | 0 | 4 | 0 | 0 | 0 |
 | [Ryu and Diana](RYU_DIANA.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
