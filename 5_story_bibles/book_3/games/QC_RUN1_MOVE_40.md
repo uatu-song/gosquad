@@ -15,45 +15,48 @@ On Eidolon: "he is recalled by Kain. Eidolon inexplicably stops attacking everyo
 Nothing else here is the author's. The next half's setting, Whitford on the bridge, is Ruth's steward's answer, which the author took.
 
 ## The story reading
-- **Who and where:** the Secretary of Defense, at the place behind the gate. Whitford, who's sent for. Kain, Reed and Eidolon, under TRIOMF.
+- **Who and where:** the Secretary of Defense, in a house he's taken in the city. Whitford, who's sent for. Kain, Reed and Eidolon, under TRIOMF.
 - **Want:** the Secretary wants his soldier back before anybody asks him where he is. Eidolon wants something to eat.
 - **Does:** all three men go and put themselves where they think it's safe.
 
 **How it lands**
-  1. They've got the gate shut by seven. There's a plane waiting. In Washington somebody's going to ask him where the soldier is, and he'd have to write down that he's lost him. Here he can still find him first. "Tell them I'm staying," says the Secretary.
+  1. He's not sleeping there again. He's out of the gate by seven, with his overcoat on, and there's a plane waiting. In Washington somebody's going to ask him where the soldier is, and he'd have to write down that he's lost him. Here he can still find him first. "Tell them I'm staying," says the Secretary. He has them find him a house, in the city, with curtains. It's a good deal nearer to everything.
   2. He sends for every guard he's got. They come off the fence at the courthouse. People on the steps watch them get into a van, and then there's just a fence. They come off the door of his office in police headquarters. There's a lieutenant at a desk in there who swore to something once. He looks up, and there's nobody in front of him.
   3. Somebody brings him a piece of paper. It's got a name on it. He reads it once and folds it in half. There's a stack on the desk of pages folded like that, and he doesn't put it with them. It goes in his overcoat, and he keeps the coat on.
-  4. One of last night's twenty gets paid by Kain as well. "She just stood there?" says Kain. "Next to the bed?" He's had somebody come for him like that, and she did it with a gun, and it bothered him less.
+  4. One of last night's twenty gets paid by Kain as well. "They were in the room?" says Kain. "While he was asleep?" The guard says that's how he was found, with it tucked in all round him. "And they just covered him up?" He's had somebody come for him before, and she did it with a gun, and it bothered him less.
   5. Under TRIOMF, past the burned lab, there's a room where the lamps are still on. He's had a cot put in it, between the tanks. Down here they've all got his face. Anybody who comes for him is going to have to pick. "If anybody asks," he tells Reed, "I've gone home." Reed isn't told where he's really going.
-  6. Whitford comes when he's sent for, after dark, by himself. There are guards three deep round the door. There was never one at Montclair. The Secretary's wearing his coat indoors.
+  6. Whitford comes when he's sent for, after dark, by himself. There are guards three deep round the house. There was never one at Montclair. The Secretary's wearing his coat indoors.
   7. "Who are they, John?" "I don't know. I had them on a bridge, and then I didn't." "Have your people picked anybody up? Big man. Hurt. Might not talk." "One of yours?" says Whitford. The Secretary straightens something on the desk.
-  8. That's three questions, and he hasn't answered one. Whitford's known him for years, and he's never heard him ask for something he needed. "My people saw a parachute come down," says Whitford. "I thought it was Kain's." The Secretary looks at the door. Nobody's said anything about his daughter. Whitford notices that, too.
+  8. That's three questions, and he hasn't answered one. Whitford's known him for years, and he's never heard him ask for something he needed. "My people saw a parachute come down," says Whitford. "I thought it was Kain's." The Secretary looks at the door. Nobody's said anything about his daughter, and Whitford notices that. It's a while before he notices that nobody's said anything about the woman who died, and that he hasn't either.
   9. Out in the yard the guards are new, and they don't know each other yet. "Chief's car's in the way," says one of them, in a cap. Somebody gives him the keys. He moves it fifteen feet, and gives them back.
   10. "Who's driving you?" "I am." He doesn't say that a driver would see what's on the seat. The Secretary has somebody walk him out to it. He's never done that before. "Mind how you go, John," he says.
-  11. Reed can't sleep, because of his hand. He goes down and unlocks the door, to see that it's still in there. The room's full of black, and he can't see the end of it. He's got hold of his wrist. He isn't looking behind him, and the young man in gray walks out past his back. Reed locks the door again, and tries it, twice.
-  12. Two guards are changing over, with their backs turned. He goes by. There's a way out, with a lamp over it. The eyes go to it, and stay on it as long as they can. His feet don't.
+  11. "Look in on it," Kain's told Reed. "Every night." Every night it's the same: the nearer Reed gets to that door, the worse his hand is. Tonight he can't get the key in with it. He thinks it's got out underneath. He has to know, and he opens the door. The room's full of black, and he can't see the end of it. He's got hold of his wrist. He isn't looking behind him, and the young man in gray walks out past his back. Reed locks the door again, and tries it, twice.
+  12. Nobody's looking for him, because he's locked in. There's a way out, with a lamp over it. The eyes go to it, and stay on it as long as they can. His feet don't.
   13. He goes along the tanks. There's nothing in any of them to eat. Then there's the cot. Kain stood in him up to the belt once, and he wasn't afraid. Now you could smell it all through the building. He thinks it's because of him. He's come for it. He bends down, and his voice is very nice. "Where does it hurt?"
-  14. Kain's hands close on the blanket. He doesn't wake up. The one in gray breathes out, and waits. There's a great deal of it, and he goes all the way through it. He isn't in it anywhere. It's about a woman who stood by a bed.
+  14. Kain's hands close on the blanket. He doesn't wake up. The one in gray breathes out, and waits. There's a great deal of it, and he goes all the way through it. He isn't in it anywhere. It's about somebody who came into a room, and did nothing.
   15. He doesn't go back to the room. He straightens up, and stands against the wall, in line with the tanks.
-  16. On the river road there's one pair of taillights, going toward the bridge.
+  16. Whitford's got as far as the river before he thinks about the seat. It's too far back. He can hardly reach the pedals.
 
 **How the dice read (Eidolon)**
-- **Timing, high:** the door's open for about as long as it takes a man to rub his wrist, and then two guards turn their backs.
+- **Timing, high:** the door's open for about as long as it takes a man to rub his wrist.
 - **Cost, low:** he walks out. Nobody's hurt, and nobody has to be.
-- **Charisma, low:** he asks his question as nicely as he can, and nobody answers.
+- **Charisma, low:** he says it as nicely as he can, and it makes a man who's fast asleep hold on tighter.
 - **Insight, low:** he thinks that much fear has to be about him.
 - **Nerve, a little high:** he goes straight to the one man in the building who's got a ring.
 - **Notice, a little low:** there's a locked door that three people now trust.
 - **Luck, a little low:** he's brought in underneath the most frightened man in the city, and he can't get at it.
 - **Skill, a little low:** he turns it up, and it's still somebody else's.
 - **Morale, down, and confidence, down a step:** he's looked for himself in it, and he isn't there.
+- **Not in the roll:** the Secretary, Whitford, and Kain's cot, beats 1 to 10 and 16. Those rest on the board, and on the players' picks.
 
-- **The board in the story:** every one of them had a way back, and comes forward. The Secretary could have got on a plane. Whitford could have said no, or brought a driver. Kain could have gone home. They've each picked a place where nobody can reach them, and it's put one of them by himself on a road at night, and one of them asleep in a cellar with what he's most proud of standing over him. What it gives away is Whitford, and everything Whitford knows.
-- **What the reader sees:** three frightened men, and the only one who frightened them was a woman who asked a question.
-- **Who knows what:** the Secretary has the private's name, and nobody else has seen it. Whitford knows he's lost somebody big and hurt, and that he's frightened, and why isn't said. He doesn't say there are two Kains, and the Secretary doesn't say what she asked him. Kain thinks it was Bourn, or somebody of hers. He thinks Eidolon's locked up, and so do Reed and the guards. He can call him home, and can't make him do anything, and nobody but Reed's seen that. Bellatrix doesn't know Kain has him. The man in the cap isn't named. The squad don't know where Eidolon is.
-- **Rests on:** "You dropped this," and the twenty men; "Enough," and the locked door, at move 19, villains; Kain in it up to his belt, and Reed's hand, at move 10; the drinks at Montclair, Book 2; the lieutenant, at move 3, villains; the two Kains, at move 16; Bourn and the man in the makeup chair, at move 12.
+- **The board in the story:** there was a way back, and they come forward. The Secretary could have got on a plane, and he moves into the city. Whitford could have said no, or brought a driver, and he's out on a road at night by himself. Kain could have gone home. He thinks he's hiding, and he's gone and lain down next to the worst thing in the building. What it gives away is Whitford, and everything Whitford knows.
+- **What the reader sees:** three frightened men, and nobody's laid a hand on any of them.
+- **Who knows what:** the Secretary has the private's name, and nobody else has seen it. Whitford knows he's lost somebody big and hurt, and that he's frightened, and why isn't said. He doesn't say there are two Kains, and the Secretary doesn't say what she asked him. Kain thinks it was Bourn, or somebody of hers. He thinks Eidolon's locked up, and so do Reed and the guards. He can call him home, and can't make him do anything, and nobody but Reed's seen that. Bellatrix doesn't know Kain has him. The guard who told him never saw anybody in that room. He only saw how the Secretary was found. The man in the cap isn't named. He's a good deal taller than Whitford. The squad don't know where Eidolon is.
+- **Rests on:** "You dropped this," and the twenty men; "Enough," and the locked door, at move 19, villains; Kain in it up to his belt, and Reed's hand, at move 10; the drinks at Montclair, at moves 1 and 9, villains; the lieutenant, at move 3, villains; the two Kains, at move 16; Bourn and the man in the makeup chair, at move 12.
 - **Leads to:** Whitford's driving home by himself, across the river.
 - **Takes away:** the fence at the courthouse hasn't got anybody behind it. The Secretary doesn't think of that, or of the lieutenant.
 - **Present:** the guards, new and old. Reed.
-- **Invented for this half:** the plane; the paper and the coat; the guard who's paid twice; the cot, and "I've gone home"; the cap, and the fifteen feet; the changeover; all the lines.
+- **Invented for this half:** the plane, and the house; the paper and the coat; the guard who's paid twice; the cot, and "I've gone home"; the cap, the fifteen feet, and the seat; "Look in on it"; all the lines.
 - **Picked, not settled by the author:** everything except that Eidolon's at TRIOMF. That the Secretary stays, and sends for Whitford. That Kain sleeps by the tanks, and has some left. That Eidolon gets out, and goes to Kain, and nobody finds out.
+
+**Corrected once after rating:** the Secretary's left the compound, and he's nearer, not further; what Kain's guard could have seen; why Reed opens the door; nobody's mentioned Leta; the seat; what isn't in the roll.
