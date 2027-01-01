@@ -1865,3 +1865,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Leah is sidelined because of Victor. She is alone at the penthouse, watching in the MCC through FAERIS feeds. She can't sit and watch for long, so she suits up (the CADENS battle wing suit) and jumps off the roof. She sacrifices herself protecting Tess by appearing to fly out of the sky and pushing her out of the way. Replaces 'suited up with the squad' (B-0951).
 
 **Filed:** ARCS:CHR-LEAH, ARCS:CHR-VICTOR, ARCS:CHR-TESS; replaces B-0951
+
+## 2027-01-01: move 18, villains: Leta's last words (B-0953)
+
+**Joe, verbatim:** ""It’s me, hon" Leta, trying to smile through the gagging breaths, says, "I know. I've always known you..." and expires. This would hit harder if Leta and Tess never reconciled beforehand, Leta knowing, Tess being too ashamed to come clean until then."
+
+**Ruled:** Leta is still alive when Tess takes the mask off. After Tess's "It's me, hon", Leta, trying to smile through the gagging breaths, says "I know. I've always known you..." and expires. Joe: it would hit harder if Leta and Tess never reconciled beforehand, Leta knowing, Tess too ashamed to come clean until then. Whether the strip club reconciliation (move 13, squad, B-0889) comes out is being asked in the treatment thread.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-0925
