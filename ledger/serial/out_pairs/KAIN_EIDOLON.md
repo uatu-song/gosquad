@@ -23,8 +23,9 @@ On record between the two themselves: 0 lines from Book 1's pages, 9 from Joe's 
 - [Book 3] B-0867 (changed in part by B-0870): At move 10, villains, Kain has him revived; what revives is worse, and Kain doesn't control it. Joe answered "sure" to wording put to him.
 - [Book 3] B-0877 (changed in part by B-0878): What comes back is something worse that Kain doesn't control. Joe: "I don't know make it the scene, does that break anything"
 - [Book 3] B-0963 (changed in part by B-0978): Kain recalls him, and he stops attacking everyone and flies to TRIOMF. Joe: "he is recalled by Kain"
-- [Book 3] B-0978 (still being workshopped): Kain has a way to recall and control him. Still being workshopped. Joe: "The regulator has been destroyed but Kain has a way to recall and control eidolon thanks to Bellatrix. Do with that what you can. We'll keep workshopping it."
+- [Book 3] B-0978 (changed in part by B-0983, still being workshopped): Kain has a way to recall and control him. Still being workshopped. Joe: "The regulator has been destroyed but Kain has a way to recall and control eidolon thanks to Bellatrix. Do with that what you can. We'll keep workshopping it."
 - [Book 3] B-0980 (whose idea it is a maybe): He's Kain's biggest weapon until the Exile Island stream on every screen. Joe: "And remember, he's Kain's biggest weapon until the Exile Island all-screens stream. Ryu's idea, I imagine. Maybe Jericho's influence. Maybe with Bourn's enabling. Last minute idea in a desperate moment."
+- [Book 3] B-0983: Kain controls him by his ring. Under TRIOMF he is Kain's guard. Joe: "other than that, yes"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 289 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 292 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,14 +14,14 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 30 | 6 | 9 |
+| 100-2 | Ruth Carter | 31 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 66 | 8 | 49 |
-| 100-16 | Ben Bukowski | 16 | 1 |  |
+| 100-16 | Ben Bukowski | 19 | 1 |  |
 | 100-19 | Tess Whitford | 75 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
 | 100-22 | Dr. Jericho | 2 |  | 20 |
-| 100-23 | Harding Kain | 40 | 2 | 13 |
+| 100-23 | Harding Kain | 41 | 2 | 13 |
 | 100-32 | Chief John Whitford | 16 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 16 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
@@ -35,7 +35,7 @@
 | 100-P8 | Officer Webb | 17 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 14 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
-| 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 2 |  |  |
+| 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 5 |  |  |
 | 100-P70 | The new leader of the movement, an unnamed citizen | 1 |  |  |
 
 ## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
@@ -43,9 +43,9 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 34 | 1 | 5 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 8 |  | 3 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 9 |  | 3 |
 | 180-5 | Regular police officers | 18 |  |  |
-| 180-12 | Cosmic beings | 6 |  |  |
+| 180-12 | Cosmic beings | 7 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
 ## 190 Groups with no countable members (crowds, squads of police)
@@ -65,8 +65,8 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 6 |  | 41 |
-| 195-P4 | Eidolon | 37 | 8 | 25 |
+| 195-8 | Bellatrix | 7 |  | 41 |
+| 195-P4 | Eidolon | 40 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -107,7 +107,7 @@
 |---|---|---|---|---|
 | 250-P4 | The penthouse TV | 1 |  |  |
 | 250-P15 | The interface Ryu builds to Eidolon (held) | 3 |  |  |
-| 250-P16 | The remote regulator that shackles Eidolon | 6 |  |  |
+| 250-P16 | The remote regulator that shackles Eidolon | 7 |  |  |
 
 ## 260 Tech: other devices
 
@@ -139,6 +139,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 340-5 | The squad's masks | 4 |  |  |
+| 340-10 | Kain's rings | 1 |  |  |
 
 ## 350 Props: personal and household
 
@@ -201,7 +202,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 37 | 3 | 10 |
+| 510-1 | The Go Squad | 38 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -214,7 +215,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 530-2 | TRIOMF | 2 |  | 4 |
+| 530-2 | TRIOMF | 3 |  | 4 |
 
 ## 610 Abilities: powers
 
@@ -275,11 +276,11 @@
 | 710-P176 | The police say no officer fired | 1 |  |  |
 | 710-P177 | The squad answer Leta's death: a message to each of them, and nobody shot | 1 |  |  |
 | 710-P178 | Beating Webb spoils the one thing the squad won | 1 |  |  |
-| 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 4 |  |  |
+| 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 5 |  |  |
 | 710-P180 | Kain puts Webb at the top of the courthouse steps to say it himself | 8 |  |  |
 | 710-P181 | Korede's stream after Kain on the steps: "Leta Owolowo." | 2 |  |  |
 | 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 2 |  |  |
-| 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 1 |  |  |
+| 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 4 |  |  |
 | 710-P184 | Kain politicking, with Reed as his campaign manager (for the treatment polish) | 1 |  |  |
 | 710-P185 | Eidolon becomes more and more articulate across the books | 1 |  | 1 |
 | 710-P186 | The Exile Island show streamed on every screen, which neutralizes Eidolon | 1 |  | 1 |
@@ -293,6 +294,7 @@
 | 720-P11 | Ahdia prime exists | 2 |  |  |
 | 720-P42 | Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") | 2 |  |  |
 | 720-P44 | Leta has always known who Tess is | 3 |  |  |
+| 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 1 |  |  |
 
 ## 730 Story: lore and world history
 
@@ -304,7 +306,7 @@
 | 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 3 |  |  |
 | 730-P18 | Webb is without empathy | 1 |  |  |
 | 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 7 |  |  |
-| 730-P20 | Eidolon is not to be humanized: not brooding, not standing idle | 2 |  |  |
+| 730-P20 | Eidolon is not to be humanized: not brooding, not standing idle | 3 |  |  |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
@@ -622,10 +624,13 @@
 - B-0974 (changed in part by B-0975): After Korede says "Leta Owolowo." and kills the stream, cut to the city marching in force, with signs that say Leta Owolowo next to signs with the name Isaiah Bennett. Placed by the thread straight after the stream, since Joe sent it one minute after that note.
 - B-0975: On the march with the two names, the new leader of the movement, a random unnamed citizen, stops it and says this is the time to get off, because anyone going forward will likely be arrested, risk injury, maybe death. Unlike Book 1, nobody leaves.
 - B-0976: For the treatment polish stage, not now: one or two scenes of Kain politicking, with Reed as his campaign manager, set around campaigning and anti Go Squad propaganda, maybe suggesting he's been in and out of Caledonia because the race is national.
-- B-0977: Any humanity in that body is the soldier's, the one they did this to, never Eidolon's. Ben started it with "Who's your sergeant, son?" (move 17, villains), and that could cause the slightest crack in the Eidolon possession.
-- B-0978: The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped. Changes the part of B-0865 and B-0867 that says Kain doesn't control what was revived: he didn't at the revival, and now has a way.
+- B-0977 (changed in part by B-0982): Any humanity in that body is the soldier's, the one they did this to, never Eidolon's. Ben started it with "Who's your sergeant, son?" (move 17, villains), and that could cause the slightest crack in the Eidolon possession.
+- B-0978 (changed in part by B-0983): The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped. Changes the part of B-0865 and B-0867 that says Kain doesn't control what was revived: he didn't at the revival, and now has a way.
 - B-0980: Eidolon is Kain's biggest weapon until the Exile Island all-screens stream (B-0168). Joe imagines the stream as Ryu's idea, maybe with Jericho's influence, maybe with Bourn's enabling: a last minute idea in a desperate moment. The three names are Joe's 'I imagine' and 'maybe', not settled.
 - B-0981: For now, Ryu's interface is what allows Eidolon to communicate (B-0935). 'For now' sits against B-0979: later in the series he grows articulate.
+- B-0982 (changed in part by B-0984): Said of "Who's your sergeant, son?": don't repeat it. When Ben reaches the soldier again he does it another way; there are plenty of ways for Ben to try to relate to a fellow soldier.
+- B-0983: Joe takes the Eidolon plan in notes/EIDOLON_HUMANIZED_BEATS.md as shown to him at 10:17 AM, other than Ben repeating his line (B-0982): Kain controls Eidolon by his ring, which came with Bellatrix's gift in Book 2 (new for Book 2); Eidolon destroys the regulator himself at move 15, squad; under TRIOMF he is Kain's guard and the squad must get past him at move 22, with Ruth holding Kain's ring hand; the soldier shows twice, both from Ben, never speaks, and it doesn't grow; his lines run 'Where does it hurt?', 'There.', 'The one who shot her wasn't afraid.' The taken halves from move 15 on are to be rewritten on it.
+- B-0984: Joe's own line for Ben, said to Eidolon: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." Placed by the thread as Ben's second reach to the soldier, at move 22, squad, in place of the repeated "son"; Joe did not name the move.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

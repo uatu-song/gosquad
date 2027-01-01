@@ -129,3 +129,6 @@ B-0979 eidolon eidolonspeech eidolonspeaks
 B-0980 eidolon kain exile allscreens ryu jericho bourn -koredephone
 B-0168 allscreens
 B-0981 eidolon ryuinterface eidolonspeaks eidolonspeech
+B-0982 ben gruntsoldier eidolon soldiercrack
+B-0983 eidolon kain bellatrix rings ringcontrol shackle ruth gruntsoldier ben soldiercrack eidolonshown eidolonrecall
+B-0984 ben eidolon gruntsoldier soldiercrack

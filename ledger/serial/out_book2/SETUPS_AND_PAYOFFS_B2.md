@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 2 so far
 
-172 setups. Joe's own: 138. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
+173 setups. Joe's own: 139. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
@@ -8,7 +8,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 |---|---|---|---|---|
 | No payoff yet | 17 |  | 7 | 24 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
-| Pays off in a later book | 42 |  | 1 | 43 |
+| Pays off in a later book | 43 |  | 1 | 44 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -19,7 +19,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (138)
+## Joe's own (139)
 
 ### No payoff yet (17)
 
@@ -40,7 +40,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 720-P43 What Ruth said to make Eidolon let go | "that has to be saved for when we start writing prose" (B-0860) | **ruling B-0859** "what Ruth said to make Eidolon let go" |  | open | Saved for the prose stage at ledger/drafts/RUTH_ON_WHAT_SHE_SAID_TO_EIDOLON.md. The words are a Ruth player's, not Joe's, and not ratified wording. |
 | 710-P165 The power vacuums left by the missing dictators | "maybe the world is actually happier, but there are also power vacuums that form even bigger problems" (B-0914) | **ruling B-0914** "power vacuums form even bigger problems" [Book 3] |  | open | In no half of the run yet: the old move 16, squad that used it was rewritten and it's out. The world being happier is a maybe of Joe's. What the bigger problems are is not set. |
 | 710-P180 Kain puts Webb at the top of the courthouse steps to say it himself | "Kain chooses next" (B-0965)<br>"No, just make it so reed first alerts kain that Webb woke" (B-0966)<br>"she brutalized him. She's done. Maybe Ruth as her champion" (B-0967)<br>"She goes not in costume." (B-0968)<br>"But I will tell you where you can go squat." (B-0969)<br>"Kain" (B-0970) | **ruling B-0966** "put in a wheelchair at the top of the courthouse steps" [Book 3] [reader's pick] |  | open | Move 23, squad; written, cleared and not ratified. Only Reed first alerting Kain that Webb woke is Joe's own. The rest is Kain's steward's ten lines, which the Book 3 thread read Joe's message as taking. Tess doesn't go; Ruth goes up the steps for her, as herself, not in costume, and nothing in the scene plays on anyone recognizing her (B-0967, B-0968). It ends with Kain shouting after her and her answer, in Joe's words (B-0969, B-0970); the lines don't say Kain has proof. What Webb says is for Webb's steward. Ruth taking his pulse and her four questions are the players' picks; the Book 3 thread reads Joe's no to the costume as leaving them standing. |
-| 710-P183 The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | "Ben started it with who's your sergeant, son?" (B-0977) | **ruling B-0977** "Ben started it" [Book 3] [reader's pick] |  | open | Joe's idea, worded as one ("If anything", "could"). Any humanity in that body is the soldier's, never Eidolon's. Ben asks it at move 17, villains. No payoff named. The ratified halves that play it otherwise, 29 to 44, stay coded as they are until they're rewritten. |
+| 710-P183 The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | "Ben started it with who's your sergeant, son?" (B-0977)<br>"I know what it's like. To be used as a weapon." (B-0984) | **ruling B-0977** "Ben started it" [Book 3] [reader's pick] | **ruling B-0984** "you still always have a choice" [Book 3] [reader's pick] | open | Joe's idea, worded as one ("If anything", "could"). Any humanity in that body is the soldier's, never Eidolon's. Ben asks it at move 17, villains, once: Joe says not to repeat it (B-0982). Under the plan Joe took (B-0983) the soldier shows twice, both times because of Ben, never speaks, and it doesn't grow. Ben's second try is Joe's line (B-0984), which the Book 3 thread placed at move 22, squad; Joe didn't name the move. Halves 29 to 44 stay coded as they were until each rewritten one is sent. |
 | 710-P185 Eidolon becomes more and more articulate across the books | "Eidolon will become more and more articulate" (B-0979) | **ruling B-0979** "more and more articulate" |  | open | For the whole series, across several books of growth, ending in "the eloquence from extradimensional awareness and wisdom". For now, in Book 3, Ryu's interface is what lets him communicate (B-0981). Joe's sentence says "they"; the codex keeps "he", per Joe's own later ruling on the body. |
 
 ### Payoff ruled, no beat yet (40)
@@ -88,7 +88,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P146 The squad's powers come back at the truck, and they think it is Ahdia | "they suddenly have all their powers and they say "Ahdia, it's her, she's back!"" (B-0660) | **ruling B-0660** "the squad's powers depending on Ahdia"<br>**ruling B-0660** "Ruth's realization that together they are unbeatable" | **ruling B-0843** "the squad are finally talking about the truck night" [Book 3] | **ruling B-0660** "the coordinated stop"<br>**ruling B-0660** "the joy that turns when Ruth finds Ahdia out cold in front of the island show" | No beat. It is Ahdia Prime, and nobody sees her. |
 | 710-P147 Korede's stream is why Tess kills the cameras | "no videos. Tess kills every camera" (B-0669)<br>Joe's answer: "agree" (B-0671) | **ruling B-0671** "Korede's million views" | **ruling B-0669** "Tess cuts the cameras at the arena"<br>**ruling B-0808** "Tess reminds them she blinded all the cameras" [Book 3] | **ruling B-0669** "the unmasking at 31 to 32 leaves no record" | Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking. |
 
-### Pays off in a later book (42)
+### Pays off in a later book (43)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -134,6 +134,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P179 Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | "he is recalled by Kain" (B-0963)<br>"Kain has a way to recall and control eidolon thanks to Bellatrix" (B-0978) | **ruling B-0878** "Kain only bears it to bide his time" [Book 3] |  | **ruling B-0963** "get the Secretary of Defense to do the expensive revival of Eidolon for him" [Book 3] | Joe said yes to the players' timing (B-0964): he goes at the end of move 18, villains, just after Leah goes down, and Kain has him under TRIOMF at move 19, villains. He stops attacking everyone and flies to TRIOMF. The regulator has been destroyed, and Kain has a way to recall and control him, thanks to Bellatrix; Joe says it's still being workshopped (B-0978). It changes the part of B-0865 and B-0867 that says Kain doesn't control what was revived: he didn't at the revival, and now has a way. The coordinator's reading, not Joe's: both can be true, because Joe has said Kain recalls him and not that Kain controls him; at move 10 he was vapor and didn't obey, and now he has a body with machines in it. |
 | 710-P181 Korede's stream after Kain on the steps: "Leta Owolowo." | "He's the one that caught Go Squad on video at the beginning of book 2 so people are tuning in." (B-0973)<br>"Cut to the city marching in force" (B-0974)<br>"Unlike book 1, nobody leaves." (B-0975) | nothing planted yet |  | **ruling B-0973** "kills the stream" [Book 3] [reader's pick] | Move 23, villains, at its end; the new version isn't written yet. Joe ties it back to the video Korede took at the start of Book 2. Then the city marches, with signs for Leta Owolowo next to signs for Isaiah Bennett (B-0974), and a new leader, a random unnamed citizen, stops them and offers the chance to get off, and nobody leaves (B-0975). The Book 3 thread placed the march straight after the stream. |
 | 710-P186 The Exile Island show streamed on every screen, which neutralizes Eidolon | "Last minute idea in a desperate moment." (B-0980) | **ruling B-0980** "a last minute idea in a desperate moment" [Book 3] [reader's pick] |  | **ruling B-0168** "dictator show airing on all screens" [Book 3] | Joe's "I imagine" and "maybe", not settled: that the stream is Ryu's idea, maybe under Jericho's influence, maybe with Bourn's enabling (B-0980). No scene yet. |
+| 720-P45 Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | "other than that, yes" (B-0983) | **ruling B-0983** "came with Bellatrix's gift in Book 2" [Book 3] |  | **ruling B-0983** "Kain controls Eidolon by his ring" [Book 3] [reader's pick] | New for Book 2, taken by Joe on 2027-01-01. The players' proposal, and Joe's yes to the plan; the words aren't Joe's. She gave Kain Eidolon in Book 2 (B-0602, B-0603) and the ring came with it. No Book 2 shot shows it yet. Which of his rings it is isn't said. Book 1 already has Kain's rings on the page. |
 
 ### Pays off in a first-draft beat that was only holding a place (5)
 
