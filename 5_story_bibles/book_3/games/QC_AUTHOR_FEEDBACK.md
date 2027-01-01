@@ -266,3 +266,5 @@ Joe (Jan 1, 12:04 AM, B-0942): "the logic can be that "It's Eidolon. He's not...
 Learn: the squad's mistake is mercy built on Book 2's ending. They free him expecting the one who let go. The line in quotes is Joe's.
 Told that who says the line wasn't given. Joe (Jan 1, 12:05 AM, B-0943): "Tess is the most likely one because Ahdia wasn't there"
 Learn: Tess says it. She was there when he let go in Book 2; Ahdia was not.
+Joe (Jan 1, 12:08 AM, B-0944): "I'm of the opinion that the momentum should be kept up. the March was supposed to be the chaos that resulted in Leta's death. It's too orderly to sleep on it and come back--built momentum just to lose steam, then expect to bring it back, it's tedious"
+Learn: no stop at the Academy, no going home to bed, no "first light the next day" reset between the march and Leta's death. Earlier: "I think it's a mistake to break it up unless the break is necessary for some story reason."

@@ -1793,3 +1793,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Tess is the most likely one to say "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled.", because Ahdia wasn't there at the end of Book 2.
 
 **Filed:** ARCS:CHR-TESS; amends B-0942
+
+## 2027-01-01: moves 15 to 18: keep the momentum, no break (B-0944)
+
+**Joe, verbatim:** "I'm of the opinion that the momentum should be kept up. the March was supposed to be the chaos that resulted in Leta's death. It's too orderly to sleep on it and come back--built momentum just to lose steam, then expect to bring it back, it's tedious"
+
+**Ruled:** The march is the chaos that results in Leta's death. No sleeping on it and coming back: the run from the march to her death keeps its momentum with no orderly break. Answers the open question on move 18 running as one long affair (with B-0921 to B-0927).
+
+**Filed:** book-level
