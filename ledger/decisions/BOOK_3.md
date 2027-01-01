@@ -1377,3 +1377,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The strip club again; Ahdia brings Leta there; the strippers are all friends of theirs and support it; when Tess and Leta kiss and make up, they clap and some cry
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA
+
+## 2026-12-31: order of Leta's death and Leah's sacrifice (B-0891)
+
+**Joe, verbatim:** "so 18 isn't it. it's before. The sacrifice is to saver tess after leta dies in the same event"
+
+**Ruled:** Same event. Leta dies first; Leah's sacrifice to save Tess comes after. Leta's death is before move 18's blow, not on it
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-LEAH, ARCS:CHR-TESS
