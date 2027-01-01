@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 235 in force, filed under Book 3. 2 replaced.
+- Rulings coded: 238 in force, filed under Book 3. 2 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -16,8 +16,8 @@
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 20 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 55 | 8 | 49 |
-| 100-16 | Ben Bukowski | 13 | 1 |  |
-| 100-19 | Tess Whitford | 55 | 2 | 6 |
+| 100-16 | Ben Bukowski | 14 | 1 |  |
+| 100-19 | Tess Whitford | 58 | 2 | 6 |
 | 100-20 | Victor Hernandez | 17 | 3 | 1 |
 | 100-21 | Leah Turner | 16 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -27,20 +27,20 @@
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 10 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 14 |  | 1 |
-| 100-P1 | Korede Owolowo | 14 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 27 | 7 | 4 |
+| 100-P1 | Korede Owolowo | 15 | 4 | 6 |
+| 100-P2 | Leta Owolowo | 29 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 4 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
-| 100-P8 | Officer Webb | 9 |  |  |
+| 100-P8 | Officer Webb | 10 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 14 |  | 19 |
 
 ## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 22 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 24 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 5 |  | 3 |
-| 180-5 | Regular police officers | 9 |  |  |
+| 180-5 | Regular police officers | 10 |  |  |
 | 180-12 | Cosmic beings | 4 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
@@ -50,7 +50,7 @@
 |---|---|---|---|---|
 | 190-9 | The people of Caledonia | 1 |  | 1 |
 | 190-18 | CADENS operatives by codename | 2 |  |  |
-| 190-P1 | The marchers | 1 |  |  |
+| 190-P1 | The marchers | 2 |  |  |
 | 190-P2 | The riot police at the march | 1 |  |  |
 | 190-P31 | The people Leta brings to the courthouse steps | 1 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
@@ -115,7 +115,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 340-5 | The squad's masks | 1 |  |  |
+| 340-5 | The squad's masks | 3 |  |  |
 
 ## 350 Props: personal and household
 
@@ -214,7 +214,7 @@
 | 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 |  | 1 |
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
 | 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 3 |  |  |
-| 710-P153 | Webb kills Leta | 5 | 1 |  |
+| 710-P153 | Webb kills Leta | 7 | 1 |  |
 | 710-P156 | Leah sacrifices herself for Tess | 6 |  |  |
 | 710-P157 | Kain puts a hit on Tess, and the bullet disappears | 4 |  |  |
 | 710-P158 | Bourn kills Kain up close, and it's a clone | 3 |  |  |
@@ -222,7 +222,8 @@
 | 710-P160 | Kain buys Leta's church hall and has it knocked down | 3 |  |  |
 | 710-P163 | Eidolon is loose | 1 |  |  |
 | 710-P165 | The power vacuums left by the missing dictators | 1 |  |  |
-| 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 1 |  |  |
+| 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 3 |  |  |
+| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -241,6 +242,7 @@
 | 730-P3 | The disappearing dictators | 3 |  | 3 |
 | 730-P9 | Time travel and timeline erasure |  | 2 | 7 |
 | 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 3 |  |  |
+| 730-P18 | Webb is without empathy | 1 |  |  |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
@@ -485,7 +487,10 @@
 - B-0919: Ruth's steward's answer, taken by Joe: over the side and under the deck along the steel to the bank, Ruth first calling every hold; Ahdia could stop the whole bridge and Ruth tells her 'No. Climb.'; Leah climbs on her knee and when it goes Victor carries her on his ribs; all six get down; the van is left behind.
 - B-0920: Ruth's steward's answer, taken by Joe: Ruth says 'Ahdia. Yes.'; Ahdia's hand closes and everything stops but the six; they go by the elbows in a line up the bank and back over the bridge past Whitford and his cars; she holds it to the Academy door, then is on the mats, grey, blood on her lip; the houses start groaning again behind them. Same night, a few hours before light. Ruth doesn't ring Bourn.
 - B-0921: Bellatrix's steward's answer, taken by Joe: the church hall with no front wall, the last hour before light; marchers came back and are standing in it, Leta with them; those who love her go where she is; Eidolon is hungry and they are all in one place. Bellatrix only watches.
-- B-0922: An army of cops in riot gear; Webb is one of many, not alone; cruel irony: the man who wasn't indicted kills Leta. Korede is there. At Leta's death Tess removes her mask and Korede sees it's Tess. Replaces the stewards' version (Webb alone on a night shift, Korede at home, Tess and Leah there as themselves).
+- B-0922 (changed in part by B-0925): An army of cops in riot gear; Webb is one of many, not alone; cruel irony: the man who wasn't indicted kills Leta. Korede is there. At Leta's death Tess removes her mask and Korede sees it's Tess. Replaces the stewards' version (Webb alone on a night shift, Korede at home, Tess and Leah there as themselves).
+- B-0923: Webb is without empathy; don't humanize him. A few nights after Leta's death, Tess stalks him as Gloom Girl, ambushes him and beats him nearly to death; only stopped by Ben, who was trailing her, knowing what she was getting into.
+- B-0924: Only Korede sees Tess's face when she takes the mask off; not the cops, not the marchers.
+- B-0925: She takes her mask off to hold Leta in her arms and wail in tears. (Filed as Tess: Joe's earlier words were 'Tess removes her mask'.)
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

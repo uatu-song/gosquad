@@ -1651,32 +1651,32 @@ Story time T5.2920.128 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Move 18, villains: thrown out by Joe, to be rewritten
 
-Story time T5.2920.130 (provisional, not on the timeline). Cleared: this version no longer stands and a new one is not written yet. Still set by Joe: Webb kills Leta, then Leah sacrifices herself for Tess in the same event and ends up in a coma (B-0780, B-0781, B-0783, B-0893), the hall with no front wall in the last hour before light (B-0921), and how the shooting goes (B-0922).
+Story time T5.2920.130 (provisional, not on the timeline). Cleared: this version no longer stands and a new one is not written yet. Still set by Joe: Webb kills Leta, then Leah sacrifices herself for Tess in the same event and ends up in a coma (B-0780, B-0781, B-0783, B-0893), the hall with no front wall in the last hour before light (B-0921), and how the shooting goes, with Webb without empathy and only Korede seeing Tess's face (B-0922 to B-0925).
 
 1. ~~Nobody called it. The marchers came back to the hall with no front wall, and Leta came down to send them home, and picked up a broom. It's nearly morning, and there are about forty. Two men are arguing about soup.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
 2. ~~At the Academy Leah's got her car keys. "Coffee run. The hall." "On that?" says Victor. "It's a clutch, not a marathon." At the hall she stands the flask on a stack of Korede's chairs and starts putting names on cups.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
 3. ~~Tess finds a note at home, up against Isaiah's photograph. "At the hall. This beats a towel. Bring coffee." She goes straight back out, over the roofs, because it's quicker, and because she feels like it.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
 4. ~~Officer Webb's near the end of his shift, by himself. He stops to see if they're all right. "Good morning." Leah says it back without looking up. Then she looks up. "You don't get one," she says. He tells them kindly to go home. Nobody leaves. "Let's have those hands out where I can see them, folks, and we'll all get home." He opens the strap on his holster. He does it at every stop. Leta puts the broom down and walks up to him. "There's no door. You can still knock."~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
 5. ~~Eidolon comes in low over the rubble. People wake up shouting. Leta goes to each of them with her hand out and talks them down. Leah's the only one who knows what it is. "It's my knee," she says, in a whisper, and nobody hears. It gets to Webb last. It hurts him, and that's all it does. His left palm's out, and it's shaking. His right hand's on the gun, where he put it.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
 6. ~~He's hurting, and he's the next one. She's known who he is the whole time. She'll make him say Isaiah's name when he can breathe. "It hurts. I know it does. Breathe out." She puts her hand out to take his, and looks back over her shoulder. "Can somebody get him a chair, he's—" Leah picks one up. He fires, once. Leta drops.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
 7. ~~"She reached for me," says Webb, in the voice he'd use for a report. Forty people saw it. He knows how this goes. He's been through it once. His hands have stopped shaking.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
 8. ~~Tess saw it from the street. She's running, and she's only looking at Leta. He sees somebody coming at him. He brings the gun round. Leah's two steps off, carrying the chair. She plants the bad leg and hits Tess hip and shoulder, the way she'd do it on skates. She doesn't make a sound. There's the chair going over, and there's the second shot.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
 9. ~~Leah's face down across Tess's legs, breathing, and she isn't waking up. Tess presses one hand where she's bleeding. With the other she can just reach Leta's sleeve, and she takes hold of it. Leta's gone. "Hey, hon," says Tess. Nothing else comes.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
 10. ~~Tess looks at Webb, once. He's still got the gun up. To get to him she'd have to let go of one of them.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
 11. ~~Bellatrix has watched all of it. It isn't what she wanted. Ahdia isn't here. It's been spent on no one. The broom's on the floor. Nobody picks it up. It's getting light, and Eidolon goes out into the city.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
 12. ~~People come with blankets. They take over Leah. "You can let go now, honey," somebody says. Tess doesn't.~~
-   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+   WITHDRAWN: the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|

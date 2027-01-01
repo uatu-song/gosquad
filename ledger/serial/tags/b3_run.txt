@@ -934,7 +934,7 @@ cleared 35 | T5.2920.128 | shown to Joe, who has not ratified it. What Joe ruled
 35.10 ryu fact | decides, wrongly, that Ahdia gave them their powers back at the truck in her sleep | ahdia
 35.10 cadenslog on | a line goes in by itself | cadens
 35.10 ryu setup | hasn't decided what he'll write next to the line in the log; not settled yet | cadenslog
-cleared 36 | T5.2920.130 | this version no longer stands and a new one is not written yet. Still set by Joe: Webb kills Leta, then Leah sacrifices herself for Tess in the same event and ends up in a coma (B-0780, B-0781, B-0783, B-0893), the hall with no front wall in the last hour before light (B-0921), and how the shooting goes (B-0922)
+cleared 36 | T5.2920.130 | this version no longer stands and a new one is not written yet. Still set by Joe: Webb kills Leta, then Leah sacrifices herself for Tess in the same event and ends up in a coma (B-0780, B-0781, B-0783, B-0893), the hall with no front wall in the last hour before light (B-0921), and how the shooting goes, with Webb without empathy and only Korede seeing Tess's face (B-0922 to B-0925)
 36.1 churchhall on | no front wall; about forty marchers have come back | marchers3
 36.1 leta act | came down to send them home, and picked up a broom | marchers3
 36.1 hallbroom use | she sweeps with it | leta
@@ -984,15 +984,15 @@ cleared 36 | T5.2920.130 | this version no longer stands and a new one is not wr
 36.12 tess act | told she can let go now, and doesn't | leta
 36.12 tess pay | the sleeve she let go of at move 15, villains; she holds on to it here (the players' link) | leta
 36.12 letasleeve on | still in Tess's hand | tess
-withdrawn 36.1 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
-withdrawn 36.2 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
-withdrawn 36.3 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
-withdrawn 36.4 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
-withdrawn 36.5 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
-withdrawn 36.6 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
-withdrawn 36.7 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
-withdrawn 36.8 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
-withdrawn 36.9 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
-withdrawn 36.10 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
-withdrawn 36.11 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
-withdrawn 36.12 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922)
+withdrawn 36.1 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
+withdrawn 36.2 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
+withdrawn 36.3 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
+withdrawn 36.4 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
+withdrawn 36.5 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
+withdrawn 36.6 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
+withdrawn 36.7 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
+withdrawn 36.8 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
+withdrawn 36.9 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
+withdrawn 36.10 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
+withdrawn 36.11 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)
+withdrawn 36.12 | the shooting is being rewritten the way Joe means it: an army of cops in riot gear with Webb one of many, Korede there, and Tess taking her mask off when Leta dies (B-0922 to B-0925)

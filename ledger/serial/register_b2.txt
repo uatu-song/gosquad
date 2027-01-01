@@ -500,3 +500,5 @@ hallcups|350|The cups Leah puts names on at the hall||
 letasleeve|340|Leta's sleeve||
 webbirony|750|Cruel irony: the man who wasn't indicted kills Leta||cruel irony
 tessunmasks|710|Tess takes off her mask when Leta dies, and Korede sees it's her||Tess removes her mask
+webbempathy|730|Webb is without empathy||without empathy
+webbambush|710|Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her||

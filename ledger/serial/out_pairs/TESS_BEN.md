@@ -114,6 +114,7 @@ On record between the two themselves: 5 lines from Book 1's pages, 4 from Joe's 
 - [Book 3] B-0882: She blocks Kain from tracing him digitally. Joe: "I don't know man. Her computer in her apartment? She's blocking Kain from digitally being able to trace Ben. Kain putting a hit on Tess is also antagonizing whitford"
 - [Book 3] B-0883: She gives him tech support by phone and teases him on his poor cybersecurity. Joe: "She's on the phone with Ben, who's on his own computer getting tech support from her. She teases him on his poor cybersecurity."
 - [Book 3] B-0884: He takes the teasing while he explains what he has found. Joe: "He can take that teasing while he explains what he was trying to do and what he's found out in his search"
+- [Book 3] B-0923: He trails her, knowing what she's getting into, and is the only thing that stops her beating Webb to death. Joe: "Also, Webb is without empathy. don't humanize him. And later on, a few nights later, Tess stalks him as Gloom Girl and ambushes him, beats him nearly to death, only stopped by Ben who was trailing her, knowing what she w..."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

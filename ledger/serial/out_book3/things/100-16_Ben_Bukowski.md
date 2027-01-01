@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (13)
+## Rulings (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-16.3.r00.900.011 | B-0882 | Ruled | Tess's computer in her apartment; she is blocking Kain from digitally being able to trace Ben; Kain putting a hit on Tess is also antagonizing Whitford | Tess Whitford, Harding Kain, Chief John Whitford, Kain puts a hit on Tess, and the bullet disappears |
 | 100-16.3.r00.900.012 | B-0883 | Ruled | Tess is on the phone with Ben, who is on his own computer getting tech support from her; she teases him on his poor cybersecurity | Tess Whitford |
 | 100-16.3.r00.900.013 | B-0884 | Ruled | Ben takes the teasing while he explains what he was trying to do and what he has found out in his search | Tess Whitford |
+| 100-16.3.r00.900.014 | B-0923 | Ruled | Webb is without empathy; don't humanize him. A few nights after Leta's death, Tess stalks him as Gloom Girl, ambushes him and beats him nearly to death; only stopped by Ben, who was trailing her, knowing what she was getting into. | Officer Webb, Tess Whitford, Leta Owolowo, Webb kills Leta, Webb is without empathy, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 
