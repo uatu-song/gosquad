@@ -2467,3 +2467,35 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Joe takes move 24, squad as shown: the MCC scene (beats a to h, Ben's speech ending on the squad's call) and the 11 courthouse beats (Kain inciting his crowd, Ahdia silent at the camera, Gloom Girl takes his hair, both blink out, cameras off, the smoke ring and the five landing in the center).
 
 **Filed:** book-level; amends B-1014
+
+## 2027-01-01: move 24, villains: the Brutes (B-1021)
+
+**Joe, verbatim:** "I think Kain sends some Brutes from book 1? Maybe? ... Okay, the tanks then, I couldn't remember. Then, maybe, let's imagine what a Brute would be. [Card: Take the Brute as an oversized, painless Kain clone with a Heart piece?] Take it"
+
+**Ruled:** Kain sends Brutes. A Brute is an oversized Kain clone grown around a piece of a stored Tamois Heart and made without pain receptors. The description is Claude's, taken by Joe on a card; Joe's own words: 'I think Kain sends some Brutes from book 1? Maybe?' and 'let's imagine what a Brute would be'.
+
+**Filed:** ARCS:CHR-KAIN
+
+## 2027-01-01: the Brutes: no Heart piece (B-1022)
+
+**Joe, verbatim:** "No heart piece"
+
+**Ruled:** A Brute has no piece of a Tamois Heart in it. What stands: an oversized Kain clone made without pain receptors.
+
+**Filed:** ARCS:CHR-KAIN; amends B-1021
+
+## 2027-01-01: the Brutes: how they are made (B-1023)
+
+**Joe, verbatim:** "Just genetically modified. Steroids. Untold unethical short term gain methods"
+
+**Ruled:** The Brutes are just genetically modified, with steroids and untold unethical short-term-gain methods. No Heart piece.
+
+**Filed:** ARCS:CHR-KAIN; amends B-1022
+
+## 2027-01-01: the Brutes and the head Kain (B-1024)
+
+**Joe, verbatim:** "So the "head Kain" is also a brute, but just with his mental faculties, unlike the Brutes he sends as foot soldiers."
+
+**Ruled:** The head Kain, the clone standing at the courthouse, is also a Brute, but with his mental faculties, unlike the Brutes he sends as foot soldiers. So the Brutes are Kain's own clones.
+
+**Filed:** ARCS:CHR-KAIN; amends B-1023

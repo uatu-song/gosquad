@@ -463,3 +463,18 @@ Joe (Jan 1, 11:40 AM, B-1019): "The ending. No dialogue, no jokes. Title card, a
 Learn: the last scene is silent until Diana's one line.
 
 Move 24, squad (MCC scene a to h + 11 courthouse beats). Joe (Jan 1, 12:18 PM, B-1020): "yes"
+
+On move 24, villains. Joe (Jan 1, 12:20 PM, a maybe, not filed as a ruling): "I think Kain sends some Brutes from book 1? Maybe? Or were they products of the tamois heart that's no longer in existence?"
+Answered from the Book 1 pages: the four were officers carrying fragments of the Heart, which Kain took back; the fragments' light left them as husks; that Heart was burned out; the epilogue says "We have three more in storage."
+
+Joe (Jan 1, 12:21 PM, not a ruling): "Okay, the tanks then, I couldn't remember. Then, maybe, let's imagine what a Brute would be"
+
+Card: "Take the Brute as an oversized, painless Kain clone with a Heart piece?" Joe (Jan 1, 12:21 PM, B-1021): "Take it"
+
+On the Brute as taken. Joe (Jan 1, 12:21 PM, B-1022): "No heart piece"
+Learn: the Hearts stay out of Book 3's Brutes.
+
+On what makes a Brute. Joe (Jan 1, 12:22 PM, B-1023): "Just genetically modified. Steroids. Untold unethical short term gain methods"
+
+Joe (Jan 1, 12:22 PM, B-1024): "So the "head Kain" is also a brute, but just with his mental faculties, unlike the Brutes he sends as foot soldiers."
+Learn: the Brutes are Kain's clones; the one in charge is the same make with a mind.
