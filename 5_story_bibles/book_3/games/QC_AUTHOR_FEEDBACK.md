@@ -198,3 +198,6 @@ Learn: Joe took Ruth's answer whole. Ruth's call is the wrong one on purpose: sh
 
 ## Move 18, squad (Joe, Dec 31 2026, 10:54 PM)
 Told the setting could be Joe's or a steward's: "Ruth again"
+Ruth's steward answered: "She can't see me, so I say it. 'Ahdia. Yes.' I told her no on the bridge, and Leah and Victor paid for it. This time it's hers, and I trust her with it. Her hand closes and everything stops but us. The fog hangs there. My hands won't open, so we go by the elbows, all six in a line, up the bank and back over the bridge, right past her father and his cars. Nobody's looking for us going home. She holds it to the Academy door and then she's on the mats, grey, with blood on her lip. We're out. Behind us the houses start groaning again. We left them there." Time: the same night, most of an hour for the six, the same minute for everybody else; ends at the Academy a few hours before light; Ruth doesn't ring Bourn.
+Asked "Do you take it?", Joe (11:05 PM, B-0920): "It's basically on autopilot now. Yes."
+Learn: Joe took it whole. Ruth's yes answers her no; Ahdia pays for it; the street is left to Eidolon.
