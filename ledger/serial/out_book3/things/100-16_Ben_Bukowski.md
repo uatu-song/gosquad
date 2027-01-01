@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (9)
+## Rulings (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,6 +15,10 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-16.3.r00.900.007 | B-0853, changed in part by B-0854, holding idea | Ruled | Isaiah Bennett's tie to the mini sun may need seeding a bit harder in Book 2. Book 3 can bring Ben some much needed heft: his investigation could show Bennett's death was a targeted hit commissioned by 'the man himself' (who that is is being confirmed), on the surface to counter the introduction of the renewable fuel, but actually doing Bellatrix's bidding, if indirectly, to create a dimensional rift that brings her to Earth and the third dimension. Joe's 'could': an idea, not locked. | Bellatrix, Isaiah Bennett, The mini sun, Isaiah Bennett's death was a hit Kain commissioned (Joe's "could"), Webb's killing of Isaiah Bennett, Harding Kain |
 | 100-16.3.r00.900.008 | B-0854 | Ruled | In B-0853, 'the man himself' who commissioned the hit on Isaiah Bennett is Kain, Bellatrix's stooge. | Harding Kain, Bellatrix, Isaiah Bennett, Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") |
 | 100-16.3.r00.900.009 | B-0868 | Ruled | Ben's Barrett line to Ruth after the penthouse meeting is a character line. It is not supposed to foreshadow anything, and is not an open thread to be picked up. | Ruth Carter, Ahdia's penthouse, Barrett rifle, in Ben's line |
+| 100-16.3.r00.900.010 | B-0880 | Ruled | Ben is running an investigation; he is no tech whiz, Tess is; Tess is the one blocking Kain from seeing what Ben is doing; Ben uncovers the link to Kain and Bennett | Tess Whitford, Harding Kain |
+| 100-16.3.r00.900.011 | B-0882 | Ruled | Tess's computer in her apartment; she is blocking Kain from digitally being able to trace Ben; Kain putting a hit on Tess is also antagonizing Whitford | Tess Whitford, Harding Kain, Chief John Whitford, Kain puts a hit on Tess, and the bullet disappears |
+| 100-16.3.r00.900.012 | B-0883 | Ruled | Tess is on the phone with Ben, who is on his own computer getting tech support from her; she teases him on his poor cybersecurity | Tess Whitford |
+| 100-16.3.r00.900.013 | B-0884 | Ruled | Ben takes the teasing while he explains what he was trying to do and what he has found out in his search | Tess Whitford |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

@@ -2,14 +2,14 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (16)
+## Rulings (20)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-P2.3.r00.900.001 | B-0777, changed in part by B-0781 | Ruled | Tess is going to lose Leta in this book, and it is her time to fail on the big stage. Her character arc in this book is essential. Ahdia is the main character, and does more with less. | Tess Whitford, Ahdia Bacchus |
-| 100-P2.3.r00.900.002 | B-0781, changed in part by B-0782 | Ruled | Leta dies. (How Tess loses her, B-0777.) It is separate from Leah's sacrifice at move 18. Which move it falls on is not said. | Tess Whitford |
-| 100-P2.3.r00.900.003 | B-0782 | Ruled | Leah is incapacitated saving Tess, not Korede. The rest of B-0124 was not withdrawn, so the riot is still the one in which Leta is killed; that puts Leta's death at move 18 with Leah's sacrifice (Claude's reading, put to Joe, who answered only the Tess part). The word 'separate' in B-0781 was Claude's and is dropped. | Leah Turner, Tess Whitford, Korede Owolowo |
-| 100-P2.3.r00.900.004 | B-0783, changed in part by B-0784 | Ruled | Webb kills Leta, in Book 3. Same as his Dec 29 ruling B-0135, which was filed under Book 2 before her death moved to Book 3. Webb holds no chess piece as of this ruling. | Officer Webb |
+| 100-P2.3.r00.900.002 | B-0781, changed in part by B-0782 | Ruled | Leta dies. (How Tess loses her, B-0777.) It is separate from Leah's sacrifice at move 18. Which move it falls on is not said. | Tess Whitford, Leah sacrifices herself for Tess |
+| 100-P2.3.r00.900.003 | B-0782 | Ruled | Leah is incapacitated saving Tess, not Korede. The rest of B-0124 was not withdrawn, so the riot is still the one in which Leta is killed; that puts Leta's death at move 18 with Leah's sacrifice (Claude's reading, put to Joe, who answered only the Tess part). The word 'separate' in B-0781 was Claude's and is dropped. | Leah Turner, Tess Whitford, Korede Owolowo, Leah sacrifices herself for Tess, Webb kills Leta |
+| 100-P2.3.r00.900.004 | B-0783, changed in part by B-0784 | Ruled | Webb kills Leta, in Book 3. Same as his Dec 29 ruling B-0135, which was filed under Book 2 before her death moved to Book 3. Webb holds no chess piece as of this ruling. | Officer Webb, Webb kills Leta |
 | 100-P2.3.r00.900.005 | B-0796, changed in part by B-0797, holding idea | Ruled | MAYBE (Joe's word): move 1 threads in Tess's inner thoughts about getting married to Leta. Joe's reason: that is what Joe first thought she was at the courthouse for. Given in answer to the note that the records-office scene feels familiar. | Tess Whitford, The courthouse |
 | 100-P2.3.r00.900.006 | B-0798 | Ruled | Leta is not at the apartment in move 1. She and Tess were both at the protest; Leta is an organizer, not sleeping that night but working. Tess is alone with her thoughts. | Tess Whitford |
 | 100-P2.3.r00.900.007 | B-0800 | Ruled | In move 1 Tess wonders what Leta saw when she unmasked near her that night, and her father's dinner text doesn't touch what she watched him do a few hours earlier, directing the police. Both were raters' notes; Joe: they hint at the events of the previous book. | Tess Whitford, THE POLICE, everything, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order |
@@ -22,6 +22,10 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P2.3.r00.900.014 | B-0847, changed in part by B-0848 | Ruled | Move 9, squad (9 f4): Leta's concern (B-0846) is what she is pushing here. They are discussing the fact that Webb is being reinstated and that they can't stop fighting. Leta says she knows 'why they are' (Joe's words; whether this means who they are is being asked) and that she needs them more than ever. She asks if anyone has seen Tess: she hasn't seen her since the truck night and thinks Tess is avoiding her. Tess is. | Tess Whitford, Officer Webb, The truck full of ordnance |
 | 100-P2.3.r00.900.015 | B-0848, changed in part by B-0851 | Ruled | Joe edited the message: Leta says she knows WHO they are, and she needs them more than ever. Rest as B-0847: they are discussing that Webb is being reinstated and that they can't stop fighting; she asks if anyone has seen Tess, whom she hasn't seen since the truck night and thinks is avoiding her; Tess is. Changes B-0396 (Leta did not know who the squad are) and goes past move 4's hint: here she says it. | Tess Whitford, The Go Squad, Officer Webb, The truck full of ordnance |
 | 100-P2.3.r00.900.016 | B-0851 | Ruled | Place for move 9, squad: Leta invites them to a pool hall. (Joe's 'idk'.) | The pool hall |
+| 100-P2.3.r00.900.017 | B-0889 | Ruled | Ahdia facilitates a reconciliation between Tess and Leta | Ahdia Bacchus, Tess Whitford, Ahdia brings Tess and Leta back together |
+| 100-P2.3.r00.900.018 | B-0890 | Ruled | The strip club again; Ahdia brings Leta there; the strippers are all friends of theirs and support it; when Tess and Leta kiss and make up, they clap and some cry | Ahdia Bacchus, Tess Whitford, The strip club where Tess works, The strippers at Tess's club, all friends of Tess and Leta, Ahdia brings Tess and Leta back together |
+| 100-P2.3.r00.900.019 | B-0891, changed in part by B-0892 | Ruled | Same event. Leta dies first; Leah's sacrifice to save Tess comes after. Leta's death is before move 18's blow, not on it | Leah Turner, Tess Whitford, Leah sacrifices herself for Tess, Webb kills Leta |
+| 100-P2.3.r00.900.020 | B-0893 | Ruled | SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it) | Officer Webb, Leah Turner, Tess Whitford, Leah sacrifices herself for Tess, Webb kills Leta |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

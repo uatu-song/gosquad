@@ -39,3 +39,10 @@ B-0876 secdef
 B-0877 secdef
 B-0878 secdef
 B-0873 eidolonbody
+B-0889 reconcile
+B-0886 bourn
+B-0885 diana
+B-0888 kain hitontess
+B-0888 -teleport
+B-0887 -genevashot
+B-0881 tess

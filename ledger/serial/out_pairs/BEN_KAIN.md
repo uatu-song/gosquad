@@ -51,6 +51,7 @@ On record between the two themselves: 2 lines from Book 1's pages, 3 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] B-0854: An idea: his investigation could show Kain commissioned the hit on Isaiah Bennett. Joe: "yes, bellatrix's stooge"
+- [Book 3] B-0880: He uncovers the link between Kain and Bennett. Joe: "Ben's running an investigation, right? Well, he's no tech whiz, but Tess is, so she's the one somehow blocking Kain from seeing what Ben's doing--he uncovers the link to Kain and bennett"
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

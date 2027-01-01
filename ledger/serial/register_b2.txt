@@ -424,3 +424,9 @@ fencevan|240|The van parked in the gap in the fence||
 extinguisher|350|The Secretary's fire extinguisher||
 eidolonbottle|350|The bottle Eidolon is held in, as liquid||bottled
 sciencefacility|410|The secret government science facility||science facility
+hitontess|710|Kain puts a hit on Tess, and the bullet disappears||hit on Tess/assassination attempt/sniper bullet
+bournhits|710|Bourn kills Kain up close, and it's a clone||not a snipe: up close/snipes Kain
+strippers|190|The strippers at Tess's club, all friends of Tess and Leta||strippers
+reconcile|710|Ahdia brings Tess and Leta back together||reconciliation/kiss and make up
+leahsaves|710|Leah sacrifices herself for Tess||Leah's sacrifice/Leah sacrifices herself
+letadies|710|Webb kills Leta||Webb kills Leta/Leta's death/Leta killed

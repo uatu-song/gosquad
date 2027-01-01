@@ -40,3 +40,9 @@ On record between the two themselves: 1 lines from Book 1's pages, 2 from Joe's 
 - T5.2080.050 Tess listens at the window and does not understand what she hears (Book 2, M15:5.02-6)
 - T5.2100.160 Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones (Book 2, M19:5)
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] B-0880: She blocks him from seeing what Ben is doing. Joe: "Ben's running an investigation, right? Well, he's no tech whiz, but Tess is, so she's the one somehow blocking Kain from seeing what Ben's doing--he uncovers the link to Kain and bennett"
+- [Book 3] B-0881: He sends something like a hitman; the bullet disappears. Joe: "Okay. I guess it can be something like a hitman, a sniper bullet that mysteriously disappears (Diana)."
+- [Book 3] B-0882: He puts a hit on her. Joe: "I don't know man. Her computer in her apartment? She's blocking Kain from digitally being able to trace Ben. Kain putting a hit on Tess is also antagonizing whitford"
+

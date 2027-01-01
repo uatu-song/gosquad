@@ -49,6 +49,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - [Book 3] [the squad] B-0848 (changed in part by B-0851): She says she knows who they are, and she needs them more than ever. Joe: "Yeah. They're discussing the fact that Webb is being reinstated and that they can't stop fighting. She says she knows who they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since th..."
 - [Book 3] B-0848 (changed in part by B-0851): She hasn't seen Tess since the truck night and thinks Tess is avoiding her. Tess is. Joe: "Yeah. They're discussing the fact that Webb is being reinstated and that they can't stop fighting. She says she knows who they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since th..."
 - [Book 3] [the squad] B-0851: She invites them to a pool hall. Joe: "idk. she invites them to a pool hall"
+- [Book 3] B-0889: Ahdia facilitates a reconciliation between them. Joe: "move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta"
+- [Book 3] B-0890: They kiss and make up at the strip club. Joe: "the strip club again, why not. Ahdia brings Leta there. The strippers are all friends of theirs, so they all support it too, when they kiss and make up, they clap and some cry"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

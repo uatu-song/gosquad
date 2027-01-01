@@ -58,6 +58,7 @@ On record between the two themselves: 8 lines from Book 1's pages, 5 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] B-0779: Whitford's piece delivers the win to Kain in Book 3. Joe: "I think so. I think that maximizes Tess's pain."
+- [Book 3] B-0882: Putting a hit on Tess also antagonizes Whitford. Joe: "I don't know man. Her computer in her apartment? She's blocking Kain from digitally being able to trace Ben. Kain putting a hit on Tess is also antagonizing whitford"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

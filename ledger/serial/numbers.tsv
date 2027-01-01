@@ -266,6 +266,7 @@
 190	P30	courtguards		The oversight office's guards at the courthouse
 190	P31	marchers3		The people Leta brings to the courthouse steps
 190	P32	kainscientists		Kain's scientists
+190	P33	strippers		The strippers at Tess's club, all friends of Tess and Leta
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -1303,6 +1304,13 @@
 710	P150	eidolonrevive		Kain has his scientists revive Eidolon, and what revives is worse
 710	P151	secdefedge		The Secretary holds Eidolon bottled, and Kain bides his time
 710	P152	vigillie		Victor lied to Korede about missing the vigil, and makes up for it
+710	P153	letadies		Webb kills Leta
+710	P154	hitback		Kain's hit on Tess, Bourn's answer, and Kain's answer to her
+710	P155	tessavoids		Tess avoids Leta, and Ahdia brings them back together
+710	P156	leahsaves		Leah sacrifices herself for Tess
+710	P157	hitontess		Kain puts a hit on Tess, and the bullet disappears
+710	P158	bournhits		Bourn kills Kain up close, and it's a clone
+710	P159	reconcile		Ahdia brings Tess and Leta back together
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (17)
+## Rulings (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,7 +22,12 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-23.3.r00.900.014 | B-0870, changed in part by B-0875 | Ruled | The Secretary of Defense is edited to be part of reviving Eidolon. He sees the benefit of weaponizing fear. Internal reference for who he is: Donald Rumsfeld. | Eidolon, The Secretary of Defense |
 | 100-23.3.r00.900.015 | B-0877, changed in part by B-0878 | Ruled | Asked whether the Secretary bottling Eidolon in liquid form is the move 10, villains scene itself or comes after: make it the scene (Joe's 'I don't know'). So move 10, villains is: Kain, poll numbers flat, and the Secretary, who wants fear as a weapon, have Eidolon (the vapor) extracted with the liquid method that worked in Book 2, bottled, and taken to a secret government science facility. What comes back is something worse that Kain doesn't control. | Eidolon, Eidolon as a mist, what FAERIS can detect, The bottle Eidolon is held in, as liquid, The secret government science facility, The Secretary of Defense |
 | 100-23.3.r00.900.016 | B-0878 | Ruled | The Secretary taking the bottled Eidolon gives him an edge over Kain, but Kain only bears it to bide his time. | Eidolon, The bottle Eidolon is held in, as liquid, The Secretary of Defense |
-| 100-23.3.r00.900.017 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
+| 100-23.3.r00.900.017 | B-0880 | Ruled | Ben is running an investigation; he is no tech whiz, Tess is; Tess is the one blocking Kain from seeing what Ben is doing; Ben uncovers the link to Kain and Bennett | Ben Bukowski, Tess Whitford |
+| 100-23.3.r00.900.018 | B-0881 | Ruled | something like a hitman, a sniper bullet that mysteriously disappears (Diana) | Diana (Ahdia Prime), Kain puts a hit on Tess, and the bullet disappears, Tess Whitford |
+| 100-23.3.r00.900.019 | B-0882 | Ruled | Tess's computer in her apartment; she is blocking Kain from digitally being able to trace Ben; Kain putting a hit on Tess is also antagonizing Whitford | Tess Whitford, Chief John Whitford, Ben Bukowski, Kain puts a hit on Tess, and the bullet disappears |
+| 100-23.3.r00.900.020 | B-0887, changed in part by B-0888 | Ruled | Through her spy network/resources Bourn learns of the assassination attempt on Tess; she retaliates with her own; she snipes Kain right between the eyes; it is a clone | Director Harriet Bourn, Tess Whitford, Kain puts a hit on Tess, and the bullet disappears, Bourn kills Kain up close, and it's a clone |
+| 100-23.3.r00.900.021 | B-0888 | Ruled | Bourn herself; not a snipe: up close, silencer, translocates in and out via FAERIS; it is a clone. Kain retaliates in turn and that is the taking of the piece | Director Harriet Bourn, FAERIS, Bourn kills Kain up close, and it's a clone, Kain puts a hit on Tess, and the bullet disappears |
+| 100-23.3.r00.900.022 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

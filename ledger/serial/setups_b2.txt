@@ -528,6 +528,7 @@ P* B-0135@3 he is the one who kills Leta
 R* B-0848@3 Webb is being reinstated
 P* B-0846@3 Webb kills her eventually
 P* B-0783@3 Webb kills Leta
+P* B-0893@3 Webb kills Leta, then Leah sacrifices herself for Tess, in the same event
 N The march has no ratified beat. The trial itself is tracked as its own setup.
 = isaiahengineer|720|Isaiah was the engineer behind the mini sun
 J B-0164 "Isaiah is the engineer that did designed and built the mini sun tech pivotal in future books"
@@ -549,6 +550,7 @@ J B-0170 "she's the one who gets incapacitated later, proving her right, which w
 S* S:3 She was not closest
 S S:6 She lets him, for one block
 P* B-0170@3 Her later incapacitation proves her right and devastates him
+P* B-0893@3 Leah sacrifices herself for Tess, in the same event
 = victorcost|710|What Victor does to save someone, and what it costs
 J B-0189 "It eats him up afterward, which can follow him into book 3"
 S* B-0189 Victor saves Leah by going through citizens
@@ -1011,8 +1013,10 @@ N Joe flagged it as a potential setup at move 1, squad, of Book 3. No payoff is 
 J B-0853 "His investigation could tie Bennett's death as a targeted hit commissioned by the man himself"
 S* B-0853@3 Ben some much needed heft: his investigation
 R* B-0854@3 'the man himself' who commissioned the hit on Isaiah Bennett is Kain
+R* B-0880@3 Tess is the one blocking Kain from seeing what Ben is doing
+P* B-0880@3 Ben uncovers the link to Kain and Bennett
 P* B-0853@3 to create a dimensional rift that brings her to Earth
-N An idea of Joe's, not locked. On the surface it is to counter the renewable fuel; underneath it does Bellatrix's bidding, if indirectly. Joe says it may need seeding harder in Book 2; no scene is named.
+N Ben uncovering the link is at move 11 (B-0880); the hit itself and the rift are still Joe's idea, not locked. On the surface it is to counter the renewable fuel; underneath it does Bellatrix's bidding, if indirectly. Joe says it may need seeding harder in Book 2; no scene is named.
 = eidolonfury|710|Eidolon comes back with a fury, wanting pain as well as fear
 J B-0862 "the body burned. Eidolon understands pain in addition to fear and now he wants both"
 J B-0861 "I think it has to be something that Kain does"
@@ -1042,3 +1046,17 @@ J B-0871 "Victor feels bad about lying to him, wants to make up for it"
 S* B-0871@3 feels bad about lying to him
 P* B-0872@3 to make up for lying to him, Victor takes Korede on a mission
 N He goes as himself, not as Sable (B-0874), so the lie is not told.
+= hitback|710|Kain's hit on Tess, Bourn's answer, and Kain's answer to her
+J B-0887 "She retaliates with her own"
+J B-0888 "Kain retaliates in turn and that's the taking of the piece"
+S* B-0882@3 Kain putting a hit on Tess is also antagonizing Whitford
+S* B-0881@3 a sniper bullet that mysteriously disappears (Diana)
+P* B-0888@3 up close, silencer, translocates in and out via FAERIS; it is a clone
+P* B-0888@3 Kain retaliates in turn and that is the taking of the piece
+N Kain puts the hit on Tess at move 11, Bourn answers at 12, Kain answers her at 13. Nobody knows about Diana and the bullet; that Bourn might is only a maybe (B-0885).
+= tessavoids|710|Tess avoids Leta, and Ahdia brings them back together
+J B-0889 "Ahdia facilitates a reconciliation between Tess and Leta"
+S* B-0847@3 thinks Tess is avoiding her
+P* B-0889@3 Ahdia facilitates a reconciliation between Tess and Leta
+P* B-0890@3 when Tess and Leta kiss and make up, they clap and some cry
+N Move 13, at the strip club. Leta dies at move 18 (B-0893).

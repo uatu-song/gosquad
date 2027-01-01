@@ -4,8 +4,8 @@
 - First-draft shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 828 in force (563 for Book 2, 265 for the series). 29 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
-- Not here: 259 rulings filed under another book.
+- Rulings coded: 829 in force (563 for Book 2, 266 for the series). 29 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Not here: 273 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
 - Setups and payoffs, side by side: SETUPS_AND_PAYOFFS_B2.md.
@@ -698,6 +698,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-P145 | The drone can find Eidolon, so Leah finds the lab | move 20 8a | 1 |  |  |  |  |  | 1 |  |  |
 | 710-P146 | The squad's powers come back at the truck, and they think it is Ahdia |  |  |  |  |  |  |  |  |  |  |
 | 710-P147 | Korede's stream is why Tess kills the cameras |  |  |  |  |  |  |  |  |  |  |
+| 710-P153 | Webb kills Leta |  |  | 1 |  |  |  |  |  |  |  |
 
 ## 720 Story: secrets
 
@@ -1251,7 +1252,7 @@ About method, tone or the book as a whole.
 - B-0725: Each character agent is given a brief about Books 1 and 2 and its own character's dossier. Agents are isolated from one another until their characters are in the same square; then they may interact.
 - B-0726: Rebuild all the character dossiers, full spectrum. Include character attribute values. Keep the values in a spreadsheet so that the dashboard page can affect them. Also keep a record of every board state.
 - B-0728: Every character dossier must carry all eleven parts found in single dossiers: descriptions filed by whose eyes; their places; signature objects; how they are staged; narration from inside them; what they do not feel; what they command; who knows about them; before Book 1 opens; wants and fears split ruled versus page; one headed relationship entry per person.
-- B-0729 (changed in part by B-0730): The process includes a quality control board: independent agents each rate one aspect (theme, originality, character consistency, continuity, and so on). The process is blocked until the board's average reaches at least 7 of 10.
+- B-0729 (changed in part by B-0879): The process includes a quality control board: independent agents each rate one aspect (theme, originality, character consistency, continuity, and so on). The process is blocked until the board's average reaches at least 7 of 10.
 - B-0730: The quality control board rates each move, not each beat.
 - B-0731: Two more raters on the board, as Claude proposed: one for whether the move fits the board's chain, one for whether it fits the dice. (Claude read Joe's reply as 'Add it.')
 - B-0732: Some categories need their own independent agents, such as one per specific theme or one per specific character to keep track of. The number of reviewers per move varies; each still rates a single aspect.
@@ -1273,6 +1274,7 @@ About method, tone or the book as a whole.
 - B-0801: A move is both sides' turns, 28 in Book 3's game. Each half is named by move and side: move 1, squad; move 1, villains. Claude's choice of wording, at Joe's word to pick one and keep to it.
 - B-0806 (changed in part by B-0807): Before the players write a squad half-move, Joe is asked where and when the scene is set, and they write inside the answer. Villains' halves are not asked unless Joe says so (Claude's limit, told to Joe).
 - B-0807: Joe is not asked for the setting of a villains' half. The villains' players choose it themselves. Claude's reading: this answers the offer to ask for villains' halves too.
+- B-0879: The rater phase is killed: no quality control board, no six raters, no scores, no bar of seven holding a move back. Joe wrote 'it's usefull'; read as useless, from his messages just before ('They're just bullshitting', 'How is that useful given that they need to measure continuity'). Reverses B-0729. From here a half goes from its player to the Book 3 thread, which reads it in full against the Book 2 story, the dossiers and Joe's words before Joe sees it.
 - TM-0010: Each utopia fails for its own reasons (paperwork: book_2/planning/Time_Loop_Utopia_Iterations.md).
 
 ## Entries that only record beats being proposed, not counted

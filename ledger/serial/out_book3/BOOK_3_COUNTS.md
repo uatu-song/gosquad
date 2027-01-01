@@ -1,8 +1,8 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 195 in force, filed under Book 3. 0 replaced.
-- Filed elsewhere and naming Book 3: 26, listed below and not counted.
+- Rulings coded: 208 in force, filed under Book 3. 1 replaced.
+- Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
 - Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -15,31 +15,31 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 18 | 6 | 9 |
-| 100-12 | Ahdia Bacchus | 42 | 8 | 49 |
-| 100-16 | Ben Bukowski | 9 | 1 |  |
-| 100-19 | Tess Whitford | 38 | 2 | 5 |
+| 100-12 | Ahdia Bacchus | 44 | 8 | 49 |
+| 100-16 | Ben Bukowski | 13 | 1 |  |
+| 100-19 | Tess Whitford | 48 | 2 | 5 |
 | 100-20 | Victor Hernandez | 15 | 3 | 1 |
-| 100-21 | Leah Turner | 10 | 4 | 3 |
+| 100-21 | Leah Turner | 12 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 17 | 2 | 12 |
-| 100-32 | Chief John Whitford | 8 | 1 | 1 |
-| 100-55 | Director Harriet Bourn | 3 |  | 2 |
+| 100-23 | Harding Kain | 22 | 2 | 12 |
+| 100-32 | Chief John Whitford | 9 | 1 | 1 |
+| 100-55 | Director Harriet Bourn | 7 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda | 7 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 12 |  | 1 |
 | 100-P1 | Korede Owolowo | 13 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 16 | 7 | 4 |
+| 100-P2 | Leta Owolowo | 20 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 4 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
-| 100-P8 | Officer Webb | 6 |  |  |
-| 100-P9 | Diana (Ahdia Prime) | 12 |  | 19 |
+| 100-P8 | Officer Webb | 7 |  |  |
+| 100-P9 | Diana (Ahdia Prime) | 14 |  | 19 |
 
 ## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 16 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 18 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 3 |  | 3 |
-| 180-5 | Regular police officers | 6 |  |  |
+| 180-5 | Regular police officers | 7 |  |  |
 | 180-12 | Cosmic beings | 3 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
@@ -49,6 +49,7 @@
 |---|---|---|---|---|
 | 190-9 | The people of Caledonia | 1 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
+| 190-P33 | The strippers at Tess's club, all friends of Tess and Leta | 1 |  |  |
 
 ## 195 Beings that are not people
 
@@ -62,7 +63,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 210-2 | FAERIS | 2 |  | 21 |
+| 210-2 | FAERIS | 3 |  | 21 |
 | 210-P5 | The spare FAERIS Ryu smuggled to Ahdia | 1 |  |  |
 
 ## 230 Tech: medical
@@ -110,7 +111,7 @@
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
 | 410-P25 | The courthouse | 5 |  |  |
-| 410-P27 | The strip club where Tess works | 2 |  |  |
+| 410-P27 | The strip club where Tess works | 3 |  |  |
 | 410-P28 | The pool hall | 1 |  |  |
 | 410-P34 | The secret government science facility | 2 |  |  |
 
@@ -142,7 +143,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 520-5 | CADENS | 2 |  | 20 |
+| 520-5 | CADENS | 3 |  | 20 |
 
 ## 610 Abilities: powers
 
@@ -171,6 +172,11 @@
 | 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 |  | 1 |
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
 | 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 3 |  |  |
+| 710-P153 | Webb kills Leta | 4 | 1 |  |
+| 710-P156 | Leah sacrifices herself for Tess | 5 |  |  |
+| 710-P157 | Kain puts a hit on Tess, and the bullet disappears | 4 |  |  |
+| 710-P158 | Bourn kills Kain up close, and it's a clone | 2 |  |  |
+| 710-P159 | Ahdia brings Tess and Leta back together | 2 |  |  |
 
 ## 720 Story: secrets
 
@@ -194,6 +200,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 740-P2 | Nick Fury (Bourn as the stand-in) | 1 |  | 1 |
 | 740-P3 | Yasser Arafat | 1 |  |  |
 | 740-P4 | Saddam Hussein | 1 |  |  |
 | 740-P5 | Page Six | 1 |  |  |
@@ -384,6 +391,19 @@
 - B-0875 (changed in part by B-0877): The Secretary of Defense does the thing that worked in Book 2, 'the liquid thing' (Claude's reading: what Victor's vapor plan did at move 27 of Book 2). They extract Eidolon that way, bottled in liquid form, and take it with them to a secret government science facility. Whether this is the move 10, villains scene or a later move is being asked.
 - B-0877 (changed in part by B-0878): Asked whether the Secretary bottling Eidolon in liquid form is the move 10, villains scene itself or comes after: make it the scene (Joe's 'I don't know'). So move 10, villains is: Kain, poll numbers flat, and the Secretary, who wants fear as a weapon, have Eidolon (the vapor) extracted with the liquid method that worked in Book 2, bottled, and taken to a secret government science facility. What comes back is something worse that Kain doesn't control.
 - B-0878: The Secretary taking the bottled Eidolon gives him an edge over Kain, but Kain only bears it to bide his time.
+- B-0880: Ben is running an investigation; he is no tech whiz, Tess is; Tess is the one blocking Kain from seeing what Ben is doing; Ben uncovers the link to Kain and Bennett
+- B-0881: something like a hitman, a sniper bullet that mysteriously disappears (Diana)
+- B-0882: Tess's computer in her apartment; she is blocking Kain from digitally being able to trace Ben; Kain putting a hit on Tess is also antagonizing Whitford
+- B-0883: Tess is on the phone with Ben, who is on his own computer getting tech support from her; she teases him on his poor cybersecurity
+- B-0884: Ben takes the teasing while he explains what he was trying to do and what he has found out in his search
+- B-0885: Bourn might know about Diana; who knows how; she is Nick Fury. A 'might', not a fact: B-0793 (nobody knows Diana's moments) stands until Joe says more
+- B-0886: Joe does not know what Bourn does in move 12; location, as a guess: CADENS HQ
+- B-0887 (changed in part by B-0888): Through her spy network/resources Bourn learns of the assassination attempt on Tess; she retaliates with her own; she snipes Kain right between the eyes; it is a clone
+- B-0888: Bourn herself; not a snipe: up close, silencer, translocates in and out via FAERIS; it is a clone. Kain retaliates in turn and that is the taking of the piece
+- B-0889: Ahdia facilitates a reconciliation between Tess and Leta
+- B-0890: The strip club again; Ahdia brings Leta there; the strippers are all friends of theirs and support it; when Tess and Leta kiss and make up, they clap and some cry
+- B-0891 (changed in part by B-0892): Same event. Leta dies first; Leah's sacrifice to save Tess comes after. Leta's death is before move 18's blow, not on it
+- B-0893: SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it)
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -437,6 +457,7 @@
 - B-0859: The problem behind the Book 3 Eidolon misreading: nobody knows what Ruth said to make Eidolon let go at the lab at the end of Book 2. It is to be written now. Joe asked for the Ruth player to say what she thinks she said. Nothing is decided yet.
 - B-0873: The body is not Eidolon. The vapor (the mist) is. Said of move 10, villains of the Book 3 run, where the players had a burned body in a tank as the thing that wakes and hurts.
 - B-0876: Asked whether 'the liquid thing' is what Victor's vapor plan did to Eidolon in Book 2: yes, that's the liquid thing. So the Book 2 plan that worked on the vapor turns it to liquid, and the Secretary uses the same method in Book 3 to extract and bottle Eidolon (B-0875).
+- B-0879: The rater phase is killed: no quality control board, no six raters, no scores, no bar of seven holding a move back. Joe wrote 'it's usefull'; read as useless, from his messages just before ('They're just bullshitting', 'How is that useful given that they need to measure continuity'). Reverses B-0729. From here a half goes from its player to the Book 3 thread, which reads it in full against the Book 2 story, the dossiers and Joe's words before Joe sees it.
 - MC-0018: The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.
 - MC-0019: How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.
 - OG-0019: Book 3: Ruth tells the team Ahdia's secret.
@@ -496,3 +517,4 @@ About method, tone or the book as a whole.
 
 ## Replaced rulings, not counted
 
+- B-0892: Webb kills Leta. Placement is Claude's reading, told to Joe: move 18, villains (the only half Webb's piece acts in), Leta killed first, then Leah's sacrifice for Tess in the same event (replaced by B-0893)

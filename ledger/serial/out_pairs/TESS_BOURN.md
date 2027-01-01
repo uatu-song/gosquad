@@ -19,3 +19,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 2 from Joe's 
 
 - T5.2030.005~2030.020 Bourn tells Ruth to say hello to Ms. Whitford: she knows Tess is listening (Book 2, M10:3.01)
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] B-0887 (changed in part by B-0888): Bourn learns of the attempt on Tess's life and retaliates. Joe: "So, through her spy network/resources, she learns of the assassination attempt on Tess. She retaliates with her own. She snipes him, right between the eyes. It's a clone."
+

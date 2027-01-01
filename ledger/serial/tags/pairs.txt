@@ -465,3 +465,26 @@ B-0877 EIDOLON SECDEF >3 | The bottling is the move 10, villains scene; he wants
 B-0877 KAIN SECDEF >3 | They have Eidolon extracted together.
 B-0877 EIDOLON KAIN >3 | What comes back is something worse that Kain doesn't control.
 B-0878 KAIN SECDEF >3 | The bottled Eidolon gives the Secretary an edge; Kain bears it only to bide his time.
+B-0880 BEN TESS >3 | He investigates; she is the tech whiz who blocks Kain from seeing what he is doing.
+B-0880 BEN KAIN >3 | He uncovers the link between Kain and Bennett.
+B-0880 KAIN TESS >3 | She blocks him from seeing what Ben is doing.
+B-0881 KAIN TESS >3 | He sends something like a hitman; the bullet disappears.
+B-0881 DIANA TESS >3 | The sniper bullet mysteriously disappears: Diana's doing, and nobody knows.
+B-0882 KAIN TESS >3 | He puts a hit on her.
+B-0882 BEN TESS >3 | She blocks Kain from tracing him digitally.
+B-0882 KAIN WHITFORD >3 | Putting a hit on Tess also antagonizes Whitford.
+B-0883 BEN TESS >3 | She gives him tech support by phone and teases him on his poor cybersecurity.
+B-0884 BEN TESS >3 | He takes the teasing while he explains what he has found.
+B-0885 BOURN DIANA >3 | A maybe: Bourn might know about her.
+B-0887 BOURN TESS >3 | Bourn learns of the attempt on Tess's life and retaliates.
+B-0887 BOURN KAIN >3 | She kills him between the eyes; it is a clone.
+B-0888 BOURN KAIN >3 | She does it herself, up close, with a silencer, translocating in and out via FAERIS; he retaliates in turn.
+B-0889 LETA TESS >3 | Ahdia facilitates a reconciliation between them.
+B-0889 AHDIA TESS >3 | She brings Tess and Leta back together.
+B-0889 AHDIA LETA >3 | She brings Leta and Tess back together.
+B-0890 LETA TESS >3 | They kiss and make up at the strip club.
+B-0890 AHDIA LETA >3 | She brings Leta to the strip club.
+B-0891 LEAH TESS >3 | Leah's sacrifice saves Tess, after Leta dies in the same event.
+B-0893 LETA WEBB >3 | Set at move 18, villains: Webb kills her.
+B-0893 LEAH TESS >3 | Set at move 18, villains: Leah sacrifices herself for Tess.
+B-0893 LEAH WEBB >3 | Webb's piece takes hers at 18.
