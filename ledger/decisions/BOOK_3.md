@@ -1449,3 +1449,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Add or swap out some previous locations for the church so that its destruction feels more impactful. Open: which earlier scenes
 
 **Filed:** book-level
+
+## 2026-12-31: move 14, villains (B-0900)
+
+**Joe, verbatim:** "Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he's another clone, bourn authorized him to test out some weapons she had previously not allowed for how... weird they are."
+
+**Ruled:** Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he is another clone; Bourn authorized him to test out some weapons she had previously not allowed for how weird they are
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-BOURN, ARCS:CHR-RYU
