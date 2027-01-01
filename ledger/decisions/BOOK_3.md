@@ -2579,3 +2579,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** The line Diana says at the very end of Book 3 is "Don't do that. Trust.", the first line of Joe's draft monologue, and nothing more.
 
 **Filed:** book-level; amends B-1019
+
+## 2027-01-01: move 28, squad: Tess's line to her father (B-1035)
+
+**Joe, verbatim:** "Card 'Is Tess's line to her father "No better place than here"?': Yes, the squad's call"
+
+**Ruled:** Tess says the squad's call to her father: "No better place than here. No better time than now." Corrects the line as first typed ("There's no place than here.").
+
+**Filed:** ARCS:CHR-TESS; amends B-0994
