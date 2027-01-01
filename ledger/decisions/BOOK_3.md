@@ -2323,3 +2323,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** In the same news item as the Tess headline, the press uses an unflattering image of Leta (beside Tess's reused Page Six picture and Webb's family photo).
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-1001
+
+## 2027-01-01: when election day is (B-1003)
+
+**Joe, verbatim:** "A few months later. It doesn't matter."
+
+**Ruled:** Election day is a few months after the last confrontation. The exact length doesn't matter.
+
+**Filed:** book-level; amends B-0998
