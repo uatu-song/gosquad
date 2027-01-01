@@ -2825,5 +2825,75 @@
    "Your note, Dec 31: \"add or swap out some previous locations for this church so that it's destruction feels more impactful\""
   ],
   "later": []
+ },
+ "27": {
+  "fixed": "Their shared piece steps forward again and corners the piece the Secretary and Eidolon share. The best move they had. Nothing is taken. A thinking move.",
+  "beat": [
+   [
+    "An hour or so after the wall came down. Leta has been calm the whole time. A marcher who came late asks her what time they're meeting tonight, and the hall key is already in her hand. Tess rings Ahdia. \"Can you come to the church? Something terrible happened. They're okay. Just come.\"",
+    "Joe: \"Ahdia gets a call from Tess saying meet at the church something terrible happened.\" Regard for Ahdia high.",
+    [
+     "Tess",
+     "Leta",
+     "Ahdia"
+    ]
+   ],
+   [
+    "Leta is up in the gap, pulling bricks off the heap with her bare hands, looking for the door the key fits. She's sobbing out loud. \"I've still got the key.\" Ahdia stands right up against her shoulder and stays there. \"My brother was in there.\" For a second Tess is angry with her, and ashamed of it.",
+    "Joe: \"Leta is beside herself.\" Regard for Leta low.",
+    [
+     "Tess",
+     "Leta",
+     "Ahdia"
+    ]
+   ],
+   [
+    "Tess has everybody back from the loose wall and Leta turned away from the phones, and nobody notices they're being moved. Kain crosses the street among his guards, smiling. Leta holds the key out to him. \"Here. You bought it.\" He walks past it.",
+    "Skill high: bouncer's work.",
+    [
+     "Tess",
+     "Leta",
+     "Kain"
+    ]
+   ],
+   [
+    "He stops just short of Ahdia. \"You're the girl who should be dead.\" \"I get that a lot.\" \"You were barefoot.\" Then, loud, for the street, \"That wasn't me downtown, of course. I've said so.\" Low again. \"I had you in my hand. I asked you twice what you are.\" \"Thought that wasn't you.\" \"Thank you for coming,\" he says, and goes.",
+    "Joe: \"Kain is there and confronts Ahdia. Recognizes her and says something about their confrontation in book 1.\"",
+    [
+     "Kain",
+     "Ahdia"
+    ]
+   ],
+   [
+    "\"He thinks I'm somebody,\" Ahdia tells Leta. Her hands are in her pockets. \"He knew you,\" says Tess. \"I rang you. I put you right in front of him. Are you okay?\" Ahdia doesn't say \"Fine.\" She says, \"No.\"",
+    "Insight and cost high: she works it out, and it's her doing. Her morale drops.",
+    [
+     "Tess",
+     "Ahdia"
+    ]
+   ],
+   [
+    "\"I don't know where to tell them to go,\" says Leta. She still has the key. Tess sits down in the bricks next to her, and doesn't go anywhere.",
+    "The board: they keep coming on the same line.",
+    [
+     "Tess",
+     "Leta"
+    ]
+   ]
+  ],
+  "rests_on": "The hall coming down. Main Street in Book 1. \"Fine,\" at the club door.",
+  "rests_why": "Move 13, villains; Book 1; move 5, squad.",
+  "honors_to": "Kain has seen her, and he still doesn't have his answer.",
+  "honors_to_why": "The board: his piece goes again next turn.",
+  "present": [
+   "Korede",
+   "Kain's guards",
+   "The marchers"
+  ],
+  "rulings": [
+   "\"They get there, Leta is beside herself. Kain is there and confronts Ahdia. Recognizes her and says something about their confrontation in book 1.\""
+  ],
+  "open": [],
+  "later": []
  }
 }
