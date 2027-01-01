@@ -207,7 +207,7 @@ if N>2:
         sib=[x for x in cat.get(r['id'],[]) if str(x.get('book'))==str(N)]
         lab=MOVED.get(r['id'],('','',''))[2]
         if pt.search(v+' '+str(r.get('field') or '')) or sib or f'or {N}' in lab:
-            near.append((r['id'],v,list(dict.fromkeys([key(c) for x in cat.get(r['id'],[]) for c in codes(x)]+[key(c) for c in codes(r)]+match(v))),lab))
+            AR=ATT.get(r['id'],[]);near.append((r['id'],v,[k for k in dict.fromkeys([key(c) for x in cat.get(r['id'],[]) for c in codes(x)]+[key(c) for c in codes(r)]+match(v)+[k for k in AR if k[0]!='-']) if '-'+k not in AR],lab))
 sercount=collections.Counter(k for x in gather(2)[0] if x[2]=='series' for k in set(x[4])) if N>2 else {}
 nothing=[];nh=0
 for i,(id,ch,scope,v,ks,am,lb) in enumerate(rul):

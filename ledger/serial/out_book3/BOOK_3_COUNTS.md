@@ -16,7 +16,7 @@
 | 100-1 | Firas Bacchus | 2 |  | 4 |
 | 100-2 | Ruth Carter | 35 | 6 | 9 |
 | 100-3 | Carl Tucker | 1 |  |  |
-| 100-12 | Ahdia Bacchus | 84 | 9 | 49 |
+| 100-12 | Ahdia Bacchus | 84 | 10 | 49 |
 | 100-16 | Ben Bukowski | 29 | 1 |  |
 | 100-19 | Tess Whitford | 95 | 2 | 6 |
 | 100-20 | Victor Hernandez | 21 | 3 | 1 |
@@ -28,7 +28,7 @@
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 18 | 2 | 8 |
 | 100-73 | Reed, Kain's aide | 3 |  |  |
-| 100-76 | The Secretary of Defense | 22 |  | 1 |
+| 100-76 | The Secretary of Defense | 22 | 1 | 1 |
 | 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 2 |  |  |
 | 100-P1 | Korede Owolowo | 23 | 4 | 6 |
 | 100-P2 | Leta Owolowo | 46 | 7 | 4 |
@@ -102,7 +102,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 230-4 | CR-7 | 1 | 2 | 2 |
+| 230-4 | CR-7 | 1 | 1 | 2 |
 | 230-P3 | CR-8, Ryu's improvement on CR-7 | 4 | 1 |  |
 
 ## 240 Tech: vehicles
@@ -256,7 +256,7 @@
 | 610-3 | Tess's translocation (by FAERIS) | 3 |  | 2 |
 | 610-5 | Translocation (FAERIS) | 4 |  | 13 |
 | 610-13 | Ruth's callouts | 1 |  |  |
-| 610-21 | Ahdia outside her body, in the hallway of doors | 6 |  |  |
+| 610-21 | Ahdia outside her body, in the hallway of doors | 6 | 1 |  |
 | 610-P1 | Rewinding time | 2 |  |  |
 | 610-P2 | FAERIS's field adaptive abilities (limited range) | 1 |  | 3 |
 | 610-P6 | How the Brutes are made: genetic modification, steroids, short-term gain | 1 |  |  |
@@ -284,7 +284,7 @@
 | 710-P15 | The election | 3 |  |  |
 | 710-P19 | Ahdia and Ryu's crush | 1 |  |  |
 | 710-P20 | Kain's run for president | 7 |  |  |
-| 710-P25 | Ahdia's CR-7 treatment with Ryu | 7 | 1 |  |
+| 710-P25 | Ahdia's CR-7 treatment with Ryu | 7 |  |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
 | 710-P35 | Ahdia iterations | 2 |  | 8 |
 | 710-P46 | Ahdia and time travel | 4 |  |  |
@@ -306,7 +306,7 @@
 | 710-P165 | The power vacuums left by the missing dictators | 1 |  |  |
 | 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 4 |  |  |
 | 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 9 |  |  |
-| 710-P169 | Eidolon speaks, through Ryu's interface | 3 |  | 1 |
+| 710-P169 | Eidolon speaks, through Ryu's interface | 3 | 1 | 1 |
 | 710-P170 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | 1 |  |  |
 | 710-P172 | Go Squad arrive at the march in style | 3 |  |  |
 | 710-P173 | Moves 15 to 18 run as one unbroken night | 8 |  |  |
@@ -320,8 +320,8 @@
 | 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 6 |  |  |
 | 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 5 |  |  |
 | 710-P184 | Kain politicking, with Reed as his campaign manager (for the treatment polish) | 1 |  |  |
-| 710-P185 | Eidolon becomes more and more articulate across the books | 1 |  | 1 |
-| 710-P186 | The Exile Island show streamed on every screen, which neutralizes Eidolon | 4 |  | 1 |
+| 710-P185 | Eidolon becomes more and more articulate across the books | 1 | 1 | 1 |
+| 710-P186 | The Exile Island show streamed on every screen, which neutralizes Eidolon | 4 | 1 | 1 |
 | 710-P187 | Eidolon's final rage fear, on the march that persists | 4 |  |  |
 | 710-P188 | Kain changes from killing the voters he can't convert to making them mindless | 1 |  |  |
 | 710-P189 | Tess takes Kain's hair in front of the cameras (move 24, squad) | 4 |  |  |
@@ -347,7 +347,7 @@
 | 710-P212 | Ryu's drones take the weapons and give them to the people, and every one burns out: no drones and no translocating after | 1 |  |  |
 | 710-P213 | Diana's line, the last of Book 3: "Don't do that. Trust." | 1 |  |  |
 | 710-P216 | Whitford's speech to Gloom Girl: "You can go home. Right now!" | 1 |  |  |
-| 710-P220 | The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3, the night Leta dies) | 8 |  |  |
+| 710-P220 | The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3, the night Leta dies) | 8 | 1 |  |
 
 ## 720 Story: secrets
 
@@ -373,8 +373,9 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 730-P2 | Eidolon's fear amplification |  | 1 | 1 |
-| 730-P3 | The disappearing dictators | 4 |  | 3 |
+| 730-P3 | The disappearing dictators | 4 | 1 | 3 |
 | 730-P9 | Time travel and timeline erasure | 1 | 2 | 7 |
+| 730-P15 | Eidolon's human body |  | 1 | 7 |
 | 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 4 |  |  |
 | 730-P18 | Webb is without empathy | 1 |  |  |
 | 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 7 |  |  |

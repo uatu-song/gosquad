@@ -402,7 +402,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Eidolon's blanket comes down as black rain, and he locks |  | 730-P21 | book3/things/730-P21_Eidolon_s_blanket_comes_down_as_black_rain_and_he_.md; book3/run/RUN.md |
 | Eidolon's fear amplification |  | 730-P2 | book2/things/730-P2_Eidolon_s_fear_amplification.md; book3/things/730-P2_Eidolon_s_fear_amplification.md |
 | Eidolon's final rage fear, on the march that persists |  | 710-P187 | book3/things/710-P187_Eidolon_s_final_rage_fear_on_the_march_that_persis.md; book3/run/RUN.md |
-| Eidolon's human body | a human avatar, human vessel, made body, With the body | 730-P15 | book2/things/730-P15_Eidolon_s_human_body.md; book3/run/RUN.md |
+| Eidolon's human body | a human avatar, human vessel, made body, With the body | 730-P15 | book2/things/730-P15_Eidolon_s_human_body.md; book3/things/730-P15_Eidolon_s_human_body.md; book3/run/RUN.md |
 | Eidolon's human body, and the showdown it allows |  | 710-P129 | book2/things/710-P129_Eidolon_s_human_body_and_the_showdown_it_allows.md |
 | Eidolon's moving point of view | POV camera | 710-P90 | book2/things/710-P90_Eidolon_s_moving_point_of_view.md |
 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | Frankenstein of tech | 730-P19 | book3/things/730-P19_Eidolon_s_new_body_in_Book_3_a_Frankenstein_of_tec.md; book3/run/RUN.md |
