@@ -2130,3 +2130,11 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** The marchers who don't leave (B-0975) are the victims of Eidolon's final rage fear, which threatens to kill everyone or leave them as zombie husks. Kain thinks that will help his polling numbers. Which moves this falls on is not said; the Exile Island stream is what ends Eidolon as a weapon (B-0168, B-0980).
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0975
+
+## 2027-01-01: Kain's aim for the march: mindless, not dead (B-0986)
+
+**Joe, verbatim:** "Instead of killing the non-convertible voters like he wanted to in book 2, he changes his approach to make them mindless."
+
+**Ruled:** In Book 2 Kain wanted to kill the voters he couldn't convert. In Book 3 he changes his approach: he has Eidolon make them mindless.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-EIDOLON; amends B-0985

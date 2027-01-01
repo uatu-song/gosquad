@@ -353,3 +353,5 @@ After saying Ben's sergeant line shouldn't repeat. Joe (Jan 1, 10:20 AM, B-0984)
 
 Joe (Jan 1, 10:21 AM, B-0985): "The march that persists, they're the ones who are the victims of Eidolon's final rage fear that threatens to kill everyone or leave them as zombie husks that Kain thinks will help his polling numbers"
 Learn: the march that stays is the stake of the ending; Kain sends Eidolon at it for his numbers.
+
+Joe (Jan 1, 10:22 AM, B-0986): "Instead of killing the non-convertible voters like he wanted to in book 2, he changes his approach to make them mindless."
