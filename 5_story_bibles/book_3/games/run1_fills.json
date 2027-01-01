@@ -3085,7 +3085,7 @@
     ]
    ],
    [
-    "\"Go! Don't stay together! Any street, go!\" Ahdia switches it back on. He jerks, and steps out of the pod, and walks. Tess tells him he can let go. \"Where does it hurt?\" he asks her, and waits. Then he goes up the street, the way most of them went. \"There was somebody in there,\" says Ahdia. \"Before. He was asking us.\"",
+    "\"Go! Don't stay together! Any street, go!\" Ahdia switches it back on. He jerks, and steps out of the pod, and walks. Tess tells him he can let go. \"Where does it hurt?\" he asks her, and waits. Then he goes down the street after the ones who ran. \"There was somebody in there,\" says Ahdia. \"Before. He was asking us.\"",
     "Joe, asked if Eidolon is loose from this move on: \"why not\".",
     [
      "Ahdia",
@@ -3095,26 +3095,26 @@
     ]
    ],
    [
-    "Forty or fifty of them turn round and come back for the ones on the ground. Nobody told them to. Ahdia's asking the man who said \"There\" what his name is. Leta stands in the bricks with her brother and counts who stayed.",
-    "Ahdia, Tess and Leta each gain morale.",
+    "The Secretary, on the phone at his window. \"Is the street empty?\" \"They're running, sir.\" \"Put him back in the box.\" \"A girl switched it off, sir. He didn't fall down.\" \"Well, it's Kain's lot.\" There's a page on his desk of what he was going to ask Kain for in the morning. He puts it in the drawer.",
+    "He loses morale and health with the piece.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "Forty or fifty of them have turned round for the ones on the ground. Nobody told them to. Tess rings Ruth. \"It's Eidolon. I should've rung you first.\" \"We saw the box come down. Stay there.\" Then the rest start coming back, running. There are shields across the bottom of the street, and shields across the top. Leta had told them any street.",
+    "Ahdia, Tess and Leta each gain morale. And Joe: \"the momentum should be kept up.\"",
     [
      "Ahdia",
      "Tess",
      "Leta",
      "Korede"
     ]
-   ],
-   [
-    "The Secretary, on the phone at his window. \"Is the street empty?\" \"No, sir. They're carrying each other.\" \"Put him back in the box.\" \"A girl switched it off, sir. He didn't fall down.\" \"Well, it's Kain's lot.\" There's a page on his desk of what he was going to ask Kain for in the morning. He puts it in the drawer. He's still at the window when it gets light.",
-    "He loses morale and health with the piece.",
-    [
-     "Secretary of Defense"
-    ]
    ]
   ],
   "rests_on": "The lab, where he let go, and the fire after it. Reed's hand, and the black water. Ryu's plate, taken that same evening. The ground Tess cleared.",
   "rests_why": "Book 2; move 10, villains; move 14, villains; move 14, squad.",
-  "honors_to": "He's loose, in a body, and he can talk, and the three of them know they did it. The piece that did it has nothing covering it.",
+  "honors_to": "The same minute, from the other side of the shields. He's loose, in a body, in a street nobody can get out of.",
   "honors_to_why": "The board: it's taken straight back, next half.",
   "present": [
    "Korede",
