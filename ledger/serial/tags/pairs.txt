@@ -513,3 +513,4 @@ B-0910 EIDOLON SECDEF >3 | From move 15 he is out of the Secretary's hands.
 B-0916 VICTOR AHDIA >3 | he tells her she's still morally dubious, and to turn the show up
 B-0919 RUTH AHDIA >3 | Ahdia could stop the whole bridge, and Ruth tells her: "No. Climb."
 B-0919 VICTOR LEAH >3 | he carries her when her knee goes, on his bad ribs
+B-0920 RUTH AHDIA >3 | "Ahdia. Yes." She trusts her with it, after telling her no on the bridge

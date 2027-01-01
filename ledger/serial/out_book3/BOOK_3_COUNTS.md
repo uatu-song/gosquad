@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 232 in force, filed under Book 3. 2 replaced.
+- Rulings coded: 233 in force, filed under Book 3. 2 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,16 +14,16 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 19 | 6 | 9 |
-| 100-12 | Ahdia Bacchus | 54 | 8 | 49 |
+| 100-2 | Ruth Carter | 20 | 6 | 9 |
+| 100-12 | Ahdia Bacchus | 55 | 8 | 49 |
 | 100-16 | Ben Bukowski | 13 | 1 |  |
 | 100-19 | Tess Whitford | 53 | 2 | 6 |
 | 100-20 | Victor Hernandez | 17 | 3 | 1 |
 | 100-21 | Leah Turner | 14 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 28 | 2 | 13 |
-| 100-32 | Chief John Whitford | 10 | 1 | 1 |
-| 100-55 | Director Harriet Bourn | 12 |  | 2 |
+| 100-32 | Chief John Whitford | 11 | 1 | 1 |
+| 100-55 | Director Harriet Bourn | 13 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 10 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 14 |  | 1 |
@@ -38,7 +38,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 19 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 20 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 5 |  | 3 |
 | 180-5 | Regular police officers | 7 |  |  |
 | 180-12 | Cosmic beings | 3 |  |  |
@@ -60,6 +60,7 @@
 | 195-8 | Bellatrix | 3 |  | 41 |
 | 195-P4 | Eidolon | 17 | 7 | 24 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 2 | 2 | 1 |
+| 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
 ## 210 Tech: FAERIS and its parts
 
@@ -119,7 +120,7 @@
 |---|---|---|---|---|
 | 410-1 | Caledonia | 2 | 1 |  |
 | 410-16 | The docks, Caledonia Harbor | 1 |  |  |
-| 410-24 | Frederick Douglass Bridge | 1 |  |  |
+| 410-24 | Frederick Douglass Bridge | 2 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
 | 410-P25 | The courthouse | 5 |  |  |
@@ -127,12 +128,20 @@
 | 410-P28 | The pool hall | 1 |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 4 |  |  |
 | 410-P34 | The secret government science facility | 2 |  |  |
+| 410-P37 | The far bank of the river, under the bridge | 1 |  |  |
+| 410-P38 | The houses above the river bank | 1 |  |  |
 
 ## 420 Places: homes
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 420-2 | Ahdia's penthouse | 17 |  | 2 |
+
+## 430 Places: the Academy
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 430-1 | The parkour school (the Academy) | 1 |  |  |
 
 ## 440 Places: CADENS sites
 
@@ -157,7 +166,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 22 | 3 | 10 |
+| 510-1 | The Go Squad | 23 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -169,6 +178,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 610-1 | Time power | 1 |  | 4 |
 | 610-5 | Translocation (FAERIS) | 1 |  | 13 |
 | 610-13 | Ruth's callouts | 1 |  |  |
 | 610-P2 | FAERIS's field adaptive abilities (limited range) | 1 |  | 3 |
@@ -178,6 +188,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 710-4 | The parents' disappearance in Montana | 1 |  | 6 |
+| 710-7 | Freezing time costs Ahdia something | 1 |  |  |
 | 710-13 | Kain collects artifacts | 1 |  |  |
 | 710-26 | Victor and Leah | 2 | 1 |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1 |  |  |
@@ -461,6 +472,7 @@
 - B-0917: Ahdia casually says things like: I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing.
 - B-0918: Joe on the island bit (Ahdia's casual errands): utterly hilarious, and weirdly, peppered into the most terrifying villains.
 - B-0919: Ruth's steward's answer, taken by Joe: over the side and under the deck along the steel to the bank, Ruth first calling every hold; Ahdia could stop the whole bridge and Ruth tells her 'No. Climb.'; Leah climbs on her knee and when it goes Victor carries her on his ribs; all six get down; the van is left behind.
+- B-0920: Ruth's steward's answer, taken by Joe: Ruth says 'Ahdia. Yes.'; Ahdia's hand closes and everything stops but the six; they go by the elbows in a line up the bank and back over the bridge past Whitford and his cars; she holds it to the Academy door, then is on the mats, grey, blood on her lip; the houses start groaning again behind them. Same night, a few hours before light. Ruth doesn't ring Bourn.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

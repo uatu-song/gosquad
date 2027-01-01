@@ -1570,7 +1570,7 @@ Story time T5.2920.126 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-2.3.p17.600.037 | Ruth Carter | Acts | "Keep talking. All of you." | 510-1 The Go Squad |
 | 100-32.3.p17.600.032 | Chief John Whitford | Acts | up on the bridge, his cars are turning round | 410-24 Frederick Douglass Bridge |
 | 100-12.3.p17.600.032 | Ahdia Bacchus | Acts | her hand is up, and she looks for Ruth's face and can't find it | 100-2 Ruth Carter |
-| 100-12.3.p17.630.001 | Ahdia Bacchus | Setup planted | her hand is up and nobody can see to tell her no; what she does isn't written yet | 195-P4 Eidolon |
+| 100-12.3.p17.630.001 | Ahdia Bacchus | Setup planted | her hand is up and nobody can see to tell her no; what she does is set for move 18, squad (B-0920), not written yet | 195-P4 Eidolon |
 
 ## Not coded
 

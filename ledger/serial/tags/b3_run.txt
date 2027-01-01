@@ -883,4 +883,4 @@ cleared 34 | T5.2920.126 | shown to Joe, who has not ratified it; all of it is t
 34.7 ruth act | "Keep talking. All of you." | squad
 34.7 whitford act | up on the bridge, his cars are turning round | bridge
 34.7 ahdia act | her hand is up, and she looks for Ruth's face and can't find it | ruth
-34.7 ahdia setup | her hand is up and nobody can see to tell her no; what she does isn't written yet | eidolon
+34.7 ahdia setup | her hand is up and nobody can see to tell her no; what she does is set for move 18, squad (B-0920), not written yet | eidolon

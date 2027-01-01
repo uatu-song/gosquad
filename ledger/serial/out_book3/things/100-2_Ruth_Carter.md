@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (19)
+## Rulings (20)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,9 +22,10 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-2.3.r00.900.014 | B-0820, changed in part by B-0868 | Ruled | After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording. | Ben Bukowski, Ahdia's penthouse, Exile Island, The disappearing dictators, Yasser Arafat, Saddam Hussein, Barrett rifle, in Ben's line |
 | 100-2.3.r00.900.015 | B-0868 | Ruled | Ben's Barrett line to Ruth after the penthouse meeting is a character line. It is not supposed to foreshadow anything, and is not an open thread to be picked up. | Ben Bukowski, Ahdia's penthouse, Barrett rifle, in Ben's line |
 | 100-2.3.r00.900.016 | B-0919 | Ruled | Ruth's steward's answer, taken by Joe: over the side and under the deck along the steel to the bank, Ruth first calling every hold; Ahdia could stop the whole bridge and Ruth tells her 'No. Climb.'; Leah climbs on her knee and when it goes Victor carries her on his ribs; all six get down; the van is left behind. | Ahdia Bacchus, Leah Turner, Victor Hernandez, Frederick Douglass Bridge, The Go Squad, Ruth's callouts, The van the squad take to the docks |
-| 100-2.3.r00.900.017 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
-| 100-2.3.r00.900.018 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
-| 100-2.3.r00.900.019 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
+| 100-2.3.r00.900.017 | B-0920 | Ruled | Ruth's steward's answer, taken by Joe: Ruth says 'Ahdia. Yes.'; Ahdia's hand closes and everything stops but the six; they go by the elbows in a line up the bank and back over the bridge past Whitford and his cars; she holds it to the Academy door, then is on the mats, grey, blood on her lip; the houses start groaning again behind them. Same night, a few hours before light. Ruth doesn't ring Bourn. | Ahdia Bacchus, The parkour school (the Academy), Chief John Whitford, Director Harriet Bourn, Frederick Douglass Bridge, The Go Squad, Time power, Freezing time costs Ahdia something, The houses above the river bank, Eidolon as fog coming down the bank, The far bank of the river, under the bridge |
+| 100-2.3.r00.900.018 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
+| 100-2.3.r00.900.019 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
+| 100-2.3.r00.900.020 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
 
 ## Filed elsewhere and naming Book 3 (6, not counted here)
 
