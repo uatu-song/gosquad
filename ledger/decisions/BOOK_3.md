@@ -1361,3 +1361,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Bourn herself; not a snipe: up close, silencer, translocates in and out via FAERIS; it is a clone. Kain retaliates in turn and that is the taking of the piece
 
 **Filed:** ARCS:CHR-BOURN, ARCS:CHR-KAIN; amends B-0887
+
+## 2026-12-31: move 13, squad (B-0889)
+
+**Joe, verbatim:** "move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta"
+
+**Ruled:** Ahdia facilitates a reconciliation between Tess and Leta
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA

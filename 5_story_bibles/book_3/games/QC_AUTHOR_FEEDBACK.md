@@ -112,3 +112,7 @@ Learn: Bourn answers a hit with a hit. The board's "worst move so far" is that t
 ## Move 12, squad, how (Joe, Dec 31 2026, 8:43 PM)
 "Kain retaliates in turn and that's the taking of the piece. Bourn herself. And change it from snipe to up close silencer translocate in and out via FAERIS"
 Learn: Bourn does her own work, in person. Move 13, villains (Kain's piece takes Leah, Leta and Korede's piece) is Kain's retaliation for this.
+
+## Move 13, squad (Joe, Dec 31 2026, 8:45 PM)
+"move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta"
+Learn: Ahdia is the one who brings them together. Place asked, not yet answered.
