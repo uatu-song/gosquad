@@ -54,3 +54,4 @@ B-0901 secdef
 B-0900 -hitontess bournhits
 B-0902 -c_police
 B-0903 operatives mack -c_police
+B-0906 stripclub public

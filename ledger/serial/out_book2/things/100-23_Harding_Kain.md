@@ -72,7 +72,7 @@ Beats and rulings, not finished pages.
 | 100-23.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: Joe ruled he gets Whitford to agree to extreme measures. | Book 2: Black's king's rook |
 | 100-23.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: his reach; walks through the squad 18 to 28, thrown away at 27. | Book 2: Black's queen |
 
-## Rulings (85)
+## Rulings (86)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -152,15 +152,16 @@ Beats and rulings, not finished pages.
 | 100-23.2.r00.900.074 | B-0663 | Ruled | Joe: there is no new home for the followers who shield Kain by choice (B-0622), and he is willing to drop it. The driver of the truck (B-0656) is one of Kain's people, per Claude's suggestion ('Sure, the driver'). Goons can be added on the truck for the team to have to fight. The scene at the factory where Kain hides behind the crowd (B-0183, B-0221's 35, B-0622) no longer stands. | The truck full of ordnance, Kain's human shield of willing followers (dropped), The driver and the goons on Kain's truck, Event: The squad suddenly have all their powers at the truck and stop it together; they think Ahdia is back, and it is Ahdia Prime, whom nobody sees |
 | 100-23.2.r00.900.075 | B-0666, changed in part by B-0672 | Ruled | After Leta stops the crowd of racists among the marchers (34), the police arrive ('The police arrive?', Joe's question mark), Whitford among them, looking for the Go Squad. They cannot find them, because the team have stripped off their masks and gear and are people in t-shirts in a march (B-0535). This is where not being known saves them, in Joe's mind; he questions why the midday version at 24 (B-0529, worded by Claude) is a thing at all. SETUP: Kain, Whitford and the Secretary do not know who the squad are; Kain's speech against masks (12); gear off at the unmasking (32). PAYOFF: Whitford walks through the march looking for masked terrorists and passes them. | The Go Squad, Chief John Whitford, THE POLICE, everything, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Leta Owolowo, The marchers, The march, Event: Police come to the march with Whitford, looking for the Go Squad, and never pick them out of the crowd |
 | 100-23.2.r00.900.076 | B-0667 | Ruled | The midday version (at 24 the enemy does not finish the squad because they do not know who or where they are, B-0529) is cut. Not being known pays off once, at night, when Whitford arrives and cannot find the unmasked squad (B-0666). Why the enemy does not finish at 24 rests on the split alone: Kain wants the protesters killed and Whitford and the Secretary will not go that far (B-0528, B-0618). | The Go Squad, Chief John Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The marchers |
-| 100-23.2.r00.900.077 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
-| 100-23.2.r00.900.078 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
-| 100-23.2.r00.900.079 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
-| 100-23.2.r00.900.080 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
-| 100-23.2.r00.900.081 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
-| 100-23.2.r00.900.082 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
-| 100-23.2.r00.900.083 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
-| 100-23.2.r00.900.084 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
-| 100-23.2.r00.900.085 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
+| 100-23.2.r00.900.077 | B-0906, series | Ruled | Kain, like the rest of the world, thinks Tess is a stripper | Tess Whitford, The strip club where Tess works, The people of Caledonia |
+| 100-23.2.r00.900.078 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
+| 100-23.2.r00.900.079 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
+| 100-23.2.r00.900.080 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
+| 100-23.2.r00.900.081 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
+| 100-23.2.r00.900.082 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
+| 100-23.2.r00.900.083 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
+| 100-23.2.r00.900.084 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
+| 100-23.2.r00.900.085 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
+| 100-23.2.r00.900.086 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
 
 ## First draft, only holding a place, counted apart (5)
 

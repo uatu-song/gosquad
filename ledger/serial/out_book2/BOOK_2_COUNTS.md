@@ -4,7 +4,7 @@
 - First-draft shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 828 in force (563 for Book 2, 265 for the series). 30 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 829 in force (563 for Book 2, 266 for the series). 30 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 285 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -64,11 +64,11 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 100-11 | Naima Bacchus |  |  | 17 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-12 | Ahdia Bacchus | 2.2 | 42 | 156 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 14 | 13 | 13 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 40 | 41 | 4 |  | 2 |  | 7 | 5 | 5 | 3 | 1 |  |  | 16 | 15 | 23 | 7 | 7 | 11 |  | 6 |  |
-| 100-19 | Tess Whitford | 1.11 | 72 | 100 | 7 |  | 3 |  | 7 | 4 | 7 | 13 | 3 | 8 | 1 | 19 | 42 | 47 | 13 | 12 | 24 | 1 | 6 |  |
+| 100-19 | Tess Whitford | 1.11 | 72 | 101 | 7 |  | 3 |  | 7 | 4 | 7 | 13 | 3 | 8 | 1 | 19 | 42 | 47 | 13 | 12 | 24 | 1 | 6 |  |
 | 100-20 | Victor Hernandez | 1.6 | 28 | 59 | 5 |  | 3 | 1 | 2 | 4 | 2 | 1 | 1 |  | 2 | 7 | 15 | 16 | 7 | 3 | 6 |  | 3 |  |
 | 100-21 | Leah Turner | debate 3 | 41 | 88 | 4 | 1 | 2 |  | 6 | 9 | 2 | 2 | 2 | 4 |  | 13 | 20 | 23 | 10 | 4 | 11 |  | 5 |  |
 | 100-22 | Dr. Jericho | move 19 6 | 7 | 52 | 4 |  |  |  |  |  | 1 |  | 2 |  |  | 1 | 3 | 6 | 1 | 1 |  |  |  |  |
-| 100-23 | Harding Kain | debate 9 | 25 | 85 | 2 |  | 2 | 1 |  |  | 4 |  |  |  |  | 9 | 10 | 9 | 10 | 2 | 9 |  | 1 |  |
+| 100-23 | Harding Kain | debate 9 | 25 | 86 | 2 |  | 2 | 1 |  |  | 4 |  |  |  |  | 9 | 10 | 9 | 10 | 2 | 9 |  | 1 |  |
 | 100-32 | Chief John Whitford | debate 9 | 29 | 23 | 3 |  |  |  |  |  | 2 |  |  |  |  | 7 | 20 | 8 | 15 | 1 | 3 |  |  |  |
 | 100-55 | Director Harriet Bourn | treatment 7 | 22 | 30 | 11 |  | 1 |  |  |  | 1 |  |  |  |  | 5 | 12 | 9 | 8 | 3 | 2 |  | 1 |  |
 | 100-66 | Dr. Ryu Matsuda | treatment 2 | 18 | 51 | 5 |  |  | 1 | 2 | 2 | 1 | 1 |  |  |  | 9 | 9 | 14 | 4 | 4 | 3 |  | 3 |  |
@@ -121,7 +121,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Fact | Looks | Body | Mind | Hand-to-hand move | Speaks | Acts | Used | Knows | Setup planted | Setup returns | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 190-9 | The people of Caledonia | move 13 6 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  | 1 |
+| 190-9 | The people of Caledonia | move 13 6 | 1 | 1 |  |  |  |  |  |  |  |  | 1 |  |  |  |  | 1 |
 | 190-16 | CADENS staff | move 20 2 | 4 |  | 3 |  |  |  | 2 |  |  |  |  | 2 | 1 |  |  | 1 |
 | 190-18 | CADENS operatives by codename | treatment 8 | 1 |  | 1 |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |
 | 190-P1 | The marchers | 1.4 | 20 | 22 |  |  |  |  | 2 |  |  | 2 | 10 | 8 | 2 |  |  | 5 |
@@ -399,6 +399,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 410-P24 | The avenue the march takes | move 21 2 | 1 |  |  |  |  | 1 |  |
 | 410-P25 | The courthouse |  |  | 2 |  |  |  |  |  |
 | 410-P26 | City hall |  |  | 3 |  |  |  |  |  |
+| 410-P27 | The strip club where Tess works |  |  | 1 |  |  |  |  |  |
 
 ## 420 Places: homes
 

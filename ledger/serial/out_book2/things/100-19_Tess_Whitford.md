@@ -225,7 +225,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: its push at 19 opens the square beside the king; Joe ruled she peels away at 19 and is responsible for Ruth's state. | Book 2: White's f-pawn |
 | 100-19.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: they are together; it stands at the end. | Book 2: White's g-pawn |
 
-## Rulings (100)
+## Rulings (101)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -326,9 +326,10 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.095 | B-0670 | Ruled | Joe, answering Claude's caution that Tess killing the cameras first could look like the squad hedging: nothing wrong with hedging there. It needs no excuse as a habit. They protect what they can and still show their faces to the march. | The Go Squad, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The march, Event: Ruth tells the team what the Firas flashback means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath, after Tess kills every camera |
 | 100-19.2.r00.900.096 | B-0671 | Ruled | Joe agrees with the reader's point 1: the book opens on a job Korede streams to a million people, and that stream is the cause; it is why Tess starts killing cameras. Gives Korede's stream a consequence. SETUP: Korede's million views (ch 2). PAYOFF: Tess cutting cameras at the arena (18) and before the unmasking (B-0669). | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Korede Owolowo, Korede's phone and stream, The million views, The arena parking structure |
 | 100-19.2.r00.900.097 | B-0674 | Ruled | Worded by Claude, approved by Joe ('yup'). The team can reach two drones: Tess's and Ryu's. Ahdia's is wherever she is, so the squad never have it. Tess's goes from Tess to Ruth (30) to Leah (34); from the command center Leah uses it to find Eidolon and send Ruth, Tess, Victor and Ben into the lab. Ryu's stays with him in his lab, where he builds the interface. The interface needs a drone at each end, his and the one in the lab with Ruth; reaching Eidolon burns out both. After the lab they have none: Leah is blind, Ryu is cut off, the squad run. Fixes the count asked for in B-0657 and B-0658 ('one drone'). | Translocation (FAERIS), Ruth Carter, Ahdia Bacchus, The Go Squad, Ben Bukowski, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, Eidolon, Event: The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns out both drones |
-| 100-19.2.r00.900.098 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.099 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.100 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the translocation, FAERIS |
+| 100-19.2.r00.900.098 | B-0906, series | Ruled | Kain, like the rest of the world, thinks Tess is a stripper | Harding Kain, The strip club where Tess works, The people of Caledonia |
+| 100-19.2.r00.900.099 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.100 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.101 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the translocation, FAERIS |
 
 ## First draft, only holding a place, counted apart (28)
 

@@ -17,11 +17,11 @@
 | 100-2 | Ruth Carter | 18 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 47 | 8 | 49 |
 | 100-16 | Ben Bukowski | 13 | 1 |  |
-| 100-19 | Tess Whitford | 51 | 2 | 5 |
+| 100-19 | Tess Whitford | 51 | 2 | 6 |
 | 100-20 | Victor Hernandez | 15 | 3 | 1 |
 | 100-21 | Leah Turner | 12 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 26 | 2 | 12 |
+| 100-23 | Harding Kain | 26 | 2 | 13 |
 | 100-32 | Chief John Whitford | 10 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 12 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
@@ -48,7 +48,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 190-9 | The people of Caledonia | 1 |  |  |
+| 190-9 | The people of Caledonia | 1 |  | 1 |
 | 190-18 | CADENS operatives by codename | 2 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
 | 190-P33 | The strippers at Tess's club, all friends of Tess and Leta | 1 |  |  |
@@ -119,7 +119,7 @@
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
 | 410-P25 | The courthouse | 5 |  |  |
-| 410-P27 | The strip club where Tess works | 3 |  |  |
+| 410-P27 | The strip club where Tess works | 3 |  | 1 |
 | 410-P28 | The pool hall | 1 |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 3 |  |  |
 | 410-P34 | The secret government science facility | 2 |  |  |
