@@ -1585,3 +1585,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ahdia casually says things like: I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing.
 
 **Filed:** ARCS:CHR-AHDIA
+
+## 2026-12-31: Exile Island bit: tone against the villains (B-0918)
+
+**Joe, verbatim:** "This is utterly hilarious / and weirdly, peppered into the most terrifying villains"
+
+**Ruled:** Joe on the island bit (Ahdia's casual errands): utterly hilarious, and weirdly, peppered into the most terrifying villains.
+
+**Filed:** book-level
