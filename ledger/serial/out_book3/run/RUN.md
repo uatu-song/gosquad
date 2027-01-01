@@ -150,9 +150,9 @@ Story time T5.2910.010 (on the timeline). Ratified By Joe on 2027-01-01, moves 1
 | 100-20.3.b02.230.001 | Victor Hernandez | Body | can't stand up straight |  |
 | 100-19.3.b02.600.004 | Tess Whitford | Acts | defends her a little: she did the same thing, and Ruth got hurt | 100-12 Ahdia Bacchus |
 | 100-19.3.b02.500.005 | Tess Whitford | Relationship | defends her a little | 100-12 Ahdia Bacchus |
-| 100-2.3.b02.600.005 | Ruth Carter | Acts | counters: one bad call owned the next day, against months of "Fine" | 100-19 Tess Whitford |
-| 100-2.3.b02.500.001 | Ruth Carter | Relationship | tells Tess's one bad call apart from Ahdia's months | 100-19 Tess Whitford |
-| 100-2.3.b02.500.002 | Ruth Carter | Relationship | holds the months of "Fine" against her | 100-12 Ahdia Bacchus |
+| 100-2.3.b02.600.005 | Ruth Carter | Acts | counters: one bad call owned the next day, against weeks of "Fine" (B-1058; the written half still says months) | 100-19 Tess Whitford |
+| 100-2.3.b02.500.001 | Ruth Carter | Relationship | tells Tess's one bad call apart from Ahdia's weeks (B-1058) | 100-19 Tess Whitford |
+| 100-2.3.b02.500.002 | Ruth Carter | Relationship | holds the weeks of "Fine" against her (B-1058) | 100-12 Ahdia Bacchus |
 | 100-2.3.b02.240.001 | Ruth Carter | Mind | thinks people that frightened keep the feeling and lose the details |  |
 | 100-19.3.b02.600.005 | Tess Whitford | Acts | reminds them she blinded every camera | 510-1 The Go Squad |
 | 510-1.3.b02.200.001 | The Go Squad | Fact | a whole march saw their faces; nobody is sure they are in the clear, so masks stay on |  |

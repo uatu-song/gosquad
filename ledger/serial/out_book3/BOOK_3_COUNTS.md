@@ -1,8 +1,8 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 353 in force, filed under Book 3. 7 replaced.
-- Filed elsewhere and naming Book 3: 28, listed below and not counted.
+- Rulings coded: 354 in force, filed under Book 3. 7 replaced.
+- Filed elsewhere and naming Book 3: 29, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
 - Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -16,7 +16,7 @@
 | 100-1 | Firas Bacchus | 2 |  | 4 |
 | 100-2 | Ruth Carter | 35 | 6 | 9 |
 | 100-3 | Carl Tucker | 1 |  |  |
-| 100-12 | Ahdia Bacchus | 83 | 9 | 49 |
+| 100-12 | Ahdia Bacchus | 84 | 9 | 49 |
 | 100-16 | Ben Bukowski | 29 | 1 |  |
 | 100-19 | Tess Whitford | 95 | 2 | 6 |
 | 100-20 | Victor Hernandez | 21 | 3 | 1 |
@@ -33,7 +33,7 @@
 | 100-P1 | Korede Owolowo | 23 | 4 | 6 |
 | 100-P2 | Leta Owolowo | 46 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 6 |  | 1 |
-| 100-P6 | Geneva Windrow | 4 | 2 | 25 |
+| 100-P6 | Geneva Windrow | 5 | 3 | 25 |
 | 100-P8 | Officer Webb | 23 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 20 |  | 19 |
 | 100-P45 | The girl who answers the dead payphone (scene thrown out by Joe) | 1 |  |  |
@@ -102,7 +102,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 230-4 | CR-7 | 1 | 1 | 2 |
+| 230-4 | CR-7 | 2 | 2 | 2 |
 | 230-P3 | CR-8, Ryu's improvement on CR-7 | 4 | 1 |  |
 
 ## 240 Tech: vehicles
@@ -226,7 +226,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 460-P1 | Exile Island | 23 |  | 7 |
+| 460-P1 | Exile Island | 24 | 1 | 7 |
 
 ## 510 Organizations: squad and community
 
@@ -284,7 +284,7 @@
 | 710-P15 | The election | 3 |  |  |
 | 710-P19 | Ahdia and Ryu's crush | 1 |  |  |
 | 710-P20 | Kain's run for president | 7 |  |  |
-| 710-P25 | Ahdia's CR-7 treatment with Ryu | 7 |  |  |
+| 710-P25 | Ahdia's CR-7 treatment with Ryu | 8 | 1 |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
 | 710-P35 | Ahdia iterations | 2 |  | 8 |
 | 710-P46 | Ahdia and time travel | 4 |  |  |
@@ -373,7 +373,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 730-P2 | Eidolon's fear amplification |  | 1 | 1 |
-| 730-P3 | The disappearing dictators | 3 |  | 3 |
+| 730-P3 | The disappearing dictators | 4 |  | 3 |
 | 730-P9 | Time travel and timeline erasure | 1 | 2 | 7 |
 | 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 4 |  |  |
 | 730-P18 | Webb is without empathy | 1 |  |  |
@@ -415,6 +415,12 @@
 | 810-16 | What if | 2 |  | 1 |
 | 810-P2 | What makes for good leadership |  | 1 |  |
 | 810-P5 | Judgement on Ahdia, passed by the scenes and not by everyone in them | 1 |  |  |
+
+## 830 Craft: literary devices
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 830-21 | Recurring number: forty-seven | 1 | 1 |  |
 
 ## 920 Time: events, in story order
 
@@ -482,6 +488,7 @@
 | 920-P263 | Event: Tess unmasks to her father; Ryu's drones take the weapons off the police and burn out, and the people lay them down | 5 |  |  |
 | 920-P264 | Event: Kain shows the country the police on their knees, cut a minute before the guns go down | 3 |  |  |
 | 920-P266 | Event: A street short of the hall Ahdia injects CR-8, transcends, comes face to face with Bellatrix, is pulled back and falls in the road | 6 |  |  |
+| 920-P267 | Event: The Exile Island show starts; Pak is there from Episode One | 1 |  |  |
 
 ## Every ruling filed under Book 3
 
@@ -811,6 +818,7 @@
 - B-1052 (changed in part by B-1053): Joe's reason for the line 'By what divination?': it is perplexing and more regal sounding and still works. 'By what future?' is really accurate to how Bellatrix perceives time. Per the coordinator the line itself stays 'By what divination?'.
 - B-1053: Series note. The line stays 'By what divination?' with 'By what future?' as what it means underneath ('Exactly'). It foreshadows the Ahdia timelines that Bellatrix keeps experiencing. Diana may be branching new timelines (Joe's 'may be'), but Bellatrix, being who and what she is, is fully aware of it.
 - B-1055: In Book 3 the CR-8 is slow on purpose: Ryu slowed the uptake (planted by his note in Book 2, B-1054). This replaces the treatment's 'It's slow, though, and he hasn't worked out why.' Joe's words: the plant links Ryu's Geneva observation to why CR-8 works differently and why it's slow when he hands it to Ahdia in Book 3.
+- B-1058: Exile Island starts just under seven weeks before Book 3's chapter 2 (Day 47, Episode 47; Pak there since Episode One). In Book 2, 'since the spring' changes to something under seven weeks, such as 'since Labor Day' or 'for over a month'. Book 2 reads as weeks, not months, from Geneva's shooting to the end; the Book 3 'months' lines Joe listed change to 'weeks' (per the coordinator Joe took the 'weeks' way over stretching Book 2, and both treatments are changed; this thread did not see Joe's words choosing it). NOT Joe's words, the treatment threads' reading: Book 2 runs three to four weeks from Geneva's shooting, and the island starts a few weeks before the shooting.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -866,6 +874,7 @@
 - B-0876: Asked whether 'the liquid thing' is what Victor's vapor plan did to Eidolon in Book 2: yes, that's the liquid thing. So the Book 2 plan that worked on the vapor turns it to liquid, and the Secretary uses the same method in Book 3 to extract and bottle Eidolon (B-0875).
 - B-0979 (filed as Book 3, for the whole series): Series arc, stated during Book 3: Eidolon becomes more and more articulate over several books, until he speaks with the eloquence of extradimensional awareness and wisdom. (Joe wrote 'they' here; B-0511-era ruling has Eidolon as he.)
 - B-1040: A play on Book 1: Ahdia has another auto injector, not CR-7 but Ryu's improvement on it, CR-8 (a play on the word create). Instead of self-sacrifice she injects herself and saves herself, right before she transcends. She goes through the process again and comes face to face with Bellatrix again, but is inexplicably pulled back to Earth because the CR-8 takes a minute. It needs seeding. Said in the Book 3 treatment thread about the burnout scene; the coordinator places it at Geneva's shooting in Book 2.
+- B-1059: Exile Island starts just under seven weeks before Book 3's chapter 2 (Day 47, Episode 47; Pak there since Episode One). In Book 2, 'since the spring' changes to something under seven weeks, such as 'since Labor Day' or 'for over a month'. Book 2 reads as weeks, not months, from Geneva's shooting to the end; the Book 3 'months' lines Joe listed change to 'weeks' (per the coordinator Joe took the 'weeks' way over stretching Book 2, and both treatments are changed; this thread did not see Joe's words choosing it). NOT Joe's words, the treatment threads' reading: Book 2 runs three to four weeks from Geneva's shooting, and the island starts a few weeks before the shooting.
 - MC-0018: The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.
 - MC-0019: How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.
 - OG-0019: Book 3: Ruth tells the team Ahdia's secret.

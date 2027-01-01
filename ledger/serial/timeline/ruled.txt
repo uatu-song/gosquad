@@ -32,6 +32,8 @@ e r_t4reveal T4.2500.020 ruled | Fourth timeline: Bellatrix reveals herself, and
  b TM-0008
 e r_t5letdie T5.2010.095 ruled | Ours: Diana lets Geneva die and stops Ahdia from going back |
  b TM-0009
+e r_exilestart T5.1890.000~2000.005 span | The Exile Island show starts; Pak is there from Episode One | just under seven weeks before Book 3's chapter 2, which is Day 47 and Episode 47 (B-1058); weeks, not months. The treatment threads put it a few weeks before Geneva is shot, which is their reading, not Joe's words
+ b B-1058 B-1059
 e r_exilefound T5.2900.010 ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
  b Y-0075
 e r_b3lastnight T5.2990.005 ruled | The last night of Book 3: Carl Tucker reports Kain's win, the team and Korede sit in the penthouse, Ahdia leaves quietly, and Leah's hand moves | a few months after the final confrontation

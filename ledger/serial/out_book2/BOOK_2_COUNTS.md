@@ -4,8 +4,8 @@
 - First-draft shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 839 in force (572 for Book 2, 267 for the series). 32 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
-- Not here: 424 rulings filed under another book.
+- Rulings coded: 840 in force (573 for Book 2, 267 for the series). 32 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Not here: 425 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
 - Setups and payoffs, side by side: SETUPS_AND_PAYOFFS_B2.md.
@@ -62,7 +62,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 100-3 | Carl Tucker | move 22 3 | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-10 | Faraz Bacchus |  |  | 23 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-11 | Naima Bacchus |  |  | 17 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-12 | Ahdia Bacchus | 2.2 | 42 | 165 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 14 | 13 | 13 | 1 | 25 |  | 7 | 2 |
+| 100-12 | Ahdia Bacchus | 2.2 | 42 | 166 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 14 | 13 | 13 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 40 | 41 | 4 |  | 2 |  | 7 | 5 | 5 | 3 | 1 |  |  | 16 | 15 | 23 | 7 | 7 | 11 |  | 6 |  |
 | 100-19 | Tess Whitford | 1.11 | 72 | 101 | 7 |  | 3 |  | 7 | 4 | 7 | 13 | 3 | 8 | 1 | 19 | 42 | 47 | 13 | 12 | 24 | 1 | 6 |  |
 | 100-20 | Victor Hernandez | 1.6 | 28 | 59 | 5 |  | 3 | 1 | 2 | 4 | 2 | 1 | 1 |  | 2 | 7 | 15 | 16 | 7 | 3 | 6 |  | 3 |  |
@@ -81,7 +81,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 100-P3 | Isaiah Bennett | 1.4 | 6 | 10 |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  | 6 |  | 1 |  |  |  |
 | 100-P4 | The riot cop kicked half a block | 2.6 | 1 |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-P5 | The person awake at the window | tearing 3 | 2 |  |  |  |  |  |  | 2 |  |  |  |  |  |  |  | 2 |  |  | 2 |  |  |  |
-| 100-P6 | Geneva Windrow | convention 2 | 28 | 69 | 7 |  | 1 | 1 | 2 | 5 |  |  |  |  |  | 6 | 7 | 8 | 9 | 2 | 3 |  | 2 |  |
+| 100-P6 | Geneva Windrow | convention 2 | 28 | 70 | 7 |  | 1 | 1 | 2 | 5 |  |  |  |  |  | 6 | 7 | 8 | 9 | 2 | 3 |  | 2 |  |
 | 100-P7 | The shooter, no face shown | hall afterward 5 | 1 | 8 |  |  |  |  |  |  |  | 1 |  |  |  |  |  | 1 |  |  |  |  |  |  |
 | 100-P8 | Officer Webb | debate 6 | 2 | 14 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |
 | 100-P9 | Diana (Ahdia Prime) |  |  | 29 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -193,7 +193,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Fact | Ability limit | Used |
 |---|---|---|---|---|---|---|---|---|---|
-| 230-4 | CR-7 | treatment 2 | 8 | 20 |  |  | 1 | 1 | 7 |
+| 230-4 | CR-7 | treatment 2 | 8 | 21 |  |  | 1 | 1 | 7 |
 | 230-10 | Ahdia's biometrics on Ryu's screen | treatment 4 | 2 |  | 1 |  |  |  | 2 |
 | 230-22 | The eight autoinjectors | treatment 3 | 1 |  |  |  |  |  | 1 |
 | 230-P1 | The CR-7 auto injector Ruth takes | move 20 7 | 4 | 2 |  |  |  |  | 4 |
@@ -449,7 +449,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted |  |
 |---|---|---|---|---|---|---|
 | 460-2 | Glacier National Park, Montana |  |  | 2 |  |  |  |
-| 460-P1 | Exile Island |  |  | 17 |  |  |  |
+| 460-P1 | Exile Island |  |  | 18 |  |  |  |
 
 ## 470 Places: not physical
 
@@ -587,7 +587,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-P22 | Leah bails Victor out of holding | debate 11 | 3 | 2 | 1 |  |  | 3 |  |  |  |
 | 710-P23 | The Book 1 recap joke | debate 9 | 1 | 3 |  |  |  | 1 |  |  |  |
 | 710-P24 | The squad's days on protest watch | debate 4 | 1 | 1 |  |  |  | 1 |  |  |  |
-| 710-P25 | Ahdia's CR-7 treatment with Ryu | treatment 2 | 7 | 10 |  |  |  | 7 |  |  |  |
+| 710-P25 | Ahdia's CR-7 treatment with Ryu | treatment 2 | 7 | 11 |  |  |  | 7 |  |  |  |
 | 710-P26 | Ben's security job at the convention | convention 1 | 8 | 1 | 1 |  |  | 8 | 1 |  | 2 |
 | 710-P27 | Geneva and Bourn's scene before the speech | convention 6 | 9 | 2 | 1 |  |  | 9 |  |  |  |
 | 710-P28 | Ryu asks Ahdia for a lift | treatment 8 | 5 | 4 |  |  |  | 4 | 2 |  | 2 |
@@ -788,7 +788,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 730-6 | Life force and what the Seed replaced |  |  | 1 |  |  |  |  |
 | 730-P1 | The haze of what the city feels | tearing 1 | 3 |  |  |  | 3 |  |
 | 730-P2 | Eidolon's fear amplification | move 13 6 | 10 | 9 | 3 |  | 10 |  |
-| 730-P3 | The disappearing dictators |  |  | 8 | 1 |  |  |  |
+| 730-P3 | The disappearing dictators |  |  | 9 | 1 |  |  |  |
 | 730-P4 | Human avatars of the superior beings |  |  | 5 |  |  |  |  |
 | 730-P5 | Ahdia drains whether or not she turns time back |  |  | 1 | 1 |  |  |  |
 | 730-P6 | The Helminth and the Seeds as chum |  |  | 2 |  |  |  |  |
@@ -904,6 +904,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 830-18 | Cliffhanger or closing hook | 1.11 | 18 |  | 2 |  | 18 |
 | 830-19 | Flashback or playback | 3.1 | 3 |  |  | 1 | 3 |
 | 830-20 | Symbol | 1.7 | 29 |  | 7 |  | 30 |
+| 830-21 | Recurring number: forty-seven |  |  | 1 |  |  |  |
 
 ## 840 Craft: point of view
 
@@ -1132,6 +1133,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 920-P205 | Event: Police come to the march with Whitford, looking for the Go Squad, and never pick them out of the crowd |  |  | 3 |  |  |  |  |  |  |
 | 920-P261 | Event: The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain |  |  | 1 |  |  |  |  |  |  |
 | 920-P266 | Event: A street short of the hall Ahdia injects CR-8, transcends, comes face to face with Bellatrix, is pulled back and falls in the road |  |  | 3 |  |  |  |  |  |  |
+| 920-P267 | Event: The Exile Island show starts; Pak is there from Episode One |  |  | 1 |  |  |  |  |  |  |
 
 ## 930 Chess: the pieces of each book's game
 
@@ -1172,7 +1174,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 ## In Book 1 and not in Book 2 so far
 
-999 of the 1217 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
+998 of the 1217 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
 
 | Shelf | Things in Book 1 not here yet |
 |---|---|
@@ -1218,7 +1220,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 750 Story: small callbacks and returning lines | 102 |
 | 810 Themes | 1 |
 | 820 Craft: humor | 4 |
-| 830 Craft: literary devices | 5 |
+| 830 Craft: literary devices | 4 |
 | 840 Craft: point of view | 1 |
 | 850 Craft: action scenes | 2 |
 

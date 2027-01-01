@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 38 | 73 | 111 |
+| ruling only |  |  | 39 | 73 | 112 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1298,6 +1298,12 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.1520.070** Dusk: they fly, and Ahdia watches over them from a stolen machine (920-220; stated)
 - Placed by: 30:345 to 30:363
 - Shown: 1:30:345-363 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, The man with the bag in the corner store, Ahdia Bacchus)
+
+## T5.1890
+
+**T5.1890.000~2000.005** The Exile Island show starts; Pak is there from Episode One (920-P267; somewhere between)
+- Placed by: just under seven weeks before Book 3's chapter 2, which is Day 47 and Episode 47 (B-1058); weeks, not months. The treatment threads put it a few weeks before Geneva is shot, which is their reading, not Joe's words
+- Rulings: B-1058, B-1059
 
 ## T5.1900 Before the march: the killing the city is protesting
 

@@ -246,7 +246,7 @@ On record between the two themselves: 85 lines from Book 1's pages, 11 from Joe'
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - RUN move 2, squad, sentence 1: Ruth Carter makes her tell the rest
-- RUN move 2, squad, sentence 8: Ruth Carter holds the months of "Fine" against her
+- RUN move 2, squad, sentence 8: Ruth Carter holds the weeks of "Fine" against her (B-1058)
 - RUN move 5, squad, sentence 3: Ruth Carter told her what Leta did at the march
 - RUN move 8, squad, sentence 9: Ruth Carter "Okay," the way she says it to patients who've quit smoking; takes Ahdia's drink
 - RUN move 8, squad, sentence 9: Ruth Carter still doesn't believe her, and is easy with her anyway

@@ -80,9 +80,9 @@ ratified 3 | T5.2910.010 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to
 3.7 victor body | can't stand up straight
 3.8 tess act | defends her a little: she did the same thing, and Ruth got hurt | ahdia
 3.8 tess bond | defends her a little | ahdia
-3.8 ruth act | counters: one bad call owned the next day, against months of "Fine" | tess
-3.8 ruth bond | tells Tess's one bad call apart from Ahdia's months | tess
-3.8 ruth bond | holds the months of "Fine" against her | ahdia
+3.8 ruth act | counters: one bad call owned the next day, against weeks of "Fine" (B-1058; the written half still says months) | tess
+3.8 ruth bond | tells Tess's one bad call apart from Ahdia's weeks (B-1058) | tess
+3.8 ruth bond | holds the weeks of "Fine" against her (B-1058) | ahdia
 3.9 ruth feel | thinks people that frightened keep the feeling and lose the details
 3.9 tess act | reminds them she blinded every camera | squad
 3.9 squad fact | a whole march saw their faces; nobody is sure they are in the clear, so masks stay on

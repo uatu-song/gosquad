@@ -159,8 +159,8 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 - RUN move 1, squad, sentence 8: Ruth Carter texts the team to come to the penthouse now
 - RUN move 1, squad, sentence 8: Tess Whitford answers at once and goes
 - RUN move 1, squad, sentence 8: Tess Whitford answers her at once, where her father got nothing
-- RUN move 2, squad, sentence 8: Ruth Carter counters: one bad call owned the next day, against months of "Fine"
-- RUN move 2, squad, sentence 8: Ruth Carter tells Tess's one bad call apart from Ahdia's months
+- RUN move 2, squad, sentence 8: Ruth Carter counters: one bad call owned the next day, against weeks of "Fine" (B-1058; the written half still says months)
+- RUN move 2, squad, sentence 8: Ruth Carter tells Tess's one bad call apart from Ahdia's weeks (B-1058)
 - RUN move 11, squad, sentence 7: Ruth Carter texts to ask if Ben rang
 - RUN move 15, squad, sentence 5: Tess Whitford should ring her, and doesn't
 - RUN move 15, squad, sentence 10: Tess Whitford rings her: "It's Eidolon. I should've rung you first."

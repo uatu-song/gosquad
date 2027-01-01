@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2433 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2434 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -768,6 +768,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: The eighth dose goes nowhere; she hides it in her fist |  | 920-189 | book1/things/920-189_Event_The_eighth_dose_goes_nowhere_she_hides_it_in.md |
 | Event: The election: Kain wins it |  | 920-P225 | book3/things/920-P225_Event_The_election_Kain_wins_it.md |
 | Event: The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain |  | 920-P261 | book2/things/920-P261_Event_The_Exile_Island_show_comes_up_on_every_scre.md; book3/things/920-P261_Event_The_Exile_Island_show_comes_up_on_every_scre.md |
+| Event: The Exile Island show starts; Pak is there from Episode One |  | 920-P267 | book2/things/920-P267_Event_The_Exile_Island_show_starts_Pak_is_there_fr.md; book3/things/920-P267_Event_The_Exile_Island_show_starts_Pak_is_there_fr.md |
 | Event: The family flies and drives to the park in Montana |  | 920-7 | book1/things/920-7_Event_The_family_flies_and_drives_to_the_park_in_M.md |
 | Event: The fight in the office |  | 920-171 | book1/things/920-171_Event_The_fight_in_the_office.md |
 | Event: The final confrontation, from the MCC to Kain's picture |  | 920-P224 | book3/things/920-P224_Event_The_final_confrontation_from_the_MCC_to_Kain.md |
@@ -877,7 +878,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Everyone credits Ruth, and Ruth doesn't believe it |  | 710-P107 | book2/things/710-P107_Everyone_credits_Ruth_and_Ruth_doesn_t_believe_it.md |
 | Everyone's separate investigations come together |  | 710-P100 | book2/things/710-P100_Everyone_s_separate_investigations_come_together.md |
 | Exaggeration |  | 820-13 | book1/things/820-13_Exaggeration.md |
-| Exile Island | the island, island show | 460-P1 | book2/things/460-P1_Exile_Island.md; book3/things/460-P1_Exile_Island.md; book3/run/RUN.md |
+| Exile Island | the island, island show, Day 47, Episode 47, Episode One, how long the island has run, since the spring, since Labor Day, seven weeks | 460-P1 | book2/things/460-P1_Exile_Island.md; book3/things/460-P1_Exile_Island.md; book3/run/RUN.md |
 | Exile Island is set up early in Book 3 and has to come back through the book |  | 710-P164 | book2/things/710-P164_Exile_Island_is_set_up_early_in_Book_3_and_has_to_.md |
 | Explosions and collapses |  | 850-19 | book1/things/850-19_Explosions_and_collapses.md |
 | FAERIS | drone, drones | 210-2 | book1/things/210-2_FAERIS.md; book2/things/210-2_FAERIS.md; book3/things/210-2_FAERIS.md; book3/run/RUN.md |
@@ -1309,7 +1310,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Radio call-in shows |  | 740-92 | book1/things/740-92_Radio_call_in_shows.md |
 | Radio jargon |  | 620-2 | book1/things/620-2_Radio_jargon.md |
 | Reads as Krav Maga: close defense against a gun (Claude's reading) |  | 640-10 | book1/things/640-10_Reads_as_Krav_Maga_close_defense_against_a_gun_Cla.md |
-| Recurring number: forty-seven | 47, Forty-seven, forty-seven | 830-21 | book1/things/830-21_Recurring_number_forty_seven.md |
+| Recurring number: forty-seven | 47, Forty-seven, forty-seven | 830-21 | book1/things/830-21_Recurring_number_forty_seven.md; book2/things/830-21_Recurring_number_forty_seven.md; book3/things/830-21_Recurring_number_forty_seven.md |
 | Red light, green light (the game) |  | 740-14 | book1/things/740-14_Red_light_green_light_the_game.md |
 | Reed's hat, which Kain puts on |  | 340-P24 | book3/run/RUN.md |
 | Reed, Kain's aide | Reed | 100-73 | book1/things/100-73_Reed_Kain_s_aide.md; book3/things/100-73_Reed_Kain_s_aide.md; book3/run/RUN.md |
