@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2260 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2364 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -25,7 +25,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | "Just be there" |  | 750-10 | book1/things/750-10_Just_be_there.md |
 | "Later": Ahdia and Firas will talk |  | 710-75 | book1/things/710-75_Later_Ahdia_and_Firas_will_talk.md |
 | "Leah did it for me" |  | 750-P5 | book2/things/750-P5_Leah_did_it_for_me.md |
-| "No better place, no better time" | No better place, No better time, no better time, no better place | 710-3 | book1/things/710-3_No_better_place_no_better_time.md; book2/things/710-3_No_better_place_no_better_time.md; book3/things/710-3_No_better_place_no_better_time.md |
+| "No better place, no better time" | No better place, No better time, no better time, no better place | 710-3 | book1/things/710-3_No_better_place_no_better_time.md; book2/things/710-3_No_better_place_no_better_time.md; book3/things/710-3_No_better_place_no_better_time.md; book3/run/RUN.md |
 | "No body armor" |  | 750-9 | book1/things/750-9_No_body_armor.md |
 | "No conventional weapon" |  | 750-83 | book1/things/750-83_No_conventional_weapon.md |
 | "No hospital" |  | 750-15 | book1/things/750-15_No_hospital.md |
@@ -35,14 +35,16 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | "Someone should fight for you" |  | 750-67 | book1/things/750-67_Someone_should_fight_for_you.md |
 | "Stand down" |  | 750-30 | book1/things/750-30_Stand_down.md |
 | "That codename sucks" | codename sucks, codename line | 710-P80 | book2/things/710-P80_That_codename_sucks.md |
-| "That kid from the video" |  | 750-P1 | book2/things/750-P1_That_kid_from_the_video.md; book3/things/750-P1_That_kid_from_the_video.md |
+| "That kid from the video" |  | 750-P1 | book2/things/750-P1_That_kid_from_the_video.md; book3/things/750-P1_That_kid_from_the_video.md; book3/run/RUN.md |
 | "That roller derby movie" |  | 740-75 | book1/things/740-75_That_roller_derby_movie.md |
 | "There was always an out" |  | 750-35 | book1/things/750-35_There_was_always_an_out.md |
 | "They GO when nobody else will" |  | 750-2 | book1/things/750-2_They_GO_when_nobody_else_will.md |
 | "They kept showing up" |  | 710-45 | book1/things/710-45_They_kept_showing_up.md |
 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order |  | 710-P101 | book2/things/710-P101_Unmask_Kain_s_taunt_Jericho_s_reasoning_Ruth_s_ord.md; book3/things/710-P101_Unmask_Kain_s_taunt_Jericho_s_reasoning_Ruth_s_ord.md |
 | "We killed them" |  | 710-76 | book1/things/710-76_We_killed_them.md |
+| "Where does it hurt?" |  | 750-P19 | book3/run/RUN.md |
 | "Where's Kain?" |  | 750-27 | book1/things/750-27_Where_s_Kain.md |
+| "You called a taxi?" |  | 750-P20 | book3/run/RUN.md |
 | "You had enough?" |  | 750-94 | book1/things/750-94_You_had_enough.md |
 | "You knew I'd be useful" |  | 750-65 | book1/things/750-65_You_knew_I_d_be_useful.md |
 | "You'll jinx it" |  | 750-75 | book1/things/750-75_You_ll_jinx_it.md |
@@ -64,7 +66,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ahdia and Ryu's crush | crush, flirting | 710-P19 | book2/things/710-P19_Ahdia_and_Ryu_s_crush.md; book3/things/710-P19_Ahdia_and_Ryu_s_crush.md |
 | Ahdia and the couch |  | 750-13 | book1/things/750-13_Ahdia_and_the_couch.md |
 | Ahdia and time travel |  | 710-P46 | book3/things/710-P46_Ahdia_and_time_travel.md |
-| Ahdia Bacchus | Ahdia, Ahdi, Ms. Bacchus, Auerbach | 100-12 | book1/things/100-12_Ahdia_Bacchus.md; book2/things/100-12_Ahdia_Bacchus.md; book3/things/100-12_Ahdia_Bacchus.md; book4/things/100-12_Ahdia_Bacchus.md; book5/things/100-12_Ahdia_Bacchus.md; book6/things/100-12_Ahdia_Bacchus.md; book7/things/100-12_Ahdia_Bacchus.md |
+| Ahdia Bacchus | Ahdia, Ahdi, Ms. Bacchus, Auerbach | 100-12 | book1/things/100-12_Ahdia_Bacchus.md; book2/things/100-12_Ahdia_Bacchus.md; book3/things/100-12_Ahdia_Bacchus.md; book4/things/100-12_Ahdia_Bacchus.md; book5/things/100-12_Ahdia_Bacchus.md; book6/things/100-12_Ahdia_Bacchus.md; book7/things/100-12_Ahdia_Bacchus.md; book3/run/RUN.md |
 | Ahdia brings Tess and Leta back together | reconciliation, kiss and make up | 710-P159 | book3/things/710-P159_Ahdia_brings_Tess_and_Leta_back_together.md |
 | Ahdia caused the squad's "powers" |  | 720-8 | book1/things/720-8_Ahdia_caused_the_squad_s_powers.md; book2/things/720-8_Ahdia_caused_the_squad_s_powers.md |
 | Ahdia drains whether or not she turns time back | drains regardless | 730-P5 | book2/things/730-P5_Ahdia_drains_whether_or_not_she_turns_time_back.md |
@@ -92,15 +94,15 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ahdia saved Kain |  | 710-21 | book1/things/710-21_Ahdia_saved_Kain.md |
 | Ahdia secret campaign |  | 710-P31 | book2/things/710-P31_Ahdia_secret_campaign.md; book3/things/710-P31_Ahdia_secret_campaign.md |
 | Ahdia secret campaign |  | 720-P5 | book2/things/720-P5_Ahdia_secret_campaign.md; book3/things/720-P5_Ahdia_secret_campaign.md |
-| Ahdia stands in front of Kain's cameras and says nothing |  | 710-P201 | book3/things/710-P201_Ahdia_stands_in_front_of_Kain_s_cameras_and_says_n.md |
+| Ahdia stands in front of Kain's cameras and says nothing |  | 710-P201 | book3/things/710-P201_Ahdia_stands_in_front_of_Kain_s_cameras_and_says_n.md; book3/run/RUN.md |
 | Ahdia sticks their tongue out at Firas |  | 750-42 | book1/things/750-42_Ahdia_sticks_their_tongue_out_at_Firas.md |
 | Ahdia teleports in from the MCC |  | 720-P7 | book2/things/720-P7_Ahdia_teleports_in_from_the_MCC.md |
 | Ahdia thinks it is a prank |  | 750-21 | book1/things/750-21_Ahdia_thinks_it_is_a_prank.md |
 | Ahdia took CADENS gear at the end of Book 1 | CADENS gear | 710-P29 | book2/things/710-P29_Ahdia_took_CADENS_gear_at_the_end_of_Book_1.md |
-| Ahdia tries to take Kain and gets a decoy | tried to take Kain, kidnap Kain, attempt to take Kain, Kain decoy | 710-P53 | book2/things/710-P53_Ahdia_tries_to_take_Kain_and_gets_a_decoy.md; book3/things/710-P53_Ahdia_tries_to_take_Kain_and_gets_a_decoy.md |
+| Ahdia tries to take Kain and gets a decoy | tried to take Kain, kidnap Kain, attempt to take Kain, Kain decoy | 710-P53 | book2/things/710-P53_Ahdia_tries_to_take_Kain_and_gets_a_decoy.md; book3/things/710-P53_Ahdia_tries_to_take_Kain_and_gets_a_decoy.md; book3/run/RUN.md |
 | Ahdia walked with no heartbeat |  | 710-35 | book1/things/710-35_Ahdia_walked_with_no_heartbeat.md |
 | Ahdia's alarm |  | 350-7 | book1/things/350-7_Ahdia_s_alarm.md |
-| Ahdia's bathrobe and slippers | bathrobe | 340-P4 | book2/things/340-P4_Ahdia_s_bathrobe_and_slippers.md |
+| Ahdia's bathrobe and slippers | bathrobe | 340-P4 | book2/things/340-P4_Ahdia_s_bathrobe_and_slippers.md; book3/run/RUN.md |
 | Ahdia's bathroom |  | 420-5 | book1/things/420-5_Ahdia_s_bathroom.md |
 | Ahdia's bed in medical |  | 350-89 | book1/things/350-89_Ahdia_s_bed_in_medical.md |
 | Ahdia's biometrics on Ryu's screen | biometrics | 230-10 | book1/things/230-10_Ahdia_s_biometrics_on_Ryu_s_screen.md; book2/things/230-10_Ahdia_s_biometrics_on_Ryu_s_screen.md |
@@ -116,7 +118,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ahdia's dinner clothes |  | 340-7 | book1/things/340-7_Ahdia_s_dinner_clothes.md |
 | Ahdia's doorman |  | 100-62 | book1/things/100-62_Ahdia_s_doorman.md |
 | Ahdia's dream of her mother's kitchen |  | 470-1 | book1/things/470-1_Ahdia_s_dream_of_her_mother_s_kitchen.md |
-| Ahdia's errands for the dictators, said as if they're nothing | translocate dvd's | 750-P17 | book3/things/750-P17_Ahdia_s_errands_for_the_dictators_said_as_if_they_.md |
+| Ahdia's errands for the dictators, said as if they're nothing | translocate dvd's | 750-P17 | book3/things/750-P17_Ahdia_s_errands_for_the_dictators_said_as_if_they_.md; book3/run/RUN.md |
 | Ahdia's front door key |  | 330-7 | book1/things/330-7_Ahdia_s_front_door_key.md |
 | Ahdia's guest bedroom |  | 420-6 | book1/things/420-6_Ahdia_s_guest_bedroom.md |
 | Ahdia's hoodie |  | 340-41 | book1/things/340-41_Ahdia_s_hoodie.md |
@@ -130,8 +132,8 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ahdia's packed duffel |  | 350-131 | book1/things/350-131_Ahdia_s_packed_duffel.md |
 | Ahdia's pad thai |  | 350-124 | book1/things/350-124_Ahdia_s_pad_thai.md |
 | Ahdia's pajamas | pajamas, pajama | 340-19 | book1/things/340-19_Ahdia_s_pajamas.md; book2/things/340-19_Ahdia_s_pajamas.md |
-| Ahdia's penthouse | penthouse | 420-2 | book1/things/420-2_Ahdia_s_penthouse.md; book2/things/420-2_Ahdia_s_penthouse.md; book3/things/420-2_Ahdia_s_penthouse.md |
-| Ahdia's phone |  | 330-3 | book1/things/330-3_Ahdia_s_phone.md; book2/things/330-3_Ahdia_s_phone.md |
+| Ahdia's penthouse | penthouse | 420-2 | book1/things/420-2_Ahdia_s_penthouse.md; book2/things/420-2_Ahdia_s_penthouse.md; book3/things/420-2_Ahdia_s_penthouse.md; book3/run/RUN.md |
+| Ahdia's phone |  | 330-3 | book1/things/330-3_Ahdia_s_phone.md; book2/things/330-3_Ahdia_s_phone.md; book3/run/RUN.md |
 | Ahdia's pop culture references, all |  | 740-1 | book1/things/740-1_Ahdia_s_pop_culture_references_all.md; book2/things/740-1_Ahdia_s_pop_culture_references_all.md |
 | Ahdia's pop culture references: narrated, a joke |  | 740-4 | book1/things/740-4_Ahdia_s_pop_culture_references_narrated_a_joke.md |
 | Ahdia's pop culture references: narrated, not a joke |  | 740-5 | book1/things/740-5_Ahdia_s_pop_culture_references_narrated_not_a_joke.md |
@@ -165,7 +167,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Anime |  | 740-80 | book1/things/740-80_Anime.md |
 | Apron cams | apron cam | 250-24 | book1/things/250-24_Apron_cams.md |
 | AR-Ryu |  | 210-5 | book1/things/210-5_AR_Ryu.md; book2/things/210-5_AR_Ryu.md; book5/things/210-5_AR_Ryu.md; book6/things/210-5_AR_Ryu.md |
-| Arby's |  | 740-P7 | book3/things/740-P7_Arby_s.md |
+| Arby's |  | 740-P7 | book3/things/740-P7_Arby_s.md; book3/run/RUN.md |
 | Archaeology and antiquities |  | 620-5 | book1/things/620-5_Archaeology_and_antiquities.md |
 | Arm break |  | 640-12 | book1/things/640-12_Arm_break.md |
 | Arm lock |  | 640-19 | book1/things/640-19_Arm_lock.md |
@@ -183,24 +185,27 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Battlea is shot in the armor |  | 750-38 | book1/things/750-38_Battlea_is_shot_in_the_armor.md |
 | Battlea's body armor |  | 220-4 | book1/things/220-4_Battlea_s_body_armor.md |
 | Battlea's utility belt |  | 750-36 | book1/things/750-36_Battlea_s_utility_belt.md |
-| Beating Webb spoils the one thing the squad won |  | 710-P178 | book3/things/710-P178_Beating_Webb_spoils_the_one_thing_the_squad_won.md |
+| Beating Webb spoils the one thing the squad won |  | 710-P178 | book3/things/710-P178_Beating_Webb_spoils_the_one_thing_the_squad_won.md; book3/run/RUN.md |
 | Bed Bath & Beyond ("Blood, Bath, and Beyond") |  | 740-51 | book1/things/740-51_Bed_Bath_Beyond_Blood_Bath_and_Beyond.md |
-| Bellatrix |  | 195-8 | book1/things/195-8_Bellatrix.md; book2/things/195-8_Bellatrix.md; book3/things/195-8_Bellatrix.md; book4/things/195-8_Bellatrix.md; book5/things/195-8_Bellatrix.md |
+| Bellatrix |  | 195-8 | book1/things/195-8_Bellatrix.md; book2/things/195-8_Bellatrix.md; book3/things/195-8_Bellatrix.md; book4/things/195-8_Bellatrix.md; book5/things/195-8_Bellatrix.md; book3/run/RUN.md |
 | Bellatrix is Naima |  | 720-P12 | book2/things/720-P12_Bellatrix_is_Naima.md |
 | Bellatrix returns as Geneva |  | 710-P38 | book2/things/710-P38_Bellatrix_returns_as_Geneva.md |
 | Bellatrix tries for the same goal a second way |  | 710-P132 | book2/things/710-P132_Bellatrix_tries_for_the_same_goal_a_second_way.md |
 | Bellatrix was Naima, Ahdia and Firas's mother |  | 720-P35 | book2/things/720-P35_Bellatrix_was_Naima_Ahdia_and_Firas_s_mother.md |
-| Ben Bukowski | Ben, Night Knight, Knight, Bukowski | 100-16 | book1/things/100-16_Ben_Bukowski.md; book2/things/100-16_Ben_Bukowski.md; book3/things/100-16_Ben_Bukowski.md |
+| Ben Bukowski | Ben, Night Knight, Knight, Bukowski | 100-16 | book1/things/100-16_Ben_Bukowski.md; book2/things/100-16_Ben_Bukowski.md; book3/things/100-16_Ben_Bukowski.md; book3/run/RUN.md |
 | Ben counts heads and comes up one short |  | 750-P2 | book2/things/750-P2_Ben_counts_heads_and_comes_up_one_short.md |
 | Ben follows the money | follows the money, following the money, follow the money | 710-P60 | book2/things/710-P60_Ben_follows_the_money.md |
 | Ben is held as a witness | held as a witness | 710-P43 | book2/things/710-P43_Ben_is_held_as_a_witness.md |
-| Ben watches Tess beat Webb and says nothing |  | 710-P204 | book3/things/710-P204_Ben_watches_Tess_beat_Webb_and_says_nothing.md |
+| Ben watches Tess beat Webb and says nothing |  | 710-P204 | book3/things/710-P204_Ben_watches_Tess_beat_Webb_and_says_nothing.md; book3/run/RUN.md |
 | Ben's cheque from Kain's foundation |  | 330-P10 | book2/things/330-P10_Ben_s_cheque_from_Kain_s_foundation.md |
 | Ben's comms case |  | 250-23 | book1/things/250-23_Ben_s_comms_case.md |
+| Ben's computer |  | 330-P24 | book3/run/RUN.md |
 | Ben's crouch before a jump |  | 750-40 | book1/things/750-40_Ben_s_crouch_before_a_jump.md |
 | Ben's evidence is turned into "Fake news!" | Fake news, conspiracy theory | 710-P69 | book2/things/710-P69_Ben_s_evidence_is_turned_into_Fake_news.md |
+| Ben's handwritten copy of what he found |  | 330-P25 | book3/run/RUN.md |
 | Ben's marker |  | 350-99 | book1/things/350-99_Ben_s_marker.md |
 | Ben's old army friend who dispatches guards |  | 100-P20 | book2/things/100-P20_Ben_s_old_army_friend_who_dispatches_guards.md |
+| Ben's old TRIOMF login |  | 330-P26 | book3/run/RUN.md |
 | Ben's old vest |  | 340-46 | book1/things/340-46_Ben_s_old_vest.md; book2/things/340-46_Ben_s_old_vest.md |
 | Ben's precinct contact |  | 100-81 | book1/things/100-81_Ben_s_precinct_contact.md |
 | Ben's security jacket |  | 750-P9 | book2/things/750-P9_Ben_s_security_jacket.md |
@@ -251,13 +256,14 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Bourn's intercom |  | 250-33 | book1/things/250-33_Bourn_s_intercom.md |
 | Bourn's monitor |  | 250-34 | book1/things/250-34_Bourn_s_monitor.md |
 | Bourn's office |  | 440-22 | book1/things/440-22_Bourn_s_office.md; book2/things/440-22_Bourn_s_office.md |
+| Bourn's pistol and silencer |  | 311-P5 | book3/run/RUN.md |
 | Break-ins and infiltration |  | 850-12 | book1/things/850-12_Break_ins_and_infiltration.md; book2/things/850-12_Break_ins_and_infiltration.md |
 | Breaking Bad |  | 740-21 | book1/things/740-21_Breaking_Bad.md |
 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | Brute, Brutes, giant clones, big Kains, super soldiers | 190-P48 | book3/things/190-P48_Brutes_Kain_s_oversized_clones_not_the_Tanks_of_Bo.md |
 | Building gadgets |  | 620-16 | book1/things/620-16_Building_gadgets.md |
 | Burger King |  | 740-11 | book1/things/740-11_Burger_King.md |
 | Bystanders on Ahdia's run home |  | 190-17 | book1/things/190-17_Bystanders_on_Ahdia_s_run_home.md |
-| CADENS |  | 520-5 | book1/things/520-5_CADENS.md; book2/things/520-5_CADENS.md; book3/things/520-5_CADENS.md |
+| CADENS |  | 520-5 | book1/things/520-5_CADENS.md; book2/things/520-5_CADENS.md; book3/things/520-5_CADENS.md; book3/run/RUN.md |
 | CADENS armor cases for the squad |  | 220-13 | book1/things/220-13_CADENS_armor_cases_for_the_squad.md |
 | CADENS armory | armory | 440-9 | book1/things/440-9_CADENS_armory.md |
 | CADENS chairs |  | 750-54 | book1/things/750-54_CADENS_chairs.md |
@@ -284,7 +290,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Caledonia |  | 410-1 | book1/things/410-1_Caledonia.md; book2/things/410-1_Caledonia.md; book3/things/410-1_Caledonia.md |
 | Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version |  | 720-P47 | book3/things/720-P47_Caledonia_knows_what_happened_in_the_final_confron.md |
 | Caledonia PD takes over the convention hall case |  | 710-P45 | book2/things/710-P45_Caledonia_PD_takes_over_the_convention_hall_case.md |
-| Caledonia Police (CCPD) | Caledonia Police, CCPD, police, cops | 520-1 | book1/things/520-1_Caledonia_Police_CCPD.md; book2/things/520-1_Caledonia_Police_CCPD.md; book3/things/520-1_Caledonia_Police_CCPD.md |
+| Caledonia Police (CCPD) | Caledonia Police, CCPD, police, cops | 520-1 | book1/things/520-1_Caledonia_Police_CCPD.md; book2/things/520-1_Caledonia_Police_CCPD.md; book3/things/520-1_Caledonia_Police_CCPD.md; book3/run/RUN.md |
 | Caledonia Roller Derby team | Roller Derby | 510-3 | book1/things/510-3_Caledonia_Roller_Derby_team.md |
 | Caledonia's gangs |  | 190-1 | book1/things/190-1_Caledonia_s_gangs.md |
 | Callback to an earlier page |  | 830-13 | book1/things/830-13_Callback_to_an_earlier_page.md; book2/things/830-13_Callback_to_an_earlier_page.md |
@@ -304,7 +310,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Charge, tackle or shoulder |  | 640-20 | book1/things/640-20_Charge_tackle_or_shoulder.md; book2/things/640-20_Charge_tackle_or_shoulder.md |
 | Chases |  | 850-25 | book1/things/850-25_Chases.md; book2/things/850-25_Chases.md |
 | Chicken Little |  | 740-100 | book1/things/740-100_Chicken_Little.md |
-| Chief John Whitford | Whitford, John | 100-32 | book1/things/100-32_Chief_John_Whitford.md; book2/things/100-32_Chief_John_Whitford.md; book3/things/100-32_Chief_John_Whitford.md |
+| Chief John Whitford | Whitford, John | 100-32 | book1/things/100-32_Chief_John_Whitford.md; book2/things/100-32_Chief_John_Whitford.md; book3/things/100-32_Chief_John_Whitford.md; book3/run/RUN.md |
 | Chief Whitford hunts the squad |  | 710-50 | book1/things/710-50_Chief_Whitford_hunts_the_squad.md |
 | Chocolate chip pancakes |  | 350-5 | book1/things/350-5_Chocolate_chip_pancakes.md |
 | Choke or crush |  | 640-22 | book1/things/640-22_Choke_or_crush.md |
@@ -317,7 +323,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Closing the distance |  | 640-11 | book1/things/640-11_Closing_the_distance.md |
 | Coca-Cola |  | 740-60 | book1/things/740-60_Coca_Cola.md |
 | Codename Auerbach | Auerbach, AUERBACH | 710-52 | book1/things/710-52_Codename_Auerbach.md |
-| Colonel Bentley Mack | Mack | 100-56 | book1/things/100-56_Colonel_Bentley_Mack.md; book3/things/100-56_Colonel_Bentley_Mack.md |
+| Colonel Bentley Mack | Mack | 100-56 | book1/things/100-56_Colonel_Bentley_Mack.md; book3/things/100-56_Colonel_Bentley_Mack.md; book3/run/RUN.md |
 | Comic books |  | 740-87 | book1/things/740-87_Comic_books.md |
 | Comic irony |  | 820-3 | book1/things/820-3_Comic_irony.md; book2/things/820-3_Comic_irony.md |
 | Comic understatement |  | 820-4 | book1/things/820-4_Comic_understatement.md |
@@ -341,16 +347,17 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Crime movies |  | 740-22 | book1/things/740-22_Crime_movies.md |
 | Crimson Sable's rebar staff | rebar | 313-7 | book1/things/313-7_Crimson_Sable_s_rebar_staff.md; book2/things/313-7_Crimson_Sable_s_rebar_staff.md |
 | Crude |  | 820-16 | book1/things/820-16_Crude.md; book2/things/820-16_Crude.md |
-| Cruel irony: the man who wasn't indicted kills Leta | cruel irony | 750-P18 | book3/things/750-P18_Cruel_irony_the_man_who_wasn_t_indicted_kills_Leta.md |
+| Cruel irony: the man who wasn't indicted kills Leta | cruel irony | 750-P18 | book3/things/750-P18_Cruel_irony_the_man_who_wasn_t_indicted_kills_Leta.md; book3/run/RUN.md |
 | Daredevil |  | 740-8 | book1/things/740-8_Daredevil.md |
 | Data drives | Data drive | 330-24 | book1/things/330-24_Data_drives.md |
 | DC Comics |  | 740-69 | book1/things/740-69_DC_Comics.md |
 | Deadpan and dry wit |  | 820-12 | book1/things/820-12_Deadpan_and_dry_wit.md; book2/things/820-12_Deadpan_and_dry_wit.md |
+| Dee, a dancer at Tess's club |  | 100-P51 | book3/run/RUN.md |
 | Depression and isolation |  | 810-8 | book1/things/810-8_Depression_and_isolation.md; book2/things/810-8_Depression_and_isolation.md |
 | Diamond miners and strikers |  | 190-23 | book1/things/190-23_Diamond_miners_and_strikers.md |
-| Diana (Ahdia Prime) | Diana, Ahdia Prime, Ahdia-Prime, Prime | 100-P9 | book2/things/100-P9_Diana_Ahdia_Prime.md; book3/things/100-P9_Diana_Ahdia_Prime.md; book4/things/100-P9_Diana_Ahdia_Prime.md; book5/things/100-P9_Diana_Ahdia_Prime.md |
+| Diana (Ahdia Prime) | Diana, Ahdia Prime, Ahdia-Prime, Prime | 100-P9 | book2/things/100-P9_Diana_Ahdia_Prime.md; book3/things/100-P9_Diana_Ahdia_Prime.md; book4/things/100-P9_Diana_Ahdia_Prime.md; book5/things/100-P9_Diana_Ahdia_Prime.md; book3/run/RUN.md |
 | Direct thought |  | 830-10 | book1/things/830-10_Direct_thought.md |
-| Director Harriet Bourn | Bourn, Overseer | 100-55 | book1/things/100-55_Director_Harriet_Bourn.md; book2/things/100-55_Director_Harriet_Bourn.md; book3/things/100-55_Director_Harriet_Bourn.md |
+| Director Harriet Bourn | Bourn, Overseer | 100-55 | book1/things/100-55_Director_Harriet_Bourn.md; book2/things/100-55_Director_Harriet_Bourn.md; book3/things/100-55_Director_Harriet_Bourn.md; book3/run/RUN.md |
 | Disarm |  | 640-18 | book1/things/640-18_Disarm.md |
 | Disaster movies |  | 740-65 | book1/things/740-65_Disaster_movies.md |
 | Disbanding the squad |  | 710-31 | book1/things/710-31_Disbanding_the_squad.md; book2/things/710-31_Disbanding_the_squad.md |
@@ -359,7 +366,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Donors and politicians at the gala |  | 190-28 | book1/things/190-28_Donors_and_politicians_at_the_gala.md |
 | Downtown Caledonia | downtown, Downtown | 410-41 | book1/things/410-41_Downtown_Caledonia.md |
 | Dr. Jericho | Jericho | 100-22 | book1/things/100-22_Dr_Jericho.md; book2/things/100-22_Dr_Jericho.md; book3/things/100-22_Dr_Jericho.md |
-| Dr. Ryu Matsuda | Ryu, Ryu Matsuda | 100-66 | book1/things/100-66_Dr_Ryu_Matsuda.md; book2/things/100-66_Dr_Ryu_Matsuda.md; book3/things/100-66_Dr_Ryu_Matsuda.md; book4/things/100-66_Dr_Ryu_Matsuda.md; book5/things/100-66_Dr_Ryu_Matsuda.md; book6/things/100-66_Dr_Ryu_Matsuda.md |
+| Dr. Ryu Matsuda | Ryu, Ryu Matsuda | 100-66 | book1/things/100-66_Dr_Ryu_Matsuda.md; book2/things/100-66_Dr_Ryu_Matsuda.md; book3/things/100-66_Dr_Ryu_Matsuda.md; book4/things/100-66_Dr_Ryu_Matsuda.md; book5/things/100-66_Dr_Ryu_Matsuda.md; book6/things/100-66_Dr_Ryu_Matsuda.md; book3/run/RUN.md |
 | Dragon Ball Z |  | 740-78 | book1/things/740-78_Dragon_Ball_Z.md |
 | Dramatic irony (the reader knows more than a character) |  | 830-14 | book1/things/830-14_Dramatic_irony_the_reader_knows_more_than_a_charac.md; book2/things/830-14_Dramatic_irony_the_reader_knows_more_than_a_charac.md |
 | Drills in the dark |  | 750-4 | book1/things/750-4_Drills_in_the_dark.md |
@@ -370,26 +377,26 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Earlier ahdias prevented Geneva’s death |  | 720-P8 | book2/things/720-P8_Earlier_ahdias_prevented_Geneva_s_death.md |
 | Earlier Ahdias stopped Geneva's death |  | 720-P34 | book2/things/720-P34_Earlier_Ahdias_stopped_Geneva_s_death.md |
 | Edgar, enhanced officer | Edgar | 100-119 | book1/things/100-119_Edgar_enhanced_officer.md |
-| Eidolon |  | 195-P4 | book2/things/195-P4_Eidolon.md; book3/things/195-P4_Eidolon.md |
-| Eidolon as a mist, what FAERIS can detect | like a mist, vapor | 195-P6 | book2/things/195-P6_Eidolon_as_a_mist_what_FAERIS_can_detect.md; book3/things/195-P6_Eidolon_as_a_mist_what_FAERIS_can_detect.md |
-| Eidolon as fog coming down the bank |  | 195-P8 | book3/things/195-P8_Eidolon_as_fog_coming_down_the_bank.md |
+| Eidolon |  | 195-P4 | book2/things/195-P4_Eidolon.md; book3/things/195-P4_Eidolon.md; book3/run/RUN.md |
+| Eidolon as a mist, what FAERIS can detect | like a mist, vapor | 195-P6 | book2/things/195-P6_Eidolon_as_a_mist_what_FAERIS_can_detect.md; book3/things/195-P6_Eidolon_as_a_mist_what_FAERIS_can_detect.md; book3/run/RUN.md |
+| Eidolon as fog coming down the bank |  | 195-P8 | book3/things/195-P8_Eidolon_as_fog_coming_down_the_bank.md; book3/run/RUN.md |
 | Eidolon becomes more and more articulate across the books |  | 710-P185 | book2/things/710-P185_Eidolon_becomes_more_and_more_articulate_across_th.md; book3/things/710-P185_Eidolon_becomes_more_and_more_articulate_across_th.md |
 | Eidolon blankets the city in fear and pain |  | 710-P199 | book3/things/710-P199_Eidolon_blankets_the_city_in_fear_and_pain.md |
 | Eidolon can frighten someone to death | die of fright, frighten someone to death | 730-P14 | book2/things/730-P14_Eidolon_can_frighten_someone_to_death.md |
-| Eidolon feeds on pain as well as fear, and inflicts it | feeds on pain, understands pain, pain centers | 730-P17 | book3/things/730-P17_Eidolon_feeds_on_pain_as_well_as_fear_and_inflicts.md |
+| Eidolon feeds on pain as well as fear, and inflicts it | feeds on pain, understands pain, pain centers | 730-P17 | book3/things/730-P17_Eidolon_feeds_on_pain_as_well_as_fear_and_inflicts.md; book3/run/RUN.md |
 | Eidolon is already inside CADENS, influenced by Jericho | already in CADENS, already affected by Eidolon, fear-infected operatives | 720-P25 | book2/things/720-P25_Eidolon_is_already_inside_CADENS_influenced_by_Jer.md |
-| Eidolon is loose |  | 710-P163 | book3/things/710-P163_Eidolon_is_loose.md |
+| Eidolon is loose |  | 710-P163 | book3/things/710-P163_Eidolon_is_loose.md; book3/run/RUN.md |
 | Eidolon is not to be humanized: not brooding, not standing idle |  | 730-P20 | book3/things/730-P20_Eidolon_is_not_to_be_humanized_not_brooding_not_st.md |
 | Eidolon reaches for Ahdia, and her bed is empty |  | 710-P135 | book2/things/710-P135_Eidolon_reaches_for_Ahdia_and_her_bed_is_empty.md |
-| Eidolon speaks, through Ryu's interface | he now speaks, Eidolon speaks | 710-P169 | book2/things/710-P169_Eidolon_speaks_through_Ryu_s_interface.md; book3/things/710-P169_Eidolon_speaks_through_Ryu_s_interface.md |
+| Eidolon speaks, through Ryu's interface | he now speaks, Eidolon speaks | 710-P169 | book2/things/710-P169_Eidolon_speaks_through_Ryu_s_interface.md; book3/things/710-P169_Eidolon_speaks_through_Ryu_s_interface.md; book3/run/RUN.md |
 | Eidolon targets Ruth | Eidolon targets her, affecting Ruth, affect Ruth, latest to succumb, beginning of her fear state | 710-P89 | book2/things/710-P89_Eidolon_targets_Ruth.md |
 | Eidolon wants to be whole again |  | 720-P40 | book2/things/720-P40_Eidolon_wants_to_be_whole_again.md |
 | Eidolon's fear amplification |  | 730-P2 | book2/things/730-P2_Eidolon_s_fear_amplification.md; book3/things/730-P2_Eidolon_s_fear_amplification.md |
 | Eidolon's final rage fear, on the march that persists |  | 710-P187 | book3/things/710-P187_Eidolon_s_final_rage_fear_on_the_march_that_persis.md |
-| Eidolon's human body | a human avatar, human vessel, made body, With the body | 730-P15 | book2/things/730-P15_Eidolon_s_human_body.md |
+| Eidolon's human body | a human avatar, human vessel, made body, With the body | 730-P15 | book2/things/730-P15_Eidolon_s_human_body.md; book3/run/RUN.md |
 | Eidolon's human body, and the showdown it allows |  | 710-P129 | book2/things/710-P129_Eidolon_s_human_body_and_the_showdown_it_allows.md |
 | Eidolon's moving point of view | POV camera | 710-P90 | book2/things/710-P90_Eidolon_s_moving_point_of_view.md |
-| Eidolon's new body in Book 3, a Frankenstein of tech and biology | Frankenstein of tech | 730-P19 | book3/things/730-P19_Eidolon_s_new_body_in_Book_3_a_Frankenstein_of_tec.md |
+| Eidolon's new body in Book 3, a Frankenstein of tech and biology | Frankenstein of tech | 730-P19 | book3/things/730-P19_Eidolon_s_new_body_in_Book_3_a_Frankenstein_of_tec.md; book3/run/RUN.md |
 | Eight-year-old Ahdia in the dream |  | 100-118 | book1/things/100-118_Eight_year_old_Ahdia_in_the_dream.md |
 | Eighteen months to live | eighteen months, Eighteen months | 710-48 | book1/things/710-48_Eighteen_months_to_live.md; book2/things/710-48_Eighteen_months_to_live.md |
 | Elbow |  | 640-2 | book1/things/640-2_Elbow.md |
@@ -824,13 +831,13 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Everyone credits Ruth, and Ruth doesn't believe it |  | 710-P107 | book2/things/710-P107_Everyone_credits_Ruth_and_Ruth_doesn_t_believe_it.md |
 | Everyone's separate investigations come together |  | 710-P100 | book2/things/710-P100_Everyone_s_separate_investigations_come_together.md |
 | Exaggeration |  | 820-13 | book1/things/820-13_Exaggeration.md |
-| Exile Island | the island, island show | 460-P1 | book2/things/460-P1_Exile_Island.md; book3/things/460-P1_Exile_Island.md |
+| Exile Island | the island, island show | 460-P1 | book2/things/460-P1_Exile_Island.md; book3/things/460-P1_Exile_Island.md; book3/run/RUN.md |
 | Exile Island is set up early in Book 3 and has to come back through the book |  | 710-P164 | book2/things/710-P164_Exile_Island_is_set_up_early_in_Book_3_and_has_to_.md |
 | Explosions and collapses |  | 850-19 | book1/things/850-19_Explosions_and_collapses.md |
-| FAERIS | drone, drones | 210-2 | book1/things/210-2_FAERIS.md; book2/things/210-2_FAERIS.md; book3/things/210-2_FAERIS.md |
+| FAERIS | drone, drones | 210-2 | book1/things/210-2_FAERIS.md; book2/things/210-2_FAERIS.md; book3/things/210-2_FAERIS.md; book3/run/RUN.md |
 | FAERIS becomes aware |  | 710-46 | book1/things/710-46_FAERIS_becomes_aware.md; book2/things/710-46_FAERIS_becomes_aware.md |
 | FAERIS can detect Eidolon | detect Eidolon | 610-P3 | book2/things/610-P3_FAERIS_can_detect_Eidolon.md |
-| FAERIS drone (the unit that tracks Ahdia) |  | 210-1 | book1/things/210-1_FAERIS_drone_the_unit_that_tracks_Ahdia.md; book2/things/210-1_FAERIS_drone_the_unit_that_tracks_Ahdia.md |
+| FAERIS drone (the unit that tracks Ahdia) |  | 210-1 | book1/things/210-1_FAERIS_drone_the_unit_that_tracks_Ahdia.md; book2/things/210-1_FAERIS_drone_the_unit_that_tracks_Ahdia.md; book3/run/RUN.md |
 | FAERIS feeds of the Academy |  | 250-15 | book1/things/250-15_FAERIS_feeds_of_the_Academy.md |
 | FAERIS holographic playback |  | 210-3 | book1/things/210-3_FAERIS_holographic_playback.md |
 | FAERIS learns to enhance without Ahdia |  | 710-34 | book1/things/710-34_FAERIS_learns_to_enhance_without_Ahdia.md |
@@ -884,8 +891,8 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Foreshadowing |  | 830-15 | book1/things/830-15_Foreshadowing.md; book2/things/830-15_Foreshadowing.md |
 | Forty-seven, the Kain copy that took the Heart |  | 100-131 | book1/things/100-131_Forty_seven_the_Kain_copy_that_took_the_Heart.md |
 | Fragments from Firas's wound |  | 350-16 | book1/things/350-16_Fragments_from_Firas_s_wound.md |
-| Frederick Douglass Bridge | Douglass Bridge | 410-24 | book1/things/410-24_Frederick_Douglass_Bridge.md; book3/things/410-24_Frederick_Douglass_Bridge.md |
-| Freezing time costs Ahdia something |  | 710-7 | book1/things/710-7_Freezing_time_costs_Ahdia_something.md; book2/things/710-7_Freezing_time_costs_Ahdia_something.md; book3/things/710-7_Freezing_time_costs_Ahdia_something.md |
+| Frederick Douglass Bridge | Douglass Bridge | 410-24 | book1/things/410-24_Frederick_Douglass_Bridge.md; book3/things/410-24_Frederick_Douglass_Bridge.md; book3/run/RUN.md |
+| Freezing time costs Ahdia something |  | 710-7 | book1/things/710-7_Freezing_time_costs_Ahdia_something.md; book2/things/710-7_Freezing_time_costs_Ahdia_something.md; book3/things/710-7_Freezing_time_costs_Ahdia_something.md; book3/run/RUN.md |
 | Gallows humor |  | 820-14 | book1/things/820-14_Gallows_humor.md; book2/things/820-14_Gallows_humor.md |
 | Geneva and Bourn's friendship | personal, direct | 710-P16 | book2/things/710-P16_Geneva_and_Bourn_s_friendship.md |
 | Geneva and Bourn's scene before the speech | Geneva-Bourn, Geneva and Bourn's | 710-P27 | book2/things/710-P27_Geneva_and_Bourn_s_scene_before_the_speech.md |
@@ -893,6 +900,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Geneva is Bellatrix |  | 720-P33 | book2/things/720-P33_Geneva_is_Bellatrix.md |
 | Geneva Windrow | Geneva, Windrow | 100-P6 | book2/things/100-P6_Geneva_Windrow.md; book3/things/100-P6_Geneva_Windrow.md |
 | Geneva's assassination | Geneva is shot, Geneva is assassinated, the assassination, Geneva getting killed, Geneva's death, Windrow's death | 710-P7 | book2/things/710-P7_Geneva_s_assassination.md; book3/things/710-P7_Geneva_s_assassination.md |
+| Geneva's crossed-out page, carried by Bourn |  | 330-P27 | book3/run/RUN.md |
 | Geneva's dressing room |  | 410-P7 | book2/things/410-P7_Geneva_s_dressing_room.md |
 | Geneva's printed speech |  | 330-P4 | book2/things/330-P4_Geneva_s_printed_speech.md |
 | Geneva's shoes |  | 340-P2 | book2/things/340-P2_Geneva_s_shoes.md |
@@ -906,7 +914,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Gloom Girl unmasks to her father: "look around. . . dad." |  | 710-P193 | book2/things/710-P193_Gloom_Girl_unmasks_to_her_father_look_around_dad.md; book3/things/710-P193_Gloom_Girl_unmasks_to_her_father_look_around_dad.md |
 | Gloom Girl's binoculars |  | 250-6 | book1/things/250-6_Gloom_Girl_s_binoculars.md |
 | Gloom Girl's medication |  | 350-30 | book1/things/350-30_Gloom_Girl_s_medication.md |
-| Go Squad arrive at the march in style | Go Squad arrive | 710-P172 | book3/things/710-P172_Go_Squad_arrive_at_the_march_in_style.md |
+| Go Squad arrive at the march in style | Go Squad arrive | 710-P172 | book3/things/710-P172_Go_Squad_arrive_at_the_march_in_style.md; book3/run/RUN.md |
 | Go Squad's online followers |  | 190-21 | book1/things/190-21_Go_Squad_s_online_followers.md |
 | Godzilla |  | 740-94 | book1/things/740-94_Godzilla.md |
 | Goldilocks |  | 740-56 | book1/things/740-56_Goldilocks.md |
@@ -921,7 +929,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Grief and how to carry it |  | 810-11 | book1/things/810-11_Grief_and_how_to_carry_it.md; book2/things/810-11_Grief_and_how_to_carry_it.md; book3/things/810-11_Grief_and_how_to_carry_it.md |
 | Hand to hand fighting |  | 620-4 | book1/things/620-4_Hand_to_hand_fighting.md; book2/things/620-4_Hand_to_hand_fighting.md |
 | Hang |  | 630-15 | book1/things/630-15_Hang.md; book2/things/630-15_Hang.md |
-| Harding Kain | Kain, Harding | 100-23 | book1/things/100-23_Harding_Kain.md; book2/things/100-23_Harding_Kain.md; book3/things/100-23_Harding_Kain.md |
+| Harding Kain | Kain, Harding | 100-23 | book1/things/100-23_Harding_Kain.md; book2/things/100-23_Harding_Kain.md; book3/things/100-23_Harding_Kain.md; book3/run/RUN.md |
 | Harding Kain's TV ads |  | 540-2 | book1/things/540-2_Harding_Kain_s_TV_ads.md |
 | Hawking radiation |  | 740-12 | book1/things/740-12_Hawking_radiation.md |
 | HAZARD, the voice on comms | HAZARD | 100-114 | book1/things/100-114_HAZARD_the_voice_on_comms.md |
@@ -951,9 +959,10 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Interdimensional beings can only be here in an avatar body | avatar vessel, human avatars, avatar cloning | 730-P16 | book2/things/730-P16_Interdimensional_beings_can_only_be_here_in_an_ava.md |
 | Interrogation and negotiation |  | 620-17 | book1/things/620-17_Interrogation_and_negotiation.md |
 | Irony (words or situation) |  | 830-4 | book1/things/830-4_Irony_words_or_situation.md; book2/things/830-4_Irony_words_or_situation.md |
-| Isaiah Bennett | Isaiah | 100-P3 | book2/things/100-P3_Isaiah_Bennett.md; book3/things/100-P3_Isaiah_Bennett.md |
+| Isaiah Bennett | Isaiah | 100-P3 | book2/things/100-P3_Isaiah_Bennett.md; book3/things/100-P3_Isaiah_Bennett.md; book3/run/RUN.md |
 | Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") |  | 720-P42 | book3/things/720-P42_Isaiah_Bennett_s_death_was_a_hit_Kain_commissioned.md |
 | Isaiah Bennett's mother |  | 100-P13 | book2/things/100-P13_Isaiah_Bennett_s_mother.md |
+| Isaiah Bennett's photograph from the courthouse steps |  | 330-P22 | book3/run/RUN.md |
 | Isaiah was the engineer behind the mini sun |  | 720-P29 | book2/things/720-P29_Isaiah_was_the_engineer_behind_the_mini_sun.md |
 | James Bond |  | 740-91 | book1/things/740-91_James_Bond.md |
 | Jean Grey |  | 740-86 | book1/things/740-86_Jean_Grey.md |
@@ -983,19 +992,20 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Kain asks for emergency powers against masks |  | 710-P57 | book2/things/710-P57_Kain_asks_for_emergency_powers_against_masks.md |
 | Kain blames an impersonator |  | 720-29 | book1/things/720-29_Kain_blames_an_impersonator.md; book2/things/720-29_Kain_blames_an_impersonator.md |
 | Kain buys Leta's church hall and has it knocked down | Kain's answer to Bourn, machine through its front wall | 710-P160 | book3/things/710-P160_Kain_buys_Leta_s_church_hall_and_has_it_knocked_do.md |
-| Kain calls supporters in from across the country and incites a riot | January 6, Jan 6, insurrection | 710-P200 | book2/things/710-P200_Kain_calls_supporters_in_from_across_the_country_a.md; book3/things/710-P200_Kain_calls_supporters_in_from_across_the_country_a.md |
+| Kain calls supporters in from across the country and incites a riot | January 6, Jan 6, insurrection | 710-P200 | book2/things/710-P200_Kain_calls_supporters_in_from_across_the_country_a.md; book3/things/710-P200_Kain_calls_supporters_in_from_across_the_country_a.md; book3/run/RUN.md |
 | Kain calls them terrorists, and that is why Leah acts |  | 710-P134 | book2/things/710-P134_Kain_calls_them_terrorists_and_that_is_why_Leah_ac.md |
 | Kain changes from killing the voters he can't convert to making them mindless |  | 710-P188 | book2/things/710-P188_Kain_changes_from_killing_the_voters_he_can_t_conv.md; book3/things/710-P188_Kain_changes_from_killing_the_voters_he_can_t_conv.md |
 | Kain collects artifacts |  | 710-13 | book1/things/710-13_Kain_collects_artifacts.md; book2/things/710-13_Kain_collects_artifacts.md; book3/things/710-13_Kain_collects_artifacts.md |
 | Kain handler |  | 710-P33 | book2/things/710-P33_Kain_handler.md |
-| Kain has copies of himself | clone, clones, copies, decoys, avatars, vessels, lookalikes, doubles | 720-27 | book1/things/720-27_Kain_has_copies_of_himself.md; book2/things/720-27_Kain_has_copies_of_himself.md; book3/things/720-27_Kain_has_copies_of_himself.md |
+| Kain has copies of himself | clone, clones, copies, decoys, avatars, vessels, lookalikes, doubles | 720-27 | book1/things/720-27_Kain_has_copies_of_himself.md; book2/things/720-27_Kain_has_copies_of_himself.md; book3/things/720-27_Kain_has_copies_of_himself.md; book3/run/RUN.md |
 | Kain has his scientists revive Eidolon, and what revives is worse | revive Eidolon, revives him, the revival | 710-P150 | book3/things/710-P150_Kain_has_his_scientists_revive_Eidolon_and_what_re.md |
+| Kain has the cameras turned off, so the country stops seeing |  | 710-P207 | book3/run/RUN.md |
 | Kain has the Hyper Seed |  | 720-6 | book1/things/720-6_Kain_has_the_Hyper_Seed.md |
 | Kain knows vigilantes are on to him |  | 720-7 | book1/things/720-7_Kain_knows_vigilantes_are_on_to_him.md |
 | Kain politicking, with Reed as his campaign manager (for the treatment polish) |  | 710-P184 | book3/things/710-P184_Kain_politicking_with_Reed_as_his_campaign_manager.md |
 | Kain puts a hit on Tess, and the bullet disappears | hit on Tess, assassination attempt, sniper bullet | 710-P157 | book3/things/710-P157_Kain_puts_a_hit_on_Tess_and_the_bullet_disappears.md |
-| Kain puts Webb at the top of the courthouse steps to say it himself |  | 710-P180 | book3/things/710-P180_Kain_puts_Webb_at_the_top_of_the_courthouse_steps_.md |
-| Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan |  | 710-P179 | book3/things/710-P179_Kain_recalls_Eidolon_to_TRIOMF_the_Secretary_payin.md |
+| Kain puts Webb at the top of the courthouse steps to say it himself |  | 710-P180 | book3/things/710-P180_Kain_puts_Webb_at_the_top_of_the_courthouse_steps_.md; book3/run/RUN.md |
+| Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan |  | 710-P179 | book3/things/710-P179_Kain_recalls_Eidolon_to_TRIOMF_the_Secretary_payin.md; book3/run/RUN.md |
 | Kain strikes the ring and Eidolon blankets the city (move 25, villains) |  | 710-P209 | book3/things/710-P209_Kain_strikes_the_ring_and_Eidolon_blankets_the_cit.md |
 | Kain suddenly escalates | suddenly escalating | 710-P54 | book2/things/710-P54_Kain_suddenly_escalates.md; book3/things/710-P54_Kain_suddenly_escalates.md |
 | Kain takes the Heart |  | 710-65 | book1/things/710-65_Kain_takes_the_Heart.md |
@@ -1008,32 +1018,35 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Kain's aides |  | 190-40 | book1/things/190-40_Kain_s_aides.md |
 | Kain's armed guards (tower and mansion) | guard, guards | 180-9 | book1/things/180-9_Kain_s_armed_guards_tower_and_mansion.md |
 | Kain's bodies are vessels |  | 720-31 | book1/things/720-31_Kain_s_bodies_are_vessels.md |
+| Kain's coat |  | 340-P13 | book3/run/RUN.md |
 | Kain's copies |  | 180-13 | book1/things/180-13_Kain_s_copies.md; book2/things/180-13_Kain_s_copies.md; book3/things/180-13_Kain_s_copies.md |
 | Kain's counter-protesters |  | 710-P140 | book2/things/710-P140_Kain_s_counter_protesters.md |
 | Kain's counter-protesters | counter-protesters, COUNTER-PROTESTERS, counter protesters | 190-P27 | book2/things/190-P27_Kain_s_counter_protesters.md |
-| Kain's credenza phone |  | 330-18 | book1/things/330-18_Kain_s_credenza_phone.md |
+| Kain's credenza phone |  | 330-18 | book1/things/330-18_Kain_s_credenza_phone.md; book3/run/RUN.md |
 | Kain's desk in the tower office |  | 350-79 | book1/things/350-79_Kain_s_desk_in_the_tower_office.md |
 | Kain's dinner tray |  | 350-78 | book1/things/350-78_Kain_s_dinner_tray.md |
 | Kain's dockside warehouse |  | 450-1 | book1/things/450-1_Kain_s_dockside_warehouse.md |
 | Kain's engineers |  | 190-26 | book1/things/190-26_Kain_s_engineers.md |
 | Kain's event, the outer ring |  | 410-P15 | book2/things/410-P15_Kain_s_event_the_outer_ring.md |
-| Kain's fake hair | wig, toupee, hairpiece, hat | 340-P22 | book1/things/340-P22_Kain_s_fake_hair.md; book3/things/340-P22_Kain_s_fake_hair.md |
+| Kain's fake hair | wig, toupee, hairpiece, hat | 340-P22 | book1/things/340-P22_Kain_s_fake_hair.md; book3/things/340-P22_Kain_s_fake_hair.md; book3/run/RUN.md |
 | Kain's father |  | 100-75 | book1/things/100-75_Kain_s_father.md |
-| Kain's father's armored cars |  | 240-9 | book1/things/240-9_Kain_s_father_s_armored_cars.md |
+| Kain's father's armored cars |  | 240-9 | book1/things/240-9_Kain_s_father_s_armored_cars.md; book3/run/RUN.md |
 | Kain's file on Ahdia |  | 330-32 | book1/things/330-32_Kain_s_file_on_Ahdia.md |
-| Kain's followers on the courthouse steps |  | 190-P45 | book3/things/190-P45_Kain_s_followers_on_the_courthouse_steps.md |
-| Kain's foundation | Kain Foundation, the foundation | 530-3 | book1/things/530-3_Kain_s_foundation.md; book2/things/530-3_Kain_s_foundation.md |
+| Kain's followers on the courthouse steps |  | 190-P45 | book3/things/190-P45_Kain_s_followers_on_the_courthouse_steps.md; book3/run/RUN.md |
+| Kain's foundation | Kain Foundation, the foundation | 530-3 | book1/things/530-3_Kain_s_foundation.md; book2/things/530-3_Kain_s_foundation.md; book3/run/RUN.md |
 | Kain's grandfather |  | 100-74 | book1/things/100-74_Kain_s_grandfather.md |
 | Kain's gray suit and blazer |  | 340-11 | book1/things/340-11_Kain_s_gray_suit_and_blazer.md |
 | Kain's growth and strength |  | 610-17 | book1/things/610-17_Kain_s_growth_and_strength.md; book2/things/610-17_Kain_s_growth_and_strength.md |
 | Kain's hired muscle at the docks | goon, goons, thug, thugs, muscle heads, hired bruiser, henchman, mobsters | 180-3 | book1/things/180-3_Kain_s_hired_muscle_at_the_docks.md |
 | Kain's human shield of willing followers (dropped) | voluntary shield, shield Kain by choice, hides behind the crowd | 710-P104 | book2/things/710-P104_Kain_s_human_shield_of_willing_followers_dropped.md |
 | Kain's intercom |  | 250-18 | book1/things/250-18_Kain_s_intercom.md |
+| Kain's makeup woman |  | 100-P50 | book3/run/RUN.md |
 | Kain's man who hands him the pipe |  | 100-27 | book1/things/100-27_Kain_s_man_who_hands_him_the_pipe.md |
 | Kain's man who knocks Ruth out |  | 100-26 | book1/things/100-26_Kain_s_man_who_knocks_Ruth_out.md |
 | Kain's mansion | mansion | 450-13 | book1/things/450-13_Kain_s_mansion.md; book2/things/450-13_Kain_s_mansion.md; book3/things/450-13_Kain_s_mansion.md |
 | Kain's mansion guards |  | 190-31 | book1/things/190-31_Kain_s_mansion_guards.md |
 | Kain's men at the docks |  | 190-7 | book1/things/190-7_Kain_s_men_at_the_docks.md |
+| Kain's men with the truck |  | 190-P39 | book3/run/RUN.md |
 | Kain's office chair |  | 350-113 | book1/things/350-113_Kain_s_office_chair.md |
 | Kain's office over the city |  | 450-6 | book1/things/450-6_Kain_s_office_over_the_city.md |
 | Kain's parking-structure footage |  | 330-14 | book1/things/330-14_Kain_s_parking_structure_footage.md |
@@ -1041,15 +1054,17 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Kain's podium the morning after the arena |  | 350-P22 | book2/things/350-P22_Kain_s_podium_the_morning_after_the_arena.md |
 | Kain's private security at the rally |  | 190-P11 | book2/things/190-P11_Kain_s_private_security_at_the_rally.md |
 | Kain's rally in the square |  | 710-P55 | book2/things/710-P55_Kain_s_rally_in_the_square.md |
-| Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift |  | 720-P45 | book3/things/720-P45_Kain_s_ring_is_what_he_controls_Eidolon_with_and_i.md |
+| Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift |  | 720-P45 | book3/things/720-P45_Kain_s_ring_is_what_he_controls_Eidolon_with_and_i.md; book3/run/RUN.md |
 | Kain's rings |  | 750-25 | book1/things/750-25_Kain_s_rings.md |
-| Kain's rings | Kain's ring, jewelry | 340-10 | book1/things/340-10_Kain_s_rings.md; book3/things/340-10_Kain_s_rings.md |
+| Kain's rings | Kain's ring, jewelry | 340-10 | book1/things/340-10_Kain_s_rings.md; book3/things/340-10_Kain_s_rings.md; book3/run/RUN.md |
 | Kain's rocket launcher | rocket launcher, RPG | 311-5 | book1/things/311-5_Kain_s_rocket_launcher.md |
 | Kain's run for president | presidential run, presidential race, simply announcing, announces, runs | 710-P20 | book2/things/710-P20_Kain_s_run_for_president.md; book3/things/710-P20_Kain_s_run_for_president.md |
-| Kain's scientists | his scientists | 190-P32 | book3/things/190-P32_Kain_s_scientists.md |
+| Kain's scientists | his scientists | 190-P32 | book3/things/190-P32_Kain_s_scientists.md; book3/run/RUN.md |
 | Kain's security takes over from the police |  | 710-P82 | book2/things/710-P82_Kain_s_security_takes_over_from_the_police.md |
 | Kain's shoe |  | 340-35 | book1/things/340-35_Kain_s_shoe.md |
-| Kain's supporters from across the country |  | 190-P47 | book3/things/190-P47_Kain_s_supporters_from_across_the_country.md |
+| Kain's slip of paper with the CADENS door on it |  | 330-P32 | book3/run/RUN.md |
+| Kain's supporters from across the country |  | 190-P47 | book3/things/190-P47_Kain_s_supporters_from_across_the_country.md; book3/run/RUN.md |
+| Kain's tanks under TRIOMF |  | 250-P24 | book3/run/RUN.md |
 | Kain's town hall |  | 710-P68 | book2/things/710-P68_Kain_s_town_hall.md |
 | Kash vault |  | 630-12 | book1/things/630-12_Kash_vault.md |
 | Kevlar |  | 740-27 | book1/things/740-27_Kevlar.md |
@@ -1060,11 +1075,13 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Kong vault |  | 630-4 | book1/things/630-4_Kong_vault.md |
 | Korede and Leta don't know who the squad are |  | 720-P28 | book2/things/720-P28_Korede_and_Leta_don_t_know_who_the_squad_are.md |
 | Korede goes to the ball as Tess's date | I'll go, her date | 710-P63 | book2/things/710-P63_Korede_goes_to_the_ball_as_Tess_s_date.md |
-| Korede Owolowo | Korede | 100-P1 | book2/things/100-P1_Korede_Owolowo.md; book3/things/100-P1_Korede_Owolowo.md; book6/things/100-P1_Korede_Owolowo.md; book7/things/100-P1_Korede_Owolowo.md |
+| Korede Owolowo | Korede | 100-P1 | book2/things/100-P1_Korede_Owolowo.md; book3/things/100-P1_Korede_Owolowo.md; book6/things/100-P1_Korede_Owolowo.md; book7/things/100-P1_Korede_Owolowo.md; book3/run/RUN.md |
+| Korede's chairs from the church hall |  | 350-P35 | book3/run/RUN.md |
+| Korede's note about the TV call |  | 330-P20 | book3/run/RUN.md |
 | Korede's part in Book 2 ends after the ball | taken out of the fight, leaves the board, his story ends | 710-P73 | book2/things/710-P73_Korede_s_part_in_Book_2_ends_after_the_ball.md |
-| Korede's phone and stream | stream | 330-P1 | book2/things/330-P1_Korede_s_phone_and_stream.md; book3/things/330-P1_Korede_s_phone_and_stream.md |
+| Korede's phone and stream | stream | 330-P1 | book2/things/330-P1_Korede_s_phone_and_stream.md; book3/things/330-P1_Korede_s_phone_and_stream.md; book3/run/RUN.md |
 | Korede's slow radicalization | radicalized | 710-P67 | book2/things/710-P67_Korede_s_slow_radicalization.md |
-| Korede's stream after Kain on the steps: "Leta Owolowo." |  | 710-P181 | book3/things/710-P181_Korede_s_stream_after_Kain_on_the_steps_Leta_Owolo.md |
+| Korede's stream after Kain on the steps: "Leta Owolowo." |  | 710-P181 | book3/things/710-P181_Korede_s_stream_after_Kain_on_the_steps_Leta_Owolo.md; book3/run/RUN.md |
 | Korede's stream is why Tess kills the cameras |  | 710-P147 | book2/things/710-P147_Korede_s_stream_is_why_Tess_kills_the_cameras.md |
 | Krav Maga |  | 620-8 | book1/things/620-8_Krav_Maga.md |
 | Lache |  | 630-8 | book1/things/630-8_Lache.md; book2/things/630-8_Lache.md |
@@ -1077,11 +1094,11 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Leah goes from moderate to involved | white moderate, actively involved | 710-P77 | book2/things/710-P77_Leah_goes_from_moderate_to_involved.md |
 | Leah is out for months, and comes back at the last minute for the unmasking |  | 710-P117 | book2/things/710-P117_Leah_is_out_for_months_and_comes_back_at_the_last_.md |
 | Leah is rounded up and held | rounded up, gets rounded up, caught up in it, detained, being arrested, should be arrested, under arrest, Leah arrest, The arrest | 710-P72 | book2/things/710-P72_Leah_is_rounded_up_and_held.md; book3/things/710-P72_Leah_is_rounded_up_and_held.md |
-| Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky | appearing to fly out of the sky | 710-P174 | book2/things/710-P174_Leah_jumps_off_the_penthouse_roof_in_her_wing_suit.md; book3/things/710-P174_Leah_jumps_off_the_penthouse_roof_in_her_wing_suit.md |
-| Leah sacrifices herself for Tess | Leah's sacrifice, Leah sacrifices herself | 710-P156 | book3/things/710-P156_Leah_sacrifices_herself_for_Tess.md |
+| Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky | appearing to fly out of the sky | 710-P174 | book2/things/710-P174_Leah_jumps_off_the_penthouse_roof_in_her_wing_suit.md; book3/things/710-P174_Leah_jumps_off_the_penthouse_roof_in_her_wing_suit.md; book3/run/RUN.md |
+| Leah sacrifices herself for Tess | Leah's sacrifice, Leah sacrifices herself | 710-P156 | book3/things/710-P156_Leah_sacrifices_herself_for_Tess.md; book3/run/RUN.md |
 | Leah says they could lose each other |  | 710-P97 | book2/things/710-P97_Leah_says_they_could_lose_each_other.md |
 | Leah skates roller derby |  | 750-41 | book1/things/750-41_Leah_skates_roller_derby.md |
-| Leah Turner | Leah, Battlea, Lea | 100-21 | book1/things/100-21_Leah_Turner.md; book2/things/100-21_Leah_Turner.md; book3/things/100-21_Leah_Turner.md |
+| Leah Turner | Leah, Battlea, Lea | 100-21 | book1/things/100-21_Leah_Turner.md; book2/things/100-21_Leah_Turner.md; book3/things/100-21_Leah_Turner.md; book3/run/RUN.md |
 | Leah's anger |  | 750-16 | book1/things/750-16_Leah_s_anger.md |
 | Leah's anger workbooks | workbooks, workbook, anger-management books | 350-65 | book1/things/350-65_Leah_s_anger_workbooks.md |
 | Leah's apartment |  | 420-11 | book1/things/420-11_Leah_s_apartment.md |
@@ -1090,6 +1107,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Leah's boots with derby laces |  | 340-39 | book1/things/340-39_Leah_s_boots_with_derby_laces.md; book2/things/340-39_Leah_s_boots_with_derby_laces.md |
 | Leah's cardboard trays of coffee |  | 350-P14 | book2/things/350-P14_Leah_s_cardboard_trays_of_coffee.md |
 | Leah's cover as Sophie Clement |  | 750-73 | book1/things/750-73_Leah_s_cover_as_Sophie_Clement.md |
+| Leah's empty seat in the MCC |  | 350-P42 | book3/run/RUN.md |
 | Leah's garment bags |  | 350-P16 | book2/things/350-P16_Leah_s_garment_bags.md |
 | Leah's hand moves while she's in a coma |  | 710-P206 | book3/things/710-P206_Leah_s_hand_moves_while_she_s_in_a_coma.md |
 | Leah's heels |  | 340-32 | book1/things/340-32_Leah_s_heels.md |
@@ -1099,34 +1117,38 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Leah's jammer helmet |  | 340-22 | book1/things/340-22_Leah_s_jammer_helmet.md |
 | Leah's keys |  | 330-P3 | book2/things/330-P3_Leah_s_keys.md |
 | Leah's knee brace |  | 350-P23 | book2/things/350-P23_Leah_s_knee_brace.md |
-| Leah's knee puts her out | jacked up, knee is injured | 710-P78 | book2/things/710-P78_Leah_s_knee_puts_her_out.md; book3/things/710-P78_Leah_s_knee_puts_her_out.md |
+| Leah's knee puts her out | jacked up, knee is injured | 710-P78 | book2/things/710-P78_Leah_s_knee_puts_her_out.md; book3/things/710-P78_Leah_s_knee_puts_her_out.md; book3/run/RUN.md |
 | Leah's name tag |  | 340-21 | book1/things/340-21_Leah_s_name_tag.md |
 | Leah's name tag at the new shop |  | 350-P19 | book2/things/350-P19_Leah_s_name_tag_at_the_new_shop.md |
 | Leah's new manager |  | 100-P23 | book2/things/100-P23_Leah_s_new_manager.md |
-| Leah's old Beetle | Beetle | 240-P7 | book3/things/240-P7_Leah_s_old_Beetle.md |
-| Leah's phone |  | 330-21 | book1/things/330-21_Leah_s_phone.md; book2/things/330-21_Leah_s_phone.md |
+| Leah's old Beetle | Beetle | 240-P7 | book3/things/240-P7_Leah_s_old_Beetle.md; book3/run/RUN.md |
+| Leah's phone |  | 330-21 | book1/things/330-21_Leah_s_phone.md; book2/things/330-21_Leah_s_phone.md; book3/run/RUN.md |
 | Leah's punching bag | punching bag | 350-45 | book1/things/350-45_Leah_s_punching_bag.md |
 | Leah's red dress | red dress | 340-31 | book1/things/340-31_Leah_s_red_dress.md; book2/things/340-31_Leah_s_red_dress.md |
 | Leah's revenge: Tess has to wear the dress | picking the dress, dress revenge, gets her "revenge" | 710-P62 | book2/things/710-P62_Leah_s_revenge_Tess_has_to_wear_the_dress.md |
-| Leah's skating pads |  | 340-47 | book1/things/340-47_Leah_s_skating_pads.md; book2/things/340-47_Leah_s_skating_pads.md |
+| Leah's skating pads |  | 340-47 | book1/things/340-47_Leah_s_skating_pads.md; book2/things/340-47_Leah_s_skating_pads.md; book3/run/RUN.md |
+| Leah's spare key to the penthouse |  | 330-P18 | book3/run/RUN.md |
 | Leah's speed charge (by Ahdia and FAERIS) |  | 610-11 | book1/things/610-11_Leah_s_speed_charge_by_Ahdia_and_FAERIS.md; book2/things/610-11_Leah_s_speed_charge_by_Ahdia_and_FAERIS.md |
 | Leah's thermal binoculars |  | 250-19 | book1/things/250-19_Leah_s_thermal_binoculars.md |
 | Leap or jump |  | 630-7 | book1/things/630-7_Leap_or_jump.md; book2/things/630-7_Leap_or_jump.md |
 | Left mugger |  | 100-7 | book1/things/100-7_Left_mugger.md |
 | Leg lock on the head or neck |  | 640-13 | book1/things/640-13_Leg_lock_on_the_head_or_neck.md |
-| Leta has always known who Tess is |  | 720-P44 | book3/things/720-P44_Leta_has_always_known_who_Tess_is.md |
+| Leta has always known who Tess is |  | 720-P44 | book3/things/720-P44_Leta_has_always_known_who_Tess_is.md; book3/run/RUN.md |
 | Leta is petrified at the march, then steps in front of a mob |  | 710-P122 | book2/things/710-P122_Leta_is_petrified_at_the_march_then_steps_in_front.md |
-| Leta Owolowo | Leta | 100-P2 | book2/things/100-P2_Leta_Owolowo.md; book3/things/100-P2_Leta_Owolowo.md |
+| Leta Owolowo | Leta | 100-P2 | book2/things/100-P2_Leta_Owolowo.md; book3/things/100-P2_Leta_Owolowo.md; book3/run/RUN.md |
 | Leta tells Tess about the coming march |  | 710-P116 | book2/things/710-P116_Leta_tells_Tess_about_the_coming_march.md |
-| Leta's bullhorn |  | 250-P8 | book2/things/250-P8_Leta_s_bullhorn.md |
+| Leta's bullhorn |  | 250-P8 | book2/things/250-P8_Leta_s_bullhorn.md; book3/run/RUN.md |
 | Leta's death in Book 3 |  | 710-P94 | book2/things/710-P94_Leta_s_death_in_Book_3.md |
 | Leta's jacket |  | 340-P9 | book2/things/340-P9_Leta_s_jacket.md |
+| Leta's key to the church hall |  | 330-P31 | book3/run/RUN.md |
+| Leta's phone |  | 330-P39 | book3/run/RUN.md |
+| Leta's sleeve |  | 340-P15 | book3/run/RUN.md |
 | Life force and what the Seed replaced | life force, Life force | 730-6 | book1/things/730-6_Life_force_and_what_the_Seed_replaced.md; book2/things/730-6_Life_force_and_what_the_Seed_replaced.md |
 | Little Poland |  | 410-3 | book1/things/410-3_Little_Poland.md |
 | Lycra |  | 740-9 | book1/things/740-9_Lycra.md |
 | Mack will not wait |  | 750-86 | book1/things/750-86_Mack_will_not_wait.md |
 | Mack's almost-smile |  | 750-49 | book1/things/750-49_Mack_s_almost_smile.md |
-| Mack's coffee cups |  | 350-42 | book1/things/350-42_Mack_s_coffee_cups.md |
+| Mack's coffee cups |  | 350-42 | book1/things/350-42_Mack_s_coffee_cups.md; book3/run/RUN.md |
 | Mack's twenty operatives |  | 190-37 | book1/things/190-37_Mack_s_twenty_operatives.md |
 | Main Street |  | 410-40 | book1/things/410-40_Main_Street.md |
 | Maker of the "47 Confirmed Interventions" compilation |  | 100-90 | book1/things/100-90_Maker_of_the_47_Confirmed_Interventions_compilatio.md |
@@ -1150,7 +1172,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | More Seeds and Seed-bearers |  | 720-25 | book1/things/720-25_More_Seeds_and_Seed_bearers.md |
 | Mother FAERIS |  | 210-P2 | book2/things/210-P2_Mother_FAERIS.md |
 | Mother FAERIS is CADENS's dark secret, and Bourn is culpable | dark secret | 720-P27 | book2/things/720-P27_Mother_FAERIS_is_CADENS_s_dark_secret_and_Bourn_is.md |
-| Moves 15 to 18 run as one unbroken night |  | 710-P173 | book3/things/710-P173_Moves_15_to_18_run_as_one_unbroken_night.md |
+| Moves 15 to 18 run as one unbroken night |  | 710-P173 | book3/things/710-P173_Moves_15_to_18_run_as_one_unbroken_night.md; book3/run/RUN.md |
 | Movie command centers |  | 740-67 | book1/things/740-67_Movie_command_centers.md |
 | Movie death scenes |  | 740-18 | book1/things/740-18_Movie_death_scenes.md |
 | Movie villains and their henchmen |  | 740-47 | book1/things/740-47_Movie_villains_and_their_henchmen.md |
@@ -1169,7 +1191,8 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Officer Battlea double-kicks and uses as a shield |  | 100-40 | book1/things/100-40_Officer_Battlea_double_kicks_and_uses_as_a_shield.md |
 | Officer Battlea hits in the neck |  | 100-45 | book1/things/100-45_Officer_Battlea_hits_in_the_neck.md |
 | Officer Battlea swings around |  | 100-39 | book1/things/100-39_Officer_Battlea_swings_around.md |
-| Officer Webb | Webb | 100-P8 | book2/things/100-P8_Officer_Webb.md; book3/things/100-P8_Officer_Webb.md |
+| Officer Webb | Webb | 100-P8 | book2/things/100-P8_Officer_Webb.md; book3/things/100-P8_Officer_Webb.md; book3/run/RUN.md |
+| Officer Webb's gun |  | 311-P6 | book3/run/RUN.md |
 | Officer who calls cease fire |  | 100-42 | book1/things/100-42_Officer_who_calls_cease_fire.md |
 | Officer who rolls the flashbang |  | 100-43 | book1/things/100-43_Officer_who_rolls_the_flashbang.md |
 | Officer who shouts "Found her!" |  | 100-41 | book1/things/100-41_Officer_who_shouts_Found_her.md |
@@ -1182,8 +1205,9 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ordinary people choosing to act |  | 810-1 | book1/things/810-1_Ordinary_people_choosing_to_act.md; book2/things/810-1_Ordinary_people_choosing_to_act.md |
 | Orlansky, enhanced officer | Orlansky | 100-121 | book1/things/100-121_Orlansky_enhanced_officer.md |
 | Other crates at the dockside warehouse |  | 350-23 | book1/things/350-23_Other_crates_at_the_dockside_warehouse.md |
+| Outside its field, FAERIS's drone can only look (the players' pick, not a rule) |  | 610-P5 | book3/run/RUN.md |
 | Pabst Blue Ribbon |  | 740-44 | book1/things/740-44_Pabst_Blue_Ribbon.md |
-| Page Six |  | 740-P5 | book3/things/740-P5_Page_Six.md |
+| Page Six |  | 740-P5 | book3/things/740-P5_Page_Six.md; book3/run/RUN.md |
 | Panic-button watch | panic button | 220-8 | book1/things/220-8_Panic_button_watch.md |
 | Paradox |  | 830-12 | book1/things/830-12_Paradox.md; book2/things/830-12_Paradox.md |
 | Paris |  | 460-12 | book1/things/460-12_Paris.md |
@@ -1238,7 +1262,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Reads as Krav Maga: close defense against a gun (Claude's reading) |  | 640-10 | book1/things/640-10_Reads_as_Krav_Maga_close_defense_against_a_gun_Cla.md |
 | Recurring number: forty-seven | 47, Forty-seven, forty-seven | 830-21 | book1/things/830-21_Recurring_number_forty_seven.md |
 | Red light, green light (the game) |  | 740-14 | book1/things/740-14_Red_light_green_light_the_game.md |
-| Reed, Kain's aide | Reed | 100-73 | book1/things/100-73_Reed_Kain_s_aide.md; book3/things/100-73_Reed_Kain_s_aide.md |
+| Reed, Kain's aide | Reed | 100-73 | book1/things/100-73_Reed_Kain_s_aide.md; book3/things/100-73_Reed_Kain_s_aide.md; book3/run/RUN.md |
 | Refusing to kill |  | 810-14 | book1/things/810-14_Refusing_to_kill.md; book3/things/810-14_Refusing_to_kill.md |
 | Regular police officers |  | 180-5 | book1/things/180-5_Regular_police_officers.md; book2/things/180-5_Regular_police_officers.md; book3/things/180-5_Regular_police_officers.md |
 | Repetition, refrain and parallel structure |  | 830-2 | book1/things/830-2_Repetition_refrain_and_parallel_structure.md; book2/things/830-2_Repetition_refrain_and_parallel_structure.md |
@@ -1249,17 +1273,19 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Rhetorical question |  | 830-3 | book1/things/830-3_Rhetorical_question.md |
 | Right mugger |  | 100-8 | book1/things/100-8_Right_mugger.md |
 | Riot batons |  | 313-P1 | book2/things/313-P1_Riot_batons.md |
-| Riot shields | shields | 360-P1 | book2/things/360-P1_Riot_shields.md |
+| Riot shields | shields | 360-P1 | book2/things/360-P1_Riot_shields.md; book3/run/RUN.md |
 | Robin, the Boy Wonder |  | 740-55 | book1/things/740-55_Robin_the_Boy_Wonder.md |
 | Rocky |  | 740-62 | book1/things/740-62_Rocky.md |
 | Rodriguez's Bodega, Morrison Street | Rodriguez's Bodega, bodega | 410-34 | book1/things/410-34_Rodriguez_s_Bodega_Morrison_Street.md |
 | Roll (safety roll, dive roll) |  | 630-5 | book1/things/630-5_Roll_safety_roll_dive_roll.md; book2/things/630-5_Roll_safety_roll_dive_roll.md |
+| Roxanne, a dancer at Tess's club |  | 100-P52 | book3/run/RUN.md |
 | Runs and traversals |  | 850-3 | book1/things/850-3_Runs_and_traversals.md; book2/things/850-3_Runs_and_traversals.md |
 | Ruth and Tess's comms inside CADENS, through the drone | comms inside | 250-P13 | book2/things/250-P13_Ruth_and_Tess_s_comms_inside_CADENS_through_the_dr.md |
 | Ruth becomes CADENS liaison |  | 710-61 | book1/things/710-61_Ruth_becomes_CADENS_liaison.md |
 | Ruth called for backup |  | 750-26 | book1/things/750-26_Ruth_called_for_backup.md |
-| Ruth Carter | Ruth, Nightingale, Gale, Dr. Carter, Carter | 100-2 | book1/things/100-2_Ruth_Carter.md; book2/things/100-2_Ruth_Carter.md; book3/things/100-2_Ruth_Carter.md |
+| Ruth Carter | Ruth, Nightingale, Gale, Dr. Carter, Carter | 100-2 | book1/things/100-2_Ruth_Carter.md; book2/things/100-2_Ruth_Carter.md; book3/things/100-2_Ruth_Carter.md; book3/run/RUN.md |
 | Ruth couldn't treat Victor that morning, and she comes back and does |  | 710-P141 | book2/things/710-P141_Ruth_couldn_t_treat_Victor_that_morning_and_she_co.md |
+| Ruth counts the squad: "Six," with Leah counted |  | 710-P208 | book3/run/RUN.md |
 | Ruth doesn't keep Ahdia's secret this time |  | 710-P115 | book2/things/710-P115_Ruth_doesn_t_keep_Ahdia_s_secret_this_time.md |
 | Ruth investigates inside CADENS | secret investigator | 710-P18 | book2/things/710-P18_Ruth_investigates_inside_CADENS.md |
 | Ruth is left with the injector in her hand |  | 710-P136 | book2/things/710-P136_Ruth_is_left_with_the_injector_in_her_hand.md |
@@ -1301,6 +1327,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ryu's backstory with the FAERIS drones | backstory between Ryu | 710-P91 | book2/things/710-P91_Ryu_s_backstory_with_the_FAERIS_drones.md |
 | Ryu's badge |  | 340-27 | book1/things/340-27_Ryu_s_badge.md; book2/things/340-27_Ryu_s_badge.md |
 | Ryu's box of tissues | tissues | 350-77 | book1/things/350-77_Ryu_s_box_of_tissues.md |
+| Ryu's compass |  | 330-P19 | book3/run/RUN.md |
 | Ryu's copy inside the visor |  | 750-60 | book1/things/750-60_Ryu_s_copy_inside_the_visor.md |
 | Ryu's FAERIS handling and science |  | 620-12 | book1/things/620-12_Ryu_s_FAERIS_handling_and_science.md |
 | Ryu's glasses |  | 340-23 | book1/things/340-23_Ryu_s_glasses.md |
@@ -1311,10 +1338,11 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ryu's last roommate |  | 100-67 | book1/things/100-67_Ryu_s_last_roommate.md |
 | Ryu's lunch bag and ice pack |  | 350-P2 | book2/things/350-P2_Ryu_s_lunch_bag_and_ice_pack.md |
 | Ryu's mission log | mission log | 330-11 | book1/things/330-11_Ryu_s_mission_log.md |
+| Ryu's one page on the interface: "Contact made. Not language. Both units lost." |  | 330-P36 | book3/run/RUN.md |
 | Ryu's own FAERIS drone | his own FAERIS, Ryu has his own | 210-P3 | book2/things/210-P3_Ryu_s_own_FAERIS_drone.md |
 | Ryu's presentation | slides | 330-9 | book1/things/330-9_Ryu_s_presentation.md; book2/things/330-9_Ryu_s_presentation.md |
 | Ryu's tablet |  | 250-13 | book1/things/250-13_Ryu_s_tablet.md; book2/things/250-13_Ryu_s_tablet.md |
-| Ryu's tie |  | 340-45 | book1/things/340-45_Ryu_s_tie.md; book2/things/340-45_Ryu_s_tie.md |
+| Ryu's tie |  | 340-45 | book1/things/340-45_Ryu_s_tie.md; book2/things/340-45_Ryu_s_tie.md; book3/run/RUN.md |
 | Ryu's treatment case |  | 350-P18 | book2/things/350-P18_Ryu_s_treatment_case.md |
 | Ryu's wheeled chair and stool |  | 350-67 | book1/things/350-67_Ryu_s_wheeled_chair_and_stool.md |
 | Ryu's windbreaker and lanyard |  | 340-30 | book1/things/340-30_Ryu_s_windbreaker_and_lanyard.md |
@@ -1404,7 +1432,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Simile |  | 830-5 | book1/things/830-5_Simile.md; book2/things/830-5_Simile.md |
 | Slap |  | 640-14 | book1/things/640-14_Slap.md |
 | Slurpee |  | 740-33 | book1/things/740-33_Slurpee.md; book2/things/740-33_Slurpee.md |
-| Smoke and infrared, the trademark move | smoke bombs and infrared | 620-P1 | book2/things/620-P1_Smoke_and_infrared_the_trademark_move.md; book3/things/620-P1_Smoke_and_infrared_the_trademark_move.md |
+| Smoke and infrared, the trademark move | smoke bombs and infrared | 620-P1 | book2/things/620-P1_Smoke_and_infrared_the_trademark_move.md; book3/things/620-P1_Smoke_and_infrared_the_trademark_move.md; book3/run/RUN.md |
 | Smoke bombs |  | 750-6 | book1/things/750-6_Smoke_bombs.md |
 | Smoke canisters at the docks |  | 314-3 | book1/things/314-3_Smoke_canisters_at_the_docks.md |
 | Smoke grenades | smoke bombs | 314-1 | book1/things/314-1_Smoke_grenades.md; book2/things/314-1_Smoke_grenades.md; book3/things/314-1_Smoke_grenades.md |
@@ -1464,7 +1492,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Temporary Quarters 7 |  | 440-12 | book1/things/440-12_Temporary_Quarters_7.md |
 | Terminus-level events | Terminus-level | 730-12 | book1/things/730-12_Terminus_level_events.md |
 | Tess and her FAERIS, a relationship | relationship with her FAERIS, a relationship and not just a tool | 710-P88 | book2/things/710-P88_Tess_and_her_FAERIS_a_relationship.md |
-| Tess and Leta are together, and her father doesn't know | her and Leta, herself and Leta | 720-P18 | book2/things/720-P18_Tess_and_Leta_are_together_and_her_father_doesn_t_.md |
+| Tess and Leta are together, and her father doesn't know | her and Leta, herself and Leta | 720-P18 | book2/things/720-P18_Tess_and_Leta_are_together_and_her_father_doesn_t_.md; book3/run/RUN.md |
 | Tess can't repeat the translocation |  | 710-30 | book1/things/710-30_Tess_can_t_repeat_the_translocation.md; book2/things/710-30_Tess_can_t_repeat_the_translocation.md |
 | Tess carries Firas out of the fight |  | 750-95 | book1/things/750-95_Tess_carries_Firas_out_of_the_fight.md |
 | Tess is ashamed of her father, the chief | she is ashamed of, she's ashamed of | 710-P84 | book2/things/710-P84_Tess_is_ashamed_of_her_father_the_chief.md |
@@ -1472,12 +1500,12 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Tess leaves Ruth unwatched, then gets her head right |  | 710-P103 | book2/things/710-P103_Tess_leaves_Ruth_unwatched_then_gets_her_head_righ.md |
 | Tess posts about the Go Squad |  | 720-2 | book1/things/720-2_Tess_posts_about_the_Go_Squad.md; book2/things/720-2_Tess_posts_about_the_Go_Squad.md |
 | Tess relies on her own FAERIS |  | 710-P95 | book2/things/710-P95_Tess_relies_on_her_own_FAERIS.md |
-| Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |  | 710-P168 | book3/things/710-P168_Tess_stalks_Webb_as_Gloom_Girl_and_beats_him_nearl.md |
+| Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |  | 710-P168 | book3/things/710-P168_Tess_stalks_Webb_as_Gloom_Girl_and_beats_him_nearl.md; book3/run/RUN.md |
 | Tess takes her drone off Ruth, then realizes she failed her |  | 710-P119 | book2/things/710-P119_Tess_takes_her_drone_off_Ruth_then_realizes_she_fa.md |
-| Tess takes Kain's hair in front of the cameras (move 24, squad) | stealing the hair, wig gag | 710-P189 | book3/things/710-P189_Tess_takes_Kain_s_hair_in_front_of_the_cameras_mov.md |
-| Tess takes off her mask when Leta dies, and Korede sees it's her | Tess removes her mask | 710-P167 | book3/things/710-P167_Tess_takes_off_her_mask_when_Leta_dies_and_Korede_.md |
+| Tess takes Kain's hair in front of the cameras (move 24, squad) | stealing the hair, wig gag | 710-P189 | book3/things/710-P189_Tess_takes_Kain_s_hair_in_front_of_the_cameras_mov.md; book3/run/RUN.md |
+| Tess takes off her mask when Leta dies, and Korede sees it's her | Tess removes her mask | 710-P167 | book3/things/710-P167_Tess_takes_off_her_mask_when_Leta_dies_and_Korede_.md; book3/run/RUN.md |
 | Tess wants a new name |  | 710-68 | book1/things/710-68_Tess_wants_a_new_name.md |
-| Tess Whitford | Tess, Gloom Girl, Gloomy, Glooms | 100-19 | book1/things/100-19_Tess_Whitford.md; book2/things/100-19_Tess_Whitford.md; book3/things/100-19_Tess_Whitford.md |
+| Tess Whitford | Tess, Gloom Girl, Gloomy, Glooms | 100-19 | book1/things/100-19_Tess_Whitford.md; book2/things/100-19_Tess_Whitford.md; book3/things/100-19_Tess_Whitford.md; book3/run/RUN.md |
 | Tess's armor |  | 220-11 | book1/things/220-11_Tess_s_armor.md; book2/things/220-11_Tess_s_armor.md |
 | Tess's bad exit plan |  | 750-81 | book1/things/750-81_Tess_s_bad_exit_plan.md |
 | Tess's blunder, out of rage and grief |  | 710-P190 | book3/things/710-P190_Tess_s_blunder_out_of_rage_and_grief.md |
@@ -1488,9 +1516,10 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Tess's FAERIS keeps watch over Ruth | protecting Ruth, leave Ruth unprotected, FAERIS off Ruth, Ruth was protected, reason she was protected | 710-P87 | book2/things/710-P87_Tess_s_FAERIS_keeps_watch_over_Ruth.md |
 | Tess's filming and reading people |  | 620-14 | book1/things/620-14_Tess_s_filming_and_reading_people.md; book2/things/620-14_Tess_s_filming_and_reading_people.md |
 | Tess's futon |  | 350-61 | book1/things/350-61_Tess_s_futon.md; book2/things/350-61_Tess_s_futon.md |
+| Tess's gloves, which she can't do up herself |  | 340-P23 | book3/run/RUN.md |
 | Tess's heels at the ball |  | 340-P8 | book2/things/340-P8_Tess_s_heels_at_the_ball.md |
 | Tess's hood |  | 340-16 | book1/things/340-16_Tess_s_hood.md; book2/things/340-16_Tess_s_hood.md |
-| Tess's laptop |  | 330-13 | book1/things/330-13_Tess_s_laptop.md |
+| Tess's laptop |  | 330-13 | book1/things/330-13_Tess_s_laptop.md; book3/run/RUN.md |
 | Tess's middle finger |  | 750-33 | book1/things/750-33_Tess_s_middle_finger.md |
 | Tess's milk crate |  | 350-96 | book1/things/350-96_Tess_s_milk_crate.md |
 | Tess's mother |  | 100-85 | book1/things/100-85_Tess_s_mother.md |
@@ -1504,7 +1533,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Tess's stripper heels |  | 340-17 | book1/things/340-17_Tess_s_stripper_heels.md |
 | Tess's studio |  | 420-10 | book1/things/420-10_Tess_s_studio.md; book2/things/420-10_Tess_s_studio.md |
 | Tess's translocation (by FAERIS) | Tess's teleporting, Tess's power | 610-3 | book1/things/610-3_Tess_s_translocation_by_FAERIS.md; book2/things/610-3_Tess_s_translocation_by_FAERIS.md; book3/things/610-3_Tess_s_translocation_by_FAERIS.md |
-| The "A few days later..." card | A few days later | 750-P21 | book3/things/750-P21_The_A_few_days_later_card.md |
+| The "A few days later..." card | A few days later | 750-P21 | book3/things/750-P21_The_A_few_days_later_card.md; book3/run/RUN.md |
 | The "ingenue of an illusionist troupe" line | ingenue of an illusionist troupe | 710-P48 | book2/things/710-P48_The_ingenue_of_an_illusionist_troupe_line.md |
 | The "This is fine" meme |  | 740-19 | book1/things/740-19_The_This_is_fine_meme.md |
 | The "u up?" text | u up | 710-P30 | book2/things/710-P30_The_u_up_text.md |
@@ -1519,18 +1548,21 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The Academy's air-conditioning unit |  | 350-41 | book1/things/350-41_The_Academy_s_air_conditioning_unit.md; book2/things/350-41_The_Academy_s_air_conditioning_unit.md |
 | The African plains |  | 460-7 | book1/things/460-7_The_African_plains.md |
 | The aide who says "Clear" |  | 100-130 | book1/things/100-130_The_aide_who_says_Clear.md |
-| The airdropped vessel Eidolon appears out of | airdropped vessel | 240-P11 | book3/things/240-P11_The_airdropped_vessel_Eidolon_appears_out_of.md |
+| The airdropped vessel Eidolon appears out of | airdropped vessel | 240-P11 | book3/things/240-P11_The_airdropped_vessel_Eidolon_appears_out_of.md; book3/run/RUN.md |
 | The airport |  | 410-9 | book1/things/410-9_The_airport.md |
 | The alarm plate under Kain's heel |  | 750-79 | book1/things/750-79_The_alarm_plate_under_Kain_s_heel.md |
 | The alley by the minivan stop |  | 410-21 | book1/things/410-21_The_alley_by_the_minivan_stop.md |
 | The alley mouth on Main Street |  | 410-44 | book1/things/410-44_The_alley_mouth_on_Main_Street.md |
 | The alley where Ahdia collapses |  | 410-30 | book1/things/410-30_The_alley_where_Ahdia_collapses.md |
+| The ambulance that comes over the bridge |  | 240-P14 | book3/run/RUN.md |
+| The ambulances on the night of the march |  | 240-P12 | book3/run/RUN.md |
 | The ancient histories in the signals Jericho studies | ancient histories | 730-P11 | book2/things/730-P11_The_ancient_histories_in_the_signals_Jericho_studi.md |
 | The annoying ringtone |  | 750-12 | book1/things/750-12_The_annoying_ringtone.md |
-| The anonymous call to the squad is Ryu | Anonymous call, anonymous call, anonymous tip | 720-P23 | book2/things/720-P23_The_anonymous_call_to_the_squad_is_Ryu.md |
+| The anonymous call to the squad is Ryu | Anonymous call, anonymous call, anonymous tip | 720-P23 | book2/things/720-P23_The_anonymous_call_to_the_squad_is_Ryu.md; book3/run/RUN.md |
 | The antiques and artifacts the Bacchus parents collect |  | 320-1 | book1/things/320-1_The_antiques_and_artifacts_the_Bacchus_parents_col.md |
 | The apartment building Kain walks through |  | 410-39 | book1/things/410-39_The_apartment_building_Kain_walks_through.md |
-| The arena parking structure | arena, arena parking structure, arena's parking structure | 410-P22 | book2/things/410-P22_The_arena_parking_structure.md; book3/things/410-P22_The_arena_parking_structure.md |
+| The arch that reads age from bones |  | 250-P17 | book3/run/RUN.md |
+| The arena parking structure | arena, arena parking structure, arena's parking structure | 410-P22 | book2/things/410-P22_The_arena_parking_structure.md; book3/things/410-P22_The_arena_parking_structure.md; book3/run/RUN.md |
 | The arena's barrier arms |  | 360-P4 | book2/things/360-P4_The_arena_s_barrier_arms.md |
 | The armory firing range |  | 440-10 | book1/things/440-10_The_armory_firing_range.md |
 | The armory mannequin | mannequin | 350-69 | book1/things/350-69_The_armory_mannequin.md |
@@ -1546,6 +1578,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The Bacchus family home |  | 420-1 | book1/things/420-1_The_Bacchus_family_home.md |
 | The badge Bourn offers Ahdia |  | 330-30 | book1/things/330-30_The_badge_Bourn_offers_Ahdia.md |
 | The badge cloner |  | 750-77 | book1/things/750-77_The_badge_cloner.md |
+| The bag for the live magazines |  | 350-P37 | book3/run/RUN.md |
 | The bandage on Ahdia's arm |  | 230-8 | book1/things/230-8_The_bandage_on_Ahdia_s_arm.md |
 | The bank |  | 410-42 | book1/things/410-42_The_bank.md |
 | The bat at the bodega |  | 313-9 | book1/things/313-9_The_bat_at_the_bodega.md |
@@ -1566,6 +1599,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The Book 1 recap joke | recap | 710-P23 | book2/things/710-P23_The_Book_1_recap_joke.md |
 | The book Ahdia dropped in frozen time |  | 350-46 | book1/things/350-46_The_book_Ahdia_dropped_in_frozen_time.md |
 | The bottle broken over Firas in the park |  | 313-1 | book1/things/313-1_The_bottle_broken_over_Firas_in_the_park.md |
+| The box of candles and Isaiah's photograph |  | 330-P21 | book3/run/RUN.md |
 | The box that holds the Hyper Seed |  | 350-22 | book1/things/350-22_The_box_that_holds_the_Hyper_Seed.md |
 | The boxing gym |  | 410-P14 | book2/things/410-P14_The_boxing_gym.md |
 | The boy at the mirror and the ending are the same struggle |  | 710-P93 | book2/things/710-P93_The_boy_at_the_mirror_and_the_ending_are_the_same_.md |
@@ -1596,6 +1630,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The car Kain steals (cut) | steals a car, Kain's car, car chase | 240-P5 | book2/things/240-P5_The_car_Kain_steals_cut.md |
 | The Carl Tucker show opens Book 1 and can come back in Book 2 |  | 750-P15 | book2/things/750-P15_The_Carl_Tucker_show_opens_Book_1_and_can_come_bac.md |
 | The cart with the armor cases |  | 350-120 | book1/things/350-120_The_cart_with_the_armor_cases.md |
+| The casing from the shot at Tess's window |  | 311-P3 | book3/run/RUN.md |
 | The caterers' tablecloth |  | 350-103 | book1/things/350-103_The_caterers_tablecloth.md |
 | The caterers' warming trays |  | 350-100 | book1/things/350-100_The_caterers_warming_trays.md |
 | The chair armrests | armrest, armrests | 313-10 | book1/things/313-10_The_chair_armrests.md |
@@ -1609,20 +1644,21 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The chief nods |  | 750-P11 | book2/things/750-P11_The_chief_nods.md |
 | The chief of surgery Ruth crossed | chief of surgery | 100-77 | book1/things/100-77_The_chief_of_surgery_Ruth_crossed.md |
 | The chief takes the hall back |  | 720-P31 | book2/things/720-P31_The_chief_takes_the_hall_back.md |
-| The chief's office swapped the police shift off the hall |  | 720-P16 | book2/things/720-P16_The_chief_s_office_swapped_the_police_shift_off_th.md |
+| The chief's office swapped the police shift off the hall |  | 720-P16 | book2/things/720-P16_The_chief_s_office_swapped_the_police_shift_off_th.md; book3/run/RUN.md |
 | The chief's voicemail to Tess |  | 330-P11 | book2/things/330-P11_The_chief_s_voicemail_to_Tess.md |
 | The child's car seat |  | 350-32 | book1/things/350-32_The_child_s_car_seat.md |
 | The chosen one legend |  | 730-3 | book1/things/730-3_The_chosen_one_legend.md |
 | The chosen one of the legend | chosen one | 100-14 | book1/things/100-14_The_chosen_one_of_the_legend.md |
-| The church hall where Leta thanks the marchers | church hall | 410-P29 | book3/things/410-P29_The_church_hall_where_Leta_thanks_the_marchers.md |
+| The church hall where Leta thanks the marchers | church hall | 410-P29 | book3/things/410-P29_The_church_hall_where_Leta_thanks_the_marchers.md; book3/run/RUN.md |
 | The city can't remember who the squad are |  | 710-P108 | book2/things/710-P108_The_city_can_t_remember_who_the_squad_are.md |
-| The city marches in force with Leta's name and Isaiah Bennett's | protest, march for Leta | 710-P182 | book3/things/710-P182_The_city_marches_in_force_with_Leta_s_name_and_Isa.md |
+| The city marches in force with Leta's name and Isaiah Bennett's | protest, march for Leta | 710-P182 | book3/things/710-P182_The_city_marches_in_force_with_Leta_s_name_and_Isa.md; book3/run/RUN.md |
 | The city's dogs |  | 195-P3 | book2/things/195-P3_The_city_s_dogs.md |
 | The CLASSIFIED folder |  | 330-15 | book1/things/330-15_The_CLASSIFIED_folder.md |
 | The clip of Ben and the cheque |  | 330-P13 | book2/things/330-P13_The_clip_of_Ben_and_the_cheque.md |
 | The clone lab is proof, and the squad give it up to save people |  | 710-P144 | book2/things/710-P144_The_clone_lab_is_proof_and_the_squad_give_it_up_to.md |
 | The clone lab, Kain's clone factory | clone lab, clone factory, in that lab, in the lab with the clones, vats, tank room, lab | 440-P4 | book2/things/440-P4_The_clone_lab_Kain_s_clone_factory.md; book3/things/440-P4_The_clone_lab_Kain_s_clone_factory.md |
 | The clothes Ahdia would have brought the squad (replaced) | different clothes, change of clothes | 340-P10 | book2/things/340-P10_The_clothes_Ahdia_would_have_brought_the_squad_rep.md |
+| The coat Korede puts over Leta |  | 340-P16 | book3/run/RUN.md |
 | The codenames are public |  | 710-11 | book1/things/710-11_The_codenames_are_public.md |
 | The coffee at Jericho's workstation |  | 350-108 | book1/things/350-108_The_coffee_at_Jericho_s_workstation.md |
 | The coffee cup in the dream |  | 350-121 | book1/things/350-121_The_coffee_cup_in_the_dream.md |
@@ -1635,7 +1671,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The community center doorstop |  | 350-64 | book1/things/350-64_The_community_center_doorstop.md |
 | The community center flyers |  | 330-8 | book1/things/330-8_The_community_center_flyers.md |
 | The community center, Old Caledonia | community center | 410-27 | book1/things/410-27_The_community_center_Old_Caledonia.md; book2/things/410-27_The_community_center_Old_Caledonia.md; book3/things/410-27_The_community_center_Old_Caledonia.md |
-| The compound the squad hit, a few days after Leta's death | quiet of a compound | 410-P40 | book3/things/410-P40_The_compound_the_squad_hit_a_few_days_after_Leta_s.md |
+| The compound the squad hit, a few days after Leta's death | quiet of a compound | 410-P40 | book3/things/410-P40_The_compound_the_squad_hit_a_few_days_after_Leta_s.md; book3/run/RUN.md |
 | The Conclave | Conclave, conclave | 530-P1 | book2/things/530-P1_The_Conclave.md |
 | The construction site | construction site, construction yard | 410-23 | book1/things/410-23_The_construction_site.md |
 | The container yard | container yard | 450-12 | book1/things/450-12_The_container_yard.md |
@@ -1656,14 +1692,16 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The cops on the convention hall cordon |  | 190-P14 | book2/things/190-P14_The_cops_on_the_convention_hall_cordon.md |
 | The copy bar |  | 750-80 | book1/things/750-80_The_copy_bar.md |
 | The corner store | corner store | 410-49 | book1/things/410-49_The_corner_store.md |
-| The courthouse | courthouse | 410-P25 | book2/things/410-P25_The_courthouse.md; book3/things/410-P25_The_courthouse.md |
+| The courthouse | courthouse | 410-P25 | book2/things/410-P25_The_courthouse.md; book3/things/410-P25_The_courthouse.md; book3/run/RUN.md |
 | The CR-7 auto injector Ruth takes | auto injector in | 230-P1 | book2/things/230-P1_The_CR_7_auto_injector_Ruth_takes.md |
 | The CR-7 syringe |  | 230-5 | book1/things/230-5_The_CR_7_syringe.md |
 | The craft Ahdia took from the CADENS hangar |  | 240-16 | book1/things/240-16_The_craft_Ahdia_took_from_the_CADENS_hangar.md |
 | The crossed-out page Bourn keeps |  | 330-P5 | book2/things/330-P5_The_crossed_out_page_Bourn_keeps.md |
 | The crowd at Kain's rally |  | 190-P12 | book2/things/190-P12_The_crowd_at_Kain_s_rally.md |
 | The crowd at Kain's town hall |  | 190-P17 | book2/things/190-P17_The_crowd_at_Kain_s_town_hall.md |
+| The customers at the dry cleaner's |  | 190-P29 | book3/run/RUN.md |
 | The dagger on Firas's filing cabinet | dagger | 350-134 | book1/things/350-134_The_dagger_on_Firas_s_filing_cabinet.md; book2/things/350-134_The_dagger_on_Firas_s_filing_cabinet.md |
+| The dead payphone near city hall |  | 350-P28 | book3/run/RUN.md |
 | The depot clerk behind the glass |  | 100-P21 | book2/things/100-P21_The_depot_clerk_behind_the_glass.md |
 | The depot's job board |  | 350-P15 | book2/things/350-P15_The_depot_s_job_board.md |
 | The desk kept ready for Ruth |  | 350-85 | book1/things/350-85_The_desk_kept_ready_for_Ruth.md |
@@ -1672,13 +1710,14 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The detective who questions Ben |  | 100-P17 | book2/things/100-P17_The_detective_who_questions_Ben.md |
 | The dinner Firas misses |  | 750-8 | book1/things/750-8_The_dinner_Firas_misses.md |
 | The dinner restaurant |  | 410-8 | book1/things/410-8_The_dinner_restaurant.md |
-| The disappearing dictators | dictators, despots | 730-P3 | book2/things/730-P3_The_disappearing_dictators.md; book3/things/730-P3_The_disappearing_dictators.md |
+| The disappearing dictators | dictators, despots | 730-P3 | book2/things/730-P3_The_disappearing_dictators.md; book3/things/730-P3_The_disappearing_dictators.md; book3/run/RUN.md |
 | The District 7 warehouse | District 7 | 450-10 | book1/things/450-10_The_District_7_warehouse.md |
 | The docks, Caledonia Harbor | docks, Caledonia Harbor | 410-16 | book1/things/410-16_The_docks_Caledonia_Harbor.md; book3/things/410-16_The_docks_Caledonia_Harbor.md |
 | The dockside warehouse catwalk |  | 450-3 | book1/things/450-3_The_dockside_warehouse_catwalk.md |
 | The dockside warehouse stairs |  | 450-5 | book1/things/450-5_The_dockside_warehouse_stairs.md |
 | The dockside warehouse trapdoor |  | 450-4 | book1/things/450-4_The_dockside_warehouse_trapdoor.md |
 | The dockside warehouse's roof windows |  | 450-2 | book1/things/450-2_The_dockside_warehouse_s_roof_windows.md |
+| The doctor who asks the soldier where it hurts |  | 100-P62 | book3/run/RUN.md |
 | The dog frozen mid-bark |  | 195-3 | book1/things/195-3_The_dog_frozen_mid_bark.md |
 | The dogs |  | 750-32 | book1/things/750-32_The_dogs.md |
 | The domino mask |  | 750-61 | book1/things/750-61_The_domino_mask.md |
@@ -1691,8 +1730,10 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The dress Tess wears to the ball | in a dress, in the dress | 340-P6 | book2/things/340-P6_The_dress_Tess_wears_to_the_ball.md |
 | The drinks at the restaurant bar |  | 350-11 | book1/things/350-11_The_drinks_at_the_restaurant_bar.md |
 | The driver and the goons on Kain's truck | driver of the truck, one of his drivers, goons on the truck | 190-P28 | book2/things/190-P28_The_driver_and_the_goons_on_Kain_s_truck.md |
+| The driver of the machine at the church hall |  | 100-P53 | book3/run/RUN.md |
 | The drone can find Eidolon, so Leah finds the lab |  | 710-P145 | book2/things/710-P145_The_drone_can_find_Eidolon_so_Leah_finds_the_lab.md |
 | The drone test chamber | test chamber | 440-17 | book1/things/440-17_The_drone_test_chamber.md |
+| The dry cleaner's owner who serves Webb |  | 100-P38 | book3/run/RUN.md |
 | The dumb fake store names |  | 750-24 | book1/things/750-24_The_dumb_fake_store_names.md |
 | The dummy in the test chamber |  | 350-86 | book1/things/350-86_The_dummy_in_the_test_chamber.md |
 | The dumpsters in the bakery alley |  | 350-2 | book1/things/350-2_The_dumpsters_in_the_bakery_alley.md |
@@ -1703,6 +1744,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The elevator at CADENS |  | 440-14 | book1/things/440-14_The_elevator_at_CADENS.md |
 | The elevators down to the tank room |  | 450-26 | book1/things/450-26_The_elevators_down_to_the_tank_room.md |
 | The EMP | EMP | 260-5 | book1/things/260-5_The_EMP.md |
+| The empty tank in Kain's truck, the size of a man |  | 250-P21 | book3/run/RUN.md |
 | The empty tank, number forty-seven |  | 350-133 | book1/things/350-133_The_empty_tank_number_forty_seven.md |
 | The ending of Book 3: Kain's win on TV, and Ahdia on the roof | last scene, ending, The End | 710-P205 | book2/things/710-P205_The_ending_of_Book_3_Kain_s_win_on_TV_and_Ahdia_on.md; book3/things/710-P205_The_ending_of_Book_3_Kain_s_win_on_TV_and_Ahdia_on.md |
 | The enemy fails to finish because its members want different things |  | 710-P124 | book2/things/710-P124_The_enemy_fails_to_finish_because_its_members_want.md |
@@ -1716,6 +1758,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The FAERIS unit in the test chamber |  | 210-7 | book1/things/210-7_The_FAERIS_unit_in_the_test_chamber.md |
 | The family photo of Webb in the news |  | 330-P46 | book3/things/330-P46_The_family_photo_of_Webb_in_the_news.md |
 | The fear training, in flashback | fear-training flashback, fear-resistant training, fear training, fear flashback | 710-P85 | book2/things/710-P85_The_fear_training_in_flashback.md |
+| The fence around the courthouse square |  | 350-P26 | book3/run/RUN.md |
 | The final confrontation: moves 24 to 28, at the march | climax, final battle, last battle, showdown, finale | 710-P198 | book3/things/710-P198_The_final_confrontation_moves_24_to_28_at_the_marc.md |
 | The fire stair where Ahdia carries Gloom Girl |  | 410-28 | book1/things/410-28_The_fire_stair_where_Ahdia_carries_Gloom_Girl.md |
 | The fireplace in Ahdia's penthouse |  | 350-128 | book1/things/350-128_The_fireplace_in_Ahdia_s_penthouse.md |
@@ -1733,14 +1776,17 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The framed photo Ahdia breaks |  | 350-56 | book1/things/350-56_The_framed_photo_Ahdia_breaks.md |
 | The gala tables on the west lawn |  | 350-105 | book1/things/350-105_The_gala_tables_on_the_west_lawn.md |
 | The garbage bin Ahdia climbs |  | 350-27 | book1/things/350-27_The_garbage_bin_Ahdia_climbs.md |
-| The gas canister Eidolon is held in | bottled, some kind of gas container | 350-P27 | book3/things/350-P27_The_gas_canister_Eidolon_is_held_in.md |
+| The gas canister Eidolon is held in | bottled, some kind of gas container | 350-P27 | book3/things/350-P27_The_gas_canister_Eidolon_is_held_in.md; book3/run/RUN.md |
 | The gear bag | gear bag | 350-92 | book1/things/350-92_The_gear_bag.md |
 | The gear hidden in the catering |  | 750-76 | book1/things/750-76_The_gear_hidden_in_the_catering.md |
+| The general on Exile Island, the one who gets the Arby's |  | 100-P59 | book3/run/RUN.md |
+| The general's order: two beef and cheddars, curly fries, no horsey sauce, a widescreen DVD |  | 350-P33 | book3/run/RUN.md |
 | The Geneva banners |  | 350-P4 | book2/things/350-P4_The_Geneva_banners.md |
 | The giant (Kain changed by the Heart) | kaiju, monster | 180-11 | book1/things/180-11_The_giant_Kain_changed_by_the_Heart.md |
+| The girl who answers the dead payphone |  | 100-P45 | book3/run/RUN.md |
 | The glass in front of Kain's podium |  | 350-P11 | book2/things/350-P11_The_glass_in_front_of_Kain_s_podium.md |
 | The glass-sided lab where Jericho works |  | 440-P2 | book2/things/440-P2_The_glass_sided_lab_where_Jericho_works.md |
-| The Go Squad | Go Squad, GoSquad | 510-1 | book1/things/510-1_The_Go_Squad.md; book2/things/510-1_The_Go_Squad.md; book3/things/510-1_The_Go_Squad.md; book4/things/510-1_The_Go_Squad.md |
+| The Go Squad | Go Squad, GoSquad | 510-1 | book1/things/510-1_The_Go_Squad.md; book2/things/510-1_The_Go_Squad.md; book3/things/510-1_The_Go_Squad.md; book4/things/510-1_The_Go_Squad.md; book3/run/RUN.md |
 | The Go Squad called terrorists | called terrorists, as terrorists, labeled terrorists | 710-P56 | book2/things/710-P56_The_Go_Squad_called_terrorists.md |
 | The Go Squad's identities are secret |  | 720-1 | book1/things/720-1_The_Go_Squad_s_identities_are_secret.md; book2/things/720-1_The_Go_Squad_s_identities_are_secret.md |
 | The Go Squad's powers, spoken of as a set |  | 610-4 | book1/things/610-4_The_Go_Squad_s_powers_spoken_of_as_a_set.md |
@@ -1748,6 +1794,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The grandfather's union men |  | 190-24 | book1/things/190-24_The_grandfather_s_union_men.md |
 | The grapple spool | grapple spool | 340-38 | book1/things/340-38_The_grapple_spool.md |
 | The guard at the balcony window |  | 100-97 | book1/things/100-97_The_guard_at_the_balcony_window.md |
+| The guard at the desk with nine screens |  | 100-P67 | book3/run/RUN.md |
 | The guard at the far end (heel to the sternum) |  | 100-100 | book1/things/100-100_The_guard_at_the_far_end_heel_to_the_sternum.md |
 | The guard Ben throws to Victor |  | 100-101 | book1/things/100-101_The_guard_Ben_throws_to_Victor.md |
 | The guard Gloom Girl flips |  | 100-29 | book1/things/100-29_The_guard_Gloom_Girl_flips.md |
@@ -1761,11 +1808,13 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The guard who orders "Hands up!" |  | 100-110 | book1/things/100-110_The_guard_who_orders_Hands_up.md |
 | The guard who orders "Open fire!" |  | 100-98 | book1/things/100-98_The_guard_who_orders_Open_fire.md |
 | The guard with the knife on Ben |  | 100-106 | book1/things/100-106_The_guard_with_the_knife_on_Ben.md |
+| The guards at the Secretary's compound |  | 190-P42 | book3/run/RUN.md |
 | The guest bed's sheets and pillows |  | 350-18 | book1/things/350-18_The_guest_bed_s_sheets_and_pillows.md |
 | The gull at the edge of the freeze | gull | 195-4 | book1/things/195-4_The_gull_at_the_edge_of_the_freeze.md |
 | The guns of Kain's men at the docks |  | 311-2 | book1/things/311-2_The_guns_of_Kain_s_men_at_the_docks.md |
 | The gym TV remote |  | 350-38 | book1/things/350-38_The_gym_TV_remote.md |
 | The gym's wall TV | wall TV | 350-37 | book1/things/350-37_The_gym_s_wall_TV.md |
+| The hair tie on Tess's wrist, not hers |  | 340-P21 | book3/run/RUN.md |
 | The hallway of doors |  | 470-3 | book1/things/470-3_The_hallway_of_doors.md |
 | The hallway of doors, and the other lives |  | 710-6 | book1/things/710-6_The_hallway_of_doors_and_the_other_lives.md |
 | The hard case of vials | hard case | 350-87 | book1/things/350-87_The_hard_case_of_vials.md |
@@ -1774,6 +1823,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The head of state who has missed three events |  | 100-P16 | book2/things/100-P16_The_head_of_state_who_has_missed_three_events.md |
 | The head table at the ball |  | 350-P17 | book2/things/350-P17_The_head_table_at_the_ball.md |
 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb |  | 710-P197 | book3/things/710-P197_The_headline_that_calls_Tess_an_exotic_dancer_faci.md |
+| The headset Victor gives Leah |  | 250-P20 | book3/run/RUN.md |
 | The Heart fragments in the four officers |  | 320-8 | book1/things/320-8_The_Heart_fragments_in_the_four_officers.md |
 | The Heart of Tamois | Heart of Tamois, the Heart, Tamois, a Heart | 320-7 | book1/things/320-7_The_Heart_of_Tamois.md; book2/things/320-7_The_Heart_of_Tamois.md; book3/things/320-7_The_Heart_of_Tamois.md |
 | The Heart will be used on people |  | 710-57 | book1/things/710-57_The_Heart_will_be_used_on_people.md |
@@ -1797,9 +1847,9 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The Hyper Seed | Hyper Seed, Seed | 320-5 | book1/things/320-5_The_Hyper_Seed.md; book2/things/320-5_The_Hyper_Seed.md |
 | The industrial air conditioner on Firas's route |  | 360-1 | book1/things/360-1_The_industrial_air_conditioner_on_Firas_s_route.md |
 | The influencer who named the Go Squad |  | 100-4 | book1/things/100-4_The_influencer_who_named_the_Go_Squad.md |
-| The instant change into costume, by Ahdia's powers | instantly change into costume | 620-P2 | book3/things/620-P2_The_instant_change_into_costume_by_Ahdia_s_powers.md |
+| The instant change into costume, by Ahdia's powers | instantly change into costume | 620-P2 | book3/things/620-P2_The_instant_change_into_costume_by_Ahdia_s_powers.md; book3/run/RUN.md |
 | The insurance company |  | 530-1 | book1/things/530-1_The_insurance_company.md |
-| The interface Ryu builds to Eidolon (held) | an interface, of interface, interface is | 250-P15 | book2/things/250-P15_The_interface_Ryu_builds_to_Eidolon_held.md; book3/things/250-P15_The_interface_Ryu_builds_to_Eidolon_held.md |
+| The interface Ryu builds to Eidolon (held) | an interface, of interface, interface is | 250-P15 | book2/things/250-P15_The_interface_Ryu_builds_to_Eidolon_held.md; book3/things/250-P15_The_interface_Ryu_builds_to_Eidolon_held.md; book3/run/RUN.md |
 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | mysterious woman, mystery woman, epilogue woman, the unnamed woman, Kain's handler, woman in white, white coat | 100-80 | book1/things/100-80_The_Intermediary_the_woman_on_Kain_s_phone_the_wom.md; book3/things/100-80_The_Intermediary_the_woman_on_Kain_s_phone_the_wom.md |
 | The Intermediary's white coat |  | 340-49 | book1/things/340-49_The_Intermediary_s_white_coat.md |
 | The invisible craft |  | 750-82 | book1/things/750-82_The_invisible_craft.md |
@@ -1809,14 +1859,20 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The jets flying over the final confrontation |  | 240-P17 | book3/things/240-P17_The_jets_flying_over_the_final_confrontation.md |
 | The Junctions | Junctions | 410-19 | book1/things/410-19_The_Junctions.md |
 | The Kain clone made without pain receptors |  | 190-P46 | book3/things/190-P46_The_Kain_clone_made_without_pain_receptors.md |
+| The Kain copy Bourn shoots |  | 100-P49 | book3/run/RUN.md |
+| The Kain copy, eleven weeks old, who goes to CADENS |  | 100-P54 | book3/run/RUN.md |
 | The Kain family's diamonds |  | 350-21 | book1/things/350-21_The_Kain_family_s_diamonds.md |
+| The Kain who comes with the truck |  | 100-P66 | book3/run/RUN.md |
 | The kettle and the pile | kettle, pile | 710-P3 | book2/things/710-P3_The_kettle_and_the_pile.md |
+| The key to Kain's cell |  | 330-P29 | book3/run/RUN.md |
 | The kid with the backpack |  | 100-P15 | book2/things/100-P15_The_kid_with_the_backpack.md |
 | The King's prophets | prophets | 190-3 | book1/things/190-3_The_King_s_prophets.md |
 | The kitchen practice pays off |  | 750-57 | book1/things/750-57_The_kitchen_practice_pays_off.md |
 | The knife that cuts the ties |  | 312-P1 | book2/things/312-P1_The_knife_that_cuts_the_ties.md |
+| The lamp that makes a body feel everything half a second late |  | 220-P10 | book3/run/RUN.md |
 | The landing pad |  | 440-20 | book1/things/440-20_The_landing_pad.md |
 | The lead pipe |  | 313-4 | book1/things/313-4_The_lead_pipe.md |
+| The ledge over the courthouse doors |  | 440-P6 | book3/run/RUN.md |
 | The legal-aid lawyer |  | 100-P18 | book2/things/100-P18_The_legal_aid_lawyer.md |
 | The light over the crate |  | 360-5 | book1/things/360-5_The_light_over_the_crate.md |
 | The light pole on Main Street |  | 360-23 | book1/things/360-23_The_light_pole_on_Main_Street.md |
@@ -1827,11 +1883,16 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The loading dock at District 7 |  | 450-11 | book1/things/450-11_The_loading_dock_at_District_7.md |
 | The loading dock where Tess leaves Jericho |  | 410-36 | book1/things/410-36_The_loading_dock_where_Tess_leaves_Jericho.md |
 | The long quiet before the shot |  | 710-P96 | book2/things/710-P96_The_long_quiet_before_the_shot.md |
+| The lot past the docks |  | 410-P32 | book3/run/RUN.md |
+| The machine that goes through the church hall's wall |  | 240-P9 | book3/run/RUN.md |
 | The Maghreb dig site | Maghreb | 460-10 | book1/things/460-10_The_Maghreb_dig_site.md |
 | The mailbox on Main Street |  | 360-19 | book1/things/360-19_The_mailbox_on_Main_Street.md |
+| The main fuse from the church hall |  | 330-P30 | book3/run/RUN.md |
 | The main research lab | main research lab | 440-16 | book1/things/440-16_The_main_research_lab.md |
+| The man dressed as a night watchman who comes out to the vessel with her |  | 100-P64 | book3/run/RUN.md |
 | The man in the gray uniform at the elevator |  | 100-129 | book1/things/100-129_The_man_in_the_gray_uniform_at_the_elevator.md |
 | The man in the plain coat who opens the canister on the crowd |  | 100-P55 | book3/things/100-P55_The_man_in_the_plain_coat_who_opens_the_canister_o.md |
+| The man on the roof who shoots at Tess |  | 100-P48 | book3/run/RUN.md |
 | The man with the bag |  | 750-102 | book1/things/750-102_The_man_with_the_bag.md |
 | The man with the bag in the corner store |  | 100-128 | book1/things/100-128_The_man_with_the_bag_in_the_corner_store.md |
 | The man with the bat at the bodega |  | 100-89 | book1/things/100-89_The_man_with_the_bat_at_the_bodega.md |
@@ -1855,17 +1916,21 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The mansion where the ball is held | the mansion where the ball | 410-P17 | book2/things/410-P17_The_mansion_where_the_ball_is_held.md |
 | The march |  | 710-P1 | book2/things/710-P1_The_march.md; book3/things/710-P1_The_march.md |
 | The march route, worst-off blocks to gentrified |  | 410-P1 | book2/things/410-P1_The_march_route_worst_off_blocks_to_gentrified.md |
+| The marcher who answers Eidolon: "There" |  | 100-P63 | book3/run/RUN.md |
 | The marcher who goes down in the crush |  | 100-P33 | book2/things/100-P33_The_marcher_who_goes_down_in_the_crush.md |
-| The marchers | marchers, protesters | 190-P1 | book2/things/190-P1_The_marchers.md; book3/things/190-P1_The_marchers.md |
+| The marchers | marchers, protesters | 190-P1 | book2/things/190-P1_The_marchers.md; book3/things/190-P1_The_marchers.md; book3/run/RUN.md |
 | The marchers' families at the station |  | 190-P3 | book2/things/190-P3_The_marchers_families_at_the_station.md |
 | The marchers' signs |  | 350-P24 | book2/things/350-P24_The_marchers_signs.md |
 | The Marines | Marine, Marines | 520-3 | book1/things/520-3_The_Marines.md |
 | The mattress and duffel upstairs |  | 350-91 | book1/things/350-91_The_mattress_and_duffel_upstairs.md |
-| The MCC | MCC, command center, control room, Ahdia's chair | 440-P1 | book2/things/440-P1_The_MCC.md; book3/things/440-P1_The_MCC.md |
+| The MCC | MCC, command center, control room, Ahdia's chair | 440-P1 | book2/things/440-P1_The_MCC.md; book3/things/440-P1_The_MCC.md; book3/run/RUN.md |
 | The medical cabinet |  | 350-122 | book1/things/350-122_The_medical_cabinet.md |
+| The medical examiner's people |  | 190-P40 | book3/run/RUN.md |
 | The medics in the hall |  | 190-P7 | book2/things/190-P7_The_medics_in_the_hall.md |
 | The men who chased the squad |  | 750-P7 | book2/things/750-P7_The_men_who_chased_the_squad.md |
 | The meta-human tracking board | meta-human tracking board | 250-31 | book1/things/250-31_The_meta_human_tracking_board.md |
+| The microphone Whitford gets two words into |  | 250-P26 | book3/run/RUN.md |
+| The microphones in front of the hospital |  | 250-P27 | book3/run/RUN.md |
 | The milk crate in the row house alley |  | 350-117 | book1/things/350-117_The_milk_crate_in_the_row_house_alley.md |
 | The million views | million views | 710-P4 | book2/things/710-P4_The_million_views.md |
 | The mini sun | mini sun, mini-sun | 260-P1 | book2/things/260-P1_The_mini_sun.md; book3/things/260-P1_The_mini_sun.md; book4/things/260-P1_The_mini_sun.md |
@@ -1875,14 +1940,16 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The minivan officers' flashlights |  | 350-31 | book1/things/350-31_The_minivan_officers_flashlights.md |
 | The minivan stop |  | 710-22 | book1/things/710-22_The_minivan_stop.md |
 | The Montana campground |  | 460-5 | book1/things/460-5_The_Montana_campground.md |
+| The mother of the girl who answers the dead payphone |  | 100-P46 | book3/run/RUN.md |
 | The mugged woman |  | 100-5 | book1/things/100-5_The_mugged_woman.md |
 | The muscle heads who wheel in the box |  | 190-8 | book1/things/190-8_The_muscle_heads_who_wheel_in_the_box.md |
 | The narration, as a joke teller |  | 840-3 | book1/things/840-3_The_narration_as_a_joke_teller.md; book2/things/840-3_The_narration_as_a_joke_teller.md |
 | The National Guard | National Guard | 520-10 | book1/things/520-10_The_National_Guard.md; book3/things/520-10_The_National_Guard.md |
 | The New England Journal of Medicine |  | 740-73 | book1/things/740-73_The_New_England_Journal_of_Medicine.md |
-| The new leader of the movement, an unnamed citizen |  | 100-P70 | book3/things/100-P70_The_new_leader_of_the_movement_an_unnamed_citizen.md |
+| The new leader of the movement, an unnamed citizen |  | 100-P70 | book3/things/100-P70_The_new_leader_of_the_movement_an_unnamed_citizen.md; book3/run/RUN.md |
 | The news broadcast playing in Firas's office | hears a news broadcast | 250-P5 | book2/things/250-P5_The_news_broadcast_playing_in_Firas_s_office.md |
 | The night of August 14th |  | 750-50 | book1/things/750-50_The_night_of_August_14th.md |
+| The nine screens at the Secretary's compound |  | 250-P22 | book3/run/RUN.md |
 | The North Face |  | 740-39 | book1/things/740-39_The_North_Face.md |
 | The number 47 |  | 750-51 | book1/things/750-51_The_number_47.md |
 | The oak desk |  | 350-114 | book1/things/350-114_The_oak_desk.md |
@@ -1893,12 +1960,15 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The old lady with the cat |  | 100-9 | book1/things/100-9_The_old_lady_with_the_cat.md |
 | The old lady's cat |  | 195-1 | book1/things/195-1_The_old_lady_s_cat.md |
 | The old lady's cat |  | 750-7 | book1/things/750-7_The_old_lady_s_cat.md |
+| The old man on the courthouse steps with the folding chair |  | 100-P69 | book3/run/RUN.md |
+| The old man Victor helps on the walk to the docks |  | 100-P40 | book3/run/RUN.md |
 | The old, curious thing in the dream hallway |  | 195-6 | book1/things/195-6_The_old_curious_thing_in_the_dream_hallway.md |
 | The one march to TRIOMF headquarters | the one march, One march, one march | 710-P123 | book2/things/710-P123_The_one_march_to_TRIOMF_headquarters.md |
 | The ongoing Webb trial, the day of waiting, and the ruling |  | 710-P121 | book2/things/710-P121_The_ongoing_Webb_trial_the_day_of_waiting_and_the_.md |
 | The operative who shouts "Singularity!" |  | 100-126 | book1/things/100-126_The_operative_who_shouts_Singularity.md |
 | The operative's forearm display |  | 250-32 | book1/things/250-32_The_operative_s_forearm_display.md |
 | The operatives' long guns |  | 311-15 | book1/things/311-15_The_operatives_long_guns.md |
+| The order the Secretary signs to collect the weapons |  | 330-P35 | book3/run/RUN.md |
 | The organizer who sprints for the exit |  | 100-70 | book1/things/100-70_The_organizer_who_sprints_for_the_exit.md |
 | The other colours, scattered when fear is torn out |  | 195-P2 | book2/things/195-P2_The_other_colours_scattered_when_fear_is_torn_out.md |
 | The other Kain copies in the tanks |  | 190-41 | book1/things/190-41_The_other_Kain_copies_in_the_tanks.md |
@@ -1906,9 +1976,11 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The Overlook gang |  | 190-5 | book1/things/190-5_The_Overlook_gang.md |
 | The Overlook picnic |  | 350-19 | book1/things/350-19_The_Overlook_picnic.md |
 | The Overseer is Bourn | Overseer | 720-20 | book1/things/720-20_The_Overseer_is_Bourn.md; book2/things/720-20_The_Overseer_is_Bourn.md |
+| The oversight office's guards at the courthouse |  | 190-P30 | book3/run/RUN.md |
 | The overturned bus |  | 240-13 | book1/things/240-13_The_overturned_bus.md |
 | The Page Six picture of Tess, used again in the news |  | 330-P45 | book3/things/330-P45_The_Page_Six_picture_of_Tess_used_again_in_the_new.md |
 | The painting of the torn sky |  | 350-106 | book1/things/350-106_The_painting_of_the_torn_sky.md |
+| The parachute Eidolon's pod came down on |  | 350-P39 | book3/run/RUN.md |
 | The parents worked beside CADENS in Montana |  | 720-3 | book1/things/720-3_The_parents_worked_beside_CADENS_in_Montana.md |
 | The parents' disappearance in Montana |  | 710-4 | book1/things/710-4_The_parents_disappearance_in_Montana.md; book2/things/710-4_The_parents_disappearance_in_Montana.md; book3/things/710-4_The_parents_disappearance_in_Montana.md |
 | The parents' excavation equipment |  | 350-6 | book1/things/350-6_The_parents_excavation_equipment.md |
@@ -1920,10 +1992,11 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The patrol rooftops above the minivan stop |  | 410-20 | book1/things/410-20_The_patrol_rooftops_above_the_minivan_stop.md |
 | The pendulum rig | pendulum | 260-2 | book1/things/260-2_The_pendulum_rig.md |
 | The Pentagon | Pentagon | 520-9 | book1/things/520-9_The_Pentagon.md |
+| The Pentagon accident team that collects the weapons and the interface |  | 190-P38 | book3/run/RUN.md |
 | The penthouse elevator |  | 420-4 | book1/things/420-4_The_penthouse_elevator.md |
-| The penthouse TV |  | 250-P4 | book2/things/250-P4_The_penthouse_TV.md; book3/things/250-P4_The_penthouse_TV.md |
+| The penthouse TV |  | 250-P4 | book2/things/250-P4_The_penthouse_TV.md; book3/things/250-P4_The_penthouse_TV.md; book3/run/RUN.md |
 | The people held with Leah | detainees | 190-P23 | book2/things/190-P23_The_people_held_with_Leah.md |
-| The people Leta brings to the courthouse steps |  | 190-P31 | book3/things/190-P31_The_people_Leta_brings_to_the_courthouse_steps.md |
+| The people Leta brings to the courthouse steps |  | 190-P31 | book3/things/190-P31_The_people_Leta_brings_to_the_courthouse_steps.md; book3/run/RUN.md |
 | The people of Caledonia |  | 190-9 | book1/things/190-9_The_people_of_Caledonia.md; book2/things/190-9_The_people_of_Caledonia.md; book3/things/190-9_The_people_of_Caledonia.md |
 | The people of Caledonia crying over Geneva's death | people sobbing | 190-P10 | book2/things/190-P10_The_people_of_Caledonia_crying_over_Geneva_s_death.md |
 | The people Victor meets in holding |  | 190-P4 | book2/things/190-P4_The_people_Victor_meets_in_holding.md |
@@ -1937,8 +2010,9 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The phone left recording on the hall floor |  | 330-P6 | book2/things/330-P6_The_phone_left_recording_on_the_hall_floor.md |
 | The photo folded in Whitford's frame |  | 710-64 | book1/things/710-64_The_photo_folded_in_Whitford_s_frame.md |
 | The photo in Whitford's frame |  | 330-22 | book1/things/330-22_The_photo_in_Whitford_s_frame.md |
-| The picture of Webb's face after Tess beats him |  | 330-P40 | book3/things/330-P40_The_picture_of_Webb_s_face_after_Tess_beats_him.md |
+| The picture of Webb's face after Tess beats him |  | 330-P40 | book3/things/330-P40_The_picture_of_Webb_s_face_after_Tess_beats_him.md; book3/run/RUN.md |
 | The pictures in the Academy |  | 350-P10 | book2/things/350-P10_The_pictures_in_the_Academy.md |
+| The piece of paper with the soldier's name on it |  | 330-P42 | book3/run/RUN.md |
 | The pierogies of Little Poland |  | 350-1 | book1/things/350-1_The_pierogies_of_Little_Poland.md |
 | The pigeon in the dream | pigeon | 195-5 | book1/things/195-5_The_pigeon_in_the_dream.md |
 | The pistol that knocks Ruth out |  | 311-4 | book1/things/311-4_The_pistol_that_knocks_Ruth_out.md |
@@ -1949,17 +2023,19 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The podium and flags at Kain's press conference |  | 350-132 | book1/things/350-132_The_podium_and_flags_at_Kain_s_press_conference.md; book2/things/350-132_The_podium_and_flags_at_Kain_s_press_conference.md |
 | The police ambush, shown |  | 710-41 | book1/things/710-41_The_police_ambush_shown.md |
 | The police at the roundup |  | 190-P22 | book2/things/190-P22_The_police_at_the_roundup.md |
+| The police barriers on the bridge |  | 360-P5 | book3/run/RUN.md |
+| The police lieutenant whose shift was pulled off the hall | police lieutenant | 100-P34 | book3/run/RUN.md |
 | The police roundup | roundup | 710-P76 | book2/things/710-P76_The_police_roundup.md |
-| The police say no officer fired |  | 710-P176 | book3/things/710-P176_The_police_say_no_officer_fired.md |
+| The police say no officer fired |  | 710-P176 | book3/things/710-P176_The_police_say_no_officer_fired.md; book3/run/RUN.md |
 | The police station (desk, lobby, interview room, steps) | precinct, the station, in holding, of holding | 410-P4 | book2/things/410-P4_The_police_station_desk_lobby_interview_room_steps.md |
 | The police tape around the convention hall |  | 360-P2 | book2/things/360-P2_The_police_tape_around_the_convention_hall.md |
 | The police vans at the roundup |  | 240-P3 | book2/things/240-P3_The_police_vans_at_the_roundup.md |
 | The police's flashbang |  | 750-37 | book1/things/750-37_The_police_s_flashbang.md |
 | THE POLICE, everything | police, Police, cop, cops, officer, officers, CCPD, SWAT, precinct | 180-1 | book1/things/180-1_THE_POLICE_everything.md; book2/things/180-1_THE_POLICE_everything.md; book3/things/180-1_THE_POLICE_everything.md |
 | The policeman's ball | policeman's ball, the ball | 710-P10 | book2/things/710-P10_The_policeman_s_ball.md |
-| The pool hall | pool hall | 410-P28 | book3/things/410-P28_The_pool_hall.md |
+| The pool hall | pool hall | 410-P28 | book3/things/410-P28_The_pool_hall.md; book3/run/RUN.md |
 | The power vacuums left by the missing dictators | power vacuums | 710-P165 | book3/things/710-P165_The_power_vacuums_left_by_the_missing_dictators.md |
-| The press cameras |  | 250-35 | book1/things/250-35_The_press_cameras.md; book3/things/250-35_The_press_cameras.md |
+| The press cameras |  | 250-35 | book1/things/250-35_The_press_cameras.md; book3/things/250-35_The_press_cameras.md; book3/run/RUN.md |
 | The previous Temporalists |  | 190-13 | book1/things/190-13_The_previous_Temporalists.md |
 | The prom night pictures |  | 330-P12 | book2/things/330-P12_The_prom_night_pictures.md |
 | The proof against the police |  | 710-67 | book1/things/710-67_The_proof_against_the_police.md |
@@ -1972,20 +2048,22 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The reader is never in the room for the planning, only a witness | never in the room for the planning | 750-P22 | book3/things/750-P22_The_reader_is_never_in_the_room_for_the_planning_o.md |
 | The red door: pushing instead of pulling |  | 710-73 | book1/things/710-73_The_red_door_pushing_instead_of_pulling.md |
 | The regulars at Leah's counter |  | 190-P8 | book2/things/190-P8_The_regulars_at_Leah_s_counter.md |
-| The remote regulator that shackles Eidolon | using to shackle, shackles him | 250-P16 | book3/things/250-P16_The_remote_regulator_that_shackles_Eidolon.md |
+| The remote regulator that shackles Eidolon | using to shackle, shackles him | 250-P16 | book3/things/250-P16_The_remote_regulator_that_shackles_Eidolon.md; book3/run/RUN.md |
+| The report on the shot at Tess |  | 330-P28 | book3/run/RUN.md |
 | The research lab sink |  | 360-15 | book1/things/360-15_The_research_lab_sink.md |
 | The residential roof under Ahdia's craft |  | 410-47 | book1/things/410-47_The_residential_roof_under_Ahdia_s_craft.md |
 | The rewinding street |  | 470-2 | book1/things/470-2_The_rewinding_street.md |
+| The rifle of the man on the roof |  | 311-P4 | book3/run/RUN.md |
 | The riot cop kicked half a block |  | 100-P4 | book2/things/100-P4_The_riot_cop_kicked_half_a_block.md |
-| The riot police at the march | riot police, riot gear | 190-P2 | book2/things/190-P2_The_riot_police_at_the_march.md; book3/things/190-P2_The_riot_police_at_the_march.md |
-| The river bank under the bridge |  | 410-P37 | book3/things/410-P37_The_river_bank_under_the_bridge.md |
+| The riot police at the march | riot police, riot gear | 190-P2 | book2/things/190-P2_The_riot_police_at_the_march.md; book3/things/190-P2_The_riot_police_at_the_march.md; book3/run/RUN.md |
+| The river bank under the bridge |  | 410-P37 | book3/things/410-P37_The_river_bank_under_the_bridge.md; book3/run/RUN.md |
 | The roller derby track |  | 410-35 | book1/things/410-35_The_roller_derby_track.md |
 | The roof of Ahdia's penthouse |  | 420-P4 | book3/things/420-P4_The_roof_of_Ahdia_s_penthouse.md |
 | The rooftop gap in the flashback |  | 410-P3 | book2/things/410-P3_The_rooftop_gap_in_the_flashback.md |
 | The rooftop route to Little Poland |  | 410-4 | book1/things/410-4_The_rooftop_route_to_Little_Poland.md |
 | The rooftop with the brick vestibule |  | 410-25 | book1/things/410-25_The_rooftop_with_the_brick_vestibule.md |
 | The rooftops of the squad's training runs |  | 410-P11 | book2/things/410-P11_The_rooftops_of_the_squad_s_training_runs.md |
-| The room over the Academy office |  | 430-5 | book1/things/430-5_The_room_over_the_Academy_office.md; book2/things/430-5_The_room_over_the_Academy_office.md |
+| The room over the Academy office |  | 430-5 | book1/things/430-5_The_room_over_the_Academy_office.md; book2/things/430-5_The_room_over_the_Academy_office.md; book3/run/RUN.md |
 | The ropes, zip ties and chains |  | 360-6 | book1/things/360-6_The_ropes_zip_ties_and_chains.md |
 | The row house alley |  | 410-37 | book1/things/410-37_The_row_house_alley.md |
 | The row house on the alley |  | 410-38 | book1/things/410-38_The_row_house_on_the_alley.md |
@@ -2000,11 +2078,15 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The scrolls of the chosen one | scrolls | 320-4 | book1/things/320-4_The_scrolls_of_the_chosen_one.md |
 | The second march and riot | second march, Another march, riot, protest | 710-P13 | book2/things/710-P13_The_second_march_and_riot.md; book3/things/710-P13_The_second_march_and_riot.md |
 | The secret government science facility | science facility | 410-P34 | book3/things/410-P34_The_secret_government_science_facility.md |
-| The Secretary gets Ryu's interface, and Ryu and Bourn lose it | lose the interface | 710-P170 | book3/things/710-P170_The_Secretary_gets_Ryu_s_interface_and_Ryu_and_Bou.md |
-| The Secretary of Defense | Secretary of Defense, SecDef | 100-76 | book1/things/100-76_The_Secretary_of_Defense.md; book2/things/100-76_The_Secretary_of_Defense.md; book3/things/100-76_The_Secretary_of_Defense.md |
+| The Secretary gets Ryu's interface, and Ryu and Bourn lose it | lose the interface | 710-P170 | book3/things/710-P170_The_Secretary_gets_Ryu_s_interface_and_Ryu_and_Bou.md; book3/run/RUN.md |
+| The Secretary of Defense | Secretary of Defense, SecDef | 100-76 | book1/things/100-76_The_Secretary_of_Defense.md; book2/things/100-76_The_Secretary_of_Defense.md; book3/things/100-76_The_Secretary_of_Defense.md; book3/run/RUN.md |
 | The Secretary of Defense and the chief are in it together | in cahoots | 720-P19 | book2/things/720-P19_The_Secretary_of_Defense_and_the_chief_are_in_it_t.md |
 | The Secretary of Defense starts to see what Kain is |  | 710-P131 | book2/things/710-P131_The_Secretary_of_Defense_starts_to_see_what_Kain_i.md |
+| The Secretary of Defense's aide |  | 100-P47 | book3/run/RUN.md |
 | The Secretary of Defense's own security |  | 190-P16 | book2/things/190-P16_The_Secretary_of_Defense_s_own_security.md |
+| The Secretary's fire extinguisher |  | 350-P29 | book3/run/RUN.md |
+| The Secretary's page of emergency calls |  | 330-P23 | book3/run/RUN.md |
+| The Secretary's page of what he was going to ask Kain for |  | 330-P37 | book3/run/RUN.md |
 | The security outfit's depot |  | 410-P16 | book2/things/410-P16_The_security_outfit_s_depot.md |
 | The sedan Kain throws |  | 240-14 | book1/things/240-14_The_sedan_Kain_throws.md |
 | The Seed has gone dormant |  | 710-79 | book1/things/710-79_The_Seed_has_gone_dormant.md; book2/things/710-79_The_Seed_has_gone_dormant.md |
@@ -2012,17 +2094,19 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The shaking hands at the window |  | 750-P13 | book2/things/750-P13_The_shaking_hands_at_the_window.md |
 | The shape with too many sides |  | 350-P1 | book2/things/350-P1_The_shape_with_too_many_sides.md |
 | The shooter, no face shown | the shooter | 100-P7 | book2/things/100-P7_The_shooter_no_face_shown.md |
-| The signs with Leta Owolowo's and Isaiah Bennett's names |  | 350-P41 | book3/things/350-P41_The_signs_with_Leta_Owolowo_s_and_Isaiah_Bennett_s.md |
+| The signs with Leta Owolowo's and Isaiah Bennett's names |  | 350-P41 | book3/things/350-P41_The_signs_with_Leta_Owolowo_s_and_Isaiah_Bennett_s.md; book3/run/RUN.md |
 | The singularity | singularity | 730-11 | book1/things/730-11_The_singularity.md |
 | The slit in the red dress |  | 750-69 | book1/things/750-69_The_slit_in_the_red_dress.md |
-| The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession |  | 710-P183 | book3/things/710-P183_The_soldier_under_Eidolon_Who_s_your_sergeant_son_.md |
-| The soldier whose body Eidolon is put in, a dispensable grunt | dispensable grunt | 100-P61 | book3/things/100-P61_The_soldier_whose_body_Eidolon_is_put_in_a_dispens.md |
-| The sound cannon (LRAD) | sound cannon, sonic device, LRAD | 260-P2 | book2/things/260-P2_The_sound_cannon_LRAD.md |
+| The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession |  | 710-P183 | book3/things/710-P183_The_soldier_under_Eidolon_Who_s_your_sergeant_son_.md; book3/run/RUN.md |
+| The soldier whose body Eidolon is put in, a dispensable grunt | dispensable grunt | 100-P61 | book3/things/100-P61_The_soldier_whose_body_Eidolon_is_put_in_a_dispens.md; book3/run/RUN.md |
+| The soldier's "medical hold" form |  | 330-P38 | book3/run/RUN.md |
+| The soldier's boots, with a number and no name |  | 340-P18 | book3/run/RUN.md |
+| The sound cannon (LRAD) | sound cannon, sonic device, LRAD | 260-P2 | book2/things/260-P2_The_sound_cannon_LRAD.md; book3/run/RUN.md |
 | The sous chef |  | 100-96 | book1/things/100-96_The_sous_chef.md |
-| The spare FAERIS Ryu smuggled to Ahdia | spare FAERIS | 210-P5 | book3/things/210-P5_The_spare_FAERIS_Ryu_smuggled_to_Ahdia.md |
+| The spare FAERIS Ryu smuggled to Ahdia | spare FAERIS | 210-P5 | book3/things/210-P5_The_spare_FAERIS_Ryu_smuggled_to_Ahdia.md; book3/run/RUN.md |
 | The spotlights at the rally |  | 250-P6 | book2/things/250-P6_The_spotlights_at_the_rally.md |
-| The squad answer Leta's death: a message to each of them, and nobody shot |  | 710-P177 | book3/things/710-P177_The_squad_answer_Leta_s_death_a_message_to_each_of.md |
-| The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose | superhero landing, hero pose, entrance | 710-P202 | book2/things/710-P202_The_squad_arrive_at_the_final_confrontation_by_win.md; book3/things/710-P202_The_squad_arrive_at_the_final_confrontation_by_win.md |
+| The squad answer Leta's death: a message to each of them, and nobody shot |  | 710-P177 | book3/things/710-P177_The_squad_answer_Leta_s_death_a_message_to_each_of.md; book3/run/RUN.md |
+| The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose | superhero landing, hero pose, entrance | 710-P202 | book2/things/710-P202_The_squad_arrive_at_the_final_confrontation_by_win.md; book3/things/710-P202_The_squad_arrive_at_the_final_confrontation_by_win.md; book3/run/RUN.md |
 | The squad car | squad car | 240-3 | book1/things/240-3_The_squad_car.md |
 | The squad comes apart and comes back together |  | 710-P110 | book2/things/710-P110_The_squad_comes_apart_and_comes_back_together.md |
 | The squad fights without powers |  | 710-59 | book1/things/710-59_The_squad_fights_without_powers.md; book2/things/710-59_The_squad_fights_without_powers.md |
@@ -2031,9 +2115,9 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The squad is confident too early | confident too early | 710-P58 | book2/things/710-P58_The_squad_is_confident_too_early.md |
 | The squad pulls Ahdia back |  | 710-77 | book1/things/710-77_The_squad_pulls_Ahdia_back.md |
 | The squad trains without the battle suits | simply training | 710-P50 | book2/things/710-P50_The_squad_trains_without_the_battle_suits.md |
-| The squad's basic protections against Eidolon's fear and pain, none of them impervious |  | 220-P12 | book2/things/220-P12_The_squad_s_basic_protections_against_Eidolon_s_fe.md; book3/things/220-P12_The_squad_s_basic_protections_against_Eidolon_s_fe.md |
+| The squad's basic protections against Eidolon's fear and pain, none of them impervious |  | 220-P12 | book2/things/220-P12_The_squad_s_basic_protections_against_Eidolon_s_fe.md; book3/things/220-P12_The_squad_s_basic_protections_against_Eidolon_s_fe.md; book3/run/RUN.md |
 | The squad's batons | baton | 313-5 | book1/things/313-5_The_squad_s_batons.md |
-| The squad's battle suits | battle suits, CADENS battle suit | 220-P2 | book2/things/220-P2_The_squad_s_battle_suits.md; book3/things/220-P2_The_squad_s_battle_suits.md |
+| The squad's battle suits | battle suits, CADENS battle suit | 220-P2 | book2/things/220-P2_The_squad_s_battle_suits.md; book3/things/220-P2_The_squad_s_battle_suits.md; book3/run/RUN.md |
 | The squad's boots |  | 340-29 | book1/things/340-29_The_squad_s_boots.md |
 | The squad's communicators | communicator, communicators | 220-P5 | book2/things/220-P5_The_squad_s_communicators.md |
 | The squad's days on protest watch | protest watch | 710-P24 | book2/things/710-P24_The_squad_s_days_on_protest_watch.md |
@@ -2043,21 +2127,23 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The squad's ham radios | ham radio | 250-3 | book1/things/250-3_The_squad_s_ham_radios.md |
 | The squad's identity is not to be threatened | threaten the secret identity | 710-P86 | book2/things/710-P86_The_squad_s_identity_is_not_to_be_threatened.md |
 | The squad's infrared goggles | infrared | 220-3 | book1/things/220-3_The_squad_s_infrared_goggles.md; book2/things/220-3_The_squad_s_infrared_goggles.md |
-| The squad's masks |  | 340-5 | book1/things/340-5_The_squad_s_masks.md; book2/things/340-5_The_squad_s_masks.md; book3/things/340-5_The_squad_s_masks.md |
+| The squad's masks |  | 340-5 | book1/things/340-5_The_squad_s_masks.md; book2/things/340-5_The_squad_s_masks.md; book3/things/340-5_The_squad_s_masks.md; book3/run/RUN.md |
 | The squad's original suits | original suit, original suits | 220-P4 | book2/things/220-P4_The_squad_s_original_suits.md |
 | The squad's powers come back at the truck, and they think it is Ahdia |  | 710-P146 | book2/things/710-P146_The_squad_s_powers_come_back_at_the_truck_and_they.md |
 | The squad's stash duffels |  | 340-13 | book1/things/340-13_The_squad_s_stash_duffels.md |
 | The squad's tactical gear, taken off at the unmasking | tactical gear | 220-P7 | book2/things/220-P7_The_squad_s_tactical_gear_taken_off_at_the_unmaski.md |
-| The squad's wings |  | 220-14 | book1/things/220-14_The_squad_s_wings.md; book3/things/220-14_The_squad_s_wings.md |
+| The squad's wings |  | 220-14 | book1/things/220-14_The_squad_s_wings.md; book3/things/220-14_The_squad_s_wings.md; book3/run/RUN.md |
 | The square where Kain holds his rally |  | 410-P12 | book2/things/410-P12_The_square_where_Kain_holds_his_rally.md |
 | The stack of lumber on Firas's route |  | 360-3 | book1/things/360-3_The_stack_of_lumber_on_Firas_s_route.md |
 | The stacked pallet Leah goes through |  | 350-83 | book1/things/350-83_The_stacked_pallet_Leah_goes_through.md |
 | The stacked shipping containers at the docks |  | 350-26 | book1/things/350-26_The_stacked_shipping_containers_at_the_docks.md |
+| The staffer who takes the lieutenant's sealed statement |  | 100-P35 | book3/run/RUN.md |
 | The staging roof | staging roof | 410-33 | book1/things/410-33_The_staging_roof.md |
 | The stairwell of Ahdia's building |  | 420-7 | book1/things/420-7_The_stairwell_of_Ahdia_s_building.md |
 | The stash duffel |  | 750-34 | book1/things/750-34_The_stash_duffel.md |
 | The station lobby TV |  | 250-P2 | book2/things/250-P2_The_station_lobby_TV.md |
 | The steel table in the vault |  | 350-81 | book1/things/350-81_The_steel_table_in_the_vault.md |
+| The steel under the deck of the bridge |  | 450-P4 | book3/run/RUN.md |
 | The story clock |  | 910-1 | book1/things/910-1_The_story_clock.md; book2/things/910-1_The_story_clock.md |
 | The stranger in Tess's comments |  | 100-72 | book1/things/100-72_The_stranger_in_Tess_s_comments.md |
 | The street light Ruth swings from |  | 410-P10 | book2/things/410-P10_The_street_light_Ruth_swings_from.md |
@@ -2066,7 +2152,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The street where the police line closes |  | 410-P2 | book2/things/410-P2_The_street_where_the_police_line_closes.md |
 | The strike that drops Kain |  | 311-14 | book1/things/311-14_The_strike_that_drops_Kain.md |
 | The strip club where Tess works | strip club | 410-P27 | book2/things/410-P27_The_strip_club_where_Tess_works.md; book3/things/410-P27_The_strip_club_where_Tess_works.md |
-| The strippers at Tess's club, all friends of Tess and Leta | strippers | 190-P33 | book3/things/190-P33_The_strippers_at_Tess_s_club_all_friends_of_Tess_a.md |
+| The strippers at Tess's club, all friends of Tess and Leta | strippers | 190-P33 | book3/things/190-P33_The_strippers_at_Tess_s_club_all_friends_of_Tess_a.md; book3/run/RUN.md |
 | The suit stripes, one colour per member | stripe, stripes | 220-P3 | book2/things/220-P3_The_suit_stripes_one_colour_per_member.md |
 | The surveillance bunker | bunker | 440-13 | book1/things/440-13_The_surveillance_bunker.md |
 | The suspended ball in the training room |  | 260-3 | book1/things/260-3_The_suspended_ball_in_the_training_room.md |
@@ -2074,11 +2160,12 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The t-shirts under the squad's gear | t-shirt, shirts | 340-P11 | book2/things/340-P11_The_t_shirts_under_the_squad_s_gear.md |
 | The tablet Jericho reads from |  | 250-30 | book1/things/250-30_The_tablet_Jericho_reads_from.md |
 | The talk of Bourn's house guest |  | 720-P21 | book2/things/720-P21_The_talk_of_Bourn_s_house_guest.md |
+| The tallest roof across the road from the courthouse |  | 420-P5 | book3/run/RUN.md |
 | The tank room under the building |  | 450-27 | book1/things/450-27_The_tank_room_under_the_building.md |
 | The tanks with the Kain copies |  | 450-28 | book1/things/450-28_The_tanks_with_the_Kain_copies.md |
 | The taxi in the freeze | taxi | 240-6 | book1/things/240-6_The_taxi_in_the_freeze.md |
 | The team finds out Ruth lied |  | 710-62 | book1/things/710-62_The_team_finds_out_Ruth_lied.md |
-| The team's last exchange in the MCC, and Ben's speech | pep talk, motivational speech, Captain America speech | 710-P203 | book3/things/710-P203_The_team_s_last_exchange_in_the_MCC_and_Ben_s_spee.md |
+| The team's last exchange in the MCC, and Ben's speech | pep talk, motivational speech, Captain America speech | 710-P203 | book3/things/710-P203_The_team_s_last_exchange_in_the_MCC_and_Ben_s_spee.md; book3/run/RUN.md |
 | The tearing: Eidolon's origin | tearing, torn, prologue | 710-P6 | book2/things/710-P6_The_tearing_Eidolon_s_origin.md |
 | The technician who reports to Bourn |  | 100-115 | book1/things/100-115_The_technician_who_reports_to_Bourn.md |
 | The technician who warns about the suits |  | 100-116 | book1/things/100-116_The_technician_who_warns_about_the_suits.md |
@@ -2110,31 +2197,39 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The trap at District 7 |  | 710-53 | book1/things/710-53_The_trap_at_District_7.md |
 | The trapdoor man's shotgun | shotgun | 311-1 | book1/things/311-1_The_trapdoor_man_s_shotgun.md |
 | The tray table by Ahdia's bed |  | 350-88 | book1/things/350-88_The_tray_table_by_Ahdia_s_bed.md |
+| The TRIOMF guard minding somebody's dog |  | 100-P37 | book3/run/RUN.md |
 | The TRIOMF Security garage |  | 450-P1 | book2/things/450-P1_The_TRIOMF_Security_garage.md |
 | The TRIOMF Security jacket |  | 340-P5 | book2/things/340-P5_The_TRIOMF_Security_jacket.md |
 | The truck at the museum |  | 240-2 | book1/things/240-2_The_truck_at_the_museum.md |
 | The truck full of ordnance | truck full of ordnance, the truck, Kain's truck | 240-P6 | book2/things/240-P6_The_truck_full_of_ordnance.md; book3/things/240-P6_The_truck_full_of_ordnance.md |
+| The truck Kain sends to the street for Eidolon |  | 240-P13 | book3/run/RUN.md |
 | The turning molecular model |  | 250-21 | book1/things/250-21_The_turning_molecular_model.md |
 | The TV over Leah's counter |  | 250-P1 | book2/things/250-P1_The_TV_over_Leah_s_counter.md |
 | The twenty-three cased artifacts |  | 320-6 | book1/things/320-6_The_twenty_three_cased_artifacts.md |
 | The twin rivers | twin rivers | 410-18 | book1/things/410-18_The_twin_rivers.md |
 | The two cops who order from Leah every morning |  | 190-P9 | book2/things/190-P9_The_two_cops_who_order_from_Leah_every_morning.md |
 | The two marchers who get Leah's phone out | fellow detainees | 190-P25 | book2/things/190-P25_The_two_marchers_who_get_Leah_s_phone_out.md |
-| The two men Kain puts outside Webb's door |  | 190-P43 | book3/things/190-P43_The_two_men_Kain_puts_outside_Webb_s_door.md |
+| The two men Kain puts outside Webb's door |  | 190-P43 | book3/things/190-P43_The_two_men_Kain_puts_outside_Webb_s_door.md; book3/run/RUN.md |
+| The two men paid to follow Isaiah Bennett |  | 190-P34 | book3/run/RUN.md |
 | The two men who sign for the armor cases |  | 190-38 | book1/things/190-38_The_two_men_who_sign_for_the_armor_cases.md |
 | The two officers' pistols |  | 311-6 | book1/things/311-6_The_two_officers_pistols.md |
+| The two people in hard hats who collect the pod |  | 190-P44 | book3/run/RUN.md |
+| The two women who walk Ahdia back up to Ruth |  | 190-P41 | book3/run/RUN.md |
 | The unflattering picture of Leta in the news |  | 330-P47 | book3/things/330-P47_The_unflattering_picture_of_Leta_in_the_news.md |
 | The United States |  | 460-1 | book1/things/460-1_The_United_States.md |
 | The Unmoving |  | 730-5 | book1/things/730-5_The_Unmoving.md |
 | The utility belts | utility belt | 340-2 | book1/things/340-2_The_utility_belts.md |
+| The van parked in the gap in the fence |  | 240-P8 | book3/run/RUN.md |
 | The van the squad left on the bridge (the first version of moves 16 and 17; in the new version they have no vehicle) |  | 240-P10 | book3/things/240-P10_The_van_the_squad_left_on_the_bridge_the_first_ver.md |
 | The vault under the tower |  | 450-8 | book1/things/450-8_The_vault_under_the_tower.md |
+| The vest with WEBB on it |  | 340-P17 | book3/run/RUN.md |
 | The video Tess might never post |  | 750-68 | book1/things/750-68_The_video_Tess_might_never_post.md |
 | The vigil outside the courthouse | vigil | 710-P139 | book2/things/710-P139_The_vigil_outside_the_courthouse.md; book3/things/710-P139_The_vigil_outside_the_courthouse.md |
 | The violet surgical marking pen |  | 230-14 | book1/things/230-14_The_violet_surgical_marking_pen.md |
 | The voice on Bourn's intercom |  | 100-127 | book1/things/100-127_The_voice_on_Bourn_s_intercom.md |
 | The voiceover in Ahdia's head |  | 750-90 | book1/things/750-90_The_voiceover_in_Ahdia_s_head.md |
 | The VULNERABILITIES document | VULNERABILITIES | 330-16 | book1/things/330-16_The_VULNERABILITIES_document.md |
+| The walk behind Leta across the city to the courthouse |  | 710-P175 | book3/run/RUN.md |
 | The wall clock in Ahdia's medical room |  | 350-123 | book1/things/350-123_The_wall_clock_in_Ahdia_s_medical_room.md |
 | The wall clock that runs fast | wall clock | 350-51 | book1/things/350-51_The_wall_clock_that_runs_fast.md |
 | The wall of screens at CADENS |  | 250-P3 | book2/things/250-P3_The_wall_of_screens_at_CADENS.md |
@@ -2146,11 +2241,13 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The warehouse schematics | schematics | 330-19 | book1/things/330-19_The_warehouse_schematics.md |
 | The water bottle | water bottle | 350-49 | book1/things/350-49_The_water_bottle.md |
 | The waterfront ambush site | waterfront | 410-29 | book1/things/410-29_The_waterfront_ambush_site.md |
+| The weapon that hums at the note a skeleton rings at |  | 220-P9 | book3/run/RUN.md |
+| The weapon that makes a body live the years it skipped |  | 220-P11 | book3/run/RUN.md |
 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) |  | 710-P196 | book2/things/710-P196_The_weapons_and_riot_gear_swapped_into_the_protest.md; book3/things/710-P196_The_weapons_and_riot_gear_swapped_into_the_protest.md |
 | The weight machine |  | 350-75 | book1/things/350-75_The_weight_machine.md |
-| The weird CADENS weapons Ryu gets to test | test out some weapons | 220-P8 | book3/things/220-P8_The_weird_CADENS_weapons_Ryu_gets_to_test.md |
+| The weird CADENS weapons Ryu gets to test | test out some weapons | 220-P8 | book3/things/220-P8_The_weird_CADENS_weapons_Ryu_gets_to_test.md; book3/run/RUN.md |
 | The west lawn | west lawn | 450-19 | book1/things/450-19_The_west_lawn.md |
-| The wheelchair Kain puts Webb in |  | 240-P16 | book3/things/240-P16_The_wheelchair_Kain_puts_Webb_in.md |
+| The wheelchair Kain puts Webb in |  | 240-P16 | book3/things/240-P16_The_wheelchair_Kain_puts_Webb_in.md; book3/run/RUN.md |
 | The whole being Eidolon is torn from | whole being | 195-P1 | book2/things/195-P1_The_whole_being_Eidolon_is_torn_from.md |
 | The whole squad nearly wiped out, where Diana acts |  | 710-P192 | book3/things/710-P192_The_whole_squad_nearly_wiped_out_where_Diana_acts.md |
 | The window cleaners' platform |  | 360-10 | book1/things/360-10_The_window_cleaners_platform.md |
@@ -2160,6 +2257,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The wine bottle | wine bottle | 313-2 | book1/things/313-2_The_wine_bottle.md |
 | The wine cellar | wine cellar | 450-16 | book1/things/450-16_The_wine_cellar.md |
 | The Wizard of Oz |  | 740-85 | book1/things/740-85_The_Wizard_of_Oz.md |
+| The woman dressed as a night watchman who holds Eidolon's regulator |  | 100-P65 | book3/run/RUN.md |
 | The woman in the bathrobe |  | 100-111 | book1/things/100-111_The_woman_in_the_bathrobe.md |
 | The woman in the white coat has CADENS's readings |  | 720-32 | book1/things/720-32_The_woman_in_the_white_coat_has_CADENS_s_readings.md |
 | The woman scratched out of Victor's photo |  | 720-15 | book1/things/720-15_The_woman_scratched_out_of_Victor_s_photo.md |
@@ -2179,7 +2277,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Three more Hearts in storage |  | 710-82 | book1/things/710-82_Three_more_Hearts_in_storage.md |
 | Throw or takedown |  | 640-8 | book1/things/640-8_Throw_or_takedown.md |
 | Time bubbles around others, amplified by FAERIS |  | 610-9 | book1/things/610-9_Time_bubbles_around_others_amplified_by_FAERIS.md |
-| Time power | freeze time, stop time, time stop, time freeze, Ahdia's powers, temporal powers | 610-1 | book1/things/610-1_Time_power.md; book2/things/610-1_Time_power.md; book3/things/610-1_Time_power.md |
+| Time power | freeze time, stop time, time stop, time freeze, Ahdia's powers, temporal powers | 610-1 | book1/things/610-1_Time_power.md; book2/things/610-1_Time_power.md; book3/things/610-1_Time_power.md; book3/run/RUN.md |
 | Time travel and timeline erasure |  | 730-P9 | book2/things/730-P9_Time_travel_and_timeline_erasure.md; book3/things/730-P9_Time_travel_and_timeline_erasure.md |
 | Touch placed in frozen time |  | 640-21 | book1/things/640-21_Touch_placed_in_frozen_time.md |
 | Training montages |  | 740-82 | book1/things/740-82_Training_montages.md |
@@ -2187,7 +2285,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Translocation (FAERIS) | Translocation, translocation, teleport, teleporting, teleportation, blink, blink out, jump | 610-5 | book1/things/610-5_Translocation_FAERIS.md; book2/things/610-5_Translocation_FAERIS.md; book3/things/610-5_Translocation_FAERIS.md |
 | Translocation makes people throw up |  | 750-45 | book1/things/750-45_Translocation_makes_people_throw_up.md |
 | Transport cockpit crew |  | 190-32 | book1/things/190-32_Transport_cockpit_crew.md |
-| TRIOMF |  | 530-2 | book1/things/530-2_TRIOMF.md; book2/things/530-2_TRIOMF.md; book3/things/530-2_TRIOMF.md; book4/things/530-2_TRIOMF.md |
+| TRIOMF |  | 530-2 | book1/things/530-2_TRIOMF.md; book2/things/530-2_TRIOMF.md; book3/things/530-2_TRIOMF.md; book4/things/530-2_TRIOMF.md; book3/run/RUN.md |
 | TRIOMF and what Kain runs through it, everything | TRIOMF | 180-4 | book1/things/180-4_TRIOMF_and_what_Kain_runs_through_it_everything.md; book2/things/180-4_TRIOMF_and_what_Kain_runs_through_it_everything.md; book3/things/180-4_TRIOMF_and_what_Kain_runs_through_it_everything.md; book4/things/180-4_TRIOMF_and_what_Kain_runs_through_it_everything.md |
 | TRIOMF headquarters, the tower at the end of the street | TRIOMF headquarters | 450-P2 | book2/things/450-P2_TRIOMF_headquarters_the_tower_at_the_end_of_the_st.md; book3/things/450-P2_TRIOMF_headquarters_the_tower_at_the_end_of_the_st.md |
 | TRIOMF Security, the private security outfit Kain's foundation hires | TRIOMF Security, private security outfit, private security firm | 530-P2 | book2/things/530-P2_TRIOMF_Security_the_private_security_outfit_Kain_s.md |
@@ -2204,7 +2302,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Utopia iterations |  | 710-P39 | book2/things/710-P39_Utopia_iterations.md |
 | Vault, kind not named |  | 630-P2 | book2/things/630-P2_Vault_kind_not_named.md |
 | Victor and Leah |  | 710-26 | book1/things/710-26_Victor_and_Leah.md; book2/things/710-26_Victor_and_Leah.md; book3/things/710-26_Victor_and_Leah.md |
-| Victor Hernandez | Victor, Crimson Sable, Sable, Crimson, Hernandez | 100-20 | book1/things/100-20_Victor_Hernandez.md; book2/things/100-20_Victor_Hernandez.md; book3/things/100-20_Victor_Hernandez.md |
+| Victor Hernandez | Victor, Crimson Sable, Sable, Crimson, Hernandez | 100-20 | book1/things/100-20_Victor_Hernandez.md; book2/things/100-20_Victor_Hernandez.md; book3/things/100-20_Victor_Hernandez.md; book3/run/RUN.md |
 | Victor's black tactical gear |  | 220-5 | book1/things/220-5_Victor_s_black_tactical_gear.md |
 | Victor's box of pastries |  | 350-P7 | book2/things/350-P7_Victor_s_box_of_pastries.md |
 | Victor's collapsible staff |  | 313-11 | book1/things/313-11_Victor_s_collapsible_staff.md |
@@ -2218,10 +2316,13 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Victor's tux, lent to Korede | a tux | 340-P7 | book2/things/340-P7_Victor_s_tux_lent_to_Korede.md |
 | Wall run |  | 630-3 | book1/things/630-3_Wall_run.md; book2/things/630-3_Wall_run.md |
 | Walt Whitman, "Song of Myself" |  | 740-79 | book1/things/740-79_Walt_Whitman_Song_of_Myself.md |
-| Webb is without empathy | without empathy | 730-P18 | book3/things/730-P18_Webb_is_without_empathy.md |
-| Webb kills Leta | Leta's death, Leta killed | 710-P153 | book2/things/710-P153_Webb_kills_Leta.md; book3/things/710-P153_Webb_kills_Leta.md |
+| Webb is without empathy | without empathy | 730-P18 | book3/things/730-P18_Webb_is_without_empathy.md; book3/run/RUN.md |
+| Webb kills Leta | Leta's death, Leta killed | 710-P153 | book2/things/710-P153_Webb_kills_Leta.md; book3/things/710-P153_Webb_kills_Leta.md; book3/run/RUN.md |
+| Webb's chewing gum |  | 350-P38 | book3/run/RUN.md |
 | Webb's killing of Isaiah Bennett | murdered by that cop, murder of Isaiah, Isaiah's killer | 710-P2 | book2/things/710-P2_Webb_s_killing_of_Isaiah_Bennett.md; book3/things/710-P2_Webb_s_killing_of_Isaiah_Bennett.md |
-| Webb's phone |  | 330-P43 | book3/things/330-P43_Webb_s_phone.md |
+| Webb's nameplate |  | 340-P12 | book3/run/RUN.md |
+| Webb's phone |  | 330-P43 | book3/things/330-P43_Webb_s_phone.md; book3/run/RUN.md |
+| Webb's uniform |  | 340-P19 | book3/run/RUN.md |
 | What Ahdia is |  | 710-P36 | book2/things/710-P36_What_Ahdia_is.md |
 | What Ahdia is |  | 720-P9 | book2/things/720-P9_What_Ahdia_is.md |
 | What Ahdia said on the dock |  | 710-39 | book1/things/710-39_What_Ahdia_said_on_the_dock.md |
@@ -2233,7 +2334,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | What Jericho told Ruth about Eidolon, and when the squad hears it |  | 720-P39 | book2/things/720-P39_What_Jericho_told_Ruth_about_Eidolon_and_when_the_.md |
 | What makes for good leadership | leadership | 810-P2 | book2/things/810-P2_What_makes_for_good_leadership.md; book3/things/810-P2_What_makes_for_good_leadership.md |
 | What one dose of CR-7 costs, and who will call Bourn on it |  | 720-P30 | book2/things/720-P30_What_one_dose_of_CR_7_costs_and_who_will_call_Bour.md |
-| What Ruth said to make Eidolon let go |  | 720-P43 | book2/things/720-P43_What_Ruth_said_to_make_Eidolon_let_go.md |
+| What Ruth said to make Eidolon let go |  | 720-P43 | book2/things/720-P43_What_Ruth_said_to_make_Eidolon_let_go.md; book3/run/RUN.md |
 | What set off the roundup |  | 720-P32 | book2/things/720-P32_What_set_off_the_roundup.md |
 | What Tess glimpses Jericho doing at CADENS |  | 720-P38 | book2/things/720-P38_What_Tess_glimpses_Jericho_doing_at_CADENS.md |
 | What the villains settle at the ball is what Ben walks into |  | 710-P138 | book2/things/710-P138_What_the_villains_settle_at_the_ball_is_what_Ben_w.md |
@@ -2244,6 +2345,9 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Whitford comes with cops, the National Guard, the crowd weapons and jets |  | 710-P194 | book2/things/710-P194_Whitford_comes_with_cops_the_National_Guard_the_cr.md; book3/things/710-P194_Whitford_comes_with_cops_the_National_Guard_the_cr.md |
 | Whitford is on Kain's payroll |  | 720-17 | book1/things/720-17_Whitford_is_on_Kain_s_payroll.md; book2/things/720-17_Whitford_is_on_Kain_s_payroll.md |
 | Whitford says yes, and the reader doesn't hear to what |  | 710-P137 | book2/things/710-P137_Whitford_says_yes_and_the_reader_doesn_t_hear_to_w.md |
+| Whitford's car |  | 240-P15 | book3/run/RUN.md |
+| Whitford's list of who was in the line |  | 330-P41 | book3/run/RUN.md |
+| Whitford's police radio |  | 250-P25 | book3/run/RUN.md |
 | Whitford's scotch | scotch | 350-80 | book1/things/350-80_Whitford_s_scotch.md |
 | Who has access to CADENS tech and resources | access to CADENS tech | 720-P14 | book2/things/720-P14_Who_has_access_to_CADENS_tech_and_resources.md |
 | Who held back the authorization |  | 720-30 | book1/things/720-30_Who_held_back_the_authorization.md |
@@ -2263,5 +2367,5 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Worthy vs useful |  | 810-12 | book1/things/810-12_Worthy_vs_useful.md; book2/things/810-12_Worthy_vs_useful.md |
 | Yasser Arafat | Arafat | 740-P3 | book3/things/740-P3_Yasser_Arafat.md |
 | You don't have to fix things for others |  | 810-7 | book1/things/810-7_You_don_t_have_to_fix_things_for_others.md; book2/things/810-7_You_don_t_have_to_fix_things_for_others.md |
-| YouTube |  | 740-37 | book1/things/740-37_YouTube.md; book3/things/740-37_YouTube.md |
+| YouTube |  | 740-37 | book1/things/740-37_YouTube.md; book3/things/740-37_YouTube.md; book3/run/RUN.md |
 | Zip ties | zip-tied | 360-8 | book1/things/360-8_Zip_ties.md; book2/things/360-8_Zip_ties.md |

@@ -21,9 +21,10 @@ pg={}
 for n,d in [(1,'out')]+[(i,f'out_book{i}') for i in range(2,8)]:
     for f in glob.glob(d+'/things/*.md'):
         pg.setdefault(os.path.basename(f).split('_')[0],[]).append((n,f'book{n}/things/'+os.path.basename(f)))
-os.makedirs('out_find',exist_ok=True);rows=[];miss=0
+os.makedirs('out_find',exist_ok=True);rows=[];miss=0;run=set(__import__('re').findall(r'\b(\d{3}-P?\d+)\.3\.',open('out_book3/run/RUN.tsv').read()))
 for s,n,k,_,name in [x[:5] for x in num]:
     c=f'{s}-{n}';p=sorted(pg.get(c,[]))
+    if c in run:p.append((3,'book3/run/RUN.md'))
     if not p:miss+=1;continue
     aka=', '.join(dict.fromkeys(x for x in al.get(k,[]) if x.lower()!=name.lower()))
     rows.append((name.lower(),f"| {name.replace('|','/')} | {aka} | {c} | "+'; '.join(x[1] for x in p)+' |'))

@@ -86,6 +86,8 @@ Moves 1 to 24 as written so far, then the rulings that aren't in a written half 
 - One or two scenes of Kain campaigning, with Reed as campaign manager, and anti Go Squad propaganda. He may be in and out of Caledonia, because it's a national race. For the treatment polish. (B-0976)
 - Eidolon's final rage fear falls on the marchers who stay. Kain thinks it'll help the polling numbers. (B-0985)
 - Kain no longer wants the voters who can't be converted dead. Eidolon is to make them mindless. (B-0986)
+- At move 24, villains, Kain sends the Brutes through his own people. Reed: "Those are our voters, sir." (B-1026)
+- At move 25, Kain stands bleeding while the city goes down. "They can still vote." (B-1029)
 - At the start of the last confrontation (move 24, squad, taken by Joe) Kain invites supporters from across the country and incites a riot, "Jan. 6 style." (B-1008)
 - Whitford delivers the win to Kain. (B-0779)
 - The loss is the election results. (B-0997)
