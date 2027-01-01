@@ -2499,3 +2499,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** The head Kain, the clone standing at the courthouse, is also a Brute, but with his mental faculties, unlike the Brutes he sends as foot soldiers. So the Brutes are Kain's own clones.
 
 **Filed:** ARCS:CHR-KAIN; amends B-1023
+
+## 2027-01-01: the woman in the Book 1 epilogue; using big powers judiciously (B-1025)
+
+**Joe, verbatim:** "I think alongside teleporting and stopping time, if we don't use it a little bit more judiciously, it becomes something of a question of why it's not used all the time. I think we've done a decent job of limiting, translocating, and Adia's time powers because these things can make one overpowered easily. The same goes for why Bellatrix just doesn't make a new clone. We'll have to come up with a rational reason for that. But for now, I think the mysterious woman who spoke with Cain in book 1 is Geneva."
+
+**Ruled:** For now, the mysterious woman who spoke with Kain in Book 1 is Geneva, not a body Bellatrix uses. Translocating, stopping time and making new clones must be used judiciously, or it becomes a question of why they aren't used all the time. Why Bellatrix doesn't just make a new clone needs a rational reason, not yet given.
+
+**Filed:** book-level; amends B-0989
