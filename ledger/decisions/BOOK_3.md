@@ -2074,3 +2074,11 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0963
+
+## 2027-01-01: Eidolon: speech across the series (B-0979)
+
+**Joe, verbatim:** "Eidolon will become more and more articulate, until they speak with the eloquence from extradimensional awareness and wisdom across several books of growth."
+
+**Ruled:** Series arc, stated during Book 3: Eidolon becomes more and more articulate over several books, until he speaks with the eloquence of extradimensional awareness and wisdom. (Joe wrote 'they' here; B-0511-era ruling has Eidolon as he.)
+
+**Filed:** ARCS:CHR-EIDOLON
