@@ -150,3 +150,7 @@ Learn: the loss is standing with the Secretary, said as a bill. X is Joe's place
 ## What Kain takes from seeing Ahdia with Tess (Joe, Dec 31 2026, 9:44 PM)
 Asked whether Kain suspects Tess and Leta: "he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalist. Doesn't know what to make of it immediately."
 Learn (Joe edited "temporalists" to "temporalist": one, Ahdia): he notes it and is puzzled; he concludes nothing yet. This is Joe's own turn on a squad member's exposure: write exactly this much. Nothing about Leta was said.
+
+## What Kain thinks Tess is (Joe, Dec 31 2026, 9:45 PM)
+"Kain like the rest of the world thinks Tess is a stripper"
+Learn: to Kain, and to the public, Tess is Whitford's daughter the stripper (the Page Six story). So when he sees her beside Ahdia, that is who he sees. Nobody outside the squad has her as a bouncer, a hacker, or anything else unless Joe says.
