@@ -16,6 +16,8 @@ Every new half gets checked against this page. Kept by the main Book 3 thread.
 - Move 24, villains: none.
 - Move 25: none (Ahdia closes her hand and nothing happens).
 - Move 26, squad (taken by Joe 12:34 PM): Diana, unseen, winds the five suits back about a minute so they work again. Suits only, no people. Nobody knows.
+- Move 27: none. Ahdia says she has had nothing all night.
+- Move 28, squad (taken by Joe 12:42 PM): Ryu has every drone take the weapons and gear off the police at once and put them in the people's hands. Things, not people. Every drone burns out. No drones and no translocating after. For this book or for good: not said.
 
 ## Where a taken move goes against a working rule
 - One consciousness: move 12, squad, beats 9 to 12. The Kain in the makeup chair speaks to Bourn ("Hair?") while another Kain, marked LIVE on a monitor, laughs at a host's joke. Two with a mind at once. Not changed; for Joe when he tweaks the rule.
@@ -117,5 +119,7 @@ Added from the codex. Every line says where it is. "Beat" means a taken move in 
 | Book 3, move 17, squad | Ruth says no | "Climb." |
 | Book 3, move 18, squad | Stops everything but the five of them, from the river to a street short of the hall | Blood to her chin, and she goes down in the road |
 | Book 3, move 24, squad | To the camera, away with Tess, and up to the roof | A nosebleed, and Tess holds her up |
-| Book 3, move 26, squad (Joe hasn't taken it) | Diana, not Ahdia: winds the five battle suits back about a minute, and nobody in them. It's used once. Nothing on the page says so | It runs out in a minute, because that's all the suits had. What it costs her isn't on record (the winding back is her steward's) |
+| Book 3, move 26, squad (Joe took it, Jan 1) | Diana, not Ahdia: winds the five battle suits back about a minute, and nobody in them. It's used once. Nothing on the page says so | It runs out in a minute, because that's all the suits had. What it costs her isn't on record (the winding back is her steward's) |
+| Book 3, move 25, villains | She closes her hand twice | Nothing happens, and she doesn't tell the others |
+| Book 3, move 26, squad | Diana winds the five suits back about a minute. Notes only, never on the page | Suits, not people. The minute is all they get. What it costs Diana isn't said |
 | Joe, B-1019, the ending | The attempt to turn time back, after the loss | Joe's beat; the cost isn't written yet |

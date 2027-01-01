@@ -497,3 +497,9 @@ Told moves 1 to 14 hadn't had his yes. Joe (Jan 1, 12:31 PM, B-1030): "yes to ev
 Card "Finish moves 26 to 28 with the engine before shutting it down?" Joe (Jan 1, 12:31 PM): "Finish 26 to 28 first"
 
 Move 26, both sides (packets/move_26_answer.md). Joe (Jan 1, 12:34 PM, card, B-1031): "Take it"
+
+Move 27, both sides (packets/moves_27_28_answer.md). Joe (Jan 1, 12:42 PM, card, B-1032): "Take it"
+
+Move 28, both sides (packets/moves_27_28_answer.md). Joe (Jan 1, 12:42 PM, card, B-1033): "Take it, Ryu's drones"
+
+Card: is Diana's line at the very end "Don't do that. Trust."? Joe (Jan 1, 12:43 PM, B-1034): "Yes, that line"
