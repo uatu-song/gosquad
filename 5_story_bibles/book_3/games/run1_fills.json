@@ -2873,8 +2873,8 @@
     ]
    ],
    [
-    "\"I don't know where to tell them to go,\" says Leta. She still has the key. Tess sits down in the bricks next to her, and doesn't go anywhere.",
-    "The board: they keep coming on the same line.",
+    "\"I don't know where to tell them to go,\" says Leta. She still has the key. Tess sits down in the bricks next to her, and doesn't go anywhere. Behind them the street has filled up. It was a few dozen at noon. It's hundreds now, and nobody is going home.",
+    "The board: the piece the Secretary shares is cornered. He counted on them going home, and there's nowhere left to send them.",
     [
      "Tess",
      "Leta"
@@ -2883,8 +2883,8 @@
   ],
   "rests_on": "The hall coming down. Main Street in Book 1. \"Fine,\" at the club door.",
   "rests_why": "Move 13, villains; Book 1; move 5, squad.",
-  "honors_to": "Kain has seen her, and he still doesn't have his answer.",
-  "honors_to_why": "The board: his piece goes again next turn.",
+  "honors_to": "The Secretary's fence, with more people than it was built for. And Kain has seen Ahdia, and still doesn't have his answer.",
+  "honors_to_why": "The board: this piece takes the cornered one next turn. Kain's goes again first.",
   "present": [
    "Korede",
    "Kain's guards",
@@ -2893,7 +2893,9 @@
   "rulings": [
    "\"They get there, Leta is beside herself. Kain is there and confronts Ahdia. Recognizes her and says something about their confrontation in book 1.\""
   ],
-  "open": [],
+  "open": [
+   "How much of Book 1 does this Kain remember? He remembers Ahdia. Would he know Leah's face?"
+  ],
   "later": []
  }
 }
