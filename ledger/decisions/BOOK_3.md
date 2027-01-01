@@ -2675,3 +2675,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** In Book 3 the CR-8 is slow on purpose: Ryu slowed the uptake (planted by his note in Book 2, B-1054). This replaces the treatment's 'It's slow, though, and he hasn't worked out why.' Joe's words: the plant links Ryu's Geneva observation to why CR-8 works differently and why it's slow when he hands it to Ahdia in Book 3.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-1050
+
+## 2027-01-01: Exile Island timeline: under seven weeks; weeks, not months (B-1058)
+
+**Joe, verbatim:** "CONTINUITY: Exile Island timeline. Problem: Book 3, ch. 2 is Day 47 and Episode 47, and Pak has been there since Episode One. So the island started just under seven weeks ago. Book 2, "Late-night television," says two of the men on the beach have been missing "since the spring." But Book 2 takes place in cold weather, with the election still to come in November. That's months, not weeks. Fix: In Book 2, change "since the spring" to something under seven weeks, such as "since Labor Day" or "for over a month." Also check, Book 3: "Before the book": Ahdia "has been too worn out to help for months"; "Ice cream" or wherever it lands: dictators "vanishing for months"; "The penthouse": "All those months they covered for her," and she said "Fine" to Ruth "for months". Book 2 reads as weeks, not months, from Geneva's shooting to the end. Change these to "weeks," or stretch Book 2."
+
+**Ruled:** Exile Island starts just under seven weeks before Book 3's chapter 2 (Day 47, Episode 47; Pak there since Episode One). In Book 2, 'since the spring' changes to something under seven weeks, such as 'since Labor Day' or 'for over a month'. Book 2 reads as weeks, not months, from Geneva's shooting to the end; the Book 3 'months' lines Joe listed change to 'weeks' (per the coordinator Joe took the 'weeks' way over stretching Book 2, and both treatments are changed; this thread did not see Joe's words choosing it). NOT Joe's words, the treatment threads' reading: Book 2 runs three to four weeks from Geneva's shooting, and the island starts a few weeks before the shooting.
+
+**Filed:** book-level

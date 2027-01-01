@@ -2874,3 +2874,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** JOE'S OWN line for Ahdia, added to the exchange in 'u up?': 'Maybe I just want you to visit more often.' THE TREATMENT THREAD'S exchange it is added to (shown to Joe, who replied to it with this addition): Ryu: 'It used to last you a week. You're going through it faster.' Ahdia: 'I'm a growing girl.' Ryu: 'You're not.' He's checked. ('A week' might change to fit how often he treats her.) Where exactly the new line sits in the exchange was not said.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-1056
+
+## 2027-01-01: Exile Island timeline: under seven weeks; weeks, not months (B-1059)
+
+**Joe, verbatim:** "CONTINUITY: Exile Island timeline. Problem: Book 3, ch. 2 is Day 47 and Episode 47, and Pak has been there since Episode One. So the island started just under seven weeks ago. Book 2, "Late-night television," says two of the men on the beach have been missing "since the spring." But Book 2 takes place in cold weather, with the election still to come in November. That's months, not weeks. Fix: In Book 2, change "since the spring" to something under seven weeks, such as "since Labor Day" or "for over a month." Also check, Book 3: "Before the book": Ahdia "has been too worn out to help for months"; "Ice cream" or wherever it lands: dictators "vanishing for months"; "The penthouse": "All those months they covered for her," and she said "Fine" to Ruth "for months". Book 2 reads as weeks, not months, from Geneva's shooting to the end. Change these to "weeks," or stretch Book 2."
+
+**Ruled:** Exile Island starts just under seven weeks before Book 3's chapter 2 (Day 47, Episode 47; Pak there since Episode One). In Book 2, 'since the spring' changes to something under seven weeks, such as 'since Labor Day' or 'for over a month'. Book 2 reads as weeks, not months, from Geneva's shooting to the end; the Book 3 'months' lines Joe listed change to 'weeks' (per the coordinator Joe took the 'weeks' way over stretching Book 2, and both treatments are changed; this thread did not see Joe's words choosing it). NOT Joe's words, the treatment threads' reading: Book 2 runs three to four weeks from Geneva's shooting, and the island starts a few weeks before the shooting.
+
+**Filed:** book-level
