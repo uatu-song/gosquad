@@ -2243,3 +2243,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** The threat of the whole team being wiped out falls where Diana acts (move 26, squad, her fourth hidden moment, B-0793). The squad stepping out of the threat at move 25, squad has to be something less dramatic than that.
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-RUTH, ARCS:CHR-TESS, ARCS:CHR-BEN
+
+## 2027-01-01: the final confrontation: the protesters are the squad's king (B-0993)
+
+**Joe, verbatim:** "This final confrontation, center the protesters as the pressure point, the "king" for the squad at least for this purpose."
+
+**Ruled:** For the final confrontation (moves 24 to 28), the protesters are the pressure point: they stand as the squad's king, at least for this purpose. Every threat to the squad's king in those moves is a threat to the march.
+
+**Filed:** book-level; amends B-0985
