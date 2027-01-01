@@ -126,3 +126,5 @@ B-0976 kain reed squad kainrun kaincampaign -treatment
 B-0977 eidolon gruntsoldier ben eidolonshown soldiercrack
 B-0978 eidolon kain bellatrix shackle eidolonrecall
 B-0979 eidolon eidolonspeech eidolonspeaks
+B-0980 eidolon kain exile allscreens ryu jericho bourn
+B-0168 allscreens

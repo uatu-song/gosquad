@@ -165,6 +165,7 @@ P* M19:9a from the signals he studies
 = eidolon
 J B-0126 "The answer shouldn't immediately be, oh, an alien entity. That's something that needs to get discovered"
 J B-0168 "He only gets neutralized as a result of Ahdia's dictator show airing on all screens"
+J B-0980 "he's Kain's biggest weapon until the Exile Island all-screens stream"
 S T:10 The hands are shaking again
 S A:1 with nothing helping it along yet
 S M8:3 has his hand on his holster before he knows he moved it
@@ -178,6 +179,7 @@ P* M19:9 It finds what is there and turns it up
 R* B-0858@3 return with a fury and be the biggest threat in the book ## Joe: necessary for the ending planned
 P* B-0168@3 neutralized by Ahdia's dictator show
 P* B-0863@3 until the Exile Island streaming
+P* B-0980@3 until the Exile Island all-screens stream
 = eidoloncadens
 J B-0476 "CADENS operatives were already affected, from Ruth's observations. She just is the latest to succumb"
 S* M10:3 who is not sleeping, whose hands shake
@@ -1148,7 +1150,7 @@ J B-0963 "he is recalled by Kain"
 J B-0978 "Kain has a way to recall and control eidolon thanks to Bellatrix"
 S* B-0878@3 Kain only bears it to bide his time
 P* B-0963@3 get the Secretary of Defense to do the expensive revival of Eidolon for him
-N Joe said yes to the players' timing (B-0964): he goes at the end of move 18, villains, just after Leah goes down, and Kain has him under TRIOMF at move 19, villains. He stops attacking everyone and flies to TRIOMF. The regulator has been destroyed, and Kain has a way to recall and control him, thanks to Bellatrix; Joe says it's still being workshopped (B-0978). That's newer than B-0865 and B-0867, which say Kain doesn't control what was revived. The coordinator's reading, not Joe's: both can be true, because Joe has said Kain recalls him and not that Kain controls him; at move 10 he was vapor and didn't obey, and now he has a body with machines in it.
+N Joe said yes to the players' timing (B-0964): he goes at the end of move 18, villains, just after Leah goes down, and Kain has him under TRIOMF at move 19, villains. He stops attacking everyone and flies to TRIOMF. The regulator has been destroyed, and Kain has a way to recall and control him, thanks to Bellatrix; Joe says it's still being workshopped (B-0978). It changes the part of B-0865 and B-0867 that says Kain doesn't control what was revived: he didn't at the revival, and now has a way. The coordinator's reading, not Joe's: both can be true, because Joe has said Kain recalls him and not that Kain controls him; at move 10 he was vapor and didn't obey, and now he has a body with machines in it.
 = webbsteps|710|Kain puts Webb at the top of the courthouse steps to say it himself
 J B-0965 "Kain chooses next"
 J B-0966 "No, just make it so reed first alerts kain that Webb woke"
@@ -1172,3 +1174,8 @@ N Joe's idea, worded as one ("If anything", "could"). Any humanity in that body 
 J B-0979 "Eidolon will become more and more articulate"
 S* B-0979 more and more articulate
 N For the whole series, across several books of growth, ending in "the eloquence from extradimensional awareness and wisdom". In Book 3 he first speaks through Ryu's interface. Joe's sentence says "they"; the codex keeps "he", per Joe's own later ruling on the body.
+= allscreens
+J B-0980 "Last minute idea in a desperate moment."
+S B-0980@3 a last minute idea in a desperate moment
+P* B-0168@3 dictator show airing on all screens
+N Joe's "I imagine" and "maybe", not settled: that the stream is Ryu's idea, maybe under Jericho's influence, maybe with Bourn's enabling (B-0980). No scene yet.

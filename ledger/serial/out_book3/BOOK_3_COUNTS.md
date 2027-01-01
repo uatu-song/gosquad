@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 287 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 288 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -20,12 +20,12 @@
 | 100-19 | Tess Whitford | 75 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
-| 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 39 | 2 | 13 |
+| 100-22 | Dr. Jericho | 2 |  | 20 |
+| 100-23 | Harding Kain | 40 | 2 | 13 |
 | 100-32 | Chief John Whitford | 16 | 1 | 1 |
-| 100-55 | Director Harriet Bourn | 15 |  | 2 |
+| 100-55 | Director Harriet Bourn | 16 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
-| 100-66 | Dr. Ryu Matsuda | 12 | 1 | 8 |
+| 100-66 | Dr. Ryu Matsuda | 13 | 1 | 8 |
 | 100-73 | Reed, Kain's aide | 2 |  |  |
 | 100-76 | The Secretary of Defense | 20 |  | 1 |
 | 100-P1 | Korede Owolowo | 21 | 4 | 6 |
@@ -66,7 +66,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 6 |  | 41 |
-| 195-P4 | Eidolon | 35 | 8 | 25 |
+| 195-P4 | Eidolon | 36 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -131,7 +131,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 330-P1 | Korede's phone and stream | 3 |  |  |
+| 330-P1 | Korede's phone and stream | 4 |  |  |
 | 330-P40 | The picture of Webb's face after Tess beats him | 1 |  |  |
 
 ## 340 Props: clothing and worn items
@@ -195,7 +195,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 460-P1 | Exile Island | 19 |  | 7 |
+| 460-P1 | Exile Island | 20 |  | 7 |
 
 ## 510 Organizations: squad and community
 
@@ -256,7 +256,7 @@
 | 710-P78 | Leah's knee puts her out | 1 |  |  |
 | 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 |  | 1 |
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
-| 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 4 |  |  |
+| 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 5 |  |  |
 | 710-P153 | Webb kills Leta | 11 | 1 |  |
 | 710-P156 | Leah sacrifices herself for Tess | 8 |  |  |
 | 710-P157 | Kain puts a hit on Tess, and the bullet disappears | 4 |  |  |
@@ -281,6 +281,7 @@
 | 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 2 |  |  |
 | 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 1 |  |  |
 | 710-P184 | Kain politicking, with Reed as his campaign manager (for the treatment polish) | 1 |  |  |
+| 710-P186 | The Exile Island show streamed on every screen, which neutralizes Eidolon | 1 |  | 1 |
 
 ## 720 Story: secrets
 
@@ -621,7 +622,8 @@
 - B-0975: On the march with the two names, the new leader of the movement, a random unnamed citizen, stops it and says this is the time to get off, because anyone going forward will likely be arrested, risk injury, maybe death. Unlike Book 1, nobody leaves.
 - B-0976: For the treatment polish stage, not now: one or two scenes of Kain politicking, with Reed as his campaign manager, set around campaigning and anti Go Squad propaganda, maybe suggesting he's been in and out of Caledonia because the race is national.
 - B-0977: Any humanity in that body is the soldier's, the one they did this to, never Eidolon's. Ben started it with "Who's your sergeant, son?" (move 17, villains), and that could cause the slightest crack in the Eidolon possession.
-- B-0978: The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped.
+- B-0978: The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped. Changes the part of B-0865 and B-0867 that says Kain doesn't control what was revived: he didn't at the revival, and now has a way.
+- B-0980: Eidolon is Kain's biggest weapon until the Exile Island all-screens stream (B-0168). Joe imagines the stream as Ryu's idea, maybe with Jericho's influence, maybe with Bourn's enabling: a last minute idea in a desperate moment. The three names are Joe's 'I imagine' and 'maybe', not settled.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

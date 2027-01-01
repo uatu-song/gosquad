@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (35)
+## Rulings (36)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -40,7 +40,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 195-P4.3.r00.900.032 | B-0964 | Ruled | Yes to all pending: Eidolon's recall placed at the hall just after Leah goes down (he goes straight up and flies to TRIOMF); move 19, villains; moves 20, 21 and 22, both halves, as written (halves 38 to 44), including the changed beats in 36 and 37. | Leah Turner, TRIOMF, TRIOMF and what Kain runs through it, everything, Event: Whitford faces the cameras; Kain puts two men and a lawyer on Webb, and calls Eidolon down under TRIOMF, Event: A few days later, the squad walk through the Secretary's guards and ask the soldier's name, Event: The Secretary sends for Whitford; Eidolon gets out and stands by Kain's cot, Event: The squad shut Whitford in on the bridge: "An officer fired. Say so.", Event: Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb, Event: The squad wake Kain beside his tanks; then Tess beats Webb nearly to death and Ben stops her, Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb |
 | 195-P4.3.r00.900.033 | B-0971, changed in part by B-0977 | Ruled | Stop humanizing Eidolon. He is not brooding, not standing idle, not doing household things. Applies to every half. | Eidolon is not to be humanized: not brooding, not standing idle |
 | 195-P4.3.r00.900.034 | B-0977, part of it a maybe | Ruled | Any humanity in that body is the soldier's, the one they did this to, never Eidolon's. Ben started it with "Who's your sergeant, son?" (move 17, villains), and that could cause the slightest crack in the Eidolon possession. | Ben Bukowski, The soldier whose body Eidolon is put in, a dispensable grunt, Eidolon is not to be humanized: not brooding, not standing idle, The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession |
-| 195-P4.3.r00.900.035 | B-0978, still being workshopped | Ruled | The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped. | Harding Kain, Bellatrix, The remote regulator that shackles Eidolon, Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan |
+| 195-P4.3.r00.900.035 | B-0978, still being workshopped | Ruled | The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped. Changes the part of B-0865 and B-0867 that says Kain doesn't control what was revived: he didn't at the revival, and now has a way. | Harding Kain, Bellatrix, Kain has his scientists revive Eidolon, and what revives is worse, The remote regulator that shackles Eidolon, Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan |
+| 195-P4.3.r00.900.036 | B-0980, whose idea it is a maybe | Ruled | Eidolon is Kain's biggest weapon until the Exile Island all-screens stream (B-0168). Joe imagines the stream as Ryu's idea, maybe with Jericho's influence, maybe with Bourn's enabling: a last minute idea in a desperate moment. The three names are Joe's 'I imagine' and 'maybe', not settled. | Harding Kain, Dr. Jericho, Director Harriet Bourn, Dr. Ryu Matsuda, Korede's phone and stream, Exile Island, The Exile Island show streamed on every screen, which neutralizes Eidolon |
 
 ## Filed elsewhere and naming Book 3 (8, not counted here)
 
