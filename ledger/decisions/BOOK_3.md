@@ -1753,3 +1753,115 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** No canister of gas. An airdropped vessel that Eidolon, embodied, appears out of. Very dramatic.
 
 **Filed:** ARCS:CHR-EIDOLON; replaces B-0928
+
+## 2027-01-01: move 15, squad: the strategic error (B-0939)
+
+**Joe, verbatim:** "yeah, I think that could be the strategic error, too"
+
+**Ruled:** Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose.
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA, ARCS:CHR-EIDOLON; amends B-0931
+
+## 2027-01-01: move 15, squad: what shackles Eidolon (B-0940)
+
+**Joe, verbatim:** "Some kind of remote device, regulator of some kind"
+
+**Ruled:** What shackles him, and what Ahdia, Tess and Leta take: some kind of remote device, a regulator of some kind.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0910
+
+## 2027-01-01: Eidolon in Book 3: body with the mist (B-0941)
+
+**Joe, verbatim:** "yes iyes"
+
+**Ruled:** Asked whether Book 2's ruling still holds in Book 3 ('He can still possess the mist as a sentient invisible vessel that emanates from him.'): yes. He is embodied and the mist still comes off him.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0933
+
+## 2027-01-01: move 15, squad: why they take the regulator (B-0942)
+
+**Joe, verbatim:** "the logic can be that "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled." The logic is that if they just do what they did last time, he'll chill out. This is not the same entity. This one has tasted fire and pain."
+
+**Ruled:** Their logic: he is not bad, he is being controlled; if they do what they did last time he will calm down. They are wrong: this is not the same entity, this one has tasted fire and pain.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA; amends B-0939
+
+## 2027-01-01: move 15, squad: who says the line (B-0943)
+
+**Joe, verbatim:** "Tess is the most likely one because Ahdia wasn't there"
+
+**Ruled:** Tess is the most likely one to say "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled.", because Ahdia wasn't there at the end of Book 2.
+
+**Filed:** ARCS:CHR-TESS; amends B-0942
+
+## 2027-01-01: moves 15 to 18: keep the momentum, no break (B-0944)
+
+**Joe, verbatim:** "I'm of the opinion that the momentum should be kept up. the March was supposed to be the chaos that resulted in Leta's death. It's too orderly to sleep on it and come back--built momentum just to lose steam, then expect to bring it back, it's tedious"
+
+**Ruled:** The march is the chaos that results in Leta's death. No sleeping on it and coming back: the run from the march to her death keeps its momentum with no orderly break. Answers the open question on move 18 running as one long affair (with B-0921 to B-0927).
+
+**Filed:** book-level
+
+## 2027-01-01: moves 15 to 18: the scenes don't flow (B-0945)
+
+**Joe, verbatim:** "I think the scenes the stewards came up with are cool but I don't think it flows at all"
+
+**Ruled:** The stewards' scenes are cool, but the sequence does not flow at all.
+
+**Filed:** book-level; amends B-0944
+
+## 2027-01-01: moves 15 to 18: streamline (B-0946)
+
+**Joe, verbatim:** "we should be streamlining moves 15-18"
+
+**Ruled:** Moves 15 to 18 are to be streamlined.
+
+**Filed:** book-level; amends B-0945
+
+## 2027-01-01: move 16, squad: Go Squad arrives (B-0947)
+
+**Joe, verbatim:** "Have Go Squad arrive, in style and dramatic superhero on move 16."
+
+**Ruled:** At move 16 the Go Squad arrive at the march, in style: a dramatic superhero entrance. Replaces the docks as the setting for move 16, squad.
+
+**Filed:** book-level; replaces B-0911
+
+## 2027-01-01: move 16, squad: smoke bombs and the instant change (B-0948)
+
+**Joe, verbatim:** "No, they don't slip away. What's Go Squad's signature move? Smoke bombs. Once Ruth arrives, they instantly change costumes because Ahdia's powers allows them to seem like that."
+
+**Ruled:** Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant.
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-RUTH; amends B-0947
+
+## 2027-01-01: moves 15 to 18: the run of the night (B-0949)
+
+**Joe, verbatim:** "Yeah, and everything after 16 up to 18 happen in rapid succession. Not over the course of hours"
+
+**Ruled:** Joe took the line for the night: after the squad's entrance at move 16, Whitford turns on them and shuts the bridge; they get out under it and leave the marchers behind; Eidolon's mist finds them on the bank; Ahdia stops it and they head back; then the hall. Everything after 16 up to 18 happens in rapid succession, not over hours. The docks and tanks scene and the Academy stop drop out.
+
+**Filed:** book-level; amends B-0946
+
+## 2027-01-01: Leah on the night of the march (B-0950)
+
+**Joe, verbatim:** "No, Leah is injured, non-combatant"
+
+**Ruled:** Asked 'Is Leah masked at the hall?': no. Leah is injured, a non-combatant.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0926
+
+## 2027-01-01: Leah on the night of the march (B-0951)
+
+**Joe, verbatim:** "Actually, let's have her suited up. She's a tough as nails derby girl. she's limping but that's not enough to sideline her, despite how much Victor wishes she would"
+
+**Ruled:** Leah is suited up with the squad that night. She is a tough as nails derby girl; she is limping, but that is not enough to sideline her, despite how much Victor wishes she would sit out. Replaces 'injured, non-combatant' (B-0950) and changes 'out of costume' at the hall (B-0926).
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-VICTOR; replaces B-0950
+
+## 2027-01-01: Leah on the night of the march (B-0952)
+
+**Joe, verbatim:** "I take it back. Leah is sidelined because of Victor. She's alone at the penthouse, watching in the MCC through FAERIS feeds. She sacrifices herself protecting Tess dramatically by appearing to fly from the sky to push her out of the way; the CADENS battle wing suits. She can't sit and watch too long so she suits up and jumps off the roof."
+
+**Ruled:** Leah is sidelined because of Victor. She is alone at the penthouse, watching in the MCC through FAERIS feeds. She can't sit and watch for long, so she suits up (the CADENS battle wing suit) and jumps off the roof. She sacrifices herself protecting Tess by appearing to fly out of the sky and pushing her out of the way. Replaces 'suited up with the squad' (B-0951).
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-VICTOR, ARCS:CHR-TESS; replaces B-0951

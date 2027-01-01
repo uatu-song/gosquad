@@ -258,3 +258,28 @@ Joe (11:59 PM, B-0938): "instead of canister of gas, an airdropped vessel that e
 Learn: the canister is gone everywhere. At the church he arrives in a vessel dropped from the air and steps out of it in his body. It is an entrance.
 Asked "Do Ahdia, Tess and Leta still take what shackles him at the church?" Joe (Jan 1, 12:00 AM, B-0939): "yeah, I think that could be the strategic error, too"
 Learn: the fumble is the choice to take the shackle. Nothing slips and nobody is clumsy. They do it well and it is the wrong thing to do.
+Told that what the shackle is wasn't given. Joe (Jan 1, 12:02 AM, B-0940): "Some kind of remote device, regulator of some kind"
+Learn: the shackle is a remote regulator on the body. It is what the three take.
+Asked: in Book 2 you had him in a body with the mist still coming off him ("He can still possess the mist as a sentient invisible vessel that emanates from him."). Does that still hold in Book 3? Joe (Jan 1, 12:03 AM, B-0941): "yes iyes"
+Learn: body and mist both. The fog in moves 16 to 18 can stay as what comes off him; the body has to be somewhere in each of those scenes or accounted for.
+Joe (Jan 1, 12:04 AM, B-0942): "the logic can be that "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled." The logic is that if they just do what they did last time, he'll chill out. This is not the same entity. This one has tasted fire and pain."
+Learn: the squad's mistake is mercy built on Book 2's ending. They free him expecting the one who let go. The line in quotes is Joe's.
+Told that who says the line wasn't given. Joe (Jan 1, 12:05 AM, B-0943): "Tess is the most likely one because Ahdia wasn't there"
+Learn: Tess says it. She was there when he let go in Book 2; Ahdia was not.
+Joe (Jan 1, 12:08 AM, B-0944): "I'm of the opinion that the momentum should be kept up. the March was supposed to be the chaos that resulted in Leta's death. It's too orderly to sleep on it and come back--built momentum just to lose steam, then expect to bring it back, it's tedious"
+Learn: no stop at the Academy, no going home to bed, no "first light the next day" reset between the march and Leta's death. Earlier: "I think it's a mistake to break it up unless the break is necessary for some story reason."
+Joe (Jan 1, 12:09 AM, B-0945): "I think the scenes the stewards came up with are cool but I don't think it flows at all"
+Learn: each scene was written as its own set piece from one steward's answer. Nobody was answering for how one leads into the next. The scenes may be kept; the order and joins are what fail.
+Joe (Jan 1, 12:09 AM, B-0946): "we should be streamlining moves 15-18"
+Shown one line for the night (Claude's order). Joe (Jan 1, 12:11 AM, B-0947): "Have Go Squad arrive, in style and dramatic superhero on move 16."
+Learn: move 16, squad is an entrance, and a proud one. Not a stealth job at the docks.
+Asked "Do they slip away and come back masked with the rest for the entrance?" Joe (Jan 1, 12:13 AM, B-0948): "No, they don't slip away. What's Go Squad's signature move? Smoke bombs. Once Ruth arrives, they instantly change costumes because Ahdia's powers allows them to seem like that."
+Learn: smoke bombs are the squad's signature. Ahdia and Tess change on the spot under the smoke when Ruth arrives; Ahdia's powers make it look instant.
+Asked whether the rest of the night runs: Whitford turns on them and shuts the bridge, they get out under it and leave the marchers behind, his mist finds them on the bank, Ahdia stops it and they head back, then the hall. Joe (Jan 1, 12:14 AM, B-0949): "Yeah, and everything after 16 up to 18 happen in rapid succession. Not over the course of hours"
+Learn: minutes, not hours. No "most of an hour" in the fog, no "a few hours before light", no stop anywhere.
+Asked "Is Leah masked at the hall?" Joe (Jan 1, 12:15 AM, B-0950): "No, Leah is injured, non-combatant"
+Learn: Leah is not in the fight that night. The injury on record is her knee (fence at move 9, villains; gone again at move 13, villains). She is at the hall as herself.
+Joe (Jan 1, 12:16 AM, B-0951, replaces B-0950): "Actually, let's have her suited up. She's a tough as nails derby girl. she's limping but that's not enough to sideline her, despite how much Victor wishes she would"
+Learn: Leah is in costume for the entrance, the bridge, the bank and the hall. Limping. Victor wants her out of it and doesn't get his way.
+Joe (Jan 1, 12:19 AM, B-0952, replaces B-0951): "I take it back. Leah is sidelined because of Victor. She's alone at the penthouse, watching in the MCC through FAERIS feeds. She sacrifices herself protecting Tess dramatically by appearing to fly from the sky to push her out of the way; the CADENS battle wing suits. She can't sit and watch too long so she suits up and jumps off the roof."
+Learn: Leah is not with the squad that night. Victor kept her home. She watches from the penthouse until she can't, then comes in from the air in a CADENS wing suit and knocks Tess clear. Her arrival is the sacrifice.
