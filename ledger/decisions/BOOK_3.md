@@ -2259,3 +2259,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Joe's own exchange for the final confrontation. One of the villains, maybe Whitford, says, probably to Gloom Girl, masked: "Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl: "We can, sure. But look around. . . dad." She unmasks to him. "There's no place than here. No better time than now." A dramatic thing follows. The unmasking is Joe's to introduce and he has. Which move it falls on is not said.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-WHITFORD
+
+## 2027-01-01: the final confrontation: how Whitford arrives (B-0995)
+
+**Joe, verbatim:** "Whitford's appearance is with force (Caledonia cops and the national guard), all the unethical weapons authorized by SecDef to use against the civilian population, jets flying overhead loudly."
+
+**Ruled:** Whitford's appearance in the final confrontation is with force: Caledonia cops and the national guard, all the unethical weapons the Secretary of Defense has authorized for use against the civilian population, jets flying overhead loudly.
+
+**Filed:** ARCS:CHR-WHITFORD; amends B-0994
