@@ -125,3 +125,7 @@ Learn: warm, public, funny, with an audience that loves them. Tess is the bounce
 "so 18 isn't it. it's before. The sacrifice is to saver tess after leta dies in the same event"
 "WEBB KILLS LETA"
 Learn: one event. Webb kills Leta first; Leah's sacrifice to save Tess follows. Never offer a version where anyone or anything else is behind Leta's death. Placing both in move 18, villains is the thread's reading, told to Joe.
+
+## Move 13, villains: Kain knocks down the church hall (Joe, Dec 31 2026, 9:19 PM)
+On the Kain steward's answer (/mnt/project-files/book3/answers/KAIN_ON_MOVE_13.md): "that's a good idea. It's appalling. tell them good job"
+Learn: this is the register Joe wants from a villain: polite, legal-looking, in daylight, and appalling. Asking a steward what their character would do, in the character's voice, before writing the half, worked.
