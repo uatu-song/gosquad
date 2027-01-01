@@ -516,7 +516,7 @@ B-0919 VICTOR LEAH >3 | he carries her when her knee goes, on his bad ribs
 B-0920 RUTH AHDIA >3 | "Ahdia. Yes." She trusts her with it, after telling her no on the bridge
 B-0922 TESS LETA >3 | She takes her mask off when Leta dies.
 B-0922 TESS KOREDE >3 | He sees that it's Tess when she takes off her mask.
-B-0923 TESS BEN >3 | He trails her, knowing what she's getting into, and is the only thing that stops her beating Webb to death.
+B-0923 TESS BEN >3 | He trails her, knowing what she's getting into, and is the only thing that stops her beating Webb to death (by being a witness, B-1016).
 B-0923 TESS LETA >3 | A few nights after Leta's death she stalks Leta's killer and beats him nearly to death.
 B-0924 TESS KOREDE >3 | Only Korede sees her face when she takes the mask off.
 B-0925 TESS LETA >3 | She takes her mask off to hold Leta in her arms and wail in tears.
@@ -582,3 +582,4 @@ B-1010 AHDIA KAIN >3 | She appears in front of the camera and only stares while 
 B-1010 AHDIA TESS >3 | Ahdia holds his attention while Tess takes the hair, and they both blink out.
 B-1015 TESS BEN >3 | She turns on him mid-beating, expecting him to tell her to stop. Neither says anything, and she goes back to it. He witnesses.
 B-1015 TESS WEBB >3 | Ben's arrival doesn't stop her; she goes back to pummeling him.
+B-1016 TESS BEN >3 | He stops her by being a witness: having him there is enough for her not to take it further. She walks away past him, and he looks at her with something like recognition, not judgement, not approval.

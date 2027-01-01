@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (22)
+## Rulings (24)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -26,5 +26,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 180-5.3.r00.900.018 | B-0996, changed in part by B-0997, the gear swap and Diana doing it an idea | Ruled | Whatever dramatic thing Go Squad does after Tess's line is sort of desperate and double edged. The people are saved and the police force rendered harmless. Joe's imagining, not settled ('Just my imagination right now'): Diana secretly swaps all the weapons and riot gear into the hands of the people being abused; the cops cower and surrender, expecting brutality; instead the civilians put down the weapons and take off the gear. What losing looks like was asked as a question and is not answered by Joe here. | The riot police at the march |
 | 180-5.3.r00.900.019 | B-1001, changed in part by B-1002 | Ruled | A news item after Tess unmasks: "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer [first name] Webb", with smaller text "Daughter of Caledonia Police Chief John Whitford". It shows how the press is biased against minorities and women; it can be made worse. The Page Six picture of Tess is reused, while a family photo of Webb is used. Webb's first name per the files is Marcus. Which move or where after the game it falls is not said. | Officer Webb |
 | 180-5.3.r00.900.020 | B-1002 | Ruled | In the same news item as the Tess headline, the press uses an unflattering image of Leta (beside Tess's reused Page Six picture and Webb's family photo). | Officer Webb |
-| 180-5.3.r00.900.021 | B-1015 | Ruled | In the middle of the beating Tess senses someone behind her and turns ready to defend herself. It's Ben. She's about to yell, expecting him to tell her to stop. He says nothing, she says nothing, and she goes back to pummeling Webb. Ben does not tell her to stop; he witnesses. Changes the taken half (move 22, squad) where Ben stops her. What ends the beating is not said here. | Officer Webb |
-| 180-5.3.r00.900.022 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 180-5.3.r00.900.021 | B-1015, changed in part by B-1016 | Ruled | In the middle of the beating Tess senses someone behind her and turns ready to defend herself. It's Ben. She's about to yell, expecting him to tell her to stop. He says nothing, she says nothing, and she goes back to pummeling Webb. Ben does not tell her to stop; he witnesses. Changes the taken half (move 22, squad) where Ben stops her. What ends the beating is not said here. | Officer Webb |
+| 180-5.3.r00.900.022 | B-1016, changed in part by B-1017 | Ruled | Ben stops her by being a witness, not by touching or speaking. He wouldn't have judged either way; having him there gave her enough consciousness not to take it further. When she's done she walks away past Ben, who stares at her with something like recognition, not judgement, not approval. | Officer Webb |
+| 180-5.3.r00.900.023 | B-1017 | Ruled | What passes between Tess and Ben at the beating of Webb, through her walking away past him, is wordless. | Officer Webb |
+| 180-5.3.r00.900.024 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
