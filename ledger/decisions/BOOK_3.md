@@ -1657,3 +1657,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Leah is at the hall out of costume, as Leah Turner (Joe: I think it works).
 
 **Filed:** ARCS:CHR-LEAH; amends B-0922
+
+## 2026-12-31: move 18, villains: Whitford's order (B-0927)
+
+**Joe, verbatim:** "Whitford orders, "No live ammunition.""
+
+**Ruled:** Whitford orders: No live ammunition. (replaces the stewards' 'Nobody fires.')
+
+**Filed:** ARCS:CHR-WHITFORD; amends B-0922
