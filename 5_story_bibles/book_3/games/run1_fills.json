@@ -4039,5 +4039,161 @@
   ],
   "open": [],
   "later": []
+ },
+ "40": {
+  "fixed": "The thing the villains' whole side depends on comes forward, when it could have gone back. It's a bad mistake, and the squad are winning outright. Nothing's taken. Nobody holds the piece, and the dice fall to Eidolon.",
+  "beat": [
+   [
+    "There's a plane waiting. In Washington somebody's going to ask the Secretary where the soldier is. \"Tell them I'm staying.\" He pulls in every guard he's got, off the fence at the courthouse and off his office in police headquarters.",
+    "The board: it could have gone back, and it comes forward.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "Somebody brings him a piece of paper with a name on it. He reads it once, folds it in half, and puts it in his overcoat. He keeps the coat on.",
+    "\"What's his name?\"",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "\"She just stood there?\" says Kain. \"Next to the bed?\" He's had a cot put in under TRIOMF, between the tanks. Down here they've all got his face. \"If anybody asks, I've gone home.\"",
+    "The players' pick.",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "\"Who are they, John?\" \"I don't know. I had them on a bridge, and then I didn't.\" \"Have your people picked anybody up? Big man. Hurt. Might not talk.\" \"One of yours?\" The Secretary doesn't answer. Whitford's never heard him ask for something he needed.",
+    "The players' pick.",
+    [
+     "Secretary of Defense",
+     "Whitford"
+    ]
+   ],
+   [
+    "Out in the yard the guards are new, and they don't know each other yet. \"Chief's car's in the way,\" says one of them, in a cap. He moves it fifteen feet, and gives the keys back.",
+    "The reader isn't told who it is.",
+    []
+   ],
+   [
+    "Reed unlocks the door to see that it's still in there. It's all black, and he's holding his wrist. The young man in gray walks out past his back. Reed locks it again.",
+    "Timing high. Cost low. Notice a little low.",
+    [
+     "Eidolon"
+    ]
+   ],
+   [
+    "He bends down by Kain's cot. \"Where does it hurt?\" Kain's hands close, and he doesn't wake up. There's a great deal of fear in him, and it's all about a woman who stood by a bed. He isn't in it anywhere. He stands against the wall, in line with the tanks.",
+    "Charisma low. Insight low. His confidence goes down a step.",
+    [
+     "Eidolon"
+    ]
+   ],
+   [
+    "On the river road there's one pair of taillights, going toward the bridge.",
+    "The board: it gives away what comes next.",
+    [
+     "Whitford"
+    ]
+   ]
+  ],
+  "rests_on": "\"You dropped this.\" \"Enough,\" and the locked door. Kain in it up to his belt. Reed's hand.",
+  "rests_why": "Moves 10, 19 and 20.",
+  "honors_to": "Whitford's driving home by himself, across the river.",
+  "honors_to_why": "The board: coming forward gives the squad the next take.",
+  "present": [
+   "the guards",
+   "Reed"
+  ],
+  "rulings": [
+   "\"he is recalled by Kain\""
+  ],
+  "open": [],
+  "later": []
+ },
+ "41": {
+  "fixed": "The piece Ahdia, Ruth, Tess and Ben share takes Whitford's piece, the one that took Leta's march, with check. And it's a serious mistake, because they could have won his strongest piece instead.",
+  "beat": [
+   [
+    "The middle of the Frederick Douglass Bridge. The lamps go out one at a time, at about the pace somebody walks, up to his car and past it. His own barriers scrape across the road at both ends.",
+    "Skill a little high. Timing high.",
+    [
+     "Whitford",
+     "Tess",
+     "Victor"
+    ]
+   ],
+   [
+    "The light on his radio's green, and nobody answers. \"Chief Whitford, Frederick Douglass Bridge.\" Then, \"Anybody.\" He puts his hand out for the bullhorn, and it's gone. The list is face up.",
+    "Whitford loses morale and health.",
+    [
+     "Whitford"
+    ]
+   ],
+   [
+    "\"That's both ends,\" says a woman, a long way off, on Leta's bullhorn. Then nothing, for more than three minutes.",
+    "Joe, on Ruth's steward's answer: \"Yes\". Nerve high.",
+    [
+     "Whitford",
+     "Ruth"
+    ]
+   ],
+   [
+    "Tess has got his channel in her ear. She's the only one in the city who can hear him. \"An officer fired. Say so.\" \"There were two,\" he says. He's forgotten he's holding the radio. She doesn't tell the others that he knew.",
+    "Regard for Tess a little low.",
+    [
+     "Tess",
+     "Whitford"
+    ]
+   ],
+   [
+    "An ambulance, a real one. Nobody planned that. The barrier's clear before he's worked out what it is, and Ben's waving it on, the way any cop would. Whitford thinks it's come for him. It goes straight past.",
+    "Luck low. Timing high. Notice a little high.",
+    [
+     "Whitford",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "Ahdia's by herself at the far end, and she keeps both hands on the barrier. Ruth comes down off the rail and gets under it, and her shoulder goes. She doesn't put it down. Then it's lighter than it should be. She doesn't look to see who's got it.",
+    "Cost high. Regard for Ben very high, and trust very high.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Ben"
+    ]
+   ],
+   [
+    "\"That's how you let one through.\" The lamps come on, and the road's clear. He turns the list face up, and leaves it like that, and drives home.",
+    "The board: they leave him sitting there, with everything he knows.",
+    [
+     "Ruth",
+     "Whitford"
+    ]
+   ],
+   [
+    "Ben puts her shoulder back in. He's told her about Tess and the man at the door. \"You sleeping?\" she says. \"Yeah,\" says Tess. Ruth thinks quiet's a good sign.",
+    "Insight low. Trust in Tess even.",
+    [
+     "Ruth",
+     "Ben",
+     "Tess"
+    ]
+   ]
+  ],
+  "rests_on": "\"That's both ends.\" The street shut at both ends. The ambulances at the bottom of the hill. The list, and two shots. The clock.",
+  "rests_why": "Moves 15, 16, 18 and 20.",
+  "honors_to": "He's turned the list up. He might say it.",
+  "honors_to_why": "The board: it's check, and somebody has to get in front.",
+  "present": [],
+  "rulings": [
+   "\"fierce, terrifying, and dead-eyed in their focus\"",
+   "\"Just given a message.\""
+  ],
+  "open": [],
+  "later": []
  }
 }
