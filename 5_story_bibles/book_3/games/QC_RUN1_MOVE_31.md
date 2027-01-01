@@ -23,7 +23,7 @@ On Exile Island: "my point is it's not being used"; "it should be a point of dis
 
 **How it lands**
   1. The penthouse, the next evening. Ahdia's show is on. Victor's getting his boots on, slowly, because of the ribs, and he's stopped to watch. He sees her see him. "I'm still mad at you," he says. "Turn it up."
-  2. Then the news comes on. People are dancing in the street where one of them used to rule. "See?" says Ahdia. "Happy." The next story is two generals shelling each other over his chair. She turns the TV off. It's never off.
+  2. Then the news comes on. People are dancing in the street where one of them used to rule. "See?" says Ahdia. "Happy." "Guy at the center danced when his general went missing," says Victor. "Now he's got three generals, and he can't get his mother on the phone." She turns the TV off. It's never off.
   3. Ruth has the steel bottle on the table. "It's empty. It's been opened before this. And somebody measured it." "It was like the march," says Tess. "I was in the room when he let go," says Ruth. She believes that. She pushes the bottle away from her.
   4. Ahdia still has her coat on. "Kain came to where Leta's people live and knocked it down. Let's go to his." It's where Ruth was on her knees with her arms tied. She's rubbing her wrist. "Yes," she says. "They did all that in one day. They think everybody's home icing it."
   5. She goes round them like a ward. Ben's with her, in front. Tess has the cameras. "That's eyes, not ears." Victor's behind Ben, and he lifts nothing. Ahdia stays where Ruth can touch her. Leah drives, and stays at the wheel.
