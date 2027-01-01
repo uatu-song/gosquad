@@ -2227,3 +2227,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Wherever Tess's blunder falls (on the board it is move 28, squad, the last squad move, not 26), whatever it is, it's out of rage and grief.
 
 **Filed:** ARCS:CHR-TESS
+
+## 2027-01-01: Eidolon rewrites and move 23, both sides: taken (B-0991)
+
+**Joe, verbatim:** "yes"
+
+**Ruled:** Yes to both: the Eidolon rewrites in halves 29 to 45 (move 15, squad to move 23, squad) as written on the plan, and move 23 on both sides (halves 45 and 46) as changed at Joe's word.
+
+**Filed:** book-level; amends B-0983

@@ -381,3 +381,5 @@ This is unhelpful.
 
 I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 Learn: a bare board step ("their piece moves", "steps out of the threat") is unhelpful; say what the threat is, whether it's deadly, and how. Never give him a step without its meaning.
+
+Asked "Do you take both: the Eidolon rewrites, and move 23 on both sides?" Joe (Jan 1, 10:32 AM, B-0991): "yes"
