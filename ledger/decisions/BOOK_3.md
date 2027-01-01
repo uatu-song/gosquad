@@ -2267,3 +2267,19 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Whitford's appearance in the final confrontation is with force: Caledonia cops and the national guard, all the unethical weapons the Secretary of Defense has authorized for use against the civilian population, jets flying overhead loudly.
 
 **Filed:** ARCS:CHR-WHITFORD; amends B-0994
+
+## 2027-01-01: the final confrontation: what follows Tess's line (B-0996)
+
+**Joe, verbatim:** "What does losing look like? Whatever dramatic thing Go Squad does after Tess's line, it's something that's sort of desperate and double edged. The people are saved, the police force rendered harmless. Just my imagination right now, Diana secretly swaps out all the weapons and riot gear and puts them in the hands of the people they're abusing. Role reversal. Cops cower, they surrender, eyes widen with anticipation of brutality. Instead, the civilians put down the weapons and take off their gear."
+
+**Ruled:** Whatever dramatic thing Go Squad does after Tess's line is sort of desperate and double edged. The people are saved and the police force rendered harmless. Joe's imagining, not settled ('Just my imagination right now'): Diana secretly swaps all the weapons and riot gear into the hands of the people being abused; the cops cower and surrender, expecting brutality; instead the civilians put down the weapons and take off the gear. What losing looks like was asked as a question and is not answered by Joe here.
+
+**Filed:** ARCS:CHR-TESS; amends B-0994
+
+## 2027-01-01: the loss is the election results; track the run-up (B-0997)
+
+**Joe, verbatim:** "The loss is the election results. That reminds me. The march to election day needs to be tracked from the start to end."
+
+**Ruled:** The loss in Book 3 is the election results. The march to election day needs to be tracked from the start of the book to the end.
+
+**Filed:** book-level; amends B-0996
