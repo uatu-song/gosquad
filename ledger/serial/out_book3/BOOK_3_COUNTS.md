@@ -2,7 +2,7 @@
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
 - Rulings coded: 354 in force, filed under Book 3. 7 replaced.
-- Filed elsewhere and naming Book 3: 30, listed below and not counted.
+- Filed elsewhere and naming Book 3: 31, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
 - Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -232,7 +232,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 54 | 4 | 11 |
+| 510-1 | The Go Squad | 54 | 5 | 12 |
 
 ## 520 Organizations: police, military, government
 
@@ -495,7 +495,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 930-P33 | The 17-move game, the chess game for the whole series |  | 2 | 3 |
+| 930-P33 | The 17-move game, the chess game for the whole series |  | 3 | 4 |
 | 930-P34 | The 36-move game, Book 2's chess game | 1 | 1 | 2 |
 | 930-P35 | The 28-move game, Book 3's chess game | 6 | 1 | 1 |
 
@@ -884,7 +884,8 @@
 - B-0979 (filed as Book 3, for the whole series): Series arc, stated during Book 3: Eidolon becomes more and more articulate over several books, until he speaks with the eloquence of extradimensional awareness and wisdom. (Joe wrote 'they' here; B-0511-era ruling has Eidolon as he.)
 - B-1040: A play on Book 1: Ahdia has another auto injector, not CR-7 but Ryu's improvement on it, CR-8 (a play on the word create). Instead of self-sacrifice she injects herself and saves herself, right before she transcends. She goes through the process again and comes face to face with Bellatrix again, but is inexplicably pulled back to Earth because the CR-8 takes a minute. It needs seeding. Said in the Book 3 treatment thread about the burnout scene; the coordinator places it at Geneva's shooting in Book 2.
 - B-1059: Exile Island starts just under seven weeks before Book 3's chapter 2 (Day 47, Episode 47; Pak there since Episode One). In Book 2, 'since the spring' changes to something under seven weeks, such as 'since Labor Day' or 'for over a month'. Book 2 reads as weeks, not months, from Geneva's shooting to the end; the Book 3 'months' lines Joe listed change to 'weeks' (per the coordinator Joe took the 'weeks' way over stretching Book 2, and both treatments are changed; this thread did not see Joe's words choosing it). NOT Joe's words, the treatment threads' reading: Book 2 runs three to four weeks from Geneva's shooting, and the island starts a few weeks before the shooting.
-- B-1060: Joe's working ASSUMPTION, in his word, not a cemented rule: Books 1, 2 and 3 metaphorically fit the first three moves of the 17-move series game (B-0077). He asked the codex thread whether they fit, and on its answer said 'That's good, because that was the assumption I was operating under'. A QUESTION ONLY, not ruled: whether Book 4, following Book 3's ending and Book 4's current plans, fits as well (move 4). Not in this ruling: which color the squad is in the series game; these messages don't say.
+- B-1060: Joe's working ASSUMPTION, in his word, not a cemented rule: Books 1, 2 and 3 metaphorically fit the first three moves of the 17-move series game (B-0077). He asked the coordinator, in the project chat, whether they fit, and on its answer said 'That's good, because that was the assumption I was operating under'. A QUESTION ONLY, not ruled: whether Book 4, following Book 3's ending and Book 4's current plans, fits as well (move 4). Not in this ruling: which color the squad is in the series game; these messages don't say.
+- B-1061: Joe's IDEA of Dec 29 2026, 12:43 AM, in 'Lay out Book 3 story', filed Jan 1 2027; not confirmed since. The 17-move match is used for the whole arc with the protagonist as the winning side. Joe did not say 'White'; White is the side that wins that game. Per the codex thread, Claude then asked whether the squad is White and Joe did not answer that; he later confirmed the series game (B-0077), not the color.
 - MC-0018: The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.
 - MC-0019: How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.
 - OG-0019: Book 3: Ruth tells the team Ahdia's secret.

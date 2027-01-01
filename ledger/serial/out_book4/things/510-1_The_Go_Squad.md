@@ -10,6 +10,6 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 
 ## Filed elsewhere and naming Book 4 (1, not counted here)
 
-- B-1060: Joe's working ASSUMPTION, in his word, not a cemented rule: Books 1, 2 and 3 metaphorically fit the first three moves of the 17-move series game (B-0077). He asked the codex thread whether they fit, and on its answer said 'That's good, because that was the assumption I was operating under'. A QUESTION ONLY, not ruled: whether Book 4, following Book 3's ending and Book 4's current plans, fits as well (move 4). Not in this ruling: which color the squad is in the series game; these messages don't say.
+- B-1060: Joe's working ASSUMPTION, in his word, not a cemented rule: Books 1, 2 and 3 metaphorically fit the first three moves of the 17-move series game (B-0077). He asked the coordinator, in the project chat, whether they fit, and on its answer said 'That's good, because that was the assumption I was operating under'. A QUESTION ONLY, not ruled: whether Book 4, following Book 3's ending and Book 4's current plans, fits as well (move 4). Not in this ruling: which color the squad is in the series game; these messages don't say.
 
-11 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
+12 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

@@ -227,3 +227,4 @@ B-1060 gameseries
 B-0050 gameseries
 B-0051 gameseries
 B-0582 -gameb3
+B-1061 gameseries
