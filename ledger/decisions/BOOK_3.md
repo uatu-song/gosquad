@@ -2098,3 +2098,11 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** For now, Ryu's interface is what allows Eidolon to communicate (B-0935). 'For now' sits against B-0979: later in the series he grows articulate.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0979
+
+## 2027-01-01: Ben and the soldier: no repeated line (B-0982)
+
+**Joe, verbatim:** "Don't repeat this. There's plenty of ways for Ben to try to relate to a fellow soldier."
+
+**Ruled:** Said of "Who's your sergeant, son?": don't repeat it. When Ben reaches the soldier again he does it another way; there are plenty of ways for Ben to try to relate to a fellow soldier.
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-EIDOLON; amends B-0977
