@@ -4388,7 +4388,7 @@
   "later": []
  },
  "44": {
-  "fixed": "The thing they've all been standing behind could go back toward home, and it takes a step further out instead. Nobody makes it. It's a serious mistake. Nothing's taken.",
+  "fixed": "The thing they've all been standing behind could go back toward home, and it takes a step further out instead. It was the only thing guarding Kain's piece, and now that's by itself. It's a serious mistake. Nothing's taken.",
   "beat": [
    [
     "About two in the morning, in front of the hospital. Kain's got a picture of Webb's face, blown up, on a board. \"He did his duty, and this is his face now. Look what they do.\"",
@@ -4436,7 +4436,7 @@
     ]
    ],
    [
-    "Whitford looks in at Webb. There's one hand on top of the blanket, and there's not a mark on it. He leaves Kain's two men at the door, and goes out by himself.",
+    "Whitford looks in at Webb. There's one hand on top of the blanket, and there's not a mark on it. He gets the list out, and writes his own name at the bottom. He leaves Kain's two men at the door, and goes out by himself.",
     "He needed Kain to let him, this morning.",
     [
      "Whitford"
@@ -4465,6 +4465,13 @@
     ]
    ],
    [
+    "Victor's got the phone against his knee. \"Twice,\" says the chief, and then there's one name. Victor plays it again, and waits a bit at the end, in case.",
+    "The second one hit Leah. Nobody in public knows that.",
+    [
+     "Victor"
+    ]
+   ],
+   [
     "The Secretary's up, in his overcoat. John's always rung first. \"Where's the lieutenant?\" he says, into the phone.",
     "Move 3, villains. He took the guards off that hallway himself.",
     [
@@ -4479,7 +4486,7 @@
     ]
    ],
    [
-    "The room over the Academy office. Ben's holding Tess's hands in a bucket of ice, and there's a radio. \"I knew he was going to,\" says Tess.",
+    "The room over the Academy office. Ben's holding Tess's hands in a bucket of ice, and there's a radio. \"I knew he was going to,\" says Tess. Ben doesn't ask her how.",
     "She heard her father on the bridge.",
     [
      "Ben",
@@ -4521,8 +4528,8 @@
   ],
   "rests_on": "\"An officer,\" and the hand. \"An officer fired. Say so.\" The list. \"It's me.\"",
   "rests_why": "Moves 18 to 22.",
-  "honors_to": "They've got nothing round them, and nowhere to go back to. There's a lieutenant nobody's watching.",
-  "honors_to_why": "The board: one of the squad's pawns is close enough to hit it.",
+  "honors_to": "Kain's by himself, and the rest of it isn't covered up any more. There's a lieutenant nobody's watching.",
+  "honors_to_why": "The board: one of the squad's pawns is close enough to hit both of them.",
   "present": [
    "Reed",
    "reporters",
