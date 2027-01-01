@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2434 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2437 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -1589,6 +1589,9 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The "ingenue of an illusionist troupe" line | ingenue of an illusionist troupe | 710-P48 | book2/things/710-P48_The_ingenue_of_an_illusionist_troupe_line.md |
 | The "This is fine" meme |  | 740-19 | book1/things/740-19_The_This_is_fine_meme.md |
 | The "u up?" text | u up | 710-P30 | book2/things/710-P30_The_u_up_text.md |
+| The 17-move game, the chess game for the whole series | 17-move game, series game, series arc game, 17 moves, overall PGN, overall game, PGN, jssong3 vs salafed, which move is which book, books as moves, squad is White or Black in the series game, chess game, chess match | 930-P33 | book2/things/930-P33_The_17_move_game_the_chess_game_for_the_whole_seri.md; book3/things/930-P33_The_17_move_game_the_chess_game_for_the_whole_seri.md; book4/things/930-P33_The_17_move_game_the_chess_game_for_the_whole_seri.md; book5/things/930-P33_The_17_move_game_the_chess_game_for_the_whole_seri.md |
+| The 28-move game, Book 3's chess game | 28-move game, 28 moves, Book 3 PGN, Book 3 game, which game is Book 3's, chess game, chess match | 930-P35 | book2/things/930-P35_The_28_move_game_Book_3_s_chess_game.md; book3/things/930-P35_The_28_move_game_Book_3_s_chess_game.md; book4/things/930-P35_The_28_move_game_Book_3_s_chess_game.md; book5/things/930-P35_The_28_move_game_Book_3_s_chess_game.md |
+| The 36-move game, Book 2's chess game | 36-move game, 36 moves, Book 2 PGN, Book 2 game, which game is Book 2's, chess game, chess match | 930-P34 | book2/things/930-P34_The_36_move_game_Book_2_s_chess_game.md; book3/things/930-P34_The_36_move_game_Book_2_s_chess_game.md; book4/things/930-P34_The_36_move_game_Book_2_s_chess_game.md; book5/things/930-P34_The_36_move_game_Book_2_s_chess_game.md |
 | The Academy climbing wall |  | 430-3 | book1/things/430-3_The_Academy_climbing_wall.md; book2/things/430-3_The_Academy_climbing_wall.md |
 | The Academy couch |  | 350-93 | book1/things/350-93_The_Academy_couch.md; book2/things/350-93_The_Academy_couch.md |
 | The Academy is shuttered; its reopening is the payoff | reopening, shuttered Parkour Academy, Parkour Academy scene | 710-P51 | book2/things/710-P51_The_Academy_is_shuttered_its_reopening_is_the_payo.md |

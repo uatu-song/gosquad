@@ -1171,6 +1171,9 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 930-P30 | Book 2: Black's e-pawn |  |  |  |  |  |  |
 | 930-P31 | Book 2: Black's g-pawn |  |  |  |  |  |  |
 | 930-P32 | Book 2: Black's h-pawn |  |  |  |  |  |  |
+| 930-P33 | The 17-move game, the chess game for the whole series |  |  | 4 |  |  |  |
+| 930-P34 | The 36-move game, Book 2's chess game |  |  | 4 |  |  |  |
+| 930-P35 | The 28-move game, Book 3's chess game |  |  | 2 |  |  |  |
 
 ## In Book 1 and not in Book 2 so far
 
@@ -1231,16 +1234,11 @@ About method, tone or the book as a whole.
 - B-0012: Fall 2027
 - B-0038: open; 8 planned in the files, more if later books split
 - B-0039: not fixed past Book 3; refer to later books by content
-- B-0050: Book 2 campaign restarts on the 17-move game (jssong3 vs salafed, 2026-12-27), built from its win-percentage swings. Game file: /mnt/project-files/story_engine/2026-12-27_jssong3_win_17_moves.pgn
 - B-0053: Play the whole campaign out without chapter structure; cut it into chapters only once the whole campaign exists.
 - B-0056: What goes on the page is decided by what the reader should and should not know at that point in the story.
 - B-0057: Trial: Book 2 combines the existing draft's set pieces (riot opening, shooting, alley, patrol mob, protest night) with the campaign's events between and after them.
 - B-0070 (changed in part by B-0679): D&D play only determines the condition in which characters arrive at the next point on the move map. It does not generate plot.
 - B-0072: Book 2 is told cinematically (outside, on what happens and is seen), not from inside characters' heads.
-- B-0074: Checkmate in a book's game must match how the book ends, or at least its climactic moment.
-- B-0077: The 17-move game (jssong3 vs salafed) is the game for the whole series arc. Book 2 no longer has a PGN.
-- B-0078: Book 2 needs a game that reflects a somewhat muted victory: the good guys take a beating (the Empire Strikes Back book).
-- B-0080: Book 2's game is the 36-move game Joe pasted on 2026-12-25 (5_story_bibles/book_2/book2_game.pgn), squad as White. White wins without checkmate after losing the queen.
 - B-0084: Exposition is delivered through natural dialogue, not narration. The craft is finding scenes and moments where a character would believably say the thing that gives the reader the context.
 - B-0087: Each character's arc is settled first; the arcs determine the anchor scenes.
 - B-0088: Each chapter contains a mini plot structure of its own.
@@ -1254,7 +1252,6 @@ About method, tone or the book as a whole.
 - B-0233: Codex design principle: each code has one document in which every occurrence is coded serially, in order. Any 'how many times' question is answered by counting entries in that one document, with almost no computation. If something happens 300 times, the code's document holds 300 entries.
 - B-0236: Chapter 4 comes back to the present day.
 - B-0340: Joe is pretty sure Book 4 (originally Book 3, before Book 2 was split) will need to be split in two, as Book 2 was. (Reading: this makes Books 4 and 5 and moves every later book up one.)
-- B-0341: Joe counts five planned books, with basic architecture for four of them in the chess games (PGNs). He did not name which games or which four. (The coordinator's reading, not Joe's words: Book 2 on the 36-move game, Book 3 on the 28-move game, Books 4 and 5 sharing the 67-move game broken at move 16; candidate PGNs in /mnt/project-files/story_engine/book3_book4_candidates/. Book 1 also has a game, so which four he means is not settled by his words.)
 - B-0343: Alongside show, don't tell, Joe prefers the series to be dialogue heavy too. The two hold together; one does not cancel the other.
 - B-0345: In any scene, either the characters' bodies are moving, or the camera is, or both. Joe does not fully know how to define 'camera' in prose, but can feel it when reading and writing it. This is the working form of show, don't tell together with dialogue heavy.
 - B-0350: The character stewards do not get to dictate the plot anymore; they are as bad at that as Claude is. They can be consulted for what their character would say. It is a limited, shackled prompt: method acting.

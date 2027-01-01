@@ -212,3 +212,14 @@ B-1056 cr8saves cr8 ryu ahdia treatment cr7
 B-1057 cr8saves ahdia ryu ahdiaryu treatment cr7
 B-1058 exile dictators ahdia -treatment -cr7
 B-1059 exile dictators ahdia -treatment -cr7
+B-0077 gameseries
+B-0341 gameseries gameb2 gameb3
+B-0078 gameb2
+B-0080 gameb2
+B-0074 gameb2
+B-0336 gameb2 gameb3
+B-0677 gameb3
+B-0684 gameb3
+B-0686 gameb3
+B-0690 gameb3
+B-0717 gameb3

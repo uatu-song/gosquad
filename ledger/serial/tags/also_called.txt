@@ -51,3 +51,6 @@ bellatrixtime | sees the future, By what future, time perception, nonlinear time
 divination | Ahdia timelines, branching timelines, Bellatrix knows about the timelines, foreshadowing
 cr8 | slowing the uptake, slow uptake, Ryu's note
 exile | Day 47, Episode 47, Episode One, how long the island has run, since the spring, since Labor Day, seven weeks
+gameseries | series game, series arc game, 17 moves, overall PGN, overall game, PGN, jssong3 vs salafed, which move is which book, books as moves, squad is White or Black in the series game, chess game, chess match
+gameb2 | 36 moves, Book 2 PGN, Book 2 game, which game is Book 2's, chess game, chess match
+gameb3 | 28 moves, Book 3 PGN, Book 3 game, which game is Book 3's, chess game, chess match

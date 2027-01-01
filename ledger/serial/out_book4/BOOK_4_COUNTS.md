@@ -60,6 +60,14 @@
 |---|---|---|---|---|
 | 920-P62 | Event: Book 4 opens on Prime standing over Ahdia | 1 |  |  |
 
+## 930 Chess: the pieces of each book's game
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 930-P33 | The 17-move game, the chess game for the whole series |  | 1 | 2 |
+| 930-P34 | The 36-move game, Book 2's chess game |  | 1 | 2 |
+| 930-P35 | The 28-move game, Book 3's chess game |  | 1 | 2 |
+
 ## Every ruling filed under Book 4
 
 - B-0028, filed before the split: Book 4 or 5: opens with Ahdia Prime standing over Ahdia; by the end she is stranded in The Between as Bellatrix comes through a rift

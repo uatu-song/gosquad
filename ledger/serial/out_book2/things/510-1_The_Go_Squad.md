@@ -79,7 +79,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 510-1.2.r00.900.001 | B-0051 | Ruled | The Go Squad is Black in the 17-move game. Black is checkmated on move 17. |  |
+| 510-1.2.r00.900.001 | B-0051 | Ruled | The Go Squad is Black in the 17-move game. Black is checkmated on move 17. | The 17-move game, the chess game for the whole series |
 | 510-1.2.r00.900.002 | B-0052 | Ruled | The Go Squad loses by the end of Book 2. |  |
 | 510-1.2.r00.900.003 | B-0058 | Ruled | Korede is not a member of the Go Squad in Book 2, and appears only where the plot needs him. | Korede Owolowo |
 | 510-1.2.r00.900.004 | B-0059 | Ruled | No guns: Ben and the rest of the Go Squad don't use or carry them. | Ben Bukowski, Squad rule: no guns |

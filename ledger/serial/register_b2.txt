@@ -626,3 +626,6 @@ kainpicture|710|Kain's picture for the country: the police on their knees and th
 letaunflattering|330|The unflattering picture of Leta that goes with the headline||
 cr8|230|CR-8, Ryu's improvement on CR-7||CR-8
 bellatrixtime|730|How Bellatrix perceives time: "By what future?"||
+gameseries|930|The 17-move game, the chess game for the whole series||17-move game
+gameb2|930|The 36-move game, Book 2's chess game||36-move game
+gameb3|930|The 28-move game, Book 3's chess game||28-move game

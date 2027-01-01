@@ -491,6 +491,14 @@
 | 920-P266 | Event: A street short of the hall Ahdia injects CR-8, transcends, comes face to face with Bellatrix, is pulled back and falls in the road | 6 |  |  |
 | 920-P267 | Event: The Exile Island show starts; Pak is there from Episode One | 1 |  |  |
 
+## 930 Chess: the pieces of each book's game
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 930-P33 | The 17-move game, the chess game for the whole series |  | 1 | 2 |
+| 930-P34 | The 36-move game, Book 2's chess game | 1 | 1 | 2 |
+| 930-P35 | The 28-move game, Book 3's chess game | 6 | 1 | 2 |
+
 ## Every ruling filed under Book 3
 
 - B-0021: Ahdia's retelling of what she did during Book 2, with ties back to Book 2; she learns the physics of time travel; ends with Ahdia Prime revealed
@@ -886,11 +894,9 @@ About method, tone or the book as a whole.
 
 - B-0024: not complete; the middle is open
 - B-0133: Book 3 is almost like Deadpool.
-- B-0677 (changed in part by B-0683): For the Book 3 game: consider each side's king not a character but the other side's 'flag', the thing the other side is trying to take. Said while looking at the 28-move candidate game (not yet chosen). Whether this holds for other books' games was not said. What each flag stands for in the story is not set.
 - B-0679 (changed in part by B-0704): Book 3 is approached differently from Book 2. The anchor moments stand. Until the first piece crosses the center, it is still exposition/introduction for both sides. For now this is story reporting, not storytelling. For every move a die is rolled and the roll determines what the move means, for genuine plot discovery. How the die is read is not chosen yet: he asked for proposals. For Book 3 this changes the Dec 29 rule that dice only set the condition characters arrive in.
 - B-0681: Tone is not one of the factors decided by dice. Humor/tone comes off the list of rolled factors. The rest of the factor list is still not chosen.
 - B-0683: IDEA, asked as a what-if, not ruled: the king (flag, B-0677) could mean a different thing for each character, to give stronger character motives, with each of their moves read as plus or minus to that flag. What each character's flag is has not been set.
-- B-0684 (changed in part by B-0685): Like basketball's +/- stat: for each character, a figure for how much they contributed to or took away from the game's result. 'I think it could help': a tool to build, how it is calculated not set.
 - B-0685 (changed in part by B-0689): On the plus/minus column: a good move moves the score toward zero, and the difference is the plus value. Claude's reading, used in the first build: for each move, the engine score for the mover's side after the move minus the score after that side's previous move, so answering the other side's error banks the gain and an error banks the loss.
 - B-0688: On the random triplet results, where two or three people usually share the piece that carries the catastrophe: this could track with real life, nobody is fully to blame for any one thing. An observation ('could'), not a fixed rule.
 - B-0689 (changed in part by B-0691): The plus/minus values Claude chose (checkmate counted as 20) may be skewing results. Use a more neutral scaling with no award for checkmate: a side wins by margins determined by the match, not by an automatic bonus.
@@ -914,7 +920,6 @@ About method, tone or the book as a whole.
 - B-0711: Joe on the process: it is complex but understandable to him, so it should be for Claude; and the order of operations likely matters. The order is Claude's to set out.
 - B-0715 (changed in part by B-0716): The system is good enough for a beta run.
 - B-0716: The beta run uses the actual available characters and the plot's non-negotiables. Roll it, seal the results, and stop there. (Joe, next two messages: 'Stop at the roll seal' / 'after you seal the results'.)
-- B-0717 (changed in part by B-0720): Who delivers the win and who costs the game must be decided ahead, not left to a random draw; these should not be surprises, at least in this version. Who they are is not yet named.
 - B-0722 (changed in part by B-0724): The author's choices at each move are where the variety mainly comes in. On beta and test runs Joe does not want to think hard: Claude fills in the blanks itself and shows what it filled in and what the questions were.
 - B-0727: By default, the characters with the most moves in the game are the main characters.
 - B-0761: Joe DISAGREES with the logic that only rolls far from the middle are read (the bar). His earlier line 'by the end someone should end up near death or superhuman' was him stating where that logic leads, not agreeing with it. What replaces the bar is not yet ruled.
