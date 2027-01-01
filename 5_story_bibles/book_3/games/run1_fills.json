@@ -3085,7 +3085,7 @@
     ]
    ],
    [
-    "\"Go! Don't stay together! Any street, go!\" Ahdia switches it back on. He jerks, and steps out of the pod, and walks. Tess tells him he can let go. \"Where does it hurt?\" he asks her, and waits. Then he goes up the street, the way most of them went. \"There was somebody in there,\" says Ahdia. \"Before. He was asking us.\"",
+    "\"Go! Don't stay together! Any street, go!\" Ahdia switches it back on. He jerks, and steps out of the pod, and walks. Tess tells him he can let go. \"Where does it hurt?\" he asks her, and waits. Then he goes down the street after the ones who ran. \"There was somebody in there,\" says Ahdia. \"Before. He was asking us.\"",
     "Joe, asked if Eidolon is loose from this move on: \"why not\".",
     [
      "Ahdia",
@@ -3095,26 +3095,26 @@
     ]
    ],
    [
-    "Forty or fifty of them turn round and come back for the ones on the ground. Nobody told them to. Ahdia's asking the man who said \"There\" what his name is. Leta stands in the bricks with her brother and counts who stayed.",
-    "Ahdia, Tess and Leta each gain morale.",
+    "The Secretary, on the phone at his window. \"Is the street empty?\" \"They're running, sir.\" \"Put him back in the box.\" \"A girl switched it off, sir. He didn't fall down.\" \"Well, it's Kain's lot.\" There's a page on his desk of what he was going to ask Kain for in the morning. He puts it in the drawer.",
+    "He loses morale and health with the piece.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "Forty or fifty of them have turned round for the ones on the ground. Nobody told them to. Tess rings Ruth. \"It's Eidolon. I should've rung you first.\" \"We saw the box come down. Stay there.\" Then the rest start coming back, running. There are shields across the bottom of the street, and shields across the top. Leta had told them any street.",
+    "Ahdia, Tess and Leta each gain morale. And Joe: \"the momentum should be kept up.\"",
     [
      "Ahdia",
      "Tess",
      "Leta",
      "Korede"
     ]
-   ],
-   [
-    "The Secretary, on the phone at his window. \"Is the street empty?\" \"No, sir. They're carrying each other.\" \"Put him back in the box.\" \"A girl switched it off, sir. He didn't fall down.\" \"Well, it's Kain's lot.\" There's a page on his desk of what he was going to ask Kain for in the morning. He puts it in the drawer. He's still at the window when it gets light.",
-    "He loses morale and health with the piece.",
-    [
-     "Secretary of Defense"
-    ]
    ]
   ],
   "rests_on": "The lab, where he let go, and the fire after it. Reed's hand, and the black water. Ryu's plate, taken that same evening. The ground Tess cleared.",
   "rests_why": "Book 2; move 10, villains; move 14, villains; move 14, squad.",
-  "honors_to": "He's loose, in a body, and he can talk, and the three of them know they did it. The piece that did it has nothing covering it.",
+  "honors_to": "The same minute, from the other side of the shields. He's loose, in a body, in a street nobody can get out of.",
   "honors_to_why": "The board: it's taken straight back, next half.",
   "present": [
    "Korede",
@@ -3139,69 +3139,71 @@
   "fixed": "Whitford's piece moves for the first time and takes the one Ahdia, Tess and Leta share. It's the right move and a plain one, and the board is level again. Leta has no piece left after it. A taking move.",
   "beat": [
    [
-    "Past midnight, at the rubble. A few dozen won't go home. Whitford's in the back of a police car at the end of the street. Last night he had the men to finish this march, and he called them off. \"Short,\" he says. The sound cannon puts everybody on the ground. He's out and walking before he sees who's sitting there.",
-    "Skill and luck high: one blast, and nobody's trampled. Timing low: Tess has just come back.",
+    "The same minute, from behind the shields. Whitford's shut the street at both ends, to keep whatever this is off the city. People run at his line holding knees and hands, with nothing wrong with them that he can see. \"One blast.\" The sound cannon puts everybody down, and they don't get up again. One of them's his daughter.",
+    "Joe: \"the momentum should be kept up. the March was supposed to be the chaos that resulted in Leta's death.\" Timing low.",
     [
      "Whitford",
+     "Tess",
+     "Ahdia",
      "Leta",
-     "Tess",
-     "Ahdia"
+     "Korede"
     ]
    ],
    [
-    "Tess had hold of Leta's sleeve. She sees who's coming, and she lets go. Leta feels it. She doesn't look round, so he won't either.",
-    "Leta and Tess both lose morale.",
-    [
-     "Tess",
-     "Leta"
-    ]
-   ],
-   [
-    "He holds out his hand for the bullhorn. \"You stopped a stampede tonight. Stop this. Next time it won't be my people who come.\" Leta holds on to it. \"Say his name, and you can have it.\" \"Go home, Ms. Owolowo.\" She turns her back on him and uses it once more. \"Go home. Go together. You stayed, and I saw you.\" She sets it down on the bricks, and he bends down for it.",
-    "Trust in Leta high: he trusts her to send them home. Notice high: his officers watch him pick it up.",
+    "The noise shakes the black to pieces. The kid in gray walks out from under it, down the middle of the street, and the officers on either side of him fold up. One of Kain's, Whitford thinks. \"Let him by.\"",
+    "Luck high. Insight a little low.",
     [
      "Whitford",
-     "Leta",
-     "Tess",
-     "Ahdia"
+     "Eidolon"
     ]
    ],
    [
-    "\"I called you,\" he tells Tess. \"I know.\" She stares straight at him so he won't look at what's in Ahdia's lap. He thinks it's for him. \"Keep your blinds shut.\" To Ahdia: \"You stay away from her.\" \"She called me,\" says Ahdia, too loud, because of her ears.",
-    "Nerve a little low: it's as near as he gets to telling her about the shot. Regard for Ahdia low, and dropping.",
-    [
-     "Whitford",
-     "Leta",
-     "Tess",
-     "Ahdia"
-    ]
-   ],
-   [
-    "When the car has gone, Tess takes Leta's hand. It takes Leta a second to close her own.",
-    "What's left of it, for both of them.",
-    [
-     "Tess",
-     "Leta"
-    ]
-   ],
-   [
-    "In the back of the car he has the bullhorn on his knees. He opens his mouth to say the name. It's still switched on, and his own breath comes out of it. He turns it off.",
-    "Isaiah Bennett, killed by one of his own police.",
+    "He opens the bottom end. \"That way's open. Walk.\" Hundreds go. About forty can't get up. Nobody's called an ambulance.",
+    "Skill high. Cost a little low.",
     [
      "Whitford"
     ]
+   ],
+   [
+    "Tess has hold of Leta's sleeve. She sees who's coming up the hill, and lets go of it. Leta feels it.",
+    "Tess loses morale.",
+    [
+     "Tess",
+     "Leta"
+    ]
+   ],
+   [
+    "\"You stopped a stampede. Stop this. Next time it won't be my people who come.\" \"Say his name, and you can have it.\" He looks at the bricks. \"Go home, Ms. Owolowo.\" She uses it once more. \"Go together! You stayed, and I saw you.\" She sets it down, and he has to bend for it.",
+    "Trust in Leta high. Nerve a little low: he can't say one name. Leta's last piece is gone.",
+    [
+     "Whitford",
+     "Leta",
+     "Tess",
+     "Ahdia",
+     "Korede"
+    ]
+   ],
+   [
+    "\"You left some chairs in there,\" Leta tells Korede. They sit people in them, and carry them into what's left of the hall. \"Go home.\" \"Which end?\" says Korede, and picks up his side. At the bottom of the street there are headlights, coming in by the way her father opened.",
+    "Why Leta and Korede are in the hall at the end of the night.",
+    [
+     "Leta",
+     "Korede",
+     "Tess"
+    ]
    ]
   ],
-  "rests_on": "Isaiah Bennett, and Webb. The sound cannon. Kain wanting the marchers dead. The march he let stand. The casing. Her father's calls.",
-  "rests_why": "Book 2; moves 1, 9, 11 and 12, villains.",
-  "honors_to": "Leta has no march. Whitford has moved now, and there's no moving back.",
+  "rests_on": "Isaiah Bennett. The sound cannon and the pile. The shields. Her father's calls.",
+  "rests_why": "Book 2; moves 11, 13 and 15.",
+  "honors_to": "Leta has no march, and forty people in a room with no front wall. Somebody's coming in by the one way out.",
   "honors_to_why": "The board: her last piece is gone, and his has moved for the first time.",
   "present": [
-   "A few of Whitford's officers",
-   "The last few dozen marchers"
+   "Whitford's riot line",
+   "Hundreds of marchers"
   ],
   "rulings": [
-   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+   "\"the momentum should be kept up\"",
+   "\"Not over the course of hours\""
   ],
   "open": [],
   "later": []
@@ -3210,127 +3212,96 @@
   "fixed": "The squad itself moves, for the first time, and takes the piece Kain and Bellatrix share. It's the right move and it comes out about even. From here on the squad is out in the open. A taking move.",
   "beat": [
    [
-    "The penthouse, Ahdia's show on. Victor: \"You're still morally dubious. Turn it up.\" Then the news: people dancing in the street where one of them used to rule. \"See? Happy,\" says Ahdia. \"Guy at the center danced when his general went missing,\" says Victor. \"Now he's got three generals, and he can't get his mother on the phone.\" \"You took it out,\" says Ruth. \"Nobody closed. I don't know that I'd put him back.\" Ahdia turns the TV off. It's never off.",
-    "Joe: \"it should be a point of discussion, recurring bit, maybe the world is actually happier, but there are also power vacuums that form even bigger problems\". Victor's line is Joe's.",
+    "The penthouse roof, two minutes ago. Ruth, Ben and Victor are on the ledge in the winged suits. Leah's is still on its hook. Victor carries her across the roof to Ahdia's chair. \"You called a taxi, señorita?\" \"Be my eyes? Please.\" \"Fine. But I'm going to be so annoying.\" \"Tell me if I look good,\" he says, and goes off the edge.",
+    "Joe: \"Leah is sidelined because of Victor. She's alone at the penthouse, watching in the MCC through FAERIS feeds.\"",
     [
-     "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
-     "Leah"
-    ]
-   ],
-   [
-    "\"Kain came to where Leta's people live and knocked it down. Let's go to his.\" Ruth's rubbing her wrist. \"Yes.\" All six go. \"If something old starts hurting, say it out loud. Don't be brave at me.\" She hears herself. \"I've got one too,\" she tells Tess. \"After.\"",
-    "Joe: \"ok the docks it is\". Nerve a little low.",
-    [
-     "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
-     "Leah"
-    ]
-   ],
-   [
-    "Kain's lot, where the warehouse burned down. Shipping containers with green light in the seams, and the machine that knocked down the hall. \"You're cold, and he's paying you to get hurt over warm water. Go home. I haven't looked at your faces.\" The guards go.",
-    "Charisma high.",
-    [
-     "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
-     "Leah"
-    ]
-   ],
-   [
-    "Tanks the size of a man, full and warm, with nobody in them. They're beds, made up for the morning. \"You're the one they all look at,\" says Kain. \"What do you want for it? Everybody wants something.\" \"There was a hall. Put it back.\" He doesn't know her voice.",
-    "Insight and timing high. Regard for Kain low.",
-    [
-     "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
      "Leah",
+     "Victor",
+     "Ruth",
+     "Ben"
+    ]
+   ],
+   [
+    "The street. \"Mr. Kain's sent a truck. We'll get you looked at.\" His men are loading hurt people into it, with an empty tank in the back the size of a man. He wants Eidolon back, and it goes where people hurt.",
+    "The piece Kain and Bellatrix share.",
+    [
      "Kain"
     ]
    ],
    [
-    "Ruth puts her hand in every tank, to be sure nobody's in there. The last one finds her pulse and thinks somebody's arrived. Every lid comes down, and every light on the lot comes on. Tess grabs for her, and a lid shuts on the camera. \"Leave it,\" says Ruth, and nods to Leah.",
-    "Skill and luck low. By morning there'd be somebody in those beds, so she gives up the proof.",
+    "Smoke, all up the street. \"No better place!\" \"No better time!\" Victor comes down on the roof of the truck, and his wings snap shut. Ben lands on the cab, and it caves in, and he takes the keys.",
+    "Joe: \"Have Go Squad arrive, in style and dramatic superhero on move 16.\"",
     [
-     "Ruth",
-     "Ben",
      "Victor",
-     "Ahdia",
-     "Tess",
-     "Leah",
-     "Kain"
+     "Ben",
+     "Ruth",
+     "Leta",
+     "Korede"
     ]
    ],
    [
-    "Victor laces his hands and Leah goes up into Kain's machine. \"Bring it back with a full tank.\" She leaves the ear protectors hanging. \"Anybody in there?\" She waits for an answer. Nobody waited at the hall. Then she lets out the yell she swallowed, and puts it through all of it.",
-    "Their piece is taken. Kain and Bellatrix both lose by it.",
+    "Ruth lands in the smoke beside Tess and Ahdia with a bag. Ahdia's hand closes, and everything stops. They get changed. When the smoke moves there are five. \"Do it again,\" says Leah, in their ears. \"I blinked.\"",
+    "Joe: \"Once Ruth arrives, they instantly change costumes because Ahdia's powers allows them to seem like that.\" Insight, timing and charisma high.",
     [
      "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
      "Tess",
-     "Leah",
-     "Kain"
-    ]
-   ],
-   [
-    "Ruth checks the strap on Kain's wrist isn't too tight. Nobody checked hers. Ahdia watches her do it, and then looks somewhere else. They're in the middle of the lot with every light on them. She counts out loud. \"Here,\" says Ahdia. \"Six,\" says Ruth.",
-    "Joe: \"Judgement on Ahdia should constantly be passed but not judgementally from everyone, just in messaging of the scenes and themes itself\".",
-    [
-     "Ruth",
-     "Ben",
-     "Victor",
      "Ahdia",
-     "Tess",
-     "Leah",
-     "Kain"
-    ]
-   ],
-   [
-    "In the van. \"That wasn't the one from the church,\" says Ahdia. \"It's the empty chairs I don't like,\" says Ben, looking out of the window. \"Somebody always sits down.\" Then, to Ruth, \"I've got something for you. Tonight.\"",
-    "Exile Island, from Ben's side of it. And what he found about Isaiah Bennett at move 11.",
-    [
-     "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
      "Leah"
     ]
    ],
    [
-    "In the office across town, the other Kain sits looking at the phone with no line in it. It doesn't ring.",
-    "He's frightened, and she lets it go.",
+    "\"There's six,\" says Korede. Nobody's listening. Leta's looking at the empty box. There were two people next to it. She doesn't say anything.",
+    "Leta's sure now.",
     [
-     "Kain",
-     "Bellatrix"
+     "Leta",
+     "Korede"
+    ]
+   ],
+   [
+    "They get the people off the truck first. \"You're the one they all look at,\" says the Kain. \"What do you want for it?\" Ruth's busy. Ben and Victor tie him up.",
+    "Regard for Kain low.",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Tess",
+     "Kain"
+    ]
+   ],
+   [
+    "Ruth puts her hand in the tank, to be sure nobody's in there. It finds her pulse, and an alarm goes off, and every light on the truck comes on. Ben tips it off into the road, and it breaks.",
+    "Skill low. Luck low. Kain and Bellatrix each lose morale and health.",
+    [
+     "Ruth",
+     "Ben",
+     "Kain"
+    ]
+   ],
+   [
+    "\"Where is he?\" Tess points down the hill. A long line of police has turned round. There are five of them in the middle of the street, with every light on them.",
+    "The board: the squad's out in the open.",
+    [
+     "Ruth",
+     "Tess",
+     "Ahdia",
+     "Ben",
+     "Victor",
+     "Whitford"
     ]
    ]
   ],
-  "rests_on": "The warehouse. The lab, and the proof that burned. The hall, and the yell Leah swallowed. The double in the garage.",
-  "rests_why": "Books 1 and 2; moves 11, 13 and 14.",
+  "rests_on": "The last page of Book 1. Leah as their eyes. Reed's hand. The one Victor tied up last time.",
+  "rests_why": "Books 1 and 2; moves 10 and 13.",
   "honors_to": "The squad are in the open with nothing in front of them.",
   "honors_to_why": "The board: the piece everything depends on has come out, and it's attacked next half.",
   "present": [
-   "A few of Kain's guards"
+   "Kain's men",
+   "About forty marchers"
   ],
   "rulings": [
-   "\"ask ahdia where the location is\"",
-   "\"ok the docks it is\"",
-   "\"my point is it's not being used\"",
-   "\"it should be a point of discussion, recurring bit, maybe the world is actually happier, but there are also power vacuums that form even bigger problems\"",
-   "\"You're still morally dubious. Turn it up.\""
+   "\"Have Go Squad arrive, in style and dramatic superhero on move 16.\"",
+   "\"What's Go Squad's signature move? Smoke bombs.\"",
+   "\"Leah is sidelined because of Victor.\""
   ],
   "open": [],
   "later": []
@@ -3339,166 +3310,154 @@
   "fixed": "Whitford's strongest piece comes straight at the squad and lands right beside them. Nothing is taken. They have to answer it, and their answer is the next half. It's a small slip: a slower move was better.",
   "beat": [
    [
-    "From across the river Whitford sees every light on Kain's lot come on. \"Shut the bridge. Nobody puts a light on. Nobody touches a siren.\" Two streets off, the squad's van waits behind a wall till the police have gone by.",
-    "Skill very high: he shuts it before anybody asks.",
+    "\"Shut the bridge,\" says Whitford. \"Keep it dark.\" He opens his line in the middle. \"They want us,\" says Ruth. \"So we go, and they leave the hall alone.\" They go down the hill at a run.",
+    "Skill very high. Luck high.",
     [
-     "Whitford"
+     "Whitford",
+     "Ruth",
+     "Tess",
+     "Ahdia",
+     "Ben",
+     "Victor"
     ]
    ],
    [
-    "The containers are flat. Kain's sitting in the water, tied up. \"Cut me loose, John.\" Whitford's phone rings. It's Kain. The one in the strapping stops pulling. \"Don't tell him I'm here,\" he says.",
-    "His intelligence goes up 1: they grow them.",
+    "He takes two out of every three. \"Hold here,\" he tells the rest. \"Nobody goes in.\" They close up across the front of the hall. One of them unwraps a stick of gum. Whitford's daughter isn't in the bricks any more. She's gone home, he thinks.",
+    "Insight and notice a little low.",
+    [
+     "Whitford",
+     "Webb"
+    ]
+   ],
+   [
+    "\"Cut me loose, John,\" says the Kain in the road. The phone rings, and it's Kain. \"Don't tell him I'm here,\" says the one in the road. There's a question Whitford could ask him, about a casing. \"Yes, sir,\" he says, and goes after the masks.",
+    "A small slip: there was something better to do first.",
     [
      "Whitford",
      "Kain"
     ]
    ],
    [
-    "\"Masks, at the docks. Shut the bridge, John. And keep your people off my lot.\" Whitford has already shut it. \"Yes, sir,\" he says. His hand's in his pocket, on the casing. \"Which one of you,\" he says to the one in the strapping, and stops. If he's told, he'll have to do something about it. He doesn't cut the strapping. He leaves one officer, and goes after the masks.",
-    "Insight a little low: he decides which one is real, and it's a guess. The slip: he walks away from the one who'd have talked.",
-    [
-     "Whitford"
-    ]
-   ],
-   [
-    "The van's halfway over the Frederick Douglass Bridge, with Ahdia turned round watching the lights on the lot where they left him, when both ends light up. \"That's both ends,\" says a voice, a long way off, through a bullhorn. \"Lights off, Leah,\" says Ruth. \"Don't brake hard.\" She counts six of them by touch. \"Nobody's out of this van till I say. We're still walking out.\" \"That's Leta's,\" says Tess. She means the bullhorn.",
-    "Luck high. The board: it lands right beside them.",
+    "The bridge. They're looking over the rail for Eidolon. \"Ruth,\" says Leah, in her ear. \"Half of them never left.\" \"She's still up there,\" says Tess.",
+    "The board: they have to answer this before anything else.",
     [
      "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
+     "Leah",
      "Tess",
-     "Leah"
+     "Ben",
+     "Ahdia",
+     "Victor"
     ]
    ],
    [
-    "At the lot, the officer's watching the lights on the bridge. Behind him there's wet concrete, and some cut strapping, and nobody in it.",
-    "What the slip costs.",
-    []
-   ],
-   [
-    "This is the bridge Tess went off. Down by her knee, where only Leah can see it, her finger comes up. Nothing happens. She leaves it up.",
-    "Book 1, and how it used to start.",
+    "Both ends light up at once. \"That's both ends,\" says a voice, over a bullhorn. \"That's Leta's,\" says Tess. Under the first arch somebody's standing in the dark, breathing out.",
+    "Joe said \"Yeah\" to the police shutting the bridge behind them.",
     [
+     "Whitford",
      "Tess",
-     "Leah"
+     "Ruth",
+     "Ahdia",
+     "Ben",
+     "Victor",
+     "Eidolon"
     ]
    ]
   ],
-  "rests_on": "The floodlights. The bullhorn. The garage, and what it cost to grow one. The bridge.",
-  "rests_why": "Move 15, villains, and move 16, squad; Books 1 and 2.",
-  "honors_to": "The squad have to get off that bridge, and that's their next move.",
+  "rests_on": "The bullhorn. The garage, and what it cost to grow one. The casing. The bridge Tess went off.",
+  "rests_why": "Move 11, villains; moves 15 and 16; Books 1 and 2.",
+  "honors_to": "Both ends are shut, and there's only down. Half the police never left the hall.",
   "honors_to_why": "The board: they have to answer this before anything else.",
   "present": [
-   "Whitford's officers"
+   "Whitford's riot line"
   ],
   "rulings": [
-   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+   "\"Yeah, and everything after 16 up to 18 happen in rapid succession.\""
   ],
-  "open": [
-   "How they get off the bridge."
-  ],
+  "open": [],
   "later": []
  },
  "33": {
   "fixed": "The squad steps out of the way of Whitford's strongest piece, and steps the wrong way. Nothing is taken. It's a serious mistake: there was a way to stay level.",
   "beat": [
    [
-    "The van, dark, in the middle of the bridge. Ahdia's already got a hand up. She could stop the whole bridge. She's looking at Ruth, and waiting for it. \"No,\" says Ruth. \"Climb.\" Ahdia's relieved, and she's ashamed that she is. \"Okay.\"",
-    "Joe: \"Ask ruth\". Shown Ruth's answer and asked if he takes it: \"Yes\".",
+    "Leah's in Ahdia's chair, with the bridge on one screen and the hall on another. Ahdia's hand is up. \"No,\" says Ruth. \"Climb.\"",
+    "\"Ask ruth\", and Joe's \"Yes\" to her answer.",
     [
+     "Leah",
      "Ruth",
-     "Ben",
-     "Victor",
+     "Ahdia"
+    ]
+   ],
+   [
+    "They go over the rail. Leah can see the steel, and they can't. \"Pipe, left hand. Next one's wet, skip it.\" She's always one hold ahead.",
+    "Skill and timing high.",
+    [
+     "Leah",
+     "Ruth",
      "Ahdia",
      "Tess",
-     "Leah"
-    ]
-   ],
-   [
-    "Over the side. There's steel under the deck all the way to the bank. Ruth goes first and calls every hold. \"Left hand, there's a pipe. Not that one. That one.\" Tess wipes the van down and takes a coffee cup with LEAH on it in marker. Above them Whitford's talking through the bullhorn. \"He's talking to the van,\" says Tess.",
-    "Skill and timing high. Notice very low: nobody sees them go.",
-    [
-     "Ruth",
      "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
-     "Leah"
+     "Victor"
     ]
    ],
    [
-    "Leah's good foot slips, and the knee gets all of her, and it folds. Ahdia feels it start in her chest, cold. Ruth's looking at her. She lets it go, and holds Leah's boot on the steel instead. \"You called a taxi, señorita?\" says Victor. Leah can't get her hands to open. He backs in under her till she's already on him, on those ribs.",
-    "Luck and nerve low.",
+    "The police on the bridge aren't coming down after them. The line in front of the hall hasn't moved. She tells Ruth, and only Ruth. \"They're not chasing you. They're keeping you there.\" Nobody notices her voice.",
+    "Insight very high. Notice very low.",
     [
-     "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
-     "Leah"
+     "Leah",
+     "Ruth"
     ]
    ],
    [
-    "Leah saw Ahdia's face when Ruth said no. Ruth would rather have Ahdia than anything Ahdia can do. Ahdia looked as if she'd been told she was no use. Leah knows that look. It's hers.",
-    "Insight very high, the biggest roll.",
+    "Victor slips. He's hanging by his hands, on cracked ribs. \"How do I look?\" \"I'm looking right at you. Ben's under your boots. Open your hands.\" He comes down on Ben's back. \"You called a taxi?\" says Ben.",
+    "Luck low. Charisma a little high.",
     [
-     "Leah"
-    ]
-   ],
-   [
-    "The far bank. Home's on the other side of the river. Ruth does the knee by feel, then the ribs. Six. \"That was my call,\" she says. Leah's biting down on her sleeve. \"I have to get DVDs and Arby's to the general tonight,\" says Ahdia. \"Good behavior. I can't let him down. It's a whole thing.\" Leah laughs, and it hurts.",
-    "Joe: \"Ahdia should casually say stuff like, I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing.\"",
-    [
-     "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
-     "Leah"
-    ]
-   ],
-   [
-    "\"It's after,\" says Tess. \"Leta knows, Tess,\" says Ruth, wrapping the knee so she doesn't have to look at her. \"I should've told you weeks ago.\" \"She said 'when you're ready,'\" says Tess. \"She was talking about this.\" She gives Leah the cup.",
-    "What Ruth has kept since the pool hall.",
-    [
-     "Ruth",
-     "Tess",
      "Leah",
      "Victor",
-     "Ben"
+     "Ben",
+     "Ruth",
+     "Ahdia"
     ]
    ],
    [
-    "Then Ben, to Ruth. \"Kain's foundation had two men following Isaiah. A month. They got pulled off the day before Webb killed him.\" Tess is looking at the ground. That's the one Leta doesn't know she's keeping. When Ahdia comes back down to say the road's clear, everybody's stopped talking. Nobody tells her.",
-    "What Ben found at move 11.",
+    "The bank. Nobody sits down. \"What time is it?\" says Ahdia. \"I have to get DVDs and Arby's to the general tonight. Good behavior. I can't let him down. It's a whole thing.\" On the screen by Leah's elbow there's a man in a clean shirt at an empty table, looking at the door.",
+    "Joe: \"Ahdia should casually say stuff like, I'll be right back, I have to translocate dvd's and arby's to [dictator].\"",
+    [
+     "Ahdia",
+     "Victor",
+     "Ruth",
+     "Leah"
+    ]
+   ],
+   [
+    "\"Leta knows, Tess,\" says Ruth. \"She said 'when you're ready,'\" says Tess. She looks up the hill. \"I'm going back up.\"",
+    "The board: they've stepped the wrong way. Leta's at the top of the hill, with the police.",
     [
      "Ruth",
      "Tess",
-     "Leah",
-     "Victor",
-     "Ben"
+     "Leah"
     ]
    ],
    [
-    "Up on the deck Whitford opens the van door himself. It's empty. There isn't so much as a cup.",
-    "They're out from in front of him.",
+    "\"Ruth,\" says Leah. \"Somebody's on the bank. No flashlight. Not a cop.\"",
+    "The board: another piece comes at them straight away.",
     [
-     "Whitford"
+     "Leah",
+     "Ruth"
     ]
    ]
   ],
-  "rests_on": "The bridge. Four years of patrols with no powers. Firas. \"After\" and \"Tonight\" at the docks. \"When you're ready.\"",
-  "rests_why": "Book 1; moves 9, 11, 13 and 16.",
-  "honors_to": "Six people on foot, two of them hurt, a long way from home.",
+  "rests_on": "Leah in that chair, Book 2. The taxi across the roof. Firas. \"When you're ready.\" The general.",
+  "rests_why": "Books 1 and 2; moves 2, 9 and 16.",
+  "honors_to": "They're at the bottom of the hill, and the police are at the top, with Leta.",
   "honors_to_why": "The board: another piece comes at them straight away.",
   "present": [
-   "Whitford's officers"
+   "Whitford and his officers, on the bridge"
   ],
   "rulings": [
    "\"Ask ruth\"",
    "\"Yes\"",
+   "\"Leah is sidelined because of Victor.\"",
    "\"Ahdia should casually say stuff like, I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing.\""
   ],
   "open": [],
@@ -3508,91 +3467,71 @@
   "fixed": "The piece Bellatrix and Eidolon share comes straight at the squad, with Whitford's already close. Nothing is taken. It's the best move on the board. They have to answer it, and their answer is the next half.",
   "beat": [
    [
-    "The houses above the river bank. A woman's sitting up with her wrist in her lap. It healed twenty years ago. It feels as if it broke tonight. Nobody on the street has slept in two nights.",
-    "He went home with them at move 15, squad.",
-    [
-     "Eidolon"
-    ]
-   ],
-   [
-    "Bellatrix has been watching a hand. It was up, on the bridge, and one word took it down. She turns her attention on him, the way she did when she tore him out. \"They are hurt. She is among them.\" He goes to the first half of it.",
-    "Skill and charisma low: she wants him on Ahdia. Luck high: he's close by.",
+    "The near bank. He's already standing there. Bellatrix looks at him, and then at the five of them. \"They are hurt. She is among them.\" He breathes out, and it comes along the bank, black, against the wind.",
+    "Luck high. Joe: \"He has to be embodied.\"",
     [
      "Bellatrix",
      "Eidolon"
     ]
    ],
    [
-    "The groaning from the houses stops, all at once. Fog comes down the bank, against the wind. Leah's first. \"It's the knee. It's breaking again. I'm saying it out loud.\" Victor: \"My arm. From the docks.\" That healed a long time ago. He finds Leah's hand and closes it on his collar. \"Hang on to that.\"",
+    "\"My arm,\" says Victor. \"Keep talking to me.\" \"I'm here,\" says Leah. \"It's my knee. What's yours? Say it out loud. It helps.\" \"My rib,\" says Ahdia. \"Shoulders,\" says Ben.",
     "Joe: \"Eidolon understands pain in addition to fear and now he wants both.\"",
     [
-     "Ruth",
-     "Ben",
      "Victor",
-     "Ahdia",
-     "Tess",
      "Leah",
+     "Ahdia",
+     "Ben"
+    ]
+   ],
+   [
+    "Ben sees the kid, standing where somebody told him to stand. \"Who's your sergeant, son?\" The eyes come round to him.",
+    "The soldier's still in there.",
+    [
+     "Ben",
      "Eidolon"
     ]
    ],
    [
-    "\"My rib,\" says Ahdia. It broke minutes before Firas died in place of her. Somebody else always pays. She doesn't say that. \"It's the thing from the street. I let it out.\" Ben: \"Shoulders. It's the convention.\" Tess: \"It's him. I'm sure.\" It's under her breastbone. \"I let go of her,\" she says. Nobody asks who.",
-    "Ruth, at the docks: \"say it out loud. Don't be brave at me.\"",
+    "\"It's him,\" says Tess. \"Here. It's old. I let go of her.\" Nobody asks who.",
+    "Leta's sleeve, at move 15, villains.",
+    [
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "\"Eidolon,\" says Ruth. \"Where does it hurt?\" he asks her. She holds up her hands. \"Here.\" She tells him what she told him last time. \"There,\" he says, and takes hold of them. They shut, and they won't open.",
+    "Joe: \"This is not the same entity. This one has tasted fire and pain.\"",
     [
      "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
-     "Leah",
      "Eidolon"
     ]
    ],
    [
-    "Every dog along the river starts barking, all at once, and then stops. Dogs did that the night she tore him out. This time Bellatrix hasn't done anything, and she doesn't know why. She notices Ben, too, and doesn't understand it. Nobody is gone. She's right here.",
-    "She was Ahdia's mother, and she was Geneva.",
-    [
-     "Bellatrix"
-    ]
-   ],
-   [
-    "He's got Ruth's hands. They've shut, and those are what she'd help them with. She sorts them by voice. Loud is breathing. \"Eidolon,\" she says, to him. She tells him what she told him last time. It worked once. He comes in closer, as if she'd lied to him.",
-    "Joe: \"the scariest thing in the series\".",
+    "It's up to their chests, and they can't see each other. Up on the bridge Whitford's found nobody there. His headlights turn round, back toward the hall. Ahdia's hand is up. She's looking for Ruth's face, and she can't find it.",
+    "The best move on the board.",
     [
      "Ruth",
-     "Ben",
-     "Victor",
      "Ahdia",
      "Tess",
-     "Leah",
-     "Eidolon"
-    ]
-   ],
-   [
-    "\"Keep talking. All of you.\" It's up to their chests, and it's still coming. They can't see the river. Up on the bridge, soft in the fog, the chief's headlights are turning round. Ahdia's hand is up. She's looking for Ruth's face, and she can't find it.",
-    "The board: they have to answer this before anything else.",
-    [
-     "Ruth",
      "Ben",
      "Victor",
-     "Ahdia",
-     "Tess",
      "Leah",
-     "Eidolon",
+     "Whitford",
      "Bellatrix"
     ]
    ]
   ],
-  "rests_on": "The canister. The man who went home limping. \"Say it out loud.\" \"No. Climb.\" Ruth and Eidolon in the lab.",
-  "rests_why": "Moves 15, 16 and 17; Book 2.",
-  "honors_to": "Ahdia's hand is up, and nobody can see to tell her no.",
+  "rests_on": "Ruth and Eidolon in the lab. The question he asked Tess. \"Say it out loud.\" The sleeve.",
+  "rests_why": "Book 2; moves 15 and 16.",
+  "honors_to": "Ahdia's hand is up, and nobody can see to tell her no. The chief's going back to the hall.",
   "honors_to_why": "The board: two of the villains' pieces are on them, and it's their move.",
-  "present": [
-   "The people in the houses"
-  ],
+  "present": [],
   "rulings": [
    "\"the scariest thing in the series\"",
-   "\"Eidolon understands pain in addition to fear and now he wants both.\""
+   "\"He has to be embodied.\"",
+   "\"This one has tasted fire and pain.\""
   ],
   "open": [
    "What Ahdia does."
@@ -3603,128 +3542,82 @@
   "fixed": "Two of the other side's pieces are on the squad, and the squad steps away again. Nothing is taken. It comes out even.",
   "beat": [
    [
-    "Ruth can't see Ahdia in the fog. She knows what it takes off her. \"Ahdia. Yes.\" Ahdia's hand is closed before Ruth's finished the word. She's glad, and it frightens her how glad. Everything stops but the six of them.",
-    "Joe: \"Ruth again\". Shown Ruth's answer and asked if he takes it: \"It's basically on autopilot now. Yes.\"",
+    "Ruth can't see Ahdia, and Ahdia can't see her. \"Ahdia,\" she says. \"Yes.\" Everything stops but the five of them.",
+    "\"Ruth again\", and Joe's \"It's basically on autopilot now. Yes.\"",
     [
      "Ruth",
-     "Ben",
-     "Victor",
      "Ahdia",
      "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "They go by the elbows, past him, standing in his own fog. He's younger than Firas was. He'd cut himself shaving. \"Two beef and cheddars,\" says Ahdia. \"Curly fries.\"",
+    "What it costs her, without anybody saying it.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "At her father's window Tess says it to whoever's got her elbow. \"I let go of her hand. Sleeve. Whatever.\"",
+    "The sleeve, at move 15, villains.",
+    [
+     "Tess",
+     "Ruth"
+    ]
+   ],
+   [
+    "Ahdia goes down a street short of the hall, and everything starts. Ryu comes round the corner with a compass, and gets her head before it hits the road. \"Is it still north?\" \"It's not north. It's you.\" Tess doesn't slow down.",
+    "Notice very high. Timing high.",
+    [
+     "Ryu",
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "\"There's a plate on his back,\" says Ruth, \"with a handle.\" \"That's mine,\" says Ryu. \"It isn't broken.\" He knew that this evening.",
+    "Ryu's two things he didn't tell them, at move 14, villains.",
+    [
+     "Ryu",
+     "Ruth"
+    ]
+   ],
+   [
+    "\"Leah? What've we got?\" says Victor. There's nothing. \"It's the radio,\" he tells Ben. He sends him on after Tess, and follows along the wall.",
+    "Victor thinks she's at home.",
+    [
+     "Victor",
+     "Ben"
+    ]
+   ],
+   [
+    "Leah looks for whoever's nearest to Tess. There isn't anybody. She straps the skating pad down over her knee, and it holds. \"Tess is on her own,\" she says, and she doesn't press the switch. She takes her mask off the hook. On the ledge she counts four, and goes off it.",
+    "Joe: \"She can't sit and watch too long so she suits up and jumps off the roof.\"",
+    [
      "Leah"
-    ]
-   ],
-   [
-    "They go by the elbows, in a line, up out of the fog. Leah hops, with her bad knee against Victor's good side. \"Three good legs,\" he says. \"We've had worse.\" Ahdia goes over the general's order out loud, to keep hold of it. \"Two beef and cheddars. Curly fries. No horsey sauce, he's particular about it. And the DVD has to be widescreen.\" Once she loses her place. \"They had a parade when he disappeared. Now there's three of him.\" Then she starts again.",
-    "Ruth's answer, and Joe's line about the general. What's in the order is the steward's.",
-    [
-     "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
-     "Leah"
-    ]
-   ],
-   [
-    "The bridge. An officer's stopped halfway out of his car, in their way. \"Excuse us,\" says Victor. Tess stops at her father's window. He looks as if he's waiting up for somebody. Leta's bullhorn is on the seat next to him, and she leaves it there. \"He walked over, and I let go of her hand. Sleeve. Whatever.\" Ruth hears it. She's watching Ahdia's lip, where the blood's just started.",
-    "\"right past her father and his cars\"",
-    [
-     "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
-     "Leah"
-    ]
-   ],
-   [
-    "Past the cars Ahdia looks back, once. It's quiet over there. It's only quiet because she's holding it. \"Two beef and cheddars,\" she says. Every one of the other five knows Leta knows who they are, and nobody tells her. She'd lose her place.",
-    "Nobody passes judgement on her. The scene does. Ahdia knows what she's holding. She doesn't know about Leta.",
-    [
-     "Ruth",
-     "Ben",
-     "Victor",
-     "Tess",
-     "Leah"
-    ]
-   ],
-   [
-    "The Academy. Ahdia lets go, and goes down on the mats, grey, with blood on her lip. Ruth's hands open, all at once. Across the river the houses start up again. \"I heard them before,\" says Victor. \"I thought it was just the neighborhood.\" Nobody says anything. Ruth goes to the door. Everybody thinks she's going to shut it, and she leaves it open.",
-    "\"Behind us the houses start groaning again. We left them there.\"",
-    [
-     "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
-     "Leah"
-    ]
-   ],
-   [
-    "In that same minute Ryu's at the spot where the truck stopped, with his compass. It's said north every night. It swings round and stays there. He goes where it's pointing.",
-    "Notice very high, timing high. Ryu being here is the game master's pick, because the dice are his.",
-    [
-     "Ryu"
-    ]
-   ],
-   [
-    "He comes in a few minutes after them. \"Don't tell me she's sleepy,\" says Ruth. \"Tell me her numbers.\" He tells her. \"It was Eidolon,\" says Ruth. \"He hurts people now. I tried what worked before, and it didn't.\" He carries one dose. \"You can't hold a needle. I can. Tell me if I do it wrong.\" She watches him do it. He doesn't do it wrong.",
-    "Skill and charisma high.",
-    [
-     "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
-     "Leah",
-     "Ryu"
-    ]
-   ],
-   [
-    "\"Is it still north?\" says Ahdia. \"It's not north. It's you.\" She looks at his collar. \"No tie.\" \"It's not a call. I was going to call when it isn't—\" The injector clicks.",
-    "The sentence from move 8, still not finished.",
-    [
-     "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
-     "Leah",
-     "Ryu"
-    ]
-   ],
-   [
-    "Tess waits till Ahdia's had some water and kept it down. Then she goes home. She thinks Leta's there. Victor's gone to find ice. Leah's on the bench along the far wall with her leg up, by herself.",
-    "Her steward's pick. Leah on her own is the game master's: on the board, her pawn stands unguarded.",
-    [
-     "Ruth",
-     "Ben",
-     "Victor",
-     "Ahdia",
-     "Tess",
-     "Leah",
-     "Ryu"
-    ]
-   ],
-   [
-    "The compass has jammed. Ryu thinks he's got his answer: it was Ahdia at the truck, too, asleep. He writes it down, and underlines it. At CADENS a line's gone into the log by itself. Nobody reads it before he does. He hasn't decided what he'll put next to it.",
-    "Insight low: he's wrong. Luck low: he can't check it.",
-    [
-     "Ryu"
     ]
    ]
   ],
-  "rests_on": "\"No. Climb.\" The fog, and her hand up. The general's Arby's. Leta's bullhorn. The compass and the sentence he didn't finish.",
-  "rests_why": "Moves 8, 14, 15 and 17.",
-  "honors_to": "The squad's home, tired out and split up. What was after them is still there.",
+  "rests_on": "\"No. Climb.\" The fog, and her hand up. The compass, and the sentence he didn't finish. The chair.",
+  "rests_why": "Moves 8, 14, 16 and 17.",
+  "honors_to": "The chief, the line, Eidolon and Tess all get to the hall together. Leah's in the air.",
   "honors_to_why": "The board: nothing was taken, it came out even, and it's the villains' move.",
   "present": [
    "Whitford and his officers, stopped"
   ],
   "rulings": [
    "\"Ruth again\"",
-   "\"It's basically on autopilot now. Yes.\""
+   "\"It's basically on autopilot now. Yes.\"",
+   "\"She can't sit and watch too long so she suits up and jumps off the roof.\""
   ],
   "open": [],
   "later": []
@@ -3733,131 +3626,103 @@
   "fixed": "Webb's piece takes Leah's, and it's the last one Leah has. On the numbers it's a poor move for the villains' side. Joe: \"Webb kills Leta\"; \"THEN LEAH SACRIFICES HERSELF FOR TESS\".",
   "beat": [
    [
-    "The marchers came back to the hall with no front wall, and Leta came down to send them home, and picked up a broom. She told Korede to stay home. He texted her from the bus. She sent back, \"Coat.\" He's mending the chairs he had to leave.",
-    "Bellatrix's setting, which Joe took. \"Korede was also meant to be there.\"",
+    "Whitford's back behind the line. \"I'm sending my own,\" says Kain. \"No, sir. Mine.\" \"Shields and hands,\" he tells them. \"Walk them out. No live ammunition.\" A bag goes along the line for the magazines. One of them hands it on, and nothing goes in.",
+    "Joe: \"It has to be an army of cops, in riot gear\". \"No live ammunition.\"",
+    [
+     "Whitford",
+     "Kain",
+     "Webb"
+    ]
+   ],
+   [
+    "\"The back door's open,\" says Leta. \"If you can carry somebody, take them now.\" She tells Korede to go too. He unfolds another chair.",
+    "Joe: \"Korede was also meant to be there.\"",
     [
      "Leta",
      "Korede"
     ]
    ],
    [
-    "Leah comes with a flask, as herself. Her mask and pads are on the bench at the Academy, under Victor's ice towel. Battlea can't run tonight. Leah can pour coffee.",
-    "Joe: \"I think it works as her out of costume.\"",
+    "Somebody in gray is standing behind the police. He breathes out. It goes down the line from the back, man by man. There's hardly anything in the one with the gum, and it goes round him, the way you'd go round a post. Then it's in the hall.",
+    "Joe: \"Webb is without empathy. don't humanize him.\"",
     [
-     "Leah",
-     "Victor"
+     "Eidolon",
+     "Webb",
+     "Tess",
+     "Leta",
+     "Korede"
     ]
    ],
    [
-    "Kain's going to send his own men. \"No, sir,\" says Whitford. \"Mine.\" He's read the list of who's in the line, and turned it face down. They stop across the whole front of the hall: shields, helmets, one long line. \"Shields and hands. Walk them out. No live ammunition.\" A bag goes along the line, and they drop their magazines in it. In the middle one of them's chewing gum, with his visor up. When it gets to him he hands it on, and nothing goes in. He looks at his watch. He opens the strap on his holster.",
-    "\"It has to be an army of cops, in riot gear\"; \"he's one of many\"; \"No live ammunition.\"",
-    [
-     "Whitford",
-     "Webb"
-    ]
-   ],
-   [
-    "Leta turns her back on the shields. \"The back door's open. Now's your chance to leave.\" A few go. She tells Korede to go with them. He unfolds another chair.",
-    "Her steward's pick.",
+    "Leta looks up, and it's on the vest in front of her. WEBB. She gets up, with nothing in her hands, between him and Korede. \"Isaiah Bennett. Say his—\" He draws, and shoots her, once. \"Close it up,\" he says. They close it up.",
+    "Joe: \"Webb kills Leta\". \"it's meant to be cruel irony, the man that wasn't indicted killing Leta.\" Notice high. Cost low.",
     [
      "Leta",
-     "Korede",
-     "Leah"
+     "Webb",
+     "Korede"
     ]
    ],
    [
-    "From the last roof Tess counts shields, and stops at thirty. Mask on, hood up. She texts all of them. \"Hall. Riot cops. Leta and Korede inside.\" She goes in over the back. \"It's them,\" somebody says.",
-    "She's the only one there as Go Squad.",
+    "The black comes up as high as the roof. Gloom Girl gets Leta into her arms, and pulls her mask off so that Leta can see her. \"It's me, hon.\" She wails. \"Tess?\" says Korede.",
+    "Joe: \"she takes her mask off to hold Leta in her arms and wail in tears\". Who sees: \"only korede\".",
     [
+     "Tess",
+     "Korede"
+    ]
+   ],
+   [
+    "Webb walks toward the noise, and levels the gun at the middle of it. Leah comes down out of the sky with her wings wide open, and hits Tess from the side. He fires. It's Leah's back. She's breathing. She isn't waking up.",
+    "Joe: \"THEN LEAH SACRIFICES HERSELF FOR TESS\", \"by appearing to fly from the sky to push her out of the way\".",
+    [
+     "Leah",
+     "Tess",
+     "Webb",
+     "Korede"
+    ]
+   ],
+   [
+    "There's a skating pad under Tess's hand. \"She's at home,\" says Tess. \"She's at home.\" The black's getting thinner. Korede finds the mask and pulls it down over Tess's face, and holds it there.",
+    "Korede knows who Tess is, and covers her up.",
+    [
+     "Tess",
+     "Korede"
+    ]
+   ],
+   [
+    "Ben comes in by the back door, and puts his palm over the hole. \"Gloomy. I need your hands. Here.\" She has to let go of Leta to do it.",
+    "The second time she's let go of her tonight.",
+    [
+     "Ben",
+     "Tess",
+     "Korede"
+    ]
+   ],
+   [
+    "Victor's coming along the wall, still calling her. \"Battlea. Say something.\" It comes back to him, small, out of a headset in the bricks. It wasn't the radio. He picks her up, and carries her out, and doesn't say anything.",
+    "\"Be my eyes? Please,\" at move 16.",
+    [
+     "Victor",
+     "Ben",
+     "Leah",
      "Tess"
     ]
    ],
    [
-    "Eidolon comes up through the line from behind. The officer next to the one with the gum folds up. The one with the gum steps over into the gap. Eidolon gets to him, and there's hardly anything in there to eat. He goes round him, the way you'd go round a post.",
-    "\"Webb is without empathy. don't humanize him.\"",
+    "When the police can see across the room, there's nobody in a mask. There's a boy. He's put his coat over his sister, as if she might be cold. His hands are where they can see them.",
+    "The board: everybody at the front saw Webb do it.",
     [
-     "Eidolon",
-     "Webb"
-    ]
-   ],
-   [
-    "People start crying out. Leta's by an old man, with a hand on his back. She looks up, and it's on the vest in front of her, in white capitals. WEBB. She gets up, between him and Korede. \"Isaiah Bennett.\" He looks at her the way he looked at his watch, and pulls his visor down. \"Say his—\" He shoots her, once. She drops.",
-    "\"cruel irony, the man that wasn't indicted killing Leta\"",
-    [
-     "Leta",
      "Korede",
      "Webb",
-     "Tess",
-     "Leah",
-     "Eidolon",
-     "Bellatrix"
-    ]
-   ],
-   [
-    "He looks at the officer on his left, and the one on his right. Neither says anything. \"Close it up,\" he says, and goes on chewing. Then the fog comes up to the roof, black. You can see your own hand, and past it, nothing.",
-    "Notice high, cost low. The fog's why nobody else sees what comes next.",
-    [
-     "Webb",
-     "Korede",
-     "Tess",
-     "Leah",
-     "Eidolon",
-     "Bellatrix"
-    ]
-   ],
-   [
-    "Korede's got his coat off, and he's holding it against her. Gloom Girl comes down on her knees and gets Leta up into her arms. Leta's gone. She pulls the mask off so that Leta can see her. \"It's me. It's me, hon.\" She wails. He looks at the mask, and the face, and the hood. \"Tess?\"",
-    "\"she takes her mask off to hold Leta in her arms and wail in tears\"; \"only korede\"",
-    [
-     "Korede",
-     "Tess",
-     "Eidolon",
-     "Bellatrix"
-    ]
-   ],
-   [
-    "Webb walks in, toward the noise. Leah knows whose voice it is. She's a jammer, and getting past people is the job. Two hops, inside his shoulder, and she's down on both knees behind Tess with her arms round her. \"Shh. Shh, kid.\" It's so he can't hear where Tess is. He levels the gun at the shape in front of him, and fires.",
-    "\"THEN LEAH SACRIFICES HERSELF FOR TESS\"",
-    [
-     "Webb",
-     "Leah",
-     "Tess",
-     "Korede",
-     "Eidolon",
-     "Bellatrix"
-    ]
-   ],
-   [
-    "Leah's breathing, and she isn't waking up. Tess has Leta in one arm, and the other behind her, holding Leah on. \"Korede, somebody's hurt.\" The black's getting thinner. He lets go of the coat. He finds the mask and pulls it down over Tess's face, and holds the hood there. She lets him.",
-    "\"incapacitated, put in a coma\". Korede putting it back on is his steward's pick.",
-    [
-     "Korede",
-     "Tess",
-     "Eidolon",
-     "Bellatrix"
-    ]
-   ],
-   [
-    "Out by the car Whitford's heard it twice. He said no live ammunition. He doesn't turn the list over.",
-    "The game master's pick.",
-    [
      "Whitford"
-    ]
-   ],
-   [
-    "It isn't what Bellatrix wanted. Ahdia isn't here. The one with the knee couldn't run, and she went closer. Nobody told her to. Bellatrix goes on watching the brother.",
-    "The board: a poor move for their side.",
-    [
-     "Bellatrix"
     ]
    ]
   ],
-  "rests_on": "Isaiah Bennett. Webb's uniform. \"Say his name, and you can have it.\" Korede's chairs. \"When you're ready.\"",
-  "rests_why": "Book 2; moves 7, 13 and 15.",
-  "honors_to": "Everybody at the front saw Webb do it. Two texts nobody's answered yet. Leah's out of it. Korede's holding up a mask with police all round him.",
+  "rests_on": "Isaiah Bennett. Webb's uniform. \"Say his name, and you can have it.\" Korede's chairs. \"When you're ready.\" The mask on its hook.",
+  "rests_why": "Book 2; moves 7, 13, 15 and 16.",
+  "honors_to": "Webb's been seen. Leah isn't waking up. Korede's with his sister, and he knows who Tess is.",
   "honors_to_why": "The board: Leah's last piece is gone, and the squad moves next.",
   "present": [
-   "About forty marchers",
+   "About forty people who can't walk",
    "A line of riot police"
   ],
   "rulings": [
@@ -3867,8 +3732,8 @@
    "\"Her death is when Tess removes her mask and Korede sees it's tess\"",
    "\"Webb is without empathy. don't humanize him.\"",
    "\"only korede\"",
-   "\"I think it works as her out of costume.\"",
-   "\"No live ammunition.\""
+   "\"No live ammunition.\"",
+   "\"She sacrifices herself protecting Tess dramatically by appearing to fly from the sky to push her out of the way; the CADENS battle wing suits.\""
   ],
   "open": [],
   "later": []
