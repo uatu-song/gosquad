@@ -124,7 +124,8 @@ On record between the two themselves: 35 lines from Book 1's pages, 15 from Joe'
 - [Book 3] B-0845: It happens at the place of the truck night. Joe: "One makes the most sense, I guess."
 - [Book 3] B-1040 (changed in part by B-1044): The injector she saves herself with is his: CR-8, his improvement on CR-7. Book 3; where isn't set. Joe: "We need to seed something here. I meant to add this somewhere, but it's a play on book 1. She has another auto injector but it's not CR-7. It's Ryu's improvement on it, CR-8 (a play on the word create). And instead of se..."
 - [Book 3] B-1050 (changed in part by B-1055): He gives her the untested CR-8 at the spot where the truck stopped, and finds the empty injector in her leg the night Leta dies (the treatment thread's, taken by Joe). Joe answered "Write it in" to wording put to him.
-- [Book 2] B-1056: In the "u up?" scene the problem comes up between them in natural conversation. What the problem is isn't spelled out. Joe: "But for the first one, just make it something that even mentions the problem at all within natural conversation. That's enough for me"
+- [Book 2] B-1056 (changed in part by B-1057): In the "u up?" scene the problem comes up between them in natural conversation. What the problem is isn't spelled out. Joe: "But for the first one, just make it something that even mentions the problem at all within natural conversation. That's enough for me"
+- [Book 2] B-1057: She flirts with him over the CR-7: "Maybe I just want you to visit more often." Joe's line. Joe: "Add Ahdia's flirtation, "Maybe I just want you to visit more often.""
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

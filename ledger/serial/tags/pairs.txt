@@ -616,3 +616,4 @@ B-1051 AHDIA BELLATRIX >3 | As Ahdia slips away, Bellatrix says "By what divinat
 B-1053 BELLATRIX DIANA >3 | Diana may be branching new timelines (Joe's "may be"), and Bellatrix is fully aware of it.
 B-1054 RUTH RYU >2 | Right after telling her about the Geneva rewind, he makes a note to himself about slowing the uptake. She doesn't pick up on it.
 B-1056 AHDIA RYU >2 | In the "u up?" scene the problem comes up between them in natural conversation. What the problem is isn't spelled out.
+B-1057 AHDIA RYU >2 | She flirts with him over the CR-7: "Maybe I just want you to visit more often." Joe's line.
