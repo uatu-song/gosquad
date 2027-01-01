@@ -1,4 +1,4 @@
-# 190-33 The four enhanced officers, the Tanks or Brutes
+# 190-33 The four enhanced officers
 
 Groups with no countable members (crowds, squads of police). Named code in the ledgers: THR-FOUR-OFFICERS-DEATHS.
 

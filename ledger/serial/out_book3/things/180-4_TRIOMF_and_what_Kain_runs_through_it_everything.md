@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (10)
+## Rulings (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,6 +15,9 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 180-4.3.r00.900.007 | B-0976, for the treatment polish, not now | Ruled | For the treatment polish stage, not now: one or two scenes of Kain politicking, with Reed as his campaign manager, set around campaigning and anti Go Squad propaganda, maybe suggesting he's been in and out of Caledonia because the race is national. | Reed, Kain's aide |
 | 180-4.3.r00.900.008 | B-0983, changed in part by B-0991 | Ruled | Joe takes the Eidolon plan in notes/EIDOLON_HUMANIZED_BEATS.md as shown to him at 10:17 AM, other than Ben repeating his line (B-0982): Kain controls Eidolon by his ring, which came with Bellatrix's gift in Book 2 (new for Book 2); Eidolon destroys the regulator himself at move 15, squad; under TRIOMF he is Kain's guard and the squad must get past him at move 22, with Ruth holding Kain's ring hand; the soldier shows twice, both from Ben, never speaks, and it doesn't grow; his lines run 'Where does it hurt?', 'There.', 'The one who shot her wasn't afraid.' The taken halves from move 15 on are to be rewritten on it. | Eidolon, Harding Kain, Ben Bukowski, Ruth Carter, The Go Squad, TRIOMF, Bellatrix, Event: The Secretary sends for Whitford; Eidolon, put in with the tanks as a guard, feeds on Kain in his sleep, Kain's rings, Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift, The remote regulator that shackles Eidolon, The soldier whose body Eidolon is put in, a dispensable grunt, The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession, Eidolon is not to be humanized: not brooding, not standing idle, Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan |
 | 180-4.3.r00.900.009 | B-1006, changed in part by B-1007 | Ruled | In the final confrontation Eidolon blankets the city in fear and pain. Kain is in it too, bleeding from his nose and eyes, but standing unperturbed, because he is a clone, and this clone he made specifically without pain receptors. | Kain's copies |
-| 180-4.3.r00.900.010 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Kain's copies |
+| 180-4.3.r00.900.010 | B-1021, changed in part by B-1022 | Ruled | Kain sends Brutes. A Brute is an oversized Kain clone grown around a piece of a stored Tamois Heart and made without pain receptors. The description is Claude's, taken by Joe on a card; Joe's own words: 'I think Kain sends some Brutes from book 1? Maybe?' and 'let's imagine what a Brute would be'. | Kain's copies |
+| 180-4.3.r00.900.011 | B-1022, changed in part by B-1023 | Ruled | A Brute has no piece of a Tamois Heart in it. What stands: an oversized Kain clone made without pain receptors. | Kain's copies |
+| 180-4.3.r00.900.012 | B-1024 | Ruled | The head Kain, the clone standing at the courthouse, is also a Brute, but with his mental faculties, unlike the Brutes he sends as foot soldiers. So the Brutes are Kain's own clones. | Kain's copies |
+| 180-4.3.r00.900.013 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Kain's copies |
 
 3 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

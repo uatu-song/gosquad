@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (16)
+## Rulings (18)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,3 +22,5 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 710-P198.3.r00.900.014 | B-1013 | Ruled | The squad's smoke-ring arrival comes after Ahdia and Tess blink out with Kain's hair, not before. | Ahdia Bacchus, The Go Squad, Tess Whitford, Harding Kain, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, Kain's fake hair |
 | 710-P198.3.r00.900.015 | B-1014, changed in part by B-1020 | Ruled | Before they go to execute their plan the team has a last-minute exchange in the MCC, dark and intimate, not on the roof. Joe raised it as a Captain America style motivational speech from Ben. | Ben Bukowski, The MCC, The Go Squad, The team's last exchange in the MCC, and Ben's speech |
 | 710-P198.3.r00.900.016 | B-1020 | Ruled | Joe takes move 24, squad as shown: the MCC scene (beats a to h, Ben's speech ending on the squad's call) and the 11 courthouse beats (Kain inciting his crowd, Ahdia silent at the camera, Gloom Girl takes his hair, both blink out, cameras off, the smoke ring and the five landing in the center). | Ahdia Bacchus, The Go Squad, Ben Bukowski, Tess Whitford, Harding Kain, The MCC, The courthouse, Victor Hernandez, Ruth Carter, Kain's fake hair, Tess takes Kain's hair in front of the cameras (move 24, squad), Ahdia stands in front of Kain's cameras and says nothing, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, The team's last exchange in the MCC, and Ben's speech, Kain calls supporters in from across the country and incites a riot, "No better place, no better time" |
+| 710-P198.3.r00.900.017 | B-1021, changed in part by B-1022 | Ruled | Kain sends Brutes. A Brute is an oversized Kain clone grown around a piece of a stored Tamois Heart and made without pain receptors. The description is Claude's, taken by Joe on a card; Joe's own words: 'I think Kain sends some Brutes from book 1? Maybe?' and 'let's imagine what a Brute would be'. | Harding Kain, The Heart of Tamois, Brutes, Kain's oversized clones (not the Tanks of Book 1), Kain has copies of himself, Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make), The Kain clone made without pain receptors, The marchers |
+| 710-P198.3.r00.900.018 | B-1024 | Ruled | The head Kain, the clone standing at the courthouse, is also a Brute, but with his mental faculties, unlike the Brutes he sends as foot soldiers. So the Brutes are Kain's own clones. | Harding Kain, The courthouse, Brutes, Kain's oversized clones (not the Tanks of Book 1), The head Kain at the courthouse: a Brute with his mental faculties, Kain has copies of himself, The Kain clone made without pain receptors |

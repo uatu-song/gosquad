@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (14)
+## Rulings (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -20,3 +20,4 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 190-P1.3.r00.900.012 | B-1000 | Ruled | Caledonia knows what happened. The rest of the country are subject to Kain's propaganda about what happened. | Caledonia, Harding Kain, Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved, Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version, Kain wins the election: the loss in Book 3 |
 | 190-P1.3.r00.900.013 | B-1004, changed in part by B-1008 | Ruled | Asked whether they are still in the final confrontation at move 24, squad: it's all part of the final confrontation, just the start of it. So moves 24 to 28 are one confrontation, at the march, and move 24, squad opens it. | Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved, The Go Squad, The city marches in force with Leta's name and Isaiah Bennett's, The final confrontation: moves 24 to 28, at the march, The protesters stand as the squad's king in the final confrontation |
 | 190-P1.3.r00.900.014 | B-1012, changed in part by B-1013 | Ruled | The squad crop-dust the crowd with smoke, their signature, in a circle that obscures everyone in a donut, and finish by landing coordinated in a hero pose in the center, ready to go. | The Go Squad, Smoke and infrared, the trademark move, Smoke grenades, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, The final confrontation: moves 24 to 28, at the march |
+| 190-P1.3.r00.900.015 | B-1021, changed in part by B-1022 | Ruled | Kain sends Brutes. A Brute is an oversized Kain clone grown around a piece of a stored Tamois Heart and made without pain receptors. The description is Claude's, taken by Joe on a card; Joe's own words: 'I think Kain sends some Brutes from book 1? Maybe?' and 'let's imagine what a Brute would be'. | Harding Kain, The Heart of Tamois, Brutes, Kain's oversized clones (not the Tanks of Book 1), Kain has copies of himself, Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make), The Kain clone made without pain receptors, The final confrontation: moves 24 to 28, at the march |

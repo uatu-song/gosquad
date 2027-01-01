@@ -200,7 +200,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | SEC-FIRAS-IS-THE-DRIVER-OF-THE-SEDAN | 240-15 | Firas's gray sedan with the dent |
 | SEC-FIRAS-LEADS | 720-4 | Firas is a vigilante |
 | SEC-FIRAS-S-FATE | 710-16 | Firas goes into the singularity |
-| SEC-FOUR-ENHANCED-OFFICERS-CARRIED-HEART-FRA | 320-8 | The Heart fragments in the four officers (the Tanks or Brutes) |
+| SEC-FOUR-ENHANCED-OFFICERS-CARRIED-HEART-FRA | 320-8 | The Heart fragments in the four officers |
 | SEC-GLOOM-GIRL-S-FATE-AFTER-THE-BRIDGE-JUMP | 710-25 | Gloom Girl jumps off the bridge |
 | SEC-GO-SQUAD-IDENTITIES | 720-1 | The Go Squad's identities are secret |
 | SEC-HEART-IS-CONSUMING-KAIN | 710-69 | Kain will complete or die |
@@ -271,7 +271,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | THR-FAERIS-DRONES-LEARNING-AHDIA-POWER | 710-34 | FAERIS learns to enhance without Ahdia |
 | THR-FIRAS-SECRET-LIFE-REVEALED-TO-AHDIA | 720-4 | Firas is a vigilante |
 | THR-FIRAS-WOUND-AND-FATE | 710-8 | Who shot Firas |
-| THR-FOUR-OFFICERS-DEATHS | 190-33 | The four enhanced officers, the Tanks or Brutes |
+| THR-FOUR-OFFICERS-DEATHS | 190-33 | The four enhanced officers |
 | THR-GO-SQUAD-GOES-PUBLIC | 720-2 | Tess posts about the Go Squad |
 | THR-GO-SQUAD-RULES | 710-1 | Squad rule: stay secret, stay hidden, never take credit |
 | THR-IS-THE-SEED-DORMANT | 710-79 | The Seed has gone dormant |

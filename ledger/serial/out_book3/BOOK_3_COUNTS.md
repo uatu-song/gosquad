@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 327 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 331 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -22,7 +22,7 @@
 | 100-20 | Victor Hernandez | 20 | 3 | 1 |
 | 100-21 | Leah Turner | 23 | 4 | 3 |
 | 100-22 | Dr. Jericho | 2 |  | 20 |
-| 100-23 | Harding Kain | 56 | 2 | 13 |
+| 100-23 | Harding Kain | 60 | 2 | 13 |
 | 100-32 | Chief John Whitford | 20 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 16 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
@@ -44,11 +44,12 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 45 | 1 | 5 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 10 |  | 3 |
+| 180-1 | THE POLICE, everything | 46 | 1 | 5 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 13 |  | 3 |
 | 180-5 | Regular police officers | 25 |  |  |
+| 180-10 | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | 1 |  |  |
 | 180-12 | Cosmic beings | 8 |  |  |
-| 180-13 | Kain's copies | 4 |  |  |
+| 180-13 | Kain's copies | 7 |  |  |
 
 ## 190 Groups with no countable members (crowds, squads of police)
 
@@ -56,15 +57,17 @@
 |---|---|---|---|---|
 | 190-9 | The people of Caledonia | 1 |  | 1 |
 | 190-18 | CADENS operatives by codename | 2 |  |  |
-| 190-P1 | The marchers | 14 |  |  |
+| 190-P1 | The marchers | 15 |  |  |
 | 190-P2 | The riot police at the march | 3 |  |  |
 | 190-P31 | The people Leta brings to the courthouse steps | 3 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
 | 190-P33 | The strippers at Tess's club, all friends of Tess and Leta | 1 |  |  |
 | 190-P43 | The two men Kain puts outside Webb's door | 1 |  |  |
 | 190-P45 | Kain's followers on the courthouse steps | 1 |  |  |
-| 190-P46 | The Kain clone made without pain receptors | 1 |  |  |
+| 190-P46 | The Kain clone made without pain receptors | 4 |  |  |
 | 190-P47 | Kain's supporters from across the country | 1 |  |  |
+| 190-P48 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | 4 |  |  |
+| 190-P49 | The head Kain at the courthouse: a Brute with his mental faculties | 1 |  |  |
 
 ## 195 Beings that are not people
 
@@ -135,6 +138,12 @@
 |---|---|---|---|---|
 | 314-1 | Smoke grenades | 2 |  |  |
 
+## 320 Props: artifacts
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 320-7 | The Heart of Tamois | 3 |  | 1 |
+
 ## 330 Props: phones, drives, documents
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
@@ -170,7 +179,7 @@
 | 410-24 | Frederick Douglass Bridge | 4 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
-| 410-P25 | The courthouse | 12 |  |  |
+| 410-P25 | The courthouse | 13 |  |  |
 | 410-P27 | The strip club where Tess works | 5 |  | 1 |
 | 410-P28 | The pool hall | 2 |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 9 |  |  |
@@ -241,6 +250,7 @@
 | 610-13 | Ruth's callouts | 1 |  |  |
 | 610-P1 | Rewinding time | 1 |  |  |
 | 610-P2 | FAERIS's field adaptive abilities (limited range) | 1 |  | 3 |
+| 610-P6 | How the Brutes are made: genetic modification, steroids, short-term gain | 1 |  |  |
 
 ## 620 Abilities: trained skills
 
@@ -314,7 +324,7 @@
 | 710-P195 | Kain wins the election: the loss in Book 3 | 6 |  |  |
 | 710-P196 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) | 1 |  |  |
 | 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 2 |  |  |
-| 710-P198 | The final confrontation: moves 24 to 28, at the march | 16 |  |  |
+| 710-P198 | The final confrontation: moves 24 to 28, at the march | 18 |  |  |
 | 710-P199 | Eidolon blankets the city in fear and pain | 2 |  |  |
 | 710-P200 | Kain calls supporters in from across the country and incites a riot | 2 |  |  |
 | 710-P201 | Ahdia stands in front of Kain's cameras and says nothing | 2 |  |  |
@@ -328,7 +338,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 720-27 | Kain has copies of himself | 4 |  | 4 |
+| 720-27 | Kain has copies of himself | 7 |  | 4 |
 | 720-P5 | Ahdia secret campaign | 1 |  |  |
 | 720-P11 | Ahdia prime exists | 2 |  |  |
 | 720-P37 | Ahdia Prime exists | 1 |  |  |
@@ -715,6 +725,10 @@
 - B-1018: Joe takes the redone Webb scene from where Ben comes in (beats 29 to 35): Ben comes across, she turns with fists up, nobody speaks, she goes back to it, her fist doesn't come down, she walks away past him, he rolls Webb over, rings the ambulance and follows her. The line about Ben's swelling arm goes from move 22, villains.
 - B-1019: No dialogue, no jokes. Title card, a few months later. Opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a coma, Leah's hand moves in the other room. Night, the roof, raining. Ahdia breaks down in a silent scream, remembers Geneva, remembers briefly turning back time, and tries to do it again. Diana knocks her down, stands over her, and says the line. The End.
 - B-1020: Joe takes move 24, squad as shown: the MCC scene (beats a to h, Ben's speech ending on the squad's call) and the 11 courthouse beats (Kain inciting his crowd, Ahdia silent at the camera, Gloom Girl takes his hair, both blink out, cameras off, the smoke ring and the five landing in the center).
+- B-1021 (changed in part by B-1022): Kain sends Brutes. A Brute is an oversized Kain clone grown around a piece of a stored Tamois Heart and made without pain receptors. The description is Claude's, taken by Joe on a card; Joe's own words: 'I think Kain sends some Brutes from book 1? Maybe?' and 'let's imagine what a Brute would be'.
+- B-1022 (changed in part by B-1023): A Brute has no piece of a Tamois Heart in it. What stands: an oversized Kain clone made without pain receptors.
+- B-1023 (changed in part by B-1024): The Brutes are just genetically modified, with steroids and untold unethical short-term-gain methods. No Heart piece.
+- B-1024: The head Kain, the clone standing at the courthouse, is also a Brute, but with his mental faculties, unlike the Brutes he sends as foot soldiers. So the Brutes are Kain's own clones.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

@@ -6,7 +6,7 @@ c_patrol|180|Regular police officers||cop_driver,cop_pass,bridgevoice,bridgecops
 c_swat|180|SWAT||swat,swatteam,swatlead,swatfar,swatyell,swatcrater,swatpair1,swatpair2,swatup
 c_dogs|180|Police dogs||policedogs
 c_helo|180|Police helicopter||helo,helovoice
-c_tank|180|Tanks, or Brutes (the four enhanced officers)|the Tank/The Tank/The Tanks/goddamn tank/tank cop/giants/brute/brutes/Brute/Brutes|edgar,ogden,philips,orlansky,fourtanks
+c_tank|180|Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make)|the Tank/The Tank/The Tanks/goddamn tank/tank cop/giants|edgar,ogden,philips,orlansky,fourtanks
 c_giant|180|The giant (Kain changed by the Heart)|kaiju/monster|kain@22:171-28:200
 c_clones|180|Kain's copies||kain47,kaincopies
 c_cosmic|180|Cosmic beings||bellatrix,hallthing,coldvoice

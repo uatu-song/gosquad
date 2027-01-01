@@ -585,7 +585,7 @@ dreamgirl|100|Eight-year-old Ahdia in the dream||
 pigeon|195|The pigeon in the dream||pigeon
 hallthing|195|The old, curious thing in the dream hallway||
 coldvoice|195|The cold voice that says "Wake up"|SEC-UNKNOWN-VOICE-WOKE-AHDIA|
-fourtanks|190|The four enhanced officers, the Tanks or Brutes|THR-FOUR-OFFICERS-DEATHS|Tanks
+fourtanks|190|The four enhanced officers|THR-FOUR-OFFICERS-DEATHS|Tanks
 hall|470|The hallway of doors||
 dreamstreet|470|The rewinding street||
 mainstreet|410|Main Street|LOC-MAIN-STREET|Main Street
@@ -647,7 +647,7 @@ duffel1|350|Ahdia's packed duffel|ITM-AHDIA-DUFFEL-BAG|
 sling|230|Victor's sling||
 emptytank|350|The empty tank, number forty-seven||
 wingsuits|220|The squad's wings||
-fragments4|320|The Heart fragments in the four officers (the Tanks or Brutes)|SEC-FOUR-ENHANCED-OFFICERS-CARRIED-HEART-FRA|
+fragments4|320|The Heart fragments in the four officers|SEC-FOUR-ENHANCED-OFFICERS-CARRIED-HEART-FRA|
 bluefield|610|Pushing and pulling at once|SEC-SEED-CAN-RUN-BOTH-DIRECTIONS-AT-ONCE|
 fissures|710|Her skin opens and shows light||
 weneedtotalk|710|"Later": Ahdia and Firas will talk||

@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 2 so far
 
-195 setups. Joe's own: 161. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
+196 setups. Joe's own: 162. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
@@ -8,7 +8,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 |---|---|---|---|---|
 | No payoff yet | 22 |  | 7 | 29 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
-| Pays off in a later book | 60 |  | 1 | 61 |
+| Pays off in a later book | 61 |  | 1 | 62 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -19,7 +19,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (161)
+## Joe's own (162)
 
 ### No payoff yet (22)
 
@@ -93,7 +93,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P146 The squad's powers come back at the truck, and they think it is Ahdia | "they suddenly have all their powers and they say "Ahdia, it's her, she's back!"" (B-0660) | **ruling B-0660** "the squad's powers depending on Ahdia"<br>**ruling B-0660** "Ruth's realization that together they are unbeatable" | **ruling B-0843** "the squad are finally talking about the truck night" [Book 3] | **ruling B-0660** "the coordinated stop"<br>**ruling B-0660** "the joy that turns when Ruth finds Ahdia out cold in front of the island show" | No beat. It is Ahdia Prime, and nobody sees her. |
 | 710-P147 Korede's stream is why Tess kills the cameras | "no videos. Tess kills every camera" (B-0669)<br>Joe's answer: "agree" (B-0671) | **ruling B-0671** "Korede's million views" | **ruling B-0669** "Tess cuts the cameras at the arena"<br>**ruling B-0808** "Tess reminds them she blinded all the cameras" [Book 3] | **ruling B-0669** "the unmasking at 31 to 32 leaves no record" | Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking. |
 
-### Pays off in a later book (60)
+### Pays off in a later book (61)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -157,6 +157,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P203 The team's last exchange in the MCC, and Ben's speech | "In the MCC, dark, intimate." (B-1014) | **ruling B-1007** "The team game planned for Eidolon's blanket" [Book 3] |  | **ruling B-1014** "the team has a last-minute exchange in the MCC" [Book 3] | Before they go, at move 24, squad. Joe asked about "A captain America style motivational speech? From Ben?" and then gave the place. Joe took the scene as written, Ben's speech included (B-1020). |
 | 710-P205 The ending of Book 3: Kain's win on TV, and Ahdia on the roof | "Ahdia leaves quietly." (B-1019) | **ruling B-0997** "The loss in Book 3 is the election results" [Book 3]<br>**ruling B-0179** "Ahdia rewinds time to try to save Geneva"<br>**ruling B-0719** "She tries rewinding time as a result of losing" [Book 3] |  | **ruling B-1019** "Opens with Carl Tucker joyfully reporting Kain's win" [Book 3]<br>**ruling B-1019** "remembers Geneva, remembers briefly turning back time" [Book 3] | Joe's own beats, in order; no dialogue and no jokes until Diana's line. What the line is isn't confirmed yet. |
 | 710-P206 Leah's hand moves while she's in a coma | "Still in a coma, Leah's hand moves in the other room." (B-1019) | **ruling B-0780** "incapacitated, in a coma" [Book 3] |  | **ruling B-1019** "Leah's hand moves in the other room" [Book 3] | Whether and when she wakes isn't said. |
+| 190-P48 Brutes, Kain's oversized clones (not the Tanks of Book 1) | "Just genetically modified. Steroids. Untold unethical short term gain methods" (B-1023)<br>"unlike the Brutes he sends as foot soldiers" (B-1024) | **ruling B-0888** "it is a clone" [Book 3] | **ruling B-1006** "made specifically without pain receptors" [Book 3] [reader's pick] | **ruling B-1021** "Kain sends Brutes" [Book 3]<br>**ruling B-1024** "The head Kain, the clone standing at the courthouse, is also a Brute" [Book 3] | Kain sends them at the march at move 24, villains, which isn't written yet. "No heart piece" (B-1022), so they aren't the Tanks of Book 1, who carried pieces of the Heart. That they're oversized and can't feel pain is Claude's description, taken by Joe (B-1021). |
 
 ### Pays off in a first-draft beat that was only holding a place (5)
 

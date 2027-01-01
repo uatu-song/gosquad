@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (45)
+## Rulings (46)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -50,7 +50,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 180-1.3.r00.900.042 | B-1016, changed in part by B-1017 | Ruled | Ben stops her by being a witness, not by touching or speaking. He wouldn't have judged either way; having him there gave her enough consciousness not to take it further. When she's done she walks away past Ben, who stares at her with something like recognition, not judgement, not approval. | Officer Webb, Regular police officers |
 | 180-1.3.r00.900.043 | B-1017, changed in part by B-1018 | Ruled | What passes between Tess and Ben at the beating of Webb, through her walking away past him, is wordless. | Officer Webb, Regular police officers |
 | 180-1.3.r00.900.044 | B-1018 | Ruled | Joe takes the redone Webb scene from where Ben comes in (beats 29 to 35): Ben comes across, she turns with fists up, nobody speaks, she goes back to it, her fist doesn't come down, she walks away past him, he rolls Webb over, rings the ambulance and follows her. The line about Ben's swelling arm goes from move 22, villains. | Officer Webb, Regular police officers |
-| 180-1.3.r00.900.045 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.045 | B-1021, changed in part by B-1022 | Ruled | Kain sends Brutes. A Brute is an oversized Kain clone grown around a piece of a stored Tamois Heart and made without pain receptors. The description is Claude's, taken by Joe on a card; Joe's own words: 'I think Kain sends some Brutes from book 1? Maybe?' and 'let's imagine what a Brute would be'. | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) |
+| 180-1.3.r00.900.046 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

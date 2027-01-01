@@ -586,3 +586,6 @@ benwitness|710|Ben watches Tess beat Webb and says nothing||
 book3ending|710|The ending of Book 3: Kain's win on TV, and Ahdia on the roof||
 leahhand|710|Leah's hand moves while she's in a coma||
 penthouseroof|420|The roof of Ahdia's penthouse||
+brutes|190|Brutes, Kain's oversized clones (not the Tanks of Book 1)||Brute/Brutes
+headkain|190|The head Kain at the courthouse: a Brute with his mental faculties||head Kain
+brutemaking|610|How the Brutes are made: genetic modification, steroids, short-term gain||

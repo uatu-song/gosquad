@@ -1124,7 +1124,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.1510.260** Kain grows on Main Street; the squad fights him and the four Tanks (920-185; stated)
 - Placed by: 24:69 to 24:73, the hour before Ahdia comes
-- Part of it, off the page: Harding Kain, The four enhanced officers, the Tanks or Brutes, Ruth Carter, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner
+- Part of it, off the page: Harding Kain, The four enhanced officers, Ruth Carter, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner
 - Played back: 1:23:201 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, Director Harriet Bourn, CADENS gallery console staff, The technician who reports to Bourn); 1:24:65-73 (Ahdia Bacchus, Dr. Ryu Matsuda)
 - Remembered or narrated: 1:24:165; 1:26:7
 

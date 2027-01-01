@@ -10,4 +10,4 @@ Craft: action scenes.
 
 | Code | Line | What | With | Story time |
 |---|---|---|---|---|
-| 850-53.1.26.650.001 | 26:99 | lines 99 to 125 | Ahdia Bacchus, Harding Kain, Firas Bacchus, The four enhanced officers, the Tanks or Brutes | T5.1510.330 |
+| 850-53.1.26.650.001 | 26:99 | lines 99 to 125 | Ahdia Bacchus, Harding Kain, Firas Bacchus, The four enhanced officers | T5.1510.330 |

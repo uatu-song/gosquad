@@ -214,36 +214,36 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.18.120.163 | 18:63 |  | SWAT vans and cruisers at the docks, Regular police officers, SWAT | T5.1500.030 |
 | 180-1.1.18.120.164 | 18:65 |  | Caledonia Police (CCPD), Chief Whitford hunts the squad, Police megaphones, Regular police officers | T5.1500.030 |
 | 180-1.1.18.120.165 | 18:71 |  | Police flashlights at the docks trap | T5.1500.030 |
-| 180-1.1.18.120.166 | 18:93 |  | SWAT vans and cruisers at the docks, Regular police officers, Tanks, or Brutes (the four enhanced officers) | T5.1500.040 |
-| 180-1.1.18.120.167 | 18:97 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.040 |
-| 180-1.1.18.120.168 | 18:99 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.040 |
-| 180-1.1.18.120.169 | 18:103 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.040 |
-| 180-1.1.18.120.170 | 18:105 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.040 |
-| 180-1.1.18.120.171 | 18:109 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.040 |
+| 180-1.1.18.120.166 | 18:93 |  | SWAT vans and cruisers at the docks, Regular police officers, Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.040 |
+| 180-1.1.18.120.167 | 18:97 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.040 |
+| 180-1.1.18.120.168 | 18:99 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.040 |
+| 180-1.1.18.120.169 | 18:103 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.040 |
+| 180-1.1.18.120.170 | 18:105 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.040 |
+| 180-1.1.18.120.171 | 18:109 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.040 |
 | 180-1.1.18.120.172 | 18:111 |  |  | T5.1500.040 |
-| 180-1.1.18.120.173 | 18:119 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.050 |
-| 180-1.1.18.120.174 | 18:127 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.050 |
-| 180-1.1.18.120.175 | 18:129 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.050 |
-| 180-1.1.18.120.176 | 18:131 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.050 |
-| 180-1.1.18.120.177 | 18:135 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.050 |
-| 180-1.1.18.120.178 | 18:139 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.050 |
-| 180-1.1.18.120.179 | 18:143 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.050 |
-| 180-1.1.18.120.180 | 18:145 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.050 |
-| 180-1.1.18.120.181 | 18:151 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.050 |
-| 180-1.1.18.120.182 | 18:157 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.050 |
-| 180-1.1.18.120.183 | 18:159 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.050 |
-| 180-1.1.18.120.184 | 18:163 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.050 |
-| 180-1.1.18.120.185 | 18:165 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.050 |
-| 180-1.1.18.120.186 | 18:167 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.050 |
-| 180-1.1.19.120.187 | 19:1 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.060 |
-| 180-1.1.19.120.188 | 19:7 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.060 |
-| 180-1.1.19.120.189 | 19:25 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.060 |
-| 180-1.1.19.120.190 | 19:29 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.060 |
-| 180-1.1.19.120.191 | 19:49 |  | Tanks, or Brutes (the four enhanced officers) | T5.1500.060 |
+| 180-1.1.18.120.173 | 18:119 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.050 |
+| 180-1.1.18.120.174 | 18:127 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.050 |
+| 180-1.1.18.120.175 | 18:129 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.050 |
+| 180-1.1.18.120.176 | 18:131 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.050 |
+| 180-1.1.18.120.177 | 18:135 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.050 |
+| 180-1.1.18.120.178 | 18:139 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.050 |
+| 180-1.1.18.120.179 | 18:143 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.050 |
+| 180-1.1.18.120.180 | 18:145 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.050 |
+| 180-1.1.18.120.181 | 18:151 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.050 |
+| 180-1.1.18.120.182 | 18:157 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.050 |
+| 180-1.1.18.120.183 | 18:159 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.050 |
+| 180-1.1.18.120.184 | 18:163 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.050 |
+| 180-1.1.18.120.185 | 18:165 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.050 |
+| 180-1.1.18.120.186 | 18:167 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.050 |
+| 180-1.1.19.120.187 | 19:1 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.060 |
+| 180-1.1.19.120.188 | 19:7 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.060 |
+| 180-1.1.19.120.189 | 19:25 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.060 |
+| 180-1.1.19.120.190 | 19:29 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.060 |
+| 180-1.1.19.120.191 | 19:49 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1500.060 |
 | 180-1.1.19.120.192 | 19:61 |  | The folded rifle | T5.1500.070 |
 | 180-1.1.19.120.193 | 19:107 |  | Caledonia Police (CCPD) | T5.1500.070 |
 | 180-1.1.20.120.194 | 20:127 |  | The folded rifle | T5.1510.030 |
-| 180-1.1.21.120.195 | 21:5 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.050 |
+| 180-1.1.21.120.195 | 21:5 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.050 |
 | 180-1.1.21.120.196 | 21:17 |  | Chief John Whitford | T5.1510.050 |
 | 180-1.1.21.120.197 | 21:19 |  | Chief John Whitford | T5.1510.050 |
 | 180-1.1.21.120.198 | 21:75 |  |  | T5.1510.070 |
@@ -252,39 +252,39 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.21.120.201 | 21:271 |  | Chief John Whitford, Whitford is on Kain's payroll, The proof against the police | T5.1510.130 |
 | 180-1.1.22.120.202 | 22:35 |  | Chief John Whitford | T5.1510.150 |
 | 180-1.1.22.120.203 | 22:177 |  | Caledonia Police (CCPD), Whitford is on Kain's payroll | T5.1510.190 |
-| 180-1.1.23.120.204 | 23:87 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.230 |
-| 180-1.1.23.120.205 | 23:201 |  | Caledonia Police (CCPD), Tanks, or Brutes (the four enhanced officers) | T5.1510.250 |
+| 180-1.1.23.120.204 | 23:87 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.230 |
+| 180-1.1.23.120.205 | 23:201 |  | Caledonia Police (CCPD), Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.250 |
 | 180-1.1.24.120.206 | 24:65 |  | Caledonia Police (CCPD) | T5.1510.270 |
-| 180-1.1.24.120.207 | 24:161 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.290 |
-| 180-1.1.24.120.208 | 24:163 |  | Caledonia Police (CCPD), Tanks, or Brutes (the four enhanced officers) | T5.1510.290 |
-| 180-1.1.24.120.209 | 24:165 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.290 |
-| 180-1.1.24.120.210 | 24:171 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.290 |
-| 180-1.1.25.120.211 | 25:1 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.300 |
-| 180-1.1.25.120.212 | 25:27 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.300 |
-| 180-1.1.25.120.213 | 25:29 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.300 |
-| 180-1.1.25.120.214 | 25:95 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.300 |
-| 180-1.1.26.120.215 | 26:1 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.310 |
-| 180-1.1.26.120.216 | 26:7 |  | Caledonia Police (CCPD), Tanks, or Brutes (the four enhanced officers) | T5.1510.310 |
-| 180-1.1.26.120.217 | 26:21 |  | Philips's sidearm, Tanks, or Brutes (the four enhanced officers) | T5.1510.310 |
-| 180-1.1.26.120.218 | 26:57 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.320 |
-| 180-1.1.26.120.219 | 26:63 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.320 |
-| 180-1.1.26.120.220 | 26:67 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.320 |
-| 180-1.1.26.120.221 | 26:79 |  | Philips's sidearm, Tanks, or Brutes (the four enhanced officers) | T5.1510.320 |
+| 180-1.1.24.120.207 | 24:161 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.290 |
+| 180-1.1.24.120.208 | 24:163 |  | Caledonia Police (CCPD), Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.290 |
+| 180-1.1.24.120.209 | 24:165 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.290 |
+| 180-1.1.24.120.210 | 24:171 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.290 |
+| 180-1.1.25.120.211 | 25:1 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.300 |
+| 180-1.1.25.120.212 | 25:27 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.300 |
+| 180-1.1.25.120.213 | 25:29 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.300 |
+| 180-1.1.25.120.214 | 25:95 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.300 |
+| 180-1.1.26.120.215 | 26:1 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.310 |
+| 180-1.1.26.120.216 | 26:7 |  | Caledonia Police (CCPD), Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.310 |
+| 180-1.1.26.120.217 | 26:21 |  | Philips's sidearm, Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.310 |
+| 180-1.1.26.120.218 | 26:57 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.320 |
+| 180-1.1.26.120.219 | 26:63 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.320 |
+| 180-1.1.26.120.220 | 26:67 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.320 |
+| 180-1.1.26.120.221 | 26:79 |  | Philips's sidearm, Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.320 |
 | 180-1.1.26.120.222 | 26:85 |  | The SWAT guns do not fire, Philips's sidearm | T5.1510.320 |
 | 180-1.1.26.120.223 | 26:87 |  | The SWAT guns do not fire, Philips's sidearm | T5.1510.320 |
-| 180-1.1.26.120.224 | 26:89 |  | Philips's sidearm, Tanks, or Brutes (the four enhanced officers) | T5.1510.320 |
-| 180-1.1.26.120.225 | 26:113 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.340 |
-| 180-1.1.26.120.226 | 26:185 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.340 |
-| 180-1.1.27.120.227 | 27:1 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.350 |
-| 180-1.1.27.120.228 | 27:11 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.350 |
-| 180-1.1.27.120.229 | 27:15 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.350 |
-| 180-1.1.27.120.230 | 27:21 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.350 |
-| 180-1.1.27.120.231 | 27:25 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.360 |
-| 180-1.1.27.120.232 | 27:27 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.360 |
-| 180-1.1.27.120.233 | 27:29 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.360 |
-| 180-1.1.27.120.234 | 27:35 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.360 |
-| 180-1.1.27.120.235 | 27:45 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.360 |
-| 180-1.1.28.120.236 | 28:3 |  | Tanks, or Brutes (the four enhanced officers) | T5.1510.360 |
+| 180-1.1.26.120.224 | 26:89 |  | Philips's sidearm, Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.320 |
+| 180-1.1.26.120.225 | 26:113 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.340 |
+| 180-1.1.26.120.226 | 26:185 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.340 |
+| 180-1.1.27.120.227 | 27:1 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.350 |
+| 180-1.1.27.120.228 | 27:11 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.350 |
+| 180-1.1.27.120.229 | 27:15 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.350 |
+| 180-1.1.27.120.230 | 27:21 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.350 |
+| 180-1.1.27.120.231 | 27:25 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.360 |
+| 180-1.1.27.120.232 | 27:27 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.360 |
+| 180-1.1.27.120.233 | 27:29 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.360 |
+| 180-1.1.27.120.234 | 27:35 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.360 |
+| 180-1.1.27.120.235 | 27:45 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.360 |
+| 180-1.1.28.120.236 | 28:3 |  | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | T5.1510.360 |
 | 180-1.1.30.120.237 | 30:125 |  | Caledonia Police (CCPD) | T5.1520.040 |
 | 180-1.1.30.120.238 | 30:151 |  | The proof against the police | T5.1520.040 |
 | 180-1.1.30.120.239 | 30:161 |  | Chief John Whitford, Whitford is on Kain's payroll, The proof against the police | T5.1520.040 |

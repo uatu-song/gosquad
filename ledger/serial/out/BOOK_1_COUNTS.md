@@ -229,7 +229,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 180-7 | Police dogs | 10:39 |  | 3 |
 | 180-8 | SWAT | 11:37 |  | 14 |
 | 180-9 | Kain's armed guards (tower and mansion) | 17:173 | 12 | 30 |
-| 180-10 | Tanks, or Brutes (the four enhanced officers) | 18:93 | 13 | 56 |
+| 180-10 | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | 18:93 | 13 | 56 |
 | 180-11 | The giant (Kain changed by the Heart) | 22:171 | 5 | 88 |
 | 180-12 | Cosmic beings | 24:33 |  | 10 |
 | 180-13 | Kain's copies | 30:387 |  | 5 |
@@ -270,7 +270,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 190-30 | Caterers at the mansion | 21:207 | 1 |  |  |  |  |  |  | 1 |  |
 | 190-31 | Kain's mansion guards | 21:273 | 2 |  |  |  |  | 1 | 8 |  |  |
 | 190-32 | Transport cockpit crew | 23:57 |  |  |  |  |  |  |  | 1 |  |
-| 190-33 | The four enhanced officers, the Tanks or Brutes | 23:87 | 1 | 1 |  | 3 | 4 |  | 1 | 4 |  |
+| 190-33 | The four enhanced officers | 23:87 | 1 | 1 |  | 3 | 4 |  | 1 | 4 |  |
 | 190-34 | CADENS gallery console staff | 23:179 | 1 |  |  |  |  |  | 2 |  |  |
 | 190-35 | The three people lost on Main Street | 23:201 |  |  |  |  | 1 |  |  |  |  |
 | 190-36 | Civilians on Main Street | 24:161 | 1 |  |  |  |  |  | 1 |  |  |
@@ -487,7 +487,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 320-5 | The Hyper Seed | 5:32 | 39 | 14 | 7 |  | 2 | 8 | 26 | 1 | 6 |  | 1 |
 | 320-6 | The twenty-three cased artifacts | 17:175 |  | 4 | 1 |  |  |  | 3 |  |  |  |  |
 | 320-7 | The Heart of Tamois | 17:181 | 29 | 12 | 4 | 1 |  | 1 | 26 | 2 |  |  |  |
-| 320-8 | The Heart fragments in the four officers (the Tanks or Brutes) | 17:233 |  |  | 1 |  |  | 2 | 4 |  | 2 | 1 | 3 |
+| 320-8 | The Heart fragments in the four officers | 17:233 |  |  | 1 |  |  | 2 | 4 |  | 2 | 1 | 3 |
 | 320-9 | The three Hearts in storage | 30:413 |  |  |  |  |  |  | 1 |  |  |  |  |
 
 ## 330 Props: phones, drives, documents

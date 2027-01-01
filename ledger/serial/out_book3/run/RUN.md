@@ -2432,3 +2432,4 @@ Story time T5.2960.020 (on the timeline). Ratified By Joe on 2027-01-01, as chan
 
 ## Not coded
 
+- Move 24, squad: written, not coded yet (coded when the Book 3 thread sends it).
