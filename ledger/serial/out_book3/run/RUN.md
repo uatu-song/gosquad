@@ -1003,7 +1003,7 @@ Story time T5.2920.095 (provisional, not on the timeline). Cleared: shown to Joe
    Known by: Whitford, Kain.
 3. His radio asks about Leta's march. It's down to a few dozen, and the men he has two streets off could finish it tonight. "Leave them. Everybody to the bridge."
    Known by: Whitford, Kain.
-4. Kain sits down on the bed. "Leave the light on." "I'll be outside, sir." Whitford is through the door before he's finished saying it. He turns the key and looks at it. The man who had his daughter shot at, and the only key. He clips it to his belt and sits down against the door, facing the stairs. Behind him, the lamp shows an empty corner of the cell.
+4. Kain sits down on the bed. "Leave the light on." "I'll be outside, sir." Whitford is through the door before he's finished saying it. He turns the key and looks at it. The man who had his daughter shot at, and the only key. He clips it to his belt and sits down against the door, facing the stairs. Behind him, inside the locked cell with Kain, the lamp lights an empty corner, big enough for somebody to appear in.
    Known by: Whitford, Kain.
 
 | Code | Who | What kind | What | With |
@@ -1037,9 +1037,9 @@ Story time T5.2910.080 (provisional, not on the timeline). Cleared: shown to Joe
    Known by: Tess, Leta.
 5. Leta holds her face and kisses her. Dee claps, and then the rest of the dancers do, and Roxanne isn't the only one crying. "Why are they crying? I'm the one who got stood up." "You didn't have to look at her," says Dee. "She's been tragic."
    Known by: Tess, Leta, Ahdia.
-6. Dee takes the door. Tess's phone buzzes: Leah. She pockets it. "She said you missed me," says Leta. Tess looks round for Ahdia, who's gone. "When you're ready."
+6. Dee takes the door. Tess's phone buzzes: Leah. She pockets it. "She said you missed me," says Leta. Tess looks round for Ahdia, who's gone. "When you're ready," says Leta, about the other thing, and takes her hand.
    Known by: Tess, Leta.
-7. In the cab Leta falls asleep on her shoulder. Tess could finish the sentence now. She doesn't.
+7. At home Leta shifts the box to fit two plates. Isaiah Bennett's photograph is turned to Tess's chair. "You've been looking at him. I thought it was just me, still." She kisses the top of her head. Tess knows who paid to have him followed. "It's not just you," she says.
    Known by: Tess.
 
 | Code | Who | What kind | What | With |
@@ -1066,9 +1066,12 @@ Story time T5.2910.080 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-19.3.p13.600.019 | Tess Whitford | Acts | pockets a call or text from Leah unanswered | 100-21 Leah Turner |
 | 100-P2.3.p13.600.021 | Leta Owolowo | Acts | tells her Ahdia said she missed her: "When you're ready." | 100-19 Tess Whitford |
 | 100-19.3.p13.500.016 | Tess Whitford | Relationship | catches her out: that wasn't all she said | 100-12 Ahdia Bacchus |
-| 100-P2.3.p13.600.022 | Leta Owolowo | Acts | falls asleep on her shoulder in the cab | 100-19 Tess Whitford |
-| 100-19.3.p13.200.007 | Tess Whitford | Fact | could finish the sentence now, and doesn't | 100-P2 Leta Owolowo |
-| 100-19.3.p13.630.003 | Tess Whitford | Setup planted | goes home with the thing still unsaid | 100-P2 Leta Owolowo |
+| 100-19.3.p13.100.007 | Tess Whitford | On the page | at home with Leta, the box on the table between the plates | 330-P21 The box of candles and Isaiah's photograph |
+| 330-P22.3.p13.100.004 | Isaiah Bennett's photograph from the courthouse steps | On the page | turned to Tess's chair | 100-19 Tess Whitford |
+| 100-P2.3.p13.600.022 | Leta Owolowo | Acts | "You've been looking at him. I thought it was just me, still." Kisses the top of her head | 100-19 Tess Whitford |
+| 100-P2.3.p13.500.009 | Leta Owolowo | Relationship | kisses her for caring about Isaiah | 100-19 Tess Whitford |
+| 100-19.3.p13.200.007 | Tess Whitford | Fact | knows who paid to have Isaiah followed and doesn't say so; "It's not just you." | 100-P2 Leta Owolowo |
+| 100-19.3.p13.630.003 | Tess Whitford | Setup planted | Leta still hasn't been told what Ben found about Isaiah; Ruth is to hear it first | 100-P3 Isaiah Bennett |
 
 ## Not coded
 

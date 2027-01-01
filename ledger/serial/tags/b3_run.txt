@@ -568,6 +568,9 @@ cleared 25 | T5.2910.080 | shown to Joe, who has not ratified it. What Joe ruled
 25.6 tess act | pockets a call or text from Leah unanswered | leah
 25.6 leta act | tells her Ahdia said she missed her: "When you're ready." | tess
 25.6 tess bond | catches her out: that wasn't all she said | ahdia
-25.7 leta act | falls asleep on her shoulder in the cab | tess
-25.7 tess fact | could finish the sentence now, and doesn't | leta
-25.7 tess setup | goes home with the thing still unsaid | leta
+25.7 tess on | at home with Leta, the box on the table between the plates | candlebox
+25.7 isaiahphoto on | turned to Tess's chair | tess
+25.7 leta act | "You've been looking at him. I thought it was just me, still." Kisses the top of her head | tess
+25.7 leta bond | kisses her for caring about Isaiah | tess
+25.7 tess fact | knows who paid to have Isaiah followed and doesn't say so; "It's not just you." | leta
+25.7 tess setup | Leta still hasn't been told what Ben found about Isaiah; Ruth is to hear it first | isaiah
