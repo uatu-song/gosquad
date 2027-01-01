@@ -1921,3 +1921,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** After a 'A few days later...' card, open on the quiet of a compound. Go Squad fierce, terrifying, dead-eyed in their focus: a wave of ninjas sweeping away guards, obstacles and heads of organizations with frightening skill, efficiency and ingenuity. The reader is never in the room for the planning, only a witness to the execution. What they take and their goals are NOT set: ask Ruth what they target in response to Leta's death. Maybe the Secretary of Defense, Chief Whitford, or both, and Kain; all three, each at the specific nerve, pressure point or leverage, at their most vulnerable. Like the end of The Godfather, but nobody is shot: each is just given a message.
 
 **Filed:** ARCS:CHR-RUTH
+
+## 2027-01-01: moves 20 to 22, squad: Ruth's answer taken, with changes (B-0960)
+
+**Joe, verbatim:** "Yes but Leah didn't call it. She was just watching from the MCC. Ahdia was the one who typically called it. Victor is on the field. No one needs to be in the MCC to call it, because it's so well planned and they're all so motivated. Follow up the visit to Kain with Tess stalking Webb. Beating the ever loving shit out of him with her bare hands."
+
+**Ruled:** Yes to Ruth's steward's answer (20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks), with changes: Leah didn't call it on the night, she was just watching from the MCC; Ahdia was the one who typically called it. Victor is on the field. Nobody needs to be in the MCC to call it, because it is so well planned and they are all so motivated. The visit to Kain is followed by Tess stalking Webb and beating him with her bare hands (with B-0923: stopped by Ben).
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-VICTOR, ARCS:CHR-TESS, ARCS:CHR-LEAH, ARCS:CHR-WEBB; amends B-0959
+
+## 2027-01-01: Leah in the chair: the night stands (B-0961)
+
+**Joe, verbatim:** "no, i'm just saying that's not what she normally does like you were alluding"
+
+**Ruled:** Asked whether Leah talking to them and calling the holds on the night of the march comes out: no. Joe was only saying that calling it from the MCC is not what Leah normally does (Ahdia typically called it). The night as written stands.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0960
