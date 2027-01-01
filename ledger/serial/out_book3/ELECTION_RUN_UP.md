@@ -6,8 +6,7 @@ Moves 1 to 23 as written so far, then the rulings with no move yet. Joe, B-0997:
 
 - **When the election is:** a few months after the last confrontation. Joe: "A few months later. It doesn't matter." (B-1003) No date is ruled, and none is needed.
 - **How long until election day:** no half says. It isn't placed on a move.
-- **Of the 46 halves:** 3 name the run or the poll numbers, 5 only say how long the present administration has left, or that Kain is about to take over, 5 show Kain in public without the election coming up, and 33 have nothing.
-- **The five about the time left don't sit with B-1003.** They were written as if the change of president is weeks away. None says the vote has happened. Their wording is being changed.
+- **Of the 46 halves:** 3 name the run or the poll numbers, 4 only look ahead to the present administration ending or Kain taking over, without saying how soon, 5 show Kain in public without the election coming up, and 34 have nothing.
 
 ## What Book 2 leaves
 
@@ -36,21 +35,21 @@ Moves 1 to 23 as written so far, then the rulings with no move yet. Joe, B-0997:
 | Move 1, squad | The same night Book 2 ends, not quite morning. | Nothing |  |  | cleared |
 | Move 1, villains | Montclair Country Club with the Secretary, late the same night Book 2 ends, then police headquarters early the next morning. | Nothing |  |  | cleared |
 | Move 2, squad | The morning after the night Book 2 ends. | Nothing |  |  | cleared |
-| Move 2, villains | Washington and Caledonia police headquarters, soon after the board is announced. | The time left | The Secretary's money has to be spent before the present administration leaves. "year-end money that has to be spent before the administration leaves" | none | cleared |
+| Move 2, villains | Washington and Caledonia police headquarters, soon after the board is announced. | Nothing |  |  | cleared |
 | Move 3, squad | The same morning; Victor goes back to the community center. | Nothing |  |  | cleared |
-| Move 3, villains | his new oversight office inside police headquarters, after hours, weeks before the present administration leaves. | The time left | It's set weeks before the present administration leaves, and the Secretary is planning for when Kain takes over. "weeks before the present administration leaves" "a hold in Caledonia that will still be there when Kain takes over" | none | cleared |
+| Move 3, villains | his new oversight office inside police headquarters, after hours. | Before Kain takes over | The Secretary is planning for when Kain takes over. "a hold in Caledonia that will still be there when Kain takes over" | none | cleared |
 | Move 4, squad | Right after, leaving the community center. | Nothing |  |  | cleared |
-| Move 4, villains | a weeknight soon after the march. His telephone to hers, on the direct line only he has. | The time left | The Secretary wants CADENS closed before this administration ends. "before this administration ends" "before he leaves office" | none | cleared |
+| Move 4, villains | a weeknight soon after the march. His telephone to hers, on the direct line only he has. | Before Kain takes over | The Secretary wants CADENS closed before this administration ends. "before this administration ends" "before he leaves office" | none | cleared |
 | Move 5, squad | A night soon after the penthouse meeting. | Nothing |  |  | cleared |
 | Move 5, villains | his office in Washington, a few evenings after his call. This time the direct line rings on his end. | Nothing |  |  | cleared |
 | Move 6, squad | the same evening as move 4, squad, right after Leah drops Korede at the church hall and Leta thanks her "and for last night." That puts it before move 5's night, although it's told after. | Nothing |  |  | cleared |
-| Move 6, villains | his oversight office inside police headquarters in Caledonia, after hours, a few nights after Bourn's call. He's in town for golf. | The time left | The Secretary is waiting out his last weeks. "wait out his last weeks" | none | cleared |
+| Move 6, villains | his oversight office inside police headquarters in Caledonia, after hours, a few nights after Bourn's call. He's in town for golf. | Before Kain takes over | The Secretary is waiting out the rest of his time. "wait out the rest of his time where nobody can push him" | none | cleared |
 | Move 7, squad | the same night as move 5, squad. Ahdia is out in her coat and slippers, seeing Tess at the club. That's why she isn't home. | Nothing |  |  | cleared |
 | Move 7, villains | a few mornings after the march. A dry cleaner's near his precinct, just opening, with TRIOMF rifles on the corner outside. | Nothing |  |  | cleared |
 | Move 8, squad | an evening a couple of nights after move 7, squad. Ahdia has come home to Korede's note. | Nothing |  |  | cleared |
 | Move 8, villains | the street near city hall, minutes after the squad walk off. A corner shop, still open, with a dead payphone outside. Its cord is cut. | Nothing |  |  | cleared |
 | Move 9, squad | an evening a few days after the truck spot. The news about Webb is out. | Nothing |  |  | cleared |
-| Move 9, villains | the evening after the pool hall. It's the first gathering since the news that Webb has his job back. | The time left | The Secretary wants the marchers off the streets before Kain takes over. "before Kain takes over and has them killed" | none | cleared |
+| Move 9, villains | the evening after the pool hall. It's the first gathering since the news that Webb has his job back. | Before Kain takes over | The Secretary wants the marchers off the streets before Kain takes over. "before Kain takes over and has them killed" | none | cleared |
 | Move 10, squad | an evening or two after the fence went up. | Nothing |  |  | cleared |
 | Move 10, villains | late, a few nights after the fence. | THE ELECTION | Kain's poll numbers have stopped climbing. They went flat the night the emergency calls stopped. It's why he has Eidolon revived. "Kain is running for president, and his numbers have stopped climbing." "Every week the city got worse, Kain did better." "They go flat the same night." | B-0865, B-0867, B-0877 | cleared |
 | Move 11, squad | late, a few nights after the fence came open. | Nothing |  |  | cleared |

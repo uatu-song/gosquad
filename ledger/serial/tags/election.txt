@@ -5,15 +5,15 @@
 1 | none
 2 | none
 3 | none
-4 | clock | | The Secretary's money has to be spent before the present administration leaves. | "year-end money that has to be spent before the administration leaves"
+4 | none
 5 | none
-6 | clock | | It's set weeks before the present administration leaves, and the Secretary is planning for when Kain takes over. | "weeks before the present administration leaves" | "a hold in Caledonia that will still be there when Kain takes over"
+6 | clock | | The Secretary is planning for when Kain takes over. | "a hold in Caledonia that will still be there when Kain takes over"
 7 | none
 8 | clock | | The Secretary wants CADENS closed before this administration ends. | "before this administration ends" | "before he leaves office"
 9 | none
 10 | none
 11 | none
-12 | clock | | The Secretary is waiting out his last weeks. | "wait out his last weeks"
+12 | clock | | The Secretary is waiting out the rest of his time. | "wait out the rest of his time where nobody can push him"
 13 | none
 14 | none
 15 | none

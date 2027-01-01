@@ -25,7 +25,7 @@ for l in open('tags/election.txt'):
 for k in S:
     if k not in E:err.append(f'half {k} has no line in tags/election.txt')
 nm=lambda k:f"Move {(k+1)//2}, {'squad' if k%2 else 'villains'}"
-K=dict(names='THE ELECTION',clock='The time left',seen='Kain in public',none='Nothing')
+K=dict(names='THE ELECTION',clock='Before Kain takes over',seen='Kain in public',none='Nothing')
 T=[];cnt=dict.fromkeys(K,0)
 for k in sorted(S):
     if k not in E:continue
@@ -42,8 +42,8 @@ if err:print('\n'.join('! election: '+e for e in err))
 L=lambda X:[f'- {t} ({i})' for i,t in X]
 t=['# The run-up to the election, Book 3','',f'Moves 1 to {(max(S)+1)//2} as written so far, then the rulings with no move yet. Joe, B-0997: "The march to election day needs to be tracked from the start to end."','','## Where it stands','',
 '- **When the election is:** a few months after the last confrontation. Joe: "A few months later. It doesn\'t matter." (B-1003) No date is ruled, and none is needed.','- **How long until election day:** no half says. It isn\'t placed on a move.',
-f"- **Of the {len(S)} halves:** {cnt['names']} name the run or the poll numbers, {cnt['clock']} only say how long the present administration has left, or that Kain is about to take over, {cnt['seen']} show Kain in public without the election coming up, and {cnt['none']} have nothing.",
-'- **The five about the time left don\'t sit with B-1003.** They were written as if the change of president is weeks away. None says the vote has happened. Their wording is being changed.','',
+f"- **Of the {len(S)} halves:** {cnt['names']} name the run or the poll numbers, {cnt['clock']} only look ahead to the present administration ending or Kain taking over, without saying how soon, {cnt['seen']} show Kain in public without the election coming up, and {cnt['none']} have nothing.",
+'',
 '## What Book 2 leaves','']+L(B2)+['- The announcement is on a lobby television, in the first draft of Book 2\'s beats (move 9). Those beats are a draft.','- The only month named is in the same draft: Geneva tells Bourn that after November nobody touches the agency (move 5). It isn\'t a ruling of when the vote is.','- When Book 2 ends, Kain is still running. No ruling says how far off the vote is.','',
 '## Book 3, half by half','','"Nothing" means the half\'s file doesn\'t name the election and doesn\'t show Kain in front of the public. A blank under rulings means no ruling about the election sits on it. Times are the half\'s own words.','','| Half | When | What it has | | Rulings | State |','|---|---|---|---|---|---|']+T+['',
 '## Ruled, no move yet','']+L(OPEN)+['','## Older plans, not in the lists above','','- Joe, November 2 2026: "It\'s Kain\'s presidency and his policies. That\'s what dooms the world." The plan file with it has Kain winning at the end of Book 3.','- A timeline plan has Book 2 running from January to an election in November, and older outlines put election night at the end of Book 2 or at moves 25 to 28. The rulings above don\'t carry these over.','']
