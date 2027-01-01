@@ -419,7 +419,7 @@ ratified 19 | T5.2920.065 | By Joe on 2027-01-01, moves 1 to 14 together, "yes t
 19.7 korede bond | laughing, and proud to have him there | victor
 19.8 leahkey on | left in the open penthouse door | korede
 19.8 korede fact | says he locked the door; he hadn't | penthouse
-19.8 penthouse setup | its door stood open all evening, lights on, nothing touched; who opened it is undecided | korede
+19.8 penthouse setup | its door stood open all evening, lights on, nothing touched; Korede says he locked it, and he hadn't | korede
 ratified 20 | T5.2920.070 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: quality board 8.0; passed (B-0834); a few nights after the fence, late
 20.1 secdef on | in the burned lab under the TRIOMF building | clonelab
 20.1 kain on | in the burned lab; he makes the Secretary ask twice | clonelab
@@ -710,7 +710,7 @@ ratified 28 | T5.2920.105 | By Joe on 2027-01-01, moves 1 to 14 together, "yes t
 28.11 bourn act | "Can you build another?" and doesn't wait for him to answer | ryu
 28.11 ryu know | the interface isn't broken, and needs a drone at each end | ryuinterface
 28.11 ryu bond | keeps two things from her: it still works, and who "an operator" was | bourn
-28.11 ryu setup | nobody else knows the interface still works, or that it needs a drone at each end; not picked up yet | ryuinterface
+28.11 ryu setup | nobody else knows the interface still works, or that it needs a drone at each end; picked up at move 15 and told to Ruth at move 18 | ryuinterface
 ratified 29 | T5.2920.110 | The Eidolon rewrites, on the plan Joe took (B-0983), are in sentences 2, 7 and 8; Joe took them as written on 2027-01-01 (B-0991). by Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: the same location (B-0908), he's in a body made of tech and a living soldier and speaks through Ryu's interface (B-0933 to B-0937), he appears out of an airdropped vessel (B-0938), Ahdia, Tess and Leta take the remote regulator that shackles him and it's their strategic error (B-0939, B-0940), the mist still comes off him (B-0941), why they take it (B-0942), that Tess is the most likely one to say the line (B-0943), and that he's loose from here (B-0910). The players' picks, which Joe accepted with the whole: that he was injected, the regulator looking like a radio and the woman holding it, the Secretary's people thinking he'd fall down without it, "Where does it hurt?", that switching it back on doesn't hold him and he breaks it himself, that he goes down the street after the runners, the shields at both ends and the call to Ruth; that night, past midnight, still at the church.
 29.1 gruntsoldier on | a private who volunteered for a medical study | sciencefacility
 29.1 medicalhold on | his form | gruntsoldier
@@ -1161,7 +1161,7 @@ ratified 41 | T5.2940.030 | By Joe on 2027-01-01 ("Yes to all pending", B-0964),
 41.4 whitford act | "There were two." He's forgotten he's holding the radio | tess
 41.4 tess know | her father has known there were two shots | whitford
 41.4 tess act | doesn't tell the others that he knew | squad
-41.4 tess setup | she's keeping it; what comes of it isn't set | whitford
+41.4 tess setup | she's keeping it; Ben hears that she knew at move 22, villains, and Ruth is never told | whitford
 41.5 bridgeambulance on | a real one; nobody planned it | squad
 41.5 victor act | gets his barrier clear for it | bridgeambulance
 41.5 whitford feel | thinks it's come for him | bridgeambulance

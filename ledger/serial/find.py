@@ -51,8 +51,9 @@ Rulings are in through {last}.
 | You want | Look in |
 |---|---|
 | What Joe ruled | book2/BOOK_2_BEATS_AND_RULINGS.tsv, book3/BOOK_3_RULINGS.tsv |
-| Setups and payoffs | book1/SETUPS_AND_PAYOFFS.md, book2/SETUPS_AND_PAYOFFS_B2.md |
+| Setups and payoffs | book1/SETUPS_AND_PAYOFFS.md, book2/SETUPS_AND_PAYOFFS_B2.md, book3/SETUPS_AND_PAYOFFS_B3.md (what's in and what isn't) |
 | Book 3's moves, sentence by sentence, with who knows each one | book3/run/RUN.md |
+| Who knows which secret when Book 3 ends | book3/WHO_KNOWS_AT_THE_END.md |
 | Kain's election | book3/ELECTION_RUN_UP.md |
 | What's between two people | pairs/PAIRS.md |
 | When something happens | timeline/ |

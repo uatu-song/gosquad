@@ -1,6 +1,6 @@
 # The run-up to the election, Book 3
 
-Moves 1 to 28 as written so far, then the rulings that aren't in a written half yet. Joe, B-0997: "The march to election day needs to be tracked from the start to end."
+Moves 1 to 28 as written, then the rulings. Joe, B-0997: "The march to election day needs to be tracked from the start to end."
 
 ## Where it stands
 
@@ -48,7 +48,7 @@ Moves 1 to 28 as written so far, then the rulings that aren't in a written half 
 | Move 7, squad | the same night as move 5, squad. Ahdia is out in her coat and slippers, seeing Tess at the club. That's why she isn't home. | Nothing |  |  | ratified |
 | Move 7, villains | a few mornings after the march. A dry cleaner's near his precinct, just opening, with TRIOMF rifles on the corner outside. | Nothing |  |  | ratified |
 | Move 8, squad | an evening a couple of nights after move 7, squad. Ahdia has come home to Korede's note. | Nothing |  |  | ratified |
-| Move 8, villains | the street near city hall, minutes after the squad walk off. A corner shop, still open, with a dead payphone outside. Its cord is cut. | Nothing |  |  | cleared |
+| Move 8, villains | the street near city hall, minutes after the squad walk off. A corner shop, still open, with a dead payphone outside. Its cord is cut. | Nothing |  |  | THROWN OUT |
 | Move 9, squad | an evening a few days after the truck spot. The news about Webb is out. | Nothing |  |  | ratified |
 | Move 9, villains | the evening after the pool hall. It's the first gathering since the news that Webb has his job back. | Before Kain takes over | The Secretary wants the marchers off the streets before Kain takes over. "before Kain takes over and has them killed" | none | ratified |
 | Move 10, squad | an evening or two after the fence went up. | Nothing |  |  | ratified |
@@ -90,23 +90,26 @@ Moves 1 to 28 as written so far, then the rulings that aren't in a written half 
 | Move 28, squad | straight after. "You can go home. Right now!" | Kain in public | On camera, the people have the guns and the police are on their knees, and the police chief's daughter is Gloom Girl. Kain watches it. It's the picture Kain has to work with. "The police are on their knees." | B-1033 | ratified |
 | Move 28, villains | straight after, and then the next few days. Then a few months later. | THE ELECTION | Kain shows the country a picture cut a minute before the guns go down. The headline names Tess. A few months later Carl Tucker reports Kain's win. "They took the guns off our police. I stood there, and I bled for you." "opens with Carl Tucker joyfully reporting Kain's win" | B-0997, B-0999, B-1000, B-1001, B-1003, B-1019 | ratified |
 
-## Ruled, not in a written half yet
+## Ruled, not in any half
 
 - One or two scenes of Kain campaigning, with Reed as campaign manager, and anti Go Squad propaganda. He may be in and out of Caledonia, because it's a national race. For the treatment polish. (B-0976)
-- Eidolon's final rage fear falls on the marchers who stay. Kain thinks it'll help the polling numbers. (B-0985)
-- Kain no longer wants the voters who can't be converted dead. Eidolon is to make them mindless. (B-0986)
+
+## Joe's rulings about the end, and the half each is in
+
+- Move 25, villains. Eidolon's final rage fear falls on the marchers who stay. Kain thinks it'll help the polling numbers. (B-0985)
+- Move 25, villains. Kain no longer wants the voters who can't be converted dead. Eidolon is to make them mindless. (B-0986)
 - At move 24, villains, Kain sends the Brutes through his own people. Reed: "Those are our voters, sir." (B-1026)
 - At move 25, Kain stands bleeding while the city goes down. "They can still vote." (B-1029)
 - At the start of the last confrontation (move 24, squad, taken by Joe) Kain invites supporters from across the country and incites a riot, "Jan. 6 style." (B-1008)
-- Whitford delivers the win to Kain. (B-0779)
-- The loss is the election results. (B-0997)
+- Move 28, villains. Whitford delivers the win to Kain. (B-0779)
+- Move 28, villains. The loss is the election results. (B-0997)
 - A maybe of Joe's: Tess unmasking herself gives Kain everything needed to win. (B-0998)
-- The people are saved. The cops and Kain's followers don't learn from the grace they were shown, and they still vote in numbers for Kain. The whole country was watching Caledonia. (B-0999)
-- Caledonia knows what happened. The rest of the country gets Kain's propaganda about it. (B-1000)
-- The news after Tess unmasks: "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer" Webb. It doesn't name the election. (B-1001)
-- The same news uses an unflattering image of Leta. (B-1002)
-- Election day is a few months after the last confrontation. How long exactly doesn't matter. (B-1003)
-- THE RESULT. The ending of the book opens, a few months later, with Carl Tucker joyfully reporting Kain's win. The team and Korede are in the penthouse living room. (B-1019)
+- Move 28, both sides. The people are saved. The cops and Kain's followers don't learn from the grace they were shown, and they still vote in numbers for Kain. The whole country was watching Caledonia. (B-0999)
+- Move 28, villains. Caledonia knows what happened. The rest of the country gets Kain's propaganda about it. (B-1000)
+- Move 28, villains. The news after Tess unmasks: "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer" Webb. It doesn't name the election. (B-1001)
+- Move 28, villains. The same news uses an unflattering image of Leta. (B-1002)
+- Move 28, villains. Election day is a few months after the last confrontation. How long exactly doesn't matter. (B-1003)
+- Move 28, villains. THE RESULT. The ending of the book opens, a few months later, with Carl Tucker joyfully reporting Kain's win. The team and Korede are in the penthouse living room. (B-1019)
 
 ## Older plans, not in the lists above
 

@@ -785,7 +785,7 @@ Story time T5.2920.065 (on the timeline). Ratified By Joe on 2027-01-01, moves 1
 | 100-P1.3.b10.500.006 | Korede Owolowo | Relationship | laughing, and proud to have him there | 100-20 Victor Hernandez |
 | 330-P18.3.b10.100.002 | Leah's spare key to the penthouse | On the page | left in the open penthouse door | 100-P1 Korede Owolowo |
 | 100-P1.3.b10.200.002 | Korede Owolowo | Fact | says he locked the door; he hadn't | 420-2 Ahdia's penthouse |
-| 420-2.3.b10.630.001 | Ahdia's penthouse | Setup planted | its door stood open all evening, lights on, nothing touched; who opened it is undecided | 100-P1 Korede Owolowo |
+| 420-2.3.b10.630.001 | Ahdia's penthouse | Setup planted | its door stood open all evening, lights on, nothing touched; Korede says he locked it, and he hadn't | 100-P1 Korede Owolowo |
 
 ## Move 10, villains: ratified
 
@@ -1268,7 +1268,7 @@ Story time T5.2920.105 (on the timeline). Ratified By Joe on 2027-01-01, moves 1
 | 100-55.3.b14.600.016 | Director Harriet Bourn | Acts | "Can you build another?" and doesn't wait for him to answer | 100-66 Dr. Ryu Matsuda |
 | 100-66.3.b14.620.018 | Dr. Ryu Matsuda | Knows | the interface isn't broken, and needs a drone at each end | 250-P15 The interface Ryu builds to Eidolon (held) |
 | 100-66.3.b14.500.005 | Dr. Ryu Matsuda | Relationship | keeps two things from her: it still works, and who "an operator" was | 100-55 Director Harriet Bourn |
-| 100-66.3.b14.630.001 | Dr. Ryu Matsuda | Setup planted | nobody else knows the interface still works, or that it needs a drone at each end; not picked up yet | 250-P15 The interface Ryu builds to Eidolon (held) |
+| 100-66.3.b14.630.001 | Dr. Ryu Matsuda | Setup planted | nobody else knows the interface still works, or that it needs a drone at each end; picked up at move 15 and told to Ruth at move 18 | 250-P15 The interface Ryu builds to Eidolon (held) |
 
 ## Move 15, squad: ratified
 
@@ -2054,7 +2054,7 @@ Story time T5.2940.030 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to
 | 100-32.3.b21.600.040 | Chief John Whitford | Acts | "There were two." He's forgotten he's holding the radio | 100-19 Tess Whitford |
 | 100-19.3.b21.620.095 | Tess Whitford | Knows | her father has known there were two shots | 100-32 Chief John Whitford |
 | 100-19.3.b21.600.051 | Tess Whitford | Acts | doesn't tell the others that he knew | 510-1 The Go Squad |
-| 100-19.3.b21.630.005 | Tess Whitford | Setup planted | she's keeping it; what comes of it isn't set | 100-32 Chief John Whitford |
+| 100-19.3.b21.630.005 | Tess Whitford | Setup planted | she's keeping it; Ben hears that she knew at move 22, villains, and Ruth is never told | 100-32 Chief John Whitford |
 | 240-P14.3.b21.100.001 | The ambulance that comes over the bridge | On the page | a real one; nobody planned it | 510-1 The Go Squad |
 | 100-20.3.b21.600.030 | Victor Hernandez | Acts | gets his barrier clear for it | 240-P14 The ambulance that comes over the bridge |
 | 100-32.3.b21.240.004 | Chief John Whitford | Mind | thinks it's come for him | 240-P14 The ambulance that comes over the bridge |

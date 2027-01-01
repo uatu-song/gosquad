@@ -30,3 +30,12 @@ heatdish | heat ray, microwave weapon, active denial
 blindlight | dazzler, laser
 whitfordloudhailer | megaphone, bullhorn
 soundcannon | LRAD, sonic weapon
+kainrun | election, campaign, polls, poll numbers, vote, votes, president, presidency
+miniSun | fusion reactor, reactor, mini-sun, renewable fuel
+isaiahengineer | reactor, fusion reactor, Isaiah Bradley
+battlesuits | suit battery, suits run out, protections
+bellatrixaccess | phone with no line, Bellatrix's phone, how Bellatrix talks to Kain
+dianasline | last line, Don't do that, Trust
+kainpicture | propaganda, Kain's version, edited footage
+sealstaffer | sealed statement, lieutenant's statement, blackmail
+hitontess | assassination attempt on Tess, sniper, rifleman, vanished bullet

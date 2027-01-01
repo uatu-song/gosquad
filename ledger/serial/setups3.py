@@ -34,3 +34,4 @@ for s,h in H:
         if e['s']==s:t.append(f"| {e['n']} | {'Reader' if e['w']=='reader' else 'Joe, '+e['w']} | {cell(e['S'])} | {cell(e['R'])} | {cell(e['P'])} | {e['t']} |")
     t.append('')
 open('out_book3/SETUPS_AND_PAYOFFS_B3.md','w').write('\n'.join(t));print('setups b3:',n)
+open('out_book3/WHO_KNOWS_AT_THE_END.md','w').write(open('tags/who_knows_b3.md').read())

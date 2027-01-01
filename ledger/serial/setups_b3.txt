@@ -44,7 +44,7 @@ P 45.3 "I wasn't sleeping," she tells Ruth.
 S 38.2 The list of who was in the line is in his car, face down.
 S 41.4 "There were two," he says.
 R 42.6 Whitford got two words out.
-P 44.7 "An officer of mine fired twice in that hall. It was Webb."
+P 44.7 An officer of mine fired twice in that hall. It was Webb.
 P 44.12 "I knew he was going to," says Tess.
 = Kain's fake hair | IN | B-1009 B-1010 | Also planted in Book 1.
 S 23.4 "Hair?" "No."
@@ -68,7 +68,7 @@ S 20.8 There isn't a mark on it. It's still burning.
 S 29.3 "Where does it hurt?" he asks a man.
 P 50.4 Whatever you're afraid of, your body feels it.
 = They think he'll let go like last time | IN | B-0939 B-0942 | 
-S 29.5 "Nobody fought him, and he let go. Get that off him, and he'll chill out."
+S 29.5 Nobody fought him, and he let go. Get that off him, and he'll chill out.
 P 29.7 He stops jerking.
 P 34.5 They shut, and they won't open.
 = Tess and Ahdia switched him loose | IN | B-0931 B-0939 | They keep it from Ruth through the hall, and then say it.
@@ -85,11 +85,11 @@ P 50.7 She can't think whose name it is.
 P 50.8 "They can still vote," he says.
 = Exile Island ends Eidolon | IN | B-0168 B-0980 | How the stream gets out is Ryu with Bourn's code. Joe's "I imagine" also had a maybe about Jericho, and that isn't on the page.
 S 3.2 The dictators and the island are hers
-S 33.5 "I have to get DVDs and Arby's to the general tonight."
+S 33.5 I have to get DVDs and Arby's to the general tonight.
 P 53.4 So does everybody else's, and so does the big screen on the courthouse.
 P 53.9 Then all of it comes down at once, over the whole city, as black rain.
 = The order the general never got | IN | reader | 
-S 33.5 "I can't let him down. It's a whole thing."
+S 33.5 I can't let him down. It's a whole thing.
 R 35.2 "Two beef and cheddars," says Ahdia. "Curly fries."
 P 53.2 nobody's brought him his curly fries, and he's crying about it
 = The authorization that came fourteen hours late | IN | reader | Also Book 1.
@@ -143,11 +143,11 @@ S 12.3 It stopped, all over the city at once.
 P 20.2 They go flat the same night.
 P 28.8 It's dated the night the fear stopped.
 = The sound cannon | IN | B-0995 | 
-S 30.2 The sound cannon puts everybody down
+S 30.1 puts everybody down, and they don't get up again
 P 54.3 and gas, and the sound cannon
 = "You can go home" | IN | B-0994 | 
 S 30.5 "Go home, Ms. Owolowo."
-P 54.8 "You can go home. Right now!"
+P 54.8 You can go home. Right now!
 P 55.1 "We can, sure," says Gloom Girl. "But look around. . . dad."
 = The weapons and the gear change hands | IN | B-0996 B-1033 | 
 S 54.3 On the trucks there's a dish
@@ -168,7 +168,7 @@ S 50.5 Nothing happens. She does it again. She doesn't tell them.
 P 54.5 "I haven't had anything all night."
 = Kain wins the election | IN | B-0997 to B-1003 B-1019 | The campaign scenes are still to come. See Kain campaigning, below.
 S 20.1 Every week the city got worse, Kain did better.
-S 28.4 "When I win, I sign your budget."
+S 28.4 When I win, I sign your budget.
 P 56.2 "They took the guns off our police. I stood there, and I bled for you."
 P 56.4 Kain's win
 = Tess isn't answering the father | PART | B-0742 | Joe flagged the unanswered text as a potential setup. Tess goes on not answering, and then calls the chief "dad." The dinner itself is never brought up again after the penthouse.
@@ -221,12 +221,12 @@ P 56.11 Diana knocks her down.
 = Kain has seen Tess with Ahdia | PART | B-0898 B-0905 | Kain sees them together and thinks about it. Kain doesn't act on it in any sentence, and is told who Gloom Girl is by "dad."
 S 27.4 He looks from her to Ahdia, and says nothing.
 P 56.1 "That's your girl, John," says Kain.
-= Tess's other thing | OUT | reader | Tess tells Ruth there's another thing, and it's for after. It's never said.
+= Tess's other thing | OUT | reader | Tess tells Ruth there's another thing, and it's for after. It's never said. The final notes on move 28, squad say it's still owed, and that Ruth hasn't been told what Tess heard on the bridge.
 S 45.5 "There's another thing," says Tess. "After."
 = The lieutenant and the sealed statement | OUT | reader | The Secretary asks where the lieutenant is, and nobody answers. The statement is never opened.
 S 6.2 takes his sworn statement that the order came from the chief's office, and seals it
 R 44.10 "Where's the lieutenant?"
-= The empty seat on the police board | OUT | reader | The offer stands, and neither the seat nor the board comes up after the penthouse.
+= The empty seat on the police board | OUT | reader | The offer stands, and neither the seat nor the board comes up in a sentence after the penthouse. The notes on move 28, squad lean on it.
 S 2.4 She hasn't answered, and the offer stands.
 R 3.10 The chief's police board comes round on the news
 = The other name Whitford won't say | OUT | reader | The file's own note leaves it open who it is. The codex reads it as Isaiah Bennett, and that's a reading.
@@ -246,7 +246,7 @@ S 23.6 The top page is an address with two names on it, Tess's and Leta's.
 = Eidolon in the drains | LATER | B-0979 | Joe has Eidolon growing more articulate across several books.
 S 53.9 It runs off down the drains.
 = Korede joins the squad | LATER | B-0107 B-0842 | Joe: "not this book, longer down the line."
-S 13.3 "But your call's fixed."
+S 13.3 But your call's fixed.
 R 55.9 He crouches, and puts it down in the road, pointing away from both of them.
 = Who Diana is | LATER | B-0774 B-1031 | Joe's draft of what Diana says next is in PRIME_MONOLOGUE_AND_NAMING_DIANA.md.
 S 56.11 "Don't do that. Trust."

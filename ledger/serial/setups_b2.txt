@@ -1017,7 +1017,7 @@ J B-0742 "Flag it as potential setup"
 S* B-0742@3 Tess ignores her father's text
 R B-0797@3 her father texts and she ignores it
 R B-0823@3 Tess is not going to dinner and is not even answering her father
-N Joe flagged it as a potential setup at move 1, squad, of Book 3. No payoff is named.
+N Joe flagged it as a potential setup at move 1, squad, of Book 3. Joe named no payoff. Tess goes on not answering (moves 2, 19 and 27) and then calls the chief "dad" at move 28, squad. The dinner itself never comes up again.
 = bennetthit|720|Isaiah Bennett's death was a hit Kain commissioned (Joe's "could")
 J B-0853 "His investigation could tie Bennett's death as a targeted hit commissioned by the man himself"
 S* B-0853@3 Ben some much needed heft: his investigation
@@ -1086,7 +1086,7 @@ N SETUP STILL NEEDS WORK in earlier scenes (B-0899). No scene is named. So far i
 = kainrecognizes|710|Kain recognizes Ahdia from their confrontation in Book 1
 J B-0898 "Recognizes her and says something about their confrontation in book 1"
 P* B-0898@3 he recognizes her and says something about their confrontation in Book 1
-N Move 14, squad, not written yet. The plant is the confrontation in Book 1; what Kain says is not decided.
+N At move 14, squad: "You're the girl who should be dead." The plant is the confrontation in Book 1.
 = islandunused|710|Exile Island is set up early in Book 3 and has to come back through the book
 J B-0912 "That's a real gap. The dictator island thing is real."
 J B-0913 "my point is it's not being used"
@@ -1097,11 +1097,11 @@ R* B-0914@3 A point of discussion and a recurring bit
 R* B-0917@3 Ahdia casually says things like: I'll be right back
 R* B-0918@3 utterly hilarious, and weirdly, peppered into the most terrifying villains
 P* B-0863@3 until the Exile Island streaming
-N In this run it is in the chapter 2 screenplay (a draft Joe has not ruled on) and the penthouse scene (move 2, squad), in no half from there through move 16, villains, and back at move 17, squad: Ahdia's DVDs and Arby's on the river bank, and the general waiting at his table; the order is said again at move 18, squad (ratified, B-0956). Joe wants it to be a point of discussion and a recurring bit through the book (B-0914). The one later use Joe has named is the streaming at the end of the book (B-0863). The squad retreating to the island is from earlier drafts; asked if it happens in this run, Joe said "idk", so it is not set.
+N In this run it is in the chapter 2 screenplay (a draft Joe has not ruled on) and the penthouse scene (move 2, squad), in no half from there through move 16, villains, and back at move 17, squad: Ahdia's DVDs and Arby's on the river bank, and the general waiting at his table; the order is said again at move 18, squad (ratified, B-0956), and the show is on every screen at move 27, squad. Joe wants it to be a point of discussion and a recurring bit through the book (B-0914). The one later use Joe has named is the streaming at the end of the book (B-0863). The squad retreating to the island is from earlier drafts; asked if it happens in this run, Joe said "idk", so it is not set.
 = powervacuums
 J B-0914 "maybe the world is actually happier, but there are also power vacuums that form even bigger problems"
 S* B-0914@3 power vacuums form even bigger problems
-N In no half of the run yet: the old move 16, squad that used it was rewritten and it's out. The world being happier is a maybe of Joe's. What the bigger problems are is not set.
+N In no half of the finished run: the old move 16, squad that used it was rewritten and it's out. The world being happier is a maybe of Joe's. What the bigger problems are is not set.
 = webbambush
 J B-0923 "a few nights later, Tess stalks him as Gloom Girl and ambushes him, beats him nearly to death"
 S* B-0783@3 Webb kills Leta
@@ -1185,7 +1185,7 @@ N For the whole series, across several books of growth, ending in "the eloquence
 J B-0980 "Last minute idea in a desperate moment."
 S B-0980@3 a last minute idea in a desperate moment
 P* B-0168@3 dictator show airing on all screens
-N Joe's "I imagine" and "maybe", not settled: that the stream is Ryu's idea, maybe under Jericho's influence, maybe with Bourn's enabling (B-0980). No scene yet.
+N Joe's "I imagine" and "maybe", not settled: that the stream is Ryu's idea, maybe under Jericho's influence, maybe with Bourn's enabling (B-0980). Shown at move 27, squad (B-1032): Ryu does it with Bourn's code. Jericho isn't in it.
 = ringcontrol
 J B-0983 "other than that, yes"
 S* B-0983@3 came with Bellatrix's gift in Book 2
@@ -1201,7 +1201,7 @@ J B-0620 "Can they still vote? Yeah? Then they leave me no choice."
 J B-0986 "he changes his approach to make them mindless"
 S* B-0618 Kain wants to kill the protesters
 P* B-0986@3 he has Eidolon make them mindless
-N Set up in Book 2, where he wants them dead because they can still vote (B-0618, B-0620); in Book 3 he changes his approach. It's what Eidolon's final rage fear is for (B-0985). No move set.
+N Set up in Book 2, where he wants them dead because they can still vote (B-0618, B-0620); in Book 3 he changes his approach. It's what Eidolon's final rage fear is for (B-0985). Shown at move 25, villains, and undone at move 27, squad.
 = tessring|710|Tess takes Kain's hair in front of the cameras (move 24, squad)
 J B-1005 "I think it has to be something else of Kain's."
 J B-1010 "Behind him, Gloom Girl does the thing to steal his hair."
@@ -1214,7 +1214,7 @@ N On the page of move 24, squad. Kain's double sits without hair at move 12, squ
 = bellatrixaccess|720|How Bellatrix has access to Kain
 J B-0989 "Bellatrix's access to Kain needs to be explained here."
 S B-0603 She gives him a tool
-N For move 24, villains. Joe points at the woman in the Book 1 epilogue as a maybe ("Maybe there's something there"); not settled.
+N Not explained in any half. Joe asked for it at move 24, villains. Joe points at the woman in the Book 1 epilogue as a maybe ("Maybe there's something there"); not settled.
 = tessblunder|710|Tess's blunder, out of rage and grief
 J B-0990 "Whatever it is, it's out of rage and grief."
 S* B-0783@3 Webb kills Leta
@@ -1223,7 +1223,7 @@ N Joe: "I thought 26 is where Tess blunders. Whatever it is, it's out of rage an
 = squadking
 J B-0993 "center the protesters as the pressure point"
 S B-0975@3 nobody leaves
-N Joe's "at least for this purpose". Moves 24 to 28; no scene is placed yet.
+N Joe's "at least for this purpose". Moves 24 to 28, all written and taken.
 = wipeout
 J B-0992 "then the whole team wipeout threat should happen then"
 S B-0793@3 on its last move, 26
@@ -1260,7 +1260,7 @@ N It comes a few months after the last confrontation (B-1003). That it's because
 J B-1000 "the rest of the country are subject to Kain's propaganda about what happened"
 S* B-0976@3 anti Go Squad propaganda
 S* B-0999@3 The whole country was watching Caledonia
-N Joe's words. No scene shows it yet, and how Kain's version differs isn't said.
+N Joe's words. Shown at move 28, villains: a picture cut a minute before the guns go down. What's in the picture is the players' pick, taken with the whole.
 = tessheadline
 J B-1001 "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer"
 S* B-0830@3 That was just for Page Six, for dad.
@@ -1268,12 +1268,12 @@ S* B-0923@3 beats him nearly to death
 S* B-0994@3 She unmasks to him
 P* B-1001@3 The Page Six picture of Tess is reused, while a family photo of Webb is used
 P* B-1002@3 the press uses an unflattering image of Leta
-N Joe's words. Joe left Webb's first name blank. Where it falls isn't said.
+N Joe's words, at move 28, villains. Joe left Webb's first name blank; Marcus is per the files. That it comes before the title card is the players' pick.
 = finalconfront
 J B-1004 "it's all part of the final confrontation, just the start of it"
 S* B-0975@3 nobody leaves
 P* B-1004@3 moves 24 to 28 are one confrontation, at the march
-N Move 24, squad opens it. The moment Gloom Girl unmasks still has no move of its own.
+N Move 24, squad opens it. Gloom Girl unmasks at move 28, squad.
 = citywidefear
 J B-1006 "The fear and pain that Eidolon blankets the city in."
 S* B-0985@3 victims of Eidolon's final rage fear

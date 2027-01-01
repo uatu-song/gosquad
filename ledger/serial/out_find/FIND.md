@@ -358,7 +358,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Depression and isolation |  | 810-8 | book1/things/810-8_Depression_and_isolation.md; book2/things/810-8_Depression_and_isolation.md |
 | Diamond miners and strikers |  | 190-23 | book1/things/190-23_Diamond_miners_and_strikers.md |
 | Diana (Ahdia Prime) | Diana, Ahdia Prime, Ahdia-Prime, Prime | 100-P9 | book2/things/100-P9_Diana_Ahdia_Prime.md; book3/things/100-P9_Diana_Ahdia_Prime.md; book4/things/100-P9_Diana_Ahdia_Prime.md; book5/things/100-P9_Diana_Ahdia_Prime.md; book3/run/RUN.md |
-| Diana's line, the last of Book 3: "Don't do that. Trust." | Don't do that. Trust | 710-P213 | book3/things/710-P213_Diana_s_line_the_last_of_Book_3_Don_t_do_that_Trus.md; book3/run/RUN.md |
+| Diana's line, the last of Book 3: "Don't do that. Trust." | Don't do that. Trust, last line, Don't do that, Trust | 710-P213 | book3/things/710-P213_Diana_s_line_the_last_of_Book_3_Don_t_do_that_Trus.md; book3/run/RUN.md |
 | Diana, unseen, winds the five suits back about a minute (move 26, squad); nobody knows | winding the five suits back | 710-P211 | book3/things/710-P211_Diana_unseen_winds_the_five_suits_back_about_a_min.md; book3/run/RUN.md |
 | Direct thought |  | 830-10 | book1/things/830-10_Direct_thought.md |
 | Director Harriet Bourn | Bourn, Overseer | 100-55 | book1/things/100-55_Director_Harriet_Bourn.md; book2/things/100-55_Director_Harriet_Bourn.md; book3/things/100-55_Director_Harriet_Bourn.md; book3/run/RUN.md |
@@ -981,7 +981,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Hide-and-go-seek |  | 740-15 | book1/things/740-15_Hide_and_go_seek.md |
 | Hong Kong action movies |  | 740-88 | book1/things/740-88_Hong_Kong_action_movies.md |
 | Hope and what sustains it |  | 810-3 | book1/things/810-3_Hope_and_what_sustains_it.md; book2/things/810-3_Hope_and_what_sustains_it.md |
-| How Bellatrix has access to Kain |  | 720-P46 | book2/things/720-P46_How_Bellatrix_has_access_to_Kain.md; book3/things/720-P46_How_Bellatrix_has_access_to_Kain.md |
+| How Bellatrix has access to Kain | phone with no line, Bellatrix's phone, how Bellatrix talks to Kain | 720-P46 | book2/things/720-P46_How_Bellatrix_has_access_to_Kain.md; book3/things/720-P46_How_Bellatrix_has_access_to_Kain.md |
 | How Caledonia is policed |  | 730-1 | book1/things/730-1_How_Caledonia_is_policed.md |
 | How Jericho knows about Eidolon | for how he knows | 720-P24 | book2/things/720-P24_How_Jericho_knows_about_Eidolon.md |
 | How the Brutes are made: genetic modification, steroids, short-term gain |  | 610-P6 | book3/things/610-P6_How_the_Brutes_are_made_genetic_modification_stero.md; book3/run/RUN.md |
@@ -1004,7 +1004,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") |  | 720-P42 | book3/things/720-P42_Isaiah_Bennett_s_death_was_a_hit_Kain_commissioned.md |
 | Isaiah Bennett's mother |  | 100-P13 | book2/things/100-P13_Isaiah_Bennett_s_mother.md |
 | Isaiah Bennett's photograph from the courthouse steps |  | 330-P22 | book3/run/RUN.md |
-| Isaiah was the engineer behind the mini sun |  | 720-P29 | book2/things/720-P29_Isaiah_was_the_engineer_behind_the_mini_sun.md |
+| Isaiah was the engineer behind the mini sun | reactor, fusion reactor, Isaiah Bradley | 720-P29 | book2/things/720-P29_Isaiah_was_the_engineer_behind_the_mini_sun.md |
 | James Bond |  | 740-91 | book1/things/740-91_James_Bond.md |
 | Jean Grey |  | 740-86 | book1/things/740-86_Jean_Grey.md |
 | Jericho ambition |  | 710-P40 | book2/things/710-P40_Jericho_ambition.md |
@@ -1044,7 +1044,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Kain has the Hyper Seed |  | 720-6 | book1/things/720-6_Kain_has_the_Hyper_Seed.md |
 | Kain knows vigilantes are on to him |  | 720-7 | book1/things/720-7_Kain_knows_vigilantes_are_on_to_him.md |
 | Kain politicking, with Reed as his campaign manager (for the treatment polish) |  | 710-P184 | book3/things/710-P184_Kain_politicking_with_Reed_as_his_campaign_manager.md |
-| Kain puts a hit on Tess, and the bullet disappears | hit on Tess, assassination attempt, sniper bullet | 710-P157 | book3/things/710-P157_Kain_puts_a_hit_on_Tess_and_the_bullet_disappears.md |
+| Kain puts a hit on Tess, and the bullet disappears | hit on Tess, assassination attempt, sniper bullet, assassination attempt on Tess, sniper, rifleman, vanished bullet | 710-P157 | book3/things/710-P157_Kain_puts_a_hit_on_Tess_and_the_bullet_disappears.md |
 | Kain puts Webb at the top of the courthouse steps to say it himself |  | 710-P180 | book3/things/710-P180_Kain_puts_Webb_at_the_top_of_the_courthouse_steps_.md; book3/run/RUN.md |
 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan |  | 710-P179 | book3/things/710-P179_Kain_recalls_Eidolon_to_TRIOMF_the_Secretary_payin.md; book3/run/RUN.md |
 | Kain strikes the ring and Eidolon blankets the city (move 25, villains) |  | 710-P209 | book3/things/710-P209_Kain_strikes_the_ring_and_Eidolon_blankets_the_cit.md; book3/run/RUN.md |
@@ -1091,7 +1091,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Kain's office chair |  | 350-113 | book1/things/350-113_Kain_s_office_chair.md |
 | Kain's office over the city |  | 450-6 | book1/things/450-6_Kain_s_office_over_the_city.md |
 | Kain's parking-structure footage |  | 330-14 | book1/things/330-14_Kain_s_parking_structure_footage.md |
-| Kain's picture for the country: the police on their knees and the crowd with the guns, cut a minute before they're put down |  | 710-P218 | book3/run/RUN.md |
+| Kain's picture for the country: the police on their knees and the crowd with the guns, cut a minute before they're put down | propaganda, Kain's version, edited footage | 710-P218 | book3/run/RUN.md |
 | Kain's podium at the rally |  | 350-P12 | book2/things/350-P12_Kain_s_podium_at_the_rally.md |
 | Kain's podium the morning after the arena |  | 350-P22 | book2/things/350-P22_Kain_s_podium_the_morning_after_the_arena.md |
 | Kain's private security at the rally |  | 190-P11 | book2/things/190-P11_Kain_s_private_security_at_the_rally.md |
@@ -1100,7 +1100,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Kain's rings |  | 750-25 | book1/things/750-25_Kain_s_rings.md |
 | Kain's rings | Kain's ring, jewelry | 340-10 | book1/things/340-10_Kain_s_rings.md; book3/things/340-10_Kain_s_rings.md; book3/run/RUN.md |
 | Kain's rocket launcher | rocket launcher, RPG | 311-5 | book1/things/311-5_Kain_s_rocket_launcher.md |
-| Kain's run for president | presidential run, presidential race, simply announcing, announces, runs | 710-P20 | book2/things/710-P20_Kain_s_run_for_president.md; book3/things/710-P20_Kain_s_run_for_president.md; book3/run/RUN.md |
+| Kain's run for president | presidential run, presidential race, simply announcing, announces, runs, election, campaign, polls, poll numbers, vote, votes, president, presidency | 710-P20 | book2/things/710-P20_Kain_s_run_for_president.md; book3/things/710-P20_Kain_s_run_for_president.md; book3/run/RUN.md |
 | Kain's scientists | his scientists | 190-P32 | book3/things/190-P32_Kain_s_scientists.md; book3/run/RUN.md |
 | Kain's security takes over from the police |  | 710-P82 | book2/things/710-P82_Kain_s_security_takes_over_from_the_police.md |
 | Kain's shoe |  | 340-35 | book1/things/340-35_Kain_s_shoe.md |
@@ -1984,7 +1984,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The microphones in front of the hospital |  | 250-P27 | book3/run/RUN.md |
 | The milk crate in the row house alley |  | 350-117 | book1/things/350-117_The_milk_crate_in_the_row_house_alley.md |
 | The million views | million views | 710-P4 | book2/things/710-P4_The_million_views.md |
-| The mini sun | mini sun, mini-sun | 260-P1 | book2/things/260-P1_The_mini_sun.md; book3/things/260-P1_The_mini_sun.md; book4/things/260-P1_The_mini_sun.md |
+| The mini sun | mini sun, mini-sun, fusion reactor, reactor, renewable fuel | 260-P1 | book2/things/260-P1_The_mini_sun.md; book3/things/260-P1_The_mini_sun.md; book4/things/260-P1_The_mini_sun.md |
 | The minivan | minivan | 240-4 | book1/things/240-4_The_minivan.md |
 | The minivan driver |  | 100-35 | book1/things/100-35_The_minivan_driver.md |
 | The minivan driver's daughter |  | 100-36 | book1/things/100-36_The_minivan_driver_s_daughter.md |
@@ -2174,7 +2174,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The squad trains without the battle suits | simply training | 710-P50 | book2/things/710-P50_The_squad_trains_without_the_battle_suits.md |
 | The squad's basic protections against Eidolon's fear and pain, none of them impervious |  | 220-P12 | book2/things/220-P12_The_squad_s_basic_protections_against_Eidolon_s_fe.md; book3/things/220-P12_The_squad_s_basic_protections_against_Eidolon_s_fe.md; book3/run/RUN.md |
 | The squad's batons | baton | 313-5 | book1/things/313-5_The_squad_s_batons.md |
-| The squad's battle suits | battle suits, CADENS battle suit | 220-P2 | book2/things/220-P2_The_squad_s_battle_suits.md; book3/things/220-P2_The_squad_s_battle_suits.md; book3/run/RUN.md |
+| The squad's battle suits | battle suits, CADENS battle suit, suit battery, suits run out, protections | 220-P2 | book2/things/220-P2_The_squad_s_battle_suits.md; book3/things/220-P2_The_squad_s_battle_suits.md; book3/run/RUN.md |
 | The squad's boots |  | 340-29 | book1/things/340-29_The_squad_s_boots.md |
 | The squad's communicators | communicator, communicators | 220-P5 | book2/things/220-P5_The_squad_s_communicators.md |
 | The squad's days on protest watch | protest watch | 710-P24 | book2/things/710-P24_The_squad_s_days_on_protest_watch.md |
@@ -2194,7 +2194,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The stack of lumber on Firas's route |  | 360-3 | book1/things/360-3_The_stack_of_lumber_on_Firas_s_route.md |
 | The stacked pallet Leah goes through |  | 350-83 | book1/things/350-83_The_stacked_pallet_Leah_goes_through.md |
 | The stacked shipping containers at the docks |  | 350-26 | book1/things/350-26_The_stacked_shipping_containers_at_the_docks.md |
-| The staffer who takes the lieutenant's sealed statement |  | 100-P35 | book3/run/RUN.md |
+| The staffer who takes the lieutenant's sealed statement | sealed statement, lieutenant's statement, blackmail | 100-P35 | book3/run/RUN.md |
 | The staging roof | staging roof | 410-33 | book1/things/410-33_The_staging_roof.md |
 | The stairwell of Ahdia's building |  | 420-7 | book1/things/420-7_The_stairwell_of_Ahdia_s_building.md |
 | The stash duffel |  | 750-34 | book1/things/750-34_The_stash_duffel.md |

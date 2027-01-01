@@ -686,7 +686,7 @@ code	thing	concept	source	what	with
 100-P1.3.b10.500.006	Korede Owolowo	Relationship	RUN move 10, squad, sentence 7	laughing, and proud to have him there	100-20 Victor Hernandez
 330-P18.3.b10.100.002	Leah's spare key to the penthouse	On the page	RUN move 10, squad, sentence 8	left in the open penthouse door	100-P1 Korede Owolowo
 100-P1.3.b10.200.002	Korede Owolowo	Fact	RUN move 10, squad, sentence 8	says he locked the door; he hadn't	420-2 Ahdia's penthouse
-420-2.3.b10.630.001	Ahdia's penthouse	Setup planted	RUN move 10, squad, sentence 8	its door stood open all evening, lights on, nothing touched; who opened it is undecided	100-P1 Korede Owolowo
+420-2.3.b10.630.001	Ahdia's penthouse	Setup planted	RUN move 10, squad, sentence 8	its door stood open all evening, lights on, nothing touched; Korede says he locked it, and he hadn't	100-P1 Korede Owolowo
 100-P1.3.b10.620.021	Korede Owolowo	Knows	RUN move 10, squad, sentence 1	Victor comes to the penthouse looking for Leah, and finds Korede eating over the sink. The box from the steps is on Korede and Leta's kitchen table, and nobody eats there. He's been drying out the candles, and one stub is in his pocket. "They ran out of fence, though. They had to park a van." "What kind of van?" "Vans have a door on both sides."	
 100-20.3.b10.620.043	Victor Hernandez	Knows	RUN move 10, squad, sentence 1	Victor comes to the penthouse looking for Leah, and finds Korede eating over the sink. The box from the steps is on Korede and Leta's kitchen table, and nobody eats there. He's been drying out the candles, and one stub is in his pocket. "They ran out of fence, though. They had to park a van." "What kind of van?" "Vans have a door on both sides."	
 100-P1.3.b10.620.022	Korede Owolowo	Knows	RUN move 10, squad, sentence 2	"If you have to be somewhere, say now." "I'm all yours." Victor hurries him out. "Boss gets the doors."	
@@ -1109,7 +1109,7 @@ code	thing	concept	source	what	with
 100-55.3.b14.600.016	Director Harriet Bourn	Acts	RUN move 14, villains, sentence 11	"Can you build another?" and doesn't wait for him to answer	100-66 Dr. Ryu Matsuda
 100-66.3.b14.620.018	Dr. Ryu Matsuda	Knows	RUN move 14, villains, sentence 11	the interface isn't broken, and needs a drone at each end	250-P15 The interface Ryu builds to Eidolon (held)
 100-66.3.b14.500.005	Dr. Ryu Matsuda	Relationship	RUN move 14, villains, sentence 11	keeps two things from her: it still works, and who "an operator" was	100-55 Director Harriet Bourn
-100-66.3.b14.630.001	Dr. Ryu Matsuda	Setup planted	RUN move 14, villains, sentence 11	nobody else knows the interface still works, or that it needs a drone at each end; not picked up yet	250-P15 The interface Ryu builds to Eidolon (held)
+100-66.3.b14.630.001	Dr. Ryu Matsuda	Setup planted	RUN move 14, villains, sentence 11	nobody else knows the interface still works, or that it needs a drone at each end; picked up at move 15 and told to Ruth at move 18	250-P15 The interface Ryu builds to Eidolon (held)
 195-8.3.b14.620.002	Bellatrix	Knows	RUN move 14, villains, sentence 1	Late afternoon, in Kain's office. The phone with no line in it rings. "CADENS is four hundred feet below a government office building. I will give you the door." He doesn't ask her how she knows.	
 100-23.3.b14.620.028	Harding Kain	Knows	RUN move 14, villains, sentence 1	Late afternoon, in Kain's office. The phone with no line in it rings. "CADENS is four hundred feet below a government office building. I will give you the door." He doesn't ask her how she knows.	
 100-55.3.b14.620.019	Director Harriet Bourn	Knows	RUN move 14, villains, sentence 2	That evening, in the unmarked garage that leads into CADENS. Bourn gives Mack one of two coffees. "The dressing room. It was me." "Next time, ma'am, I drive." Ryu is taping a line on the floor for the officers. "It's loud, but only to your bones."	
@@ -1878,7 +1878,7 @@ code	thing	concept	source	what	with
 100-32.3.b21.600.040	Chief John Whitford	Acts	RUN move 21, squad, sentence 4	"There were two." He's forgotten he's holding the radio	100-19 Tess Whitford
 100-19.3.b21.620.095	Tess Whitford	Knows	RUN move 21, squad, sentence 4	her father has known there were two shots	100-32 Chief John Whitford
 100-19.3.b21.600.051	Tess Whitford	Acts	RUN move 21, squad, sentence 4	doesn't tell the others that he knew	510-1 The Go Squad
-100-19.3.b21.630.005	Tess Whitford	Setup planted	RUN move 21, squad, sentence 4	she's keeping it; what comes of it isn't set	100-32 Chief John Whitford
+100-19.3.b21.630.005	Tess Whitford	Setup planted	RUN move 21, squad, sentence 4	she's keeping it; Ben hears that she knew at move 22, villains, and Ruth is never told	100-32 Chief John Whitford
 240-P14.3.b21.100.001	The ambulance that comes over the bridge	On the page	RUN move 21, squad, sentence 5	a real one; nobody planned it	510-1 The Go Squad
 100-20.3.b21.600.030	Victor Hernandez	Acts	RUN move 21, squad, sentence 5	gets his barrier clear for it	240-P14 The ambulance that comes over the bridge
 100-32.3.b21.240.004	Chief John Whitford	Mind	RUN move 21, squad, sentence 5	thinks it's come for him	240-P14 The ambulance that comes over the bridge
