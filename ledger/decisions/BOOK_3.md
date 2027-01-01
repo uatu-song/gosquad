@@ -1985,3 +1985,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Tess does not go to Webb as herself: she brutalized him, she's done. Joe's idea, given as a maybe: Ruth as her champion. The thread's answer to the maybe: it works (the piece stays Tess's, Ruth acts for her; it follows Ruth's 'Get out from in front of Webb').
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-RUTH, ARCS:CHR-WEBB
+
+## 2027-01-01: move 23, squad: Ruth on the steps (B-0968)
+
+**Joe, verbatim:** "No. She goes not in costume. Stop trying to out everyone"
+
+**Ruled:** Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-TESS
