@@ -50,8 +50,8 @@ On record between the two themselves: 4 lines from Book 1's pages, 4 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 22, squad, sentence 3: Ruth Carter two fingers on his wrist: "It's going fast. So this one matters to you."
-- (not ratified) RUN move 22, squad, sentence 3: Ruth Carter "Get out from in front of Webb."
+- RUN move 22, squad, sentence 3: Ruth Carter two fingers on his wrist: "It's going fast. So this one matters to you."
+- RUN move 22, squad, sentence 3: Ruth Carter "Get out from in front of Webb."
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

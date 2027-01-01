@@ -107,7 +107,7 @@ On record between the two themselves: 6 lines from Book 1's pages, 4 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 22, villains, sentence 4: Victor Hernandez takes the other end of it
+- RUN move 22, villains, sentence 4: Victor Hernandez takes the other end of it
 
 ## The old 19-chapter Book 2 draft, since set aside
 

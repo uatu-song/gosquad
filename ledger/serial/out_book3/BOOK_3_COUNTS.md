@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 272 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 273 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -19,7 +19,7 @@
 | 100-16 | Ben Bukowski | 15 | 1 |  |
 | 100-19 | Tess Whitford | 71 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
-| 100-21 | Leah Turner | 21 | 4 | 3 |
+| 100-21 | Leah Turner | 22 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 32 | 2 | 13 |
 | 100-32 | Chief John Whitford | 16 | 1 | 1 |
@@ -41,7 +41,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 30 | 1 | 5 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 5 |  | 3 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 6 |  | 3 |
 | 180-5 | Regular police officers | 14 |  |  |
 | 180-12 | Cosmic beings | 5 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
@@ -63,7 +63,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 5 |  | 41 |
-| 195-P4 | Eidolon | 31 | 7 | 24 |
+| 195-P4 | Eidolon | 32 | 7 | 24 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -208,7 +208,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 530-2 | TRIOMF | 1 |  | 4 |
+| 530-2 | TRIOMF | 2 |  | 4 |
 
 ## 610 Abilities: powers
 
@@ -337,6 +337,13 @@
 | 920-P212 | Event: Ahdia stops everything and they walk up the hill; she goes down a street short, and Leah jumps off the roof | 3 |  |  |
 | 920-P213 | Event: Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess | 6 |  |  |
 | 920-P214 | Event: Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta | 2 |  |  |
+| 920-P215 | Event: Whitford faces the cameras; Kain puts two men and a lawyer on Webb, and calls Eidolon down under TRIOMF | 2 |  |  |
+| 920-P216 | Event: A few days later, the squad walk through the Secretary's guards and ask the soldier's name | 3 |  |  |
+| 920-P217 | Event: The Secretary sends for Whitford; Eidolon gets out and stands by Kain's cot | 2 |  |  |
+| 920-P218 | Event: The squad shut Whitford in on the bridge: "An officer fired. Say so." | 3 |  |  |
+| 920-P219 | Event: Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb | 2 |  |  |
+| 920-P220 | Event: The squad wake Kain beside his tanks; then Tess beats Webb nearly to death and Ben stops her | 3 |  |  |
+| 920-P221 | Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb | 2 |  |  |
 
 ## Every ruling filed under Book 3
 
@@ -584,7 +591,8 @@
 - B-0960 (changed in part by B-0961): Yes to Ruth's steward's answer (20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks), with changes: Leah didn't call it on the night, she was just watching from the MCC; Ahdia was the one who typically called it. Victor is on the field. Nobody needs to be in the MCC to call it, because it is so well planned and they are all so motivated. The visit to Kain is followed by Tess stalking Webb and beating him with her bare hands (with B-0923: stopped by Ben).
 - B-0961: Asked whether Leah talking to them and calling the holds on the night of the march comes out: no. Joe was only saying that calling it from the MCC is not what Leah normally does (Ahdia typically called it). The night as written stands.
 - B-0962: Yes to the players' pick: the same night Webb is found, Whitford stands up alone, without Kain, and says an officer fired and it was Webb. It comes an hour after the picture of Webb's face; Kain holds the picture up ('Look what they do'). Tess has spoiled the one thing the squad won.
-- B-0963: Eidolon standing outside the hospital is out. Instead he is recalled by Kain: he inexplicably stops attacking everyone and flies (he is a machine with that capability) to TRIOMF. This was part of Kain's plan: get the Secretary of Defense to do the expensive revival of Eidolon for him. When he is recalled is not given.
+- B-0963 (changed in part by B-0964): Eidolon standing outside the hospital is out. Instead he is recalled by Kain: he inexplicably stops attacking everyone and flies (he is a machine with that capability) to TRIOMF. This was part of Kain's plan: get the Secretary of Defense to do the expensive revival of Eidolon for him. When he is recalled is not given.
+- B-0964: Yes to all pending: Eidolon's recall placed at the hall just after Leah goes down (he goes straight up and flies to TRIOMF); move 19, villains; moves 20, 21 and 22, both halves, as written (halves 38 to 44), including the changed beats in 36 and 37.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

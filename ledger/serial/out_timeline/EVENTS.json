@@ -13645,6 +13645,156 @@
 "seen": []
 },
 {
+"code": "920-P215",
+"at": "T5.2930.020",
+"how": "ruled",
+"title": "Whitford faces the cameras; Kain puts two men and a lawyer on Webb, and calls Eidolon down under TRIOMF",
+"why": "Book 3, move 19, villains; ratified",
+"by": [
+"B-0964",
+"B-0963"
+],
+"part": [
+"100-32",
+"100-23",
+"100-P8",
+"195-P4",
+"100-76",
+"100-73"
+],
+"seen": []
+},
+{
+"code": "920-P216",
+"at": "T5.2940.010",
+"how": "ruled",
+"title": "A few days later, the squad walk through the Secretary's guards and ask the soldier's name",
+"why": "Book 3, move 20, squad; ratified",
+"by": [
+"B-0964",
+"B-0959",
+"B-0960"
+],
+"part": [
+"100-2",
+"100-19",
+"100-16",
+"100-20",
+"100-12",
+"100-76"
+],
+"seen": []
+},
+{
+"code": "920-P217",
+"at": "T5.2940.020",
+"how": "ruled",
+"title": "The Secretary sends for Whitford; Eidolon gets out and stands by Kain's cot",
+"why": "Book 3, move 20, villains; ratified",
+"by": [
+"B-0964",
+"B-0963"
+],
+"part": [
+"100-76",
+"100-32",
+"100-23",
+"195-P4",
+"100-73",
+"100-16"
+],
+"seen": []
+},
+{
+"code": "920-P218",
+"at": "T5.2940.030",
+"how": "ruled",
+"title": "The squad shut Whitford in on the bridge: \"An officer fired. Say so.\"",
+"why": "Book 3, move 21, squad; ratified",
+"by": [
+"B-0964",
+"B-0959",
+"B-0960"
+],
+"part": [
+"100-2",
+"100-19",
+"100-16",
+"100-20",
+"100-12",
+"100-32"
+],
+"seen": []
+},
+{
+"code": "920-P219",
+"at": "T5.2950.010",
+"how": "ruled",
+"title": "Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb",
+"why": "Book 3, move 21, villains; ratified",
+"by": [
+"B-0964",
+"B-0960"
+],
+"part": [
+"100-23",
+"100-32",
+"100-P8",
+"100-19",
+"195-P4",
+"100-73"
+],
+"seen": []
+},
+{
+"code": "920-P220",
+"at": "T5.2950.020",
+"how": "ruled",
+"title": "The squad wake Kain beside his tanks; then Tess beats Webb nearly to death and Ben stops her",
+"why": "Book 3, move 22, squad; ratified",
+"by": [
+"B-0964",
+"B-0923",
+"B-0960"
+],
+"part": [
+"100-2",
+"100-19",
+"100-16",
+"100-20",
+"100-12",
+"100-23",
+"195-P4",
+"100-P8"
+],
+"seen": []
+},
+{
+"code": "920-P221",
+"at": "T5.2950.030",
+"how": "ruled",
+"title": "Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb",
+"why": "Book 3, move 22, villains; ratified",
+"by": [
+"B-0964",
+"B-0962"
+],
+"part": [
+"100-23",
+"100-32",
+"100-P8",
+"100-2",
+"100-19",
+"100-16",
+"100-20",
+"100-12",
+"100-P1",
+"100-76",
+"100-73"
+],
+"seen": []
+},
+{
 "code": "920-P61",
 "at": "T5.2990.010",
 "how": "ruled",

@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 35 | 25 | 60 |
+| ruling only |  |  | 35 | 32 | 67 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2049,6 +2049,45 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: Book 3, move 19, squad; ratified; first light after the hall
 - Rulings: B-0957, B-0958
 - Part of it, off the page: Korede Owolowo, Tess Whitford, Leta Owolowo, Ruth Carter, Ahdia Bacchus, Ben Bukowski
+
+**T5.2930.020** Whitford faces the cameras; Kain puts two men and a lawyer on Webb, and calls Eidolon down under TRIOMF (920-P215; ruled)
+- Placed by: Book 3, move 19, villains; ratified
+- Rulings: B-0964, B-0963
+- Part of it, off the page: Chief John Whitford, Harding Kain, Officer Webb, Eidolon, The Secretary of Defense, Reed, Kain's aide
+
+## T5.2940
+
+**T5.2940.010** A few days later, the squad walk through the Secretary's guards and ask the soldier's name (920-P216; ruled)
+- Placed by: Book 3, move 20, squad; ratified
+- Rulings: B-0964, B-0959, B-0960
+- Part of it, off the page: Ruth Carter, Tess Whitford, Ben Bukowski, Victor Hernandez, Ahdia Bacchus, The Secretary of Defense
+
+**T5.2940.020** The Secretary sends for Whitford; Eidolon gets out and stands by Kain's cot (920-P217; ruled)
+- Placed by: Book 3, move 20, villains; ratified
+- Rulings: B-0964, B-0963
+- Part of it, off the page: The Secretary of Defense, Chief John Whitford, Harding Kain, Eidolon, Reed, Kain's aide, Ben Bukowski
+
+**T5.2940.030** The squad shut Whitford in on the bridge: "An officer fired. Say so." (920-P218; ruled)
+- Placed by: Book 3, move 21, squad; ratified
+- Rulings: B-0964, B-0959, B-0960
+- Part of it, off the page: Ruth Carter, Tess Whitford, Ben Bukowski, Victor Hernandez, Ahdia Bacchus, Chief John Whitford
+
+## T5.2950
+
+**T5.2950.010** Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb (920-P219; ruled)
+- Placed by: Book 3, move 21, villains; ratified
+- Rulings: B-0964, B-0960
+- Part of it, off the page: Harding Kain, Chief John Whitford, Officer Webb, Tess Whitford, Eidolon, Reed, Kain's aide
+
+**T5.2950.020** The squad wake Kain beside his tanks; then Tess beats Webb nearly to death and Ben stops her (920-P220; ruled)
+- Placed by: Book 3, move 22, squad; ratified
+- Rulings: B-0964, B-0923, B-0960
+- Part of it, off the page: Ruth Carter, Tess Whitford, Ben Bukowski, Victor Hernandez, Ahdia Bacchus, Harding Kain, Eidolon, Officer Webb
+
+**T5.2950.030** Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb (920-P221; ruled)
+- Placed by: Book 3, move 22, villains; ratified
+- Rulings: B-0964, B-0962
+- Part of it, off the page: Harding Kain, Chief John Whitford, Officer Webb, Ruth Carter, Tess Whitford, Ben Bukowski, Victor Hernandez, Ahdia Bacchus, Korede Owolowo, The Secretary of Defense, Reed, Kain's aide
 
 ## T5.2990
 

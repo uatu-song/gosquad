@@ -21,7 +21,7 @@ On record between the two themselves: 1 lines from Book 1's pages, 0 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 21, squad, sentence 3: Ruth Carter "That's both ends." (the steward's words)
-- (not ratified) RUN move 21, squad, sentence 4: Ruth Carter "An officer fired. Say so."
-- (not ratified) RUN move 21, squad, sentence 7: Ruth Carter "That's how you let one through."
+- RUN move 21, squad, sentence 3: Ruth Carter "That's both ends." (the steward's words)
+- RUN move 21, squad, sentence 4: Ruth Carter "An officer fired. Say so."
+- RUN move 21, squad, sentence 7: Ruth Carter "That's how you let one through."
 

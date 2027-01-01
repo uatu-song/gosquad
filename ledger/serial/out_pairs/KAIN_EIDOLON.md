@@ -22,18 +22,18 @@ On record between the two themselves: 0 lines from Book 1's pages, 9 from Joe's 
 - [Book 3] B-0866 (changed in part by B-0867): Gone, hunting nobody, until Kain's scientists bring him back. Joe: "yes, just start over with him"
 - [Book 3] B-0867 (changed in part by B-0870): At move 10, villains, Kain has him revived; what revives is worse, and Kain doesn't control it. Joe answered "sure" to wording put to him.
 - [Book 3] B-0877 (changed in part by B-0878): What comes back is something worse that Kain doesn't control. Joe: "I don't know make it the scene, does that break anything"
-- [Book 3] B-0963: Kain recalls him, and he stops attacking everyone and flies to TRIOMF. Joe: "he is recalled by Kain"
+- [Book 3] B-0963 (changed in part by B-0964): Kain recalls him, and he stops attacking everyone and flies to TRIOMF. Joe: "he is recalled by Kain"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 10, villains, sentence 4: Harding Kain can't command him
 - RUN move 16, squad, sentence 2: Harding Kain wants him back, and uses hurt people to bring him
-- (not ratified) RUN move 19, villains, sentence 8: Eidolon goes to the far room when he feels like it
-- (not ratified) RUN move 20, villains, sentence 7: Eidolon bends down by his cot while he sleeps
-- (not ratified) RUN move 21, villains, sentence 8: Eidolon the twelfth, standing in the dark end; the sentence doesn't name him
-- (not ratified) RUN move 22, squad, sentence 1: Eidolon against the wall with his eyes open, watching the cot
-- (not ratified) RUN move 22, squad, sentence 5: Eidolon comes and stands between him and the door
-- (not ratified) RUN move 22, squad, sentence 5: Eidolon stops, and doesn't go back
+- RUN move 19, villains, sentence 8: Eidolon goes to the far room when he feels like it
+- RUN move 20, villains, sentence 7: Eidolon bends down by his cot while he sleeps
+- RUN move 21, villains, sentence 8: Eidolon the twelfth, standing in the dark end; the sentence doesn't name him
+- RUN move 22, squad, sentence 1: Eidolon against the wall with his eyes open, watching the cot
+- RUN move 22, squad, sentence 5: Eidolon comes and stands between him and the door
+- RUN move 22, squad, sentence 5: Eidolon stops, and doesn't go back
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

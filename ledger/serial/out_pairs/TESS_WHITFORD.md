@@ -79,12 +79,12 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 - RUN move 15, villains, sentence 4: Tess Whitford hides the two of them from her father
 - RUN move 16, villains, sentence 5: Tess Whitford "He did this to the street."
 - RUN move 18, squad, sentence 3: Tess Whitford says it at her father's window
-- (not ratified) RUN move 19, villains, sentence 1: Chief John Whitford watches his daughter on the courthouse steps
-- (not ratified) RUN move 19, villains, sentence 1: Chief John Whitford rings her, gets her recorded voice, and hangs up before the tone
-- (not ratified) RUN move 19, villains, sentence 4: Chief John Whitford asked if he knew about the two of them: "No."
-- (not ratified) RUN move 21, squad, sentence 4: Chief John Whitford "There were two." He's forgotten he's holding the radio
-- (not ratified) RUN move 22, squad, sentence 6: Tess Whitford nearly says what the rest was, and doesn't
-- (not ratified) RUN move 22, villains, sentence 12: Tess Whitford "I knew he was going to."
+- RUN move 19, villains, sentence 1: Chief John Whitford watches his daughter on the courthouse steps
+- RUN move 19, villains, sentence 1: Chief John Whitford rings her, gets her recorded voice, and hangs up before the tone
+- RUN move 19, villains, sentence 4: Chief John Whitford asked if he knew about the two of them: "No."
+- RUN move 21, squad, sentence 4: Chief John Whitford "There were two." He's forgotten he's holding the radio
+- RUN move 22, squad, sentence 6: Tess Whitford nearly says what the rest was, and doesn't
+- RUN move 22, villains, sentence 12: Tess Whitford "I knew he was going to."
 
 ## The Book 3 test run only. NOT the book, not counted
 

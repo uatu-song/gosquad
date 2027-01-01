@@ -110,7 +110,7 @@ On record between the two themselves: 6 lines from Book 1's pages, 3 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 22, squad, sentence 7: Victor Hernandez "If I go, I won't stop her." Sits down by Ahdia
+- RUN move 22, squad, sentence 7: Victor Hernandez "If I go, I won't stop her." Sits down by Ahdia
 
 ## The Book 3 test run only. NOT the book, not counted
 

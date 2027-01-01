@@ -17,5 +17,5 @@ On record between the two themselves: 0 lines from Book 1's pages, 1 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 22, villains, sentence 9: Victor Hernandez plays it again, and waits at the end in case
+- RUN move 22, villains, sentence 9: Victor Hernandez plays it again, and waits at the end in case
 

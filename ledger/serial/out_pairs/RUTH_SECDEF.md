@@ -10,8 +10,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 20, squad, sentence 8: Ruth Carter "You dropped this. What's his name?" (the steward's words)
-- (not ratified) RUN move 20, squad, sentence 8: Ruth Carter "Find out. If you ever send anybody down like that again, we'll bring him here to you, and you can sit with him."
+- RUN move 20, squad, sentence 8: Ruth Carter "You dropped this. What's his name?" (the steward's words)
+- RUN move 20, squad, sentence 8: Ruth Carter "Find out. If you ever send anybody down like that again, we'll bring him here to you, and you can sit with him."
 
 ## The Book 3 test run only. NOT the book, not counted
 

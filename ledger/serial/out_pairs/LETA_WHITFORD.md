@@ -14,5 +14,5 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 - RUN move 15, villains, sentence 5: Chief John Whitford "You stopped a stampede. Stop this. Next time it won't be my people who come."
 - RUN move 15, villains, sentence 5: Leta Owolowo "Say his name, and you can have it."
 - RUN move 15, villains, sentence 5: Chief John Whitford looks at the bricks: "Go home, Ms. Owolowo."
-- (not ratified) RUN move 21, villains, sentence 1: Chief John Whitford is going to say "An officer of mine fired twice in that hall, and Leta Owolowo's dead."
+- RUN move 21, villains, sentence 1: Chief John Whitford is going to say "An officer of mine fired twice in that hall, and Leta Owolowo's dead."
 

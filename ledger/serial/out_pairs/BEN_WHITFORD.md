@@ -13,5 +13,5 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 22, squad, sentence 6: Ben Bukowski "The chief got two words out."
+- RUN move 22, squad, sentence 6: Ben Bukowski "The chief got two words out."
 

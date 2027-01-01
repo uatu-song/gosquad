@@ -122,14 +122,14 @@ On record between the two themselves: 7 lines from Book 1's pages, 3 from Joe's 
 - (not ratified) RUN move 2, squad, sentence 12: Ben Bukowski tells her what he didn't tell the room
 - (not ratified) RUN move 11, squad, sentence 1: Ruth Carter told him to ring Tess before he touches anything
 - (not ratified) RUN move 11, squad, sentence 1: Ruth Carter says he's the best man she knows, and not to let him near a computer
-- (not ratified) RUN move 20, squad, sentence 7: Ruth Carter points at a door
-- (not ratified) RUN move 20, squad, sentence 7: Ben Bukowski goes through it without checking, and stands so nobody can hurry her
-- (not ratified) RUN move 20, squad, sentence 10: Ben Bukowski looks at her: "Later."
-- (not ratified) RUN move 21, squad, sentence 6: Ben Bukowski takes the weight of it; the sentence doesn't name him
-- (not ratified) RUN move 21, squad, sentence 6: Ruth Carter doesn't look to see who's got it
-- (not ratified) RUN move 21, squad, sentence 8: Ben Bukowski straps her arm across her with his belt
-- (not ratified) RUN move 21, squad, sentence 8: Ruth Carter "Thank you for that."
-- (not ratified) RUN move 22, villains, sentence 14: Ben Bukowski "She went for Webb. I was there. I watched."
+- RUN move 20, squad, sentence 7: Ruth Carter points at a door
+- RUN move 20, squad, sentence 7: Ben Bukowski goes through it without checking, and stands so nobody can hurry her
+- RUN move 20, squad, sentence 10: Ben Bukowski looks at her: "Later."
+- RUN move 21, squad, sentence 6: Ben Bukowski takes the weight of it; the sentence doesn't name him
+- RUN move 21, squad, sentence 6: Ruth Carter doesn't look to see who's got it
+- RUN move 21, squad, sentence 8: Ben Bukowski straps her arm across her with his belt
+- RUN move 21, squad, sentence 8: Ruth Carter "Thank you for that."
+- RUN move 22, villains, sentence 14: Ben Bukowski "She went for Webb. I was there. I watched."
 
 ## The old 19-chapter Book 2 draft, since set aside
 

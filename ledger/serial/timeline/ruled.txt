@@ -148,3 +148,24 @@ e r_b3m36 T5.2920.124 ruled | Webb kills Leta; Tess takes off her mask; Leah tak
 e r_b3m37 T5.2930.010 ruled | Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta | Book 3, move 19, squad; ratified; first light after the hall
  b B-0957 B-0958
  w korede,tess,leta,ruth,ahdia,ben
+e r_b3m38 T5.2930.020 ruled | Whitford faces the cameras; Kain puts two men and a lawyer on Webb, and calls Eidolon down under TRIOMF | Book 3, move 19, villains; ratified
+ b B-0964 B-0963
+ w whitford,kain,webb,eidolon,secdef,reed
+e r_b3m39 T5.2940.010 ruled | A few days later, the squad walk through the Secretary's guards and ask the soldier's name | Book 3, move 20, squad; ratified
+ b B-0964 B-0959 B-0960
+ w ruth,tess,ben,victor,ahdia,secdef
+e r_b3m40 T5.2940.020 ruled | The Secretary sends for Whitford; Eidolon gets out and stands by Kain's cot | Book 3, move 20, villains; ratified
+ b B-0964 B-0963
+ w secdef,whitford,kain,eidolon,reed,ben
+e r_b3m41 T5.2940.030 ruled | The squad shut Whitford in on the bridge: "An officer fired. Say so." | Book 3, move 21, squad; ratified
+ b B-0964 B-0959 B-0960
+ w ruth,tess,ben,victor,ahdia,whitford
+e r_b3m42 T5.2950.010 ruled | Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb | Book 3, move 21, villains; ratified
+ b B-0964 B-0960
+ w kain,whitford,webb,tess,eidolon,reed
+e r_b3m43 T5.2950.020 ruled | The squad wake Kain beside his tanks; then Tess beats Webb nearly to death and Ben stops her | Book 3, move 22, squad; ratified
+ b B-0964 B-0923 B-0960
+ w ruth,tess,ben,victor,ahdia,kain,eidolon,webb
+e r_b3m44 T5.2950.030 ruled | Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb | Book 3, move 22, villains; ratified
+ b B-0964 B-0962
+ w kain,whitford,webb,ruth,tess,ben,victor,ahdia,korede,secdef,reed

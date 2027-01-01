@@ -1665,7 +1665,7 @@ Story time T5.2920.122 (on the timeline). Ratified by Joe on 2027-01-01, moves 1
 
 ## Move 18, villains: ratified
 
-Story time T5.2920.124 (on the timeline). Ratified NOT YET SEEN BY JOE: the part of sentence 7 where Eidolon goes straight up, written on Joe's word (B-0963) after the yes; the rest is ratified. By Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: an army of police in riot gear, "No live ammunition," Webb as one of many, without empathy, kills Leta with Korede there, the cruel irony of it, Tess takes off her mask to hold Leta and wails, and only Korede sees (B-0921 to B-0927), Leta's last words to Tess (B-0953), and Leah seems to fly out of the sky and takes the hit for Tess (B-0893, B-0952). The players' picks, which Joe accepted with the whole: Whitford sending the police in to keep Kain's men out, Webb keeping his live rounds, the black hiding Tess's face, Leta saying Isaiah's name when Webb shoots her, Korede putting the mask back on Tess, Ben and Victor getting there just too late, Korede staying, and Webb never knowing what he hit; the same minute, at the hall.
+Story time T5.2920.124 (on the timeline). Ratified By Joe on 2027-01-01, moves 15 to 18 together (B-0956), and the part of sentence 7 where Eidolon goes straight up, written later on Joe's word (B-0963), by B-0964. What Joe ruled: an army of police in riot gear, "No live ammunition," Webb as one of many, without empathy, kills Leta with Korede there, the cruel irony of it, Tess takes off her mask to hold Leta and wails, and only Korede sees (B-0921 to B-0927), Leta's last words to Tess (B-0953), and Leah seems to fly out of the sky and takes the hit for Tess (B-0893, B-0952). The players' picks, which Joe accepted with the whole: Whitford sending the police in to keep Kain's men out, Webb keeping his live rounds, the black hiding Tess's face, Leta saying Isaiah's name when Webb shoots her, Korede putting the mask back on Tess, Ben and Victor getting there just too late, Korede staying, and Webb never knowing what he hit; the same minute, at the hall.
 
 1. Whitford's back behind the line. "I'm sending my own," says Kain. "No, sir. Mine." "Shields and hands," he tells them. "Walk them out. No live ammunition." A bag goes along the line for the magazines. One of them hands it on, and nothing goes in.
    Known by: Whitford, Kain, Webb.
@@ -1753,7 +1753,7 @@ Story time T5.2920.124 (on the timeline). Ratified NOT YET SEEN BY JOE: the part
 
 ## Move 19, squad: ratified
 
-Story time T5.2930.010 (on the timeline). Ratified NOT YET SEEN BY JOE: sentence 6, rewritten on Joe's word (B-0963) after the yes; the rest is ratified. By Joe on 2027-01-01 (B-0958, "Yes take it."); Joe was shown it before the small fixes after rating. What Joe took first, as the setting (B-0957): Tess's steward's answer: Tess going back up as herself and sitting with Korede, the walk to the courthouse, "I told them to switch it off. I was sure.", Korede saying who shot Leta, and "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." and then Isaiah Bennett's name; the words are the steward's. "I want her to tell me" is Joe's line (B-0955). The players' picks, which Joe accepted with the whole: Leah being at CADENS with CR-7 used on her and not waking, the examiner's building being on the square, that Ruth tells Tess and when, Ahdia owning up with Tess and Ruth holding the remote now, Ben waiting at the bottom of the street, Korede keeping the masks out of it, everybody thinking Tess went down the hill with the rest, the van in the fence still being unlocked, and the department denying that any officer fired; first light, the same morning, five or six hours after the hall.
+Story time T5.2930.010 (on the timeline). Ratified By Joe on 2027-01-01 (B-0958, "Yes take it."), and sentence 6, rewritten later on Joe's word (B-0963), by B-0964; Joe was shown it before the small fixes after rating. What Joe took first, as the setting (B-0957): Tess's steward's answer: Tess going back up as herself and sitting with Korede, the walk to the courthouse, "I told them to switch it off. I was sure.", Korede saying who shot Leta, and "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." and then Isaiah Bennett's name; the words are the steward's. "I want her to tell me" is Joe's line (B-0955). The players' picks, which Joe accepted with the whole: Leah being at CADENS with CR-7 used on her and not waking, the examiner's building being on the square, that Ruth tells Tess and when, Ahdia owning up with Tess and Ruth holding the remote now, Ben waiting at the bottom of the street, Korede keeping the masks out of it, everybody thinking Tess went down the hill with the rest, the van in the fence still being unlocked, and the department denying that any officer fired; first light, the same morning, five or six hours after the hall.
 
 1. First light. Korede's been with Leta all night, with her phone. She'd told everybody to let her know when they got in, and it keeps lighting up. "Home safe." Leah's at CADENS. Ruth got the bullet out, and she isn't waking up, and Victor won't leave her. Ryu does up Ahdia's shoes, because her hands won't.
    Known by: Korede, Ryu, Ahdia, Leah, Victor.
@@ -1835,9 +1835,9 @@ Story time T5.2930.010 (on the timeline). Ratified NOT YET SEEN BY JOE: sentence
 | 100-19.3.b19.600.046 | Tess Whitford | Acts | says the name Leta didn't get to finish | 100-P3 Isaiah Bennett |
 | 100-P3.3.b19.100.004 | Isaiah Bennett | On the page | his name; nobody shouts it back | 190-P31 The people Leta brings to the courthouse steps |
 
-## Move 19, villains: cleared, not ratified
+## Move 19, villains: ratified
 
-Story time T5.2930.020 (provisional, not on the timeline). Cleared: not ratified by Joe. What Joe ruled: Kain recalls Eidolon, who flew to TRIOMF, and Kain's plan was to have the Secretary do the expensive revival for him (B-0963). Everything else is the players' picks: Whitford going out to the cameras himself, Kain putting two men and a lawyer on Webb, the Secretary staying in town, how Kain calls Eidolon, that Kain can call him and not command him, and the parachute being left and taken; the same morning, minutes after the steps, until dark.
+Story time T5.2930.020 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: Kain recalls Eidolon, who flew to TRIOMF, and Kain's plan was to have the Secretary do the expensive revival for him (B-0963). Everything else is the players' picks, which Joe accepted with the whole: Whitford going out to the cameras himself, Kain putting two men and a lawyer on Webb, the Secretary staying in town, how Kain calls Eidolon, that Kain can call him and not command him, and the parachute being left and taken; the same morning, minutes after the steps, until dark.
 
 1. Whitford watches his daughter on the courthouse steps. "She's my girlfriend." He rings her. He gets her recorded voice, and hangs up before the tone.
    Known by: Whitford.
@@ -1862,42 +1862,42 @@ Story time T5.2930.020 (provisional, not on the timeline). Cleared: not ratified
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-32.3.p19.600.032 | Chief John Whitford | Acts | watches his daughter on the courthouse steps | 100-19 Tess Whitford |
-| 100-32.3.p19.620.038 | Chief John Whitford | Knows | Leta was her girlfriend | 100-19 Tess Whitford |
-| 720-P18.3.p19.100.002 | Tess and Leta are together, and her father doesn't know | On the page | her father hears it when the city does | 100-32 Chief John Whitford |
-| 100-32.3.p19.600.033 | Chief John Whitford | Acts | rings her, gets her recorded voice, and hangs up before the tone | 100-19 Tess Whitford |
-| 330-P41.3.p19.100.001 | Whitford's list of who was in the line | On the page | face down in his car | 100-32 Chief John Whitford |
-| 100-32.3.p19.200.007 | Chief John Whitford | Fact | would have to say he heard two shots and let the news say nobody fired | 710-P176 The police say no officer fired |
-| 100-32.3.p19.600.034 | Chief John Whitford | Acts | tells himself there'll be a review | 100-P8 Officer Webb |
-| 100-23.3.p19.600.023 | Harding Kain | Acts | "Ask him what he needs. Don't tell John." | 100-P8 Officer Webb |
-| 100-23.3.p19.500.010 | Harding Kain | Relationship | keeps it from Whitford that he's looking after Webb | 100-32 Chief John Whitford |
-| 100-32.3.p19.600.035 | Chief John Whitford | Acts | goes down to the cameras himself: "An officer's been placed on leave, with pay, while we review it." | 100-P8 Officer Webb |
-| 710-P176.3.p19.100.003 | The police say no officer fired | On the page | he doesn't say "shot" and he doesn't say her name | 100-P2 Leta Owolowo |
-| 100-32.3.p19.600.036 | Chief John Whitford | Acts | asked if he knew about the two of them: "No." | 100-19 Tess Whitford |
-| 410-P25.3.p19.100.004 | The courthouse | On the page | the steps are full at noon | 190-P31 The people Leta brings to the courthouse steps |
-| 100-P1.3.p19.100.004 | Korede Owolowo | On the page | asleep in the folding chair | 410-P25 The courthouse |
-| 100-P8.3.p19.600.009 | Officer Webb | Acts | turns her brother down on the television | 100-P1 Korede Owolowo |
-| 340-P19.3.p19.100.001 | Webb's uniform | On the page | he goes through its pockets and rings the cleaner's: "Can you have it ready by Thursday?" | 410-P30 The dry cleaner's |
-| 730-P18.3.p19.100.002 | Webb is without empathy | On the page | what he thinks about is his uniform | 100-P8 Officer Webb |
-| 190-P43.3.p19.100.001 | The two men Kain puts outside Webb's door | On the page | two men outside his door by noon | 100-P8 Officer Webb |
-| 100-76.3.p19.600.027 | The Secretary of Defense | Acts | sends back the car to the airport | 100-76 The Secretary of Defense |
-| 100-76.3.p19.200.005 | The Secretary of Defense | Fact | doesn't know who's got his soldier | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
-| 240-P11.3.p19.100.002 | The airdropped vessel Eidolon appears out of | On the page | collected off the lot by two people in hard hats | 190-P44 The two people in hard hats who collect the pod |
-| 190-P44.3.p19.600.001 | The two people in hard hats who collect the pod | Acts | the parachute isn't on their list | 350-P39 The parachute Eidolon's pod came down on |
-| 350-P39.3.p19.100.001 | The parachute Eidolon's pod came down on | On the page | left behind | 410-P29 The church hall where Leta thanks the marchers |
-| 195-P4.3.p19.100.003 | Eidolon | On the page | under TRIOMF, in gray, the plate on his back | 450-P2 TRIOMF headquarters, the tower at the end of the street |
-| 710-P179.3.p19.100.003 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | On the page | he only had to do it once | 100-23 Harding Kain |
-| 250-P23.3.p19.610.001 | The radio Kain calls Eidolon with | Used | raps it with his ring: "Enough." | 195-P4 Eidolon |
-| 100-23.3.p19.600.024 | Harding Kain | Acts | "I told him go ahead. Look what he bought me." | 100-73 Reed, Kain's aide |
-| 100-23.3.p19.500.011 | Harding Kain | Relationship | got the Secretary to pay for him | 100-76 The Secretary of Defense |
-| 195-P4.3.p19.600.011 | Eidolon | Acts | goes to the far room when he feels like it | 100-23 Harding Kain |
-| 330-P41.3.p19.100.002 | Whitford's list of who was in the line | On the page | still on the seat next to him, face down | 100-32 Chief John Whitford |
-| 250-P8.3.p19.100.002 | Leta's bullhorn | On the page | on top of the list | 100-32 Chief John Whitford |
-| 350-P39.3.p19.100.002 | The parachute Eidolon's pod came down on | On the page | gone from the lot after dark; who took it isn't shown | 410-P29 The church hall where Leta thanks the marchers |
+| 100-32.3.b19.600.032 | Chief John Whitford | Acts | watches his daughter on the courthouse steps | 100-19 Tess Whitford |
+| 100-32.3.b19.620.038 | Chief John Whitford | Knows | Leta was her girlfriend | 100-19 Tess Whitford |
+| 720-P18.3.b19.100.002 | Tess and Leta are together, and her father doesn't know | On the page | her father hears it when the city does | 100-32 Chief John Whitford |
+| 100-32.3.b19.600.033 | Chief John Whitford | Acts | rings her, gets her recorded voice, and hangs up before the tone | 100-19 Tess Whitford |
+| 330-P41.3.b19.100.001 | Whitford's list of who was in the line | On the page | face down in his car | 100-32 Chief John Whitford |
+| 100-32.3.b19.200.007 | Chief John Whitford | Fact | would have to say he heard two shots and let the news say nobody fired | 710-P176 The police say no officer fired |
+| 100-32.3.b19.600.034 | Chief John Whitford | Acts | tells himself there'll be a review | 100-P8 Officer Webb |
+| 100-23.3.b19.600.023 | Harding Kain | Acts | "Ask him what he needs. Don't tell John." | 100-P8 Officer Webb |
+| 100-23.3.b19.500.010 | Harding Kain | Relationship | keeps it from Whitford that he's looking after Webb | 100-32 Chief John Whitford |
+| 100-32.3.b19.600.035 | Chief John Whitford | Acts | goes down to the cameras himself: "An officer's been placed on leave, with pay, while we review it." | 100-P8 Officer Webb |
+| 710-P176.3.b19.100.003 | The police say no officer fired | On the page | he doesn't say "shot" and he doesn't say her name | 100-P2 Leta Owolowo |
+| 100-32.3.b19.600.036 | Chief John Whitford | Acts | asked if he knew about the two of them: "No." | 100-19 Tess Whitford |
+| 410-P25.3.b19.100.004 | The courthouse | On the page | the steps are full at noon | 190-P31 The people Leta brings to the courthouse steps |
+| 100-P1.3.b19.100.004 | Korede Owolowo | On the page | asleep in the folding chair | 410-P25 The courthouse |
+| 100-P8.3.b19.600.009 | Officer Webb | Acts | turns her brother down on the television | 100-P1 Korede Owolowo |
+| 340-P19.3.b19.100.001 | Webb's uniform | On the page | he goes through its pockets and rings the cleaner's: "Can you have it ready by Thursday?" | 410-P30 The dry cleaner's |
+| 730-P18.3.b19.100.002 | Webb is without empathy | On the page | what he thinks about is his uniform | 100-P8 Officer Webb |
+| 190-P43.3.b19.100.001 | The two men Kain puts outside Webb's door | On the page | two men outside his door by noon | 100-P8 Officer Webb |
+| 100-76.3.b19.600.027 | The Secretary of Defense | Acts | sends back the car to the airport | 100-76 The Secretary of Defense |
+| 100-76.3.b19.200.005 | The Secretary of Defense | Fact | doesn't know who's got his soldier | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 240-P11.3.b19.100.002 | The airdropped vessel Eidolon appears out of | On the page | collected off the lot by two people in hard hats | 190-P44 The two people in hard hats who collect the pod |
+| 190-P44.3.b19.600.001 | The two people in hard hats who collect the pod | Acts | the parachute isn't on their list | 350-P39 The parachute Eidolon's pod came down on |
+| 350-P39.3.b19.100.001 | The parachute Eidolon's pod came down on | On the page | left behind | 410-P29 The church hall where Leta thanks the marchers |
+| 195-P4.3.b19.100.003 | Eidolon | On the page | under TRIOMF, in gray, the plate on his back | 450-P2 TRIOMF headquarters, the tower at the end of the street |
+| 710-P179.3.b19.100.003 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | On the page | he only had to do it once | 100-23 Harding Kain |
+| 250-P23.3.b19.610.001 | The radio Kain calls Eidolon with | Used | raps it with his ring: "Enough." | 195-P4 Eidolon |
+| 100-23.3.b19.600.024 | Harding Kain | Acts | "I told him go ahead. Look what he bought me." | 100-73 Reed, Kain's aide |
+| 100-23.3.b19.500.011 | Harding Kain | Relationship | got the Secretary to pay for him | 100-76 The Secretary of Defense |
+| 195-P4.3.b19.600.011 | Eidolon | Acts | goes to the far room when he feels like it | 100-23 Harding Kain |
+| 330-P41.3.b19.100.002 | Whitford's list of who was in the line | On the page | still on the seat next to him, face down | 100-32 Chief John Whitford |
+| 250-P8.3.b19.100.002 | Leta's bullhorn | On the page | on top of the list | 100-32 Chief John Whitford |
+| 350-P39.3.b19.100.002 | The parachute Eidolon's pod came down on | On the page | gone from the lot after dark; who took it isn't shown | 410-P29 The church hall where Leta thanks the marchers |
 
-## Move 20, squad: cleared, not ratified
+## Move 20, squad: ratified
 
-Story time T5.2940.010 (provisional, not on the timeline). Cleared: not ratified by Joe. What Joe ruled: "A few days later...", the quiet of a compound, a wave of ninjas, no planning scene, a message and nobody shot (B-0959), and yes to Ruth's steward's answer, with Victor on the field and nobody in the MCC (B-0960); the guards tied and sitting up, the parachute and "You dropped this. What's his name?" are the steward's, taken with it. The players' picks: that the Secretary sleeps behind the gate with no sign, where they made the soldier, Ahdia being there and doing nothing, Tess holding on too long and Ben seeing it, and Ben having already told Ruth about Isaiah off the page; a few days later, before light.
+Story time T5.2940.010 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: "A few days later...", the quiet of a compound, a wave of ninjas, no planning scene, a message and nobody shot (B-0959), and yes to Ruth's steward's answer, with Victor on the field and nobody in the MCC (B-0960); the guards tied and sitting up, the parachute and "You dropped this. What's his name?" are the steward's, taken with it. The players' picks, which Joe accepted with the whole: that the Secretary sleeps behind the gate with no sign, where they made the soldier, Ahdia being there and doing nothing, Tess holding on too long and Ben seeing it, and Ben having already told Ruth about Isaiah off the page; a few days later, before light.
 
 1. A few days later. The quiet of a compound, before light. Two guards pass on their rounds, and nod. The third time round, one of them isn't who he was.
    Known by: Ben.
@@ -1922,44 +1922,44 @@ Story time T5.2940.010 (provisional, not on the timeline). Cleared: not ratified
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 750-P21.3.p20.100.001 | The "A few days later..." card | On the page | the card that opens it |  |
-| 410-P40.3.p20.100.001 | The compound the squad hit, a few days after Leta's death | On the page | quiet, before light; the gate with no sign | 410-P34 The secret government science facility |
-| 190-P42.3.p20.600.001 | The guards at the Secretary's compound | Acts | pass on their rounds and nod | 410-P40 The compound the squad hit, a few days after Leta's death |
-| 100-16.3.p20.600.020 | Ben Bukowski | Acts | the third time round, he's one of them | 190-P42 The guards at the Secretary's compound |
-| 100-P67.3.p20.600.001 | The guard at the desk with nine screens | Acts | sees himself on last night's picture, and hears his own voice say "Clear" | 250-P22 The nine screens at the Secretary's compound |
-| 250-P22.3.p20.100.001 | The nine screens at the Secretary's compound | On the page | nine of them, showing last night | 100-P67 The guard at the desk with nine screens |
-| 100-19.3.p20.600.047 | Tess Whitford | Acts | sees his face and has nothing to say about it | 100-P67 The guard at the desk with nine screens |
-| 100-2.3.p20.600.033 | Ruth Carter | Acts | on top of the wall with two fingers on her own wrist; takes them off, and it starts | 510-1 The Go Squad |
-| 620-P1.3.p20.610.002 | Smoke and infrared, the trademark move | Used | in from every side without a sound | 510-1 The Go Squad |
-| 510-1.3.p20.600.005 | The Go Squad | Acts | take the guards between one count and the next: eleven, then seven | 190-P42 The guards at the Secretary's compound |
-| 190-P42.3.p20.100.001 | The guards at the Secretary's compound | On the page | tied, and sat up in a row | 510-1 The Go Squad |
-| 100-20.3.p20.600.029 | Victor Hernandez | Acts | catches one before he can use his radio | 190-P42 The guards at the Secretary's compound |
-| 100-12.3.p20.600.029 | Ahdia Bacchus | Acts | "Through your nose." | 190-P42 The guards at the Secretary's compound |
-| 100-12.3.p20.600.030 | Ahdia Bacchus | Acts | her hand comes up, and she pulls it down with the other one | 610-1 Time power |
-| 610-1.3.p20.100.001 | Time power | On the page | not used | 100-12 Ahdia Bacchus |
-| 100-16.3.p20.600.021 | Ben Bukowski | Acts | lets a guard finish talking to his wife | 190-P42 The guards at the Secretary's compound |
-| 100-19.3.p20.600.048 | Tess Whitford | Acts | has her arm round a man's neck for longer than she has to | 190-P42 The guards at the Secretary's compound |
-| 100-16.3.p20.600.022 | Ben Bukowski | Acts | two fingers on her wrist; she lets go | 100-19 Tess Whitford |
-| 100-16.3.p20.620.051 | Ben Bukowski | Knows | how long she held on | 100-19 Tess Whitford |
-| 100-19.3.p20.630.004 | Tess Whitford | Setup planted | goes too far with a guard; at move 22, squad she beats Webb (B-0960) | 710-P168 Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
-| 100-2.3.p20.600.034 | Ruth Carter | Acts | points at a door | 100-16 Ben Bukowski |
-| 100-16.3.p20.500.005 | Ben Bukowski | Relationship | goes through it without checking, and stands so nobody can hurry her | 100-2 Ruth Carter |
-| 340-P18.3.p20.100.001 | The soldier's boots, with a number and no name | On the page | under a steel table, with only a number inside | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
-| 100-2.3.p20.620.067 | Ruth Carter | Knows | he has a number and no name there | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
-| 350-P39.3.p20.610.001 | The parachute Eidolon's pod came down on | Used | spread over the Secretary while he sleeps | 100-76 The Secretary of Defense |
-| 100-2.3.p20.600.035 | Ruth Carter | Acts | "You dropped this. What's his name?" (the steward's words) | 100-76 The Secretary of Defense |
-| 100-76.3.p20.600.028 | The Secretary of Defense | Acts | doesn't know it: "He volunteered." | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
-| 100-2.3.p20.600.036 | Ruth Carter | Acts | "Find out. If you ever send anybody down like that again, we'll bring him here to you, and you can sit with him." | 100-76 The Secretary of Defense |
-| 710-P177.3.p20.100.001 | The squad answer Leta's death: a message to each of them, and nobody shot | On the page | the first of the three: nobody shot, just a message | 100-76 The Secretary of Defense |
-| 190-P42.3.p20.100.002 | The guards at the Secretary's compound | On the page | twenty, sitting in a row, and not a mark on one of them | 410-P40 The compound the squad hit, a few days after Leta's death |
-| 100-76.3.p20.600.029 | The Secretary of Defense | Acts | "What was his name?" | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
-| 100-16.3.p20.600.023 | Ben Bukowski | Acts | looks at her: "Later." | 100-2 Ruth Carter |
-| 100-16.3.p20.630.001 | Ben Bukowski | Setup planted | hasn't told her what he saw Tess do | 100-2 Ruth Carter |
-| 100-19.3.p20.600.049 | Tess Whitford | Acts | goes home over the roofs out in front by herself, very fast | 510-1 The Go Squad |
+| 750-P21.3.b20.100.001 | The "A few days later..." card | On the page | the card that opens it |  |
+| 410-P40.3.b20.100.001 | The compound the squad hit, a few days after Leta's death | On the page | quiet, before light; the gate with no sign | 410-P34 The secret government science facility |
+| 190-P42.3.b20.600.001 | The guards at the Secretary's compound | Acts | pass on their rounds and nod | 410-P40 The compound the squad hit, a few days after Leta's death |
+| 100-16.3.b20.600.020 | Ben Bukowski | Acts | the third time round, he's one of them | 190-P42 The guards at the Secretary's compound |
+| 100-P67.3.b20.600.001 | The guard at the desk with nine screens | Acts | sees himself on last night's picture, and hears his own voice say "Clear" | 250-P22 The nine screens at the Secretary's compound |
+| 250-P22.3.b20.100.001 | The nine screens at the Secretary's compound | On the page | nine of them, showing last night | 100-P67 The guard at the desk with nine screens |
+| 100-19.3.b20.600.047 | Tess Whitford | Acts | sees his face and has nothing to say about it | 100-P67 The guard at the desk with nine screens |
+| 100-2.3.b20.600.033 | Ruth Carter | Acts | on top of the wall with two fingers on her own wrist; takes them off, and it starts | 510-1 The Go Squad |
+| 620-P1.3.b20.610.002 | Smoke and infrared, the trademark move | Used | in from every side without a sound | 510-1 The Go Squad |
+| 510-1.3.b20.600.005 | The Go Squad | Acts | take the guards between one count and the next: eleven, then seven | 190-P42 The guards at the Secretary's compound |
+| 190-P42.3.b20.100.001 | The guards at the Secretary's compound | On the page | tied, and sat up in a row | 510-1 The Go Squad |
+| 100-20.3.b20.600.029 | Victor Hernandez | Acts | catches one before he can use his radio | 190-P42 The guards at the Secretary's compound |
+| 100-12.3.b20.600.029 | Ahdia Bacchus | Acts | "Through your nose." | 190-P42 The guards at the Secretary's compound |
+| 100-12.3.b20.600.030 | Ahdia Bacchus | Acts | her hand comes up, and she pulls it down with the other one | 610-1 Time power |
+| 610-1.3.b20.100.001 | Time power | On the page | not used | 100-12 Ahdia Bacchus |
+| 100-16.3.b20.600.021 | Ben Bukowski | Acts | lets a guard finish talking to his wife | 190-P42 The guards at the Secretary's compound |
+| 100-19.3.b20.600.048 | Tess Whitford | Acts | has her arm round a man's neck for longer than she has to | 190-P42 The guards at the Secretary's compound |
+| 100-16.3.b20.600.022 | Ben Bukowski | Acts | two fingers on her wrist; she lets go | 100-19 Tess Whitford |
+| 100-16.3.b20.620.051 | Ben Bukowski | Knows | how long she held on | 100-19 Tess Whitford |
+| 100-19.3.b20.630.004 | Tess Whitford | Setup planted | goes too far with a guard; at move 22, squad she beats Webb (B-0960) | 710-P168 Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
+| 100-2.3.b20.600.034 | Ruth Carter | Acts | points at a door | 100-16 Ben Bukowski |
+| 100-16.3.b20.500.005 | Ben Bukowski | Relationship | goes through it without checking, and stands so nobody can hurry her | 100-2 Ruth Carter |
+| 340-P18.3.b20.100.001 | The soldier's boots, with a number and no name | On the page | under a steel table, with only a number inside | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 100-2.3.b20.620.067 | Ruth Carter | Knows | he has a number and no name there | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 350-P39.3.b20.610.001 | The parachute Eidolon's pod came down on | Used | spread over the Secretary while he sleeps | 100-76 The Secretary of Defense |
+| 100-2.3.b20.600.035 | Ruth Carter | Acts | "You dropped this. What's his name?" (the steward's words) | 100-76 The Secretary of Defense |
+| 100-76.3.b20.600.028 | The Secretary of Defense | Acts | doesn't know it: "He volunteered." | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 100-2.3.b20.600.036 | Ruth Carter | Acts | "Find out. If you ever send anybody down like that again, we'll bring him here to you, and you can sit with him." | 100-76 The Secretary of Defense |
+| 710-P177.3.b20.100.001 | The squad answer Leta's death: a message to each of them, and nobody shot | On the page | the first of the three: nobody shot, just a message | 100-76 The Secretary of Defense |
+| 190-P42.3.b20.100.002 | The guards at the Secretary's compound | On the page | twenty, sitting in a row, and not a mark on one of them | 410-P40 The compound the squad hit, a few days after Leta's death |
+| 100-76.3.b20.600.029 | The Secretary of Defense | Acts | "What was his name?" | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 100-16.3.b20.600.023 | Ben Bukowski | Acts | looks at her: "Later." | 100-2 Ruth Carter |
+| 100-16.3.b20.630.001 | Ben Bukowski | Setup planted | hasn't told her what he saw Tess do | 100-2 Ruth Carter |
+| 100-19.3.b20.600.049 | Tess Whitford | Acts | goes home over the roofs out in front by herself, very fast | 510-1 The Go Squad |
 
-## Move 20, villains: cleared, not ratified
+## Move 20, villains: ratified
 
-Story time T5.2940.020 (provisional, not on the timeline). Cleared: not seen by Joe yet, and not ratified. What Joe ruled: only that Eidolon is at TRIOMF, recalled by Kain (B-0963). Everything else is the players' picks: the Secretary staying and sending for Whitford, Kain sleeping by the tanks and having some left, Eidolon getting out and going to Kain with nobody finding out, and all the lines; the same day as the compound, from morning until late that night.
+Story time T5.2940.020 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: only that Eidolon is at TRIOMF, recalled by Kain (B-0963). Everything else is the players' picks, which Joe accepted with the whole: the Secretary staying and sending for Whitford, Kain sleeping by the tanks and having some left, Eidolon getting out and going to Kain with nobody finding out, and all the lines; the same day as the compound, from morning until late that night.
 
 1. There's a plane waiting. In Washington somebody's going to ask the Secretary where the soldier is. "Tell them I'm staying." He takes a house in the city, with curtains. He pulls in every guard he's got, off the fence at the courthouse and off his office in police headquarters.
    Known by: Secretary of Defense.
@@ -1980,37 +1980,37 @@ Story time T5.2940.020 (provisional, not on the timeline). Cleared: not seen by 
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-76.3.p20.600.030 | The Secretary of Defense | Acts | "Tell them I'm staying." Takes a house in the city and pulls in every guard he has | 410-P41 The house the Secretary takes in the city |
-| 350-P26.3.p20.100.003 | The fence around the courthouse square | On the page | its guards are pulled off it | 100-76 The Secretary of Defense |
-| 100-76.3.p20.240.006 | The Secretary of Defense | Mind | afraid of being asked where the soldier is | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
-| 330-P42.3.p20.100.001 | The piece of paper with the soldier's name on it | On the page | reads it once, folds it in half and puts it in his overcoat | 100-76 The Secretary of Defense |
-| 100-76.3.p20.620.045 | The Secretary of Defense | Knows | the soldier's name; the sentence doesn't give it | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
-| 100-76.3.p20.640.001 | The Secretary of Defense | Pays off | "What's his name?" (move 20, squad) | 100-2 Ruth Carter |
-| 100-23.3.p20.600.025 | Harding Kain | Acts | "They were in the room? And they just covered him up?" | 100-76 The Secretary of Defense |
-| 100-23.3.p20.600.026 | Harding Kain | Acts | sleeps on a cot under TRIOMF: "If anybody asks, I've gone home." | 250-P24 Kain's tanks under TRIOMF |
-| 250-P24.3.p20.100.001 | Kain's tanks under TRIOMF | On the page | everybody in them has his face | 720-27 Kain has copies of himself |
-| 100-23.3.p20.240.002 | Harding Kain | Mind | afraid of whoever covered the Secretary up | 510-1 The Go Squad |
-| 100-76.3.p20.600.031 | The Secretary of Defense | Acts | "Who are they, John?" | 100-32 Chief John Whitford |
-| 100-32.3.p20.600.037 | Chief John Whitford | Acts | "I had them on a bridge, and then I didn't." | 510-1 The Go Squad |
-| 100-76.3.p20.600.032 | The Secretary of Defense | Acts | asks if his people have picked up a big man, hurt, who might not talk | 100-32 Chief John Whitford |
-| 100-32.3.p20.600.038 | Chief John Whitford | Acts | "One of yours?" He gets no answer | 100-76 The Secretary of Defense |
-| 100-P2.3.p20.200.005 | Leta Owolowo | Fact | nobody mentions the woman who died | 100-32 Chief John Whitford |
-| 100-16.3.p20.600.024 | Ben Bukowski | Acts | in a cap, moves the chief's car fifteen feet and gives the keys back; the sentence doesn't name him (the reading here is from move 21, squad) | 240-P15 Whitford's car |
-| 240-P15.3.p20.100.001 | Whitford's car | On the page | in the way | 100-76 The Secretary of Defense |
-| 100-73.3.p20.600.003 | Reed, Kain's aide | Acts | opens the door to see if he's got out | 195-P4 Eidolon |
-| 100-73.3.p20.230.003 | Reed, Kain's aide | Body | his hand is so bad he can't look behind him | 730-P17 Eidolon feeds on pain as well as fear, and inflicts it |
-| 195-P6.3.p20.100.006 | Eidolon as a mist, what FAERIS can detect | On the page | the room is all black | 195-P4 Eidolon |
-| 195-P4.3.p20.600.012 | Eidolon | Acts | walks out past his back, and the door is locked again on nobody | 100-73 Reed, Kain's aide |
-| 750-P19.3.p20.100.005 | "Where does it hurt?" | On the page | he asks Kain | 100-23 Harding Kain |
-| 195-P4.3.p20.600.013 | Eidolon | Acts | bends down by his cot while he sleeps | 100-23 Harding Kain |
-| 100-23.3.p20.240.003 | Harding Kain | Mind | a great deal of fear, all of it about somebody who came into a room and did nothing | 510-1 The Go Squad |
-| 195-P4.3.p20.620.014 | Eidolon | Knows | he isn't in Kain's fear anywhere | 100-23 Harding Kain |
-| 195-P4.3.p20.600.014 | Eidolon | Acts | stands against the wall, in line with the tanks | 250-P24 Kain's tanks under TRIOMF |
-| 240-P15.3.p20.100.002 | Whitford's car | On the page | the seat is too far back; he can hardly reach the pedals | 100-32 Chief John Whitford |
+| 100-76.3.b20.600.030 | The Secretary of Defense | Acts | "Tell them I'm staying." Takes a house in the city and pulls in every guard he has | 410-P41 The house the Secretary takes in the city |
+| 350-P26.3.b20.100.003 | The fence around the courthouse square | On the page | its guards are pulled off it | 100-76 The Secretary of Defense |
+| 100-76.3.b20.240.006 | The Secretary of Defense | Mind | afraid of being asked where the soldier is | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 330-P42.3.b20.100.001 | The piece of paper with the soldier's name on it | On the page | reads it once, folds it in half and puts it in his overcoat | 100-76 The Secretary of Defense |
+| 100-76.3.b20.620.045 | The Secretary of Defense | Knows | the soldier's name; the sentence doesn't give it | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 100-76.3.b20.640.001 | The Secretary of Defense | Pays off | "What's his name?" (move 20, squad) | 100-2 Ruth Carter |
+| 100-23.3.b20.600.025 | Harding Kain | Acts | "They were in the room? And they just covered him up?" | 100-76 The Secretary of Defense |
+| 100-23.3.b20.600.026 | Harding Kain | Acts | sleeps on a cot under TRIOMF: "If anybody asks, I've gone home." | 250-P24 Kain's tanks under TRIOMF |
+| 250-P24.3.b20.100.001 | Kain's tanks under TRIOMF | On the page | everybody in them has his face | 720-27 Kain has copies of himself |
+| 100-23.3.b20.240.002 | Harding Kain | Mind | afraid of whoever covered the Secretary up | 510-1 The Go Squad |
+| 100-76.3.b20.600.031 | The Secretary of Defense | Acts | "Who are they, John?" | 100-32 Chief John Whitford |
+| 100-32.3.b20.600.037 | Chief John Whitford | Acts | "I had them on a bridge, and then I didn't." | 510-1 The Go Squad |
+| 100-76.3.b20.600.032 | The Secretary of Defense | Acts | asks if his people have picked up a big man, hurt, who might not talk | 100-32 Chief John Whitford |
+| 100-32.3.b20.600.038 | Chief John Whitford | Acts | "One of yours?" He gets no answer | 100-76 The Secretary of Defense |
+| 100-P2.3.b20.200.005 | Leta Owolowo | Fact | nobody mentions the woman who died | 100-32 Chief John Whitford |
+| 100-16.3.b20.600.024 | Ben Bukowski | Acts | in a cap, moves the chief's car fifteen feet and gives the keys back; the sentence doesn't name him (the reading here is from move 21, squad) | 240-P15 Whitford's car |
+| 240-P15.3.b20.100.001 | Whitford's car | On the page | in the way | 100-76 The Secretary of Defense |
+| 100-73.3.b20.600.003 | Reed, Kain's aide | Acts | opens the door to see if he's got out | 195-P4 Eidolon |
+| 100-73.3.b20.230.003 | Reed, Kain's aide | Body | his hand is so bad he can't look behind him | 730-P17 Eidolon feeds on pain as well as fear, and inflicts it |
+| 195-P6.3.b20.100.006 | Eidolon as a mist, what FAERIS can detect | On the page | the room is all black | 195-P4 Eidolon |
+| 195-P4.3.b20.600.012 | Eidolon | Acts | walks out past his back, and the door is locked again on nobody | 100-73 Reed, Kain's aide |
+| 750-P19.3.b20.100.005 | "Where does it hurt?" | On the page | he asks Kain | 100-23 Harding Kain |
+| 195-P4.3.b20.600.013 | Eidolon | Acts | bends down by his cot while he sleeps | 100-23 Harding Kain |
+| 100-23.3.b20.240.003 | Harding Kain | Mind | a great deal of fear, all of it about somebody who came into a room and did nothing | 510-1 The Go Squad |
+| 195-P4.3.b20.620.014 | Eidolon | Knows | he isn't in Kain's fear anywhere | 100-23 Harding Kain |
+| 195-P4.3.b20.600.014 | Eidolon | Acts | stands against the wall, in line with the tanks | 250-P24 Kain's tanks under TRIOMF |
+| 240-P15.3.b20.100.002 | Whitford's car | On the page | the seat is too far back; he can hardly reach the pedals | 100-32 Chief John Whitford |
 
-## Move 21, squad: cleared, not ratified
+## Move 21, squad: ratified
 
-Story time T5.2940.030 (provisional, not on the timeline). Cleared: not seen by Joe yet, and not ratified. What Joe ruled: fierce and dead-eyed, no planning scene, a message and nobody shot (B-0959), and yes to Ruth's steward's answer, with Victor on the field and nobody in the MCC (B-0960): Whitford alone on the bridge, both ends dark, the radio dead, "That's both ends" from Leta's bullhorn, and that he's to say an officer fired. The players' picks: that an ambulance comes, Ruth being hurt by it, Tess being the one who hears him, and Ben having told Ruth about Tess; the same hour, Whitford driving home.
+Story time T5.2940.030 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: fierce and dead-eyed, no planning scene, a message and nobody shot (B-0959), and yes to Ruth's steward's answer, with Victor on the field and nobody in the MCC (B-0960): Whitford alone on the bridge, both ends dark, the radio dead, "That's both ends" from Leta's bullhorn, and that he's to say an officer fired. The players' picks, which Joe accepted with the whole: that an ambulance comes, Ruth being hurt by it, Tess being the one who hears him, and Ben having told Ruth about Tess; the same hour, Whitford driving home.
 
 1. The middle of the Frederick Douglass Bridge. The lamps go out one at a time, at about the pace somebody walks, up to his car and past it. His own barriers scrape across the road at both ends.
    Known by: Whitford, Tess, Victor.
@@ -2031,46 +2031,46 @@ Story time T5.2940.030 (provisional, not on the timeline). Cleared: not seen by 
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 410-24.3.p21.100.003 | Frederick Douglass Bridge | On the page | the lamps go out one at a time, up to his car and past it | 100-32 Chief John Whitford |
-| 240-P15.3.p21.100.003 | Whitford's car | On the page | stopped in the middle | 410-24 Frederick Douglass Bridge |
-| 360-P5.3.p21.100.001 | The police barriers on the bridge | On the page | his own, scraped across both ends | 100-20 Victor Hernandez |
-| 250-P25.3.p21.100.001 | Whitford's police radio | On the page | the light's green and nobody answers | 100-32 Chief John Whitford |
-| 100-32.3.p21.600.039 | Chief John Whitford | Acts | "Chief Whitford, Frederick Douglass Bridge." Then, "Anybody." | 250-P25 Whitford's police radio |
-| 330-P41.3.p21.100.003 | Whitford's list of who was in the line | On the page | face up | 100-32 Chief John Whitford |
-| 250-P8.3.p21.100.003 | Leta's bullhorn | On the page | gone from the seat | 100-32 Chief John Whitford |
-| 100-2.3.p21.600.037 | Ruth Carter | Acts | "That's both ends." (the steward's words) | 100-32 Chief John Whitford |
-| 250-P8.3.p21.610.002 | Leta's bullhorn | Used | Leta's, a long way off | 100-2 Ruth Carter |
-| 100-32.3.p21.640.001 | Chief John Whitford | Pays off | what he said to them at move 16, villains is said to him | 510-1 The Go Squad |
-| 710-P177.3.p21.100.002 | The squad answer Leta's death: a message to each of them, and nobody shot | On the page | the second of the three | 100-32 Chief John Whitford |
-| 100-19.3.p21.600.050 | Tess Whitford | Acts | has his channel in her ear, the only one in the city who can hear him | 250-P25 Whitford's police radio |
-| 100-2.3.p21.600.038 | Ruth Carter | Acts | "An officer fired. Say so." | 100-32 Chief John Whitford |
-| 100-32.3.p21.600.040 | Chief John Whitford | Acts | "There were two." He's forgotten he's holding the radio | 100-19 Tess Whitford |
-| 100-19.3.p21.620.095 | Tess Whitford | Knows | her father has known there were two shots | 100-32 Chief John Whitford |
-| 100-19.3.p21.600.051 | Tess Whitford | Acts | doesn't tell the others that he knew | 510-1 The Go Squad |
-| 100-19.3.p21.630.005 | Tess Whitford | Setup planted | she's keeping it; what comes of it isn't set | 100-32 Chief John Whitford |
-| 240-P14.3.p21.100.001 | The ambulance that comes over the bridge | On the page | a real one; nobody planned it | 510-1 The Go Squad |
-| 100-20.3.p21.600.030 | Victor Hernandez | Acts | gets his barrier clear for it | 240-P14 The ambulance that comes over the bridge |
-| 100-32.3.p21.240.004 | Chief John Whitford | Mind | thinks it's come for him | 240-P14 The ambulance that comes over the bridge |
-| 100-16.3.p21.600.025 | Ben Bukowski | Acts | waves it on, the way any cop would | 240-P14 The ambulance that comes over the bridge |
-| 100-12.3.p21.600.031 | Ahdia Bacchus | Acts | keeps both hands on the barrier | 360-P5 The police barriers on the bridge |
-| 100-2.3.p21.600.039 | Ruth Carter | Acts | gets under it with her, and doesn't put it down | 100-12 Ahdia Bacchus |
-| 100-2.3.p21.230.003 | Ruth Carter | Body | her shoulder goes | 360-P5 The police barriers on the bridge |
-| 100-16.3.p21.600.026 | Ben Bukowski | Acts | takes the weight of it; the sentence doesn't name him | 100-2 Ruth Carter |
-| 100-2.3.p21.500.009 | Ruth Carter | Relationship | doesn't look to see who's got it | 100-16 Ben Bukowski |
-| 100-2.3.p21.600.040 | Ruth Carter | Acts | "That's how you let one through." | 100-32 Chief John Whitford |
-| 100-2.3.p21.640.004 | Ruth Carter | Pays off | the ambulances held at the bottom of the hill (moves 17 and 18) | 240-P12 The ambulances on the night of the march |
-| 100-32.3.p21.600.041 | Chief John Whitford | Acts | leaves the list face up and drives home | 330-P41 Whitford's list of who was in the line |
-| 100-32.3.p21.630.002 | Chief John Whitford | Setup planted | the list is face up; at move 22, villains he says an officer fired and it was Webb (B-0962) | 100-P8 Officer Webb |
-| 100-16.3.p21.600.027 | Ben Bukowski | Acts | straps her arm across her with his belt | 100-2 Ruth Carter |
-| 100-16.3.p21.640.001 | Ben Bukowski | Pays off | has told her about Tess and the man at the door ("Later," move 20, squad) | 100-2 Ruth Carter |
-| 100-2.3.p21.620.072 | Ruth Carter | Knows | how long Tess held on | 100-19 Tess Whitford |
-| 100-2.3.p21.600.041 | Ruth Carter | Acts | "Thank you for that." | 100-16 Ben Bukowski |
-| 100-19.3.p21.600.052 | Tess Whitford | Acts | "Yeah," to "You sleeping?" | 100-2 Ruth Carter |
-| 100-2.3.p21.200.003 | Ruth Carter | Fact | thinks, wrongly, that quiet's a good sign | 100-19 Tess Whitford |
+| 410-24.3.b21.100.003 | Frederick Douglass Bridge | On the page | the lamps go out one at a time, up to his car and past it | 100-32 Chief John Whitford |
+| 240-P15.3.b21.100.003 | Whitford's car | On the page | stopped in the middle | 410-24 Frederick Douglass Bridge |
+| 360-P5.3.b21.100.001 | The police barriers on the bridge | On the page | his own, scraped across both ends | 100-20 Victor Hernandez |
+| 250-P25.3.b21.100.001 | Whitford's police radio | On the page | the light's green and nobody answers | 100-32 Chief John Whitford |
+| 100-32.3.b21.600.039 | Chief John Whitford | Acts | "Chief Whitford, Frederick Douglass Bridge." Then, "Anybody." | 250-P25 Whitford's police radio |
+| 330-P41.3.b21.100.003 | Whitford's list of who was in the line | On the page | face up | 100-32 Chief John Whitford |
+| 250-P8.3.b21.100.003 | Leta's bullhorn | On the page | gone from the seat | 100-32 Chief John Whitford |
+| 100-2.3.b21.600.037 | Ruth Carter | Acts | "That's both ends." (the steward's words) | 100-32 Chief John Whitford |
+| 250-P8.3.b21.610.002 | Leta's bullhorn | Used | Leta's, a long way off | 100-2 Ruth Carter |
+| 100-32.3.b21.640.001 | Chief John Whitford | Pays off | what he said to them at move 16, villains is said to him | 510-1 The Go Squad |
+| 710-P177.3.b21.100.002 | The squad answer Leta's death: a message to each of them, and nobody shot | On the page | the second of the three | 100-32 Chief John Whitford |
+| 100-19.3.b21.600.050 | Tess Whitford | Acts | has his channel in her ear, the only one in the city who can hear him | 250-P25 Whitford's police radio |
+| 100-2.3.b21.600.038 | Ruth Carter | Acts | "An officer fired. Say so." | 100-32 Chief John Whitford |
+| 100-32.3.b21.600.040 | Chief John Whitford | Acts | "There were two." He's forgotten he's holding the radio | 100-19 Tess Whitford |
+| 100-19.3.b21.620.095 | Tess Whitford | Knows | her father has known there were two shots | 100-32 Chief John Whitford |
+| 100-19.3.b21.600.051 | Tess Whitford | Acts | doesn't tell the others that he knew | 510-1 The Go Squad |
+| 100-19.3.b21.630.005 | Tess Whitford | Setup planted | she's keeping it; what comes of it isn't set | 100-32 Chief John Whitford |
+| 240-P14.3.b21.100.001 | The ambulance that comes over the bridge | On the page | a real one; nobody planned it | 510-1 The Go Squad |
+| 100-20.3.b21.600.030 | Victor Hernandez | Acts | gets his barrier clear for it | 240-P14 The ambulance that comes over the bridge |
+| 100-32.3.b21.240.004 | Chief John Whitford | Mind | thinks it's come for him | 240-P14 The ambulance that comes over the bridge |
+| 100-16.3.b21.600.025 | Ben Bukowski | Acts | waves it on, the way any cop would | 240-P14 The ambulance that comes over the bridge |
+| 100-12.3.b21.600.031 | Ahdia Bacchus | Acts | keeps both hands on the barrier | 360-P5 The police barriers on the bridge |
+| 100-2.3.b21.600.039 | Ruth Carter | Acts | gets under it with her, and doesn't put it down | 100-12 Ahdia Bacchus |
+| 100-2.3.b21.230.003 | Ruth Carter | Body | her shoulder goes | 360-P5 The police barriers on the bridge |
+| 100-16.3.b21.600.026 | Ben Bukowski | Acts | takes the weight of it; the sentence doesn't name him | 100-2 Ruth Carter |
+| 100-2.3.b21.500.009 | Ruth Carter | Relationship | doesn't look to see who's got it | 100-16 Ben Bukowski |
+| 100-2.3.b21.600.040 | Ruth Carter | Acts | "That's how you let one through." | 100-32 Chief John Whitford |
+| 100-2.3.b21.640.004 | Ruth Carter | Pays off | the ambulances held at the bottom of the hill (moves 17 and 18) | 240-P12 The ambulances on the night of the march |
+| 100-32.3.b21.600.041 | Chief John Whitford | Acts | leaves the list face up and drives home | 330-P41 Whitford's list of who was in the line |
+| 100-32.3.b21.630.002 | Chief John Whitford | Setup planted | the list is face up; at move 22, villains he says an officer fired and it was Webb (B-0962) | 100-P8 Officer Webb |
+| 100-16.3.b21.600.027 | Ben Bukowski | Acts | straps her arm across her with his belt | 100-2 Ruth Carter |
+| 100-16.3.b21.640.001 | Ben Bukowski | Pays off | has told her about Tess and the man at the door ("Later," move 20, squad) | 100-2 Ruth Carter |
+| 100-2.3.b21.620.072 | Ruth Carter | Knows | how long Tess held on | 100-19 Tess Whitford |
+| 100-2.3.b21.600.041 | Ruth Carter | Acts | "Thank you for that." | 100-16 Ben Bukowski |
+| 100-19.3.b21.600.052 | Tess Whitford | Acts | "Yeah," to "You sleeping?" | 100-2 Ruth Carter |
+| 100-2.3.b21.200.003 | Ruth Carter | Fact | thinks, wrongly, that quiet's a good sign | 100-19 Tess Whitford |
 
-## Move 21, villains: cleared, not ratified
+## Move 21, villains: ratified
 
-Story time T5.2950.010 (provisional, not on the timeline). Cleared: not seen by Joe yet, and not ratified. What Joe ruled: yes to Ruth's steward's answer, which has Kain getting in front of Whitford because he's the one who'd talk (B-0960). How this half does it is the players' pick: Whitford starting to say it, Kain taking the two men off Webb's door, somebody in the bus shelter, and all the lines; nine the next morning, and then that evening.
+Story time T5.2950.010 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: yes to Ruth's steward's answer, which has Kain getting in front of Whitford because he's the one who'd talk (B-0960). How this half does it is the players' pick, which Joe accepted with the whole: Whitford starting to say it, Kain taking the two men off Webb's door, somebody in the bus shelter, and all the lines; nine the next morning, and then that evening.
 
 1. Whitford's at the microphone, with the list folded in his jacket. "An officer of mine fired twice in that hall, and Leta Owolowo's dead." That's what he's going to say. He rang Kain and told him he'd be saying something, and about the bridge.
    Known by: Whitford.
@@ -2091,36 +2091,36 @@ Story time T5.2950.010 (provisional, not on the timeline). Cleared: not seen by 
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-32.3.p21.600.042 | Chief John Whitford | Acts | is going to say "An officer of mine fired twice in that hall, and Leta Owolowo's dead." | 100-P2 Leta Owolowo |
-| 250-P26.3.p21.100.001 | The microphone Whitford gets two words into | On the page | he's at it | 100-32 Chief John Whitford |
-| 330-P41.3.p21.100.004 | Whitford's list of who was in the line | On the page | folded in his jacket | 100-32 Chief John Whitford |
-| 100-32.3.p21.600.043 | Chief John Whitford | Acts | rang him to say he'd be saying something, and told him about the bridge | 100-23 Harding Kain |
-| 100-23.3.p21.620.041 | Harding Kain | Knows | somebody stopped Whitford on a bridge | 100-32 Chief John Whitford |
-| 100-32.3.p21.640.002 | Chief John Whitford | Pays off | "An officer fired. Say so." (move 21, squad) | 710-P177 The squad answer Leta's death: a message to each of them, and nobody shot |
-| 100-32.3.p21.600.044 | Chief John Whitford | Acts | gets two words out: "An officer" | 250-P26 The microphone Whitford gets two words into |
-| 100-23.3.p21.600.027 | Harding Kain | Acts | a hand on his shoulder, and gets in front of him | 100-32 Chief John Whitford |
-| 100-23.3.p21.600.028 | Harding Kain | Acts | "An officer did his duty, on the worst night this city's had." | 100-P8 Officer Webb |
-| 100-23.3.p21.600.029 | Harding Kain | Acts | it works, and somebody claps | 100-32 Chief John Whitford |
-| 100-32.3.p21.600.045 | Chief John Whitford | Acts | is behind him, nodding, before he's decided to | 100-23 Harding Kain |
-| 100-23.3.p21.230.001 | Harding Kain | Body | his hand won't open, and he lifts it off with the other one | 100-32 Chief John Whitford |
-| 100-23.3.p21.240.004 | Harding Kain | Mind | frightened, and covering it: "Who do you think's next?" | 710-P177 The squad answer Leta's death: a message to each of them, and nobody shot |
-| 190-P43.3.p21.100.002 | The two men Kain puts outside Webb's door | On the page | taken off Webb's door and put on the chief | 100-32 Chief John Whitford |
-| 100-23.3.p21.600.030 | Harding Kain | Acts | "He's got a lawyer." | 100-P8 Officer Webb |
-| 100-P8.3.p21.200.004 | Officer Webb | Fact | nobody's guarding him now | 190-P43 The two men Kain puts outside Webb's door |
-| 100-32.3.p21.600.046 | Chief John Whitford | Acts | "Yes, sir." Gets in the back, between the two men | 190-P43 The two men Kain puts outside Webb's door |
-| 330-P41.3.p21.100.005 | Whitford's list of who was in the line | On the page | he keeps his arm down over it the whole way | 100-32 Chief John Whitford |
-| 100-32.3.p21.240.005 | Chief John Whitford | Mind | "He shot her before she finished," the boy said | 100-P1 Korede Owolowo |
-| 100-P8.3.p21.600.010 | Officer Webb | Acts | sees nobody in his hallway and takes it that it's all over | 190-P43 The two men Kain puts outside Webb's door |
-| 100-19.3.p21.600.053 | Tess Whitford | Acts | in the bus shelter across the street in a gray hood; the sentence doesn't name her | 100-P8 Officer Webb |
-| 350-P38.3.p21.100.003 | Webb's chewing gum | On the page | he's out of it, and will go after the movie | 100-P8 Officer Webb |
-| 100-19.3.p21.630.006 | Tess Whitford | Setup planted | stalking him; paid the same night, at move 22, squad | 100-P8 Officer Webb |
-| 250-P24.3.p21.100.002 | Kain's tanks under TRIOMF | On the page | eleven of him along the wall | 100-23 Harding Kain |
-| 100-23.3.p21.600.031 | Harding Kain | Acts | on the cot by eight, and doesn't count them | 250-P24 Kain's tanks under TRIOMF |
-| 195-P4.3.p21.600.015 | Eidolon | Acts | the twelfth, standing in the dark end; the sentence doesn't name him | 100-23 Harding Kain |
+| 100-32.3.b21.600.042 | Chief John Whitford | Acts | is going to say "An officer of mine fired twice in that hall, and Leta Owolowo's dead." | 100-P2 Leta Owolowo |
+| 250-P26.3.b21.100.001 | The microphone Whitford gets two words into | On the page | he's at it | 100-32 Chief John Whitford |
+| 330-P41.3.b21.100.004 | Whitford's list of who was in the line | On the page | folded in his jacket | 100-32 Chief John Whitford |
+| 100-32.3.b21.600.043 | Chief John Whitford | Acts | rang him to say he'd be saying something, and told him about the bridge | 100-23 Harding Kain |
+| 100-23.3.b21.620.041 | Harding Kain | Knows | somebody stopped Whitford on a bridge | 100-32 Chief John Whitford |
+| 100-32.3.b21.640.002 | Chief John Whitford | Pays off | "An officer fired. Say so." (move 21, squad) | 710-P177 The squad answer Leta's death: a message to each of them, and nobody shot |
+| 100-32.3.b21.600.044 | Chief John Whitford | Acts | gets two words out: "An officer" | 250-P26 The microphone Whitford gets two words into |
+| 100-23.3.b21.600.027 | Harding Kain | Acts | a hand on his shoulder, and gets in front of him | 100-32 Chief John Whitford |
+| 100-23.3.b21.600.028 | Harding Kain | Acts | "An officer did his duty, on the worst night this city's had." | 100-P8 Officer Webb |
+| 100-23.3.b21.600.029 | Harding Kain | Acts | it works, and somebody claps | 100-32 Chief John Whitford |
+| 100-32.3.b21.600.045 | Chief John Whitford | Acts | is behind him, nodding, before he's decided to | 100-23 Harding Kain |
+| 100-23.3.b21.230.001 | Harding Kain | Body | his hand won't open, and he lifts it off with the other one | 100-32 Chief John Whitford |
+| 100-23.3.b21.240.004 | Harding Kain | Mind | frightened, and covering it: "Who do you think's next?" | 710-P177 The squad answer Leta's death: a message to each of them, and nobody shot |
+| 190-P43.3.b21.100.002 | The two men Kain puts outside Webb's door | On the page | taken off Webb's door and put on the chief | 100-32 Chief John Whitford |
+| 100-23.3.b21.600.030 | Harding Kain | Acts | "He's got a lawyer." | 100-P8 Officer Webb |
+| 100-P8.3.b21.200.004 | Officer Webb | Fact | nobody's guarding him now | 190-P43 The two men Kain puts outside Webb's door |
+| 100-32.3.b21.600.046 | Chief John Whitford | Acts | "Yes, sir." Gets in the back, between the two men | 190-P43 The two men Kain puts outside Webb's door |
+| 330-P41.3.b21.100.005 | Whitford's list of who was in the line | On the page | he keeps his arm down over it the whole way | 100-32 Chief John Whitford |
+| 100-32.3.b21.240.005 | Chief John Whitford | Mind | "He shot her before she finished," the boy said | 100-P1 Korede Owolowo |
+| 100-P8.3.b21.600.010 | Officer Webb | Acts | sees nobody in his hallway and takes it that it's all over | 190-P43 The two men Kain puts outside Webb's door |
+| 100-19.3.b21.600.053 | Tess Whitford | Acts | in the bus shelter across the street in a gray hood; the sentence doesn't name her | 100-P8 Officer Webb |
+| 350-P38.3.b21.100.003 | Webb's chewing gum | On the page | he's out of it, and will go after the movie | 100-P8 Officer Webb |
+| 100-19.3.b21.630.006 | Tess Whitford | Setup planted | stalking him; paid the same night, at move 22, squad | 100-P8 Officer Webb |
+| 250-P24.3.b21.100.002 | Kain's tanks under TRIOMF | On the page | eleven of him along the wall | 100-23 Harding Kain |
+| 100-23.3.b21.600.031 | Harding Kain | Acts | on the cot by eight, and doesn't count them | 250-P24 Kain's tanks under TRIOMF |
+| 195-P4.3.b21.600.015 | Eidolon | Acts | the twelfth, standing in the dark end; the sentence doesn't name him | 100-23 Harding Kain |
 
-## Move 22, squad: cleared, not ratified
+## Move 22, squad: ratified
 
-Story time T5.2950.020 (provisional, not on the timeline). Cleared: not seen by Joe yet, and not ratified. What Joe ruled: the order, Kain and then Tess stalking Webb, with her bare hands (B-0960); nearly to death, stopped only by Ben, who was trailing her (B-0923); fierce and dead-eyed, just given a message (B-0959); and yes to Ruth's steward's two fingers on Kain's wrist (B-0960). The players' picks: that it's the same night as Kain, that Eidolon's in that room and what he says, "Say his name," that Ben was there from the start and waited, and that he rings for the ambulance; that night, into the small hours.
+Story time T5.2950.020 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: the order, Kain and then Tess stalking Webb, with her bare hands (B-0960); nearly to death, stopped only by Ben, who was trailing her (B-0923); fierce and dead-eyed, just given a message (B-0959); and yes to Ruth's steward's two fingers on Kain's wrist (B-0960). The players' picks, which Joe accepted with the whole: that it's the same night as Kain, that Eidolon's in that room and what he says, "Say his name," that Ben was there from the start and waited, and that he rings for the ambulance; that night, into the small hours.
 
 1. Under TRIOMF, the third night. There are more guards, and it takes less time. They come round the last tank, and Eidolon's against the wall, with his eyes open, watching the cot. Ruth opens her hand and shuts it. It works. She goes on.
    Known by: Ruth, Ben, Tess, Victor, Ahdia, Eidolon.
@@ -2145,57 +2145,57 @@ Story time T5.2950.020 (provisional, not on the timeline). Cleared: not seen by 
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 250-P24.3.p22.100.003 | Kain's tanks under TRIOMF | On the page | they come round the last one | 510-1 The Go Squad |
-| 195-P4.3.p22.600.016 | Eidolon | Acts | against the wall with his eyes open, watching the cot | 100-23 Harding Kain |
-| 100-2.3.p22.600.042 | Ruth Carter | Acts | opens her hand and shuts it, and it works; goes on | 195-P4 Eidolon |
-| 510-1.3.p22.620.001 | The Go Squad | Knows | Kain has Eidolon, and he's loose in that room | 195-P4 Eidolon |
-| 195-P4.3.p22.600.017 | Eidolon | Acts | "The one who shot her wasn't afraid." Nobody else hears it | 100-19 Tess Whitford |
-| 730-P18.3.p22.100.003 | Webb is without empathy | On the page | told to her by Eidolon | 100-P8 Officer Webb |
-| 100-19.3.p22.620.099 | Tess Whitford | Knows | Webb wasn't afraid when he shot Leta | 100-P8 Officer Webb |
-| 100-19.3.p22.240.006 | Tess Whitford | Mind | believes him | 195-P4 Eidolon |
-| 100-2.3.p22.600.043 | Ruth Carter | Acts | two fingers on his wrist: "It's going fast. So this one matters to you." | 100-23 Harding Kain |
-| 100-23.3.p22.240.005 | Harding Kain | Mind | his pulse jumps when he looks past her | 195-P4 Eidolon |
-| 100-2.3.p22.600.044 | Ruth Carter | Acts | "Get out from in front of Webb." | 100-23 Harding Kain |
-| 100-23.3.p22.600.032 | Harding Kain | Acts | "I already have." | 100-P8 Officer Webb |
-| 100-19.3.p22.620.100 | Tess Whitford | Knows | there's nobody in front of Webb now | 100-23 Harding Kain |
-| 710-P177.3.p22.100.003 | The squad answer Leta's death: a message to each of them, and nobody shot | On the page | the third of the three | 100-23 Harding Kain |
-| 100-23.3.p22.640.001 | Harding Kain | Pays off | the two men came off the door that morning (move 21, villains) | 190-P43 The two men Kain puts outside Webb's door |
-| 610-1.3.p22.610.003 | Time power | Used | her one stop, to walk them out | 100-12 Ahdia Bacchus |
-| 100-12.3.p22.600.032 | Ahdia Bacchus | Acts | "I'm sorry," to the boy whose body it is | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
-| 510-1.3.p22.600.006 | The Go Squad | Acts | on the stairs somebody lets go, and they get hold again | 610-1 Time power |
-| 100-P61.3.p22.100.002 | The soldier whose body Eidolon is put in, a dispensable grunt | On the page | breathes out white, like anybody's on a cold night, and his hand closes | 100-12 Ahdia Bacchus |
-| 195-P6.3.p22.100.007 | Eidolon as a mist, what FAERIS can detect | On the page | then the next breath's black, and there's less of it | 195-P4 Eidolon |
-| 195-P4.3.p22.600.018 | Eidolon | Acts | comes and stands between him and the door | 100-23 Harding Kain |
-| 340-P20.3.p22.610.001 | Kain's ring, rapped for Eidolon | Used | brings it down on the rail: "Enough." | 195-P4 Eidolon |
-| 195-P4.3.p22.600.019 | Eidolon | Acts | stops, and doesn't go back | 100-23 Harding Kain |
-| 100-23.3.p22.620.047 | Harding Kain | Knows | Eidolon isn't where he had him locked up, and doesn't do what he's told | 195-P4 Eidolon |
-| 710-7.3.p22.100.002 | Freezing time costs Ahdia something | On the page | she's down on the roof | 100-12 Ahdia Bacchus |
-| 100-16.3.p22.600.028 | Ben Bukowski | Acts | "The chief got two words out." | 100-32 Chief John Whitford |
-| 100-19.3.p22.600.054 | Tess Whitford | Acts | nearly says what the rest was, and doesn't | 100-32 Chief John Whitford |
-| 100-19.3.p22.600.055 | Tess Whitford | Acts | "I'm gonna go sleep." | 100-2 Ruth Carter |
-| 100-16.3.p22.600.029 | Ben Bukowski | Acts | puts his phone back without ringing her, and goes after her | 100-19 Tess Whitford |
-| 100-2.3.p22.620.077 | Ruth Carter | Knows | counts three: Tess has gone, and Ben after her | 100-16 Ben Bukowski |
-| 100-20.3.p22.600.031 | Victor Hernandez | Acts | "If I go, I won't stop her." Sits down by Ahdia | 100-19 Tess Whitford |
-| 100-20.3.p22.240.004 | Victor Hernandez | Mind | it's about Leah | 100-P8 Officer Webb |
-| 350-P38.3.p22.100.004 | Webb's chewing gum | On the page | he's trying to open the packet | 100-P8 Officer Webb |
-| 100-19.3.p22.600.056 | Tess Whitford | Acts | hits him in the mouth, as Gloom Girl, and keeps hitting him | 100-P8 Officer Webb |
-| 100-P8.3.p22.600.011 | Officer Webb | Acts | puts her into a shutter and goes to work on her ribs | 100-19 Tess Whitford |
-| 100-19.3.p22.600.057 | Tess Whitford | Acts | "Say his name." | 100-P3 Isaiah Bennett |
-| 730-P18.3.p22.100.004 | Webb is without empathy | On the page | he isn't sorry, and he isn't frightened | 100-P8 Officer Webb |
-| 710-P168.3.p22.100.001 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | On the page | with her bare hands | 100-19 Tess Whitford |
-| 100-16.3.p22.600.030 | Ben Bukowski | Acts | has been in a doorway since it started, and told himself she could have a few | 100-19 Tess Whitford |
-| 100-19.3.p22.240.007 | Tess Whitford | Mind | terrified, and he'd thought she'd be angry | 100-16 Ben Bukowski |
-| 100-16.3.p22.600.031 | Ben Bukowski | Acts | puts his own arm across Webb's face, and she hits that: "It's me." | 100-19 Tess Whitford |
-| 100-16.3.p22.640.002 | Ben Bukowski | Pays off | stops her (B-0923) | 710-P168 Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
-| 100-P8.3.p22.230.001 | Officer Webb | Body | stops breathing, then does it again, once | 100-19 Tess Whitford |
-| 330-P43.3.p22.610.001 | Webb's phone | Used | rings for an ambulance and leaves it on the sidewalk with the line open | 100-16 Ben Bukowski |
-| 330-P43.3.p22.630.001 | Webb's phone | Setup planted | the line's open, and somebody's going to come | 100-P8 Officer Webb |
-| 100-19.3.p22.230.002 | Tess Whitford | Body | she can't shut her hands | 100-P8 Officer Webb |
-| 340-P21.3.p22.100.001 | The hair tie on Tess's wrist, not hers | On the page | on her wrist and not hers; she gets her sleeve down over it with her teeth. Whose it is isn't said | 100-19 Tess Whitford |
+| 250-P24.3.b22.100.003 | Kain's tanks under TRIOMF | On the page | they come round the last one | 510-1 The Go Squad |
+| 195-P4.3.b22.600.016 | Eidolon | Acts | against the wall with his eyes open, watching the cot | 100-23 Harding Kain |
+| 100-2.3.b22.600.042 | Ruth Carter | Acts | opens her hand and shuts it, and it works; goes on | 195-P4 Eidolon |
+| 510-1.3.b22.620.001 | The Go Squad | Knows | Kain has Eidolon, and he's loose in that room | 195-P4 Eidolon |
+| 195-P4.3.b22.600.017 | Eidolon | Acts | "The one who shot her wasn't afraid." Nobody else hears it | 100-19 Tess Whitford |
+| 730-P18.3.b22.100.003 | Webb is without empathy | On the page | told to her by Eidolon | 100-P8 Officer Webb |
+| 100-19.3.b22.620.099 | Tess Whitford | Knows | Webb wasn't afraid when he shot Leta | 100-P8 Officer Webb |
+| 100-19.3.b22.240.006 | Tess Whitford | Mind | believes him | 195-P4 Eidolon |
+| 100-2.3.b22.600.043 | Ruth Carter | Acts | two fingers on his wrist: "It's going fast. So this one matters to you." | 100-23 Harding Kain |
+| 100-23.3.b22.240.005 | Harding Kain | Mind | his pulse jumps when he looks past her | 195-P4 Eidolon |
+| 100-2.3.b22.600.044 | Ruth Carter | Acts | "Get out from in front of Webb." | 100-23 Harding Kain |
+| 100-23.3.b22.600.032 | Harding Kain | Acts | "I already have." | 100-P8 Officer Webb |
+| 100-19.3.b22.620.100 | Tess Whitford | Knows | there's nobody in front of Webb now | 100-23 Harding Kain |
+| 710-P177.3.b22.100.003 | The squad answer Leta's death: a message to each of them, and nobody shot | On the page | the third of the three | 100-23 Harding Kain |
+| 100-23.3.b22.640.001 | Harding Kain | Pays off | the two men came off the door that morning (move 21, villains) | 190-P43 The two men Kain puts outside Webb's door |
+| 610-1.3.b22.610.003 | Time power | Used | her one stop, to walk them out | 100-12 Ahdia Bacchus |
+| 100-12.3.b22.600.032 | Ahdia Bacchus | Acts | "I'm sorry," to the boy whose body it is | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 510-1.3.b22.600.006 | The Go Squad | Acts | on the stairs somebody lets go, and they get hold again | 610-1 Time power |
+| 100-P61.3.b22.100.002 | The soldier whose body Eidolon is put in, a dispensable grunt | On the page | breathes out white, like anybody's on a cold night, and his hand closes | 100-12 Ahdia Bacchus |
+| 195-P6.3.b22.100.007 | Eidolon as a mist, what FAERIS can detect | On the page | then the next breath's black, and there's less of it | 195-P4 Eidolon |
+| 195-P4.3.b22.600.018 | Eidolon | Acts | comes and stands between him and the door | 100-23 Harding Kain |
+| 340-P20.3.b22.610.001 | Kain's ring, rapped for Eidolon | Used | brings it down on the rail: "Enough." | 195-P4 Eidolon |
+| 195-P4.3.b22.600.019 | Eidolon | Acts | stops, and doesn't go back | 100-23 Harding Kain |
+| 100-23.3.b22.620.047 | Harding Kain | Knows | Eidolon isn't where he had him locked up, and doesn't do what he's told | 195-P4 Eidolon |
+| 710-7.3.b22.100.002 | Freezing time costs Ahdia something | On the page | she's down on the roof | 100-12 Ahdia Bacchus |
+| 100-16.3.b22.600.028 | Ben Bukowski | Acts | "The chief got two words out." | 100-32 Chief John Whitford |
+| 100-19.3.b22.600.054 | Tess Whitford | Acts | nearly says what the rest was, and doesn't | 100-32 Chief John Whitford |
+| 100-19.3.b22.600.055 | Tess Whitford | Acts | "I'm gonna go sleep." | 100-2 Ruth Carter |
+| 100-16.3.b22.600.029 | Ben Bukowski | Acts | puts his phone back without ringing her, and goes after her | 100-19 Tess Whitford |
+| 100-2.3.b22.620.077 | Ruth Carter | Knows | counts three: Tess has gone, and Ben after her | 100-16 Ben Bukowski |
+| 100-20.3.b22.600.031 | Victor Hernandez | Acts | "If I go, I won't stop her." Sits down by Ahdia | 100-19 Tess Whitford |
+| 100-20.3.b22.240.004 | Victor Hernandez | Mind | it's about Leah | 100-P8 Officer Webb |
+| 350-P38.3.b22.100.004 | Webb's chewing gum | On the page | he's trying to open the packet | 100-P8 Officer Webb |
+| 100-19.3.b22.600.056 | Tess Whitford | Acts | hits him in the mouth, as Gloom Girl, and keeps hitting him | 100-P8 Officer Webb |
+| 100-P8.3.b22.600.011 | Officer Webb | Acts | puts her into a shutter and goes to work on her ribs | 100-19 Tess Whitford |
+| 100-19.3.b22.600.057 | Tess Whitford | Acts | "Say his name." | 100-P3 Isaiah Bennett |
+| 730-P18.3.b22.100.004 | Webb is without empathy | On the page | he isn't sorry, and he isn't frightened | 100-P8 Officer Webb |
+| 710-P168.3.b22.100.001 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | On the page | with her bare hands | 100-19 Tess Whitford |
+| 100-16.3.b22.600.030 | Ben Bukowski | Acts | has been in a doorway since it started, and told himself she could have a few | 100-19 Tess Whitford |
+| 100-19.3.b22.240.007 | Tess Whitford | Mind | terrified, and he'd thought she'd be angry | 100-16 Ben Bukowski |
+| 100-16.3.b22.600.031 | Ben Bukowski | Acts | puts his own arm across Webb's face, and she hits that: "It's me." | 100-19 Tess Whitford |
+| 100-16.3.b22.640.002 | Ben Bukowski | Pays off | stops her (B-0923) | 710-P168 Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
+| 100-P8.3.b22.230.001 | Officer Webb | Body | stops breathing, then does it again, once | 100-19 Tess Whitford |
+| 330-P43.3.b22.610.001 | Webb's phone | Used | rings for an ambulance and leaves it on the sidewalk with the line open | 100-16 Ben Bukowski |
+| 330-P43.3.b22.630.001 | Webb's phone | Setup planted | the line's open, and somebody's going to come | 100-P8 Officer Webb |
+| 100-19.3.b22.230.002 | Tess Whitford | Body | she can't shut her hands | 100-P8 Officer Webb |
+| 340-P21.3.b22.100.001 | The hair tie on Tess's wrist, not hers | On the page | on her wrist and not hers; she gets her sleeve down over it with her teeth. Whose it is isn't said | 100-19 Tess Whitford |
 
-## Move 22, villains: cleared, not ratified
+## Move 22, villains: ratified
 
-Story time T5.2950.030 (provisional, not on the timeline). Cleared: not seen by Joe yet, and not ratified. What Joe ruled: yes to the ending (B-0962): the same night Webb is found, Whitford, alone, without Kain, says an officer fired and it was Webb, an hour after the picture of Webb's face, and Kain holds it up, "Look what they do." The players' picks: the hospital and the microphones, Whitford saying he put Webb in the line and let people be told nobody fired, his having another name and not saying it, Ben telling Ruth he watched, Tess saying she knew, the Secretary remembering the lieutenant, and all the other lines; from about two in the morning until it's nearly light.
+Story time T5.2950.030 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: yes to the ending (B-0962): the same night Webb is found, Whitford, alone, without Kain, says an officer fired and it was Webb, an hour after the picture of Webb's face, and Kain holds it up, "Look what they do." The players' picks, which Joe accepted with the whole: the hospital and the microphones, Whitford saying he put Webb in the line and let people be told nobody fired, his having another name and not saying it, Ben telling Ruth he watched, Tess saying she knew, the Secretary remembering the lieutenant, and all the other lines. Left open by the yes: the other name Whitford doesn't say, and the lieutenant nobody's watching. From about two in the morning until it's nearly light.
 
 1. About two in the morning, in front of the hospital. Kain's got a picture of Webb's face, blown up, on a board. "He did his duty, and this is his face now. Look what they do."
    Known by: Kain, Whitford, Ruth, Ahdia, Victor, Ben, Tess, Korede, Secretary of Defense.
@@ -2232,49 +2232,49 @@ Story time T5.2950.030 (provisional, not on the timeline). Cleared: not seen by 
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 330-P40.3.p22.100.001 | The picture of Webb's face after Tess beats him | On the page | blown up on a board, an hour before the chief speaks | 100-P8 Officer Webb |
-| 100-23.3.p22.600.033 | Harding Kain | Acts | "He did his duty, and this is his face now. Look what they do." | 510-1 The Go Squad |
-| 710-P178.3.p22.100.001 | Beating Webb spoils the one thing the squad won | On the page | the picture is out first | 100-19 Tess Whitford |
-| 100-23.3.p22.600.034 | Harding Kain | Acts | "Tonight they told me to get out from in front of him. Well, here I am." | 100-P8 Officer Webb |
-| 100-23.3.p22.200.004 | Harding Kain | Fact | has no answer to "Told you where?" | 250-P24 Kain's tanks under TRIOMF |
-| 100-23.3.p22.600.035 | Harding Kain | Acts | "Find out who took those men off his door." It was him | 100-73 Reed, Kain's aide |
-| 100-73.3.p22.600.004 | Reed, Kain's aide | Acts | was standing next to him when he did it, and writes it down | 190-P43 The two men Kain puts outside Webb's door |
-| 100-2.3.p22.620.083 | Ruth Carter | Knows | reads the picture: one person, bare hands, and then it stops all at once | 330-P40 The picture of Webb's face after Tess beats him |
-| 100-2.3.p22.600.045 | Ruth Carter | Acts | "He's alive." | 100-P8 Officer Webb |
-| 100-2.3.p22.600.046 | Ruth Carter | Acts | tears up a pillowcase for her | 100-19 Tess Whitford |
-| 100-20.3.p22.600.032 | Victor Hernandez | Acts | takes the other end of it | 100-2 Ruth Carter |
-| 330-P21.3.p22.100.002 | The box of candles and Isaiah's photograph | On the page | on the kitchen table | 100-P1 Korede Owolowo |
-| 100-P1.3.p22.240.002 | Korede Owolowo | Mind | thinks of Tess first, and hopes it isn't; it doesn't make him feel any better | 100-19 Tess Whitford |
-| 100-P8.3.p22.230.002 | Officer Webb | Body | not awake; one hand on top of the blanket with not a mark on it | 100-32 Chief John Whitford |
-| 330-P41.3.p22.100.006 | Whitford's list of who was in the line | On the page | he writes his own name at the bottom | 100-32 Chief John Whitford |
-| 100-32.3.p22.600.047 | Chief John Whitford | Acts | leaves Kain's two men at the door and goes out by himself | 190-P43 The two men Kain puts outside Webb's door |
-| 250-P27.3.p22.100.001 | The microphones in front of the hospital | On the page | the same ones Kain used | 100-32 Chief John Whitford |
-| 100-32.3.p22.600.048 | Chief John Whitford | Acts | "An officer of mine fired twice in that hall. It was Webb. Leta Owolowo's dead." | 100-P8 Officer Webb |
-| 100-32.3.p22.600.049 | Chief John Whitford | Acts | "I put him in that line. And I let you be told that nobody fired." | 100-P8 Officer Webb |
-| 100-32.3.p22.640.003 | Chief John Whitford | Pays off | an officer fired, and it was Webb (B-0962); what the squad asked for on the bridge (move 21, squad) | 710-P177 The squad answer Leta's death: a message to each of them, and nobody shot |
-| 330-P40.3.p22.100.002 | The picture of Webb's face after Tess beats him | On the page | leaning on the wall beside him | 100-32 Chief John Whitford |
-| 100-32.3.p22.630.003 | Chief John Whitford | Setup planted | there's another name; he shakes his head. Whether he ever says Isaiah Bennett's name, and when, is open | 100-P3 Isaiah Bennett |
-| 100-20.3.p22.600.033 | Victor Hernandez | Acts | plays it again, and waits at the end in case | 100-32 Chief John Whitford |
-| 100-21.3.p22.200.002 | Leah Turner | Fact | the second shot hit her, and nobody in public knows | 311-P6 Officer Webb's gun |
-| 100-76.3.p22.600.033 | The Secretary of Defense | Acts | "Where's the lieutenant?" | 100-P34 The police lieutenant whose shift was pulled off the hall |
-| 100-P34.3.p22.100.003 | The police lieutenant whose shift was pulled off the hall | On the page | nobody's guarding him; the Secretary took the guards off himself | 100-76 The Secretary of Defense |
-| 100-76.3.p22.500.010 | The Secretary of Defense | Relationship | John's always rung first, and this time he didn't | 100-32 Chief John Whitford |
-| 100-P34.3.p22.630.001 | The police lieutenant whose shift was pulled off the hall | Setup planted | there's a lieutenant nobody's watching; no payoff yet | 100-76 The Secretary of Defense |
-| 100-P1.3.p22.600.036 | Korede Owolowo | Acts | plays back the part with her name in it | 100-P2 Leta Owolowo |
-| 100-P1.3.p22.600.037 | Korede Owolowo | Acts | stands the phone up against the box and plays it again | 330-P21 The box of candles and Isaiah's photograph |
-| 430-5.3.p22.100.001 | The room over the Academy office | On the page | the two of them, a radio and a bucket of ice | 100-19 Tess Whitford |
-| 100-16.3.p22.600.032 | Ben Bukowski | Acts | holds her hands in a bucket of ice | 100-19 Tess Whitford |
-| 100-19.3.p22.600.058 | Tess Whitford | Acts | "I knew he was going to." | 100-32 Chief John Whitford |
-| 100-16.3.p22.620.067 | Ben Bukowski | Knows | she knew her father was going to say it; he doesn't ask how | 100-19 Tess Whitford |
-| 100-P1.3.p22.600.038 | Korede Owolowo | Acts | "Tell me when you're home." | 100-19 Tess Whitford |
-| 100-P2.3.p22.100.002 | Leta Owolowo | On the page | it's what she used to ask everybody | 100-P1 Korede Owolowo |
-| 100-16.3.p22.600.033 | Ben Bukowski | Acts | "She went for Webb. I was there. I watched." | 100-2 Ruth Carter |
-| 100-2.3.p22.620.084 | Ruth Carter | Knows | Tess went for Webb, and Ben stood and watched | 710-P168 Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
-| 100-2.3.p22.600.047 | Ruth Carter | Acts | gets down by the bucket: "Give me the left one." | 100-19 Tess Whitford |
-| 100-32.3.p22.600.050 | Chief John Whitford | Acts | lets it ring | 100-23 Harding Kain |
-| 410-24.3.p22.100.004 | Frederick Douglass Bridge | On the page | he's walking home over it | 100-32 Chief John Whitford |
-| 100-23.3.p22.600.036 | Harding Kain | Acts | "Just drive." | 450-P2 TRIOMF headquarters, the tower at the end of the street |
-| 100-23.3.p22.240.006 | Harding Kain | Mind | can't think of anywhere to go | 450-P2 TRIOMF headquarters, the tower at the end of the street |
+| 330-P40.3.b22.100.001 | The picture of Webb's face after Tess beats him | On the page | blown up on a board, an hour before the chief speaks | 100-P8 Officer Webb |
+| 100-23.3.b22.600.033 | Harding Kain | Acts | "He did his duty, and this is his face now. Look what they do." | 510-1 The Go Squad |
+| 710-P178.3.b22.100.001 | Beating Webb spoils the one thing the squad won | On the page | the picture is out first | 100-19 Tess Whitford |
+| 100-23.3.b22.600.034 | Harding Kain | Acts | "Tonight they told me to get out from in front of him. Well, here I am." | 100-P8 Officer Webb |
+| 100-23.3.b22.200.004 | Harding Kain | Fact | has no answer to "Told you where?" | 250-P24 Kain's tanks under TRIOMF |
+| 100-23.3.b22.600.035 | Harding Kain | Acts | "Find out who took those men off his door." It was him | 100-73 Reed, Kain's aide |
+| 100-73.3.b22.600.004 | Reed, Kain's aide | Acts | was standing next to him when he did it, and writes it down | 190-P43 The two men Kain puts outside Webb's door |
+| 100-2.3.b22.620.083 | Ruth Carter | Knows | reads the picture: one person, bare hands, and then it stops all at once | 330-P40 The picture of Webb's face after Tess beats him |
+| 100-2.3.b22.600.045 | Ruth Carter | Acts | "He's alive." | 100-P8 Officer Webb |
+| 100-2.3.b22.600.046 | Ruth Carter | Acts | tears up a pillowcase for her | 100-19 Tess Whitford |
+| 100-20.3.b22.600.032 | Victor Hernandez | Acts | takes the other end of it | 100-2 Ruth Carter |
+| 330-P21.3.b22.100.002 | The box of candles and Isaiah's photograph | On the page | on the kitchen table | 100-P1 Korede Owolowo |
+| 100-P1.3.b22.240.002 | Korede Owolowo | Mind | thinks of Tess first, and hopes it isn't; it doesn't make him feel any better | 100-19 Tess Whitford |
+| 100-P8.3.b22.230.002 | Officer Webb | Body | not awake; one hand on top of the blanket with not a mark on it | 100-32 Chief John Whitford |
+| 330-P41.3.b22.100.006 | Whitford's list of who was in the line | On the page | he writes his own name at the bottom | 100-32 Chief John Whitford |
+| 100-32.3.b22.600.047 | Chief John Whitford | Acts | leaves Kain's two men at the door and goes out by himself | 190-P43 The two men Kain puts outside Webb's door |
+| 250-P27.3.b22.100.001 | The microphones in front of the hospital | On the page | the same ones Kain used | 100-32 Chief John Whitford |
+| 100-32.3.b22.600.048 | Chief John Whitford | Acts | "An officer of mine fired twice in that hall. It was Webb. Leta Owolowo's dead." | 100-P8 Officer Webb |
+| 100-32.3.b22.600.049 | Chief John Whitford | Acts | "I put him in that line. And I let you be told that nobody fired." | 100-P8 Officer Webb |
+| 100-32.3.b22.640.003 | Chief John Whitford | Pays off | an officer fired, and it was Webb (B-0962); what the squad asked for on the bridge (move 21, squad) | 710-P177 The squad answer Leta's death: a message to each of them, and nobody shot |
+| 330-P40.3.b22.100.002 | The picture of Webb's face after Tess beats him | On the page | leaning on the wall beside him | 100-32 Chief John Whitford |
+| 100-32.3.b22.630.003 | Chief John Whitford | Setup planted | there's another name; he shakes his head. Whether he ever says Isaiah Bennett's name, and when, is open | 100-P3 Isaiah Bennett |
+| 100-20.3.b22.600.033 | Victor Hernandez | Acts | plays it again, and waits at the end in case | 100-32 Chief John Whitford |
+| 100-21.3.b22.200.002 | Leah Turner | Fact | the second shot hit her, and nobody in public knows | 311-P6 Officer Webb's gun |
+| 100-76.3.b22.600.033 | The Secretary of Defense | Acts | "Where's the lieutenant?" | 100-P34 The police lieutenant whose shift was pulled off the hall |
+| 100-P34.3.b22.100.003 | The police lieutenant whose shift was pulled off the hall | On the page | nobody's guarding him; the Secretary took the guards off himself | 100-76 The Secretary of Defense |
+| 100-76.3.b22.500.010 | The Secretary of Defense | Relationship | John's always rung first, and this time he didn't | 100-32 Chief John Whitford |
+| 100-P34.3.b22.630.001 | The police lieutenant whose shift was pulled off the hall | Setup planted | there's a lieutenant nobody's watching; no payoff yet | 100-76 The Secretary of Defense |
+| 100-P1.3.b22.600.036 | Korede Owolowo | Acts | plays back the part with her name in it | 100-P2 Leta Owolowo |
+| 100-P1.3.b22.600.037 | Korede Owolowo | Acts | stands the phone up against the box and plays it again | 330-P21 The box of candles and Isaiah's photograph |
+| 430-5.3.b22.100.001 | The room over the Academy office | On the page | the two of them, a radio and a bucket of ice | 100-19 Tess Whitford |
+| 100-16.3.b22.600.032 | Ben Bukowski | Acts | holds her hands in a bucket of ice | 100-19 Tess Whitford |
+| 100-19.3.b22.600.058 | Tess Whitford | Acts | "I knew he was going to." | 100-32 Chief John Whitford |
+| 100-16.3.b22.620.067 | Ben Bukowski | Knows | she knew her father was going to say it; he doesn't ask how | 100-19 Tess Whitford |
+| 100-P1.3.b22.600.038 | Korede Owolowo | Acts | "Tell me when you're home." | 100-19 Tess Whitford |
+| 100-P2.3.b22.100.002 | Leta Owolowo | On the page | it's what she used to ask everybody | 100-P1 Korede Owolowo |
+| 100-16.3.b22.600.033 | Ben Bukowski | Acts | "She went for Webb. I was there. I watched." | 100-2 Ruth Carter |
+| 100-2.3.b22.620.084 | Ruth Carter | Knows | Tess went for Webb, and Ben stood and watched | 710-P168 Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
+| 100-2.3.b22.600.047 | Ruth Carter | Acts | gets down by the bucket: "Give me the left one." | 100-19 Tess Whitford |
+| 100-32.3.b22.600.050 | Chief John Whitford | Acts | lets it ring | 100-23 Harding Kain |
+| 410-24.3.b22.100.004 | Frederick Douglass Bridge | On the page | he's walking home over it | 100-32 Chief John Whitford |
+| 100-23.3.b22.600.036 | Harding Kain | Acts | "Just drive." | 450-P2 TRIOMF headquarters, the tower at the end of the street |
+| 100-23.3.b22.240.006 | Harding Kain | Mind | can't think of anywhere to go | 450-P2 TRIOMF headquarters, the tower at the end of the street |
 
 ## Not coded
 

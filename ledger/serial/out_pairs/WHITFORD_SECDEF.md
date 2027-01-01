@@ -38,10 +38,10 @@ On record between the two themselves: 1 lines from Book 1's pages, 4 from Joe's 
 - (not ratified) RUN move 3, villains, sentence 2: The Secretary of Defense a staffer takes and seals the lieutenant's sworn statement that the order came from the chief's office; the Secretary's name is on none of it
 - (not ratified) RUN move 3, villains, sentence 2: The Secretary of Defense holds something that would hurt him first
 - (not ratified) RUN move 9, villains, sentence 1: The Secretary of Defense gets him to close the courthouse square, for safety, and lets him think it was his own idea
-- (not ratified) RUN move 20, villains, sentence 4: The Secretary of Defense "Who are they, John?"
-- (not ratified) RUN move 20, villains, sentence 4: The Secretary of Defense asks if his people have picked up a big man, hurt, who might not talk
-- (not ratified) RUN move 20, villains, sentence 4: Chief John Whitford "One of yours?" He gets no answer
-- (not ratified) RUN move 22, villains, sentence 10: The Secretary of Defense John's always rung first, and this time he didn't
+- RUN move 20, villains, sentence 4: The Secretary of Defense "Who are they, John?"
+- RUN move 20, villains, sentence 4: The Secretary of Defense asks if his people have picked up a big man, hurt, who might not talk
+- RUN move 20, villains, sentence 4: Chief John Whitford "One of yours?" He gets no answer
+- RUN move 22, villains, sentence 10: The Secretary of Defense John's always rung first, and this time he didn't
 
 ## The Book 3 test run only. NOT the book, not counted
 
