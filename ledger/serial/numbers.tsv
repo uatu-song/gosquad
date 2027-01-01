@@ -854,6 +854,7 @@
 350	P38	webbgum		Webb's chewing gum
 350	P39	parachute		The parachute Eidolon's pod came down on
 350	P40	stepschair		The old man's folding chair at the courthouse
+350	P41	namesigns		The signs with Leta Owolowo's and Isaiah Bennett's names
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -1451,6 +1452,8 @@
 710	P178	webbspoils		Beating Webb spoils the one thing the squad won
 710	P179	eidolonrecall		Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan
 710	P180	webbsteps		Kain puts Webb at the top of the courthouse steps to say it himself
+710	P181	koredestream		Korede's stream after Kain on the steps: "Leta Owolowo."
+710	P182	letamarch		The city marches in force with Leta's name and Isaiah Bennett's
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1559,6 +1562,7 @@
 730	P17	eidolonpain		Eidolon feeds on pain as well as fear, and inflicts it
 730	P18	webbempathy		Webb is without empathy
 730	P19	eidolonbody3		Eidolon's new body in Book 3, a Frankenstein of tech and biology
+730	P20	eidolonshown		Eidolon is not to be humanized: not brooding, not standing idle
 740	1	aref_all		Ahdia's pop culture references, all
 740	2	aref_sj		Ahdia's pop culture references: spoken, a joke
 740	3	aref_sp		Ahdia's pop culture references: spoken, not a joke

@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 279 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 283 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,25 +14,25 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 29 | 6 | 9 |
+| 100-2 | Ruth Carter | 30 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 66 | 8 | 49 |
 | 100-16 | Ben Bukowski | 15 | 1 |  |
 | 100-19 | Tess Whitford | 75 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 36 | 2 | 13 |
+| 100-23 | Harding Kain | 37 | 2 | 13 |
 | 100-32 | Chief John Whitford | 16 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 15 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 12 | 1 | 8 |
 | 100-73 | Reed, Kain's aide | 1 |  |  |
 | 100-76 | The Secretary of Defense | 20 |  | 1 |
-| 100-P1 | Korede Owolowo | 17 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 39 | 7 | 4 |
-| 100-P3 | Isaiah Bennett | 5 |  | 1 |
+| 100-P1 | Korede Owolowo | 20 | 4 | 6 |
+| 100-P2 | Leta Owolowo | 41 | 7 | 4 |
+| 100-P3 | Isaiah Bennett | 6 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
-| 100-P8 | Officer Webb | 16 |  |  |
+| 100-P8 | Officer Webb | 17 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 14 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
 | 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 1 |  |  |
@@ -41,9 +41,9 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 33 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 34 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 7 |  | 3 |
-| 180-5 | Regular police officers | 17 |  |  |
+| 180-5 | Regular police officers | 18 |  |  |
 | 180-12 | Cosmic beings | 5 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
@@ -65,7 +65,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 5 |  | 41 |
-| 195-P4 | Eidolon | 32 | 7 | 24 |
+| 195-P4 | Eidolon | 33 | 7 | 24 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -130,6 +130,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 330-P1 | Korede's phone and stream | 2 |  |  |
 | 330-P40 | The picture of Webb's face after Tess beats him | 1 |  |  |
 
 ## 340 Props: clothing and worn items
@@ -143,6 +144,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 350-P27 | The gas canister Eidolon is held in | 7 |  |  |
+| 350-P41 | The signs with Leta Owolowo's and Isaiah Bennett's names | 1 |  |  |
 
 ## 410 Places: city and public
 
@@ -153,7 +155,7 @@
 | 410-24 | Frederick Douglass Bridge | 4 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
-| 410-P25 | The courthouse | 10 |  |  |
+| 410-P25 | The courthouse | 11 |  |  |
 | 410-P27 | The strip club where Tess works | 5 |  | 1 |
 | 410-P28 | The pool hall | 2 |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 9 |  |  |
@@ -198,7 +200,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 35 | 3 | 10 |
+| 510-1 | The Go Squad | 36 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -272,7 +274,9 @@
 | 710-P177 | The squad answer Leta's death: a message to each of them, and nobody shot | 1 |  |  |
 | 710-P178 | Beating Webb spoils the one thing the squad won | 1 |  |  |
 | 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 3 |  |  |
-| 710-P180 | Kain puts Webb at the top of the courthouse steps to say it himself | 6 |  |  |
+| 710-P180 | Kain puts Webb at the top of the courthouse steps to say it himself | 8 |  |  |
+| 710-P181 | Korede's stream after Kain on the steps: "Leta Owolowo." | 2 |  |  |
+| 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -294,12 +298,14 @@
 | 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 3 |  |  |
 | 730-P18 | Webb is without empathy | 1 |  |  |
 | 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 7 |  |  |
+| 730-P20 | Eidolon is not to be humanized: not brooding, not standing idle | 1 |  |  |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 740-29 | The Godfather | 1 |  |  |
+| 740-37 | YouTube | 1 |  |  |
 | 740-P2 | Nick Fury (Bourn as the stand-in) | 1 |  | 1 |
 | 740-P3 | Yasser Arafat | 1 |  |  |
 | 740-P4 | Saddam Hussein | 1 |  |  |
@@ -311,6 +317,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 750-P1 | "That kid from the video" | 1 |  |  |
 | 750-P17 | Ahdia's errands for the dictators, said as if they're nothing | 2 |  |  |
 | 750-P18 | Cruel irony: the man who wasn't indicted kills Leta | 1 |  |  |
 | 750-P21 | The "A few days later..." card | 1 |  |  |
@@ -603,6 +610,10 @@
 - B-0968: Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are.
 - B-0969 (changed in part by B-0970): Joe's own lines, added to the end of move 23, squad at the courthouse steps, as she walks away. Read by the thread as Ruth (she is the one on the steps); who shouts is not said.
 - B-0970: Kain is the one who shouts "That's right, run home to your little gang, the go squad..." at her as she walks away from the steps.
+- B-0971: Stop humanizing Eidolon. He is not brooding, not standing idle, not doing household things. Applies to every half.
+- B-0972: Korede is not at the courthouse steps at move 23, either half. He wouldn't stand in the middle of a hostile crowd at this time. Ruth being there is different.
+- B-0973 (changed in part by B-0974): At the end of whatever Kain is doing, it turns out to be a recording on a YouTube stream with the view counter climbing. It cuts to Korede's face on his own channel; he looks like he's been crying. People tune in because he caught Go Squad on video at the start of Book 2. The chat says his sister was the one Webb killed. After a long silence he says one thing, "Leta Owolowo.", and kills the stream.
+- B-0974: After Korede says "Leta Owolowo." and kills the stream, cut to the city marching in force, with signs that say Leta Owolowo next to signs with the name Isaiah Bennett. Placed by the thread straight after the stream, since Joe sent it one minute after that note.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

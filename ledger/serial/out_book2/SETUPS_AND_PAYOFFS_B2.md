@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 2 so far
 
-168 setups. Joe's own: 134. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
+169 setups. Joe's own: 135. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
@@ -8,7 +8,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 |---|---|---|---|---|
 | No payoff yet | 15 |  | 7 | 22 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
-| Pays off in a later book | 40 |  | 1 | 41 |
+| Pays off in a later book | 41 |  | 1 | 42 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -19,7 +19,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (134)
+## Joe's own (135)
 
 ### No payoff yet (15)
 
@@ -86,7 +86,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P146 The squad's powers come back at the truck, and they think it is Ahdia | "they suddenly have all their powers and they say "Ahdia, it's her, she's back!"" (B-0660) | **ruling B-0660** "the squad's powers depending on Ahdia"<br>**ruling B-0660** "Ruth's realization that together they are unbeatable" | **ruling B-0843** "the squad are finally talking about the truck night" [Book 3] | **ruling B-0660** "the coordinated stop"<br>**ruling B-0660** "the joy that turns when Ruth finds Ahdia out cold in front of the island show" | No beat. It is Ahdia Prime, and nobody sees her. |
 | 710-P147 Korede's stream is why Tess kills the cameras | "no videos. Tess kills every camera" (B-0669)<br>Joe's answer: "agree" (B-0671) | **ruling B-0671** "Korede's million views" | **ruling B-0669** "Tess cuts the cameras at the arena"<br>**ruling B-0808** "Tess reminds them she blinded all the cameras" [Book 3] | **ruling B-0669** "the unmasking at 31 to 32 leaves no record" | Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking. |
 
-### Pays off in a later book (40)
+### Pays off in a later book (41)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -130,6 +130,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 720-P44 Leta has always known who Tess is | "I know. I've always known you..." (B-0953)<br>"But she doesn't admit it." (B-0954)<br>"I want her to tell me" (B-0955) | **ruling B-0848** "Leta says she knows" [Book 3]<br>**ruling B-0955** "I want her to tell me" [Book 3] | **ruling B-0954** "Is there something you want to tell me?" [Book 3] | **ruling B-0953** "I know. I've always known you" [Book 3] | Asked at move 9, squad (that place is the players' pick), at the strip club at move 13, squad, where they make up and Tess doesn't admit it, and answered at move 18, villains. Ruth, Victor and Leah keep it from Tess. |
 | 710-P177 The squad answer Leta's death: a message to each of them, and nobody shot | "Ask Ruth what they target to respond to the death of Leta." (B-0959) | **ruling B-0783** "Webb kills Leta" [Book 3] |  | **ruling B-0959** "each is just given a message" [Book 3]<br>**ruling B-0960** "20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks" [Book 3] | Moves 20 to 22, squad, after an "A few days later..." card; moves 20, 21 and 22, squad (the Secretary, Whitford, Kain) are written and ratified (B-0964). Joe said yes to the three targets and the order (B-0960). The details are Ruth's steward's picks, taken by Joe with the answer: the Secretary wakes to guards tied and sitting up and the parachute on his bed, and she wants the soldier's name; Whitford's radio is dead and both ends of the bridge go dark, and she wants him to say an officer fired; Kain wakes with two fingers on his wrist, and she wants him out from in front of Webb. Ahdia gets one stop, to get them out. Nobody is in the MCC; Victor is on the field. |
 | 710-P179 Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | "he is recalled by Kain" (B-0963) | **ruling B-0878** "Kain only bears it to bide his time" [Book 3] |  | **ruling B-0963** "get the Secretary of Defense to do the expensive revival of Eidolon for him" [Book 3] | Joe said yes to the players' timing (B-0964): he goes at the end of move 18, villains, just after Leah goes down, and Kain has him under TRIOMF at move 19, villains. He stops attacking everyone and flies to TRIOMF. B-0865 and B-0867 say Kain doesn't control what was revived, and they still stand. The coordinator's reading, not Joe's: both can be true, because Joe has said Kain recalls him and not that Kain controls him; at move 10 he was vapor and didn't obey, and now he has a body with machines in it. |
+| 710-P181 Korede's stream after Kain on the steps: "Leta Owolowo." | "He's the one that caught Go Squad on video at the beginning of book 2 so people are tuning in." (B-0973)<br>"Cut to the city marching in force" (B-0974) | nothing planted yet |  | **ruling B-0973** "kills the stream" [Book 3] [reader's pick] | Move 23, villains, at its end; the new version isn't written yet. Joe ties it back to the video Korede took at the start of Book 2. Then the city marches, with signs for Leta Owolowo next to signs for Isaiah Bennett (B-0974). The Book 3 thread placed the march straight after the stream. |
 
 ### Pays off in a first-draft beat that was only holding a place (5)
 

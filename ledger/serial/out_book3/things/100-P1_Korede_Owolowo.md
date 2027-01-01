@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (17)
+## Rulings (20)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,6 +23,9 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-P1.3.r00.900.015 | B-0924 | Ruled | Only Korede sees Tess's face when she takes the mask off; not the cops, not the marchers. | Tess Whitford, THE POLICE, everything, The marchers, Tess takes off her mask when Leta dies, and Korede sees it's her, The squad's masks |
 | 100-P1.3.r00.900.016 | B-0957, changed in part by B-0958 | Ruled | Provisional yes to Tess's steward's answer: at first light Tess goes back up as herself and sits with Korede; when Leta is taken they walk to the courthouse, people joining; she tells Ruth on the way 'I told them to switch it off. I was sure.'; on the steps where Webb was let off, Korede says who shot her; Tess says 'Her name's Leta Owolowo. I'm Tess. She's my girlfriend.' and then Isaiah Bennett's name. The words are the steward's, not Joe's. | Tess Whitford, Ruth Carter, Leta Owolowo, Officer Webb, Isaiah Bennett, The courthouse, Event: Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta, The remote regulator that shackles Eidolon |
 | 100-P1.3.r00.900.017 | B-0958 | Ruled | Joe takes move 19, squad as written (half 37). | Event: Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta, Tess Whitford, The courthouse |
+| 100-P1.3.r00.900.018 | B-0972 | Ruled | Korede is not at the courthouse steps at move 23, either half. He wouldn't stand in the middle of a hostile crowd at this time. Ruth being there is different. | Ruth Carter, The courthouse, Kain puts Webb at the top of the courthouse steps to say it himself |
+| 100-P1.3.r00.900.019 | B-0973, changed in part by B-0974 | Ruled | At the end of whatever Kain is doing, it turns out to be a recording on a YouTube stream with the view counter climbing. It cuts to Korede's face on his own channel; he looks like he's been crying. People tune in because he caught Go Squad on video at the start of Book 2. The chat says his sister was the one Webb killed. After a long silence he says one thing, "Leta Owolowo.", and kills the stream. | Harding Kain, The Go Squad, Leta Owolowo, Officer Webb, Korede's phone and stream, Korede's stream after Kain on the steps: "Leta Owolowo.", YouTube, "That kid from the video", Kain puts Webb at the top of the courthouse steps to say it himself |
+| 100-P1.3.r00.900.020 | B-0974 | Ruled | After Korede says "Leta Owolowo." and kills the stream, cut to the city marching in force, with signs that say Leta Owolowo next to signs with the name Isaiah Bennett. Placed by the thread straight after the stream, since Joe sent it one minute after that note. | Leta Owolowo, Isaiah Bennett, Korede's phone and stream, Korede's stream after Kain on the steps: "Leta Owolowo.", The city marches in force with Leta's name and Isaiah Bennett's, The signs with Leta Owolowo's and Isaiah Bennett's names |
 
 ## Filed elsewhere and naming Book 3 (4, not counted here)
 

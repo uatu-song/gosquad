@@ -55,7 +55,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 - Leta and Bellatrix: nothing anywhere
 - Leta and Jericho: nothing anywhere
 - Korede and Bourn: 1 for later books
-- Korede and Kain: 2 Book 2 draft scenes together
+- Korede and Kain: 2 Book 2 draft scenes together, 1 for later books
 - Korede and Whitford: 3 Book 2 draft scenes together
 - Korede and SecDef: 1 Book 2 draft scenes together
 - Korede and Bellatrix: nothing anywhere
@@ -197,7 +197,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Diana and Eidolon](DIANA_EIDOLON.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Diana and Bellatrix](DIANA_BELLATRIX.md) | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 4 |
 | [Diana and Jericho](DIANA_JERICHO.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Leta and Korede](LETA_KOREDE.md) | 0 | 6 | 0 | 4 | 0 | 8 | 3 | 10 |
+| [Leta and Korede](LETA_KOREDE.md) | 0 | 6 | 0 | 4 | 0 | 8 | 4 | 10 |
 | [Leta and Bourn](LETA_BOURN.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Leta and Kain](LETA_KAIN.md) | 0 | 3 | 0 | 0 | 0 | 0 | 2 | 0 |
 | [Leta and Whitford](LETA_WHITFORD.md) | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -206,7 +206,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Leta and Bellatrix](LETA_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Leta and Jericho](LETA_JERICHO.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Korede and Bourn](KOREDE_BOURN.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
-| [Korede and Kain](KOREDE_KAIN.md) | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
+| [Korede and Kain](KOREDE_KAIN.md) | 0 | 0 | 0 | 0 | 0 | 2 | 1 | 0 |
 | [Korede and Whitford](KOREDE_WHITFORD.md) | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 |
 | [Korede and SecDef](KOREDE_SECDEF.md) | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | [Korede and Eidolon](KOREDE_EIDOLON.md) | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |

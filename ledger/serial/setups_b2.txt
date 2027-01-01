@@ -1157,3 +1157,8 @@ J B-0968 "She goes not in costume."
 J B-0969 "But I will tell you where you can go squat."
 J B-0970 "Kain"
 N Move 23, squad; written, cleared and not ratified. Only Reed first alerting Kain that Webb woke is Joe's own. The rest is Kain's steward's ten lines, which the Book 3 thread read Joe's message as taking. Tess doesn't go; Ruth goes up the steps for her, as herself, not in costume, and nothing in the scene plays on anyone recognizing her (B-0967, B-0968). It ends with Kain shouting after her and her answer, in Joe's words (B-0969, B-0970); the lines don't say Kain has proof. What Webb says is for Webb's steward. Ruth taking his pulse and her four questions are the players' picks; the Book 3 thread reads Joe's no to the costume as leaving them standing.
+= koredestream
+J B-0973 "He's the one that caught Go Squad on video at the beginning of book 2 so people are tuning in."
+J B-0974 "Cut to the city marching in force"
+P B-0973@3 kills the stream
+N Move 23, villains, at its end; the new version isn't written yet. Joe ties it back to the video Korede took at the start of Book 2. Then the city marches, with signs for Leta Owolowo next to signs for Isaiah Bennett (B-0974). The Book 3 thread placed the march straight after the stream.

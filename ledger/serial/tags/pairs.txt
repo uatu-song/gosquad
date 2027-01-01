@@ -552,3 +552,6 @@ B-0967 RUTH TESS >3 | Ruth goes up the steps for her, as her champion. Joe gave 
 B-0967 RUTH WEBB >3 | Ruth faces him on the courthouse steps in Tess's place.
 B-0969 RUTH KAIN >3 | As she walks away he shouts that she's a vigilante and the Go Squad are her gang; she tells him where he can "go squat" and leaves with her middle finger up.
 B-0970 RUTH KAIN >3 | Kain is the one who shouts at her.
+B-0973 KOREDE KAIN >3 | Kain on the steps turns out to be a recording on Korede's own stream.
+B-0973 KOREDE LETA >3 | After a long silence he says one thing, "Leta Owolowo.", and kills the stream.
+B-0973 LETA WEBB >3 | The chat says Korede's sister was the one Webb killed.

@@ -1,0 +1,9 @@
+# 740-37 YouTube: Book 3 so far
+
+Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
+
+## Rulings (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 740-37.3.r00.900.001 | B-0973, changed in part by B-0974 | Ruled | At the end of whatever Kain is doing, it turns out to be a recording on a YouTube stream with the view counter climbing. It cuts to Korede's face on his own channel; he looks like he's been crying. People tune in because he caught Go Squad on video at the start of Book 2. The chat says his sister was the one Webb killed. After a long silence he says one thing, "Leta Owolowo.", and kills the stream. | Korede Owolowo, Harding Kain, The Go Squad, Leta Owolowo, Officer Webb, Korede's phone and stream, Korede's stream after Kain on the steps: "Leta Owolowo.", "That kid from the video", Kain puts Webb at the top of the courthouse steps to say it himself |

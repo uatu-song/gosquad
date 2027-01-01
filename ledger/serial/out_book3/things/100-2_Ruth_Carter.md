@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (29)
+## Rulings (30)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -32,9 +32,10 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-2.3.r00.900.024 | B-0968 | Ruled | Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are. | Tess Whitford, The Go Squad, The courthouse, Kain puts Webb at the top of the courthouse steps to say it himself |
 | 100-2.3.r00.900.025 | B-0969, changed in part by B-0970 | Ruled | Joe's own lines, added to the end of move 23, squad at the courthouse steps, as she walks away. Read by the thread as Ruth (she is the one on the steps); who shouts is not said. | The courthouse, Harding Kain, The Go Squad, Kain puts Webb at the top of the courthouse steps to say it himself |
 | 100-2.3.r00.900.026 | B-0970 | Ruled | Kain is the one who shouts "That's right, run home to your little gang, the go squad..." at her as she walks away from the steps. | Harding Kain, The Go Squad, Kain puts Webb at the top of the courthouse steps to say it himself |
-| 100-2.3.r00.900.027 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
-| 100-2.3.r00.900.028 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
-| 100-2.3.r00.900.029 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
+| 100-2.3.r00.900.027 | B-0972 | Ruled | Korede is not at the courthouse steps at move 23, either half. He wouldn't stand in the middle of a hostile crowd at this time. Ruth being there is different. | Korede Owolowo, The courthouse, Kain puts Webb at the top of the courthouse steps to say it himself |
+| 100-2.3.r00.900.028 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
+| 100-2.3.r00.900.029 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
+| 100-2.3.r00.900.030 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
 
 ## Filed elsewhere and naming Book 3 (6, not counted here)
 

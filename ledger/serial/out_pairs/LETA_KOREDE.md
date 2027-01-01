@@ -34,6 +34,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 - [Book 3] B-0399 (series): Her death completes his radicalization. Joe: "This is low-key character defining for him. He slowly gets radicalized, rendered complete when his sister is killed. but this is the slow simmer of rage he builds below the surface."
 - [Book 3] B-0826 (changed in part by B-0832): He is taken to her, and is none the wiser about her hint. Joe: "Let's say because the move before had Victor talking to Korede, Leah appears and says she's going to "save him from Victor" and asks if he needs a ride anywhere. She drives a shitty old Beetle so Victor's joke is somethi..."
 - [Book 3] B-0842: No parents; it is just the two of them. Joe: "How about: Korede needs a place to stay (no parents, it's just the two of them). Leah, who lives at the penthouse, invites him to come over whenever he wants when they're last together, he's welcome. He takes her up on i..."
+- [Book 3] B-0973 (changed in part by B-0974): After a long silence he says one thing, "Leta Owolowo.", and kills the stream. Joe: "3) At the end of whatever Kain's doing, transition to a YouTube stream, view counter climbing. It's a recording. then it cuts and it's Korede's face. It's his channel. He looks like he's been crying. He's the one that ca..."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

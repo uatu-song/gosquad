@@ -555,3 +555,7 @@ stepsoldman|100|The old man on the courthouse steps with the folding chair||
 stepschair|350|The old man's folding chair at the courthouse||
 hatwoman|100|The woman in Kain's hat on the courthouse steps||
 stepsfans|190|Kain's followers on the courthouse steps||
+eidolonshown|730|Eidolon is not to be humanized: not brooding, not standing idle||
+koredestream|710|Korede's stream after Kain on the steps: "Leta Owolowo."||
+letamarch|710|The city marches in force with Leta's name and Isaiah Bennett's||
+namesigns|350|The signs with Leta Owolowo's and Isaiah Bennett's names||
