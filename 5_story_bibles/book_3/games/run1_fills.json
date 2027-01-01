@@ -2438,5 +2438,87 @@
     "The villains have pulled their most important piece to safety. Kain's answer to Bourn comes straight after this."
    ]
   ]
+ },
+ "21": {
+  "fixed": "The piece that came out at move 8 steps in front of the piece Kain's side is aimed at. Their best move so far. Nothing is taken. A nimble move.",
+  "beat": [
+   [
+    "Late, at Tess's window. Ben's on speaker, eating. His computer's been slow all week. \"Ruth said ring you before I touch anything.\" \"And what had you touched?\" \"Before she said it?\"",
+    "Ruth acts, and she's only mentioned. Regard for Ben very high, and it rises 2. Trust a little low. Timing high.",
+    [
+     "Tess",
+     "Ben"
+    ]
+   ],
+   [
+    "TRIOMF took his jacket back and forgot his login. He's been in there every night. \"So you broke into Kain's company. And you signed in.\" \"You have to sign in.\" \"As you.\" \"It's my login.\"",
+    "Joe: \"She teases him on his poor cybersecurity.\"",
+    [
+     "Tess",
+     "Ben"
+    ]
+   ],
+   [
+    "\"Nobody's noticed,\" he says. She has wiped his name off behind him every night this week. That's why it's slow. \"No,\" she says. \"You're a ghost.\"",
+    "Joe: \"she's the one somehow blocking Kain from seeing what Ben's doing\".",
+    [
+     "Tess"
+    ]
+   ],
+   [
+    "Ben reads what he found. Kain's foundation paid two men to follow Isaiah Bennett for a month. They were pulled off early, the day before Webb shot him. \"Webb works for my dad,\" Tess says. \"I know,\" says Ben.",
+    "Joe: \"he uncovers the link to Kain and bennett\".",
+    [
+     "Tess",
+     "Ben"
+    ]
+   ],
+   [
+    "She has his screen up on hers. The arrow starts to move by itself, for the corner with his name in it. She drags it back. \"You've got a crumb in it. Pull the plug.\" \"Was one of those the lamp?\" \"Yeah,\" says Ben, in the dark. She laughs, and her head goes back.",
+    "Luck high.",
+    [
+     "Tess"
+    ]
+   ],
+   [
+    "Across the way a man on a roof fires. The rifle kicks. There's no hole in the window. She's still laughing. He looks at the glass again, and goes.",
+    "Joe: \"something like a hitman, a sniper bullet that mysteriously disappears (Diana).\" The board: somebody steps into the line in front of her.",
+    [
+     "The man on the roof"
+    ]
+   ],
+   [
+    "\"That night on the roof, I said they were doing their jobs,\" Ben says. She turns Isaiah's photograph to face her. \"Maybe he was.\" They'll tell Ruth first. \"You going to tell Leta?\" \"She's busy. We're both, like, busy.\"",
+    "Ben's side of the Book 2 argument. Tess is still keeping out of Leta's way.",
+    [
+     "Tess",
+     "Ben"
+    ]
+   ],
+   [
+    "Leta comes round the corner. Tess shuts the laptop and turns the shower on. \"Is that water?\" \"You're breaking up. Don't plug anything in.\" \"Wasn't going to.\"",
+    "Move 9: \"The shower's wet when I get home.\"",
+    [
+     "Tess",
+     "Ben"
+    ]
+   ]
+  ],
+  "rests_on": "Ben's job at TRIOMF, the hall Kain's foundation paid for, the box from the courthouse steps, and Kain's piece coming out at move 10.",
+  "rests_why": "Book 2, and moves 9 and 10.",
+  "honors_to": "Neither of them knows there was a shot. Isaiah may not have been one bad cop.",
+  "honors_to_why": "The board: this piece stands guard until 27.",
+  "present": [
+   "A man on a roof",
+   "Leta, in the street"
+  ],
+  "rulings": [
+   "\"Ben's running an investigation, right? Well, he's no tech whiz, but Tess is, so she's the one somehow blocking Kain from seeing what Ben's doing--he uncovers the link to Kain and bennett\"",
+   "\"Okay. I guess it can be something like a hitman, a sniper bullet that mysteriously disappears (Diana).\"",
+   "\"She's on the phone with Ben, who's on his own computer getting tech support from her. She teases him on his poor cybersecurity.\"",
+   "\"He can take that teasing while he explains what he was trying to do and what he's found out in his search\""
+  ],
+  "open": [],
+  "later": []
  }
 }
