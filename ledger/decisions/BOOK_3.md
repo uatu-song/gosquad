@@ -1401,3 +1401,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it)
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-WEBB, ARCS:CHR-LEAH, ARCS:CHR-TESS; replaces B-0892
+
+## 2026-12-31: raters (B-0894)
+
+**Joe, verbatim:** "Okay, I guess this is a breathing moment. I want you to reinstate the raters and this time, instead of ephemeral agents you instantiate, make them lasting independent threads. Is that possible to do? Also, are all the stewards islated from one another/"
+
+**Ruled:** Raters reinstated, as lasting independent threads instead of ephemeral agents
+
+**Filed:** book-level; replaces B-0879
