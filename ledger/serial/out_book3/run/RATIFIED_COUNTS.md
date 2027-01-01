@@ -2,7 +2,7 @@
 
 - Ratified: move 15, squad; move 15, villains; move 16, squad; move 16, villains; move 17, squad; move 17, villains; move 18, squad; move 18, villains; move 19, squad; move 19, villains; move 20, squad; move 20, villains; move 21, squad; move 21, villains; move 22, squad; move 22, villains.
 - Counted from the sentences of those halves, not from finished pages. Every other half is in no total here.
-- Counted here but in wording Joe has not seen yet (the heading of each in RUN.md says which sentences): move 15, squad; move 15, villains; move 17, villains; move 18, squad; move 18, villains; move 19, squad; move 19, villains; move 20, villains; move 21, villains; move 22, squad; move 22, villains.
+- Counted here but in wording Joe has not seen yet (the heading of each in RUN.md says which sentences): move 15, squad; move 15, villains; move 17, villains; move 18, squad; move 18, villains; move 19, squad; move 19, villains; move 20, villains; move 21, villains; move 22, squad.
 - "Knows" counts the sentences a person has been shown, plus what they are tagged as learning.
 - The rows behind each number are in RUN.tsv: search the code and `.3.b`.
 
