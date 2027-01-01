@@ -20,8 +20,8 @@ On Eidolon: "the scariest thing in the series"; "supposed to return with a fury"
 - **Does:** she turns him on them, and he takes everybody.
 
 **How it lands**
-  1. He hasn't moved. They've climbed down to him. Bellatrix looks at him, and then at the five of them. "They are hurt," she says. "She is among them." He goes to the first half of it.
-  2. He breathes out. It comes along the bank, black, against the wind, about as high as their boots. "My arm," says Victor. "From the docks." That healed a long time ago. He'd been ready for the ribs. "Keep talking to me," he says, and he isn't saying it to anybody on the bank.
+  1. He hasn't moved. They've climbed down to him. Bellatrix looks at him, and then at the five of them. "They are hurt," she says. "She is among them." He goes to the first half of it. On the bridge, with that hand up, he'd have been enough, and he was underneath it. She doesn't like to wait.
+  2. He breathes out. It comes along the bank, black, against the wind, about as high as their boots. "My arm," says Victor. "From the docks." That healed a long time ago. He'd been ready for the ribs. Last time there was a drone over them, to keep him off. It's on the island. "Keep talking to me," he says, and he isn't saying it to anybody on the bank.
   3. "I'm here," says Leah. She's standing up. "It's my knee. What's yours? Say it out loud. It helps." Her knee's only sore. She's saying it to keep them talking.
   4. "My rib," says Ahdia. It broke a few minutes before Firas put his hands over hers, and died in place of her. She doesn't say that, because Ruth's right there. Every dog along the river starts barking, all at once, and then they all stop.
   5. "Shoulders," says Ben, flat. "It's the convention." It's where the shot would have gone, if he'd got his back in front of Geneva in time. Then he sees the kid. He's standing where somebody told him to stand. "Who's your sergeant, son?" says Ben. The kid's eyes come round to him. His mouth doesn't move.
@@ -31,8 +31,8 @@ On Eidolon: "the scariest thing in the series"; "supposed to return with a fury"
   9. "Is he still in there?" says Ahdia. The eyes go to her, and to Ben, and to Ruth, one after another, asking.
   10. He can feel where Bellatrix is looking. It's the rib. He holds it exactly as hard as he's holding the others. "I never asked him where it hurts," says Bellatrix.
   11. It's up to their chests, and they can't see each other. Ruth sorts them by voice. Loud is breathing. Leah's the only one of them who isn't hurting, and she's the only one who can hear all five.
-  12. Up on the bridge Whitford's walked out to the middle. There's nobody on it. Somebody let them off, he thinks. One of his own. He's got nothing to show for tonight but a hall. "Turn round," he says. The headlights go across the top of the fog, and away up the hill. "He's going back," says Tess.
-  13. Ahdia's hand is up. She's looking for Ruth's face, and she can't find it.
+  12. Up on the bridge Whitford's walked out to the middle. There's nobody on it. Somebody let them off, he thinks. One of his own. He's got nothing to show for tonight but a hall. "Leave the cars," he says. "Put them along the top of the bank. Nobody gets up it." Their lights come down through the top of the fog. "The rest of you, with me." "He's going back," says Tess.
+  13. Ahdia's hand is up. It's what Bellatrix has been waiting to see. Ahdia's looking for Ruth's face, and she can't find it.
 
 **How the dice read (Bellatrix)**
 - **Luck, high:** they climbed down to where he was already standing.
@@ -46,13 +46,15 @@ On Eidolon: "the scariest thing in the series"; "supposed to return with a fury"
 - **Bellatrix, higher, and surer of herself:** that hand's up again.
 - **Eidolon, higher:** a whole street, and now these five.
 
-- **The board in the story:** they stepped out of Whitford's way and into this. Now he's finished with them and he's going back to the hall, and they can't move.
+- **The board in the story:** they stepped out of Whitford's way and into this. He's put his cars along the top of it and he's going back to the hall. They've got Eidolon in front of them and the police behind, and they can't move.
 - **What the reader sees:** Ruth does the brave thing that worked. She tells him the truth, and he thanks her for it by taking her hands.
 - **Who knows what:** they all know it's Eidolon, and that what worked last time doesn't. They've all seen there's somebody else in there. Nobody knows about Bellatrix. Eidolon knows which of them she wants. Leah's heard Tess say "I let go of her." Whitford can't see any of this from up there. Nothing about who they are goes anywhere.
 - **Rests on:** Ruth and Eidolon in the lab, Book 2; the question, and the eyes, at move 15, squad; "Say it out loud," at move 16; Victor's arm, Book 1; Geneva at the convention, Book 2; Leta's sleeve, at move 15, villains; Firas's hands, Book 1; the dogs, the night she tore Eidolon out.
 - **Leads to:** Ahdia's hand is up, and nobody can see to tell her no. The chief's on his way back up the hill.
-- **Invented for this half:** "Who's your sergeant," the headlights over the fog, all the lines.
+- **Invented for this half:** "Who's your sergeant," the headlights through the fog, all the lines.
 - **Picked, not settled by the author:** that what Ruth did in the lab doesn't work twice, and that he answers her; what he turns up in each of them; that the private's still in there; that Bellatrix wants Ahdia and he doesn't do quite as he's told. What Ruth tells him isn't written here. It's being kept for the prose.
 - **Cut from the old version:** the houses, and two nights of nobody sleeping.
 
 **Done over:** he's in a body, and it's the same minute.
+
+**Corrected once after rating:** there's no drone over them this time; the chief leaves his cars in their way; what Bellatrix misses, and what she sees.

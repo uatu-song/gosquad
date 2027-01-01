@@ -36,7 +36,7 @@ Skill high (+6). Luck high (+6). Notice high (+6). Timing low (-5). Nerve a litt
 **How the dice read (Whitford)**
 - **Skill, high:** one blast, and nobody's trampled. He clears hundreds of people out of a street in a few minutes.
 - **Luck, high:** the worst thing in that street walks out past him by itself.
-- **Notice, high:** from the bottom of a hill, he picks out his daughter, the young woman Kain crossed the street to, and the bullhorn.
+- **Notice, high:** it's the loudest thing that happens all night, and everybody in that street knows who did it. They walk past him and won't look at him.
 - **Timing, low:** he shuts both ends just when everybody needs to get out.
 - **Nerve, a little low:** he can't say one name.
 - **Insight, a little low:** he takes the man in gray for one of Kain's.
@@ -56,3 +56,5 @@ Skill high (+6). Luck high (+6). Notice high (+6). Timing low (-5). Nerve a litt
 - **Picked, not settled by the author:** that Whitford shuts both ends and why; that Eidolon leaves because the noise breaks up the black; that he goes to the river; that forty people are carried into the hall, and that that's why Leta and Korede are there; that Tess lets go of Leta in front of him.
 
 **Done over:** the night runs on from the last half without a break, on the author's word.
+
+**Corrected once after rating:** how notice is read.
