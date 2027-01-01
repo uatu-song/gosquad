@@ -422,6 +422,7 @@
 250	P13	insidecomms		Ruth and Tess's comms inside CADENS, through the drone
 250	P14	eidolonreading		The CADENS reading over Caledonia since the shooting
 250	P15	ryuinterface		The interface Ryu builds to Eidolon (held)
+250	P16	shackle		What the Secretary uses to shackle Eidolon
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
@@ -1337,6 +1338,7 @@
 710	P160	hallwrecked		Kain buys Leta's church hall and has it knocked down
 710	P161	churchmatters		Leta's church has to matter before Kain destroys it
 710	P162	kainrecognizes		Kain recognizes Ahdia from their confrontation in Book 1
+710	P163	eidolonloose		Eidolon is loose
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 220 in force, filed under Book 3. 2 replaced.
+- Rulings coded: 223 in force, filed under Book 3. 2 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,9 +15,9 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 18 | 6 | 9 |
-| 100-12 | Ahdia Bacchus | 47 | 8 | 49 |
+| 100-12 | Ahdia Bacchus | 49 | 8 | 49 |
 | 100-16 | Ben Bukowski | 13 | 1 |  |
-| 100-19 | Tess Whitford | 51 | 2 | 6 |
+| 100-19 | Tess Whitford | 53 | 2 | 6 |
 | 100-20 | Victor Hernandez | 15 | 3 | 1 |
 | 100-21 | Leah Turner | 13 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -26,9 +26,9 @@
 | 100-55 | Director Harriet Bourn | 12 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 10 | 1 | 8 |
-| 100-76 | The Secretary of Defense | 13 |  | 1 |
+| 100-76 | The Secretary of Defense | 14 |  | 1 |
 | 100-P1 | Korede Owolowo | 13 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 23 | 7 | 4 |
+| 100-P2 | Leta Owolowo | 25 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 4 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 7 |  |  |
@@ -58,7 +58,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 3 |  | 41 |
-| 195-P4 | Eidolon | 15 | 7 | 24 |
+| 195-P4 | Eidolon | 17 | 7 | 24 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 2 | 2 | 1 |
 
 ## 210 Tech: FAERIS and its parts
@@ -92,6 +92,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 250-P4 | The penthouse TV | 1 |  |  |
+| 250-P16 | What the Secretary uses to shackle Eidolon | 1 |  |  |
 
 ## 260 Tech: other devices
 
@@ -121,7 +122,7 @@
 | 410-P25 | The courthouse | 5 |  |  |
 | 410-P27 | The strip club where Tess works | 3 |  | 1 |
 | 410-P28 | The pool hall | 1 |  |  |
-| 410-P29 | The church hall where Leta thanks the marchers | 3 |  |  |
+| 410-P29 | The church hall where Leta thanks the marchers | 4 |  |  |
 | 410-P34 | The secret government science facility | 2 |  |  |
 
 ## 420 Places: homes
@@ -193,6 +194,7 @@
 | 710-P158 | Bourn kills Kain up close, and it's a clone | 3 |  |  |
 | 710-P159 | Ahdia brings Tess and Leta back together | 3 |  |  |
 | 710-P160 | Kain buys Leta's church hall and has it knocked down | 3 |  |  |
+| 710-P163 | Eidolon is loose | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -432,6 +434,9 @@
 - B-0903: The NPC officers to involve are CADENS's, like Mack. Joe answered 'yes' to: The NPC officers are CADENS's, like Mack?
 - B-0905: Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalist (one: Ahdia). He doesn't know what to make of it immediately. Joe edited 'temporalists' to 'temporalist'
 - B-0907: Probably. Asked: would this Kain know Leah's face from the mansion in Book 1; Joe: probably. Whether and when he sees her is not set
+- B-0908: Joe assumes the same location as move 14, squad: the knocked-down church
+- B-0909: Whatever the Secretary was using to shackle Eidolon
+- B-0910: Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

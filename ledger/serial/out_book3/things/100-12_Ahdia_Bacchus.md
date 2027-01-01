@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (47)
+## Rulings (49)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -40,19 +40,21 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-12.3.r00.900.032 | B-0897 | Ruled | Ahdia facilitating the Tess and Leta reconciliation has to be better set up in previous scenes somehow. Open: which scenes, and how | Tess Whitford, Leta Owolowo, Ahdia brings Tess and Leta back together |
 | 100-12.3.r00.900.033 | B-0898 | Ruled | Coming off Kain's destruction of the church. Ahdia gets a call from Tess: meet at the church, something terrible happened. They get there; Leta is beside herself. Kain is there and confronts Ahdia; he recognizes her and says something about their confrontation in Book 1 | Tess Whitford, Leta Owolowo, Harding Kain, The church hall where Leta thanks the marchers, Kain buys Leta's church hall and has it knocked down |
 | 100-12.3.r00.900.034 | B-0905 | Ruled | Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalist (one: Ahdia). He doesn't know what to make of it immediately. Joe edited 'temporalists' to 'temporalist' | Harding Kain, Tess Whitford, Chief John Whitford |
-| 100-12.3.r00.900.035 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Exile Island |
-| 100-12.3.r00.900.036 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Harding Kain, Ahdia tries to take Kain and gets a decoy |
-| 100-12.3.r00.900.037 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Diana (Ahdia Prime) |
-| 100-12.3.r00.900.038 | AR-0807 | Ruled | Time travel is hinted and warned against through the book; she cannot stop thinking about it. |  |
-| 100-12.3.r00.900.039 | AR-0808 | Ruled | The middle of her Book 3 is left open on purpose: shape only, to be built from the other threads. |  |
-| 100-12.3.r00.900.040 | HL-0003 | Ruled | End of Book 3: distraught, desperate; can't stop thinking about time travel. |  |
-| 100-12.3.r00.900.041 | HL-0004 | Ruled | Book 3: fixated on time travel after being warned off it. |  |
-| 100-12.3.r00.900.042 | K-0503 | Ruled | CHR-AHDIA: learns. At the end of Book 3. | Ahdia prime exists |
-| 100-12.3.r00.900.043 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Kain has copies of himself, Exile Island |
-| 100-12.3.r00.900.044 | T-0628 | Ruled | Book 3 retells the Book 2 period from Ahdia's side, with tasteful ties back to Book 2. | Ahdia secret campaign |
-| 100-12.3.r00.900.045 | T-0638 | Ruled | How the child Ahdia coped with her parents' disappearance. A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it. | The parents' disappearance in Montana |
-| 100-12.3.r00.900.046 | Y-0076 | Ruled | Book 3 covers the same period as Book 2, from Ahdia's side |  |
-| 100-12.3.r00.900.047 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Diana (Ahdia Prime), Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down |
+| 100-12.3.r00.900.035 | B-0908 | Ruled | Joe assumes the same location as move 14, squad: the knocked-down church | Tess Whitford, Leta Owolowo, The church hall where Leta thanks the marchers |
+| 100-12.3.r00.900.036 | B-0909 | Ruled | Whatever the Secretary was using to shackle Eidolon | Tess Whitford, Leta Owolowo, Eidolon, What the Secretary uses to shackle Eidolon, The Secretary of Defense |
+| 100-12.3.r00.900.037 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Exile Island |
+| 100-12.3.r00.900.038 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Harding Kain, Ahdia tries to take Kain and gets a decoy |
+| 100-12.3.r00.900.039 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Diana (Ahdia Prime) |
+| 100-12.3.r00.900.040 | AR-0807 | Ruled | Time travel is hinted and warned against through the book; she cannot stop thinking about it. |  |
+| 100-12.3.r00.900.041 | AR-0808 | Ruled | The middle of her Book 3 is left open on purpose: shape only, to be built from the other threads. |  |
+| 100-12.3.r00.900.042 | HL-0003 | Ruled | End of Book 3: distraught, desperate; can't stop thinking about time travel. |  |
+| 100-12.3.r00.900.043 | HL-0004 | Ruled | Book 3: fixated on time travel after being warned off it. |  |
+| 100-12.3.r00.900.044 | K-0503 | Ruled | CHR-AHDIA: learns. At the end of Book 3. | Ahdia prime exists |
+| 100-12.3.r00.900.045 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Kain has copies of himself, Exile Island |
+| 100-12.3.r00.900.046 | T-0628 | Ruled | Book 3 retells the Book 2 period from Ahdia's side, with tasteful ties back to Book 2. | Ahdia secret campaign |
+| 100-12.3.r00.900.047 | T-0638 | Ruled | How the child Ahdia coped with her parents' disappearance. A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it. | The parents' disappearance in Montana |
+| 100-12.3.r00.900.048 | Y-0076 | Ruled | Book 3 covers the same period as Book 2, from Ahdia's side |  |
+| 100-12.3.r00.900.049 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Diana (Ahdia Prime), Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down |
 
 ## Filed elsewhere and naming Book 3 (8, not counted here)
 

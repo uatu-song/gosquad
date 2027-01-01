@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (13)
+## Rulings (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,5 +19,6 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-76.3.r00.900.011 | B-0877, changed in part by B-0878 | Ruled | Asked whether the Secretary bottling Eidolon in liquid form is the move 10, villains scene itself or comes after: make it the scene (Joe's 'I don't know'). So move 10, villains is: Kain, poll numbers flat, and the Secretary, who wants fear as a weapon, have Eidolon (the vapor) extracted with the liquid method that worked in Book 2, bottled, and taken to a secret government science facility. What comes back is something worse that Kain doesn't control. | Eidolon, Harding Kain, Eidolon as a mist, what FAERIS can detect, The bottle Eidolon is held in, as liquid, The secret government science facility |
 | 100-76.3.r00.900.012 | B-0878 | Ruled | The Secretary taking the bottled Eidolon gives him an edge over Kain, but Kain only bears it to bide his time. | Harding Kain, Eidolon, The bottle Eidolon is held in, as liquid |
 | 100-76.3.r00.900.013 | B-0901 | Ruled | The Secretary of Defense's good graces. A line for it: 'That little demonstration cost X' (X is a placeholder for the figure) | Director Harriet Bourn, Dr. Ryu Matsuda |
+| 100-76.3.r00.900.014 | B-0909 | Ruled | Whatever the Secretary was using to shackle Eidolon | Ahdia Bacchus, Tess Whitford, Leta Owolowo, Eidolon, What the Secretary uses to shackle Eidolon |
 
 1 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

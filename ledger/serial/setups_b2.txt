@@ -1027,10 +1027,11 @@ S* B-0864@3 the fear centers of the brain can now also impact the pain centers
 S* B-0865@3 Kain got his scientists to revive Eidolon
 R* B-0866@3 Eidolon is gone, hunting nobody, from the lab fire until Kain's scientists bring him back
 P* B-0865@3 something worse, and Kain doesn't control it
+R* B-0910@3 Eidolon is loose from move 15, squad on
 P* B-0858@3 return with a fury and be the biggest threat in the book
 P* B-0863@3 everybody in Caledonia is experiencing excruciating pain
 P* B-0863@3 until the Exile Island streaming
-N The fire is the one Kain sets at the end of Book 2. Joe was imagining the revival aloud, then said to start over with him (B-0866). When it happens isn't said. Joe's tweak is for Book 3. He inflicts pain and does not kill.
+N The fire is the one Kain sets at the end of Book 2. Joe was imagining the revival aloud, then said to start over with him (B-0866). He is revived at move 10, villains (B-0867), and loose from move 15, squad (B-0910). Joe's tweak is for Book 3. He inflicts pain and does not kill.
 = ruthwords|720|What Ruth said to make Eidolon let go
 J B-0860 "that has to be saved for when we start writing prose"
 S* B-0859 what Ruth said to make Eidolon let go
@@ -1040,7 +1041,9 @@ J B-0878 "This gives SecDef an edge over Kain but Kain only bears it to bide his
 S* B-0870@3 He sees the benefit of weaponizing fear
 S* B-0877@3 bottled, and taken to a secret government science facility
 S* B-0878@3 Kain only bears it to bide his time
-N No payoff is named. What comes back is something worse that Kain doesn't control (B-0865, B-0877).
+P* B-0909@3 Whatever the Secretary was using to shackle Eidolon ## the squad take it at move 15
+P* B-0910@3 Eidolon is loose from move 15, squad on
+N What he was using to shackle Eidolon isn't said. What comes back is something worse that Kain doesn't control (B-0865, B-0877).
 = vigillie|710|Victor lied to Korede about missing the vigil, and makes up for it
 J B-0871 "Victor feels bad about lying to him, wants to make up for it"
 S* B-0871@3 feels bad about lying to him

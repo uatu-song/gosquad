@@ -454,3 +454,5 @@ mainfuse|330|The main fuse from the church hall||
 machinedriver|100|The driver of the machine at the church hall||
 weirdweapons|220|The weird CADENS weapons Ryu gets to test||test out some weapons
 hallkey|330|Leta's key to the church hall||
+shackle|250|What the Secretary uses to shackle Eidolon||using to shackle
+eidolonloose|710|Eidolon is loose||Eidolon is loose

@@ -8,6 +8,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 - [Book 3] B-0875 (changed in part by B-0877): The Secretary has him extracted, bottled in liquid form, and taken to a secret government science facility. Joe: "Secdef does the thing that worked in book 2, the liquid thing. They extract eidolon that way, bottled in liquid form, take it with them to secret government science facility."
 - [Book 3] B-0876: The Secretary uses the same method on him. Joe: "yeah that's the liquid thing"
 - [Book 3] B-0877 (changed in part by B-0878): The bottling is the move 10, villains scene; he wants fear as a weapon. Joe: "I don't know make it the scene, does that break anything"
+- [Book 3] B-0909: The Secretary was using something to shackle him. Joe: "whatever he was using to shackle eidolon"
+- [Book 3] B-0910: From move 15 he is out of the Secretary's hands. Joe answered "why not" to wording put to him.
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

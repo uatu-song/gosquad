@@ -507,3 +507,6 @@ B-0905 KAIN WHITFORD >3 | Whitford is his stooge, whose daughter he tried to kil
 B-0905 AHDIA TESS >3 | Kain has seen them together.
 B-0906 KAIN TESS >3 | He thinks she is a stripper, like the rest of the world does.
 B-0907 KAIN LEAH >3 | Probably: he would know her face from the mansion in Book 1.
+B-0909 EIDOLON SECDEF >3 | The Secretary was using something to shackle him.
+B-0909 SECDEF SQUAD >3 | At move 15 they take whatever he was using to shackle Eidolon.
+B-0910 EIDOLON SECDEF >3 | From move 15 he is out of the Secretary's hands.

@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (51)
+## Rulings (53)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -56,7 +56,9 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-19.3.r00.900.048 | B-0897 | Ruled | Ahdia facilitating the Tess and Leta reconciliation has to be better set up in previous scenes somehow. Open: which scenes, and how | Ahdia Bacchus, Leta Owolowo, Ahdia brings Tess and Leta back together |
 | 100-19.3.r00.900.049 | B-0898 | Ruled | Coming off Kain's destruction of the church. Ahdia gets a call from Tess: meet at the church, something terrible happened. They get there; Leta is beside herself. Kain is there and confronts Ahdia; he recognizes her and says something about their confrontation in Book 1 | Ahdia Bacchus, Leta Owolowo, Harding Kain, The church hall where Leta thanks the marchers, Kain buys Leta's church hall and has it knocked down |
 | 100-19.3.r00.900.050 | B-0905 | Ruled | Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalist (one: Ahdia). He doesn't know what to make of it immediately. Joe edited 'temporalists' to 'temporalist' | Harding Kain, Ahdia Bacchus, Chief John Whitford |
-| 100-19.3.r00.900.051 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.051 | B-0908 | Ruled | Joe assumes the same location as move 14, squad: the knocked-down church | Ahdia Bacchus, Leta Owolowo, The church hall where Leta thanks the marchers |
+| 100-19.3.r00.900.052 | B-0909 | Ruled | Whatever the Secretary was using to shackle Eidolon | Ahdia Bacchus, Leta Owolowo, Eidolon, What the Secretary uses to shackle Eidolon, The Secretary of Defense |
+| 100-19.3.r00.900.053 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

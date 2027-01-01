@@ -56,3 +56,5 @@ B-0902 -c_police
 B-0903 operatives mack -c_police
 B-0906 stripclub public
 B-0907 mansion
+B-0908 churchhall
+B-0909 secdef
