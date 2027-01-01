@@ -1449,3 +1449,83 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Add or swap out some previous locations for the church so that its destruction feels more impactful. Open: which earlier scenes
 
 **Filed:** book-level
+
+## 2026-12-31: move 14, villains (B-0900)
+
+**Joe, verbatim:** "Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he's another clone, bourn authorized him to test out some weapons she had previously not allowed for how... weird they are."
+
+**Ruled:** Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he is another clone; Bourn authorized him to test out some weapons she had previously not allowed for how weird they are
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-BOURN, ARCS:CHR-RYU
+
+## 2026-12-31: move 14, villains: what Ryu and Bourn lose (B-0901)
+
+**Joe, verbatim:** "SecDef's good graces. That little demonstration cost X"
+
+**Ruled:** The Secretary of Defense's good graces. A line for it: 'That little demonstration cost X' (X is a placeholder for the figure)
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-RYU
+
+## 2026-12-31: move 14, villains: who else (B-0902)
+
+**Joe, verbatim:** "involve the NPC officers too"
+
+**Ruled:** Involve the NPC officers too (asked Joe: CADENS's, like Mack?)
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-RYU
+
+## 2026-12-31: move 14, villains: the NPC officers (B-0903)
+
+**Joe, verbatim:** "yes"
+
+**Ruled:** The NPC officers to involve are CADENS's, like Mack. Joe answered 'yes' to: The NPC officers are CADENS's, like Mack?
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-MACK; amends B-0902
+
+## 2026-12-31: move 14, squad: what Kain takes from seeing them together (B-0904)
+
+**Joe, verbatim:** "he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalists. Doesn't know what to make of it immediately."
+
+**Ruled:** Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalists. He doesn't know what to make of it immediately
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-TESS, ARCS:CHR-AHDIA
+
+## 2026-12-31: move 14, squad: what Kain takes from seeing them together (B-0905)
+
+**Joe, verbatim:** "he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalist. Doesn't know what to make of it immediately."
+
+**Ruled:** Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalist (one: Ahdia). He doesn't know what to make of it immediately. Joe edited 'temporalists' to 'temporalist'
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-TESS, ARCS:CHR-AHDIA; replaces B-0904
+
+## 2026-12-31: would this Kain know Leah's face from Book 1 (B-0907)
+
+**Joe, verbatim:** "probably"
+
+**Ruled:** Probably. Asked: would this Kain know Leah's face from the mansion in Book 1; Joe: probably. Whether and when he sees her is not set
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-LEAH
+
+## 2026-12-31: move 15, squad: setting (B-0908)
+
+**Joe, verbatim:** "okay so I assume it's the same location"
+
+**Ruled:** Joe assumes the same location as move 14, squad: the knocked-down church
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA
+
+## 2026-12-31: move 15, squad: what they take from the Secretary (B-0909)
+
+**Joe, verbatim:** "whatever he was using to shackle eidolon"
+
+**Ruled:** Whatever the Secretary was using to shackle Eidolon
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA, ARCS:CHR-EIDOLON
+
+## 2026-12-31: Eidolon loose from move 15 (B-0910)
+
+**Joe, verbatim:** "why not"
+
+**Ruled:** Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not
+
+**Filed:** ARCS:CHR-EIDOLON

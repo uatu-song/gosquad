@@ -137,3 +137,30 @@ Learn: owed to earlier scenes, not fixed yet. Which scenes and how is Joe's to s
 ## Move 14, squad, and a note on the church (Joe, Dec 31 2026, 9:38 PM)
 "So they're coming off of Kain's destruction of the church. Add a note, add or swap out some previous locations for this church so that it's destruction feels more impactful. Ahdia gets a call from Tess saying meet at the church something terrible happened. They get there, Leta is beside herself. Kain is there and confronts Ahdia. Recognizes her and says something about their confrontation in book 1."
 Learn: Joe calls it the church. A place has to have been lived in by the reader before it is destroyed. Kain recognizing Ahdia is Joe's own turn; no steward or thread adds to it (who else he recognizes, what he concludes) beyond these words.
+
+## Move 14, villains (Joe, Dec 31 2026, 9:41 PM)
+"Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he's another clone, bourn authorized him to test out some weapons she had previously not allowed for how... weird they are."
+Learn: Kain now knows it was Bourn (this replaces the stewards' pick at moves 12 and 13 that he had no name and no address). Ryu's weapons are weird: play that. What Ryu and Bourn lose (the board takes their piece) is asked, not answered.
+
+## Move 14, villains, the cost (Joe, Dec 31 2026, 9:42 PM)
+Asked what Ryu and Bourn lose: "SecDef's good graces. That little demonstration cost X"
+"involve the NPC officers too"
+Learn: the loss is standing with the Secretary, said as a bill. X is Joe's placeholder; leave the figure as X or mark a pick. "NPC officers" read as CADENS's, like Mack; asked, not confirmed.
+
+## What Kain takes from seeing Ahdia with Tess (Joe, Dec 31 2026, 9:44 PM)
+Asked whether Kain suspects Tess and Leta: "he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalist. Doesn't know what to make of it immediately."
+Learn (Joe edited "temporalists" to "temporalist": one, Ahdia): he notes it and is puzzled; he concludes nothing yet. This is Joe's own turn on a squad member's exposure: write exactly this much. Nothing about Leta was said.
+
+## What Kain thinks Tess is (Joe, Dec 31 2026, 9:45 PM)
+"Kain like the rest of the world thinks Tess is a stripper"
+Learn: to Kain, and to the public, Tess is Whitford's daughter the stripper (the Page Six story). So when he sees her beside Ahdia, that is who he sees. Nobody outside the squad has her as a bouncer, a hacker, or anything else unless Joe says.
+
+## Would Kain know Leah's face (Joe, Dec 31 2026, 9:45 PM)
+Asked whether this Kain would know Leah's face from the mansion in Book 1: "probably"
+Learn: he probably would. Joe has NOT said he sees her or recognizes her at any move. Keep him from looking at her on the page, as moves 13 and 14 do now, until Joe places it. No steward decides this.
+
+## Move 15, squad (Joe, Dec 31 2026, 9:52 PM)
+"Ahdia Tess and Leta are on a streak together seemingly" / "okay so I assume it's the same location"
+Asked what they take from the Secretary: "whatever he was using to shackle eidolon"
+Learn: the squad's best gain is also what lets Eidolon go. Asked Joe whether Eidolon is loose from here; not answered yet. How three people at the church get at it is not set.
+Asked "So Eidolon is loose from this move on?": "why not" (9:52 PM, B-0910). Eidolon is loose from move 15, squad.
