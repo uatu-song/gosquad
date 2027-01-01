@@ -3095,5 +3095,76 @@
   ],
   "open": [],
   "later": []
+ },
+ "30": {
+  "fixed": "Whitford's piece moves for the first time and takes the one Ahdia, Tess and Leta share. It's the right move and a plain one, and the board is level again. Leta has no piece left after it. A taking move.",
+  "beat": [
+   [
+    "Past midnight, at the rubble. A few dozen won't go home. Whitford's in the back of a police car at the end of the street. He's let this march stand for days. \"Short,\" he says. The sound cannon puts everybody on the ground. He's out and walking before he sees who's sitting there.",
+    "Skill and luck high: one blast, and nobody's trampled. Timing low: Tess has just come back.",
+    [
+     "Whitford",
+     "Leta",
+     "Tess",
+     "Ahdia"
+    ]
+   ],
+   [
+    "Tess had hold of Leta's sleeve. She sees who's coming, and she lets go. Leta feels it. She doesn't look round, so he won't either.",
+    "Leta and Tess both lose morale.",
+    [
+     "Tess",
+     "Leta"
+    ]
+   ],
+   [
+    "He holds out his hand for the bullhorn. \"You stopped a stampede tonight. Stop this. Next time it won't be my people who come.\" Leta holds on to it. \"Say his name, and you can have it.\" \"Go home, Ms. Owolowo.\" She turns her back on him and uses it once more. \"Go home. Go together. You stayed, and I saw you.\" She sets it down on the bricks, and he bends down for it.",
+    "Trust in Leta high: he trusts her to send them home. Notice high: his officers watch him pick it up.",
+    [
+     "Whitford",
+     "Leta",
+     "Tess",
+     "Ahdia"
+    ]
+   ],
+   [
+    "\"I called you,\" he tells Tess. \"I know.\" She stares straight at him so he won't look at what's in Ahdia's lap. He thinks it's for him. \"Keep your blinds shut.\" To Ahdia: \"You stay away from her.\" \"She called me,\" says Ahdia, too loud, because of her ears.",
+    "Nerve a little low: it's as near as he gets to telling her about the shot. Regard for Ahdia low, and dropping.",
+    [
+     "Whitford",
+     "Leta",
+     "Tess",
+     "Ahdia"
+    ]
+   ],
+   [
+    "When the car has gone, Tess takes Leta's hand. It takes Leta a second to close her own.",
+    "What's left of it, for both of them.",
+    [
+     "Tess",
+     "Leta"
+    ]
+   ],
+   [
+    "In the back of the car he has the bullhorn on his knees. He opens his mouth to say the name. It's still switched on, and his own breath comes out of it. He turns it off.",
+    "Isaiah Bennett, killed by one of his own police.",
+    [
+     "Whitford"
+    ]
+   ]
+  ],
+  "rests_on": "Isaiah Bennett, and Webb. The sound cannon. Kain wanting the marchers dead. The march he let stand. The casing. Her father's calls.",
+  "rests_why": "Book 2; moves 1, 9, 11 and 12, villains.",
+  "honors_to": "Leta has no march. Whitford has moved now, and there's no moving back.",
+  "honors_to_why": "The board: her last piece is gone, and his has moved for the first time.",
+  "present": [
+   "A few of Whitford's officers",
+   "The last few dozen marchers"
+  ],
+  "rulings": [
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+  ],
+  "open": [],
+  "later": []
  }
 }
