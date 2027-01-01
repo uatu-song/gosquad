@@ -1633,3 +1633,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Webb is without empathy; don't humanize him. A few nights after Leta's death, Tess stalks him as Gloom Girl, ambushes him and beats him nearly to death; only stopped by Ben, who was trailing her, knowing what she was getting into.
 
 **Filed:** ARCS:CHR-WEBB, ARCS:CHR-TESS, ARCS:CHR-BEN
+
+## 2026-12-31: move 18, villains: who sees Tess's face (B-0924)
+
+**Joe, verbatim:** "only korede"
+
+**Ruled:** Only Korede sees Tess's face when she takes the mask off; not the cops, not the marchers.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-KOREDE; amends B-0922
