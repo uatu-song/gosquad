@@ -394,3 +394,6 @@ Joe (Jan 1, 10:39 AM, B-0994): One of the villains, maybe Whitford, says, probab
 Learn: the one unmasking in the ending is Joe's own, Tess to her father, by her choice and in her words. Nobody else is to add to it or build others off it.
 
 Joe (Jan 1, 10:41 AM, B-0995): "Whitford's appearance is with force (Caledonia cops and the national guard), all the unethical weapons authorized by SecDef to use against the civilian population, jets flying overhead loudly."
+
+Joe (Jan 1, 10:45 AM, B-0996): "What does losing look like? Whatever dramatic thing Go Squad does after Tess's line, it's something that's sort of desperate and double edged. The people are saved, the police force rendered harmless. Just my imagination right now, Diana secretly swaps out all the weapons and riot gear and puts them in the hands of the people they're abusing. Role reversal. Cops cower, they surrender, eyes widen with anticipation of brutality. Instead, the civilians put down the weapons and take off their gear."
+Learn: the loss is not the people dying. The squad's last act saves them and still costs the game.
