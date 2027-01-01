@@ -210,3 +210,8 @@ Learn: Joe took the place and hour. What happens there was already his: Webb kil
 
 ## Move 19, squad (Joe, Dec 31 2026, 11:20 PM)
 Asked whether to set it or which of Ahdia, Ruth, Tess and Ben to ask: "Tess"
+
+## Move 18, villains, after Joe read it (Dec 31 2026, 11:26 to 11:28 PM, B-0922)
+Joe asked what Webb does and where he came from, then: "It has to be an army of cops, in riot gear"
+Asked "so Webb is one of an army of cops in riot gear at the hall, and not alone?": "no, not alone, he's one of many, it's meant to be cruel irony, the man that wasn't indicted killing Leta. Korede was also meant to be there. Her death is when Tess removes her mask and Korede sees it's tess"
+Learn: the stewards made it small and accidental: one kind cop on a night shift, Tess and Leah as civilians, Korede at home. Joe means it large: an army in riot gear, Webb one face among them, Tess there in her mask, Korede there to see it come off. The unmasking is Joe's to bring, and he has brought it.

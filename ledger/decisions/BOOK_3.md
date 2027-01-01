@@ -1617,3 +1617,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Bellatrix's steward's answer, taken by Joe: the church hall with no front wall, the last hour before light; marchers came back and are standing in it, Leta with them; those who love her go where she is; Eidolon is hungry and they are all in one place. Bellatrix only watches.
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-LEAH, ARCS:CHR-TESS, ARCS:CHR-WEBB
+
+## 2026-12-31: move 18, villains: the shooting as Joe means it (B-0922)
+
+**Joe, verbatim:** "It has to be an army of cops, in riot gear / no, not alone, he's one of many, it's meant to be cruel irony, the man that wasn't indicted killing Leta. Korede was also meant to be there. Her death is when Tess removes her mask and Korede sees it's tess"
+
+**Ruled:** An army of cops in riot gear; Webb is one of many, not alone; cruel irony: the man who wasn't indicted kills Leta. Korede is there. At Leta's death Tess removes her mask and Korede sees it's Tess. Replaces the stewards' version (Webb alone on a night shift, Korede at home, Tess and Leah there as themselves).
+
+**Filed:** ARCS:CHR-WEBB, ARCS:CHR-LETA, ARCS:CHR-KOREDE, ARCS:CHR-TESS
