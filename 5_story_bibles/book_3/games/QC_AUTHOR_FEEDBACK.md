@@ -389,3 +389,6 @@ Learn: save the biggest danger for the move where the hidden help is; don't spen
 
 Joe (Jan 1, 10:34 AM, B-0993): "This final confrontation, center the protesters as the pressure point, the "king" for the squad at least for this purpose."
 Learn: the flag can be given a body for a stretch of the game when Joe says so; here the thing the squad can't lose is the people who stayed on the march.
+
+Joe (Jan 1, 10:39 AM, B-0994): One of the villains, maybe Whitford, says, probably to Gloom Girl (masked), "Why are you so concerned with these political terrorists (the protesters)? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl replies, "We can, sure. But look around. . . dad." Unmasks to him. "There's no place than here. No better time than now." [dramatic thing happens to follow].
+Learn: the one unmasking in the ending is Joe's own, Tess to her father, by her choice and in her words. Nobody else is to add to it or build others off it.

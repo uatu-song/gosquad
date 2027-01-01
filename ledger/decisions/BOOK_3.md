@@ -2251,3 +2251,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** For the final confrontation (moves 24 to 28), the protesters are the pressure point: they stand as the squad's king, at least for this purpose. Every threat to the squad's king in those moves is a threat to the march.
 
 **Filed:** book-level; amends B-0985
+
+## 2027-01-01: the final confrontation: Gloom Girl unmasks to her father (B-0994)
+
+**Joe, verbatim:** "One of the villains, maybe Whitford, says, probably to Gloom Girl (masked), "Why are you so concerned with these political terrorists (the protesters)? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl replies, "We can, sure. But look around. . . dad." Unmasks to him. "There's no place than here. No better time than now." [dramatic thing happens to follow]."
+
+**Ruled:** Joe's own exchange for the final confrontation. One of the villains, maybe Whitford, says, probably to Gloom Girl, masked: "Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl: "We can, sure. But look around. . . dad." She unmasks to him. "There's no place than here. No better time than now." A dramatic thing follows. The unmasking is Joe's to introduce and he has. Which move it falls on is not said.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-WHITFORD
