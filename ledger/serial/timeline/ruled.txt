@@ -143,8 +143,8 @@ e r_b3m35 T5.2920.122 ruled | Ahdia stops everything and they walk up the hill; 
  b B-0956 B-0920 B-0952
  w ahdia,ruth,tess,ben,victor,ryu,leah
 e r_b3m36 T5.2920.124 ruled | Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess | Book 3, move 18, villains; ratified
- b B-0956 B-0893 B-0921 B-0952 B-0953
+ b B-0956 B-0893 B-0921 B-0952 B-0953 B-0963
  w webb,leta,tess,leah,korede,ben,victor,ruth,whitford,eidolon,bellatrix
 e r_b3m37 T5.2930.010 ruled | Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta | Book 3, move 19, squad; ratified; first light after the hall
  b B-0957 B-0958
- w korede,tess,leta,ruth,ahdia,ben,eidolon
+ w korede,tess,leta,ruth,ahdia,ben

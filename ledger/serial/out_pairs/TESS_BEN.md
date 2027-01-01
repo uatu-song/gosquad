@@ -125,6 +125,7 @@ On record between the two themselves: 5 lines from Book 1's pages, 4 from Joe's 
 - (not ratified) RUN move 11, squad, sentence 5: Tess Whitford "I did that to Ruth. I'm not doing it to you."
 - (not ratified) RUN move 11, squad, sentence 8: Ben Bukowski asks if that is water
 - RUN move 18, villains, sentence 8: Ben Bukowski "Gloomy. I need your hands. Here."
+- (not ratified) RUN move 20, squad, sentence 6: Ben Bukowski two fingers on her wrist; she lets go
 
 ## The Book 3 test run only. NOT the book, not counted
 

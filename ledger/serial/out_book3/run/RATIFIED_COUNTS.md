@@ -9,7 +9,7 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 100-2 | Ruth Carter | 53 | 1 |  | 3 | 14 |  | 32 |  | 2 |  | 1 |
+| 100-2 | Ruth Carter | 55 | 1 |  | 3 | 15 |  | 33 |  | 2 |  | 1 |
 | 100-12 | Ahdia Bacchus | 47 |  |  | 2 | 11 |  | 27 | 1 |  | 1 | 5 |
 | 100-16 | Ben Bukowski | 32 |  |  |  | 9 |  | 22 |  |  |  | 1 |
 | 100-19 | Tess Whitford | 67 |  | 1 | 1 | 22 |  | 40 |  | 1 | 1 | 1 |
@@ -46,8 +46,8 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 195-8 | Bellatrix | 3 |  |  |  | 1 |  | 2 |  |  |  |  |
-| 195-P4 | Eidolon | 21 | 2 |  | 1 | 7 |  | 11 |  |  |  |  |
-| 195-P6 | Eidolon as a mist, what FAERIS can detect | 3 | 3 |  |  |  |  |  |  |  |  |  |
+| 195-P4 | Eidolon | 24 | 2 |  | 1 | 8 |  | 12 |  |  | 1 |  |
+| 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | 195-P8 | Eidolon as fog coming down the bank | 3 | 3 |  |  |  |  |  |  |  |  |  |
 
 ## 210
@@ -204,6 +204,7 @@
 | 710-P174 | Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P175 | The walk behind Leta across the city to the courthouse | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P176 | The police say no officer fired | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 2 | 2 |  |  |  |  |  |  |  |  |  |
 
 ## 720
 

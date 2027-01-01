@@ -335,7 +335,7 @@
 | 920-P210 | Event: The squad climb down off the bridge with Leah calling the holds | 2 |  |  |
 | 920-P211 | Event: Eidolon finds the squad on the river bank, and what Ruth did last time doesn't work | 2 |  |  |
 | 920-P212 | Event: Ahdia stops everything and they walk up the hill; she goes down a street short, and Leah jumps off the roof | 3 |  |  |
-| 920-P213 | Event: Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess | 5 |  |  |
+| 920-P213 | Event: Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess | 6 |  |  |
 | 920-P214 | Event: Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta | 2 |  |  |
 
 ## Every ruling filed under Book 3

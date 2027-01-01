@@ -85,6 +85,7 @@ On record between the two themselves: 8 lines from Book 1's pages, 5 from Joe's 
 - RUN move 16, villains, sentence 3: Chief John Whitford "Yes, sir," and goes after the masks
 - RUN move 18, villains, sentence 1: Harding Kain "I'm sending my own."
 - RUN move 18, villains, sentence 1: Chief John Whitford "No, sir. Mine."
+- (not ratified) RUN move 19, villains, sentence 3: Harding Kain keeps it from Whitford that he's looking after Webb
 
 ## The Book 3 test run only. NOT the book, not counted
 

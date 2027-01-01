@@ -948,7 +948,7 @@ ratified 35 | T5.2920.122 | by Joe on 2027-01-01, moves 15 to 18 together (B-095
 35.7 squadmasks on | she takes hers off the hook | leah
 35.7 leahflies on | counts four on the ledge and goes off it | leah
 35.7 penthouse on | the ledge | leah
-ratified 36 | T5.2920.124 | WAITING ON A CHANGE: Joe has ruled that Kain recalls Eidolon, who flies to TRIOMF (B-0963), so a few sentences are being rewritten on Joe's word. By Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: an army of police in riot gear, "No live ammunition," Webb as one of many, without empathy, kills Leta with Korede there, the cruel irony of it, Tess takes off her mask to hold Leta and wails, and only Korede sees (B-0921 to B-0927), Leta's last words to Tess (B-0953), and Leah seems to fly out of the sky and takes the hit for Tess (B-0893, B-0952). The players' picks, which Joe accepted with the whole: Whitford sending the police in to keep Kain's men out, Webb keeping his live rounds, the black hiding Tess's face, Leta saying Isaiah's name when Webb shoots her, Korede putting the mask back on Tess, Ben and Victor getting there just too late, Korede staying, and Webb never knowing what he hit; the same minute, at the hall
+ratified 36 | T5.2920.124 | NOT YET SEEN BY JOE: the part of sentence 7 where Eidolon goes straight up, written on Joe's word (B-0963) after the yes; the rest is ratified. By Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: an army of police in riot gear, "No live ammunition," Webb as one of many, without empathy, kills Leta with Korede there, the cruel irony of it, Tess takes off her mask to hold Leta and wails, and only Korede sees (B-0921 to B-0927), Leta's last words to Tess (B-0953), and Leah seems to fly out of the sky and takes the hit for Tess (B-0893, B-0952). The players' picks, which Joe accepted with the whole: Whitford sending the police in to keep Kain's men out, Webb keeping his live rounds, the black hiding Tess's face, Leta saying Isaiah's name when Webb shoots her, Korede putting the mask back on Tess, Ben and Victor getting there just too late, Korede staying, and Webb never knowing what he hit; the same minute, at the hall
 36.1 kain act | "I'm sending my own." | whitford
 36.1 whitford act | "No, sir. Mine." | kain
 36.1 whitford act | "Shields and hands. Walk them out. No live ammunition." (the last is Joe's line) | riotpolice
@@ -990,6 +990,9 @@ ratified 36 | T5.2920.124 | WAITING ON A CHANGE: Joe has ruled that Kain recalls
 36.6 leah body | shot in the back, breathing, not waking up | webb
 36.7 leahpads on | under Tess's hand | tess
 36.7 tess act | "She's at home. She's at home." | leah
+36.7 eidolonrecall on | stops hurting everybody, all at once | kain
+36.7 eidolon act | shuts his mouth and goes straight up, his face still turned to the hall | churchhall
+36.7 eidolonmist on | getting thinner | churchhall
 36.7 korede act | pulls the mask down over her face and holds it there | tess
 36.7 squadmasks on | Korede puts Tess's back on her | korede
 36.7 korede bond | covers her up | tess
@@ -1006,7 +1009,7 @@ ratified 36 | T5.2920.124 | WAITING ON A CHANGE: Joe has ruled that Kain recalls
 36.10 korede act | has put his coat over her, as if she might be cold; his hands are where the police can see them | leta
 36.10 koredecoat on | over Leta | korede
 36.10 squad fact | nobody in a mask is there when the police can see | riotpolice
-ratified 37 | T5.2930.010 | WAITING ON A CHANGE: Joe has ruled that Kain recalls Eidolon, who flies to TRIOMF (B-0963), so sentence 6, Eidolon outside the hospital, is out and being rewritten. By Joe on 2027-01-01 (B-0958, "Yes take it."); Joe was shown it before the small fixes after rating. What Joe took first, as the setting (B-0957): Tess's steward's answer: Tess going back up as herself and sitting with Korede, the walk to the courthouse, "I told them to switch it off. I was sure.", Korede saying who shot Leta, and "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." and then Isaiah Bennett's name; the words are the steward's. "I want her to tell me" is Joe's line (B-0955). The players' picks, which Joe accepted with the whole: Leah being at CADENS with CR-7 used on her and not waking, the examiner's building being on the square, where Eidolon goes, that Ruth tells Tess and when, Ahdia owning up with Tess and Ruth holding the remote now, Ben waiting at the bottom of the street, Korede keeping the masks out of it, everybody thinking Tess went down the hill with the rest, the van in the fence still being unlocked, and the department denying that any officer fired; first light, the same morning, five or six hours after the hall
+ratified 37 | T5.2930.010 | NOT YET SEEN BY JOE: sentence 6, rewritten on Joe's word (B-0963) after the yes; the rest is ratified. By Joe on 2027-01-01 (B-0958, "Yes take it."); Joe was shown it before the small fixes after rating. What Joe took first, as the setting (B-0957): Tess's steward's answer: Tess going back up as herself and sitting with Korede, the walk to the courthouse, "I told them to switch it off. I was sure.", Korede saying who shot Leta, and "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." and then Isaiah Bennett's name; the words are the steward's. "I want her to tell me" is Joe's line (B-0955). The players' picks, which Joe accepted with the whole: Leah being at CADENS with CR-7 used on her and not waking, the examiner's building being on the square, that Ruth tells Tess and when, Ahdia owning up with Tess and Ruth holding the remote now, Ben waiting at the bottom of the street, Korede keeping the masks out of it, everybody thinking Tess went down the hill with the rest, the van in the fence still being unlocked, and the department denying that any officer fired; first light, the same morning, five or six hours after the hall
 37.1 korede act | has sat with her all night | leta
 37.1 letaphone on | keeps lighting up: "Home safe." | korede
 37.1 leah on | at CADENS | medbay
@@ -1039,10 +1042,9 @@ ratified 37 | T5.2930.010 | WAITING ON A CHANGE: Joe has ruled that Kain recalls
 37.5 shackle on | Ahdia puts it in Ruth's hand | ruth
 37.5 ahdia act | "My thumb." | ruth
 37.5 ahdia bond | owns up without being caught | ruth
-37.6 eidolon act | stands across the road, breathing out, looking at the doors | hospital3
-37.6 gruntsoldier on | the body, standing dead still | eidolon
-37.6 eidolonmist on | breathed out | hospital3
-37.6 hospital3 on | where the forty are | marchers3
+37.6 ruth act | watches the crowd for anybody who flinches; nobody does | eidolon
+37.6 eidolon fact | isn't there | ruth
+37.6 eidolonrecall on | the old man saw something go straight up last night, like a firework that didn't go off | ruth
 37.7 courthouse on | a side door shuts behind Leta | leta
 37.7 ruth pay | tells Tess what Leta said: "'I want her to tell me.'" Kept since move 9 | tess
 37.7 letaknew on | Tess hears that Leta wanted it from her | tess
@@ -1064,4 +1066,71 @@ ratified 37 | T5.2930.010 | WAITING ON A CHANGE: Joe has ruled that Kain recalls
 37.10 tessleta on | said to the whole city | tess
 37.10 tess act | says the name Leta didn't get to finish | isaiah
 37.10 isaiah on | his name; nobody shouts it back | marchers3
-withdrawn 37.6 | Joe replaced it: Kain recalls him and he flies to TRIOMF (B-0963); being rewritten
+cleared 38 | T5.2930.020 | not ratified by Joe. What Joe ruled: Kain recalls Eidolon, who flew to TRIOMF, and Kain's plan was to have the Secretary do the expensive revival for him (B-0963). Everything else is the players' picks: Whitford going out to the cameras himself, Kain putting two men and a lawyer on Webb, the Secretary staying in town, how Kain calls Eidolon, that Kain can call him and not command him, and the parachute being left and taken; the same morning, minutes after the steps, until dark
+38.1 whitford act | watches his daughter on the courthouse steps | tess
+38.1 whitford know | Leta was her girlfriend | tess
+38.1 tessleta on | her father hears it when the city does | whitford
+38.1 whitford act | rings her, gets her recorded voice, and hangs up before the tone | tess
+38.2 linelist on | face down in his car | whitford
+38.2 whitford fact | would have to say he heard two shots and let the news say nobody fired | policeword
+38.2 whitford act | tells himself there'll be a review | webb
+38.3 kain act | "Ask him what he needs. Don't tell John." | webb
+38.3 kain bond | keeps it from Whitford that he's looking after Webb | whitford
+38.4 whitford act | goes down to the cameras himself: "An officer's been placed on leave, with pay, while we review it." | webb
+38.4 policeword on | he doesn't say "shot" and he doesn't say her name | leta
+38.4 whitford act | asked if he knew about the two of them: "No." | tess
+38.5 courthouse on | the steps are full at noon | marchers3
+38.5 korede on | asleep in the folding chair | courthouse
+38.6 webb act | turns her brother down on the television | korede
+38.6 webbuniform on | he goes through its pockets and rings the cleaner's: "Can you have it ready by Thursday?" | drycleaner
+38.6 webbempathy on | what he thinks about is his uniform | webb
+38.6 kainsmen3 on | two men outside his door by noon | webb
+38.7 secdef act | sends back the car to the airport | secdef
+38.7 secdef fact | doesn't know who's got his soldier | gruntsoldier
+38.7 airdropvessel on | collected off the lot by two people in hard hats | podcrew
+38.7 podcrew act | the parachute isn't on their list | parachute
+38.7 parachute on | left behind | churchhall
+38.8 eidolon on | under TRIOMF, in gray, the plate on his back | triomfhq
+38.8 eidolonrecall on | he only had to do it once | kain
+38.8 kainradio use | raps it with his ring: "Enough." | eidolon
+38.8 kain act | "I told him go ahead. Look what he bought me." | reed
+38.8 kain bond | got the Secretary to pay for him | secdef
+38.8 eidolon act | goes to the far room when he feels like it | kain
+38.9 linelist on | still on the seat next to him, face down | whitford
+38.9 bullhorn on | on top of the list | whitford
+38.10 parachute on | gone from the lot after dark; who took it isn't shown | churchhall
+cleared 39 | T5.2940.010 | not ratified by Joe. What Joe ruled: "A few days later...", the quiet of a compound, a wave of ninjas, no planning scene, a message and nobody shot (B-0959), and yes to Ruth's steward's answer, with Victor on the field and nobody in the MCC (B-0960); the guards tied and sitting up, the parachute and "You dropped this. What's his name?" are the steward's, taken with it. The players' picks: that the Secretary sleeps behind the gate with no sign, where they made the soldier, Ahdia being there and doing nothing, Tess holding on too long and Ben seeing it, and Ben having already told Ruth about Isaiah off the page; a few days later, before light
+39.1 fewdays on | the card that opens it
+39.1 compound on | quiet, before light; the gate with no sign | sciencefacility
+39.1 compguards act | pass on their rounds and nod | compound
+39.1 ben act | the third time round, he's one of them | compguards
+39.2 deskguard act | sees himself on last night's picture, and hears his own voice say "Clear" | compscreens
+39.2 compscreens on | nine of them, showing last night | deskguard
+39.2 tess act | sees his face and has nothing to say about it | deskguard
+39.3 ruth act | on top of the wall with two fingers on her own wrist; takes them off, and it starts | squad
+39.3 smokesight use | in from every side without a sound | squad
+39.3 squad act | take the guards between one count and the next: eleven, then seven | compguards
+39.4 compguards on | tied, and sat up in a row | squad
+39.4 victor act | catches one before he can use his radio | compguards
+39.4 ahdia act | "Through your nose." | compguards
+39.4 ahdia act | her hand comes up, and she pulls it down with the other one | timepower
+39.4 timepower on | not used | ahdia
+39.5 ben act | lets a guard finish talking to his wife | compguards
+39.6 tess act | has her arm round a man's neck for longer than she has to | compguards
+39.6 ben act | two fingers on her wrist; she lets go | tess
+39.6 ben know | how long she held on | tess
+39.6 tess setup | goes too far with a guard; at move 22, squad she beats Webb (B-0960) | webbambush
+39.7 ruth act | points at a door | ben
+39.7 ben bond | goes through it without checking, and stands so nobody can hurry her | ruth
+39.7 soldierboots on | under a steel table, with only a number inside | gruntsoldier
+39.7 ruth know | he has a number and no name there | gruntsoldier
+39.8 parachute use | spread over the Secretary while he sleeps | secdef
+39.8 ruth act | "You dropped this. What's his name?" (the steward's words) | secdef
+39.8 secdef act | doesn't know it: "He volunteered." | gruntsoldier
+39.8 ruth act | "Find out. If you ever send anybody down like that again, we'll bring him here to you, and you can sit with him." | secdef
+39.8 squadmessage on | the first of the three: nobody shot, just a message | secdef
+39.9 compguards on | twenty, sitting in a row, and not a mark on one of them | compound
+39.9 secdef act | "What was his name?" | gruntsoldier
+39.10 ben act | looks at her: "Later." | ruth
+39.10 ben setup | hasn't told her what he saw Tess do | ruth
+39.10 tess act | goes home over the roofs out in front by herself, very fast | squad

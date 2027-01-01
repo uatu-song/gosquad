@@ -2040,7 +2040,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2920.124** Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess (920-P213; ruled)
 - Placed by: Book 3, move 18, villains; ratified
-- Rulings: B-0956, B-0893, B-0921, B-0952, B-0953
+- Rulings: B-0956, B-0893, B-0921, B-0952, B-0953, B-0963
 - Part of it, off the page: Officer Webb, Leta Owolowo, Tess Whitford, Leah Turner, Korede Owolowo, Ben Bukowski, Victor Hernandez, Ruth Carter, Chief John Whitford, Eidolon, Bellatrix
 
 ## T5.2930
@@ -2048,7 +2048,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2930.010** Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta (920-P214; ruled)
 - Placed by: Book 3, move 19, squad; ratified; first light after the hall
 - Rulings: B-0957, B-0958
-- Part of it, off the page: Korede Owolowo, Tess Whitford, Leta Owolowo, Ruth Carter, Ahdia Bacchus, Ben Bukowski, Eidolon
+- Part of it, off the page: Korede Owolowo, Tess Whitford, Leta Owolowo, Ruth Carter, Ahdia Bacchus, Ben Bukowski
 
 ## T5.2990
 

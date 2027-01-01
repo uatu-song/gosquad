@@ -199,6 +199,7 @@
 100	P64	watchman2		The man dressed as a night watchman who comes out to the vessel with her
 100	P65	watchwoman		The woman dressed as a night watchman who holds Eidolon's regulator
 100	P66	truckkain		The Kain who comes with the truck
+100	P67	deskguard		The guard at the desk with nine screens
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -294,6 +295,9 @@
 190	P39	truckmen		Kain's men with the truck
 190	P40	examiners		The medical examiner's people
 190	P41	walkwomen		The two women who walk Ahdia back up to Ruth
+190	P42	compguards		The guards at the Secretary's compound
+190	P43	kainsmen3		The two men Kain puts outside Webb's door
+190	P44	podcrew		The two people in hard hats who collect the pod
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -457,6 +461,8 @@
 250	P19	docktanks		The tanks for Kain's next bodies, at the docks (half rewritten; number retired)
 250	P20	leahheadset		The headset Victor gives Leah
 250	P21	trucktank		The empty tank in Kain's truck, the size of a man
+250	P22	compscreens		The nine screens at the Secretary's compound
+250	P23	kainradio		The radio Kain calls Eidolon with
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
@@ -590,6 +596,7 @@
 330	P38	medicalhold		The soldier's "medical hold" form
 330	P39	letaphone		Leta's phone
 330	P40	webbpicture		The picture of Webb's face after Tess beats him
+330	P41	linelist		Whitford's list of who was in the line
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -656,6 +663,8 @@
 340	P15	letasleeve		Leta's sleeve
 340	P16	koredecoat		The coat Korede puts over Leta
 340	P17	webbvest		The vest with WEBB on it
+340	P18	soldierboots		The soldier's boots, with a number and no name
+340	P19	webbuniform		Webb's uniform
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags
@@ -828,6 +837,7 @@
 350	P36	hallcups		The cups Leah puts names on at the hall
 350	P37	ammobag		The bag for the live magazines
 350	P38	webbgum		Webb's chewing gum
+350	P39	parachute		The parachute Eidolon's pod came down on
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -942,7 +952,7 @@
 410	P36	tvstudio		The TV studio dressing room
 410	P37	riverbank		The river bank under the bridge
 410	P38	bankhouses		The houses above the river bank
-410	P39	hospital3		The hospital where the forty from the hall were taken
+410	P39	hospital3		The hospital where the forty from the hall were taken (half rewritten; number retired)
 410	P40	compound		The compound the squad hit, a few days after Leta's death
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse

@@ -521,10 +521,19 @@ koredecoat|340|The coat Korede puts over Leta||
 letaphone|330|Leta's phone||
 examiners|190|The medical examiner's people||
 walkwomen|190|The two women who walk Ahdia back up to Ruth||
-hospital3|410|The hospital where the forty from the hall were taken||
 citywalk|710|The walk behind Leta across the city to the courthouse||
 policeword|710|The police say no officer fired||
 compound|410|The compound the squad hit, a few days after Leta's death||quiet of a compound
 fewdays|750|The "A few days later..." card||A few days later
 noplanning|750|The reader is never in the room for the planning, only a witness||never in the room for the planning
 webbpicture|330|The picture of Webb's face after Tess beats him||
+linelist|330|Whitford's list of who was in the line||
+parachute|350|The parachute Eidolon's pod came down on||
+kainradio|250|The radio Kain calls Eidolon with||
+webbuniform|340|Webb's uniform||
+podcrew|190|The two people in hard hats who collect the pod||
+kainsmen3|190|The two men Kain puts outside Webb's door||
+compguards|190|The guards at the Secretary's compound||
+deskguard|100|The guard at the desk with nine screens||
+compscreens|250|The nine screens at the Secretary's compound||
+soldierboots|340|The soldier's boots, with a number and no name||

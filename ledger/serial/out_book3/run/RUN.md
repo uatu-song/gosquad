@@ -1665,7 +1665,7 @@ Story time T5.2920.122 (on the timeline). Ratified by Joe on 2027-01-01, moves 1
 
 ## Move 18, villains: ratified
 
-Story time T5.2920.124 (on the timeline). Ratified WAITING ON A CHANGE: Joe has ruled that Kain recalls Eidolon, who flies to TRIOMF (B-0963), so a few sentences are being rewritten on Joe's word. By Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: an army of police in riot gear, "No live ammunition," Webb as one of many, without empathy, kills Leta with Korede there, the cruel irony of it, Tess takes off her mask to hold Leta and wails, and only Korede sees (B-0921 to B-0927), Leta's last words to Tess (B-0953), and Leah seems to fly out of the sky and takes the hit for Tess (B-0893, B-0952). The players' picks, which Joe accepted with the whole: Whitford sending the police in to keep Kain's men out, Webb keeping his live rounds, the black hiding Tess's face, Leta saying Isaiah's name when Webb shoots her, Korede putting the mask back on Tess, Ben and Victor getting there just too late, Korede staying, and Webb never knowing what he hit; the same minute, at the hall.
+Story time T5.2920.124 (on the timeline). Ratified NOT YET SEEN BY JOE: the part of sentence 7 where Eidolon goes straight up, written on Joe's word (B-0963) after the yes; the rest is ratified. By Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: an army of police in riot gear, "No live ammunition," Webb as one of many, without empathy, kills Leta with Korede there, the cruel irony of it, Tess takes off her mask to hold Leta and wails, and only Korede sees (B-0921 to B-0927), Leta's last words to Tess (B-0953), and Leah seems to fly out of the sky and takes the hit for Tess (B-0893, B-0952). The players' picks, which Joe accepted with the whole: Whitford sending the police in to keep Kain's men out, Webb keeping his live rounds, the black hiding Tess's face, Leta saying Isaiah's name when Webb shoots her, Korede putting the mask back on Tess, Ben and Victor getting there just too late, Korede staying, and Webb never knowing what he hit; the same minute, at the hall.
 
 1. Whitford's back behind the line. "I'm sending my own," says Kain. "No, sir. Mine." "Shields and hands," he tells them. "Walk them out. No live ammunition." A bag goes along the line for the magazines. One of them hands it on, and nothing goes in.
    Known by: Whitford, Kain, Webb.
@@ -1679,8 +1679,8 @@ Story time T5.2920.124 (on the timeline). Ratified WAITING ON A CHANGE: Joe has 
    Known by: Tess, Korede, Leta.
 6. Webb walks toward the noise, and levels the gun at the middle of it. Leah comes down out of the sky with her wings wide open, and hits Tess from the side. He fires. It's Leah's back. She's breathing. She isn't waking up.
    Known by: Leah, Tess, Webb, Korede.
-7. There's a skating pad under Tess's hand. "She's at home," says Tess. "She's at home." The black's getting thinner. Korede finds the mask and pulls it down over Tess's face, and holds it there.
-   Known by: Tess, Korede.
+7. There's a skating pad under Tess's hand. "She's at home," says Tess. "She's at home." Out behind the police the one in gray shuts his mouth, and goes straight up, with his face still turned to the hall. The black's getting thinner. Korede finds the mask and pulls it down over Tess's face, and holds it there.
+   Known by: Eidolon, Tess, Korede.
 8. Ben comes in by the back door, and puts his palm over the hole. "Gloomy. I need your hands. Here." She has to let go of Leta to do it. "Come with us, son," he says to Korede, and Korede shakes his head.
    Known by: Ben, Tess, Korede.
 9. Victor's coming along the wall, still calling her. "Battlea. Say something." It comes back to him, small, out of a headset in the bricks. It wasn't the radio. He picks her up, and carries her out, and doesn't say anything. Ruth comes round the corner of the alley and sees who it is.
@@ -1731,6 +1731,9 @@ Story time T5.2920.124 (on the timeline). Ratified WAITING ON A CHANGE: Joe has 
 | 100-21.3.b18.230.005 | Leah Turner | Body | shot in the back, breathing, not waking up | 100-P8 Officer Webb |
 | 340-47.3.b18.100.001 | Leah's skating pads | On the page | under Tess's hand | 100-19 Tess Whitford |
 | 100-19.3.b18.600.038 | Tess Whitford | Acts | "She's at home. She's at home." | 100-21 Leah Turner |
+| 710-P179.3.b18.100.001 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | On the page | stops hurting everybody, all at once | 100-23 Harding Kain |
+| 195-P4.3.b18.600.010 | Eidolon | Acts | shuts his mouth and goes straight up, his face still turned to the hall | 410-P29 The church hall where Leta thanks the marchers |
+| 195-P6.3.b18.100.005 | Eidolon as a mist, what FAERIS can detect | On the page | getting thinner | 410-P29 The church hall where Leta thanks the marchers |
 | 100-P1.3.b18.600.027 | Korede Owolowo | Acts | pulls the mask down over her face and holds it there | 100-19 Tess Whitford |
 | 340-5.3.b18.100.003 | The squad's masks | On the page | Korede puts Tess's back on her | 100-P1 Korede Owolowo |
 | 100-P1.3.b18.500.008 | Korede Owolowo | Relationship | covers her up | 100-19 Tess Whitford |
@@ -1750,7 +1753,7 @@ Story time T5.2920.124 (on the timeline). Ratified WAITING ON A CHANGE: Joe has 
 
 ## Move 19, squad: ratified
 
-Story time T5.2930.010 (on the timeline). Ratified WAITING ON A CHANGE: Joe has ruled that Kain recalls Eidolon, who flies to TRIOMF (B-0963), so sentence 6, Eidolon outside the hospital, is out and being rewritten. By Joe on 2027-01-01 (B-0958, "Yes take it."); Joe was shown it before the small fixes after rating. What Joe took first, as the setting (B-0957): Tess's steward's answer: Tess going back up as herself and sitting with Korede, the walk to the courthouse, "I told them to switch it off. I was sure.", Korede saying who shot Leta, and "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." and then Isaiah Bennett's name; the words are the steward's. "I want her to tell me" is Joe's line (B-0955). The players' picks, which Joe accepted with the whole: Leah being at CADENS with CR-7 used on her and not waking, the examiner's building being on the square, where Eidolon goes, that Ruth tells Tess and when, Ahdia owning up with Tess and Ruth holding the remote now, Ben waiting at the bottom of the street, Korede keeping the masks out of it, everybody thinking Tess went down the hill with the rest, the van in the fence still being unlocked, and the department denying that any officer fired; first light, the same morning, five or six hours after the hall.
+Story time T5.2930.010 (on the timeline). Ratified NOT YET SEEN BY JOE: sentence 6, rewritten on Joe's word (B-0963) after the yes; the rest is ratified. By Joe on 2027-01-01 (B-0958, "Yes take it."); Joe was shown it before the small fixes after rating. What Joe took first, as the setting (B-0957): Tess's steward's answer: Tess going back up as herself and sitting with Korede, the walk to the courthouse, "I told them to switch it off. I was sure.", Korede saying who shot Leta, and "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." and then Isaiah Bennett's name; the words are the steward's. "I want her to tell me" is Joe's line (B-0955). The players' picks, which Joe accepted with the whole: Leah being at CADENS with CR-7 used on her and not waking, the examiner's building being on the square, that Ruth tells Tess and when, Ahdia owning up with Tess and Ruth holding the remote now, Ben waiting at the bottom of the street, Korede keeping the masks out of it, everybody thinking Tess went down the hill with the rest, the van in the fence still being unlocked, and the department denying that any officer fired; first light, the same morning, five or six hours after the hall.
 
 1. First light. Korede's been with Leta all night, with her phone. She'd told everybody to let her know when they got in, and it keeps lighting up. "Home safe." Leah's at CADENS. Ruth got the bullet out, and she isn't waking up, and Victor won't leave her. Ryu does up Ahdia's shoes, because her hands won't.
    Known by: Korede, Ryu, Ahdia, Leah, Victor.
@@ -1762,8 +1765,8 @@ Story time T5.2930.010 (on the timeline). Ratified WAITING ON A CHANGE: Joe has 
    Known by: Ahdia, Ben.
 5. Ahdia wipes some blood off Ruth's neck. It's Leah's. "Is she awake?" says Tess. "No. She's breathing." Then, "I told them to switch it off. I was sure." "So was I," says Ruth. Ahdia puts the remote in Ruth's hand. "My thumb."
    Known by: Tess, Ruth, Ahdia.
-6. ~~Across the road from the hospital where they took the forty, the private's standing dead still, breathing out, and looking at the doors.~~
-   WITHDRAWN: Joe replaced it: Kain recalls him and he flies to TRIOMF (B-0963); being rewritten
+6. Ruth's watching the crowd for anybody who flinches. Nobody does. He isn't here. The old man saw something go straight up last night, he says, like a firework, and it didn't go off.
+   Known by: Ruth.
 7. A side door shuts behind Leta, and there's nowhere left to walk to. "'I want her to tell me,'" says Ruth, in Tess's ear. "She said that, about you. I've had it since the pool hall." "Say it again," says Tess. She gets hold of Ruth's sleeve.
    Known by: Ruth, Tess.
 8. There's still a van parked in the gap in the fence. Korede tries the door, and it slides. He took the screws out of it himself. They all go through after him. Ahdia gets as far as the bottom step, and sits down. Her legs have finished.
@@ -1807,6 +1810,9 @@ Story time T5.2930.010 (on the timeline). Ratified WAITING ON A CHANGE: Joe has 
 | 250-P16.3.b19.100.002 | The remote regulator that shackles Eidolon | On the page | Ahdia puts it in Ruth's hand | 100-2 Ruth Carter |
 | 100-12.3.b19.600.028 | Ahdia Bacchus | Acts | "My thumb." | 100-2 Ruth Carter |
 | 100-12.3.b19.500.010 | Ahdia Bacchus | Relationship | owns up without being caught | 100-2 Ruth Carter |
+| 100-2.3.b19.600.032 | Ruth Carter | Acts | watches the crowd for anybody who flinches; nobody does | 195-P4 Eidolon |
+| 195-P4.3.b19.200.001 | Eidolon | Fact | isn't there | 100-2 Ruth Carter |
+| 710-P179.3.b19.100.002 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | On the page | the old man saw something go straight up last night, like a firework that didn't go off | 100-2 Ruth Carter |
 | 410-P25.3.b19.100.003 | The courthouse | On the page | a side door shuts behind Leta | 100-P2 Leta Owolowo |
 | 100-2.3.b19.640.003 | Ruth Carter | Pays off | tells Tess what Leta said: "'I want her to tell me.'" Kept since move 9 | 100-19 Tess Whitford |
 | 720-P44.3.b19.100.006 | Leta has always known who Tess is | On the page | Tess hears that Leta wanted it from her | 100-19 Tess Whitford |
@@ -1829,7 +1835,127 @@ Story time T5.2930.010 (on the timeline). Ratified WAITING ON A CHANGE: Joe has 
 | 100-19.3.b19.600.046 | Tess Whitford | Acts | says the name Leta didn't get to finish | 100-P3 Isaiah Bennett |
 | 100-P3.3.b19.100.004 | Isaiah Bennett | On the page | his name; nobody shouts it back | 190-P31 The people Leta brings to the courthouse steps |
 
+## Move 19, villains: cleared, not ratified
+
+Story time T5.2930.020 (provisional, not on the timeline). Cleared: not ratified by Joe. What Joe ruled: Kain recalls Eidolon, who flew to TRIOMF, and Kain's plan was to have the Secretary do the expensive revival for him (B-0963). Everything else is the players' picks: Whitford going out to the cameras himself, Kain putting two men and a lawyer on Webb, the Secretary staying in town, how Kain calls Eidolon, that Kain can call him and not command him, and the parachute being left and taken; the same morning, minutes after the steps, until dark.
+
+1. Whitford watches his daughter on the courthouse steps. "She's my girlfriend." He rings her. He gets her recorded voice, and hangs up before the tone.
+   Known by: Whitford.
+2. The list of who was in the line is in his car, face down. He'd have to say he heard two shots, and let the news say nobody fired, and that the woman with the bullhorn was his daughter's. He tells himself there'll be a review.
+   Known by: Whitford.
+3. "Ask him what he needs," says Kain, about Webb. "Don't tell John."
+   Known by: Kain.
+4. Whitford goes down to the cameras himself. "There was a death at the church hall early this morning. An officer's been placed on leave, with pay, while we review it." He doesn't say "shot," and he doesn't say her name. "How many are hurt?" It isn't on his piece of paper. "Did you know about your daughter and her?" "No," he says, and walks in.
+   Known by: Whitford.
+5. By noon the cameras have gone back to the courthouse. The steps are full, and people have brought soup. Korede's asleep in the folding chair.
+   Known by: Korede.
+6. Webb's going through the pockets of last night's uniform. Leta's brother says his name on the television, and he turns it down. He's on the phone to the cleaner's. "Can you have it ready by Thursday?" By noon there are two men outside his door. Across the street there's a bus shelter, with nobody in it.
+   Known by: Webb.
+7. Everybody's looking at the chief, so nobody's looking at the Secretary. He sends back the car to the airport. His soldier's gone, and he doesn't know who's got him. Two people in hard hats collect the pod off the lot. The parachute isn't on their list.
+   Known by: Secretary of Defense.
+8. Under TRIOMF there's a young man in gray, with machinery in him and a plate on his back. Kain raps a radio with his ring. "Enough." He only had to do it once. "I told him go ahead," he tells Reed. "Look what he bought me." He points at the far room. The young man goes when he feels like it.
+   Known by: Kain, Eidolon.
+9. Whitford drives home with the list still on the seat next to him, face down, and the bullhorn on top of it.
+   Known by: Whitford.
+10. The lot, after dark. The parachute's gone.
+   Known by: .
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-32.3.p19.600.032 | Chief John Whitford | Acts | watches his daughter on the courthouse steps | 100-19 Tess Whitford |
+| 100-32.3.p19.620.038 | Chief John Whitford | Knows | Leta was her girlfriend | 100-19 Tess Whitford |
+| 720-P18.3.p19.100.002 | Tess and Leta are together, and her father doesn't know | On the page | her father hears it when the city does | 100-32 Chief John Whitford |
+| 100-32.3.p19.600.033 | Chief John Whitford | Acts | rings her, gets her recorded voice, and hangs up before the tone | 100-19 Tess Whitford |
+| 330-P41.3.p19.100.001 | Whitford's list of who was in the line | On the page | face down in his car | 100-32 Chief John Whitford |
+| 100-32.3.p19.200.007 | Chief John Whitford | Fact | would have to say he heard two shots and let the news say nobody fired | 710-P176 The police say no officer fired |
+| 100-32.3.p19.600.034 | Chief John Whitford | Acts | tells himself there'll be a review | 100-P8 Officer Webb |
+| 100-23.3.p19.600.023 | Harding Kain | Acts | "Ask him what he needs. Don't tell John." | 100-P8 Officer Webb |
+| 100-23.3.p19.500.010 | Harding Kain | Relationship | keeps it from Whitford that he's looking after Webb | 100-32 Chief John Whitford |
+| 100-32.3.p19.600.035 | Chief John Whitford | Acts | goes down to the cameras himself: "An officer's been placed on leave, with pay, while we review it." | 100-P8 Officer Webb |
+| 710-P176.3.p19.100.003 | The police say no officer fired | On the page | he doesn't say "shot" and he doesn't say her name | 100-P2 Leta Owolowo |
+| 100-32.3.p19.600.036 | Chief John Whitford | Acts | asked if he knew about the two of them: "No." | 100-19 Tess Whitford |
+| 410-P25.3.p19.100.004 | The courthouse | On the page | the steps are full at noon | 190-P31 The people Leta brings to the courthouse steps |
+| 100-P1.3.p19.100.004 | Korede Owolowo | On the page | asleep in the folding chair | 410-P25 The courthouse |
+| 100-P8.3.p19.600.009 | Officer Webb | Acts | turns her brother down on the television | 100-P1 Korede Owolowo |
+| 340-P19.3.p19.100.001 | Webb's uniform | On the page | he goes through its pockets and rings the cleaner's: "Can you have it ready by Thursday?" | 410-P30 The dry cleaner's |
+| 730-P18.3.p19.100.002 | Webb is without empathy | On the page | what he thinks about is his uniform | 100-P8 Officer Webb |
+| 190-P43.3.p19.100.001 | The two men Kain puts outside Webb's door | On the page | two men outside his door by noon | 100-P8 Officer Webb |
+| 100-76.3.p19.600.027 | The Secretary of Defense | Acts | sends back the car to the airport | 100-76 The Secretary of Defense |
+| 100-76.3.p19.200.005 | The Secretary of Defense | Fact | doesn't know who's got his soldier | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 240-P11.3.p19.100.002 | The airdropped vessel Eidolon appears out of | On the page | collected off the lot by two people in hard hats | 190-P44 The two people in hard hats who collect the pod |
+| 190-P44.3.p19.600.001 | The two people in hard hats who collect the pod | Acts | the parachute isn't on their list | 350-P39 The parachute Eidolon's pod came down on |
+| 350-P39.3.p19.100.001 | The parachute Eidolon's pod came down on | On the page | left behind | 410-P29 The church hall where Leta thanks the marchers |
+| 195-P4.3.p19.100.003 | Eidolon | On the page | under TRIOMF, in gray, the plate on his back | 450-P2 TRIOMF headquarters, the tower at the end of the street |
+| 710-P179.3.p19.100.003 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | On the page | he only had to do it once | 100-23 Harding Kain |
+| 250-P23.3.p19.610.001 | The radio Kain calls Eidolon with | Used | raps it with his ring: "Enough." | 195-P4 Eidolon |
+| 100-23.3.p19.600.024 | Harding Kain | Acts | "I told him go ahead. Look what he bought me." | 100-73 Reed, Kain's aide |
+| 100-23.3.p19.500.011 | Harding Kain | Relationship | got the Secretary to pay for him | 100-76 The Secretary of Defense |
+| 195-P4.3.p19.600.011 | Eidolon | Acts | goes to the far room when he feels like it | 100-23 Harding Kain |
+| 330-P41.3.p19.100.002 | Whitford's list of who was in the line | On the page | still on the seat next to him, face down | 100-32 Chief John Whitford |
+| 250-P8.3.p19.100.002 | Leta's bullhorn | On the page | on top of the list | 100-32 Chief John Whitford |
+| 350-P39.3.p19.100.002 | The parachute Eidolon's pod came down on | On the page | gone from the lot after dark; who took it isn't shown | 410-P29 The church hall where Leta thanks the marchers |
+
+## Move 20, squad: cleared, not ratified
+
+Story time T5.2940.010 (provisional, not on the timeline). Cleared: not ratified by Joe. What Joe ruled: "A few days later...", the quiet of a compound, a wave of ninjas, no planning scene, a message and nobody shot (B-0959), and yes to Ruth's steward's answer, with Victor on the field and nobody in the MCC (B-0960); the guards tied and sitting up, the parachute and "You dropped this. What's his name?" are the steward's, taken with it. The players' picks: that the Secretary sleeps behind the gate with no sign, where they made the soldier, Ahdia being there and doing nothing, Tess holding on too long and Ben seeing it, and Ben having already told Ruth about Isaiah off the page; a few days later, before light.
+
+1. A few days later. The quiet of a compound, before light. Two guards pass on their rounds, and nod. The third time round, one of them isn't who he was.
+   Known by: Ben.
+2. A man at a desk with nine screens sees himself walking the far fence. It's last night's picture. He asks for a radio check, and everybody says "Clear," each in his own voice. Then his own voice says it. Tess would usually have something to say about his face.
+   Known by: Tess.
+3. Somebody's on top of the wall, with two fingers on her own wrist. She takes them off, and it comes in from every side, in smoke, without a sound. Somebody calls the count, and it gets to eleven. He calls it again, and it gets to seven.
+   Known by: Ruth, Ben, Tess, Victor.
+4. They're tied, and sat up in a row. One's about nineteen, and his jacket gets zipped up, because it's cold. "Through your nose," Ahdia tells another one. A man comes round the corner with a radio. Her hand comes up, and she pulls it down with the other one. Somebody else gets him.
+   Known by: Ahdia, Victor.
+5. One guard's in the laundry doorway, on the phone to his wife. She's just got up. Ben stands in the dark behind him and lets them finish.
+   Known by: Ben.
+6. So Tess gets to the last door by herself, and she's got her arm round a man's neck for longer than she has to. Two fingers, on her wrist. She lets go. He's fine.
+   Known by: Ben, Tess.
+7. Ruth points at a door, and Ben goes through it without checking. There's a steel table, and under it a pair of boots, with the laces tucked in. Inside one, where they write their names, there's only a number. Ben stands in the doorway, so nobody can hurry her.
+   Known by: Ruth, Ben.
+8. The Secretary wakes up with the parachute over him. "You dropped this. What's his name?" He doesn't know it. She waits a whole minute. "He volunteered," he says. "Find out. If you ever send anybody down like that again, we'll bring him here to you, and you can sit with him."
+   Known by: Secretary of Defense, Ruth, Ahdia.
+9. It gets light. The gate's wide open. There are twenty men sitting in a row, and not a mark on one of them. "What was his name?" says the Secretary. "Whose, sir?"
+   Known by: Secretary of Defense.
+10. Going home over the roofs, Ben gets level with Ruth, and looks at her. "Later," he says. Tess is out in front by herself, going very fast.
+   Known by: Ben, Ruth, Tess.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 750-P21.3.p20.100.001 | The "A few days later..." card | On the page | the card that opens it |  |
+| 410-P40.3.p20.100.001 | The compound the squad hit, a few days after Leta's death | On the page | quiet, before light; the gate with no sign | 410-P34 The secret government science facility |
+| 190-P42.3.p20.600.001 | The guards at the Secretary's compound | Acts | pass on their rounds and nod | 410-P40 The compound the squad hit, a few days after Leta's death |
+| 100-16.3.p20.600.020 | Ben Bukowski | Acts | the third time round, he's one of them | 190-P42 The guards at the Secretary's compound |
+| 100-P67.3.p20.600.001 | The guard at the desk with nine screens | Acts | sees himself on last night's picture, and hears his own voice say "Clear" | 250-P22 The nine screens at the Secretary's compound |
+| 250-P22.3.p20.100.001 | The nine screens at the Secretary's compound | On the page | nine of them, showing last night | 100-P67 The guard at the desk with nine screens |
+| 100-19.3.p20.600.047 | Tess Whitford | Acts | sees his face and has nothing to say about it | 100-P67 The guard at the desk with nine screens |
+| 100-2.3.p20.600.033 | Ruth Carter | Acts | on top of the wall with two fingers on her own wrist; takes them off, and it starts | 510-1 The Go Squad |
+| 620-P1.3.p20.610.002 | Smoke and infrared, the trademark move | Used | in from every side without a sound | 510-1 The Go Squad |
+| 510-1.3.p20.600.005 | The Go Squad | Acts | take the guards between one count and the next: eleven, then seven | 190-P42 The guards at the Secretary's compound |
+| 190-P42.3.p20.100.001 | The guards at the Secretary's compound | On the page | tied, and sat up in a row | 510-1 The Go Squad |
+| 100-20.3.p20.600.029 | Victor Hernandez | Acts | catches one before he can use his radio | 190-P42 The guards at the Secretary's compound |
+| 100-12.3.p20.600.029 | Ahdia Bacchus | Acts | "Through your nose." | 190-P42 The guards at the Secretary's compound |
+| 100-12.3.p20.600.030 | Ahdia Bacchus | Acts | her hand comes up, and she pulls it down with the other one | 610-1 Time power |
+| 610-1.3.p20.100.001 | Time power | On the page | not used | 100-12 Ahdia Bacchus |
+| 100-16.3.p20.600.021 | Ben Bukowski | Acts | lets a guard finish talking to his wife | 190-P42 The guards at the Secretary's compound |
+| 100-19.3.p20.600.048 | Tess Whitford | Acts | has her arm round a man's neck for longer than she has to | 190-P42 The guards at the Secretary's compound |
+| 100-16.3.p20.600.022 | Ben Bukowski | Acts | two fingers on her wrist; she lets go | 100-19 Tess Whitford |
+| 100-16.3.p20.620.051 | Ben Bukowski | Knows | how long she held on | 100-19 Tess Whitford |
+| 100-19.3.p20.630.004 | Tess Whitford | Setup planted | goes too far with a guard; at move 22, squad she beats Webb (B-0960) | 710-P168 Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
+| 100-2.3.p20.600.034 | Ruth Carter | Acts | points at a door | 100-16 Ben Bukowski |
+| 100-16.3.p20.500.005 | Ben Bukowski | Relationship | goes through it without checking, and stands so nobody can hurry her | 100-2 Ruth Carter |
+| 340-P18.3.p20.100.001 | The soldier's boots, with a number and no name | On the page | under a steel table, with only a number inside | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 100-2.3.p20.620.067 | Ruth Carter | Knows | he has a number and no name there | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 350-P39.3.p20.610.001 | The parachute Eidolon's pod came down on | Used | spread over the Secretary while he sleeps | 100-76 The Secretary of Defense |
+| 100-2.3.p20.600.035 | Ruth Carter | Acts | "You dropped this. What's his name?" (the steward's words) | 100-76 The Secretary of Defense |
+| 100-76.3.p20.600.028 | The Secretary of Defense | Acts | doesn't know it: "He volunteered." | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 100-2.3.p20.600.036 | Ruth Carter | Acts | "Find out. If you ever send anybody down like that again, we'll bring him here to you, and you can sit with him." | 100-76 The Secretary of Defense |
+| 710-P177.3.p20.100.001 | The squad answer Leta's death: a message to each of them, and nobody shot | On the page | the first of the three: nobody shot, just a message | 100-76 The Secretary of Defense |
+| 190-P42.3.p20.100.002 | The guards at the Secretary's compound | On the page | twenty, sitting in a row, and not a mark on one of them | 410-P40 The compound the squad hit, a few days after Leta's death |
+| 100-76.3.p20.600.029 | The Secretary of Defense | Acts | "What was his name?" | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 100-16.3.p20.600.023 | Ben Bukowski | Acts | looks at her: "Later." | 100-2 Ruth Carter |
+| 100-16.3.p20.630.001 | Ben Bukowski | Setup planted | hasn't told her what he saw Tess do | 100-2 Ruth Carter |
+| 100-19.3.p20.600.049 | Tess Whitford | Acts | goes home over the roofs out in front by herself, very fast | 510-1 The Go Squad |
+
 ## Not coded
 
-- Move 19, villains: written, not coded yet (coded when the Book 3 thread sends it).
-- Move 20, squad: written, not coded yet (coded when the Book 3 thread sends it).

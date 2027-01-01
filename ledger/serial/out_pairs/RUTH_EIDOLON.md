@@ -33,4 +33,5 @@ On record between the two themselves: 0 lines from Book 1's pages, 12 from Joe's
 
 - RUN move 17, villains, sentence 5: Ruth Carter calls him by name
 - RUN move 17, villains, sentence 5: Eidolon what worked between them once doesn't work now
+- RUN move 19, squad, sentence 6: Ruth Carter watches the crowd for anybody who flinches; nobody does
 
