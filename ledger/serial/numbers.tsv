@@ -405,6 +405,8 @@
 240	P11	airdropvessel		The airdropped vessel Eidolon appears out of
 240	P12	ambulances3		The ambulances on the night of the march
 240	P13	kaintruck		The truck Kain sends to the street for Eidolon
+240	P14	bridgeambulance		The ambulance that comes over the bridge
+240	P15	whitfordcar		Whitford's car
 250	1	phoneclips		Phone footage and posts about the Go Squad
 250	2	scanner	ITM-FIRAS-POLICE-SCANNER	Police scanner
 250	3	radio	ITM-HAM-RADIOS ITM-RUTH-RADIO	The squad's ham radios
@@ -463,6 +465,8 @@
 250	P21	trucktank		The empty tank in Kain's truck, the size of a man
 250	P22	compscreens		The nine screens at the Secretary's compound
 250	P23	kainradio		The radio Kain calls Eidolon with
+250	P24	triomftanks		Kain's tanks under TRIOMF
+250	P25	whitfordradio		Whitford's police radio
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
@@ -597,6 +601,7 @@
 330	P39	letaphone		Leta's phone
 330	P40	webbpicture		The picture of Webb's face after Tess beats him
 330	P41	linelist		Whitford's list of who was in the line
+330	P42	soldiername		The piece of paper with the soldier's name on it
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -865,6 +870,7 @@
 360	P2	policetape		The police tape around the convention hall
 360	P3	drainpipe		The drainpipe at the mansion
 360	P4	barrierarms		The arena's barrier arms
+360	P5	bridgebarriers		The police barriers on the bridge
 410	1	caledonia	LOC-CALEDONIA	Caledonia
 410	2	rooftop1		State and Telegraph rooftop
 410	3	lpoland	LOC-LITTLE-POLAND	Little Poland
@@ -954,6 +960,7 @@
 410	P38	bankhouses		The houses above the river bank
 410	P39	hospital3		The hospital where the forty from the hall were taken (half rewritten; number retired)
 410	P40	compound		The compound the squad hit, a few days after Leta's death
+410	P41	sechouse		The house the Secretary takes in the city
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment

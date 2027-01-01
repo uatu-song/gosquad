@@ -34,6 +34,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 - (not ratified) RUN move 10, villains, sentence 7: Harding Kain "Go ahead," pleasantly, and lets him take the canister; keeps the empty extinguisher: "Leave that."
 - (not ratified) RUN move 10, villains, sentence 7: The Secretary of Defense thinks Kain doesn't mind much
 - (not ratified) RUN move 19, villains, sentence 8: Harding Kain got the Secretary to pay for him
+- (not ratified) RUN move 20, villains, sentence 3: Harding Kain "They were in the room? And they just covered him up?"
 
 ## The Book 3 test run only. NOT the book, not counted
 

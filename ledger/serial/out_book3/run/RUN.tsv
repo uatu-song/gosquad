@@ -1825,3 +1825,93 @@ code	thing	concept	source	what	with
 100-16.3.p20.620.057	Ben Bukowski	Knows	RUN move 20, squad, sentence 10	Going home over the roofs, Ben gets level with Ruth, and looks at her. "Later," he says. Tess is out in front by herself, going very fast.	
 100-2.3.p20.620.071	Ruth Carter	Knows	RUN move 20, squad, sentence 10	Going home over the roofs, Ben gets level with Ruth, and looks at her. "Later," he says. Tess is out in front by herself, going very fast.	
 100-19.3.p20.620.094	Tess Whitford	Knows	RUN move 20, squad, sentence 10	Going home over the roofs, Ben gets level with Ruth, and looks at her. "Later," he says. Tess is out in front by herself, going very fast.	
+100-76.3.p20.600.030	The Secretary of Defense	Acts	RUN move 20, villains, sentence 1	"Tell them I'm staying." Takes a house in the city and pulls in every guard he has	410-P41 The house the Secretary takes in the city
+350-P26.3.p20.100.003	The fence around the courthouse square	On the page	RUN move 20, villains, sentence 1	its guards are pulled off it	100-76 The Secretary of Defense
+100-76.3.p20.240.006	The Secretary of Defense	Mind	RUN move 20, villains, sentence 1	afraid of being asked where the soldier is	100-P61 The soldier whose body Eidolon is put in, a dispensable grunt
+330-P42.3.p20.100.001	The piece of paper with the soldier's name on it	On the page	RUN move 20, villains, sentence 2	reads it once, folds it in half and puts it in his overcoat	100-76 The Secretary of Defense
+100-76.3.p20.620.045	The Secretary of Defense	Knows	RUN move 20, villains, sentence 2	the soldier's name; the sentence doesn't give it	100-P61 The soldier whose body Eidolon is put in, a dispensable grunt
+100-76.3.p20.640.001	The Secretary of Defense	Pays off	RUN move 20, villains, sentence 2	"What's his name?" (move 20, squad)	100-2 Ruth Carter
+100-23.3.p20.600.025	Harding Kain	Acts	RUN move 20, villains, sentence 3	"They were in the room? And they just covered him up?"	100-76 The Secretary of Defense
+100-23.3.p20.600.026	Harding Kain	Acts	RUN move 20, villains, sentence 3	sleeps on a cot under TRIOMF: "If anybody asks, I've gone home."	250-P24 Kain's tanks under TRIOMF
+250-P24.3.p20.100.001	Kain's tanks under TRIOMF	On the page	RUN move 20, villains, sentence 3	everybody in them has his face	720-27 Kain has copies of himself
+100-23.3.p20.240.002	Harding Kain	Mind	RUN move 20, villains, sentence 3	afraid of whoever covered the Secretary up	510-1 The Go Squad
+100-76.3.p20.600.031	The Secretary of Defense	Acts	RUN move 20, villains, sentence 4	"Who are they, John?"	100-32 Chief John Whitford
+100-32.3.p20.600.037	Chief John Whitford	Acts	RUN move 20, villains, sentence 4	"I had them on a bridge, and then I didn't."	510-1 The Go Squad
+100-76.3.p20.600.032	The Secretary of Defense	Acts	RUN move 20, villains, sentence 4	asks if his people have picked up a big man, hurt, who might not talk	100-32 Chief John Whitford
+100-32.3.p20.600.038	Chief John Whitford	Acts	RUN move 20, villains, sentence 4	"One of yours?" He gets no answer	100-76 The Secretary of Defense
+100-P2.3.p20.200.005	Leta Owolowo	Fact	RUN move 20, villains, sentence 4	nobody mentions the woman who died	100-32 Chief John Whitford
+100-16.3.p20.600.024	Ben Bukowski	Acts	RUN move 20, villains, sentence 5	in a cap, moves the chief's car fifteen feet and gives the keys back; the sentence doesn't name him (the reading here is from move 21, squad)	240-P15 Whitford's car
+240-P15.3.p20.100.001	Whitford's car	On the page	RUN move 20, villains, sentence 5	in the way	100-76 The Secretary of Defense
+100-73.3.p20.600.003	Reed, Kain's aide	Acts	RUN move 20, villains, sentence 6	opens the door to see if he's got out	195-P4 Eidolon
+100-73.3.p20.230.003	Reed, Kain's aide	Body	RUN move 20, villains, sentence 6	his hand is so bad he can't look behind him	730-P17 Eidolon feeds on pain as well as fear, and inflicts it
+195-P6.3.p20.100.006	Eidolon as a mist, what FAERIS can detect	On the page	RUN move 20, villains, sentence 6	the room is all black	195-P4 Eidolon
+195-P4.3.p20.600.012	Eidolon	Acts	RUN move 20, villains, sentence 6	walks out past his back, and the door is locked again on nobody	100-73 Reed, Kain's aide
+750-P19.3.p20.100.005	"Where does it hurt?"	On the page	RUN move 20, villains, sentence 7	he asks Kain	100-23 Harding Kain
+195-P4.3.p20.600.013	Eidolon	Acts	RUN move 20, villains, sentence 7	bends down by his cot while he sleeps	100-23 Harding Kain
+100-23.3.p20.240.003	Harding Kain	Mind	RUN move 20, villains, sentence 7	a great deal of fear, all of it about somebody who came into a room and did nothing	510-1 The Go Squad
+195-P4.3.p20.620.014	Eidolon	Knows	RUN move 20, villains, sentence 7	he isn't in Kain's fear anywhere	100-23 Harding Kain
+195-P4.3.p20.600.014	Eidolon	Acts	RUN move 20, villains, sentence 7	stands against the wall, in line with the tanks	250-P24 Kain's tanks under TRIOMF
+240-P15.3.p20.100.002	Whitford's car	On the page	RUN move 20, villains, sentence 8	the seat is too far back; he can hardly reach the pedals	100-32 Chief John Whitford
+100-76.3.p20.620.046	The Secretary of Defense	Knows	RUN move 20, villains, sentence 1	There's a plane waiting. In Washington somebody's going to ask the Secretary where the soldier is. "Tell them I'm staying." He takes a house in the city, with curtains. He pulls in every guard he's got, off the fence at the courthouse and off his office in police headquarters.	
+100-76.3.p20.620.047	The Secretary of Defense	Knows	RUN move 20, villains, sentence 2	Somebody brings him a piece of paper with a name on it. He reads it once, folds it in half, and puts it in his overcoat. He keeps the coat on.	
+100-23.3.p20.620.040	Harding Kain	Knows	RUN move 20, villains, sentence 3	"They were in the room?" says Kain. "And they just covered him up?" He's had a cot put in under TRIOMF, between the tanks. Down here they've all got his face. "If anybody asks, I've gone home."	
+100-76.3.p20.620.048	The Secretary of Defense	Knows	RUN move 20, villains, sentence 4	"Who are they, John?" "I don't know. I had them on a bridge, and then I didn't." "Have your people picked anybody up? Big man. Hurt. Might not talk." "One of yours?" The Secretary doesn't answer. Whitford's never heard him ask for something he needed. Nobody mentions his daughter. Nobody mentions the woman who died, and he hasn't either.	
+100-32.3.p20.620.043	Chief John Whitford	Knows	RUN move 20, villains, sentence 4	"Who are they, John?" "I don't know. I had them on a bridge, and then I didn't." "Have your people picked anybody up? Big man. Hurt. Might not talk." "One of yours?" The Secretary doesn't answer. Whitford's never heard him ask for something he needed. Nobody mentions his daughter. Nobody mentions the woman who died, and he hasn't either.	
+195-P4.3.p20.620.015	Eidolon	Knows	RUN move 20, villains, sentence 6	"Look in on it," Kain's told Reed. His hand's so bad tonight that he thinks it's got out, and he opens the door to see. It's all black, and he's holding his wrist. The young man in gray walks out past his back. Reed locks it again.	
+195-P4.3.p20.620.016	Eidolon	Knows	RUN move 20, villains, sentence 7	He bends down by Kain's cot. "Where does it hurt?" Kain's hands close, and he doesn't wake up. There's a great deal of fear in him, and it's all about somebody who came into a room and did nothing. He isn't in it anywhere. He stands against the wall, in line with the tanks.	
+100-32.3.p20.620.044	Chief John Whitford	Knows	RUN move 20, villains, sentence 8	Whitford's got as far as the river before he thinks about the seat. It's too far back. He can hardly reach the pedals.	
+410-24.3.p21.100.003	Frederick Douglass Bridge	On the page	RUN move 21, squad, sentence 1	the lamps go out one at a time, up to his car and past it	100-32 Chief John Whitford
+240-P15.3.p21.100.003	Whitford's car	On the page	RUN move 21, squad, sentence 1	stopped in the middle	410-24 Frederick Douglass Bridge
+360-P5.3.p21.100.001	The police barriers on the bridge	On the page	RUN move 21, squad, sentence 1	his own, scraped across both ends	100-20 Victor Hernandez
+250-P25.3.p21.100.001	Whitford's police radio	On the page	RUN move 21, squad, sentence 2	the light's green and nobody answers	100-32 Chief John Whitford
+100-32.3.p21.600.039	Chief John Whitford	Acts	RUN move 21, squad, sentence 2	"Chief Whitford, Frederick Douglass Bridge." Then, "Anybody."	250-P25 Whitford's police radio
+330-P41.3.p21.100.003	Whitford's list of who was in the line	On the page	RUN move 21, squad, sentence 2	face up	100-32 Chief John Whitford
+250-P8.3.p21.100.003	Leta's bullhorn	On the page	RUN move 21, squad, sentence 2	gone from the seat	100-32 Chief John Whitford
+100-2.3.p21.600.037	Ruth Carter	Acts	RUN move 21, squad, sentence 3	"That's both ends." (the steward's words)	100-32 Chief John Whitford
+250-P8.3.p21.610.002	Leta's bullhorn	Used	RUN move 21, squad, sentence 3	Leta's, a long way off	100-2 Ruth Carter
+100-32.3.p21.640.001	Chief John Whitford	Pays off	RUN move 21, squad, sentence 3	what he said to them at move 16, villains is said to him	510-1 The Go Squad
+710-P177.3.p21.100.002	The squad answer Leta's death: a message to each of them, and nobody shot	On the page	RUN move 21, squad, sentence 3	the second of the three	100-32 Chief John Whitford
+100-19.3.p21.600.050	Tess Whitford	Acts	RUN move 21, squad, sentence 4	has his channel in her ear, the only one in the city who can hear him	250-P25 Whitford's police radio
+100-2.3.p21.600.038	Ruth Carter	Acts	RUN move 21, squad, sentence 4	"An officer fired. Say so."	100-32 Chief John Whitford
+100-32.3.p21.600.040	Chief John Whitford	Acts	RUN move 21, squad, sentence 4	"There were two." He's forgotten he's holding the radio	100-19 Tess Whitford
+100-19.3.p21.620.095	Tess Whitford	Knows	RUN move 21, squad, sentence 4	her father has known there were two shots	100-32 Chief John Whitford
+100-19.3.p21.600.051	Tess Whitford	Acts	RUN move 21, squad, sentence 4	doesn't tell the others that he knew	510-1 The Go Squad
+100-19.3.p21.630.005	Tess Whitford	Setup planted	RUN move 21, squad, sentence 4	she's keeping it; what comes of it isn't set	100-32 Chief John Whitford
+240-P14.3.p21.100.001	The ambulance that comes over the bridge	On the page	RUN move 21, squad, sentence 5	a real one; nobody planned it	510-1 The Go Squad
+100-20.3.p21.600.030	Victor Hernandez	Acts	RUN move 21, squad, sentence 5	gets his barrier clear for it	240-P14 The ambulance that comes over the bridge
+100-32.3.p21.240.004	Chief John Whitford	Mind	RUN move 21, squad, sentence 5	thinks it's come for him	240-P14 The ambulance that comes over the bridge
+100-16.3.p21.600.025	Ben Bukowski	Acts	RUN move 21, squad, sentence 5	waves it on, the way any cop would	240-P14 The ambulance that comes over the bridge
+100-12.3.p21.600.031	Ahdia Bacchus	Acts	RUN move 21, squad, sentence 6	keeps both hands on the barrier	360-P5 The police barriers on the bridge
+100-2.3.p21.600.039	Ruth Carter	Acts	RUN move 21, squad, sentence 6	gets under it with her, and doesn't put it down	100-12 Ahdia Bacchus
+100-2.3.p21.230.003	Ruth Carter	Body	RUN move 21, squad, sentence 6	her shoulder goes	360-P5 The police barriers on the bridge
+100-16.3.p21.600.026	Ben Bukowski	Acts	RUN move 21, squad, sentence 6	takes the weight of it; the sentence doesn't name him	100-2 Ruth Carter
+100-2.3.p21.500.009	Ruth Carter	Relationship	RUN move 21, squad, sentence 6	doesn't look to see who's got it	100-16 Ben Bukowski
+100-2.3.p21.600.040	Ruth Carter	Acts	RUN move 21, squad, sentence 7	"That's how you let one through."	100-32 Chief John Whitford
+100-2.3.p21.640.004	Ruth Carter	Pays off	RUN move 21, squad, sentence 7	the ambulances held at the bottom of the hill (moves 17 and 18)	240-P12 The ambulances on the night of the march
+100-32.3.p21.600.041	Chief John Whitford	Acts	RUN move 21, squad, sentence 7	leaves the list face up and drives home	330-P41 Whitford's list of who was in the line
+100-32.3.p21.630.002	Chief John Whitford	Setup planted	RUN move 21, squad, sentence 7	the list is face up; at move 22, villains he says an officer fired and it was Webb (B-0962)	100-P8 Officer Webb
+100-16.3.p21.600.027	Ben Bukowski	Acts	RUN move 21, squad, sentence 8	straps her arm across her with his belt	100-2 Ruth Carter
+100-16.3.p21.640.001	Ben Bukowski	Pays off	RUN move 21, squad, sentence 8	has told her about Tess and the man at the door ("Later," move 20, squad)	100-2 Ruth Carter
+100-2.3.p21.620.072	Ruth Carter	Knows	RUN move 21, squad, sentence 8	how long Tess held on	100-19 Tess Whitford
+100-2.3.p21.600.041	Ruth Carter	Acts	RUN move 21, squad, sentence 8	"Thank you for that."	100-16 Ben Bukowski
+100-19.3.p21.600.052	Tess Whitford	Acts	RUN move 21, squad, sentence 8	"Yeah," to "You sleeping?"	100-2 Ruth Carter
+100-2.3.p21.200.003	Ruth Carter	Fact	RUN move 21, squad, sentence 8	thinks, wrongly, that quiet's a good sign	100-19 Tess Whitford
+100-32.3.p21.620.045	Chief John Whitford	Knows	RUN move 21, squad, sentence 1	The middle of the Frederick Douglass Bridge. The lamps go out one at a time, at about the pace somebody walks, up to his car and past it. His own barriers scrape across the road at both ends.	
+100-19.3.p21.620.096	Tess Whitford	Knows	RUN move 21, squad, sentence 1	The middle of the Frederick Douglass Bridge. The lamps go out one at a time, at about the pace somebody walks, up to his car and past it. His own barriers scrape across the road at both ends.	
+100-20.3.p21.620.072	Victor Hernandez	Knows	RUN move 21, squad, sentence 1	The middle of the Frederick Douglass Bridge. The lamps go out one at a time, at about the pace somebody walks, up to his car and past it. His own barriers scrape across the road at both ends.	
+100-32.3.p21.620.046	Chief John Whitford	Knows	RUN move 21, squad, sentence 2	The light on his radio's green, and nobody answers. "Chief Whitford, Frederick Douglass Bridge." Then, "Anybody." He puts his hand out for the bullhorn, and it's gone. The list is face up.	
+100-32.3.p21.620.047	Chief John Whitford	Knows	RUN move 21, squad, sentence 3	"That's both ends," says a woman, a long way off, on Leta's bullhorn. Then nothing, for more than three minutes.	
+100-2.3.p21.620.073	Ruth Carter	Knows	RUN move 21, squad, sentence 3	"That's both ends," says a woman, a long way off, on Leta's bullhorn. Then nothing, for more than three minutes.	
+100-19.3.p21.620.097	Tess Whitford	Knows	RUN move 21, squad, sentence 4	Tess has got his channel in her ear. She's the only one in the city who can hear him. "An officer fired. Say so." "There were two," he says. He's forgotten he's holding the radio. She doesn't tell the others that he knew.	
+100-32.3.p21.620.048	Chief John Whitford	Knows	RUN move 21, squad, sentence 4	Tess has got his channel in her ear. She's the only one in the city who can hear him. "An officer fired. Say so." "There were two," he says. He's forgotten he's holding the radio. She doesn't tell the others that he knew.	
+100-32.3.p21.620.049	Chief John Whitford	Knows	RUN move 21, squad, sentence 5	An ambulance, a real one. Nobody planned that. Victor's got his barrier clear before Whitford's worked out what it is. He thinks it's come for him. It goes straight past. At the far end there's a big man waving it on, the way any cop would.	
+100-16.3.p21.620.058	Ben Bukowski	Knows	RUN move 21, squad, sentence 5	An ambulance, a real one. Nobody planned that. Victor's got his barrier clear before Whitford's worked out what it is. He thinks it's come for him. It goes straight past. At the far end there's a big man waving it on, the way any cop would.	
+100-20.3.p21.620.073	Victor Hernandez	Knows	RUN move 21, squad, sentence 5	An ambulance, a real one. Nobody planned that. Victor's got his barrier clear before Whitford's worked out what it is. He thinks it's come for him. It goes straight past. At the far end there's a big man waving it on, the way any cop would.	
+100-2.3.p21.620.074	Ruth Carter	Knows	RUN move 21, squad, sentence 6	Ahdia's by herself at the far end, and she keeps both hands on the barrier. Ruth comes down off the rail and gets under it, and her shoulder goes. She doesn't put it down. Then it's lighter than it should be. She doesn't look to see who's got it.	
+100-12.3.p21.620.063	Ahdia Bacchus	Knows	RUN move 21, squad, sentence 6	Ahdia's by herself at the far end, and she keeps both hands on the barrier. Ruth comes down off the rail and gets under it, and her shoulder goes. She doesn't put it down. Then it's lighter than it should be. She doesn't look to see who's got it.	
+100-16.3.p21.620.059	Ben Bukowski	Knows	RUN move 21, squad, sentence 6	Ahdia's by herself at the far end, and she keeps both hands on the barrier. Ruth comes down off the rail and gets under it, and her shoulder goes. She doesn't put it down. Then it's lighter than it should be. She doesn't look to see who's got it.	
+100-2.3.p21.620.075	Ruth Carter	Knows	RUN move 21, squad, sentence 7	"That's how you let one through." The lamps come on, and the road's clear. He turns the list face up, and leaves it like that, and drives home.	
+100-32.3.p21.620.050	Chief John Whitford	Knows	RUN move 21, squad, sentence 7	"That's how you let one through." The lamps come on, and the road's clear. He turns the list face up, and leaves it like that, and drives home.	
+100-2.3.p21.620.076	Ruth Carter	Knows	RUN move 21, squad, sentence 8	Ben straps her arm across her with his belt. He's told her about Tess and the man at the door. "Thank you for that." Her eyes are shut. "You sleeping?" "Yeah," says Tess. Ruth thinks quiet's a good sign.	
+100-16.3.p21.620.060	Ben Bukowski	Knows	RUN move 21, squad, sentence 8	Ben straps her arm across her with his belt. He's told her about Tess and the man at the door. "Thank you for that." Her eyes are shut. "You sleeping?" "Yeah," says Tess. Ruth thinks quiet's a good sign.	
+100-19.3.p21.620.098	Tess Whitford	Knows	RUN move 21, squad, sentence 8	Ben straps her arm across her with his belt. He's told her about Tess and the man at the door. "Thank you for that." Her eyes are shut. "You sleeping?" "Yeah," says Tess. Ruth thinks quiet's a good sign.	

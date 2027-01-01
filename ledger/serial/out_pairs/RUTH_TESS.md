@@ -172,6 +172,7 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 - RUN move 19, squad, sentence 5: Tess Whitford "I told them to switch it off. I was sure." (the steward's words)
 - RUN move 19, squad, sentence 5: Ruth Carter "So was I."
 - RUN move 19, squad, sentence 7: Tess Whitford "Say it again." Gets hold of her sleeve
+- (not ratified) RUN move 21, squad, sentence 8: Tess Whitford "Yeah," to "You sleeping?"
 
 ## The Book 3 test run only. NOT the book, not counted
 

@@ -82,6 +82,7 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 - (not ratified) RUN move 19, villains, sentence 1: Chief John Whitford watches his daughter on the courthouse steps
 - (not ratified) RUN move 19, villains, sentence 1: Chief John Whitford rings her, gets her recorded voice, and hangs up before the tone
 - (not ratified) RUN move 19, villains, sentence 4: Chief John Whitford asked if he knew about the two of them: "No."
+- (not ratified) RUN move 21, squad, sentence 4: Chief John Whitford "There were two." He's forgotten he's holding the radio
 
 ## The Book 3 test run only. NOT the book, not counted
 

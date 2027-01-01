@@ -29,6 +29,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 9 from Joe's 
 - (not ratified) RUN move 10, villains, sentence 4: Harding Kain can't command him
 - RUN move 16, squad, sentence 2: Harding Kain wants him back, and uses hurt people to bring him
 - (not ratified) RUN move 19, villains, sentence 8: Eidolon goes to the far room when he feels like it
+- (not ratified) RUN move 20, villains, sentence 7: Eidolon bends down by his cot while he sleeps
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

@@ -1134,3 +1134,68 @@ cleared 39 | T5.2940.010 | not ratified by Joe. What Joe ruled: "A few days late
 39.10 ben act | looks at her: "Later." | ruth
 39.10 ben setup | hasn't told her what he saw Tess do | ruth
 39.10 tess act | goes home over the roofs out in front by herself, very fast | squad
+cleared 40 | T5.2940.020 | not seen by Joe yet, and not ratified. What Joe ruled: only that Eidolon is at TRIOMF, recalled by Kain (B-0963). Everything else is the players' picks: the Secretary staying and sending for Whitford, Kain sleeping by the tanks and having some left, Eidolon getting out and going to Kain with nobody finding out, and all the lines; the same day as the compound, from morning until late that night
+40.1 secdef act | "Tell them I'm staying." Takes a house in the city and pulls in every guard he has | sechouse
+40.1 courtfence on | its guards are pulled off it | secdef
+40.1 secdef feel | afraid of being asked where the soldier is | gruntsoldier
+40.2 soldiername on | reads it once, folds it in half and puts it in his overcoat | secdef
+40.2 secdef know | the soldier's name; the sentence doesn't give it | gruntsoldier
+40.2 secdef pay | "What's his name?" (move 20, squad) | ruth
+40.3 kain act | "They were in the room? And they just covered him up?" | secdef
+40.3 kain act | sleeps on a cot under TRIOMF: "If anybody asks, I've gone home." | triomftanks
+40.3 triomftanks on | everybody in them has his face | kainclones
+40.3 kain feel | afraid of whoever covered the Secretary up | squad
+40.4 secdef act | "Who are they, John?" | whitford
+40.4 whitford act | "I had them on a bridge, and then I didn't." | squad
+40.4 secdef act | asks if his people have picked up a big man, hurt, who might not talk | whitford
+40.4 whitford act | "One of yours?" He gets no answer | secdef
+40.4 leta fact | nobody mentions the woman who died | whitford
+40.5 ben act | in a cap, moves the chief's car fifteen feet and gives the keys back; the sentence doesn't name him (the reading here is from move 21, squad) | whitfordcar
+40.5 whitfordcar on | in the way | secdef
+40.6 reed act | opens the door to see if he's got out | eidolon
+40.6 reed body | his hand is so bad he can't look behind him | eidolonpain
+40.6 eidolonmist on | the room is all black | eidolon
+40.6 eidolon act | walks out past his back, and the door is locked again on nobody | reed
+40.7 wherehurt on | he asks Kain | kain
+40.7 eidolon act | bends down by his cot while he sleeps | kain
+40.7 kain feel | a great deal of fear, all of it about somebody who came into a room and did nothing | squad
+40.7 eidolon know | he isn't in Kain's fear anywhere | kain
+40.7 eidolon act | stands against the wall, in line with the tanks | triomftanks
+40.8 whitfordcar on | the seat is too far back; he can hardly reach the pedals | whitford
+cleared 41 | T5.2940.030 | not seen by Joe yet, and not ratified. What Joe ruled: fierce and dead-eyed, no planning scene, a message and nobody shot (B-0959), and yes to Ruth's steward's answer, with Victor on the field and nobody in the MCC (B-0960): Whitford alone on the bridge, both ends dark, the radio dead, "That's both ends" from Leta's bullhorn, and that he's to say an officer fired. The players' picks: that an ambulance comes, Ruth being hurt by it, Tess being the one who hears him, and Ben having told Ruth about Tess; the same hour, Whitford driving home
+41.1 bridge on | the lamps go out one at a time, up to his car and past it | whitford
+41.1 whitfordcar on | stopped in the middle | bridge
+41.1 bridgebarriers on | his own, scraped across both ends | victor
+41.2 whitfordradio on | the light's green and nobody answers | whitford
+41.2 whitford act | "Chief Whitford, Frederick Douglass Bridge." Then, "Anybody." | whitfordradio
+41.2 linelist on | face up | whitford
+41.2 bullhorn on | gone from the seat | whitford
+41.3 ruth act | "That's both ends." (the steward's words) | whitford
+41.3 bullhorn use | Leta's, a long way off | ruth
+41.3 whitford pay | what he said to them at move 16, villains is said to him | squad
+41.3 squadmessage on | the second of the three | whitford
+41.4 tess act | has his channel in her ear, the only one in the city who can hear him | whitfordradio
+41.4 ruth act | "An officer fired. Say so." | whitford
+41.4 whitford act | "There were two." He's forgotten he's holding the radio | tess
+41.4 tess know | her father has known there were two shots | whitford
+41.4 tess act | doesn't tell the others that he knew | squad
+41.4 tess setup | she's keeping it; what comes of it isn't set | whitford
+41.5 bridgeambulance on | a real one; nobody planned it | squad
+41.5 victor act | gets his barrier clear for it | bridgeambulance
+41.5 whitford feel | thinks it's come for him | bridgeambulance
+41.5 ben act | waves it on, the way any cop would | bridgeambulance
+41.6 ahdia act | keeps both hands on the barrier | bridgebarriers
+41.6 ruth act | gets under it with her, and doesn't put it down | ahdia
+41.6 ruth body | her shoulder goes | bridgebarriers
+41.6 ben act | takes the weight of it; the sentence doesn't name him | ruth
+41.6 ruth bond | doesn't look to see who's got it | ben
+41.7 ruth act | "That's how you let one through." | whitford
+41.7 ruth pay | the ambulances held at the bottom of the hill (moves 17 and 18) | ambulances3
+41.7 whitford act | leaves the list face up and drives home | linelist
+41.7 whitford setup | the list is face up; at move 22, villains he says an officer fired and it was Webb (B-0962) | webb
+41.8 ben act | straps her arm across her with his belt | ruth
+41.8 ben pay | has told her about Tess and the man at the door ("Later," move 20, squad) | ruth
+41.8 ruth know | how long Tess held on | tess
+41.8 ruth act | "Thank you for that." | ben
+41.8 tess act | "Yeah," to "You sleeping?" | ruth
+41.8 ruth fact | thinks, wrongly, that quiet's a good sign | tess

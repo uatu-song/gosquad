@@ -1957,5 +1957,116 @@ Story time T5.2940.010 (provisional, not on the timeline). Cleared: not ratified
 | 100-16.3.p20.630.001 | Ben Bukowski | Setup planted | hasn't told her what he saw Tess do | 100-2 Ruth Carter |
 | 100-19.3.p20.600.049 | Tess Whitford | Acts | goes home over the roofs out in front by herself, very fast | 510-1 The Go Squad |
 
+## Move 20, villains: cleared, not ratified
+
+Story time T5.2940.020 (provisional, not on the timeline). Cleared: not seen by Joe yet, and not ratified. What Joe ruled: only that Eidolon is at TRIOMF, recalled by Kain (B-0963). Everything else is the players' picks: the Secretary staying and sending for Whitford, Kain sleeping by the tanks and having some left, Eidolon getting out and going to Kain with nobody finding out, and all the lines; the same day as the compound, from morning until late that night.
+
+1. There's a plane waiting. In Washington somebody's going to ask the Secretary where the soldier is. "Tell them I'm staying." He takes a house in the city, with curtains. He pulls in every guard he's got, off the fence at the courthouse and off his office in police headquarters.
+   Known by: Secretary of Defense.
+2. Somebody brings him a piece of paper with a name on it. He reads it once, folds it in half, and puts it in his overcoat. He keeps the coat on.
+   Known by: Secretary of Defense.
+3. "They were in the room?" says Kain. "And they just covered him up?" He's had a cot put in under TRIOMF, between the tanks. Down here they've all got his face. "If anybody asks, I've gone home."
+   Known by: Kain.
+4. "Who are they, John?" "I don't know. I had them on a bridge, and then I didn't." "Have your people picked anybody up? Big man. Hurt. Might not talk." "One of yours?" The Secretary doesn't answer. Whitford's never heard him ask for something he needed. Nobody mentions his daughter. Nobody mentions the woman who died, and he hasn't either.
+   Known by: Secretary of Defense, Whitford.
+5. Out in the yard the guards are new, and they don't know each other yet. "Chief's car's in the way," says one of them, in a cap. He moves it fifteen feet, and gives the keys back.
+   Known by: .
+6. "Look in on it," Kain's told Reed. His hand's so bad tonight that he thinks it's got out, and he opens the door to see. It's all black, and he's holding his wrist. The young man in gray walks out past his back. Reed locks it again.
+   Known by: Eidolon.
+7. He bends down by Kain's cot. "Where does it hurt?" Kain's hands close, and he doesn't wake up. There's a great deal of fear in him, and it's all about somebody who came into a room and did nothing. He isn't in it anywhere. He stands against the wall, in line with the tanks.
+   Known by: Eidolon.
+8. Whitford's got as far as the river before he thinks about the seat. It's too far back. He can hardly reach the pedals.
+   Known by: Whitford.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-76.3.p20.600.030 | The Secretary of Defense | Acts | "Tell them I'm staying." Takes a house in the city and pulls in every guard he has | 410-P41 The house the Secretary takes in the city |
+| 350-P26.3.p20.100.003 | The fence around the courthouse square | On the page | its guards are pulled off it | 100-76 The Secretary of Defense |
+| 100-76.3.p20.240.006 | The Secretary of Defense | Mind | afraid of being asked where the soldier is | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 330-P42.3.p20.100.001 | The piece of paper with the soldier's name on it | On the page | reads it once, folds it in half and puts it in his overcoat | 100-76 The Secretary of Defense |
+| 100-76.3.p20.620.045 | The Secretary of Defense | Knows | the soldier's name; the sentence doesn't give it | 100-P61 The soldier whose body Eidolon is put in, a dispensable grunt |
+| 100-76.3.p20.640.001 | The Secretary of Defense | Pays off | "What's his name?" (move 20, squad) | 100-2 Ruth Carter |
+| 100-23.3.p20.600.025 | Harding Kain | Acts | "They were in the room? And they just covered him up?" | 100-76 The Secretary of Defense |
+| 100-23.3.p20.600.026 | Harding Kain | Acts | sleeps on a cot under TRIOMF: "If anybody asks, I've gone home." | 250-P24 Kain's tanks under TRIOMF |
+| 250-P24.3.p20.100.001 | Kain's tanks under TRIOMF | On the page | everybody in them has his face | 720-27 Kain has copies of himself |
+| 100-23.3.p20.240.002 | Harding Kain | Mind | afraid of whoever covered the Secretary up | 510-1 The Go Squad |
+| 100-76.3.p20.600.031 | The Secretary of Defense | Acts | "Who are they, John?" | 100-32 Chief John Whitford |
+| 100-32.3.p20.600.037 | Chief John Whitford | Acts | "I had them on a bridge, and then I didn't." | 510-1 The Go Squad |
+| 100-76.3.p20.600.032 | The Secretary of Defense | Acts | asks if his people have picked up a big man, hurt, who might not talk | 100-32 Chief John Whitford |
+| 100-32.3.p20.600.038 | Chief John Whitford | Acts | "One of yours?" He gets no answer | 100-76 The Secretary of Defense |
+| 100-P2.3.p20.200.005 | Leta Owolowo | Fact | nobody mentions the woman who died | 100-32 Chief John Whitford |
+| 100-16.3.p20.600.024 | Ben Bukowski | Acts | in a cap, moves the chief's car fifteen feet and gives the keys back; the sentence doesn't name him (the reading here is from move 21, squad) | 240-P15 Whitford's car |
+| 240-P15.3.p20.100.001 | Whitford's car | On the page | in the way | 100-76 The Secretary of Defense |
+| 100-73.3.p20.600.003 | Reed, Kain's aide | Acts | opens the door to see if he's got out | 195-P4 Eidolon |
+| 100-73.3.p20.230.003 | Reed, Kain's aide | Body | his hand is so bad he can't look behind him | 730-P17 Eidolon feeds on pain as well as fear, and inflicts it |
+| 195-P6.3.p20.100.006 | Eidolon as a mist, what FAERIS can detect | On the page | the room is all black | 195-P4 Eidolon |
+| 195-P4.3.p20.600.012 | Eidolon | Acts | walks out past his back, and the door is locked again on nobody | 100-73 Reed, Kain's aide |
+| 750-P19.3.p20.100.005 | "Where does it hurt?" | On the page | he asks Kain | 100-23 Harding Kain |
+| 195-P4.3.p20.600.013 | Eidolon | Acts | bends down by his cot while he sleeps | 100-23 Harding Kain |
+| 100-23.3.p20.240.003 | Harding Kain | Mind | a great deal of fear, all of it about somebody who came into a room and did nothing | 510-1 The Go Squad |
+| 195-P4.3.p20.620.014 | Eidolon | Knows | he isn't in Kain's fear anywhere | 100-23 Harding Kain |
+| 195-P4.3.p20.600.014 | Eidolon | Acts | stands against the wall, in line with the tanks | 250-P24 Kain's tanks under TRIOMF |
+| 240-P15.3.p20.100.002 | Whitford's car | On the page | the seat is too far back; he can hardly reach the pedals | 100-32 Chief John Whitford |
+
+## Move 21, squad: cleared, not ratified
+
+Story time T5.2940.030 (provisional, not on the timeline). Cleared: not seen by Joe yet, and not ratified. What Joe ruled: fierce and dead-eyed, no planning scene, a message and nobody shot (B-0959), and yes to Ruth's steward's answer, with Victor on the field and nobody in the MCC (B-0960): Whitford alone on the bridge, both ends dark, the radio dead, "That's both ends" from Leta's bullhorn, and that he's to say an officer fired. The players' picks: that an ambulance comes, Ruth being hurt by it, Tess being the one who hears him, and Ben having told Ruth about Tess; the same hour, Whitford driving home.
+
+1. The middle of the Frederick Douglass Bridge. The lamps go out one at a time, at about the pace somebody walks, up to his car and past it. His own barriers scrape across the road at both ends.
+   Known by: Whitford, Tess, Victor.
+2. The light on his radio's green, and nobody answers. "Chief Whitford, Frederick Douglass Bridge." Then, "Anybody." He puts his hand out for the bullhorn, and it's gone. The list is face up.
+   Known by: Whitford.
+3. "That's both ends," says a woman, a long way off, on Leta's bullhorn. Then nothing, for more than three minutes.
+   Known by: Whitford, Ruth.
+4. Tess has got his channel in her ear. She's the only one in the city who can hear him. "An officer fired. Say so." "There were two," he says. He's forgotten he's holding the radio. She doesn't tell the others that he knew.
+   Known by: Tess, Whitford.
+5. An ambulance, a real one. Nobody planned that. Victor's got his barrier clear before Whitford's worked out what it is. He thinks it's come for him. It goes straight past. At the far end there's a big man waving it on, the way any cop would.
+   Known by: Whitford, Ben, Victor.
+6. Ahdia's by herself at the far end, and she keeps both hands on the barrier. Ruth comes down off the rail and gets under it, and her shoulder goes. She doesn't put it down. Then it's lighter than it should be. She doesn't look to see who's got it.
+   Known by: Ruth, Ahdia, Ben.
+7. "That's how you let one through." The lamps come on, and the road's clear. He turns the list face up, and leaves it like that, and drives home.
+   Known by: Ruth, Whitford.
+8. Ben straps her arm across her with his belt. He's told her about Tess and the man at the door. "Thank you for that." Her eyes are shut. "You sleeping?" "Yeah," says Tess. Ruth thinks quiet's a good sign.
+   Known by: Ruth, Ben, Tess.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 410-24.3.p21.100.003 | Frederick Douglass Bridge | On the page | the lamps go out one at a time, up to his car and past it | 100-32 Chief John Whitford |
+| 240-P15.3.p21.100.003 | Whitford's car | On the page | stopped in the middle | 410-24 Frederick Douglass Bridge |
+| 360-P5.3.p21.100.001 | The police barriers on the bridge | On the page | his own, scraped across both ends | 100-20 Victor Hernandez |
+| 250-P25.3.p21.100.001 | Whitford's police radio | On the page | the light's green and nobody answers | 100-32 Chief John Whitford |
+| 100-32.3.p21.600.039 | Chief John Whitford | Acts | "Chief Whitford, Frederick Douglass Bridge." Then, "Anybody." | 250-P25 Whitford's police radio |
+| 330-P41.3.p21.100.003 | Whitford's list of who was in the line | On the page | face up | 100-32 Chief John Whitford |
+| 250-P8.3.p21.100.003 | Leta's bullhorn | On the page | gone from the seat | 100-32 Chief John Whitford |
+| 100-2.3.p21.600.037 | Ruth Carter | Acts | "That's both ends." (the steward's words) | 100-32 Chief John Whitford |
+| 250-P8.3.p21.610.002 | Leta's bullhorn | Used | Leta's, a long way off | 100-2 Ruth Carter |
+| 100-32.3.p21.640.001 | Chief John Whitford | Pays off | what he said to them at move 16, villains is said to him | 510-1 The Go Squad |
+| 710-P177.3.p21.100.002 | The squad answer Leta's death: a message to each of them, and nobody shot | On the page | the second of the three | 100-32 Chief John Whitford |
+| 100-19.3.p21.600.050 | Tess Whitford | Acts | has his channel in her ear, the only one in the city who can hear him | 250-P25 Whitford's police radio |
+| 100-2.3.p21.600.038 | Ruth Carter | Acts | "An officer fired. Say so." | 100-32 Chief John Whitford |
+| 100-32.3.p21.600.040 | Chief John Whitford | Acts | "There were two." He's forgotten he's holding the radio | 100-19 Tess Whitford |
+| 100-19.3.p21.620.095 | Tess Whitford | Knows | her father has known there were two shots | 100-32 Chief John Whitford |
+| 100-19.3.p21.600.051 | Tess Whitford | Acts | doesn't tell the others that he knew | 510-1 The Go Squad |
+| 100-19.3.p21.630.005 | Tess Whitford | Setup planted | she's keeping it; what comes of it isn't set | 100-32 Chief John Whitford |
+| 240-P14.3.p21.100.001 | The ambulance that comes over the bridge | On the page | a real one; nobody planned it | 510-1 The Go Squad |
+| 100-20.3.p21.600.030 | Victor Hernandez | Acts | gets his barrier clear for it | 240-P14 The ambulance that comes over the bridge |
+| 100-32.3.p21.240.004 | Chief John Whitford | Mind | thinks it's come for him | 240-P14 The ambulance that comes over the bridge |
+| 100-16.3.p21.600.025 | Ben Bukowski | Acts | waves it on, the way any cop would | 240-P14 The ambulance that comes over the bridge |
+| 100-12.3.p21.600.031 | Ahdia Bacchus | Acts | keeps both hands on the barrier | 360-P5 The police barriers on the bridge |
+| 100-2.3.p21.600.039 | Ruth Carter | Acts | gets under it with her, and doesn't put it down | 100-12 Ahdia Bacchus |
+| 100-2.3.p21.230.003 | Ruth Carter | Body | her shoulder goes | 360-P5 The police barriers on the bridge |
+| 100-16.3.p21.600.026 | Ben Bukowski | Acts | takes the weight of it; the sentence doesn't name him | 100-2 Ruth Carter |
+| 100-2.3.p21.500.009 | Ruth Carter | Relationship | doesn't look to see who's got it | 100-16 Ben Bukowski |
+| 100-2.3.p21.600.040 | Ruth Carter | Acts | "That's how you let one through." | 100-32 Chief John Whitford |
+| 100-2.3.p21.640.004 | Ruth Carter | Pays off | the ambulances held at the bottom of the hill (moves 17 and 18) | 240-P12 The ambulances on the night of the march |
+| 100-32.3.p21.600.041 | Chief John Whitford | Acts | leaves the list face up and drives home | 330-P41 Whitford's list of who was in the line |
+| 100-32.3.p21.630.002 | Chief John Whitford | Setup planted | the list is face up; at move 22, villains he says an officer fired and it was Webb (B-0962) | 100-P8 Officer Webb |
+| 100-16.3.p21.600.027 | Ben Bukowski | Acts | straps her arm across her with his belt | 100-2 Ruth Carter |
+| 100-16.3.p21.640.001 | Ben Bukowski | Pays off | has told her about Tess and the man at the door ("Later," move 20, squad) | 100-2 Ruth Carter |
+| 100-2.3.p21.620.072 | Ruth Carter | Knows | how long Tess held on | 100-19 Tess Whitford |
+| 100-2.3.p21.600.041 | Ruth Carter | Acts | "Thank you for that." | 100-16 Ben Bukowski |
+| 100-19.3.p21.600.052 | Tess Whitford | Acts | "Yeah," to "You sleeping?" | 100-2 Ruth Carter |
+| 100-2.3.p21.200.003 | Ruth Carter | Fact | thinks, wrongly, that quiet's a good sign | 100-19 Tess Whitford |
+
 ## Not coded
 

@@ -537,3 +537,10 @@ compguards|190|The guards at the Secretary's compound||
 deskguard|100|The guard at the desk with nine screens||
 compscreens|250|The nine screens at the Secretary's compound||
 soldierboots|340|The soldier's boots, with a number and no name||
+soldiername|330|The piece of paper with the soldier's name on it||
+sechouse|410|The house the Secretary takes in the city||
+triomftanks|250|Kain's tanks under TRIOMF||
+whitfordcar|240|Whitford's car||
+bridgebarriers|360|The police barriers on the bridge||
+whitfordradio|250|Whitford's police radio||
+bridgeambulance|240|The ambulance that comes over the bridge||

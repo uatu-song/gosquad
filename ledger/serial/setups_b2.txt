@@ -1138,7 +1138,7 @@ J B-0959 "Ask Ruth what they target to respond to the death of Leta."
 S* B-0783@3 Webb kills Leta
 P* B-0959@3 each is just given a message
 P* B-0960@3 20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks
-N Moves 20 to 22, squad, after an "A few days later..." card; only move 20, squad (the Secretary) is written, cleared and not ratified. Joe said yes to the three targets and the order (B-0960). The details are Ruth's steward's picks, taken by Joe with the answer: the Secretary wakes to guards tied and sitting up and the parachute on his bed, and she wants the soldier's name; Whitford's radio is dead and both ends of the bridge go dark, and she wants him to say an officer fired; Kain wakes with two fingers on his wrist, and she wants him out from in front of Webb. Ahdia gets one stop, to get them out. Nobody is in the MCC; Victor is on the field.
+N Moves 20 to 22, squad, after an "A few days later..." card; move 20, squad (the Secretary) and move 21, squad (Whitford) are written, cleared and not ratified. Joe said yes to the three targets and the order (B-0960). The details are Ruth's steward's picks, taken by Joe with the answer: the Secretary wakes to guards tied and sitting up and the parachute on his bed, and she wants the soldier's name; Whitford's radio is dead and both ends of the bridge go dark, and she wants him to say an officer fired; Kain wakes with two fingers on his wrist, and she wants him out from in front of Webb. Ahdia gets one stop, to get them out. Nobody is in the MCC; Victor is on the field.
 = webbspoils|710|Beating Webb spoils the one thing the squad won
 R B-0960@3 stalking Webb and beating him with her bare hands
 P B-0962@3 Tess has spoiled the one thing the squad won
