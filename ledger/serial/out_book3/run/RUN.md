@@ -988,9 +988,9 @@ Story time T5.2920.090 (provisional, not on the timeline). Cleared: shown to Joe
 | 210-2.3.p12.610.001 | FAERIS | Used | she tells the drone where to take her | 100-55 Director Harriet Bourn |
 | 100-55.3.p12.100.003 | Director Harriet Bourn | On the page | translocates into a wardrobe in a dressing room | 410-P36 The TV studio dressing room |
 | 100-P50.3.p12.600.001 | Kain's makeup woman | Acts | goes to fetch his hair and shuts the door without seeing Bourn | 100-P49 The Kain copy Bourn shoots |
-| 340-P22.3.p12.100.001 | Kain's hair, which comes off | On the page | the double sits without it, and the makeup woman goes to fetch it | 100-P49 The Kain copy Bourn shoots |
+| 340-P22.3.p12.100.001 | Kain's fake hair | On the page | the double sits without it, and the makeup woman goes to fetch it | 100-P49 The Kain copy Bourn shoots |
 | 100-P49.3.p12.600.001 | The Kain copy Bourn shoots | Acts | "Hair?" | 100-55 Director Harriet Bourn |
-| 340-P22.3.p12.100.002 | Kain's hair, which comes off | On the page | "Hair?" | 100-P49 The Kain copy Bourn shoots |
+| 340-P22.3.p12.100.002 | Kain's fake hair | On the page | "Hair?" | 100-P49 The Kain copy Bourn shoots |
 | 100-55.3.p12.600.008 | Director Harriet Bourn | Acts | "No." One shot, right between the eyes | 100-P49 The Kain copy Bourn shoots |
 | 311-P5.3.p12.610.001 | Bourn's pistol and silencer | Used | one shot, up close | 100-P49 The Kain copy Bourn shoots |
 | 100-P49.3.p12.230.001 | The Kain copy Bourn shoots | Body | runs like a candle, and the rings drop one at a time |  |
@@ -1025,7 +1025,7 @@ Story time T5.2920.095 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-32.3.p12.240.003 | Chief John Whitford | Mind | thinks, wrongly, it was an inside job by the makeup woman or somebody she let in | 100-P50 Kain's makeup woman |
 | 100-23.3.p12.600.010 | Harding Kain | Acts | "You've put me in a cell, John." | 100-32 Chief John Whitford |
 | 100-23.3.p12.600.011 | Harding Kain | Acts | "She does my hair, John." Doesn't believe it, and doesn't correct him | 100-32 Chief John Whitford |
-| 340-P22.3.p12.100.003 | Kain's hair, which comes off | On the page | "She does my hair, John." | 100-23 Harding Kain |
+| 340-P22.3.p12.100.003 | Kain's fake hair | On the page | "She does my hair, John." | 100-23 Harding Kain |
 | 100-23.3.p12.500.005 | Harding Kain | Relationship | lets him go on being wrong | 100-32 Chief John Whitford |
 | 100-32.3.p12.600.016 | Chief John Whitford | Acts | calls off the men he has two streets from Leta's march and sends everybody to the bridge | 520-1 Caledonia Police (CCPD) |
 | 100-32.3.p12.500.007 | Chief John Whitford | Relationship | could finish her march tonight and leaves it | 100-P2 Leta Owolowo |

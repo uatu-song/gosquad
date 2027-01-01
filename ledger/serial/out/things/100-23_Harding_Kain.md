@@ -8,7 +8,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 110 Named | 153 |
 | 200 Fact | 22 |
 | 210 Looks | 16 |
-| 220 Wears | 6 |
+| 220 Wears | 7 |
 | 230 Body | 29 |
 | 240 Mind | 35 |
 | 300 Uses ability | 7 |
@@ -148,12 +148,13 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 | Code | Line | What | With | Story time |
 |---|---|---|---|---|
-| 100-23.1.07.220.001 | 7:42 |  | Kain's rings, Kain's gray suit and blazer | T5.1110.090 |
-| 100-23.1.07.220.002 | 7:50 | takes off the blazer | Kain's gray suit and blazer | T5.1110.090 |
-| 100-23.1.12.220.003 | 12:15 |  | Kain's rings, Kain's gray suit and blazer | T5.1140.010 |
-| 100-23.1.17.220.004 | 17:5 | dinner rings | Kain's rings | T5.1400.020 |
-| 100-23.1.17.220.005 | 17:17 |  | Kain's gray suit and blazer | T5.1400.030 |
-| 100-23.1.17.220.006 | 17:127 |  | Kain's gray suit and blazer | T5.1400.010 |
+| 100-23.1.05.220.001 | 5:30 |  | Kain's fake hair | T5.1110.030 |
+| 100-23.1.07.220.002 | 7:42 |  | Kain's rings, Kain's gray suit and blazer, Kain's fake hair | T5.1110.090 |
+| 100-23.1.07.220.003 | 7:50 | takes off the blazer | Kain's gray suit and blazer | T5.1110.090 |
+| 100-23.1.12.220.004 | 12:15 |  | Kain's rings, Kain's gray suit and blazer | T5.1140.010 |
+| 100-23.1.17.220.005 | 17:5 | dinner rings | Kain's rings | T5.1400.020 |
+| 100-23.1.17.220.006 | 17:17 |  | Kain's gray suit and blazer | T5.1400.030 |
+| 100-23.1.17.220.007 | 17:127 |  | Kain's gray suit and blazer | T5.1400.010 |
 
 ## 230 Body
 

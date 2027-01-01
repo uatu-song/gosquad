@@ -1,6 +1,6 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 24211. Things: 1488.
+Chapters coded: 31 of 31 (all). Rows: 24214. Things: 1489.
 
 ## By chapter
 
@@ -10,9 +10,9 @@ Chapters coded: 31 of 31 (all). Rows: 24211. Things: 1488.
 | 2 | 93 | 93 | 0 | 523 | 221 |
 | 3 | 80 | 80 | 0 | 465 | 269 |
 | 4 | 63 | 63 | 0 | 414 | 186 |
-| 5 | 76 | 75 | 0 | 442 | 212 |
+| 5 | 76 | 75 | 0 | 444 | 212 |
 | 6 | 39 | 39 | 0 | 240 | 163 |
-| 7 | 67 | 67 | 0 | 346 | 250 |
+| 7 | 67 | 67 | 0 | 347 | 250 |
 | 8 | 36 | 36 | 0 | 146 | 42 |
 | 9 | 76 | 75 | 0 | 444 | 147 |
 | 10 | 57 | 57 | 0 | 361 | 161 |
@@ -103,7 +103,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-20 | Victor Hernandez | 4:61 | 24 | 135 | 9 | 4 | 1 | 23 | 29 | 19 | 1 | 4 | 25 | 81 | 39 | 44 | 23 | 2 |  |  | 6 | 1 | 25 |  |
 | 100-21 | Leah Turner | 4:61 | 25 | 147 | 12 | 8 | 7 | 16 | 42 | 33 |  | 25 | 28 | 94 | 55 | 58 | 23 | 6 |  |  | 7 | 3 | 35 |  |
 | 100-22 | Dr. Jericho | 5:14 | 4 | 30 | 9 | 2 | 5 | 7 | 7 |  |  |  |  | 24 | 4 | 12 | 1 | 5 |  |  |  |  | 1 |  |
-| 100-23 | Harding Kain | 5:27 | 14 | 153 | 22 | 16 | 6 | 29 | 35 | 7 |  |  | 7 | 110 | 23 | 104 | 33 | 25 |  |  | 26 | 3 | 15 |  |
+| 100-23 | Harding Kain | 5:27 | 14 | 153 | 22 | 16 | 7 | 29 | 35 | 7 |  |  | 7 | 110 | 23 | 104 | 33 | 25 |  |  | 26 | 3 | 15 |  |
 | 100-24 | The man with the shotgun at the trapdoor | 5:36 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |  |
 | 100-25 | The warehouse guard with the handgun | 6:41 | 2 |  |  | 2 | 1 | 1 |  |  |  |  |  | 5 |  | 4 | 4 |  |  |  |  |  |  |  |
 | 100-26 | Kain's man who knocks Ruth out | 7:30 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |  |
@@ -580,6 +580,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 340-47 | Leah's skating pads | 30:325 |  |  |  | 1 |  |  |
 | 340-48 | Ruth's rebuilt harness | 30:325 |  |  |  | 1 |  |  |
 | 340-49 | The Intermediary's white coat | 30:393 |  |  |  | 1 |  |  |
+| 340-P22 | Kain's fake hair | 5:30 |  |  |  | 2 |  |  |
 
 ## 350 Props: personal and household
 

@@ -579,7 +579,6 @@ citywidefear|710|Eidolon blankets the city in fear and pain||
 squadprotections|220|The squad's basic protections against Eidolon's fear and pain, none of them impervious||
 kaininvites|710|Kain calls supporters in from across the country and incites a riot||
 kainsupporters|190|Kain's supporters from across the country||
-kainhair|340|Kain's hair, which comes off||
 ahdiastare|710|Ahdia stands in front of Kain's cameras and says nothing||
 squadlands|710|The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose||
 benspeech|710|The team's last exchange in the MCC, and Ben's speech||

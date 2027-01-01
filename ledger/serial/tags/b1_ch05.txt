@@ -23,7 +23,7 @@
 27 warehouse use; kain act interrogates the man; firas,binocs use; firas know it was Kain; jericho act grilled; kain look suit, haircut; warehouse look glass roof
 28 kain fact diamond billionaire; ahdia know Kain was there
 29 firas act confirms it
-30 kain look fake hair, fake tan, tailored suit hiding his gut; ahdia fact not planning on ever buying a diamond; diamonds use; ahdia,kain bond contempt
+30 kain look fake hair, fake tan, tailored suit hiding his gut; ahdia fact not planning on ever buying a diamond; diamonds use; ahdia,kain bond contempt; kain,kainhair wear
 31 ruth act wonders why Kain is there; docks use
 32 muscleheads act wheel in the box; kain act snaps his fingers for the box; crate use wheeled in; kainsmen act; jericho feel trembling; seed act shown; kainseed use; kain,impunity theme gangster tactics
 33 ruth act presses him

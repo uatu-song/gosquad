@@ -3143,6 +3143,8 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-23.1.05.110.003	Harding Kain	Named	5:30			T5.1110.030	T5.1100.060 (920-45)
 100-12.1.05.200.018	Ahdia Bacchus	Fact	5:30	not planning on ever buying a diamond		T5.1110.030	T5.1100.060 (920-45)
 100-23.1.05.210.002	Harding Kain	Looks	5:30	fake hair, fake tan, tailored suit hiding his gut		T5.1110.030	T5.1100.060 (920-45)
+100-23.1.05.220.001	Harding Kain	Wears	5:30		340-P22 Kain's fake hair	T5.1110.030	T5.1100.060 (920-45)
+340-P22.1.05.220.001	Kain's fake hair	Wears	5:30		100-23 Harding Kain	T5.1110.030	T5.1100.060 (920-45)
 100-12.1.05.500.038	Ahdia Bacchus	Relationship	5:30	contempt	100-23 Harding Kain	T5.1110.030	T5.1100.060 (920-45)
 100-23.1.05.500.001	Harding Kain	Relationship	5:30	contempt	100-12 Ahdia Bacchus	T5.1110.030	T5.1100.060 (920-45)
 350-21.1.05.610.002	The Kain family's diamonds	Used	5:30			T5.1110.030	T5.1100.060 (920-45)
@@ -4439,9 +4441,10 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-23.1.07.860.001	Harding Kain	Makes a joke	7:41	two little birdies	820-5 Banter and teasing	T5.1110.090	T5.1100.060 (920-45)
 100-23.1.07.860.002	Harding Kain	Makes a joke	7:41	First we had a boy wonder bust through the roof	820-15 Sarcasm	T5.1110.090	T5.1100.060 (920-45)
 100-23.1.07.210.003	Harding Kain	Looks	7:42	rotund, stubby ringed fists, three-piece gray suit, black shirt, "hair-hat"		T5.1110.090	
-100-23.1.07.220.001	Harding Kain	Wears	7:42		340-10 Kain's rings, 340-11 Kain's gray suit and blazer	T5.1110.090	
+100-23.1.07.220.002	Harding Kain	Wears	7:42		340-10 Kain's rings, 340-11 Kain's gray suit and blazer, 340-P22 Kain's fake hair	T5.1110.090	
 340-10.1.07.220.001	Kain's rings	Wears	7:42		100-23 Harding Kain, 340-11 Kain's gray suit and blazer	T5.1110.090	
 340-11.1.07.220.001	Kain's gray suit and blazer	Wears	7:42		100-23 Harding Kain, 340-10 Kain's rings	T5.1110.090	
+340-P22.1.07.220.002	Kain's fake hair	Wears	7:42		100-23 Harding Kain	T5.1110.090	
 750-25.1.07.630.001	Kain's rings	Setup planted	7:42	"thickset rings adorning his stubby fists"		T5.1110.090	
 820-5.1.07.650.034	Banter and teasing	Occurs	7:42	least convincing hair-hat	840-3 The narration, as a joke teller	T5.1110.090	
 820-1.1.07.650.198	All jokes	Occurs	7:42	least convincing hair-hat (Banter and teasing)	840-3 The narration, as a joke teller	T5.1110.090	
@@ -4504,7 +4507,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 180-3.1.07.110.006	Kain's hired muscle at the docks	Named	7:50			T5.1110.090	
 180-3.1.07.120.020	Kain's hired muscle at the docks	In this class	7:50		100-27 Kain's man who hands him the pipe	T5.1110.090	
 180-4.1.07.120.040	TRIOMF and what Kain runs through it, everything	In this class	7:50		180-3 Kain's hired muscle at the docks	T5.1110.090	
-100-23.1.07.220.002	Harding Kain	Wears	7:50	takes off the blazer	340-11 Kain's gray suit and blazer	T5.1110.090	
+100-23.1.07.220.003	Harding Kain	Wears	7:50	takes off the blazer	340-11 Kain's gray suit and blazer	T5.1110.090	
 340-11.1.07.220.002	Kain's gray suit and blazer	Wears	7:50	takes off the blazer	100-23 Harding Kain	T5.1110.090	
 100-27.1.07.600.001	Kain's man who hands him the pipe	Acts	7:50	hands him the pipe, holds his blazer		T5.1110.090	
 100-23.1.07.610.002	Harding Kain	Used	7:50	tests its weight	313-4 The lead pipe	T5.1110.090	
@@ -6955,7 +6958,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 810-9.1.12.800.004	Surveillance and being watched	Theme	12:13		100-19 Tess Whitford	T5.1140.010	T5.1130.110 (920-66)
 100-2.1.12.110.194	Ruth Carter	Named	12:15			T5.1140.010	
 100-23.1.12.110.017	Harding Kain	Named	12:15			T5.1140.010	
-100-23.1.12.220.003	Harding Kain	Wears	12:15		340-10 Kain's rings, 340-11 Kain's gray suit and blazer	T5.1140.010	
+100-23.1.12.220.004	Harding Kain	Wears	12:15		340-10 Kain's rings, 340-11 Kain's gray suit and blazer	T5.1140.010	
 340-10.1.12.220.002	Kain's rings	Wears	12:15		100-23 Harding Kain, 340-11 Kain's gray suit and blazer	T5.1140.010	
 340-11.1.12.220.003	Kain's gray suit and blazer	Wears	12:15		100-23 Harding Kain, 340-10 Kain's rings	T5.1140.010	
 100-2.1.12.500.059	Ruth Carter	Relationship	12:15		100-23 Harding Kain	T5.1140.010	
@@ -12564,7 +12567,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 180-4.1.17.120.086	TRIOMF and what Kain runs through it, everything	In this class	17:5		450-6 Kain's office over the city	T5.1400.020	
 100-23.1.17.200.005	Harding Kain	Fact	17:5	his companies bill the city		T5.1400.020	
 450-6.1.17.210.001	Kain's office over the city	Looks	17:5	forty floors up, rosemary and old leather		T5.1400.020	
-100-23.1.17.220.004	Harding Kain	Wears	17:5	dinner rings	340-10 Kain's rings	T5.1400.020	
+100-23.1.17.220.005	Harding Kain	Wears	17:5	dinner rings	340-10 Kain's rings	T5.1400.020	
 340-10.1.17.220.003	Kain's rings	Wears	17:5	dinner rings	100-23 Harding Kain	T5.1400.020	
 100-23.1.17.400.007	Harding Kain	Speaks	17:5	Run the scanning thing again,		T5.1400.020	
 100-23.1.17.610.013	Harding Kain	Used	17:5	lamb	350-78 Kain's dinner tray	T5.1400.020	
@@ -12663,7 +12666,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 910-1.1.17.700.258	The story clock	Time	17:15	years of hands		T5.1400.030	
 100-23.1.17.110.036	Harding Kain	Named	17:17			T5.1400.030	
 100-23.1.17.210.005	Harding Kain	Looks	17:17	laced fingers over a waistcoat		T5.1400.030	
-100-23.1.17.220.005	Harding Kain	Wears	17:17		340-11 Kain's gray suit and blazer	T5.1400.030	
+100-23.1.17.220.006	Harding Kain	Wears	17:17		340-11 Kain's gray suit and blazer	T5.1400.030	
 340-11.1.17.220.004	Kain's gray suit and blazer	Wears	17:17		100-23 Harding Kain	T5.1400.030	
 100-23.1.17.400.009	Harding Kain	Speaks	17:17	Summarize.		T5.1400.030	
 100-23.1.17.600.010	Harding Kain	Acts	17:17	won't touch it		T5.1400.030	
@@ -13080,7 +13083,7 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 330-17.1.17.610.008	The Ruth Carter file	Used	17:125	her badge photograph		T5.1400.010	
 350-79.1.17.610.006	Kain's desk in the tower office	Used	17:125			T5.1400.010	
 830-4.1.17.650.200	Irony (words or situation)	Occurs	17:125	something valuable while they kept her in an ER		T5.1400.010	
-100-23.1.17.220.006	Harding Kain	Wears	17:127		340-11 Kain's gray suit and blazer	T5.1400.010	
+100-23.1.17.220.007	Harding Kain	Wears	17:127		340-11 Kain's gray suit and blazer	T5.1400.010	
 340-11.1.17.220.005	Kain's gray suit and blazer	Wears	17:127		100-23 Harding Kain	T5.1400.010	
 100-23.1.17.400.031	Harding Kain	Speaks	17:127	That's the problem with institutional punishment. They suppress talent		T5.1400.010	
 830-4.1.17.650.201	Irony (words or situation)	Occurs	17:127	We’ll do better		T5.1400.010	

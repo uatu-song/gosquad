@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 326 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 327 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,15 +14,15 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 32 | 6 | 9 |
+| 100-2 | Ruth Carter | 33 | 6 | 9 |
 | 100-3 | Carl Tucker | 1 |  |  |
-| 100-12 | Ahdia Bacchus | 70 | 8 | 49 |
-| 100-16 | Ben Bukowski | 26 | 1 |  |
-| 100-19 | Tess Whitford | 90 | 2 | 6 |
-| 100-20 | Victor Hernandez | 19 | 3 | 1 |
+| 100-12 | Ahdia Bacchus | 71 | 8 | 49 |
+| 100-16 | Ben Bukowski | 27 | 1 |  |
+| 100-19 | Tess Whitford | 91 | 2 | 6 |
+| 100-20 | Victor Hernandez | 20 | 3 | 1 |
 | 100-21 | Leah Turner | 23 | 4 | 3 |
 | 100-22 | Dr. Jericho | 2 |  | 20 |
-| 100-23 | Harding Kain | 55 | 2 | 13 |
+| 100-23 | Harding Kain | 56 | 2 | 13 |
 | 100-32 | Chief John Whitford | 20 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 16 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
@@ -152,7 +152,7 @@
 |---|---|---|---|---|
 | 340-5 | The squad's masks | 5 |  |  |
 | 340-10 | Kain's rings | 2 |  |  |
-| 340-P22 | Kain's hair, which comes off | 3 |  |  |
+| 340-P22 | Kain's fake hair | 4 |  |  |
 
 ## 350 Props: personal and household
 
@@ -170,7 +170,7 @@
 | 410-24 | Frederick Douglass Bridge | 4 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
-| 410-P25 | The courthouse | 11 |  |  |
+| 410-P25 | The courthouse | 12 |  |  |
 | 410-P27 | The strip club where Tess works | 5 |  | 1 |
 | 410-P28 | The pool hall | 2 |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 9 |  |  |
@@ -196,7 +196,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 440-P1 | The MCC | 4 |  | 3 |
+| 440-P1 | The MCC | 5 |  | 3 |
 | 440-P4 | The clone lab, Kain's clone factory | 1 |  |  |
 
 ## 450 Places: Kain's sites
@@ -216,7 +216,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 48 | 3 | 10 |
+| 510-1 | The Go Squad | 49 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -253,7 +253,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 710-3 | "No better place, no better time" | 1 |  |  |
+| 710-3 | "No better place, no better time" | 2 |  |  |
 | 710-4 | The parents' disappearance in Montana | 1 |  | 6 |
 | 710-7 | Freezing time costs Ahdia something | 1 |  |  |
 | 710-13 | Kain collects artifacts | 1 |  |  |
@@ -305,7 +305,7 @@
 | 710-P186 | The Exile Island show streamed on every screen, which neutralizes Eidolon | 2 |  | 1 |
 | 710-P187 | Eidolon's final rage fear, on the march that persists | 4 |  |  |
 | 710-P188 | Kain changes from killing the voters he can't convert to making them mindless | 1 |  |  |
-| 710-P189 | Tess takes Kain's hair in front of the cameras (move 24, squad) | 3 |  |  |
+| 710-P189 | Tess takes Kain's hair in front of the cameras (move 24, squad) | 4 |  |  |
 | 710-P190 | Tess's blunder, out of rage and grief | 1 |  |  |
 | 710-P191 | The protesters stand as the squad's king in the final confrontation | 4 |  |  |
 | 710-P192 | The whole squad nearly wiped out, where Diana acts | 1 |  |  |
@@ -314,12 +314,12 @@
 | 710-P195 | Kain wins the election: the loss in Book 3 | 6 |  |  |
 | 710-P196 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) | 1 |  |  |
 | 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 2 |  |  |
-| 710-P198 | The final confrontation: moves 24 to 28, at the march | 15 |  |  |
+| 710-P198 | The final confrontation: moves 24 to 28, at the march | 16 |  |  |
 | 710-P199 | Eidolon blankets the city in fear and pain | 2 |  |  |
-| 710-P200 | Kain calls supporters in from across the country and incites a riot | 1 |  |  |
-| 710-P201 | Ahdia stands in front of Kain's cameras and says nothing | 1 |  |  |
-| 710-P202 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose | 3 |  |  |
-| 710-P203 | The team's last exchange in the MCC, and Ben's speech | 1 |  |  |
+| 710-P200 | Kain calls supporters in from across the country and incites a riot | 2 |  |  |
+| 710-P201 | Ahdia stands in front of Kain's cameras and says nothing | 2 |  |  |
+| 710-P202 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose | 4 |  |  |
+| 710-P203 | The team's last exchange in the MCC, and Ben's speech | 2 |  |  |
 | 710-P204 | Ben watches Tess beat Webb and says nothing | 4 |  |  |
 | 710-P205 | The ending of Book 3: Kain's win on TV, and Ahdia on the roof | 1 |  |  |
 | 710-P206 | Leah's hand moves while she's in a coma | 1 |  |  |
@@ -708,12 +708,13 @@
 - B-1011 (changed in part by B-1012): The squad wear CADENS battle suits and arrive in formation by wingsuit. Joe has not said at which point of move 24 they arrive.
 - B-1012 (changed in part by B-1013): The squad crop-dust the crowd with smoke, their signature, in a circle that obscures everyone in a donut, and finish by landing coordinated in a hero pose in the center, ready to go.
 - B-1013: The squad's smoke-ring arrival comes after Ahdia and Tess blink out with Kain's hair, not before.
-- B-1014: Before they go to execute their plan the team has a last-minute exchange in the MCC, dark and intimate, not on the roof. Joe raised it as a Captain America style motivational speech from Ben.
+- B-1014 (changed in part by B-1020): Before they go to execute their plan the team has a last-minute exchange in the MCC, dark and intimate, not on the roof. Joe raised it as a Captain America style motivational speech from Ben.
 - B-1015 (changed in part by B-1016): In the middle of the beating Tess senses someone behind her and turns ready to defend herself. It's Ben. She's about to yell, expecting him to tell her to stop. He says nothing, she says nothing, and she goes back to pummeling Webb. Ben does not tell her to stop; he witnesses. Changes the taken half (move 22, squad) where Ben stops her. What ends the beating is not said here.
 - B-1016 (changed in part by B-1017): Ben stops her by being a witness, not by touching or speaking. He wouldn't have judged either way; having him there gave her enough consciousness not to take it further. When she's done she walks away past Ben, who stares at her with something like recognition, not judgement, not approval.
 - B-1017 (changed in part by B-1018): What passes between Tess and Ben at the beating of Webb, through her walking away past him, is wordless.
 - B-1018: Joe takes the redone Webb scene from where Ben comes in (beats 29 to 35): Ben comes across, she turns with fists up, nobody speaks, she goes back to it, her fist doesn't come down, she walks away past him, he rolls Webb over, rings the ambulance and follows her. The line about Ben's swelling arm goes from move 22, villains.
 - B-1019: No dialogue, no jokes. Title card, a few months later. Opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a coma, Leah's hand moves in the other room. Night, the roof, raining. Ahdia breaks down in a silent scream, remembers Geneva, remembers briefly turning back time, and tries to do it again. Diana knocks her down, stands over her, and says the line. The End.
+- B-1020: Joe takes move 24, squad as shown: the MCC scene (beats a to h, Ben's speech ending on the squad's call) and the 11 courthouse beats (Kain inciting his crowd, Ahdia silent at the camera, Gloom Girl takes his hair, both blink out, cameras off, the smoke ring and the five landing in the center).
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

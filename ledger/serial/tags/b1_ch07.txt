@@ -40,7 +40,7 @@ say 56 tess,victor,leah
 39 warehouse look vast, dim, dusty; ruth body arms tied, kneeling; kainsmen,dockguns use surround her; ropes use Ruth's bonds
 40 ahdia,ahdiadead act left for dead; kainsmen act
 41 kain act mocks them; kain,kainknows know of the "boy wonder"
-42 kain look rotund, stubby ringed fists, three-piece gray suit, black shirt, "hair-hat"; kain,rings,kainsuit wear
+42 kain look rotund, stubby ringed fists, three-piece gray suit, black shirt, "hair-hat"; kain,rings,kainsuit wear; kain,kainhair wear
 43 kain act first appears in person
 44 ruth feel snark, unwavering
 45 kain act grabs her chin

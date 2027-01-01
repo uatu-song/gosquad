@@ -969,3 +969,4 @@ teamfirst|810|Team and chosen family||
 depressed|810|Depression and isolation||
 choice|810|Choosing what to do with power||
 victorgear|220|Victor's black tactical gear||
+kainhair|340|Kain's fake hair||

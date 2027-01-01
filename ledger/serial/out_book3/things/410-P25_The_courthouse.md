@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (11)
+## Rulings (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,3 +17,4 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 410-P25.3.r00.900.009 | B-0968 | Ruled | Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are. | Ruth Carter, Tess Whitford, The Go Squad, Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all, Kain puts Webb at the top of the courthouse steps to say it himself |
 | 410-P25.3.r00.900.010 | B-0969, changed in part by B-0970 | Ruled | Joe's own lines, added to the end of move 23, squad at the courthouse steps, as she walks away. Read by the thread as Ruth (she is the one on the steps); who shouts is not said. | Ruth Carter, Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all, Harding Kain, The Go Squad, Kain puts Webb at the top of the courthouse steps to say it himself |
 | 410-P25.3.r00.900.011 | B-0972 | Ruled | Korede is not at the courthouse steps at move 23, either half. He wouldn't stand in the middle of a hostile crowd at this time. Ruth being there is different. | Korede Owolowo, Ruth Carter, Kain puts Webb at the top of the courthouse steps to say it himself |
+| 410-P25.3.r00.900.012 | B-1020 | Ruled | Joe takes move 24, squad as shown: the MCC scene (beats a to h, Ben's speech ending on the squad's call) and the 11 courthouse beats (Kain inciting his crowd, Ahdia silent at the camera, Gloom Girl takes his hair, both blink out, cameras off, the smoke ring and the five landing in the center). | Ahdia Bacchus, The Go Squad, Ben Bukowski, Tess Whitford, Harding Kain, The MCC, Victor Hernandez, Ruth Carter, The final confrontation: moves 24 to 28, at the march, Kain's fake hair, Tess takes Kain's hair in front of the cameras (move 24, squad), Ahdia stands in front of Kain's cameras and says nothing, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, The team's last exchange in the MCC, and Ben's speech, Kain calls supporters in from across the country and incites a riot, "No better place, no better time" |
