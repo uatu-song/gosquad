@@ -2483,3 +2483,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** A Brute has no piece of a Tamois Heart in it. What stands: an oversized Kain clone made without pain receptors.
 
 **Filed:** ARCS:CHR-KAIN; amends B-1021
+
+## 2027-01-01: the Brutes: how they are made (B-1023)
+
+**Joe, verbatim:** "Just genetically modified. Steroids. Untold unethical short term gain methods"
+
+**Ruled:** The Brutes are just genetically modified, with steroids and untold unethical short-term-gain methods. No Heart piece.
+
+**Filed:** ARCS:CHR-KAIN; amends B-1022
