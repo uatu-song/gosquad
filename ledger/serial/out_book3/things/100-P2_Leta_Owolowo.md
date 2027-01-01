@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (37)
+## Rulings (38)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -43,6 +43,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-P2.3.r00.900.035 | B-0954, changed in part by B-0955 | Ruled | Asked whether the strip club reconciliation comes out: no. They make up there; Joe doesn't want to lose the scene. But Tess doesn't admit she's in the squad. Leta: "Is there something you want to tell me?" Tess: "I... I'm... sorry I haven't been home." | Tess Whitford, The Go Squad, The strip club where Tess works, Ahdia brings Tess and Leta back together, Leta has always known who Tess is |
 | 100-P2.3.r00.900.036 | B-0955 | Ruled | Leta tells Leah and Ruth: "I want her to tell me." Where it is said is not given by Joe (players' pick: the pool hall, move 9, squad). | Leah Turner, Ruth Carter, Tess Whitford, The pool hall, Leta has always known who Tess is |
 | 100-P2.3.r00.900.037 | B-0956 | Ruled | Asked in the treatment thread 'Is that your yes on 15 to 18?': yes. Moves 15 to 18, both halves, as rewritten for one night (with Leta's last words, B-0953 to B-0955), are Joe's yes. | Ahdia's CR-7 treatment with Ryu, Event: Eidolon comes down on the march in a soldier's body; Ahdia, Tess and Leta switch off what was holding him, Event: Whitford shuts the street and uses the sound cannon; Leta's march ends and the hurt are carried into the hall, Event: Go Squad arrive out of the sky, and there are five of them when the smoke moves; Leah stays in the command center, Event: Whitford draws the squad onto the bridge and shuts both ends; half his line stays at the hall, Event: The squad climb down off the bridge with Leah calling the holds, Event: Eidolon finds the squad on the river bank, and what Ruth did last time doesn't work, Event: Ahdia stops everything and they walk up the hill; she goes down a street short, and Leah jumps off the roof, Event: Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess, Moves 15 to 18 run as one unbroken night |
+| 100-P2.3.r00.900.038 | B-0957, provisional | Ruled | Provisional yes to Tess's steward's answer: at first light Tess goes back up as herself and sits with Korede; when Leta is taken they walk to the courthouse, people joining; she tells Ruth on the way 'I told them to switch it off. I was sure.'; on the steps where Webb was let off, Korede says who shot her; Tess says 'Her name's Leta Owolowo. I'm Tess. She's my girlfriend.' and then Isaiah Bennett's name. The words are the steward's, not Joe's. | Tess Whitford, Korede Owolowo, Ruth Carter, Officer Webb, Isaiah Bennett, The courthouse, The remote regulator that shackles Eidolon |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

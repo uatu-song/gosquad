@@ -533,6 +533,7 @@ P* B-0846@3 Webb kills her eventually
 P* B-0783@3 Webb kills Leta
 P* B-0893@3 Webb kills Leta, then Leah sacrifices herself for Tess, in the same event
 P* B-0922@3 cruel irony: the man who wasn't indicted kills Leta
+R B-0957@3 and then Isaiah Bennett's name ## move 19, squad; provisional, and the words are the steward's, not Joe's
 N The march has no ratified beat. The trial itself is tracked as its own setup.
 = isaiahengineer|720|Isaiah was the engineer behind the mini sun
 J B-0164 "Isaiah is the engineer that did designed and built the mini sun tech pivotal in future books"

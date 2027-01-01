@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 265 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 266 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,10 +14,10 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 22 | 6 | 9 |
+| 100-2 | Ruth Carter | 23 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 64 | 8 | 49 |
 | 100-16 | Ben Bukowski | 14 | 1 |  |
-| 100-19 | Tess Whitford | 67 | 2 | 6 |
+| 100-19 | Tess Whitford | 68 | 2 | 6 |
 | 100-20 | Victor Hernandez | 18 | 3 | 1 |
 | 100-21 | Leah Turner | 19 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -27,11 +27,11 @@
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 12 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 17 |  | 1 |
-| 100-P1 | Korede Owolowo | 15 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 37 | 7 | 4 |
-| 100-P3 | Isaiah Bennett | 4 |  | 1 |
+| 100-P1 | Korede Owolowo | 16 | 4 | 6 |
+| 100-P2 | Leta Owolowo | 38 | 7 | 4 |
+| 100-P3 | Isaiah Bennett | 5 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
-| 100-P8 | Officer Webb | 10 |  |  |
+| 100-P8 | Officer Webb | 11 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 14 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
 | 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 1 |  |  |
@@ -40,9 +40,9 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 26 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 27 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 4 |  | 3 |
-| 180-5 | Regular police officers | 11 |  |  |
+| 180-5 | Regular police officers | 12 |  |  |
 | 180-12 | Cosmic beings | 5 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
@@ -103,7 +103,7 @@
 |---|---|---|---|---|
 | 250-P4 | The penthouse TV | 1 |  |  |
 | 250-P15 | The interface Ryu builds to Eidolon (held) | 2 |  |  |
-| 250-P16 | The remote regulator that shackles Eidolon | 4 |  |  |
+| 250-P16 | The remote regulator that shackles Eidolon | 5 |  |  |
 
 ## 260 Tech: other devices
 
@@ -144,7 +144,7 @@
 | 410-24 | Frederick Douglass Bridge | 3 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
-| 410-P25 | The courthouse | 5 |  |  |
+| 410-P25 | The courthouse | 6 |  |  |
 | 410-P27 | The strip club where Tess works | 5 |  | 1 |
 | 410-P28 | The pool hall | 2 |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 9 |  |  |
@@ -555,6 +555,7 @@
 - B-0954 (changed in part by B-0955): Asked whether the strip club reconciliation comes out: no. They make up there; Joe doesn't want to lose the scene. But Tess doesn't admit she's in the squad. Leta: "Is there something you want to tell me?" Tess: "I... I'm... sorry I haven't been home."
 - B-0955: Leta tells Leah and Ruth: "I want her to tell me." Where it is said is not given by Joe (players' pick: the pool hall, move 9, squad).
 - B-0956: Asked in the treatment thread 'Is that your yes on 15 to 18?': yes. Moves 15 to 18, both halves, as rewritten for one night (with Leta's last words, B-0953 to B-0955), are Joe's yes.
+- B-0957: Provisional yes to Tess's steward's answer: at first light Tess goes back up as herself and sits with Korede; when Leta is taken they walk to the courthouse, people joining; she tells Ruth on the way 'I told them to switch it off. I was sure.'; on the steps where Webb was let off, Korede says who shot her; Tess says 'Her name's Leta Owolowo. I'm Tess. She's my girlfriend.' and then Isaiah Bennett's name. The words are the steward's, not Joe's.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

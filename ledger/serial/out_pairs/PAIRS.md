@@ -98,7 +98,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | Pair | Book 1 pages | Joe's rulings | Whole squad | Book 2 draft shots | Scenes, Book 1 | Scenes, Book 2 draft | Later books | Old files |
 |---|---|---|---|---|---|---|---|---|
 | [Ruth and Ahdia](RUTH_AHDIA.md) | 85 | 11 | 54 | 3 | 37 | 4 | 14 | 32 |
-| [Ruth and Tess](RUTH_TESS.md) | 12 | 14 | 21 | 13 | 33 | 25 | 6 | 15 |
+| [Ruth and Tess](RUTH_TESS.md) | 12 | 14 | 21 | 13 | 33 | 25 | 7 | 15 |
 | [Ruth and Leah](RUTH_LEAH.md) | 16 | 9 | 17 | 1 | 35 | 22 | 1 | 14 |
 | [Ruth and Victor](RUTH_VICTOR.md) | 6 | 4 | 17 | 1 | 32 | 17 | 1 | 14 |
 | [Ruth and Ben](RUTH_BEN.md) | 7 | 3 | 20 | 2 | 32 | 17 | 4 | 22 |
@@ -133,8 +133,8 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Tess and Ben](TESS_BEN.md) | 5 | 4 | 7 | 4 | 43 | 20 | 7 | 25 |
 | [Tess and Ryu](TESS_RYU.md) | 0 | 2 | 1 | 0 | 4 | 1 | 1 | 0 |
 | [Tess and Diana](TESS_DIANA.md) | 0 | 0 | 3 | 0 | 0 | 0 | 3 | 0 |
-| [Tess and Leta](TESS_LETA.md) | 0 | 10 | 1 | 7 | 0 | 6 | 18 | 7 |
-| [Tess and Korede](TESS_KOREDE.md) | 0 | 10 | 4 | 3 | 0 | 10 | 5 | 4 |
+| [Tess and Leta](TESS_LETA.md) | 0 | 10 | 1 | 7 | 0 | 6 | 19 | 7 |
+| [Tess and Korede](TESS_KOREDE.md) | 0 | 10 | 4 | 3 | 0 | 10 | 6 | 4 |
 | [Tess and Bourn](TESS_BOURN.md) | 0 | 2 | 1 | 0 | 1 | 1 | 1 | 0 |
 | [Tess and Kain](TESS_KAIN.md) | 1 | 2 | 2 | 0 | 11 | 7 | 5 | 0 |
 | [Tess and Whitford](TESS_WHITFORD.md) | 5 | 9 | 1 | 11 | 0 | 6 | 6 | 24 |

@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (67)
+## Rulings (68)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -72,7 +72,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-19.3.r00.900.064 | B-0953 | Ruled | Leta is still alive when Tess takes the mask off. After Tess's "It's me, hon", Leta, trying to smile through the gagging breaths, says "I know. I've always known you..." and expires. Joe: it would hit harder if Leta and Tess never reconciled beforehand, Leta knowing, Tess too ashamed to come clean until then. Whether the strip club reconciliation (move 13, squad, B-0889) comes out is being asked in the treatment thread. | Leta Owolowo, Ahdia's CR-7 treatment with Ryu, The strip club where Tess works, Ahdia brings Tess and Leta back together, Event: Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess, Leta has always known who Tess is, Webb kills Leta, Tess takes off her mask when Leta dies, and Korede sees it's her, The church hall where Leta thanks the marchers |
 | 100-19.3.r00.900.065 | B-0954, changed in part by B-0955 | Ruled | Asked whether the strip club reconciliation comes out: no. They make up there; Joe doesn't want to lose the scene. But Tess doesn't admit she's in the squad. Leta: "Is there something you want to tell me?" Tess: "I... I'm... sorry I haven't been home." | Leta Owolowo, The Go Squad, The strip club where Tess works, Ahdia brings Tess and Leta back together, Leta has always known who Tess is |
 | 100-19.3.r00.900.066 | B-0955 | Ruled | Leta tells Leah and Ruth: "I want her to tell me." Where it is said is not given by Joe (players' pick: the pool hall, move 9, squad). | Leta Owolowo, Leah Turner, Ruth Carter, The pool hall, Leta has always known who Tess is |
-| 100-19.3.r00.900.067 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.067 | B-0957, provisional | Ruled | Provisional yes to Tess's steward's answer: at first light Tess goes back up as herself and sits with Korede; when Leta is taken they walk to the courthouse, people joining; she tells Ruth on the way 'I told them to switch it off. I was sure.'; on the steps where Webb was let off, Korede says who shot her; Tess says 'Her name's Leta Owolowo. I'm Tess. She's my girlfriend.' and then Isaiah Bennett's name. The words are the steward's, not Joe's. | Korede Owolowo, Ruth Carter, Leta Owolowo, Officer Webb, Isaiah Bennett, The courthouse, The remote regulator that shackles Eidolon |
+| 100-19.3.r00.900.068 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 
