@@ -17,7 +17,7 @@ Moves 24 to 28, one confrontation at the march. Joe's words are in quotes. "Not 
 | **The stream** | The Exile Island show on all screens is what ends Eidolon as a weapon. "Ryu's idea, I imagine. Maybe Jericho's influence. Maybe with Bourn's enabling. Last minute idea in a desperate moment." | Which move; who does it |
 | **Ben and the soldier** | Ben's line at move 22 didn't get through: "just another drop in the bucket of appeal." | Whether the soldier shows again |
 | **Whitford** | Arrives "with force (Caledonia cops and the national guard), all the unethical weapons authorized by SecDef ... jets flying overhead loudly." The "lemmings" speech is said by "One of the villains, maybe Whitford," "probably to Gloom Girl (masked)." | How he gets from home, with his phone off (move 23), to this |
-| **Tess, the end** | "We can, sure. But look around. . . dad." Unmasks to him. "There's no place than here. No better time than now." Her blunder is "out of rage and grief." | |
+| **Tess, the end** | "We can, sure. But look around. . . dad." Unmasks to him. "No better place than here. No better time than now." (corrected by Joe, 12:43 PM) Her blunder is "out of rage and grief." | |
 | **What follows her line** | "Sort of desperate and double edged. The people are saved, the police force rendered harmless." Cops cower; "the civilians put down the weapons and take off their gear." | |
 | **Bellatrix** | Her "access to Kain needs to be explained" at move 24, villains. "Who was the woman in the epilogue of book 1? Maybe there's something there." Then: "for now, I think the mysterious woman who spoke with Cain in book 1 is Geneva." And "why Bellatrix just doesn't make a new clone. We'll have to come up with a rational reason for that." | How she reaches Kain now |
 | **The loss** | "The loss is the election results," "a few months later." Her unmasking "gave Kain everything they needed." The cops and Kain's followers don't learn "despite the eminent grace and empathy they were shown. They still vote in numbers for Kain." "Caledonia knows, but the rest of the country are subject to Kain's propaganda." | |
@@ -25,7 +25,7 @@ Moves 24 to 28, one confrontation at the march. Joe's words are in quotes. "Not 
 | **Already ruled for the end** | Ahdia ends desperate, trying to outrun light, knocked down by herself; Prime is revealed. Victor quits by the end. Whitford delivers the win. | |
 
 ## The ending (Joe, 11:40 AM)
-"No dialogue, no jokes. Title card, a few months later, opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a coma, Leah's hand moves in the other room. It's night. It's on the roof. Raining. She breaks down in a silent scream. And then remembers Geneva. And then remembers briefly turning back time. She tries to do it again. Diana knocks her down. Stands over her. Says the line. The End."
+"No dialogue, no jokes. Title card, a few months later, opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a coma, Leah's hand moves in the other room. It's night. It's on the roof. Raining. She breaks down in a silent scream. And then remembers Geneva. And then remembers briefly turning back time. She tries to do it again. Diana knocks her down. Stands over her. Says the line. The End." The line: "Don't do that. Trust." (12:43 PM)
 
 ## Not set, and nobody has asked Joe
 - Leah: in a coma at CADENS, inside whatever Eidolon covers.
