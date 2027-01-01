@@ -1233,3 +1233,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** On Claude calling moves 10 to 12 'still quiet' because nothing is taken: it is only quiet if it is interpreted that way. A move doesn't have to be loud; it can still be foreboding, and it can still build something.
 
 **Filed:** book-level; amends B-0833
+
+## 2026-12-31: The Secretary of Defense is part of reviving Eidolon (B-0870)
+
+**Joe, verbatim:** "Can we edit the SecDef to be part of reviving Eidolon. He sees the benefit of weaponizing fear. He's Donald Rumsfeld."
+
+**Ruled:** The Secretary of Defense is edited to be part of reviving Eidolon. He sees the benefit of weaponizing fear. Internal reference for who he is: Donald Rumsfeld.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0867
