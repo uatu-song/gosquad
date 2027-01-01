@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 2 so far
 
-162 setups. Joe's own: 129. Worded by Claude and approved by Joe: 5. A reader's picks: 28. The three kinds are in separate parts of this page.
+163 setups. Joe's own: 130. Worded by Claude and approved by Joe: 5. A reader's picks: 28. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
@@ -8,7 +8,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 |---|---|---|---|---|
 | No payoff yet | 14 |  | 7 | 21 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
-| Pays off in a later book | 36 |  |  | 36 |
+| Pays off in a later book | 37 |  |  | 37 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -19,7 +19,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (129)
+## Joe's own (130)
 
 ### No payoff yet (14)
 
@@ -85,7 +85,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P146 The squad's powers come back at the truck, and they think it is Ahdia | "they suddenly have all their powers and they say "Ahdia, it's her, she's back!"" (B-0660) | **ruling B-0660** "the squad's powers depending on Ahdia"<br>**ruling B-0660** "Ruth's realization that together they are unbeatable" | **ruling B-0843** "the squad are finally talking about the truck night" [Book 3] | **ruling B-0660** "the coordinated stop"<br>**ruling B-0660** "the joy that turns when Ruth finds Ahdia out cold in front of the island show" | No beat. It is Ahdia Prime, and nobody sees her. |
 | 710-P147 Korede's stream is why Tess kills the cameras | "no videos. Tess kills every camera" (B-0669)<br>Joe's answer: "agree" (B-0671) | **ruling B-0671** "Korede's million views" | **ruling B-0669** "Tess cuts the cameras at the arena"<br>**ruling B-0808** "Tess reminds them she blinded all the cameras" [Book 3] | **ruling B-0669** "the unmasking at 31 to 32 leaves no record" | Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking. |
 
-### Pays off in a later book (36)
+### Pays off in a later book (37)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -125,6 +125,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P168 Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | "a few nights later, Tess stalks him as Gloom Girl and ambushes him, beats him nearly to death" (B-0923) | **ruling B-0783** "Webb kills Leta" [Book 3] |  | **ruling B-0923** "beats him nearly to death; only stopped by Ben" [Book 3] | A few nights after move 18, villains. Joe has not named the move. The Book 3 thread says the board has a place for it at move 22, squad; that is not ruled. |
 | 710-P169 Eidolon speaks, through Ryu's interface | "The interface Ryu invented also being used so that Eidolon now speaks" (B-0935)<br>"no, make it happen" (B-0936) | **ruling B-0648** "is what gets through to him"<br>**ruling B-0936** "The Secretary of Defense gets the tech" [Book 3] |  | **ruling B-0935** "so he now speaks" [Book 3] | The interface is from Book 2. The Secretary gets it at move 14, villains, and it's what Ryu and Bourn lose there; how he gets it there is the players' pick. The body is a living soldier, a dispensable grunt, which Joe says can be retconned (B-0937). |
 | 710-P171 They think Eidolon will let go the way he did last time, and he isn't the same | "This is not the same entity. This one has tasted fire and pain." (B-0942) | **ruling B-0648** "is what gets through to him"<br>**ruling B-0862** "his body burned in the lab fire at the end of Book 2" [Book 3] |  | **ruling B-0942** "if they do what they did last time he will calm down" [Book 3] | Move 15, squad. |
+| 710-P174 Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky | "She can't sit and watch too long so she suits up and jumps off the roof" (B-0952) | **ruling B-0651** "tells her to get into the MCC and be their eyes" [reader's pick]<br>**ruling B-0952** "watching in the MCC through FAERIS feeds" [Book 3] |  | **ruling B-0952** "appearing to fly out of the sky and pushing her out of the way" [Book 3] | Move 18, villains. The suits with wings are only on the page once, in Book 1, chapter 30. Which drone gives her the feeds isn't set. |
 
 ### Pays off in a first-draft beat that was only holding a place (5)
 

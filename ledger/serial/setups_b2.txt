@@ -1115,3 +1115,9 @@ S* B-0648 is what gets through to him
 S* B-0862@3 his body burned in the lab fire at the end of Book 2
 P* B-0942@3 if they do what they did last time he will calm down
 N Move 15, squad.
+= leahflies
+J B-0952 "She can't sit and watch too long so she suits up and jumps off the roof"
+S B-0651 tells her to get into the MCC and be their eyes
+S* B-0952@3 watching in the MCC through FAERIS feeds
+P* B-0952@3 appearing to fly out of the sky and pushing her out of the way
+N Move 18, villains. The suits with wings are only on the page once, in Book 1, chapter 30. Which drone gives her the feeds isn't set.

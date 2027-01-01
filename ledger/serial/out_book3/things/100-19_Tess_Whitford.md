@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (63)
+## Rulings (64)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -68,7 +68,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-19.3.r00.900.060 | B-0942, changed in part by B-0943 | Ruled | Their logic: he is not bad, he is being controlled; if they do what they did last time he will calm down. They are wrong: this is not the same entity, this one has tasted fire and pain. | Eidolon, Ahdia Bacchus, Leta Owolowo, The remote regulator that shackles Eidolon |
 | 100-19.3.r00.900.061 | B-0943 | Ruled | Tess is the most likely one to say "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled.", because Ahdia wasn't there at the end of Book 2. | Ahdia Bacchus, Eidolon |
 | 100-19.3.r00.900.062 | B-0948 | Ruled | Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant. | Ahdia Bacchus, Ruth Carter, The Go Squad, Smoke grenades, The instant change into costume, by Ahdia's powers, Go Squad arrive at the march in style, Smoke and infrared, the trademark move, Time power |
-| 100-19.3.r00.900.063 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.063 | B-0952 | Ruled | Leah is sidelined because of Victor. She is alone at the penthouse, watching in the MCC through FAERIS feeds. She can't sit and watch for long, so she suits up (the CADENS battle wing suit) and jumps off the roof. She sacrifices herself protecting Tess by appearing to fly out of the sky and pushing her out of the way. Replaces 'suited up with the squad' (B-0951). | Leah Turner, Victor Hernandez, The Go Squad, Ahdia's penthouse, CADENS, FAERIS, The MCC, Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky, Leah sacrifices herself for Tess, The squad's wings, The squad's battle suits, Moves 15 to 18 run as one unbroken night, Leah's knee puts her out |
+| 100-19.3.r00.900.064 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

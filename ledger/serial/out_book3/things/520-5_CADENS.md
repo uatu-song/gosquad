@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (5)
+## Rulings (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,5 +11,6 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 520-5.3.r00.900.003 | B-0886, holding idea | Ruled | Joe does not know what Bourn does in move 12; location, as a guess: CADENS HQ | Director Harriet Bourn |
 | 520-5.3.r00.900.004 | B-0902, changed in part by B-0903 | Ruled | Involve the NPC officers too (asked Joe: CADENS's, like Mack?) | Director Harriet Bourn, Dr. Ryu Matsuda, Colonel Bentley Mack, CADENS operatives by codename |
 | 520-5.3.r00.900.005 | B-0903 | Ruled | The NPC officers to involve are CADENS's, like Mack. Joe answered 'yes' to: The NPC officers are CADENS's, like Mack? | Director Harriet Bourn, Colonel Bentley Mack, CADENS operatives by codename |
+| 520-5.3.r00.900.006 | B-0952 | Ruled | Leah is sidelined because of Victor. She is alone at the penthouse, watching in the MCC through FAERIS feeds. She can't sit and watch for long, so she suits up (the CADENS battle wing suit) and jumps off the roof. She sacrifices herself protecting Tess by appearing to fly out of the sky and pushing her out of the way. Replaces 'suited up with the squad' (B-0951). | Leah Turner, Victor Hernandez, Tess Whitford, The Go Squad, Ahdia's penthouse, FAERIS, The MCC, Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky, Leah sacrifices herself for Tess, The squad's wings, The squad's battle suits, Moves 15 to 18 run as one unbroken night, Leah's knee puts her out |
 
 20 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

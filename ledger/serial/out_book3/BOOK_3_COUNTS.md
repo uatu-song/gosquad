@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 261 in force, filed under Book 3. 5 replaced.
+- Rulings coded: 261 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -17,7 +17,7 @@
 | 100-2 | Ruth Carter | 21 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 64 | 8 | 49 |
 | 100-16 | Ben Bukowski | 14 | 1 |  |
-| 100-19 | Tess Whitford | 63 | 2 | 6 |
+| 100-19 | Tess Whitford | 64 | 2 | 6 |
 | 100-20 | Victor Hernandez | 18 | 3 | 1 |
 | 100-21 | Leah Turner | 18 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -71,13 +71,15 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 210-2 | FAERIS | 3 |  | 21 |
+| 210-2 | FAERIS | 4 |  | 21 |
 | 210-P5 | The spare FAERIS Ryu smuggled to Ahdia | 1 |  |  |
 
 ## 220 Tech: suits and powered gear
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 220-14 | The squad's wings | 1 |  |  |
+| 220-P2 | The squad's battle suits | 1 |  |  |
 | 220-P8 | The weird CADENS weapons Ryu gets to test | 1 |  |  |
 
 ## 230 Tech: medical
@@ -125,7 +127,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 340-5 | The squad's masks | 5 |  |  |
+| 340-5 | The squad's masks | 4 |  |  |
 
 ## 350 Props: personal and household
 
@@ -154,7 +156,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 17 |  | 2 |
+| 420-2 | Ahdia's penthouse | 18 |  | 2 |
 
 ## 430 Places: the Academy
 
@@ -166,6 +168,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 440-P1 | The MCC | 1 |  | 3 |
 | 440-P4 | The clone lab, Kain's clone factory | 1 |  |  |
 
 ## 450 Places: Kain's sites
@@ -191,7 +194,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | 1 |  |  |
-| 520-5 | CADENS | 5 |  | 20 |
+| 520-5 | CADENS | 6 |  | 20 |
 
 ## 610 Abilities: powers
 
@@ -244,8 +247,9 @@
 | 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 1 |  |  |
 | 710-P169 | Eidolon speaks, through Ryu's interface | 2 |  |  |
 | 710-P170 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | 1 |  |  |
-| 710-P172 | Go Squad arrive at the march in style | 4 |  |  |
+| 710-P172 | Go Squad arrive at the march in style | 3 |  |  |
 | 710-P173 | Moves 15 to 18 run as one unbroken night | 6 |  |  |
+| 710-P174 | Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -513,7 +517,7 @@
 - B-0923: Webb is without empathy; don't humanize him. A few nights after Leta's death, Tess stalks him as Gloom Girl, ambushes him and beats him nearly to death; only stopped by Ben, who was trailing her, knowing what she was getting into.
 - B-0924: Only Korede sees Tess's face when she takes the mask off; not the cops, not the marchers.
 - B-0925: She takes her mask off to hold Leta in her arms and wail in tears. (Filed as Tess: Joe's earlier words were 'Tess removes her mask'.)
-- B-0926 (changed in part by B-0950): Leah is at the hall out of costume, as Leah Turner (Joe: I think it works).
+- B-0926 (changed in part by B-0952): Leah is at the hall out of costume, as Leah Turner (Joe: I think it works).
 - B-0927: Whitford orders: No live ammunition. (replaces the stewards' 'Nobody fires.')
 - B-0929 (changed in part by B-0930): Ahdia turning the valve the wrong way and emptying it is too incompetent; it needs to be different. What replaces it is not set.
 - B-0930 (changed in part by B-0931): She can fumble, just not because she doesn't know righty tighty lefty loosey.
@@ -536,7 +540,7 @@
 - B-0947 (changed in part by B-0948): At move 16 the Go Squad arrive at the march, in style: a dramatic superhero entrance. Replaces the docks as the setting for move 16, squad.
 - B-0948: Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant.
 - B-0949: Joe took the line for the night: after the squad's entrance at move 16, Whitford turns on them and shuts the bridge; they get out under it and leave the marchers behind; Eidolon's mist finds them on the bank; Ahdia stops it and they head back; then the hall. Everything after 16 up to 18 happens in rapid succession, not over hours. The docks and tanks scene and the Academy stop drop out.
-- B-0951: Leah is suited up with the squad that night. She is a tough as nails derby girl; she is limping, but that is not enough to sideline her, despite how much Victor wishes she would sit out. Replaces 'injured, non-combatant' (B-0950) and changes 'out of costume' at the hall (B-0926).
+- B-0952: Leah is sidelined because of Victor. She is alone at the penthouse, watching in the MCC through FAERIS feeds. She can't sit and watch for long, so she suits up (the CADENS battle wing suit) and jumps off the roof. She sacrifices herself protecting Tess by appearing to fly out of the sky and pushing her out of the way. Replaces 'suited up with the squad' (B-0951).
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -656,3 +660,4 @@ About method, tone or the book as a whole.
 - B-0911: The docks (Kain's lot where the warehouse burned down), as Ahdia's steward answered when Joe said 'ask ahdia where the location is'. Joe took the docks; the night, the masks and the machine being kept there are the steward's, not ruled. (replaced by B-0947)
 - B-0928: Not an actual bottle. Joe meant the verb 'to bottle'. Something less weird: a canister, some kind of gas container. (replaced by B-0938)
 - B-0950: Asked 'Is Leah masked at the hall?': no. Leah is injured, a non-combatant. (replaced by B-0951)
+- B-0951: Leah is suited up with the squad that night. She is a tough as nails derby girl; she is limping, but that is not enough to sideline her, despite how much Victor wishes she would sit out. Replaces 'injured, non-combatant' (B-0950) and changes 'out of costume' at the hall (B-0926). (replaced by B-0952)

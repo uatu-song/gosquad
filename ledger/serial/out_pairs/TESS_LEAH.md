@@ -125,6 +125,7 @@ On record between the two themselves: 12 lines from Book 1's pages, 6 from Joe's
 - [Book 3] [the squad] B-0823 (changed in part by B-0824): They back her by being the family she wants, not the family she has. Joe: "They are backing Tess by virtue of being the family she wants not the family she has. Also, Tess is not going to dinner, not even answering him. She wants nothing to do with him and the only thing that she does do with h..."
 - [Book 3] B-0891 (changed in part by B-0892): Leah's sacrifice saves Tess, after Leta dies in the same event. Joe: "so 18 isn't it. it's before. The sacrifice is to saver tess after leta dies in the same event"
 - [Book 3] B-0893: Set at move 18, villains: Leah sacrifices herself for Tess. Joe: "WEBB KILLS LETA / THEN LEAH SACRIFICES HERSELF FOR TESS. How many times do I need to explain this? / So you fucking tell me what moves those are / how is that not set?"
+- [Book 3] B-0952: She seems to fly out of the sky and pushes Tess out of the way, sacrificing herself. Joe: "I take it back. Leah is sidelined because of Victor. She's alone at the penthouse, watching in the MCC through FAERIS feeds. She sacrifices herself protecting Tess dramatically by appearing to fly from the sky to push he..."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

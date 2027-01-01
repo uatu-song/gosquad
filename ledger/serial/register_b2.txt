@@ -518,3 +518,4 @@ kainaskpage|330|The Secretary's page of what he was going to ask Kain for||
 instantchange|620|The instant change into costume, by Ahdia's powers||instantly change into costume
 squadarrives|710|Go Squad arrive at the march in style||Go Squad arrive
 onenight|710|Moves 15 to 18 run as one unbroken night||
+leahflies|710|Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky||appearing to fly out of the sky

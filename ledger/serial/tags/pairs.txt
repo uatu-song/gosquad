@@ -524,4 +524,5 @@ B-0935 RYU EIDOLON >3 | Eidolon speaks through the interface Ryu invented.
 B-0936 RYU SECDEF >3 | The Secretary gets Ryu's interface at move 14, villains.
 B-0936 BOURN SECDEF >3 | Losing the interface to the Secretary is what she and Ryu lose at move 14, villains.
 B-0936 SECDEF EIDOLON >3 | He uses Ryu's interface so that Eidolon speaks.
-B-0951 VICTOR LEAH >3 | He wishes she would sit out, limping as she is, and she suits up anyway.
+B-0952 VICTOR LEAH >3 | She's sidelined because of him.
+B-0952 LEAH TESS >3 | She seems to fly out of the sky and pushes Tess out of the way, sacrificing herself.

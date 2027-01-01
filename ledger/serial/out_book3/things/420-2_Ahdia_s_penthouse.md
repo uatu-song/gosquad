@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (17)
+## Rulings (18)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,5 +23,6 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 420-2.3.r00.900.015 | B-0868 | Ruled | Ben's Barrett line to Ruth after the penthouse meeting is a character line. It is not supposed to foreshadow anything, and is not an open thread to be picked up. | Ben Bukowski, Ruth Carter, Barrett rifle, in Ben's line |
 | 420-2.3.r00.900.016 | B-0871, changed in part by B-0872 | Ruled | Setting for move 10, squad (10 gxf4): Victor comes to the penthouse looking for Leah and finds Korede. Victor feels bad about lying to him (move 3, squad: that he missed the vigil) and wants to make up for it. What they do about what was taken at the courthouse steps is not yet said. | Victor Hernandez, Korede Owolowo, Leah Turner, The courthouse, The vigil outside the courthouse |
 | 420-2.3.r00.900.017 | B-0912, changed in part by B-0913 | Ruled | Joe confirms the gap: the island is in no half after move 2, squad. Joe's note on earlier drafts: the squad is pushed to the brink and retreats to Exile Island. Not yet placed in this run; asked. | The Go Squad, Exile Island |
+| 420-2.3.r00.900.018 | B-0952 | Ruled | Leah is sidelined because of Victor. She is alone at the penthouse, watching in the MCC through FAERIS feeds. She can't sit and watch for long, so she suits up (the CADENS battle wing suit) and jumps off the roof. She sacrifices herself protecting Tess by appearing to fly out of the sky and pushing her out of the way. Replaces 'suited up with the squad' (B-0951). | Leah Turner, Victor Hernandez, Tess Whitford, The Go Squad, CADENS, FAERIS, The MCC, Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky, Leah sacrifices herself for Tess, The squad's wings, The squad's battle suits, Moves 15 to 18 run as one unbroken night, Leah's knee puts her out |
 
 2 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

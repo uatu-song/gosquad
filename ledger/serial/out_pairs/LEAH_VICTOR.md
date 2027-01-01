@@ -141,7 +141,7 @@ On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe'
 - [Book 3] B-0832: She comes with him from the penthouse to the community center and is there all along. Joe: "Also, let's make it so sthat Leah was at the community center all along, coming with Victor from the penthouse meeting. She does community service work (idk) while she let's the boys talk. Then she's all done, ready to g..."
 - [Book 3] B-0871 (changed in part by B-0872): He comes to the penthouse looking for her. Joe: "Victor comes to the penthouse looking for Leah, finds Korede. Victor feels bad about lying to him, wants to make up for it. What did the opposition take at the courthouse steps?"
 - [Book 3] B-0919: he carries her when her knee goes, on his bad ribs Joe answered "Yes" to wording put to him.
-- [Book 3] B-0951: He wishes she would sit out, limping as she is, and she suits up anyway. Joe: "Actually, let's have her suited up. She's a tough as nails derby girl. she's limping but that's not enough to sideline her, despite how much Victor wishes she would"
+- [Book 3] B-0952: She's sidelined because of him. Joe: "I take it back. Leah is sidelined because of Victor. She's alone at the penthouse, watching in the MCC through FAERIS feeds. She sacrifices herself protecting Tess dramatically by appearing to fly from the sky to push he..."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
