@@ -1353,3 +1353,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Through her spy network/resources Bourn learns of the assassination attempt on Tess; she retaliates with her own; she snipes Kain right between the eyes; it is a clone
 
 **Filed:** ARCS:CHR-BOURN, ARCS:CHR-KAIN, ARCS:CHR-TESS
+
+## 2026-12-31: move 12, squad: how Bourn does it; move 13: Kain's answer (B-0888)
+
+**Joe, verbatim:** "Kain retaliates in turn and that's the taking of the piece. Bourn herself. And change it from snipe to up close silencer translocate in and out via FAERIS"
+
+**Ruled:** Bourn herself; not a snipe: up close, silencer, translocates in and out via FAERIS; it is a clone. Kain retaliates in turn and that is the taking of the piece
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-KAIN; amends B-0887

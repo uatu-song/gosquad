@@ -108,3 +108,7 @@ Learn: Bourn is Nick Fury: she knows things with no explained source. "Might" is
 "I don't know what she does in move 12. I honestly don't have enough context to give her a location. If I had to guess, it's CADENS HQ"
 "So, through her spy network/resources, she learns of the assassination attempt on Tess. She retaliates with her own. She snipes him, right between the eyes. It's a clone."
 Learn: Bourn answers a hit with a hit. The board's "worst move so far" is that the shot lands and it is a clone. Whether she pulls the trigger herself is asked, not answered.
+
+## Move 12, squad, how (Joe, Dec 31 2026, 8:43 PM)
+"Kain retaliates in turn and that's the taking of the piece. Bourn herself. And change it from snipe to up close silencer translocate in and out via FAERIS"
+Learn: Bourn does her own work, in person. Move 13, villains (Kain's piece takes Leah, Leta and Korede's piece) is Kain's retaliation for this.
