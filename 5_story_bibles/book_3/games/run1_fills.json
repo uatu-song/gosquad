@@ -3022,7 +3022,7 @@
   "fixed": "Ahdia, Tess and Leta's piece takes the piece the Secretary and Eidolon share. It's the best move there is, the squad's best single gain so far, and the first thing bigger than a pawn they've taken from that side. A taking move.",
   "beat": [
    [
-    "Behind the gate with no sign. A private volunteered for a medical study, and they put the black water into his arm. The form says \"medical hold.\" Tonight they bolt Ryu's plate between his shoulders. \"Where does it hurt?\" says the doctor. \"Where does it hurt?\" says the private.",
+    "Behind the gate with no sign. A private volunteered for a medical study, and they put the black water into his arm. The form says \"medical hold.\" Tonight they bolt Ryu's plate between his shoulders. It's meant to have a drone at each end, and the machines in him turn out to do. \"Where does it hurt?\" says the doctor. \"Where does it hurt?\" says the private.",
     "Joe: \"some kind of Frankenstein of tech and biology\", \"just a grunt dispensible\", and \"The interface Ryu invented also being used so that Eidolon now speaks.\"",
     [
      "Eidolon"
@@ -3058,7 +3058,7 @@
     ]
    ],
    [
-    "Tess sees the thumb move, and sees him jerk. \"It's Eidolon,\" she says to Ahdia, low. \"He's not... this isn't really him. He's not bad, he's being controlled.\" \"You're sure?\" \"I was there. Nobody fought him, and he let go. Get that off him, and he'll chill out.\"",
+    "Tess sees the thumb move, and sees him jerk. \"It's Eidolon,\" she says to Ahdia, low. \"He's not... this isn't really him. He's not bad, he's being controlled.\" \"You're sure?\" \"I was there. Nobody fought him, and he let go. Get that off him, and he'll chill out.\" It was Ruth he let go for. Tess should ring her. People are on their knees, and she doesn't.",
     "Joe's line and Joe's reason. \"Tess is the most likely one because Ahdia wasn't there\". Trust in Tess high.",
     [
      "Ahdia",
@@ -3085,7 +3085,7 @@
     ]
    ],
    [
-    "\"Go! Don't stay together! Any street, go!\" Ahdia switches it back on. He jerks, and steps out of the pod, and walks. Tess tells him he can let go. \"Where does it hurt?\" he asks her, and waits. Then he goes up the street, the way most of them went.",
+    "\"Go! Don't stay together! Any street, go!\" Ahdia switches it back on. He jerks, and steps out of the pod, and walks. Tess tells him he can let go. \"Where does it hurt?\" he asks her, and waits. Then he goes up the street, the way most of them went. \"There was somebody in there,\" says Ahdia. \"Before. He was asking us.\"",
     "Joe, asked if Eidolon is loose from this move on: \"why not\".",
     [
      "Ahdia",
@@ -3095,7 +3095,17 @@
     ]
    ],
    [
-    "The Secretary, on the phone at his window. \"Put him back in the box.\" \"A girl switched it off, sir. He didn't fall down.\" \"Who knocked that hall down? Kain did. Whose lot is it? Then it's Kain's.\" He's still at the window when it gets light.",
+    "Forty or fifty of them turn round and come back for the ones on the ground. Nobody told them to. Ahdia's asking the man who said \"There\" what his name is. Leta stands in the bricks with her brother and counts who stayed.",
+    "Ahdia, Tess and Leta each gain morale.",
+    [
+     "Ahdia",
+     "Tess",
+     "Leta",
+     "Korede"
+    ]
+   ],
+   [
+    "The Secretary, on the phone at his window. \"Is the street empty?\" \"No, sir. They're carrying each other.\" \"Put him back in the box.\" \"A girl switched it off, sir. He didn't fall down.\" \"Well, it's Kain's lot.\" There's a page on his desk of what he was going to ask Kain for in the morning. He puts it in the drawer. He's still at the window when it gets light.",
     "He loses morale and health with the piece.",
     [
      "Secretary of Defense"
