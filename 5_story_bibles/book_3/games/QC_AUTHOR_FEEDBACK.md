@@ -248,3 +248,5 @@ Joe (11:51 PM, B-0933): "Eidolon didn't work as a gas entity before. He won't wo
 Learn: Eidolon loose as gas in a crowd is out; he is embodied. Which of the three ways is not chosen yet. The canister beat at move 15, squad, and every half after it that has him as fog, waits on that. Clone tech is Kain's alone.
 Asked which of the three ways. Joe (11:52 PM, B-0934): "I think some kind of Frankenstein of tech and biology"
 Learn: the Secretary's people build him a body out of machinery and flesh. Whose flesh is not said yet.
+Joe (11:53 PM, B-0935): "The interface Ryu invented also being used so that Eidolon now speaks. It's shocking, not least of which SecDef was able to get his hands on the tech. Maybe that's what they lose (Ryu and bourn) that results in this."
+Learn: Eidolon has a voice now, through Ryu's interface in the Secretary's hands. The loss of it as what Ryu and Bourn lose is a maybe. Their piece is taken at move 14, villains, where Joe earlier gave the loss as "SecDef's good graces".

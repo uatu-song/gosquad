@@ -1721,3 +1721,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Some kind of Frankenstein of tech and biology. Whose biology is not said.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0933
+
+## 2026-12-31: Eidolon speaks through Ryu's interface (B-0935)
+
+**Joe, verbatim:** "The interface Ryu invented also being used so that Eidolon now speaks. It's shocking, not least of which SecDef was able to get his hands on the tech. Maybe that's what they lose (Ryu and bourn) that results in this."
+
+**Ruled:** The interface Ryu invented (Book 2) is part of Eidolon's new body, so he now speaks. It is shocking, not least that the Secretary of Defense got the tech. IDEA, 'maybe': the interface is what Ryu and Bourn lose (their piece is taken at move 14, villains), and that results in this.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0934
