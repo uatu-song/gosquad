@@ -512,7 +512,7 @@ trucktank|250|The empty tank in Kain's truck, the size of a man||
 truckkain|100|The Kain who comes with the truck||
 ambulances3|240|The ambulances on the night of the march||
 taxiline|750|"You called a taxi?"||
-dronefar|610|FAERIS's drone watches from far off but has to be there to carry or protect (the players' pick, not a rule)||
+dronefar|610|Outside its field, FAERIS's drone can only look (the players' pick, not a rule)||
 webbgum|350|Webb's chewing gum||
 ammobag|350|The bag for the live magazines||
 webbvest|340|The vest with WEBB on it||

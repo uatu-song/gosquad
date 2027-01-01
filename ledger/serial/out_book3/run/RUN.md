@@ -1497,9 +1497,9 @@ Story time T5.2920.116 (provisional, not on the timeline). Cleared: done over an
 
 ## Move 17, squad: cleared, not ratified
 
-Story time T5.2920.118 (provisional, not on the timeline). Cleared: done over and shown to Joe, who has not ratified it. What Joe ruled: Ruth's way off the bridge, "No. Climb." (B-0919), though in Joe's later ruling Leah is at the penthouse and not on the climb (B-0952); and the DVDs and Arby's line (B-0917). The players' picks: telling it from Leah's chair, Victor being the one who gets stuck, Ruth telling Tess here that Leta knows, and that the FAERIS drone is on the island, can look from there, and has to be there to carry anybody or keep Eidolon off them (a pick, NOT a rule of the book; no ruling of Joe's says it); the same minute, in the command center and under the bridge.
+Story time T5.2920.118 (provisional, not on the timeline). Cleared: done over and shown to Joe, who has not ratified it. What Joe ruled: Ruth's way off the bridge, "No. Climb." (B-0919), though in Joe's later ruling Leah is at the penthouse and not on the climb (B-0952); and the DVDs and Arby's line (B-0917). The players' picks: telling it from Leah's chair, Victor being the one who gets stuck, Ruth telling Tess here that Leta knows, and that the FAERIS drone is on the island, the bridge and the bank are outside its field, and all it can do from there is look (a pick, NOT a rule of the book; B-0480 says drones work within a field range, and no ruling sets how far it goes); the same minute, in the command center and under the bridge.
 
-1. Leah's in Ahdia's chair, with the bridge on one screen and the hall on another. Ahdia's hand is up. "No," says Ruth. "Climb." The drone's on the island, minding the general. It can look from there, and it can't carry them.
+1. Leah's in Ahdia's chair, with the bridge on one screen and the hall on another. Ahdia's hand is up. "No," says Ruth. "Climb." The drone's on the island, and the bridge is outside its field. All it can do from there is look.
    Known by: Leah, Ruth, Ahdia.
 2. They go over the rail. Leah can see the steel, and they can't. "Pipe, left hand. Next one's wet, skip it." She's always one hold ahead.
    Known by: Leah, Ruth, Ahdia, Tess, Ben, Victor.
@@ -1520,9 +1520,9 @@ Story time T5.2920.118 (provisional, not on the timeline). Cleared: done over an
 | 100-12.3.p17.600.022 | Ahdia Bacchus | Acts | her hand is up; she waits for Ruth's word | 100-2 Ruth Carter |
 | 100-2.3.p17.600.024 | Ruth Carter | Acts | "No. Climb." | 100-12 Ahdia Bacchus |
 | 100-2.3.p17.500.006 | Ruth Carter | Relationship | would rather have her than what she can do | 100-12 Ahdia Bacchus |
-| 210-1.3.p17.100.001 | FAERIS drone (the unit that tracks Ahdia) | On the page | on the island, minding the general | 100-P59 The general on Exile Island, the one who gets the Arby's |
-| 610-P5.3.p17.100.001 | FAERIS's drone watches from far off but has to be there to carry or protect (the players' pick, not a rule) | On the page | the players' pick: it can look from there and can't carry them | 210-1 FAERIS drone (the unit that tracks Ahdia) |
-| 460-P1.3.p17.100.001 | Exile Island | On the page | where the drone is | 100-P59 The general on Exile Island, the one who gets the Arby's |
+| 210-1.3.p17.100.001 | FAERIS drone (the unit that tracks Ahdia) | On the page | on the island; the bridge is outside its field | 410-24 Frederick Douglass Bridge |
+| 610-P5.3.p17.100.001 | Outside its field, FAERIS's drone can only look (the players' pick, not a rule) | On the page | the players' pick: all it can do from there is look | 210-1 FAERIS drone (the unit that tracks Ahdia) |
+| 460-P1.3.p17.100.001 | Exile Island | On the page | where the drone is | 210-1 FAERIS drone (the unit that tracks Ahdia) |
 | 450-P4.3.p17.100.001 | The steel under the deck of the bridge | On the page | they go over the rail and down it | 510-1 The Go Squad |
 | 100-21.3.p17.600.019 | Leah Turner | Acts | calls every hold: "Pipe, left hand. Next one's wet, skip it." | 510-1 The Go Squad |
 | 100-21.3.p17.620.047 | Leah Turner | Knows | can see the steel when they can't | 450-P4 The steel under the deck of the bridge |
@@ -1550,7 +1550,7 @@ Story time T5.2920.118 (provisional, not on the timeline). Cleared: done over an
 
 ## Move 17, villains: cleared, not ratified
 
-Story time T5.2920.120 (provisional, not on the timeline). Cleared: done over and shown to Joe, who has not ratified it. What Joe ruled: he's embodied, with the mist coming off him (B-0933 to B-0941), he wants pain as well as fear (B-0873), and "This is not the same entity" (B-0942). The players' picks: that what Ruth did in the lab doesn't work twice and that he answers her, what he turns up in each of them, the private still being in there, Bellatrix wanting Ahdia, and there being no drone over them because it's on the island and has to be there to keep him off (a pick, NOT a rule of the book); the same minute, on the near bank under the first arch.
+Story time T5.2920.120 (provisional, not on the timeline). Cleared: done over and shown to Joe, who has not ratified it. What Joe ruled: he's embodied, with the mist coming off him (B-0933 to B-0941), he wants pain as well as fear (B-0873), and "This is not the same entity" (B-0942). The players' picks: that what Ruth did in the lab doesn't work twice and that he answers her, what he turns up in each of them, the private still being in there, Bellatrix wanting Ahdia, and there being no drone over them, because it's on the island and the bank is outside its field (a pick, NOT a rule of the book); the same minute, on the near bank under the first arch.
 
 1. The near bank. He's already standing there. Bellatrix looks at him, and then at the five of them. "They are hurt. She is among them." He breathes out, and it comes along the bank, black, against the wind.
    Known by: Bellatrix, Eidolon.

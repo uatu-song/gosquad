@@ -841,14 +841,14 @@ cleared 32 | T5.2920.116 | done over and shown to Joe, who has not ratified it. 
 32.5 bullhorn use | Whitford's voice; "That's Leta's," says Tess | whitford
 32.5 tess act | "He did this to the street." | whitford
 32.5 squad setup | on the bridge with both ends shut; they get off at move 17, squad | whitford
-cleared 33 | T5.2920.118 | done over and shown to Joe, who has not ratified it. What Joe ruled: Ruth's way off the bridge, "No. Climb." (B-0919), though in Joe's later ruling Leah is at the penthouse and not on the climb (B-0952); and the DVDs and Arby's line (B-0917). The players' picks: telling it from Leah's chair, Victor being the one who gets stuck, Ruth telling Tess here that Leta knows, and that the FAERIS drone is on the island, can look from there, and has to be there to carry anybody or keep Eidolon off them (a pick, NOT a rule of the book; no ruling of Joe's says it); the same minute, in the command center and under the bridge
+cleared 33 | T5.2920.118 | done over and shown to Joe, who has not ratified it. What Joe ruled: Ruth's way off the bridge, "No. Climb." (B-0919), though in Joe's later ruling Leah is at the penthouse and not on the climb (B-0952); and the DVDs and Arby's line (B-0917). The players' picks: telling it from Leah's chair, Victor being the one who gets stuck, Ruth telling Tess here that Leta knows, and that the FAERIS drone is on the island, the bridge and the bank are outside its field, and all it can do from there is look (a pick, NOT a rule of the book; B-0480 says drones work within a field range, and no ruling sets how far it goes); the same minute, in the command center and under the bridge
 33.1 mcc on | Leah in Ahdia's chair, the bridge on one screen and the hall on another | leah
 33.1 ahdia act | her hand is up; she waits for Ruth's word | ruth
 33.1 ruth act | "No. Climb." | ahdia
 33.1 ruth bond | would rather have her than what she can do | ahdia
-33.1 drone on | on the island, minding the general | thegeneral
-33.1 dronefar on | the players' pick: it can look from there and can't carry them | drone
-33.1 exile on | where the drone is | thegeneral
+33.1 drone on | on the island; the bridge is outside its field | bridge
+33.1 dronefar on | the players' pick: all it can do from there is look | drone
+33.1 exile on | where the drone is | drone
 33.2 bridgesteel on | they go over the rail and down it | squad
 33.2 leah act | calls every hold: "Pipe, left hand. Next one's wet, skip it." | squad
 33.2 leah know | can see the steel when they can't | bridgesteel
@@ -873,7 +873,7 @@ cleared 33 | T5.2920.118 | done over and shown to Joe, who has not ratified it. 
 33.6 tess act | "She said 'when you're ready.'" "I'm going back up." | leta
 33.7 leah act | "Somebody's on the bank. No flashlight. Not a cop." | ruth
 33.7 eidolon on | the one on the bank; the sentence doesn't name him | riverbank
-cleared 34 | T5.2920.120 | done over and shown to Joe, who has not ratified it. What Joe ruled: he's embodied, with the mist coming off him (B-0933 to B-0941), he wants pain as well as fear (B-0873), and "This is not the same entity" (B-0942). The players' picks: that what Ruth did in the lab doesn't work twice and that he answers her, what he turns up in each of them, the private still being in there, Bellatrix wanting Ahdia, and there being no drone over them because it's on the island and has to be there to keep him off (a pick, NOT a rule of the book); the same minute, on the near bank under the first arch
+cleared 34 | T5.2920.120 | done over and shown to Joe, who has not ratified it. What Joe ruled: he's embodied, with the mist coming off him (B-0933 to B-0941), he wants pain as well as fear (B-0873), and "This is not the same entity" (B-0942). The players' picks: that what Ruth did in the lab doesn't work twice and that he answers her, what he turns up in each of them, the private still being in there, Bellatrix wanting Ahdia, and there being no drone over them, because it's on the island and the bank is outside its field (a pick, NOT a rule of the book); the same minute, on the near bank under the first arch
 34.1 riverbank on | the near bank, under the first arch | squad
 34.1 eidolon act | is already standing there | squad
 34.1 bellatrix act | sends him: "They are hurt. She is among them." | eidolon

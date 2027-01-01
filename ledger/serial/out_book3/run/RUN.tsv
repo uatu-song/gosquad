@@ -1385,9 +1385,9 @@ code	thing	concept	source	what	with
 100-12.3.p17.600.022	Ahdia Bacchus	Acts	RUN move 17, squad, sentence 1	her hand is up; she waits for Ruth's word	100-2 Ruth Carter
 100-2.3.p17.600.024	Ruth Carter	Acts	RUN move 17, squad, sentence 1	"No. Climb."	100-12 Ahdia Bacchus
 100-2.3.p17.500.006	Ruth Carter	Relationship	RUN move 17, squad, sentence 1	would rather have her than what she can do	100-12 Ahdia Bacchus
-210-1.3.p17.100.001	FAERIS drone (the unit that tracks Ahdia)	On the page	RUN move 17, squad, sentence 1	on the island, minding the general	100-P59 The general on Exile Island, the one who gets the Arby's
-610-P5.3.p17.100.001	FAERIS's drone watches from far off but has to be there to carry or protect (the players' pick, not a rule)	On the page	RUN move 17, squad, sentence 1	the players' pick: it can look from there and can't carry them	210-1 FAERIS drone (the unit that tracks Ahdia)
-460-P1.3.p17.100.001	Exile Island	On the page	RUN move 17, squad, sentence 1	where the drone is	100-P59 The general on Exile Island, the one who gets the Arby's
+210-1.3.p17.100.001	FAERIS drone (the unit that tracks Ahdia)	On the page	RUN move 17, squad, sentence 1	on the island; the bridge is outside its field	410-24 Frederick Douglass Bridge
+610-P5.3.p17.100.001	Outside its field, FAERIS's drone can only look (the players' pick, not a rule)	On the page	RUN move 17, squad, sentence 1	the players' pick: all it can do from there is look	210-1 FAERIS drone (the unit that tracks Ahdia)
+460-P1.3.p17.100.001	Exile Island	On the page	RUN move 17, squad, sentence 1	where the drone is	210-1 FAERIS drone (the unit that tracks Ahdia)
 450-P4.3.p17.100.001	The steel under the deck of the bridge	On the page	RUN move 17, squad, sentence 2	they go over the rail and down it	510-1 The Go Squad
 100-21.3.p17.600.019	Leah Turner	Acts	RUN move 17, squad, sentence 2	calls every hold: "Pipe, left hand. Next one's wet, skip it."	510-1 The Go Squad
 100-21.3.p17.620.047	Leah Turner	Knows	RUN move 17, squad, sentence 2	can see the steel when they can't	450-P4 The steel under the deck of the bridge
@@ -1412,9 +1412,9 @@ code	thing	concept	source	what	with
 100-19.3.p17.600.033	Tess Whitford	Acts	RUN move 17, squad, sentence 6	"She said 'when you're ready.'" "I'm going back up."	100-P2 Leta Owolowo
 100-21.3.p17.600.022	Leah Turner	Acts	RUN move 17, squad, sentence 7	"Somebody's on the bank. No flashlight. Not a cop."	100-2 Ruth Carter
 195-P4.3.p17.100.002	Eidolon	On the page	RUN move 17, squad, sentence 7	the one on the bank; the sentence doesn't name him	410-P37 The river bank under the bridge
-100-21.3.p17.620.049	Leah Turner	Knows	RUN move 17, squad, sentence 1	Leah's in Ahdia's chair, with the bridge on one screen and the hall on another. Ahdia's hand is up. "No," says Ruth. "Climb." The drone's on the island, minding the general. It can look from there, and it can't carry them.	
-100-2.3.p17.620.043	Ruth Carter	Knows	RUN move 17, squad, sentence 1	Leah's in Ahdia's chair, with the bridge on one screen and the hall on another. Ahdia's hand is up. "No," says Ruth. "Climb." The drone's on the island, minding the general. It can look from there, and it can't carry them.	
-100-12.3.p17.620.048	Ahdia Bacchus	Knows	RUN move 17, squad, sentence 1	Leah's in Ahdia's chair, with the bridge on one screen and the hall on another. Ahdia's hand is up. "No," says Ruth. "Climb." The drone's on the island, minding the general. It can look from there, and it can't carry them.	
+100-21.3.p17.620.049	Leah Turner	Knows	RUN move 17, squad, sentence 1	Leah's in Ahdia's chair, with the bridge on one screen and the hall on another. Ahdia's hand is up. "No," says Ruth. "Climb." The drone's on the island, and the bridge is outside its field. All it can do from there is look.	
+100-2.3.p17.620.043	Ruth Carter	Knows	RUN move 17, squad, sentence 1	Leah's in Ahdia's chair, with the bridge on one screen and the hall on another. Ahdia's hand is up. "No," says Ruth. "Climb." The drone's on the island, and the bridge is outside its field. All it can do from there is look.	
+100-12.3.p17.620.048	Ahdia Bacchus	Knows	RUN move 17, squad, sentence 1	Leah's in Ahdia's chair, with the bridge on one screen and the hall on another. Ahdia's hand is up. "No," says Ruth. "Climb." The drone's on the island, and the bridge is outside its field. All it can do from there is look.	
 100-21.3.p17.620.050	Leah Turner	Knows	RUN move 17, squad, sentence 2	They go over the rail. Leah can see the steel, and they can't. "Pipe, left hand. Next one's wet, skip it." She's always one hold ahead.	
 100-2.3.p17.620.044	Ruth Carter	Knows	RUN move 17, squad, sentence 2	They go over the rail. Leah can see the steel, and they can't. "Pipe, left hand. Next one's wet, skip it." She's always one hold ahead.	
 100-12.3.p17.620.049	Ahdia Bacchus	Knows	RUN move 17, squad, sentence 2	They go over the rail. Leah can see the steel, and they can't. "Pipe, left hand. Next one's wet, skip it." She's always one hold ahead.	
