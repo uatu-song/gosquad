@@ -2403,3 +2403,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** The squad crop-dust the crowd with smoke, their signature, in a circle that obscures everyone in a donut, and finish by landing coordinated in a hero pose in the center, ready to go.
 
 **Filed:** book-level; amends B-1011
+
+## 2027-01-01: move 24, squad: order of the hair and the arrival (B-1013)
+
+**Joe, verbatim:** "Asked 'does the arrival come before Ahdia at the camera, or after she and Tess blink out?': After"
+
+**Ruled:** The squad's smoke-ring arrival comes after Ahdia and Tess blink out with Kain's hair, not before.
+
+**Filed:** book-level; amends B-1012
