@@ -175,3 +175,5 @@ Learn: Joe took the docks. "Tomorrow night, late, masks on" and Kain keeping the
 ## Exile Island after chapter 2 (Joe, Dec 31 2026, 10:08 PM, B-0912)
 Told that the island is in the penthouse scene and in no half from move 3 to move 15: "That's a real gap. The dictator island thing is real. In previous drafts, the squad gets pushed to brink to the point of retreating to exile Island."
 Learn: the island is not a one-scene premise. Whether the retreat happens in this run, and when, is not set; asked.
+Asked "Does the squad retreat to Exile Island in this run too?": "idk, my point is it's not being used" (10:09 PM, B-0913)
+Learn: the retreat is not set. The complaint is that thirteen moves of halves never touch the island. It is running the whole time: 28 people held there, filmed by FAERIS, Ahdia's doing, the squad knows since the penthouse. Players should use it where their character would.
