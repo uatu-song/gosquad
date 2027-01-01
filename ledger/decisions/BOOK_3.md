@@ -1169,3 +1169,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Open question for Book 3: what brings Eidolon back with a fury. Joe thinks it has to be something that Kain does. What it is is not decided.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0858
+
+## 2026-12-31: The body burned; Eidolon now wants pain as well as fear (B-0862)
+
+**Joe, verbatim:** "the body burned. Eidolon understands pain in addition to fear and now he wants both."
+
+**Ruled:** What brings Eidolon back: his body burned in the lab fire at the end of Book 2 (Kain's burn). Eidolon now understands pain in addition to fear, and he wants both.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0861
