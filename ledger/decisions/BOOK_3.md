@@ -1289,3 +1289,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The Secretary taking the bottled Eidolon gives him an edge over Kain, but Kain only bears it to bide his time.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0877
+
+## 2026-12-31: move 11: what is open after the fence night (B-0880)
+
+**Joe, verbatim:** "Ben's running an investigation, right? Well, he's no tech whiz, but Tess is, so she's the one somehow blocking Kain from seeing what Ben's doing--he uncovers the link to Kain and bennett"
+
+**Ruled:** Ben is running an investigation; he is no tech whiz, Tess is; Tess is the one blocking Kain from seeing what Ben is doing; Ben uncovers the link to Kain and Bennett
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-TESS, ARCS:CHR-KAIN

@@ -79,3 +79,7 @@ After his answers the move was rated again and cleared at 7.2.
 - On moves where the board takes nothing (said of moves 10 to 12): "It's only quiet if we interpret it that way. It doesn't have to be loud, it can still be foreboding, it can still build something" Learn: a move with no capture is not a rest. It builds toward what is coming, and the reader should feel that.
 - On the Secretary of Defense: "Can we edit the SecDef to be part of reviving Eidolon. He sees the benefit of weaponizing fear. He's Donald Rumsfeld." Learn: he is a cold defense planner who sees fear as a weapon worth having, and he has a hand in bringing Eidolon back. Rumsfeld is the reference for his manner, never named on the page.
 - On the burned body in the tank at move 10, villains: "The body is not Eidolon. The \"vapor\" is." Learn: Eidolon is the vapor. A body is at most something he was put in. What wakes, hurts people and grows is the vapor.
+
+## Move 11, what the board's line means (Joe, Dec 31 2026, 8:04 PM)
+"Ben's running an investigation, right? Well, he's no tech whiz, but Tess is, so she's the one somehow blocking Kain from seeing what Ben's doing--he uncovers the link to Kain and bennett"
+Learn: Kain's line at Tess with Ben behind her = Tess's tech cover over Ben's investigation. Use Joe's words; how she blocks it is not set.
