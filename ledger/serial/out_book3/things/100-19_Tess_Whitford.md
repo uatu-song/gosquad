@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (78)
+## Rulings (79)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -83,7 +83,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-19.3.r00.900.075 | B-0988, Joe suggests it, subject to change | Ruled | Joe's suggestion, subject to change: at move 24, squad, Tess, sharper, more proficient and more unpredictable than ever, takes Kain's Eidolon ring, or whatever is more important than that to Kain. | Harding Kain, Eidolon, Kain's rings, Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift, Tess takes Kain's Eidolon ring, or whatever matters more to Kain |
 | 100-19.3.r00.900.076 | B-0990 | Ruled | Wherever Tess's blunder falls (on the board it is move 28, squad, the last squad move, not 26), whatever it is, it's out of rage and grief. | Grief and how to carry it, Tess's blunder, out of rage and grief, Leta Owolowo |
 | 100-19.3.r00.900.077 | B-0992 | Ruled | The threat of the whole team being wiped out falls where Diana acts (move 26, squad, her fourth hidden moment, B-0793). The squad stepping out of the threat at move 25, squad has to be something less dramatic than that. | Ahdia Bacchus, Ruth Carter, Ben Bukowski, The Go Squad, Diana (Ahdia Prime), The whole squad nearly wiped out, where Diana acts |
-| 100-19.3.r00.900.078 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.078 | B-0994, who says the first speech a maybe | Ruled | Joe's own exchange for the final confrontation. One of the villains, maybe Whitford, says, probably to Gloom Girl, masked: "Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl: "We can, sure. But look around. . . dad." She unmasks to him. "There's no place than here. No better time than now." A dramatic thing follows. The unmasking is Joe's to introduce and he has. Which move it falls on is not said. | Chief John Whitford, "No better place, no better time", "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The marchers, The squad's masks, Gloom Girl unmasks to her father: "look around. . . dad.", The protesters stand as the squad's king in the final confrontation |
+| 100-19.3.r00.900.079 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (4)
+## Rulings (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,3 +10,4 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 340-5.3.r00.900.002 | B-0924 | Ruled | Only Korede sees Tess's face when she takes the mask off; not the cops, not the marchers. | Tess Whitford, Korede Owolowo, THE POLICE, everything, The marchers, Tess takes off her mask when Leta dies, and Korede sees it's her |
 | 340-5.3.r00.900.003 | B-0925, changed in part by B-0953 | Ruled | She takes her mask off to hold Leta in her arms and wail in tears. (Filed as Tess: Joe's earlier words were 'Tess removes her mask'.) | Tess Whitford, Leta Owolowo, Tess takes off her mask when Leta dies, and Korede sees it's her, Webb kills Leta |
 | 340-5.3.r00.900.004 | B-0926, changed in part by B-0952 | Ruled | Leah is at the hall out of costume, as Leah Turner (Joe: I think it works). | Leah Turner, The church hall where Leta thanks the marchers, Leah sacrifices herself for Tess |
+| 340-5.3.r00.900.005 | B-0994, who says the first speech a maybe | Ruled | Joe's own exchange for the final confrontation. One of the villains, maybe Whitford, says, probably to Gloom Girl, masked: "Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl: "We can, sure. But look around. . . dad." She unmasks to him. "There's no place than here. No better time than now." A dramatic thing follows. The unmasking is Joe's to introduce and he has. Which move it falls on is not said. | Tess Whitford, Chief John Whitford, "No better place, no better time", "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The marchers, Gloom Girl unmasks to her father: "look around. . . dad.", The protesters stand as the squad's king in the final confrontation |

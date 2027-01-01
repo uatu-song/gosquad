@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 301 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 302 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -17,12 +17,12 @@
 | 100-2 | Ruth Carter | 32 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 67 | 8 | 49 |
 | 100-16 | Ben Bukowski | 21 | 1 |  |
-| 100-19 | Tess Whitford | 78 | 2 | 6 |
+| 100-19 | Tess Whitford | 79 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
 | 100-22 | Dr. Jericho | 2 |  | 20 |
 | 100-23 | Harding Kain | 45 | 2 | 13 |
-| 100-32 | Chief John Whitford | 16 | 1 | 1 |
+| 100-32 | Chief John Whitford | 17 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 16 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 14 | 1 | 8 |
@@ -43,7 +43,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 34 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 35 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 9 |  | 3 |
 | 180-5 | Regular police officers | 18 |  |  |
 | 180-12 | Cosmic beings | 8 |  |  |
@@ -55,7 +55,7 @@
 |---|---|---|---|---|
 | 190-9 | The people of Caledonia | 1 |  | 1 |
 | 190-18 | CADENS operatives by codename | 2 |  |  |
-| 190-P1 | The marchers | 7 |  |  |
+| 190-P1 | The marchers | 8 |  |  |
 | 190-P2 | The riot police at the march | 2 |  |  |
 | 190-P31 | The people Leta brings to the courthouse steps | 3 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
@@ -139,7 +139,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 340-5 | The squad's masks | 4 |  |  |
+| 340-5 | The squad's masks | 5 |  |  |
 | 340-10 | Kain's rings | 2 |  |  |
 
 ## 350 Props: personal and household
@@ -238,6 +238,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 710-3 | "No better place, no better time" | 1 |  |  |
 | 710-4 | The parents' disappearance in Montana | 1 |  | 6 |
 | 710-7 | Freezing time costs Ahdia something | 1 |  |  |
 | 710-13 | Kain collects artifacts | 1 |  |  |
@@ -256,7 +257,7 @@
 | 710-P54 | Kain suddenly escalates |  | 1 |  |
 | 710-P72 | Leah is rounded up and held | 1 |  |  |
 | 710-P78 | Leah's knee puts her out | 1 |  |  |
-| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 |  | 1 |
+| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 4 |  | 1 |
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
 | 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 5 |  |  |
 | 710-P153 | Webb kills Leta | 11 | 1 |  |
@@ -289,8 +290,9 @@
 | 710-P188 | Kain changes from killing the voters he can't convert to making them mindless | 1 |  |  |
 | 710-P189 | Tess takes Kain's Eidolon ring, or whatever matters more to Kain | 1 |  |  |
 | 710-P190 | Tess's blunder, out of rage and grief | 1 |  |  |
-| 710-P191 | The protesters stand as the squad's king in the final confrontation | 1 |  |  |
+| 710-P191 | The protesters stand as the squad's king in the final confrontation | 2 |  |  |
 | 710-P192 | The whole squad nearly wiped out, where Diana acts | 1 |  |  |
+| 710-P193 | Gloom Girl unmasks to her father: "look around. . . dad." | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -651,6 +653,7 @@
 - B-0991: Yes to both: the Eidolon rewrites in halves 29 to 45 (move 15, squad to move 23, squad) as written on the plan, and move 23 on both sides (halves 45 and 46) as changed at Joe's word.
 - B-0992: The threat of the whole team being wiped out falls where Diana acts (move 26, squad, her fourth hidden moment, B-0793). The squad stepping out of the threat at move 25, squad has to be something less dramatic than that.
 - B-0993: For the final confrontation (moves 24 to 28), the protesters are the pressure point: they stand as the squad's king, at least for this purpose. Every threat to the squad's king in those moves is a threat to the march.
+- B-0994: Joe's own exchange for the final confrontation. One of the villains, maybe Whitford, says, probably to Gloom Girl, masked: "Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl: "We can, sure. But look around. . . dad." She unmasks to him. "There's no place than here. No better time than now." A dramatic thing follows. The unmasking is Joe's to introduce and he has. Which move it falls on is not said.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

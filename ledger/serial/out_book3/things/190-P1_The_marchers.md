@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (7)
+## Rulings (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,3 +13,4 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 190-P1.3.r00.900.005 | B-0985, changed in part by B-0993 | Ruled | The marchers who don't leave (B-0975) are the victims of Eidolon's final rage fear, which threatens to kill everyone or leave them as zombie husks. Kain thinks that will help his polling numbers. Which moves this falls on is not said; the Exile Island stream is what ends Eidolon as a weapon (B-0168, B-0980). | Eidolon, Harding Kain, Exile Island, The city marches in force with Leta's name and Isaiah Bennett's, Eidolon's final rage fear, on the march that persists, The Exile Island show streamed on every screen, which neutralizes Eidolon |
 | 190-P1.3.r00.900.006 | B-0986 | Ruled | In Book 2 Kain wanted to kill the voters he couldn't convert. In Book 3 he changes his approach: he has Eidolon make them mindless. | Harding Kain, Eidolon, The city marches in force with Leta's name and Isaiah Bennett's, Eidolon's final rage fear, on the march that persists, Kain changes from killing the voters he can't convert to making them mindless |
 | 190-P1.3.r00.900.007 | B-0993 | Ruled | For the final confrontation (moves 24 to 28), the protesters are the pressure point: they stand as the squad's king, at least for this purpose. Every threat to the squad's king in those moves is a threat to the march. | The Go Squad, The city marches in force with Leta's name and Isaiah Bennett's, The protesters stand as the squad's king in the final confrontation, Eidolon's final rage fear, on the march that persists |
+| 190-P1.3.r00.900.008 | B-0994, who says the first speech a maybe | Ruled | Joe's own exchange for the final confrontation. One of the villains, maybe Whitford, says, probably to Gloom Girl, masked: "Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl: "We can, sure. But look around. . . dad." She unmasks to him. "There's no place than here. No better time than now." A dramatic thing follows. The unmasking is Joe's to introduce and he has. Which move it falls on is not said. | Tess Whitford, Chief John Whitford, "No better place, no better time", "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The squad's masks, Gloom Girl unmasks to her father: "look around. . . dad.", The protesters stand as the squad's king in the final confrontation |

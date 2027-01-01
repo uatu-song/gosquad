@@ -1219,3 +1219,8 @@ N Joe's "at least for this purpose". Moves 24 to 28; no scene is placed yet.
 J B-0992 "then the whole team wipeout threat should happen then"
 S B-0793@3 on its last move, 26
 N The threat falls where Diana acts, and the squad stepping out of the threat at move 25, squad has to be less dramatic than that (B-0992). No scene is placed yet.
+= dadunmask
+J B-0994 "We can, sure. But look around. . . dad."
+S* B-0666 Kain, Whitford and the Secretary do not know who the squad are
+P* B-0994@3 She unmasks to him
+N Joe's own exchange. That it's Whitford who speaks, and to Gloom Girl, is "maybe" and "probably". A dramatic thing follows and isn't said. No move set.
