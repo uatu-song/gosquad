@@ -2635,3 +2635,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** In the Book 3 scene where Ahdia transcends and faces Bellatrix, Bellatrix speaks to her thinking her plan is complete. It should be eerily and creepily tender, playing as menacing to the reader, though we later learn it is genuine. The words themselves are not set (being worked out in the treatment thread). Joe's sentence reads 'her plan to get is her complete' as typed.
 
 **Filed:** ARCS:CHR-BELLATRIX, ARCS:CHR-AHDIA; amends B-1048
+
+## 2027-01-01: the CR-8 scene placed: the night Leta dies, with Bellatrix's lines (B-1050)
+
+**Joe, verbatim:** "Card in the treatment thread, 'Write the CR-8 scene into the night Leta dies, with these lines?' (The scene goes into the Book 3 treatment a street short of the hall, with these lines and the earlier setup for the CR-8 and the suit.): Write it in. Then, 1:32 PM: "At long last...""
+
+**Ruled:** Taken by Joe on a card; in the treatment only, the written halves are not changed. PLACE (the treatment thread's, taken by Joe): move 8, squad ('Where the truck stopped'): Ryu gives Ahdia the untested, slow CR-8. Move 16, squad ('No better place'): she changes into Firas's battlesuit, slightly too big. Move 17 into 18, squad ('A street short'), a street short of the hall: while everything is stopped she comes apart, injects herself, transcends, faces Bellatrix, is pulled back without knowing why, falls in the road; Ryu finds the empty injector in her leg. BELLATRIX'S LINES (the treatment thread's, taken by Joe): 'There you are.' 'You are so tired. I know. I have watched every day of it.' 'I let you struggle. It was the kindest thing I could do.' 'You do not have to fix anything now. It is finished. Come and wash up.' and, as Ahdia slips away, 'Where are you going?' JOE'S OWN, sent right after: 'At long last...' (read by the treatment thread as her opening, before 'There you are.'; Joe did not say where it goes). Joe's own from before: the CR-8, injecting herself, facing Bellatrix, the unexplained pull, the minute, the suit slightly too big (B-1040, B-1042, B-1043).
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-BELLATRIX; amends B-1045, B-1047
