@@ -1,5 +1,7 @@
 # Book 3, actual run. Move 18, villains: 18... Nxb4 (Officer Webb takes Leah's piece)
 
+**BEING REWRITTEN. Don't use this version.** The author has changed what happens (B-0922): an army of cops in riot gear, Webb one of many, Korede there, Tess masked and taking the mask off at Leta's death. Waiting on the author before it's written.
+
 File numbers count halves. Earlier: `QC_RUN1_MOVE_35.md` is move 18, squad (out of the fog, the same night); `QC_RUN1_MOVE_30.md` is move 15, villains (the bullhorn, the sleeve); `QC_RUN1_MOVE_27.md` is move 14, squad (the knocked-down hall); `QC_RUN1_MOVE_14.md` is move 7, villains (Webb gets his uniform back).
 
 **When:** the last hour before light, the same night as the docks, the bridge and the fog.
