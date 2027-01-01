@@ -819,3 +819,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The series has absurdities, but they are not random and they are highly measured. Eidolon and the fitted sheet was random absurdity, and Joe calls it almost insulting.
 
 **Filed:** book-level
+
+## 2026-12-31: The body is not Eidolon; the vapor is (B-0873)
+
+**Joe, verbatim:** "The body is not Eidolon. The "vapor" is."
+
+**Ruled:** The body is not Eidolon. The vapor (the mist) is. Said of move 10, villains of the Book 3 run, where the players had a burned body in a tank as the thing that wakes and hurts.
+
+**Filed:** ARCS:CHR-EIDOLON
