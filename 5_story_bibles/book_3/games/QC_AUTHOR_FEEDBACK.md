@@ -279,3 +279,5 @@ Asked whether the rest of the night runs: Whitford turns on them and shuts the b
 Learn: minutes, not hours. No "most of an hour" in the fog, no "a few hours before light", no stop anywhere.
 Asked "Is Leah masked at the hall?" Joe (Jan 1, 12:15 AM, B-0950): "No, Leah is injured, non-combatant"
 Learn: Leah is not in the fight that night. The injury on record is her knee (fence at move 9, villains; gone again at move 13, villains). She is at the hall as herself.
+Joe (Jan 1, 12:16 AM, B-0951, replaces B-0950): "Actually, let's have her suited up. She's a tough as nails derby girl. she's limping but that's not enough to sideline her, despite how much Victor wishes she would"
+Learn: Leah is in costume for the entrance, the bridge, the bank and the hall. Limping. Victor wants her out of it and doesn't get his way.
