@@ -2410,8 +2410,8 @@
   "fixed": "The piece that came out at move 8 steps in front of the piece Kain's side is aimed at. Their best move so far. Nothing is taken. A nimble move.",
   "beat": [
    [
-    "Late, at Tess's window. Ben's on speaker, eating. His computer's been slow all week. \"Ruth said ring you before I touch anything.\" \"And what had you touched?\" \"Before she said it?\"",
-    "Ruth acts, and she's only mentioned. Regard for Ben very high, and it rises 2. Trust a little low. Timing high.",
+    "Late, at Tess's window. Ben's on speaker, eating. His computer's been slow all week. \"Ruth said ring you before I touch anything.\" \"She says you're the best man she knows, and not to let you near a computer.\" \"She nearly asked Ryu.\" \"Why didn't she?\" \"She made a face.\"",
+    "Ruth acts, and she's only mentioned. Regard for Ben very high, and it rises 2. Trust a little low. Regard for Ryu low, trust a little high. Timing high.",
     [
      "Tess",
      "Ben"
@@ -2433,7 +2433,7 @@
     ]
    ],
    [
-    "Ben reads what he found. Kain's foundation paid two men to follow Isaiah Bennett for a month. They were pulled off early, the day before Webb shot him. \"Webb works for my dad,\" Tess says. \"I know,\" says Ben.",
+    "Ben reads what he found. Kain's foundation paid two men to follow Isaiah Bennett for a month. They were pulled off early, the day before Webb killed him. \"That's the hall again,\" Tess says. \"So that's twice.\" \"Twice that I know of.\" \"Webb works for my dad.\" \"I know,\" says Ben.",
     "Joe: \"he uncovers the link to Kain and bennett\".",
     [
      "Tess",
@@ -2441,10 +2441,11 @@
     ]
    ],
    [
-    "She has his screen up on hers. The arrow starts to move by itself, for the corner with his name in it. She drags it back. \"You've got a crumb in it. Pull the plug.\" \"Was one of those the lamp?\" \"Yeah,\" says Ben, in the dark. She laughs, and her head goes back.",
-    "Luck high.",
+    "A picture opens on her screen: Ben's ceiling, and half of Ben's chin. She didn't open it. \"Put your thumb over it.\" \"I'm holding a sandwich.\" \"Then use the sandwich.\" She starts to lie to him about it, and hears herself. \"Somebody's looking for you. I did that to Ruth. I'm not doing it to you. Pull the plug. All of them.\" \"Was one of those the lamp?\" \"Yeah,\" says Ben, in the dark. She laughs, and her head goes back.",
+    "Joe: \"she's the one somehow blocking Kain\". Luck high.",
     [
-     "Tess"
+     "Tess",
+     "Ben"
     ]
    ],
    [
@@ -2455,7 +2456,7 @@
     ]
    ],
    [
-    "\"That night on the roof, I said they were doing their jobs,\" Ben says. She turns Isaiah's photograph to face her. \"Maybe he was.\" They'll tell Ruth first. \"You going to tell Leta?\" \"She's busy. We're both, like, busy.\"",
+    "\"That night on the roof, I said they were doing their jobs,\" Ben says. She turns Isaiah's photograph to face her. \"Maybe he was.\" Ruth texts. \"Did he ring?\" \"He rang.\" It takes her three goes to send \"Good.\" \"You going to tell Leta?\" \"She's busy. We're both, like, busy.\"",
     "Ben's side of the Book 2 argument. Tess is still keeping out of Leta's way.",
     [
      "Tess",
@@ -2463,7 +2464,7 @@
     ]
    ],
    [
-    "Leta comes round the corner. Tess shuts the laptop and turns the shower on. \"Is that water?\" \"You're breaking up. Don't plug anything in.\" \"Wasn't going to.\"",
+    "Leta comes round the corner. Tess shuts the laptop and turns the shower on while she finds her shoes. \"Is that water?\" \"You're breaking up. Don't plug anything in.\" \"Wasn't going to.\" When Leta gets in, the shower's wet and there's nobody home.",
     "Move 9: \"The shower's wet when I get home.\"",
     [
      "Tess",
@@ -2484,6 +2485,71 @@
    "\"Okay. I guess it can be something like a hitman, a sniper bullet that mysteriously disappears (Diana).\"",
    "\"She's on the phone with Ben, who's on his own computer getting tech support from her. She teases him on his poor cybersecurity.\"",
    "\"He can take that teasing while he explains what he was trying to do and what he's found out in his search\""
+  ],
+  "open": [],
+  "later": []
+ },
+ "22": {
+  "fixed": "Their strongest piece moves for the first time. It doesn't strike. It stands directly behind Kain's piece, on the same line. A mistake: there was a better square. A thinking move.",
+  "beat": [
+   [
+    "Kain's office, at night, a few days after the shot. Kain is on his feet, about to leave. Whitford has one minute, and a rifle casing in his closed hand. He dug it out of a roof gutter himself.",
+    "Skill and luck high: he found where the man lay before anybody else did. Timing low.",
+    [
+     "Whitford",
+     "Kain"
+    ]
+   ],
+   [
+    "He reports it like any other call. One shot, from the roof across from his daughter's building. No glass, no bullet. \"Was she hurt, John?\" \"No, sir. She doesn't know.\"",
+    "Joe: \"Kain putting a hit on Tess is also antagonizing whitford\".",
+    [
+     "Whitford",
+     "Kain"
+    ]
+   ],
+   [
+    "\"Your man was off that corner. Just for the hour.\" \"An hour,\" says Kain, and waits for him to go on. Whitford doesn't.",
+    "Insight high: he knows what an empty post means. Nerve low: he doesn't accuse him.",
+    [
+     "Whitford",
+     "Kain"
+    ]
+   ],
+   [
+    "Kain holds his arms a little out and turns round, without looking to see who'll bring the coat. Whitford takes it off the chair and steps in behind him. Both of them face the dark window.",
+    "The board: he comes up and stands directly behind Kain's piece.",
+    [
+     "Whitford",
+     "Kain"
+    ]
+   ],
+   [
+    "\"What's in your hand?\" Kain says to the glass, doing up a button. \"Nothing, sir.\" He finishes the button.",
+    "Notice a little high: Kain sees the fist.",
+    [
+     "Whitford",
+     "Kain"
+    ]
+   ],
+   [
+    "\"Whatever's next, my people are right behind you.\" Kain goes out. Whitford follows half a step back, his fist still shut.",
+    "Charisma a little low: it sounds like begging. Cost a little high: Kain knows he can shoot at the man's daughter and keep the man.",
+    [
+     "Whitford",
+     "Kain"
+    ]
+   ]
+  ],
+  "rests_on": "The shot at Tess's window, and Whitford going round Kain at the end of Book 2.",
+  "rests_why": "Move 11, squad, and Book 2.",
+  "honors_to": "Kain's next strike goes with the police at its back. Whitford has promised that before he knows what it is.",
+  "honors_to_why": "The board: both pieces point the same way, and Kain's takes at 13.",
+  "present": [
+   "A guard at the door"
+  ],
+  "rulings": [
+   "\"Kain putting a hit on Tess is also antagonizing whitford\""
   ],
   "open": [],
   "later": []
