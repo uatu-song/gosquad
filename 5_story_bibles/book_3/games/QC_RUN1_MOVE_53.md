@@ -40,20 +40,20 @@ On the whole of it, beats 1 to 10: "Take it"
 - **Skill, high:** he's spent the last ten minutes turning people on their sides. So half the street's facing the right way.
 - **Timing, high:** the phone lights up in the hand of somebody he's only just turned over.
 - **Insight, a little high:** he doesn't know what's on it, or why it works. He sees her eyes move, and that's enough.
-- **Notice, a little low:** he goes round Kain. The ring's right there, and he's looking at somebody's breathing.
+- **Notice, a little low:** he goes round Kain. The ring's right there, and nobody's told him what it does, and he's looking at somebody's breathing.
 - **Charisma, a little low:** he doesn't say a word to anybody.
 - **Nerve, a little high:** he's nearer to Kain than anybody's been, apart from Tess.
 - **Luck, a little high:** people fell down with their phones in their hands.
 - **His power, up one:** nobody else on that road could have done it, and it's all hands.
 - **Not in the roll:** Ryu, Bourn, and what happens to Eidolon.
 
-- **The board in the story:** the strongest piece they've got has sat still the whole book, and when it does move it goes one step, and it's the man who wouldn't leave the road. He said he wasn't walking past anybody, and he doesn't. What he goes round to get to them is the ring. That's the finish, missed again, and he'd do it again.
+- **The board in the story:** the strongest piece they've got has sat still the whole book, and when it does move it goes one step, and it's the man who wouldn't leave the road. He said he wasn't walking past anybody, and he doesn't. What he goes round to get to them is the ring. That's the finish, missed again. If he'd known, he might still have done it.
 - **Why it works:** Eidolon can only turn up what's there. For as long as somebody's nearly laughing, it isn't there. They'd been making the black for him, so he loses it the way he got it.
 - **What the reader sees:** one of the worst men in the world crying about his curly fries, and it saves the city.
 - **On Ahdia:** it's the thing they were all angry with her about at move 2, and it's the thing that works. Nobody tells her so, and she didn't do it.
-- **Who knows what:** Ryu and Bourn know who put it on the screens. The five of them know whose show it is, and they don't know who sent it. The street doesn't know any of that, and nobody's name's on it. The whole world's seen where those men went. Kain thinks they're laughing at him.
+- **Who knows what:** Ryu and Bourn know who put it on the screens. The five of them know whose show it is, and they don't know who sent it. Ben doesn't know what the ring does. The street doesn't know any of that, and nobody's name's on it. The whole world's seen where those men went. Kain thinks they're laughing at him.
 - **Where the rest are:** Leah's in the bed next to Ryu, and she hasn't woken up. Tess is down on the steps. Victor's across the road from Korede. The gray body's standing in the road, and the soldier in it's alive. What's left of Eidolon went down the drains. He isn't dead, and he's nobody's weapon now. The Brutes are still up the road. Kain's still got the ring, and there's nothing on the other end of it. Nobody translocates, and no time's stopped.
-- **Rests on:** the penthouse meeting, and the show, at move 2, squad; "Two beef and cheddars. Curly fries," at moves 17 and 18, squad; the drone Ryu smuggled her, at move 2; "You have my authorization," and the order that came fourteen hours late, in Book 1 and at move 12, squad; everybody breathing together, at move 26, villains; "You see somebody go down, you get them up," in the MCC; the white breath, at move 17, villains.
+- **Rests on:** the penthouse meeting, and the show, at move 2, squad; "Two beef and cheddars. Curly fries," at moves 17 and 18, squad; the drone Ryu smuggled her, at move 2; "You have my authorization," and the order that came fourteen hours late, in Book 1 and at move 12, squad; everybody breathing together, at move 26, villains; "You see somebody go down, you get them up," in the MCC; the kid's eyes coming round when Ben spoke to him, at move 17, villains.
 - **Leads to:** people can stand up. Every screen in the world's got those men on it, and somebody's going to want the street cleared.
 - **Takes away:** Kain's biggest weapon. And the island isn't a secret any more.
 - **Invented for this half:** the pulse, the keyboard, and the keys out loud; Bourn's code, and both their lines; the general crying; the woman and her phone; going round Kain; "Do that again"; the holes, the black rain, and the body locking; "What's funny?"; Ahdia laughing and crying.
