@@ -1713,3 +1713,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Eidolon as a gas entity does not work. He has to be embodied. How is NOT chosen; Joe named three ways: Kain builds another clone (only Kain has that tech, from Bellatrix; the US government does not); the Secretary uses the tech the government does have ('robocop him, or something'); or a soldier is forced to ingest or inject the liquid and becomes a husk Eidolon inhabits.
 
 **Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-31: Eidolon's body in Book 3 (B-0934)
+
+**Joe, verbatim:** "I think some kind of Frankenstein of tech and biology"
+
+**Ruled:** Some kind of Frankenstein of tech and biology. Whose biology is not said.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0933
