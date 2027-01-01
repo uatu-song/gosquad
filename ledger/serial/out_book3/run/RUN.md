@@ -1,6 +1,6 @@
 # Book 3, the actual run
 
-Moves as they clear. Slot `pNN` = cleared to go on (moves 1 to 10 by the quality board; move 11 with no board) and Joe has not ratified it, so it may change; `bNN` = ratified by Joe. In no total and not on the timeline yet. Built by testrun.py run.
+Moves as they clear. Slot `pNN` = cleared to go on (moves 1 to 10 by the quality board; moves 11 and 12 with no board) and Joe has not ratified it, so it may change; `bNN` = ratified by Joe. In no total and not on the timeline yet. Built by testrun.py run.
 
 ## Move 1, squad: cleared, not ratified
 
@@ -912,7 +912,7 @@ Story time T5.2920.085 (provisional, not on the timeline). Cleared: shown to Joe
 
 1. Kain's office, at night, a few days after the shot. Kain is on his feet, about to leave. Whitford has one minute, and a rifle casing in his closed hand. He dug it out of a roof gutter himself.
    Known by: Whitford, Kain.
-2. He reports it like any other call. One shot, from the roof across from his daughter's building. No glass, no bullet. "Was she hurt, John?" "No, sir. She doesn't know."
+2. He reports it like any other call. A forced roof door, across from his daughter's building. One casing, so one shot. No broken glass, no bullet. "Was she hurt, John?" "No, sir. She doesn't know."
    Known by: Whitford, Kain.
 3. "Your man was off that corner. Just for the hour." "An hour," says Kain, and waits for him to go on. Whitford doesn't.
    Known by: Whitford, Kain.
@@ -928,7 +928,7 @@ Story time T5.2920.085 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-32.3.p11.100.003 | Chief John Whitford | On the page | in Kain's office with one minute of his time | 450-6 Kain's office over the city |
 | 100-32.3.p11.600.009 | Chief John Whitford | Acts | dug the casing out of a roof gutter himself | 311-P3 The casing from the shot at Tess's window |
 | 311-P3.3.p11.100.001 | The casing from the shot at Tess's window | On the page | in his closed hand | 100-32 Chief John Whitford |
-| 100-32.3.p11.600.010 | Chief John Whitford | Acts | reports the shot like any other call: no glass, no bullet | 100-23 Harding Kain |
+| 100-32.3.p11.600.010 | Chief John Whitford | Acts | reports it like any other call: a forced roof door, one casing, no broken glass, no bullet | 100-23 Harding Kain |
 | 100-23.3.p11.600.007 | Harding Kain | Acts | "Was she hurt, John?" | 100-32 Chief John Whitford |
 | 100-32.3.p11.620.012 | Chief John Whitford | Knows | one shot was fired at his daughter's window; she doesn't know | 100-19 Tess Whitford |
 | 100-32.3.p11.600.011 | Chief John Whitford | Acts | says his man was off that corner for the hour, and stops short of accusing him | 100-23 Harding Kain |
@@ -944,6 +944,82 @@ Story time T5.2920.085 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-32.3.p11.630.001 | Chief John Whitford | Setup planted | has promised the police for Kain's next strike before he knows what it is | 100-23 Harding Kain |
 | 100-23.3.p11.500.004 | Harding Kain | Relationship | knows he can shoot at the man's daughter and keep the man | 100-32 Chief John Whitford |
 | 520-1.3.p11.200.003 | Caledonia Police (CCPD) | Fact | promised to Kain's next strike | 100-23 Harding Kain |
+
+## Move 12, squad: cleared, not ratified
+
+Story time T5.2920.090 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: Bourn learns of the attempt through her network and goes herself, up close, silencer, in and out via FAERIS, right between the eyes, and it's a clone (B-0887, B-0888). The rest is the players' picks; late evening, after the shot at Tess.
+
+1. Bourn's office at CADENS HQ, late evening. Mack reads her a report. A rifleman is telling people he fired at Tess Whitford's window, for Kain's money, and nothing arrived. "No hole. No bullet. He went back and counted his rounds." Bourn looks at it a beat too long. "Something you recognize, ma'am?" "Turn the page, Colonel."
+   Known by: Bourn, Mack.
+2. "So we build the file and we wait," says Mack. "Your rule, ma'am. Shall I ask for authorization?" "Last time it came fourteen hours late." He offers a team, then himself. "Good night, Colonel." Alone, she checks Kain's evening: an interview, going out live. "Then it's him." She takes a pistol and silencer from the drawer, moves Geneva's page to fit them in her jacket, and tells the drone where.
+   Known by: Bourn.
+3. She lands in a wardrobe in a TV studio dressing room, among eleven of the same suit. Through the gap: Kain in a makeup chair, paper bib on, no hair. She waits. The makeup woman goes to fetch his hair, passes the wardrobe without looking, and shuts the door behind her.
+   Known by: Bourn.
+4. She steps out. He finds her in the mirror and turns the chair round. "Hair?" "No." One shot, right between the eyes.
+   Known by: Bourn.
+5. He starts to run, from the edges in, like a candle. The rings drop one at a time. "Confirmed kill?" she asks nobody. A monitor faces the chair. On it, marked LIVE, Kain laughs at the host's joke. His hair is perfect.
+   Known by: Bourn.
+6. Mack is back in her office with two coffees. He looks at her cuff. It's wet. "Where were you?" "Out." He takes both coffees with him. She shuts the report. The top page is an address with two names on it, Tess's and Leta's. She doesn't read it, and nobody has been sent there.
+   Known by: Bourn.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-55.3.p12.100.002 | Director Harriet Bourn | On the page | in her office at CADENS HQ | 440-22 Bourn's office |
+| 100-56.3.p12.600.002 | Colonel Bentley Mack | Acts | reads her the report on the shot | 100-55 Director Harriet Bourn |
+| 330-P28.3.p12.100.001 | The report on the shot at Tess | On the page | says a rifleman fired at Tess for Kain's money and nothing arrived | 100-19 Tess Whitford |
+| 100-55.3.p12.620.011 | Director Harriet Bourn | Knows | Kain paid for a shot at Tess, and the bullet vanished | 100-23 Harding Kain |
+| 100-P48.3.p12.600.002 | The man on the roof who shoots at Tess | Acts | is telling people about it, and went back to count his rounds |  |
+| 100-55.3.p12.600.006 | Director Harriet Bourn | Acts | "Turn the page, Colonel." Won't say what she recognizes | 100-56 Colonel Bentley Mack |
+| 100-56.3.p12.600.003 | Colonel Bentley Mack | Acts | offers a team, then himself | 100-55 Director Harriet Bourn |
+| 100-55.3.p12.600.007 | Director Harriet Bourn | Acts | turns him down and doesn't say why | 100-56 Colonel Bentley Mack |
+| 100-55.3.p12.500.002 | Director Harriet Bourn | Relationship | keeps him out of it | 100-56 Colonel Bentley Mack |
+| 100-55.3.p12.200.001 | Director Harriet Bourn | Fact | goes without authorization; the last one came fourteen hours late |  |
+| 330-P27.3.p12.100.001 | Geneva's crossed-out page, carried by Bourn | On the page | moved to fit the pistol in her jacket | 100-55 Director Harriet Bourn |
+| 311-P5.3.p12.100.001 | Bourn's pistol and silencer | On the page | taken from her drawer | 100-55 Director Harriet Bourn |
+| 210-2.3.p12.610.001 | FAERIS | Used | she tells the drone where to take her | 100-55 Director Harriet Bourn |
+| 100-55.3.p12.100.003 | Director Harriet Bourn | On the page | translocates into a wardrobe in a dressing room | 410-P36 The TV studio dressing room |
+| 100-P50.3.p12.600.001 | Kain's makeup woman | Acts | goes to fetch his hair and shuts the door without seeing Bourn | 100-P49 The Kain copy Bourn shoots |
+| 100-P49.3.p12.600.001 | The Kain copy Bourn shoots | Acts | "Hair?" | 100-55 Director Harriet Bourn |
+| 100-55.3.p12.600.008 | Director Harriet Bourn | Acts | "No." One shot, right between the eyes | 100-P49 The Kain copy Bourn shoots |
+| 311-P5.3.p12.610.001 | Bourn's pistol and silencer | Used | one shot, up close | 100-P49 The Kain copy Bourn shoots |
+| 100-P49.3.p12.230.001 | The Kain copy Bourn shoots | Body | runs like a candle, and the rings drop one at a time |  |
+| 720-27.3.p12.200.001 | Kain has copies of himself | Fact | the one she shot is a copy | 100-P49 The Kain copy Bourn shoots |
+| 100-23.3.p12.100.002 | Harding Kain | On the page | live on a monitor, laughing at the host's joke | 410-P36 The TV studio dressing room |
+| 100-55.3.p12.620.012 | Director Harriet Bourn | Knows | the real one is alive and on the air | 100-23 Harding Kain |
+| 100-55.3.p12.500.003 | Director Harriet Bourn | Relationship | tried to kill him and got a copy | 100-23 Harding Kain |
+| 100-56.3.p12.600.004 | Colonel Bentley Mack | Acts | sees her wet cuff, asks where she was, and takes both coffees with him | 100-55 Director Harriet Bourn |
+| 100-56.3.p12.500.001 | Colonel Bentley Mack | Relationship | gets "Out" and no more | 100-55 Director Harriet Bourn |
+| 350-42.3.p12.100.001 | Mack's coffee cups | On the page | he brings two and takes both away | 100-56 Colonel Bentley Mack |
+| 100-55.3.p12.200.002 | Director Harriet Bourn | Fact | doesn't read the address with two names on it; nobody has been sent there | 100-19 Tess Whitford |
+| 100-P2.3.p12.200.002 | Leta Owolowo | Fact | her name is on that page too; she is unwarned and unguarded | 100-55 Director Harriet Bourn |
+
+## Move 12, villains: cleared, not ratified
+
+Story time T5.2920.095 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; all the players' picks; the night after the TV show.
+
+1. The night after the TV show. The old city jail, shut for years, where Caledonia's two rivers meet. A police wagon backs up and Kain climbs down from it, rings on, hair perfect. Whitford walks him in past a shut door. A woman is crying behind it. Neither man slows.
+   Known by: Whitford, Kain.
+2. Top floor, last cell, a barred window over both rivers. "You've put me in a cell, John." "The door was shut. Nobody came in. So they were already in. The makeup girl, or somebody she opened up for." "She does my hair, John."
+   Known by: Whitford, Kain.
+3. His radio asks about the line at the courthouse fence. The march is down to a few dozen, and somebody could finish it tonight. "Leave them. Everybody to the bridge."
+   Known by: Whitford, Kain.
+4. Kain sits down on the bed. "Leave the light on." "I'll be outside, sir." Whitford locks the door and tries it twice. Behind him, the lamp shows an empty corner of the cell.
+   Known by: Whitford, Kain.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-23.3.p12.100.003 | Harding Kain | On the page | climbs down from a police wagon at the old jail | 410-P35 The old city jail where the two rivers meet |
+| 100-32.3.p12.600.015 | Chief John Whitford | Acts | walks him in past a shut door | 100-23 Harding Kain |
+| 100-P50.3.p12.100.001 | Kain's makeup woman | On the page | held behind a shut door, crying | 410-P35 The old city jail where the two rivers meet |
+| 100-32.3.p12.240.003 | Chief John Whitford | Mind | thinks, wrongly, it was an inside job by the makeup woman or somebody she let in | 100-P50 Kain's makeup woman |
+| 100-23.3.p12.600.010 | Harding Kain | Acts | "You've put me in a cell, John." | 100-32 Chief John Whitford |
+| 100-23.3.p12.600.011 | Harding Kain | Acts | "She does my hair, John." Doesn't believe it, and doesn't correct him | 100-32 Chief John Whitford |
+| 100-23.3.p12.500.005 | Harding Kain | Relationship | lets him go on being wrong | 100-32 Chief John Whitford |
+| 100-32.3.p12.600.016 | Chief John Whitford | Acts | calls everybody off the march and to the bridge | 520-1 Caledonia Police (CCPD) |
+| 520-1.3.p12.600.001 | Caledonia Police (CCPD) | Acts | leave the march alone on the night it could be finished | 190-9 The people of Caledonia |
+| 100-32.3.p12.600.017 | Chief John Whitford | Acts | locks him in and tries the door twice | 100-23 Harding Kain |
+| 100-32.3.p12.500.007 | Chief John Whitford | Relationship | is the one holding the key | 100-23 Harding Kain |
+| 100-32.3.p12.200.003 | Chief John Whitford | Fact | guards a door against somebody who never used one | 100-55 Director Harriet Bourn |
 
 ## Not coded
 

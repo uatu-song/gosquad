@@ -19,6 +19,10 @@ On record between the two themselves: 6 lines from Book 1's pages, 0 from Joe's 
 - [Book 3] B-0887 (changed in part by B-0888): She kills him between the eyes; it is a clone. Joe: "So, through her spy network/resources, she learns of the assassination attempt on Tess. She retaliates with her own. She snipes him, right between the eyes. It's a clone."
 - [Book 3] B-0888: She does it herself, up close, with a silencer, translocating in and out via FAERIS; he retaliates in turn. Joe: "Kain retaliates in turn and that's the taking of the piece. Bourn herself. And change it from snipe to up close silencer translocate in and out via FAERIS"
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 12, squad, sentence 5: Director Harriet Bourn tried to kill him and got a copy
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/arcs/Harriet_Bourn_Arc_Tracker.md:259: RL-0338, Director Harriet Bourn's side: Thought she served CADENS

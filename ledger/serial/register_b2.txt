@@ -438,3 +438,10 @@ benlogin|330|Ben's old TRIOMF login||
 bencopy|330|Ben's handwritten copy of what he found||
 bencomputer|330|Ben's computer||
 kaincoat|340|Kain's coat||
+kaindouble|100|The Kain copy Bourn shoots||
+makeupwoman|100|Kain's makeup woman||
+bournpistol|311|Bourn's pistol and silencer||
+shotreport|330|The report on the shot at Tess||
+genevapage|330|Geneva's crossed-out page, carried by Bourn||
+tvstudio|410|The TV studio dressing room||
+oldjail|410|The old city jail where the two rivers meet||

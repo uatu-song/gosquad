@@ -485,7 +485,7 @@ cleared 22 | T5.2920.085 | shown to Joe, who has not ratified it; the details ar
 22.1 whitford on | in Kain's office with one minute of his time | kainoffice
 22.1 whitford act | dug the casing out of a roof gutter himself | gunmancasing
 22.1 gunmancasing on | in his closed hand | whitford
-22.2 whitford act | reports the shot like any other call: no glass, no bullet | kain
+22.2 whitford act | reports it like any other call: a forced roof door, one casing, no broken glass, no bullet | kain
 22.2 kain act | "Was she hurt, John?" | whitford
 22.2 whitford know | one shot was fired at his daughter's window; she doesn't know | tess
 22.3 whitford act | says his man was off that corner for the hour, and stops short of accusing him | kain
@@ -501,3 +501,45 @@ cleared 22 | T5.2920.085 | shown to Joe, who has not ratified it; the details ar
 22.6 whitford setup | has promised the police for Kain's next strike before he knows what it is | kain
 22.6 kain bond | knows he can shoot at the man's daughter and keep the man | whitford
 22.6 ccpd fact | promised to Kain's next strike | kain
+cleared 23 | T5.2920.090 | shown to Joe, who has not ratified it. What Joe ruled: Bourn learns of the attempt through her network and goes herself, up close, silencer, in and out via FAERIS, right between the eyes, and it's a clone (B-0887, B-0888). The rest is the players' picks; late evening, after the shot at Tess
+23.1 bourn on | in her office at CADENS HQ | bournoffice
+23.1 mack act | reads her the report on the shot | bourn
+23.1 shotreport on | says a rifleman fired at Tess for Kain's money and nothing arrived | tess
+23.1 bourn know | Kain paid for a shot at Tess, and the bullet vanished | kain
+23.1 roofgunman act | is telling people about it, and went back to count his rounds
+23.1 bourn act | "Turn the page, Colonel." Won't say what she recognizes | mack
+23.2 mack act | offers a team, then himself | bourn
+23.2 bourn act | turns him down and doesn't say why | mack
+23.2 bourn bond | keeps him out of it | mack
+23.2 bourn fact | goes without authorization; the last one came fourteen hours late
+23.2 genevapage on | moved to fit the pistol in her jacket | bourn
+23.2 bournpistol on | taken from her drawer | bourn
+23.2 faeris use | she tells the drone where to take her | bourn
+23.3 bourn on | translocates into a wardrobe in a dressing room | tvstudio
+23.3 makeupwoman act | goes to fetch his hair and shuts the door without seeing Bourn | kaindouble
+23.4 kaindouble act | "Hair?" | bourn
+23.4 bourn act | "No." One shot, right between the eyes | kaindouble
+23.4 bournpistol use | one shot, up close | kaindouble
+23.5 kaindouble body | runs like a candle, and the rings drop one at a time
+23.5 kainclones fact | the one she shot is a copy | kaindouble
+23.5 kain on | live on a monitor, laughing at the host's joke | tvstudio
+23.5 bourn know | the real one is alive and on the air | kain
+23.5 bourn bond | tried to kill him and got a copy | kain
+23.6 mack act | sees her wet cuff, asks where she was, and takes both coffees with him | bourn
+23.6 mack bond | gets "Out" and no more | bourn
+23.6 coffeecups on | he brings two and takes both away | mack
+23.6 bourn fact | doesn't read the address with two names on it; nobody has been sent there | tess
+23.6 leta fact | her name is on that page too; she is unwarned and unguarded | bourn
+cleared 24 | T5.2920.095 | shown to Joe, who has not ratified it; all the players' picks; the night after the TV show
+24.1 kain on | climbs down from a police wagon at the old jail | oldjail
+24.1 whitford act | walks him in past a shut door | kain
+24.1 makeupwoman on | held behind a shut door, crying | oldjail
+24.2 whitford feel | thinks, wrongly, it was an inside job by the makeup woman or somebody she let in | makeupwoman
+24.2 kain act | "You've put me in a cell, John." | whitford
+24.2 kain act | "She does my hair, John." Doesn't believe it, and doesn't correct him | whitford
+24.2 kain bond | lets him go on being wrong | whitford
+24.3 whitford act | calls everybody off the march and to the bridge | ccpd
+24.3 ccpd act | leave the march alone on the night it could be finished | public
+24.4 whitford act | locks him in and tries the door twice | kain
+24.4 whitford bond | is the one holding the key | kain
+24.4 whitford fact | guards a door against somebody who never used one | bourn
