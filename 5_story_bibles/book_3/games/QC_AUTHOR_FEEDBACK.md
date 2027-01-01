@@ -195,3 +195,6 @@ Asked how the squad gets off the bridge: "Ask ruth"
 Ruth's steward answered: "Over the side. Under the deck there's steel all the way to the bank, and it's dark. We did this for four years with no powers. I go first and I call every hold. Ahdia could stop the whole bridge. I don't ask her. She's looking at me, waiting for it, and I say, 'No. Climb.' Every time she does it, it takes something off her, and I've buried one Bacchus. So Leah climbs on that knee, and when it goes, Victor takes her on his back, on those ribs. I got all six down. I saved the one who could've done it easy, and the two who were hurt paid for it."
 Asked "Do you take it?", Joe (10:49 PM, B-0919): "Yes"
 Learn: Joe took Ruth's answer whole. Ruth's call is the wrong one on purpose: she holds on to Ahdia too tight, and Victor's ribs and Leah's knee pay.
+
+## Move 18, squad (Joe, Dec 31 2026, 10:54 PM)
+Told the setting could be Joe's or a steward's: "Ruth again"
