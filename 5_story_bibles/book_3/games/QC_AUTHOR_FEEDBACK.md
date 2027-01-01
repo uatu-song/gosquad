@@ -163,3 +163,4 @@ Learn: he probably would. Joe has NOT said he sees her or recognizes her at any 
 "Ahdia Tess and Leta are on a streak together seemingly" / "okay so I assume it's the same location"
 Asked what they take from the Secretary: "whatever he was using to shackle eidolon"
 Learn: the squad's best gain is also what lets Eidolon go. Asked Joe whether Eidolon is loose from here; not answered yet. How three people at the church get at it is not set.
+Asked "So Eidolon is loose from this move on?": "why not" (9:52 PM, B-0910). Eidolon is loose from move 15, squad.

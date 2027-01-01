@@ -1521,3 +1521,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Whatever the Secretary was using to shackle Eidolon
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA, ARCS:CHR-EIDOLON
+
+## 2026-12-31: Eidolon loose from move 15 (B-0910)
+
+**Joe, verbatim:** "why not"
+
+**Ruled:** Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not
+
+**Filed:** ARCS:CHR-EIDOLON
