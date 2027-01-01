@@ -79,3 +79,49 @@ After his answers the move was rated again and cleared at 7.2.
 - On moves where the board takes nothing (said of moves 10 to 12): "It's only quiet if we interpret it that way. It doesn't have to be loud, it can still be foreboding, it can still build something" Learn: a move with no capture is not a rest. It builds toward what is coming, and the reader should feel that.
 - On the Secretary of Defense: "Can we edit the SecDef to be part of reviving Eidolon. He sees the benefit of weaponizing fear. He's Donald Rumsfeld." Learn: he is a cold defense planner who sees fear as a weapon worth having, and he has a hand in bringing Eidolon back. Rumsfeld is the reference for his manner, never named on the page.
 - On the burned body in the tank at move 10, villains: "The body is not Eidolon. The \"vapor\" is." Learn: Eidolon is the vapor. A body is at most something he was put in. What wakes, hurts people and grows is the vapor.
+
+## Move 11, what the board's line means (Joe, Dec 31 2026, 8:04 PM)
+"Ben's running an investigation, right? Well, he's no tech whiz, but Tess is, so she's the one somehow blocking Kain from seeing what Ben's doing--he uncovers the link to Kain and bennett"
+Learn: Kain's line at Tess with Ben behind her = Tess's tech cover over Ben's investigation. Use Joe's words; how she blocks it is not set.
+
+## Move 11, squad (Joe, Dec 31 2026, 8:06 PM)
+"Okay. I guess it can be something like a hitman, a sniper bullet that mysteriously disappears (Diana)."
+Learn: Diana's hidden moment at move 11 is the bullet vanishing. Nobody sees her or knows. Target and place asked, not yet answered.
+
+## Move 11, squad, setting (Joe, Dec 31 2026, 8:07 PM)
+"I don't know man. Her computer in her apartment? She's blocking Kain from digitally being able to trace Ben. Kain putting a hit on Tess is also antagonizing whitford"
+Learn: the setting is Tess at her computer at home. The Whitford line is Joe's observation about consequence; carry it into move 11, villains, don't resolve it for him.
+
+## Move 11, squad, the scene (Joe, Dec 31 2026, 8:08 PM)
+"She's on the phone with Ben, who's on his own computer getting tech support from her. She teases him on his poor cybersecurity."
+Learn: the danger sits under an ordinary, funny phone call. Joe gives the human activity; write that, not the threat.
+
+## Move 11, squad, Ben on the call (Joe, Dec 31 2026, 8:09 PM)
+"He can take that teasing while he explains what he was trying to do and what he's found out in his search"
+Learn: the reader learns Ben's findings through the call, in dialogue, under the teasing. What he has found so far is not set beyond Joe's earlier words on Kain and Bennett.
+
+## Bourn and Diana (Joe, Dec 31 2026, 8:25 PM)
+"Bourn might know about Diana. Who knows how but she's nick fury"
+Learn: Bourn is Nick Fury: she knows things with no explained source. "Might" is Joe's word; do not write her as knowing until Joe says so. Asked Joe whether she acts on it in move 12.
+
+## Move 12, squad (Joe, Dec 31 2026, 8:26 to 8:40 PM)
+"I don't know what she does in move 12. I honestly don't have enough context to give her a location. If I had to guess, it's CADENS HQ"
+"So, through her spy network/resources, she learns of the assassination attempt on Tess. She retaliates with her own. She snipes him, right between the eyes. It's a clone."
+Learn: Bourn answers a hit with a hit. The board's "worst move so far" is that the shot lands and it is a clone. Whether she pulls the trigger herself is asked, not answered.
+
+## Move 12, squad, how (Joe, Dec 31 2026, 8:43 PM)
+"Kain retaliates in turn and that's the taking of the piece. Bourn herself. And change it from snipe to up close silencer translocate in and out via FAERIS"
+Learn: Bourn does her own work, in person. Move 13, villains (Kain's piece takes Leah, Leta and Korede's piece) is Kain's retaliation for this.
+
+## Move 13, squad (Joe, Dec 31 2026, 8:45 PM)
+"move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta"
+Learn: Ahdia is the one who brings them together. Place asked, not yet answered.
+
+## Move 13, squad, setting (Joe, Dec 31 2026, 8:47 PM)
+"the strip club again, why not. Ahdia brings Leta there. The strippers are all friends of theirs, so they all support it too, when they kiss and make up, they clap and some cry"
+Learn: warm, public, funny, with an audience that loves them. Tess is the bouncer there (B-0829), not a dancer.
+
+## Leta's death and Leah's sacrifice (Joe, Dec 31 2026, 8:49 to 8:50 PM)
+"so 18 isn't it. it's before. The sacrifice is to saver tess after leta dies in the same event"
+"WEBB KILLS LETA"
+Learn: one event. Webb kills Leta first; Leah's sacrifice to save Tess follows. Never offer a version where anyone or anything else is behind Leta's death. Placing both in move 18, villains is the thread's reading, told to Joe.

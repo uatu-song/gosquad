@@ -1289,3 +1289,115 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The Secretary taking the bottled Eidolon gives him an edge over Kain, but Kain only bears it to bide his time.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0877
+
+## 2026-12-31: move 11: what is open after the fence night (B-0880)
+
+**Joe, verbatim:** "Ben's running an investigation, right? Well, he's no tech whiz, but Tess is, so she's the one somehow blocking Kain from seeing what Ben's doing--he uncovers the link to Kain and bennett"
+
+**Ruled:** Ben is running an investigation; he is no tech whiz, Tess is; Tess is the one blocking Kain from seeing what Ben is doing; Ben uncovers the link to Kain and Bennett
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-TESS, ARCS:CHR-KAIN
+
+## 2026-12-31: move 11, squad: what steps into Kain's line (B-0881)
+
+**Joe, verbatim:** "Okay. I guess it can be something like a hitman, a sniper bullet that mysteriously disappears (Diana)."
+
+**Ruled:** something like a hitman, a sniper bullet that mysteriously disappears (Diana)
+
+**Filed:** ARCS:CHR-DIANA, ARCS:CHR-KAIN
+
+## 2026-12-31: move 11, squad: setting (B-0882)
+
+**Joe, verbatim:** "I don't know man. Her computer in her apartment? She's blocking Kain from digitally being able to trace Ben. Kain putting a hit on Tess is also antagonizing whitford"
+
+**Ruled:** Tess's computer in her apartment; she is blocking Kain from digitally being able to trace Ben; Kain putting a hit on Tess is also antagonizing Whitford
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-KAIN, ARCS:CHR-WHITFORD, ARCS:CHR-BEN
+
+## 2026-12-31: move 11, squad: the scene (B-0883)
+
+**Joe, verbatim:** "She's on the phone with Ben, who's on his own computer getting tech support from her. She teases him on his poor cybersecurity."
+
+**Ruled:** Tess is on the phone with Ben, who is on his own computer getting tech support from her; she teases him on his poor cybersecurity
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-BEN
+
+## 2026-12-31: move 11, squad: Ben on the call (B-0884)
+
+**Joe, verbatim:** "He can take that teasing while he explains what he was trying to do and what he's found out in his search"
+
+**Ruled:** Ben takes the teasing while he explains what he was trying to do and what he has found out in his search
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-TESS
+
+## 2026-12-31: Bourn and Diana (a might) (B-0885)
+
+**Joe, verbatim:** "Bourn might know about Diana. Who knows how but she's nick fury"
+
+**Ruled:** Bourn might know about Diana; who knows how; she is Nick Fury. A 'might', not a fact: B-0793 (nobody knows Diana's moments) stands until Joe says more
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-DIANA
+
+## 2026-12-31: move 12, squad: setting (a guess) (B-0886)
+
+**Joe, verbatim:** "I don't know what she does in move 12. I honestly don't have enough context to give her a location. If I had to guess, it's CADENS HQ"
+
+**Ruled:** Joe does not know what Bourn does in move 12; location, as a guess: CADENS HQ
+
+**Filed:** ARCS:CHR-BOURN
+
+## 2026-12-31: move 12, squad: what Bourn does (B-0887)
+
+**Joe, verbatim:** "So, through her spy network/resources, she learns of the assassination attempt on Tess. She retaliates with her own. She snipes him, right between the eyes. It's a clone."
+
+**Ruled:** Through her spy network/resources Bourn learns of the assassination attempt on Tess; she retaliates with her own; she snipes Kain right between the eyes; it is a clone
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-KAIN, ARCS:CHR-TESS
+
+## 2026-12-31: move 12, squad: how Bourn does it; move 13: Kain's answer (B-0888)
+
+**Joe, verbatim:** "Kain retaliates in turn and that's the taking of the piece. Bourn herself. And change it from snipe to up close silencer translocate in and out via FAERIS"
+
+**Ruled:** Bourn herself; not a snipe: up close, silencer, translocates in and out via FAERIS; it is a clone. Kain retaliates in turn and that is the taking of the piece
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-KAIN; amends B-0887
+
+## 2026-12-31: move 13, squad (B-0889)
+
+**Joe, verbatim:** "move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta"
+
+**Ruled:** Ahdia facilitates a reconciliation between Tess and Leta
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA
+
+## 2026-12-31: move 13, squad: setting (B-0890)
+
+**Joe, verbatim:** "the strip club again, why not. Ahdia brings Leta there. The strippers are all friends of theirs, so they all support it too, when they kiss and make up, they clap and some cry"
+
+**Ruled:** The strip club again; Ahdia brings Leta there; the strippers are all friends of theirs and support it; when Tess and Leta kiss and make up, they clap and some cry
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA
+
+## 2026-12-31: order of Leta's death and Leah's sacrifice (B-0891)
+
+**Joe, verbatim:** "so 18 isn't it. it's before. The sacrifice is to saver tess after leta dies in the same event"
+
+**Ruled:** Same event. Leta dies first; Leah's sacrifice to save Tess comes after. Leta's death is before move 18's blow, not on it
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-LEAH, ARCS:CHR-TESS
+
+## 2026-12-31: where Leta's death falls (B-0892)
+
+**Joe, verbatim:** "WEBB KILLS LETA"
+
+**Ruled:** Webb kills Leta. Placement is Claude's reading, told to Joe: move 18, villains (the only half Webb's piece acts in), Leta killed first, then Leah's sacrifice for Tess in the same event
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-WEBB, ARCS:CHR-LEAH; amends B-0891
+
+## 2026-12-31: Leta's death and Leah's sacrifice: the move (B-0893)
+
+**Joe, verbatim:** "WEBB KILLS LETA / THEN LEAH SACRIFICES HERSELF FOR TESS. How many times do I need to explain this? / So you fucking tell me what moves those are / how is that not set?"
+
+**Ruled:** SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it)
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-WEBB, ARCS:CHR-LEAH, ARCS:CHR-TESS; replaces B-0892

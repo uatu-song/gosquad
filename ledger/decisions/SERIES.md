@@ -835,3 +835,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Asked whether 'the liquid thing' is what Victor's vapor plan did to Eidolon in Book 2: yes, that's the liquid thing. So the Book 2 plan that worked on the vapor turns it to liquid, and the Secretary uses the same method in Book 3 to extract and bottle Eidolon (B-0875).
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0875
+
+## 2026-12-31: The rater phase is killed (B-0879)
+
+**Joe, verbatim:** "Just kill the rater phase, it's usefull"
+
+**Ruled:** The rater phase is killed: no quality control board, no six raters, no scores, no bar of seven holding a move back. Joe wrote 'it's usefull'; read as useless, from his messages just before ('They're just bullshitting', 'How is that useful given that they need to measure continuity'). Reverses B-0729. From here a half goes from its player to the Book 3 thread, which reads it in full against the Book 2 story, the dossiers and Joe's words before Joe sees it.
+
+**Filed:** book-level; amends B-0729
