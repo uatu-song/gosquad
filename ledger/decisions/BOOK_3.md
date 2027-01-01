@@ -1505,3 +1505,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Probably. Asked: would this Kain know Leah's face from the mansion in Book 1; Joe: probably. Whether and when he sees her is not set
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-LEAH
+
+## 2026-12-31: move 15, squad: setting (B-0908)
+
+**Joe, verbatim:** "okay so I assume it's the same location"
+
+**Ruled:** Joe assumes the same location as move 14, squad: the knocked-down church
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA
