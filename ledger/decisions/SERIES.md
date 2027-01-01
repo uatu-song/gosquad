@@ -843,3 +843,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The rater phase is killed: no quality control board, no six raters, no scores, no bar of seven holding a move back. Joe wrote 'it's usefull'; read as useless, from his messages just before ('They're just bullshitting', 'How is that useful given that they need to measure continuity'). Reverses B-0729. From here a half goes from its player to the Book 3 thread, which reads it in full against the Book 2 story, the dossiers and Joe's words before Joe sees it.
 
 **Filed:** book-level; amends B-0729
+
+## 2026-12-31: what Kain thinks Tess is (B-0906)
+
+**Joe, verbatim:** "Kain like the rest of the world thinks Tess is a stripper"
+
+**Ruled:** Kain, like the rest of the world, thinks Tess is a stripper
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-TESS
