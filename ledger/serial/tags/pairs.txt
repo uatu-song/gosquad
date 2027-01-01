@@ -527,3 +527,7 @@ B-0936 SECDEF EIDOLON >3 | He uses Ryu's interface so that Eidolon speaks.
 B-0952 VICTOR LEAH >3 | She's sidelined because of him.
 B-0952 LEAH TESS >3 | She seems to fly out of the sky and pushes Tess out of the way, sacrificing herself.
 B-0953 LETA TESS >3 | "I know. I've always known you..." Her last words, to Tess with the mask off.
+B-0954 LETA TESS >3 | They make up, and Tess doesn't admit it: "Is there something you want to tell me?" "I... I'm... sorry I haven't been home."
+B-0955 LETA TESS >3 | "I want her to tell me."
+B-0955 LETA RUTH >3 | Leta tells her she wants Tess to be the one to say it.
+B-0955 LETA LEAH >3 | Leta tells her she wants Tess to be the one to say it.

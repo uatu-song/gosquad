@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (65)
+## Rulings (67)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-19.3.r00.900.041 | B-0883 | Ruled | Tess is on the phone with Ben, who is on his own computer getting tech support from her; she teases him on his poor cybersecurity | Ben Bukowski |
 | 100-19.3.r00.900.042 | B-0884 | Ruled | Ben takes the teasing while he explains what he was trying to do and what he has found out in his search | Ben Bukowski |
 | 100-19.3.r00.900.043 | B-0887, changed in part by B-0888 | Ruled | Through her spy network/resources Bourn learns of the assassination attempt on Tess; she retaliates with her own; she snipes Kain right between the eyes; it is a clone | Director Harriet Bourn, Harding Kain, Kain puts a hit on Tess, and the bullet disappears, Bourn kills Kain up close, and it's a clone |
-| 100-19.3.r00.900.044 | B-0889 | Ruled | Ahdia facilitates a reconciliation between Tess and Leta | Ahdia Bacchus, Leta Owolowo, Ahdia brings Tess and Leta back together |
+| 100-19.3.r00.900.044 | B-0889, changed in part by B-0954 | Ruled | Ahdia facilitates a reconciliation between Tess and Leta | Ahdia Bacchus, Leta Owolowo, Ahdia brings Tess and Leta back together |
 | 100-19.3.r00.900.045 | B-0890 | Ruled | The strip club again; Ahdia brings Leta there; the strippers are all friends of theirs and support it; when Tess and Leta kiss and make up, they clap and some cry | Ahdia Bacchus, Leta Owolowo, The strip club where Tess works, The strippers at Tess's club, all friends of Tess and Leta, Ahdia brings Tess and Leta back together |
 | 100-19.3.r00.900.046 | B-0891, changed in part by B-0892 | Ruled | Same event. Leta dies first; Leah's sacrifice to save Tess comes after. Leta's death is before move 18's blow, not on it | Leta Owolowo, Leah Turner, Leah sacrifices herself for Tess, Webb kills Leta |
 | 100-19.3.r00.900.047 | B-0893 | Ruled | SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it) | Leta Owolowo, Officer Webb, Leah Turner, Leah sacrifices herself for Tess, Webb kills Leta |
@@ -70,7 +70,9 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-19.3.r00.900.062 | B-0948 | Ruled | Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant. | Ahdia Bacchus, Ruth Carter, The Go Squad, Smoke grenades, The instant change into costume, by Ahdia's powers, Go Squad arrive at the march in style, Smoke and infrared, the trademark move, Time power |
 | 100-19.3.r00.900.063 | B-0952 | Ruled | Leah is sidelined because of Victor. She is alone at the penthouse, watching in the MCC through FAERIS feeds. She can't sit and watch for long, so she suits up (the CADENS battle wing suit) and jumps off the roof. She sacrifices herself protecting Tess by appearing to fly out of the sky and pushing her out of the way. Replaces 'suited up with the squad' (B-0951). | Leah Turner, Victor Hernandez, The Go Squad, Ahdia's penthouse, CADENS, FAERIS, The MCC, Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky, Leah sacrifices herself for Tess, The squad's wings, The squad's battle suits, Moves 15 to 18 run as one unbroken night, Leah's knee puts her out |
 | 100-19.3.r00.900.064 | B-0953 | Ruled | Leta is still alive when Tess takes the mask off. After Tess's "It's me, hon", Leta, trying to smile through the gagging breaths, says "I know. I've always known you..." and expires. Joe: it would hit harder if Leta and Tess never reconciled beforehand, Leta knowing, Tess too ashamed to come clean until then. Whether the strip club reconciliation (move 13, squad, B-0889) comes out is being asked in the treatment thread. | Leta Owolowo, Ahdia's CR-7 treatment with Ryu, The strip club where Tess works, Ahdia brings Tess and Leta back together, Leta has always known who Tess is, Webb kills Leta, Tess takes off her mask when Leta dies, and Korede sees it's her, The church hall where Leta thanks the marchers |
-| 100-19.3.r00.900.065 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.065 | B-0954, changed in part by B-0955 | Ruled | Asked whether the strip club reconciliation comes out: no. They make up there; Joe doesn't want to lose the scene. But Tess doesn't admit she's in the squad. Leta: "Is there something you want to tell me?" Tess: "I... I'm... sorry I haven't been home." | Leta Owolowo, The Go Squad, The strip club where Tess works, Ahdia brings Tess and Leta back together, Leta has always known who Tess is |
+| 100-19.3.r00.900.066 | B-0955 | Ruled | Leta tells Leah and Ruth: "I want her to tell me." Where it is said is not given by Joe (players' pick: the pool hall, move 9, squad). | Leta Owolowo, Leah Turner, Ruth Carter, The pool hall, Leta has always known who Tess is |
+| 100-19.3.r00.900.067 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

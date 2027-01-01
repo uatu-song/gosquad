@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (34)
+## Rulings (36)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P2.3.r00.900.014 | B-0847, changed in part by B-0848 | Ruled | Move 9, squad (9 f4): Leta's concern (B-0846) is what she is pushing here. They are discussing the fact that Webb is being reinstated and that they can't stop fighting. Leta says she knows 'why they are' (Joe's words; whether this means who they are is being asked) and that she needs them more than ever. She asks if anyone has seen Tess: she hasn't seen her since the truck night and thinks Tess is avoiding her. Tess is. | Tess Whitford, Officer Webb, The truck full of ordnance |
 | 100-P2.3.r00.900.015 | B-0848, changed in part by B-0851 | Ruled | Joe edited the message: Leta says she knows WHO they are, and she needs them more than ever. Rest as B-0847: they are discussing that Webb is being reinstated and that they can't stop fighting; she asks if anyone has seen Tess, whom she hasn't seen since the truck night and thinks is avoiding her; Tess is. Changes B-0396 (Leta did not know who the squad are) and goes past move 4's hint: here she says it. | Tess Whitford, The Go Squad, Officer Webb, The truck full of ordnance |
 | 100-P2.3.r00.900.016 | B-0851 | Ruled | Place for move 9, squad: Leta invites them to a pool hall. (Joe's 'idk'.) | The pool hall |
-| 100-P2.3.r00.900.017 | B-0889 | Ruled | Ahdia facilitates a reconciliation between Tess and Leta | Ahdia Bacchus, Tess Whitford, Ahdia brings Tess and Leta back together |
+| 100-P2.3.r00.900.017 | B-0889, changed in part by B-0954 | Ruled | Ahdia facilitates a reconciliation between Tess and Leta | Ahdia Bacchus, Tess Whitford, Ahdia brings Tess and Leta back together |
 | 100-P2.3.r00.900.018 | B-0890 | Ruled | The strip club again; Ahdia brings Leta there; the strippers are all friends of theirs and support it; when Tess and Leta kiss and make up, they clap and some cry | Ahdia Bacchus, Tess Whitford, The strip club where Tess works, The strippers at Tess's club, all friends of Tess and Leta, Ahdia brings Tess and Leta back together |
 | 100-P2.3.r00.900.019 | B-0891, changed in part by B-0892 | Ruled | Same event. Leta dies first; Leah's sacrifice to save Tess comes after. Leta's death is before move 18's blow, not on it | Leah Turner, Tess Whitford, Leah sacrifices herself for Tess, Webb kills Leta |
 | 100-P2.3.r00.900.020 | B-0893 | Ruled | SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it) | Officer Webb, Leah Turner, Tess Whitford, Leah sacrifices herself for Tess, Webb kills Leta |
@@ -40,6 +40,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P2.3.r00.900.032 | B-0942, changed in part by B-0943 | Ruled | Their logic: he is not bad, he is being controlled; if they do what they did last time he will calm down. They are wrong: this is not the same entity, this one has tasted fire and pain. | Eidolon, Ahdia Bacchus, Tess Whitford, The remote regulator that shackles Eidolon |
 | 100-P2.3.r00.900.033 | B-0944, changed in part by B-0945 | Ruled | The march is the chaos that results in Leta's death. No sleeping on it and coming back: the run from the march to her death keeps its momentum with no orderly break. Answers the open question on move 18 running as one long affair (with B-0921 to B-0927). | Webb kills Leta, The people Leta brings to the courthouse steps, Moves 15 to 18 run as one unbroken night |
 | 100-P2.3.r00.900.034 | B-0953 | Ruled | Leta is still alive when Tess takes the mask off. After Tess's "It's me, hon", Leta, trying to smile through the gagging breaths, says "I know. I've always known you..." and expires. Joe: it would hit harder if Leta and Tess never reconciled beforehand, Leta knowing, Tess too ashamed to come clean until then. Whether the strip club reconciliation (move 13, squad, B-0889) comes out is being asked in the treatment thread. | Tess Whitford, Ahdia's CR-7 treatment with Ryu, The strip club where Tess works, Ahdia brings Tess and Leta back together, Leta has always known who Tess is, Webb kills Leta, Tess takes off her mask when Leta dies, and Korede sees it's her, The church hall where Leta thanks the marchers |
+| 100-P2.3.r00.900.035 | B-0954, changed in part by B-0955 | Ruled | Asked whether the strip club reconciliation comes out: no. They make up there; Joe doesn't want to lose the scene. But Tess doesn't admit she's in the squad. Leta: "Is there something you want to tell me?" Tess: "I... I'm... sorry I haven't been home." | Tess Whitford, The Go Squad, The strip club where Tess works, Ahdia brings Tess and Leta back together, Leta has always known who Tess is |
+| 100-P2.3.r00.900.036 | B-0955 | Ruled | Leta tells Leah and Ruth: "I want her to tell me." Where it is said is not given by Joe (players' pick: the pool hall, move 9, squad). | Leah Turner, Ruth Carter, Tess Whitford, The pool hall, Leta has always known who Tess is |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

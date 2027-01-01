@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (21)
+## Rulings (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -24,9 +24,10 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-2.3.r00.900.016 | B-0919 | Ruled | Ruth's steward's answer, taken by Joe: over the side and under the deck along the steel to the bank, Ruth first calling every hold; Ahdia could stop the whole bridge and Ruth tells her 'No. Climb.'; Leah climbs on her knee and when it goes Victor carries her on his ribs; all six get down; the van is left behind. | Ahdia Bacchus, Leah Turner, Victor Hernandez, Frederick Douglass Bridge, The Go Squad, Ruth's callouts, The van the squad left on the bridge (the first version of moves 16 and 17; in the new version they have no vehicle) |
 | 100-2.3.r00.900.017 | B-0920 | Ruled | Ruth's steward's answer, taken by Joe: Ruth says 'Ahdia. Yes.'; Ahdia's hand closes and everything stops but the six; they go by the elbows in a line up the bank and back over the bridge past Whitford and his cars; she holds it to the Academy door, then is on the mats, grey, blood on her lip; the houses start groaning again behind them. Same night, a few hours before light. Ruth doesn't ring Bourn. | Ahdia Bacchus, The parkour school (the Academy), Chief John Whitford, Director Harriet Bourn, Frederick Douglass Bridge, The Go Squad, Time power, Freezing time costs Ahdia something, The houses above the river bank, Eidolon as fog coming down the bank, The river bank under the bridge |
 | 100-2.3.r00.900.018 | B-0948 | Ruled | Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant. | Ahdia Bacchus, Tess Whitford, The Go Squad, Smoke grenades, The instant change into costume, by Ahdia's powers, Go Squad arrive at the march in style, Smoke and infrared, the trademark move, Time power |
-| 100-2.3.r00.900.019 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
-| 100-2.3.r00.900.020 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
-| 100-2.3.r00.900.021 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
+| 100-2.3.r00.900.019 | B-0955 | Ruled | Leta tells Leah and Ruth: "I want her to tell me." Where it is said is not given by Joe (players' pick: the pool hall, move 9, squad). | Leta Owolowo, Leah Turner, Tess Whitford, The pool hall, Leta has always known who Tess is |
+| 100-2.3.r00.900.020 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
+| 100-2.3.r00.900.021 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
+| 100-2.3.r00.900.022 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
 
 ## Filed elsewhere and naming Book 3 (6, not counted here)
 

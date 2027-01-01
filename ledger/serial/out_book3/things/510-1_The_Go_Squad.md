@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (27)
+## Rulings (28)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 510-1.3.r00.900.025 | B-0948 | Ruled | Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant. | Ahdia Bacchus, Tess Whitford, Ruth Carter, Smoke grenades, The instant change into costume, by Ahdia's powers, Go Squad arrive at the march in style, Smoke and infrared, the trademark move, Time power |
 | 510-1.3.r00.900.026 | B-0949 | Ruled | Joe took the line for the night: after the squad's entrance at move 16, Whitford turns on them and shuts the bridge; they get out under it and leave the marchers behind; Eidolon's mist finds them on the bank; Ahdia stops it and they head back; then the hall. Everything after 16 up to 18 happens in rapid succession, not over hours. The docks and tanks scene and the Academy stop drop out. | Ahdia Bacchus, The parkour school (the Academy), The docks, Caledonia Harbor, Chief John Whitford, Eidolon, The marchers, Moves 15 to 18 run as one unbroken night, Go Squad arrive at the march in style, Frederick Douglass Bridge, Eidolon as a mist, what FAERIS can detect, The river bank under the bridge, The church hall where Leta thanks the marchers, The people Leta brings to the courthouse steps |
 | 510-1.3.r00.900.027 | B-0952 | Ruled | Leah is sidelined because of Victor. She is alone at the penthouse, watching in the MCC through FAERIS feeds. She can't sit and watch for long, so she suits up (the CADENS battle wing suit) and jumps off the roof. She sacrifices herself protecting Tess by appearing to fly out of the sky and pushing her out of the way. Replaces 'suited up with the squad' (B-0951). | Leah Turner, Victor Hernandez, Tess Whitford, Ahdia's penthouse, CADENS, FAERIS, The MCC, Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky, Leah sacrifices herself for Tess, The squad's wings, The squad's battle suits, Moves 15 to 18 run as one unbroken night, Leah's knee puts her out |
+| 510-1.3.r00.900.028 | B-0954, changed in part by B-0955 | Ruled | Asked whether the strip club reconciliation comes out: no. They make up there; Joe doesn't want to lose the scene. But Tess doesn't admit she's in the squad. Leta: "Is there something you want to tell me?" Tess: "I... I'm... sorry I haven't been home." | Tess Whitford, Leta Owolowo, The strip club where Tess works, Ahdia brings Tess and Leta back together, Leta has always known who Tess is |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 

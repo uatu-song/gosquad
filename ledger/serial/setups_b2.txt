@@ -1123,6 +1123,10 @@ P* B-0952@3 appearing to fly out of the sky and pushing her out of the way
 N Move 18, villains. The suits with wings are only on the page once, in Book 1, chapter 30. Which drone gives her the feeds isn't set.
 = letaknew|720|Leta has always known who Tess is
 J B-0953 "I know. I've always known you..."
+J B-0954 "But she doesn't admit it."
+J B-0955 "I want her to tell me"
 S* B-0848@3 Leta says she knows
+S* B-0955@3 I want her to tell me
+R* B-0954@3 Is there something you want to tell me?
 P* B-0953@3 I know. I've always known you
-N Move 18, villains. Joe says it would hit harder if Leta and Tess never reconciled beforehand, with Leta knowing and Tess too ashamed to come clean until then. Whether the reconciliation at move 13, squad (B-0889) comes out is being asked, so it still stands here.
+N Asked at move 9, squad (that place is the players' pick), at the strip club at move 13, squad, where they make up and Tess doesn't admit it, and answered at move 18, villains. Ruth, Victor and Leah keep it from Tess.

@@ -49,13 +49,15 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - [Book 3] [the squad] B-0848 (changed in part by B-0851): She says she knows who they are, and she needs them more than ever. Joe: "Yeah. They're discussing the fact that Webb is being reinstated and that they can't stop fighting. She says she knows who they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since th..."
 - [Book 3] B-0848 (changed in part by B-0851): She hasn't seen Tess since the truck night and thinks Tess is avoiding her. Tess is. Joe: "Yeah. They're discussing the fact that Webb is being reinstated and that they can't stop fighting. She says she knows who they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since th..."
 - [Book 3] [the squad] B-0851: She invites them to a pool hall. Joe: "idk. she invites them to a pool hall"
-- [Book 3] B-0889: Ahdia facilitates a reconciliation between them. Joe: "move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta"
+- [Book 3] B-0889 (changed in part by B-0954): Ahdia facilitates a reconciliation between them. Joe: "move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta"
 - [Book 3] B-0890: They kiss and make up at the strip club. Joe: "the strip club again, why not. Ahdia brings Leta there. The strippers are all friends of theirs, so they all support it too, when they kiss and make up, they clap and some cry"
 - [Book 3] B-0898: Tess calls for help when Leta's church is destroyed. Joe: "So they're coming off of Kain's destruction of the church. Add a note, add or swap out some previous locations for this church so that it's destruction feels more impactful. Ahdia gets a call from Tess saying meet at the..."
 - [Book 3] B-0922 (changed in part by B-0927): She takes her mask off when Leta dies. Joe: "It has to be an army of cops, in riot gear / no, not alone, he's one of many, it's meant to be cruel irony, the man that wasn't indicted killing Leta. Korede was also meant to be there. Her death is when Tess removes her..."
 - [Book 3] B-0923: A few nights after Leta's death she stalks Leta's killer and beats him nearly to death. Joe: "Also, Webb is without empathy. don't humanize him. And later on, a few nights later, Tess stalks him as Gloom Girl and ambushes him, beats him nearly to death, only stopped by Ben who was trailing her, knowing what she w..."
 - [Book 3] B-0925 (changed in part by B-0953): She takes her mask off to hold Leta in her arms and wail in tears. Joe: "she takes her mask off to hold Leta in her arms and wail in tears"
 - [Book 3] B-0953: "I know. I've always known you..." Her last words, to Tess with the mask off. Joe: "I know. I've always known you..."
+- [Book 3] B-0954 (changed in part by B-0955): They make up, and Tess doesn't admit it: "Is there something you want to tell me?" "I... I'm... sorry I haven't been home." Joe: "But she doesn't admit it."
+- [Book 3] B-0955: "I want her to tell me." Joe: ""I want her to tell me," Leta tells Leah and Ruth."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
@@ -72,13 +74,14 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - (not ratified) RUN move 13, squad, sentence 2: Tess Whitford "Everybody needs ID." Reads it too long: "It says you live at my place."
 - (not ratified) RUN move 13, squad, sentence 3: Tess Whitford "I've been hiding from you."
 - (not ratified) RUN move 13, squad, sentence 3: Tess Whitford says it bare and stays where she is
-- (not ratified) RUN move 13, squad, sentence 4: Leta Owolowo asks only if she's coming home
-- (not ratified) RUN move 13, squad, sentence 4: Tess Whitford starts "There's a thing I—" and stops; "I'm coming home."
-- (not ratified) RUN move 13, squad, sentence 4: Leta Owolowo catches the dropped sentence and lets it go
+- (not ratified) RUN move 13, squad, sentence 4: Leta Owolowo "Is there something you want to tell me?" (Joe's line, B-0954)
+- (not ratified) RUN move 13, squad, sentence 4: Tess Whitford "I... I'm... sorry I haven't been home." (Joe's line, B-0954)
+- (not ratified) RUN move 13, squad, sentence 4: Leta Owolowo asks once, and lets her off
+- (not ratified) RUN move 13, squad, sentence 4: Tess Whitford "Yeah. I'm coming home."
 - (not ratified) RUN move 13, squad, sentence 5: Leta Owolowo holds her face and kisses her
 - (not ratified) RUN move 13, squad, sentence 5: Leta Owolowo kisses her and makes up
 - (not ratified) RUN move 13, squad, sentence 5: Tess Whitford they kiss and make up
-- (not ratified) RUN move 13, squad, sentence 6: Leta Owolowo tells her Ahdia said she missed her: "When you're ready."
+- (not ratified) RUN move 13, squad, sentence 6: Leta Owolowo "She said you missed me." "Come on." Takes her hand
 - (not ratified) RUN move 13, squad, sentence 7: Leta Owolowo "You've been looking at him. I thought it was just me, still." Kisses the top of her head
 - (not ratified) RUN move 13, squad, sentence 7: Leta Owolowo kisses her for caring about Isaiah
 - (not ratified) RUN move 14, squad, sentence 2: Tess Whitford angry with her for a second over Korede being in there, and ashamed of it
@@ -88,8 +91,9 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - (not ratified) RUN move 15, villains, sentence 4: Tess Whitford sees who's coming up the hill and lets go of her
 - (not ratified) RUN move 15, villains, sentence 4: Leta Owolowo feels her let go
 - (not ratified) RUN move 16, villains, sentence 4: Tess Whitford "She's still up there."
-- (not ratified) RUN move 17, squad, sentence 6: Tess Whitford "She said 'when you're ready.'" "I'm going back up."
+- (not ratified) RUN move 17, squad, sentence 6: Tess Whitford looks up the hill: "I'm going back up."
 - (not ratified) RUN move 18, villains, sentence 5: Tess Whitford gets her into her arms
+- (not ratified) RUN move 18, villains, sentence 5: Leta Owolowo trying to smile through the gagging breaths: "I know. I've always known you..." (Joe's line, B-0953)
 - (not ratified) RUN move 18, villains, sentence 8: Tess Whitford has to let go of her to do it, the second time tonight
 
 ## The Book 3 test run only. NOT the book, not counted

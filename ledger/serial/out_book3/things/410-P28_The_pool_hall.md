@@ -2,8 +2,9 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (1)
+## Rulings (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 410-P28.3.r00.900.001 | B-0851 | Ruled | Place for move 9, squad: Leta invites them to a pool hall. (Joe's 'idk'.) | Leta Owolowo |
+| 410-P28.3.r00.900.002 | B-0955 | Ruled | Leta tells Leah and Ruth: "I want her to tell me." Where it is said is not given by Joe (players' pick: the pool hall, move 9, squad). | Leta Owolowo, Leah Turner, Ruth Carter, Tess Whitford, Leta has always known who Tess is |

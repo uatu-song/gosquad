@@ -44,7 +44,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 - (not ratified) RUN move 13, villains, sentence 5: Leta Owolowo puts herself between him and it
 - (not ratified) RUN move 15, villains, sentence 6: Leta Owolowo "You left some chairs in there." "Go home."
 - (not ratified) RUN move 15, villains, sentence 6: Korede Owolowo "Which end?" and picks up his side
-- (not ratified) RUN move 16, squad, sentence 5: Leta Owolowo doesn't say anything
+- (not ratified) RUN move 16, squad, sentence 5: Leta Owolowo keeps him from looking that way: "Hold him."
 - (not ratified) RUN move 18, villains, sentence 2: Leta Owolowo tells him to go too
 - (not ratified) RUN move 18, villains, sentence 10: Korede Owolowo has put his coat over her, as if she might be cold; his hands are where the police can see them
 

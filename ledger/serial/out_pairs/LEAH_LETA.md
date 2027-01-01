@@ -13,6 +13,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 - [Book 3] B-0835: She drives off after her moment with Leta and Korede. Joe: "That's tough. She's coming from having a moment with Leta and Korede? She's in her Beetle driving. How could she possibly threaten Eidolon here? If anything, it's her feeling some kind of PTSD, only her hardest moment wa..."
 - [Book 3] [the squad] B-0848 (changed in part by B-0851): She says she knows who they are, and she needs them more than ever. Joe: "Yeah. They're discussing the fact that Webb is being reinstated and that they can't stop fighting. She says she knows who they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since th..."
 - [Book 3] [the squad] B-0851: She invites them to a pool hall. Joe: "idk. she invites them to a pool hall"
+- [Book 3] B-0955: Leta tells her she wants Tess to be the one to say it. Joe: ""I want her to tell me," Leta tells Leah and Ruth."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

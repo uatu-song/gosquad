@@ -326,7 +326,7 @@ cleared 16 | T5.2910.051 | third version, for Bellatrix after Joe took Eidolon o
 16.2 milkgirl act | says she's across the road, letting her do it by herself | milkmother
 16.3 bellatrix act | "She should stand farther away." | milkgirl
 16.4 milkmother act | sees the cord is cut, takes the girl's hand and doesn't let go | milkgirl
-cleared 17 | T5.2910.060 | passed the board (B-0834), not ratified; the night before the courthouse steps are closed, the exact day isn't stated
+cleared 17 | T5.2910.060 | passed the board (B-0834), not ratified; the night before the courthouse steps are closed, the exact day isn't stated. One line changed since: Joe's "I want her to tell me," to Leah and Ruth (B-0955); that it's said here is the players' pick
 17.1 leta act | asks them out to an old pool hall | squad
 17.1 poolhall on | half empty, with coin tables | leta
 17.1 leta act | passes him the bridge so he won't stretch his ribs | victor
@@ -340,7 +340,7 @@ cleared 17 | T5.2910.060 | passed the board (B-0834), not ratified; the night be
 17.2 isaiah fact | he was an engineer | ruth
 17.3 leta feel | "Right now it's nice to care. Give it a year. I've been the punchline. They'll want it back."
 17.4 leta act | "I know who you are. All of you here." | squad
-17.4 leta know | knows who Ruth, Victor and Leah are; whether she knows about Tess is left hanging | squad
+17.4 leta know | knows who Ruth, Victor and Leah are | squad
 17.5 victor act | starts "I'm just a director at a—" and can't finish | leta
 17.5 ruth act | says neither yes nor no, because the others aren't hers to give | leta
 17.5 leta act | "I never thanked you." | victor
@@ -354,6 +354,13 @@ cleared 17 | T5.2910.060 | passed the board (B-0834), not ratified; the night be
 17.7 leta act | "Has anybody seen Tess?" | tess
 17.7 leta feel | "The shower's wet when I get home. That's what I get." | tess
 17.7 leta bond | thinks Tess is avoiding her | tess
+17.7 leta act | "I want her to tell me." To Leah and Ruth (Joe's line, B-0955) | ruth
+17.7 letaknew on | she knows about Tess by now at the latest | tess
+17.7 leta know | who Tess is | tess
+17.7 ruth know | Leta knows about Tess and wants to hear it from her | leta
+17.7 leah know | Leta knows about Tess and wants to hear it from her | leta
+17.7 victor know | Leta knows about Tess and wants to hear it from her | leta
+17.7 leta setup | she's waiting for Tess to tell her; Tess does at move 18, villains | tess
 17.7 tess fact | is avoiding her (B-0848) | leta
 17.8 ruth act | racks again and holds out her hand for the white | leta
 17.8 leta act | keeps hold of the white; nobody has promised her anything | ruth
@@ -545,7 +552,7 @@ cleared 24 | T5.2920.095 | shown to Joe, who has not ratified it; all the player
 24.4 jailkey on | the only one | whitford
 24.4 whitford bond | afraid to be in the room with the man who had his daughter shot at, and guards him | kain
 24.4 whitford fact | guards a door against somebody who never used the stairs | bourn
-cleared 25 | T5.2920.098 | shown to Joe, who has not ratified it. What Joe ruled: Ahdia brings Leta to the strip club and facilitates the reconciliation, the strippers are their friends, and when the two kiss and make up they clap and some cry (B-0889, B-0890). The rest is the players' picks; a slow weeknight, a week or so after Tess's call with Ben and after move 12
+cleared 25 | T5.2920.098 | shown to Joe, who has not ratified it. What Joe ruled: Ahdia brings Leta to the strip club and facilitates the reconciliation, the strippers are their friends, and when the two kiss and make up they clap and some cry (B-0889, B-0890). Also Joe's: they make up and Tess doesn't admit it, "Is there something you want to tell me?" "I... I'm... sorry I haven't been home." (B-0954). The rest is the players' picks; a slow weeknight, a week or so after Tess's call with Ben and after move 12
 25.1 tess on | on the club door | stripclub
 25.1 ahdia act | brings Leta to her: "I brought you somebody." | tess
 25.1 ahdia act | says she only told Leta that Tess was at work | tess
@@ -555,9 +562,12 @@ cleared 25 | T5.2920.098 | shown to Joe, who has not ratified it. What Joe ruled
 25.2 tess act | "Everybody needs ID." Reads it too long: "It says you live at my place." | leta
 25.3 tess act | "I've been hiding from you." | leta
 25.3 tess bond | says it bare and stays where she is | leta
-25.4 leta act | asks only if she's coming home | tess
-25.4 tess act | starts "There's a thing I—" and stops; "I'm coming home." | leta
-25.4 leta bond | catches the dropped sentence and lets it go | tess
+25.4 leta act | "Is there something you want to tell me?" (Joe's line, B-0954) | tess
+25.4 tess act | "I... I'm... sorry I haven't been home." (Joe's line, B-0954) | leta
+25.4 tess fact | doesn't admit she's in the squad | leta
+25.4 letaknew on | she looks at her a second longer than that needs | tess
+25.4 leta bond | asks once, and lets her off | tess
+25.4 tess act | "Yeah. I'm coming home." | leta
 25.5 leta act | holds her face and kisses her | tess
 25.5 leta bond | kisses her and makes up | tess
 25.5 tess bond | they kiss and make up | leta
@@ -566,7 +576,7 @@ cleared 25 | T5.2920.098 | shown to Joe, who has not ratified it. What Joe ruled
 25.5 strippers act | clap, and some cry | tess
 25.6 clubdee act | takes the door so she can go | tess
 25.6 tess act | pockets a call or text from Leah unanswered | leah
-25.6 leta act | tells her Ahdia said she missed her: "When you're ready." | tess
+25.6 leta act | "She said you missed me." "Come on." Takes her hand | tess
 25.6 tess bond | catches her out: that wasn't all she said | ahdia
 25.7 tess on | at home with Leta, the box on the table between the plates | candlebox
 25.7 isaiahphoto on | turned to Tess's chair | tess
@@ -774,7 +784,7 @@ cleared 30 | T5.2920.112 | done over and shown to Joe, who has not ratified it. 
 30.6 hallchairs use | the people who can't walk are carried in them | marchers3
 30.6 churchhall on | what's left of it; why Leta and Korede are there at the end of the night | leta
 30.6 kaintruck on | headlights, coming in by the way Whitford opened | whitford
-cleared 31 | T5.2920.114 | done over and shown to Joe, who has not ratified it. What Joe ruled: Go Squad arrive in style, dramatic superheroes (B-0947), with smoke bombs and the instant change into costume by Ahdia's powers once Ruth arrives (B-0948), and Leah is sidelined because of Victor, alone at the penthouse in the MCC, watching through FAERIS feeds (B-0952). The players' picks: Kain sending a truck for Eidolon and using hurt people to bring him, how Victor asks Leah, Leta working out Tess and Ahdia here, Leah's feeds coming from Ahdia's own drone; starts two minutes earlier, on the penthouse roof, then the street
+cleared 31 | T5.2920.114 | done over and shown to Joe, who has not ratified it. What Joe ruled: Go Squad arrive in style, dramatic superheroes (B-0947), with smoke bombs and the instant change into costume by Ahdia's powers once Ruth arrives (B-0948), and Leah is sidelined because of Victor, alone at the penthouse in the MCC, watching through FAERIS feeds (B-0952). The players' picks: Kain sending a truck for Eidolon and using hurt people to bring him, how Victor asks Leah, Leta being sure of Ahdia from here on and keeping Korede from looking, Leah's feeds coming from Ahdia's own drone; starts two minutes earlier, on the penthouse roof, then the street
 31.1 penthouse on | the roof, two minutes ago | squad
 31.1 wingsuits use | Ruth, Ben and Victor have theirs on, on the ledge | squad
 31.1 wingsuits on | Leah's is still on its hook | leah
@@ -803,8 +813,9 @@ cleared 31 | T5.2920.114 | done over and shown to Joe, who has not ratified it. 
 31.4 instantchange on | when the smoke moves there are five of them | squad
 31.4 leah act | "Do it again. I blinked." | squad
 31.5 korede act | "There's supposed to be six." Nobody is listening | squad
-31.5 leta know | there were two people next to the box; sure now that they're Tess and Ahdia | tess
-31.5 leta act | doesn't say anything | korede
+31.5 leta know | sure of Ahdia too: two people were next to the box | ahdia
+31.5 letaknew on | she isn't surprised | tess
+31.5 leta act | keeps him from looking that way: "Hold him." | korede
 31.6 squad act | get the people off the truck first | marchers3
 31.6 truckkain act | "You're the one they all look at. What do you want for it?" | ruth
 31.6 ruth act | is busy, and doesn't answer him | truckkain
@@ -841,7 +852,7 @@ cleared 32 | T5.2920.116 | done over and shown to Joe, who has not ratified it. 
 32.5 bullhorn use | Whitford's voice; "That's Leta's," says Tess | whitford
 32.5 tess act | "He did this to the street." | whitford
 32.5 squad setup | on the bridge with both ends shut; they get off at move 17, squad | whitford
-cleared 33 | T5.2920.118 | WAITING ON A CHANGE to sentence 6: Ruth no longer tells Tess that Leta knows. done over and shown to Joe, who has not ratified it. What Joe ruled: Ruth's way off the bridge, "No. Climb." (B-0919), though in Joe's later ruling Leah is at the penthouse and not on the climb (B-0952); and the DVDs and Arby's line (B-0917). The players' picks: telling it from Leah's chair, Victor being the one who gets stuck, Ruth telling Tess here that Leta knows, and that the FAERIS drone is on the island, the bridge and the bank are outside its field, and all it can do from there is look (a pick, NOT a rule of the book; B-0480 says drones work within a field range, and no ruling sets how far it goes); the same minute, in the command center and under the bridge
+cleared 33 | T5.2920.118 | done over and shown to Joe, who has not ratified it. What Joe ruled: Ruth's way off the bridge, "No. Climb." (B-0919), though in Joe's later ruling Leah is at the penthouse and not on the climb (B-0952); and the DVDs and Arby's line (B-0917). The players' picks: telling it from Leah's chair, Victor being the one who gets stuck, Ruth keeping from Tess that Leta knows, and that the FAERIS drone is on the island, the bridge and the bank are outside its field, and all it can do from there is look (a pick, NOT a rule of the book; B-0480 says drones work within a field range, and no ruling sets how far it goes); the same minute, in the command center and under the bridge
 33.1 mcc on | Leah in Ahdia's chair, the bridge on one screen and the hall on another | leah
 33.1 ahdia act | her hand is up; she waits for Ruth's word | ruth
 33.1 ruth act | "No. Climb." | ahdia
@@ -868,9 +879,10 @@ cleared 33 | T5.2920.118 | WAITING ON A CHANGE to sentence 6: Ruth no longer tel
 33.5 arbys on | for the general | thegeneral
 33.5 exile on | the recurring bit | ahdia
 33.5 thegeneral act | waits at an empty table in a clean shirt, looking at the door | ahdia
-33.6 ruth pay | "Leta knows, Tess." Kept since move 9 | tess
-33.6 tess know | Leta knows about the squad | leta
-33.6 tess act | "She said 'when you're ready.'" "I'm going back up." | leta
+33.6 tess act | looks up the hill: "I'm going back up." | leta
+33.6 ruth act | doesn't say anything: "I want her to tell me," Leta said | tess
+33.6 ruth bond | keeps it because she asked her to | leta
+33.6 letaknew on | Tess still isn't told | ruth
 33.7 leah act | "Somebody's on the bank. No flashlight. Not a cop." | ruth
 33.7 eidolon on | the one on the bank; the sentence doesn't name him | riverbank
 cleared 34 | T5.2920.120 | done over and shown to Joe, who has not ratified it. What Joe ruled: he's embodied, with the mist coming off him (B-0933 to B-0941), he wants pain as well as fear (B-0873), and "This is not the same entity" (B-0942). The players' picks: that what Ruth did in the lab doesn't work twice and that he answers her, what he turns up in each of them, the private still being in there, Bellatrix wanting Ahdia, and there being no drone over them, because it's on the island and the bank is outside its field (a pick, NOT a rule of the book); the same minute, on the near bank under the first arch
@@ -936,7 +948,7 @@ cleared 35 | T5.2920.122 | done over and shown to Joe, who has not ratified it. 
 35.7 squadmasks on | she takes hers off the hook | leah
 35.7 leahflies on | counts four on the ledge and goes off it | leah
 35.7 penthouse on | the ledge | leah
-cleared 36 | T5.2920.124 | WAITING ON A CHANGE to sentence 5 and what follows from it: Joe has given Leta a last line to Tess (B-0953), and Leta is alive to say it. shown to Joe, who has not ratified it. What Joe ruled: an army of police in riot gear, "No live ammunition," Webb as one of many, without empathy, kills Leta with Korede there, the cruel irony of it, Tess takes off her mask to hold Leta and wails, and only Korede sees (B-0921 to B-0927), and Leah seems to fly out of the sky and takes the hit for Tess (B-0893, B-0952). The players' picks: Whitford sending the police in to keep Kain's men out, Webb keeping his live rounds, the black hiding Tess's face, Leta's last words being about Isaiah, Korede putting the mask back on Tess, Ben and Victor getting there just too late, Korede staying, and Webb never knowing what he hit; the same minute, at the hall
+cleared 36 | T5.2920.124 | shown to Joe, who has not ratified it. What Joe ruled: an army of police in riot gear, "No live ammunition," Webb as one of many, without empathy, kills Leta with Korede there, the cruel irony of it, Tess takes off her mask to hold Leta and wails, and only Korede sees (B-0921 to B-0927), Leta's last words to Tess (B-0953), and Leah seems to fly out of the sky and takes the hit for Tess (B-0893, B-0952). The players' picks: Whitford sending the police in to keep Kain's men out, Webb keeping his live rounds, the black hiding Tess's face, Leta saying Isaiah's name when Webb shoots her, Korede putting the mask back on Tess, Ben and Victor getting there just too late, Korede staying, and Webb never knowing what he hit; the same minute, at the hall
 36.1 kain act | "I'm sending my own." | whitford
 36.1 whitford act | "No, sir. Mine." | kain
 36.1 whitford act | "Shields and hands. Walk them out. No live ammunition." (the last is Joe's line) | riotpolice
@@ -956,13 +968,18 @@ cleared 36 | T5.2920.124 | WAITING ON A CHANGE to sentence 5 and what follows fr
 36.4 isaiah on | "Isaiah Bennett. Say his" | leta
 36.4 webb act | draws, and shoots her, once | leta
 36.4 webbgun use | one shot | leta
-36.4 letadies on | shot by Webb in front of the whole line | webb
+36.4 letadies on | shot by Webb in front of the whole line; she lives a little longer | webb
 36.4 webbirony on | the man who wasn't indicted, asked for the name | isaiah
 36.4 webb act | "Close it up." They close it up | riotpolice
 36.5 eidolonmist on | as high as the roof | churchhall
 36.5 tess act | gets her into her arms | leta
 36.5 tessunmasks on | so that Leta can see her: "It's me, hon." | leta
 36.5 squadmasks on | Tess pulls hers off | tess
+36.5 leta act | trying to smile through the gagging breaths: "I know. I've always known you..." (Joe's line, B-0953) | tess
+36.5 letaknew on | she says so | tess
+36.5 leta pay | "I want her to tell me" (move 9, squad); Tess does | tess
+36.5 tess know | Leta has always known who she is | leta
+36.5 letadies on | she's gone | tess
 36.5 tess feel | wails | leta
 36.5 korede know | Gloom Girl is Tess: "Tess?" | tess
 36.6 webb act | walks toward the noise and levels the gun at the middle of it | tess

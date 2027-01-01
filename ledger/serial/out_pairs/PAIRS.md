@@ -17,7 +17,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 - Ahdia and Jericho: 1 said of the whole squad, 7 old-file lines
 - Tess and Diana: 3 said of the whole squad, 3 for later books
 - Tess and Bellatrix: nothing anywhere
-- Leah and Leta: 1 said of the whole squad, 5 for later books, 9 old-file lines
+- Leah and Leta: 1 said of the whole squad, 6 for later books, 9 old-file lines
 - Leah and Korede: 4 said of the whole squad, 2 Book 2 draft scenes together, 8 for later books
 - Leah and Bourn: 1 said of the whole squad, 1 Book 1 scenes together
 - Leah and Whitford: 1 said of the whole squad
@@ -104,7 +104,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Ruth and Ben](RUTH_BEN.md) | 7 | 3 | 20 | 2 | 32 | 17 | 4 | 22 |
 | [Ruth and Ryu](RUTH_RYU.md) | 10 | 7 | 1 | 3 | 9 | 5 | 1 | 8 |
 | [Ruth and Diana](RUTH_DIANA.md) | 0 | 1 | 3 | 0 | 0 | 0 | 2 | 3 |
-| [Ruth and Leta](RUTH_LETA.md) | 0 | 3 | 1 | 0 | 0 | 0 | 2 | 0 |
+| [Ruth and Leta](RUTH_LETA.md) | 0 | 3 | 1 | 0 | 0 | 0 | 3 | 0 |
 | [Ruth and Korede](RUTH_KOREDE.md) | 0 | 0 | 4 | 0 | 0 | 2 | 2 | 4 |
 | [Ruth and Bourn](RUTH_BOURN.md) | 9 | 9 | 1 | 6 | 4 | 2 | 0 | 5 |
 | [Ruth and Kain](RUTH_KAIN.md) | 4 | 4 | 2 | 0 | 10 | 3 | 0 | 2 |
@@ -133,7 +133,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Tess and Ben](TESS_BEN.md) | 5 | 4 | 7 | 4 | 43 | 20 | 7 | 25 |
 | [Tess and Ryu](TESS_RYU.md) | 0 | 2 | 1 | 0 | 4 | 1 | 1 | 0 |
 | [Tess and Diana](TESS_DIANA.md) | 0 | 0 | 3 | 0 | 0 | 0 | 3 | 0 |
-| [Tess and Leta](TESS_LETA.md) | 0 | 10 | 1 | 7 | 0 | 6 | 16 | 7 |
+| [Tess and Leta](TESS_LETA.md) | 0 | 10 | 1 | 7 | 0 | 6 | 18 | 7 |
 | [Tess and Korede](TESS_KOREDE.md) | 0 | 10 | 4 | 3 | 0 | 10 | 5 | 4 |
 | [Tess and Bourn](TESS_BOURN.md) | 0 | 2 | 1 | 0 | 1 | 1 | 1 | 0 |
 | [Tess and Kain](TESS_KAIN.md) | 1 | 2 | 2 | 0 | 11 | 7 | 5 | 0 |
@@ -146,7 +146,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Leah and Ben](LEAH_BEN.md) | 5 | 3 | 3 | 3 | 46 | 17 | 0 | 20 |
 | [Leah and Ryu](LEAH_RYU.md) | 0 | 3 | 1 | 0 | 2 | 1 | 1 | 0 |
 | [Leah and Diana](LEAH_DIANA.md) | 0 | 1 | 3 | 0 | 0 | 0 | 2 | 0 |
-| [Leah and Leta](LEAH_LETA.md) | 0 | 0 | 1 | 0 | 0 | 0 | 5 | 9 |
+| [Leah and Leta](LEAH_LETA.md) | 0 | 0 | 1 | 0 | 0 | 0 | 6 | 9 |
 | [Leah and Korede](LEAH_KOREDE.md) | 0 | 0 | 4 | 0 | 0 | 2 | 8 | 0 |
 | [Leah and Bourn](LEAH_BOURN.md) | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 |
 | [Leah and Kain](LEAH_KAIN.md) | 3 | 2 | 2 | 0 | 14 | 2 | 1 | 0 |

@@ -166,6 +166,7 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 - (not ratified) RUN move 16, squad, sentence 4: Ruth Carter lands in the smoke beside the two of them with a bag
 - (not ratified) RUN move 16, squad, sentence 8: Ruth Carter "Where is he?" "How did he get loose?"
 - (not ratified) RUN move 16, squad, sentence 8: Tess Whitford points down the hill, looks at Ahdia, and doesn't say
+- (not ratified) RUN move 17, squad, sentence 6: Ruth Carter doesn't say anything: "I want her to tell me," Leta said
 
 ## The Book 3 test run only. NOT the book, not counted
 
