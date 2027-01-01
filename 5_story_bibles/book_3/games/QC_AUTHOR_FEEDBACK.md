@@ -486,3 +486,8 @@ Move 24, villains, six beats (packets/move_24_villains_answer.md). Joe (Jan 1, 1
 
 Joe (Jan 1, 12:26 PM, B-1027, a working rule): "Perhaps the rule is that there is really only one consciousness, not split. So when Kain creates a clone, only one of them has his consciousness. The brutes have his genetics, but are fairly brainless. That limits it pretty logically. The rule's slightly different for extra-dimensional beings like Bellatrix, because we've seen her being conscious at the end of book 1. So I don't know. We'll have to constantly monitor this, tweak it, come up with rules that work for us, and then cement it. And that goes for translocating and Ahdia's time powers."
 Learn: keep a running page of power limits; check each new half against it.
+
+Joe (Jan 1, 12:28 PM, B-1028, standing): "let me just reiterate endlessly here. Anytime you have to look something up, make it a rule that you check the codex first. And if it's not there, then you look at raw text or source material."
+Learn: codex first, by what the thing is and by every name it might have; pages second; tell the codex thread when a look-up misses.
+
+Move 25, both sides (packets/move_25_answer.md). Joe (Jan 1, 12:28 PM, card, B-1029): "Take it"

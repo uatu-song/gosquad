@@ -2523,3 +2523,19 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Working rule, a perhaps: there is only one consciousness, not split. When Kain creates a clone, only one of them has his consciousness; the Brutes have his genetics but are fairly brainless. The rule is slightly different for extra-dimensional beings like Bellatrix. Not cemented: this, translocating and Ahdia's time powers are to be monitored, tweaked, and then cemented.
 
 **Filed:** book-level; amends B-1025
+
+## 2027-01-01: standing rule: look-ups go to the codex first (B-1028)
+
+**Joe, verbatim:** "let me just reiterate endlessly here. Anytime you have to look something up, make it a rule that you check the codex first. And if it's not there, then you look at raw text or source material."
+
+**Ruled:** Any time something has to be looked up, check the codex first. Only if it is not there, look at the raw text or source material.
+
+**Filed:** book-level
+
+## 2027-01-01: move 25, both sides: taken (B-1029)
+
+**Joe, verbatim:** "Card 'Take move 25, both sides, as shown?': Take it"
+
+**Ruled:** Joe takes move 25, both sides as shown: Ruth's 'Ambulance!', the march pulls over and keeps walking, the Brutes run up an empty road; Kain strikes the ring, Eidolon comes in and blankets the city, the suits hold about a minute, the five go down or nearly, Kain stands bleeding ('They can still vote'), Eidolon: 'More.'
+
+**Filed:** book-level; amends B-1026

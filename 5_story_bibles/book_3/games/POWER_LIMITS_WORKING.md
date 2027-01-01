@@ -14,3 +14,6 @@ Every new half gets checked against this page. Kept by the main Book 3 thread.
 ## Uses in Book 3's ending so far
 - Move 24, squad: Ahdia appears at the camera, she and Tess "blink out," and she stops everything to get them to the roof. It costs her a nosebleed and Tess holding her up.
 - Move 24, villains: none.
+
+## Where a taken move goes against a working rule
+- One consciousness: move 12, squad, beats 9 to 12. The Kain in the makeup chair speaks to Bourn ("Hair?") while another Kain, marked LIVE on a monitor, laughs at a host's joke. Two with a mind at once. Not changed; for Joe when he tweaks the rule.
