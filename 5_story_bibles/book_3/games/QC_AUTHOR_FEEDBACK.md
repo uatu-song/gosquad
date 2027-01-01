@@ -503,3 +503,7 @@ Move 27, both sides (packets/moves_27_28_answer.md). Joe (Jan 1, 12:42 PM, card,
 Move 28, both sides (packets/moves_27_28_answer.md). Joe (Jan 1, 12:42 PM, card, B-1033): "Take it, Ryu's drones"
 
 Card: is Diana's line at the very end "Don't do that. Trust."? Joe (Jan 1, 12:43 PM, B-1034): "Yes, that line"
+
+Card: is Tess's line "No better place than here"? Joe (Jan 1, 12:43 PM, B-1035): "Yes, the squad's call"
+
+Per the coordinator (card in the project chat, Jan 1, 12:45 PM, B-1036): Joe threw out the payphone scene, move 8, villains.
