@@ -466,3 +466,5 @@ Move 24, squad (MCC scene a to h + 11 courthouse beats). Joe (Jan 1, 12:18 PM, B
 
 On move 24, villains. Joe (Jan 1, 12:20 PM, a maybe, not filed as a ruling): "I think Kain sends some Brutes from book 1? Maybe? Or were they products of the tamois heart that's no longer in existence?"
 Answered from the Book 1 pages: the four were officers carrying fragments of the Heart, which Kain took back; the fragments' light left them as husks; that Heart was burned out; the epilogue says "We have three more in storage."
+
+Joe (Jan 1, 12:21 PM, not a ruling): "Okay, the tanks then, I couldn't remember. Then, maybe, let's imagine what a Brute would be"
