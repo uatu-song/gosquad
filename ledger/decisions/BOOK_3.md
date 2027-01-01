@@ -2619,3 +2619,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** The burnout is in Book 3: she burns out in Book 3 and collapses. Filed as said. Which scene it is, and how it sits with Joe's earlier 'She doesn't collapse, she transcends' (B-1037), is not settled; the treatment thread is settling the scene with Joe. The coordinator's reading (not Joe's words): it is the Book 3 burnout where she collapses now, the night Leta dies.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-1045
+
+## 2027-01-01: Ahdia's burnouts in Book 1 and Book 3 must match: she transcends (B-1048)
+
+**Joe, verbatim:** "One plot hole that needs covering. Ahdia burning out in book 1 and book 3 need to match. She doesn't collapse, she transcends. This is an opportunity for Bellatrix to make another brief experience but it can't just be the same thing again. Something more has to happen this time."
+
+**Ruled:** Joe's corrected note (edited 1:29 PM; it first read 'book 2' by a slip): Ahdia burning out in Book 1 and Book 3 need to match. She doesn't collapse, she transcends. Bellatrix gets another brief experience with her, but not the same thing again; something more has to happen this time. Which Book 3 scene is not settled.
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-BELLATRIX; replaces B-1037
