@@ -2315,3 +2315,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** A news item after Tess unmasks: "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer [first name] Webb", with smaller text "Daughter of Caledonia Police Chief John Whitford". It shows how the press is biased against minorities and women; it can be made worse. The Page Six picture of Tess is reused, while a family photo of Webb is used. Webb's first name per the files is Marcus. Which move or where after the game it falls is not said.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-WEBB, ARCS:CHR-WHITFORD; amends B-0998
+
+## 2027-01-01: the headline on Tess: the picture of Leta (B-1002)
+
+**Joe, verbatim:** "Unflattering image of Leta"
+
+**Ruled:** In the same news item as the Tess headline, the press uses an unflattering image of Leta (beside Tess's reused Page Six picture and Webb's family photo).
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-1001

@@ -411,3 +411,5 @@ Joe (Jan 1, 10:48 AM, B-1000): "Caledonia knows, but the rest of the country are
 
 Joe (Jan 1, 10:52 AM, B-1001): "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer [first name I don't remember] Webb" Smaller text  "Daughter of Caledonia Police Chief John Whitford" The way the press are biased against minorities and women in the news. Feel free to make it worse if you can. Picture of Tess on Page Six reused, while a family photo of Webb is used.
 Learn: the cost of the unmasking is shown through how the press frames her against him, not through a scene of her being caught.
+
+Adding to the headline. Joe (Jan 1, 10:52 AM, B-1002): "Unflattering image of Leta"
