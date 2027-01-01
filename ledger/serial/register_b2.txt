@@ -576,3 +576,4 @@ pagesixphoto|330|The Page Six picture of Tess, used again in the news||
 finalconfront|710|The final confrontation: moves 24 to 28, at the march||
 kainnopain|190|The Kain clone made without pain receptors||
 citywidefear|710|Eidolon blankets the city in fear and pain||
+squadprotections|220|The squad's basic protections against Eidolon's fear and pain, none of them impervious||

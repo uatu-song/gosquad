@@ -1272,3 +1272,8 @@ S* B-0888@3 it is a clone
 S* B-0900@3 another clone
 P* B-1006@3 standing unperturbed, because he is a clone
 N Joe's words. No half has shown Kain making this clone, and no move is set.
+= squadprotections
+J B-1007 "could only manage basic protections, nothing that's impervious"
+S* B-0188 The Go Squad are not immune or resistant to Eidolon
+P* B-1007@3 The team game planned for Eidolon's blanket
+N What the protections are isn't said, and no half shows the planning. No move set.

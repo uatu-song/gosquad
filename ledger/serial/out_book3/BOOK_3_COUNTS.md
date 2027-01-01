@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 313 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 314 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -69,7 +69,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 8 |  | 41 |
-| 195-P4 | Eidolon | 45 | 8 | 25 |
+| 195-P4 | Eidolon | 46 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -87,6 +87,7 @@
 | 220-14 | The squad's wings | 1 |  |  |
 | 220-P2 | The squad's battle suits | 1 |  |  |
 | 220-P8 | The weird CADENS weapons Ryu gets to test | 1 |  |  |
+| 220-P12 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | 1 |  |  |
 
 ## 230 Tech: medical
 
@@ -209,7 +210,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 42 | 3 | 10 |
+| 510-1 | The Go Squad | 43 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -305,8 +306,8 @@
 | 710-P195 | Kain wins the election: the loss in Book 3 | 5 |  |  |
 | 710-P196 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) | 1 |  |  |
 | 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 2 |  |  |
-| 710-P198 | The final confrontation: moves 24 to 28, at the march | 7 |  |  |
-| 710-P199 | Eidolon blankets the city in fear and pain | 1 |  |  |
+| 710-P198 | The final confrontation: moves 24 to 28, at the march | 8 |  |  |
+| 710-P199 | Eidolon blankets the city in fear and pain | 2 |  |  |
 
 ## 720 Story: secrets
 
@@ -682,7 +683,8 @@
 - B-1003: Election day is a few months after the last confrontation. The exact length doesn't matter.
 - B-1004: Asked whether they are still in the final confrontation at move 24, squad: it's all part of the final confrontation, just the start of it. So moves 24 to 28 are one confrontation, at the march, and move 24, squad opens it.
 - B-1005: Not the ring. At move 24, squad Tess takes something else of Kain's; it can even be his attention, or something to distract him. Kain keeps the ring.
-- B-1006: In the final confrontation Eidolon blankets the city in fear and pain. Kain is in it too, bleeding from his nose and eyes, but standing unperturbed, because he is a clone, and this clone he made specifically without pain receptors.
+- B-1006 (changed in part by B-1007): In the final confrontation Eidolon blankets the city in fear and pain. Kain is in it too, bleeding from his nose and eyes, but standing unperturbed, because he is a clone, and this clone he made specifically without pain receptors.
+- B-1007: The team game planned for Eidolon's blanket, but could only manage basic protections, nothing that's impervious. The confrontation has many moving parts that need to be kept track of.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

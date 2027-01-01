@@ -156,3 +156,4 @@ B-0994 finalconfront
 B-0995 finalconfront
 B-0996 finalconfront
 B-1006 eidolon kain kainclones kainnopain citywidefear eidolonpain finalconfront finalfear
+B-1007 squad eidolon citywidefear squadprotections finalconfront
