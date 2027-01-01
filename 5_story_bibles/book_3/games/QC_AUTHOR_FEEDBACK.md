@@ -400,3 +400,6 @@ Learn: the loss is not the people dying. The squad's last act saves them and sti
 
 Asked what losing looks like, and told what's ruled. Joe (Jan 1, 10:46 AM, B-0997): "The loss is the election results. That reminds me. The march to election day needs to be tracked from the start to end."
 Learn: every half sits on a countdown to election day; say where on it.
+
+Joe (Jan 1, 10:46 AM, B-0998): "Maybe the loss isn't an instant one. But Tess unmasking herself gave Kain everything they needed to win the election (months later)?"
+Learn: the catastrophe can be a brave act whose cost arrives later; the board's last move is where the win is handed over, not where the result is read out.
