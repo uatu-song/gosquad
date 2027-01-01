@@ -22,34 +22,35 @@ Asked if the rest of the night runs this way, with Whitford turning on them and 
 **How it lands**
   1. Every light on Kain's truck is on, and there they are. "Shut the bridge," says Whitford. Nobody's asked him to. "Keep it dark. Nobody touches a siren." There's only one way down from there, and it goes over the river. He opens his line in the middle.
   2. "They want us," says Ruth. "So we go, and they leave the hall alone." She doesn't like it, and she says it as if she does. He went that way too. They go down the hill at a run, in and out between the cars, and there's nobody in front of them.
-  3. He takes two out of every three. "Hold here," he tells the rest. "Nobody goes in." They close up across the front of the hall. In the middle one of them unwraps a stick of gum, and drops the paper on somebody's sign.
-  4. His daughter isn't in the bricks any more. She's gone home, like he told her. He's glad.
+  3. He takes every other man. "Hold here," he tells the rest. "Nobody goes in." The ones from the top of the street come down and fill in, and they close up across the front of the hall. In the middle one of them unwraps a stick of gum, and drops the paper on somebody's sign.
+  4. His daughter isn't in the bricks any more. She's gone home, he thinks. He's glad.
   5. "Cut me loose, John," says the Kain in the road. Whitford's phone rings. It's Kain. The one in the strapping stops pulling. "Don't tell him I'm here," he says.
   6. "Shut the bridge, John," says the one on the phone. "Nobody leaves. Not the Secretary's people either." He listens to one of them and looks at the other. There's a broken tank by his shoe, the size of a man. He remembers the garage, and the shouting about what one of them cost to grow. There's a question he could ask the one on the ground, about a casing in his pocket. He's got it ready. "Yes, sir," he says, and he goes after the masks.
   7. The bridge. There's no traffic on it. They've slowed down, and they're looking over the rail for him, all five of them. "He came this way," says Tess. Ahdia's still got some of the grin.
   8. "Ruth," says Leah, in her ear. "Half of them never left." Ruth stops walking. "I counted," says Ben. He's been waiting to be wrong. "Half of them stayed." "She's still up there," says Tess.
-  9. Both ends of the bridge light up at once.
-  10. "That's both ends," says a voice, a long way off, behind the headlights. He's using a bullhorn. "That's Leta's," says Tess. Ruth looks at her, because that's her father. Down by Tess's knee, where nobody can see it but Ahdia, her finger comes up.
-  11. In the road by the truck there's some cut strapping, and nobody in it.
-  12. Under the first arch, on the near side, somebody's standing in the dark with the water going past. He breathes out, and it goes along the top of the river. He can hear them walking about up there.
+  9. In the road by the truck there's some cut strapping, and nobody in it.
+  10. Both ends of the bridge light up at once.
+  11. "That's both ends," says a voice, a long way off, behind the headlights. He's using a bullhorn. "That's Leta's," says Tess. "He did this to the street. Both ends." Ruth looks at her, because that's her father. This time he'd left them a door, and they'd run through it. Down by Tess's knee, where nobody can see it but Ahdia, her finger comes up.
 
 **How the dice read (Whitford)**
 - **Skill, very high:** two orders, and five of the best runners in the city are standing in the middle of his bridge.
 - **Luck, high:** they wanted to go that way.
-- **Cost, low:** nobody's hurt. What it costs him is the Kain in the road, and he doesn't know that yet.
+- **Cost, low:** nobody's hurt. He loses a man he didn't want to talk to.
 - **Charisma, a little high:** he sounds patient, and it carries.
-- **Notice, a little low:** he sees his daughter's gone, and is glad of it.
+- **Notice, a little low:** no lights and no sirens. They don't know he's there until he wants them to.
 - **Insight, a little low:** the one in the strapping could have told him who shot at her window. He saves the question.
 - **Timing, a little high:** "Shut the bridge," before Kain rings to say it.
 - **Nerve, even:** "Yes, sir."
 - **Whitford, a step cleverer:** he beat them by leaving a door open.
 
-- **The board in the story:** they came out into the open, and the strongest piece on the other side is right on top of them. The slip is that there was something better to do first: ask the Kain in the road, and ring for ambulances.
+- **The board in the story:** they came out into the open, and the strongest piece on the other side comes straight at them, from a long way off. The slip is that there was something better to do first: ask the Kain in the road, and ring for ambulances.
 - **What the reader sees:** Ruth did it to draw them off, and it half worked. The half it didn't work on is standing outside the hall.
-- **Who knows what:** Whitford knows there are two Kains, and that one of them's frightened of the other. He doesn't know who any of the masks are. He thinks Tess is at home. The squad know half the line stayed, and that Leta's in there. They don't know who's in that line. Nobody but the reader knows where Eidolon is.
+- **Who knows what:** Whitford knows there are two Kains, and that one of them's frightened of the other. He doesn't know who any of the masks are. He thinks Tess is at home. The squad know half the line stayed, and that Leta's in there. They don't know who's in that line. Nobody knows where Eidolon is.
 - **Rests on:** the garage, and what it cost to grow one, Book 2; the bullhorn at move 15; the casing at move 11, villains; the bridge Tess went off, with cars at both ends, and her finger.
 - **Leads to:** both ends are shut, and there's only down.
 - **Invented for this half:** the gum paper, the line opening, how they're strung out on the bridge, all the lines.
 - **Picked, not settled by the author:** why they go onto the bridge; that half the line stays, with Webb in it, unnamed; that the tied-up Kain gets loose, and nobody knows how.
 
 **Done over:** no docks and no van. The team never has a vehicle.
+
+**Corrected once after rating:** half the line stays; somebody notices it's the same trick twice; the ending stops on the bullhorn; how notice and cost are read.
