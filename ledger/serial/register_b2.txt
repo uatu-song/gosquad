@@ -481,3 +481,7 @@ squadvan3|240|The van the squad take to the docks||
 lotofficer|100|The officer Whitford leaves on Kain's lot||
 islanderrands|750|Ahdia's errands for the dictators, said as if they're nothing||translocate dvd's
 arbys|740|Arby's||arby's
+leahcup|350|The coffee cup with LEAH on it in marker||
+bridgesteel|450|The steel under the deck of the bridge||
+thegeneral|100|The general on Exile Island, the one who gets the Arby's||
+riverbank|410|The far bank of the river, under the bridge||

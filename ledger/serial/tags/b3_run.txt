@@ -746,7 +746,7 @@ cleared 31 | T5.2920.120 | shown to Joe, who has not ratified it. What Joe ruled
 31.2 ahdia act | "Let's go to his." | kain
 31.2 ruth act | says yes, rubbing her wrist; all six go | squad
 31.2 ruth act | tells them to say it out loud if something old starts hurting | squad
-31.2 ruth setup | tells Tess she's got one too, "After"; not said yet | tess
+31.2 ruth setup | tells Tess she's got one too, "After"; said at move 17, squad | tess
 31.3 docks on | Kain's lot, where the warehouse burned down in Book 1 | warehouse
 31.3 dockcontainers on | green light in the seams
 31.3 hallmachine on | parked on the lot | churchhall
@@ -776,7 +776,7 @@ cleared 31 | T5.2920.120 | shown to Joe, who has not ratified it. What Joe ruled
 31.8 ahdia know | the one they tied up isn't the one from the church | dockkain
 31.8 ben act | "It's the empty chairs I don't like. Somebody always sits down." | exile
 31.8 powervacuums on | the empty chairs, from Ben | ben
-31.8 ben setup | "I've got something for you. Tonight." Not said yet; what he found about Isaiah Bennett at move 11 | ruth
+31.8 ben setup | "I've got something for you. Tonight." Said at move 17, squad; what he found about Isaiah Bennett at move 11 | ruth
 31.9 kain act | looks at the phone with no line in it | credphone
 31.9 credphone on | doesn't ring | kain
 31.9 bellatrix bond | lets him be frightened and doesn't ring | kain
@@ -808,4 +808,47 @@ cleared 32 | T5.2920.122 | shown to Joe, who has not ratified it; all of it is t
 32.5 lotofficer act | is watching the bridge and misses it | bridge
 32.6 tess act | puts her finger up, down by her knee, where only Leah can see; nothing happens | leah
 32.6 gloomjump on | this is the bridge she went off in Book 1 | tess
-32.6 squad setup | on the bridge with both ends shut; how they get off isn't written yet | whitford
+32.6 squad setup | on the bridge with both ends shut; they get off at move 17, squad | whitford
+cleared 33 | T5.2920.124 | shown to Joe, who has not ratified it. What Joe ruled: Ruth's way off the bridge, taken whole (B-0919): the climb under the deck, "No. Climb.", Leah's knee going, Victor carrying her on his ribs, all six down, the van left; and the DVDs and Arby's line (B-0917). The players' picks: Ruth telling Tess that Leta knows, Ben telling Ruth about Kain and Isaiah Bennett, "the general," Ahdia's drone being on the island, Ahdia not being told either thing, and the rest; the same minute on the bridge, then the bank
+33.1 squadvan3 on | dark, in the middle of the bridge | bridge
+33.1 ahdia act | has a hand up and waits for Ruth's word; she could stop the whole bridge | ruth
+33.1 ruth act | "No. Climb." | ahdia
+33.1 ruth bond | would rather have her than anything she can do | ahdia
+33.1 ahdia feel | relieved, and ashamed that she is | ruth
+33.2 bridgesteel on | all the way to the bank | bridge
+33.2 ruth act | goes first and calls every hold | squad
+33.2 callouts use | every hold on the climb | squad
+33.2 tess act | wipes the van down and takes the cup with Leah's name on it | squadvan3
+33.2 leahcup on | taken out of the van | tess
+33.2 whitford act | talks through the bullhorn to an empty van | squad
+33.2 bullhorn use | Whitford talks through it | whitford
+33.3 leah body | her good foot slips and the bad knee folds
+33.3 ahdia act | feels it start in her chest, lets it go, and holds Leah's boot on the steel | leah
+33.3 timepower on | starts by itself, and she doesn't use it | ahdia
+33.3 victor act | "You called a taxi, señorita?" Carries her | leah
+33.3 victor body | carries her on his hurt ribs | leah
+33.3 leah body | can't get her hands to open | victor
+33.4 leah know | saw Ahdia look as if she'd been told she was no use; knows the look as her own | ahdia
+33.5 riverbank on | the far side from home | squad
+33.5 ruth act | does Leah's knee by feel | leah
+33.5 ruth act | does his ribs | victor
+33.5 ruth act | counts six: "That was my call." | squad
+33.5 ahdia act | "I have to get DVDs and Arby's to the general tonight." (Joe's line, B-0917) | leah
+33.5 islanderrands on | DVDs and Arby's, for good behavior | thegeneral
+33.5 arbys on | for the general | thegeneral
+33.5 exile on | the recurring bit, on the river bank | ahdia
+33.5 ahdiajudged on | she keeps her word to a general on the night two people were carried; nobody says it | ahdia
+33.5 leah act | laughs, and it hurts | ahdia
+33.6 tess act | "It's after." | ruth
+33.6 ruth pay | tells her Leta knows; she should have weeks ago (kept since move 9; "After" at move 16, squad) | tess
+33.6 ruth act | won't look at her while she says it | tess
+33.6 tess know | Leta knows about Ruth, Victor and Leah, and probably her | leta
+33.6 tess act | gives her the cup | leah
+33.7 ben pay | tells her Kain's foundation had Isaiah Bennett followed, and the men were pulled off the day before Webb killed him (found at move 11; "Tonight" at move 16, squad) | ruth
+33.7 ruth know | Kain's foundation had Isaiah Bennett followed | isaiah
+33.7 victor know | Kain's foundation had Isaiah Bennett followed | isaiah
+33.7 leah know | Kain's foundation had Isaiah Bennett followed | isaiah
+33.7 isaiahtails on | pulled off the day before | isaiah
+33.7 tess bond | keeps it from her still | leta
+33.7 ahdia fact | comes back to a silence, and nobody tells her either thing | squad
+33.8 whitford act | opens the van door himself and finds it empty | squadvan3

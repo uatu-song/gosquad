@@ -191,6 +191,7 @@
 100	P56	limpingman		The marcher who goes home limping
 100	P57	dockkain		The Kain sitting with the tanks at the docks
 100	P58	lotofficer		The officer Whitford leaves on Kain's lot
+100	P59	thegeneral		The general on Exile Island, the one who gets the Arby's
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -790,6 +791,7 @@
 350	P29	extinguisher		The Secretary's fire extinguisher
 350	P30	earprotectors		The machine driver's ear protectors
 350	P31	palletstrap		The pallet strapping that ties Kain at the docks
+350	P32	leahcup		The coffee cup with LEAH on it in marker
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -902,6 +904,7 @@
 410	P34	sciencefacility		The secret government science facility
 410	P35	oldjail		The old city jail where the two rivers meet
 410	P36	tvstudio		The TV studio dressing room
+410	P37	riverbank		The far bank of the river, under the bridge
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -980,6 +983,7 @@
 450	P1	triomfgarage		The TRIOMF Security garage
 450	P2	triomfhq		TRIOMF headquarters, the tower at the end of the street
 450	P3	dockcontainers		The shipping containers that hold Kain's tanks
+450	P4	bridgesteel		The steel under the deck of the bridge
 460	1	usa		The United States
 460	2	glacier	LOC-MONTANA	Glacier National Park, Montana
 460	3	childcare		The Army base childcare

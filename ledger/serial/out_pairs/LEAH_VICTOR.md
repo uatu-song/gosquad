@@ -153,6 +153,7 @@ On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe'
 - (not ratified) RUN move 6, squad, sentence 5: Leah Turner he would come if she called, and that's a comfort; she doesn't call
 - (not ratified) RUN move 16, squad, sentence 6: Victor Hernandez laces his hands and puts her up into the machine: "Bring it back with a full tank."
 - (not ratified) RUN move 16, squad, sentence 6: Leah Turner goes up by his hands
+- (not ratified) RUN move 17, squad, sentence 3: Victor Hernandez "You called a taxi, señorita?" Carries her
 
 ## The old 19-chapter Book 2 draft, since set aside
 

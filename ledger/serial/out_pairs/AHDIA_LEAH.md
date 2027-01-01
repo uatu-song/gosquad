@@ -111,6 +111,9 @@ On record between the two themselves: 4 lines from Book 1's pages, 9 from Joe's 
 - (not ratified) RUN move 2, squad, sentence 5: Leah Turner says, as settled, that Ahdia sent them to the arena for her
 - (not ratified) RUN move 2, squad, sentence 5: Leah Turner believed Ahdia sent help for her; learns Ahdia won't claim it
 - (not ratified) RUN move 6, squad, sentence 5: Leah Turner her last call for help, to her, went unanswered
+- (not ratified) RUN move 17, squad, sentence 3: Ahdia Bacchus feels it start in her chest, lets it go, and holds Leah's boot on the steel
+- (not ratified) RUN move 17, squad, sentence 5: Ahdia Bacchus "I have to get DVDs and Arby's to the general tonight." (Joe's line, B-0917)
+- (not ratified) RUN move 17, squad, sentence 5: Leah Turner laughs, and it hurts
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

@@ -86,6 +86,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - (not ratified) RUN move 15, villains, sentence 2: Leta Owolowo feels her let go, and doesn't look round so he won't either
 - (not ratified) RUN move 15, villains, sentence 5: Tess Whitford takes her hand when the car has gone
 - (not ratified) RUN move 15, villains, sentence 5: Leta Owolowo takes a second to close her own hand
+- (not ratified) RUN move 17, squad, sentence 7: Tess Whitford keeps it from her still
 
 ## The Book 3 test run only. NOT the book, not counted
 

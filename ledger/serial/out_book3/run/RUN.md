@@ -1370,7 +1370,7 @@ Story time T5.2920.120 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-12.3.p16.600.025 | Ahdia Bacchus | Acts | "Let's go to his." | 100-23 Harding Kain |
 | 100-2.3.p16.600.019 | Ruth Carter | Acts | says yes, rubbing her wrist; all six go | 510-1 The Go Squad |
 | 100-2.3.p16.600.020 | Ruth Carter | Acts | tells them to say it out loud if something old starts hurting | 510-1 The Go Squad |
-| 100-2.3.p16.630.001 | Ruth Carter | Setup planted | tells Tess she's got one too, "After"; not said yet | 100-19 Tess Whitford |
+| 100-2.3.p16.630.001 | Ruth Carter | Setup planted | tells Tess she's got one too, "After"; said at move 17, squad | 100-19 Tess Whitford |
 | 410-16.3.p16.100.001 | The docks, Caledonia Harbor | On the page | Kain's lot, where the warehouse burned down in Book 1 | 450-1 Kain's dockside warehouse |
 | 450-P3.3.p16.100.001 | The shipping containers that hold Kain's tanks | On the page | green light in the seams |  |
 | 240-P9.3.p16.100.001 | The machine that goes through the church hall's wall | On the page | parked on the lot | 410-P29 The church hall where Leta thanks the marchers |
@@ -1400,7 +1400,7 @@ Story time T5.2920.120 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-12.3.p16.620.041 | Ahdia Bacchus | Knows | the one they tied up isn't the one from the church | 100-P57 The Kain sitting with the tanks at the docks |
 | 100-16.3.p16.600.011 | Ben Bukowski | Acts | "It's the empty chairs I don't like. Somebody always sits down." | 460-P1 Exile Island |
 | 710-P165.3.p16.100.002 | The power vacuums left by the missing dictators | On the page | the empty chairs, from Ben | 100-16 Ben Bukowski |
-| 100-16.3.p16.630.001 | Ben Bukowski | Setup planted | "I've got something for you. Tonight." Not said yet; what he found about Isaiah Bennett at move 11 | 100-2 Ruth Carter |
+| 100-16.3.p16.630.001 | Ben Bukowski | Setup planted | "I've got something for you. Tonight." Said at move 17, squad; what he found about Isaiah Bennett at move 11 | 100-2 Ruth Carter |
 | 100-23.3.p16.600.021 | Harding Kain | Acts | looks at the phone with no line in it | 330-18 Kain's credenza phone |
 | 330-18.3.p16.100.003 | Kain's credenza phone | On the page | doesn't ring | 100-23 Harding Kain |
 | 195-8.3.p16.500.002 | Bellatrix | Relationship | lets him be frightened and doesn't ring | 100-23 Harding Kain |
@@ -1451,7 +1451,73 @@ Story time T5.2920.122 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-P58.3.p16.600.001 | The officer Whitford leaves on Kain's lot | Acts | is watching the bridge and misses it | 410-24 Frederick Douglass Bridge |
 | 100-19.3.p16.600.032 | Tess Whitford | Acts | puts her finger up, down by her knee, where only Leah can see; nothing happens | 100-21 Leah Turner |
 | 710-25.3.p16.100.001 | Gloom Girl jumps off the bridge | On the page | this is the bridge she went off in Book 1 | 100-19 Tess Whitford |
-| 510-1.3.p16.630.001 | The Go Squad | Setup planted | on the bridge with both ends shut; how they get off isn't written yet | 100-32 Chief John Whitford |
+| 510-1.3.p16.630.001 | The Go Squad | Setup planted | on the bridge with both ends shut; they get off at move 17, squad | 100-32 Chief John Whitford |
+
+## Move 17, squad: cleared, not ratified
+
+Story time T5.2920.124 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: Ruth's way off the bridge, taken whole (B-0919): the climb under the deck, "No. Climb.", Leah's knee going, Victor carrying her on his ribs, all six down, the van left; and the DVDs and Arby's line (B-0917). The players' picks: Ruth telling Tess that Leta knows, Ben telling Ruth about Kain and Isaiah Bennett, "the general," Ahdia's drone being on the island, Ahdia not being told either thing, and the rest; the same minute on the bridge, then the bank.
+
+1. The van, dark, in the middle of the bridge. Ahdia's already got a hand up. She could stop the whole bridge. She's looking at Ruth, and waiting for it. "No," says Ruth. "Climb." Ahdia's relieved, and she's ashamed that she is. "Okay."
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
+2. Over the side. There's steel under the deck all the way to the bank. Ruth goes first and calls every hold. "Left hand, there's a pipe. Not that one. That one." Tess wipes the van down and takes a coffee cup with LEAH on it in marker. Above them Whitford's talking through the bullhorn. "He's talking to the van," says Tess.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
+3. Leah's good foot slips, and the knee gets all of her, and it folds. Ahdia feels it start in her chest, cold. Ruth's looking at her. She lets it go, and holds Leah's boot on the steel instead. "You called a taxi, señorita?" says Victor. Leah can't get her hands to open. He backs in under her till she's already on him, on those ribs.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
+4. Leah saw Ahdia's face when Ruth said no. Ruth would rather have Ahdia than anything Ahdia can do. Ahdia looked as if she'd been told she was no use. Leah knows that look. It's hers.
+   Known by: Leah.
+5. The far bank. Home's on the other side of the river. Ruth does the knee by feel, then the ribs. Six. "That was my call," she says. Leah's biting down on her sleeve. "I have to get DVDs and Arby's to the general tonight," says Ahdia. "Good behavior. I can't let him down. It's a whole thing." Leah laughs, and it hurts.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
+6. "It's after," says Tess. "Leta knows, Tess," says Ruth, wrapping the knee so she doesn't have to look at her. "I should've told you weeks ago." "She said 'when you're ready,'" says Tess. "She was talking about this." She gives Leah the cup.
+   Known by: Ruth, Tess, Leah, Victor, Ben.
+7. Then Ben, to Ruth. "Kain's foundation had two men following Isaiah. A month. They got pulled off the day before Webb killed him." Tess is looking at the ground. That's the one Leta doesn't know she's keeping. When Ahdia comes back down to say the road's clear, everybody's stopped talking. Nobody tells her.
+   Known by: Ruth, Tess, Leah, Victor, Ben.
+8. Up on the deck Whitford opens the van door himself. It's empty. There isn't so much as a cup.
+   Known by: Whitford.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 240-P10.3.p17.100.003 | The van the squad take to the docks | On the page | dark, in the middle of the bridge | 410-24 Frederick Douglass Bridge |
+| 100-12.3.p17.600.028 | Ahdia Bacchus | Acts | has a hand up and waits for Ruth's word; she could stop the whole bridge | 100-2 Ruth Carter |
+| 100-2.3.p17.600.029 | Ruth Carter | Acts | "No. Climb." | 100-12 Ahdia Bacchus |
+| 100-2.3.p17.500.007 | Ruth Carter | Relationship | would rather have her than anything she can do | 100-12 Ahdia Bacchus |
+| 100-12.3.p17.240.001 | Ahdia Bacchus | Mind | relieved, and ashamed that she is | 100-2 Ruth Carter |
+| 450-P4.3.p17.100.001 | The steel under the deck of the bridge | On the page | all the way to the bank | 410-24 Frederick Douglass Bridge |
+| 100-2.3.p17.600.030 | Ruth Carter | Acts | goes first and calls every hold | 510-1 The Go Squad |
+| 610-13.3.p17.610.001 | Ruth's callouts | Used | every hold on the climb | 510-1 The Go Squad |
+| 100-19.3.p17.600.033 | Tess Whitford | Acts | wipes the van down and takes the cup with Leah's name on it | 240-P10 The van the squad take to the docks |
+| 350-P32.3.p17.100.001 | The coffee cup with LEAH on it in marker | On the page | taken out of the van | 100-19 Tess Whitford |
+| 100-32.3.p17.600.030 | Chief John Whitford | Acts | talks through the bullhorn to an empty van | 510-1 The Go Squad |
+| 250-P8.3.p17.610.002 | Leta's bullhorn | Used | Whitford talks through it | 100-32 Chief John Whitford |
+| 100-21.3.p17.230.005 | Leah Turner | Body | her good foot slips and the bad knee folds |  |
+| 100-12.3.p17.600.029 | Ahdia Bacchus | Acts | feels it start in her chest, lets it go, and holds Leah's boot on the steel | 100-21 Leah Turner |
+| 610-1.3.p17.100.001 | Time power | On the page | starts by itself, and she doesn't use it | 100-12 Ahdia Bacchus |
+| 100-20.3.p17.600.019 | Victor Hernandez | Acts | "You called a taxi, señorita?" Carries her | 100-21 Leah Turner |
+| 100-20.3.p17.230.005 | Victor Hernandez | Body | carries her on his hurt ribs | 100-21 Leah Turner |
+| 100-21.3.p17.230.006 | Leah Turner | Body | can't get her hands to open | 100-20 Victor Hernandez |
+| 100-21.3.p17.620.054 | Leah Turner | Knows | saw Ahdia look as if she'd been told she was no use; knows the look as her own | 100-12 Ahdia Bacchus |
+| 410-P37.3.p17.100.001 | The far bank of the river, under the bridge | On the page | the far side from home | 510-1 The Go Squad |
+| 100-2.3.p17.600.031 | Ruth Carter | Acts | does Leah's knee by feel | 100-21 Leah Turner |
+| 100-2.3.p17.600.032 | Ruth Carter | Acts | does his ribs | 100-20 Victor Hernandez |
+| 100-2.3.p17.600.033 | Ruth Carter | Acts | counts six: "That was my call." | 510-1 The Go Squad |
+| 100-12.3.p17.600.030 | Ahdia Bacchus | Acts | "I have to get DVDs and Arby's to the general tonight." (Joe's line, B-0917) | 100-21 Leah Turner |
+| 750-P17.3.p17.100.001 | Ahdia's errands for the dictators, said as if they're nothing | On the page | DVDs and Arby's, for good behavior | 100-P59 The general on Exile Island, the one who gets the Arby's |
+| 740-P7.3.p17.100.001 | Arby's | On the page | for the general | 100-P59 The general on Exile Island, the one who gets the Arby's |
+| 460-P1.3.p17.100.002 | Exile Island | On the page | the recurring bit, on the river bank | 100-12 Ahdia Bacchus |
+| 810-P5.3.p17.100.003 | Judgement on Ahdia, passed by the scenes and not by everyone in them | On the page | she keeps her word to a general on the night two people were carried; nobody says it | 100-12 Ahdia Bacchus |
+| 100-21.3.p17.600.018 | Leah Turner | Acts | laughs, and it hurts | 100-12 Ahdia Bacchus |
+| 100-19.3.p17.600.034 | Tess Whitford | Acts | "It's after." | 100-2 Ruth Carter |
+| 100-2.3.p17.640.002 | Ruth Carter | Pays off | tells her Leta knows; she should have weeks ago (kept since move 9; "After" at move 16, squad) | 100-19 Tess Whitford |
+| 100-2.3.p17.600.034 | Ruth Carter | Acts | won't look at her while she says it | 100-19 Tess Whitford |
+| 100-19.3.p17.620.072 | Tess Whitford | Knows | Leta knows about Ruth, Victor and Leah, and probably her | 100-P2 Leta Owolowo |
+| 100-19.3.p17.600.035 | Tess Whitford | Acts | gives her the cup | 100-21 Leah Turner |
+| 100-16.3.p17.640.001 | Ben Bukowski | Pays off | tells her Kain's foundation had Isaiah Bennett followed, and the men were pulled off the day before Webb killed him (found at move 11; "Tonight" at move 16, squad) | 100-2 Ruth Carter |
+| 100-2.3.p17.620.042 | Ruth Carter | Knows | Kain's foundation had Isaiah Bennett followed | 100-P3 Isaiah Bennett |
+| 100-20.3.p17.620.059 | Victor Hernandez | Knows | Kain's foundation had Isaiah Bennett followed | 100-P3 Isaiah Bennett |
+| 100-21.3.p17.620.055 | Leah Turner | Knows | Kain's foundation had Isaiah Bennett followed | 100-P3 Isaiah Bennett |
+| 190-P34.3.p17.100.001 | The two men paid to follow Isaiah Bennett | On the page | pulled off the day before | 100-P3 Isaiah Bennett |
+| 100-19.3.p17.500.022 | Tess Whitford | Relationship | keeps it from her still | 100-P2 Leta Owolowo |
+| 100-12.3.p17.200.004 | Ahdia Bacchus | Fact | comes back to a silence, and nobody tells her either thing | 510-1 The Go Squad |
+| 100-32.3.p17.600.031 | Chief John Whitford | Acts | opens the van door himself and finds it empty | 240-P10 The van the squad take to the docks |
 
 ## Not coded
 
