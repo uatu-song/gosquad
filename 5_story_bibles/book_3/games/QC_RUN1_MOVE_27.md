@@ -13,7 +13,7 @@ Skill high (+7). Insight high (+4). Cost high (+4). Luck a little high (+2). Not
 ## The author's words
 "So they're coming off of Kain's destruction of the church."
 "Ahdia gets a call from Tess saying meet at the church something terrible happened. They get there, Leta is beside herself. Kain is there and confronts Ahdia. Recognizes her and says something about their confrontation in book 1."
-On whether Kain now suspects Tess and Leta: "he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalists. Doesn't know what to make of it immediately."
+On whether Kain now suspects Tess and Leta: "he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalist. Doesn't know what to make of it immediately."
 
 ## The story reading
 - **Who and where:** Tess, Ahdia, Leta and Korede, in what's left of the church. Kain and his guards. The marchers and the street.
