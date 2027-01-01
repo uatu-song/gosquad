@@ -20,7 +20,7 @@ On the game master's shape for this half, which is that the same night Webb's fo
 
 **How it lands**
   1. Somebody's rung for an ambulance and not said anything. It goes straight through. Nobody holds it up.
-  2. "Stay there," says Kain to the one in gray, and he does. Some of the men who came in with their guns up are still in there with him. Kain goes backwards into the elevator. He doesn't turn round till it shuts.
+  2. "Stay there," says Kain to the one in gray, with the ring held up, and he does. Some of the men who came in with their guns up are still in there with him. Kain goes backwards into the elevator. He doesn't turn round till it shuts.
   3. Somebody at the hospital's taken a picture, and Kain's got it before the police have. He looks at it for a while in the car. Webb's alive. If he was dead there'd be one more funeral. Like this, he's who they'll all be sorry for by breakfast.
   4. It's about two in the morning. He's out in front of the doors with his collar open, and he's got it blown up, on a board. "This is Officer Webb. He did his duty, and this is his face now." He holds it up. "Look what they do."
   5. There's a noise from people, a low one. It's a terrible picture. "Tonight they told me to get out from in front of him," says Kain. "Well, here I am." "Told you where?" somebody calls out. He puts the picture up higher. He hasn't got an answer to that. You can see one or two of them write it down. When he lowers it they all go on looking at where it was, and not at him.
