@@ -13,6 +13,7 @@ Cost high (+7). Notice low (-6). Skill high (+5). Nerve a little high (+3). Insi
 ## The author's words
 "move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta"
 "the strip club again, why not. Ahdia brings Leta there. The strippers are all friends of theirs, so they all support it too, when they kiss and make up, they clap and some cry"
+"they make up, there, I don't want to lose that scene. But she doesn't admit it. "Is there something you want to tell me?" "I... I'm... sorry I haven't been home.""
 
 ## The story reading
 - **Who and where:** Tess on the club door. Leta. Ahdia. Dee and Roxanne, dancers on a smoke break, and the others.
@@ -29,11 +30,11 @@ Cost high (+7). Notice low (-6). Skill high (+5). Nerve a little high (+3). Insi
   6. "It's been, like, a lot of—" "Don't tell me nights."
   7. Tess gives the card back. "I've been hiding from you." She leaves it there, and stays where she is.
   8. "You left me a wet towel," says Leta. "I've had better letters."
-  9. "There's a thing I—" says Tess, and stops. "I'm not asking where. I'm asking if you're coming home." "Yeah. I'm coming home."
+  9. "Is there something you want to tell me?" says Leta. "I... I'm... sorry I haven't been home." Leta looks at her a second longer than that needs. "Are you coming home now?" "Yeah," says Tess. "I'm coming home."
   10. Leta holds her face and kisses her. A customer waits beside them with his license out.
   11. Dee claps, and then the rest of them do, in the doorway in their robes. Roxanne is crying, and she isn't the only one. Ahdia claps a beat late. "I don't even know them that well," she tells Roxanne.
   12. "Why are they crying? I'm the one who got stood up." "You didn't have to look at her," says Dee. "She's been tragic."
-  13. Dee takes the stool and the man's license. "Go." Tess's phone buzzes: Leah. She pockets it. "She said you missed me," says Leta. Tess looks round for Ahdia, who's gone. "When you're ready," says Leta, about the other thing, and takes her hand.
+  13. Dee takes the stool and the man's license. "Go." Tess's phone buzzes: Leah. She pockets it. "She said you missed me," says Leta. Tess looks round for Ahdia, who's gone. "Come on," says Leta, and takes her hand.
   14. At home Leta shifts the box to fit two plates. Isaiah Bennett's photograph is turned to Tess's chair. "You've been looking at him," says Leta. "Yeah."
   15. "I thought it was just me, still," says Leta, and kisses the top of her head. Tess knows who paid to have him followed. "It's not just you," she says.
 
@@ -41,10 +42,10 @@ Cost high (+7). Notice low (-6). Skill high (+5). Nerve a little high (+3). Insi
 - **Cost, high:** she's given up her hiding place, and the first night home she hides something from Leta across their own table. It's about Isaiah, and Leta thanks her for caring.
 - **Trust in Leta, high:** she says the worst part bare, sure Leta won't walk off.
 - **Skill, high:** five words and no excuse. It's exactly what Leta wanted to hear.
-- **Notice, low:** everybody's watching the kiss. Nobody but Leta sees her stop.
+- **Notice, low:** everybody's watching the kiss. Nobody but Leta hears what she nearly said.
 - **Trust in Ahdia, low, and dropping a step:** "That's all I said" wasn't all. What else did she say?
 - **Nerve, a little high:** she says it in front of her friends.
-- **Insight, a little high:** she sees Leta catch the dropped sentence and let it go.
+- **Insight, a little high:** she sees Leta waiting for something, and then not waiting. She thinks it's the nights.
 - **Luck, a little high:** a slow night, and Dee takes the door.
 - **Regard for Leta, a little high:** she'd missed how funny she is.
 - **Regard for Ahdia, a little low:** it worked, but she went to their home without asking.
@@ -54,9 +55,11 @@ Cost high (+7). Notice low (-6). Skill high (+5). Nerve a little high (+3). Insi
 
 - **The board in the story:** the step is aimed at the piece the Secretary and Eidolon share, which at move 5 was Tess's fear that Leta knows she's been lied to. She pushes at it and stops short. Leah, whose piece this one stops covering, sends a text that goes unanswered.
 - **What the reader sees:** a happy ending, and what Tess leaves out of a true sentence.
-- **Who knows what:** Leta knows Tess is holding something back. Tess doesn't know how much Leta knows. Ahdia thinks it went perfectly. Leta doesn't know there's any news about Isaiah. Not settled: whether Leta connects Ahdia's name with the others. Nobody has told Ahdia that Leta knows who the squad are. The dancers saw a couple make up. Nobody mentions the squad, or a shot, because nobody there knows of one.
+- **Who knows what:** Leta knows what Tess isn't telling her. She asks once, and lets her off. The reader can see that she knows. Tess can't, and leaves the club thinking she doesn't. Ahdia thinks it went perfectly. Leta doesn't know there's any news about Isaiah. Not settled: whether Leta connects Ahdia's name with the others. Nobody has told Ahdia that Leta knows who the squad are. The dancers saw a couple make up. Nobody mentions the squad, or a shot, because nobody there knows of one.
 - **Rests on:** the wet shower; "has anybody seen Tess?" at move 9; what Tess told Ahdia at this same door at move 5, that she's scared Leta already knows she's been lied to; what Ben found about Isaiah, and agreeing that Ruth hears it first; the box on their kitchen table since the fence.
 - **Leads to:** two things left hanging: what she hasn't told Leta (the mask, and who had Isaiah followed), and Leah's text, still unread in her pocket.
 - **Takes away:** Leta would have listened, and now there are two things she hasn't told her. Ahdia's reason for doing it: she and Firas always said they'd talk "later".
 - **Invented for this half:** Dee, Roxanne, the customer, the ID business, the towel, Leah's text, the visit to the apartment and Ahdia knowing the address, the two plates, all the lines. Ahdia's "later" reason is her player's, from Book 1.
-- **Picked, not settled by the author:** that Ahdia told Leta "She misses you", and it's what Tess catches her out on. That Tess leaves the door early to go home with her. That neither of them says what they both nearly say.
+- **Picked, not settled by the author:** that Ahdia told Leta "She misses you", and it's what Tess catches her out on. That Tess leaves the door early to go home with her. That Leta lets her off.
+
+**Changed at the author's word:** Leta asks, and Tess nearly says it, and says sorry for not being home.
