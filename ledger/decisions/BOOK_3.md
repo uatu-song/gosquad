@@ -1513,3 +1513,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe assumes the same location as move 14, squad: the knocked-down church
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA
+
+## 2026-12-31: move 15, squad: what they take from the Secretary (B-0909)
+
+**Joe, verbatim:** "whatever he was using to shackle eidolon"
+
+**Ruled:** Whatever the Secretary was using to shackle Eidolon
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA, ARCS:CHR-EIDOLON
