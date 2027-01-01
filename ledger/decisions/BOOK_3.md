@@ -2459,3 +2459,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** No dialogue, no jokes. Title card, a few months later. Opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a coma, Leah's hand moves in the other room. Night, the roof, raining. Ahdia breaks down in a silent scream, remembers Geneva, remembers briefly turning back time, and tries to do it again. Diana knocks her down, stands over her, and says the line. The End.
 
 **Filed:** book-level
+
+## 2027-01-01: move 24, squad: taken (B-1020)
+
+**Joe, verbatim:** "Told he was being waited on for his yes or no to move 24, squad, the MCC scene with Ben's speech and the 11 courthouse beats: yes"
+
+**Ruled:** Joe takes move 24, squad as shown: the MCC scene (beats a to h, Ben's speech ending on the squad's call) and the 11 courthouse beats (Kain inciting his crowd, Ahdia silent at the camera, Gloom Girl takes his hair, both blink out, cameras off, the smoke ring and the five landing in the center).
+
+**Filed:** book-level; amends B-1014
