@@ -1577,3 +1577,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** You're still morally dubious. Turn it up. (replaces the steward's: I'm still mad at you. Turn it up.)
 
 **Filed:** ARCS:CHR-VICTOR, ARCS:CHR-AHDIA
+
+## 2026-12-31: Exile Island: Ahdia's casual errands as a recurring bit (B-0917)
+
+**Joe, verbatim:** "Ahdia should casually say stuff like, I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing.""
+
+**Ruled:** Ahdia casually says things like: I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing.
+
+**Filed:** ARCS:CHR-AHDIA
