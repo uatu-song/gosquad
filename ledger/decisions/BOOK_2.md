@@ -2834,3 +2834,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Ahdia wears her brother's battlesuit under her hoodie (the treatment thread's suggestion, since she's hiding at the back of the hall; Joe: 'yeah that works'). Joe's own: the suit is slightly too big for her, and that is an important detail.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-1042
+
+## 2027-01-01: Ahdia does not transcend in Book 2; no CR-8 in Book 2 (B-1044)
+
+**Joe, verbatim:** "On 'The CR-8 scene is in the Book 2 treatment,': Sorry, I missed this. She doesn't transcend in book 2 at all. This needs to revert and the CR-8 doesn't get used or even introduced in book 2."
+
+**Ruled:** Ahdia doesn't transcend in Book 2 at all. The Book 2 treatment reverts. The CR-8 is not used or even introduced in Book 2. This takes the Book 2 placement out of B-1037, B-1038 and B-1040 to B-1043. Joe's own words on the CR-8 scene (B-1040, B-1042, B-1043) stay on record with the book unplaced; which book it belongs in is not said.
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-BELLATRIX; replaces B-1038; amends B-1037, B-1040, B-1041, B-1042, B-1043
