@@ -463,3 +463,6 @@ Joe (Jan 1, 11:40 AM, B-1019): "The ending. No dialogue, no jokes. Title card, a
 Learn: the last scene is silent until Diana's one line.
 
 Move 24, squad (MCC scene a to h + 11 courthouse beats). Joe (Jan 1, 12:18 PM, B-1020): "yes"
+
+On move 24, villains. Joe (Jan 1, 12:20 PM, a maybe, not filed as a ruling): "I think Kain sends some Brutes from book 1? Maybe? Or were they products of the tamois heart that's no longer in existence?"
+Answered from the Book 1 pages: the four were officers carrying fragments of the Heart, which Kain took back; the fragments' light left them as husks; that Heart was burned out; the epilogue says "We have three more in storage."
