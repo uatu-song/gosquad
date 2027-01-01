@@ -2278,7 +2278,7 @@ Story time T5.2950.030 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to
 
 ## Move 23, squad: cleared, not ratified
 
-Story time T5.2960.010 (provisional, not on the timeline). Cleared: not seen by Joe yet, and not ratified. What Joe ruled: Kain chooses what comes next (B-0965), Reed first alerts Kain that Webb woke (B-0966), Tess doesn't go because she brutalized him and she's done, with Ruth as her champion (B-0967), and Ruth not in costume (B-0968). Kain's steward's picks, as Joe took them (B-0966): the hour, the courthouse steps, the wheelchair, the crowd, and Webb saying it himself. The players' picks: that Tess tells Ruth how and Ruth does it as a doctor, by asking; the questions and answers, Webb saying Isaiah's name when he's asked what she was saying, Korede being there, and Ben staying with Tess; the same morning, from first light until a bit after seven.
+Story time T5.2960.010 (provisional, not on the timeline). Cleared: not seen by Joe yet, and not ratified. What Joe ruled: Kain chooses what comes next (B-0965), Reed first alerts Kain that Webb woke (B-0966), Tess doesn't go because she brutalized him and she's done, with Ruth as her champion (B-0967), Ruth not in costume (B-0968), and all of sentence 14, in Joe's own words, with Kain the one who shouts (B-0969, B-0970). Kain's steward's picks, as Joe took them (B-0966): the hour, the courthouse steps, the wheelchair, the crowd, and Webb saying it himself. The players' picks: that Tess tells Ruth how and Ruth does it as a doctor, by asking; the questions and answers, Webb saying Isaiah's name when he's asked what she was saying, Korede being there, and Ben staying with Tess; the same morning, from first light until a bit after seven.
 
 1. It's getting light, and Kain's still in the car. "Webb's awake, sir," says Reed. "He's talking." "To who?" says Kain. "Get him before John does."
    Known by: Kain.
@@ -2306,6 +2306,8 @@ Story time T5.2960.010 (provisional, not on the timeline). Cleared: not seen by 
    Known by: Tess, Ben.
 13. Ruth folds up her coat and puts it behind Webb's neck, and rings for an ambulance. "There's a uniform at the cleaner's," says Webb. "Can somebody get it?"
    Known by: Ruth, Webb, Kain.
+14. She's walking away. Kain: "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." She walks away with her middle finger up over her shoulder.
+   Known by: Ruth, Kain, Webb, Korede, Tess, Ben.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
@@ -2347,6 +2349,11 @@ Story time T5.2960.010 (provisional, not on the timeline). Cleared: not seen by 
 | 100-2.3.p23.600.051 | Ruth Carter | Acts | puts her folded coat behind his neck and rings for an ambulance | 100-P8 Officer Webb |
 | 100-P8.3.p23.600.017 | Officer Webb | Acts | "There's a uniform at the cleaner's. Can somebody get it?" | 100-2 Ruth Carter |
 | 340-P19.3.p23.100.002 | Webb's uniform | On the page | still at the cleaner's | 410-P30 The dry cleaner's |
+| 100-23.3.p23.600.043 | Harding Kain | Acts | shouts after her: "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" (Joe's words, B-0969; Kain, B-0970) | 100-2 Ruth Carter |
+| 100-2.3.p23.600.052 | Ruth Carter | Acts | turns around, hands in her hoodie pockets, clicks her teeth and chuckles (B-0969) | 100-23 Harding Kain |
+| 100-2.3.p23.600.053 | Ruth Carter | Acts | "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." (Joe's words, B-0969) | 100-23 Harding Kain |
+| 100-2.3.p23.600.054 | Ruth Carter | Acts | walks away with her middle finger up over her shoulder (B-0969) | 100-23 Harding Kain |
+| 510-1.3.p23.100.001 | The Go Squad | On the page | he calls her one of them, and gives no proof | 100-23 Harding Kain |
 
 ## Not coded
 

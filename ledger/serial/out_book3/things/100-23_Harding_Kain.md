@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (34)
+## Rulings (36)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -39,7 +39,9 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-23.3.r00.900.031 | B-0963, changed in part by B-0964 | Ruled | Eidolon standing outside the hospital is out. Instead he is recalled by Kain: he inexplicably stops attacking everyone and flies (he is a machine with that capability) to TRIOMF. This was part of Kain's plan: get the Secretary of Defense to do the expensive revival of Eidolon for him. When he is recalled is not given. | Eidolon, TRIOMF, The Secretary of Defense, TRIOMF and what Kain runs through it, everything, Event: Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess, Event: Whitford faces the cameras; Kain puts two men and a lawyer on Webb, and calls Eidolon down under TRIOMF, Event: The Secretary sends for Whitford; Eidolon gets out and stands by Kain's cot, TRIOMF headquarters, the tower at the end of the street, Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan, Kain has his scientists revive Eidolon, and what revives is worse, Eidolon is loose, Eidolon's new body in Book 3, a Frankenstein of tech and biology |
 | 100-23.3.r00.900.032 | B-0965 | Ruled | Kain's steward picks what Kain does next, and that sets where Tess's move 23 happens. Joe confirmed that reading with "Yes" (8:49 AM). | Tess Whitford, Officer Webb, Kain puts Webb at the top of the courthouse steps to say it himself |
 | 100-23.3.r00.900.033 | B-0966 | Ruled | Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick. | Officer Webb, Tess Whitford, Reed, Kain's aide, The courthouse, Kain puts Webb at the top of the courthouse steps to say it himself, The wheelchair Kain puts Webb in, The two men Kain puts outside Webb's door |
-| 100-23.3.r00.900.034 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
+| 100-23.3.r00.900.034 | B-0969, changed in part by B-0970 | Ruled | Joe's own lines, added to the end of move 23, squad at the courthouse steps, as she walks away. Read by the thread as Ruth (she is the one on the steps); who shouts is not said. | Ruth Carter, The courthouse, The Go Squad, Kain puts Webb at the top of the courthouse steps to say it himself |
+| 100-23.3.r00.900.035 | B-0970 | Ruled | Kain is the one who shouts "That's right, run home to your little gang, the go squad..." at her as she walks away from the steps. | Ruth Carter, The Go Squad, Kain puts Webb at the top of the courthouse steps to say it himself |
+| 100-23.3.r00.900.036 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

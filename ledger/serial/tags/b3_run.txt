@@ -1318,7 +1318,7 @@ ratified 44 | T5.2950.030 | By Joe on 2027-01-01 ("Yes to all pending", B-0964),
 44.15 bridge on | he's walking home over it | whitford
 44.16 kain act | "Just drive." | triomfhq
 44.16 kain feel | can't think of anywhere to go | triomfhq
-cleared 45 | T5.2960.010 | not seen by Joe yet, and not ratified. What Joe ruled: Kain chooses what comes next (B-0965), Reed first alerts Kain that Webb woke (B-0966), Tess doesn't go because she brutalized him and she's done, with Ruth as her champion (B-0967), and Ruth not in costume (B-0968). Kain's steward's picks, as Joe took them (B-0966): the hour, the courthouse steps, the wheelchair, the crowd, and Webb saying it himself. The players' picks: that Tess tells Ruth how and Ruth does it as a doctor, by asking; the questions and answers, Webb saying Isaiah's name when he's asked what she was saying, Korede being there, and Ben staying with Tess; the same morning, from first light until a bit after seven
+cleared 45 | T5.2960.010 | not seen by Joe yet, and not ratified. What Joe ruled: Kain chooses what comes next (B-0965), Reed first alerts Kain that Webb woke (B-0966), Tess doesn't go because she brutalized him and she's done, with Ruth as her champion (B-0967), Ruth not in costume (B-0968), and all of sentence 14, in Joe's own words, with Kain the one who shouts (B-0969, B-0970). Kain's steward's picks, as Joe took them (B-0966): the hour, the courthouse steps, the wheelchair, the crowd, and Webb saying it himself. The players' picks: that Tess tells Ruth how and Ruth does it as a doctor, by asking; the questions and answers, Webb saying Isaiah's name when he's asked what she was saying, Korede being there, and Ben staying with Tess; the same morning, from first light until a bit after seven
 45.1 reed act | "Webb's awake, sir. He's talking." | kain
 45.1 kain act | "Get him before John does." | reed
 45.1 webb on | awake, and talking | kain
@@ -1357,3 +1357,8 @@ cleared 45 | T5.2960.010 | not seen by Joe yet, and not ratified. What Joe ruled
 45.13 ruth act | puts her folded coat behind his neck and rings for an ambulance | webb
 45.13 webb act | "There's a uniform at the cleaner's. Can somebody get it?" | ruth
 45.13 webbuniform on | still at the cleaner's | drycleaner
+45.14 kain act | shouts after her: "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" (Joe's words, B-0969; Kain, B-0970) | ruth
+45.14 ruth act | turns around, hands in her hoodie pockets, clicks her teeth and chuckles (B-0969) | kain
+45.14 ruth act | "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." (Joe's words, B-0969) | kain
+45.14 ruth act | walks away with her middle finger up over her shoulder (B-0969) | kain
+45.14 squad on | he calls her one of them, and gives no proof | kain

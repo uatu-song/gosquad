@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (27)
+## Rulings (29)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -30,9 +30,11 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-2.3.r00.900.022 | B-0960, changed in part by B-0961 | Ruled | Yes to Ruth's steward's answer (20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks), with changes: Leah didn't call it on the night, she was just watching from the MCC; Ahdia was the one who typically called it. Victor is on the field. Nobody needs to be in the MCC to call it, because it is so well planned and they are all so motivated. The visit to Kain is followed by Tess stalking Webb and beating him with her bare hands (with B-0923: stopped by Ben). | Victor Hernandez, Tess Whitford, Leah Turner, Officer Webb, Ahdia Bacchus, Ben Bukowski, Harding Kain, Chief John Whitford, The MCC, Event: A few days later, the squad walk through the Secretary's guards and ask the soldier's name, Event: The squad shut Whitford in on the bridge: "An officer fired. Say so.", Event: Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb, Event: The squad wake Kain beside his tanks; then Tess beats Webb nearly to death and Ben stops her, The Secretary of Defense, The Go Squad, The compound the squad hit, a few days after Leta's death, Frederick Douglass Bridge, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her, The squad answer Leta's death: a message to each of them, and nobody shot |
 | 100-2.3.r00.900.023 | B-0967, its maybe taken by Joe in B-0968 | Ruled | Tess does not go to Webb as herself: she brutalized him, she's done. Joe's idea, given as a maybe: Ruth as her champion. The thread's answer to the maybe: it works (the piece stays Tess's, Ruth acts for her; it follows Ruth's 'Get out from in front of Webb'). | Tess Whitford, Officer Webb, Kain puts Webb at the top of the courthouse steps to say it himself, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
 | 100-2.3.r00.900.024 | B-0968 | Ruled | Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are. | Tess Whitford, The Go Squad, The courthouse, Kain puts Webb at the top of the courthouse steps to say it himself |
-| 100-2.3.r00.900.025 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
-| 100-2.3.r00.900.026 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
-| 100-2.3.r00.900.027 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
+| 100-2.3.r00.900.025 | B-0969, changed in part by B-0970 | Ruled | Joe's own lines, added to the end of move 23, squad at the courthouse steps, as she walks away. Read by the thread as Ruth (she is the one on the steps); who shouts is not said. | The courthouse, Harding Kain, The Go Squad, Kain puts Webb at the top of the courthouse steps to say it himself |
+| 100-2.3.r00.900.026 | B-0970 | Ruled | Kain is the one who shouts "That's right, run home to your little gang, the go squad..." at her as she walks away from the steps. | Harding Kain, The Go Squad, Kain puts Webb at the top of the courthouse steps to say it himself |
+| 100-2.3.r00.900.027 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
+| 100-2.3.r00.900.028 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
+| 100-2.3.r00.900.029 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
 
 ## Filed elsewhere and naming Book 3 (6, not counted here)
 

@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 277 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 279 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,14 +14,14 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 27 | 6 | 9 |
+| 100-2 | Ruth Carter | 29 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 66 | 8 | 49 |
 | 100-16 | Ben Bukowski | 15 | 1 |  |
 | 100-19 | Tess Whitford | 75 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 34 | 2 | 13 |
+| 100-23 | Harding Kain | 36 | 2 | 13 |
 | 100-32 | Chief John Whitford | 16 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 15 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
@@ -153,7 +153,7 @@
 | 410-24 | Frederick Douglass Bridge | 4 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
-| 410-P25 | The courthouse | 9 |  |  |
+| 410-P25 | The courthouse | 10 |  |  |
 | 410-P27 | The strip club where Tess works | 5 |  | 1 |
 | 410-P28 | The pool hall | 2 |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 9 |  |  |
@@ -198,7 +198,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 33 | 3 | 10 |
+| 510-1 | The Go Squad | 35 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -272,7 +272,7 @@
 | 710-P177 | The squad answer Leta's death: a message to each of them, and nobody shot | 1 |  |  |
 | 710-P178 | Beating Webb spoils the one thing the squad won | 1 |  |  |
 | 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 3 |  |  |
-| 710-P180 | Kain puts Webb at the top of the courthouse steps to say it himself | 4 |  |  |
+| 710-P180 | Kain puts Webb at the top of the courthouse steps to say it himself | 6 |  |  |
 
 ## 720 Story: secrets
 
@@ -601,6 +601,8 @@
 - B-0966: Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick.
 - B-0967: Tess does not go to Webb as herself: she brutalized him, she's done. Joe's idea, given as a maybe: Ruth as her champion. The thread's answer to the maybe: it works (the piece stays Tess's, Ruth acts for her; it follows Ruth's 'Get out from in front of Webb').
 - B-0968: Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are.
+- B-0969 (changed in part by B-0970): Joe's own lines, added to the end of move 23, squad at the courthouse steps, as she walks away. Read by the thread as Ruth (she is the one on the steps); who shouts is not said.
+- B-0970: Kain is the one who shouts "That's right, run home to your little gang, the go squad..." at her as she walks away from the steps.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

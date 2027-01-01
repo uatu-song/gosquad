@@ -550,3 +550,5 @@ B-0966 KAIN WEBB >3 | Reed alerts Kain that Webb woke, and Kain has him taken ou
 B-0967 TESS WEBB >3 | She doesn't go to him on the steps: she brutalized him, and she's done.
 B-0967 RUTH TESS >3 | Ruth goes up the steps for her, as her champion. Joe gave it as a maybe, and took it in B-0968.
 B-0967 RUTH WEBB >3 | Ruth faces him on the courthouse steps in Tess's place.
+B-0969 RUTH KAIN >3 | As she walks away he shouts that she's a vigilante and the Go Squad are her gang; she tells him where he can "go squat" and leaves with her middle finger up.
+B-0970 RUTH KAIN >3 | Kain is the one who shouts at her.

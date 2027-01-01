@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (33)
+## Rulings (35)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -39,6 +39,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 510-1.3.r00.900.031 | B-0961 | Ruled | Asked whether Leah talking to them and calling the holds on the night of the march comes out: no. Joe was only saying that calling it from the MCC is not what Leah normally does (Ahdia typically called it). The night as written stands. | Leah Turner, Ahdia Bacchus, The MCC, Moves 15 to 18 run as one unbroken night |
 | 510-1.3.r00.900.032 | B-0962 | Ruled | Yes to the players' pick: the same night Webb is found, Whitford stands up alone, without Kain, and says an officer fired and it was Webb. It comes an hour after the picture of Webb's face; Kain holds the picture up ('Look what they do'). Tess has spoiled the one thing the squad won. | Chief John Whitford, Officer Webb, Tess Whitford, Harding Kain, THE POLICE, everything, Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb, The police say no officer fired, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her, The picture of Webb's face after Tess beats him, Beating Webb spoils the one thing the squad won |
 | 510-1.3.r00.900.033 | B-0968 | Ruled | Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are. | Ruth Carter, Tess Whitford, The courthouse, Kain puts Webb at the top of the courthouse steps to say it himself |
+| 510-1.3.r00.900.034 | B-0969, changed in part by B-0970 | Ruled | Joe's own lines, added to the end of move 23, squad at the courthouse steps, as she walks away. Read by the thread as Ruth (she is the one on the steps); who shouts is not said. | Ruth Carter, The courthouse, Harding Kain, Kain puts Webb at the top of the courthouse steps to say it himself |
+| 510-1.3.r00.900.035 | B-0970 | Ruled | Kain is the one who shouts "That's right, run home to your little gang, the go squad..." at her as she walks away from the steps. | Harding Kain, Ruth Carter, Kain puts Webb at the top of the courthouse steps to say it himself |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 

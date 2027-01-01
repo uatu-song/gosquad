@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (9)
+## Rulings (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,3 +15,4 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 410-P25.3.r00.900.007 | B-0958 | Ruled | Joe takes move 19, squad as written (half 37). | Event: Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta, Korede Owolowo, Tess Whitford |
 | 410-P25.3.r00.900.008 | B-0966 | Ruled | Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick. | Harding Kain, Officer Webb, Tess Whitford, Reed, Kain's aide, Kain puts Webb at the top of the courthouse steps to say it himself, The wheelchair Kain puts Webb in, The two men Kain puts outside Webb's door |
 | 410-P25.3.r00.900.009 | B-0968 | Ruled | Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are. | Ruth Carter, Tess Whitford, The Go Squad, Kain puts Webb at the top of the courthouse steps to say it himself |
+| 410-P25.3.r00.900.010 | B-0969, changed in part by B-0970 | Ruled | Joe's own lines, added to the end of move 23, squad at the courthouse steps, as she walks away. Read by the thread as Ruth (she is the one on the steps); who shouts is not said. | Ruth Carter, Harding Kain, The Go Squad, Kain puts Webb at the top of the courthouse steps to say it himself |
