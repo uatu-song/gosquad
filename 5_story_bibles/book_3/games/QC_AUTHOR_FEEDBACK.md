@@ -177,3 +177,5 @@ Told that the island is in the penthouse scene and in no half from move 3 to mov
 Learn: the island is not a one-scene premise. Whether the retreat happens in this run, and when, is not set; asked.
 Asked "Does the squad retreat to Exile Island in this run too?": "idk, my point is it's not being used" (10:09 PM, B-0913)
 Learn: the retreat is not set. The complaint is that thirteen moves of halves never touch the island. It is running the whole time: 28 people held there, filmed by FAERIS, Ahdia's doing, the squad knows since the penthouse. Players should use it where their character would.
+Joe (10:10 PM, B-0914): "it should be a point of discussion, recurring bit, maybe the world is actually happier, but there are also power vacuums that form even bigger problems"
+Learn: the island comes back as talk, again and again, and it cuts both ways: "maybe" a happier world, and power vacuums with "even bigger problems". Characters argue it; nobody settles it.
