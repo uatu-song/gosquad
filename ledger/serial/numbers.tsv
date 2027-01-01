@@ -469,6 +469,7 @@
 311	P3	gunmancasing		The casing from the shot at Tess's window
 311	P4	gunmanrifle		The rifle of the man on the roof
 311	P5	bournpistol		Bourn's pistol and silencer
+311	P6	webbgun		Officer Webb's gun
 312	1	knife1	ITM-NIGHT-KNIGHT-COMBAT-KNIFE	Night Knight's combat knife
 312	2	moved: dagger		(moved off this shelf) The dagger on Firas's filing cabinet
 312	3	knife2		The mansion guard's knife
@@ -567,6 +568,7 @@
 330	P31	hallkey		Leta's key to the church hall
 330	P32	doorslip		Kain's slip of paper with the CADENS door on it
 330	P33	cadenslog		The log at CADENS that only Ryu reads
+330	P34	letanote		Leta's note to Tess: "At the hall. This beats a towel. Bring coffee."
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -630,6 +632,7 @@
 340	P12	nameplate		Webb's nameplate
 340	P13	kaincoat		Kain's coat
 340	P14	tesshoodie		Tess's hoodie
+340	P15	letasleeve		Leta's sleeve
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags
@@ -797,6 +800,9 @@
 350	P31	palletstrap		The pallet strapping that ties Kain at the docks
 350	P32	leahcup		The coffee cup with LEAH on it in marker
 350	P33	generalorder		The general's order: two beef and cheddars, curly fries, no horsey sauce, a widescreen DVD
+350	P34	hallbroom		The broom Leta sweeps the hall with
+350	P35	hallchairs		Korede's chairs from the church hall
+350	P36	hallcups		The cups Leah puts names on at the hall
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -1373,6 +1379,7 @@
 710	P163	eidolonloose		Eidolon is loose
 710	P164	islandunused		Exile Island is set up early in Book 3 and has to come back through the book
 710	P165	powervacuums		The power vacuums left by the missing dictators
+710	P166	letashot		Webb kills Leta in the church hall
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

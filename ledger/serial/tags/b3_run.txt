@@ -934,3 +934,53 @@ cleared 35 | T5.2920.128 | shown to Joe, who has not ratified it. What Joe ruled
 35.10 ryu fact | decides, wrongly, that Ahdia gave them their powers back at the truck in her sleep | ahdia
 35.10 cadenslog on | a line goes in by itself | cadens
 35.10 ryu setup | hasn't decided what he'll write next to the line in the log; not settled yet | cadenslog
+cleared 36 | T5.2920.130 | shown to Joe, who has not ratified it. What Joe ruled: Webb kills Leta, then Leah sacrifices herself for Tess in the same event and ends up in a coma (B-0780, B-0781, B-0783, B-0893), and the hall with no front wall in the last hour before light, Bellatrix's steward's answer, taken by Joe (B-0921). The players' picks: how Webb kills her and that nobody and nothing is behind it but him, that Leta is trying to help him, Leah's derby hit and the chair, that neither is masked, and the rest
+36.1 churchhall on | no front wall; about forty marchers have come back | marchers3
+36.1 leta act | came down to send them home, and picked up a broom | marchers3
+36.1 hallbroom use | she sweeps with it | leta
+36.2 leah act | "Coffee run. The hall." | victor
+36.2 victor act | "On that?" about her knee | leah
+36.2 leah act | puts names on cups at the hall | hallcups
+36.2 hallchairs on | her flask stands on a stack of them | leah
+36.3 letanote on | left at home against Isaiah's photograph | tess
+36.3 isaiahphoto on | the note is up against it | letanote
+36.3 tess act | goes straight back out to her, over the roofs | leta
+36.4 webb act | says good morning and tells them kindly to go home | marchers3
+36.4 leah act | "You don't get one." | webb
+36.4 webb act | asks for their hands and opens the strap on his holster before anything else comes in | marchers3
+36.4 webbgun on | the strap is opened, as he does at every stop | webb
+36.4 leta act | "There's no door. You can still knock." | webb
+36.5 eidolon act | comes in low over the rubble | churchhall
+36.5 eidolonpain on | people wake up shouting | marchers3
+36.5 leta act | goes to each of them with her hand out and talks them down | marchers3
+36.5 leah know | the only one there who knows what it is | eidolon
+36.5 leah act | "It's my knee," in a whisper nobody hears
+36.5 eidolon act | gets to him last; it hurts him, and that's all it does | webb
+36.5 webb fact | what he thinks of the people in that room was there when he walked up | marchers3
+36.6 leta know | has known who he is the whole time, and means to make him say Isaiah's name | webb
+36.6 leta act | "It hurts. I know it does. Breathe out." Puts her hand out and asks for a chair for him | webb
+36.6 webb act | fires once and kills her | leta
+36.6 webbgun use | the first shot | leta
+36.6 letashot on | the last hour before light | churchhall
+36.6 leta body | dead; one shot | webb
+36.6 leah act | picks up a chair because Leta asked | hallchairs
+36.7 webb act | "She reached for me," in the voice he'd use for a report | marchers3
+36.7 marchers3 know | forty people saw him shoot her | webb
+36.8 tess act | runs to her and looks at nothing else | leta
+36.8 webb act | brings the gun round on her | tess
+36.8 leah act | knocks her clear with a derby hit, off the bad leg | tess
+36.8 leahsaves on | she is where Tess was for the second shot | tess
+36.8 webbgun use | the second shot | leah
+36.8 webb act | the second shot, meant for somebody else, hits her | leah
+36.9 leah body | shot, and her head hit the floor; breathing and not waking up | webb
+36.9 tess act | presses one hand where she's bleeding | leah
+36.9 tess act | takes hold of her sleeve with the other: "Hey, hon." | leta
+36.9 letasleeve on | in Tess's hand | tess
+36.10 tess act | looks at him once, and would have to let go of one of them to get to him | webb
+36.11 bellatrix feel | it isn't what she wanted; Ahdia isn't there | ahdia
+36.11 bellatrix act | has watched all of it | churchhall
+36.11 hallbroom on | on the floor, and nobody picks it up | leta
+36.11 eidolon act | goes out into the city as it gets light | public
+36.12 tess act | told she can let go now, and doesn't | leta
+36.12 tess pay | the sleeve she let go of at move 15, villains; she holds on to it here (the players' link) | leta
+36.12 letasleeve on | still in Tess's hand | tess

@@ -132,6 +132,8 @@ On record between the two themselves: 12 lines from Book 1's pages, 6 from Joe's
 - (not ratified) RUN move 13, squad, sentence 6: Tess Whitford pockets a call or text from Leah unanswered
 - (not ratified) RUN move 16, villains, sentence 6: Tess Whitford puts her finger up, down by her knee, where only Leah can see; nothing happens
 - (not ratified) RUN move 17, squad, sentence 6: Tess Whitford gives her the cup
+- (not ratified) RUN move 18, villains, sentence 8: Leah Turner knocks her clear with a derby hit, off the bad leg
+- (not ratified) RUN move 18, villains, sentence 9: Tess Whitford presses one hand where she's bleeding
 
 ## The Book 3 test run only. NOT the book, not counted
 
