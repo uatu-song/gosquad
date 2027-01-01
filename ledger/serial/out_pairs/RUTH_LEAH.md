@@ -133,9 +133,9 @@ On record between the two themselves: 16 lines from Book 1's pages, 9 from Joe's
 
 - (not ratified) RUN move 9, squad, sentence 6: Leah Turner "I knew. Since the church." (the players' line)
 - (not ratified) RUN move 9, squad, sentence 6: Leah Turner owns up that she knew and hadn't said
-- (not ratified) RUN move 16, villains, sentence 4: Leah Turner "Ruth. Half of them never left."
-- (not ratified) RUN move 17, squad, sentence 3: Leah Turner "They've turned round. Now they're facing in." Tells only Ruth
-- (not ratified) RUN move 17, squad, sentence 7: Leah Turner "Somebody's on the bank. No flashlight. Not a cop."
+- RUN move 16, villains, sentence 4: Leah Turner "Ruth. Half of them never left."
+- RUN move 17, squad, sentence 3: Leah Turner "They've turned round. Now they're facing in." Tells only Ruth
+- RUN move 17, squad, sentence 7: Leah Turner "Somebody's on the bank. No flashlight. Not a cop."
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

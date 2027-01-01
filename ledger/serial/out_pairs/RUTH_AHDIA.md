@@ -250,12 +250,12 @@ On record between the two themselves: 85 lines from Book 1's pages, 11 from Joe'
 - (not ratified) RUN move 5, squad, sentence 3: Ruth Carter told her what Leta did at the march
 - (not ratified) RUN move 8, squad, sentence 9: Ruth Carter "Okay," the way she says it to patients who've quit smoking; takes Ahdia's drink
 - (not ratified) RUN move 8, squad, sentence 9: Ruth Carter still doesn't believe her, and is easy with her anyway
-- (not ratified) RUN move 17, squad, sentence 1: Ahdia Bacchus her hand is up; she waits for Ruth's word
-- (not ratified) RUN move 17, squad, sentence 1: Ruth Carter "No. Climb."
-- (not ratified) RUN move 17, squad, sentence 1: Ruth Carter would rather have her than what she can do
-- (not ratified) RUN move 17, villains, sentence 6: Ahdia Bacchus her hand is up, and she looks for Ruth's face and can't find it
-- (not ratified) RUN move 18, squad, sentence 1: Ruth Carter "Ahdia. Yes."
-- (not ratified) RUN move 18, squad, sentence 1: Ruth Carter trusts her with it
+- RUN move 17, squad, sentence 1: Ahdia Bacchus her hand is up; she waits for Ruth's word
+- RUN move 17, squad, sentence 1: Ruth Carter "No. Climb."
+- RUN move 17, squad, sentence 1: Ruth Carter would rather have her than what she can do
+- RUN move 17, villains, sentence 6: Ahdia Bacchus her hand is up, and she looks for Ruth's face and can't find it
+- RUN move 18, squad, sentence 1: Ruth Carter "Ahdia. Yes."
+- RUN move 18, squad, sentence 1: Ruth Carter trusts her with it
 
 ## The old 19-chapter Book 2 draft, since set aside
 

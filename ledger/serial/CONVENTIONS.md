@@ -110,7 +110,7 @@ Page order is already in the code (book, chapter). Story time says when a thing 
 
 - **T** is which of Ahdia's timelines. T5 is ours, the one the pages show. T1 to T4 are the earlier ones. T0 is a ruling that holds in all of them. The same slot is the same moment in every timeline: `T1.2010.100` and `T5.2010.100` are both the shot that kills Geneva.
 - **Day slot** (4 digits) and **place** (3 digits) are an order, not a date or a clock. A slot runs until dawn. Below 1000 is before Book 1; 1000 to 1999 is Book 1; 2000 to 2999 is the period of Books 2 and 3, which cover the same months; 3000 on is Book 4 and after.
-- **To add an event later**, use a gap (slots and places are spaced by tens) or add a digit: `.035`, then `.0355`. Codes sort as text. Nothing already placed moves.
+- **To add an event later**, use a gap (slots and places are spaced by tens) or add a digit: `.035`, then `.0355`. Codes sort as text. Nothing already placed moves. (One exception, 2027-01-01: the end of Book 3 went from `T5.2900.030` to `T5.2990.010`, because Book 3's moves run from `T5.2900` on.)
 - `T5.1510.040~1510.240` means somewhere between those two points.
 - **How it was placed** is on every event: *stated* (a page fixes it), *before/after only* (the page gives only the order), *somewhere between*, or *ruled*. Nothing has an invented date. Where pages disagree, both lines are given.
 - An event is a thing like any other: shelf 920, permanent number, one page in `things/`. Concept 650 is where it is shown, 660 where someone tells it, 670 where it is remembered, 680 where footage of it plays.
@@ -285,7 +285,7 @@ Left out on purpose: things that exist only as a figure of speech ("like a truck
 ## Book 3's actual run
 
 - Kept apart from the test run: `tags/b3_run.txt`, `out_book3/run/`, pages built by `testrun.py run` (plain `testrun.py` builds both).
-- A move is coded when it clears the quality board. Until Joe ratifies it the slot is `pNN` and it is marked not ratified. When Joe ratifies it, change `cleared` to `ratified` on its line and the slot becomes `bNN`.
+- A move is coded when it clears the quality board. Until Joe ratifies it the slot is `pNN` and it is marked not ratified. When Joe ratifies it, change `cleared` to `ratified` on its line and the slot becomes `bNN`. Its rows are then counted in `out_book3/run/RATIFIED_COUNTS.md`, and it gets an event in `timeline/ruled.txt`.
 - Things that first appear in an unratified move get their permanent numbers when Joe ratifies it.
 - `testrun.py run who TESS --at 2` answers what Tess has been shown by the end of move 2, both sides; add `squad` to stop at the squad's half.
 - A move is both sides' turns, and each half is named "move 1, squad" or "move 1, villains" (B-0801). Both halves share the slot of their move.

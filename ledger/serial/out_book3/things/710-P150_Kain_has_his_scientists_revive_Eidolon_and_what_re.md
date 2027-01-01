@@ -1,6 +1,6 @@
 # 710-P150 Kain has his scientists revive Eidolon, and what revives is worse: Book 3 so far
 
-Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
+Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
 ## Rulings (3)
 

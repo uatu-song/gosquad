@@ -2322,6 +2322,14 @@
 920	P203	r_leahfindslab		Event: Leah, at the MCC with the drone, finds where the fear is coming from: under TRIOMF
 920	P204	r_kaininside		Event: Kain is in the TRIOMF building all through the march
 920	P205	r_whitfordlooks		Event: Police come to the march with Whitford, looking for the Go Squad, and never pick them out of the crowd
+920	P206	r_b3m29		Event: Eidolon comes down on the march in a soldier's body; Ahdia, Tess and Leta switch off what was holding him
+920	P207	r_b3m30		Event: Whitford shuts the street and uses the sound cannon; Leta's march ends and the hurt are carried into the hall
+920	P208	r_b3m31		Event: Go Squad arrive out of the sky, and there are five of them when the smoke moves; Leah stays in the command center
+920	P209	r_b3m32		Event: Whitford draws the squad onto the bridge and shuts both ends; half his line stays at the hall
+920	P210	r_b3m33		Event: The squad climb down off the bridge with Leah calling the holds
+920	P211	r_b3m34		Event: Eidolon finds the squad on the river bank, and what Ruth did last time doesn't work
+920	P212	r_b3m35		Event: Ahdia stops everything and they walk up the hill; she goes down a street short, and Leah jumps off the roof
+920	P213	r_b3m36		Event: Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

@@ -11,7 +11,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 12, villains, sentence 3: Chief John Whitford could finish her march tonight and leaves it
-- (not ratified) RUN move 15, villains, sentence 5: Chief John Whitford "You stopped a stampede. Stop this. Next time it won't be my people who come."
-- (not ratified) RUN move 15, villains, sentence 5: Leta Owolowo "Say his name, and you can have it."
-- (not ratified) RUN move 15, villains, sentence 5: Chief John Whitford looks at the bricks: "Go home, Ms. Owolowo."
+- RUN move 15, villains, sentence 5: Chief John Whitford "You stopped a stampede. Stop this. Next time it won't be my people who come."
+- RUN move 15, villains, sentence 5: Leta Owolowo "Say his name, and you can have it."
+- RUN move 15, villains, sentence 5: Chief John Whitford looks at the bricks: "Go home, Ms. Owolowo."
 

@@ -13442,8 +13442,190 @@
 "seen": []
 },
 {
+"code": "920-P206",
+"at": "T5.2920.110",
+"how": "ruled",
+"title": "Eidolon comes down on the march in a soldier's body; Ahdia, Tess and Leta switch off what was holding him",
+"why": "Book 3, move 15, squad; ratified",
+"by": [
+"B-0956",
+"B-0910",
+"B-0938",
+"B-0940"
+],
+"part": [
+"100-12",
+"100-19",
+"100-P2",
+"100-P1",
+"195-P4",
+"100-76",
+"100-2"
+],
+"seen": []
+},
+{
+"code": "920-P207",
+"at": "T5.2920.112",
+"how": "ruled",
+"title": "Whitford shuts the street and uses the sound cannon; Leta's march ends and the hurt are carried into the hall",
+"why": "Book 3, move 15, villains; ratified",
+"by": [
+"B-0956",
+"B-0946"
+],
+"part": [
+"100-32",
+"100-P2",
+"100-P1",
+"100-19",
+"100-12",
+"195-P4"
+],
+"seen": []
+},
+{
+"code": "920-P208",
+"at": "T5.2920.114",
+"how": "ruled",
+"title": "Go Squad arrive out of the sky, and there are five of them when the smoke moves; Leah stays in the command center",
+"why": "Book 3, move 16, squad; ratified",
+"by": [
+"B-0956",
+"B-0947",
+"B-0948"
+],
+"part": [
+"100-2",
+"100-16",
+"100-20",
+"100-19",
+"100-12",
+"100-21",
+"100-P2",
+"100-P1",
+"100-23"
+],
+"seen": []
+},
+{
+"code": "920-P209",
+"at": "T5.2920.116",
+"how": "ruled",
+"title": "Whitford draws the squad onto the bridge and shuts both ends; half his line stays at the hall",
+"why": "Book 3, move 16, villains; ratified",
+"by": [
+"B-0956",
+"B-0949"
+],
+"part": [
+"100-32",
+"100-2",
+"100-19",
+"100-12",
+"100-16",
+"100-20",
+"100-21",
+"100-P8"
+],
+"seen": []
+},
+{
+"code": "920-P210",
+"at": "T5.2920.118",
+"how": "ruled",
+"title": "The squad climb down off the bridge with Leah calling the holds",
+"why": "Book 3, move 17, squad; ratified",
+"by": [
+"B-0956",
+"B-0919"
+],
+"part": [
+"100-2",
+"100-19",
+"100-12",
+"100-16",
+"100-20",
+"100-21"
+],
+"seen": []
+},
+{
+"code": "920-P211",
+"at": "T5.2920.120",
+"how": "ruled",
+"title": "Eidolon finds the squad on the river bank, and what Ruth did last time doesn't work",
+"why": "Book 3, move 17, villains; ratified",
+"by": [
+"B-0956",
+"B-0942"
+],
+"part": [
+"195-P4",
+"195-8",
+"100-2",
+"100-19",
+"100-12",
+"100-16",
+"100-20",
+"100-21",
+"100-32"
+],
+"seen": []
+},
+{
+"code": "920-P212",
+"at": "T5.2920.122",
+"how": "ruled",
+"title": "Ahdia stops everything and they walk up the hill; she goes down a street short, and Leah jumps off the roof",
+"why": "Book 3, move 18, squad; ratified",
+"by": [
+"B-0956",
+"B-0920",
+"B-0952"
+],
+"part": [
+"100-12",
+"100-2",
+"100-19",
+"100-16",
+"100-20",
+"100-66",
+"100-21"
+],
+"seen": []
+},
+{
+"code": "920-P213",
+"at": "T5.2920.124",
+"how": "ruled",
+"title": "Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess",
+"why": "Book 3, move 18, villains; ratified",
+"by": [
+"B-0956",
+"B-0893",
+"B-0921",
+"B-0952",
+"B-0953"
+],
+"part": [
+"100-P8",
+"100-P2",
+"100-19",
+"100-21",
+"100-P1",
+"100-16",
+"100-20",
+"100-2",
+"100-32",
+"195-P4",
+"195-8"
+],
+"seen": []
+},
+{
 "code": "920-P61",
-"at": "T5.2900.030",
+"at": "T5.2990.010",
 "how": "ruled",
 "title": "End of Book 3: Ahdia tries to time travel and Prime knocks her down",
 "why": "",

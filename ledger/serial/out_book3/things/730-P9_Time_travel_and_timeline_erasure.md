@@ -1,6 +1,6 @@
 # 730-P9 Time travel and timeline erasure: Book 3 so far
 
-Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
+Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

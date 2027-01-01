@@ -26,7 +26,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 9 from Joe's 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 10, villains, sentence 4: Harding Kain can't command him
-- (not ratified) RUN move 16, squad, sentence 2: Harding Kain wants him back, and uses hurt people to bring him
+- RUN move 16, squad, sentence 2: Harding Kain wants him back, and uses hurt people to bring him
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

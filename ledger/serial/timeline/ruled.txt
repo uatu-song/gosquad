@@ -34,7 +34,7 @@ e r_t5letdie T5.2010.095 ruled | Ours: Diana lets Geneva die and stops Ahdia fro
  b TM-0009
 e r_exilefound T5.2900.010 ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
  b Y-0075
-e r_primeknocks T5.2900.030 ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down |
+e r_primeknocks T5.2990.010 ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down |
  b Y-0077
 e r_primestands T5.3000.010 ruled | Book 4 opens on Prime standing over Ahdia |
  b Y-0078
@@ -120,3 +120,28 @@ e r_kaininside T5.2110.196~2899.977 span | Kain is in the TRIOMF building all th
 e r_whitfordlooks T5.2110.2055~2899.9855 span | Police come to the march with Whitford, looking for the Go Squad, and never pick them out of the crowd | after Leta turns the crowd back, move 34; no beats yet
  b B-0666 B-0668 B-0672
  w whitford,ruth,tess,victor,ben,leah
+# Book 3, moves Joe has ratified (B-0956). The sentences are on book3/run/RUN.md
+e r_b3m29 T5.2920.110 ruled | Eidolon comes down on the march in a soldier's body; Ahdia, Tess and Leta switch off what was holding him | Book 3, move 15, squad; ratified
+ b B-0956 B-0910 B-0938 B-0940
+ w ahdia,tess,leta,korede,eidolon,secdef,ruth
+e r_b3m30 T5.2920.112 ruled | Whitford shuts the street and uses the sound cannon; Leta's march ends and the hurt are carried into the hall | Book 3, move 15, villains; ratified
+ b B-0956 B-0946
+ w whitford,leta,korede,tess,ahdia,eidolon
+e r_b3m31 T5.2920.114 ruled | Go Squad arrive out of the sky, and there are five of them when the smoke moves; Leah stays in the command center | Book 3, move 16, squad; ratified
+ b B-0956 B-0947 B-0948
+ w ruth,ben,victor,tess,ahdia,leah,leta,korede,kain
+e r_b3m32 T5.2920.116 ruled | Whitford draws the squad onto the bridge and shuts both ends; half his line stays at the hall | Book 3, move 16, villains; ratified
+ b B-0956 B-0949
+ w whitford,ruth,tess,ahdia,ben,victor,leah,webb
+e r_b3m33 T5.2920.118 ruled | The squad climb down off the bridge with Leah calling the holds | Book 3, move 17, squad; ratified
+ b B-0956 B-0919
+ w ruth,tess,ahdia,ben,victor,leah
+e r_b3m34 T5.2920.120 ruled | Eidolon finds the squad on the river bank, and what Ruth did last time doesn't work | Book 3, move 17, villains; ratified
+ b B-0956 B-0942
+ w eidolon,bellatrix,ruth,tess,ahdia,ben,victor,leah,whitford
+e r_b3m35 T5.2920.122 ruled | Ahdia stops everything and they walk up the hill; she goes down a street short, and Leah jumps off the roof | Book 3, move 18, squad; ratified
+ b B-0956 B-0920 B-0952
+ w ahdia,ruth,tess,ben,victor,ryu,leah
+e r_b3m36 T5.2920.124 ruled | Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess | Book 3, move 18, villains; ratified
+ b B-0956 B-0893 B-0921 B-0952 B-0953
+ w webb,leta,tess,leah,korede,ben,victor,ruth,whitford,eidolon,bellatrix

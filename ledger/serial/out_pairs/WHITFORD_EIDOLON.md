@@ -4,5 +4,5 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 15, villains, sentence 2: Chief John Whitford "Let him by."
+- RUN move 15, villains, sentence 2: Chief John Whitford "Let him by."
 

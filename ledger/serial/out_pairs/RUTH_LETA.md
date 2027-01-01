@@ -26,5 +26,5 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 - (not ratified) RUN move 9, squad, sentence 7: Leta Owolowo "I want her to tell me." To Leah and Ruth (Joe's line, B-0955)
 - (not ratified) RUN move 9, squad, sentence 8: Ruth Carter racks again and holds out her hand for the white
 - (not ratified) RUN move 9, squad, sentence 8: Leta Owolowo keeps hold of the white; nobody has promised her anything
-- (not ratified) RUN move 17, squad, sentence 6: Ruth Carter keeps it because she asked her to
+- RUN move 17, squad, sentence 6: Ruth Carter keeps it because she asked her to
 

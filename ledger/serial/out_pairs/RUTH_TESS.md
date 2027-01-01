@@ -160,13 +160,13 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 - (not ratified) RUN move 2, squad, sentence 8: Ruth Carter counters: one bad call owned the next day, against months of "Fine"
 - (not ratified) RUN move 2, squad, sentence 8: Ruth Carter tells Tess's one bad call apart from Ahdia's months
 - (not ratified) RUN move 11, squad, sentence 7: Ruth Carter texts to ask if Ben rang
-- (not ratified) RUN move 15, squad, sentence 5: Tess Whitford should ring her, and doesn't
-- (not ratified) RUN move 15, squad, sentence 10: Tess Whitford rings her: "It's Eidolon. I should've rung you first."
-- (not ratified) RUN move 15, squad, sentence 10: Ruth Carter "We saw the box come down. Stay there."
-- (not ratified) RUN move 16, squad, sentence 4: Ruth Carter lands in the smoke beside the two of them with a bag
-- (not ratified) RUN move 16, squad, sentence 8: Ruth Carter "Where is he?" "How did he get loose?"
-- (not ratified) RUN move 16, squad, sentence 8: Tess Whitford points down the hill, looks at Ahdia, and doesn't say
-- (not ratified) RUN move 17, squad, sentence 6: Ruth Carter doesn't say anything: "I want her to tell me," Leta said
+- RUN move 15, squad, sentence 5: Tess Whitford should ring her, and doesn't
+- RUN move 15, squad, sentence 10: Tess Whitford rings her: "It's Eidolon. I should've rung you first."
+- RUN move 15, squad, sentence 10: Ruth Carter "We saw the box come down. Stay there."
+- RUN move 16, squad, sentence 4: Ruth Carter lands in the smoke beside the two of them with a bag
+- RUN move 16, squad, sentence 8: Ruth Carter "Where is he?" "How did he get loose?"
+- RUN move 16, squad, sentence 8: Tess Whitford points down the hill, looks at Ahdia, and doesn't say
+- RUN move 17, squad, sentence 6: Ruth Carter doesn't say anything: "I want her to tell me," Leta said
 
 ## The Book 3 test run only. NOT the book, not counted
 

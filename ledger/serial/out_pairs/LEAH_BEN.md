@@ -99,7 +99,7 @@ On record between the two themselves: 5 lines from Book 1's pages, 3 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 18, villains, sentence 8: Ben Bukowski puts his palm over the hole
+- RUN move 18, villains, sentence 8: Ben Bukowski puts his palm over the hole
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

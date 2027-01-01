@@ -72,11 +72,21 @@ if 'who' in sys.argv:
     sys.exit()
 if bad:print('\n'.join('! '+b for b in bad));sys.exit(1)
 O='out_book3/'+DIR;os.makedirs(O,exist_ok=True);open(O+f'/{OUT}.tsv','w').write('code\tthing\tconcept\tsource\twhat\twith\n'+''.join('\t'.join(r)+'\n' for r in rows))
-t=['# Book 3, the actual run','','Moves as they clear. Slot `pNN` = cleared to go on (moves 1 to 10 by the quality board; from move 11, with no board score) and Joe has not ratified it, so it may change; `bNN` = ratified by Joe. In no total and not on the timeline yet. Built by testrun.py run.',''] if RUN else ['# Book 3 test run','','A TEST, not the book. In no total, not canon. Built by testrun.py. Joe chose the test scene for move 1 for the actual run too (B-0797); that version is coded on the page for the actual run once it clears.','']
+t=['# Book 3, the actual run','','Moves as they clear. Slot `pNN` = cleared to go on (moves 1 to 10 by the quality board; from move 11, with no board score) and Joe has not ratified it, so it may change; `bNN` = ratified by Joe, counted in RATIFIED_COUNTS.md and on the timeline. Cleared moves are in no total and not on the timeline. Built by testrun.py run.',''] if RUN else ['# Book 3 test run','','A TEST, not the book. In no total, not canon. Built by testrun.py. Joe chose the test scene for move 1 for the actual run too (B-0797); that version is coded on the page for the actual run once it clears.','']
 for mv,(at,how) in clr.items():
-    t+=[f'## Move {half(mv)}: '+('thrown out by Joe, to be rewritten' if all((mv,i) in WD for i in range(1,len(F[mv]['beat'])+1)) else 'ratified' if SL[mv]=='b' else 'cleared, not ratified') if RUN else f'## Test move {half(mv)}','',f"Story time {at} ({'provisional' if RUN else 'test only'}, not on the timeline). Cleared: {how}.",'']
+    t+=[f'## Move {half(mv)}: '+('thrown out by Joe, to be rewritten' if all((mv,i) in WD for i in range(1,len(F[mv]['beat'])+1)) else 'ratified' if SL[mv]=='b' else 'cleared, not ratified') if RUN else f'## Test move {half(mv)}','',f"Story time {at} (on the timeline). Ratified {how}." if SL.get(mv)=='b' else f"Story time {at} ({'provisional' if RUN else 'test only'}, not on the timeline). Cleared: {how}.",'']
     for i,b in enumerate(F[mv]['beat'],1):t+=[f"{i}. ~~{b[0]}~~",f"   WITHDRAWN: {WD[mv,i]}"] if (mv,i) in WD else [f"{i}. {b[0]}",f"   Known by: {', '.join(b[2])}." if len(b)>2 else '   Known by: not listed yet.']
     t+=['','| Code | Who | What kind | What | With |','|---|---|---|---|---|']+[f'| {r[0]} | {r[1]} | {r[2]} | {r[4]} | {r[5]} |' for r in rows if f'{TAG} move {half(mv)},' in r[3] and not(r[2]=='Knows' and r[4] in was.get(mv,[]))]+['']
 t+=['## Not coded','']+[f'- Move {half(k)}: '+('written, not coded yet (coded when the Book 3 thread sends it).' if RUN else 'not cleared by the quality board.') for k in F if k.isdigit() and k not in clr]
 open(O+f'/{OUT}.md','w').write('\n'.join(t)+'\n');print('actual run' if RUN else 'test run',': moves coded',[half(k) for k in clr],'rows',len(rows),*([f'no list of who knows: {[(half(a),b) for a,b in held]}'] if held else []))
+if RUN:   # one document to count from, ratified halves only
+    R=[r for r in rows if re.match(r'\S+\.3\.b',r[0])];C=collections.defaultdict(collections.Counter);NM={r[0].split('.')[0]:r[1] for r in R};US=[c for c in dict.fromkeys(v[1] for v in CON.values()) if any(r[2]==c for r in R)]
+    for r in R:C[r[0].split('.')[0]][r[2]]+=1
+    key=lambda c:(int(c.split('-')[0]),c.split('-')[1][0]=='P',int(re.sub(r'\D','',c.split('-')[1]) or 0))
+    done=[half(k) for k in clr if SL[k]=='b'];tt=['# Book 3: counts from the moves Joe has ratified','','- Ratified: '+('; '.join('move '+d for d in done) or 'none')+'.','- Counted from the sentences of those halves, not from finished pages. Every other half is in no total here.','- "Knows" counts the sentences a person has been shown, plus what they are tagged as learning.','- The rows behind each number are in RUN.tsv: search the code and `.3.b`.']
+    sh=None
+    for c in sorted(C,key=key):
+        if c.split('-')[0]!=sh:sh=c.split('-')[0];tt+=['',f'## {sh}','','| Code | Name | Total | '+' | '.join(US)+' |','|'+'---|'*(3+len(US))]
+        tt.append(f'| {c} | {NM[c]} | {sum(C[c].values())} | '+' | '.join(str(C[c][u] or '') for u in US)+' |')
+    open(O+'/RATIFIED_COUNTS.md','w').write('\n'.join(tt)+'\n');print('ratified:',done,'rows',len(R),'things',len(C))
 if not RUN and 'who' not in sys.argv:sys.exit(subprocess.run([sys.executable,'testrun.py','run']+[a for a in sys.argv[1:] if a=='--read']).returncode)

@@ -13,5 +13,5 @@ On record between the two themselves: 0 lines from Book 1's pages, 2 from Joe's 
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 15, squad, sentence 8: Tess Whitford tells him he can let go
+- RUN move 15, squad, sentence 8: Tess Whitford tells him he can let go
 

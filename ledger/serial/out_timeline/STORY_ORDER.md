@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 35 | 16 | 51 |
+| ruling only |  |  | 35 | 24 | 59 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2001,7 +2001,51 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2900.010** End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on (920-P27; ruled)
 - Rulings: Y-0075
 
-**T5.2900.030** End of Book 3: Ahdia tries to time travel and Prime knocks her down (920-P61; ruled)
+## T5.2920
+
+**T5.2920.110** Eidolon comes down on the march in a soldier's body; Ahdia, Tess and Leta switch off what was holding him (920-P206; ruled)
+- Placed by: Book 3, move 15, squad; ratified
+- Rulings: B-0956, B-0910, B-0938, B-0940
+- Part of it, off the page: Ahdia Bacchus, Tess Whitford, Leta Owolowo, Korede Owolowo, Eidolon, The Secretary of Defense, Ruth Carter
+
+**T5.2920.112** Whitford shuts the street and uses the sound cannon; Leta's march ends and the hurt are carried into the hall (920-P207; ruled)
+- Placed by: Book 3, move 15, villains; ratified
+- Rulings: B-0956, B-0946
+- Part of it, off the page: Chief John Whitford, Leta Owolowo, Korede Owolowo, Tess Whitford, Ahdia Bacchus, Eidolon
+
+**T5.2920.114** Go Squad arrive out of the sky, and there are five of them when the smoke moves; Leah stays in the command center (920-P208; ruled)
+- Placed by: Book 3, move 16, squad; ratified
+- Rulings: B-0956, B-0947, B-0948
+- Part of it, off the page: Ruth Carter, Ben Bukowski, Victor Hernandez, Tess Whitford, Ahdia Bacchus, Leah Turner, Leta Owolowo, Korede Owolowo, Harding Kain
+
+**T5.2920.116** Whitford draws the squad onto the bridge and shuts both ends; half his line stays at the hall (920-P209; ruled)
+- Placed by: Book 3, move 16, villains; ratified
+- Rulings: B-0956, B-0949
+- Part of it, off the page: Chief John Whitford, Ruth Carter, Tess Whitford, Ahdia Bacchus, Ben Bukowski, Victor Hernandez, Leah Turner, Officer Webb
+
+**T5.2920.118** The squad climb down off the bridge with Leah calling the holds (920-P210; ruled)
+- Placed by: Book 3, move 17, squad; ratified
+- Rulings: B-0956, B-0919
+- Part of it, off the page: Ruth Carter, Tess Whitford, Ahdia Bacchus, Ben Bukowski, Victor Hernandez, Leah Turner
+
+**T5.2920.120** Eidolon finds the squad on the river bank, and what Ruth did last time doesn't work (920-P211; ruled)
+- Placed by: Book 3, move 17, villains; ratified
+- Rulings: B-0956, B-0942
+- Part of it, off the page: Eidolon, Bellatrix, Ruth Carter, Tess Whitford, Ahdia Bacchus, Ben Bukowski, Victor Hernandez, Leah Turner, Chief John Whitford
+
+**T5.2920.122** Ahdia stops everything and they walk up the hill; she goes down a street short, and Leah jumps off the roof (920-P212; ruled)
+- Placed by: Book 3, move 18, squad; ratified
+- Rulings: B-0956, B-0920, B-0952
+- Part of it, off the page: Ahdia Bacchus, Ruth Carter, Tess Whitford, Ben Bukowski, Victor Hernandez, Dr. Ryu Matsuda, Leah Turner
+
+**T5.2920.124** Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess (920-P213; ruled)
+- Placed by: Book 3, move 18, villains; ratified
+- Rulings: B-0956, B-0893, B-0921, B-0952, B-0953
+- Part of it, off the page: Officer Webb, Leta Owolowo, Tess Whitford, Leah Turner, Korede Owolowo, Ben Bukowski, Victor Hernandez, Ruth Carter, Chief John Whitford, Eidolon, Bellatrix
+
+## T5.2990
+
+**T5.2990.010** End of Book 3: Ahdia tries to time travel and Prime knocks her down (920-P61; ruled)
 - Rulings: Y-0077
 
 ## T5.3000

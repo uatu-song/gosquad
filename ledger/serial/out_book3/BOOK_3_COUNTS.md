@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
-- No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 264 in force, filed under Book 3. 6 replaced.
+- No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
+- Rulings coded: 265 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -28,7 +28,7 @@
 | 100-66 | Dr. Ryu Matsuda | 12 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 17 |  | 1 |
 | 100-P1 | Korede Owolowo | 15 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 36 | 7 | 4 |
+| 100-P2 | Leta Owolowo | 37 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 4 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 10 |  |  |
@@ -224,7 +224,7 @@
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
 | 710-P19 | Ahdia and Ryu's crush | 1 |  |  |
-| 710-P25 | Ahdia's CR-7 treatment with Ryu | 1 |  |  |
+| 710-P25 | Ahdia's CR-7 treatment with Ryu | 2 |  |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
 | 710-P35 | Ahdia iterations | 1 |  | 8 |
 | 710-P46 | Ahdia and time travel | 4 |  |  |
@@ -249,7 +249,7 @@
 | 710-P169 | Eidolon speaks, through Ryu's interface | 2 |  |  |
 | 710-P170 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | 1 |  |  |
 | 710-P172 | Go Squad arrive at the march in style | 3 |  |  |
-| 710-P173 | Moves 15 to 18 run as one unbroken night | 6 |  |  |
+| 710-P173 | Moves 15 to 18 run as one unbroken night | 7 |  |  |
 | 710-P174 | Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky | 1 |  |  |
 
 ## 720 Story: secrets
@@ -306,6 +306,14 @@
 |---|---|---|---|---|
 | 920-P61 | Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down | 1 |  |  |
 | 920-P73 | Event: Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island | 1 |  |  |
+| 920-P206 | Event: Eidolon comes down on the march in a soldier's body; Ahdia, Tess and Leta switch off what was holding him | 4 |  |  |
+| 920-P207 | Event: Whitford shuts the street and uses the sound cannon; Leta's march ends and the hurt are carried into the hall | 2 |  |  |
+| 920-P208 | Event: Go Squad arrive out of the sky, and there are five of them when the smoke moves; Leah stays in the command center | 3 |  |  |
+| 920-P209 | Event: Whitford draws the squad onto the bridge and shuts both ends; half his line stays at the hall | 2 |  |  |
+| 920-P210 | Event: The squad climb down off the bridge with Leah calling the holds | 2 |  |  |
+| 920-P211 | Event: Eidolon finds the squad on the river bank, and what Ruth did last time doesn't work | 2 |  |  |
+| 920-P212 | Event: Ahdia stops everything and they walk up the hill; she goes down a street short, and Leah jumps off the roof | 3 |  |  |
+| 920-P213 | Event: Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess | 5 |  |  |
 
 ## Every ruling filed under Book 3
 
@@ -541,11 +549,12 @@
 - B-0946 (changed in part by B-0949): Moves 15 to 18 are to be streamlined.
 - B-0947 (changed in part by B-0948): At move 16 the Go Squad arrive at the march, in style: a dramatic superhero entrance. Replaces the docks as the setting for move 16, squad.
 - B-0948: Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant.
-- B-0949: Joe took the line for the night: after the squad's entrance at move 16, Whitford turns on them and shuts the bridge; they get out under it and leave the marchers behind; Eidolon's mist finds them on the bank; Ahdia stops it and they head back; then the hall. Everything after 16 up to 18 happens in rapid succession, not over hours. The docks and tanks scene and the Academy stop drop out.
+- B-0949 (changed in part by B-0956): Joe took the line for the night: after the squad's entrance at move 16, Whitford turns on them and shuts the bridge; they get out under it and leave the marchers behind; Eidolon's mist finds them on the bank; Ahdia stops it and they head back; then the hall. Everything after 16 up to 18 happens in rapid succession, not over hours. The docks and tanks scene and the Academy stop drop out.
 - B-0952: Leah is sidelined because of Victor. She is alone at the penthouse, watching in the MCC through FAERIS feeds. She can't sit and watch for long, so she suits up (the CADENS battle wing suit) and jumps off the roof. She sacrifices herself protecting Tess by appearing to fly out of the sky and pushing her out of the way. Replaces 'suited up with the squad' (B-0951).
 - B-0953: Leta is still alive when Tess takes the mask off. After Tess's "It's me, hon", Leta, trying to smile through the gagging breaths, says "I know. I've always known you..." and expires. Joe: it would hit harder if Leta and Tess never reconciled beforehand, Leta knowing, Tess too ashamed to come clean until then. Whether the strip club reconciliation (move 13, squad, B-0889) comes out is being asked in the treatment thread.
 - B-0954 (changed in part by B-0955): Asked whether the strip club reconciliation comes out: no. They make up there; Joe doesn't want to lose the scene. But Tess doesn't admit she's in the squad. Leta: "Is there something you want to tell me?" Tess: "I... I'm... sorry I haven't been home."
 - B-0955: Leta tells Leah and Ruth: "I want her to tell me." Where it is said is not given by Joe (players' pick: the pool hall, move 9, squad).
+- B-0956: Asked in the treatment thread 'Is that your yes on 15 to 18?': yes. Moves 15 to 18, both halves, as rewritten for one night (with Leta's last words, B-0953 to B-0955), are Joe's yes.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

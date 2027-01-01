@@ -66,7 +66,7 @@ On record between the two themselves: 10 lines from Book 1's pages, 7 from Joe's
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 11, squad, sentence 1: Ruth Carter nearly asked him, and made a face
-- (not ratified) RUN move 18, squad, sentence 5: Ruth Carter "There's a plate on his back, with a handle."
+- RUN move 18, squad, sentence 5: Ruth Carter "There's a plate on his back, with a handle."
 
 ## The old 19-chapter Book 2 draft, since set aside
 

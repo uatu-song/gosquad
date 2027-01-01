@@ -152,19 +152,19 @@ On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe'
 - (not ratified) RUN move 3, squad, sentence 1: Leah Turner comes from the penthouse with him, then helps out in another part of the building
 - (not ratified) RUN move 4, squad, sentence 2: Victor Hernandez jokes: out of the frying pan, into the emissions violation
 - (not ratified) RUN move 6, squad, sentence 5: Leah Turner he would come if she called, and that's a comfort; she doesn't call
-- (not ratified) RUN move 16, squad, sentence 1: Victor Hernandez carries her across the roof to the command center
-- (not ratified) RUN move 16, squad, sentence 1: Victor Hernandez "Be my eyes? Please."
-- (not ratified) RUN move 16, squad, sentence 1: Leah Turner "Fine. But I'm going to be so annoying."
-- (not ratified) RUN move 16, squad, sentence 1: Victor Hernandez "Tell me if I look good," and goes off the edge
-- (not ratified) RUN move 16, squad, sentence 1: Leah Turner stays because he asks
-- (not ratified) RUN move 17, squad, sentence 4: Victor Hernandez "How do I look?"
-- (not ratified) RUN move 17, squad, sentence 4: Leah Turner "I'm looking right at you. Ben's under your boots. Open your hands."
-- (not ratified) RUN move 17, villains, sentence 2: Victor Hernandez "Keep talking to me."
-- (not ratified) RUN move 17, villains, sentence 2: Leah Turner "I'm here. Say it out loud. It helps."
-- (not ratified) RUN move 18, squad, sentence 6: Victor Hernandez "Leah? What've we got?" There's nothing
-- (not ratified) RUN move 18, squad, sentence 7: Leah Turner "Tess is on her own." Doesn't press the switch
-- (not ratified) RUN move 18, villains, sentence 9: Victor Hernandez "Battlea. Say something."
-- (not ratified) RUN move 18, villains, sentence 9: Victor Hernandez picks her up and carries her out, and doesn't say anything
+- RUN move 16, squad, sentence 1: Victor Hernandez carries her across the roof to the command center
+- RUN move 16, squad, sentence 1: Victor Hernandez "Be my eyes? Please."
+- RUN move 16, squad, sentence 1: Leah Turner "Fine. But I'm going to be so annoying."
+- RUN move 16, squad, sentence 1: Victor Hernandez "Tell me if I look good," and goes off the edge
+- RUN move 16, squad, sentence 1: Leah Turner stays because he asks
+- RUN move 17, squad, sentence 4: Victor Hernandez "How do I look?"
+- RUN move 17, squad, sentence 4: Leah Turner "I'm looking right at you. Ben's under your boots. Open your hands."
+- RUN move 17, villains, sentence 2: Victor Hernandez "Keep talking to me."
+- RUN move 17, villains, sentence 2: Leah Turner "I'm here. Say it out loud. It helps."
+- RUN move 18, squad, sentence 6: Victor Hernandez "Leah? What've we got?" There's nothing
+- RUN move 18, squad, sentence 7: Leah Turner "Tess is on her own." Doesn't press the switch
+- RUN move 18, villains, sentence 9: Victor Hernandez "Battlea. Say something."
+- RUN move 18, villains, sentence 9: Victor Hernandez picks her up and carries her out, and doesn't say anything
 
 ## The old 19-chapter Book 2 draft, since set aside
 

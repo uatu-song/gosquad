@@ -135,9 +135,9 @@ On record between the two themselves: 35 lines from Book 1's pages, 15 from Joe'
 - (not ratified) RUN move 8, squad, sentence 2: Ahdia Bacchus flirts with him over the tie
 - (not ratified) RUN move 8, squad, sentence 2: Dr. Ryu Matsuda "I could also call when it isn't—" and doesn't finish
 - (not ratified) RUN move 8, squad, sentence 2: Dr. Ryu Matsuda starts to ask if he can call for no reason
-- (not ratified) RUN move 18, squad, sentence 4: Dr. Ryu Matsuda gets her head before it hits the road
-- (not ratified) RUN move 18, squad, sentence 4: Ahdia Bacchus "Is it still north?"
-- (not ratified) RUN move 18, squad, sentence 4: Dr. Ryu Matsuda "It's not north. It's you."
+- RUN move 18, squad, sentence 4: Dr. Ryu Matsuda gets her head before it hits the road
+- RUN move 18, squad, sentence 4: Ahdia Bacchus "Is it still north?"
+- RUN move 18, squad, sentence 4: Dr. Ryu Matsuda "It's not north. It's you."
 
 ## The old 19-chapter Book 2 draft, since set aside
 

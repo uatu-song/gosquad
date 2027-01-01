@@ -107,8 +107,8 @@ On record between the two themselves: 4 lines from Book 1's pages, 5 from Joe's 
 
 - (not ratified) RUN move 8, squad, sentence 4: Ben Bukowski goes over the rail one-handed, scoops up the compass and walks him in on the traffic side
 - (not ratified) RUN move 8, squad, sentence 4: Ben Bukowski takes the side the cars are on
-- (not ratified) RUN move 17, squad, sentence 4: Ben Bukowski takes him on his back
-- (not ratified) RUN move 18, squad, sentence 6: Victor Hernandez sends him on after Tess and follows along the wall
+- RUN move 17, squad, sentence 4: Ben Bukowski takes him on his back
+- RUN move 18, squad, sentence 6: Victor Hernandez sends him on after Tess and follows along the wall
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

@@ -88,13 +88,13 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - (not ratified) RUN move 14, squad, sentence 3: Tess Whitford moves everybody back and turns Leta away from the phones without anyone noticing
 - (not ratified) RUN move 14, squad, sentence 6: Tess Whitford sits down in the bricks next to her and doesn't go anywhere
 - (not ratified) RUN move 14, squad, sentence 6: Tess Whitford stays
-- (not ratified) RUN move 15, villains, sentence 4: Tess Whitford sees who's coming up the hill and lets go of her
-- (not ratified) RUN move 15, villains, sentence 4: Leta Owolowo feels her let go
-- (not ratified) RUN move 16, villains, sentence 4: Tess Whitford "She's still up there."
-- (not ratified) RUN move 17, squad, sentence 6: Tess Whitford looks up the hill: "I'm going back up."
-- (not ratified) RUN move 18, villains, sentence 5: Tess Whitford gets her into her arms
-- (not ratified) RUN move 18, villains, sentence 5: Leta Owolowo trying to smile through the gagging breaths: "I know. I've always known you..." (Joe's line, B-0953)
-- (not ratified) RUN move 18, villains, sentence 8: Tess Whitford has to let go of her to do it, the second time tonight
+- RUN move 15, villains, sentence 4: Tess Whitford sees who's coming up the hill and lets go of her
+- RUN move 15, villains, sentence 4: Leta Owolowo feels her let go
+- RUN move 16, villains, sentence 4: Tess Whitford "She's still up there."
+- RUN move 17, squad, sentence 6: Tess Whitford looks up the hill: "I'm going back up."
+- RUN move 18, villains, sentence 5: Tess Whitford gets her into her arms
+- RUN move 18, villains, sentence 5: Leta Owolowo trying to smile through the gagging breaths: "I know. I've always known you..." (Joe's line, B-0953)
+- RUN move 18, villains, sentence 8: Tess Whitford has to let go of her to do it, the second time tonight
 
 ## The Book 3 test run only. NOT the book, not counted
 
