@@ -1265,3 +1265,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked whether Victor takes Korede on the mission as himself, with Korede still not knowing he is Go Squad: as himself, not as Sable.
 
 **Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE; amends B-0872
+
+## 2026-12-31: The Secretary extracts Eidolon, bottled in liquid form (B-0875)
+
+**Joe, verbatim:** "Secdef does the thing that worked in book 2, the liquid thing. They extract eidolon that way, bottled in liquid form, take it with them to secret government science facility."
+
+**Ruled:** The Secretary of Defense does the thing that worked in Book 2, 'the liquid thing' (Claude's reading: what Victor's vapor plan did at move 27 of Book 2). They extract Eidolon that way, bottled in liquid form, and take it with them to a secret government science facility. Whether this is the move 10, villains scene or a later move is being asked.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0870
