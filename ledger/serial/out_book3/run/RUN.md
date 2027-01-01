@@ -1075,51 +1075,57 @@ Story time T5.2920.098 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Move 13, villains: cleared, not ratified
 
-Story time T5.2920.099 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe approved: Kain buys the church hall before breakfast, his man asks everyone to step outside, and a machine goes through the front wall by noon, with nobody hurt (B-0896). The players' picks, not Joe's: that Leta, Leah and Korede are hurt, Bellatrix's call, the police cars and the rest; the morning after Tess and Leta make up.
+Story time T5.2920.099 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe approved: Kain buys the church hall before breakfast, his man asks everyone to step outside, and a machine goes through the front wall by noon, with nobody hurt (B-0896). The players' picks, not Joe's: that three people are still inside at noon, Bellatrix's call, the police cars and the rest; corrected once after it was shown; the morning after Tess and Leta make up.
 
-1. The morning after Tess and Leta make up. Before breakfast Kain pays the owner of the church hall three times what it's worth. In his office, the phone with no line in it rings. "You lost a vessel. You are still here." The machine's already on the road. "The marchers will have no rest. That is correct. Do not stop at one."
+1. The morning after Tess and Leta make up. Whitford lets Kain out of the cell. Before breakfast Kain pays the owner of the church hall three times what it's worth. In his office, the phone with no line in it rings. "You lost a vessel. You are still here." "One of them makes the crowd calm. That is no use. The rest will get up again." "One's plenty," says Kain. "Do not stop at one."
    Known by: Kain, Bellatrix.
 2. Late morning. Leah is pouring coffee in the hall. Reed knocks, one hand bandaged. "Mr. Kain owns the building now. Would you all step outside, please?" They have until noon. "Go home, or come stand with me," says Leta. Reed thanks each of them at the door. Two police cars sit at the end of the street, and nobody gets out.
    Known by: Kain, Leta, Korede, Leah.
-3. Korede goes back in for the chairs. Kain watches from an armored car. "The boy can carry out some chairs. I'm not an animal." Leah goes in after him. "Leave the chairs, Korede." The lights are still on. Nobody has shut anything off, so he goes to the fuse box at the back.
+3. Korede goes back in for the chairs. Kain watches from an armored car with a guard in every seat. "The boy can carry out some chairs. I'm not an animal." Leah goes in after him. "Leave the chairs, Korede." The lights are still on. Nobody has shut anything off, so he goes to the fuse box at the back.
    Known by: Kain, Korede, Leah.
 4. On the sidewalk Leta counts heads. She's two short. She goes in.
    Known by: Leta.
-5. "There's people in here!" Noon. The machine goes through the front wall. Leta has Korede by the jacket at the back door, and she puts her back to the brick. Leah is short of the door, and it gets her in the shoulder. Korede gets an arm round her and turns sideways, the way Victor showed him with a rice sack.
+5. "There's people in here!" There's a bigger yell behind that one, and Leah shuts her mouth on it. Noon. The machine goes through the front wall. Leta has Korede by the jacket at the back door, and she puts her back to it. Leah's bad knee gives out short of the door. Korede gets an arm round her and turns sideways, the way Victor showed him with a rice sack. They come out gray. Nobody's hurt.
    Known by: Leta, Korede, Leah.
-6. Out on the sidewalk Leta goes round everybody, one at a time. "Who's missing?" "I'm fine," says Leah. "Count everybody." Korede opens his hand. He's got the main fuse in it. "I turned it off. I left the chairs."
+6. Out on the sidewalk Leta goes round everybody, one at a time. "Who's missing?" "I'm fine," says Leah. "Count everybody." Korede opens his hand. He's got the main fuse in it. "I turned it off. I left the chairs." The driver climbs down and pulls off a pair of ear protectors. He never heard Leah shout.
    Known by: Leta, Korede, Leah.
-7. "Now it's a lot," Kain says. "They can go home."
+7. "Now it's a lot," Kain says. "They can go home." They don't. His driver starts the engine. "Turn it off," he says. He sits looking at the gap, and the signet starts to turn on his finger.
    Known by: Kain.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
+| 100-32.3.p13.600.018 | Chief John Whitford | Acts | lets him out of the cell in the morning | 100-23 Harding Kain |
 | 100-23.3.p13.600.012 | Harding Kain | Acts | pays the hall's owner three times what it's worth, before breakfast | 410-P29 The church hall where Leta thanks the marchers |
 | 330-18.3.p13.100.001 | Kain's credenza phone | On the page | rings with no line in it | 195-8 Bellatrix |
-| 195-8.3.p13.600.003 | Bellatrix | Acts | calls: "You lost a vessel. You are still here." "Do not stop at one." | 100-23 Harding Kain |
+| 195-8.3.p13.600.003 | Bellatrix | Acts | calls: "You lost a vessel. You are still here." Says the one who calms the crowd is no use. "Do not stop at one." | 100-23 Harding Kain |
 | 195-8.3.p13.500.001 | Bellatrix | Relationship | gives him orders, and calls him a vessel | 100-23 Harding Kain |
-| 100-23.3.p13.500.006 | Harding Kain | Relationship | takes her orders | 195-8 Bellatrix |
+| 100-23.3.p13.600.013 | Harding Kain | Acts | "One's plenty." | 195-8 Bellatrix |
+| 100-23.3.p13.500.006 | Harding Kain | Relationship | pushes back that one is plenty | 195-8 Bellatrix |
 | 410-P29.3.p13.100.002 | The church hall where Leta thanks the marchers | On the page | Leah is pouring coffee there with the marchers | 100-21 Leah Turner |
 | 100-73.3.p13.600.002 | Reed, Kain's aide | Acts | knocks, one hand bandaged, and asks them all to step outside: Mr. Kain owns the building now | 100-P2 Leta Owolowo |
 | 100-P2.3.p13.600.023 | Leta Owolowo | Acts | "Go home, or come stand with me." | 190-P31 The people Leta brings to the courthouse steps |
 | 520-1.3.p13.100.001 | Caledonia Police (CCPD) | On the page | two cars at the end of the street, and nobody gets out | 410-P29 The church hall where Leta thanks the marchers |
 | 100-P1.3.p13.600.022 | Korede Owolowo | Acts | goes back in for the chairs, then to the fuse box, because nobody has shut anything off | 410-P29 The church hall where Leta thanks the marchers |
-| 100-23.3.p13.600.013 | Harding Kain | Acts | watches him go in: "The boy can carry out some chairs. I'm not an animal." | 100-P1 Korede Owolowo |
+| 100-23.3.p13.600.014 | Harding Kain | Acts | watches him go in: "The boy can carry out some chairs. I'm not an animal." | 100-P1 Korede Owolowo |
 | 240-9.3.p13.100.001 | Kain's father's armored cars | On the page | Kain watches from one | 100-23 Harding Kain |
 | 100-21.3.p13.600.014 | Leah Turner | Acts | goes in after him: "Leave the chairs, Korede." | 100-P1 Korede Owolowo |
 | 100-21.3.p13.500.008 | Leah Turner | Relationship | goes in after him | 100-P1 Korede Owolowo |
 | 100-P2.3.p13.600.024 | Leta Owolowo | Acts | counts heads, is two short, and goes in | 410-P29 The church hall where Leta thanks the marchers |
 | 240-P9.3.p13.600.001 | The machine that goes through the church hall's wall | Acts | goes through the front wall at noon | 410-P29 The church hall where Leta thanks the marchers |
-| 100-21.3.p13.600.015 | Leah Turner | Acts | shouts that there are people in here | 240-P9 The machine that goes through the church hall's wall |
-| 100-P2.3.p13.600.025 | Leta Owolowo | Acts | has him by the jacket at the back door and puts her back to the brick | 100-P1 Korede Owolowo |
-| 100-P2.3.p13.500.010 | Leta Owolowo | Relationship | takes the brick for him | 100-P1 Korede Owolowo |
-| 100-21.3.p13.230.004 | Leah Turner | Body | hit in the shoulder, short of the door |  |
+| 100-21.3.p13.600.015 | Leah Turner | Acts | shouts that there are people in here, and shuts her mouth on a bigger yell behind it | 240-P9 The machine that goes through the church hall's wall |
+| 100-P2.3.p13.600.025 | Leta Owolowo | Acts | has him by the jacket at the back door and puts her back to the wall coming down | 100-P1 Korede Owolowo |
+| 100-P2.3.p13.500.010 | Leta Owolowo | Relationship | puts herself between him and it | 100-P1 Korede Owolowo |
+| 100-21.3.p13.230.004 | Leah Turner | Body | her bad knee gives out short of the door; nobody is hurt |  |
 | 100-P1.3.p13.600.023 | Korede Owolowo | Acts | gets her out, turning sideways the way Victor showed him with a rice sack | 100-21 Leah Turner |
 | 100-P1.3.p13.500.007 | Korede Owolowo | Relationship | goes back for her | 100-21 Leah Turner |
 | 100-20.3.p13.630.002 | Victor Hernandez | Setup planted | what he taught Korede about moving someone pays off here (move 3, squad; the players' link) | 100-P1 Korede Owolowo |
 | 100-P2.3.p13.600.026 | Leta Owolowo | Acts | goes round everybody, one at a time: "Who's missing?" | 190-P31 The people Leta brings to the courthouse steps |
 | 330-P30.3.p13.100.001 | The main fuse from the church hall | On the page | in Korede's hand: "I turned it off. I left the chairs." | 100-P1 Korede Owolowo |
-| 100-23.3.p13.600.014 | Harding Kain | Acts | "Now it's a lot. They can go home." | 100-P2 Leta Owolowo |
+| 100-P53.3.p13.200.001 | The driver of the machine at the church hall | Fact | had ear protectors on and never heard Leah shout | 100-21 Leah Turner |
+| 100-23.3.p13.600.015 | Harding Kain | Acts | "Now it's a lot. They can go home." | 100-P2 Leta Owolowo |
+| 190-P31.3.p13.600.002 | The people Leta brings to the courthouse steps | Acts | don't go home | 100-23 Harding Kain |
+| 100-23.3.p13.600.016 | Harding Kain | Acts | has the engine turned off and sits looking at the gap; one isn't plenty any more | 410-P29 The church hall where Leta thanks the marchers |
+| 340-10.3.p13.100.001 | Kain's rings | On the page | the signet starts to turn on his finger | 100-23 Harding Kain |
 | 100-23.3.p13.500.007 | Harding Kain | Relationship | has her place knocked down in front of her | 100-P2 Leta Owolowo |
 
 ## Not coded

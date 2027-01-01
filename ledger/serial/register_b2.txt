@@ -451,3 +451,4 @@ jailkey|330|The key to Kain's cell||
 hallwrecked|710|Kain buys Leta's church hall and has it knocked down||Kain's answer to Bourn/machine through its front wall
 hallmachine|240|The machine that goes through the church hall's wall||
 mainfuse|330|The main fuse from the church hall||
+machinedriver|100|The driver of the machine at the church hall||
