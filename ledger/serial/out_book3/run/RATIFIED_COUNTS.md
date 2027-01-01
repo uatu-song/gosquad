@@ -12,7 +12,7 @@
 | 100-2 | Ruth Carter | 203 | 1 | 1 | 10 | 59 |  | 119 |  | 5 | 3 | 5 |
 | 100-12 | Ahdia Bacchus | 159 | 2 |  | 10 | 38 |  | 97 | 1 | 1 | 2 | 8 |
 | 100-16 | Ben Bukowski | 166 | 1 | 2 | 5 | 46 |  | 103 | 2 | 5 | 1 | 1 |
-| 100-19 | Tess Whitford | 288 | 7 | 7 | 21 | 74 |  | 154 | 7 | 2 | 10 | 6 |
+| 100-19 | Tess Whitford | 287 | 7 | 7 | 21 | 74 |  | 154 | 7 | 2 | 9 | 6 |
 | 100-20 | Victor Hernandez | 173 | 3 | 4 | 10 | 41 |  | 103 | 2 | 3 | 1 | 6 |
 | 100-21 | Leah Turner | 113 | 5 | 2 | 9 | 24 |  | 64 | 1 |  | 2 | 6 |
 | 100-23 | Harding Kain | 174 | 4 | 8 | 12 | 57 |  | 83 | 1 | 1 | 5 | 3 |
@@ -346,6 +346,7 @@
 | 710-P187 | Eidolon's final rage fear, on the march that persists | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P188 | Kain changes from killing the voters he can't convert to making them mindless | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P189 | Tess takes Kain's hair in front of the cameras (move 24, squad) | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 710-P190 | Tess's blunder, out of rage and grief | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P191 | The protesters stand as the squad's king in the final confrontation | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P192 | The whole squad nearly wiped out, where Diana acts | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P199 | Eidolon blankets the city in fear and pain | 1 | 1 |  |  |  |  |  |  |  |  |  |

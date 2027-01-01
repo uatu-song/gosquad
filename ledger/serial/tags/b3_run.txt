@@ -1603,7 +1603,7 @@ ratified 51 | T5.2970.050 | By Joe on 2027-01-01, the whole half with "Take it" 
 51.6 rings on | at his side; all she has to do is take it | tess
 51.6 kain feel | nothing in his face, watching a whole street go quiet | marchers
 51.7 tess act | hits him first, one swing with a hand that won't close, hardly a slap | kain
-51.7 tess fact | the ring was there to take, and she doesn't take it. The half quotes Joe's "rage and grief" line here; B-0990 puts Tess's blunder at move 28, squad | rings
+51.7 tessblunder on | the swing, out of rage and grief: the ring was there to take, and she doesn't take it. The blunder on the board is a second one, at move 28, squad | rings
 51.7 kain act | puts his other hand over the ring | tess
 51.7 kain know | the ring is what they want | rings
 51.8 squadprotections on | the suits stop | squad
