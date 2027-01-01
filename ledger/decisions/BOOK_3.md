@@ -1601,3 +1601,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ruth's steward's answer, taken by Joe: over the side and under the deck along the steel to the bank, Ruth first calling every hold; Ahdia could stop the whole bridge and Ruth tells her 'No. Climb.'; Leah climbs on her knee and when it goes Victor carries her on his ribs; all six get down; the van is left behind.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-AHDIA, ARCS:CHR-LEAH, ARCS:CHR-VICTOR
+
+## 2026-12-31: move 18, squad: how they get out of the fog (B-0920)
+
+**Joe, verbatim:** "It's basically on autopilot now. Yes."
+
+**Ruled:** Ruth's steward's answer, taken by Joe: Ruth says 'Ahdia. Yes.'; Ahdia's hand closes and everything stops but the six; they go by the elbows in a line up the bank and back over the bridge past Whitford and his cars; she holds it to the Academy door, then is on the mats, grey, blood on her lip; the houses start groaning again behind them. Same night, a few hours before light. Ruth doesn't ring Bourn.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-AHDIA
