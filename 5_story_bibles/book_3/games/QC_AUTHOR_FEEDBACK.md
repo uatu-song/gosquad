@@ -260,3 +260,5 @@ Asked "Do Ahdia, Tess and Leta still take what shackles him at the church?" Joe 
 Learn: the fumble is the choice to take the shackle. Nothing slips and nobody is clumsy. They do it well and it is the wrong thing to do.
 Told that what the shackle is wasn't given. Joe (Jan 1, 12:02 AM, B-0940): "Some kind of remote device, regulator of some kind"
 Learn: the shackle is a remote regulator on the body. It is what the three take.
+Asked: in Book 2 you had him in a body with the mist still coming off him ("He can still possess the mist as a sentient invisible vessel that emanates from him."). Does that still hold in Book 3? Joe (Jan 1, 12:03 AM, B-0941): "yes iyes"
+Learn: body and mist both. The fog in moves 16 to 18 can stay as what comes off him; the body has to be somewhere in each of those scenes or accounted for.

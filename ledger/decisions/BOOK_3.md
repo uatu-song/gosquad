@@ -1769,3 +1769,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** What shackles him, and what Ahdia, Tess and Leta take: some kind of remote device, a regulator of some kind.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0910
+
+## 2027-01-01: Eidolon in Book 3: body with the mist (B-0941)
+
+**Joe, verbatim:** "yes iyes"
+
+**Ruled:** Asked whether Book 2's ruling still holds in Book 3 ('He can still possess the mist as a sentient invisible vessel that emanates from him.'): yes. He is embodied and the mist still comes off him.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0933
