@@ -497,6 +497,7 @@ R* B-0219 Leta steps in front of them and they back off
 P* B-0136@3 her death is in Book 3
 R* B-0777@3 lose Leta in this book
 P* B-0781@3 Leta dies
+P* B-0921@3 the church hall with no front wall, the last hour before light ## where and when it happens; a steward's answer, taken by Joe
 N What passes between Tess and Leta in their two scenes is Joe's to give. Leta turning the crowd back (moves 33 and 34) has no beat.
 = korederad
 J B-0399 "He slowly gets radicalized, rendered complete when his sister is killed"
@@ -1071,6 +1072,7 @@ J B-0899 "add or swap out some previous locations for this church so that it's d
 S* B-0899@3 Add or swap out some previous locations for the church
 P* B-0896@3 a machine through its front wall by noon
 P* B-0898@3 Leta is beside herself
+P* B-0921@3 the church hall with no front wall ## Webb kills Leta there, move 18, villains
 N SETUP STILL NEEDS WORK in earlier scenes (B-0899). No scene is named. So far it is only at move 4, squad, where Leta thanks the marchers, a place the players picked. It is destroyed at move 13, villains.
 = kainrecognizes|710|Kain recognizes Ahdia from their confrontation in Book 1
 J B-0898 "Recognizes her and says something about their confrontation in book 1"

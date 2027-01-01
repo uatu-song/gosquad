@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 233 in force, filed under Book 3. 2 replaced.
+- Rulings coded: 234 in force, filed under Book 3. 2 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -17,9 +17,9 @@
 | 100-2 | Ruth Carter | 20 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 55 | 8 | 49 |
 | 100-16 | Ben Bukowski | 13 | 1 |  |
-| 100-19 | Tess Whitford | 53 | 2 | 6 |
+| 100-19 | Tess Whitford | 54 | 2 | 6 |
 | 100-20 | Victor Hernandez | 17 | 3 | 1 |
-| 100-21 | Leah Turner | 14 | 4 | 3 |
+| 100-21 | Leah Turner | 15 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 28 | 2 | 13 |
 | 100-32 | Chief John Whitford | 11 | 1 | 1 |
@@ -28,20 +28,20 @@
 | 100-66 | Dr. Ryu Matsuda | 10 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 14 |  | 1 |
 | 100-P1 | Korede Owolowo | 13 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 25 | 7 | 4 |
+| 100-P2 | Leta Owolowo | 26 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 4 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
-| 100-P8 | Officer Webb | 7 |  |  |
+| 100-P8 | Officer Webb | 8 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 14 |  | 19 |
 
 ## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 20 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 21 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 5 |  | 3 |
-| 180-5 | Regular police officers | 7 |  |  |
-| 180-12 | Cosmic beings | 3 |  |  |
+| 180-5 | Regular police officers | 8 |  |  |
+| 180-12 | Cosmic beings | 4 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
 ## 190 Groups with no countable members (crowds, squads of police)
@@ -50,6 +50,8 @@
 |---|---|---|---|---|
 | 190-9 | The people of Caledonia | 1 |  | 1 |
 | 190-18 | CADENS operatives by codename | 2 |  |  |
+| 190-P1 | The marchers | 1 |  |  |
+| 190-P31 | The people Leta brings to the courthouse steps | 1 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
 | 190-P33 | The strippers at Tess's club, all friends of Tess and Leta | 1 |  |  |
 
@@ -57,8 +59,8 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 3 |  | 41 |
-| 195-P4 | Eidolon | 17 | 7 | 24 |
+| 195-8 | Bellatrix | 4 |  | 41 |
+| 195-P4 | Eidolon | 18 | 7 | 24 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 2 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -126,7 +128,7 @@
 | 410-P25 | The courthouse | 5 |  |  |
 | 410-P27 | The strip club where Tess works | 3 |  | 1 |
 | 410-P28 | The pool hall | 1 |  |  |
-| 410-P29 | The church hall where Leta thanks the marchers | 4 |  |  |
+| 410-P29 | The church hall where Leta thanks the marchers | 5 |  |  |
 | 410-P34 | The secret government science facility | 2 |  |  |
 | 410-P37 | The far bank of the river, under the bridge | 1 |  |  |
 | 410-P38 | The houses above the river bank | 1 |  |  |
@@ -206,7 +208,7 @@
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
 | 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 3 |  |  |
 | 710-P153 | Webb kills Leta | 4 | 1 |  |
-| 710-P156 | Leah sacrifices herself for Tess | 5 |  |  |
+| 710-P156 | Leah sacrifices herself for Tess | 6 |  |  |
 | 710-P157 | Kain puts a hit on Tess, and the bullet disappears | 4 |  |  |
 | 710-P158 | Bourn kills Kain up close, and it's a clone | 3 |  |  |
 | 710-P159 | Ahdia brings Tess and Leta back together | 3 |  |  |
@@ -473,6 +475,7 @@
 - B-0918: Joe on the island bit (Ahdia's casual errands): utterly hilarious, and weirdly, peppered into the most terrifying villains.
 - B-0919: Ruth's steward's answer, taken by Joe: over the side and under the deck along the steel to the bank, Ruth first calling every hold; Ahdia could stop the whole bridge and Ruth tells her 'No. Climb.'; Leah climbs on her knee and when it goes Victor carries her on his ribs; all six get down; the van is left behind.
 - B-0920: Ruth's steward's answer, taken by Joe: Ruth says 'Ahdia. Yes.'; Ahdia's hand closes and everything stops but the six; they go by the elbows in a line up the bank and back over the bridge past Whitford and his cars; she holds it to the Academy door, then is on the mats, grey, blood on her lip; the houses start groaning again behind them. Same night, a few hours before light. Ruth doesn't ring Bourn.
+- B-0921: Bellatrix's steward's answer, taken by Joe: the church hall with no front wall, the last hour before light; marchers came back and are standing in it, Leta with them; those who love her go where she is; Eidolon is hungry and they are all in one place. Bellatrix only watches.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

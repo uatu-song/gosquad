@@ -1574,3 +1574,4 @@ Story time T5.2920.126 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Not coded
 
+- Move 18, squad: written, not coded yet (coded when the Book 3 thread sends it).

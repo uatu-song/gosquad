@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (20)
+## Rulings (21)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,7 +25,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 180-1.3.r00.900.017 | B-0893 | Ruled | SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it) | Officer Webb, Regular police officers |
 | 180-1.3.r00.900.018 | B-0905 | Ruled | Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalist (one: Ahdia). He doesn't know what to make of it immediately. Joe edited 'temporalists' to 'temporalist' | Chief John Whitford |
 | 180-1.3.r00.900.019 | B-0920 | Ruled | Ruth's steward's answer, taken by Joe: Ruth says 'Ahdia. Yes.'; Ahdia's hand closes and everything stops but the six; they go by the elbows in a line up the bank and back over the bridge past Whitford and his cars; she holds it to the Academy door, then is on the mats, grey, blood on her lip; the houses start groaning again behind them. Same night, a few hours before light. Ruth doesn't ring Bourn. | Chief John Whitford |
-| 180-1.3.r00.900.020 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.020 | B-0921 | Ruled | Bellatrix's steward's answer, taken by Joe: the church hall with no front wall, the last hour before light; marchers came back and are standing in it, Leta with them; those who love her go where she is; Eidolon is hungry and they are all in one place. Bellatrix only watches. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.021 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

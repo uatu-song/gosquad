@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (25)
+## Rulings (26)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -31,6 +31,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P2.3.r00.900.023 | B-0898 | Ruled | Coming off Kain's destruction of the church. Ahdia gets a call from Tess: meet at the church, something terrible happened. They get there; Leta is beside herself. Kain is there and confronts Ahdia; he recognizes her and says something about their confrontation in Book 1 | Ahdia Bacchus, Tess Whitford, Harding Kain, The church hall where Leta thanks the marchers, Kain buys Leta's church hall and has it knocked down |
 | 100-P2.3.r00.900.024 | B-0908 | Ruled | Joe assumes the same location as move 14, squad: the knocked-down church | Ahdia Bacchus, Tess Whitford, The church hall where Leta thanks the marchers |
 | 100-P2.3.r00.900.025 | B-0909 | Ruled | Whatever the Secretary was using to shackle Eidolon | Ahdia Bacchus, Tess Whitford, Eidolon, What the Secretary uses to shackle Eidolon, The Secretary of Defense |
+| 100-P2.3.r00.900.026 | B-0921 | Ruled | Bellatrix's steward's answer, taken by Joe: the church hall with no front wall, the last hour before light; marchers came back and are standing in it, Leta with them; those who love her go where she is; Eidolon is hungry and they are all in one place. Bellatrix only watches. | Leah Turner, Tess Whitford, Officer Webb, Bellatrix, Eidolon, The marchers, The church hall where Leta thanks the marchers, The people Leta brings to the courthouse steps, Leah sacrifices herself for Tess |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

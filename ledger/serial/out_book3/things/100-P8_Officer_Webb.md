@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (7)
+## Rulings (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,4 +12,5 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P8.3.r00.900.004 | B-0847, changed in part by B-0848 | Ruled | Move 9, squad (9 f4): Leta's concern (B-0846) is what she is pushing here. They are discussing the fact that Webb is being reinstated and that they can't stop fighting. Leta says she knows 'why they are' (Joe's words; whether this means who they are is being asked) and that she needs them more than ever. She asks if anyone has seen Tess: she hasn't seen her since the truck night and thinks Tess is avoiding her. Tess is. | Leta Owolowo, Tess Whitford, The truck full of ordnance |
 | 100-P8.3.r00.900.005 | B-0848, changed in part by B-0851 | Ruled | Joe edited the message: Leta says she knows WHO they are, and she needs them more than ever. Rest as B-0847: they are discussing that Webb is being reinstated and that they can't stop fighting; she asks if anyone has seen Tess, whom she hasn't seen since the truck night and thinks is avoiding her; Tess is. Changes B-0396 (Leta did not know who the squad are) and goes past move 4's hint: here she says it. | Leta Owolowo, Tess Whitford, The Go Squad, The truck full of ordnance |
 | 100-P8.3.r00.900.006 | B-0893 | Ruled | SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it) | Leta Owolowo, Leah Turner, Tess Whitford, Leah sacrifices herself for Tess, Webb kills Leta |
-| 100-P8.3.r00.900.007 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Tess Whitford |
+| 100-P8.3.r00.900.007 | B-0921 | Ruled | Bellatrix's steward's answer, taken by Joe: the church hall with no front wall, the last hour before light; marchers came back and are standing in it, Leta with them; those who love her go where she is; Eidolon is hungry and they are all in one place. Bellatrix only watches. | Leta Owolowo, Leah Turner, Tess Whitford, Bellatrix, Eidolon, The marchers, The church hall where Leta thanks the marchers, The people Leta brings to the courthouse steps, Leah sacrifices herself for Tess |
+| 100-P8.3.r00.900.008 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Tess Whitford |

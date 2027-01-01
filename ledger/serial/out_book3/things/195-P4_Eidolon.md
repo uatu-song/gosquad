@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (17)
+## Rulings (18)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 195-P4.3.r00.900.015 | B-0878 | Ruled | The Secretary taking the bottled Eidolon gives him an edge over Kain, but Kain only bears it to bide his time. | Harding Kain, The bottle Eidolon is held in, as liquid, The Secretary of Defense |
 | 195-P4.3.r00.900.016 | B-0909 | Ruled | Whatever the Secretary was using to shackle Eidolon | Ahdia Bacchus, Tess Whitford, Leta Owolowo, What the Secretary uses to shackle Eidolon, The Secretary of Defense |
 | 195-P4.3.r00.900.017 | B-0910 | Ruled | Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not | Eidolon is loose |
+| 195-P4.3.r00.900.018 | B-0921 | Ruled | Bellatrix's steward's answer, taken by Joe: the church hall with no front wall, the last hour before light; marchers came back and are standing in it, Leta with them; those who love her go where she is; Eidolon is hungry and they are all in one place. Bellatrix only watches. | Leta Owolowo, Leah Turner, Tess Whitford, Officer Webb, Bellatrix, The marchers, The church hall where Leta thanks the marchers, The people Leta brings to the courthouse steps, Leah sacrifices herself for Tess |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 
