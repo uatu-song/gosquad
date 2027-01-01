@@ -177,6 +177,7 @@ R M19:6 What is the cause
 P* M19:9 It finds what is there and turns it up
 R* B-0858@3 return with a fury and be the biggest threat in the book ## Joe: necessary for the ending planned
 P* B-0168@3 neutralized by Ahdia's dictator show
+P* B-0863@3 until the Exile Island streaming
 = eidoloncadens
 J B-0476 "CADENS operatives were already affected, from Ruth's observations. She just is the latest to succumb"
 S* M10:3 who is not sleeping, whose hands shake
@@ -878,7 +879,7 @@ S T:9 a scrap of fear
 S B-0579 things feel good or bad to it
 S* B-0580 Eidolon wants to be whole again
 P* B-0648 He is a torn thing that wants to be whole
-N Eidolon is sentient (B-0579) and ends the book alive and changed (B-0648). When the reader learns what he wants, and whether he is ever made whole, is not set.
+N Eidolon is sentient (B-0579) and ends the book alive and changed (B-0648; "alive and changed" is Claude's wording of an option Joe picked, and Book 3 goes by B-0858). When the reader learns what he wants, and whether he is ever made whole, is not set.
 = eidolonavatar|710|Eidolon's human body, and the showdown it allows
 J B-0582 "Bellatrix eventually gives Eidolon a human avatar to exist in"
 J B-0597 "Bellatrix was stuffing Eidolon into a human avatar"
@@ -1011,3 +1012,17 @@ S* B-0853@3 Ben some much needed heft: his investigation
 R* B-0854@3 'the man himself' who commissioned the hit on Isaiah Bennett is Kain
 P* B-0853@3 to create a dimensional rift that brings her to Earth
 N An idea of Joe's, not locked. On the surface it is to counter the renewable fuel; underneath it does Bellatrix's bidding, if indirectly. Joe says it may need seeding harder in Book 2; no scene is named.
+= eidolonfury|710|Eidolon comes back with a fury, wanting pain as well as fear
+J B-0862 "the body burned. Eidolon understands pain in addition to fear and now he wants both"
+J B-0861 "I think it has to be something that Kain does"
+J B-0863 "By the end of the book, everybody in Caledonia is experiencing excruciating pain until the Exile Island streaming"
+S* B-0862@3 his body burned in the lab fire at the end of Book 2
+S* B-0864@3 the fear centers of the brain can now also impact the pain centers
+P* B-0858@3 return with a fury and be the biggest threat in the book
+P* B-0863@3 everybody in Caledonia is experiencing excruciating pain
+P* B-0863@3 until the Exile Island streaming
+N The fire is the one Kain sets at the end of Book 2. Joe's tweak is for Book 3. He inflicts pain and does not kill.
+= ruthwords|720|What Ruth said to make Eidolon let go
+J B-0860 "that has to be saved for when we start writing prose"
+S* B-0859 what Ruth said to make Eidolon let go
+N Saved for the prose stage at ledger/drafts/RUTH_ON_WHAT_SHE_SAID_TO_EIDOLON.md. The words are a Ruth player's, not Joe's, and not ratified wording.

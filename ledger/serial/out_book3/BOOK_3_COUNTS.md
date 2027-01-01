@@ -1,8 +1,8 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 179 in force, filed under Book 3. 0 replaced.
-- Filed elsewhere and naming Book 3: 23, listed below and not counted.
+- Rulings coded: 183 in force, filed under Book 3. 0 replaced.
+- Filed elsewhere and naming Book 3: 24, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
 - Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -14,14 +14,14 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 17 | 5 | 9 |
+| 100-2 | Ruth Carter | 17 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 42 | 8 | 49 |
 | 100-16 | Ben Bukowski | 8 | 1 |  |
 | 100-19 | Tess Whitford | 38 | 2 | 5 |
 | 100-20 | Victor Hernandez | 11 | 2 | 1 |
 | 100-21 | Leah Turner | 9 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 9 | 2 | 12 |
+| 100-23 | Harding Kain | 11 | 2 | 12 |
 | 100-32 | Chief John Whitford | 8 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 3 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda | 7 | 1 | 8 |
@@ -43,12 +43,18 @@
 | 180-12 | Cosmic beings | 3 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
+## 190 Groups with no countable members (crowds, squads of police)
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 190-9 | The people of Caledonia | 1 |  |  |
+
 ## 195 Beings that are not people
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 3 |  | 41 |
-| 195-P4 | Eidolon | 4 | 4 | 23 |
+| 195-P4 | Eidolon | 8 | 5 | 23 |
 
 ## 210 Tech: FAERIS and its parts
 
@@ -92,7 +98,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 410-1 | Caledonia | 1 | 1 |  |
+| 410-1 | Caledonia | 2 | 1 |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
 | 410-P25 | The courthouse | 3 |  |  |
@@ -105,11 +111,17 @@
 |---|---|---|---|---|
 | 420-2 | Ahdia's penthouse | 14 |  | 2 |
 
+## 440 Places: CADENS sites
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 440-P4 | The clone lab, Kain's clone factory | 1 |  |  |
+
 ## 460 Places: outside Caledonia
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 460-P1 | Exile Island | 11 |  | 7 |
+| 460-P1 | Exile Island | 12 |  | 7 |
 
 ## 510 Organizations: squad and community
 
@@ -165,6 +177,7 @@
 | 730-P2 | Eidolon's fear amplification |  | 1 | 1 |
 | 730-P3 | The disappearing dictators | 1 |  | 3 |
 | 730-P9 | Time travel and timeline erasure |  | 2 | 7 |
+| 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 3 |  |  |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
@@ -343,7 +356,11 @@
 - B-0853 (changed in part by B-0854): Isaiah Bennett's tie to the mini sun may need seeding a bit harder in Book 2. Book 3 can bring Ben some much needed heft: his investigation could show Bennett's death was a targeted hit commissioned by 'the man himself' (who that is is being confirmed), on the surface to counter the introduction of the renewable fuel, but actually doing Bellatrix's bidding, if indirectly, to create a dimensional rift that brings her to Earth and the third dimension. Joe's 'could': an idea, not locked.
 - B-0854: In B-0853, 'the man himself' who commissioned the hit on Isaiah Bennett is Kain, Bellatrix's stooge.
 - B-0856 (changed in part by B-0858): Asked whether the villains' halves at moves 5, 6 and 8 (Eidolon backing off, fasting, the fitted sheet) should be thrown out, Joe: yes. They are out of the run and to be rewritten with him as the scariest thing in the series. The dice and the board for those halves stand; only the reading changes (B-0746).
-- B-0858: Eidolon is still a terrifying concept. In Book 3 he is supposed to return with a fury and be the biggest threat in the book, which is necessary for the ending planned.
+- B-0858 (changed in part by B-0861): Eidolon is still a terrifying concept. In Book 3 he is supposed to return with a fury and be the biggest threat in the book, which is necessary for the ending planned.
+- B-0861 (changed in part by B-0862): Open question for Book 3: what brings Eidolon back with a fury. Joe thinks it has to be something that Kain does. What it is is not decided.
+- B-0862 (changed in part by B-0863): What brings Eidolon back: his body burned in the lab fire at the end of Book 2 (Kain's burn). Eidolon now understands pain in addition to fear, and he wants both.
+- B-0863 (changed in part by B-0864): Eidolon is tweaked for Book 3. That he feeds on fear is not something Joe made up, but since it is all over the words it is kept. Now he also feeds on pain: not to kill people but to inflict pain, and whatever that emits from people feeds him and turns him into a horrible entity that is growing and needs more. By the end of the book everybody in Caledonia is experiencing excruciating pain, until the Exile Island streaming (which is what undercuts him, B-0168, B-0349).
+- B-0864: Asked whether Eidolon turns up pain already there or can put pain into someone who has none: it doesn't matter, whatever mechanism is ratified will be worked with. The mechanism: the fear centers of the brain can now also impact the pain centers.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -394,6 +411,7 @@
 - B-0676: Joe moves on to Book 3: Book 2 is in good enough shape. The scaffold (FEAR_RESPONSE_STORY.md) and the rulings through B-0675 stand as the working state. Left undecided by Joe at this point: Ben's late moment (Claude's lab suggestion, unanswered), Korede at the night march, the order of Ruth's freeing and giving, and the shots for 25 to 36.
 - B-0801: A move is both sides' turns, 28 in Book 3's game. Each half is named by move and side: move 1, squad; move 1, villains. Claude's choice of wording, at Joe's word to pick one and keep to it.
 - B-0855: Eidolon is the scariest thing in the series. The Book 3 run's villains' halves at moves 5, 6 and 8 (he backs off, stops feeding, is drawn to strangers laughing over a fitted sheet) turned him into what Joe calls a neutered android, and Joe rejects that as the wrong call. What replaces those three halves is not ruled yet.
+- B-0859: The problem behind the Book 3 Eidolon misreading: nobody knows what Ruth said to make Eidolon let go at the lab at the end of Book 2. It is to be written now. Joe asked for the Ruth player to say what she thinks she said. Nothing is decided yet.
 - MC-0018: The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.
 - MC-0019: How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.
 - OG-0019: Book 3: Ruth tells the team Ahdia's secret.

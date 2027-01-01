@@ -323,7 +323,7 @@ B-0208 EIDOLON RUTH | He makes her fear leadership, to the point of disbanding t
 B-0484 EIDOLON RUTH | Under him she panics.
 B-0486 EIDOLON RUTH | The fear he turns up in her is losing the people she loves.
 B-0640 EIDOLON RUTH | She frees herself, through will and Firas's memory. Nobody pulls him off her.
-B-0648 EIDOLON RUTH | She faces him, his need to be whole gets through, and he lets go of the city. He ends the book alive and changed.
+B-0648 EIDOLON RUTH | She faces him, his need to be whole gets through, and he lets go of the city. He ends the book alive and changed (Claude's wording of an option Joe picked).
 B-0656 EIDOLON RUTH | Her moment with him is private.
 B-0187 EIDOLON RUTH | He pivots the crowd on her with racist fear.
 B-0673 EIDOLON RUTH | She remembers what he did to her at CADENS.
@@ -445,3 +445,7 @@ B-0853 BEN BELLATRIX >3 | An idea: his investigation could show Bennett's death 
 B-0853 BELLATRIX KAIN >3 | An idea: the hit on Isaiah Bennett does her bidding, if indirectly, to create a rift that brings her to Earth.
 B-0854 BELLATRIX KAIN >3 | He is her stooge.
 B-0854 BEN KAIN >3 | An idea: his investigation could show Kain commissioned the hit on Isaiah Bennett.
+B-0859 EIDOLON RUTH | She said something that made him let go at the lab; what it was is unwritten.
+B-0860 EIDOLON RUTH | A Ruth player's answer on what she said is saved for the prose stage: "They're not in here." Not ratified wording.
+B-0861 EIDOLON KAIN >3 | What brings him back with a fury is something Kain does.
+B-0862 EIDOLON KAIN >3 | His body burned in the lab fire Kain set; now he wants pain as well as fear.

@@ -20,7 +20,7 @@ Beats and rulings, not finished pages.
 | 100-1.2.b04.400.003 | treatment 1 | Speaks | "Oh hey, I knew you were in there somewhere." |  |
 | 100-1.2.b04.500.002 | treatment 1 | Relationship |  | Ahdia Bacchus |
 
-## Rulings (33)
+## Rulings (34)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -54,9 +54,10 @@ Beats and rulings, not finished pages.
 | 100-1.2.r23.900.028 | B-0551, changed in part by B-0552 | Ruled | The squad should all be at the parkour academy, not the penthouse, for these proceedings (the comparing of notes, the recording, the plan, read as moves 23 and 24). The whiteboard, like they would if Firas were still there. Consequences in the proposed shots (Claude's): the drone brings them over from the penthouse; after Ruth disbands them the others leave on the plan and Ruth is left in the Academy, where the dagger is (move 25); Leah stays there with her. Read by Claude as the PAYOFF of the shuttered Academy planted at move 9 (B-0360, B-0361). | Ruth Carter, The Go Squad, The parkour school (the Academy), Ahdia's penthouse, Parkour and freerunning, Leah Turner, The dagger on Firas's filing cabinet, Disbanding the squad, The Academy whiteboard, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know Eidolon's name and what Eidolon does |
 | 100-1.2.r00.900.029 | B-0606, series | Ruled | In Book 1 Bellatrix's plan almost succeeded (the Seed into Ahdia, Ahdia burning her life force; stopped when Firas injected her). In Book 2 she is trying something else to achieve the same goal: Eidolon as the hook (B-0604), given to Kain as backing (B-0603). SETUP: Book 1's near success. PAYOFF: Book 2's second attempt by other means. | Ahdia Bacchus, Harding Kain, The Hyper Seed, Life force and what the Seed replaced, Bellatrix, Eidolon |
 | 100-1.2.r00.900.030 | B-0640, changed in part by B-0645 | Ruled | Ruth saves herself, through will and Firas's memory (the flashback, B-0485, B-0501). Nobody pulls Eidolon off her: that part of the 25 to 26 holding place (B-0537, Ahdia-Prime drawing Eidolon off Ruth) no longer stands. After it, a gap in her appearances is needed to show time passing for the sake of Leah's recovery (CR-7, 'not an instant cure', B-0507). She and Leah return at 29 (B-0506). SETUP: the injection, off page; the gap. PAYOFF: Leah on her feet at 29. Not stated: what 26 is now (on the board Eidolon takes Ahdia's piece there). | Ruth Carter, Leah Turner, Ahdia Bacchus, CR-7, Diana (Ahdia Prime), Eidolon, Event: Ruth walks in with Leah, who is limping, and gets on her knees and treats Victor, Event: Ruth breaks Eidolon's hold on herself, through will and the memory of Firas, and is left with the injector in her hand |
-| 100-1.2.r00.900.031 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Ahdia Bacchus, Bellatrix |
-| 100-1.2.r00.900.032 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
-| 100-1.2.r00.900.033 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |
+| 100-1.2.r00.900.031 | B-0860 | Ruled | The Ruth player's answer on what she said to make Eidolon let go ('They're not in here.'; she gives him Firas and the place where he isn't; 'The one you're missing isn't there. Let go of them.') is 'kinda beautiful' and has to be saved for when prose writing starts. Saved at ledger/drafts/RUTH_ON_WHAT_SHE_SAID_TO_EIDOLON.md. Not prose, not ratified wording. | Ruth Carter, Eidolon |
+| 100-1.2.r00.900.032 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Ahdia Bacchus, Bellatrix |
+| 100-1.2.r00.900.033 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
+| 100-1.2.r00.900.034 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |
 
 ## First draft, only holding a place, counted apart (10)
 

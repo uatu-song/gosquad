@@ -45,7 +45,7 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.880.003 | ruling B-0138 | Holds piece | third piece | Book 2: Black's a-pawn |
 | 195-P4.2.r00.640.002 | ruling B-0168 | Pays off | "neutralized by Ahdia's dictator show" (named by Joe) (happens in Book 3) |  |
 
-## Rulings (110)
+## Rulings (112)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -159,6 +159,8 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.900.108 | B-0674 | Ruled | Worded by Claude, approved by Joe ('yup'). The team can reach two drones: Tess's and Ryu's. Ahdia's is wherever she is, so the squad never have it. Tess's goes from Tess to Ruth (30) to Leah (34); from the command center Leah uses it to find Eidolon and send Ruth, Tess, Victor and Ben into the lab. Ryu's stays with him in his lab, where he builds the interface. The interface needs a drone at each end, his and the one in the lab with Ruth; reaching Eidolon burns out both. After the lab they have none: Leah is blind, Ryu is cut off, the squad run. Fixes the count asked for in B-0657 and B-0658 ('one drone'). | Translocation (FAERIS), Ruth Carter, Ahdia Bacchus, The Go Squad, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, Event: The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns out both drones |
 | 195-P4.2.r00.900.109 | B-0855, series, changed in part by B-0856 | Ruled | Eidolon is the scariest thing in the series. The Book 3 run's villains' halves at moves 5, 6 and 8 (he backs off, stops feeding, is drawn to strangers laughing over a fitted sheet) turned him into what Joe calls a neutered android, and Joe rejects that as the wrong call. What replaces those three halves is not ruled yet. |  |
 | 195-P4.2.r00.900.110 | B-0857, series | Ruled | The series has absurdities, but they are not random and they are highly measured. Eidolon and the fitted sheet was random absurdity, and Joe calls it almost insulting. |  |
+| 195-P4.2.r00.900.111 | B-0859, changed in part by B-0860 | Ruled | The problem behind the Book 3 Eidolon misreading: nobody knows what Ruth said to make Eidolon let go at the lab at the end of Book 2. It is to be written now. Joe asked for the Ruth player to say what she thinks she said. Nothing is decided yet. | Ruth Carter |
+| 195-P4.2.r00.900.112 | B-0860 | Ruled | The Ruth player's answer on what she said to make Eidolon let go ('They're not in here.'; she gives him Firas and the place where he isn't; 'The one you're missing isn't there. Let go of them.') is 'kinda beautiful' and has to be saved for when prose writing starts. Saved at ledger/drafts/RUTH_ON_WHAT_SHE_SAID_TO_EIDOLON.md. Not prose, not ratified wording. | Ruth Carter, Firas Bacchus |
 
 ## First draft, only holding a place, counted apart (5)
 

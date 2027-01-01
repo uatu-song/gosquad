@@ -417,3 +417,4 @@ derbymate|100|The derby teammate who can't touch Leah||
 lockfather|100|The father who keeps checking the lock||
 lockdaughter|100|The daughter of the father who keeps checking the lock||
 fatherhammer|313|The father's hammer||
+eidolonpain|730|Eidolon feeds on pain as well as fear, and inflicts it||feeds on pain/understands pain/pain centers

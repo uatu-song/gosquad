@@ -14,6 +14,11 @@ On record between the two themselves: 0 lines from Book 1's pages, 9 from Joe's 
 - B-0561 (changed in part by B-0604): Both want Ahdia by proxy for Bellatrix. Joe: "Also, they both want Ahdia because Bellatrix wants Ahdia. She's the big prize for Bellatrix, and by Eidolon and Kain by proxy."
 - B-0143: Eidolon is an agent of Bellatrix and Kain. Joe: "maybe he's also part of uncovering Eidolon, who is an agent of Bellatrix and Kain"
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] B-0861 (changed in part by B-0862): What brings him back with a fury is something Kain does. Joe: "what bring Eidolon back with a fury? I think it has to be something that Kain does"
+- [Book 3] B-0862 (changed in part by B-0863): His body burned in the lab fire Kain set; now he wants pain as well as fear. Joe: "the body burned. Eidolon understands pain in addition to fear and now he wants both."
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/arcs/Harding_Kain_Arc_Tracker.md:253: RL-0315, Harding Kain's side: Eidolon serves Bellatrix

@@ -1289,6 +1289,7 @@
 710	P146	powersback		The squad's powers come back at the truck, and they think it is Ahdia
 710	P147	killcameras		Korede's stream is why Tess kills the cameras
 710	P148	dinnertext		Tess leaves her father's dinner text unanswered
+710	P149	eidolonfury		Eidolon comes back with a fury, wanting pain as well as fear
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1364,6 +1365,7 @@
 720	P40	eidolonwhole		Eidolon wants to be whole again
 720	P41	montanalab		Montana held the lab that made the parents' human bodies (open idea)
 720	P42	bennetthit		Isaiah Bennett's death was a hit Kain commissioned (Joe's "could")
+720	P43	ruthwords		What Ruth said to make Eidolon let go
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend
@@ -1392,6 +1394,7 @@
 730	P14	dieoffright		Eidolon can frighten someone to death
 730	P15	eidolonbody		Eidolon's human body
 730	P16	avatarvessel		Interdimensional beings can only be here in an avatar body
+730	P17	eidolonpain		Eidolon feeds on pain as well as fear, and inflicts it
 740	1	aref_all		Ahdia's pop culture references, all
 740	2	aref_sj		Ahdia's pop culture references: spoken, a joke
 740	3	aref_sp		Ahdia's pop culture references: spoken, not a joke
