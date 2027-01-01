@@ -1809,3 +1809,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The stewards' scenes are cool, but the sequence does not flow at all.
 
 **Filed:** book-level; amends B-0944
+
+## 2027-01-01: moves 15 to 18: streamline (B-0946)
+
+**Joe, verbatim:** "we should be streamlining moves 15-18"
+
+**Ruled:** Moves 15 to 18 are to be streamlined.
+
+**Filed:** book-level; amends B-0945
