@@ -3328,5 +3328,108 @@
    "How they get off the bridge."
   ],
   "later": []
+ },
+ "33": {
+  "fixed": "The squad steps out of the way of Whitford's strongest piece, and steps the wrong way. Nothing is taken. It's their worst move so far: there was a way to stay level.",
+  "beat": [
+   [
+    "The van, dark, in the middle of the bridge. Ahdia's already got a hand up. She could stop the whole bridge. She's looking at Ruth, and waiting for it. \"No,\" says Ruth. \"Climb.\" Ahdia's relieved, and she's ashamed that she is. \"Okay.\"",
+    "Joe: \"Ask ruth\". Shown Ruth's answer and asked if he takes it: \"Yes\".",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "Over the side. There's steel under the deck all the way to the bank. Ruth goes first and calls every hold. \"Left hand, there's a pipe. Not that one. That one.\" Tess wipes the van down and takes a coffee cup with LEAH on it in marker. Above them Whitford's talking through the bullhorn. \"He's talking to the van,\" says Tess.",
+    "Skill and timing high. Notice very low: nobody sees them go.",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "Leah's good foot slips, and the knee gets all of her, and it folds. Ahdia feels it start in her chest, cold. Ruth's looking at her. She lets it go, and holds Leah's boot on the steel instead. \"You called a taxi, señorita?\" says Victor. Leah can't get her hands to open. He backs in under her till she's already on him, on those ribs.",
+    "Luck and nerve low.",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "Leah saw Ahdia's face when Ruth said no. Ruth would rather have Ahdia than anything Ahdia can do. Ahdia looked as if she'd been told she was no use. Leah knows that look. It's hers.",
+    "Insight very high, the biggest roll.",
+    [
+     "Leah"
+    ]
+   ],
+   [
+    "The bank. Ruth does the knee by feel, then the ribs. Six. \"That was my call,\" she says. Leah's biting down on her sleeve. \"I have to get DVDs and Arby's to the general tonight,\" says Ahdia. \"Good behavior. I can't let him down. It's a whole thing.\" Leah laughs, and it hurts.",
+    "Joe: \"Ahdia should casually say stuff like, I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing.\"",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "\"It's after,\" says Tess. \"Leta knows, Tess,\" says Ruth, wrapping the knee so she doesn't have to look at her. \"I should've told you weeks ago.\" \"She said 'when you're ready,'\" says Tess. \"She was talking about this.\" She gives Leah the cup.",
+    "What Ruth has kept since the pool hall.",
+    [
+     "Ruth",
+     "Tess",
+     "Leah",
+     "Victor",
+     "Ben"
+    ]
+   ],
+   [
+    "Then Ben, to Ruth. \"Kain's foundation had two men following Isaiah. A month. They got pulled off the day before Webb killed him.\" Tess is looking at the ground. That's the one Leta doesn't know she's keeping.",
+    "What Ben found at move 11.",
+    [
+     "Ruth",
+     "Tess",
+     "Leah",
+     "Victor",
+     "Ben"
+    ]
+   ],
+   [
+    "Up on the deck Whitford opens the van door himself. It's empty. There isn't so much as a cup.",
+    "They're out from in front of him.",
+    [
+     "Whitford"
+    ]
+   ]
+  ],
+  "rests_on": "The bridge. Four years of patrols with no powers. Firas. \"After\" and \"Tonight\" at the docks. \"When you're ready.\"",
+  "rests_why": "Book 1; moves 9, 11, 13 and 16.",
+  "honors_to": "Six people on foot, two of them hurt, a long way from home.",
+  "honors_to_why": "The board: another piece comes at them straight away.",
+  "present": [
+   "Whitford's officers"
+  ],
+  "rulings": [
+   "\"Ask ruth\"",
+   "\"Yes\"",
+   "\"Ahdia should casually say stuff like, I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing.\""
+  ],
+  "open": [],
+  "later": []
  }
 }
