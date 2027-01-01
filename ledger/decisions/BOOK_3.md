@@ -2643,3 +2643,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Taken by Joe on a card; in the treatment only, the written halves are not changed. PLACE (the treatment thread's, taken by Joe): move 8, squad ('Where the truck stopped'): Ryu gives Ahdia the untested, slow CR-8. Move 16, squad ('No better place'): she changes into Firas's battlesuit, slightly too big. Move 17 into 18, squad ('A street short'), a street short of the hall: while everything is stopped she comes apart, injects herself, transcends, faces Bellatrix, is pulled back without knowing why, falls in the road; Ryu finds the empty injector in her leg. BELLATRIX'S LINES (the treatment thread's, taken by Joe): 'There you are.' 'You are so tired. I know. I have watched every day of it.' 'I let you struggle. It was the kindest thing I could do.' 'You do not have to fix anything now. It is finished. Come and wash up.' and, as Ahdia slips away, 'Where are you going?' JOE'S OWN, sent right after: 'At long last...' (read by the treatment thread as her opening, before 'There you are.'; Joe did not say where it goes). Joe's own from before: the CR-8, injecting herself, facing Bellatrix, the unexplained pull, the minute, the suit slightly too big (B-1040, B-1042, B-1043).
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-BELLATRIX; amends B-1045, B-1047
+
+## 2027-01-01: Bellatrix's last line as Ahdia is pulled back: By what divination? (B-1051)
+
+**Joe, verbatim:** "On "Where are you going?": What's happening? But less "human." Something like . . . "What divination?" Then, 1:33 PM: By what divination? How's that"
+
+**Ruled:** Bellatrix's last line in the CR-8 scene, as Ahdia slips away, is Joe's: 'By what divination?' It replaces the treatment thread's 'Where are you going?' Joe's direction for it: 'What's happening?' but less human. Joe offered the line asking 'How's that'; per the coordinator it is in the treatment.
+
+**Filed:** ARCS:CHR-BELLATRIX; amends B-1050
