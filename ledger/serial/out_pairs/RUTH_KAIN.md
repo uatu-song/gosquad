@@ -57,13 +57,13 @@ On record between the two themselves: 4 lines from Book 1's pages, 4 from Joe's 
 - RUN move 22, squad, sentence 4: Ruth Carter "Get out from in front of Webb."
 - RUN move 22, squad, sentence 1: Ruth Carter goes on to the cot
 - RUN move 22, squad, sentence 6: Harding Kain looks in every corner first, to be sure she's gone
-- (not ratified) RUN move 23, squad, sentence 7: Harding Kain "Let the doctor through," with the cameras on
-- (not ratified) RUN move 23, squad, sentence 9: Harding Kain "That's enough, now."
-- (not ratified) RUN move 23, squad, sentence 9: Ruth Carter "I'm nearly done."
-- (not ratified) RUN move 23, squad, sentence 13: Harding Kain shouts after her: "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" (Joe's words, B-0969; Kain, B-0970)
-- (not ratified) RUN move 23, squad, sentence 13: Ruth Carter turns around, hands in her hoodie pockets, clicks her teeth and chuckles (B-0969)
-- (not ratified) RUN move 23, squad, sentence 13: Ruth Carter "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." (Joe's words, B-0969)
-- (not ratified) RUN move 23, squad, sentence 13: Ruth Carter walks away with her middle finger up over her shoulder (B-0969)
+- RUN move 23, squad, sentence 7: Harding Kain "Let the doctor through," with the cameras on
+- RUN move 23, squad, sentence 9: Harding Kain "That's enough, now."
+- RUN move 23, squad, sentence 9: Ruth Carter "I'm nearly done."
+- RUN move 23, squad, sentence 13: Harding Kain shouts after her: "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" (Joe's words, B-0969; Kain, B-0970)
+- RUN move 23, squad, sentence 13: Ruth Carter turns around, hands in her hoodie pockets, clicks her teeth and chuckles (B-0969)
+- RUN move 23, squad, sentence 13: Ruth Carter "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." (Joe's words, B-0969)
+- RUN move 23, squad, sentence 13: Ruth Carter walks away with her middle finger up over her shoulder (B-0969)
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

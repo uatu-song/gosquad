@@ -1205,6 +1205,7 @@ S B-0983@3 Kain controls Eidolon by his ring
 N Joe's suggestion for move 24, squad, "subject to change to whatever is more important than that to Kain". Not settled.
 = bellatrixaccess|720|How Bellatrix has access to Kain
 J B-0989 "Bellatrix's access to Kain needs to be explained here."
+S B-0603 She gives him a tool
 N For move 24, villains. Joe points at the woman in the Book 1 epilogue as a maybe ("Maybe there's something there"); not settled.
 = tessblunder|710|Tess's blunder, out of rage and grief
 J B-0990 "Whatever it is, it's out of rage and grief."

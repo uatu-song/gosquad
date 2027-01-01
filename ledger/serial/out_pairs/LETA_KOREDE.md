@@ -51,6 +51,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 - RUN move 19, squad, sentence 1: Korede Owolowo has sat with her all night
 - RUN move 19, squad, sentence 9: Korede Owolowo says who shot her, from behind her, with her hands empty
 - RUN move 22, villains, sentence 11: Korede Owolowo plays back the part with her name in it
+- RUN move 23, villains, sentence 4: Korede Owolowo silent for an uncomfortable amount of time
+- RUN move 23, villains, sentence 5: Korede Owolowo "Leta Owolowo." The one thing he says
 
 ## The old 19-chapter Book 2 draft, since set aside
 

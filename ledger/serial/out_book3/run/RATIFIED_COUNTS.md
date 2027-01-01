@@ -1,8 +1,7 @@
 # Book 3: counts from the moves Joe has ratified
 
-- Ratified: move 15, squad; move 15, villains; move 16, squad; move 16, villains; move 17, squad; move 17, villains; move 18, squad; move 18, villains; move 19, squad; move 19, villains; move 20, squad; move 20, villains; move 21, squad; move 21, villains; move 22, squad; move 22, villains.
+- Ratified: move 15, squad; move 15, villains; move 16, squad; move 16, villains; move 17, squad; move 17, villains; move 18, squad; move 18, villains; move 19, squad; move 19, villains; move 20, squad; move 20, villains; move 21, squad; move 21, villains; move 22, squad; move 22, villains; move 23, squad; move 23, villains.
 - Counted from the sentences of those halves, not from finished pages. Every other half is in no total here.
-- Counted here but in wording Joe has not seen yet (the heading of each in RUN.md says which sentences): move 15, squad; move 15, villains; move 17, villains; move 18, squad; move 18, villains; move 19, squad; move 19, villains; move 20, villains; move 21, villains; move 22, squad.
 - "Knows" counts the sentences a person has been shown, plus what they are tagged as learning.
 - The rows behind each number are in RUN.tsv: search the code and `.3.b`.
 
@@ -10,21 +9,21 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 100-2 | Ruth Carter | 97 | 1 |  | 4 | 30 |  | 55 |  | 3 | 1 | 3 |
+| 100-2 | Ruth Carter | 114 | 1 |  | 4 | 37 |  | 64 |  | 4 | 1 | 3 |
 | 100-12 | Ahdia Bacchus | 62 |  |  | 2 | 15 |  | 38 | 1 |  | 1 | 5 |
-| 100-16 | Ben Bukowski | 75 |  |  | 1 | 25 |  | 45 | 1 | 2 |  | 1 |
-| 100-19 | Tess Whitford | 110 |  | 3 | 1 | 34 |  | 64 | 3 | 1 | 1 | 3 |
+| 100-16 | Ben Bukowski | 84 |  |  | 1 | 25 |  | 54 | 1 | 2 |  | 1 |
+| 100-19 | Tess Whitford | 127 |  | 3 | 1 | 38 |  | 75 | 4 | 1 | 1 | 4 |
 | 100-20 | Victor Hernandez | 56 |  | 1 |  | 18 |  | 32 |  | 2 | 1 | 2 |
 | 100-21 | Leah Turner | 35 | 1 |  | 1 | 9 |  | 20 | 1 |  | 1 | 2 |
-| 100-23 | Harding Kain | 51 |  | 5 | 2 | 18 |  | 21 |  | 1 | 2 | 2 |
+| 100-23 | Harding Kain | 72 |  | 5 | 2 | 27 |  | 32 |  | 1 | 3 | 2 |
 | 100-32 | Chief John Whitford | 81 | 1 | 2 |  | 32 |  | 37 | 2 | 3 | 4 |  |
 | 100-66 | Dr. Ryu Matsuda | 7 |  |  |  | 3 |  | 3 |  | 1 |  |  |
-| 100-73 | Reed, Kain's aide | 3 |  |  |  | 2 |  |  |  |  | 1 |  |
+| 100-73 | Reed, Kain's aide | 4 |  |  |  | 3 |  |  |  |  | 1 |  |
 | 100-76 | The Secretary of Defense | 25 |  | 1 | 1 | 8 |  | 12 |  | 1 | 2 |  |
-| 100-P1 | Korede Owolowo | 50 | 1 | 1 | 3 | 15 |  | 29 |  | 1 |  |  |
-| 100-P2 | Leta Owolowo | 33 | 1 |  | 1 | 11 |  | 17 |  | 1 | 2 |  |
-| 100-P3 | Isaiah Bennett | 4 | 4 |  |  |  |  |  |  |  |  |  |
-| 100-P8 | Officer Webb | 21 |  |  |  | 8 |  | 10 |  |  | 1 | 2 |
+| 100-P1 | Korede Owolowo | 57 | 1 | 1 | 3 | 18 |  | 32 |  | 1 |  | 1 |
+| 100-P2 | Leta Owolowo | 35 | 3 |  | 1 | 11 |  | 17 |  | 1 | 2 |  |
+| 100-P3 | Isaiah Bennett | 5 | 5 |  |  |  |  |  |  |  |  |  |
+| 100-P8 | Officer Webb | 36 | 1 |  |  | 14 |  | 17 |  |  | 2 | 2 |
 | 100-P34 | The police lieutenant whose shift was pulled off the hall | 2 | 1 |  |  |  |  |  | 1 |  |  |  |
 | 100-P59 | The general on Exile Island, the one who gets the Arby's | 1 |  |  |  | 1 |  |  |  |  |  |  |
 | 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 4 | 2 |  |  | 1 |  |  |  |  | 1 |  |
@@ -35,11 +34,13 @@
 | 100-P66 | The Kain who comes with the truck | 3 |  | 1 |  | 2 |  |  |  |  |  |  |
 | 100-P67 | The guard at the desk with nine screens | 1 |  |  |  | 1 |  |  |  |  |  |  |
 | 100-P69 | The old man on the courthouse steps with the folding chair | 1 |  |  |  | 1 |  |  |  |  |  |  |
+| 100-P70 | The new leader of the movement, an unnamed citizen | 1 |  |  |  | 1 |  |  |  |  |  |  |
 
 ## 190
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 190-P1 | The marchers | 2 |  |  |  | 1 |  |  |  | 1 |  |  |
 | 190-P2 | The riot police at the march | 2 | 1 |  |  | 1 |  |  |  |  |  |  |
 | 190-P31 | The people Leta brings to the courthouse steps | 4 |  |  |  | 2 |  |  |  |  | 1 | 1 |
 | 190-P39 | Kain's men with the truck | 1 |  |  |  | 1 |  |  |  |  |  |  |
@@ -48,6 +49,7 @@
 | 190-P42 | The guards at the Secretary's compound | 3 | 2 |  |  | 1 |  |  |  |  |  |  |
 | 190-P43 | The two men Kain puts outside Webb's door | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 190-P44 | The two people in hard hats who collect the pod | 1 |  |  |  | 1 |  |  |  |  |  |  |
+| 190-P45 | Kain's followers on the courthouse steps | 1 |  |  |  | 1 |  |  |  |  |  |  |
 
 ## 195
 
@@ -80,6 +82,7 @@
 | 240-P13 | The truck Kain sends to the street for Eidolon | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 240-P14 | The ambulance that comes over the bridge | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 240-P15 | Whitford's car | 3 | 3 |  |  |  |  |  |  |  |  |  |
+| 240-P16 | The wheelchair Kain puts Webb in | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 250
 
@@ -113,6 +116,7 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 330-P1 | Korede's phone and stream | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 330-P19 | Ryu's compass | 1 |  |  |  |  | 1 |  |  |  |  |  |
 | 330-P21 | The box of candles and Isaiah's photograph | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 330-P37 | The Secretary's page of what he was going to ask Kain for | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -134,7 +138,7 @@
 | 340-P16 | The coat Korede puts over Leta | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 340-P17 | The vest with WEBB on it | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 340-P18 | The soldier's boots, with a number and no name | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 340-P19 | Webb's uniform | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 340-P19 | Webb's uniform | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 340-P21 | The hair tie on Tess's wrist, not hers | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 350
@@ -147,6 +151,7 @@
 | 350-P37 | The bag for the live magazines | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 350-P38 | Webb's chewing gum | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | 350-P39 | The parachute Eidolon's pod came down on | 3 | 2 |  |  |  | 1 |  |  |  |  |  |
+| 350-P41 | The signs with Leta Owolowo's and Isaiah Bennett's names | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 360
 
@@ -160,7 +165,7 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 410-24 | Frederick Douglass Bridge | 4 | 4 |  |  |  |  |  |  |  |  |  |
-| 410-P25 | The courthouse | 3 | 3 |  |  |  |  |  |  |  |  |  |
+| 410-P25 | The courthouse | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 410-P37 | The river bank under the bridge | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 410-P40 | The compound the squad hit, a few days after Leta's death | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -199,7 +204,7 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 510-1 | The Go Squad | 9 |  |  |  | 5 |  | 1 | 1 |  | 2 |  |
+| 510-1 | The Go Squad | 10 | 1 |  |  | 5 |  | 1 | 1 |  | 2 |  |
 
 ## 520
 
@@ -228,11 +233,11 @@
 | 710-3 | "No better place, no better time" | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-7 | Freezing time costs Ahdia something | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P78 | Leah's knee puts her out | 3 | 3 |  |  |  |  |  |  |  |  |  |
-| 710-P153 | Webb kills Leta | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 710-P153 | Webb kills Leta | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | 710-P156 | Leah sacrifices herself for Tess | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P163 | Eidolon is loose | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P169 | Eidolon speaks, through Ryu's interface | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P172 | Go Squad arrive at the march in style | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P173 | Moves 15 to 18 run as one unbroken night | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -242,6 +247,9 @@
 | 710-P177 | The squad answer Leta's death: a message to each of them, and nobody shot | 3 | 3 |  |  |  |  |  |  |  |  |  |
 | 710-P178 | Beating Webb spoils the one thing the squad won | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 3 | 3 |  |  |  |  |  |  |  |  |  |
+| 710-P180 | Kain puts Webb at the top of the courthouse steps to say it himself | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 710-P181 | Korede's stream after Kain on the steps: "Leta Owolowo." | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 2 | 1 |  |  |  |  |  | 1 |  |  |  |
 | 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 2 | 2 |  |  |  |  |  |  |  |  |  |
 
 ## 720
@@ -258,19 +266,21 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 6 | 6 |  |  |  |  |  |  |  |  |  |
-| 730-P18 | Webb is without empathy | 4 | 4 |  |  |  |  |  |  |  |  |  |
+| 730-P18 | Webb is without empathy | 6 | 6 |  |  |  |  |  |  |  |  |  |
 | 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 2 | 2 |  |  |  |  |  |  |  |  |  |
 
 ## 740
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 740-37 | YouTube | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 740-P7 | Arby's | 2 | 2 |  |  |  |  |  |  |  |  |  |
 
 ## 750
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 750-P1 | "That kid from the video" | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 750-P17 | Ahdia's errands for the dictators, said as if they're nothing | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 750-P18 | Cruel irony: the man who wasn't indicted kills Leta | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 750-P19 | "Where does it hurt?" | 5 | 5 |  |  |  |  |  |  |  |  |  |

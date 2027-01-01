@@ -19,4 +19,5 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 - (not ratified) RUN move 13, villains, sentence 7: Harding Kain has her place knocked down in front of her
 - (not ratified) RUN move 14, squad, sentence 3: Leta Owolowo holds the key out to him: "Here. You bought it."
 - (not ratified) RUN move 14, squad, sentence 3: Harding Kain walks past it
+- RUN move 23, villains, sentence 1: Harding Kain "All right. He shot her. So what? She kept this city up every night. And last night you slept."
 

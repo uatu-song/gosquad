@@ -763,6 +763,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 720-P40 | Eidolon wants to be whole again | tearing 9 | 1 |  |  |  |  |  | 1 |  |  |
 | 720-P41 | Montana held the lab that made the parents' human bodies (open idea) |  |  |  |  |  |  |  |  |  |  |
 | 720-P43 | What Ruth said to make Eidolon let go |  |  |  |  |  |  |  |  |  |  |
+| 720-P46 | How Bellatrix has access to Kain |  |  |  |  |  |  |  |  |  |  |
 
 ## 730 Story: lore and world history
 

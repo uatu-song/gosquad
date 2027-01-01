@@ -1276,7 +1276,7 @@ Story time T5.2920.105 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Move 15, squad: ratified
 
-Story time T5.2920.110 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY JOE, on the Eidolon plan Joe took (B-0983): sentences 2, 7 and 8. The rest is ratified. by Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: the same location (B-0908), he's in a body made of tech and a living soldier and speaks through Ryu's interface (B-0933 to B-0937), he appears out of an airdropped vessel (B-0938), Ahdia, Tess and Leta take the remote regulator that shackles him and it's their strategic error (B-0939, B-0940), the mist still comes off him (B-0941), why they take it (B-0942), that Tess is the most likely one to say the line (B-0943), and that he's loose from here (B-0910). The players' picks, which Joe accepted with the whole: that he was injected, the regulator looking like a radio and the woman holding it, the Secretary's people thinking he'd fall down without it, "Where does it hurt?", that switching it back on doesn't hold him and he breaks it himself, that he goes down the street after the runners, the shields at both ends and the call to Ruth; that night, past midnight, still at the church..
+Story time T5.2920.110 (on the timeline). Ratified The Eidolon rewrites, on the plan Joe took (B-0983), are in sentences 2, 7 and 8; Joe took them as written on 2027-01-01 (B-0991). by Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: the same location (B-0908), he's in a body made of tech and a living soldier and speaks through Ryu's interface (B-0933 to B-0937), he appears out of an airdropped vessel (B-0938), Ahdia, Tess and Leta take the remote regulator that shackles him and it's their strategic error (B-0939, B-0940), the mist still comes off him (B-0941), why they take it (B-0942), that Tess is the most likely one to say the line (B-0943), and that he's loose from here (B-0910). The players' picks, which Joe accepted with the whole: that he was injected, the regulator looking like a radio and the woman holding it, the Secretary's people thinking he'd fall down without it, "Where does it hurt?", that switching it back on doesn't hold him and he breaks it himself, that he goes down the street after the runners, the shields at both ends and the call to Ruth; that night, past midnight, still at the church..
 
 1. Behind the gate with no sign. A private volunteered for a medical study, and they put the black water into his arm. The form says "medical hold." Tonight they bolt Ryu's plate between his shoulders. It's meant to have a drone at each end, and the machines in him turn out to do. "Where does it hurt?" says the doctor. "Where does it hurt?" says the private.
    Known by: Eidolon.
@@ -1355,7 +1355,7 @@ Story time T5.2920.110 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY 
 
 ## Move 15, villains: ratified
 
-Story time T5.2920.112 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY JOE, on the Eidolon plan Joe took (B-0983): in sentence 2, where the officers fold up before he gets to them. The rest is ratified. by Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: the night runs on without a break and the march is the chaos that results in Leta's death (B-0944 to B-0949), and the police shut the bridge later the same night. The players' picks, which Joe accepted with the whole: that Whitford shuts both ends of the street and why, Eidolon leaving because the noise breaks up the black, the way he goes, forty people carried into the hall, Tess letting go of Leta in front of her father, and all the lines; the same minute, from behind the shields.
+Story time T5.2920.112 (on the timeline). Ratified The Eidolon rewrites, on the plan Joe took (B-0983), are in sentence 2, where the officers fold up before he gets to them; Joe took them as written on 2027-01-01 (B-0991). by Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: the night runs on without a break and the march is the chaos that results in Leta's death (B-0944 to B-0949), and the police shut the bridge later the same night. The players' picks, which Joe accepted with the whole: that Whitford shuts both ends of the street and why, Eidolon leaving because the noise breaks up the black, the way he goes, forty people carried into the hall, Tess letting go of Leta in front of her father, and all the lines; the same minute, from behind the shields.
 
 1. The same minute, from behind the shields. Whitford's shut the street at both ends, to keep whatever this is off the city. People run at his line holding knees and hands, with nothing wrong with them that he can see. "One blast." The sound cannon puts everybody down, and they don't get up again. One of them's his daughter.
    Known by: Whitford, Tess, Ahdia, Leta, Korede.
@@ -1566,7 +1566,7 @@ Story time T5.2920.118 (on the timeline). Ratified by Joe on 2027-01-01, moves 1
 
 ## Move 17, villains: ratified
 
-Story time T5.2920.120 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY JOE, on the Eidolon plan Joe took (B-0983): in sentence 1, that he's started before they're off the bank, and in sentence 3, how Ben comes to say his line. The rest is ratified. by Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: he's embodied, with the mist coming off him (B-0933 to B-0941), he wants pain as well as fear (B-0873), and "This is not the same entity" (B-0942). The players' picks, which Joe accepted with the whole: that what Ruth did in the lab doesn't work twice and that he answers her, what he turns up in each of them, the private still being in there, Bellatrix wanting Ahdia, and there being no drone over them, because it's on the island and the bank is outside its field (a pick, NOT a rule of the book); the same minute, on the near bank under the first arch.
+Story time T5.2920.120 (on the timeline). Ratified The Eidolon rewrites, on the plan Joe took (B-0983), are in sentence 1, that he's started before they're off the bank, and in sentence 3, how Ben comes to say his line; Joe took them as written on 2027-01-01 (B-0991). by Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: he's embodied, with the mist coming off him (B-0933 to B-0941), he wants pain as well as fear (B-0873), and "This is not the same entity" (B-0942). The players' picks, which Joe accepted with the whole: that what Ruth did in the lab doesn't work twice and that he answers her, what he turns up in each of them, the private still being in there, Bellatrix wanting Ahdia, and there being no drone over them, because it's on the island and the bank is outside its field (a pick, NOT a rule of the book); the same minute, on the near bank under the first arch.
 
 1. The near bank. He's started before they're off it. Bellatrix looks at him, and then at the five of them. "They are hurt. She is among them." He breathes out, and it comes along the bank, black, against the wind.
    Known by: Bellatrix, Eidolon.
@@ -1614,7 +1614,7 @@ Story time T5.2920.120 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY 
 
 ## Move 18, squad: ratified
 
-Story time T5.2920.122 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY JOE, on the Eidolon plan Joe took (B-0983): in sentence 2, a few words on how he's stopped in the fog. The rest is ratified. by Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: "Ahdia. Yes.", everything stops but the squad, by the elbows in a line (B-0920; the Academy that came after it is out, B-0949), and Leah can't sit and watch for long, suits up and jumps off the roof (B-0952). The players' picks, which Joe accepted with the whole: Ahdia going down a street short of the hall, Ryu turning up and what he tells Ruth, Leah not telling Victor, and what gets her up being Tess by herself; the same minute, held long enough for five people to walk up a hill, and the one after it.
+Story time T5.2920.122 (on the timeline). Ratified The Eidolon rewrites, on the plan Joe took (B-0983), are in sentence 2, a few words on how he's stopped in the fog; Joe took them as written on 2027-01-01 (B-0991). by Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: "Ahdia. Yes.", everything stops but the squad, by the elbows in a line (B-0920; the Academy that came after it is out, B-0949), and Leah can't sit and watch for long, suits up and jumps off the roof (B-0952). The players' picks, which Joe accepted with the whole: Ahdia going down a street short of the hall, Ryu turning up and what he tells Ruth, Leah not telling Victor, and what gets her up being Tess by herself; the same minute, held long enough for five people to walk up a hill, and the one after it.
 
 1. Ruth can't see Ahdia, and Ahdia can't see her. "Ahdia," she says. "Yes." Everything stops but the five of them.
    Known by: Ruth, Ahdia, Tess, Ben, Victor.
@@ -1670,7 +1670,7 @@ Story time T5.2920.122 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY 
 
 ## Move 18, villains: ratified
 
-Story time T5.2920.124 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY JOE, on the Eidolon plan Joe took (B-0983): in sentence 7, how he's pulled up off them. The rest is ratified. By Joe on 2027-01-01, moves 15 to 18 together (B-0956), and the part of sentence 7 where Eidolon goes straight up, written later on Joe's word (B-0963), by B-0964. What Joe ruled: an army of police in riot gear, "No live ammunition," Webb as one of many, without empathy, kills Leta with Korede there, the cruel irony of it, Tess takes off her mask to hold Leta and wails, and only Korede sees (B-0921 to B-0927), Leta's last words to Tess (B-0953), and Leah seems to fly out of the sky and takes the hit for Tess (B-0893, B-0952). The players' picks, which Joe accepted with the whole: Whitford sending the police in to keep Kain's men out, Webb keeping his live rounds, the black hiding Tess's face, Leta saying Isaiah's name when Webb shoots her, Korede putting the mask back on Tess, Ben and Victor getting there just too late, Korede staying, and Webb never knowing what he hit; the same minute, at the hall.
+Story time T5.2920.124 (on the timeline). Ratified The Eidolon rewrites, on the plan Joe took (B-0983), are in sentence 7, how he's pulled up off them; Joe took them as written on 2027-01-01 (B-0991). By Joe on 2027-01-01, moves 15 to 18 together (B-0956), and the part of sentence 7 where Eidolon goes straight up, written later on Joe's word (B-0963), by B-0964. What Joe ruled: an army of police in riot gear, "No live ammunition," Webb as one of many, without empathy, kills Leta with Korede there, the cruel irony of it, Tess takes off her mask to hold Leta and wails, and only Korede sees (B-0921 to B-0927), Leta's last words to Tess (B-0953), and Leah seems to fly out of the sky and takes the hit for Tess (B-0893, B-0952). The players' picks, which Joe accepted with the whole: Whitford sending the police in to keep Kain's men out, Webb keeping his live rounds, the black hiding Tess's face, Leta saying Isaiah's name when Webb shoots her, Korede putting the mask back on Tess, Ben and Victor getting there just too late, Korede staying, and Webb never knowing what he hit; the same minute, at the hall.
 
 1. Whitford's back behind the line. "I'm sending my own," says Kain. "No, sir. Mine." "Shields and hands," he tells them. "Walk them out. No live ammunition." A bag goes along the line for the magazines. One of them hands it on, and nothing goes in.
    Known by: Whitford, Kain, Webb.
@@ -1758,7 +1758,7 @@ Story time T5.2920.124 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY 
 
 ## Move 19, squad: ratified
 
-Story time T5.2930.010 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY JOE, on the Eidolon plan Joe took (B-0983): in sentence 5, that the remote is broken. The rest is ratified. By Joe on 2027-01-01 (B-0958, "Yes take it."), and sentence 6, rewritten later on Joe's word (B-0963), by B-0964; Joe was shown it before the small fixes after rating. What Joe took first, as the setting (B-0957): Tess's steward's answer: Tess going back up as herself and sitting with Korede, the walk to the courthouse, "I told them to switch it off. I was sure.", Korede saying who shot Leta, and "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." and then Isaiah Bennett's name; the words are the steward's. "I want her to tell me" is Joe's line (B-0955). The players' picks, which Joe accepted with the whole: Leah being at CADENS with CR-7 used on her and not waking, the examiner's building being on the square, that Ruth tells Tess and when, Ahdia owning up with Tess and Ruth holding what's left of the remote now, Ben waiting at the bottom of the street, Korede keeping the masks out of it, everybody thinking Tess went down the hill with the rest, the van in the fence still being unlocked, and the department denying that any officer fired; first light, the same morning, five or six hours after the hall.
+Story time T5.2930.010 (on the timeline). Ratified The Eidolon rewrites, on the plan Joe took (B-0983), are in sentence 5, that the remote is broken; Joe took them as written on 2027-01-01 (B-0991). By Joe on 2027-01-01 (B-0958, "Yes take it."), and sentence 6, rewritten later on Joe's word (B-0963), by B-0964; Joe was shown it before the small fixes after rating. What Joe took first, as the setting (B-0957): Tess's steward's answer: Tess going back up as herself and sitting with Korede, the walk to the courthouse, "I told them to switch it off. I was sure.", Korede saying who shot Leta, and "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." and then Isaiah Bennett's name; the words are the steward's. "I want her to tell me" is Joe's line (B-0955). The players' picks, which Joe accepted with the whole: Leah being at CADENS with CR-7 used on her and not waking, the examiner's building being on the square, that Ruth tells Tess and when, Ahdia owning up with Tess and Ruth holding what's left of the remote now, Ben waiting at the bottom of the street, Korede keeping the masks out of it, everybody thinking Tess went down the hill with the rest, the van in the fence still being unlocked, and the department denying that any officer fired; first light, the same morning, five or six hours after the hall.
 
 1. First light. Korede's been with Leta all night, with her phone. She'd told everybody to let her know when they got in, and it keeps lighting up. "Home safe." Leah's at CADENS. Ruth got the bullet out, and she isn't waking up, and Victor won't leave her. Ryu does up Ahdia's shoes, because her hands won't.
    Known by: Korede, Ryu, Ahdia, Leah, Victor.
@@ -1843,7 +1843,7 @@ Story time T5.2930.010 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY 
 
 ## Move 19, villains: ratified
 
-Story time T5.2930.020 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY JOE, on the Eidolon plan Joe took (B-0983): sentence 8. The rest is ratified. By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: Kain recalls Eidolon, who flew to TRIOMF, and Kain's plan was to have the Secretary do the expensive revival for him (B-0963). Everything else is the players' picks, which Joe accepted with the whole: Whitford going out to the cameras himself, Kain putting two men and a lawyer on Webb, the Secretary staying in town, and the parachute being left and taken; the same morning, minutes after the steps, until dark.
+Story time T5.2930.020 (on the timeline). Ratified The Eidolon rewrites, on the plan Joe took (B-0983), are in sentence 8; Joe took them as written on 2027-01-01 (B-0991). By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: Kain recalls Eidolon, who flew to TRIOMF, and Kain's plan was to have the Secretary do the expensive revival for him (B-0963). Everything else is the players' picks, which Joe accepted with the whole: Whitford going out to the cameras himself, Kain putting two men and a lawyer on Webb, the Secretary staying in town, and the parachute being left and taken; the same morning, minutes after the steps, until dark.
 
 1. Whitford watches his daughter on the courthouse steps. "She's my girlfriend." He rings her. He gets her recorded voice, and hangs up before the tone.
    Known by: Whitford.
@@ -1968,7 +1968,7 @@ Story time T5.2940.010 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to
 
 ## Move 20, villains: ratified
 
-Story time T5.2940.020 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY JOE, on the Eidolon plan Joe took (B-0983): sentences 6 and 7. The rest is ratified. By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: only that Eidolon is at TRIOMF, recalled by Kain (B-0963). Everything else is the players' picks, which Joe accepted with the whole: the Secretary staying and sending for Whitford, Kain sleeping by the tanks and having some left, Eidolon put there to guard it and feeding on Kain while he's asleep, and all the lines; the same day as the compound, from morning until late that night.
+Story time T5.2940.020 (on the timeline). Ratified The Eidolon rewrites, on the plan Joe took (B-0983), are in sentences 6 and 7; Joe took them as written on 2027-01-01 (B-0991). By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: only that Eidolon is at TRIOMF, recalled by Kain (B-0963). Everything else is the players' picks, which Joe accepted with the whole: the Secretary staying and sending for Whitford, Kain sleeping by the tanks and having some left, Eidolon put there to guard it and feeding on Kain while he's asleep, and all the lines; the same day as the compound, from morning until late that night.
 
 1. There's a plane waiting. In Washington somebody's going to ask the Secretary where the soldier is. "Tell them I'm staying." He takes a house in the city, with curtains. He pulls in every guard he's got, off the fence at the courthouse and off his office in police headquarters.
    Known by: Secretary of Defense.
@@ -2081,7 +2081,7 @@ Story time T5.2940.030 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to
 
 ## Move 21, villains: ratified
 
-Story time T5.2950.010 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY JOE, on the Eidolon plan Joe took (B-0983): sentence 8. The rest is ratified. By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: yes to Ruth's steward's answer, which has Kain getting in front of Whitford because he's the one who'd talk (B-0960). How this half does it is the players' pick, which Joe accepted with the whole: Whitford starting to say it, Kain taking the two men off Webb's door, somebody in the bus shelter, and all the lines; nine the next morning, and then that evening.
+Story time T5.2950.010 (on the timeline). Ratified The Eidolon rewrites, on the plan Joe took (B-0983), are in sentence 8; Joe took them as written on 2027-01-01 (B-0991). By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: yes to Ruth's steward's answer, which has Kain getting in front of Whitford because he's the one who'd talk (B-0960). How this half does it is the players' pick, which Joe accepted with the whole: Whitford starting to say it, Kain taking the two men off Webb's door, somebody in the bus shelter, and all the lines; nine the next morning, and then that evening.
 
 1. Whitford's at the microphone, with the list folded in his jacket. "An officer of mine fired twice in that hall, and Leta Owolowo's dead." That's what he's going to say. He rang Kain and told him he'd be saying something, and about the bridge.
    Known by: Whitford.
@@ -2131,7 +2131,7 @@ Story time T5.2950.010 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY 
 
 ## Move 22, squad: ratified
 
-Story time T5.2950.020 (on the timeline). Ratified NEW WORDING, NOT YET SEEN BY JOE, on the Eidolon plan Joe took (B-0983): sentences 1 to 6, except Kain's and Ruth's lines and Ahdia's stop, which are as Joe took them; Ben's line in sentence 3 is Joe's own (B-0984, B-0987). The rest is ratified. By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: the order, Kain and then Tess stalking Webb, with her bare hands (B-0960); nearly to death, stopped only by Ben, who was trailing her (B-0923); fierce and dead-eyed, just given a message (B-0959); and yes to Ruth's steward's two fingers on Kain's wrist (B-0960). The players' picks, which Joe accepted with the whole: that it's the same night as Kain, what Eidolon says to Tess, "Say his name," that Ben was there from the start and waited, and that he rings for the ambulance; that night, into the small hours.
+Story time T5.2950.020 (on the timeline). Ratified The Eidolon rewrites, on the plan Joe took (B-0983), are in sentences 1 to 6, except Kain's and Ruth's lines and Ahdia's stop, which are as Joe took them; Ben's line in sentence 3 is Joe's own (B-0984, B-0987); Joe took them as written on 2027-01-01 (B-0991). By Joe on 2027-01-01 ("Yes to all pending", B-0964), as written. What Joe ruled: the order, Kain and then Tess stalking Webb, with her bare hands (B-0960); nearly to death, stopped only by Ben, who was trailing her (B-0923); fierce and dead-eyed, just given a message (B-0959); and yes to Ruth's steward's two fingers on Kain's wrist (B-0960). The players' picks, which Joe accepted with the whole: that it's the same night as Kain, what Eidolon says to Tess, "Say his name," that Ben was there from the start and waited, and that he rings for the ambulance; that night, into the small hours.
 
 1. Under TRIOMF, the third night. There are more guards, and it takes less time. They come round the last tank, and Kain's put Eidolon there, and told him nobody goes by. He's got all five of them before anybody can say so. Ruth's hands shut. Tess goes down, and he turns round to her, and Ruth goes on to the cot. "Arm," says Victor, holding Ahdia up. "Rib," says Ahdia.
    Known by: Ruth, Ben, Tess, Victor, Ahdia, Eidolon.
@@ -2298,9 +2298,9 @@ Story time T5.2950.030 (on the timeline). Ratified Its sentences are as Joe took
 | 100-23.3.b22.600.038 | Harding Kain | Acts | "Just drive." | 450-P2 TRIOMF headquarters, the tower at the end of the street |
 | 100-23.3.b22.240.006 | Harding Kain | Mind | can't think of anywhere to go | 450-P2 TRIOMF headquarters, the tower at the end of the street |
 
-## Move 23, squad: cleared, not ratified
+## Move 23, squad: ratified
 
-Story time T5.2960.010 (provisional, not on the timeline). Cleared: not seen by Joe in this version, and not ratified; Korede and the old man were taken off the steps on Joe's word (B-0972). What Joe ruled: Kain chooses what comes next (B-0965), Reed first alerts Kain that Webb woke (B-0966), Tess doesn't go because she brutalized him and she's done, with Ruth as her champion (B-0967), Ruth not in costume (B-0968), and all of sentence 13, in Joe's own words, with Kain the one who shouts (B-0969, B-0970). Kain's steward's picks, as Joe took them (B-0966): the hour, the courthouse steps, the wheelchair, the crowd, and Webb saying it himself. The players' picks: that Tess tells Ruth how and Ruth does it as a doctor, by asking; the questions and answers, Webb saying Isaiah's name when he's asked what she was saying, and Ben staying with Tess; the same morning, from first light until a bit after seven.
+Story time T5.2960.010 (on the timeline). Ratified By Joe on 2027-01-01, as changed at Joe's word (B-0991); Korede and the old man were taken off the steps (B-0972). What Joe ruled: Kain chooses what comes next (B-0965), Reed first alerts Kain that Webb woke (B-0966), Tess doesn't go because she brutalized him and she's done, with Ruth as her champion (B-0967), Ruth not in costume (B-0968), and all of sentence 13, in Joe's own words, with Kain the one who shouts (B-0969, B-0970). Kain's steward's picks, as Joe took them (B-0966): the hour, the courthouse steps, the wheelchair, the crowd, and Webb saying it himself. The players' picks, which Joe accepted with the whole: that Tess tells Ruth how and Ruth does it as a doctor, by asking; the questions and answers, Webb saying Isaiah's name when he's asked what she was saying, and Ben staying with Tess; the same morning, from first light until a bit after seven.
 
 1. It's getting light, and Kain's still in the car. "Webb's awake, sir," says Reed. "He's talking." "To who?" says Kain. "Get him before John does."
    Known by: Kain.
@@ -2331,48 +2331,93 @@ Story time T5.2960.010 (provisional, not on the timeline). Cleared: not seen by 
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-73.3.p23.600.005 | Reed, Kain's aide | Acts | "Webb's awake, sir. He's talking." | 100-23 Harding Kain |
-| 100-23.3.p23.600.039 | Harding Kain | Acts | "Get him before John does." | 100-73 Reed, Kain's aide |
-| 100-P8.3.p23.100.002 | Officer Webb | On the page | awake, and talking | 100-23 Harding Kain |
-| 100-23.3.p23.600.040 | Harding Kain | Acts | has his men move him when a doctor says he can't be moved | 100-P8 Officer Webb |
-| 100-19.3.p23.600.059 | Tess Whitford | Acts | "I'll go," and she can't pick up her hoodie | 100-P8 Officer Webb |
-| 100-19.3.p23.230.004 | Tess Whitford | Body | her hands won't hold anything | 100-P8 Officer Webb |
-| 100-19.3.p23.600.060 | Tess Whitford | Acts | "I wasn't sleeping. I was across the street from his place. Every night." | 100-2 Ruth Carter |
-| 100-2.3.p23.640.005 | Ruth Carter | Pays off | she'd thought Tess was sleeping (move 21, squad) | 100-19 Tess Whitford |
-| 100-19.3.p23.600.061 | Tess Whitford | Acts | tells her how: ask him what he did, and then don't say anything | 100-2 Ruth Carter |
-| 100-19.3.p23.620.115 | Tess Whitford | Knows | he just doesn't care | 100-P8 Officer Webb |
-| 730-P18.3.p23.100.005 | Webb is without empathy | On the page | "He just doesn't care." | 100-19 Tess Whitford |
-| 100-19.3.p23.600.062 | Tess Whitford | Acts | "Can you go? I can't." | 100-2 Ruth Carter |
-| 100-19.3.p23.630.007 | Tess Whitford | Setup planted | "There's another thing. After." She hasn't said what it is | 100-2 Ruth Carter |
-| 710-P180.3.p23.100.001 | Kain puts Webb at the top of the courthouse steps to say it himself | On the page | seven in the morning, at the top | 100-23 Harding Kain |
-| 410-P25.3.p23.100.005 | The courthouse | On the page | the steps | 100-P8 Officer Webb |
-| 240-P16.3.p23.100.001 | The wheelchair Kain puts Webb in | On the page | Kain has one hand on the back of it | 100-P8 Officer Webb |
-| 100-23.3.p23.600.041 | Harding Kain | Acts | "Now hear it from him. Go on, son. Tell them." | 100-P8 Officer Webb |
-| 100-P8.3.p23.600.012 | Officer Webb | Acts | "I did my duty," and stops | 100-23 Harding Kain |
-| 100-2.3.p23.600.048 | Ruth Carter | Acts | "Excuse me. I'm a doctor. Has he got one?" She's there as herself | 100-P8 Officer Webb |
-| 100-23.3.p23.600.042 | Harding Kain | Acts | "Let the doctor through," with the cameras on | 100-2 Ruth Carter |
-| 100-P8.3.p23.600.013 | Officer Webb | Acts | "His guys. The doctor said no." | 100-23 Harding Kain |
-| 100-23.3.p23.200.005 | Harding Kain | Fact | the city hears that he had Webb moved when a doctor said no | 100-P8 Officer Webb |
-| 100-2.3.p23.600.049 | Ruth Carter | Acts | "What did you do in the hall?" | 100-P8 Officer Webb |
-| 100-P8.3.p23.600.014 | Officer Webb | Acts | "She got up and stood in front of me. I shot her." | 100-P2 Leta Owolowo |
-| 710-P153.3.p23.100.003 | Webb kills Leta | On the page | said out loud by the man who did it; her hands were empty | 100-P8 Officer Webb |
-| 100-23.3.p23.600.043 | Harding Kain | Acts | "That's enough, now." | 100-2 Ruth Carter |
-| 100-2.3.p23.600.050 | Ruth Carter | Acts | "I'm nearly done." | 100-23 Harding Kain |
-| 100-P8.3.p23.600.015 | Officer Webb | Acts | "Isaiah Bennett. Say his name." It's what she was saying | 100-P3 Isaiah Bennett |
-| 100-P8.3.p23.600.016 | Officer Webb | Acts | "She was talking." | 100-P2 Leta Owolowo |
-| 730-P18.3.p23.100.006 | Webb is without empathy | On the page | he says why without it meaning anything to him | 100-2 Ruth Carter |
-| 100-23.3.p23.600.044 | Harding Kain | Acts | takes his hand off the chair, and is a foot further back | 240-P16 The wheelchair Kain puts Webb in |
-| 100-19.3.p23.620.116 | Tess Whitford | Knows | he never said it when she hit him, and says it when somebody asks | 100-P8 Officer Webb |
-| 710-P168.3.p23.100.002 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | On the page | what she couldn't get with her fists | 100-19 Tess Whitford |
-| 100-2.3.p23.600.051 | Ruth Carter | Acts | puts her folded coat behind his neck and rings for an ambulance | 100-P8 Officer Webb |
-| 100-P8.3.p23.600.017 | Officer Webb | Acts | "There's a uniform at the cleaner's. Can somebody get it?" | 100-2 Ruth Carter |
-| 340-P19.3.p23.100.002 | Webb's uniform | On the page | still at the cleaner's | 410-P30 The dry cleaner's |
-| 100-23.3.p23.600.045 | Harding Kain | Acts | shouts after her: "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" (Joe's words, B-0969; Kain, B-0970) | 100-2 Ruth Carter |
-| 100-2.3.p23.600.052 | Ruth Carter | Acts | turns around, hands in her hoodie pockets, clicks her teeth and chuckles (B-0969) | 100-23 Harding Kain |
-| 100-2.3.p23.600.053 | Ruth Carter | Acts | "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." (Joe's words, B-0969) | 100-23 Harding Kain |
-| 100-2.3.p23.600.054 | Ruth Carter | Acts | walks away with her middle finger up over her shoulder (B-0969) | 100-23 Harding Kain |
-| 510-1.3.p23.100.001 | The Go Squad | On the page | he calls her one of them, and gives no proof | 100-23 Harding Kain |
+| 100-73.3.b23.600.005 | Reed, Kain's aide | Acts | "Webb's awake, sir. He's talking." | 100-23 Harding Kain |
+| 100-23.3.b23.600.039 | Harding Kain | Acts | "Get him before John does." | 100-73 Reed, Kain's aide |
+| 100-P8.3.b23.100.002 | Officer Webb | On the page | awake, and talking | 100-23 Harding Kain |
+| 100-23.3.b23.600.040 | Harding Kain | Acts | has his men move him when a doctor says he can't be moved | 100-P8 Officer Webb |
+| 100-19.3.b23.600.059 | Tess Whitford | Acts | "I'll go," and she can't pick up her hoodie | 100-P8 Officer Webb |
+| 100-19.3.b23.230.004 | Tess Whitford | Body | her hands won't hold anything | 100-P8 Officer Webb |
+| 100-19.3.b23.600.060 | Tess Whitford | Acts | "I wasn't sleeping. I was across the street from his place. Every night." | 100-2 Ruth Carter |
+| 100-2.3.b23.640.005 | Ruth Carter | Pays off | she'd thought Tess was sleeping (move 21, squad) | 100-19 Tess Whitford |
+| 100-19.3.b23.600.061 | Tess Whitford | Acts | tells her how: ask him what he did, and then don't say anything | 100-2 Ruth Carter |
+| 100-19.3.b23.620.115 | Tess Whitford | Knows | he just doesn't care | 100-P8 Officer Webb |
+| 730-P18.3.b23.100.005 | Webb is without empathy | On the page | "He just doesn't care." | 100-19 Tess Whitford |
+| 100-19.3.b23.600.062 | Tess Whitford | Acts | "Can you go? I can't." | 100-2 Ruth Carter |
+| 100-19.3.b23.630.007 | Tess Whitford | Setup planted | "There's another thing. After." She hasn't said what it is | 100-2 Ruth Carter |
+| 710-P180.3.b23.100.001 | Kain puts Webb at the top of the courthouse steps to say it himself | On the page | seven in the morning, at the top | 100-23 Harding Kain |
+| 410-P25.3.b23.100.005 | The courthouse | On the page | the steps | 100-P8 Officer Webb |
+| 240-P16.3.b23.100.001 | The wheelchair Kain puts Webb in | On the page | Kain has one hand on the back of it | 100-P8 Officer Webb |
+| 100-23.3.b23.600.041 | Harding Kain | Acts | "Now hear it from him. Go on, son. Tell them." | 100-P8 Officer Webb |
+| 100-P8.3.b23.600.012 | Officer Webb | Acts | "I did my duty," and stops | 100-23 Harding Kain |
+| 100-2.3.b23.600.048 | Ruth Carter | Acts | "Excuse me. I'm a doctor. Has he got one?" She's there as herself | 100-P8 Officer Webb |
+| 100-23.3.b23.600.042 | Harding Kain | Acts | "Let the doctor through," with the cameras on | 100-2 Ruth Carter |
+| 100-P8.3.b23.600.013 | Officer Webb | Acts | "His guys. The doctor said no." | 100-23 Harding Kain |
+| 100-23.3.b23.200.005 | Harding Kain | Fact | the city hears that he had Webb moved when a doctor said no | 100-P8 Officer Webb |
+| 100-2.3.b23.600.049 | Ruth Carter | Acts | "What did you do in the hall?" | 100-P8 Officer Webb |
+| 100-P8.3.b23.600.014 | Officer Webb | Acts | "She got up and stood in front of me. I shot her." | 100-P2 Leta Owolowo |
+| 710-P153.3.b23.100.003 | Webb kills Leta | On the page | said out loud by the man who did it; her hands were empty | 100-P8 Officer Webb |
+| 100-23.3.b23.600.043 | Harding Kain | Acts | "That's enough, now." | 100-2 Ruth Carter |
+| 100-2.3.b23.600.050 | Ruth Carter | Acts | "I'm nearly done." | 100-23 Harding Kain |
+| 100-P8.3.b23.600.015 | Officer Webb | Acts | "Isaiah Bennett. Say his name." It's what she was saying | 100-P3 Isaiah Bennett |
+| 100-P8.3.b23.600.016 | Officer Webb | Acts | "She was talking." | 100-P2 Leta Owolowo |
+| 730-P18.3.b23.100.006 | Webb is without empathy | On the page | he says why without it meaning anything to him | 100-2 Ruth Carter |
+| 100-23.3.b23.600.044 | Harding Kain | Acts | takes his hand off the chair, and is a foot further back | 240-P16 The wheelchair Kain puts Webb in |
+| 100-19.3.b23.620.116 | Tess Whitford | Knows | he never said it when she hit him, and says it when somebody asks | 100-P8 Officer Webb |
+| 710-P168.3.b23.100.002 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | On the page | what she couldn't get with her fists | 100-19 Tess Whitford |
+| 100-2.3.b23.600.051 | Ruth Carter | Acts | puts her folded coat behind his neck and rings for an ambulance | 100-P8 Officer Webb |
+| 100-P8.3.b23.600.017 | Officer Webb | Acts | "There's a uniform at the cleaner's. Can somebody get it?" | 100-2 Ruth Carter |
+| 340-P19.3.b23.100.002 | Webb's uniform | On the page | still at the cleaner's | 410-P30 The dry cleaner's |
+| 100-23.3.b23.600.045 | Harding Kain | Acts | shouts after her: "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" (Joe's words, B-0969; Kain, B-0970) | 100-2 Ruth Carter |
+| 100-2.3.b23.600.052 | Ruth Carter | Acts | turns around, hands in her hoodie pockets, clicks her teeth and chuckles (B-0969) | 100-23 Harding Kain |
+| 100-2.3.b23.600.053 | Ruth Carter | Acts | "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." (Joe's words, B-0969) | 100-23 Harding Kain |
+| 100-2.3.b23.600.054 | Ruth Carter | Acts | walks away with her middle finger up over her shoulder (B-0969) | 100-23 Harding Kain |
+| 510-1.3.b23.100.001 | The Go Squad | On the page | he calls her one of them, and gives no proof | 100-23 Harding Kain |
+
+## Move 23, villains: ratified
+
+Story time T5.2960.020 (on the timeline). Ratified By Joe on 2027-01-01, as changed at Joe's word (B-0991). What Joe ruled: everything from Korede's stream on, sentences 3 to 7: the recording, Korede's face, the chat, the silence, "Leta Owolowo." and killing the stream (B-0973), the city marching with the two names (B-0974), and the new leader and nobody leaving (B-0975); and that Korede isn't at the steps (B-0972). The players' picks, which Joe accepted with the whole: that Kain owns up to it and isn't sorry, what he says, and that the recording is of Kain on the steps just now. When Korede goes live, and where he is, isn't said; a few minutes after Webb's taken away, then the stream, then the march.
+
+1. Webb's gone off in the ambulance. Nobody's gone home, and nobody's making a sound. Kain goes down the steps into the middle of them. "All right. He shot her. So what? She kept this city up every night. And last night you slept."
+   Known by: Kain, everyone (public).
+2. "You're not sorry. Neither am I." It gets very loud.
+   Known by: Kain, everyone (public).
+3. All of that's been a YouTube stream, and the view counter's climbing. It's a recording. Then it cuts, and it's Korede's face. It's his channel. He looks like he's been crying.
+   Known by: Korede, everyone (public).
+4. The chat window's going nuts. People are saying his sister was the one Webb killed. He's silent for an uncomfortable amount of time.
+   Known by: Korede, everyone (public).
+5. "Leta Owolowo." Then he kills the stream.
+   Known by: Korede, everyone (public).
+6. Cut to the city marching in force, holding signs that say Leta Owolowo next to signs holding the name Isaiah Bennett.
+   Known by: everyone (public).
+7. The new leader of the movement, somebody we don't know, stops the march. This is the time to get off, because anyone going forward will likely be arrested, and risks getting hurt, and maybe dying. Nobody leaves.
+   Known by: everyone (public).
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-P8.3.b23.200.005 | Officer Webb | Fact | gone off in the ambulance | 100-23 Harding Kain |
+| 100-23.3.b23.600.046 | Harding Kain | Acts | "All right. He shot her. So what? She kept this city up every night. And last night you slept." | 100-P2 Leta Owolowo |
+| 710-P153.3.b23.100.004 | Webb kills Leta | On the page | Kain owns up that Webb shot her | 100-23 Harding Kain |
+| 710-P180.3.b23.100.002 | Kain puts Webb at the top of the courthouse steps to say it himself | On the page | he comes down off the top, into the middle of his own people | 100-23 Harding Kain |
+| 100-23.3.b23.600.047 | Harding Kain | Acts | "You're not sorry. Neither am I." | 190-P45 Kain's followers on the courthouse steps |
+| 190-P45.3.b23.600.001 | Kain's followers on the courthouse steps | Acts | get very loud | 100-23 Harding Kain |
+| 740-37.3.b23.100.001 | YouTube | On the page | all of it has been a stream, and it's a recording; the view counter's climbing | 100-P1 Korede Owolowo |
+| 330-P1.3.b23.100.001 | Korede's phone and stream | On the page | his own channel | 100-P1 Korede Owolowo |
+| 100-P1.3.b23.230.001 | Korede Owolowo | Body | looks like he's been crying | 100-P2 Leta Owolowo |
+| 710-P181.3.b23.100.001 | Korede's stream after Kain on the steps: "Leta Owolowo." | On the page | the recording cuts, and it's his face | 100-23 Harding Kain |
+| 750-P1.3.b23.100.001 | "That kid from the video" | On the page | people are tuning in because he caught Go Squad on video | 510-1 The Go Squad |
+| 710-P181.3.b23.100.002 | Korede's stream after Kain on the steps: "Leta Owolowo." | On the page | the chat's going nuts | 100-P1 Korede Owolowo |
+| 100-P2.3.b23.100.003 | Leta Owolowo | On the page | people are saying his sister was the one Webb killed | 100-P8 Officer Webb |
+| 100-P1.3.b23.600.039 | Korede Owolowo | Acts | silent for an uncomfortable amount of time | 100-P2 Leta Owolowo |
+| 100-P1.3.b23.600.040 | Korede Owolowo | Acts | "Leta Owolowo." The one thing he says | 100-P2 Leta Owolowo |
+| 100-P1.3.b23.600.041 | Korede Owolowo | Acts | kills the stream | 710-P181 Korede's stream after Kain on the steps: "Leta Owolowo." |
+| 710-P182.3.b23.100.001 | The city marches in force with Leta's name and Isaiah Bennett's | On the page | the city, in force | 190-P1 The marchers |
+| 350-P41.3.b23.100.001 | The signs with Leta Owolowo's and Isaiah Bennett's names | On the page | Leta Owolowo next to Isaiah Bennett | 190-P1 The marchers |
+| 100-P3.3.b23.100.005 | Isaiah Bennett | On the page | his name on the signs | 350-P41 The signs with Leta Owolowo's and Isaiah Bennett's names |
+| 100-P2.3.b23.100.004 | Leta Owolowo | On the page | her name on the signs | 350-P41 The signs with Leta Owolowo's and Isaiah Bennett's names |
+| 100-P70.3.b23.600.001 | The new leader of the movement, an unnamed citizen | Acts | stops the march and says this is the time to get off | 190-P1 The marchers |
+| 190-P1.3.b23.600.001 | The marchers | Acts | nobody leaves | 100-P70 The new leader of the movement, an unnamed citizen |
+| 190-P1.3.b23.640.001 | The marchers | Pays off | Leta gave the same chance at the march that opens Book 2, and most left | 100-P2 Leta Owolowo |
+| 710-P182.3.b23.630.001 | The city marches in force with Leta's name and Isaiah Bennett's | Setup planted | the ones who stay are the victims of Eidolon's final rage fear (B-0985) | 710-P187 Eidolon's final rage fear, on the march that persists |
 
 ## Not coded
 
-- Move 23, villains: written, not coded yet (coded when the Book 3 thread sends it).
