@@ -4088,7 +4088,7 @@
     ]
    ],
    [
-    "When there's nothing left in the guards, he bends down by Kain's cot. \"Where does it hurt?\" Kain's hands close, and he can't wake up. The black goes round the hand with the ring on, and has the rest. It's all about somebody who came into a room and did nothing. It goes on till it's light.",
+    "When there's nothing left in the guards, he bends down by Kain's cot. \"Where does it hurt?\" Kain's hands close, and he can't wake up. The black goes round the hand with the ring on, and has the rest. It's all about somebody who came into a room and did nothing. It goes on till it's light. In the morning he steps over the three guards, and doesn't ask.",
     "Charisma low. Insight low. His confidence goes down a step.",
     [
      "Eidolon"
@@ -4280,8 +4280,8 @@
   "fixed": "The piece Ahdia, Ruth, Tess and Ben share takes the one Webb and Eidolon share. Nobody's guarding it. It's a serious mistake, because Whitford's strongest piece was there to be won, and they walk past it again.",
   "beat": [
    [
-    "Under TRIOMF, the third night. There are more guards, and it takes less time. They come round the last tank, and Eidolon's against the wall, with his eyes open, watching the cot. Ruth opens her hand and shuts it. It works. She goes on.",
-    "Joe: \"fierce, terrifying, and dead-eyed in their focus\".",
+    "Under TRIOMF, the third night. There are more guards, and it takes less time. They come round the last tank, and Kain's put Eidolon there, and told him nobody goes by. He's got all five of them before anybody can say so. Ruth's hands shut, and she goes on to the cot. \"Arm,\" says Victor, holding Ahdia up. \"Rib,\" says Ahdia.",
+    "Joe: \"fierce, terrifying, and dead-eyed in their focus\". And: \"he's Kain's biggest weapon\".",
     [
      "Ruth",
      "Ben",
@@ -4292,7 +4292,7 @@
     ]
    ],
    [
-    "He says something to Tess as she goes by, low, and nobody else hears it. \"The one who shot her wasn't afraid.\" She believes him.",
+    "Tess is the first one down. He gets level with her, and says it low, and nobody else hears it. \"The one who shot her wasn't afraid.\" She believes him. She gets up.",
     "Regard for Eidolon very low. Trust in him high, and rising.",
     [
      "Tess",
@@ -4300,7 +4300,16 @@
     ]
    ],
    [
-    "Kain wakes up on a cot with two fingers on his wrist. \"It's going fast. So this one matters to you.\" He looks past her, and his pulse jumps. \"Get out from in front of Webb.\" \"I already have,\" says Kain.",
+    "Ben's got her by the back of her suit, and he's half between them. \"I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice.\" Nothing comes back. Ben walks Tess past.",
+    "Joe's line, word for word. And: \"This isn't effective enough, just another drop in the bucket of appeal.\"",
+    [
+     "Ben",
+     "Tess",
+     "Eidolon"
+    ]
+   ],
+   [
+    "Kain wakes up on a cot with two fingers on his wrist. \"It's going fast. So this one matters to you.\" It's the hand with the ring on. He looks past her, and his pulse jumps. He turns the ring in toward his palm, and doesn't pull. \"Get out from in front of Webb.\" \"I already have,\" says Kain.",
     "Joe, on Ruth's steward's answer: \"Yes\". \"Just given a message.\"",
     [
      "Kain",
@@ -4324,8 +4333,8 @@
     ]
    ],
    [
-    "The boy in gray breathes out, and it's white, like anybody's on a cold night. His hand closes. Then the next one's black, and there's less of it. He comes and stands between Kain and the door. Kain brings his ring down on the rail. \"Enough.\" The body stops. It doesn't go back.",
-    "Eidolon loses morale and health. Kain can call him, and can't command him.",
+    "There's nobody there. The one in gray starts on the guards in the doorways. Kain looks in every corner first, to be sure she's gone. Then he brings the ring down on the rail. \"Enough.\" He stops dead.",
+    "Eidolon loses morale and health. Joe: \"Kain has a way to recall and control eidolon thanks to Bellatrix\".",
     [
      "Kain",
      "Eidolon"
@@ -4386,7 +4395,9 @@
   ],
   "rulings": [
    "\"Follow up the visit to Kain with Tess stalking Webb. Beating the ever loving shit out of him with her bare hands.\"",
-   "\"only stopped by Ben who was trailing her, knowing what she was getting into.\""
+   "\"only stopped by Ben who was trailing her, knowing what she was getting into.\"",
+   "\"I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice.\"",
+   "\"This isn't effective enough, just another drop in the bucket of appeal.\""
   ],
   "open": [],
   "later": []
