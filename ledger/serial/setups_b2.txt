@@ -1256,3 +1256,8 @@ S* B-0994@3 She unmasks to him
 P* B-1001@3 The Page Six picture of Tess is reused, while a family photo of Webb is used
 P* B-1002@3 the press uses an unflattering image of Leta
 N Joe's words. Joe left Webb's first name blank. Where it falls isn't said.
+= finalconfront
+J B-1004 "it's all part of the final confrontation, just the start of it"
+S* B-0975@3 nobody leaves
+P* B-1004@3 moves 24 to 28 are one confrontation, at the march
+N Move 24, squad opens it. The moment Gloom Girl unmasks still has no move of its own.

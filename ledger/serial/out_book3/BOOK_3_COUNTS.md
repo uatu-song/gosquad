@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 311 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 312 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -55,7 +55,7 @@
 |---|---|---|---|---|
 | 190-9 | The people of Caledonia | 1 |  | 1 |
 | 190-18 | CADENS operatives by codename | 2 |  |  |
-| 190-P1 | The marchers | 12 |  |  |
+| 190-P1 | The marchers | 13 |  |  |
 | 190-P2 | The riot police at the march | 3 |  |  |
 | 190-P31 | The people Leta brings to the courthouse steps | 3 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
@@ -208,7 +208,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 41 | 3 | 10 |
+| 510-1 | The Go Squad | 42 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -288,7 +288,7 @@
 | 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 5 |  |  |
 | 710-P180 | Kain puts Webb at the top of the courthouse steps to say it himself | 8 |  |  |
 | 710-P181 | Korede's stream after Kain on the steps: "Leta Owolowo." | 2 |  |  |
-| 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 5 |  |  |
+| 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 6 |  |  |
 | 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 5 |  |  |
 | 710-P184 | Kain politicking, with Reed as his campaign manager (for the treatment polish) | 1 |  |  |
 | 710-P185 | Eidolon becomes more and more articulate across the books | 1 |  | 1 |
@@ -297,13 +297,14 @@
 | 710-P188 | Kain changes from killing the voters he can't convert to making them mindless | 1 |  |  |
 | 710-P189 | Tess takes Kain's Eidolon ring, or whatever matters more to Kain | 1 |  |  |
 | 710-P190 | Tess's blunder, out of rage and grief | 1 |  |  |
-| 710-P191 | The protesters stand as the squad's king in the final confrontation | 3 |  |  |
+| 710-P191 | The protesters stand as the squad's king in the final confrontation | 4 |  |  |
 | 710-P192 | The whole squad nearly wiped out, where Diana acts | 1 |  |  |
 | 710-P193 | Gloom Girl unmasks to her father: "look around. . . dad." | 4 |  |  |
 | 710-P194 | Whitford comes with cops, the National Guard, the crowd weapons and jets | 1 |  |  |
 | 710-P195 | Kain wins the election: the loss in Book 3 | 5 |  |  |
 | 710-P196 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) | 1 |  |  |
 | 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 2 |  |  |
+| 710-P198 | The final confrontation: moves 24 to 28, at the march | 5 |  |  |
 
 ## 720 Story: secrets
 
@@ -388,7 +389,7 @@
 | 920-P221 | Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb | 2 |  |  |
 | 920-P222 | Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all | 6 |  |  |
 | 920-P223 | Event: Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves | 4 |  |  |
-| 920-P224 | Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved | 6 |  |  |
+| 920-P224 | Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved | 7 |  |  |
 | 920-P225 | Event: The election: Kain wins it | 4 |  |  |
 | 920-P226 | Event: The news says Tess faces charges for assaulting Webb | 2 |  |  |
 
@@ -667,7 +668,7 @@
 - B-0990: Wherever Tess's blunder falls (on the board it is move 28, squad, the last squad move, not 26), whatever it is, it's out of rage and grief.
 - B-0991: Yes to both: the Eidolon rewrites in halves 29 to 45 (move 15, squad to move 23, squad) as written on the plan, and move 23 on both sides (halves 45 and 46) as changed at Joe's word.
 - B-0992: The threat of the whole team being wiped out falls where Diana acts (move 26, squad, her fourth hidden moment, B-0793). The squad stepping out of the threat at move 25, squad has to be something less dramatic than that.
-- B-0993: For the final confrontation (moves 24 to 28), the protesters are the pressure point: they stand as the squad's king, at least for this purpose. Every threat to the squad's king in those moves is a threat to the march.
+- B-0993 (changed in part by B-1004): For the final confrontation (moves 24 to 28), the protesters are the pressure point: they stand as the squad's king, at least for this purpose. Every threat to the squad's king in those moves is a threat to the march.
 - B-0994 (changed in part by B-0996): Joe's own exchange for the final confrontation. One of the villains, maybe Whitford, says, probably to Gloom Girl, masked: "Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl: "We can, sure. But look around. . . dad." She unmasks to him. "There's no place than here. No better time than now." A dramatic thing follows. The unmasking is Joe's to introduce and he has. Which move it falls on is not said.
 - B-0995: Whitford's appearance in the final confrontation is with force: Caledonia cops and the national guard, all the unethical weapons the Secretary of Defense has authorized for use against the civilian population, jets flying overhead loudly.
 - B-0996 (changed in part by B-0997): Whatever dramatic thing Go Squad does after Tess's line is sort of desperate and double edged. The people are saved and the police force rendered harmless. Joe's imagining, not settled ('Just my imagination right now'): Diana secretly swaps all the weapons and riot gear into the hands of the people being abused; the cops cower and surrender, expecting brutality; instead the civilians put down the weapons and take off the gear. What losing looks like was asked as a question and is not answered by Joe here.
@@ -678,6 +679,7 @@
 - B-1001 (changed in part by B-1002): A news item after Tess unmasks: "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer [first name] Webb", with smaller text "Daughter of Caledonia Police Chief John Whitford". It shows how the press is biased against minorities and women; it can be made worse. The Page Six picture of Tess is reused, while a family photo of Webb is used. Webb's first name per the files is Marcus. Which move or where after the game it falls is not said.
 - B-1002: In the same news item as the Tess headline, the press uses an unflattering image of Leta (beside Tess's reused Page Six picture and Webb's family photo).
 - B-1003: Election day is a few months after the last confrontation. The exact length doesn't matter.
+- B-1004: Asked whether they are still in the final confrontation at move 24, squad: it's all part of the final confrontation, just the start of it. So moves 24 to 28 are one confrontation, at the march, and move 24, squad opens it.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

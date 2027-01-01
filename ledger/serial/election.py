@@ -41,7 +41,7 @@ for k in sorted(S):
 if err:print('\n'.join('! election: '+e for e in err))
 L=lambda X:[f'- {t} ({i})' for i,t in X]
 t=['# The run-up to the election, Book 3','',f'Moves 1 to {(max(S)+1)//2} as written so far, then the rulings with no move yet. Joe, B-0997: "The march to election day needs to be tracked from the start to end."','','## Where it stands','',
-'- **When the election is:** a few months after the last confrontation. Joe: "A few months later. It doesn\'t matter." (B-1003) No date is ruled, and none is needed.','- **How long until election day:** no half says. It isn\'t placed on a move.',
+'- **When the election is:** a few months after the last confrontation. Joe: "A few months later. It doesn\'t matter." (B-1003) No date is ruled, and none is needed.','- **How long until election day:** no half says. It falls after the last move; moves 24 to 28 are the last confrontation (B-1004).',
 f"- **Of the {len(S)} halves:** {cnt['names']} name the run or the poll numbers, {cnt['clock']} only look ahead to the present administration ending or Kain taking over, without saying how soon, {cnt['seen']} show Kain in public without the election coming up, and {cnt['none']} have nothing.",
 '',
 '## What Book 2 leaves','']+L(B2)+['- The announcement is on a lobby television, in the first draft of Book 2\'s beats (move 9). Those beats are a draft.','- The only month named is in the same draft: Geneva tells Bourn that after November nobody touches the agency (move 5). It isn\'t a ruling of when the vote is.','- When Book 2 ends, Kain is still running. No ruling says how far off the vote is.','',

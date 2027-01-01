@@ -573,3 +573,4 @@ tessheadline|710|The headline that calls Tess an exotic dancer facing charges fo
 letabadphoto|330|The unflattering picture of Leta in the news||
 webbfamilyphoto|330|The family photo of Webb in the news||
 pagesixphoto|330|The Page Six picture of Tess, used again in the news||
+finalconfront|710|The final confrontation: moves 24 to 28, at the march||

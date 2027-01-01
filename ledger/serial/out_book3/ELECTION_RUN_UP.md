@@ -5,7 +5,7 @@ Moves 1 to 23 as written so far, then the rulings with no move yet. Joe, B-0997:
 ## Where it stands
 
 - **When the election is:** a few months after the last confrontation. Joe: "A few months later. It doesn't matter." (B-1003) No date is ruled, and none is needed.
-- **How long until election day:** no half says. It isn't placed on a move.
+- **How long until election day:** no half says. It falls after the last move; moves 24 to 28 are the last confrontation (B-1004).
 - **Of the 46 halves:** 3 name the run or the poll numbers, 4 only look ahead to the present administration ending or Kain taking over, without saying how soon, 5 show Kain in public without the election coming up, and 34 have nothing.
 
 ## What Book 2 leaves
