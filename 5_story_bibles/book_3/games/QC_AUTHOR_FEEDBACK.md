@@ -432,3 +432,6 @@ Learn: Kain doesn't wait for the other side to look bad; he brings his own mob a
 
 On the beat "She hooks his hair off with two fingers," (move 24, squad). Joe (Jan 1, 11:26 AM, B-1009): "Love this"
 Learn: a small, exact, physical humiliation with no words lands for Tess against Kain.
+
+On beats 2 and 3 of move 24, squad. Joe (Jan 1, 11:28 AM, B-1010): "Adjust this. Ahdia appears in front of camera (using her powers). Doesn't say anything, let's him go on and on trying to egg her on. Ahdia just stares. Behind him, Gloom Girl does the thing to steal his hair. They both blink out of sight."
+Learn: the squad works in pairs; a silent stare in front while the move happens behind.
