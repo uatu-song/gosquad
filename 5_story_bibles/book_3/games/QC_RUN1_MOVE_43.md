@@ -58,7 +58,7 @@ On Ruth's steward's answer, which has Kain asleep beside his tanks, two fingers 
   34. Under TRIOMF the boy in gray breathes out, and it's white. It's only breath, like anybody's on a cold night. He looks down at his hand, and he closes it. Then the next one's black.
 
 **How the dice read (Tess)**
-- **Regard for Eidolon, very low, and trust, high, and rising a step:** she hates him, and he's the only one who's told her the truth about it. It's eight words.
+- **Regard for Eidolon, very low, and trust, high, and rising a step:** she hates him, and he's the only one who's told her the truth about it. It's seven words.
 - **Timing, high:** Kain took the men off that door this morning, and Webb ran out of gum tonight.
 - **Luck, high:** there's nobody on that street.
 - **Charisma, high:** "I'm gonna go sleep." A doctor and a soldier, and it gets past one of them.
@@ -76,7 +76,7 @@ On Ruth's steward's answer, which has Kain asleep beside his tanks, two fingers 
 - **On Webb:** he gives her nothing. He isn't hiding it. She finds out that it can't be got out of him by hitting.
 - **Who knows what:** Webb knows it was Gloom Girl. He never sees her face, and he doesn't know why. "Say his name" is what half the city's been shouting for a year, so it doesn't point at anybody. Kain knows they got to him with Eidolon standing there, and he thinks they're Bourn's. He's found out that Eidolon comes and goes as he likes. The squad know now that Kain's got Eidolon. They couldn't do anything about it, and they've left him there. Tess hasn't told anybody what he said, or what her father said. Ruth knows where Tess has gone, and not how it came out. Ben knows he watched. He hasn't told anybody that.
 - **Where Leah is:** at CADENS. She hasn't woken up. None of this has woken her.
-- **Rests on:** "Say his—", at move 18, villains, and "Say his name!" in the first march, Book 2; the way the fog went round Webb, the same night; the clock, and two fingers on her wrist, at move 20; "There were two," and "You sleeping?" at move 21; the two men who aren't on the door, and the gum, this evening; "Arm," and the stop, at moves 17 and 18; Kain looking at Ahdia's feet, at move 13.
+- **Rests on:** "Say his—", at move 18, villains, and "Say his name!" in the first march, Book 2; the way the fog went round Webb, the same night; the clock, and two fingers on her wrist, at move 20; "There were two," and "You sleeping?" at move 21; the two men who aren't on the door, and the gum, this evening; "Arm," and the stop, at moves 17 and 18; Kain looking at Ahdia's feet, at move 14.
 - **Leads to:** there's a phone on the sidewalk with the line open, and somebody's going to come.
 - **Takes away:** Tess got to do it, and it's the same.
 - **Invented for this half:** the flashlight; what Eidolon tells her; "I already have"; "I'm gonna go sleep"; the hand that won't open; how the fight goes; Ben's arm; the phone; the hair tie; the white breath; all the lines except Ruth's first two.
