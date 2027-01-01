@@ -81,6 +81,11 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - (not ratified) RUN move 14, squad, sentence 3: Tess Whitford moves everybody back and turns Leta away from the phones without anyone noticing
 - (not ratified) RUN move 14, squad, sentence 6: Tess Whitford sits down in the bricks next to her and doesn't go anywhere
 - (not ratified) RUN move 14, squad, sentence 6: Tess Whitford stays
+- (not ratified) RUN move 15, villains, sentence 2: Tess Whitford sees who's coming and lets go of her sleeve
+- (not ratified) RUN move 15, villains, sentence 2: Tess Whitford hides the two of them from her father
+- (not ratified) RUN move 15, villains, sentence 2: Leta Owolowo feels her let go, and doesn't look round so he won't either
+- (not ratified) RUN move 15, villains, sentence 5: Tess Whitford takes her hand when the car has gone
+- (not ratified) RUN move 15, villains, sentence 5: Leta Owolowo takes a second to close her own hand
 
 ## The Book 3 test run only. NOT the book, not counted
 

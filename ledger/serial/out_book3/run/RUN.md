@@ -1289,6 +1289,50 @@ Story time T5.2920.110 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-P56.3.p15.230.001 | The marcher who goes home limping | Body | was only frightened, and is limping, and can't say when he hurt his leg |  |
 | 195-P4.3.p15.630.001 | Eidolon | Setup planted | loose in the city, and nobody there knows it | 190-9 The people of Caledonia |
 
+## Move 15, villains: cleared, not ratified
+
+Story time T5.2920.112 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, past midnight, at the rubble of the church hall.
+
+1. Past midnight, at the rubble. A few dozen won't go home. Whitford's in the back of a police car at the end of the street. Last night he had the men to finish this march, and he called them off. "Short," he says. The sound cannon puts everybody on the ground. He's out and walking before he sees who's sitting there.
+   Known by: Whitford, Leta, Tess, Ahdia.
+2. Tess had hold of Leta's sleeve. She sees who's coming, and she lets go. Leta feels it. She doesn't look round, so he won't either.
+   Known by: Tess, Leta.
+3. He holds out his hand for the bullhorn. "You stopped a stampede tonight. Stop this. Next time it won't be my people who come." Leta holds on to it. "Say his name, and you can have it." "Go home, Ms. Owolowo." She turns her back on him and uses it once more. "Go home. Go together. You stayed, and I saw you." She sets it down on the bricks, and he bends down for it.
+   Known by: Whitford, Leta, Tess, Ahdia.
+4. "I called you," he tells Tess. "I know." She stares straight at him so he won't look at what's in Ahdia's lap. He thinks it's for him. "Keep your blinds shut." To Ahdia: "You stay away from her." "She called me," says Ahdia, too loud, because of her ears.
+   Known by: Whitford, Leta, Tess, Ahdia.
+5. When the car has gone, Tess takes Leta's hand. It takes Leta a second to close her own.
+   Known by: Tess, Leta.
+6. In the back of the car he has the bullhorn on his knees. He opens his mouth to say the name. It's still switched on, and his own breath comes out of it. He turns it off.
+   Known by: Whitford.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-32.3.p15.600.019 | Chief John Whitford | Acts | has the sound cannon used on the last few dozen, from the back of a police car: "Short." | 190-P31 The people Leta brings to the courthouse steps |
+| 260-P2.3.p15.610.001 | The sound cannon (LRAD) | Used | one blast puts everybody in the street on the ground | 190-P31 The people Leta brings to the courthouse steps |
+| 410-P29.3.p15.100.003 | The church hall where Leta thanks the marchers | On the page | rubble |  |
+| 100-32.3.p15.200.004 | Chief John Whitford | Fact | gives the order before he sees his daughter is there | 100-19 Tess Whitford |
+| 100-19.3.p15.600.027 | Tess Whitford | Acts | sees who's coming and lets go of her sleeve | 100-P2 Leta Owolowo |
+| 100-19.3.p15.500.021 | Tess Whitford | Relationship | hides the two of them from her father | 100-P2 Leta Owolowo |
+| 100-P2.3.p15.500.011 | Leta Owolowo | Relationship | feels her let go, and doesn't look round so he won't either | 100-19 Tess Whitford |
+| 100-32.3.p15.600.020 | Chief John Whitford | Acts | holds out his hand for the bullhorn and tells her to stop this: "Next time it won't be my people who come." | 100-P2 Leta Owolowo |
+| 100-P2.3.p15.600.031 | Leta Owolowo | Acts | "Say his name, and you can have it." | 100-32 Chief John Whitford |
+| 100-32.3.p15.600.021 | Chief John Whitford | Acts | won't say the name: "Go home, Ms. Owolowo." | 100-P2 Leta Owolowo |
+| 100-P3.3.p15.100.001 | Isaiah Bennett | On the page | his name is asked for and not said | 100-32 Chief John Whitford |
+| 100-P2.3.p15.600.032 | Leta Owolowo | Acts | sends them home: "You stayed, and I saw you." | 190-P31 The people Leta brings to the courthouse steps |
+| 100-32.3.p15.500.009 | Chief John Whitford | Relationship | trusts her to send them home | 100-P2 Leta Owolowo |
+| 250-P8.3.p15.100.001 | Leta's bullhorn | On the page | she sets it down on the bricks and he picks it up | 100-32 Chief John Whitford |
+| 100-32.3.p15.600.022 | Chief John Whitford | Acts | "I called you." "Keep your blinds shut." | 100-19 Tess Whitford |
+| 100-19.3.p15.600.028 | Tess Whitford | Acts | "I know." Stares at him so he won't look at what Ahdia has in her lap | 100-32 Chief John Whitford |
+| 250-P16.3.p15.100.002 | What the Secretary uses to shackle Eidolon | On the page | in Ahdia's lap, and he doesn't ask about it | 100-12 Ahdia Bacchus |
+| 100-32.3.p15.500.010 | Chief John Whitford | Relationship | thinks her look is for him | 100-19 Tess Whitford |
+| 100-32.3.p15.600.023 | Chief John Whitford | Acts | "You stay away from her." | 100-12 Ahdia Bacchus |
+| 100-12.3.p15.600.023 | Ahdia Bacchus | Acts | "She called me," too loud | 100-32 Chief John Whitford |
+| 100-12.3.p15.230.003 | Ahdia Bacchus | Body | her ears are hurt by the blast | 260-P2 The sound cannon (LRAD) |
+| 100-19.3.p15.600.029 | Tess Whitford | Acts | takes her hand when the car has gone | 100-P2 Leta Owolowo |
+| 100-P2.3.p15.500.012 | Leta Owolowo | Relationship | takes a second to close her own hand | 100-19 Tess Whitford |
+| 100-32.3.p15.600.024 | Chief John Whitford | Acts | opens his mouth to say the name, alone, and doesn't | 100-P3 Isaiah Bennett |
+| 250-P8.3.p15.100.002 | Leta's bullhorn | On the page | on his knees, still switched on; his own breath comes out of it | 100-32 Chief John Whitford |
+
 ## Not coded
 
-- Move 15, villains: written, not coded yet (coded when the Book 3 thread sends it).

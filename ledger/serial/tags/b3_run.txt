@@ -708,3 +708,29 @@ cleared 29 | T5.2920.110 | shown to Joe, who has not ratified it. What Joe ruled
 29.7 eidolon act | goes home with the crowd, low among their feet | marchers3
 29.7 limpingman body | was only frightened, and is limping, and can't say when he hurt his leg
 29.7 eidolon setup | loose in the city, and nobody there knows it | public
+cleared 30 | T5.2920.112 | shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, past midnight, at the rubble of the church hall
+30.1 whitford act | has the sound cannon used on the last few dozen, from the back of a police car: "Short." | marchers3
+30.1 soundcannon use | one blast puts everybody in the street on the ground | marchers3
+30.1 churchhall on | rubble
+30.1 whitford fact | gives the order before he sees his daughter is there | tess
+30.2 tess act | sees who's coming and lets go of her sleeve | leta
+30.2 tess bond | hides the two of them from her father | leta
+30.2 leta bond | feels her let go, and doesn't look round so he won't either | tess
+30.3 whitford act | holds out his hand for the bullhorn and tells her to stop this: "Next time it won't be my people who come." | leta
+30.3 leta act | "Say his name, and you can have it." | whitford
+30.3 whitford act | won't say the name: "Go home, Ms. Owolowo." | leta
+30.3 isaiah on | his name is asked for and not said | whitford
+30.3 leta act | sends them home: "You stayed, and I saw you." | marchers3
+30.3 whitford bond | trusts her to send them home | leta
+30.3 bullhorn on | she sets it down on the bricks and he picks it up | whitford
+30.4 whitford act | "I called you." "Keep your blinds shut." | tess
+30.4 tess act | "I know." Stares at him so he won't look at what Ahdia has in her lap | whitford
+30.4 shackle on | in Ahdia's lap, and he doesn't ask about it | ahdia
+30.4 whitford bond | thinks her look is for him | tess
+30.4 whitford act | "You stay away from her." | ahdia
+30.4 ahdia act | "She called me," too loud | whitford
+30.4 ahdia body | her ears are hurt by the blast | soundcannon
+30.5 tess act | takes her hand when the car has gone | leta
+30.5 leta bond | takes a second to close her own hand | tess
+30.6 whitford act | opens his mouth to say the name, alone, and doesn't | isaiah
+30.6 bullhorn on | on his knees, still switched on; his own breath comes out of it | whitford

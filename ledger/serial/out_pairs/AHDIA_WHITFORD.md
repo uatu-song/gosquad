@@ -6,6 +6,11 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 - B-0666 (changed in part by B-0672): He walks into the march looking for them and can't find them. Joe: "Why is it even a thing? I thought it happened after leta stops the crowd of racists among them. The police arrive? Whitford among them, looking for Go Squad but can't find them because the team stripped off their gear."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 15, villains, sentence 4: Chief John Whitford "You stay away from her."
+- (not ratified) RUN move 15, villains, sentence 4: Ahdia Bacchus "She called me," too loud
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:269: RL-0778, Chief John Whitford's side: Temporal manipulator
