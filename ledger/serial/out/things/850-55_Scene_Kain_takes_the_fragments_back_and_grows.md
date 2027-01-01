@@ -10,4 +10,4 @@ Craft: action scenes.
 
 | Code | Line | What | With | Story time |
 |---|---|---|---|---|
-| 850-55.1.27.650.001 | 27:25 | lines 25 to 55 | Ogden, enhanced officer, Philips, enhanced officer (the Tank at the docks), Edgar, enhanced officer, Orlansky, enhanced officer, Harding Kain, Ruth Carter, Tess Whitford, The four enhanced officers, Ahdia Bacchus | T5.1510.360 |
+| 850-55.1.27.650.001 | 27:25 | lines 25 to 55 | Ogden, enhanced officer, Philips, enhanced officer (the Tank at the docks), Edgar, enhanced officer, Orlansky, enhanced officer, Harding Kain, Ruth Carter, Tess Whitford, The four enhanced officers, the Tanks or Brutes, Ahdia Bacchus | T5.1510.360 |

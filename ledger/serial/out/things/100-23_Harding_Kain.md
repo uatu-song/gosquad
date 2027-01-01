@@ -179,7 +179,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.26.230.017 | 26:109 | hit |  | T5.1510.330 |
 | 100-23.1.26.230.018 | 26:113 | caught mid-thought |  | T5.1510.340 |
 | 100-23.1.26.230.019 | 26:115 | hand loose |  | T5.1510.340 |
-| 100-23.1.26.230.020 | 26:185 | down | The four enhanced officers | T5.1510.340 |
+| 100-23.1.26.230.020 | 26:185 | down | The four enhanced officers, the Tanks or Brutes | T5.1510.340 |
 | 100-23.1.27.230.021 | 27:53 | bones, clear skin |  | T5.1510.360 |
 | 100-23.1.28.230.022 | 28:79 | struck |  | T5.1510.380 |
 | 100-23.1.28.230.023 | 28:81 | falls |  | T5.1510.380 |
@@ -482,7 +482,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.26.600.079 | 26:105 | leans down |  | T5.1510.330 |
 | 100-23.1.26.600.080 | 26:187 |  |  | T5.1510.350 |
 | 100-23.1.27.600.081 | 27:17 | asks what she is |  | T5.1510.350 |
-| 100-23.1.27.600.082 | 27:29 | planted them to be broken open | The Heart fragments in the four officers | T5.1510.360 |
+| 100-23.1.27.600.082 | 27:29 | planted them to be broken open | The Heart fragments in the four officers (the Tanks or Brutes) | T5.1510.360 |
 | 100-23.1.27.600.083 | 27:47 | thanks them |  | T5.1510.360 |
 | 100-23.1.28.600.084 | 28:13 | swings |  | T5.1510.370 |
 | 100-23.1.28.600.085 | 28:39 | grabs at Leah |  | T5.1510.370 |

@@ -212,7 +212,7 @@
 180	7	c_dogs		Police dogs
 180	8	c_swat		SWAT
 180	9	c_guards		Kain's armed guards (tower and mansion)
-180	10	c_tank		Tanks (the four enhanced officers)
+180	10	c_tank		Tanks, or Brutes (the four enhanced officers)
 180	11	c_giant		The giant (Kain changed by the Heart)
 180	12	c_cosmic		Cosmic beings
 180	13	c_clones		Kain's copies
@@ -248,7 +248,7 @@
 190	30	caterers		Caterers at the mansion
 190	31	mansionguards		Kain's mansion guards
 190	32	cockpit		Transport cockpit crew
-190	33	fourtanks	THR-FOUR-OFFICERS-DEATHS	The four enhanced officers
+190	33	fourtanks	THR-FOUR-OFFICERS-DEATHS	The four enhanced officers, the Tanks or Brutes
 190	34	gallery		CADENS gallery console staff
 190	35	main3		The three people lost on Main Street
 190	36	mainpublic		Civilians on Main Street
@@ -537,7 +537,7 @@
 320	5	seed	MEC-HYPER-SEED ITM-HYPER-SEED SEC-HYPER-SEED	The Hyper Seed
 320	6	artifacts23	ITM-JERICHO-ARTIFACT-COLLECTION	The twenty-three cased artifacts
 320	7	heart	MEC-TAMOIS-HEART ITM-TAMOIS-HEART SEC-TAMOIS-HEART	The Heart of Tamois
-320	8	fragments4	SEC-FOUR-ENHANCED-OFFICERS-CARRIED-HEART-FRA	The Heart fragments in the four officers
+320	8	fragments4	SEC-FOUR-ENHANCED-OFFICERS-CARRIED-HEART-FRA	The Heart fragments in the four officers (the Tanks or Brutes)
 320	9	hearts3	ITM-TAMOIS-HEARTS-IN-STORAGE SEC-OTHER-SEEDS-HEARTS-EXIST	The three Hearts in storage
 330	1	firasphone		Firas's phone
 330	2	farazphone		Faraz's phone

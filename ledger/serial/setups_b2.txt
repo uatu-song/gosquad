@@ -1205,8 +1205,8 @@ N Set up in Book 2, where he wants them dead because they can still vote (B-0618
 = tessring|710|Tess takes Kain's hair in front of the cameras (move 24, squad)
 J B-1005 "I think it has to be something else of Kain's."
 J B-1010 "Behind him, Gloom Girl does the thing to steal his hair."
-S 5:30 fake hair
-S 7:42 least convincing hair-hat
+S 1:5:30 fake hair
+S 1:7:42 least convincing hair-hat
 S* B-0888@3 it is a clone
 P* B-1009@3 hooks Kain's fake hair off with two fingers, on camera
 P* B-1010@3 Gloom Girl steals his hair

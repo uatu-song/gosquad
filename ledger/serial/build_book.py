@@ -36,7 +36,7 @@ BY=collections.defaultdict(list)
 for e in E2+E3:
     for i in e['by']:BY[i].append(e)
 AT2={};TELL2=collections.defaultdict(list)
-NOMATCH={k for k,_ in CLS}-{'c_police','c_triomf','c_brute','c_tank','c_swat'}
+NOMATCH={k for k,_ in CLS}-{'c_police','c_triomf','c_tank','c_swat'}
 pat={k:re.compile(r"(?<![\w-])(?:"+'|'.join(alt(x) for x in v['al']+extra.get(k,[]))+r")(?!\w)") for k,v in reg.items() if (v['al'] or k in extra) and k not in NOMATCH}
 by={c:k for k,v in reg.items() for c in v['old'].split()}
 PS=dict(CHR=100,LOC=410,ORG=530,ITM=350,MEC=730,SEC=720,THR=710,THM=810,EVT=910,TL=910)

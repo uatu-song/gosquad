@@ -1,4 +1,4 @@
-# 320-8 The Heart fragments in the four officers
+# 320-8 The Heart fragments in the four officers (the Tanks or Brutes)
 
 Props: artifacts. Named code in the ledgers: SEC-FOUR-ENHANCED-OFFICERS-CARRIED-HEART-FRA.
 
