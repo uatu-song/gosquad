@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (13)
+## Rulings (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,4 +18,5 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 710-P198.3.r00.900.010 | B-1009, changed in part by B-1010 | Ruled | Gloom Girl hooks Kain's fake hair off with two fingers, on camera. Joe's answer to that beat of the stewards' version. He has not yet said yes to the rest of move 24, squad. | Tess Whitford, Harding Kain, Kain's hair, which comes off, Tess takes Kain's hair in front of the cameras (move 24, squad) |
 | 710-P198.3.r00.900.011 | B-1010 | Ruled | Ahdia appears in front of the camera, using her powers. She says nothing and lets Kain go on and on trying to egg her on; she just stares. Behind him, Gloom Girl steals his hair. They both blink out of sight. Replaces the stewards' beats 2 and 3 (Tess alone, gone by herself). | Ahdia Bacchus, Tess Whitford, Harding Kain, Kain's hair, which comes off, Tess takes Kain's hair in front of the cameras (move 24, squad), Ahdia stands in front of Kain's cameras and says nothing, The press cameras |
 | 710-P198.3.r00.900.012 | B-1011, changed in part by B-1012 | Ruled | The squad wear CADENS battle suits and arrive in formation by wingsuit. Joe has not said at which point of move 24 they arrive. | The Go Squad, CADENS, The squad's battle suits, The squad's wings, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose |
-| 710-P198.3.r00.900.013 | B-1012 | Ruled | The squad crop-dust the crowd with smoke, their signature, in a circle that obscures everyone in a donut, and finish by landing coordinated in a hero pose in the center, ready to go. | The Go Squad, Smoke and infrared, the trademark move, Smoke grenades, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, The marchers |
+| 710-P198.3.r00.900.013 | B-1012, changed in part by B-1013 | Ruled | The squad crop-dust the crowd with smoke, their signature, in a circle that obscures everyone in a donut, and finish by landing coordinated in a hero pose in the center, ready to go. | The Go Squad, Smoke and infrared, the trademark move, Smoke grenades, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, The marchers |
+| 710-P198.3.r00.900.014 | B-1013 | Ruled | The squad's smoke-ring arrival comes after Ahdia and Tess blink out with Kain's hair, not before. | Ahdia Bacchus, The Go Squad, Tess Whitford, Harding Kain, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, Kain's hair, which comes off |

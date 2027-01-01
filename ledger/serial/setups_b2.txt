@@ -1291,4 +1291,4 @@ S* B-0423 smoke bombs and infrared, their trademark move
 R B-0948@3 Go Squad's signature move is smoke bombs
 P* B-1012@3 crop-dust the crowd with smoke, their signature
 P* B-1011@3 arrive in formation by wingsuit
-N At move 24, squad. Whether they land before or after Ahdia and Tess blink out isn't answered yet.
+N At move 24, squad, after Ahdia and Tess blink out with Kain's hair (B-1013).

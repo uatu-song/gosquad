@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (45)
+## Rulings (46)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -50,7 +50,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 510-1.3.r00.900.042 | B-1004, changed in part by B-1008 | Ruled | Asked whether they are still in the final confrontation at move 24, squad: it's all part of the final confrontation, just the start of it. So moves 24 to 28 are one confrontation, at the march, and move 24, squad opens it. | Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved, The marchers, The city marches in force with Leta's name and Isaiah Bennett's, The final confrontation: moves 24 to 28, at the march, The protesters stand as the squad's king in the final confrontation |
 | 510-1.3.r00.900.043 | B-1007, changed in part by B-1011 | Ruled | The team game planned for Eidolon's blanket, but could only manage basic protections, nothing that's impervious. The confrontation has many moving parts that need to be kept track of. | Eidolon, Eidolon blankets the city in fear and pain, The squad's basic protections against Eidolon's fear and pain, none of them impervious, The final confrontation: moves 24 to 28, at the march |
 | 510-1.3.r00.900.044 | B-1011, changed in part by B-1012 | Ruled | The squad wear CADENS battle suits and arrive in formation by wingsuit. Joe has not said at which point of move 24 they arrive. | CADENS, The squad's battle suits, The squad's wings, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, The final confrontation: moves 24 to 28, at the march |
-| 510-1.3.r00.900.045 | B-1012 | Ruled | The squad crop-dust the crowd with smoke, their signature, in a circle that obscures everyone in a donut, and finish by landing coordinated in a hero pose in the center, ready to go. | Smoke and infrared, the trademark move, Smoke grenades, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, The final confrontation: moves 24 to 28, at the march, The marchers |
+| 510-1.3.r00.900.045 | B-1012, changed in part by B-1013 | Ruled | The squad crop-dust the crowd with smoke, their signature, in a circle that obscures everyone in a donut, and finish by landing coordinated in a hero pose in the center, ready to go. | Smoke and infrared, the trademark move, Smoke grenades, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, The final confrontation: moves 24 to 28, at the march, The marchers |
+| 510-1.3.r00.900.046 | B-1013 | Ruled | The squad's smoke-ring arrival comes after Ahdia and Tess blink out with Kain's hair, not before. | Ahdia Bacchus, Tess Whitford, Harding Kain, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, Kain's hair, which comes off, The final confrontation: moves 24 to 28, at the march |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 

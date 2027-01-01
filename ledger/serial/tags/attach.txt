@@ -162,3 +162,4 @@ B-1009 tess kain kainhair tessring finalconfront
 B-1010 ahdia tess kain kainhair tessring ahdiastare presscams finalconfront
 B-1011 squad battlesuits wingsuits squadlands finalconfront
 B-1012 squad smokesight smoke1 squadlands finalconfront marchers
+B-1013 squad ahdia tess squadlands kainhair finalconfront
