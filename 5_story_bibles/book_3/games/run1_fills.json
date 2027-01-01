@@ -3017,7 +3017,7 @@
   ]
  },
  "29": {
-  "fixed": "Ahdia, Tess and Leta's piece takes the piece the Secretary and Eidolon share. It's the best move there is, the squad's best single gain so far, and the first thing they've taken from that side. A taking move.",
+  "fixed": "Ahdia, Tess and Leta's piece takes the piece the Secretary and Eidolon share. It's the best move there is, the squad's best single gain so far, and the first thing bigger than a pawn they've taken from that side. A taking move.",
   "beat": [
    [
     "That night, still at the church. A polite man in a plain coat walks out to the middle of the street with a steel bottle. It has a tap, and a slot down the side. The black water in it leans toward the crowd. He opens the tap and starts counting to sixty. Everybody near him takes hold of the place that was already sore, and then they start to run.",
@@ -3056,23 +3056,22 @@
     ]
    ],
    [
-    "\"I don't do 'stay there,'\" says Leta, and puts the key in her pocket. Tess covers the thing with her hoodie. She's looking at people's shoes, and they're wet. \"Where'd it go?\"",
-    "All three gain morale. Insight a little low: nobody answers Tess.",
+    "\"I don't do 'stay there,'\" says Leta, and puts the key in her pocket. Tess covers the thing with her hoodie. She's looking at people's shoes, and they're wet. \"Where'd it go?\" Once Leta's over with Korede: \"That was like the march. I'm not sure. I'm telling you anyway.\" \"It stopped,\" says Ahdia. \"I felt it stop.\"",
+    "All three gain morale. Insight a little low: Ahdia doesn't take it up.",
     [
      "Ahdia",
-     "Tess",
-     "Leta"
+     "Tess"
     ]
    ],
    [
-    "The Secretary, on the phone at a dark window. \"Did it work?\" Three women, the man thinks. \"Does anybody know it was ours? No. Then it wasn't.\" He puts the phone down, and his own hand hurts. There isn't a mark on it.",
+    "The Secretary, on the phone at a dark window. \"Did it work?\" Three women, the man thinks. \"Does anybody know it was ours? No. Then it wasn't.\" He puts the phone down, and he's still at the window when it gets light.",
     "He loses morale and health with the piece.",
     [
      "Secretary of Defense"
     ]
    ],
    [
-    "It's late when the street lets go. The black water has been lying low among their feet all this time. When they leave, it leaves with the ones who hurt.",
+    "It's late when the street lets go. The black water has been lying low among their feet all this time. When they leave, it leaves with them. A man who was only ever frightened is limping, and can't say when he hurt his leg.",
     "Joe, asked if Eidolon is loose from this move on: \"why not\".",
     [
      "Eidolon"
