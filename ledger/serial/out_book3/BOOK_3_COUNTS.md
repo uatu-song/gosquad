@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 223 in force, filed under Book 3. 2 replaced.
+- Rulings coded: 224 in force, filed under Book 3. 2 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -21,7 +21,7 @@
 | 100-20 | Victor Hernandez | 15 | 3 | 1 |
 | 100-21 | Leah Turner | 13 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 27 | 2 | 13 |
+| 100-23 | Harding Kain | 28 | 2 | 13 |
 | 100-32 | Chief John Whitford | 10 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 12 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
@@ -39,7 +39,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 19 | 1 | 5 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 4 |  | 3 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 5 |  | 3 |
 | 180-5 | Regular police officers | 7 |  |  |
 | 180-12 | Cosmic beings | 3 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
@@ -117,6 +117,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 410-1 | Caledonia | 2 | 1 |  |
+| 410-16 | The docks, Caledonia Harbor | 1 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
 | 410-P25 | The courthouse | 5 |  |  |
@@ -141,6 +142,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 450-1 | Kain's dockside warehouse | 1 |  |  |
 | 450-13 | Kain's mansion | 1 |  |  |
 
 ## 460 Places: outside Caledonia
@@ -437,6 +439,7 @@
 - B-0908: Joe assumes the same location as move 14, squad: the knocked-down church
 - B-0909: Whatever the Secretary was using to shackle Eidolon
 - B-0910: Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not
+- B-0911: The docks (Kain's lot where the warehouse burned down), as Ahdia's steward answered when Joe said 'ask ahdia where the location is'. Joe took the docks; the night, the masks and the machine being kept there are the steward's, not ruled.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
