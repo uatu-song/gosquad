@@ -200,8 +200,9 @@
 100	P65	watchwoman		The woman dressed as a night watchman who holds Eidolon's regulator
 100	P66	truckkain		The Kain who comes with the truck
 100	P67	deskguard		The guard at the desk with nine screens
-100	P68	hatwoman		The woman in Kain's hat on the courthouse steps
+100	P68	hatwoman		The woman in Kain's hat on the courthouse steps (half rewritten; number retired)
 100	P69	stepsoldman		The old man on the courthouse steps with the folding chair
+100	P70	newleader		The new leader of the movement, an unnamed citizen
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -609,7 +610,7 @@
 330	P41	linelist		Whitford's list of who was in the line
 330	P42	soldiername		The piece of paper with the soldier's name on it
 330	P43	webbcell		Webb's phone
-330	P44	kainphone		Kain's pocket phone
+330	P44	kainphone		Kain's pocket phone (half rewritten; number retired)
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -853,7 +854,7 @@
 350	P37	ammobag		The bag for the live magazines
 350	P38	webbgum		Webb's chewing gum
 350	P39	parachute		The parachute Eidolon's pod came down on
-350	P40	stepschair		The old man's folding chair at the courthouse
+350	P40	stepschair		The old man's folding chair at the courthouse (half rewritten; number retired)
 350	P41	namesigns		The signs with Leta Owolowo's and Isaiah Bennett's names
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
@@ -1454,6 +1455,8 @@
 710	P180	webbsteps		Kain puts Webb at the top of the courthouse steps to say it himself
 710	P181	koredestream		Korede's stream after Kain on the steps: "Leta Owolowo."
 710	P182	letamarch		The city marches in force with Leta's name and Isaiah Bennett's
+710	P183	soldiercrack		The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession
+710	P184	kaincampaign		Kain politicking, with Reed as his campaign manager (for the treatment polish)
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

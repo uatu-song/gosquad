@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 283 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 287 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -16,35 +16,36 @@
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 30 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 66 | 8 | 49 |
-| 100-16 | Ben Bukowski | 15 | 1 |  |
+| 100-16 | Ben Bukowski | 16 | 1 |  |
 | 100-19 | Tess Whitford | 75 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 37 | 2 | 13 |
+| 100-23 | Harding Kain | 39 | 2 | 13 |
 | 100-32 | Chief John Whitford | 16 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 15 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 12 | 1 | 8 |
-| 100-73 | Reed, Kain's aide | 1 |  |  |
+| 100-73 | Reed, Kain's aide | 2 |  |  |
 | 100-76 | The Secretary of Defense | 20 |  | 1 |
-| 100-P1 | Korede Owolowo | 20 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 41 | 7 | 4 |
+| 100-P1 | Korede Owolowo | 21 | 4 | 6 |
+| 100-P2 | Leta Owolowo | 42 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 6 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 17 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 14 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
-| 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 1 |  |  |
+| 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 2 |  |  |
+| 100-P70 | The new leader of the movement, an unnamed citizen | 1 |  |  |
 
 ## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 34 | 1 | 5 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 7 |  | 3 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 8 |  | 3 |
 | 180-5 | Regular police officers | 18 |  |  |
-| 180-12 | Cosmic beings | 5 |  |  |
+| 180-12 | Cosmic beings | 6 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
 ## 190 Groups with no countable members (crowds, squads of police)
@@ -53,7 +54,7 @@
 |---|---|---|---|---|
 | 190-9 | The people of Caledonia | 1 |  | 1 |
 | 190-18 | CADENS operatives by codename | 2 |  |  |
-| 190-P1 | The marchers | 3 |  |  |
+| 190-P1 | The marchers | 4 |  |  |
 | 190-P2 | The riot police at the march | 2 |  |  |
 | 190-P31 | The people Leta brings to the courthouse steps | 3 |  |  |
 | 190-P32 | Kain's scientists | 3 |  |  |
@@ -64,8 +65,8 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 5 |  | 41 |
-| 195-P4 | Eidolon | 33 | 7 | 24 |
+| 195-8 | Bellatrix | 6 |  | 41 |
+| 195-P4 | Eidolon | 35 | 7 | 24 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -106,7 +107,7 @@
 |---|---|---|---|---|
 | 250-P4 | The penthouse TV | 1 |  |  |
 | 250-P15 | The interface Ryu builds to Eidolon (held) | 2 |  |  |
-| 250-P16 | The remote regulator that shackles Eidolon | 5 |  |  |
+| 250-P16 | The remote regulator that shackles Eidolon | 6 |  |  |
 
 ## 260 Tech: other devices
 
@@ -130,7 +131,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 330-P1 | Korede's phone and stream | 2 |  |  |
+| 330-P1 | Korede's phone and stream | 3 |  |  |
 | 330-P40 | The picture of Webb's face after Tess beats him | 1 |  |  |
 
 ## 340 Props: clothing and worn items
@@ -150,7 +151,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 410-1 | Caledonia | 2 | 1 |  |
+| 410-1 | Caledonia | 3 | 1 |  |
 | 410-16 | The docks, Caledonia Harbor | 2 |  |  |
 | 410-24 | Frederick Douglass Bridge | 4 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
@@ -200,7 +201,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 36 | 3 | 10 |
+| 510-1 | The Go Squad | 37 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -243,6 +244,7 @@
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
 | 710-P19 | Ahdia and Ryu's crush | 1 |  |  |
+| 710-P20 | Kain's run for president | 1 |  |  |
 | 710-P25 | Ahdia's CR-7 treatment with Ryu | 2 |  |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
 | 710-P35 | Ahdia iterations | 1 |  | 8 |
@@ -273,10 +275,12 @@
 | 710-P176 | The police say no officer fired | 1 |  |  |
 | 710-P177 | The squad answer Leta's death: a message to each of them, and nobody shot | 1 |  |  |
 | 710-P178 | Beating Webb spoils the one thing the squad won | 1 |  |  |
-| 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 3 |  |  |
+| 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 4 |  |  |
 | 710-P180 | Kain puts Webb at the top of the courthouse steps to say it himself | 8 |  |  |
 | 710-P181 | Korede's stream after Kain on the steps: "Leta Owolowo." | 2 |  |  |
-| 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 1 |  |  |
+| 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 2 |  |  |
+| 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 1 |  |  |
+| 710-P184 | Kain politicking, with Reed as his campaign manager (for the treatment polish) | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -298,7 +302,7 @@
 | 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 3 |  |  |
 | 730-P18 | Webb is without empathy | 1 |  |  |
 | 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 7 |  |  |
-| 730-P20 | Eidolon is not to be humanized: not brooding, not standing idle | 1 |  |  |
+| 730-P20 | Eidolon is not to be humanized: not brooding, not standing idle | 2 |  |  |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
@@ -602,7 +606,7 @@
 - B-0960 (changed in part by B-0961): Yes to Ruth's steward's answer (20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks), with changes: Leah didn't call it on the night, she was just watching from the MCC; Ahdia was the one who typically called it. Victor is on the field. Nobody needs to be in the MCC to call it, because it is so well planned and they are all so motivated. The visit to Kain is followed by Tess stalking Webb and beating him with her bare hands (with B-0923: stopped by Ben).
 - B-0961: Asked whether Leah talking to them and calling the holds on the night of the march comes out: no. Joe was only saying that calling it from the MCC is not what Leah normally does (Ahdia typically called it). The night as written stands.
 - B-0962: Yes to the players' pick: the same night Webb is found, Whitford stands up alone, without Kain, and says an officer fired and it was Webb. It comes an hour after the picture of Webb's face; Kain holds the picture up ('Look what they do'). Tess has spoiled the one thing the squad won.
-- B-0963 (changed in part by B-0964): Eidolon standing outside the hospital is out. Instead he is recalled by Kain: he inexplicably stops attacking everyone and flies (he is a machine with that capability) to TRIOMF. This was part of Kain's plan: get the Secretary of Defense to do the expensive revival of Eidolon for him. When he is recalled is not given.
+- B-0963 (changed in part by B-0978): Eidolon standing outside the hospital is out. Instead he is recalled by Kain: he inexplicably stops attacking everyone and flies (he is a machine with that capability) to TRIOMF. This was part of Kain's plan: get the Secretary of Defense to do the expensive revival of Eidolon for him. When he is recalled is not given.
 - B-0964: Yes to all pending: Eidolon's recall placed at the hall just after Leah goes down (he goes straight up and flies to TRIOMF); move 19, villains; moves 20, 21 and 22, both halves, as written (halves 38 to 44), including the changed beats in 36 and 37.
 - B-0965: Kain's steward picks what Kain does next, and that sets where Tess's move 23 happens. Joe confirmed that reading with "Yes" (8:49 AM).
 - B-0966: Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick.
@@ -610,10 +614,14 @@
 - B-0968: Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are.
 - B-0969 (changed in part by B-0970): Joe's own lines, added to the end of move 23, squad at the courthouse steps, as she walks away. Read by the thread as Ruth (she is the one on the steps); who shouts is not said.
 - B-0970: Kain is the one who shouts "That's right, run home to your little gang, the go squad..." at her as she walks away from the steps.
-- B-0971: Stop humanizing Eidolon. He is not brooding, not standing idle, not doing household things. Applies to every half.
+- B-0971 (changed in part by B-0977): Stop humanizing Eidolon. He is not brooding, not standing idle, not doing household things. Applies to every half.
 - B-0972: Korede is not at the courthouse steps at move 23, either half. He wouldn't stand in the middle of a hostile crowd at this time. Ruth being there is different.
 - B-0973 (changed in part by B-0974): At the end of whatever Kain is doing, it turns out to be a recording on a YouTube stream with the view counter climbing. It cuts to Korede's face on his own channel; he looks like he's been crying. People tune in because he caught Go Squad on video at the start of Book 2. The chat says his sister was the one Webb killed. After a long silence he says one thing, "Leta Owolowo.", and kills the stream.
-- B-0974: After Korede says "Leta Owolowo." and kills the stream, cut to the city marching in force, with signs that say Leta Owolowo next to signs with the name Isaiah Bennett. Placed by the thread straight after the stream, since Joe sent it one minute after that note.
+- B-0974 (changed in part by B-0975): After Korede says "Leta Owolowo." and kills the stream, cut to the city marching in force, with signs that say Leta Owolowo next to signs with the name Isaiah Bennett. Placed by the thread straight after the stream, since Joe sent it one minute after that note.
+- B-0975: On the march with the two names, the new leader of the movement, a random unnamed citizen, stops it and says this is the time to get off, because anyone going forward will likely be arrested, risk injury, maybe death. Unlike Book 1, nobody leaves.
+- B-0976: For the treatment polish stage, not now: one or two scenes of Kain politicking, with Reed as his campaign manager, set around campaigning and anti Go Squad propaganda, maybe suggesting he's been in and out of Caledonia because the race is national.
+- B-0977: Any humanity in that body is the soldier's, the one they did this to, never Eidolon's. Ben started it with "Who's your sergeant, son?" (move 17, villains), and that could cause the slightest crack in the Eidolon possession.
+- B-0978: The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

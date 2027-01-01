@@ -10,3 +10,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 - T5.2110.040 Eidolon passes through the march, and the people Victor and Ben come to help turn on them (Book 2, M21:5-7)
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] B-0977 (part of it a maybe): Ben's "Who's your sergeant, son?" is said to the soldier in that body, and could cause the slightest crack in the possession. Joe's idea. Joe: "If anything, we can keep his humanity characterized not by Eidolon, but by the soldier they did this to. Ben started it with who's your sergeant, son? And that could cause the slightest crack in the eidolon possession"
+

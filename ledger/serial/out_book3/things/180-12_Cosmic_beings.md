@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (5)
+## Rulings (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,3 +11,4 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 180-12.3.r00.900.003 | B-0854 | Ruled | In B-0853, 'the man himself' who commissioned the hit on Isaiah Bennett is Kain, Bellatrix's stooge. | Bellatrix |
 | 180-12.3.r00.900.004 | B-0921 | Ruled | Bellatrix's steward's answer, taken by Joe: the church hall with no front wall, the last hour before light; marchers came back and are standing in it, Leta with them; those who love her go where she is; Eidolon is hungry and they are all in one place. Bellatrix only watches. | Bellatrix |
 | 180-12.3.r00.900.005 | B-0933, changed in part by B-0941 | Ruled | Eidolon as a gas entity does not work. He has to be embodied. How is NOT chosen; Joe named three ways: Kain builds another clone (only Kain has that tech, from Bellatrix; the US government does not); the Secretary uses the tech the government does have ('robocop him, or something'); or a soldier is forced to ingest or inject the liquid and becomes a husk Eidolon inhabits. | Bellatrix |
+| 180-12.3.r00.900.006 | B-0978, still being workshopped | Ruled | The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped. | Bellatrix |

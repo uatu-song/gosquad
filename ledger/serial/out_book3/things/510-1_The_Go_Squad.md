@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (36)
+## Rulings (37)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -42,6 +42,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 510-1.3.r00.900.034 | B-0969, changed in part by B-0970 | Ruled | Joe's own lines, added to the end of move 23, squad at the courthouse steps, as she walks away. Read by the thread as Ruth (she is the one on the steps); who shouts is not said. | Ruth Carter, The courthouse, Harding Kain, Kain puts Webb at the top of the courthouse steps to say it himself |
 | 510-1.3.r00.900.035 | B-0970 | Ruled | Kain is the one who shouts "That's right, run home to your little gang, the go squad..." at her as she walks away from the steps. | Harding Kain, Ruth Carter, Kain puts Webb at the top of the courthouse steps to say it himself |
 | 510-1.3.r00.900.036 | B-0973, changed in part by B-0974 | Ruled | At the end of whatever Kain is doing, it turns out to be a recording on a YouTube stream with the view counter climbing. It cuts to Korede's face on his own channel; he looks like he's been crying. People tune in because he caught Go Squad on video at the start of Book 2. The chat says his sister was the one Webb killed. After a long silence he says one thing, "Leta Owolowo.", and kills the stream. | Korede Owolowo, Harding Kain, Leta Owolowo, Officer Webb, Korede's phone and stream, Korede's stream after Kain on the steps: "Leta Owolowo.", YouTube, "That kid from the video", Kain puts Webb at the top of the courthouse steps to say it himself |
+| 510-1.3.r00.900.037 | B-0976, for the treatment polish, not now | Ruled | For the treatment polish stage, not now: one or two scenes of Kain politicking, with Reed as his campaign manager, set around campaigning and anti Go Squad propaganda, maybe suggesting he's been in and out of Caledonia because the race is national. | Harding Kain, Caledonia, Reed, Kain's aide, Kain's run for president, Kain politicking, with Reed as his campaign manager (for the treatment polish) |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 

@@ -2279,7 +2279,7 @@ Story time T5.2950.030 (on the timeline). Ratified By Joe on 2027-01-01 ("Yes to
 
 ## Move 23, squad: cleared, not ratified
 
-Story time T5.2960.010 (provisional, not on the timeline). Cleared: UNDER REVISION: Korede is not on the steps (B-0972), so what sentence 11 says he does there is out; waiting for the new version. Not ratified. What Joe ruled: Kain chooses what comes next (B-0965), Reed first alerts Kain that Webb woke (B-0966), Tess doesn't go because she brutalized him and she's done, with Ruth as her champion (B-0967), Ruth not in costume (B-0968), and all of sentence 14, in Joe's own words, with Kain the one who shouts (B-0969, B-0970). Kain's steward's picks, as Joe took them (B-0966): the hour, the courthouse steps, the wheelchair, the crowd, and Webb saying it himself. The players' picks: that Tess tells Ruth how and Ruth does it as a doctor, by asking; the questions and answers, Webb saying Isaiah's name when he's asked what she was saying, Korede being there, and Ben staying with Tess; the same morning, from first light until a bit after seven.
+Story time T5.2960.010 (provisional, not on the timeline). Cleared: not seen by Joe in this version, and not ratified; Korede and the old man were taken off the steps on Joe's word (B-0972). What Joe ruled: Kain chooses what comes next (B-0965), Reed first alerts Kain that Webb woke (B-0966), Tess doesn't go because she brutalized him and she's done, with Ruth as her champion (B-0967), Ruth not in costume (B-0968), and all of sentence 13, in Joe's own words, with Kain the one who shouts (B-0969, B-0970). Kain's steward's picks, as Joe took them (B-0966): the hour, the courthouse steps, the wheelchair, the crowd, and Webb saying it himself. The players' picks: that Tess tells Ruth how and Ruth does it as a doctor, by asking; the questions and answers, Webb saying Isaiah's name when he's asked what she was saying, and Ben staying with Tess; the same morning, from first light until a bit after seven.
 
 1. It's getting light, and Kain's still in the car. "Webb's awake, sir," says Reed. "He's talking." "To who?" says Kain. "Get him before John does."
    Known by: Kain.
@@ -2292,23 +2292,21 @@ Story time T5.2960.010 (provisional, not on the timeline). Cleared: UNDER REVISI
 5. "There's another thing," says Tess. "After." "After," says Ruth.
    Known by: Tess, Ruth, Ben.
 6. Seven, at the top of the courthouse steps. Webb's in a wheelchair, and Kain's got one hand on the back. "Now hear it from him. Go on, son. Tell them." "I did my duty," says Webb, and stops.
-   Known by: Kain, Webb, Ruth, Korede, Tess, Ben.
+   Known by: Kain, Webb, Ruth, everyone (public), Tess, Ben.
 7. "Excuse me. I'm a doctor. Has he got one?" The cameras are on. "Let the doctor through," says Kain. He can't very well say anything else.
-   Known by: Kain, Webb, Ruth, Korede, Tess, Ben.
+   Known by: Kain, Webb, Ruth, everyone (public), Tess, Ben.
 8. "Who brought you here?" "His guys. The doctor said no."
-   Known by: Kain, Webb, Ruth, Korede, Tess, Ben.
+   Known by: Kain, Webb, Ruth, everyone (public), Tess, Ben.
 9. "What did you do in the hall?" "We were in a line. She got up and stood in front of me. I shot her." Her hands were empty. "That's enough, now," says Kain. "I'm nearly done," says Ruth. "What was she saying?" "Isaiah Bennett. Say his name." "So why did you?" "She was talking."
-   Known by: Kain, Webb, Ruth, Korede, Tess, Ben.
+   Known by: Kain, Webb, Ruth, everyone (public), Tess, Ben.
 10. Kain's hand comes off the chair. He's a foot further back than he was.
    Known by: Kain.
-11. Korede isn't shaking any more. "Isaiah Bennett," he says, not loud. The old man says it too.
-   Known by: Korede.
-12. Tess is watching on a phone, with Ben. She'd hit him till he couldn't talk, and he never said it. Somebody asks him, and he just says it.
+11. Tess is watching on a phone, with Ben. She'd hit him till he couldn't talk, and he never said it. Somebody asks him, and he just says it.
    Known by: Tess, Ben.
-13. Ruth folds up her coat and puts it behind Webb's neck, and rings for an ambulance. "There's a uniform at the cleaner's," says Webb. "Can somebody get it?"
+12. Ruth folds up her coat and puts it behind Webb's neck, and rings for an ambulance. "There's a uniform at the cleaner's," says Webb. "Can somebody get it?"
    Known by: Ruth, Webb, Kain.
-14. She's walking away. Kain: "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." She walks away with her middle finger up over her shoulder.
-   Known by: Ruth, Kain, Webb, Korede, Tess, Ben.
+13. She's walking away. Kain: "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." She walks away with her middle finger up over her shoulder.
+   Known by: Ruth, Kain, Webb, everyone (public), Tess, Ben.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
@@ -2343,8 +2341,6 @@ Story time T5.2960.010 (provisional, not on the timeline). Cleared: UNDER REVISI
 | 100-P8.3.p23.600.016 | Officer Webb | Acts | "She was talking." | 100-P2 Leta Owolowo |
 | 730-P18.3.p23.100.006 | Webb is without empathy | On the page | he says why without it meaning anything to him | 100-2 Ruth Carter |
 | 100-23.3.p23.600.042 | Harding Kain | Acts | takes his hand off the chair, and is a foot further back | 240-P16 The wheelchair Kain puts Webb in |
-| 100-P1.3.p23.600.039 | Korede Owolowo | Acts | says it back, not loud: "Isaiah Bennett." He isn't shaking any more | 100-P3 Isaiah Bennett |
-| 100-P3.3.p23.100.005 | Isaiah Bennett | On the page | his name, said by Korede and then by the old man | 100-P1 Korede Owolowo |
 | 100-19.3.p23.620.115 | Tess Whitford | Knows | he never said it when she hit him, and says it when somebody asks | 100-P8 Officer Webb |
 | 710-P168.3.p23.100.002 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | On the page | what she couldn't get with her fists | 100-19 Tess Whitford |
 | 100-2.3.p23.600.051 | Ruth Carter | Acts | puts her folded coat behind his neck and rings for an ambulance | 100-P8 Officer Webb |
@@ -2355,54 +2351,7 @@ Story time T5.2960.010 (provisional, not on the timeline). Cleared: UNDER REVISI
 | 100-2.3.p23.600.053 | Ruth Carter | Acts | "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." (Joe's words, B-0969) | 100-23 Harding Kain |
 | 100-2.3.p23.600.054 | Ruth Carter | Acts | walks away with her middle finger up over her shoulder (B-0969) | 100-23 Harding Kain |
 | 510-1.3.p23.100.001 | The Go Squad | On the page | he calls her one of them, and gives no proof | 100-23 Harding Kain |
-| 100-P69.3.p23.600.002 | The old man on the courthouse steps with the folding chair | Acts | says it too | 100-P3 Isaiah Bennett |
-
-## Move 23, villains: cleared, not ratified
-
-Story time T5.2960.020 (provisional, not on the timeline). Cleared: UNDER REVISION: the phone call is out as the players offered it, Korede is not on the steps (B-0972), and it ends on Korede's stream and then the city marching (B-0973, B-0974); waiting for the new version, so nothing below is settled. Not ratified. Nothing in it is Joe's words: everything is the players' picks, including that it's the same steps a few minutes later, that Bellatrix rings, that Kain owns up to it and isn't sorry, that he says it to Korede, and that Korede only says her name. It follows Joe's setting and ending for move 23, squad; about twenty past seven, the same morning.
-
-1. Webb goes off in the ambulance. Nobody's gone home, and nobody's making a sound. Kain's phone rings. He'd switched it off.
-   Known by: Kain, Korede.
-2. "He said it, and they are still here. You are hiding, Mr. Kain. They will stand there until one of you says it."
-   Known by: Kain, Bellatrix.
-3. He goes down the steps, into the thick of them. "All right. He shot her. So what? She kept this city up every night. And last night you slept."
-   Known by: Kain, Korede, everyone (public).
-4. "You're not sorry. Neither am I." They clap, a lot of them, all at once.
-   Known by: Kain, Korede, everyone (public).
-5. The woman in one of his hats isn't clapping. She goes off down the side, and four or five people go after her.
-   Known by: Korede.
-6. He stops a foot away from Korede, one step up. "I told you all to go home." He waits for him to shout, or swing.
-   Known by: Kain, Korede, everyone (public).
-7. Korede takes his hands out of his pockets, and there's nothing in them. "Leta Owolowo," he says. He doesn't step back. There are three hundred people there, and nobody says it after him. The old man unfolds his chair and sits down.
-   Known by: Kain, Korede, everyone (public).
-8. Nobody's on the phone any more. Bellatrix is still looking at the brother.
-   Known by: Bellatrix.
-9. Kain turns round to go back up, and there's nothing up there. The clapping's behind him, and he doesn't like having it behind him.
-   Known by: Kain.
-
-| Code | Who | What kind | What | With |
-|---|---|---|---|---|
-| 100-P8.3.p23.600.018 | Officer Webb | Acts | goes off in the ambulance | 100-23 Harding Kain |
-| 330-P44.3.p23.100.001 | Kain's pocket phone | On the page | rings, though he'd switched it off | 100-23 Harding Kain |
-| 195-8.3.p23.600.006 | Bellatrix | Acts | "You are hiding, Mr. Kain. They will stand there until one of you says it." | 100-23 Harding Kain |
-| 195-8.3.p23.600.007 | Bellatrix | Acts | means it as a fact, and he hears permission | 100-23 Harding Kain |
-| 195-8.3.p23.240.001 | Bellatrix | Mind | wants to see what it does to the brother | 100-P1 Korede Owolowo |
-| 100-23.3.p23.600.044 | Harding Kain | Acts | "All right. He shot her. So what? She kept this city up every night. And last night you slept." | 100-P2 Leta Owolowo |
-| 710-P153.3.p23.100.004 | Webb kills Leta | On the page | Kain owns up that Webb shot her | 100-23 Harding Kain |
-| 710-P180.3.p23.100.002 | Kain puts Webb at the top of the courthouse steps to say it himself | On the page | he comes down off the top, into the crowd | 100-23 Harding Kain |
-| 100-23.3.p23.600.045 | Harding Kain | Acts | "You're not sorry. Neither am I." They clap | 190-P45 Kain's followers on the courthouse steps |
-| 190-P45.3.p23.600.001 | Kain's followers on the courthouse steps | Acts | clap, a lot of them, all at once | 100-23 Harding Kain |
-| 100-P68.3.p23.600.001 | The woman in Kain's hat on the courthouse steps | Acts | isn't clapping; goes off down the side, and four or five go after her | 100-23 Harding Kain |
-| 100-23.3.p23.600.046 | Harding Kain | Acts | stops a foot away, one step up: "I told you all to go home." | 100-P1 Korede Owolowo |
-| 100-23.3.p23.600.047 | Harding Kain | Acts | waits for him to shout, or swing | 100-P1 Korede Owolowo |
-| 100-P1.3.p23.600.040 | Korede Owolowo | Acts | takes his hands out of his pockets, with nothing in them, and says "Leta Owolowo." | 100-P2 Leta Owolowo |
-| 100-P1.3.p23.600.041 | Korede Owolowo | Acts | doesn't step back | 100-23 Harding Kain |
-| 100-P2.3.p23.100.003 | Leta Owolowo | On the page | her name, and nobody says it after him | 100-P1 Korede Owolowo |
-| 100-P69.3.p23.600.003 | The old man on the courthouse steps with the folding chair | Acts | unfolds his chair and sits down | 100-P1 Korede Owolowo |
-| 350-P40.3.p23.100.001 | The old man's folding chair at the courthouse | On the page | put down on the sidewalk next to him | 100-P1 Korede Owolowo |
-| 195-8.3.p23.600.008 | Bellatrix | Acts | is still looking at the brother | 100-P1 Korede Owolowo |
-| 100-23.3.p23.240.007 | Harding Kain | Mind | doesn't like having the clapping behind him | 190-P45 Kain's followers on the courthouse steps |
-| 100-23.3.p23.200.006 | Harding Kain | Fact | there's nothing up there when he turns round | 710-P180 Kain puts Webb at the top of the courthouse steps to say it himself |
 
 ## Not coded
 
+- Move 23, villains: written, not coded yet (coded when the Book 3 thread sends it).
