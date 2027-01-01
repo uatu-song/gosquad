@@ -328,3 +328,5 @@ Straight after the note on Korede's stream. Joe (Jan 1, 10:05 AM, B-0974): "Cut 
 
 Continuing the march. Joe (Jan 1, 10:06 AM, B-0975): "The new leader of the movement, random unnamed citizen, stops the march, tells them this is the time to get off the march because anyone going forward will likely be arrested, risk injury, maybe death. Unlike book 1, nobody leaves."
 Learn: the movement goes on without a named leader; the payoff is a rhyme with an earlier book, turned over.
+
+Unprompted, for later. Joe (Jan 1, 10:08 AM, B-0976): "While they're working, we need to add in the polish stage, scenes of Kain doing politickin', more scenes with Reed as his campaign manager, just one or two scenes that are set around campaigning and anti go squad propaganda, maybe suggesting he's been in and out of Caledonia, just because it's a national thing, so he can't just stay in Caledonia the whole time. Nothing to do now, this is to plan in during treatment polish"

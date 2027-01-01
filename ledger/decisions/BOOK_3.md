@@ -2050,3 +2050,11 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** On the march with the two names, the new leader of the movement, a random unnamed citizen, stops it and says this is the time to get off, because anyone going forward will likely be arrested, risk injury, maybe death. Unlike Book 1, nobody leaves.
 
 **Filed:** ARCS:CHR-LETA; amends B-0974
+
+## 2027-01-01: treatment polish: Kain campaigning (B-0976)
+
+**Joe, verbatim:** "While they're working, we need to add in the polish stage, scenes of Kain doing politickin', more scenes with Reed as his campaign manager, just one or two scenes that are set around campaigning and anti go squad propaganda, maybe suggesting he's been in and out of Caledonia, just because it's a national thing, so he can't just stay in Caledonia the whole time. Nothing to do now, this is to plan in during treatment polish"
+
+**Ruled:** For the treatment polish stage, not now: one or two scenes of Kain politicking, with Reed as his campaign manager, set around campaigning and anti Go Squad propaganda, maybe suggesting he's been in and out of Caledonia because the race is national.
+
+**Filed:** ARCS:CHR-KAIN
