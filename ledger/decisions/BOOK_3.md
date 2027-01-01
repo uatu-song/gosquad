@@ -2082,3 +2082,11 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** Series arc, stated during Book 3: Eidolon becomes more and more articulate over several books, until he speaks with the eloquence of extradimensional awareness and wisdom. (Joe wrote 'they' here; B-0511-era ruling has Eidolon as he.)
 
 **Filed:** ARCS:CHR-EIDOLON
+
+## 2027-01-01: Eidolon is Kain's biggest weapon until the Exile Island stream (B-0980)
+
+**Joe, verbatim:** "And remember, he's Kain's biggest weapon until the Exile Island all-screens stream. Ryu's idea, I imagine. Maybe Jericho's influence. Maybe with Bourn's enabling. Last minute idea in a desperate moment."
+
+**Ruled:** Eidolon is Kain's biggest weapon until the Exile Island all-screens stream (B-0168). Joe imagines the stream as Ryu's idea, maybe with Jericho's influence, maybe with Bourn's enabling: a last minute idea in a desperate moment. The three names are Joe's 'I imagine' and 'maybe', not settled.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN
