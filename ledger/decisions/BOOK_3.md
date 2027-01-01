@@ -1873,3 +1873,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Leta is still alive when Tess takes the mask off. After Tess's "It's me, hon", Leta, trying to smile through the gagging breaths, says "I know. I've always known you..." and expires. Joe: it would hit harder if Leta and Tess never reconciled beforehand, Leta knowing, Tess too ashamed to come clean until then. Whether the strip club reconciliation (move 13, squad, B-0889) comes out is being asked in the treatment thread.
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-0925
+
+## 2027-01-01: move 13, squad: they make up, Tess doesn't admit it (B-0954)
+
+**Joe, verbatim:** "they make up, there, I don't want to lose that scene. But she doesn't admit it. "Is there something you want to tell me?" "I... I'm... sorry I haven't been home.""
+
+**Ruled:** Asked whether the strip club reconciliation comes out: no. They make up there; Joe doesn't want to lose the scene. But Tess doesn't admit she's in the squad. Leta: "Is there something you want to tell me?" Tess: "I... I'm... sorry I haven't been home."
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-LETA; amends B-0889
