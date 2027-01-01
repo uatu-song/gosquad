@@ -46,7 +46,7 @@ def board_html(i):
     o.append("   a b c d e f g h")
     return "<pre class=\"board\" aria-label=\"Board after this move\">" + "\n".join(o) + "</pre>"
 BOOK = sys.argv[5] if len(sys.argv) > 5 else None
-_q = os.path.splitext(sys.argv[1])[0] + "_QC.json"; QCALL = json.load(open(_q)) if os.path.exists(_q) else {}; QC = {}      # Joe, Dec 31 2026 (B-0879): the rater phase is killed, so no scores are shown
+_q = os.path.splitext(sys.argv[1])[0] + "_QC.json"; QCALL = json.load(open(_q)) if os.path.exists(_q) else {}; QC = {k: v for k, v in QCALL.items() if not k.startswith("_")}      # Joe, Dec 31 2026: "put the ratings back on the html" (B-0894 reinstated the raters; B-0879 had killed them)
 if BOOK:
     import sheet; _c = sheet.load(BOOK); STAND = json.loads(json.dumps(_c["standing"])); meters = json.loads(json.dumps(_c["meters"])); stats = json.loads(json.dumps(_c["cards"]))
 else:
@@ -99,8 +99,8 @@ for i in range(N):
         rounds = max(len(v) for v in qc.values())
         qrows = "".join(f'<tr><th scope="row">{E_(a)}</th>' + "".join(f'<td class="n" title="{E_(v[r]["reasons"]) if r < len(v) else ""}">{(format(v[r]["score"], "g") if r < len(v) else "")}</td>' for r in range(rounds)) + "</tr>" for a, v in qc.items())
         avg = "".join(f'<td class="n"><b>{sum(v[r]["score"] for v in qc.values() if r < len(v)) / max(1, sum(1 for v in qc.values() if r < len(v))):.1f}</b></td>' for r in range(rounds))
-        state = "Opened by your override" if str(i + 1) in QCALL.get("_override", {}) else ("Cleared" if all(v for v in qc.values()) and sum(v[-1]["score"] for v in qc.values()) / len(qc) >= 7 else "Blocked: under 7")
-        extra += f'<h4>Quality board <span class="tag">{state}</span></h4><div class="tw"><table><thead><tr><th>Rater</th>' + "".join(f"<th>Round {r+1}</th>" for r in range(rounds)) + f'</tr></thead><tbody>{qrows}<tr><th scope="row">Average</th>{avg}</tr></tbody></table></div><p class="note">Each rater worked alone. Hover over a score for its reasons.</p>'
+        state = "Standing raters" if str(i + 1) in QCALL.get("_standing", []) else "Opened by your override" if str(i + 1) in QCALL.get("_override", {}) else ("Cleared" if all(v for v in qc.values()) and sum(v[-1]["score"] for v in qc.values()) / len(qc) >= 7 else "Blocked: under 7")
+        extra += f'<h4>Quality board <span class="tag">{state}</span></h4><div class="tw"><table><thead><tr><th>Rater</th>' + "".join(f"<th>Round {r+1}</th>" for r in range(rounds)) + f'</tr></thead><tbody>{qrows}<tr><th scope="row">Average</th>{avg}</tr></tbody></table></div><p class="note">Each rater worked alone. Hover over a score for its reasons. A second round is the score after a revision.</p>'
     story = story.replace("</article>", extra + "</article>")
     cards.append((raw, story))
 def bar(v, s): 
