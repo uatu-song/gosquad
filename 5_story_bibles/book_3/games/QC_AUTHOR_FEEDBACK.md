@@ -129,3 +129,7 @@ Learn: one event. Webb kills Leta first; Leah's sacrifice to save Tess follows. 
 ## Move 13, villains: Kain knocks down the church hall (Joe, Dec 31 2026, 9:19 PM)
 On the Kain steward's answer (/mnt/project-files/book3/answers/KAIN_ON_MOVE_13.md): "that's a good idea. It's appalling. tell them good job"
 Learn: this is the register Joe wants from a villain: polite, legal-looking, in daylight, and appalling. Asking a steward what their character would do, in the character's voice, before writing the half, worked.
+
+## Note on move 13, squad (Joe, Dec 31 2026, 9:33 PM)
+"add a note, Ahdia facilitating this has to be better setup in previous scenes somehow"
+Learn: owed to earlier scenes, not fixed yet. Which scenes and how is Joe's to say. Move 5, squad (Tess and Ahdia at the club door, about Leta) is the only earlier scene that touches it.
