@@ -2501,7 +2501,7 @@
     ]
    ],
    [
-    "He reports it like any other call. One shot, from the roof across from his daughter's building. No glass, no bullet. \"Was she hurt, John?\" \"No, sir. She doesn't know.\"",
+    "He reports it like any other call. A forced roof door, across from his daughter's building. One casing, so one shot. No broken glass, no bullet. \"Was she hurt, John?\" \"No, sir. She doesn't know.\"",
     "Joe: \"Kain putting a hit on Tess is also antagonizing whitford\".",
     [
      "Whitford",
@@ -2534,7 +2534,7 @@
    ],
    [
     "\"Whatever's next, my people are right behind you.\" Kain goes out. Whitford follows half a step back, his fist still shut.",
-    "Charisma a little low: it sounds like begging. Cost a little high: Kain knows he can shoot at the man's daughter and keep the man.",
+    "Charisma a little low: it comes out stiff, and Kain doesn't answer it. Cost a little high: he has shown Kain what he found and got nothing for it.",
     [
      "Whitford",
      "Kain"
@@ -2543,7 +2543,7 @@
   ],
   "rests_on": "The shot at Tess's window, and Whitford going round Kain at the end of Book 2.",
   "rests_why": "Move 11, squad, and Book 2.",
-  "honors_to": "Kain's next strike goes with the police at its back. Whitford has promised that before he knows what it is.",
+  "honors_to": "Kain's next strike goes with the police at its back. Whitford has promised that without asking what it is.",
   "honors_to_why": "The board: both pieces point the same way, and Kain's takes at 13.",
   "present": [
    "A guard at the door"
@@ -2551,6 +2551,117 @@
   "rulings": [
    "\"Kain putting a hit on Tess is also antagonizing whitford\""
   ],
+  "open": [],
+  "later": []
+ },
+ "23": {
+  "fixed": "A big piece moves for the first time, alone, one step into the lane Victor and Korede's piece left open. It has a clear line at Kain's piece and doesn't get it, because it's guarded. The squad's first big mistake: it leaves a capture open beside it. A thinking move.",
+  "beat": [
+   [
+    "Bourn's office at CADENS HQ, late evening. Mack reads her a report. A rifleman is telling people he fired at Tess Whitford's window, for Kain's money, and nothing arrived. \"No hole. No bullet. He went back and counted his rounds.\" Bourn looks at it a beat too long. \"Something you recognize, ma'am?\" \"Turn the page, Colonel.\"",
+    "Joe: \"through her spy network/resources, she learns of the assassination attempt on Tess\". Insight a little high: she thinks of Geneva.",
+    [
+     "Bourn",
+     "Mack"
+    ]
+   ],
+   [
+    "\"So we build the file and we wait,\" says Mack. \"Your rule, ma'am. Shall I ask for authorization?\" \"Last time it came fourteen hours late.\" He offers a team, then himself. \"Good night, Colonel.\" Alone, she checks Kain's evening: an interview, going out live. \"Then it's him.\" She takes a pistol and silencer from the drawer, moves Geneva's page to fit them in her jacket, and tells the drone where.",
+    "Charisma low: she brings nobody along and doesn't say why.",
+    [
+     "Bourn"
+    ]
+   ],
+   [
+    "She lands in a wardrobe in a TV studio dressing room, among eleven of the same suit. Through the gap: Kain in a makeup chair, paper bib on, no hair. She waits. The makeup woman goes to fetch his hair, passes the wardrobe without looking, and shuts the door behind her.",
+    "Skill and timing a little low: the wardrobe, and a minute early. Luck high: he's alone with the door shut.",
+    [
+     "Bourn"
+    ]
+   ],
+   [
+    "She steps out. He finds her in the mirror and turns the chair round. \"Hair?\" \"No.\" One shot, right between the eyes.",
+    "Joe: \"Bourn herself. And change it from snipe to up close silencer translocate in and out via FAERIS\". Nerve high.",
+    [
+     "Bourn"
+    ]
+   ],
+   [
+    "He starts to run, from the edges in, like a candle. The rings drop one at a time. \"Confirmed kill?\" she asks nobody. A monitor faces the chair. On it, marked LIVE, Kain laughs at the host's joke. His hair is perfect.",
+    "Joe: \"It's a clone.\" Cost a little high: her one surprise went on a copy.",
+    [
+     "Bourn"
+    ]
+   ],
+   [
+    "Mack is back in her office with two coffees. He looks at her cuff. It's wet. \"Where were you?\" \"Out.\" He takes both coffees with him. She shuts the report. The top page is an address with two names on it, Tess's and Leta's. She doesn't read it, and nobody has been sent there.",
+    "The board: the piece Leah, Leta and Korede share is left where it can be taken, and she doesn't see it.",
+    [
+     "Bourn"
+    ]
+   ]
+  ],
+  "rests_on": "The shot at Tess's window. The clone that melted, and Geneva's shooting, in Book 2.",
+  "rests_why": "Move 11, squad, and Book 2.",
+  "honors_to": "Kain knows somebody can reach him in a closed room. Tess and Leta are unwarned and unguarded.",
+  "honors_to_why": "The board: the piece Leta shares is open to be taken.",
+  "present": [
+   "Mack",
+   "Kain's double",
+   "A makeup woman"
+  ],
+  "rulings": [
+   "\"She snipes him, right between the eyes. It's a clone.\"",
+   "\"Bourn herself. And change it from snipe to up close silencer translocate in and out via FAERIS\""
+  ],
+  "open": [],
+  "later": []
+ },
+ "24": {
+  "fixed": "They tuck the piece everything depends on away in the far corner, behind guards. To do it they pass up a strike that was wide open. A serious mistake, though they come out about level. A thinking move.",
+  "beat": [
+   [
+    "The night after the TV show. The old city jail, shut for years, where Caledonia's two rivers meet. A police wagon backs up and Kain climbs down from it, rings on, hair perfect. Whitford walks him in past a shut door. A woman is crying behind it. Neither man slows.",
+    "Skill high: nobody followed the wagon. The board: the piece that matters most goes to the corner.",
+    [
+     "Whitford",
+     "Kain"
+    ]
+   ],
+   [
+    "Top floor, last cell, a barred window over both rivers. \"You've put me in a cell, John.\" \"The door was shut. Nobody came in. So they were already in. The makeup girl, or somebody she opened up for.\" \"She does my hair, John.\"",
+    "Insight very low: he has it wrong. Kain doesn't believe it and doesn't correct him.",
+    [
+     "Whitford",
+     "Kain"
+    ]
+   ],
+   [
+    "His radio asks about the line at the courthouse fence. The march is down to a few dozen, and somebody could finish it tonight. \"Leave them. Everybody to the bridge.\"",
+    "Timing low. The board: they pass up an open strike.",
+    [
+     "Whitford",
+     "Kain"
+    ]
+   ],
+   [
+    "Kain sits down on the bed. \"Leave the light on.\" \"I'll be outside, sir.\" Whitford locks the door and tries it twice. Behind him, the lamp shows an empty corner of the cell.",
+    "Nerve low: he won't stay in the room. Insight very low: he guards a door against somebody who never used one.",
+    [
+     "Whitford",
+     "Kain"
+    ]
+   ]
+  ],
+  "rests_on": "The double's death in a shut room. The empty post the night of the shot.",
+  "rests_why": "Move 12, squad, and move 11, villains.",
+  "honors_to": "Kain is out of reach and still running. The march is still standing, and the strike is still there.",
+  "honors_to_why": "The board: the strike they passed up is open next turn.",
+  "present": [
+   "Two of Whitford's officers",
+   "The makeup woman, behind a door"
+  ],
+  "rulings": [],
   "open": [],
   "later": []
  }
