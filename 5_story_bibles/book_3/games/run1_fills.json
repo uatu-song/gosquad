@@ -2964,21 +2964,56 @@
      "Secretary of Defense",
      "Bourn"
     ]
+   ],
+   [
+    "He sends for everything she's spent this year, to see if it comes to eleven million. In with it there's a write-off. Two drones, burned out, and one page from Ryu. \"Contact made. Not language. Both units lost.\" It's dated the night the fear stopped. He's got something behind a gate that he can't give an order to. He reads the page again.",
+    "Joe: \"It's shocking, not least of which SecDef was able to get his hands on the tech.\"",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "It isn't ten yet when there's an accident team from the Pentagon at her door, with an order to collect the weapons. It's got his own name on it, and he doesn't sign things. \"He found a pen,\" says Bourn. She could refuse. Then they'd stay, and look at everything. \"Colonel, show them where it is.\"",
+    "The weapons going off is his excuse. The stewards' pick.",
+    [
+     "Bourn",
+     "Mack",
+     "Ryu"
+    ]
+   ],
+   [
+    "\"Associated equipment, one.\" It's been on the shelf over Ryu's monitor since that night. Two glass discs facing each other on a steel plate with a toolbox handle, and one of them's scorched. \"That isn't a weapon. It's for talking.\" The order covers it. \"Level, please. Keep it level.\" It's the only thing he's ever built that somebody answered.",
+    "Joe: \"no, make it happen.\" It's what Ryu and Bourn lose.",
+    [
+     "Ryu",
+     "Bourn",
+     "Mack"
+    ]
+   ],
+   [
+    "Bourn's read that page too. Whatever answered let go that night, and nobody's heard from it since. So she thinks it's her drones the Secretary's after. \"Can you build another?\" She doesn't wait for him to answer. There are two things Ryu didn't say. It isn't broken, and it won't do anything without a drone at each end. And he'd written \"an operator\" for whoever was at the other one. If he tells her the first thing, she'll ask him the second.",
+    "She's wrong about why. Only Ryu knows it still works.",
+    [
+     "Ryu"
+    ]
    ]
   ],
-  "rests_on": "Bourn shooting the double. \"Do not stop at one.\" The Secretary's two calls.",
-  "rests_why": "Moves 12 and 13; moves 4 and 5, villains.",
-  "honors_to": "The Secretary had backed off CADENS, and now he has a reason not to. Kain knows where the door is, with nobody near to back him up.",
+  "rests_on": "Bourn shooting the double. \"Do not stop at one.\" The Secretary's two calls. The interface, and the two drones it burned out.",
+  "rests_why": "Moves 12 and 13; moves 4 and 5, villains. Book 2.",
+  "honors_to": "The Secretary has half a way of talking to what he's got behind the gate. Kain knows where the door is, with nobody near to back him up.",
   "honors_to_why": "The board: the piece is exposed where it stands.",
   "present": [
    "Mack",
    "Four CADENS officers",
-   "Kain's three guards"
+   "Kain's three guards",
+   "An accident team from the Pentagon"
   ],
   "rulings": [
    "\"Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he's another clone, bourn authorized him to test out some weapons she had previously not allowed for how... weird they are.\"",
    "\"SecDef's good graces. That little demonstration cost X\"",
-   "\"involve the NPC officers too\""
+   "\"involve the NPC officers too\"",
+   "\"The interface Ryu invented also being used so that Eidolon now speaks. It's shocking, not least of which SecDef was able to get his hands on the tech. Maybe that's what they lose (Ryu and bourn) that results in this.\"",
+   "\"no, make it happen.\""
   ],
   "open": [],
   "later": []
@@ -3800,54 +3835,5 @@
   ],
   "open": [],
   "later": []
- },
- "_next": {
-  "title": "move 19, squad",
-  "rows": [
-   [
-    "Who",
-    "The piece Ahdia, Ruth, Tess and Ben share. It has not moved all book. (Diana shares it too, and acts on it only at move 26.)"
-   ],
-   [
-    "What the move is for",
-    "It goes the whole length of the board and takes a piece nobody but Jericho holds, one that never moved. A good move for the squad (+9.8). It is the first of four takes in a row by this same piece."
-   ],
-   [
-    "Where each was last",
-    [
-     "Tess: on the hall floor at first light, one hand on Leah's wound, the other holding Leta's sleeve; she hasn't let go",
-     "Ahdia: on the Academy mats after Ryu's one dose",
-     "Ruth, Ben, Ryu: at the Academy; none of them has heard",
-     "Victor: at the Academy with ice on his ribs; he knows Leah went to the hall",
-     "Leah: shot, her head hit the floor, breathing, not waking",
-     "Leta: dead",
-     "Korede: at home in bed; hasn't heard",
-     "Webb: alive, in uniform, gun still up, \"She reached for me\""
-    ]
-   ],
-   [
-    "What is hanging",
-    [
-     "Everybody has to be told",
-     "Forty people saw Webb shoot an unarmed woman who was asking for a chair for him",
-     "Tess never got to tell Leta about Isaiah, or that she knows Leta knows",
-     "Eidolon is all over the city",
-     "Ahdia still hasn't been told Leta knew",
-     "Ahdia's stop is a line in a CADENS log; Ryu thinks she gave them their powers back at the truck"
-    ]
-   ],
-   [
-    "Who doesn't know what",
-    [
-     "Nobody in the hall knows who Tess or Leah are, past a girlfriend and a friend with coffee",
-     "Whitford doesn't know his daughter was in that hall, or about her and Leta",
-     "Nobody knows about Bellatrix"
-    ]
-   ],
-   [
-    "The other side",
-    "Webb has his story. Bellatrix watched and got nothing she wanted. Right after this move, the other side's flag moves, and it is a very bad move for them."
-   ]
-  ]
  }
 }

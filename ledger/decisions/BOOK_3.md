@@ -1737,3 +1737,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** SET: what Ryu and Bourn lose at move 14, villains is Ryu's interface. The Secretary of Defense gets the tech, and it is used so that Eidolon speaks. Also Joe on his own 'maybe': he is asking whether it works; answer that.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0935
+
+## 2026-12-31: Eidolon's body: a living soldier (B-0937)
+
+**Joe, verbatim:** "Yeah, I think so. We can retcon if needed but for now, just a grunt dispensible."
+
+**Ruled:** Asked 'Is the biology a living soldier they put him into?': yes for now, a dispensable grunt. May be retconned if needed.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0934
+
+## 2026-12-31: move 15, squad: how Eidolon arrives (B-0938)
+
+**Joe, verbatim:** "instead of canister of gas, an airdropped vessel that eidolon appears out of. very dramatic."
+
+**Ruled:** No canister of gas. An airdropped vessel that Eidolon, embodied, appears out of. Very dramatic.
+
+**Filed:** ARCS:CHR-EIDOLON; replaces B-0928
