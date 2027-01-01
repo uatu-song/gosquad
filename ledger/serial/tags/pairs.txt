@@ -587,3 +587,13 @@ B-1017 TESS BEN >3 | What passes between them there is wordless.
 B-1018 TESS BEN >3 | As taken: he comes across, nobody speaks, her fist doesn't come down, she walks away past him, and he follows her.
 B-1019 AHDIA DIANA >3 | Ahdia tries to turn back time again, and she knocks her down, stands over her and says the line.
 B-1019 AHDIA GENEVA >3 | On the roof, breaking down, she remembers Geneva.
+B-1020 TESS KAIN >3 | She hooks his hair off with two fingers, every camera on him.
+B-1020 AHDIA KAIN >3 | She stands in front of his cameras and only stares while he tries to egg her on.
+B-1020 BEN TESS >3 | In the MCC, before they go, he does up her gloves for her.
+B-1025 KAIN GENEVA >3 | The woman who spoke with him in Book 1 is Geneva, for now.
+B-1029 KAIN EIDOLON >3 | He strikes the ring, and Eidolon comes in and blankets the city.
+B-1031 TESS KAIN >3 | She could take his ring, and hits him first.
+B-1031 RUTH KAIN >3 | Once the suits come back, she goes for him with Ahdia and Tess.
+B-1031 AHDIA KAIN >3 | Once the suits come back, she goes for him with Ruth and Tess.
+B-1031 KAIN KOREDE >3 | He comes down into the road and takes the church hall fuse out of Korede's hand.
+B-1031 VICTOR KOREDE >3 | Victor can't reach Korede when Kain gets there.

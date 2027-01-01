@@ -55,7 +55,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 - Leta and Bellatrix: nothing anywhere
 - Leta and Jericho: nothing anywhere
 - Korede and Bourn: 1 for later books
-- Korede and Kain: 2 Book 2 draft scenes together, 1 for later books
+- Korede and Kain: 2 Book 2 draft scenes together, 2 for later books
 - Korede and Whitford: 3 Book 2 draft scenes together
 - Korede and SecDef: 1 Book 2 draft scenes together
 - Korede and Bellatrix: nothing anywhere
@@ -107,7 +107,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Ruth and Leta](RUTH_LETA.md) | 0 | 3 | 1 | 0 | 0 | 0 | 3 | 0 |
 | [Ruth and Korede](RUTH_KOREDE.md) | 0 | 0 | 4 | 0 | 0 | 2 | 2 | 4 |
 | [Ruth and Bourn](RUTH_BOURN.md) | 9 | 9 | 1 | 6 | 4 | 2 | 0 | 5 |
-| [Ruth and Kain](RUTH_KAIN.md) | 4 | 4 | 2 | 0 | 10 | 3 | 5 | 2 |
+| [Ruth and Kain](RUTH_KAIN.md) | 4 | 4 | 2 | 0 | 10 | 3 | 6 | 2 |
 | [Ruth and Whitford](RUTH_WHITFORD.md) | 1 | 0 | 1 | 0 | 0 | 1 | 2 | 0 |
 | [Ruth and SecDef](RUTH_SECDEF.md) | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 |
 | [Ruth and Eidolon](RUTH_EIDOLON.md) | 0 | 12 | 1 | 1 | 0 | 1 | 0 | 0 |
@@ -122,7 +122,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Ahdia and Leta](AHDIA_LETA.md) | 0 | 0 | 1 | 0 | 0 | 0 | 5 | 0 |
 | [Ahdia and Korede](AHDIA_KOREDE.md) | 0 | 1 | 4 | 0 | 0 | 1 | 3 | 3 |
 | [Ahdia and Bourn](AHDIA_BOURN.md) | 30 | 2 | 1 | 0 | 6 | 2 | 0 | 16 |
-| [Ahdia and Kain](AHDIA_KAIN.md) | 6 | 4 | 2 | 0 | 10 | 0 | 7 | 15 |
+| [Ahdia and Kain](AHDIA_KAIN.md) | 6 | 4 | 2 | 0 | 10 | 0 | 9 | 15 |
 | [Ahdia and Whitford](AHDIA_WHITFORD.md) | 0 | 0 | 1 | 0 | 0 | 0 | 2 | 5 |
 | [Ahdia and SecDef](AHDIA_SECDEF.md) | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 |
 | [Ahdia and Eidolon](AHDIA_EIDOLON.md) | 0 | 4 | 1 | 0 | 0 | 0 | 2 | 3 |
@@ -130,13 +130,13 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Ahdia and Jericho](AHDIA_JERICHO.md) | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 7 |
 | [Tess and Leah](TESS_LEAH.md) | 12 | 6 | 4 | 4 | 45 | 21 | 7 | 15 |
 | [Tess and Victor](TESS_VICTOR.md) | 6 | 3 | 4 | 3 | 43 | 21 | 2 | 12 |
-| [Tess and Ben](TESS_BEN.md) | 5 | 4 | 7 | 4 | 43 | 20 | 11 | 25 |
+| [Tess and Ben](TESS_BEN.md) | 5 | 4 | 7 | 4 | 43 | 20 | 12 | 25 |
 | [Tess and Ryu](TESS_RYU.md) | 0 | 2 | 1 | 0 | 4 | 1 | 1 | 0 |
 | [Tess and Diana](TESS_DIANA.md) | 0 | 0 | 3 | 0 | 0 | 0 | 3 | 0 |
 | [Tess and Leta](TESS_LETA.md) | 0 | 10 | 1 | 7 | 0 | 6 | 19 | 7 |
 | [Tess and Korede](TESS_KOREDE.md) | 0 | 10 | 4 | 3 | 0 | 10 | 6 | 4 |
 | [Tess and Bourn](TESS_BOURN.md) | 0 | 2 | 1 | 0 | 1 | 1 | 1 | 0 |
-| [Tess and Kain](TESS_KAIN.md) | 1 | 2 | 2 | 0 | 11 | 7 | 11 | 0 |
+| [Tess and Kain](TESS_KAIN.md) | 1 | 2 | 2 | 0 | 11 | 7 | 13 | 0 |
 | [Tess and Whitford](TESS_WHITFORD.md) | 5 | 9 | 1 | 11 | 0 | 6 | 10 | 24 |
 | [Tess and SecDef](TESS_SECDEF.md) | 0 | 1 | 0 | 0 | 0 | 2 | 3 | 0 |
 | [Tess and Eidolon](TESS_EIDOLON.md) | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 0 |
@@ -159,7 +159,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Victor and Ryu](VICTOR_RYU.md) | 0 | 0 | 1 | 0 | 2 | 0 | 1 | 0 |
 | [Victor and Diana](VICTOR_DIANA.md) | 0 | 0 | 3 | 0 | 0 | 0 | 2 | 0 |
 | [Victor and Leta](VICTOR_LETA.md) | 0 | 1 | 1 | 0 | 0 | 3 | 2 | 6 |
-| [Victor and Korede](VICTOR_KOREDE.md) | 0 | 3 | 4 | 2 | 0 | 4 | 8 | 3 |
+| [Victor and Korede](VICTOR_KOREDE.md) | 0 | 3 | 4 | 2 | 0 | 4 | 9 | 3 |
 | [Victor and Bourn](VICTOR_BOURN.md) | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 |
 | [Victor and Kain](VICTOR_KAIN.md) | 4 | 0 | 2 | 0 | 14 | 2 | 2 | 0 |
 | [Victor and Whitford](VICTOR_WHITFORD.md) | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 0 |
@@ -206,7 +206,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Leta and Bellatrix](LETA_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Leta and Jericho](LETA_JERICHO.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Korede and Bourn](KOREDE_BOURN.md) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
-| [Korede and Kain](KOREDE_KAIN.md) | 0 | 0 | 0 | 0 | 0 | 2 | 1 | 0 |
+| [Korede and Kain](KOREDE_KAIN.md) | 0 | 0 | 0 | 0 | 0 | 2 | 2 | 0 |
 | [Korede and Whitford](KOREDE_WHITFORD.md) | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 |
 | [Korede and SecDef](KOREDE_SECDEF.md) | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | [Korede and Eidolon](KOREDE_EIDOLON.md) | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -220,7 +220,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Bourn and Jericho](BOURN_JERICHO.md) | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 3 |
 | [Kain and Whitford](KAIN_WHITFORD.md) | 8 | 5 | 0 | 10 | 3 | 6 | 4 | 15 |
 | [Kain and SecDef](KAIN_SECDEF.md) | 0 | 6 | 0 | 0 | 0 | 2 | 3 | 0 |
-| [Kain and Eidolon](KAIN_EIDOLON.md) | 0 | 9 | 0 | 0 | 0 | 0 | 13 | 9 |
+| [Kain and Eidolon](KAIN_EIDOLON.md) | 0 | 9 | 0 | 0 | 0 | 0 | 14 | 9 |
 | [Kain and Bellatrix](KAIN_BELLATRIX.md) | 2 | 11 | 0 | 0 | 0 | 0 | 5 | 16 |
 | [Kain and Jericho](KAIN_JERICHO.md) | 6 | 2 | 0 | 0 | 2 | 0 | 0 | 7 |
 | [Whitford and SecDef](WHITFORD_SECDEF.md) | 1 | 4 | 0 | 1 | 0 | 2 | 1 | 0 |

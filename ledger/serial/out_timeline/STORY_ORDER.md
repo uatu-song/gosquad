@@ -2258,7 +2258,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 ## T5.2980
 
 **T5.2980.010** The final confrontation: Gloom Girl unmasks to her father, and the people are saved (920-P224; ruled)
-- Placed by: moves 24 to 28 are the confrontation (B-1004), moves 24 and 25 are taken, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
+- Placed by: moves 24 to 28 are the confrontation (B-1004), moves 24 to 26 are taken, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
 - Rulings: B-0993, B-0994, B-0995, B-0996, B-0999, B-1000, B-1004
 - Part of it, off the page: Tess Whitford, Chief John Whitford, The marchers, Caledonia Police (CCPD)
 

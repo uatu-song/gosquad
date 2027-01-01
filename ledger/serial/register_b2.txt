@@ -601,3 +601,4 @@ citybroken|710|Kain strikes the ring and Eidolon blankets the city (move 25, vil
 reedhat|340|Reed's hat, which Kain puts on||
 ambulancecall|710|"Ambulance! Let it through!": the march gets out of the Brutes' way||Let it through
 koredecorner|420|Korede's corner and the side street that goes all the way through||
+suitrewind|710|Diana, unseen, winds the five suits back about a minute (move 26, squad); nobody knows||winding the five suits back

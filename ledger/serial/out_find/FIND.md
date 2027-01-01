@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2396 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2397 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -357,6 +357,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Depression and isolation |  | 810-8 | book1/things/810-8_Depression_and_isolation.md; book2/things/810-8_Depression_and_isolation.md |
 | Diamond miners and strikers |  | 190-23 | book1/things/190-23_Diamond_miners_and_strikers.md |
 | Diana (Ahdia Prime) | Diana, Ahdia Prime, Ahdia-Prime, Prime | 100-P9 | book2/things/100-P9_Diana_Ahdia_Prime.md; book3/things/100-P9_Diana_Ahdia_Prime.md; book4/things/100-P9_Diana_Ahdia_Prime.md; book5/things/100-P9_Diana_Ahdia_Prime.md; book3/run/RUN.md |
+| Diana, unseen, winds the five suits back about a minute (move 26, squad); nobody knows | winding the five suits back | 710-P211 | book3/things/710-P211_Diana_unseen_winds_the_five_suits_back_about_a_min.md |
 | Direct thought |  | 830-10 | book1/things/830-10_Direct_thought.md |
 | Director Harriet Bourn | Bourn, Overseer | 100-55 | book1/things/100-55_Director_Harriet_Bourn.md; book2/things/100-55_Director_Harriet_Bourn.md; book3/things/100-55_Director_Harriet_Bourn.md; book3/run/RUN.md |
 | Disarm |  | 640-18 | book1/things/640-18_Disarm.md |
@@ -1919,7 +1920,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The machine that goes through the church hall's wall |  | 240-P9 | book3/run/RUN.md |
 | The Maghreb dig site | Maghreb | 460-10 | book1/things/460-10_The_Maghreb_dig_site.md |
 | The mailbox on Main Street |  | 360-19 | book1/things/360-19_The_mailbox_on_Main_Street.md |
-| The main fuse from the church hall |  | 330-P30 | book3/run/RUN.md |
+| The main fuse from the church hall |  | 330-P30 | book3/things/330-P30_The_main_fuse_from_the_church_hall.md; book3/run/RUN.md |
 | The main research lab | main research lab | 440-16 | book1/things/440-16_The_main_research_lab.md |
 | The man dressed as a night watchman who comes out to the vessel with her |  | 100-P64 | book3/run/RUN.md |
 | The man in the gray uniform at the elevator |  | 100-129 | book1/things/100-129_The_man_in_the_gray_uniform_at_the_elevator.md |

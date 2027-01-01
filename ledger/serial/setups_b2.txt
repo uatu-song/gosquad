@@ -1226,7 +1226,9 @@ N Joe's "at least for this purpose". Moves 24 to 28; no scene is placed yet.
 = wipeout
 J B-0992 "then the whole team wipeout threat should happen then"
 S B-0793@3 on its last move, 26
-N The threat falls where Diana acts, and the squad stepping out of the threat at move 25, squad has to be less dramatic than that (B-0992). No scene is placed yet.
+R B-1029@3 the five go down or nearly
+P* B-1031@3 winding the five suits back about a minute
+N Joe took both moves as shown (B-1029, B-1031). Diana isn't seen, and nobody knows. Halves for moves 25, villains and 26 aren't coded yet.
 = dadunmask
 J B-0994 "We can, sure. But look around. . . dad."
 S* B-0666 Kain, Whitford and the Secretary do not know who the squad are

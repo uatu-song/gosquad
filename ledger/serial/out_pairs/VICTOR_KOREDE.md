@@ -37,6 +37,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 - [Book 3] B-0871 (changed in part by B-0872): Victor finds him at the penthouse, feels bad about lying to him, and wants to make up for it. Joe: "Victor comes to the penthouse looking for Leah, finds Korede. Victor feels bad about lying to him, wants to make up for it. What did the opposition take at the courthouse steps?"
 - [Book 3] B-0872 (changed in part by B-0874): To make up for the lie, he takes Korede on a mission: kid friendly, a little risky, an act of revenge, but fun. Joe: "So to make up for lying to him, he takes Korede on a mission, kid friendly, a little risky, as an act of revenge but also fun."
 - [Book 3] B-0874: He goes as himself, not as Sable; Korede still doesn't know. Joe: "As himself, yeah, not as sable"
+- [Book 3] B-1031: Victor can't reach Korede when Kain gets there. Joe answered "Take it" to wording put to him.
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 337 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 338 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,15 +14,15 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 34 | 6 | 9 |
+| 100-2 | Ruth Carter | 35 | 6 | 9 |
 | 100-3 | Carl Tucker | 1 |  |  |
-| 100-12 | Ahdia Bacchus | 72 | 8 | 49 |
+| 100-12 | Ahdia Bacchus | 73 | 8 | 49 |
 | 100-16 | Ben Bukowski | 28 | 1 |  |
-| 100-19 | Tess Whitford | 91 | 2 | 6 |
-| 100-20 | Victor Hernandez | 20 | 3 | 1 |
+| 100-19 | Tess Whitford | 92 | 2 | 6 |
+| 100-20 | Victor Hernandez | 21 | 3 | 1 |
 | 100-21 | Leah Turner | 23 | 4 | 3 |
 | 100-22 | Dr. Jericho | 2 |  | 20 |
-| 100-23 | Harding Kain | 64 | 2 | 13 |
+| 100-23 | Harding Kain | 65 | 2 | 13 |
 | 100-32 | Chief John Whitford | 20 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 16 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
@@ -30,12 +30,12 @@
 | 100-73 | Reed, Kain's aide | 3 |  |  |
 | 100-76 | The Secretary of Defense | 21 |  | 1 |
 | 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 2 |  |  |
-| 100-P1 | Korede Owolowo | 22 | 4 | 6 |
+| 100-P1 | Korede Owolowo | 23 | 4 | 6 |
 | 100-P2 | Leta Owolowo | 44 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 6 |  | 1 |
 | 100-P6 | Geneva Windrow | 3 | 1 | 25 |
 | 100-P8 | Officer Webb | 23 |  |  |
-| 100-P9 | Diana (Ahdia Prime) | 17 |  | 19 |
+| 100-P9 | Diana (Ahdia Prime) | 18 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
 | 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 6 |  |  |
 | 100-P70 | The new leader of the movement, an unnamed citizen | 1 |  |  |
@@ -74,7 +74,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 10 |  | 41 |
-| 195-P4 | Eidolon | 47 | 8 | 25 |
+| 195-P4 | Eidolon | 48 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -90,7 +90,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 220-14 | The squad's wings | 2 |  |  |
-| 220-P2 | The squad's battle suits | 2 |  |  |
+| 220-P2 | The squad's battle suits | 3 |  |  |
 | 220-P8 | The weird CADENS weapons Ryu gets to test | 1 |  |  |
 | 220-P12 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | 2 |  |  |
 
@@ -149,6 +149,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 330-P1 | Korede's phone and stream | 3 |  |  |
+| 330-P30 | The main fuse from the church hall | 1 |  |  |
 | 330-P40 | The picture of Webb's face after Tess beats him | 1 |  |  |
 | 330-P43 | Webb's phone | 1 |  |  |
 | 330-P45 | The Page Six picture of Tess, used again in the news | 1 |  |  |
@@ -160,7 +161,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 340-5 | The squad's masks | 5 |  |  |
-| 340-10 | Kain's rings | 3 |  |  |
+| 340-10 | Kain's rings | 4 |  |  |
 | 340-P22 | Kain's fake hair | 4 |  |  |
 
 ## 350 Props: personal and household
@@ -182,7 +183,7 @@
 | 410-P25 | The courthouse | 14 |  |  |
 | 410-P27 | The strip club where Tess works | 5 |  | 1 |
 | 410-P28 | The pool hall | 2 |  |  |
-| 410-P29 | The church hall where Leta thanks the marchers | 9 |  |  |
+| 410-P29 | The church hall where Leta thanks the marchers | 10 |  |  |
 | 410-P34 | The secret government science facility | 2 |  |  |
 | 410-P37 | The river bank under the bridge | 2 |  |  |
 | 410-P38 | The houses above the river bank | 1 |  |  |
@@ -249,7 +250,7 @@
 | 610-3 | Tess's translocation (by FAERIS) | 2 |  | 2 |
 | 610-5 | Translocation (FAERIS) | 3 |  | 13 |
 | 610-13 | Ruth's callouts | 1 |  |  |
-| 610-P1 | Rewinding time | 1 |  |  |
+| 610-P1 | Rewinding time | 2 |  |  |
 | 610-P2 | FAERIS's field adaptive abilities (limited range) | 1 |  | 3 |
 | 610-P6 | How the Brutes are made: genetic modification, steroids, short-term gain | 1 |  |  |
 
@@ -319,13 +320,13 @@
 | 710-P189 | Tess takes Kain's hair in front of the cameras (move 24, squad) | 4 |  |  |
 | 710-P190 | Tess's blunder, out of rage and grief | 1 |  |  |
 | 710-P191 | The protesters stand as the squad's king in the final confrontation | 4 |  |  |
-| 710-P192 | The whole squad nearly wiped out, where Diana acts | 1 |  |  |
+| 710-P192 | The whole squad nearly wiped out, where Diana acts | 2 |  |  |
 | 710-P193 | Gloom Girl unmasks to her father: "look around. . . dad." | 4 |  |  |
 | 710-P194 | Whitford comes with cops, the National Guard, the crowd weapons and jets | 1 |  |  |
 | 710-P195 | Kain wins the election: the loss in Book 3 | 6 |  |  |
 | 710-P196 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) | 1 |  |  |
 | 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 2 |  |  |
-| 710-P198 | The final confrontation: moves 24 to 28, at the march | 20 |  |  |
+| 710-P198 | The final confrontation: moves 24 to 28, at the march | 21 |  |  |
 | 710-P199 | Eidolon blankets the city in fear and pain | 3 |  |  |
 | 710-P200 | Kain calls supporters in from across the country and incites a riot | 2 |  |  |
 | 710-P201 | Ahdia stands in front of Kain's cameras and says nothing | 2 |  |  |
@@ -335,6 +336,7 @@
 | 710-P205 | The ending of Book 3: Kain's win on TV, and Ahdia on the roof | 1 |  |  |
 | 710-P206 | Leah's hand moves while she's in a coma | 1 |  |  |
 | 710-P209 | Kain strikes the ring and Eidolon blankets the city (move 25, villains) | 1 |  |  |
+| 710-P211 | Diana, unseen, winds the five suits back about a minute (move 26, squad); nobody knows | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -346,10 +348,10 @@
 | 720-P37 | Ahdia Prime exists | 1 |  |  |
 | 720-P42 | Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") | 2 |  |  |
 | 720-P44 | Leta has always known who Tess is | 3 |  |  |
-| 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 2 |  |  |
+| 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 3 |  |  |
 | 720-P46 | How Bellatrix has access to Kain | 2 |  |  |
 | 720-P47 | Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version | 1 |  |  |
-| 720-P48 | The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md) | 2 |  | 4 |
+| 720-P48 | The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md) | 3 |  | 4 |
 | 720-P49 | One consciousness, not split: only one Kain clone has Kain's mind (working rule, not cemented) | 1 |  |  |
 
 ## 730 Story: lore and world history
@@ -767,8 +769,9 @@
 - B-1026 (changed in part by B-1029): Joe takes move 24, villains as six beats: Kain asks for a hat; the courthouse doors open on five Brutes with his face; he sends them in a straight line at the march, through his own people; Reed's 'Those are our voters, sir'; they pass through the squad, Ben can't stop one; they come out on the road facing the march. The woman is not in it.
 - B-1027: Working rule, a perhaps: there is only one consciousness, not split. When Kain creates a clone, only one of them has his consciousness; the Brutes have his genetics but are fairly brainless. The rule is slightly different for extra-dimensional beings like Bellatrix. Not cemented: this, translocating and Ahdia's time powers are to be monitored, tweaked, and then cemented.
 - B-1028: Any time something has to be looked up, check the codex first. Only if it is not there, look at the raw text or source material.
-- B-1029: Joe takes move 25, both sides as shown: Ruth's 'Ambulance!', the march pulls over and keeps walking, the Brutes run up an empty road; Kain strikes the ring, Eidolon comes in and blankets the city, the suits hold about a minute, the five go down or nearly, Kain stands bleeding ('They can still vote'), Eidolon: 'More.'
+- B-1029 (changed in part by B-1031): Joe takes move 25, both sides as shown: Ruth's 'Ambulance!', the march pulls over and keeps walking, the Brutes run up an empty road; Kain strikes the ring, Eidolon comes in and blankets the city, the suits hold about a minute, the five go down or nearly, Kain stands bleeding ('They can still vote'), Eidolon: 'More.'
 - B-1030: Joe says yes to everything, answering that moves 1 to 14 had not had the same yes as moves 15 on. After the run: move on to treatment polish; shut down and archive the story engine; have an agent generate a timestamped log of the development from the notes, for a separate non-fiction book on the method and challenges of writing books this way. Whether the engine stops before or after moves 26 to 28 is asked of Joe on a card.
+- B-1031: Joe takes move 26, both sides as shown, with Diana, unseen, winding the five suits back about a minute (suits only, no people; nobody knows). Squad: suits return, Ruth, Ahdia and Tess go for Kain, he strikes the ring, Tess could take the ring and hits him first, the suits stop. Villains: Kain comes down into the road and takes the church hall fuse from Korede's hand; Victor can't reach them.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

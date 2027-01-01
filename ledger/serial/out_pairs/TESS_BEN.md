@@ -119,6 +119,7 @@ On record between the two themselves: 5 lines from Book 1's pages, 4 from Joe's 
 - [Book 3] B-1016 (changed in part by B-1017): He stops her by being a witness: having him there is enough for her not to take it further. She walks away past him, and he looks at her with something like recognition, not judgement, not approval. Joe: "He did stop her but by being a witness. He wouldn't have judged either way, but simply having him there gave her enough consciousness not to take it further. When she's done, she walks away past Ben who stares at her wit..."
 - [Book 3] B-1017 (changed in part by B-1018): What passes between them there is wordless. Joe answered "Wordless." to wording put to him.
 - [Book 3] B-1018: As taken: he comes across, nobody speaks, her fist doesn't come down, she walks away past him, and he follows her. Joe answered "take it" to wording put to him.
+- [Book 3] B-1020: In the MCC, before they go, he does up her gloves for her. Joe answered "yes" to wording put to him.
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

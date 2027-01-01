@@ -269,7 +269,7 @@ e r_b3m48 T5.2970.020 ruled | Kain opens the courthouse doors on five Brutes wit
 e r_b3m49 T5.2970.030 ruled | Ruth yells "Ambulance!", the march pulls over, and the Brutes run up an empty road | Book 3, move 25, squad; ratified
  b B-1029 B-0992 B-0993
  w ruth,ahdia,tess,ben,victor,korede
-e r_b3final T5.2980.010 ruled | The final confrontation: Gloom Girl unmasks to her father, and the people are saved | moves 24 to 28 are the confrontation (B-1004), moves 24 and 25 are taken, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
+e r_b3final T5.2980.010 ruled | The final confrontation: Gloom Girl unmasks to her father, and the people are saved | moves 24 to 28 are the confrontation (B-1004), moves 24 to 26 are taken, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
  b B-0993 B-0994 B-0995 B-0996 B-0999 B-1000 B-1004
  w tess,whitford,marchers,ccpd
 e r_b3election T5.2980.020~2989.900 span | The election: Kain wins it | a few months after the final confrontation (B-1003), and before the last scene, where it's on TV (B-1019); no date is ruled

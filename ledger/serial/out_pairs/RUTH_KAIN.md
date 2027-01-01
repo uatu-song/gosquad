@@ -50,6 +50,7 @@ On record between the two themselves: 4 lines from Book 1's pages, 4 from Joe's 
 - [Book 3] B-0969 (changed in part by B-0970): As she walks away he shouts that she's a vigilante and the Go Squad are her gang; she tells him where he can "go squat" and leaves with her middle finger up. Joe: "A moment as she's walking away. "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" She turns around, hands in her hoodie pockets, Clicks her teeth and chuckle..."
 - [Book 3] B-0970: Kain is the one who shouts at her. Joe answered "Kain" to wording put to him.
 - [Book 3] B-0983 (changed in part by B-0991): At move 22 she holds his ring hand, so he can't tell Eidolon anything. Joe: "other than that, yes"
+- [Book 3] B-1031: Once the suits come back, she goes for him with Ahdia and Tess. Joe answered "Take it" to wording put to him.
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
