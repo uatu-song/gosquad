@@ -83,3 +83,7 @@ After his answers the move was rated again and cleared at 7.2.
 ## Move 11, what the board's line means (Joe, Dec 31 2026, 8:04 PM)
 "Ben's running an investigation, right? Well, he's no tech whiz, but Tess is, so she's the one somehow blocking Kain from seeing what Ben's doing--he uncovers the link to Kain and bennett"
 Learn: Kain's line at Tess with Ben behind her = Tess's tech cover over Ben's investigation. Use Joe's words; how she blocks it is not set.
+
+## Move 11, squad (Joe, Dec 31 2026, 8:06 PM)
+"Okay. I guess it can be something like a hitman, a sniper bullet that mysteriously disappears (Diana)."
+Learn: Diana's hidden moment at move 11 is the bullet vanishing. Nobody sees her or knows. Target and place asked, not yet answered.

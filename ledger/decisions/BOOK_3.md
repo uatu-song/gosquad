@@ -1297,3 +1297,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ben is running an investigation; he is no tech whiz, Tess is; Tess is the one blocking Kain from seeing what Ben is doing; Ben uncovers the link to Kain and Bennett
 
 **Filed:** ARCS:CHR-BEN, ARCS:CHR-TESS, ARCS:CHR-KAIN
+
+## 2026-12-31: move 11, squad: what steps into Kain's line (B-0881)
+
+**Joe, verbatim:** "Okay. I guess it can be something like a hitman, a sniper bullet that mysteriously disappears (Diana)."
+
+**Ruled:** something like a hitman, a sniper bullet that mysteriously disappears (Diana)
+
+**Filed:** ARCS:CHR-DIANA, ARCS:CHR-KAIN
