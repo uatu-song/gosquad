@@ -1705,3 +1705,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** A man counting to sixty with the canister is not technical nor realistic. Out. The release has to be technical and realistic. Joe does not want to have to supply the nitty gritty himself.
 
 **Filed:** book-level; amends B-0931
+
+## 2026-12-31: Eidolon must be embodied in Book 3 (B-0933)
+
+**Joe, verbatim:** "Eidolon didn't work as a gas entity before. He won't work now, either. He has to be embodied. So SecDef either got Kain to build another clone (the US government does not have this tech, it's tech that Bellatrix gave Kain to make his own clones. Only he can do it. Or, SecDef utilized what tech they do have. They robocop him, or something. Or, since we last saw them turn Eidolon into a liquid (right?), the sick thing would be to force a soldier to ingest or inject it, turning him into a husk for Eidolon to inhabit."
+
+**Ruled:** Eidolon as a gas entity does not work. He has to be embodied. How is NOT chosen; Joe named three ways: Kain builds another clone (only Kain has that tech, from Bellatrix; the US government does not); the Secretary uses the tech the government does have ('robocop him, or something'); or a soldier is forced to ingest or inject the liquid and becomes a husk Eidolon inhabits.
+
+**Filed:** ARCS:CHR-EIDOLON
