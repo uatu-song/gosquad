@@ -3676,15 +3676,15 @@
     ]
    ],
    [
-    "Tess finds a note at home, up against Isaiah's photograph. \"At the hall. This beats a towel. Bring coffee.\" She goes over the roofs with it, working out how to tell Leta both things.",
+    "Tess finds a note at home, up against Isaiah's photograph. \"At the hall. This beats a towel. Bring coffee.\" She goes straight back out, over the roofs, because it's quicker, and because she feels like it.",
     "Her steward's pick, and Leta's note.",
     [
      "Tess"
     ]
    ],
    [
-    "Officer Webb's near the end of his shift, by himself. He stops to see if they're all right. \"Good morning.\" He tells them kindly that the worst is over, and they should go home. Nobody leaves. Leta puts the broom down and walks up to him. \"There's no door. You can still knock.\"",
-    "Charisma a little high. Nobody sent him.",
+    "Officer Webb's near the end of his shift, by himself. He stops to see if they're all right. \"Good morning.\" Leah says it back without looking up. Then she looks up. \"You don't get one,\" she says. He tells them kindly to go home. Nobody leaves. \"Let's have those hands out where I can see them, folks, and we'll all get home.\" He opens the strap on his holster. He does it at every stop. Leta puts the broom down and walks up to him. \"There's no door. You can still knock.\"",
+    "Charisma a little high. Nobody sent him, and the strap's open before anything else comes in.",
     [
      "Webb",
      "Leta",
@@ -3692,8 +3692,8 @@
     ]
    ],
    [
-    "Eidolon comes in low over the rubble. People wake up shouting. Leta goes to each of them with her hand out and talks them down. Then it gets into Webb. His left palm's out, asking for calm. His right hand's undone the strap, without him deciding to. It's on the gun.",
-    "Timing and nerve low. Eidolon only turns up what's already there.",
+    "Eidolon comes in low over the rubble. People wake up shouting. Leta goes to each of them with her hand out and talks them down. Leah's the only one who knows what it is. \"It's my knee,\" she says, in a whisper, and nobody hears. It gets to Webb last. It hurts him, and that's all it does. His left palm's out, and it's shaking. His right hand's on the gun, where he put it.",
+    "Timing and nerve low. What Webb thinks about that room was there when he walked up.",
     [
      "Webb",
      "Leta",
@@ -3702,7 +3702,7 @@
     ]
    ],
    [
-    "He's hurting, he's scared, and he's the next one. She's known who he is the whole time. \"It's got all of us. It's not you. Breathe out.\" She puts her hand out to take his, and looks back over her shoulder. \"Can somebody get him a chair, he's—\" He fires, once. She drops.",
+    "He's hurting, and he's the next one. She's known who he is the whole time. She'll make him say Isaiah's name when he can breathe. \"It hurts. I know it does. Breathe out.\" She puts her hand out to take his, and looks back over her shoulder. \"Can somebody get him a chair, he's—\" Leah picks one up. He fires, once. Leta drops.",
     "\"Webb kills Leta\"",
     [
      "Webb",
@@ -3767,9 +3767,9 @@
     ]
    ]
   ],
-  "rests_on": "Isaiah Bennett. Webb's uniform. The marcher who asked what time. Korede's chairs. The sleeve.",
+  "rests_on": "Isaiah Bennett. Webb's uniform, and every pocket. The marcher who asked what time. Korede's chairs. The sleeve.",
   "rests_why": "Book 2; moves 7, 13, 14, 15, 17 and 18, squad.",
-  "honors_to": "Everybody has to be told. Webb's alive and has his story. Leah's out of it. Eidolon's all over the city.",
+  "honors_to": "Webb's still standing there, where forty people saw him. Everybody has to be told. Leah's out of it. Eidolon's all over the city.",
   "honors_to_why": "The board: Leah's last piece is gone, and the squad moves next.",
   "present": [
    "About forty marchers"
