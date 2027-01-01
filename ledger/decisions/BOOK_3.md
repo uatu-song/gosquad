@@ -1825,3 +1825,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** At move 16 the Go Squad arrive at the march, in style: a dramatic superhero entrance. Replaces the docks as the setting for move 16, squad.
 
 **Filed:** book-level; replaces B-0911
+
+## 2027-01-01: move 16, squad: smoke bombs and the instant change (B-0948)
+
+**Joe, verbatim:** "No, they don't slip away. What's Go Squad's signature move? Smoke bombs. Once Ruth arrives, they instantly change costumes because Ahdia's powers allows them to seem like that."
+
+**Ruled:** Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant.
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-RUTH; amends B-0947
