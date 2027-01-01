@@ -2507,3 +2507,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** For now, the mysterious woman who spoke with Kain in Book 1 is Geneva, not a body Bellatrix uses. Translocating, stopping time and making new clones must be used judiciously, or it becomes a question of why they aren't used all the time. Why Bellatrix doesn't just make a new clone needs a rational reason, not yet given.
 
 **Filed:** book-level; amends B-0989
+
+## 2027-01-01: move 24, villains: taken (B-1026)
+
+**Joe, verbatim:** "Card 'Take move 24, villains as these six beats?': Take it"
+
+**Ruled:** Joe takes move 24, villains as six beats: Kain asks for a hat; the courthouse doors open on five Brutes with his face; he sends them in a straight line at the march, through his own people; Reed's 'Those are our voters, sir'; they pass through the squad, Ben can't stop one; they come out on the road facing the march. The woman is not in it.
+
+**Filed:** book-level; amends B-1024
