@@ -5,7 +5,7 @@ File numbers count halves. Earlier: `QC_RUN1_MOVE_55.md` is move 28, squad ("dad
 **When:** straight after, and then the next few days. Then a few months later.
 
 ## The board
-Mate. Whitford's queen lands beside the squad's king, and the small piece he shares with the Secretary holds it up. It's been standing there since move 2. The king isn't taken. It's got nowhere left to go. The squad have more left on the board than the other side does, and they've lost. Whitford holds the queen by himself, and the dice are his(+100 on a win-chance scale, and it's over).
+Mate. Whitford's queen lands beside the squad's king, and the small piece he shares with the Secretary holds it up. It's been standing there since move 2. The king isn't taken. It's got nowhere left to go. The squad have more left on the board than the other side does, and they've lost. Whitford holds the queen by himself, and the dice are his (+100 on a win-chance scale, and it's over).
 
 ## The dice (every result is read; Whitford's)
 Luck low (-7). Nerve low (-4). Skill a little high (+1). Charisma a little high (+2). Notice a little high (+2). Insight a little low (-2). Timing a little low (-2). Cost a little low (-1). Changes: everybody on the other side gains 1 morale: Kain, Whitford, the Secretary, Bellatrix and Eidolon. Everybody on the squad's side loses 1: Tess, Ruth, Ben, Victor, Ahdia, Ryu, Bourn and Korede. Whitford's confidence goes up 1.
