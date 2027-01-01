@@ -1188,13 +1188,13 @@ Story time T5.2920.105 (provisional, not on the timeline). Cleared: shown to Joe
 2. That evening, in the unmarked garage that leads into CADENS. Bourn gives Mack one of two coffees. "The dressing room. It was me." "Next time, ma'am, I drive." Ryu is taping a line on the floor for the officers. "It's loud, but only to your bones."
    Known by: Bourn, Ryu, Mack.
 3. Kain walks in with three guards, through an arch that wasn't there last week. Ryu's screen gives everybody's age, from their bones. Thirty-four. Forty-one. Twenty-nine. Eleven weeks. He checks the door against a slip of paper and puts it back in his pocket.
-   Known by: Kain, Bourn, Ryu.
+   Known by: Kain, Bourn, Ryu, Mack.
 4. "Director. You called on me, so I'm calling on you." "You were on television at the time. I watched." "He's eleven weeks old," says Ryu. "The locked cabinet, doctor. All of it." She lets Kain finish first. "When I win, I sign your budget. Leave me alone and you'll keep it." "No. A little to the left, please."
-   Known by: Kain, Bourn, Ryu.
+   Known by: Kain, Bourn, Ryu, Mack.
 5. The first one hums at the note a skeleton rings at, and the guards can't hold their guns. Ryu's nose bleeds. The second is a lamp, and whoever's in it feels everything half a second late. An officer steps into it, and Mack walks them back by the belt. Kain looks at the third, interested. "What does that one do?"
-   Known by: Kain, Bourn, Ryu.
+   Known by: Kain, Bourn, Ryu, Mack.
 6. It makes a body live the years it skipped. His own hair grows in and lifts the false hair off. He gets old, and sags, and starts to run, and he keeps asking Bourn why. "I said instant. It isn't instant." "Director, he's still talking." Forty seconds. Mack has put his coffee down. "They saw all of it, ma'am," he says, about the guards. "Let them tell him. He can't complain without saying which of him died."
-   Known by: Kain, Bourn, Ryu.
+   Known by: Kain, Bourn, Ryu, Mack.
 7. Inside the hour the Secretary rings, with the courthouse holding on the other line. Three guards say they watched Mr. Kain die. Mr. Kain is at dinner. "Do I know what you keep down there? I thought I did. That little demonstration cost eleven million dollars." "Put the figure in writing." "Will I? I don't believe I'll have to." The last time she told him that, he let it drop.
    Known by: Secretary of Defense, Bourn.
 
@@ -1237,5 +1237,58 @@ Story time T5.2920.105 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-76.3.p14.500.009 | The Secretary of Defense | Relationship | she has lost his good graces | 100-55 Director Harriet Bourn |
 | 520-5.3.p14.200.003 | CADENS | Fact | has lost the Secretary's good graces; he now has a reason to go after it | 100-76 The Secretary of Defense |
 
+## Move 15, squad: cleared, not ratified
+
+Story time T5.2920.110 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910). The players' picks: the Secretary sending a man to open the bottle on the crowd, Ahdia emptying it by mistake, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church.
+
+1. That night, still at the church. A polite man in a plain coat walks out to the middle of the street with a steel bottle. It has a tap, and a slot down the side. The black water in it leans toward the crowd. He opens the tap and starts counting to sixty. Everybody near him takes hold of the place that was already sore, and then they start to run.
+   Known by: Ahdia, Tess, Leta, Korede.
+2. Ahdia's rib has her bent over. There are phones everywhere. She gets up and walks, against everybody leaving. "Get them back," she says to Tess, without looking round. "Stay there," she tells Leta.
+   Known by: Ahdia, Tess, Leta.
+3. Leta gets out in front of the people running, and walks, so they have to slow down. "Up on the curb. Hold on to somebody." Tess takes the rest up the side street. A man's holding a knee that nobody touched. She's seen this before. At the march it was fear.
+   Known by: Tess, Leta.
+4. Ahdia puts her hand on the handle, next to the man's. It hurts, and she stays. "What happens at sixty?" He doesn't know. "Then give it to me." He lets go. She turns the tap the wrong way, and it opens all the way. When she's got it back there's nothing in the slot. "It's empty. It's done."
+   Known by: Ahdia, Tess, Leta.
+5. "I don't do 'stay there,'" says Leta, and puts the key in her pocket. Tess covers the thing with her hoodie. She's looking at people's shoes, and they're wet. "Where'd it go?" Once Leta's over with Korede: "That was like the march. I'm not sure. I'm telling you anyway." "It stopped," says Ahdia. "I felt it stop."
+   Known by: Ahdia, Tess.
+6. The Secretary, on the phone at a dark window. "Did it work?" Three women, the man thinks. "Does anybody know it was ours? No. Then it wasn't." He puts the phone down, and he's still at the window when it gets light.
+   Known by: Secretary of Defense.
+7. It's late when the street lets go. The black water has been lying low among their feet all this time. When they leave, it leaves with them. A man who was only ever frightened is limping, and can't say when he hurt his leg.
+   Known by: Eidolon.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-P55.3.p15.600.001 | The man in the plain coat who opens the bottle on the crowd | Acts | opens the tap on the crowd and counts to sixty | 190-P31 The people Leta brings to the courthouse steps |
+| 250-P16.3.p15.100.001 | What the Secretary uses to shackle Eidolon | On the page | a steel bottle with a tap and a slot down the side | 100-P55 The man in the plain coat who opens the bottle on the crowd |
+| 195-P4.3.p15.100.001 | Eidolon | On the page | black water in the bottle, leaning toward the crowd | 410-P29 The church hall where Leta thanks the marchers |
+| 730-P17.3.p15.100.002 | Eidolon feeds on pain as well as fear, and inflicts it | On the page | everybody near takes hold of the place that was already sore | 190-P31 The people Leta brings to the courthouse steps |
+| 190-P31.3.p15.600.004 | The people Leta brings to the courthouse steps | Acts | start to run |  |
+| 100-12.3.p15.230.002 | Ahdia Bacchus | Body | her rib has her bent over |  |
+| 100-12.3.p15.600.018 | Ahdia Bacchus | Acts | walks toward the man against everybody leaving | 100-P55 The man in the plain coat who opens the bottle on the crowd |
+| 100-12.3.p15.600.019 | Ahdia Bacchus | Acts | "Get them back." | 100-19 Tess Whitford |
+| 100-12.3.p15.500.009 | Ahdia Bacchus | Relationship | gives her the crowd without looking round | 100-19 Tess Whitford |
+| 100-12.3.p15.600.020 | Ahdia Bacchus | Acts | "Stay there." | 100-P2 Leta Owolowo |
+| 100-P2.3.p15.600.029 | Leta Owolowo | Acts | gets out in front of the people running and walks, so they slow down | 190-P31 The people Leta brings to the courthouse steps |
+| 100-19.3.p15.600.024 | Tess Whitford | Acts | takes the rest up the side street | 190-P31 The people Leta brings to the courthouse steps |
+| 100-19.3.p15.620.051 | Tess Whitford | Knows | has seen this before; at the march it was fear | 195-P4 Eidolon |
+| 100-12.3.p15.600.021 | Ahdia Bacchus | Acts | puts her hand on the handle next to his and asks him to give it to her | 100-P55 The man in the plain coat who opens the bottle on the crowd |
+| 100-P55.3.p15.600.002 | The man in the plain coat who opens the bottle on the crowd | Acts | lets go | 100-12 Ahdia Bacchus |
+| 100-12.3.p15.600.022 | Ahdia Bacchus | Acts | turns the tap the wrong way and empties it | 250-P16 What the Secretary uses to shackle Eidolon |
+| 100-12.3.p15.200.002 | Ahdia Bacchus | Fact | believes it's gone: "It's empty. It's done." | 195-P4 Eidolon |
+| 710-P163.3.p15.100.001 | Eidolon is loose | On the page | out of the bottle, by her mistake | 100-12 Ahdia Bacchus |
+| 100-P2.3.p15.600.030 | Leta Owolowo | Acts | "I don't do 'stay there.'" Puts the key in her pocket | 100-12 Ahdia Bacchus |
+| 330-P31.3.p15.100.003 | Leta's key to the church hall | On the page | into her pocket | 100-P2 Leta Owolowo |
+| 340-P14.3.p15.610.001 | Tess's hoodie | Used | dropped over the empty bottle | 250-P16 What the Secretary uses to shackle Eidolon |
+| 100-19.3.p15.600.025 | Tess Whitford | Acts | sees their shoes are wet and asks where it went |  |
+| 100-19.3.p15.600.026 | Tess Whitford | Acts | tells her, low, out of Leta's hearing, that it was like the march | 100-12 Ahdia Bacchus |
+| 100-19.3.p15.500.020 | Tess Whitford | Relationship | isn't sure and tells her anyway | 100-12 Ahdia Bacchus |
+| 100-12.3.p15.200.003 | Ahdia Bacchus | Fact | doesn't take it up: "I felt it stop." | 100-19 Tess Whitford |
+| 100-76.3.p15.600.025 | The Secretary of Defense | Acts | asks on the phone if it worked, and decides nobody will know it was theirs | 100-P55 The man in the plain coat who opens the bottle on the crowd |
+| 100-76.3.p15.200.003 | The Secretary of Defense | Fact | has lost what he had over Kain | 100-23 Harding Kain |
+| 195-P4.3.p15.600.003 | Eidolon | Acts | goes home with the crowd, low among their feet | 190-P31 The people Leta brings to the courthouse steps |
+| 100-P56.3.p15.230.001 | The marcher who goes home limping | Body | was only frightened, and is limping, and can't say when he hurt his leg |  |
+| 195-P4.3.p15.630.001 | Eidolon | Setup planted | loose in the city, and nobody there knows it | 190-9 The people of Caledonia |
+
 ## Not coded
 
+- Move 15, villains: written, not coded yet (coded when the Book 3 thread sends it).

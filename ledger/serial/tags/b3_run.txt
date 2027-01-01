@@ -677,3 +677,34 @@ cleared 28 | T5.2920.105 | shown to Joe, who has not ratified it. What Joe ruled
 28.7 secdef act | "I don't believe I'll have to." | bourn
 28.7 secdef bond | she has lost his good graces | bourn
 28.7 cadens fact | has lost the Secretary's good graces; he now has a reason to go after it | secdef
+cleared 29 | T5.2920.110 | shown to Joe, who has not ratified it. What Joe ruled: the same location, they take whatever was shackling Eidolon, and he's loose from here (B-0908 to B-0910). The players' picks: the Secretary sending a man to open the bottle on the crowd, Ahdia emptying it by mistake, none of the three meaning to free him, Tess telling Ahdia it was like the march, and the rest; that night, still at the church
+29.1 bottleman act | opens the tap on the crowd and counts to sixty | marchers3
+29.1 shackle on | a steel bottle with a tap and a slot down the side | bottleman
+29.1 eidolon on | black water in the bottle, leaning toward the crowd | churchhall
+29.1 eidolonpain on | everybody near takes hold of the place that was already sore | marchers3
+29.1 marchers3 act | start to run
+29.2 ahdia body | her rib has her bent over
+29.2 ahdia act | walks toward the man against everybody leaving | bottleman
+29.2 ahdia act | "Get them back." | tess
+29.2 ahdia bond | gives her the crowd without looking round | tess
+29.2 ahdia act | "Stay there." | leta
+29.3 leta act | gets out in front of the people running and walks, so they slow down | marchers3
+29.3 tess act | takes the rest up the side street | marchers3
+29.3 tess know | has seen this before; at the march it was fear | eidolon
+29.4 ahdia act | puts her hand on the handle next to his and asks him to give it to her | bottleman
+29.4 bottleman act | lets go | ahdia
+29.4 ahdia act | turns the tap the wrong way and empties it | shackle
+29.4 ahdia fact | believes it's gone: "It's empty. It's done." | eidolon
+29.4 eidolonloose on | out of the bottle, by her mistake | ahdia
+29.5 leta act | "I don't do 'stay there.'" Puts the key in her pocket | ahdia
+29.5 hallkey on | into her pocket | leta
+29.5 tesshoodie use | dropped over the empty bottle | shackle
+29.5 tess act | sees their shoes are wet and asks where it went
+29.5 tess act | tells her, low, out of Leta's hearing, that it was like the march | ahdia
+29.5 tess bond | isn't sure and tells her anyway | ahdia
+29.5 ahdia fact | doesn't take it up: "I felt it stop." | tess
+29.6 secdef act | asks on the phone if it worked, and decides nobody will know it was theirs | bottleman
+29.6 secdef fact | has lost what he had over Kain | kain
+29.7 eidolon act | goes home with the crowd, low among their feet | marchers3
+29.7 limpingman body | was only frightened, and is limping, and can't say when he hurt his leg
+29.7 eidolon setup | loose in the city, and nobody there knows it | public

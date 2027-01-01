@@ -465,3 +465,6 @@ weaponhum|220|The weapon that hums at the note a skeleton rings at||
 weaponlamp|220|The lamp that makes a body feel everything half a second late||
 weaponyears|220|The weapon that makes a body live the years it skipped||
 doorslip|330|Kain's slip of paper with the CADENS door on it||
+bottleman|100|The man in the plain coat who opens the bottle on the crowd||
+limpingman|100|The marcher who goes home limping||
+tesshoodie|340|Tess's hoodie||

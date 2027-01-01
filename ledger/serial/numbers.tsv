@@ -187,6 +187,8 @@
 100	P52	clubroxanne		Roxanne, a dancer at Tess's club
 100	P53	machinedriver		The driver of the machine at the church hall
 100	P54	garagekain		The Kain copy, eleven weeks old, who goes to CADENS
+100	P55	bottleman		The man in the plain coat who opens the bottle on the crowd
+100	P56	limpingman		The marcher who goes home limping
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -616,6 +618,7 @@
 340	P11	tshirts		The t-shirts under the squad's gear
 340	P12	nameplate		Webb's nameplate
 340	P13	kaincoat		Kain's coat
+340	P14	tesshoodie		Tess's hoodie
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags
