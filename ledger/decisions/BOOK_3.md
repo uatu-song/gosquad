@@ -1385,3 +1385,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Same event. Leta dies first; Leah's sacrifice to save Tess comes after. Leta's death is before move 18's blow, not on it
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-LEAH, ARCS:CHR-TESS
+
+## 2026-12-31: where Leta's death falls (B-0892)
+
+**Joe, verbatim:** "WEBB KILLS LETA"
+
+**Ruled:** Webb kills Leta. Placement is Claude's reading, told to Joe: move 18, villains (the only half Webb's piece acts in), Leta killed first, then Leah's sacrifice for Tess in the same event
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-WEBB, ARCS:CHR-LEAH; amends B-0891

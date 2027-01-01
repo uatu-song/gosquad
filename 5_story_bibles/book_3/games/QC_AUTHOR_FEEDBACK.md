@@ -120,3 +120,8 @@ Learn: Ahdia is the one who brings them together. Place asked, not yet answered.
 ## Move 13, squad, setting (Joe, Dec 31 2026, 8:47 PM)
 "the strip club again, why not. Ahdia brings Leta there. The strippers are all friends of theirs, so they all support it too, when they kiss and make up, they clap and some cry"
 Learn: warm, public, funny, with an audience that loves them. Tess is the bouncer there (B-0829), not a dancer.
+
+## Leta's death and Leah's sacrifice (Joe, Dec 31 2026, 8:49 to 8:50 PM)
+"so 18 isn't it. it's before. The sacrifice is to saver tess after leta dies in the same event"
+"WEBB KILLS LETA"
+Learn: one event. Webb kills Leta first; Leah's sacrifice to save Tess follows. Never offer a version where anyone or anything else is behind Leta's death. Placing both in move 18, villains is the thread's reading, told to Joe.
