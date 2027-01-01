@@ -2818,3 +2818,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Taken by Joe on a card. JOE'S OWN: the CR-8 as Ryu's improvement; she uses the injector on herself before she transcends; she transcends anyway and is face to face with Bellatrix again; she is inexplicably pulled back to Earth; it took a minute. THE TREATMENT THREAD'S, TAKEN BY JOE: Ryu gives her the untested, slow CR-8 with her CR-7 at the penthouse; at the convention Geneva is shot, Ahdia rewinds it and burns everything she has left; nothing happens at first when she injects; the corridor of doors, Bellatrix has been waiting, the doors shut until the only way left is toward her; Bellatrix reaches for her and misses; she wakes on the hall floor with the empty injector in her leg, has nothing left to stop time with, and the same shot happens.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-1040
+
+## 2027-01-01: the CR-8 scene: Bellatrix confused, the reader too, the battlesuit (B-1042)
+
+**Joe, verbatim:** "On 'and she doesn't know what did it. Bellatrix reaches for her and misses.': I assume you mean Bellatrix is confused. The reader should be as well, and only get reminded by the reveal of the auto-injector in the leg. Also, Ahdia should be wearing her brother's battlesuit like she was at the end of book 1."
+
+**Ruled:** When Ahdia is pulled back, Bellatrix is confused. The reader should be confused as well, and is only reminded by the reveal of the auto-injector in her leg. Ahdia is wearing her brother's battlesuit, as at the end of Book 1.
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-BELLATRIX; amends B-1041
