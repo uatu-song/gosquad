@@ -32,7 +32,7 @@ How this half does it isn't the author's.
   10. In the evening Webb has his dinner in front of the television. They show Kain saying it again. Webb's looking for the remote. He goes to the door with his plate, and there's nobody in the hallway. He takes it that it's all over, then.
   11. Across the street there's somebody in the bus shelter, in a gray hood. A bus comes, and it goes.
   12. He's out of gum. There's a place that's open all night, but it's a good walk. He'll go after the movie.
-  13. Kain hasn't slept properly for two days. He's on the cot by eight, with the lamps on. It's dark down at the end, past the last tank. There are eleven of him standing along that wall, and he doesn't count them. There are twelve people standing there.
+  13. Kain hasn't slept properly for two days. He's on the cot by eight, with the lamps on. Down past the last tank somebody's saying please. It's one of the guards, who'd been told not to come down. Nobody goes by. Kain turns over. After a while it's quiet.
 
 **How the dice read (Kain)**
 - **Luck, high:** the chief rang up and warned him. He'd never have got there otherwise.
@@ -47,13 +47,15 @@ How this half does it isn't the author's.
 
 - **The board in the story:** the chief was about to say it, and then there'd have been nothing left for any of them to stand behind. So Kain stands in front of the chief. It works, and it's the wrong thing. He could have had Webb brought in somewhere safe, and that would've stopped it as well. He leaves him sitting where he is, right in front of the squad, and takes his men away. And the squad had a hand in it. They've frightened him so badly that he can't think about anybody else. He'd never have moved this fast if nobody'd stood by that bed. So that's what stopped the chief, just as he was going to say it.
 - **What the reader sees:** a man who's being brave on television, and has to peel his own hand off. And a policeman who got as far as two words.
-- **Who knows what:** Kain knows about the bridge, and that somebody wanted something said. He doesn't know what Whitford was going to say, and he doesn't ask. Whitford doesn't tell him. He's still got the list, and nobody's seen it on him. He knows now that he wanted to be stopped. Kain thinks it's Bourn's people who are doing this, and that he's next. He thinks Eidolon's locked up. He's slept one night in the same room, and there are always men standing along that wall. Webb doesn't know who put the men there, or why they've gone. He's seen somebody waiting for a bus. The squad have seen the television, like everybody else. They don't know the men have gone. One of them does.
-- **Where the rest are:** Eidolon's under TRIOMF, against the wall. He's been standing there since last night, in the dark end, like one more of them. Leah hasn't woken up.
+- **Who knows what:** Kain knows about the bridge, and that somebody wanted something said. He doesn't know what Whitford was going to say, and he doesn't ask. Whitford doesn't tell him. He's still got the list, and nobody's seen it on him. He knows now that he wanted to be stopped. Kain thinks it's Bourn's people who are doing this, and that he's next. He's got Eidolon between him and the door, and he thinks that'll do. He doesn't know why his hand hurts. Webb doesn't know who put the men there, or why they've gone. He's seen somebody waiting for a bus. The squad have seen the television, like everybody else. They don't know the men have gone. One of them does.
+- **Where the rest are:** Eidolon's under TRIOMF, in with the tanks, and nobody's supposed to go down there. Leah hasn't woken up.
 - **Rests on:** "There were two," and the list face up, last night; "An officer's been placed on leave," and the two men and the lawyer, and the empty shelter, at move 19, villains; Kain's hands closing on the blanket, at move 20, villains; "Yes, sir," all through.
 - **Leads to:** Webb's going out for gum, and there's nobody with him.
 - **Takes away:** Leta's name was going to be in it, and nobody's ever going to know that but him.
 - **Present:** the press. Reed. Kain's two men.
-- **Invented for this half:** the sentence; the hand that won't open; the clapping; the ride; the plate; eleven and twelve; all the lines.
+- **Invented for this half:** the sentence; the hand that won't open; the clapping; the ride; the plate; the guard who went down; all the lines.
 - **Picked, not settled by the author:** everything except that Kain gets in front of Whitford. That he takes the men off Webb's door to do it. That it's Tess in the shelter, and nobody says so.
 
-**Corrected once after rating:** how Kain knows about the bridge; why he hasn't seen who's against the wall; what the other block was; the squad's part in it; "before she finished"; when things happen that night.
+**Corrected once after rating:** how Kain knows about the bridge; what the other block was; the squad's part in it; "before she finished"; when things happen that night.
+
+**Changed at the author's word (B-0971, B-0977, B-0978, B-0983):** beat 13, and the notes that go with it.
