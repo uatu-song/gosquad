@@ -257,3 +257,4 @@ R 55.9 He crouches, and puts it down in the road, pointing away from both of the
 = Who Diana is | LATER | B-0774 B-1031 | Joe's draft of what Diana says next is in PRIME_MONOLOGUE_AND_NAMING_DIANA.md.
 S 56.11 "Don't do that. Trust."
 = Bellatrix's tenderness is genuine | LATER | B-1049 | It plays as menacing in the CR-8 scene, and the reader learns later that it's genuine. That scene is in the treatment and not in the halves.
+= "By what divination?" foreshadows the Ahdia timelines | LATER | B-1051 B-1053 | Bellatrix is fully aware of the timelines. The line is in the treatment and not in the halves. Joe doesn't say which book it pays off in.

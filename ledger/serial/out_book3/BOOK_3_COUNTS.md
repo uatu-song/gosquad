@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 351 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 352 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 28, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -16,7 +16,7 @@
 | 100-1 | Firas Bacchus | 2 |  | 4 |
 | 100-2 | Ruth Carter | 35 | 6 | 9 |
 | 100-3 | Carl Tucker | 1 |  |  |
-| 100-12 | Ahdia Bacchus | 81 | 9 | 49 |
+| 100-12 | Ahdia Bacchus | 82 | 9 | 49 |
 | 100-16 | Ben Bukowski | 29 | 1 |  |
 | 100-19 | Tess Whitford | 95 | 2 | 6 |
 | 100-20 | Victor Hernandez | 21 | 3 | 1 |
@@ -35,7 +35,7 @@
 | 100-P3 | Isaiah Bennett | 6 |  | 1 |
 | 100-P6 | Geneva Windrow | 3 | 2 | 25 |
 | 100-P8 | Officer Webb | 23 |  |  |
-| 100-P9 | Diana (Ahdia Prime) | 19 |  | 19 |
+| 100-P9 | Diana (Ahdia Prime) | 20 |  | 19 |
 | 100-P45 | The girl who answers the dead payphone (scene thrown out by Joe) | 1 |  |  |
 | 100-P46 | The mother of the girl who answers the dead payphone (scene thrown out by Joe) | 1 |  |  |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
@@ -50,7 +50,7 @@
 | 180-4 | TRIOMF and what Kain runs through it, everything | 16 |  | 3 |
 | 180-5 | Regular police officers | 25 |  |  |
 | 180-10 | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | 1 |  |  |
-| 180-12 | Cosmic beings | 18 |  |  |
+| 180-12 | Cosmic beings | 19 |  |  |
 | 180-13 | Kain's copies | 9 |  |  |
 
 ## 190 Groups with no countable members (crowds, squads of police)
@@ -75,7 +75,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 18 | 1 | 41 |
+| 195-8 | Bellatrix | 19 | 1 | 41 |
 | 195-P4 | Eidolon | 49 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
@@ -286,7 +286,7 @@
 | 710-P20 | Kain's run for president | 7 |  |  |
 | 710-P25 | Ahdia's CR-7 treatment with Ryu | 6 |  |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
-| 710-P35 | Ahdia iterations | 1 |  | 8 |
+| 710-P35 | Ahdia iterations | 2 |  | 8 |
 | 710-P46 | Ahdia and time travel | 4 |  |  |
 | 710-P47 | Ahdia and Firas | 1 |  |  |
 | 710-P53 | Ahdia tries to take Kain and gets a decoy | 3 | 1 |  |
@@ -366,6 +366,7 @@
 | 720-P49 | One consciousness, not split: only one Kain clone has Kain's mind (working rule, not cemented) | 1 |  |  |
 | 720-P50 | Ahdia burning out is what Bellatrix has been pushing for the whole trilogy | 2 |  |  |
 | 720-P51 | Bellatrix is tender with Ahdia, it reads as menace, and later it turns out to be genuine | 4 |  |  |
+| 720-P52 | "By what divination?" foreshadows the Ahdia timelines, which Bellatrix is fully aware of | 1 |  |  |
 
 ## 730 Story: lore and world history
 
@@ -373,13 +374,13 @@
 |---|---|---|---|---|
 | 730-P2 | Eidolon's fear amplification |  | 1 | 1 |
 | 730-P3 | The disappearing dictators | 3 |  | 3 |
-| 730-P9 | Time travel and timeline erasure |  | 2 | 7 |
+| 730-P9 | Time travel and timeline erasure | 1 | 2 | 7 |
 | 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 4 |  |  |
 | 730-P18 | Webb is without empathy | 1 |  |  |
 | 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 7 |  |  |
 | 730-P20 | Eidolon is not to be humanized: not brooding, not standing idle | 3 |  |  |
 | 730-P21 | Eidolon's blanket comes down as black rain, and he locks | 1 |  |  |
-| 730-P22 | How Bellatrix perceives time: "By what future?" | 1 |  |  |
+| 730-P22 | How Bellatrix perceives time: "By what future?" | 2 |  |  |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
@@ -807,7 +808,8 @@
 - B-1049: In the Book 3 scene where Ahdia transcends and faces Bellatrix, Bellatrix speaks to her thinking her plan is complete. It should be eerily and creepily tender, playing as menacing to the reader, though we later learn it is genuine. The words themselves are not set (being worked out in the treatment thread). Joe's sentence reads 'her plan to get is her complete' as typed.
 - B-1050 (changed in part by B-1051): Taken by Joe on a card; in the treatment only, the written halves are not changed. PLACE (the treatment thread's, taken by Joe): move 8, squad ('Where the truck stopped'): Ryu gives Ahdia the untested, slow CR-8. Move 16, squad ('No better place'): she changes into Firas's battlesuit, slightly too big. Move 17 into 18, squad ('A street short'), a street short of the hall: while everything is stopped she comes apart, injects herself, transcends, faces Bellatrix, is pulled back without knowing why, falls in the road; Ryu finds the empty injector in her leg. BELLATRIX'S LINES (the treatment thread's, taken by Joe): 'There you are.' 'You are so tired. I know. I have watched every day of it.' 'I let you struggle. It was the kindest thing I could do.' 'You do not have to fix anything now. It is finished. Come and wash up.' and, as Ahdia slips away, 'Where are you going?' JOE'S OWN, sent right after: 'At long last...' (read by the treatment thread as her opening, before 'There you are.'; Joe did not say where it goes). Joe's own from before: the CR-8, injecting herself, facing Bellatrix, the unexplained pull, the minute, the suit slightly too big (B-1040, B-1042, B-1043).
 - B-1051 (changed in part by B-1052): Bellatrix's last line in the CR-8 scene, as Ahdia slips away, is Joe's: 'By what divination?' It replaces the treatment thread's 'Where are you going?' Joe's direction for it: 'What's happening?' but less human. Joe offered the line asking 'How's that'; per the coordinator it is in the treatment.
-- B-1052: Joe's reason for the line 'By what divination?': it is perplexing and more regal sounding and still works. 'By what future?' is really accurate to how Bellatrix perceives time. Per the coordinator the line itself stays 'By what divination?'.
+- B-1052 (changed in part by B-1053): Joe's reason for the line 'By what divination?': it is perplexing and more regal sounding and still works. 'By what future?' is really accurate to how Bellatrix perceives time. Per the coordinator the line itself stays 'By what divination?'.
+- B-1053: Series note. The line stays 'By what divination?' with 'By what future?' as what it means underneath ('Exactly'). It foreshadows the Ahdia timelines that Bellatrix keeps experiencing. Diana may be branching new timelines (Joe's 'may be'), but Bellatrix, being who and what she is, is fully aware of it.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

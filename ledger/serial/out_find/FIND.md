@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2432 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2433 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -12,6 +12,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | "And tell Ms. Whitford I say hello" |  | 750-P14 | book2/things/750-P14_And_tell_Ms_Whitford_I_say_hello.md |
 | "Bellatrix doesn't act. She arranges." |  | 720-33 | book1/things/720-33_Bellatrix_doesn_t_act_She_arranges.md |
 | "Better coffee" |  | 750-48 | book1/things/750-48_Better_coffee.md |
+| "By what divination?" foreshadows the Ahdia timelines, which Bellatrix is fully aware of | Ahdia timelines, branching timelines, Bellatrix knows about the timelines, foreshadowing | 720-P52 | book3/things/720-P52_By_what_divination_foreshadows_the_Ahdia_timelines.md |
 | "Come to dinner" |  | 750-P10 | book2/things/750-P10_Come_to_dinner.md |
 | "Confirmed kill" |  | 750-96 | book1/things/750-96_Confirmed_kill.md |
 | "Divide and conquer" |  | 750-31 | book1/things/750-31_Divide_and_conquer.md |

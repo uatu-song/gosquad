@@ -1353,3 +1353,8 @@ J B-1049 "eerily and creepily tender that plays as menacing to the reader, even 
 S* B-1049@3 eerily and creepily tender, playing as menacing to the reader
 P* B-1049@later we later learn it is genuine
 N In the CR-8 scene, for Book 3. The words: "At long last..." and "By what divination?" are Joe's (B-1050, B-1051), and the four lines in between are the treatment thread's, taken by Joe. Where the reader learns it's genuine isn't set.
+= divination|720|"By what divination?" foreshadows the Ahdia timelines, which Bellatrix is fully aware of
+J B-1053 "it kinda foreshadows the Ahdia timelines that she keeps experiencing"
+S* B-1051@3 By what divination?
+P* B-1053@later Bellatrix, being who and what she is, is fully aware of it
+N Joe doesn't say which book it pays off in. That Diana branches new timelines is Joe's "may be." The line is in the treatment only.

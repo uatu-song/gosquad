@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 2 so far
 
-199 setups. Joe's own: 165. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
+200 setups. Joe's own: 166. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
@@ -8,7 +8,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 |---|---|---|---|---|
 | No payoff yet | 20 |  | 7 | 27 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
-| Pays off in a later book | 66 |  | 1 | 67 |
+| Pays off in a later book | 67 |  | 1 | 68 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -19,7 +19,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (165)
+## Joe's own (166)
 
 ### No payoff yet (20)
 
@@ -91,7 +91,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P146 The squad's powers come back at the truck, and they think it is Ahdia | "they suddenly have all their powers and they say "Ahdia, it's her, she's back!"" (B-0660) | **ruling B-0660** "the squad's powers depending on Ahdia"<br>**ruling B-0660** "Ruth's realization that together they are unbeatable" | **ruling B-0843** "the squad are finally talking about the truck night" [Book 3] | **ruling B-0660** "the coordinated stop"<br>**ruling B-0660** "the joy that turns when Ruth finds Ahdia out cold in front of the island show" | No beat. It is Ahdia Prime, and nobody sees her. |
 | 710-P147 Korede's stream is why Tess kills the cameras | "no videos. Tess kills every camera" (B-0669)<br>Joe's answer: "agree" (B-0671) | **ruling B-0671** "Korede's million views" | **ruling B-0669** "Tess cuts the cameras at the arena"<br>**ruling B-0808** "Tess reminds them she blinded all the cameras" [Book 3] | **ruling B-0669** "the unmasking at 31 to 32 leaves no record" | Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking. |
 
-### Pays off in a later book (66)
+### Pays off in a later book (67)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -161,6 +161,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 720-P50 Ahdia burning out is what Bellatrix has been pushing for the whole trilogy | "EXACTLY what Bellatrix has been plotting" (B-1039) | **ruling B-0256** "She wanted Ahdia to transcend" |  | **ruling B-1039** "exactly what Bellatrix has been plotting" [Book 3] | No sentence of Book 3 says it. At move 17, villains, Bellatrix sends Eidolon at the five and says "She is among them." |
 | 710-P220 The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3, the night Leta dies) | "We need to seed something here." (B-1040)<br>"instead of self-sacrifice, she actually injects herself and saves herself" (B-1040)<br>"Something more has to happen this time." (B-1048)<br>"Yes, Book 3" (B-1045)<br>"only get reminded by the reveal of the auto-injector in the leg" (B-1042) | **Book 1 29:141** "The autoinjector stood against her with his thumb still on the plunger"<br>**Book 1 29:121** "Something turned its attention on her." [reader's pick]<br>**ruling B-1050** "Ryu gives Ahdia the untested, slow CR-8" [Book 3] | **ruling B-1050** "she changes into Firas's battlesuit, slightly too big" [Book 3] | **ruling B-1050** "Ryu finds the empty injector in her leg" [Book 3]<br>**ruling B-1040** "pulled back to Earth because the CR-8 takes a minute" [Book 3]<br>**ruling B-1042** "only reminded by the reveal of the auto-injector in her leg" [Book 3] | Placed by B-1050, in three scenes of the treatment: move 8, squad; move 16, squad; and a street short of the hall, move 17 into 18, squad. The written halves aren't changed, so no sentence has it. The places are the treatment thread's, taken by Joe. Joe's own: the CR-8 is Ryu's improvement, Ahdia injects herself right before transcending, comes face to face with Bellatrix again, and is pulled back because it takes a minute; Bellatrix is confused and so is the reader; Firas's battlesuit is slightly too big; and Bellatrix's first and last lines, "At long last..." and "By what divination?" (B-1040, B-1042, B-1043, B-1050, B-1051). Joe didn't say where the first one goes. Bellatrix's four lines in between are the treatment thread's, taken by Joe (B-1050). None of it is in Book 2 (B-1044, B-1046). |
 | 720-P51 Bellatrix is tender with Ahdia, it reads as menace, and later it turns out to be genuine | "eerily and creepily tender that plays as menacing to the reader, even though we'll later learn it's genuine" (B-1049) | **ruling B-1049** "eerily and creepily tender, playing as menacing to the reader" [Book 3] |  | **ruling B-1049** "we later learn it is genuine" [later books] | In the CR-8 scene, for Book 3. The words: "At long last..." and "By what divination?" are Joe's (B-1050, B-1051), and the four lines in between are the treatment thread's, taken by Joe. Where the reader learns it's genuine isn't set. |
+| 720-P52 "By what divination?" foreshadows the Ahdia timelines, which Bellatrix is fully aware of | "it kinda foreshadows the Ahdia timelines that she keeps experiencing" (B-1053) | **ruling B-1051** "By what divination?" [Book 3] |  | **ruling B-1053** "Bellatrix, being who and what she is, is fully aware of it" [later books] | Joe doesn't say which book it pays off in. That Diana branches new timelines is Joe's "may be." The line is in the treatment only. |
 
 ### Pays off in a first-draft beat that was only holding a place (5)
 

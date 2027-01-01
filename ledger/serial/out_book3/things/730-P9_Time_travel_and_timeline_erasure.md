@@ -2,6 +2,12 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
+## Rulings (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 730-P9.3.r00.900.001 | B-1053 | Ruled | Series note. The line stays 'By what divination?' with 'By what future?' as what it means underneath ('Exactly'). It foreshadows the Ahdia timelines that Bellatrix keeps experiencing. Diana may be branching new timelines (Joe's 'may be'), but Bellatrix, being who and what she is, is fully aware of it. | Bellatrix, Ahdia Bacchus, Diana (Ahdia Prime), How Bellatrix perceives time: "By what future?", "By what divination?" foreshadows the Ahdia timelines, which Bellatrix is fully aware of, Ahdia iterations |
+
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 
 - MC-0018: The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.
