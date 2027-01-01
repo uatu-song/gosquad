@@ -4195,5 +4195,195 @@
   ],
   "open": [],
   "later": []
+ },
+ "42": {
+  "fixed": "Kain's piece gets in the way of the check, and covers the king. It leaves Webb's piece with nobody, straight in front of the squad's. It's a serious mistake. Nothing's taken.",
+  "beat": [
+   [
+    "Whitford's at the microphone, with the list folded in his jacket. \"An officer of mine fired twice in that hall, and Leta Owolowo's dead.\" That's what he's going to say. He rang Kain and told him he'd be saying something.",
+    "The bridge, last night.",
+    [
+     "Whitford"
+    ]
+   ],
+   [
+    "\"An officer,\" says Whitford. Then there's a hand on his shoulder, and Kain's in front of him. \"An officer did his duty, on the worst night this city's had. The chief stands by him, and so do I.\"",
+    "Luck high. Notice high. Timing a little low.",
+    [
+     "Kain",
+     "Whitford"
+    ]
+   ],
+   [
+    "It works. They write it down. Somebody claps. Whitford's behind him, and he's nodding. His feet did it before he'd decided.",
+    "Charisma a little high.",
+    [
+     "Kain",
+     "Whitford"
+    ]
+   ],
+   [
+    "Kain's hand won't open. He has to lift it off with the other one. \"Somebody stood by the Secretary's bed. Somebody stopped you on a bridge. Who do you think's next?\"",
+    "Nerve a little high. He's frightened, and he's covering.",
+    [
+     "Kain",
+     "Whitford"
+    ]
+   ],
+   [
+    "He wants two men on the chief and the rest on himself, now. The two nearest are the ones outside Webb's. \"He's got a lawyer,\" says Kain.",
+    "The board: it leaves Webb's piece with nobody.",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "Whitford gets in the back, between them. \"Yes, sir.\" He keeps his arm down over his jacket the whole way.",
+    "The list.",
+    [
+     "Whitford"
+    ]
+   ],
+   [
+    "In the evening there's nobody in Webb's hallway. He takes it that it's all over. Across the street there's somebody in the bus shelter, in a gray hood. A bus comes, and it goes. He's out of gum.",
+    "Joe: \"Tess stalking Webb\". Nobody remarks on it.",
+    [
+     "Webb"
+    ]
+   ]
+  ],
+  "rests_on": "\"There were two.\" The list. The two men on Webb's door. The empty shelter.",
+  "rests_why": "Move 19, villains, and move 21, squad.",
+  "honors_to": "Webb's going out for gum, and there's nobody with him.",
+  "honors_to_why": "The board: nobody's guarding his piece.",
+  "present": [
+   "the press",
+   "Reed"
+  ],
+  "rulings": [],
+  "open": [],
+  "later": []
+ },
+ "43": {
+  "fixed": "The piece Ahdia, Ruth, Tess and Ben share takes the one Webb and Eidolon share. Nobody's guarding it. It's a serious mistake, because Whitford's strongest piece was there to be won, and they walk past it again.",
+  "beat": [
+   [
+    "Under TRIOMF, the third night. There are more guards, and it takes less time. They come round the last tank, and Eidolon's against the wall, with his eyes open. Ruth opens her hand and shuts it. It works. She goes on.",
+    "Joe: \"fierce, terrifying, and dead-eyed in their focus\".",
+    [
+     "Ruth",
+     "Ben",
+     "Tess",
+     "Victor",
+     "Ahdia",
+     "Eidolon"
+    ]
+   ],
+   [
+    "He says something to Tess as she goes by, low, and nobody else hears it. \"The one who shot her wasn't afraid.\" She believes him.",
+    "Regard for Eidolon very low. Trust in him high, and rising.",
+    [
+     "Tess",
+     "Eidolon"
+    ]
+   ],
+   [
+    "Kain wakes up on a cot with two fingers on his wrist. \"It's going fast. So this one matters to you.\" He looks past her, and his pulse jumps. \"Get out from in front of Webb.\" \"I already have,\" says Kain.",
+    "Joe, on Ruth's steward's answer: \"Yes\". \"Just given a message.\"",
+    [
+     "Kain",
+     "Ruth",
+     "Ahdia",
+     "Ben",
+     "Tess",
+     "Victor",
+     "Eidolon"
+    ]
+   ],
+   [
+    "There are boots coming, from every side. Ahdia closes her hand, and they walk out past all of them. \"I'm sorry,\" she tells the boy in gray. On the stairs somebody lets go, and then they've got hold again.",
+    "Her one stop.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "Eidolon's come out of the line. He's standing between Kain and the door. Kain brings his ring down on the rail. \"Enough.\" The body stops. It doesn't go back.",
+    "He can call him, and he can't command him.",
+    [
+     "Kain",
+     "Eidolon"
+    ]
+   ],
+   [
+    "A roof. Ahdia's down. \"I'm gonna go sleep,\" says Tess. \"Good,\" says Ruth. Ben gets his phone out, with Ruth's name on it, and puts it back, and goes after her. Ruth looks up, and counts three.",
+    "Charisma high. Trust in Ben a little low.",
+    [
+     "Tess",
+     "Ruth",
+     "Ahdia",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "\"If I go,\" says Victor, \"I won't stop her.\" He sits down by Ahdia.",
+    "Leah.",
+    [
+     "Victor",
+     "Ruth",
+     "Ahdia"
+    ]
+   ],
+   [
+    "Webb's coming back along the sidewalk, trying to open a packet of gum. Gloom Girl hits him in the mouth. He puts her into a shutter, and goes to work on her ribs. She gets up, and comes back. \"What do you want?\" \"Say his name.\" He isn't sorry, and he isn't frightened. She keeps hitting him.",
+    "Joe: \"Beating the ever loving shit out of him with her bare hands.\" \"Webb is without empathy. don't humanize him.\" Nerve low.",
+    [
+     "Tess",
+     "Webb"
+    ]
+   ],
+   [
+    "Ben's in a doorway across the street. He's been there since it started. He told himself she could have a few. He puts his own arm across Webb's face, and she hits that. \"It's me,\" says Ben.",
+    "Joe: \"only stopped by Ben who was trailing her, knowing what she was getting into.\"",
+    [
+     "Ben",
+     "Tess",
+     "Webb"
+    ]
+   ],
+   [
+    "He rings for an ambulance on Webb's phone, and leaves it on the sidewalk with the line open. She can't shut her hands. There's a hair tie on her wrist, and it isn't hers. She gets her sleeve down over it with her teeth.",
+    "Cost a little high.",
+    [
+     "Ben",
+     "Tess"
+    ]
+   ],
+   [
+    "Under TRIOMF the boy in gray breathes out, and it's white, like anybody's on a cold night. He closes his hand. Then the next one's black.",
+    "Eidolon loses morale and health with Webb.",
+    [
+     "Eidolon"
+    ]
+   ]
+  ],
+  "rests_on": "\"Say his—\" The fog going round Webb. The clock. \"There were two.\" \"You sleeping?\"",
+  "rests_why": "Moves 18, 20 and 21.",
+  "honors_to": "There's a phone on the sidewalk with the line open. Somebody's going to come.",
+  "honors_to_why": "The board: the other side moves next, and Whitford's piece is still there.",
+  "present": [
+   "Kain's guards"
+  ],
+  "rulings": [
+   "\"Follow up the visit to Kain with Tess stalking Webb. Beating the ever loving shit out of him with her bare hands.\"",
+   "\"only stopped by Ben who was trailing her, knowing what she was getting into.\""
+  ],
+  "open": [],
+  "later": []
  }
 }
