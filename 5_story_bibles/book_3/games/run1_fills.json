@@ -3328,5 +3328,153 @@
    "How they get off the bridge."
   ],
   "later": []
+ },
+ "33": {
+  "fixed": "The squad steps out of the way of Whitford's strongest piece, and steps the wrong way. Nothing is taken. It's their worst move so far: there was a way to stay level.",
+  "beat": [
+   [
+    "The van, dark, in the middle of the bridge. Ahdia's already got a hand up. She could stop the whole bridge. She's looking at Ruth, and waiting for it. \"No,\" says Ruth. \"Climb.\" Ahdia's relieved, and she's ashamed that she is. \"Okay.\"",
+    "Joe: \"Ask ruth\". Shown Ruth's answer and asked if he takes it: \"Yes\".",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "Over the side. There's steel under the deck all the way to the bank. Ruth goes first and calls every hold. \"Left hand, there's a pipe. Not that one. That one.\" Tess wipes the van down and takes a coffee cup with LEAH on it in marker. Above them Whitford's talking through the bullhorn. \"He's talking to the van,\" says Tess.",
+    "Skill and timing high. Notice very low: nobody sees them go.",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "Leah's good foot slips, and the knee gets all of her, and it folds. Ahdia feels it start in her chest, cold. Ruth's looking at her. She lets it go, and holds Leah's boot on the steel instead. \"You called a taxi, señorita?\" says Victor. Leah can't get her hands to open. He backs in under her till she's already on him, on those ribs.",
+    "Luck and nerve low.",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "Leah saw Ahdia's face when Ruth said no. Ruth would rather have Ahdia than anything Ahdia can do. Ahdia looked as if she'd been told she was no use. Leah knows that look. It's hers.",
+    "Insight very high, the biggest roll.",
+    [
+     "Leah"
+    ]
+   ],
+   [
+    "The bank. Ruth does the knee by feel, then the ribs. Six. \"That was my call,\" she says. Leah's biting down on her sleeve. \"I have to get DVDs and Arby's to the general tonight,\" says Ahdia. \"Good behavior. I can't let him down. It's a whole thing.\" Leah laughs, and it hurts.",
+    "Joe: \"Ahdia should casually say stuff like, I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing.\"",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "\"It's after,\" says Tess. \"Leta knows, Tess,\" says Ruth, wrapping the knee so she doesn't have to look at her. \"I should've told you weeks ago.\" \"She said 'when you're ready,'\" says Tess. \"She was talking about this.\" She gives Leah the cup.",
+    "What Ruth has kept since the pool hall.",
+    [
+     "Ruth",
+     "Tess",
+     "Leah",
+     "Victor",
+     "Ben"
+    ]
+   ],
+   [
+    "Then Ben, to Ruth. \"Kain's foundation had two men following Isaiah. A month. They got pulled off the day before Webb killed him.\" Tess is looking at the ground. That's the one Leta doesn't know she's keeping.",
+    "What Ben found at move 11.",
+    [
+     "Ruth",
+     "Tess",
+     "Leah",
+     "Victor",
+     "Ben"
+    ]
+   ],
+   [
+    "Up on the deck Whitford opens the van door himself. It's empty. There isn't so much as a cup.",
+    "They're out from in front of him.",
+    [
+     "Whitford"
+    ]
+   ]
+  ],
+  "rests_on": "The bridge. Four years of patrols with no powers. Firas. \"After\" and \"Tonight\" at the docks. \"When you're ready.\"",
+  "rests_why": "Book 1; moves 9, 11, 13 and 16.",
+  "honors_to": "Six people on foot, two of them hurt, a long way from home.",
+  "honors_to_why": "The board: another piece comes at them straight away.",
+  "present": [
+   "Whitford's officers"
+  ],
+  "rulings": [
+   "\"Ask ruth\"",
+   "\"Yes\"",
+   "\"Ahdia should casually say stuff like, I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing.\""
+  ],
+  "open": [],
+  "later": []
+ },
+ "_next": {
+  "title": "move 18, squad",
+  "rows": [
+   [
+    "Who",
+    "The squad's flag moves a third time, so it belongs to the whole squad again."
+   ],
+   [
+    "What the move is for",
+    "Two of the other side's pieces are on the flag now: Whitford's, and the one Bellatrix and Eidolon share. The flag steps away again. It comes out even for the squad (+0.1). It is the last squad move before move 18, villains, which you set: Webb kills Leta, then Leah sacrifices herself for Tess, same event."
+   ],
+   [
+    "Where each was last",
+    [
+     "Ruth, Ben, Victor, Ahdia, Tess, Leah: on the river bank under the bridge, on foot, no van; Leah's knee and Victor's ribs worse; Ahdia up at the road",
+     "Leta, Korede: not with them; don't know where the squad went",
+     "Move 17, villains isn't written yet, so where Bellatrix and Eidolon's piece leaves things is not known"
+    ]
+   ],
+   [
+    "What is hanging",
+    [
+     "Tess now knows Leta knows about Ruth, Victor and Leah, and probably her; she and Leta haven't said so to each other",
+     "Ruth, Victor and Leah now know Kain's foundation had Isaiah followed; Leta doesn't",
+     "Ahdia owes \"the general\" DVDs and Arby's tonight",
+     "Webb: back at work, one scene at move 7, nothing since",
+     "Leta has no march and no church, only a key",
+     "Eidolon is loose and the squad doesn't know"
+    ]
+   ],
+   [
+    "Who doesn't know what",
+    [
+     "Tess doesn't know anybody shot at her window",
+     "Ahdia hasn't been told Leta knows",
+     "Whitford doesn't know about Tess and Leta, or who the squad are",
+     "Korede doesn't know who they are"
+    ]
+   ],
+   [
+    "The other side",
+    "Whitford has an empty van. A Kain is loose who is afraid of Kain. Webb's piece takes Leah's next."
+   ]
+  ]
  }
 }
