@@ -1329,3 +1329,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ben takes the teasing while he explains what he was trying to do and what he has found out in his search
 
 **Filed:** ARCS:CHR-BEN, ARCS:CHR-TESS
+
+## 2026-12-31: Bourn and Diana (a might) (B-0885)
+
+**Joe, verbatim:** "Bourn might know about Diana. Who knows how but she's nick fury"
+
+**Ruled:** Bourn might know about Diana; who knows how; she is Nick Fury. A 'might', not a fact: B-0793 (nobody knows Diana's moments) stands until Joe says more
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-DIANA

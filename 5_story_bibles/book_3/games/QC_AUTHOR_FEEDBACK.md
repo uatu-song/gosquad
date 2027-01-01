@@ -99,3 +99,7 @@ Learn: the danger sits under an ordinary, funny phone call. Joe gives the human 
 ## Move 11, squad, Ben on the call (Joe, Dec 31 2026, 8:09 PM)
 "He can take that teasing while he explains what he was trying to do and what he's found out in his search"
 Learn: the reader learns Ben's findings through the call, in dialogue, under the teasing. What he has found so far is not set beyond Joe's earlier words on Kain and Bennett.
+
+## Bourn and Diana (Joe, Dec 31 2026, 8:25 PM)
+"Bourn might know about Diana. Who knows how but she's nick fury"
+Learn: Bourn is Nick Fury: she knows things with no explained source. "Might" is Joe's word; do not write her as knowing until Joe says so. Asked Joe whether she acts on it in move 12.
