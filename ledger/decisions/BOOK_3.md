@@ -2066,3 +2066,11 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** Any humanity in that body is the soldier's, the one they did this to, never Eidolon's. Ben started it with "Who's your sergeant, son?" (move 17, villains), and that could cause the slightest crack in the Eidolon possession.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BEN; amends B-0971
+
+## 2027-01-01: Eidolon: the regulator, and Kain's hold on him (B-0978)
+
+**Joe, verbatim:** "The regulator has been destroyed but Kain has a way to recall and control eidolon thanks to Bellatrix. Do with that what you can. We'll keep workshopping it."
+
+**Ruled:** The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0963

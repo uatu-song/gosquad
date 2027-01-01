@@ -333,3 +333,5 @@ Unprompted, for later. Joe (Jan 1, 10:08 AM, B-0976): "While they're working, we
 
 Shown the players' list of 14 beats that humanize Eidolon, with each changed so he is always already at someone. Joe (Jan 1, 10:11 AM, B-0977): "If anything, we can keep his humanity characterized not by Eidolon, but by the soldier they did this to. Ben started it with who's your sergeant, son? And that could cause the slightest crack in the eidolon possession"
 Learn: two things are in that body. Eidolon is never human. The soldier is, and a human beat is allowed only when it is plainly the soldier coming through, by the slightest crack.
+
+While the Eidolon list is redone. Joe (Jan 1, 10:12 AM, B-0978): "The regulator has been destroyed but Kain has a way to recall and control eidolon thanks to Bellatrix. Do with that what you can. We'll keep workshopping it."
