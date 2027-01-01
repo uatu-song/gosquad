@@ -2443,3 +2443,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** What passes between Tess and Ben at the beating of Webb, through her walking away past him, is wordless.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-BEN; amends B-1016
+
+## 2027-01-01: move 22, squad: the redone Webb scene, beats 29 to 35 (B-1018)
+
+**Joe, verbatim:** "Asked 'Do you take it?' of the redone Webb scene: take it"
+
+**Ruled:** Joe takes the redone Webb scene from where Ben comes in (beats 29 to 35): Ben comes across, she turns with fists up, nobody speaks, she goes back to it, her fist doesn't come down, she walks away past him, he rolls Webb over, rings the ambulance and follows her. The line about Ben's swelling arm goes from move 22, villains.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-BEN; amends B-1017
