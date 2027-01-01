@@ -256,3 +256,5 @@ Asked "Is the biology a living soldier they put him into?" Joe (11:56 PM, B-0937
 Learn: the flesh is a nobody, a soldier the Secretary can spend. No name or story for him unless Joe gives one.
 Joe (11:59 PM, B-0938): "instead of canister of gas, an airdropped vessel that eidolon appears out of. very dramatic."
 Learn: the canister is gone everywhere. At the church he arrives in a vessel dropped from the air and steps out of it in his body. It is an entrance.
+Asked "Do Ahdia, Tess and Leta still take what shackles him at the church?" Joe (Jan 1, 12:00 AM, B-0939): "yeah, I think that could be the strategic error, too"
+Learn: the fumble is the choice to take the shackle. Nothing slips and nobody is clumsy. They do it well and it is the wrong thing to do.
