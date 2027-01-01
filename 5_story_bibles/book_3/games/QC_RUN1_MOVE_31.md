@@ -14,6 +14,7 @@ Insight high (+6). Timing high (+5). Charisma high (+4). Skill low (-5). Luck lo
 "ask ahdia where the location is"
 "ok the docks it is"
 On Exile Island: "my point is it's not being used"; "it should be a point of discussion, recurring bit, maybe the world is actually happier, but there are also power vacuums that form even bigger problems"
+Victor's line in beat 1, the author's own: "You're still morally dubious. Turn it up."
 On Ahdia: "Judgement on Ahdia should constantly be passed but not judgementally from everyone, just in messaging of the scenes and themes itself"
 (Ahdia's steward had answered: "The docks. Kain's lot, where the warehouse burned down. Tomorrow night, late, masks on. He came to where Leta's people live and knocked it down. That's where his guy shot me and he had Ruth on her knees with her arms tied, so let's go to his.")
 
@@ -23,7 +24,7 @@ On Ahdia: "Judgement on Ahdia should constantly be passed but not judgementally 
 - **Does:** they walk in and take the place his bodies come from.
 
 **How it lands**
-  1. The penthouse, the next evening. Ahdia's show is on. Victor's getting his boots on, slowly, because of the ribs, and he's stopped to watch. He sees her see him. "You're still morally dubious," he says. "Turn it up."
+  1. The penthouse, the next evening. Ahdia's show is on. Victor's getting his boots on, slowly, because of the ribs, and he's stopped to watch. He sees her see him. "You're still morally dubious. Turn it up."
   2. Then the news comes on. People are dancing in the street where one of them used to rule. "See?" says Ahdia. "Happy." "Guy at the center danced when his general went missing," says Victor. "Now he's got three generals, and he can't get his mother on the phone." "You took it out," Ruth tells her. "Nobody closed." She isn't scolding. "I don't know that I'd put him back." Nobody settles it. Ahdia turns the TV off. It's never off.
   3. Ruth has the steel bottle on the table. "It's empty. It's been opened before this. And somebody measured it." "It was like the march," says Tess. "Kind of. People's shoes were wet." Ruth takes too long. "He let go," she says. "I felt him let go." It's true, and it isn't what Tess asked. She pushes the bottle away from her.
   4. Ahdia still has her coat on. "Kain came to where Leta's people live and knocked it down. Let's go to his." It's where Ruth was on her knees with her arms tied. She's rubbing her wrist. "Yes," she says. "They did all that in one day. They think everybody's home icing it."
