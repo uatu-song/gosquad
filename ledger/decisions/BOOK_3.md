@@ -1673,3 +1673,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Not an actual bottle. Joe meant the verb 'to bottle'. Something less weird: a canister, some kind of gas container.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0878
+
+## 2026-12-31: move 15, squad: how the canister gets emptied (B-0929)
+
+**Joe, verbatim:** ""goes to shut it, turns it the wrong way, and empties it." This is too incompetent, needs to be different"
+
+**Ruled:** Ahdia turning the valve the wrong way and emptying it is too incompetent; it needs to be different. What replaces it is not set.
+
+**Filed:** ARCS:CHR-AHDIA
