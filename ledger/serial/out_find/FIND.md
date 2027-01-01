@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2429 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2430 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -191,6 +191,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Bed Bath & Beyond ("Blood, Bath, and Beyond") |  | 740-51 | book1/things/740-51_Bed_Bath_Beyond_Blood_Bath_and_Beyond.md |
 | Bellatrix |  | 195-8 | book1/things/195-8_Bellatrix.md; book2/things/195-8_Bellatrix.md; book3/things/195-8_Bellatrix.md; book4/things/195-8_Bellatrix.md; book5/things/195-8_Bellatrix.md; book3/run/RUN.md |
 | Bellatrix is Naima |  | 720-P12 | book2/things/720-P12_Bellatrix_is_Naima.md |
+| Bellatrix is tender with Ahdia, it reads as menace, and later it turns out to be genuine | what Bellatrix says to Ahdia, Bellatrix's tenderness, Bellatrix loves Ahdia | 720-P51 | book3/things/720-P51_Bellatrix_is_tender_with_Ahdia_it_reads_as_menace_.md |
 | Bellatrix returns as Geneva |  | 710-P38 | book2/things/710-P38_Bellatrix_returns_as_Geneva.md |
 | Bellatrix tries for the same goal a second way |  | 710-P132 | book2/things/710-P132_Bellatrix_tries_for_the_same_goal_a_second_way.md |
 | Bellatrix was Naima, Ahdia and Firas's mother |  | 720-P35 | book2/things/720-P35_Bellatrix_was_Naima_Ahdia_and_Firas_s_mother.md |

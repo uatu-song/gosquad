@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (78)
+## Rulings (79)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -70,20 +70,21 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-12.3.r00.900.062 | B-1039 | Ruled | Ahdia burning out is exactly what Bellatrix has been plotting and pushing for through the whole trilogy. | Bellatrix, Ahdia outside her body, in the hallway of doors, Ahdia burning out is what Bellatrix has been pushing for the whole trilogy |
 | 100-12.3.r00.900.063 | B-1045, changed in part by B-1047 | Ruled | The CR-8 scene, where Ahdia transcends and faces Bellatrix again, is meant for Book 3. Where in Book 3 is not set; nothing is written yet, and Joe is to be shown where it could go first. Joe's own words on the scene are B-1040, B-1042 and B-1043 (filed under Book 2 before B-1044 took it out of Book 2). | Bellatrix, CR-8, Ryu's improvement on CR-7, The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set), Ahdia outside her body, in the hallway of doors |
 | 100-12.3.r00.900.064 | B-1047 | Ruled | The burnout is in Book 3: she burns out in Book 3 and collapses. Filed as said. Which scene it is, and how it sits with Joe's earlier 'She doesn't collapse, she transcends' (B-1037), is not settled; the treatment thread is settling the scene with Joe. The coordinator's reading (not Joe's words): it is the Book 3 burnout where she collapses now, the night Leta dies. | Leta Owolowo, Ahdia's CR-7 treatment with Ryu, The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set), Ahdia outside her body, in the hallway of doors |
-| 100-12.3.r00.900.065 | B-1048 | Ruled | Joe's corrected note (edited 1:29 PM; it first read 'book 2' by a slip): Ahdia burning out in Book 1 and Book 3 need to match. She doesn't collapse, she transcends. Bellatrix gets another brief experience with her, but not the same thing again; something more has to happen this time. Which Book 3 scene is not settled. | Bellatrix, The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set), Ahdia outside her body, in the hallway of doors |
-| 100-12.3.r00.900.066 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Exile Island |
-| 100-12.3.r00.900.067 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Harding Kain, Ahdia tries to take Kain and gets a decoy |
-| 100-12.3.r00.900.068 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Diana (Ahdia Prime) |
-| 100-12.3.r00.900.069 | AR-0807 | Ruled | Time travel is hinted and warned against through the book; she cannot stop thinking about it. |  |
-| 100-12.3.r00.900.070 | AR-0808 | Ruled | The middle of her Book 3 is left open on purpose: shape only, to be built from the other threads. |  |
-| 100-12.3.r00.900.071 | HL-0003 | Ruled | End of Book 3: distraught, desperate; can't stop thinking about time travel. |  |
-| 100-12.3.r00.900.072 | HL-0004 | Ruled | Book 3: fixated on time travel after being warned off it. |  |
-| 100-12.3.r00.900.073 | K-0503 | Ruled | CHR-AHDIA: learns. At the end of Book 3. | Ahdia prime exists |
-| 100-12.3.r00.900.074 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Kain has copies of himself, Exile Island |
-| 100-12.3.r00.900.075 | T-0628 | Ruled | Book 3 retells the Book 2 period from Ahdia's side, with tasteful ties back to Book 2. | Ahdia secret campaign |
-| 100-12.3.r00.900.076 | T-0638 | Ruled | How the child Ahdia coped with her parents' disappearance. A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it. | The parents' disappearance in Montana |
-| 100-12.3.r00.900.077 | Y-0076 | Ruled | Book 3 covers the same period as Book 2, from Ahdia's side |  |
-| 100-12.3.r00.900.078 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Diana (Ahdia Prime), Event: End of Book 3: on the penthouse roof, at night in the rain, Ahdia tries to time travel and Diana knocks her down, stands over her and says the line |
+| 100-12.3.r00.900.065 | B-1048, changed in part by B-1049 | Ruled | Joe's corrected note (edited 1:29 PM; it first read 'book 2' by a slip): Ahdia burning out in Book 1 and Book 3 need to match. She doesn't collapse, she transcends. Bellatrix gets another brief experience with her, but not the same thing again; something more has to happen this time. Which Book 3 scene is not settled. | Bellatrix, The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set), Ahdia outside her body, in the hallway of doors |
+| 100-12.3.r00.900.066 | B-1049 | Ruled | In the Book 3 scene where Ahdia transcends and faces Bellatrix, Bellatrix speaks to her thinking her plan is complete. It should be eerily and creepily tender, playing as menacing to the reader, though we later learn it is genuine. The words themselves are not set (being worked out in the treatment thread). Joe's sentence reads 'her plan to get is her complete' as typed. | Bellatrix, Ahdia's CR-7 treatment with Ryu, The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set), Ahdia burning out is what Bellatrix has been pushing for the whole trilogy, Bellatrix is tender with Ahdia, it reads as menace, and later it turns out to be genuine, Ahdia outside her body, in the hallway of doors |
+| 100-12.3.r00.900.067 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Exile Island |
+| 100-12.3.r00.900.068 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Harding Kain, Ahdia tries to take Kain and gets a decoy |
+| 100-12.3.r00.900.069 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Diana (Ahdia Prime) |
+| 100-12.3.r00.900.070 | AR-0807 | Ruled | Time travel is hinted and warned against through the book; she cannot stop thinking about it. |  |
+| 100-12.3.r00.900.071 | AR-0808 | Ruled | The middle of her Book 3 is left open on purpose: shape only, to be built from the other threads. |  |
+| 100-12.3.r00.900.072 | HL-0003 | Ruled | End of Book 3: distraught, desperate; can't stop thinking about time travel. |  |
+| 100-12.3.r00.900.073 | HL-0004 | Ruled | Book 3: fixated on time travel after being warned off it. |  |
+| 100-12.3.r00.900.074 | K-0503 | Ruled | CHR-AHDIA: learns. At the end of Book 3. | Ahdia prime exists |
+| 100-12.3.r00.900.075 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Kain has copies of himself, Exile Island |
+| 100-12.3.r00.900.076 | T-0628 | Ruled | Book 3 retells the Book 2 period from Ahdia's side, with tasteful ties back to Book 2. | Ahdia secret campaign |
+| 100-12.3.r00.900.077 | T-0638 | Ruled | How the child Ahdia coped with her parents' disappearance. A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it. | The parents' disappearance in Montana |
+| 100-12.3.r00.900.078 | Y-0076 | Ruled | Book 3 covers the same period as Book 2, from Ahdia's side |  |
+| 100-12.3.r00.900.079 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Diana (Ahdia Prime), Event: End of Book 3: on the penthouse roof, at night in the rain, Ahdia tries to time travel and Diana knocks her down, stands over her and says the line |
 
 ## Filed elsewhere and naming Book 3 (9, not counted here)
 

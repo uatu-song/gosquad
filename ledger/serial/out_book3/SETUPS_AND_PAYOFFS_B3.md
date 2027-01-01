@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 3
 
-Read against every sentence of moves 1 to 28, both sides. 69 on this page: 42 in, 12 in part, 12 not in, 3 for a later book.
+Read against every sentence of moves 1 to 28, both sides. 70 on this page: 42 in, 12 in part, 12 not in, 4 for a later book.
 
 - "Joe" in the second column means a ruling of Joe's is behind it. "Reader" means one reader paired them, and Joe hasn't said it.
 - One reader made this list, so it may not be every one there is. "Not in" is where the page stands. It isn't a verdict, and only Joe calls something a red herring or unimportant.
@@ -89,10 +89,11 @@ Read against every sentence of moves 1 to 28, both sides. 69 on this page: 42 in
 | Kain campaigning, with Reed | Joe, B-0976 |  |  |  | One or two scenes, with anti Go Squad propaganda, saved by Joe for the treatment polish. |
 | Bourn's page with Tess and Leta's address | Reader | move 12, squad, sentence 6: "The top page is an address with two names on it, Tess's and Leta's." |  |  | Bourn has it and hasn't sent anybody. It doesn't come back. |
 
-## Meant for a later book (3)
+## Meant for a later book (4)
 
 | What | Whose | Planted | Comes back | Pays off | Note |
 |---|---|---|---|---|---|
 | Eidolon in the drains | Joe, B-0979 | move 27, squad, sentence 9: "It runs off down the drains." |  |  | Joe has Eidolon growing more articulate across several books. |
 | Korede joins the squad | Joe, B-0107 B-0842 | move 7, squad, sentence 3: "But your call's fixed." | move 28, squad, sentence 9: "He crouches, and puts it down in the road, pointing away from both of them." |  | Joe: "not this book, longer down the line." |
 | Who Diana is | Joe, B-0774 B-1031 | move 28, villains, sentence 11: "Don't do that. Trust." |  |  | Joe's draft of what Diana says next is in PRIME_MONOLOGUE_AND_NAMING_DIANA.md. |
+| Bellatrix's tenderness is genuine | Joe, B-1049 |  |  |  | It plays as menacing in the CR-8 scene, and the reader learns later that it's genuine. That scene isn't written, so Book 3 doesn't have the setup yet. |

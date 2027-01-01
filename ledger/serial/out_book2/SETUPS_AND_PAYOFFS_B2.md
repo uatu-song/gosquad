@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 2 so far
 
-198 setups. Joe's own: 164. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
+199 setups. Joe's own: 165. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
@@ -8,7 +8,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 |---|---|---|---|---|
 | No payoff yet | 20 |  | 7 | 27 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
-| Pays off in a later book | 65 |  | 1 | 66 |
+| Pays off in a later book | 66 |  | 1 | 67 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -19,7 +19,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (164)
+## Joe's own (165)
 
 ### No payoff yet (20)
 
@@ -91,7 +91,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P146 The squad's powers come back at the truck, and they think it is Ahdia | "they suddenly have all their powers and they say "Ahdia, it's her, she's back!"" (B-0660) | **ruling B-0660** "the squad's powers depending on Ahdia"<br>**ruling B-0660** "Ruth's realization that together they are unbeatable" | **ruling B-0843** "the squad are finally talking about the truck night" [Book 3] | **ruling B-0660** "the coordinated stop"<br>**ruling B-0660** "the joy that turns when Ruth finds Ahdia out cold in front of the island show" | No beat. It is Ahdia Prime, and nobody sees her. |
 | 710-P147 Korede's stream is why Tess kills the cameras | "no videos. Tess kills every camera" (B-0669)<br>Joe's answer: "agree" (B-0671) | **ruling B-0671** "Korede's million views" | **ruling B-0669** "Tess cuts the cameras at the arena"<br>**ruling B-0808** "Tess reminds them she blinded all the cameras" [Book 3] | **ruling B-0669** "the unmasking at 31 to 32 leaves no record" | Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking. |
 
-### Pays off in a later book (65)
+### Pays off in a later book (66)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -160,6 +160,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 190-P48 Brutes, Kain's oversized clones (not the Tanks of Book 1) | "Just genetically modified. Steroids. Untold unethical short term gain methods" (B-1023)<br>"unlike the Brutes he sends as foot soldiers" (B-1024) | **ruling B-0888** "it is a clone" [Book 3] | **ruling B-1006** "made specifically without pain receptors" [Book 3] [reader's pick] | **ruling B-1021** "Kain sends Brutes" [Book 3]<br>**ruling B-1024** "The head Kain, the clone standing at the courthouse, is also a Brute" [Book 3] | Kain sends them at the march at move 24, villains. At move 25, squad the march pulls over and they run on past. "No heart piece" (B-1022), so they aren't the Tanks of Book 1, who carried pieces of the Heart. That they're oversized and can't feel pain is Claude's description, taken by Joe (B-1021). |
 | 720-P50 Ahdia burning out is what Bellatrix has been pushing for the whole trilogy | "EXACTLY what Bellatrix has been plotting" (B-1039) | **ruling B-0256** "She wanted Ahdia to transcend" |  | **ruling B-1039** "exactly what Bellatrix has been plotting" [Book 3] | No sentence of Book 3 says it. At move 17, villains, Bellatrix sends Eidolon at the five and says "She is among them." |
 | 710-P220 The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set) | "We need to seed something here." (B-1040)<br>"instead of self-sacrifice, she actually injects herself and saves herself" (B-1040)<br>"Something more has to happen this time." (B-1048)<br>"Yes, Book 3" (B-1045)<br>"only get reminded by the reveal of the auto-injector in the leg" (B-1042) | **Book 1 29:141** "The autoinjector stood against her with his thumb still on the plunger"<br>**Book 1 29:121** "Something turned its attention on her." [reader's pick] |  | **ruling B-1040** "pulled back to Earth because the CR-8 takes a minute" [Book 3]<br>**ruling B-1042** "only reminded by the reveal of the auto-injector in her leg" [Book 3] | NOT IN BOOK 2 (B-1044): Ahdia doesn't transcend or burn out in Book 2 (B-1046), and the CR-8 isn't used or introduced there. Joe has it in Book 3 (B-1045). Which scene isn't settled, nothing is written, and it still needs seeding. Joe says both that Ahdia's burning out has to match Book 1, transcending and not collapsing (B-1048), and that Ahdia burns out in Book 3 and collapses (B-1047); how the two fit is being settled with Joe. Joe's own: the CR-8 is Ryu's improvement, Ahdia injects herself right before transcending, comes face to face with Bellatrix again, and is pulled back because it takes a minute; Bellatrix is confused and so is the reader; Firas's battlesuit is slightly too big (B-1040, B-1042, B-1043). The six steps of B-1041 were written for Geneva's shooting, so they have no place now. |
+| 720-P51 Bellatrix is tender with Ahdia, it reads as menace, and later it turns out to be genuine | "eerily and creepily tender that plays as menacing to the reader, even though we'll later learn it's genuine" (B-1049) | **ruling B-1049** "eerily and creepily tender, playing as menacing to the reader" [Book 3] |  | **ruling B-1049** "we later learn it is genuine" [later books] | In the CR-8 scene, for Book 3. The words Bellatrix says aren't set, and neither is where the reader learns it's genuine. |
 
 ### Pays off in a first-draft beat that was only holding a place (5)
 

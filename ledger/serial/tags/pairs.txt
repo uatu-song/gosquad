@@ -609,3 +609,4 @@ B-1040 AHDIA RYU >3 | The injector she saves herself with is his: CR-8, his impr
 B-1042 AHDIA BELLATRIX >3 | When Ahdia is pulled back, Bellatrix is confused. Book 3; where isn't set.
 B-1045 AHDIA BELLATRIX >3 | The CR-8 scene, where Ahdia transcends and faces Bellatrix again, is meant for Book 3.
 B-1048 AHDIA BELLATRIX >3 | Ahdia's burning out in Book 3 has to match Book 1: she transcends, and Bellatrix can appear briefly again, with something more happening than last time.
+B-1049 AHDIA BELLATRIX >3 | Thinking the plan to get Ahdia is complete, Bellatrix speaks to Ahdia with an eerie tenderness that reads as menacing; it's genuine, which the reader learns later.

@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (14)
+## Rulings (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,7 +19,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 195-8.3.r00.900.011 | B-1036 | Ruled | The Bellatrix payphone scene at move 8, villains is thrown out. Recorded from the coordinator's report of Joe's card tap at 12:45 PM in the project chat; this thread did not see the card. | The girl who answers the dead payphone (scene thrown out by Joe), The mother of the girl who answers the dead payphone (scene thrown out by Joe), The dead payphone near city hall (scene thrown out by Joe) |
 | 195-8.3.r00.900.012 | B-1039 | Ruled | Ahdia burning out is exactly what Bellatrix has been plotting and pushing for through the whole trilogy. | Ahdia Bacchus, Ahdia outside her body, in the hallway of doors, Ahdia burning out is what Bellatrix has been pushing for the whole trilogy |
 | 195-8.3.r00.900.013 | B-1045, changed in part by B-1047 | Ruled | The CR-8 scene, where Ahdia transcends and faces Bellatrix again, is meant for Book 3. Where in Book 3 is not set; nothing is written yet, and Joe is to be shown where it could go first. Joe's own words on the scene are B-1040, B-1042 and B-1043 (filed under Book 2 before B-1044 took it out of Book 2). | Ahdia Bacchus, CR-8, Ryu's improvement on CR-7, The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set), Ahdia outside her body, in the hallway of doors |
-| 195-8.3.r00.900.014 | B-1048 | Ruled | Joe's corrected note (edited 1:29 PM; it first read 'book 2' by a slip): Ahdia burning out in Book 1 and Book 3 need to match. She doesn't collapse, she transcends. Bellatrix gets another brief experience with her, but not the same thing again; something more has to happen this time. Which Book 3 scene is not settled. | Ahdia Bacchus, The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set), Ahdia outside her body, in the hallway of doors |
+| 195-8.3.r00.900.014 | B-1048, changed in part by B-1049 | Ruled | Joe's corrected note (edited 1:29 PM; it first read 'book 2' by a slip): Ahdia burning out in Book 1 and Book 3 need to match. She doesn't collapse, she transcends. Bellatrix gets another brief experience with her, but not the same thing again; something more has to happen this time. Which Book 3 scene is not settled. | Ahdia Bacchus, The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set), Ahdia outside her body, in the hallway of doors |
+| 195-8.3.r00.900.015 | B-1049 | Ruled | In the Book 3 scene where Ahdia transcends and faces Bellatrix, Bellatrix speaks to her thinking her plan is complete. It should be eerily and creepily tender, playing as menacing to the reader, though we later learn it is genuine. The words themselves are not set (being worked out in the treatment thread). Joe's sentence reads 'her plan to get is her complete' as typed. | Ahdia Bacchus, Ahdia's CR-7 treatment with Ryu, The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3; where isn't set), Ahdia burning out is what Bellatrix has been pushing for the whole trilogy, Bellatrix is tender with Ahdia, it reads as menace, and later it turns out to be genuine, Ahdia outside her body, in the hallway of doors |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 
