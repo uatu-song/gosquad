@@ -2467,3 +2467,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Joe takes move 24, squad as shown: the MCC scene (beats a to h, Ben's speech ending on the squad's call) and the 11 courthouse beats (Kain inciting his crowd, Ahdia silent at the camera, Gloom Girl takes his hair, both blink out, cameras off, the smoke ring and the five landing in the center).
 
 **Filed:** book-level; amends B-1014
+
+## 2027-01-01: move 24, villains: the Brutes (B-1021)
+
+**Joe, verbatim:** "I think Kain sends some Brutes from book 1? Maybe? ... Okay, the tanks then, I couldn't remember. Then, maybe, let's imagine what a Brute would be. [Card: Take the Brute as an oversized, painless Kain clone with a Heart piece?] Take it"
+
+**Ruled:** Kain sends Brutes. A Brute is an oversized Kain clone grown around a piece of a stored Tamois Heart and made without pain receptors. The description is Claude's, taken by Joe on a card; Joe's own words: 'I think Kain sends some Brutes from book 1? Maybe?' and 'let's imagine what a Brute would be'.
+
+**Filed:** ARCS:CHR-KAIN

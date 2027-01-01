@@ -468,3 +468,5 @@ On move 24, villains. Joe (Jan 1, 12:20 PM, a maybe, not filed as a ruling): "I 
 Answered from the Book 1 pages: the four were officers carrying fragments of the Heart, which Kain took back; the fragments' light left them as husks; that Heart was burned out; the epilogue says "We have three more in storage."
 
 Joe (Jan 1, 12:21 PM, not a ruling): "Okay, the tanks then, I couldn't remember. Then, maybe, let's imagine what a Brute would be"
+
+Card: "Take the Brute as an oversized, painless Kain clone with a Heart piece?" Joe (Jan 1, 12:21 PM, B-1021): "Take it"
