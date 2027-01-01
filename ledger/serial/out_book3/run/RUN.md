@@ -740,7 +740,7 @@ Story time T5.2920.060 (provisional, not on the timeline). Cleared: passed the b
 
 ## Move 10, squad: cleared, not ratified
 
-Story time T5.2910.070 (provisional, not on the timeline). Cleared: quality board 7.7; passed (B-0834), not ratified; an evening after the courthouse steps are closed, the exact day isn't stated.
+Story time T5.2920.065 (provisional, not on the timeline). Cleared: quality board 7.7; passed (B-0834), not ratified; an evening after the courthouse steps are closed, the exact day isn't stated.
 
 1. Victor comes to the penthouse looking for Leah, and finds Korede eating over the sink. The box from the steps is on Korede and Leta's kitchen table, and nobody eats there. He's been drying out the candles, and one stub is in his pocket. "They ran out of fence, though. They had to park a van." "What kind of van?" "Vans have a door on both sides."
    Known by: Korede, Victor.
@@ -1025,7 +1025,7 @@ Story time T5.2920.095 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Move 13, squad: cleared, not ratified
 
-Story time T5.2910.080 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: Ahdia brings Leta to the strip club and facilitates the reconciliation, the strippers are their friends, and when the two kiss and make up they clap and some cry (B-0889, B-0890). The rest is the players' picks; a slow weeknight, after the shot nobody there knows about.
+Story time T5.2920.098 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: Ahdia brings Leta to the strip club and facilitates the reconciliation, the strippers are their friends, and when the two kiss and make up they clap and some cry (B-0889, B-0890). The rest is the players' picks; a slow weeknight, a week or so after Tess's call with Ben and after move 12.
 
 1. A slow weeknight on the club door. Ahdia walks Leta up to Tess. "I brought you somebody." Tess looks at Ahdia first. "I said you were at work. That's all I said." Tess doesn't believe her. "I'll be over there, not listening."
    Known by: Tess, Leta, Ahdia.

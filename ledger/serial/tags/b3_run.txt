@@ -382,7 +382,7 @@ cleared 18 | T5.2920.060 | passed the board (B-0834), not ratified; the night af
 18.6 leta fact | blames Whitford; doesn't know it was the Secretary | secdef
 18.7 secdef know | is sent a count: most went home, some walked the whole way; expects to need another fence
 18.7 secdef feel | wants to know whose it was, whatever was in this city before | eidolon
-cleared 19 | T5.2910.070 | quality board 7.7; passed (B-0834), not ratified; an evening after the courthouse steps are closed, the exact day isn't stated
+cleared 19 | T5.2920.065 | quality board 7.7; passed (B-0834), not ratified; an evening after the courthouse steps are closed, the exact day isn't stated
 19.1 victor act | comes to the penthouse looking for Leah and finds Korede | korede
 19.1 victor on | at the penthouse | penthouse
 19.1 korede on | eating over the sink at the penthouse | penthouse
@@ -545,7 +545,7 @@ cleared 24 | T5.2920.095 | shown to Joe, who has not ratified it; all the player
 24.4 jailkey on | the only one | whitford
 24.4 whitford bond | afraid to be in the room with the man who had his daughter shot at, and guards him | kain
 24.4 whitford fact | guards a door against somebody who never used the stairs | bourn
-cleared 25 | T5.2910.080 | shown to Joe, who has not ratified it. What Joe ruled: Ahdia brings Leta to the strip club and facilitates the reconciliation, the strippers are their friends, and when the two kiss and make up they clap and some cry (B-0889, B-0890). The rest is the players' picks; a slow weeknight, after the shot nobody there knows about
+cleared 25 | T5.2920.098 | shown to Joe, who has not ratified it. What Joe ruled: Ahdia brings Leta to the strip club and facilitates the reconciliation, the strippers are their friends, and when the two kiss and make up they clap and some cry (B-0889, B-0890). The rest is the players' picks; a slow weeknight, a week or so after Tess's call with Ben and after move 12
 25.1 tess on | on the club door | stripclub
 25.1 ahdia act | brings Leta to her: "I brought you somebody." | tess
 25.1 ahdia act | says she only told Leta that Tess was at work | tess
