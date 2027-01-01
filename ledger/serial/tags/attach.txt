@@ -132,4 +132,5 @@ B-0981 eidolon ryuinterface eidolonspeaks eidolonspeech
 B-0982 ben gruntsoldier eidolon soldiercrack
 B-0983 eidolon kain bellatrix rings ringcontrol shackle ruth gruntsoldier ben soldiercrack eidolonshown eidolonrecall
 B-0984 ben eidolon gruntsoldier soldiercrack
-B-0985 eidolon kain marchers letamarch finalfear allscreens -march
+B-0985 eidolon kain marchers letamarch finalfear allscreens -march -koredephone
+B-0986 kain eidolon marchers letamarch finalfear mindless -march

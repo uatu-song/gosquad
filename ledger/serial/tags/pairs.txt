@@ -566,3 +566,4 @@ B-0983 BEN EIDOLON >3 | The soldier in that body shows twice, both times because
 B-0983 RUTH KAIN >3 | At move 22 she holds his ring hand, so he can't tell Eidolon anything.
 B-0984 BEN EIDOLON >3 | "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice."
 B-0985 KAIN EIDOLON >3 | Kain thinks Eidolon's final rage fear, on the marchers who don't leave, will help his polling numbers.
+B-0986 KAIN EIDOLON >3 | He means to have Eidolon make the voters he can't convert mindless, not dead.

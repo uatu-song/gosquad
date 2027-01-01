@@ -1192,3 +1192,9 @@ J B-0985 "The march that persists, they're the ones who are the victims of Eidol
 S* B-0975@3 nobody leaves
 P* B-0985@3 victims of Eidolon's final rage fear
 N The march at the end of move 23, villains is the setup. It threatens to kill everyone or leave them as zombie husks. It isn't placed on a move yet. The Exile Island stream on every screen is what ends Eidolon as a weapon (B-0168, B-0980).
+= mindless
+J B-0620 "Can they still vote? Yeah? Then they leave me no choice."
+J B-0986 "he changes his approach to make them mindless"
+S* B-0618 Kain wants to kill the protesters
+P* B-0986@3 he has Eidolon make them mindless
+N Set up in Book 2, where he wants them dead because they can still vote (B-0618, B-0620); in Book 3 he changes his approach. It's what Eidolon's final rage fear is for (B-0985). No move set.

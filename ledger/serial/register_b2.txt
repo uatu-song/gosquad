@@ -561,3 +561,4 @@ eidolonspeech|710|Eidolon becomes more and more articulate across the books||
 allscreens|710|The Exile Island show streamed on every screen, which neutralizes Eidolon||
 ringcontrol|720|Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift||
 finalfear|710|Eidolon's final rage fear, on the march that persists||
+mindless|710|Kain changes from killing the voters he can't convert to making them mindless||
