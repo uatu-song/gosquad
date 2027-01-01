@@ -65,6 +65,7 @@ On record between the two themselves: 4 lines from Book 1's pages, 4 from Joe's 
 - RUN move 23, squad, sentence 13: Ruth Carter turns around, hands in her hoodie pockets, clicks her teeth and chuckles (B-0969)
 - RUN move 23, squad, sentence 13: Ruth Carter "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." (Joe's words, B-0969)
 - RUN move 23, squad, sentence 13: Ruth Carter walks away with her middle finger up over her shoulder (B-0969)
+- RUN move 26, squad, sentence 3: Ruth Carter "Him." Looks round for five, gets three, and goes without the others
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

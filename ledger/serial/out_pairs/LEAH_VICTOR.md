@@ -167,6 +167,8 @@ On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe'
 - RUN move 18, villains, sentence 9: Victor Hernandez picks her up and carries her out, and doesn't say anything
 - RUN move 19, squad, sentence 1: Victor Hernandez won't leave her
 - RUN move 24, squad, sentence 2: Victor Hernandez on the floor with his back against her seat
+- RUN move 25, villains, sentence 6: Victor Hernandez "She can't say it." Leaves the line for CADENS, and his legs go
+- RUN move 25, villains, sentence 6: Victor Hernandez tries to get to her
 
 ## The old 19-chapter Book 2 draft, since set aside
 

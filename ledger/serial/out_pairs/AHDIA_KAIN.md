@@ -59,6 +59,8 @@ On record between the two themselves: 6 lines from Book 1's pages, 4 from Joe's 
 - RUN move 24, squad, sentence 8: Ahdia Bacchus in front of the camera, masked; she just stares and says nothing
 - RUN move 24, squad, sentence 8: Harding Kain "Well, look at this. They sent one." Goes on and on, trying to get her to do something
 - RUN move 24, squad, sentence 10: Harding Kain "I've got the whole country right behind me, and you've got a mask and a"
+- RUN move 26, squad, sentence 4: Ahdia Bacchus first up the steps, on her hands and feet, and never looks round
+- RUN move 26, squad, sentence 4: Harding Kain "That's far enough." Brings the ring down on the rail
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

@@ -39,6 +39,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 9 from Joe's 
 - RUN move 20, villains, sentence 7: Eidolon bends down by his cot when there's nothing left in the guards, and feeds until it's light
 - RUN move 20, villains, sentence 7: Harding Kain steps over the three guards in the morning, and doesn't ask
 - RUN move 22, squad, sentence 6: Eidolon stops dead
+- RUN move 25, villains, sentence 1: Harding Kain brings the ring down on the microphone stand, once
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

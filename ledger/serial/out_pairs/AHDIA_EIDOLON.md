@@ -18,6 +18,11 @@ On record between the two themselves: 0 lines from Book 1's pages, 4 from Joe's 
 - [Book 3] B-0168 (series): He is neutralized by her dictator show airing on every screen. Joe: "No, his presence lingers. He only gets neutralized as a result of Ahdia's dictator show airing on all screens during the climax of book 3."
 - [Book 3] B-0349: Her explanation undercuts him in a climactic scene. Joe: "book 3, Ahdia has some 'splainin to do. and her 'splanation is both expected of her and unexpected of stories in general. But then, it's not just a gag--it plays a pivotal role in undercutting Eidolon in a climactic scen..."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- RUN move 25, villains, sentence 5: Ahdia Bacchus closes her hand, and nothing happens, twice
+- RUN move 26, squad, sentence 4: Eidolon turns round in the road
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/arcs/Eidolon_Arc_Tracker.md:362: RL-0270, Eidolon's side: Specifically targeted her vulnerability

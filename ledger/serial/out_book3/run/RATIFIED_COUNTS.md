@@ -1,6 +1,6 @@
 # Book 3: counts from the moves Joe has ratified
 
-- Ratified: move 1, squad; move 1, villains; move 2, squad; move 2, villains; move 3, squad; move 3, villains; move 4, squad; move 4, villains; move 5, squad; move 5, villains; move 6, squad; move 6, villains; move 7, squad; move 7, villains; move 8, squad; move 9, squad; move 9, villains; move 10, squad; move 10, villains; move 11, squad; move 11, villains; move 12, squad; move 12, villains; move 13, squad; move 13, villains; move 14, squad; move 14, villains; move 15, squad; move 15, villains; move 16, squad; move 16, villains; move 17, squad; move 17, villains; move 18, squad; move 18, villains; move 19, squad; move 19, villains; move 20, squad; move 20, villains; move 21, squad; move 21, villains; move 22, squad; move 22, villains; move 23, squad; move 23, villains; move 24, squad; move 24, villains; move 25, squad.
+- Ratified: move 1, squad; move 1, villains; move 2, squad; move 2, villains; move 3, squad; move 3, villains; move 4, squad; move 4, villains; move 5, squad; move 5, villains; move 6, squad; move 6, villains; move 7, squad; move 7, villains; move 8, squad; move 9, squad; move 9, villains; move 10, squad; move 10, villains; move 11, squad; move 11, villains; move 12, squad; move 12, villains; move 13, squad; move 13, villains; move 14, squad; move 14, villains; move 15, squad; move 15, villains; move 16, squad; move 16, villains; move 17, squad; move 17, villains; move 18, squad; move 18, villains; move 19, squad; move 19, villains; move 20, squad; move 20, villains; move 21, squad; move 21, villains; move 22, squad; move 22, villains; move 23, squad; move 23, villains; move 24, squad; move 24, villains; move 25, squad; move 25, villains; move 26, squad.
 - Counted from the sentences of those halves, not from finished pages. Every other half is in no total here.
 - "Knows" counts the sentences a person has been shown, plus what they are tagged as learning.
 - The rows behind each number are in RUN.tsv: search the code and `.3.b`.
@@ -9,24 +9,24 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 100-2 | Ruth Carter | 189 | 1 | 1 | 10 | 56 |  | 109 |  | 5 | 3 | 4 |
-| 100-12 | Ahdia Bacchus | 144 | 2 |  | 10 | 35 |  | 86 | 1 | 1 | 2 | 7 |
-| 100-16 | Ben Bukowski | 152 | 1 | 2 | 5 | 43 |  | 94 | 2 | 3 | 1 | 1 |
-| 100-19 | Tess Whitford | 267 | 7 | 7 | 21 | 70 |  | 140 | 7 | 1 | 9 | 5 |
-| 100-20 | Victor Hernandez | 159 | 3 | 4 | 9 | 37 |  | 94 | 2 | 3 | 1 | 6 |
+| 100-2 | Ruth Carter | 203 | 1 | 1 | 10 | 59 |  | 119 |  | 5 | 3 | 5 |
+| 100-12 | Ahdia Bacchus | 159 | 2 |  | 10 | 38 |  | 97 | 1 | 1 | 2 | 8 |
+| 100-16 | Ben Bukowski | 166 | 1 | 2 | 5 | 46 |  | 103 | 2 | 5 | 1 | 1 |
+| 100-19 | Tess Whitford | 287 | 7 | 7 | 21 | 74 |  | 154 | 7 | 2 | 9 | 6 |
+| 100-20 | Victor Hernandez | 173 | 3 | 4 | 10 | 41 |  | 103 | 2 | 3 | 1 | 6 |
 | 100-21 | Leah Turner | 113 | 5 | 2 | 9 | 24 |  | 64 | 1 |  | 2 | 6 |
-| 100-23 | Harding Kain | 162 | 4 | 7 | 12 | 53 |  | 76 | 1 | 1 | 5 | 3 |
+| 100-23 | Harding Kain | 174 | 4 | 8 | 12 | 57 |  | 83 | 1 | 1 | 5 | 3 |
 | 100-32 | Chief John Whitford | 140 | 4 | 5 | 8 | 50 |  | 60 | 3 | 3 | 7 |  |
 | 100-55 | Director Harriet Bourn | 52 | 3 |  | 4 | 16 |  | 26 |  |  | 3 |  |
 | 100-56 | Colonel Bentley Mack | 18 |  |  | 2 | 7 |  | 9 |  |  |  |  |
 | 100-66 | Dr. Ryu Matsuda | 53 | 1 |  | 5 | 14 |  | 29 | 1 | 1 | 1 | 1 |
-| 100-73 | Reed, Kain's aide | 15 |  |  |  | 7 |  | 5 |  |  | 1 | 2 |
+| 100-73 | Reed, Kain's aide | 16 | 1 |  |  | 7 |  | 5 |  |  | 1 | 2 |
 | 100-76 | The Secretary of Defense | 113 | 5 | 6 | 10 | 33 |  | 51 | 2 | 1 | 5 |  |
 | 100-P1 | Korede Owolowo | 130 | 4 | 2 | 10 | 42 |  | 66 | 1 | 1 | 3 | 1 |
 | 100-P2 | Leta Owolowo | 119 | 4 | 4 | 11 | 40 |  | 52 | 2 | 1 | 5 |  |
 | 100-P3 | Isaiah Bennett | 6 | 5 |  |  |  |  |  |  |  | 1 |  |
 | 100-P8 | Officer Webb | 48 | 2 |  |  | 17 |  | 22 |  |  | 5 | 2 |
-| 100-P9 | Diana (Ahdia Prime) | 7 |  |  | 2 | 2 |  | 1 | 1 |  | 1 |  |
+| 100-P9 | Diana (Ahdia Prime) | 9 |  |  | 3 | 3 |  | 1 | 1 |  | 1 |  |
 | 100-P34 | The police lieutenant whose shift was pulled off the hall | 10 | 3 |  | 1 | 1 |  | 3 | 1 |  | 1 |  |
 | 100-P35 | The staffer who takes the lieutenant's sealed statement | 2 |  |  |  | 1 |  | 1 |  |  |  |  |
 | 100-P37 | The TRIOMF guard minding somebody's dog | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -50,12 +50,14 @@
 | 100-P67 | The guard at the desk with nine screens | 1 |  |  |  | 1 |  |  |  |  |  |  |
 | 100-P69 | The old man on the courthouse steps with the folding chair | 1 |  |  |  | 1 |  |  |  |  |  |  |
 | 100-P70 | The new leader of the movement, an unnamed citizen | 2 |  |  |  | 2 |  |  |  |  |  |  |
+| 100-P71 | The woman in the front row who can't think whose name is on her sign | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 100-P72 | The marcher Tess holds on to by the elbow when Eidolon comes in | 3 | 3 |  |  |  |  |  |  |  |  |  |
 
 ## 190
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 190-P1 | The marchers | 6 | 1 |  |  | 3 |  |  |  | 2 |  |  |
+| 190-P1 | The marchers | 7 | 1 |  |  | 4 |  |  |  | 2 |  |  |
 | 190-P2 | The riot police at the march | 2 | 1 |  |  | 1 |  |  |  |  |  |  |
 | 190-P29 | The customers at the dry cleaner's | 6 |  |  |  | 1 |  | 5 |  |  |  |  |
 | 190-P30 | The oversight office's guards at the courthouse | 8 |  |  |  | 2 |  | 5 |  |  | 1 |  |
@@ -71,8 +73,8 @@
 | 190-P43 | The two men Kain puts outside Webb's door | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 190-P44 | The two people in hard hats who collect the pod | 1 |  |  |  | 1 |  |  |  |  |  |  |
 | 190-P45 | Kain's followers on the courthouse steps | 1 |  |  |  | 1 |  |  |  |  |  |  |
-| 190-P46 | The Kain clone made without pain receptors | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 190-P47 | Kain's supporters from across the country | 7 | 3 |  |  | 2 |  |  | 1 |  |  | 1 |
+| 190-P46 | The Kain clone made without pain receptors | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 190-P47 | Kain's supporters from across the country | 8 | 4 |  |  | 2 |  |  | 1 |  |  | 1 |
 | 190-P48 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | 9 | 2 |  |  | 4 |  |  | 1 |  | 2 |  |
 | 190-P49 | The head Kain at the courthouse: a Brute with his mental faculties | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
@@ -81,8 +83,8 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 195-8 | Bellatrix | 8 |  |  | 1 | 3 |  | 4 |  |  |  |  |
-| 195-P4 | Eidolon | 46 | 3 |  | 1 | 20 |  | 21 |  |  | 1 |  |
-| 195-P6 | Eidolon as a mist, what FAERIS can detect | 6 | 6 |  |  |  |  |  |  |  |  |  |
+| 195-P4 | Eidolon | 52 | 3 |  | 1 | 23 |  | 24 |  |  | 1 |  |
+| 195-P6 | Eidolon as a mist, what FAERIS can detect | 7 | 7 |  |  |  |  |  |  |  |  |  |
 | 195-P8 | Eidolon as fog coming down the bank | 3 | 3 |  |  |  |  |  |  |  |  |  |
 
 ## 210
@@ -98,12 +100,12 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 220-14 | The squad's wings | 5 | 1 |  |  |  | 4 |  |  |  |  |  |
-| 220-P2 | The squad's battle suits | 2 | 1 |  |  |  | 1 |  |  |  |  |  |
+| 220-P2 | The squad's battle suits | 4 | 1 |  |  |  | 3 |  |  |  |  |  |
 | 220-P8 | The weird CADENS weapons Ryu gets to test | 1 |  |  |  |  | 1 |  |  |  |  |  |
 | 220-P9 | The weapon that hums at the note a skeleton rings at | 1 |  |  |  |  | 1 |  |  |  |  |  |
 | 220-P10 | The lamp that makes a body feel everything half a second late | 1 |  |  |  |  | 1 |  |  |  |  |  |
 | 220-P11 | The weapon that makes a body live the years it skipped | 1 |  |  |  |  | 1 |  |  |  |  |  |
-| 220-P12 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 220-P12 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | 5 | 5 |  |  |  |  |  |  |  |  |  |
 
 ## 240
 
@@ -192,7 +194,7 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 340-5 | The squad's masks | 4 | 4 |  |  |  |  |  |  |  |  |  |
-| 340-10 | Kain's rings | 10 | 5 |  |  |  | 4 |  | 1 |  |  |  |
+| 340-10 | Kain's rings | 13 | 6 |  |  |  | 6 |  | 1 |  |  |  |
 | 340-45 | Ryu's tie | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 340-47 | Leah's skating pads | 2 | 1 |  |  |  | 1 |  |  |  |  |  |
 | 340-P4 | Ahdia's bathrobe and slippers | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -206,7 +208,7 @@
 | 340-P21 | The hair tie on Tess's wrist, not hers | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 340-P22 | Kain's fake hair | 7 | 6 |  |  |  |  |  |  | 1 |  |  |
 | 340-P23 | Tess's gloves, which she can't do up herself | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 340-P24 | Reed's hat, which Kain puts on | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 340-P24 | Reed's hat, which Kain puts on | 2 | 2 |  |  |  |  |  |  |  |  |  |
 
 ## 350
 
@@ -221,8 +223,9 @@
 | 350-P37 | The bag for the live magazines | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 350-P38 | Webb's chewing gum | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | 350-P39 | The parachute Eidolon's pod came down on | 3 | 2 |  |  |  | 1 |  |  |  |  |  |
-| 350-P41 | The signs with Leta Owolowo's and Isaiah Bennett's names | 3 | 3 |  |  |  |  |  |  |  |  |  |
+| 350-P41 | The signs with Leta Owolowo's and Isaiah Bennett's names | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | 350-P42 | Leah's empty seat in the MCC | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 350-P43 | The microphone stand Kain brings the ring down on | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 360
 
@@ -301,7 +304,7 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 610-1 | Time power | 6 | 1 |  |  |  | 5 |  |  |  |  |  |
+| 610-1 | Time power | 7 | 1 |  |  |  | 5 |  |  |  | 1 |  |
 | 610-P5 | Outside its field, FAERIS's drone can only look (the players' pick, not a rule) | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 610-P6 | How the Brutes are made: genetic modification, steroids, short-term gain | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
@@ -318,7 +321,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 710-3 | "No better place, no better time" | 4 | 3 |  |  |  |  |  |  | 1 |  |  |
 | 710-7 | Freezing time costs Ahdia something | 3 | 3 |  |  |  |  |  |  |  |  |  |
-| 710-P20 | Kain's run for president | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 710-P20 | Kain's run for president | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P53 | Ahdia tries to take Kain and gets a decoy | 1 |  |  |  |  |  |  |  | 1 |  |  |
 | 710-P78 | Leah's knee puts her out | 3 | 3 |  |  |  |  |  |  |  |  |  |
 | 710-P153 | Webb kills Leta | 4 | 4 |  |  |  |  |  |  |  |  |  |
@@ -340,8 +343,13 @@
 | 710-P181 | Korede's stream after Kain on the steps: "Leta Owolowo." | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P182 | The city marches in force with Leta's name and Isaiah Bennett's | 2 | 1 |  |  |  |  |  | 1 |  |  |  |
 | 710-P183 | The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 710-P187 | Eidolon's final rage fear, on the march that persists | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 710-P188 | Kain changes from killing the voters he can't convert to making them mindless | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 710-P189 | Tess takes Kain's hair in front of the cameras (move 24, squad) | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 710-P190 | Tess's blunder, out of rage and grief | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P191 | The protesters stand as the squad's king in the final confrontation | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 710-P192 | The whole squad nearly wiped out, where Diana acts | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 710-P199 | Eidolon blankets the city in fear and pain | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P200 | Kain calls supporters in from across the country and incites a riot | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P201 | Ahdia stands in front of Kain's cameras and says nothing | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P202 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose | 1 | 1 |  |  |  |  |  |  |  |  |  |
@@ -349,7 +357,9 @@
 | 710-P204 | Ben watches Tess beat Webb and says nothing | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P207 | Kain has the cameras turned off, so the country stops seeing | 2 | 1 |  |  |  |  |  | 1 |  |  |  |
 | 710-P208 | Ruth counts the squad: "Six," with Leah counted | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 710-P209 | Kain strikes the ring and Eidolon blankets the city (move 25, villains) | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P210 | "Ambulance! Let it through!": the march gets out of the Brutes' way | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 710-P211 | Diana, unseen, winds the five suits back about a minute (move 26, squad); nobody knows | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 720
 
@@ -361,7 +371,7 @@
 | 720-P23 | The anonymous call to the squad is Ryu | 1 |  |  |  |  |  |  | 1 |  |  |  |
 | 720-P43 | What Ruth said to make Eidolon let go | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 720-P44 | Leta has always known who Tess is | 6 | 6 |  |  |  |  |  |  |  |  |  |
-| 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 3 | 3 |  |  |  |  |  |  |  |  |  |
+| 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 4 | 4 |  |  |  |  |  |  |  |  |  |
 
 ## 730
 
@@ -369,7 +379,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 730-P3 | The disappearing dictators | 1 |  |  |  |  |  |  |  |  | 1 |  |
 | 730-P15 | Eidolon's human body | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 7 | 7 |  |  |  |  |  |  |  |  |  |
+| 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 8 | 8 |  |  |  |  |  |  |  |  |  |
 | 730-P18 | Webb is without empathy | 6 | 6 |  |  |  |  |  |  |  |  |  |
 | 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 2 | 2 |  |  |  |  |  |  |  |  |  |
 

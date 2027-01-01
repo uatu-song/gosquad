@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2399 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2402 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -357,7 +357,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Depression and isolation |  | 810-8 | book1/things/810-8_Depression_and_isolation.md; book2/things/810-8_Depression_and_isolation.md |
 | Diamond miners and strikers |  | 190-23 | book1/things/190-23_Diamond_miners_and_strikers.md |
 | Diana (Ahdia Prime) | Diana, Ahdia Prime, Ahdia-Prime, Prime | 100-P9 | book2/things/100-P9_Diana_Ahdia_Prime.md; book3/things/100-P9_Diana_Ahdia_Prime.md; book4/things/100-P9_Diana_Ahdia_Prime.md; book5/things/100-P9_Diana_Ahdia_Prime.md; book3/run/RUN.md |
-| Diana, unseen, winds the five suits back about a minute (move 26, squad); nobody knows | winding the five suits back | 710-P211 | book3/things/710-P211_Diana_unseen_winds_the_five_suits_back_about_a_min.md |
+| Diana, unseen, winds the five suits back about a minute (move 26, squad); nobody knows | winding the five suits back | 710-P211 | book3/things/710-P211_Diana_unseen_winds_the_five_suits_back_about_a_min.md; book3/run/RUN.md |
 | Direct thought |  | 830-10 | book1/things/830-10_Direct_thought.md |
 | Director Harriet Bourn | Bourn, Overseer | 100-55 | book1/things/100-55_Director_Harriet_Bourn.md; book2/things/100-55_Director_Harriet_Bourn.md; book3/things/100-55_Director_Harriet_Bourn.md; book3/run/RUN.md |
 | Disarm |  | 640-18 | book1/things/640-18_Disarm.md |
@@ -383,7 +383,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Eidolon as a mist, what FAERIS can detect | like a mist, vapor | 195-P6 | book2/things/195-P6_Eidolon_as_a_mist_what_FAERIS_can_detect.md; book3/things/195-P6_Eidolon_as_a_mist_what_FAERIS_can_detect.md; book3/run/RUN.md |
 | Eidolon as fog coming down the bank |  | 195-P8 | book3/things/195-P8_Eidolon_as_fog_coming_down_the_bank.md; book3/run/RUN.md |
 | Eidolon becomes more and more articulate across the books |  | 710-P185 | book2/things/710-P185_Eidolon_becomes_more_and_more_articulate_across_th.md; book3/things/710-P185_Eidolon_becomes_more_and_more_articulate_across_th.md |
-| Eidolon blankets the city in fear and pain |  | 710-P199 | book3/things/710-P199_Eidolon_blankets_the_city_in_fear_and_pain.md |
+| Eidolon blankets the city in fear and pain |  | 710-P199 | book3/things/710-P199_Eidolon_blankets_the_city_in_fear_and_pain.md; book3/run/RUN.md |
 | Eidolon can frighten someone to death | die of fright, frighten someone to death | 730-P14 | book2/things/730-P14_Eidolon_can_frighten_someone_to_death.md |
 | Eidolon feeds on pain as well as fear, and inflicts it | feeds on pain, understands pain, pain centers | 730-P17 | book3/things/730-P17_Eidolon_feeds_on_pain_as_well_as_fear_and_inflicts.md; book3/run/RUN.md |
 | Eidolon is already inside CADENS, influenced by Jericho | already in CADENS, already affected by Eidolon, fear-infected operatives | 720-P25 | book2/things/720-P25_Eidolon_is_already_inside_CADENS_influenced_by_Jer.md |
@@ -394,7 +394,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Eidolon targets Ruth | Eidolon targets her, affecting Ruth, affect Ruth, latest to succumb, beginning of her fear state | 710-P89 | book2/things/710-P89_Eidolon_targets_Ruth.md |
 | Eidolon wants to be whole again |  | 720-P40 | book2/things/720-P40_Eidolon_wants_to_be_whole_again.md |
 | Eidolon's fear amplification |  | 730-P2 | book2/things/730-P2_Eidolon_s_fear_amplification.md; book3/things/730-P2_Eidolon_s_fear_amplification.md |
-| Eidolon's final rage fear, on the march that persists |  | 710-P187 | book3/things/710-P187_Eidolon_s_final_rage_fear_on_the_march_that_persis.md |
+| Eidolon's final rage fear, on the march that persists |  | 710-P187 | book3/things/710-P187_Eidolon_s_final_rage_fear_on_the_march_that_persis.md; book3/run/RUN.md |
 | Eidolon's human body | a human avatar, human vessel, made body, With the body | 730-P15 | book2/things/730-P15_Eidolon_s_human_body.md; book3/run/RUN.md |
 | Eidolon's human body, and the showdown it allows |  | 710-P129 | book2/things/710-P129_Eidolon_s_human_body_and_the_showdown_it_allows.md |
 | Eidolon's moving point of view | POV camera | 710-P90 | book2/things/710-P90_Eidolon_s_moving_point_of_view.md |
@@ -1027,7 +1027,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Kain buys Leta's church hall and has it knocked down | Kain's answer to Bourn, machine through its front wall | 710-P160 | book3/things/710-P160_Kain_buys_Leta_s_church_hall_and_has_it_knocked_do.md |
 | Kain calls supporters in from across the country and incites a riot | January 6, Jan 6, insurrection | 710-P200 | book2/things/710-P200_Kain_calls_supporters_in_from_across_the_country_a.md; book3/things/710-P200_Kain_calls_supporters_in_from_across_the_country_a.md; book3/run/RUN.md |
 | Kain calls them terrorists, and that is why Leah acts |  | 710-P134 | book2/things/710-P134_Kain_calls_them_terrorists_and_that_is_why_Leah_ac.md |
-| Kain changes from killing the voters he can't convert to making them mindless |  | 710-P188 | book2/things/710-P188_Kain_changes_from_killing_the_voters_he_can_t_conv.md; book3/things/710-P188_Kain_changes_from_killing_the_voters_he_can_t_conv.md |
+| Kain changes from killing the voters he can't convert to making them mindless |  | 710-P188 | book2/things/710-P188_Kain_changes_from_killing_the_voters_he_can_t_conv.md; book3/things/710-P188_Kain_changes_from_killing_the_voters_he_can_t_conv.md; book3/run/RUN.md |
 | Kain collects artifacts |  | 710-13 | book1/things/710-13_Kain_collects_artifacts.md; book2/things/710-13_Kain_collects_artifacts.md; book3/things/710-13_Kain_collects_artifacts.md |
 | Kain handler |  | 710-P33 | book2/things/710-P33_Kain_handler.md |
 | Kain has copies of himself | clone, clones, copies, decoys, avatars, vessels, lookalikes, doubles | 720-27 | book1/things/720-27_Kain_has_copies_of_himself.md; book2/things/720-27_Kain_has_copies_of_himself.md; book3/things/720-27_Kain_has_copies_of_himself.md; book3/run/RUN.md |
@@ -1039,7 +1039,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Kain puts a hit on Tess, and the bullet disappears | hit on Tess, assassination attempt, sniper bullet | 710-P157 | book3/things/710-P157_Kain_puts_a_hit_on_Tess_and_the_bullet_disappears.md |
 | Kain puts Webb at the top of the courthouse steps to say it himself |  | 710-P180 | book3/things/710-P180_Kain_puts_Webb_at_the_top_of_the_courthouse_steps_.md; book3/run/RUN.md |
 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan |  | 710-P179 | book3/things/710-P179_Kain_recalls_Eidolon_to_TRIOMF_the_Secretary_payin.md; book3/run/RUN.md |
-| Kain strikes the ring and Eidolon blankets the city (move 25, villains) |  | 710-P209 | book3/things/710-P209_Kain_strikes_the_ring_and_Eidolon_blankets_the_cit.md |
+| Kain strikes the ring and Eidolon blankets the city (move 25, villains) |  | 710-P209 | book3/things/710-P209_Kain_strikes_the_ring_and_Eidolon_blankets_the_cit.md; book3/run/RUN.md |
 | Kain suddenly escalates | suddenly escalating | 710-P54 | book2/things/710-P54_Kain_suddenly_escalates.md; book3/things/710-P54_Kain_suddenly_escalates.md |
 | Kain takes the Heart |  | 710-65 | book1/things/710-65_Kain_takes_the_Heart.md |
 | Kain tied in the chair |  | 750-78 | book1/things/750-78_Kain_tied_in_the_chair.md |
@@ -1543,7 +1543,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Tess Whitford | Tess, Gloom Girl, Gloomy, Glooms | 100-19 | book1/things/100-19_Tess_Whitford.md; book2/things/100-19_Tess_Whitford.md; book3/things/100-19_Tess_Whitford.md; book3/run/RUN.md |
 | Tess's armor |  | 220-11 | book1/things/220-11_Tess_s_armor.md; book2/things/220-11_Tess_s_armor.md |
 | Tess's bad exit plan |  | 750-81 | book1/things/750-81_Tess_s_bad_exit_plan.md |
-| Tess's blunder, out of rage and grief |  | 710-P190 | book3/things/710-P190_Tess_s_blunder_out_of_rage_and_grief.md |
+| Tess's blunder, out of rage and grief |  | 710-P190 | book3/things/710-P190_Tess_s_blunder_out_of_rage_and_grief.md; book3/run/RUN.md |
 | Tess's CADENS belt of smoke and flash |  | 314-5 | book1/things/314-5_Tess_s_CADENS_belt_of_smoke_and_flash.md |
 | Tess's camera at the stop |  | 750-29 | book1/things/750-29_Tess_s_camera_at_the_stop.md |
 | Tess's depression and medication |  | 750-17 | book1/things/750-17_Tess_s_depression_and_medication.md |
@@ -1951,6 +1951,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The mansion where the ball is held | the mansion where the ball | 410-P17 | book2/things/410-P17_The_mansion_where_the_ball_is_held.md |
 | The march |  | 710-P1 | book2/things/710-P1_The_march.md; book3/things/710-P1_The_march.md |
 | The march route, worst-off blocks to gentrified |  | 410-P1 | book2/things/410-P1_The_march_route_worst_off_blocks_to_gentrified.md |
+| The marcher Tess holds on to by the elbow when Eidolon comes in |  | 100-P72 | book3/run/RUN.md |
 | The marcher who answers Eidolon: "There" |  | 100-P63 | book3/run/RUN.md |
 | The marcher who goes down in the crush |  | 100-P33 | book2/things/100-P33_The_marcher_who_goes_down_in_the_crush.md |
 | The marchers | marchers, protesters | 190-P1 | book2/things/190-P1_The_marchers.md; book3/things/190-P1_The_marchers.md; book3/run/RUN.md |
@@ -1964,6 +1965,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The medics in the hall |  | 190-P7 | book2/things/190-P7_The_medics_in_the_hall.md |
 | The men who chased the squad |  | 750-P7 | book2/things/750-P7_The_men_who_chased_the_squad.md |
 | The meta-human tracking board | meta-human tracking board | 250-31 | book1/things/250-31_The_meta_human_tracking_board.md |
+| The microphone stand Kain brings the ring down on |  | 350-P43 | book3/run/RUN.md |
 | The microphone Whitford gets two words into |  | 250-P26 | book3/run/RUN.md |
 | The microphones in front of the hospital |  | 250-P27 | book3/run/RUN.md |
 | The milk crate in the row house alley |  | 350-117 | book1/things/350-117_The_milk_crate_in_the_row_house_alley.md |
@@ -2284,7 +2286,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The west lawn | west lawn | 450-19 | book1/things/450-19_The_west_lawn.md |
 | The wheelchair Kain puts Webb in |  | 240-P16 | book3/things/240-P16_The_wheelchair_Kain_puts_Webb_in.md; book3/run/RUN.md |
 | The whole being Eidolon is torn from | whole being | 195-P1 | book2/things/195-P1_The_whole_being_Eidolon_is_torn_from.md |
-| The whole squad nearly wiped out, where Diana acts |  | 710-P192 | book3/things/710-P192_The_whole_squad_nearly_wiped_out_where_Diana_acts.md |
+| The whole squad nearly wiped out, where Diana acts |  | 710-P192 | book3/things/710-P192_The_whole_squad_nearly_wiped_out_where_Diana_acts.md; book3/run/RUN.md |
 | The window cleaners' platform |  | 360-10 | book1/things/360-10_The_window_cleaners_platform.md |
 | The window of Kain's tower office |  | 450-7 | book1/things/450-7_The_window_of_Kain_s_tower_office.md |
 | The window over the CADENS facility |  | 440-4 | book1/things/440-4_The_window_over_the_CADENS_facility.md |
@@ -2294,6 +2296,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The Wizard of Oz |  | 740-85 | book1/things/740-85_The_Wizard_of_Oz.md |
 | The woman dressed as a night watchman who holds Eidolon's regulator |  | 100-P65 | book3/run/RUN.md |
 | The woman in the bathrobe |  | 100-111 | book1/things/100-111_The_woman_in_the_bathrobe.md |
+| The woman in the front row who can't think whose name is on her sign |  | 100-P71 | book3/run/RUN.md |
 | The woman in the white coat has CADENS's readings |  | 720-32 | book1/things/720-32_The_woman_in_the_white_coat_has_CADENS_s_readings.md |
 | The woman scratched out of Victor's photo |  | 720-15 | book1/things/720-15_The_woman_scratched_out_of_Victor_s_photo.md |
 | The woman scratched out of Victor's wedding photo |  | 100-65 | book1/things/100-65_The_woman_scratched_out_of_Victor_s_wedding_photo.md |

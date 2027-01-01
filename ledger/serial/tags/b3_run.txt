@@ -1554,7 +1554,7 @@ ratified 50 | T5.2970.040 | By Joe on 2027-01-01, beats 1 to 9 with "Take it" (B
 50.5 tess act | hooks people together by the elbows, and puts herself on the end, on his side | marchers
 50.5 womanonarm on | on the end of Tess's arm | tess
 50.5 ahdia act | closes her hand, and nothing happens, twice | eidolon
-50.5 timepower limit | nothing happens | ahdia
+50.5 timepower fact | nothing happens | ahdia
 50.5 ahdia know | her powers don't answer, and she doesn't tell them | squad
 50.6 squadprotections on | the suits stop helping | squad
 50.6 wipeout on | each of the five goes down in something that's already happened | squad

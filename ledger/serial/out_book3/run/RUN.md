@@ -2621,5 +2621,125 @@ Story time T5.2970.030 (on the timeline). Ratified By Joe on 2027-01-01, the six
 | 190-P1.3.b25.600.003 | The marchers | Acts | step back out; nobody's got off | 100-P70 The new leader of the movement, an unnamed citizen |
 | 710-P191.3.b25.100.002 | The protesters stand as the squad's king in the final confrontation | On the page | the march steps to the side and back | 190-P1 The marchers |
 
+## Move 25, villains: ratified
+
+Story time T5.2970.040 (on the timeline). Ratified By Joe on 2027-01-01, beats 1 to 9 with "Take it" (B-1029). What Joe ruled: Eidolon blankets the city in fear and pain, and Kain bleeds from the nose and eyes but stands unperturbed, in a clone without pain receptors (B-1006); the marchers who stay are the victims of his final rage fear (B-0985), to make them mindless (B-0986); the team's protections are basic (B-1007); the wipeout comes here (B-0992). The players' picks, which Joe accepted with the whole: the microphone stand; the screaming that gets there first; that your body feels what you're afraid of; about a minute; what each of the five does; the woman and her sign; Reed going down; "They can still vote"; "More"; that nobody's dead; and that it stops at the edge of the city. Straight after the Brutes run past.
+
+1. Kain watches them come on. He looks at his hand. He brings the ring down on the microphone stand, once.
+   Known by: Kain.
+2. They hear it before they see it. It's screaming, a long way off. Then it's closer, one neighborhood at a time, in a straight line.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor, everyone (public).
+3. He comes in low and fast, black, and it pours down off him onto every street he crosses. He hits the road right beside the march. It goes out from him in every direction till there isn't any sky. Indoors is no better.
+   Known by: Eidolon, Kain, Ahdia, Ruth, Tess, Ben, Victor, everyone (public).
+4. Whatever you're afraid of, your body feels it. If it's the police, you feel the clubs. If it's the fire, you burn. There isn't a mark on anybody.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor, everyone (public).
+5. The suits hold for about a minute. The five of them have got to the march. Ben gets somebody up, and then the next one. Victor walks a man to a doorway and goes back. Tess can't grip, so she hooks people together by the elbows, and puts herself on the end, on his side. Ahdia's in front of all of them, and she closes her hand. Nothing happens. She does it again. She doesn't tell them.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor.
+6. Then the suits stop helping. Ruth counts, and gets four. She counts again, and it's three. They're all right there. Ben's on his knees over a man who's breathing. He checks. He checks again. People are going down on both sides of him. "She can't say it," says Victor. He leaves the line, and gets three steps toward CADENS, and his legs go. Tess's arm comes open. The woman on the end of it slides out. Tess pushes her arm up the woman's sleeve to the elbow, and lies down on it. Somebody reaches for Ahdia. "Don't touch my hands," she says, and she backs away from all of them.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor.
+7. In the front row there's a woman looking at the sign she's carrying. She can't think whose name it is.
+   Known by: everyone (public).
+8. Kain's own people are down, all over the steps, and Reed's down with them. Kain's on his feet, in his hat. There's blood coming out of his nose and both his eyes, and he hasn't noticed. "They can still vote," he says.
+   Known by: Kain.
+9. Street by street, they're stopping screaming. Their eyes are open. "More," says Eidolon.
+   Known by: Eidolon, Kain, everyone (public).
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-23.3.b25.600.054 | Harding Kain | Acts | brings the ring down on the microphone stand, once | 195-P4 Eidolon |
+| 340-10.3.b25.610.005 | Kain's rings | Used | once, on the microphone stand | 195-P4 Eidolon |
+| 350-P43.3.b25.100.001 | The microphone stand Kain brings the ring down on | On the page | he brings the ring down on it | 100-23 Harding Kain |
+| 720-P45.3.b25.100.004 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | On the page | how he gives the order | 195-P4 Eidolon |
+| 710-P209.3.b25.100.001 | Kain strikes the ring and Eidolon blankets the city (move 25, villains) | On the page | screaming, a long way off, then closer, one neighborhood at a time | 190-P1 The marchers |
+| 195-P4.3.b25.600.021 | Eidolon | Acts | comes in low and fast, black, and hits the road right beside the march | 190-P1 The marchers |
+| 195-P6.3.b25.100.007 | Eidolon as a mist, what FAERIS can detect | On the page | pours down onto every street, and goes out in every direction till there isn't any sky | 190-P1 The marchers |
+| 710-P199.3.b25.100.001 | Eidolon blankets the city in fear and pain | On the page | the whole city; indoors is no better | 195-P4 Eidolon |
+| 730-P17.3.b25.100.008 | Eidolon feeds on pain as well as fear, and inflicts it | On the page | whatever you're afraid of, your body feels it, and there isn't a mark on anybody | 195-P4 Eidolon |
+| 220-P12.3.b25.100.002 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | On the page | the suits hold for about a minute | 510-1 The Go Squad |
+| 220-P2.3.b25.610.002 | The squad's battle suits | Used | about a minute | 510-1 The Go Squad |
+| 100-16.3.b25.600.044 | Ben Bukowski | Acts | gets somebody up, and then the next one | 190-P1 The marchers |
+| 100-16.3.b25.640.004 | Ben Bukowski | Pays off | "You see somebody go down, you get them up" (the MCC, move 24, squad) | 190-P1 The marchers |
+| 100-20.3.b25.600.038 | Victor Hernandez | Acts | walks a man to a doorway and goes back | 190-P1 The marchers |
+| 100-19.3.b25.600.071 | Tess Whitford | Acts | hooks people together by the elbows, and puts herself on the end, on his side | 190-P1 The marchers |
+| 100-P72.3.b25.100.001 | The marcher Tess holds on to by the elbow when Eidolon comes in | On the page | on the end of Tess's arm | 100-19 Tess Whitford |
+| 100-12.3.b25.600.036 | Ahdia Bacchus | Acts | closes her hand, and nothing happens, twice | 195-P4 Eidolon |
+| 610-1.3.b25.200.001 | Time power | Fact | nothing happens | 100-12 Ahdia Bacchus |
+| 100-12.3.b25.620.087 | Ahdia Bacchus | Knows | her powers don't answer, and she doesn't tell them | 510-1 The Go Squad |
+| 220-P12.3.b25.100.003 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | On the page | the suits stop helping | 510-1 The Go Squad |
+| 710-P192.3.b25.100.001 | The whole squad nearly wiped out, where Diana acts | On the page | each of the five goes down in something that's already happened | 510-1 The Go Squad |
+| 100-2.3.b25.600.057 | Ruth Carter | Acts | counts four, and then three; they're all right there | 510-1 The Go Squad |
+| 100-16.3.b25.600.045 | Ben Bukowski | Acts | on his knees over a man who's breathing, checking and checking again | 190-P1 The marchers |
+| 100-20.3.b25.600.039 | Victor Hernandez | Acts | "She can't say it." Leaves the line for CADENS, and his legs go | 100-21 Leah Turner |
+| 100-20.3.b25.500.010 | Victor Hernandez | Relationship | tries to get to her | 100-21 Leah Turner |
+| 100-19.3.b25.600.072 | Tess Whitford | Acts | the woman slides out of her arm; pushes her arm up the woman's sleeve and lies down on it | 100-P72 The marcher Tess holds on to by the elbow when Eidolon comes in |
+| 100-19.3.b25.640.002 | Tess Whitford | Pays off | Leta's sleeve, which she let go of (move 15, villains) | 340-P15 Leta's sleeve |
+| 100-12.3.b25.600.037 | Ahdia Bacchus | Acts | "Don't touch my hands." Backs away from all of them | 510-1 The Go Squad |
+| 100-P71.3.b25.100.001 | The woman in the front row who can't think whose name is on her sign | On the page | can't think whose name is on her sign | 350-P41 The signs with Leta Owolowo's and Isaiah Bennett's names |
+| 710-P188.3.b25.100.001 | Kain changes from killing the voters he can't convert to making them mindless | On the page | it starts with a name | 100-P71 The woman in the front row who can't think whose name is on her sign |
+| 350-P41.3.b25.100.004 | The signs with Leta Owolowo's and Isaiah Bennett's names | On the page | she's carrying one | 100-P71 The woman in the front row who can't think whose name is on her sign |
+| 190-P47.3.b25.100.004 | Kain's supporters from across the country | On the page | down, all over the steps | 100-23 Harding Kain |
+| 100-73.3.b25.100.001 | Reed, Kain's aide | On the page | down with them | 100-23 Harding Kain |
+| 190-P46.3.b25.100.002 | The Kain clone made without pain receptors | On the page | bleeding from his nose and both eyes, and he hasn't noticed | 100-23 Harding Kain |
+| 100-23.3.b25.600.055 | Harding Kain | Acts | "They can still vote." | 190-P47 Kain's supporters from across the country |
+| 340-P24.3.b25.100.002 | Reed's hat, which Kain puts on | On the page | he's still in his hat | 100-23 Harding Kain |
+| 710-P20.3.b25.100.002 | Kain's run for president | On the page | votes | 100-23 Harding Kain |
+| 710-P187.3.b25.100.001 | Eidolon's final rage fear, on the march that persists | On the page | street by street they stop screaming, and their eyes are open | 190-P1 The marchers |
+| 710-P188.3.b25.100.002 | Kain changes from killing the voters he can't convert to making them mindless | On the page | open eyes | 190-P1 The marchers |
+| 195-P4.3.b25.600.022 | Eidolon | Acts | "More." | 190-P1 The marchers |
+
+## Move 26, squad: ratified
+
+Story time T5.2970.050 (on the timeline). Ratified By Joe on 2027-01-01, the whole half with "Take it" (B-1031). What Joe ruled: Diana acts here without anyone knowing (B-0793, B-0992); she winds the five suits back about a minute, suits only, no people; Ruth, Ahdia and Tess go for Kain; Tess could take the ring and hits him first; the suits stop (B-1031); Tess's blunder is out of rage and grief (B-0990). Diana's part is a planning note and never on the page. The players' picks, which Joe accepted with the whole: what's said; who goes and who stays; the rail; the hooked elbow; the swing; his hand over the ring; and that nobody had worked out what the ring did before this. About a minute after the suits give out.
+
+1. The suits come back on, one at a time, and not evenly. Somebody gets a breath, and then a knee under them. "About time," Victor tells his.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor.
+2. It only helps them stand up. It still hurts. Ruth's hands come open, and she lets go of the two she's got. "Get hold of whoever's next to you!" she yells, at everybody on that road. Some of them can. A hand goes out, and then the next one.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor, everyone (public).
+3. Kain's the only one still standing up. "Him," says Ruth. She looks round for five, and she gets three. Ben's turning people on their sides so they can breathe, and some of them are Kain's. Victor's getting somebody up against a wall. She goes without them.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor.
+4. Ahdia gets there first, up the steps on her hands and feet. She never looks round to see who's with her. Kain waits till she's close enough for him to see how hard it is. "That's far enough," he says, and he brings the ring down on the rail. In the road, Eidolon turns round. She goes down on the steps, and so does Ruth, right behind her.
+   Known by: Ahdia, Ruth, Tess, Kain, Eidolon.
+5. Tess is late. She stopped to hook the woman's elbow through the elbow of the man lying next to her, and to check that it held. She comes up the side, low, over his own people. She's seen what the ring does.
+   Known by: Tess.
+6. He hasn't seen her. The hand with the ring's hanging at his side, and all she has to do is take it. He's watching a whole street go quiet, and there's nothing in his face.
+   Known by: Tess.
+7. She hits him first. It's one swing, with a hand that won't close, and it's hardly a slap. He looks down. He puts his other hand over the ring.
+   Known by: Tess, Kain.
+8. The suits stop. She goes down at his feet. From there she can see the woman, and the elbow's still hooked.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 220-P12.3.b26.100.004 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | On the page | the suits come back on, one at a time, and not evenly | 510-1 The Go Squad |
+| 220-P2.3.b26.610.003 | The squad's battle suits | Used | back on, for about a minute | 510-1 The Go Squad |
+| 100-20.3.b26.600.040 | Victor Hernandez | Acts | "About time," to his suit | 220-P2 The squad's battle suits |
+| 100-P9.3.b26.600.003 | Diana (Ahdia Prime) | Acts | winds the five suits back about a minute: a planning note, never on the page; nobody knows | 510-1 The Go Squad |
+| 100-P9.3.b26.500.003 | Diana (Ahdia Prime) | Relationship | helps them in secret | 510-1 The Go Squad |
+| 710-P211.3.b26.100.001 | Diana, unseen, winds the five suits back about a minute (move 26, squad); nobody knows | On the page | planning note; everybody takes it for the suits | 510-1 The Go Squad |
+| 100-2.3.b26.600.058 | Ruth Carter | Acts | lets go of the two she's got; "Get hold of whoever's next to you!" | 190-P1 The marchers |
+| 190-P1.3.b26.600.004 | The marchers | Acts | some of them can; a hand goes out, and then the next one | 100-2 Ruth Carter |
+| 100-2.3.b26.600.059 | Ruth Carter | Acts | "Him." Looks round for five, gets three, and goes without the others | 100-23 Harding Kain |
+| 100-16.3.b26.600.046 | Ben Bukowski | Acts | turns people on their sides so they can breathe, and some of them are Kain's | 190-P47 Kain's supporters from across the country |
+| 100-16.3.b26.640.005 | Ben Bukowski | Pays off | "I'm not walking past anybody tonight" (move 24, squad) | 190-P1 The marchers |
+| 100-20.3.b26.600.041 | Victor Hernandez | Acts | gets somebody up against a wall | 190-P1 The marchers |
+| 100-12.3.b26.600.038 | Ahdia Bacchus | Acts | first up the steps, on her hands and feet, and never looks round | 100-23 Harding Kain |
+| 100-23.3.b26.600.056 | Harding Kain | Acts | "That's far enough." Brings the ring down on the rail | 100-12 Ahdia Bacchus |
+| 340-10.3.b26.610.006 | Kain's rings | Used | on the rail | 195-P4 Eidolon |
+| 195-P4.3.b26.600.023 | Eidolon | Acts | turns round in the road | 100-12 Ahdia Bacchus |
+| 100-12.3.b26.230.008 | Ahdia Bacchus | Body | goes down on the steps | 195-P4 Eidolon |
+| 100-2.3.b26.230.005 | Ruth Carter | Body | goes down right behind Ahdia | 195-P4 Eidolon |
+| 100-19.3.b26.600.073 | Tess Whitford | Acts | stops to hook the woman's elbow through the next man's, and checks that it holds | 100-P72 The marcher Tess holds on to by the elbow when Eidolon comes in |
+| 100-P72.3.b26.100.002 | The marcher Tess holds on to by the elbow when Eidolon comes in | On the page | hooked to the man lying next to her | 100-19 Tess Whitford |
+| 100-19.3.b26.620.146 | Tess Whitford | Knows | has seen what the ring does | 340-10 Kain's rings |
+| 340-10.3.b26.100.006 | Kain's rings | On the page | at his side; all she has to do is take it | 100-19 Tess Whitford |
+| 100-23.3.b26.240.008 | Harding Kain | Mind | nothing in his face, watching a whole street go quiet | 190-P1 The marchers |
+| 100-19.3.b26.600.074 | Tess Whitford | Acts | hits him first, one swing with a hand that won't close, hardly a slap | 100-23 Harding Kain |
+| 710-P190.3.b26.100.001 | Tess's blunder, out of rage and grief | On the page | she hits him and doesn't take the ring | 340-10 Kain's rings |
+| 100-23.3.b26.600.057 | Harding Kain | Acts | puts his other hand over the ring | 100-19 Tess Whitford |
+| 100-23.3.b26.620.081 | Harding Kain | Knows | the ring is what they want | 340-10 Kain's rings |
+| 220-P12.3.b26.100.005 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | On the page | the suits stop | 510-1 The Go Squad |
+| 100-19.3.b26.230.006 | Tess Whitford | Body | goes down at his feet | 100-23 Harding Kain |
+| 100-P72.3.b26.100.003 | The marcher Tess holds on to by the elbow when Eidolon comes in | On the page | the elbow's still hooked | 100-19 Tess Whitford |
+
 ## Not coded
 

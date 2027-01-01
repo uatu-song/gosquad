@@ -62,4 +62,6 @@ On record between the two themselves: 1 lines from Book 1's pages, 2 from Joe's 
 - RUN move 14, squad, sentence 4: Harding Kain looks from her to Ahdia and says nothing
 - RUN move 24, squad, sentence 9: Tess Whitford hanging upside down behind him with her arms folded; lets him finish
 - RUN move 24, squad, sentence 10: Tess Whitford hooks his hair off with two fingers
+- RUN move 26, squad, sentence 7: Tess Whitford hits him first, one swing with a hand that won't close, hardly a slap
+- RUN move 26, squad, sentence 7: Harding Kain puts his other hand over the ring
 
