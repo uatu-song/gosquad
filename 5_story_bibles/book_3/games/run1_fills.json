@@ -2654,7 +2654,7 @@
   "fixed": "They tuck the piece everything depends on away in the far corner, behind guards. To do it they pass up a strike that was wide open. A serious mistake, though they come out about level. A thinking move.",
   "beat": [
    [
-    "The night after the TV show. The old city jail, shut for years, where Caledonia's two rivers meet. A police wagon backs up and Kain climbs down from it, rings on, hair perfect. Whitford walks him in past a shut door. A woman is crying behind it. Neither man slows.",
+    "The night after the TV show. The old city jail, shut for years, where Caledonia's two rivers meet. Two decoy cars have gone out by the front. A police wagon backs up and Kain climbs down from it, rings on, hair perfect. Whitford walks him in past a shut door. A woman is crying behind it. Neither man slows.",
     "Skill high: nobody followed the wagon. The board: the piece that matters most goes to the corner.",
     [
      "Whitford",
@@ -2670,7 +2670,7 @@
     ]
    ],
    [
-    "His radio asks about the line at the courthouse fence. The march is down to a few dozen, and somebody could finish it tonight. \"Leave them. Everybody to the bridge.\"",
+    "His radio asks about Leta's march. It's down to a few dozen, and the men he has two streets off could finish it tonight. \"Leave them. Everybody to the bridge.\"",
     "Timing low. The board: they pass up an open strike.",
     [
      "Whitford",
@@ -2678,8 +2678,8 @@
     ]
    ],
    [
-    "Kain sits down on the bed. \"Leave the light on.\" \"I'll be outside, sir.\" Whitford locks the door and tries it twice. Behind him, the lamp shows an empty corner of the cell.",
-    "Nerve low: he won't stay in the room. Insight very low: he guards a door against somebody who never used one.",
+    "Kain sits down on the bed. \"Leave the light on.\" \"I'll be outside, sir.\" Whitford is through the door before he's finished saying it. He turns the key and looks at it. The man who had his daughter shot at, and the only key. He clips it to his belt and sits down against the door, facing the stairs. Behind him, the lamp shows an empty corner of the cell.",
+    "Nerve low: he's afraid to be in the room. Insight very low: he guards the stairs against somebody who never used them.",
     [
      "Whitford",
      "Kain"
@@ -2688,13 +2688,90 @@
   ],
   "rests_on": "The double's death in a shut room. The empty post the night of the shot.",
   "rests_why": "Move 12, squad, and move 11, villains.",
-  "honors_to": "Kain is out of reach and still running. The march is still standing, and the strike is still there.",
+  "honors_to": "Kain is out of reach and still running. Leta's march is still standing, and the strike is still there.",
   "honors_to_why": "The board: the strike they passed up is open next turn.",
   "present": [
    "Two of Whitford's officers",
    "The makeup woman, behind a door"
   ],
   "rulings": [],
+  "open": [],
+  "later": []
+ },
+ "25": {
+  "fixed": "Their shared piece takes one step forward on the quiet side, away from the trouble. In stepping up it stops standing beside Leah's piece, which it had been covering. A thinking move.",
+  "beat": [
+   [
+    "A slow weeknight on the club door. Ahdia walks Leta up to Tess. \"I brought you somebody.\" Tess looks at Ahdia first. \"I said you were at work. That's all I said.\" Tess doesn't believe her. \"I'll be over there, not listening.\"",
+    "Joe: \"Ahdia brings Leta there.\" Trust in Ahdia low.",
+    [
+     "Tess",
+     "Leta",
+     "Ahdia"
+    ]
+   ],
+   [
+    "\"Hey, hon. Remember me? Do I need ID?\" \"Everybody needs ID.\" Tess reads it too long. \"It says you live at my place.\" \"I live with you, and I have to ask people.\"",
+    "Nerve a little high, in front of her friends. Charisma even.",
+    [
+     "Tess",
+     "Leta"
+    ]
+   ],
+   [
+    "\"It's been, like, a lot of—\" \"Don't tell me nights.\" \"I've been hiding from you.\" She leaves it there, and stays where she is.",
+    "Skill high: it's what Leta wanted to hear. Trust in Leta high: she says it bare.",
+    [
+     "Tess",
+     "Leta"
+    ]
+   ],
+   [
+    "\"You left me a wet towel. I've had better letters.\" \"There's a thing I—\" says Tess, and stops. \"I'm not asking where. I'm asking if you're coming home.\" \"Yeah. I'm coming home.\"",
+    "Insight a little high: she sees Leta catch the dropped sentence and let it go.",
+    [
+     "Tess",
+     "Leta"
+    ]
+   ],
+   [
+    "Leta holds her face and kisses her. Dee claps, and then the rest of the dancers do, and Roxanne isn't the only one crying. \"Why are they crying? I'm the one who got stood up.\" \"You didn't have to look at her,\" says Dee. \"She's been tragic.\"",
+    "Joe: \"when they kiss and make up, they clap and some cry\".",
+    [
+     "Tess",
+     "Leta",
+     "Ahdia"
+    ]
+   ],
+   [
+    "Dee takes the door. Tess's phone buzzes: Leah. She pockets it. \"She said you missed me,\" says Leta. Tess looks round for Ahdia, who's gone. \"When you're ready.\"",
+    "The board: stepping up, she stops covering Leah's piece. Her trust in Ahdia drops a step.",
+    [
+     "Tess",
+     "Leta"
+    ]
+   ],
+   [
+    "In the cab Leta falls asleep on her shoulder. Tess could finish the sentence now. She doesn't.",
+    "Cost high, morale down: she's forgiven for the small thing while she keeps the big one.",
+    [
+     "Tess"
+    ]
+   ]
+  ],
+  "rests_on": "The wet shower, and Tess telling Ahdia at this door what she's scared of.",
+  "rests_why": "Moves 5, 9 and 11, squad.",
+  "honors_to": "Tess is at home, out of excuses.",
+  "honors_to_why": "The board: the same piece moves again next turn.",
+  "present": [
+   "Dee and Roxanne",
+   "The other dancers",
+   "A customer"
+  ],
+  "rulings": [
+   "\"move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta\"",
+   "\"the strip club again, why not. Ahdia brings Leta there. The strippers are all friends of theirs, so they all support it too, when they kiss and make up, they clap and some cry\""
+  ],
   "open": [],
   "later": []
  }
