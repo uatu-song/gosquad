@@ -1,0 +1,9 @@
+# 810-11 Grief and how to carry it: Book 3 so far
+
+Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
+
+## Rulings (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-11.3.r00.900.001 | B-0990 | Ruled | Wherever Tess's blunder falls (on the board it is move 28, squad, the last squad move, not 26), whatever it is, it's out of rage and grief. | Tess Whitford, Tess's blunder, out of rage and grief, Leta Owolowo |

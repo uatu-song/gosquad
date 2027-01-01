@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 295 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 299 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -17,19 +17,20 @@
 | 100-2 | Ruth Carter | 31 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 66 | 8 | 49 |
 | 100-16 | Ben Bukowski | 20 | 1 |  |
-| 100-19 | Tess Whitford | 75 | 2 | 6 |
+| 100-19 | Tess Whitford | 77 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
 | 100-22 | Dr. Jericho | 2 |  | 20 |
-| 100-23 | Harding Kain | 43 | 2 | 13 |
+| 100-23 | Harding Kain | 45 | 2 | 13 |
 | 100-32 | Chief John Whitford | 16 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 16 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 14 | 1 | 8 |
 | 100-73 | Reed, Kain's aide | 2 |  |  |
 | 100-76 | The Secretary of Defense | 20 |  | 1 |
+| 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 1 |  |  |
 | 100-P1 | Korede Owolowo | 21 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 42 | 7 | 4 |
+| 100-P2 | Leta Owolowo | 43 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 6 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 17 |  |  |
@@ -45,7 +46,7 @@
 | 180-1 | THE POLICE, everything | 34 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 9 |  | 3 |
 | 180-5 | Regular police officers | 18 |  |  |
-| 180-12 | Cosmic beings | 7 |  |  |
+| 180-12 | Cosmic beings | 8 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
 ## 190 Groups with no countable members (crowds, squads of police)
@@ -65,8 +66,8 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 7 |  | 41 |
-| 195-P4 | Eidolon | 43 | 8 | 25 |
+| 195-8 | Bellatrix | 8 |  | 41 |
+| 195-P4 | Eidolon | 45 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -139,7 +140,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 340-5 | The squad's masks | 4 |  |  |
-| 340-10 | Kain's rings | 1 |  |  |
+| 340-10 | Kain's rings | 2 |  |  |
 
 ## 350 Props: personal and household
 
@@ -286,6 +287,8 @@
 | 710-P186 | The Exile Island show streamed on every screen, which neutralizes Eidolon | 2 |  | 1 |
 | 710-P187 | Eidolon's final rage fear, on the march that persists | 2 |  |  |
 | 710-P188 | Kain changes from killing the voters he can't convert to making them mindless | 1 |  |  |
+| 710-P189 | Tess takes Kain's Eidolon ring, or whatever matters more to Kain | 1 |  |  |
+| 710-P190 | Tess's blunder, out of rage and grief | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -296,7 +299,8 @@
 | 720-P11 | Ahdia prime exists | 2 |  |  |
 | 720-P42 | Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") | 2 |  |  |
 | 720-P44 | Leta has always known who Tess is | 3 |  |  |
-| 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 1 |  |  |
+| 720-P45 | Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | 2 |  |  |
+| 720-P46 | How Bellatrix has access to Kain | 1 |  |  |
 
 ## 730 Story: lore and world history
 
@@ -337,6 +341,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 810-11 | Grief and how to carry it | 1 |  |  |
 | 810-13 | Team and chosen family | 1 |  |  |
 | 810-14 | Refusing to kill | 1 |  |  |
 | 810-16 | What if | 2 |  | 1 |
@@ -365,6 +370,8 @@
 | 920-P219 | Event: Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb | 2 |  |  |
 | 920-P220 | Event: The squad wake Kain beside his tanks; then Tess beats Webb nearly to death and Ben stops her | 3 |  |  |
 | 920-P221 | Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb | 2 |  |  |
+| 920-P222 | Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all | 6 |  |  |
+| 920-P223 | Event: Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves | 4 |  |  |
 
 ## Every ruling filed under Book 3
 
@@ -631,11 +638,15 @@
 - B-0980: Eidolon is Kain's biggest weapon until the Exile Island all-screens stream (B-0168). Joe imagines the stream as Ryu's idea, maybe with Jericho's influence, maybe with Bourn's enabling: a last minute idea in a desperate moment. The three names are Joe's 'I imagine' and 'maybe', not settled.
 - B-0981: For now, Ryu's interface is what allows Eidolon to communicate (B-0935). 'For now' sits against B-0979: later in the series he grows articulate.
 - B-0982 (changed in part by B-0984): Said of "Who's your sergeant, son?": don't repeat it. When Ben reaches the soldier again he does it another way; there are plenty of ways for Ben to try to relate to a fellow soldier.
-- B-0983: Joe takes the Eidolon plan in notes/EIDOLON_HUMANIZED_BEATS.md as shown to him at 10:17 AM, other than Ben repeating his line (B-0982): Kain controls Eidolon by his ring, which came with Bellatrix's gift in Book 2 (new for Book 2); Eidolon destroys the regulator himself at move 15, squad; under TRIOMF he is Kain's guard and the squad must get past him at move 22, with Ruth holding Kain's ring hand; the soldier shows twice, both from Ben, never speaks, and it doesn't grow; his lines run 'Where does it hurt?', 'There.', 'The one who shot her wasn't afraid.' The taken halves from move 15 on are to be rewritten on it.
+- B-0983 (changed in part by B-0991): Joe takes the Eidolon plan in notes/EIDOLON_HUMANIZED_BEATS.md as shown to him at 10:17 AM, other than Ben repeating his line (B-0982): Kain controls Eidolon by his ring, which came with Bellatrix's gift in Book 2 (new for Book 2); Eidolon destroys the regulator himself at move 15, squad; under TRIOMF he is Kain's guard and the squad must get past him at move 22, with Ruth holding Kain's ring hand; the soldier shows twice, both from Ben, never speaks, and it doesn't grow; his lines run 'Where does it hurt?', 'There.', 'The one who shot her wasn't afraid.' The taken halves from move 15 on are to be rewritten on it.
 - B-0984 (changed in part by B-0987): Joe's own line for Ben, said to Eidolon: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." Placed by the thread as Ben's second reach to the soldier, at move 22, squad, in place of the repeated "son"; Joe did not name the move.
 - B-0985 (changed in part by B-0986): The marchers who don't leave (B-0975) are the victims of Eidolon's final rage fear, which threatens to kill everyone or leave them as zombie husks. Kain thinks that will help his polling numbers. Which moves this falls on is not said; the Exile Island stream is what ends Eidolon as a weapon (B-0168, B-0980).
 - B-0986: In Book 2 Kain wanted to kill the voters he couldn't convert. In Book 3 he changes his approach: he has Eidolon make them mindless.
 - B-0987: Ben says "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." and it doesn't get through: it isn't effective enough, just another drop in the bucket of appeal. Asked "Do you mean the line comes out, or that Ben says it and it doesn't get through?" Joe said: "the latter".
+- B-0988: Joe's suggestion, subject to change: at move 24, squad, Tess, sharper, more proficient and more unpredictable than ever, takes Kain's Eidolon ring, or whatever is more important than that to Kain.
+- B-0989: Bellatrix's access to Kain needs to be explained at move 24, villains. Joe points at the unnamed woman in the Book 1 epilogue as a maybe; not settled.
+- B-0990: Wherever Tess's blunder falls (on the board it is move 28, squad, the last squad move, not 26), whatever it is, it's out of rage and grief.
+- B-0991: Yes to both: the Eidolon rewrites in halves 29 to 45 (move 15, squad to move 23, squad) as written on the plan, and move 23 on both sides (halves 45 and 46) as changed at Joe's word.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

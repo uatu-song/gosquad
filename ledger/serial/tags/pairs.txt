@@ -568,3 +568,5 @@ B-0984 BEN EIDOLON >3 | "I know what it's like. To be used as a weapon. At the e
 B-0985 KAIN EIDOLON >3 | Kain thinks Eidolon's final rage fear, on the marchers who don't leave, will help his polling numbers.
 B-0986 KAIN EIDOLON >3 | He means to have Eidolon make the voters he can't convert mindless, not dead.
 B-0987 BEN EIDOLON >3 | Ben says it, and it doesn't get through: one more drop in the bucket of appeal.
+B-0988 TESS KAIN >3 | Joe's suggestion: at move 24 she takes his Eidolon ring, or whatever matters more to him.
+B-0989 KAIN BELLATRIX >3 | Her access to him has to be explained at move 24, villains.

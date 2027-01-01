@@ -169,3 +169,9 @@ e r_b3m43 T5.2950.020 ruled | The squad wake Kain beside his tanks; then Tess be
 e r_b3m44 T5.2950.030 ruled | Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb | Book 3, move 22, villains; ratified
  b B-0964 B-0962
  w kain,whitford,webb,ruth,tess,ben,victor,ahdia,korede,secdef,reed
+e r_b3m45 T5.2960.010 ruled | Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all | Book 3, move 23, squad; ratified
+ b B-0991 B-0966 B-0967 B-0968 B-0969 B-0970
+ w kain,webb,ruth,tess,ben,reed
+e r_b3m46 T5.2960.020 ruled | Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves | Book 3, move 23, villains; ratified
+ b B-0991 B-0973 B-0974 B-0975
+ w kain,korede

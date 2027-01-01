@@ -1160,13 +1160,13 @@ J B-0967 "she brutalized him. She's done. Maybe Ruth as her champion"
 J B-0968 "She goes not in costume."
 J B-0969 "But I will tell you where you can go squat."
 J B-0970 "Kain"
-N Move 23, squad; written, cleared and not ratified. Only Reed first alerting Kain that Webb woke is Joe's own. The rest is Kain's steward's ten lines, which the Book 3 thread read Joe's message as taking. Tess doesn't go; Ruth goes up the steps for her, as herself, not in costume, and nothing in the scene plays on anyone recognizing her (B-0967, B-0968). It ends with Kain shouting after her and her answer, in Joe's words (B-0969, B-0970); the lines don't say Kain has proof. What Webb says is for Webb's steward. Ruth taking his pulse and her four questions are the players' picks; the Book 3 thread reads Joe's no to the costume as leaving them standing.
+N Move 23, squad; written and ratified (B-0991). Only Reed first alerting Kain that Webb woke is Joe's own. The rest is Kain's steward's ten lines, which the Book 3 thread read Joe's message as taking. Tess doesn't go; Ruth goes up the steps for her, as herself, not in costume, and nothing in the scene plays on anyone recognizing her (B-0967, B-0968). It ends with Kain shouting after her and her answer, in Joe's words (B-0969, B-0970); the lines don't say Kain has proof. What Webb says is for Webb's steward. Ruth taking his pulse and her four questions are the players' picks; the Book 3 thread reads Joe's no to the costume as leaving them standing.
 = koredestream
 J B-0973 "He's the one that caught Go Squad on video at the beginning of book 2 so people are tuning in."
 J B-0974 "Cut to the city marching in force"
 P B-0973@3 kills the stream
 J B-0975 "Unlike book 1, nobody leaves."
-N Move 23, villains, at its end; the new version isn't written yet. Joe ties it back to the video Korede took at the start of Book 2. Then the city marches, with signs for Leta Owolowo next to signs for Isaiah Bennett (B-0974), and a new leader, a random unnamed citizen, stops them and offers the chance to get off, and nobody leaves (B-0975). The Book 3 thread placed the march straight after the stream.
+N Move 23, villains, at its end; written and ratified (B-0991). Joe ties it back to the video Korede took at the start of Book 2. Then the city marches, with signs for Leta Owolowo next to signs for Isaiah Bennett (B-0974), and a new leader, a random unnamed citizen, stops them and offers the chance to get off, and nobody leaves (B-0975). The Book 3 thread placed the march straight after the stream.
 = soldiercrack|710|The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession
 J B-0977 "Ben started it with who's your sergeant, son?"
 J B-0984 "I know what it's like. To be used as a weapon."
@@ -1199,3 +1199,14 @@ J B-0986 "he changes his approach to make them mindless"
 S* B-0618 Kain wants to kill the protesters
 P* B-0986@3 he has Eidolon make them mindless
 N Set up in Book 2, where he wants them dead because they can still vote (B-0618, B-0620); in Book 3 he changes his approach. It's what Eidolon's final rage fear is for (B-0985). No move set.
+= tessring|710|Tess takes Kain's Eidolon ring, or whatever matters more to Kain
+J B-0988 "Tess is sharper, more proficient, more unpredictable than ever"
+S B-0983@3 Kain controls Eidolon by his ring
+N Joe's suggestion for move 24, squad, "subject to change to whatever is more important than that to Kain". Not settled.
+= bellatrixaccess|720|How Bellatrix has access to Kain
+J B-0989 "Bellatrix's access to Kain needs to be explained here."
+N For move 24, villains. Joe points at the woman in the Book 1 epilogue as a maybe ("Maybe there's something there"); not settled.
+= tessblunder|710|Tess's blunder, out of rage and grief
+J B-0990 "Whatever it is, it's out of rage and grief."
+S* B-0783@3 Webb kills Leta
+N What it is isn't said. On the board it is move 28, squad, per the Book 3 thread.

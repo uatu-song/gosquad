@@ -1461,6 +1461,8 @@
 710	P186	allscreens		The Exile Island show streamed on every screen, which neutralizes Eidolon
 710	P187	finalfear		Eidolon's final rage fear, on the march that persists
 710	P188	mindless		Kain changes from killing the voters he can't convert to making them mindless
+710	P189	tessring		Tess takes Kain's Eidolon ring, or whatever matters more to Kain
+710	P190	tessblunder		Tess's blunder, out of rage and grief
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1539,6 +1541,7 @@
 720	P43	ruthwords		What Ruth said to make Eidolon let go
 720	P44	letaknew		Leta has always known who Tess is
 720	P45	ringcontrol		Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift
+720	P46	bellatrixaccess		How Bellatrix has access to Kain
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend
@@ -2392,6 +2395,8 @@
 920	P219	r_b3m42		Event: Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb
 920	P220	r_b3m43		Event: The squad wake Kain beside his tanks; then Tess beats Webb nearly to death and Ben stops her
 920	P221	r_b3m44		Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb
+920	P222	r_b3m45		Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all
+920	P223	r_b3m46		Event: Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

@@ -14,7 +14,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 - [Book 3] B-0977 (changed in part by B-0982, part of it a maybe): Ben's "Who's your sergeant, son?" is said to the soldier in that body, and could cause the slightest crack in the possession. Joe's idea. Joe: "If anything, we can keep his humanity characterized not by Eidolon, but by the soldier they did this to. Ben started it with who's your sergeant, son? And that could cause the slightest crack in the eidolon possession"
 - [Book 3] B-0982 (changed in part by B-0984): Ben doesn't repeat "Who's your sergeant, son?"; he reaches the soldier some other way. Joe: "Don't repeat this. There's plenty of ways for Ben to try to relate to a fellow soldier."
-- [Book 3] B-0983: The soldier in that body shows twice, both times because of Ben, and never speaks. Joe: "other than that, yes"
+- [Book 3] B-0983 (changed in part by B-0991): The soldier in that body shows twice, both times because of Ben, and never speaks. Joe: "other than that, yes"
 - [Book 3] B-0984 (changed in part by B-0987): "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." Joe: "For Ben to Eidolon: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice.""
 - [Book 3] B-0987: Ben says it, and it doesn't get through: one more drop in the bucket of appeal. Joe: "This isn't effective enough, just another drop in the bucket of appeal."
 

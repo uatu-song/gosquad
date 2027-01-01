@@ -13795,6 +13795,48 @@
 "seen": []
 },
 {
+"code": "920-P222",
+"at": "T5.2960.010",
+"how": "ruled",
+"title": "Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all",
+"why": "Book 3, move 23, squad; ratified",
+"by": [
+"B-0991",
+"B-0966",
+"B-0967",
+"B-0968",
+"B-0969",
+"B-0970"
+],
+"part": [
+"100-23",
+"100-P8",
+"100-2",
+"100-19",
+"100-16",
+"100-73"
+],
+"seen": []
+},
+{
+"code": "920-P223",
+"at": "T5.2960.020",
+"how": "ruled",
+"title": "Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves",
+"why": "Book 3, move 23, villains; ratified",
+"by": [
+"B-0991",
+"B-0973",
+"B-0974",
+"B-0975"
+],
+"part": [
+"100-23",
+"100-P1"
+],
+"seen": []
+},
+{
 "code": "920-P61",
 "at": "T5.2990.010",
 "how": "ruled",

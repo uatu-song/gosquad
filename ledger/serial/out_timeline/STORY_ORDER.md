@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 35 | 32 | 67 |
+| ruling only |  |  | 35 | 34 | 69 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2088,6 +2088,18 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: Book 3, move 22, villains; ratified
 - Rulings: B-0964, B-0962
 - Part of it, off the page: Harding Kain, Chief John Whitford, Officer Webb, Ruth Carter, Tess Whitford, Ben Bukowski, Victor Hernandez, Ahdia Bacchus, Korede Owolowo, The Secretary of Defense, Reed, Kain's aide
+
+## T5.2960
+
+**T5.2960.010** Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all (920-P222; ruled)
+- Placed by: Book 3, move 23, squad; ratified
+- Rulings: B-0991, B-0966, B-0967, B-0968, B-0969, B-0970
+- Part of it, off the page: Harding Kain, Officer Webb, Ruth Carter, Tess Whitford, Ben Bukowski, Reed, Kain's aide
+
+**T5.2960.020** Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves (920-P223; ruled)
+- Placed by: Book 3, move 23, villains; ratified
+- Rulings: B-0991, B-0973, B-0974, B-0975
+- Part of it, off the page: Harding Kain, Korede Owolowo
 
 ## T5.2990
 

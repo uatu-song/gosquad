@@ -29,7 +29,8 @@ On record between the two themselves: 2 lines from Book 1's pages, 11 from Joe's
 - [Book 3] B-0853 (changed in part by B-0854, holding idea): An idea: the hit on Isaiah Bennett does her bidding, if indirectly, to create a rift that brings her to Earth. Joe: "we may need to seed it a bit harder in book 2. I think book 3 can bring Ben some much needed heft. His investigation could tie Bennett's death as a targeted hit commissioned by the man himself to counter the renewable fu..."
 - [Book 3] B-0854: He is her stooge. Joe: "yes, bellatrix's stooge"
 - [Book 3] B-0978 (changed in part by B-0983, still being workshopped): His way to recall and control Eidolon is thanks to her. Still being workshopped. Joe: "The regulator has been destroyed but Kain has a way to recall and control eidolon thanks to Bellatrix. Do with that what you can. We'll keep workshopping it."
-- [Book 2] B-0983: The ring came with her gift of Eidolon, in Book 2. New for Book 2, taken by Joe on 2027-01-01. Joe: "other than that, yes"
+- [Book 2] B-0983 (changed in part by B-0991): The ring came with her gift of Eidolon, in Book 2. New for Book 2, taken by Joe on 2027-01-01. Joe: "other than that, yes"
+- [Book 3] B-0989 (the epilogue woman a maybe): Her access to him has to be explained at move 24, villains. Joe: "Bellatrix's access to Kain needs to be explained here. Who was the woman in the epilogue of book 1? Maybe there's something there."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
