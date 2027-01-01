@@ -2786,3 +2786,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The Ruth player's answer on what she said to make Eidolon let go ('They're not in here.'; she gives him Firas and the place where he isn't; 'The one you're missing isn't there. Let go of them.') is 'kinda beautiful' and has to be saved for when prose writing starts. Saved at ledger/drafts/RUTH_ON_WHAT_SHE_SAID_TO_EIDOLON.md. Not prose, not ratified wording.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON; amends B-0859
+
+## 2027-01-01: Ahdia burning out: Book 1 and Book 2 must match (B-1037)
+
+**Joe, verbatim:** "One plot hole that needs covering. Ahdia burning out in book 1 and book 2 need to match. She doesn't collapse, she transcends. This is an opportunity for Bellatrix to make another brief experience but it can't just be the same thing again. Something more has to happen this time."
+
+**Ruled:** Ahdia burning out in Book 1 and Book 2 need to match: she doesn't collapse, she transcends. It is an opportunity for Bellatrix to appear briefly again, but it can't be the same thing again; something more has to happen this time. What that is, is not set. Said in the Book 3 treatment thread.
+
+**Filed:** ARCS:CHR-AHDIA
