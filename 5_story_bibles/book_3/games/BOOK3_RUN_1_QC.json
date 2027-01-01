@@ -1477,7 +1477,8 @@
   "25",
   "26",
   "27",
-  "28"
+  "28",
+  "29"
  ],
  "26": {
   "Theme": [
@@ -1614,6 +1615,10 @@
    {
     "score": 6.5,
     "reasons": "1. Beat 5, \"Nobody else travels like that.\" Kain knows somebody else who does. Ahdia got out of his fist in Book 1 (ch 26), and by the notes to move 14, squad he remembers that fist and \"thinks she came for him\". He stood in front of her hours earlier. At move 10, villains he also knows masked people were in his lab. As written, his proof against Bourn points at Ahdia first. What would fix it: a reason he rules Ahdia out, or a different line. On record for why he'd think of CADENS: ch 17, Whitford gives him the name, the title \"Director\", the codename Overseer, and a page headed VULNERABILITIES. The Book 2 draft (M19.14) has him decide after a double was taken that \"the way in and out belongs to one outfit\" and ring the Secretary about Bourn's agency. That shot is draft, and isn't in FEAR_RESPONSE_STORY.md. 2. How he finds the door. Ch 17 calls CADENS \"a federal program with no address\".…"
+   },
+   {
+    "score": 7.5,
+    "reasons": "The casing agrees: move 12, squad, beat 11, \"She picks up the casing.\" (The casing at move 11, villains is a different one, the rifleman's, and Whitford has it.) 1. Beat 6, \"between the eyes\". The double melted, leaving a wet floor and some rings, and the makeup woman never saw Bourn. Nobody could read where it was hit. If Kain has the double's memory of it, he'd have Bourn's face too (it found her in the mirror and turned round), and move 13, villains has him not knowing who did it. A bullet and no casing would give him \"One shot, and you took the casing home with you.\" Cutting three words fixes it. \"Four hundred feet below a government office building\" agrees with Book 1 (\"a bunker under a government office building\", and four hundred feet several times). Fixed and agreeing: he no longer says nobody else travels like that; Bellatrix gives the door after that morning's call and still do…"
    }
   ],
   "Fits the board": [
@@ -1629,7 +1634,49 @@
    },
    {
     "score": 8.0,
-    "reasons": "1. Trust in Bellatrix (+8, up 2) is an act now: he writes the door down without asking how she knows and is in the car before she rings off (beat 1), and the rise has its cause in \"Right where she said\" (beat 4). 2. The health loss happens inside the half: the hum goes through Ryu and Bourn (beat 9). Their morale lands at beats 15 and 17. 3. Bellatrix's morale loss is read, with a reason, and Kain's three drops are named together. 4. Small, still list only: Kain being \"less sure of himself\" (this body is gone by beat 13 and the one at dinner isn't shown), and regard for Ryu, -5. 5. Ryu having a copy of himself he calls \"me\" is what his morale loss leans on, and it is in no beat and not under \"Rests on.\""
+    "reasons": "1. Trust in Bellatrix (+8, up 2) is an act now: he writes the door down without asking how she knows and is in the car before she rings off (beat 1), and the rise has its cause in \"Right where she said\" (beat 4). 2. The health loss happens inside the half: the hum goes through Ryu and Bourn (beat 9). Their morale lands at beats 15 and 17. 3. Bellatrix's morale loss is read, with a reason, and Kain's three drops are named together. 4. Small, still list only: Kain being \"less sure of himself\" (this body is gone by beat 13 and the one at dinner isn't shown), and regard for Ryu, -5. 5. Ryu's morale loss leans on his copy of himself. That is on record (AR-Ryu, Book 1, per his dossier), but it is in no beat and not under \"Rests on.\""
+   }
+  ]
+ },
+ "29": {
+  "Theme": [
+   {
+    "score": 9.0,
+    "reasons": "1. Pain as something the powerful use is in beats 1 to 3, with a polite man, a tap and a count (B-0863, B-0864, B-0870), and in beat 12's \"Then it wasn't.\" 2. Beats 4 to 7 answer it with no powers and nobody alone: Ahdia puts her hand on it beside his, Tess has the crowd without being looked at, and Leta says \"Hold on to somebody.\" 3. Beats 8, 9 and 13 have the win be the loss, with him going home with the ones who hurt, which is the shape Joe gave the game (B-0690). 4. Beat 10 closes what Leta said at move 14, squad (\"I don't know where to tell them to go\"): they stay because they choose to. 5. Held down by beat 11: Tess has seen this before and says only that it shouldn't stay in the street. Her secret now keeps a warning from hundreds of people, and that this is why she holds back is said only in \"Who knows what.\""
+   }
+  ],
+  "Originality": [
+   {
+    "score": 8.1,
+    "reasons": "1. Beat 3: everybody takes hold of the place that was already sore. Crowd weapons are usually shown as gas, noise or panic. This one shows a street what each person was carrying. 2. Beat 7 takes the weapon without a fight. She puts her hand next to his, hurts with him, and asks what happens at sixty. He doesn't know. 3. Beat 8: heroes letting the monster out by mistake is an old turn. Doing it by turning a tap the wrong way while trying to shut it, and then feeling better and calling it done (beat 9), makes the relief the bad sign. 4. Beat 13, the water leaving at the feet of the ones who hurt, is a new way for a threat to spread, and beat 11's wet shoes set it up in plain sight. 5. Familiar: walking against a fleeing crowd (beat 4), and a burning hand without a mark (beat 12), which is Reed's from move 10, beat 14. On the Secretary it's earned, because he's the one who kept asking what …"
+   }
+  ],
+  "Character consistency": [
+   {
+    "score": 7.0,
+    "reasons": "1. Weakest, Eidolon, beats 9 and 13. He gets out into a street of hundreds of hurting people, and the pain stops. He \"has been lying low among their feet\", and he \"comes out thinner than he went in\". Ruled: pain feeds him, he grows and needs more (the Dec 31 rulings on move 10), and at move 10, beat 7, \"each time he cries out, there's more of it\". Reed's hand went on burning after he was bottled; here everyone is let go at once. The low health roll is the only reason given. He needs one of his own for stopping and for being smaller. 2. Ahdia holds: walking in with no power used, \"What happens at sixty?\" and \"Then give it to me\" is the woman who took the dose anyway. \"It's done\" and \"Stay there\" are her old faults, guessing wrong (move 5, beat 6) and deciding for other people. 3. Leta holds: beside herself an hour ago, and what brings her back is people who need telling where to go (move …"
+   }
+  ],
+  "Continuity": [
+   {
+    "score": 6.5,
+    "reasons": "1. Where the crowd is. Move 14, villains, beat 16, the same evening: the Secretary has the courthouse on the other line \"with hundreds at his fence\". Here the hundreds are in the street in front of the church, as at move 14, squad, beat 16, and nobody has gone home. Either those at the fence are other people, or one half should change. 2. Beat 5, \"An hour ago she didn't know where to tell them to go.\" She said that at move 14, squad, about an hour after noon (\"an hour or so after the wall came down\"). This is \"that night\", after Bellatrix's late-afternoon call, Kain at CADENS and the Secretary's call. It's several hours. 3. Beat 12, the Secretary's hand. He's at police headquarters, and Eidolon is lying among people's feet at the church (beat 13). Reed's hand burned at move 10, villains because the smoke went up his sleeve, and Ahdia's pain stops here when it leaves her. Nothing on recor…"
+   },
+   {
+    "score": 7.5,
+    "reasons": "Fixed and agreeing: the people at the courthouse fence walk over after dark, so move 14, villains, beat 16 and this both hold; \"This afternoon\"; the Secretary's hand no longer hurts. The frightened man who starts to limp fits Joe's \"The fear centers of the brain can now also impact the pain centers.\" 1. SMALL. \"The first one since noon\" (beat 9), and \"at noon\" twice in the dice notes. Kain walked up to her an hour or more after noon (move 14, squad). Not read: Book 4 rulings, thrown-out versions."
+   }
+  ],
+  "Fits the board": [
+   {
+    "score": 8.0,
+    "reasons": "1. The right piece goes, and all three who hold the taking pawn do the taking: Ahdia at the handle, Tess with the crowd, Leta in front of them (beats 4 to 7). 2. It finishes the chain it began: pushed at from move 5, cornered by the crowd at move 14, taken here. Beat 1 opens on that crowd. 3. It costs the two who hold the piece what it should: the Secretary loses the bottle, and Eidolon \"comes out thinner than he went in\". 4. Wrong fact in \"The board\": \"the first thing they've taken from that side.\" 10 gxf4 took the Secretary's pawn (the courthouse steps, QC_RUN1_MOVE_19.md). This is the first of their strong pieces to go. 5. \"The piece that got them there has nothing covering it\" is right: after the capture nothing of the squad's guards b6, and two pawns can take on it. It is only in the note; the page shows them safe, apart from a man who \"can say three women\". 6. Short of higher: on t…"
+   }
+  ],
+  "Fits the dice": [
+   {
+    "score": 7.5,
+    "reasons": "1. Nerve (+10), the biggest roll, is the event itself: she walks against the crowd with a hurt rib and puts her hand beside the man's (beats 4, 7). Trust in Tess (+5) is an order given without looking round (beat 4), and Luck (+4) is the phones being down (beat 9). 2. Skill is only -3, and the tap turned the wrong way (beat 8) is a small slip, though everything after hangs on it. What it lets out is ruled (B-0909, B-0910), so the size of the result isn't charged to the roll. 3. Eidolon's loss of 2 morale and 2 health is \"he comes out thinner than he went in,\" and no beat shows that; beat 13 only has the water lying low and leaving with people. 4. The Secretary's health loss is his hand hurting, across the city from the bottle (beat 12), with no cause given. His morale loss is only in the list; in the beat he shrugs it off: \"Then it wasn't.\" 5. Tess is up 1, but her reason is that she's \"…"
    }
   ]
  }
