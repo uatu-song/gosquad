@@ -7,7 +7,7 @@ Moves 1 to 28 as written so far, then the rulings that aren't in a written half 
 - **The result:** Kain wins. Carl Tucker reports it at the start of the last scene (B-1019).
 - **When the election is:** a few months after the last confrontation. Joe: "A few months later. It doesn't matter." (B-1003) No date is ruled, and none is needed.
 - **How long until election day:** no half says. It falls after the last move; moves 24 to 28 are the last confrontation (B-1004).
-- **Of the 55 halves:** 5 name the run or the poll numbers, 4 only look ahead to the present administration ending or Kain taking over, without saying how soon, 9 show Kain in public without the election coming up, and 37 have nothing.
+- **Of the 56 halves:** 6 name the run or the poll numbers, 4 only look ahead to the present administration ending or Kain taking over, without saying how soon, 9 show Kain in public without the election coming up, and 37 have nothing.
 
 ## What Book 2 leaves
 
@@ -88,6 +88,7 @@ Moves 1 to 28 as written so far, then the rulings that aren't in a written half 
 | Move 27, squad | straight after. Kain's standing in the road. | Kain in public | The island's on every screen, and Kain's own people laugh in front of Kain. What the country sees is the island, not Kain. "His own people are laughing." | B-1032 | ratified |
 | Move 27, villains | a little while later, the same night. People are only just on their feet. | Nothing |  |  | ratified |
 | Move 28, squad | straight after. "You can go home. Right now!" | Kain in public | On camera, the people have the guns and the police are on their knees, and the police chief's daughter is Gloom Girl. Kain watches it. It's the picture Kain has to work with. "The police are on their knees." | B-1033 | ratified |
+| Move 28, villains | straight after, and then the next few days. Then a few months later. | THE ELECTION | Kain shows the country a picture cut a minute before the guns go down. The headline names Tess. A few months later Carl Tucker reports Kain's win. "They took the guns off our police. I stood there, and I bled for you." "opens with Carl Tucker joyfully reporting Kain's win" | B-0997, B-0999, B-1000, B-1001, B-1003, B-1019 | ratified |
 
 ## Ruled, not in a written half yet
 

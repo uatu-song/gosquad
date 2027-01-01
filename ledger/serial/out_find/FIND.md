@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2423 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2426 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -290,7 +290,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | CADENS was watching Kain first |  | 720-13 | book1/things/720-13_CADENS_was_watching_Kain_first.md |
 | CADENS will not go without clearance |  | 710-56 | book1/things/710-56_CADENS_will_not_go_without_clearance.md |
 | Caledonia |  | 410-1 | book1/things/410-1_Caledonia.md; book2/things/410-1_Caledonia.md; book3/things/410-1_Caledonia.md |
-| Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version |  | 720-P47 | book3/things/720-P47_Caledonia_knows_what_happened_in_the_final_confron.md |
+| Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version |  | 720-P47 | book3/things/720-P47_Caledonia_knows_what_happened_in_the_final_confron.md; book3/run/RUN.md |
 | Caledonia PD takes over the convention hall case |  | 710-P45 | book2/things/710-P45_Caledonia_PD_takes_over_the_convention_hall_case.md |
 | Caledonia Police (CCPD) | Caledonia Police, CCPD, police, cops | 520-1 | book1/things/520-1_Caledonia_Police_CCPD.md; book2/things/520-1_Caledonia_Police_CCPD.md; book3/things/520-1_Caledonia_Police_CCPD.md; book3/run/RUN.md |
 | Caledonia Roller Derby team | Roller Derby | 510-3 | book1/things/510-3_Caledonia_Roller_Derby_team.md |
@@ -298,7 +298,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Callback to an earlier page |  | 830-13 | book1/things/830-13_Callback_to_an_earlier_page.md; book2/things/830-13_Callback_to_an_earlier_page.md |
 | Cambodia |  | 460-4 | book1/things/460-4_Cambodia.md |
 | Canada |  | 460-8 | book1/things/460-8_Canada.md |
-| Carl Tucker |  | 100-3 | book1/things/100-3_Carl_Tucker.md; book2/things/100-3_Carl_Tucker.md; book3/things/100-3_Carl_Tucker.md |
+| Carl Tucker |  | 100-3 | book1/things/100-3_Carl_Tucker.md; book2/things/100-3_Carl_Tucker.md; book3/things/100-3_Carl_Tucker.md; book3/run/RUN.md |
 | Carl Tucker Tonight |  | 540-1 | book1/things/540-1_Carl_Tucker_Tonight.md; book2/things/540-1_Carl_Tucker_Tonight.md |
 | Carl Tucker Tonight |  | 750-1 | book1/things/750-1_Carl_Tucker_Tonight.md |
 | Cataclysm history since the Cold War |  | 730-7 | book1/things/730-7_Cataclysm_history_since_the_Cold_War.md |
@@ -358,7 +358,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Depression and isolation |  | 810-8 | book1/things/810-8_Depression_and_isolation.md; book2/things/810-8_Depression_and_isolation.md |
 | Diamond miners and strikers |  | 190-23 | book1/things/190-23_Diamond_miners_and_strikers.md |
 | Diana (Ahdia Prime) | Diana, Ahdia Prime, Ahdia-Prime, Prime | 100-P9 | book2/things/100-P9_Diana_Ahdia_Prime.md; book3/things/100-P9_Diana_Ahdia_Prime.md; book4/things/100-P9_Diana_Ahdia_Prime.md; book5/things/100-P9_Diana_Ahdia_Prime.md; book3/run/RUN.md |
-| Diana's line, the last of Book 3: "Don't do that. Trust." | Don't do that. Trust | 710-P213 | book3/things/710-P213_Diana_s_line_the_last_of_Book_3_Don_t_do_that_Trus.md |
+| Diana's line, the last of Book 3: "Don't do that. Trust." | Don't do that. Trust | 710-P213 | book3/things/710-P213_Diana_s_line_the_last_of_Book_3_Don_t_do_that_Trus.md; book3/run/RUN.md |
 | Diana, unseen, winds the five suits back about a minute (move 26, squad); nobody knows | winding the five suits back | 710-P211 | book3/things/710-P211_Diana_unseen_winds_the_five_suits_back_about_a_min.md; book3/run/RUN.md |
 | Direct thought |  | 830-10 | book1/things/830-10_Direct_thought.md |
 | Director Harriet Bourn | Bourn, Overseer | 100-55 | book1/things/100-55_Director_Harriet_Bourn.md; book2/things/100-55_Director_Harriet_Bourn.md; book3/things/100-55_Director_Harriet_Bourn.md; book3/run/RUN.md |
@@ -591,6 +591,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Kain says the police have failed the city; his security takes the corners |  | 920-P138 | book2/things/920-P138_Event_Kain_says_the_police_have_failed_the_city_hi.md |
 | Event: Kain sends Jericho out of the room |  | 920-166 | book1/things/920-166_Event_Kain_sends_Jericho_out_of_the_room.md |
 | Event: Kain shows Leah the Heart; she takes him down; they copy the files |  | 920-169 | book1/things/920-169_Event_Kain_shows_Leah_the_Heart_she_takes_him_down.md |
+| Event: Kain shows the country the police on their knees, cut a minute before the guns go down |  | 920-P264 | book3/things/920-P264_Event_Kain_shows_the_country_the_police_on_their_k.md |
 | Event: Kain shows the Secretary the burned lab, and what's left of Eidolon goes into a canister |  | 920-P247 | book3/things/920-P247_Event_Kain_shows_the_Secretary_the_burned_lab_and_.md |
 | Event: Kain spends thirty years mapping federal money and never meets CADENS |  | 920-122 | book1/things/920-122_Event_Kain_spends_thirty_years_mapping_federal_mon.md |
 | Event: Kain squeezes her; Firas drives into him |  | 920-195 | book1/things/920-195_Event_Kain_squeezes_her_Firas_drives_into_him.md |
@@ -764,7 +765,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain |  | 920-P261 | book2/things/920-P261_Event_The_Exile_Island_show_comes_up_on_every_scre.md; book3/things/920-P261_Event_The_Exile_Island_show_comes_up_on_every_scre.md |
 | Event: The family flies and drives to the park in Montana |  | 920-7 | book1/things/920-7_Event_The_family_flies_and_drives_to_the_park_in_M.md |
 | Event: The fight in the office |  | 920-171 | book1/things/920-171_Event_The_fight_in_the_office.md |
-| Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved |  | 920-P224 | book3/things/920-P224_Event_The_final_confrontation_Gloom_Girl_unmasks_t.md |
+| Event: The final confrontation, from the MCC to Kain's picture |  | 920-P224 | book3/things/920-P224_Event_The_final_confrontation_from_the_MCC_to_Kain.md |
 | Event: The first date at the Overlook; the gang |  | 920-37 | book1/things/920-37_Event_The_first_date_at_the_Overlook_the_gang.md |
 | Event: The Go Squad arrives in smoke and drops the guards |  | 920-54 | book1/things/920-54_Event_The_Go_Squad_arrives_in_smoke_and_drops_the_.md |
 | Event: The Go Squad is founded; codenames; no real names |  | 920-39 | book1/things/920-39_Event_The_Go_Squad_is_founded_codenames_no_real_na.md |
@@ -939,7 +940,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Geneva is Bellatrix |  | 720-P10 | book2/things/720-P10_Geneva_is_Bellatrix.md |
 | Geneva is Bellatrix |  | 720-P33 | book2/things/720-P33_Geneva_is_Bellatrix.md |
 | Geneva Windrow | Geneva, Windrow | 100-P6 | book2/things/100-P6_Geneva_Windrow.md; book3/things/100-P6_Geneva_Windrow.md |
-| Geneva's assassination | Geneva is shot, Geneva is assassinated, the assassination, Geneva getting killed, Geneva's death, Windrow's death | 710-P7 | book2/things/710-P7_Geneva_s_assassination.md; book3/things/710-P7_Geneva_s_assassination.md |
+| Geneva's assassination | Geneva is shot, Geneva is assassinated, the assassination, Geneva getting killed, Geneva's death, Windrow's death | 710-P7 | book2/things/710-P7_Geneva_s_assassination.md; book3/things/710-P7_Geneva_s_assassination.md; book3/run/RUN.md |
 | Geneva's crossed-out page, carried by Bourn |  | 330-P27 | book3/run/RUN.md |
 | Geneva's dressing room |  | 410-P7 | book2/things/410-P7_Geneva_s_dressing_room.md |
 | Geneva's printed speech |  | 330-P4 | book2/things/330-P4_Geneva_s_printed_speech.md |
@@ -1054,7 +1055,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Kain wants the squad eliminated |  | 710-55 | book1/things/710-55_Kain_wants_the_squad_eliminated.md |
 | Kain wants to supply god-like power |  | 710-66 | book1/things/710-66_Kain_wants_to_supply_god_like_power.md |
 | Kain will complete or die |  | 710-69 | book1/things/710-69_Kain_will_complete_or_die.md |
-| Kain wins the election: the loss in Book 3 | Kain wins, election results, loses the election | 710-P195 | book2/things/710-P195_Kain_wins_the_election_the_loss_in_Book_3.md; book3/things/710-P195_Kain_wins_the_election_the_loss_in_Book_3.md |
+| Kain wins the election: the loss in Book 3 | Kain wins, election results, loses the election | 710-P195 | book2/things/710-P195_Kain_wins_the_election_the_loss_in_Book_3.md; book3/things/710-P195_Kain_wins_the_election_the_loss_in_Book_3.md; book3/run/RUN.md |
 | Kain's aides |  | 190-40 | book1/things/190-40_Kain_s_aides.md |
 | Kain's armed guards (tower and mansion) | guard, guards | 180-9 | book1/things/180-9_Kain_s_armed_guards_tower_and_mansion.md |
 | Kain's bodies are vessels |  | 720-31 | book1/things/720-31_Kain_s_bodies_are_vessels.md |
@@ -1090,6 +1091,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Kain's office chair |  | 350-113 | book1/things/350-113_Kain_s_office_chair.md |
 | Kain's office over the city |  | 450-6 | book1/things/450-6_Kain_s_office_over_the_city.md |
 | Kain's parking-structure footage |  | 330-14 | book1/things/330-14_Kain_s_parking_structure_footage.md |
+| Kain's picture for the country: the police on their knees and the crowd with the guns, cut a minute before they're put down |  | 710-P218 | book3/run/RUN.md |
 | Kain's podium at the rally |  | 350-P12 | book2/things/350-P12_Kain_s_podium_at_the_rally.md |
 | Kain's podium the morning after the arena |  | 350-P22 | book2/things/350-P22_Kain_s_podium_the_morning_after_the_arena.md |
 | Kain's private security at the rally |  | 190-P11 | book2/things/190-P11_Kain_s_private_security_at_the_rally.md |
@@ -1150,7 +1152,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Leah's cover as Sophie Clement |  | 750-73 | book1/things/750-73_Leah_s_cover_as_Sophie_Clement.md |
 | Leah's empty seat in the MCC |  | 350-P42 | book3/run/RUN.md |
 | Leah's garment bags |  | 350-P16 | book2/things/350-P16_Leah_s_garment_bags.md |
-| Leah's hand moves while she's in a coma |  | 710-P206 | book3/things/710-P206_Leah_s_hand_moves_while_she_s_in_a_coma.md |
+| Leah's hand moves while she's in a coma |  | 710-P206 | book3/things/710-P206_Leah_s_hand_moves_while_she_s_in_a_coma.md; book3/run/RUN.md |
 | Leah's heels |  | 340-32 | book1/things/340-32_Leah_s_heels.md |
 | Leah's hostage |  | 100-105 | book1/things/100-105_Leah_s_hostage.md |
 | Leah's injury sends Ruth to Jericho |  | 710-P105 | book2/things/710-P105_Leah_s_injury_sends_Ruth_to_Jericho.md |
@@ -1310,7 +1312,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Repetition, refrain and parallel structure |  | 830-2 | book1/things/830-2_Repetition_refrain_and_parallel_structure.md; book2/things/830-2_Repetition_refrain_and_parallel_structure.md |
 | Rescue Dr. Jericho |  | 710-14 | book1/things/710-14_Rescue_Dr_Jericho.md |
 | Rescues |  | 850-7 | book1/things/850-7_Rescues.md; book2/things/850-7_Rescues.md |
-| Rewinding time | rewinds time, rewind time, rewinds, the rewind, turn back time, reverse time, time travel | 610-P1 | book2/things/610-P1_Rewinding_time.md; book3/things/610-P1_Rewinding_time.md |
+| Rewinding time | rewinds time, rewind time, rewinds, the rewind, turn back time, reverse time, time travel | 610-P1 | book2/things/610-P1_Rewinding_time.md; book3/things/610-P1_Rewinding_time.md; book3/run/RUN.md |
 | RFID cloner | cloner | 250-28 | book1/things/250-28_RFID_cloner.md |
 | Rhetorical question |  | 830-3 | book1/things/830-3_Rhetorical_question.md |
 | Right mugger |  | 100-8 | book1/things/100-8_Right_mugger.md |
@@ -1792,7 +1794,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The EMP | EMP | 260-5 | book1/things/260-5_The_EMP.md |
 | The empty tank in Kain's truck, the size of a man |  | 250-P21 | book3/run/RUN.md |
 | The empty tank, number forty-seven |  | 350-133 | book1/things/350-133_The_empty_tank_number_forty_seven.md |
-| The ending of Book 3: Kain's win on TV, and Ahdia on the roof | last scene, ending, The End | 710-P205 | book2/things/710-P205_The_ending_of_Book_3_Kain_s_win_on_TV_and_Ahdia_on.md; book3/things/710-P205_The_ending_of_Book_3_Kain_s_win_on_TV_and_Ahdia_on.md |
+| The ending of Book 3: Kain's win on TV, and Ahdia on the roof | last scene, ending, The End | 710-P205 | book2/things/710-P205_The_ending_of_Book_3_Kain_s_win_on_TV_and_Ahdia_on.md; book3/things/710-P205_The_ending_of_Book_3_Kain_s_win_on_TV_and_Ahdia_on.md; book3/run/RUN.md |
 | The enemy fails to finish because its members want different things |  | 710-P124 | book2/things/710-P124_The_enemy_fails_to_finish_because_its_members_want.md |
 | The enhanced officers' torn uniforms |  | 340-40 | book1/things/340-40_The_enhanced_officers_torn_uniforms.md |
 | The Exile Island show streamed on every screen, which neutralizes Eidolon |  | 710-P186 | book2/things/710-P186_The_Exile_Island_show_streamed_on_every_screen_whi.md; book3/things/710-P186_The_Exile_Island_show_streamed_on_every_screen_whi.md; book3/run/RUN.md |
@@ -1802,7 +1804,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The FAERIS recording and analysis of Eidolon | recording and analysis | 330-P17 | book2/things/330-P17_The_FAERIS_recording_and_analysis_of_Eidolon.md |
 | The FAERIS recording of Eidolon teaches the team about it |  | 710-P120 | book2/things/710-P120_The_FAERIS_recording_of_Eidolon_teaches_the_team_a.md |
 | The FAERIS unit in the test chamber |  | 210-7 | book1/things/210-7_The_FAERIS_unit_in_the_test_chamber.md |
-| The family photo of Webb in the news |  | 330-P46 | book3/things/330-P46_The_family_photo_of_Webb_in_the_news.md |
+| The family photo of Webb in the news |  | 330-P46 | book3/things/330-P46_The_family_photo_of_Webb_in_the_news.md; book3/run/RUN.md |
 | The fear training, in flashback | fear-training flashback, fear-resistant training, fear training, fear flashback | 710-P85 | book2/things/710-P85_The_fear_training_in_flashback.md |
 | The fence around the courthouse square |  | 350-P26 | book3/run/RUN.md |
 | The final confrontation: moves 24 to 28, at the march | climax, final battle, last battle, showdown, finale | 710-P198 | book3/things/710-P198_The_final_confrontation_moves_24_to_28_at_the_marc.md |
@@ -1868,7 +1870,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The head Kain at the courthouse: a Brute with his mental faculties | head Kain | 190-P49 | book3/things/190-P49_The_head_Kain_at_the_courthouse_a_Brute_with_his_m.md; book3/run/RUN.md |
 | The head of state who has missed three events |  | 100-P16 | book2/things/100-P16_The_head_of_state_who_has_missed_three_events.md |
 | The head table at the ball |  | 350-P17 | book2/things/350-P17_The_head_table_at_the_ball.md |
-| The headline that calls Tess an exotic dancer facing charges for assaulting Webb |  | 710-P197 | book3/things/710-P197_The_headline_that_calls_Tess_an_exotic_dancer_faci.md |
+| The headline that calls Tess an exotic dancer facing charges for assaulting Webb |  | 710-P197 | book3/things/710-P197_The_headline_that_calls_Tess_an_exotic_dancer_faci.md; book3/run/RUN.md |
 | The headset Victor gives Leah |  | 250-P20 | book3/run/RUN.md |
 | The Heart fragments in the four officers |  | 320-8 | book1/things/320-8_The_Heart_fragments_in_the_four_officers.md |
 | The Heart of Tamois | Heart of Tamois, the Heart, Tamois, a Heart | 320-7 | book1/things/320-7_The_Heart_of_Tamois.md; book2/things/320-7_The_Heart_of_Tamois.md; book3/things/320-7_The_Heart_of_Tamois.md |
@@ -2028,7 +2030,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The Overseer is Bourn | Overseer | 720-20 | book1/things/720-20_The_Overseer_is_Bourn.md; book2/things/720-20_The_Overseer_is_Bourn.md |
 | The oversight office's guards at the courthouse |  | 190-P30 | book3/run/RUN.md |
 | The overturned bus |  | 240-13 | book1/things/240-13_The_overturned_bus.md |
-| The Page Six picture of Tess, used again in the news |  | 330-P45 | book3/things/330-P45_The_Page_Six_picture_of_Tess_used_again_in_the_new.md |
+| The Page Six picture of Tess, used again in the news |  | 330-P45 | book3/things/330-P45_The_Page_Six_picture_of_Tess_used_again_in_the_new.md; book3/run/RUN.md |
 | The painting of the torn sky |  | 350-106 | book1/things/350-106_The_painting_of_the_torn_sky.md |
 | The parachute Eidolon's pod came down on |  | 350-P39 | book3/run/RUN.md |
 | The parents worked beside CADENS in Montana |  | 720-3 | book1/things/720-3_The_parents_worked_beside_CADENS_in_Montana.md |
@@ -2112,7 +2114,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The riot police at the march | riot police, riot gear | 190-P2 | book2/things/190-P2_The_riot_police_at_the_march.md; book3/things/190-P2_The_riot_police_at_the_march.md; book3/run/RUN.md |
 | The river bank under the bridge |  | 410-P37 | book3/things/410-P37_The_river_bank_under_the_bridge.md; book3/run/RUN.md |
 | The roller derby track |  | 410-35 | book1/things/410-35_The_roller_derby_track.md |
-| The roof of Ahdia's penthouse |  | 420-P4 | book3/things/420-P4_The_roof_of_Ahdia_s_penthouse.md |
+| The roof of Ahdia's penthouse |  | 420-P4 | book3/things/420-P4_The_roof_of_Ahdia_s_penthouse.md; book3/run/RUN.md |
 | The rooftop gap in the flashback |  | 410-P3 | book2/things/410-P3_The_rooftop_gap_in_the_flashback.md |
 | The rooftop route to Little Poland |  | 410-4 | book1/things/410-4_The_rooftop_route_to_Little_Poland.md |
 | The rooftop with the brick vestibule |  | 410-25 | book1/things/410-25_The_rooftop_with_the_brick_vestibule.md |
@@ -2271,6 +2273,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The two people in hard hats who collect the pod |  | 190-P44 | book3/run/RUN.md |
 | The two women who walk Ahdia back up to Ruth |  | 190-P41 | book3/run/RUN.md |
 | The unflattering picture of Leta in the news |  | 330-P47 | book3/things/330-P47_The_unflattering_picture_of_Leta_in_the_news.md |
+| The unflattering picture of Leta that goes with the headline |  | 330-P48 | book3/run/RUN.md |
 | The United States |  | 460-1 | book1/things/460-1_The_United_States.md |
 | The Unmoving |  | 730-5 | book1/things/730-5_The_Unmoving.md |
 | The utility belts | utility belt | 340-2 | book1/things/340-2_The_utility_belts.md |

@@ -96,6 +96,7 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 - RUN move 28, squad, sentence 1: Tess Whitford "We can, sure. But look around. . . dad."
 - RUN move 28, squad, sentence 4: Chief John Whitford "Tess." His hand comes up to hide her face from the cameras
 - RUN move 28, squad, sentence 5: Tess Whitford looks at him and at nothing else
+- RUN move 28, villains, sentence 1: Chief John Whitford his hand's still up, and he doesn't say a word back
 
 ## The Book 3 test run only. NOT the book, not counted
 

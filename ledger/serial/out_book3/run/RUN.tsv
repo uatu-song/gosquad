@@ -2768,3 +2768,54 @@ code	thing	concept	source	what	with
 100-2.3.b28.620.125	Ruth Carter	Knows	RUN move 28, squad, sentence 10	Next to Ruth there's a boy with a rifle, and he's looking at her to tell him. Her hand's already out for it. She puts it down by her side. It's the longest minute of the night. He lays it down. Then you can hear them going down, all the way up the street.	
 100-20.3.b28.620.108	Victor Hernandez	Knows	RUN move 28, squad, sentence 11	None of them's got a mask on, and none of them has all night. Victor looks down at himself. His hand goes to the strap under his jaw, and stays there, and then he puts it down.	
 100-19.3.b28.620.166	Tess Whitford	Knows	RUN move 28, squad, sentence 12	Tess puts her hood up. She doesn't go near the other four. She sits down by the woman on the steps, and unhooks the elbow.	
+100-23.3.b28.600.065	Harding Kain	Acts	RUN move 28, villains, sentence 1	"That's your girl, John."	100-32 Chief John Whitford
+100-32.3.b28.600.056	Chief John Whitford	Acts	RUN move 28, villains, sentence 1	his hand's still up, and he doesn't say a word back	100-19 Tess Whitford
+100-23.3.b28.620.095	Harding Kain	Knows	RUN move 28, villains, sentence 1	Gloom Girl is Whitford's daughter	100-19 Tess Whitford
+710-P218.3.b28.100.001	Kain's picture for the country: the police on their knees and the crowd with the guns, cut a minute before they're put down	On the page	RUN move 28, villains, sentence 2	the police on their knees, a crowd with their guns, and the chief's daughter with a mask in her hand	100-19 Tess Whitford
+100-23.3.b28.600.066	Harding Kain	Acts	RUN move 28, villains, sentence 2	"They took the guns off our police. I stood there, and I bled for you."	520-1 Caledonia Police (CCPD)
+190-P46.3.b28.100.004	The Kain clone made without pain receptors	On the page	RUN move 28, villains, sentence 2	the blood down his face	100-23 Harding Kain
+720-P47.3.b28.100.001	Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version	On the page	RUN move 28, villains, sentence 2	the rest of the country gets a picture that stops a minute before the guns go down	100-23 Harding Kain
+710-P217.3.b28.100.002	The police on their knees, and nobody's told them to	On the page	RUN move 28, villains, sentence 2	in the picture	710-P218 Kain's picture for the country: the police on their knees and the crowd with the guns, cut a minute before they're put down
+710-P197.3.b28.100.001	The headline that calls Tess an exotic dancer facing charges for assaulting Webb	On the page	RUN move 28, villains, sentence 3	Joe's	100-19 Tess Whitford
+100-P8.3.b28.100.003	Officer Webb	On the page	RUN move 28, villains, sentence 3	"Officer Marcus Webb"	710-P197 The headline that calls Tess an exotic dancer facing charges for assaulting Webb
+330-P45.3.b28.100.001	The Page Six picture of Tess, used again in the news	On the page	RUN move 28, villains, sentence 3	the old picture of her	100-19 Tess Whitford
+330-P45.3.b28.640.001	The Page Six picture of Tess, used again in the news	Pays off	RUN move 28, villains, sentence 3	"That was just for Page Six, for dad." (move 5, squad)	100-19 Tess Whitford
+330-P46.3.b28.100.001	The family photo of Webb in the news	On the page	RUN move 28, villains, sentence 3	Webb with his family	100-P8 Officer Webb
+330-P48.3.b28.100.001	The unflattering picture of Leta that goes with the headline	On the page	RUN move 28, villains, sentence 3	with the headline	100-P2 Leta Owolowo
+100-3.3.b28.100.001	Carl Tucker	On the page	RUN move 28, villains, sentence 4	joyfully reporting Kain's win, a few months later	100-23 Harding Kain
+710-P195.3.b28.100.001	Kain wins the election: the loss in Book 3	On the page	RUN move 28, villains, sentence 4	Kain's win	100-23 Harding Kain
+710-P20.3.b28.640.001	Kain's run for president	Pays off	RUN move 28, villains, sentence 4	he wins	100-23 Harding Kain
+420-2.3.b28.100.004	Ahdia's penthouse	On the page	RUN move 28, villains, sentence 5	the living room	510-1 The Go Squad
+510-1.3.b28.100.002	The Go Squad	On the page	RUN move 28, villains, sentence 5	the team sits there	100-P1 Korede Owolowo
+100-P1.3.b28.100.005	Korede Owolowo	On the page	RUN move 28, villains, sentence 5	with them	510-1 The Go Squad
+100-12.3.b28.600.041	Ahdia Bacchus	Acts	RUN move 28, villains, sentence 6	leaves quietly	510-1 The Go Squad
+710-P206.3.b28.100.001	Leah's hand moves while she's in a coma	On the page	RUN move 28, villains, sentence 7	still in a coma, in the other room	100-21 Leah Turner
+420-P4.3.b28.100.001	The roof of Ahdia's penthouse	On the page	RUN move 28, villains, sentence 8	night, raining	100-12 Ahdia Bacchus
+100-12.3.b28.240.001	Ahdia Bacchus	Mind	RUN move 28, villains, sentence 8	breaks down in a silent scream	
+710-P7.3.b28.100.001	Geneva's assassination	On the page	RUN move 28, villains, sentence 9	Ahdia remembers her	100-P6 Geneva Windrow
+610-P1.3.b28.100.001	Rewinding time	On the page	RUN move 28, villains, sentence 9	remembers briefly turning back time	100-12 Ahdia Bacchus
+610-P1.3.b28.640.001	Rewinding time	Pays off	RUN move 28, villains, sentence 9	the time Ahdia turned it back for her (Book 2, move 7)	100-P6 Geneva Windrow
+610-P1.3.b28.100.002	Rewinding time	On the page	RUN move 28, villains, sentence 10	tries to do it again	100-12 Ahdia Bacchus
+100-12.3.b28.600.042	Ahdia Bacchus	Acts	RUN move 28, villains, sentence 10	tries to turn back time	610-P1 Rewinding time
+100-P9.3.b28.600.004	Diana (Ahdia Prime)	Acts	RUN move 28, villains, sentence 11	knocks her down and stands over her	100-12 Ahdia Bacchus
+710-P213.3.b28.100.001	Diana's line, the last of Book 3: "Don't do that. Trust."	On the page	RUN move 28, villains, sentence 11	"Don't do that. Trust."	100-12 Ahdia Bacchus
+100-12.3.b28.620.103	Ahdia Bacchus	Knows	RUN move 28, villains, sentence 11	Diana is there; what Ahdia understands from it isn't said	100-P9 Diana (Ahdia Prime)
+710-P205.3.b28.100.001	The ending of Book 3: Kain's win on TV, and Ahdia on the roof	On the page	RUN move 28, villains, sentence 11	and the last line	100-P9 Diana (Ahdia Prime)
+710-P205.3.b28.100.002	The ending of Book 3: Kain's win on TV, and Ahdia on the roof	On the page	RUN move 28, villains, sentence 12	"The End."	100-12 Ahdia Bacchus
+100-23.3.b28.620.096	Harding Kain	Knows	RUN move 28, villains, sentence 1	"That's your girl, John," says Kain. John's hand is still up. He's got nothing in the other one.	
+100-32.3.b28.620.071	Chief John Whitford	Knows	RUN move 28, villains, sentence 1	"That's your girl, John," says Kain. John's hand is still up. He's got nothing in the other one.	
+100-19.3.b28.620.167	Tess Whitford	Knows	RUN move 28, villains, sentence 1	"That's your girl, John," says Kain. John's hand is still up. He's got nothing in the other one.	
+100-23.3.b28.620.097	Harding Kain	Knows	RUN move 28, villains, sentence 2	What the rest of the country gets is a picture. The police are on their knees, and there's a crowd all round them holding their guns. The chief's daughter's in the middle of it with a mask in her hand. Kain's on his feet with blood down his face. "They took the guns off our police. I stood there, and I bled for you." It stops a minute before the guns go down.	
+100-12.3.b28.620.104	Ahdia Bacchus	Knows	RUN move 28, villains, sentence 5	The team sits in the living room of the penthouse, Korede present.	
+100-2.3.b28.620.126	Ruth Carter	Knows	RUN move 28, villains, sentence 5	The team sits in the living room of the penthouse, Korede present.	
+100-19.3.b28.620.168	Tess Whitford	Knows	RUN move 28, villains, sentence 5	The team sits in the living room of the penthouse, Korede present.	
+100-16.3.b28.620.110	Ben Bukowski	Knows	RUN move 28, villains, sentence 5	The team sits in the living room of the penthouse, Korede present.	
+100-20.3.b28.620.109	Victor Hernandez	Knows	RUN move 28, villains, sentence 5	The team sits in the living room of the penthouse, Korede present.	
+100-P1.3.b28.620.076	Korede Owolowo	Knows	RUN move 28, villains, sentence 5	The team sits in the living room of the penthouse, Korede present.	
+100-12.3.b28.620.105	Ahdia Bacchus	Knows	RUN move 28, villains, sentence 6	Ahdia leaves quietly.	
+100-21.3.b28.620.065	Leah Turner	Knows	RUN move 28, villains, sentence 7	Still in a coma, Leah's hand moves in the other room.	
+100-12.3.b28.620.106	Ahdia Bacchus	Knows	RUN move 28, villains, sentence 8	It's night. It's on the roof. Raining. She breaks down in a silent scream.	
+100-12.3.b28.620.107	Ahdia Bacchus	Knows	RUN move 28, villains, sentence 9	And then remembers Geneva. And then remembers briefly turning back time.	
+100-12.3.b28.620.108	Ahdia Bacchus	Knows	RUN move 28, villains, sentence 10	She tries to do it again.	
+100-12.3.b28.620.109	Ahdia Bacchus	Knows	RUN move 28, villains, sentence 11	Diana knocks her down. Stands over her. "Don't do that. Trust."	
+100-P9.3.b28.620.002	Diana (Ahdia Prime)	Knows	RUN move 28, villains, sentence 11	Diana knocks her down. Stands over her. "Don't do that. Trust."	

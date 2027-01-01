@@ -1744,3 +1744,39 @@ ratified 55 | T5.2970.090 | By Joe on 2027-01-01, with "Take it, Ryu's drones" (
 55.11 victor setup | Joe: he quits by the end of the book; he doesn't here | squad
 55.12 tess act | puts her hood up and keeps away from the other four | squad
 55.12 womanonarm on | Tess sits down by her and unhooks the elbow | tess
+
+ratified 56 | T5.2970.100 | By Joe on 2027-01-01, with "Take it, Ryu's drones" (B-1033). Sentences 4 to 12 are the ending, Joe's own beats word for word (B-1019), with Diana's line (B-1034); they're a few months later (T5.2990.005 and T5.2990.010). What else Joe ruled: the loss is the election results, months later (B-0997, B-0998, B-1003); they still vote for Kain (B-0999); the rest of the country gets Kain's version (B-1000); the headline and its pictures (B-1001, B-1002). The players' picks, which Joe accepted with the whole: "That's your girl, John"; what's in Kain's picture, what Kain says over it and where it stops; that the headline comes before the title card; and "Marcus," per the files. Straight after the weapons go down, and the next few days
+56.1 kain act | "That's your girl, John." | whitford
+56.1 whitford act | his hand's still up, and he doesn't say a word back | tess
+56.1 kain know | Gloom Girl is Whitford's daughter | tess
+56.2 kainpicture on | the police on their knees, a crowd with their guns, and the chief's daughter with a mask in her hand | tess
+56.2 kain act | "They took the guns off our police. I stood there, and I bled for you." | ccpd
+56.2 kainnopain on | the blood down his face | kain
+56.2 whoknowsfinal on | the rest of the country gets a picture that stops a minute before the guns go down | kain
+56.2 policekneel on | in the picture | kainpicture
+56.3 tessheadline on | Joe's | tess
+56.3 webb on | "Officer Marcus Webb" | tessheadline
+56.3 pagesixphoto on | the old picture of her | tess
+56.3 pagesixphoto pay | "That was just for Page Six, for dad." (move 5, squad) | tess
+56.3 webbfamilyphoto on | Webb with his family | webb
+56.3 letaunflattering on | with the headline | leta
+56.4 carl on | joyfully reporting Kain's win, a few months later | kain
+56.4 electionloss on | Kain's win | kain
+56.4 kainrun pay | he wins | kain
+56.5 penthouse on | the living room | squad
+56.5 squad on | the team sits there | korede
+56.5 korede on | with them | squad
+56.6 ahdia act | leaves quietly | squad
+56.7 leahhand on | still in a coma, in the other room | leah
+56.8 penthouseroof on | night, raining | ahdia
+56.8 ahdia feel | breaks down in a silent scream
+56.9 genevashot on | Ahdia remembers her | geneva
+56.9 rewind on | remembers briefly turning back time | ahdia
+56.9 rewind pay | the time Ahdia turned it back for her (Book 2, move 7) | geneva
+56.10 rewind on | tries to do it again | ahdia
+56.10 ahdia act | tries to turn back time | rewind
+56.11 diana act | knocks her down and stands over her | ahdia
+56.11 dianasline on | "Don't do that. Trust." | ahdia
+56.11 ahdia know | Diana is there; what Ahdia understands from it isn't said | diana
+56.11 book3ending on | and the last line | diana
+56.12 book3ending on | "The End." | ahdia

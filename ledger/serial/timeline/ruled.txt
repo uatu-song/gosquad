@@ -287,12 +287,15 @@ e r_b3m54 T5.2970.080 ruled | Whitford comes with the police, the Guard, the wea
 e r_b3m55 T5.2970.090 ruled | Tess unmasks to her father; Ryu's drones take the weapons off the police and burn out, and the people lay them down | Book 3, move 28, squad; ratified
  b B-1033 B-1035 B-0994 B-0996 B-0990
  w tess,whitford,kain,ryu,bourn,korede,ruth,victor
-e r_b3final T5.2980.010 ruled | The final confrontation: Gloom Girl unmasks to her father, and the people are saved | moves 24 to 28 are the confrontation (B-1004), moves 24 to 28 are all taken; the unmasking is on move 28, squad, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
+e r_b3m56 T5.2970.100 ruled | Kain shows the country the police on their knees, cut a minute before the guns go down | Book 3, move 28, villains, sentences 1 to 3; ratified. The ending, sentences 4 to 12, is the last night of Book 3
+ b B-1033 B-0999 B-1000
+ w kain,whitford,tess
+e r_b3final T5.2970.010~2970.100 span | The final confrontation, from the MCC to Kain's picture | moves 24 to 28 (B-1004), all taken by Joe; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
  b B-0993 B-0994 B-0995 B-0996 B-0999 B-1000 B-1004
  w tess,whitford,marchers,ccpd
 e r_b3election T5.2980.020~2989.900 span | The election: Kain wins it | a few months after the final confrontation (B-1003), and before the last scene, where it's on TV (B-1019); no date is ruled
  b B-0997 B-0998 B-0999 B-1003 B-1019
  w kain
-e r_b3headline T5.2980.015~3000.000 span | The news says Tess faces charges for assaulting Webb | after Tess unmasks; where it falls isn't said
+e r_b3headline T5.2980.015~2989.900 span | The news says Tess faces charges for assaulting Webb | after Tess unmasks; that it's before the title card is the players' pick
  b B-1001 B-1002
  w tess,webb

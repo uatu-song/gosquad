@@ -432,7 +432,7 @@
 | 920-P221 | Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb | 2 |  |  |
 | 920-P222 | Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all | 6 |  |  |
 | 920-P223 | Event: Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves | 4 |  |  |
-| 920-P224 | Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved | 7 |  |  |
+| 920-P224 | Event: The final confrontation, from the MCC to Kain's picture | 7 |  |  |
 | 920-P225 | Event: The election: Kain wins it | 5 |  |  |
 | 920-P226 | Event: The news says Tess faces charges for assaulting Webb | 2 |  |  |
 | 920-P227 | Event: The last night of Book 3: Carl Tucker reports Kain's win, the team and Korede sit in the penthouse, Ahdia leaves quietly, and Leah's hand moves | 1 |  |  |
@@ -472,6 +472,7 @@
 | 920-P261 | Event: The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain | 2 |  | 1 |
 | 920-P262 | Event: Whitford comes with the police, the Guard, the weapons and jets, cuts the five off from the march, and tells Gloom Girl to go home | 3 |  |  |
 | 920-P263 | Event: Tess unmasks to her father; Ryu's drones take the weapons off the police and burn out, and the people lay them down | 5 |  |  |
+| 920-P264 | Event: Kain shows the country the police on their knees, cut a minute before the guns go down | 3 |  |  |
 
 ## Every ruling filed under Book 3
 

@@ -57,3 +57,4 @@
 53 | seen | B-1032 | The island's on every screen, and Kain's own people laugh in front of Kain. What the country sees is the island, not Kain. | "His own people are laughing."
 54 | none
 55 | seen | B-1033 | On camera, the people have the guns and the police are on their knees, and the police chief's daughter is Gloom Girl. Kain watches it. It's the picture Kain has to work with. | "The police are on their knees."
+56 | names | B-0997 B-0999 B-1000 B-1001 B-1003 B-1019 | Kain shows the country a picture cut a minute before the guns go down. The headline names Tess. A few months later Carl Tucker reports Kain's win. | "They took the guns off our police. I stood there, and I bled for you." | "opens with Carl Tucker joyfully reporting Kain's win"

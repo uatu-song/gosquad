@@ -2966,5 +2966,71 @@ Story time T5.2970.090 (on the timeline). Ratified By Joe on 2027-01-01, with "T
 | 100-19.3.b28.600.078 | Tess Whitford | Acts | puts her hood up and keeps away from the other four | 510-1 The Go Squad |
 | 100-P72.3.b28.100.004 | The marcher Tess holds on to by the elbow when Eidolon comes in | On the page | Tess sits down by her and unhooks the elbow | 100-19 Tess Whitford |
 
+## Move 28, villains: ratified
+
+Story time T5.2970.100 (on the timeline). Ratified By Joe on 2027-01-01, with "Take it, Ryu's drones" (B-1033). Sentences 4 to 12 are the ending, Joe's own beats word for word (B-1019), with Diana's line (B-1034); they're a few months later (T5.2990.005 and T5.2990.010). What else Joe ruled: the loss is the election results, months later (B-0997, B-0998, B-1003); they still vote for Kain (B-0999); the rest of the country gets Kain's version (B-1000); the headline and its pictures (B-1001, B-1002). The players' picks, which Joe accepted with the whole: "That's your girl, John"; what's in Kain's picture, what Kain says over it and where it stops; that the headline comes before the title card; and "Marcus," per the files. Straight after the weapons go down, and the next few days.
+
+1. "That's your girl, John," says Kain. John's hand is still up. He's got nothing in the other one.
+   Known by: Kain, Whitford, Tess.
+2. What the rest of the country gets is a picture. The police are on their knees, and there's a crowd all round them holding their guns. The chief's daughter's in the middle of it with a mask in her hand. Kain's on his feet with blood down his face. "They took the guns off our police. I stood there, and I bled for you." It stops a minute before the guns go down.
+   Known by: Kain, everyone (public).
+3. Then the headline: "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer Marcus Webb." Smaller: "Daughter of Caledonia Police Chief John Whitford." There's the old picture of her from Page Six, and Webb with his family, and an unflattering one of Leta.
+   Known by: everyone (public).
+4. Title card, a few months later, opens with Carl Tucker joyfully reporting Kain's win.
+   Known by: everyone (public).
+5. The team sits in the living room of the penthouse, Korede present.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor, Korede.
+6. Ahdia leaves quietly.
+   Known by: Ahdia.
+7. Still in a coma, Leah's hand moves in the other room.
+   Known by: Leah.
+8. It's night. It's on the roof. Raining. She breaks down in a silent scream.
+   Known by: Ahdia.
+9. And then remembers Geneva. And then remembers briefly turning back time.
+   Known by: Ahdia.
+10. She tries to do it again.
+   Known by: Ahdia.
+11. Diana knocks her down. Stands over her. "Don't do that. Trust."
+   Known by: Ahdia, Diana.
+12. The End.
+   Known by: .
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-23.3.b28.600.065 | Harding Kain | Acts | "That's your girl, John." | 100-32 Chief John Whitford |
+| 100-32.3.b28.600.056 | Chief John Whitford | Acts | his hand's still up, and he doesn't say a word back | 100-19 Tess Whitford |
+| 100-23.3.b28.620.095 | Harding Kain | Knows | Gloom Girl is Whitford's daughter | 100-19 Tess Whitford |
+| 710-P218.3.b28.100.001 | Kain's picture for the country: the police on their knees and the crowd with the guns, cut a minute before they're put down | On the page | the police on their knees, a crowd with their guns, and the chief's daughter with a mask in her hand | 100-19 Tess Whitford |
+| 100-23.3.b28.600.066 | Harding Kain | Acts | "They took the guns off our police. I stood there, and I bled for you." | 520-1 Caledonia Police (CCPD) |
+| 190-P46.3.b28.100.004 | The Kain clone made without pain receptors | On the page | the blood down his face | 100-23 Harding Kain |
+| 720-P47.3.b28.100.001 | Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version | On the page | the rest of the country gets a picture that stops a minute before the guns go down | 100-23 Harding Kain |
+| 710-P217.3.b28.100.002 | The police on their knees, and nobody's told them to | On the page | in the picture | 710-P218 Kain's picture for the country: the police on their knees and the crowd with the guns, cut a minute before they're put down |
+| 710-P197.3.b28.100.001 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | On the page | Joe's | 100-19 Tess Whitford |
+| 100-P8.3.b28.100.003 | Officer Webb | On the page | "Officer Marcus Webb" | 710-P197 The headline that calls Tess an exotic dancer facing charges for assaulting Webb |
+| 330-P45.3.b28.100.001 | The Page Six picture of Tess, used again in the news | On the page | the old picture of her | 100-19 Tess Whitford |
+| 330-P45.3.b28.640.001 | The Page Six picture of Tess, used again in the news | Pays off | "That was just for Page Six, for dad." (move 5, squad) | 100-19 Tess Whitford |
+| 330-P46.3.b28.100.001 | The family photo of Webb in the news | On the page | Webb with his family | 100-P8 Officer Webb |
+| 330-P48.3.b28.100.001 | The unflattering picture of Leta that goes with the headline | On the page | with the headline | 100-P2 Leta Owolowo |
+| 100-3.3.b28.100.001 | Carl Tucker | On the page | joyfully reporting Kain's win, a few months later | 100-23 Harding Kain |
+| 710-P195.3.b28.100.001 | Kain wins the election: the loss in Book 3 | On the page | Kain's win | 100-23 Harding Kain |
+| 710-P20.3.b28.640.001 | Kain's run for president | Pays off | he wins | 100-23 Harding Kain |
+| 420-2.3.b28.100.004 | Ahdia's penthouse | On the page | the living room | 510-1 The Go Squad |
+| 510-1.3.b28.100.002 | The Go Squad | On the page | the team sits there | 100-P1 Korede Owolowo |
+| 100-P1.3.b28.100.005 | Korede Owolowo | On the page | with them | 510-1 The Go Squad |
+| 100-12.3.b28.600.041 | Ahdia Bacchus | Acts | leaves quietly | 510-1 The Go Squad |
+| 710-P206.3.b28.100.001 | Leah's hand moves while she's in a coma | On the page | still in a coma, in the other room | 100-21 Leah Turner |
+| 420-P4.3.b28.100.001 | The roof of Ahdia's penthouse | On the page | night, raining | 100-12 Ahdia Bacchus |
+| 100-12.3.b28.240.001 | Ahdia Bacchus | Mind | breaks down in a silent scream |  |
+| 710-P7.3.b28.100.001 | Geneva's assassination | On the page | Ahdia remembers her | 100-P6 Geneva Windrow |
+| 610-P1.3.b28.100.001 | Rewinding time | On the page | remembers briefly turning back time | 100-12 Ahdia Bacchus |
+| 610-P1.3.b28.640.001 | Rewinding time | Pays off | the time Ahdia turned it back for her (Book 2, move 7) | 100-P6 Geneva Windrow |
+| 610-P1.3.b28.100.002 | Rewinding time | On the page | tries to do it again | 100-12 Ahdia Bacchus |
+| 100-12.3.b28.600.042 | Ahdia Bacchus | Acts | tries to turn back time | 610-P1 Rewinding time |
+| 100-P9.3.b28.600.004 | Diana (Ahdia Prime) | Acts | knocks her down and stands over her | 100-12 Ahdia Bacchus |
+| 710-P213.3.b28.100.001 | Diana's line, the last of Book 3: "Don't do that. Trust." | On the page | "Don't do that. Trust." | 100-12 Ahdia Bacchus |
+| 100-12.3.b28.620.103 | Ahdia Bacchus | Knows | Diana is there; what Ahdia understands from it isn't said | 100-P9 Diana (Ahdia Prime) |
+| 710-P205.3.b28.100.001 | The ending of Book 3: Kain's win on TV, and Ahdia on the roof | On the page | and the last line | 100-P9 Diana (Ahdia Prime) |
+| 710-P205.3.b28.100.002 | The ending of Book 3: Kain's win on TV, and Ahdia on the roof | On the page | "The End." | 100-12 Ahdia Bacchus |
+
 ## Not coded
 

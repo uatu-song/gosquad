@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 37 | 72 | 109 |
+| ruling only |  |  | 38 | 72 | 110 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2245,6 +2245,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-1020, B-1004, B-1008, B-1009, B-1010, B-1011, B-1012, B-1013, B-1014
 - Part of it, off the page: Ahdia Bacchus, Ruth Carter, Tess Whitford, Ben Bukowski, Victor Hernandez, Harding Kain
 
+**T5.2970.010~2970.100** The final confrontation, from the MCC to Kain's picture (920-P224; somewhere between)
+- Placed by: moves 24 to 28 (B-1004), all taken by Joe; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
+- Rulings: B-0993, B-0994, B-0995, B-0996, B-0999, B-1000, B-1004
+- Part of it, off the page: Tess Whitford, Chief John Whitford, The marchers, Caledonia Police (CCPD)
+
 **T5.2970.020** Kain opens the courthouse doors on five Brutes with Kain's face and sends them at the march (920-P256; ruled)
 - Placed by: Book 3, move 24, villains; ratified
 - Rulings: B-1026, B-1021, B-1022, B-1023, B-1024, B-1027
@@ -2285,15 +2290,15 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-1033, B-1035, B-0994, B-0996, B-0990
 - Part of it, off the page: Tess Whitford, Chief John Whitford, Harding Kain, Dr. Ryu Matsuda, Director Harriet Bourn, Korede Owolowo, Ruth Carter, Victor Hernandez
 
+**T5.2970.100** Kain shows the country the police on their knees, cut a minute before the guns go down (920-P264; ruled)
+- Placed by: Book 3, move 28, villains, sentences 1 to 3; ratified. The ending, sentences 4 to 12, is the last night of Book 3
+- Rulings: B-1033, B-0999, B-1000
+- Part of it, off the page: Harding Kain, Chief John Whitford, Tess Whitford
+
 ## T5.2980
 
-**T5.2980.010** The final confrontation: Gloom Girl unmasks to her father, and the people are saved (920-P224; ruled)
-- Placed by: moves 24 to 28 are the confrontation (B-1004), moves 24 to 28 are all taken; the unmasking is on move 28, squad, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
-- Rulings: B-0993, B-0994, B-0995, B-0996, B-0999, B-1000, B-1004
-- Part of it, off the page: Tess Whitford, Chief John Whitford, The marchers, Caledonia Police (CCPD)
-
-**T5.2980.015~3000.000** The news says Tess faces charges for assaulting Webb (920-P226; somewhere between)
-- Placed by: after Tess unmasks; where it falls isn't said
+**T5.2980.015~2989.900** The news says Tess faces charges for assaulting Webb (920-P226; somewhere between)
+- Placed by: after Tess unmasks; that it's before the title card is the players' pick
 - Rulings: B-1001, B-1002
 - Part of it, off the page: Tess Whitford, Officer Webb
 

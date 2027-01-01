@@ -14303,6 +14303,29 @@
 "seen": []
 },
 {
+"code": "920-P224",
+"at": "T5.2970.010~2970.100",
+"how": "span",
+"title": "The final confrontation, from the MCC to Kain's picture",
+"why": "moves 24 to 28 (B-1004), all taken by Joe; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)",
+"by": [
+"B-0993",
+"B-0994",
+"B-0995",
+"B-0996",
+"B-0999",
+"B-1000",
+"B-1004"
+],
+"part": [
+"100-19",
+"100-32",
+"190-P1",
+"520-1"
+],
+"seen": []
+},
+{
 "code": "920-P256",
 "at": "T5.2970.020",
 "how": "ruled",
@@ -14480,34 +14503,29 @@
 "seen": []
 },
 {
-"code": "920-P224",
-"at": "T5.2980.010",
+"code": "920-P264",
+"at": "T5.2970.100",
 "how": "ruled",
-"title": "The final confrontation: Gloom Girl unmasks to her father, and the people are saved",
-"why": "moves 24 to 28 are the confrontation (B-1004), moves 24 to 28 are all taken; the unmasking is on move 28, squad, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)",
+"title": "Kain shows the country the police on their knees, cut a minute before the guns go down",
+"why": "Book 3, move 28, villains, sentences 1 to 3; ratified. The ending, sentences 4 to 12, is the last night of Book 3",
 "by": [
-"B-0993",
-"B-0994",
-"B-0995",
-"B-0996",
+"B-1033",
 "B-0999",
-"B-1000",
-"B-1004"
+"B-1000"
 ],
 "part": [
-"100-19",
+"100-23",
 "100-32",
-"190-P1",
-"520-1"
+"100-19"
 ],
 "seen": []
 },
 {
 "code": "920-P226",
-"at": "T5.2980.015~3000.000",
+"at": "T5.2980.015~2989.900",
 "how": "span",
 "title": "The news says Tess faces charges for assaulting Webb",
-"why": "after Tess unmasks; where it falls isn't said",
+"why": "after Tess unmasks; that it's before the title card is the players' pick",
 "by": [
 "B-1001",
 "B-1002"

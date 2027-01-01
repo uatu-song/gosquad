@@ -28,6 +28,10 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 - [Book 3] B-1019 (changed in part by B-1034): Ahdia tries to turn back time again, and she knocks her down, stands over her and says the line. Joe: "The ending. No dialogue, no jokes. Title card, a few months later, opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a..."
 - [Book 3] B-1034: The line she says over Ahdia at the end is "Don't do that. Trust." Joe answered "Yes, that line" to wording put to him.
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- RUN move 28, villains, sentence 11: Diana (Ahdia Prime) knocks her down and stands over her
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/arcs/Diana_Arc_Tracker.md:308: RL-0245, Diana (Ahdia Prime)'s side: Alternate version of herself
