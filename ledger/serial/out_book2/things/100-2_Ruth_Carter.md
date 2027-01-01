@@ -132,7 +132,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: sits out 28 moves, forced in at 29, last check at 35; Joe has her returning at 29 and making the call at the end; it stood for what Firas left them, and what frees her is Firas. | Book 2: White's a1 rook |
 | 100-2.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: its one quiet step is the last move; Joe's ending is Ruth tucking Ahdia in. | Book 2: White's h-pawn |
 
-## Rulings (149)
+## Rulings (150)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -276,15 +276,16 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.138 | B-0850, series | Ruled | Ruth probably doesn't work as an ER doctor anymore. She doesn't need to, now that she is basically being funded by Ahdia and CADENS. (Joe's 'probably'.) | Ahdia Bacchus, CADENS, The hospital where Ruth works |
 | 100-2.2.r00.900.139 | B-0859, changed in part by B-0860 | Ruled | The problem behind the Book 3 Eidolon misreading: nobody knows what Ruth said to make Eidolon let go at the lab at the end of Book 2. It is to be written now. Joe asked for the Ruth player to say what she thinks she said. Nothing is decided yet. | Eidolon |
 | 100-2.2.r00.900.140 | B-0860 | Ruled | The Ruth player's answer on what she said to make Eidolon let go ('They're not in here.'; she gives him Firas and the place where he isn't; 'The one you're missing isn't there. Let go of them.') is 'kinda beautiful' and has to be saved for when prose writing starts. Saved at ledger/drafts/RUTH_ON_WHAT_SHE_SAID_TO_EIDOLON.md. Not prose, not ratified wording. | Eidolon, Firas Bacchus |
-| 100-2.2.r00.900.141 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.142 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.143 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.144 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.145 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.146 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.147 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.148 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.149 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r00.900.141 | B-1054, changed in part by B-1056 | Ruled | The one CR-8 plant in Book 2 (Joe's own proposal, picked on a card): in 'No more buttons', right after Ryu tells Ruth about the Geneva rewind ('It was going anyway. Isn't that strange?'), he makes a distracted note on his tablet about slowing the uptake down, with no name on it. The CR-8 is not named and nobody picks up on it. Joe's other proposed plant, the unlabeled injector in 'u up?', is NOT used. Everything else in Book 2 stays reverted (B-1044). | Ahdia Bacchus, Dr. Ryu Matsuda, Geneva Windrow, The "u up?" text, CR-8, Ryu's improvement on CR-7, The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3, the night Leta dies), Ryu's tablet, Rewinding time |
+| 100-2.2.r00.900.142 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.143 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.144 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.145 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.146 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.147 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.148 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.149 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.150 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## First draft, only holding a place, counted apart (71)
 

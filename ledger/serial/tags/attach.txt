@@ -206,3 +206,6 @@ B-1050 cr8 cr8saves transcend ahdia ryu bellatrix bellatrixtender armor1 firas t
 B-1051 bellatrix ahdia cr8saves bellatrixtender
 B-1052 bellatrix bellatrixtime bellatrixtender cr8saves
 B-1053 bellatrix bellatrixtime divination THR-AHDIA-ITERATIONS MEC-TIME-TRAVEL diana
+B-1054 cr8saves cr8 ryu ruth ryutablet rewind
+B-1055 cr8 cr8saves ryu ahdia
+B-1056 cr8saves cr8 ryu ahdia treatment cr7

@@ -347,7 +347,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | CR-7 only works if Ahdia stops using the power |  | 710-63 | book1/things/710-63_CR_7_only_works_if_Ahdia_stops_using_the_power.md |
 | CR-7 Temporal Variant |  | 230-19 | book1/things/230-19_CR_7_Temporal_Variant.md |
 | CR-7 tested on Firas |  | 710-9 | book1/things/710-9_CR_7_tested_on_Firas.md |
-| CR-8, Ryu's improvement on CR-7 | CR-8, CR8, second auto injector, new injector, improved CR-7, create | 230-P3 | book2/things/230-P3_CR_8_Ryu_s_improvement_on_CR_7.md; book3/things/230-P3_CR_8_Ryu_s_improvement_on_CR_7.md |
+| CR-8, Ryu's improvement on CR-7 | CR-8, CR8, second auto injector, new injector, improved CR-7, create, slowing the uptake, slow uptake, Ryu's note | 230-P3 | book2/things/230-P3_CR_8_Ryu_s_improvement_on_CR_7.md; book3/things/230-P3_CR_8_Ryu_s_improvement_on_CR_7.md |
 | Crate and Barrel ("Crate and Shallow Burial") |  | 740-53 | book1/things/740-53_Crate_and_Barrel_Crate_and_Shallow_Burial.md |
 | Crawl |  | 630-19 | book1/things/630-19_Crawl.md |
 | Crime movies |  | 740-22 | book1/things/740-22_Crime_movies.md |

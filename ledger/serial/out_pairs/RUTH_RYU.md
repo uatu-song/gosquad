@@ -62,6 +62,7 @@ On record between the two themselves: 10 lines from Book 1's pages, 7 from Joe's
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] [the squad] B-0809: No one is surprised that he knew. Joe: "3. There's no reason for Ahdia to protect Ryu. She should give him up, no one is surprised / 4. She doesn't say anything because the call eventually led to the squad getting ripped off. Leah may just assume that's how it..."
+- [Book 2] B-1054 (changed in part by B-1056): Right after telling her about the Geneva rewind, he makes a note to himself about slowing the uptake. She doesn't pick up on it. Joe: "Only "No more buttons""
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

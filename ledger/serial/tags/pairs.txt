@@ -614,3 +614,5 @@ B-1050 AHDIA RYU >3 | He gives her the untested CR-8 at the spot where the truck
 B-1050 AHDIA BELLATRIX >3 | They come face to face a street short of the hall, the night Leta dies. Bellatrix's first line, "At long last...", is Joe's. The treatment thread's, taken by Joe: "There you are." "You are so tired. I know. I have watched every day of it." "I let you struggle. It was the kindest thing I could do." "You do not have to fix anything now. It is finished. Come and wash up."
 B-1051 AHDIA BELLATRIX >3 | As Ahdia slips away, Bellatrix says "By what divination?" Joe's line.
 B-1053 BELLATRIX DIANA >3 | Diana may be branching new timelines (Joe's "may be"), and Bellatrix is fully aware of it.
+B-1054 RUTH RYU >2 | Right after telling her about the Geneva rewind, he makes a note to himself about slowing the uptake. She doesn't pick up on it.
+B-1056 AHDIA RYU >2 | In the "u up?" scene the problem comes up between them in natural conversation. What the problem is isn't spelled out.
