@@ -189,3 +189,6 @@ Joe (10:15 PM, B-0917): "Ahdia should casually say stuff like, I'll be right bac
 Learn: Ahdia treats running the island as a chore she's behind on, out loud, in the middle of other things. Rewards for good behavior, by translocating. "[dictator]" is Joe's blank: which one is not set.
 Joe (10:16 PM, B-0918): "This is utterly hilarious" / "and weirdly, peppered into the most terrifying villains"
 Learn: the island bit is funny and sits right in among the book's most frightening villains. Both stay at full strength; the joke doesn't soften Eidolon or Kain.
+
+## Move 17, squad (Joe, Dec 31 2026, 10:48 PM)
+Asked how the squad gets off the bridge: "Ask ruth"
