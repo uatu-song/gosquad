@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 227 in force, filed under Book 3. 2 replaced.
+- Rulings coded: 228 in force, filed under Book 3. 2 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,7 +15,7 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 18 | 6 | 9 |
-| 100-12 | Ahdia Bacchus | 49 | 8 | 49 |
+| 100-12 | Ahdia Bacchus | 50 | 8 | 49 |
 | 100-16 | Ben Bukowski | 13 | 1 |  |
 | 100-19 | Tess Whitford | 53 | 2 | 6 |
 | 100-20 | Victor Hernandez | 15 | 3 | 1 |
@@ -149,7 +149,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 460-P1 | Exile Island | 15 |  | 7 |
+| 460-P1 | Exile Island | 16 |  | 7 |
 
 ## 510 Organizations: squad and community
 
@@ -234,6 +234,7 @@
 | 810-13 | Team and chosen family | 1 |  |  |
 | 810-16 | What if | 2 |  | 1 |
 | 810-P2 | What makes for good leadership |  | 1 |  |
+| 810-P5 | Judgement on Ahdia, passed by the scenes and not by everyone in them | 1 |  |  |
 
 ## 920 Time: events, in story order
 
@@ -444,6 +445,7 @@
 - B-0912 (changed in part by B-0913): Joe confirms the gap: the island is in no half after move 2, squad. Joe's note on earlier drafts: the squad is pushed to the brink and retreats to Exile Island. Not yet placed in this run; asked.
 - B-0913 (changed in part by B-0914): Asked whether the squad retreats to the island in this run, Joe: idk; the point is the island is not being used. The retreat is not set. The island should be in use in the halves.
 - B-0914: A point of discussion and a recurring bit. Maybe the world is actually happier; but power vacuums form even bigger problems.
+- B-0915: Constantly passed, but not judgementally from everyone; carried in the messaging of the scenes and themes themselves.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

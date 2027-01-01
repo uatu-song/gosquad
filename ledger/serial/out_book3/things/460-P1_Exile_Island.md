@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (15)
+## Rulings (16)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,7 +19,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 460-P1.3.r00.900.011 | B-0912, changed in part by B-0913 | Ruled | Joe confirms the gap: the island is in no half after move 2, squad. Joe's note on earlier drafts: the squad is pushed to the brink and retreats to Exile Island. Not yet placed in this run; asked. | The Go Squad, Ahdia's penthouse |
 | 460-P1.3.r00.900.012 | B-0913, changed in part by B-0914 | Ruled | Asked whether the squad retreats to the island in this run, Joe: idk; the point is the island is not being used. The retreat is not set. The island should be in use in the halves. | The Go Squad |
 | 460-P1.3.r00.900.013 | B-0914 | Ruled | A point of discussion and a recurring bit. Maybe the world is actually happier; but power vacuums form even bigger problems. | The power vacuums left by the missing dictators, The disappearing dictators |
-| 460-P1.3.r00.900.014 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Ahdia Bacchus |
-| 460-P1.3.r00.900.015 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Ahdia Bacchus, Kain has copies of himself |
+| 460-P1.3.r00.900.014 | B-0915 | Ruled | Constantly passed, but not judgementally from everyone; carried in the messaging of the scenes and themes themselves. | Ahdia Bacchus, Judgement on Ahdia, passed by the scenes and not by everyone in them |
+| 460-P1.3.r00.900.015 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Ahdia Bacchus |
+| 460-P1.3.r00.900.016 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Ahdia Bacchus, Kain has copies of himself |
 
 7 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

@@ -469,3 +469,4 @@ bottleman|100|The man in the plain coat who opens the bottle on the crowd||
 limpingman|100|The marcher who goes home limping||
 tesshoodie|340|Tess's hoodie||
 powervacuums|710|The power vacuums left by the missing dictators||power vacuums
+ahdiajudged|810|Judgement on Ahdia, passed by the scenes and not by everyone in them||
