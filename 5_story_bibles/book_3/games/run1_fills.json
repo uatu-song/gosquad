@@ -3138,7 +3138,7 @@
   "fixed": "The squad itself moves, for the first time, and takes the piece Kain and Bellatrix share. It's the right move and it comes out about even. From here on the squad is out in the open. A taking move.",
   "beat": [
    [
-    "The penthouse, Ahdia's show on. \"I'm still mad at you,\" says Victor. \"Turn it up.\" Then the news: people dancing in the street where one of them used to rule. \"See? Happy,\" says Ahdia. \"Guy at the center danced when his general went missing,\" says Victor. \"Now he's got three generals, and he can't get his mother on the phone.\" She turns the TV off. It's never off.",
+    "The penthouse, Ahdia's show on. \"I'm still mad at you,\" says Victor. \"Turn it up.\" Then the news: people dancing in the street where one of them used to rule. \"See? Happy,\" says Ahdia. \"Guy at the center danced when his general went missing,\" says Victor. \"Now he's got three generals, and he can't get his mother on the phone.\" \"You took it out,\" says Ruth. \"Nobody closed. I don't know that I'd put him back.\" Ahdia turns the TV off. It's never off.",
     "Joe: \"it should be a point of discussion, recurring bit, maybe the world is actually happier, but there are also power vacuums that form even bigger problems\".",
     [
      "Ruth",
@@ -3213,8 +3213,8 @@
     ]
    ],
    [
-    "Ruth checks the strap on Kain's wrist isn't too tight. Nobody checked hers. They're in the middle of the lot with every light on them. She counts out loud. \"Here,\" says Ahdia. \"Six,\" says Ruth.",
-    "Notice a little high. Cost even.",
+    "Ruth checks the strap on Kain's wrist isn't too tight. Nobody checked hers. Ahdia watches her do it, and then looks somewhere else. They're in the middle of the lot with every light on them. She counts out loud. \"Here,\" says Ahdia. \"Six,\" says Ruth.",
+    "Joe: \"Judgement on Ahdia should constantly be passed but not judgementally from everyone, just in messaging of the scenes and themes itself\".",
     [
      "Ruth",
      "Ben",
@@ -3226,7 +3226,7 @@
     ]
    ],
    [
-    "In the car. \"That wasn't the one from the church,\" says Ahdia. \"I still say yours are getting off easy,\" says Ben. \"It's the empty chairs I don't like. Somebody always sits down.\" Then, to Ruth, \"I've got something for you. Tonight.\"",
+    "In the van. \"That wasn't the one from the church,\" says Ahdia. \"It's the empty chairs I don't like,\" says Ben, looking out of the window. \"Somebody always sits down.\" Then, to Ruth, \"I've got something for you. Tonight.\"",
     "Exile Island, from Ben's side of it. And what he found about Isaiah Bennett at move 11.",
     [
      "Ruth",
@@ -3260,6 +3260,72 @@
    "\"it should be a point of discussion, recurring bit, maybe the world is actually happier, but there are also power vacuums that form even bigger problems\""
   ],
   "open": [],
+  "later": []
+ },
+ "32": {
+  "fixed": "Whitford's strongest piece comes straight at the squad and lands right beside them. Nothing is taken. They have to answer it, and their answer is the next half. It's a small slip: a slower move was better.",
+  "beat": [
+   [
+    "From across the river Whitford sees every light on Kain's lot come on. \"Shut the bridge. Nobody puts a light on. Nobody touches a siren.\" Two streets off, the squad's van waits behind a wall till the police have gone by.",
+    "Skill very high: he shuts it before anybody asks.",
+    [
+     "Whitford"
+    ]
+   ],
+   [
+    "The containers are flat. Kain's sitting in the water, tied up. \"Cut me loose, John.\" Whitford's phone rings. It's Kain. The one in the strapping stops pulling. \"Don't tell him I'm here,\" he says.",
+    "His intelligence goes up 1: they grow them.",
+    [
+     "Whitford",
+     "Kain"
+    ]
+   ],
+   [
+    "\"Masks, at the docks. Shut the bridge, John. And keep your people off my lot.\" Whitford has already shut it. \"Yes, sir,\" he says. He doesn't say who he's standing with. He doesn't cut the strapping. He leaves one officer, and goes after the masks.",
+    "Insight a little low: he decides which one is real, and it's a guess. The slip: he walks away from the one who'd have talked.",
+    [
+     "Whitford"
+    ]
+   ],
+   [
+    "The van's halfway over the Frederick Douglass Bridge when both ends light up. \"That's both ends,\" says a voice, a long way off, through a bullhorn. \"Lights off, Leah,\" says Ruth. \"Don't brake hard.\" She counts six of them by touch. \"Nobody's out of this van till I say. We're still walking out.\" \"That's Leta's,\" says Tess. She means the bullhorn.",
+    "Luck high. The board: it lands right beside them.",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "At the lot, the officer's watching the lights on the bridge. Behind him there's wet concrete, and some cut strapping, and nobody in it.",
+    "What the slip costs.",
+    []
+   ],
+   [
+    "This is the bridge Tess went off. Down by her knee, where only Leah can see it, her finger comes up. Nothing happens. She leaves it up.",
+    "Book 1, and how it used to start.",
+    [
+     "Tess",
+     "Leah"
+    ]
+   ]
+  ],
+  "rests_on": "The floodlights. The bullhorn. The garage, and what it cost to grow one. The bridge.",
+  "rests_why": "Move 15, villains, and move 16, squad; Books 1 and 2.",
+  "honors_to": "The squad have to get off that bridge, and that's their next move.",
+  "honors_to_why": "The board: they have to answer this before anything else.",
+  "present": [
+   "Whitford's officers"
+  ],
+  "rulings": [
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+  ],
+  "open": [
+   "How they get off the bridge."
+  ],
   "later": []
  }
 }
