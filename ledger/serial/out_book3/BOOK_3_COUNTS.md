@@ -268,7 +268,7 @@
 | 710-P176 | The police say no officer fired | 1 |  |  |
 | 710-P177 | The squad answer Leta's death: a message to each of them, and nobody shot | 1 |  |  |
 | 710-P178 | Beating Webb spoils the one thing the squad won | 1 |  |  |
-| 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 1 |  |  |
+| 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 3 |  |  |
 
 ## 720 Story: secrets
 

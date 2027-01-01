@@ -109,3 +109,5 @@ B-0960 ruth secdef whitford kain tess webb ben victor leah ahdia squad mcc compo
 B-0961 leah ahdia mcc squad onenight -march
 B-0962 whitford webb kain tess squad policeword webbambush webbpicture webbspoils
 B-0963 eidolon kain secdef triomf triomfhq eidolonrecall eidolonrevive eidolonloose eidolonbody3
+B-0865 eidolonrecall
+B-0867 eidolonrecall

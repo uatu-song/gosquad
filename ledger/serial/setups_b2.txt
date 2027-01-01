@@ -1147,4 +1147,4 @@ N Move 22, villains; no beats yet. The players' pick, and Joe said yes to it. Wh
 J B-0963 "he is recalled by Kain"
 S* B-0878@3 Kain only bears it to bide his time
 P* B-0963@3 get the Secretary of Defense to do the expensive revival of Eidolon for him
-N Joe hasn't said when he's recalled. He stops attacking everyone and flies to TRIOMF. It replaces Eidolon standing outside the hospital (move 19, squad), which is being rewritten.
+N Joe hasn't said when he's recalled. He stops attacking everyone and flies to TRIOMF. It replaces Eidolon standing outside the hospital (move 19, squad), which is being rewritten. B-0865 and B-0867 say Kain doesn't control what was revived, and they still stand. The coordinator's reading, not Joe's: both can be true, because Joe has said Kain recalls him and not that Kain controls him; at move 10 he was vapor and didn't obey, and now he has a body with machines in it.
