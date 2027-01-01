@@ -1313,3 +1313,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Tess's computer in her apartment; she is blocking Kain from digitally being able to trace Ben; Kain putting a hit on Tess is also antagonizing Whitford
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-KAIN, ARCS:CHR-WHITFORD, ARCS:CHR-BEN
+
+## 2026-12-31: move 11, squad: the scene (B-0883)
+
+**Joe, verbatim:** "She's on the phone with Ben, who's on his own computer getting tech support from her. She teases him on his poor cybersecurity."
+
+**Ruled:** Tess is on the phone with Ben, who is on his own computer getting tech support from her; she teases him on his poor cybersecurity
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-BEN

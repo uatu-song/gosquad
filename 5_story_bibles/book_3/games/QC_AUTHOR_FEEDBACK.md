@@ -91,3 +91,7 @@ Learn: Diana's hidden moment at move 11 is the bullet vanishing. Nobody sees her
 ## Move 11, squad, setting (Joe, Dec 31 2026, 8:07 PM)
 "I don't know man. Her computer in her apartment? She's blocking Kain from digitally being able to trace Ben. Kain putting a hit on Tess is also antagonizing whitford"
 Learn: the setting is Tess at her computer at home. The Whitford line is Joe's observation about consequence; carry it into move 11, villains, don't resolve it for him.
+
+## Move 11, squad, the scene (Joe, Dec 31 2026, 8:08 PM)
+"She's on the phone with Ben, who's on his own computer getting tech support from her. She teases him on his poor cybersecurity."
+Learn: the danger sits under an ordinary, funny phone call. Joe gives the human activity; write that, not the threat.
