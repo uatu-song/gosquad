@@ -2547,3 +2547,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Joe says yes to everything, answering that moves 1 to 14 had not had the same yes as moves 15 on. After the run: move on to treatment polish; shut down and archive the story engine; have an agent generate a timestamped log of the development from the notes, for a separate non-fiction book on the method and challenges of writing books this way. Whether the engine stops before or after moves 26 to 28 is asked of Joe on a card.
 
 **Filed:** book-level
+
+## 2027-01-01: move 26, both sides: taken (B-1031)
+
+**Joe, verbatim:** "Card 'Take move 26, both sides, with Diana winding the suits back?': Take it"
+
+**Ruled:** Joe takes move 26, both sides as shown, with Diana, unseen, winding the five suits back about a minute (suits only, no people; nobody knows). Squad: suits return, Ruth, Ahdia and Tess go for Kain, he strikes the ring, Tess could take the ring and hits him first, the suits stop. Villains: Kain comes down into the road and takes the church hall fuse from Korede's hand; Victor can't reach them.
+
+**Filed:** book-level; amends B-1029
