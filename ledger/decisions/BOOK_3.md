@@ -2347,3 +2347,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Not the ring. At move 24, squad Tess takes something else of Kain's; it can even be his attention, or something to distract him. Kain keeps the ring.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-KAIN; replaces B-0988
+
+## 2027-01-01: the final confrontation: Kain stands in Eidolon's blanket (B-1006)
+
+**Joe, verbatim:** "The fear and pain that Eidolon blankets the city in. Kain feels it too, bleeding from his nose and eyes, but standing unperturbed, because he's a clone and this clone he made specifically without pain receptors."
+
+**Ruled:** In the final confrontation Eidolon blankets the city in fear and pain. Kain is in it too, bleeding from his nose and eyes, but standing unperturbed, because he is a clone, and this clone he made specifically without pain receptors.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-EIDOLON

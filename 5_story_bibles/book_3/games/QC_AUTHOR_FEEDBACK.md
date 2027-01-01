@@ -421,3 +421,5 @@ Told move 24, squad is either the last thing before the confrontation or its fir
 
 Asked whether Tess takes Kain's ring at move 24, squad. Joe (Jan 1, 11:21 AM, B-1005): "I don't think so. I think it has to be something else of Kain's. Even his attention or something to distract him."
 Learn: a capture on the board doesn't have to be an object changing hands; it can be a man's attention.
+
+Joe (Jan 1, 11:23 AM, B-1006): "The fear and pain that Eidolon blankets the city in. Kain feels it too, bleeding from his nose and eyes, but standing unperturbed, because he's a clone and this clone he made specifically without pain receptors."
