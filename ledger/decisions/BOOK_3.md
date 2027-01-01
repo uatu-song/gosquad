@@ -2275,3 +2275,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Whatever dramatic thing Go Squad does after Tess's line is sort of desperate and double edged. The people are saved and the police force rendered harmless. Joe's imagining, not settled ('Just my imagination right now'): Diana secretly swaps all the weapons and riot gear into the hands of the people being abused; the cops cower and surrender, expecting brutality; instead the civilians put down the weapons and take off the gear. What losing looks like was asked as a question and is not answered by Joe here.
 
 **Filed:** ARCS:CHR-TESS; amends B-0994
+
+## 2027-01-01: the loss is the election results; track the run-up (B-0997)
+
+**Joe, verbatim:** "The loss is the election results. That reminds me. The march to election day needs to be tracked from the start to end."
+
+**Ruled:** The loss in Book 3 is the election results. The march to election day needs to be tracked from the start of the book to the end.
+
+**Filed:** book-level; amends B-0996
