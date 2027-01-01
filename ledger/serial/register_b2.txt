@@ -485,3 +485,6 @@ leahcup|350|The coffee cup with LEAH on it in marker||
 bridgesteel|450|The steel under the deck of the bridge||
 thegeneral|100|The general on Exile Island, the one who gets the Arby's||
 riverbank|410|The far bank of the river, under the bridge||
+bankhouses|410|The houses above the river bank||
+wristwoman|100|The woman whose healed wrist hurts again||
+eidolonfog|195|Eidolon as fog coming down the bank||

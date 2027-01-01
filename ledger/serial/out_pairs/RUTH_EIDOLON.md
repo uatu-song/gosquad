@@ -29,3 +29,9 @@ On record between the two themselves: 0 lines from Book 1's pages, 12 from Joe's
 
 - T5.2100.172 Eidolon moves through CADENS and closes on Ruth, and she panics (Book 2, M20:1-6)
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 17, villains, sentence 6: Ruth Carter calls him by name and tells him what she told him last time
+- (not ratified) RUN move 17, villains, sentence 6: Eidolon comes in closer, as if she'd lied to him
+- (not ratified) RUN move 17, villains, sentence 6: Eidolon what worked between them once doesn't work now
+

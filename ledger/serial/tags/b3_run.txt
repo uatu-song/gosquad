@@ -707,7 +707,7 @@ cleared 29 | T5.2920.110 | shown to Joe, who has not ratified it. What Joe ruled
 29.6 secdef fact | has lost what he had over Kain | kain
 29.7 eidolon act | goes home with the crowd, low among their feet | marchers3
 29.7 limpingman body | was only frightened, and is limping, and can't say when he hurt his leg
-29.7 eidolon setup | loose in the city, and nobody there knows it | public
+29.7 eidolon setup | loose in the city, and nobody there knows it; he comes back at move 17, villains | public
 cleared 30 | T5.2920.112 | shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, past midnight, at the rubble of the church hall
 30.1 whitford act | has the sound cannon used on the last few dozen, from the back of a police car: "Short." | marchers3
 30.1 soundcannon use | one blast puts everybody in the street on the ground | marchers3
@@ -852,3 +852,35 @@ cleared 33 | T5.2920.124 | shown to Joe, who has not ratified it. What Joe ruled
 33.7 tess bond | keeps it from her still | leta
 33.7 ahdia fact | comes back to a silence, and nobody tells her either thing | squad
 33.8 whitford act | opens the van door himself and finds it empty | squadvan3
+cleared 34 | T5.2920.126 | shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; minutes after the climb, on the far bank under the bridge
+34.1 bankhouses on | nobody on the street has slept in two nights | eidolon
+34.1 wristwoman body | a wrist that healed twenty years ago feels as if it broke tonight | eidolonpain
+34.1 eidolon act | has been in these houses since the street let go | bankhouses
+34.2 bellatrix act | sends him: "They are hurt. She is among them." | eidolon
+34.2 bellatrix know | one word from Ruth took Ahdia's hand down | ahdia
+34.2 eidolon act | goes to the first half of it, whoever is hurt | squad
+34.2 eidolon bond | does only half of what she sends him for | bellatrix
+34.3 eidolonfog on | comes down the bank against the wind | riverbank
+34.3 eidolon act | comes at the squad, Leah first | leah
+34.3 eidolonpain on | turns up old hurts in each of them | squad
+34.3 leah body | her knee feels as if it's breaking again; she says it out loud | eidolonpain
+34.3 victor body | an arm that healed long ago hurts again | eidolonpain
+34.3 victor act | closes her hand on his collar: "Hang on to that." | leah
+34.4 ahdia body | her rib | eidolonpain
+34.4 ahdia act | "It's the thing from the street. I let it out." | squad
+34.4 ahdia fact | doesn't say what is under the rib: it broke minutes before Firas died in place of her | firas
+34.4 ben body | his shoulders: "It's the convention." | genevashot
+34.4 tess body | under her breastbone: "I let go of her." Nobody asks who | leta
+34.4 tess know | sure now that it's him | eidolon
+34.5 citydogs on | every dog along the river starts barking, all at once, and then stops | bellatrix
+34.5 bellatrix fact | doesn't know why the dogs barked, and doesn't understand Ben's grief | ben
+34.6 ruth body | her hands have shut and won't open | eidolonpain
+34.6 ruth act | sorts them by voice: loud is breathing | squad
+34.6 ruth act | calls him by name and tells him what she told him last time | eidolon
+34.6 ruthwords on | what she said in the lab, said again; it doesn't work, and the words are not given | eidolon
+34.6 eidolon act | comes in closer, as if she'd lied to him | ruth
+34.6 eidolon bond | what worked between them once doesn't work now | ruth
+34.7 ruth act | "Keep talking. All of you." | squad
+34.7 whitford act | up on the bridge, his cars are turning round | bridge
+34.7 ahdia act | her hand is up, and she looks for Ruth's face and can't find it | ruth
+34.7 ahdia setup | her hand is up and nobody can see to tell her no; what she does isn't written yet | eidolon

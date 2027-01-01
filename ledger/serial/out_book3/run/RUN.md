@@ -1287,7 +1287,7 @@ Story time T5.2920.110 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-76.3.p15.200.003 | The Secretary of Defense | Fact | has lost what he had over Kain | 100-23 Harding Kain |
 | 195-P4.3.p15.600.003 | Eidolon | Acts | goes home with the crowd, low among their feet | 190-P31 The people Leta brings to the courthouse steps |
 | 100-P56.3.p15.230.001 | The marcher who goes home limping | Body | was only frightened, and is limping, and can't say when he hurt his leg |  |
-| 195-P4.3.p15.630.001 | Eidolon | Setup planted | loose in the city, and nobody there knows it | 190-9 The people of Caledonia |
+| 195-P4.3.p15.630.001 | Eidolon | Setup planted | loose in the city, and nobody there knows it; he comes back at move 17, villains | 190-9 The people of Caledonia |
 
 ## Move 15, villains: cleared, not ratified
 
@@ -1518,6 +1518,59 @@ Story time T5.2920.124 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-19.3.p17.500.022 | Tess Whitford | Relationship | keeps it from her still | 100-P2 Leta Owolowo |
 | 100-12.3.p17.200.004 | Ahdia Bacchus | Fact | comes back to a silence, and nobody tells her either thing | 510-1 The Go Squad |
 | 100-32.3.p17.600.031 | Chief John Whitford | Acts | opens the van door himself and finds it empty | 240-P10 The van the squad take to the docks |
+
+## Move 17, villains: cleared, not ratified
+
+Story time T5.2920.126 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; minutes after the climb, on the far bank under the bridge.
+
+1. The houses above the river bank. A woman's sitting up with her wrist in her lap. It healed twenty years ago. It feels as if it broke tonight. Nobody on the street has slept in two nights.
+   Known by: Eidolon.
+2. Bellatrix has been watching a hand. It was up, on the bridge, and one word took it down. She turns her attention on him, the way she did when she tore him out. "They are hurt. She is among them." He goes to the first half of it.
+   Known by: Bellatrix, Eidolon.
+3. The groaning from the houses stops, all at once. Fog comes down the bank, against the wind. Leah's first. "It's the knee. It's breaking again. I'm saying it out loud." Victor: "My arm. From the docks." That healed a long time ago. He finds Leah's hand and closes it on his collar. "Hang on to that."
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah, Eidolon.
+4. "My rib," says Ahdia. It broke minutes before Firas died in place of her. Somebody else always pays. She doesn't say that. "It's the thing from the street. I let it out." Ben: "Shoulders. It's the convention." Tess: "It's him. I'm sure." It's under her breastbone. "I let go of her," she says. Nobody asks who.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah, Eidolon.
+5. Every dog along the river starts barking, all at once, and then stops. Dogs did that the night she tore him out. This time Bellatrix hasn't done anything, and she doesn't know why. She notices Ben, too, and doesn't understand it. Nobody is gone. She's right here.
+   Known by: Bellatrix.
+6. He's got Ruth's hands. They've shut, and those are what she'd help them with. She sorts them by voice. Loud is breathing. "Eidolon," she says, to him. She tells him what she told him last time. It worked once. He comes in closer, as if she'd lied to him.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah, Eidolon.
+7. "Keep talking. All of you." It's up to their chests, and it's still coming. They can't see the river. Up on the bridge, soft in the fog, the chief's headlights are turning round. Ahdia's hand is up. She's looking for Ruth's face, and she can't find it.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah, Eidolon, Bellatrix.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 410-P38.3.p17.100.001 | The houses above the river bank | On the page | nobody on the street has slept in two nights | 195-P4 Eidolon |
+| 100-P60.3.p17.230.001 | The woman whose healed wrist hurts again | Body | a wrist that healed twenty years ago feels as if it broke tonight | 730-P17 Eidolon feeds on pain as well as fear, and inflicts it |
+| 195-P4.3.p17.600.004 | Eidolon | Acts | has been in these houses since the street let go | 410-P38 The houses above the river bank |
+| 195-8.3.p17.600.005 | Bellatrix | Acts | sends him: "They are hurt. She is among them." | 195-P4 Eidolon |
+| 195-8.3.p17.620.004 | Bellatrix | Knows | one word from Ruth took Ahdia's hand down | 100-12 Ahdia Bacchus |
+| 195-P4.3.p17.600.005 | Eidolon | Acts | goes to the first half of it, whoever is hurt | 510-1 The Go Squad |
+| 195-P4.3.p17.500.001 | Eidolon | Relationship | does only half of what she sends him for | 195-8 Bellatrix |
+| 195-P8.3.p17.100.001 | Eidolon as fog coming down the bank | On the page | comes down the bank against the wind | 410-P37 The far bank of the river, under the bridge |
+| 195-P4.3.p17.600.006 | Eidolon | Acts | comes at the squad, Leah first | 100-21 Leah Turner |
+| 730-P17.3.p17.100.003 | Eidolon feeds on pain as well as fear, and inflicts it | On the page | turns up old hurts in each of them | 510-1 The Go Squad |
+| 100-21.3.p17.230.007 | Leah Turner | Body | her knee feels as if it's breaking again; she says it out loud | 730-P17 Eidolon feeds on pain as well as fear, and inflicts it |
+| 100-20.3.p17.230.006 | Victor Hernandez | Body | an arm that healed long ago hurts again | 730-P17 Eidolon feeds on pain as well as fear, and inflicts it |
+| 100-20.3.p17.600.020 | Victor Hernandez | Acts | closes her hand on his collar: "Hang on to that." | 100-21 Leah Turner |
+| 100-12.3.p17.230.004 | Ahdia Bacchus | Body | her rib | 730-P17 Eidolon feeds on pain as well as fear, and inflicts it |
+| 100-12.3.p17.600.031 | Ahdia Bacchus | Acts | "It's the thing from the street. I let it out." | 510-1 The Go Squad |
+| 100-12.3.p17.200.005 | Ahdia Bacchus | Fact | doesn't say what is under the rib: it broke minutes before Firas died in place of her | 100-1 Firas Bacchus |
+| 100-16.3.p17.230.001 | Ben Bukowski | Body | his shoulders: "It's the convention." | 710-P7 Geneva's assassination |
+| 100-19.3.p17.230.001 | Tess Whitford | Body | under her breastbone: "I let go of her." Nobody asks who | 100-P2 Leta Owolowo |
+| 100-19.3.p17.620.079 | Tess Whitford | Knows | sure now that it's him | 195-P4 Eidolon |
+| 195-P3.3.p17.100.001 | The city's dogs | On the page | every dog along the river starts barking, all at once, and then stops | 195-8 Bellatrix |
+| 195-8.3.p17.200.001 | Bellatrix | Fact | doesn't know why the dogs barked, and doesn't understand Ben's grief | 100-16 Ben Bukowski |
+| 100-2.3.p17.230.002 | Ruth Carter | Body | her hands have shut and won't open | 730-P17 Eidolon feeds on pain as well as fear, and inflicts it |
+| 100-2.3.p17.600.035 | Ruth Carter | Acts | sorts them by voice: loud is breathing | 510-1 The Go Squad |
+| 100-2.3.p17.600.036 | Ruth Carter | Acts | calls him by name and tells him what she told him last time | 195-P4 Eidolon |
+| 720-P43.3.p17.100.001 | What Ruth said to make Eidolon let go | On the page | what she said in the lab, said again; it doesn't work, and the words are not given | 195-P4 Eidolon |
+| 195-P4.3.p17.600.007 | Eidolon | Acts | comes in closer, as if she'd lied to him | 100-2 Ruth Carter |
+| 195-P4.3.p17.500.002 | Eidolon | Relationship | what worked between them once doesn't work now | 100-2 Ruth Carter |
+| 100-2.3.p17.600.037 | Ruth Carter | Acts | "Keep talking. All of you." | 510-1 The Go Squad |
+| 100-32.3.p17.600.032 | Chief John Whitford | Acts | up on the bridge, his cars are turning round | 410-24 Frederick Douglass Bridge |
+| 100-12.3.p17.600.032 | Ahdia Bacchus | Acts | her hand is up, and she looks for Ruth's face and can't find it | 100-2 Ruth Carter |
+| 100-12.3.p17.630.001 | Ahdia Bacchus | Setup planted | her hand is up and nobody can see to tell her no; what she does isn't written yet | 195-P4 Eidolon |
 
 ## Not coded
 

@@ -255,6 +255,7 @@ On record between the two themselves: 85 lines from Book 1's pages, 11 from Joe'
 - (not ratified) RUN move 17, squad, sentence 1: Ahdia Bacchus has a hand up and waits for Ruth's word; she could stop the whole bridge
 - (not ratified) RUN move 17, squad, sentence 1: Ruth Carter "No. Climb."
 - (not ratified) RUN move 17, squad, sentence 1: Ruth Carter would rather have her than anything she can do
+- (not ratified) RUN move 17, villains, sentence 7: Ahdia Bacchus her hand is up, and she looks for Ruth's face and can't find it
 
 ## The old 19-chapter Book 2 draft, since set aside
 

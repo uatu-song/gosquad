@@ -22,6 +22,11 @@ On record between the two themselves: 0 lines from Book 1's pages, 8 from Joe's 
 - T5.0000.000~2000.005 The tearing: Bellatrix pulls the fear thread out of the whole being (Book 2, T:1-8)
 - T5.2010.130 Eidolon feeds; the hands at the window check the lock (Book 2, T:9-10)
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 17, villains, sentence 2: Bellatrix sends him: "They are hurt. She is among them."
+- (not ratified) RUN move 17, villains, sentence 2: Eidolon does only half of what she sends him for
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/arcs/Eidolon_Arc_Tracker.md:310: RL-0260, Eidolon's side: Does Eidolon follow her to redemption?

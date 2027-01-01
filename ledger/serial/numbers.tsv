@@ -192,6 +192,7 @@
 100	P57	dockkain		The Kain sitting with the tanks at the docks
 100	P58	lotofficer		The officer Whitford leaves on Kain's lot
 100	P59	thegeneral		The general on Exile Island, the one who gets the Arby's
+100	P60	wristwoman		The woman whose healed wrist hurts again
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -298,6 +299,7 @@
 195	P5	helminth	CHR-HELMINTH	The Helminth
 195	P6	eidolonmist		Eidolon as a mist, what FAERIS can detect
 195	P7	cabdog		The cab driver's old dog (scene thrown out by Joe; number retired)
+195	P8	eidolonfog		Eidolon as fog coming down the bank
 210	1	drone	ITM-FAERIS-DRONE	FAERIS drone (the unit that tracks Ahdia)
 210	2	faeris	FAERIS SEC-FAERIS MEC-FAERIS	FAERIS
 210	3	playback		FAERIS holographic playback
@@ -905,6 +907,7 @@
 410	P35	oldjail		The old city jail where the two rivers meet
 410	P36	tvstudio		The TV studio dressing room
 410	P37	riverbank		The far bank of the river, under the bridge
+410	P38	bankhouses		The houses above the river bank
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
