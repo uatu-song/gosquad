@@ -3862,7 +3862,7 @@
     ]
    ],
    [
-    "The list of who was in the line is in his car, face down. He'd have to say he heard two shots, and let the news say nobody fired. He tells himself there'll be a review.",
+    "The list of who was in the line is in his car, face down. He'd have to say he heard two shots, and let the news say nobody fired, and that the woman with the bullhorn was his daughter's. He tells himself there'll be a review.",
     "The board: there was something to take for nothing.",
     [
      "Whitford"
@@ -3876,10 +3876,17 @@
     ]
    ],
    [
-    "Whitford goes down to the cameras himself. \"There was a death at the church hall early this morning. An officer's been placed on leave, with pay, while we review it.\" He doesn't say \"shot,\" and he doesn't say her name. \"Did you know about your daughter and her?\" \"No,\" he says, and walks in.",
+    "Whitford goes down to the cameras himself. \"There was a death at the church hall early this morning. An officer's been placed on leave, with pay, while we review it.\" He doesn't say \"shot,\" and he doesn't say her name. \"How many are hurt?\" It isn't on his piece of paper. \"Did you know about your daughter and her?\" \"No,\" he says, and walks in.",
     "Charisma low. Insight a little low. Skill a little high.",
     [
      "Whitford"
+    ]
+   ],
+   [
+    "By noon the cameras have gone back to the courthouse. The steps are full, and people have brought soup. Korede's asleep in the folding chair.",
+    "Notice a little low. Everybody on the squad's side goes up a step.",
+    [
+     "Korede"
     ]
    ],
    [
@@ -3897,14 +3904,14 @@
     ]
    ],
    [
-    "There's a young man in gray outside the hospital, and people take him for a soldier who's been posted there. By evening he hasn't moved his feet. What comes off him has got so thin that nobody can see it, and it's going in under the doors.",
+    "There's a young man outside the hospital, with a blanket round him that covers the machinery, and people take him for a soldier who's been posted there. By evening he hasn't moved his feet. What comes off him has got so thin that nobody can see it, and it's going in under the doors.",
     "The players' pick.",
     [
      "Eidolon"
     ]
    ],
    [
-    "Whitford brings the list up, still face down, and locks it in the drawer with the casing.",
+    "Whitford drives home with the list still on the seat next to him, face down, and the bullhorn on top of it.",
     "His confidence goes down a step.",
     [
      "Whitford"
@@ -3916,7 +3923,7 @@
     []
    ]
   ],
-  "rests_on": "Tess on the steps. The list, and \"No live ammunition.\" The casing. The pod. The hospital.",
+  "rests_on": "Tess on the steps. The list, and \"No live ammunition.\" The pod. The hospital.",
   "rests_why": "Moves 11, 15 and 18, villains' side and squad's; move 19, squad.",
   "honors_to": "All three men are still in town, and somebody's got the parachute.",
   "honors_to_why": "The board: the king has stepped into line with the squad's piece.",
@@ -3941,14 +3948,14 @@
     ]
    ],
    [
-    "A man at a desk with nine screens sees himself walking the far fence. It's last night's picture. He asks for a radio check, and everybody says \"Clear,\" each in his own voice. Then his own voice says it.",
+    "A man at a desk with nine screens sees himself walking the far fence. It's last night's picture. He asks for a radio check, and everybody says \"Clear,\" each in his own voice. Then his own voice says it. Tess would usually have something to say about his face.",
     "Joe: \"frightening skill, efficiency, and ingenuity.\"",
     [
      "Tess"
     ]
    ],
    [
-    "Somebody's on top of the wall, with two fingers on her own wrist. She takes them off, and it comes in from every side, in smoke, without a sound.",
+    "Somebody's on top of the wall, with two fingers on her own wrist. She takes them off, and it comes in from every side, in smoke, without a sound. Somebody calls the count, and it gets to eleven. He calls it again, and it gets to seven.",
     "Joe: \"a wave of ninjas\".",
     [
      "Ruth",
@@ -3966,26 +3973,31 @@
     ]
    ],
    [
-    "One guard's in the laundry doorway, on the phone to his wife. Ben lets him finish. So Tess gets to the last door by herself, and she's got her arm round a man's neck for longer than she has to. Two fingers, on her wrist. She lets go. He's fine.",
-    "Timing low. Regard for Tess low, and trust a little high.",
+    "One guard's in the laundry doorway, on the phone to his wife. She's a nurse at the hospital. Nothing they give anybody's working, and people who come to visit end up in a bed, and there's a soldier outside. Ben knows who that is. He lets them finish.",
+    "Timing low. Nobody's dealt with Eidolon.",
+    [
+     "Ben",
+     "Eidolon"
+    ]
+   ],
+   [
+    "So Tess gets to the last door by herself, and she's got her arm round a man's neck for longer than she has to. Two fingers, on her wrist. She lets go. He's fine.",
+    "Regard for Tess low, and trust a little high.",
     [
      "Ben",
      "Tess"
     ]
    ],
    [
-    "Ruth points at a door, and Ben goes through it without checking. There's a table with straps on it, and a chart with a number where the name goes, and a pair of boots with the laces tucked in.",
-    "Trust in Ruth high.",
+    "Ruth points at a door, and Ben goes through it without checking. There's a steel table, and under it a pair of boots, with the laces tucked in. Inside one, where they write their names, there's only a number. Ben stands in the doorway, so nobody can hurry her.",
+    "Regard for Ruth high, and trust high.",
     [
      "Ruth",
-     "Ben",
-     "Ahdia",
-     "Tess",
-     "Victor"
+     "Ben"
     ]
    ],
    [
-    "The Secretary wakes up with the parachute over him. \"You dropped this. What's his name?\" He doesn't know it. She waits a whole minute. \"He volunteered,\" he says. \"Find out. The next one you send, we'll bring back here.\"",
+    "The Secretary wakes up with the parachute over him. \"You dropped this. What's his name?\" He doesn't know it. She waits a whole minute. \"He volunteered,\" he says. \"Find out. If you ever send anybody down like that again, we'll bring him here to you, and you can sit with him.\"",
     "Joe, on Ruth's steward's answer: \"Yes\".",
     [
      "Secretary of Defense",
@@ -3994,10 +4006,18 @@
     ]
    ],
    [
-    "It gets light. There are twenty men sitting in a row, and not a mark on one of them. \"What was his name?\" says the Secretary. \"Whose, sir?\"",
+    "It gets light. The gate's wide open. There are twenty men sitting in a row, and not a mark on one of them. \"What was his name?\" says the Secretary. \"Whose, sir?\"",
     "The board: they have to answer this.",
     [
      "Secretary of Defense"
+    ]
+   ],
+   [
+    "Going home over the roofs, Ben tells Ruth about the hospital. She stops. Then she goes on, the way they were going.",
+    "The players' pick.",
+    [
+     "Ben",
+     "Ruth"
     ]
    ]
   ],
