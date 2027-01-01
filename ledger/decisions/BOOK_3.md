@@ -2651,3 +2651,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Bellatrix's last line in the CR-8 scene, as Ahdia slips away, is Joe's: 'By what divination?' It replaces the treatment thread's 'Where are you going?' Joe's direction for it: 'What's happening?' but less human. Joe offered the line asking 'How's that'; per the coordinator it is in the treatment.
 
 **Filed:** ARCS:CHR-BELLATRIX; amends B-1050
+
+## 2027-01-01: why 'By what divination?': regal, perplexing; 'By what future?' is how Bellatrix perceives time (B-1052)
+
+**Joe, verbatim:** "It's perplexing and more "regal" sounding that still works. "By what future?" is actually really accurate to how she perceives time"
+
+**Ruled:** Joe's reason for the line 'By what divination?': it is perplexing and more regal sounding and still works. 'By what future?' is really accurate to how Bellatrix perceives time. Per the coordinator the line itself stays 'By what divination?'.
+
+**Filed:** ARCS:CHR-BELLATRIX; amends B-1051
