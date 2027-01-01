@@ -1689,3 +1689,51 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** She can fumble, just not because she doesn't know righty tighty lefty loosey.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-0929
+
+## 2026-12-31: move 15, squad: the kind of fumble (B-0931)
+
+**Joe, verbatim:** "This is actually worse. the fumble should something non-mechanical, but in strategy."
+
+**Ruled:** Emptying it on purpose is worse. The fumble should be something non-mechanical: a fumble in strategy.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0930
+
+## 2026-12-31: move 15, squad: the count to sixty is out (B-0932)
+
+**Joe, verbatim:** "That's not technical nor realistic. Count to 60? Do I have to get into the nitty gritty of this? I'm starting to feel like I do"
+
+**Ruled:** A man counting to sixty with the canister is not technical nor realistic. Out. The release has to be technical and realistic. Joe does not want to have to supply the nitty gritty himself.
+
+**Filed:** book-level; amends B-0931
+
+## 2026-12-31: Eidolon must be embodied in Book 3 (B-0933)
+
+**Joe, verbatim:** "Eidolon didn't work as a gas entity before. He won't work now, either. He has to be embodied. So SecDef either got Kain to build another clone (the US government does not have this tech, it's tech that Bellatrix gave Kain to make his own clones. Only he can do it. Or, SecDef utilized what tech they do have. They robocop him, or something. Or, since we last saw them turn Eidolon into a liquid (right?), the sick thing would be to force a soldier to ingest or inject it, turning him into a husk for Eidolon to inhabit."
+
+**Ruled:** Eidolon as a gas entity does not work. He has to be embodied. How is NOT chosen; Joe named three ways: Kain builds another clone (only Kain has that tech, from Bellatrix; the US government does not); the Secretary uses the tech the government does have ('robocop him, or something'); or a soldier is forced to ingest or inject the liquid and becomes a husk Eidolon inhabits.
+
+**Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-31: Eidolon's body in Book 3 (B-0934)
+
+**Joe, verbatim:** "I think some kind of Frankenstein of tech and biology"
+
+**Ruled:** Some kind of Frankenstein of tech and biology. Whose biology is not said.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0933
+
+## 2026-12-31: Eidolon speaks through Ryu's interface (B-0935)
+
+**Joe, verbatim:** "The interface Ryu invented also being used so that Eidolon now speaks. It's shocking, not least of which SecDef was able to get his hands on the tech. Maybe that's what they lose (Ryu and bourn) that results in this."
+
+**Ruled:** The interface Ryu invented (Book 2) is part of Eidolon's new body, so he now speaks. It is shocking, not least that the Secretary of Defense got the tech. IDEA, 'maybe': the interface is what Ryu and Bourn lose (their piece is taken at move 14, villains), and that results in this.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0934
+
+## 2026-12-31: move 14, villains: Ryu and Bourn lose the interface (B-0936)
+
+**Joe, verbatim:** "no, make it happen. When I say maybe, I'm trying to get a sense of whether it works or not from you. Sounds like it does and it's better"
+
+**Ruled:** SET: what Ryu and Bourn lose at move 14, villains is Ryu's interface. The Secretary of Defense gets the tech, and it is used so that Eidolon speaks. Also Joe on his own 'maybe': he is asking whether it works; answer that.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0935
