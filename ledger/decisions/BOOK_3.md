@@ -1929,3 +1929,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Yes to Ruth's steward's answer (20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks), with changes: Leah didn't call it on the night, she was just watching from the MCC; Ahdia was the one who typically called it. Victor is on the field. Nobody needs to be in the MCC to call it, because it is so well planned and they are all so motivated. The visit to Kain is followed by Tess stalking Webb and beating him with her bare hands (with B-0923: stopped by Ben).
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-VICTOR, ARCS:CHR-TESS, ARCS:CHR-LEAH, ARCS:CHR-WEBB; amends B-0959
+
+## 2027-01-01: Leah in the chair: the night stands (B-0961)
+
+**Joe, verbatim:** "no, i'm just saying that's not what she normally does like you were alluding"
+
+**Ruled:** Asked whether Leah talking to them and calling the holds on the night of the march comes out: no. Joe was only saying that calling it from the MCC is not what Leah normally does (Ahdia typically called it). The night as written stands.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0960
