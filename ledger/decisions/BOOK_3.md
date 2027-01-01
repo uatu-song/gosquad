@@ -1201,3 +1201,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe imagining ('I'm just imagining'): Kain got his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to. But what revives is something else, something worse, and Kain doesn't control it. This is the something Kain does (B-0861). When in the game it happens, and whether Eidolon is absent before it, is being asked.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0861
+
+## 2026-12-31: Eidolon is gone until Kain revives him; start over with him (B-0866)
+
+**Joe, verbatim:** "yes, just start over with him"
+
+**Ruled:** Asked whether Eidolon is gone, hunting nobody, from the lab fire until Kain's scientists bring him back: yes, start over with him. So he is not in the Book 3 run before the revival. The villains' halves at moves 5, 6 and 8 that had him hunting (club door, derby rink, father and hammer, with or without pain) are out; other villains who share those pieces take those moves. The dice and board stand (B-0746). When the revival falls is not yet said.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0865
