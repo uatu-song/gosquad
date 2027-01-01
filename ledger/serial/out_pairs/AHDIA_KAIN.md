@@ -47,6 +47,7 @@ On record between the two themselves: 6 lines from Book 1's pages, 4 from Joe's 
 - [Book 3] B-0905: To him she is the temporalist. Joe: "he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalist. Doesn't know what to make of it immediately."
 - [Book 3] [the squad] B-0959 (changed in part by B-0960, its maybe taken by Joe in B-0960): They answer Leta's death with a message, where he's most vulnerable. Joe's maybe; yes to it in B-0960. Joe: "Ask Ruth what they target to respond to the death of Leta."
 - [Book 3] [the squad] B-0960 (changed in part by B-0961): Move 22, squad: they reach him beside his tanks. Joe: "Yes but Leah didn't call it. She was just watching from the MCC. Ahdia was the one who typically called it. Victor is on the field. No one needs to be in the MCC to call it, because it's so well planned and they're all s..."
+- [Book 3] B-1010: She appears in front of the camera and only stares while he tries to egg her on. Joe: "Adjust this. Ahdia appears in front of camera (using her powers). Doesn't say anything, let's him go on and on trying to egg her on. Ahdia just stares. Behind him, Gloom Girl does the thing to steal his hair. They both b..."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

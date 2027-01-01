@@ -158,3 +158,5 @@ B-0996 finalconfront
 B-1006 eidolon kain kainclones kainnopain citywidefear eidolonpain finalconfront finalfear
 B-1007 squad eidolon citywidefear squadprotections finalconfront
 B-1008 kain kaininvites kainsupporters kainrun finalconfront
+B-1009 tess kain kainhair tessring finalconfront
+B-1010 ahdia tess kain kainhair tessring ahdiastare presscams finalconfront

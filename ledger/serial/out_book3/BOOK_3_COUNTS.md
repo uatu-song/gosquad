@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 315 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 317 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,13 +15,13 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 32 | 6 | 9 |
-| 100-12 | Ahdia Bacchus | 67 | 8 | 49 |
+| 100-12 | Ahdia Bacchus | 68 | 8 | 49 |
 | 100-16 | Ben Bukowski | 21 | 1 |  |
-| 100-19 | Tess Whitford | 83 | 2 | 6 |
+| 100-19 | Tess Whitford | 85 | 2 | 6 |
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
 | 100-22 | Dr. Jericho | 2 |  | 20 |
-| 100-23 | Harding Kain | 51 | 2 | 13 |
+| 100-23 | Harding Kain | 53 | 2 | 13 |
 | 100-32 | Chief John Whitford | 20 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 16 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
@@ -111,6 +111,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 250-35 | The press cameras | 1 |  |  |
 | 250-P4 | The penthouse TV | 1 |  |  |
 | 250-P15 | The interface Ryu builds to Eidolon (held) | 3 |  |  |
 | 250-P16 | The remote regulator that shackles Eidolon | 7 |  |  |
@@ -149,6 +150,7 @@
 |---|---|---|---|---|
 | 340-5 | The squad's masks | 5 |  |  |
 | 340-10 | Kain's rings | 2 |  |  |
+| 340-P22 | Kain's hair, which comes off | 2 |  |  |
 
 ## 350 Props: personal and household
 
@@ -299,7 +301,7 @@
 | 710-P186 | The Exile Island show streamed on every screen, which neutralizes Eidolon | 2 |  | 1 |
 | 710-P187 | Eidolon's final rage fear, on the march that persists | 4 |  |  |
 | 710-P188 | Kain changes from killing the voters he can't convert to making them mindless | 1 |  |  |
-| 710-P189 | Tess takes something of Kain's that isn't the ring (move 24, squad) | 1 |  |  |
+| 710-P189 | Tess takes Kain's hair in front of the cameras (move 24, squad) | 3 |  |  |
 | 710-P190 | Tess's blunder, out of rage and grief | 1 |  |  |
 | 710-P191 | The protesters stand as the squad's king in the final confrontation | 4 |  |  |
 | 710-P192 | The whole squad nearly wiped out, where Diana acts | 1 |  |  |
@@ -308,9 +310,10 @@
 | 710-P195 | Kain wins the election: the loss in Book 3 | 5 |  |  |
 | 710-P196 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) | 1 |  |  |
 | 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 2 |  |  |
-| 710-P198 | The final confrontation: moves 24 to 28, at the march | 9 |  |  |
+| 710-P198 | The final confrontation: moves 24 to 28, at the march | 11 |  |  |
 | 710-P199 | Eidolon blankets the city in fear and pain | 2 |  |  |
 | 710-P200 | Kain calls supporters in from across the country and incites a riot | 1 |  |  |
+| 710-P201 | Ahdia stands in front of Kain's cameras and says nothing | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -685,10 +688,12 @@
 - B-1002: In the same news item as the Tess headline, the press uses an unflattering image of Leta (beside Tess's reused Page Six picture and Webb's family photo).
 - B-1003: Election day is a few months after the last confrontation. The exact length doesn't matter.
 - B-1004 (changed in part by B-1008): Asked whether they are still in the final confrontation at move 24, squad: it's all part of the final confrontation, just the start of it. So moves 24 to 28 are one confrontation, at the march, and move 24, squad opens it.
-- B-1005: Not the ring. At move 24, squad Tess takes something else of Kain's; it can even be his attention, or something to distract him. Kain keeps the ring.
+- B-1005 (changed in part by B-1009): Not the ring. At move 24, squad Tess takes something else of Kain's; it can even be his attention, or something to distract him. Kain keeps the ring.
 - B-1006 (changed in part by B-1007): In the final confrontation Eidolon blankets the city in fear and pain. Kain is in it too, bleeding from his nose and eyes, but standing unperturbed, because he is a clone, and this clone he made specifically without pain receptors.
 - B-1007: The team game planned for Eidolon's blanket, but could only manage basic protections, nothing that's impervious. The confrontation has many moving parts that need to be kept track of.
 - B-1008: At the start of the final confrontation Kain is inviting his supporters from across the country and inciting a riot, January 6 style. This replaces the stewards' line where he waits for the march to do something ugly first.
+- B-1009 (changed in part by B-1010): Gloom Girl hooks Kain's fake hair off with two fingers, on camera. Joe's answer to that beat of the stewards' version. He has not yet said yes to the rest of move 24, squad.
+- B-1010: Ahdia appears in front of the camera, using her powers. She says nothing and lets Kain go on and on trying to egg her on; she just stares. Behind him, Gloom Girl steals his hair. They both blink out of sight. Replaces the stewards' beats 2 and 3 (Tess alone, gone by herself).
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

@@ -524,7 +524,9 @@ cleared 23 | T5.2920.090 | shown to Joe, who has not ratified it. What Joe ruled
 23.2 faeris use | she tells the drone where to take her | bourn
 23.3 bourn on | translocates into a wardrobe in a dressing room | tvstudio
 23.3 makeupwoman act | goes to fetch his hair and shuts the door without seeing Bourn | kaindouble
+23.3 kainhair on | the double sits without it, and the makeup woman goes to fetch it | kaindouble
 23.4 kaindouble act | "Hair?" | bourn
+23.4 kainhair on | "Hair?" | kaindouble
 23.4 bourn act | "No." One shot, right between the eyes | kaindouble
 23.4 bournpistol use | one shot, up close | kaindouble
 23.5 kaindouble body | runs like a candle, and the rings drop one at a time
@@ -544,6 +546,7 @@ cleared 24 | T5.2920.095 | shown to Joe, who has not ratified it; all the player
 24.2 whitford feel | thinks, wrongly, it was an inside job by the makeup woman or somebody she let in | makeupwoman
 24.2 kain act | "You've put me in a cell, John." | whitford
 24.2 kain act | "She does my hair, John." Doesn't believe it, and doesn't correct him | whitford
+24.2 kainhair on | "She does my hair, John." | kain
 24.2 kain bond | lets him go on being wrong | whitford
 24.3 whitford act | calls off the men he has two streets from Leta's march and sends everybody to the bridge | ccpd
 24.3 whitford bond | could finish her march tonight and leaves it | leta

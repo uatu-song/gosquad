@@ -576,3 +576,7 @@ B-0998 TESS KAIN >3 | Joe's maybe: unmasking herself gave Kain everything needed
 B-1001 TESS WEBB >3 | The headline has Tess facing charges for ambushing and assaulting him.
 B-1001 TESS WHITFORD >3 | The same news item names Tess as the chief's daughter.
 B-1006 KAIN EIDOLON >3 | In the final confrontation Kain stands unperturbed in Eidolon's fear and pain, bleeding from the nose and eyes, in a clone made without pain receptors.
+B-1009 TESS KAIN >3 | She hooks his hair off with two fingers, on camera.
+B-1010 TESS KAIN >3 | She steals his hair from behind him.
+B-1010 AHDIA KAIN >3 | She appears in front of the camera and only stares while he tries to egg her on.
+B-1010 AHDIA TESS >3 | Ahdia holds his attention while Tess takes the hair, and they both blink out.

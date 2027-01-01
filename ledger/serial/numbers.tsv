@@ -688,6 +688,7 @@
 340	P19	webbuniform		Webb's uniform
 340	P20	kainring		Kain's ring, rapped for Eidolon (same thing as Book 1's 340 Kain's rings; number retired)
 340	P21	wristhairtie		The hair tie on Tess's wrist, not hers
+340	P22	kainhair		Kain's hair, which comes off
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags
@@ -1468,7 +1469,7 @@
 710	P186	allscreens		The Exile Island show streamed on every screen, which neutralizes Eidolon
 710	P187	finalfear		Eidolon's final rage fear, on the march that persists
 710	P188	mindless		Kain changes from killing the voters he can't convert to making them mindless
-710	P189	tessring		Tess takes something of Kain's that isn't the ring (move 24, squad)
+710	P189	tessring		Tess takes Kain's hair in front of the cameras (move 24, squad)
 710	P190	tessblunder		Tess's blunder, out of rage and grief
 710	P191	squadking		The protesters stand as the squad's king in the final confrontation
 710	P192	wipeout		The whole squad nearly wiped out, where Diana acts
@@ -1480,6 +1481,7 @@
 710	P198	finalconfront		The final confrontation: moves 24 to 28, at the march
 710	P199	citywidefear		Eidolon blankets the city in fear and pain
 710	P200	kaininvites		Kain calls supporters in from across the country and incites a riot
+710	P201	ahdiastare		Ahdia stands in front of Kain's cameras and says nothing
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

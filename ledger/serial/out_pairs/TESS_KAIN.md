@@ -49,8 +49,10 @@ On record between the two themselves: 1 lines from Book 1's pages, 2 from Joe's 
 - [Book 3] B-0906 (series): He thinks she is a stripper, like the rest of the world does. Joe: "Kain like the rest of the world thinks Tess is a stripper"
 - [Book 3] [the squad] B-0959 (changed in part by B-0960, its maybe taken by Joe in B-0960): They answer Leta's death with a message, where he's most vulnerable. Joe's maybe; yes to it in B-0960. Joe: "Ask Ruth what they target to respond to the death of Leta."
 - [Book 3] [the squad] B-0960 (changed in part by B-0961): Move 22, squad: they reach him beside his tanks. Joe: "Yes but Leah didn't call it. She was just watching from the MCC. Ahdia was the one who typically called it. Victor is on the field. No one needs to be in the MCC to call it, because it's so well planned and they're all s..."
-- [Book 3] B-1005: At move 24 she takes something of his, and not the ring. It may be his attention. What it is isn't settled. Joe: "I don't think so. I think it has to be something else of Kain's. Even his attention or something to distract him."
+- [Book 3] B-1005 (changed in part by B-1009): At move 24 she takes something of his, and not the ring. It may be his attention. What it is isn't settled. Joe: "I don't think so. I think it has to be something else of Kain's. Even his attention or something to distract him."
 - [Book 3] B-0998 (changed in part by B-1003, a maybe): Joe's maybe: unmasking herself gave Kain everything needed to win the election, months later. Joe: "Maybe the loss isn't an instant one. But Tess unmasking herself gave Kain everything they needed to win the election (months later)?"
+- [Book 3] B-1009 (changed in part by B-1010): She hooks his hair off with two fingers, on camera. Joe answered "Love this" to wording put to him.
+- [Book 3] B-1010: She steals his hair from behind him. Joe: "Adjust this. Ahdia appears in front of camera (using her powers). Doesn't say anything, let's him go on and on trying to egg her on. Ahdia just stares. Behind him, Gloom Girl does the thing to steal his hair. They both b..."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

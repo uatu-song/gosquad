@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (83)
+## Rulings (85)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -87,8 +87,10 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-19.3.r00.900.079 | B-0998, changed in part by B-1003, a maybe | Ruled | Joe's maybe: the loss isn't an instant one. Tess unmasking herself gave Kain everything they needed to win the election, months later. The thread told Joe it works: her unmasking is the catastrophic last squad move, and Whitford, who delivers the win, is the one she unmasks to. | Harding Kain, Chief John Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The election, Event: The election: Kain wins it, Kain's run for president, Kain wins the election: the loss in Book 3, Gloom Girl unmasks to her father: "look around. . . dad." |
 | 100-19.3.r00.900.080 | B-1001, changed in part by B-1002 | Ruled | A news item after Tess unmasks: "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer [first name] Webb", with smaller text "Daughter of Caledonia Police Chief John Whitford". It shows how the press is biased against minorities and women; it can be made worse. The Page Six picture of Tess is reused, while a family photo of Webb is used. Webb's first name per the files is Marcus. Which move or where after the game it falls is not said. | Officer Webb, Chief John Whitford, Caledonia Police (CCPD), Caledonia, THE POLICE, everything, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Page Six, Event: The news says Tess faces charges for assaulting Webb, The headline that calls Tess an exotic dancer facing charges for assaulting Webb, The Page Six picture of Tess, used again in the news, The family photo of Webb in the news, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
 | 100-19.3.r00.900.081 | B-1002 | Ruled | In the same news item as the Tess headline, the press uses an unflattering image of Leta (beside Tess's reused Page Six picture and Webb's family photo). | Leta Owolowo, Officer Webb, Page Six, Event: The news says Tess faces charges for assaulting Webb, The headline that calls Tess an exotic dancer facing charges for assaulting Webb, The unflattering picture of Leta in the news |
-| 100-19.3.r00.900.082 | B-1005 | Ruled | Not the ring. At move 24, squad Tess takes something else of Kain's; it can even be his attention, or something to distract him. Kain keeps the ring. | Harding Kain, Kain's rings, Tess takes something of Kain's that isn't the ring (move 24, squad), The final confrontation: moves 24 to 28, at the march |
-| 100-19.3.r00.900.083 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.082 | B-1005, changed in part by B-1009 | Ruled | Not the ring. At move 24, squad Tess takes something else of Kain's; it can even be his attention, or something to distract him. Kain keeps the ring. | Harding Kain, Kain's rings, Tess takes Kain's hair in front of the cameras (move 24, squad), The final confrontation: moves 24 to 28, at the march |
+| 100-19.3.r00.900.083 | B-1009, changed in part by B-1010 | Ruled | Gloom Girl hooks Kain's fake hair off with two fingers, on camera. Joe's answer to that beat of the stewards' version. He has not yet said yes to the rest of move 24, squad. | Harding Kain, Kain's hair, which comes off, Tess takes Kain's hair in front of the cameras (move 24, squad), The final confrontation: moves 24 to 28, at the march |
+| 100-19.3.r00.900.084 | B-1010 | Ruled | Ahdia appears in front of the camera, using her powers. She says nothing and lets Kain go on and on trying to egg her on; she just stares. Behind him, Gloom Girl steals his hair. They both blink out of sight. Replaces the stewards' beats 2 and 3 (Tess alone, gone by herself). | Ahdia Bacchus, Harding Kain, Kain's hair, which comes off, Tess takes Kain's hair in front of the cameras (move 24, squad), Ahdia stands in front of Kain's cameras and says nothing, The press cameras, The final confrontation: moves 24 to 28, at the march |
+| 100-19.3.r00.900.085 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 
