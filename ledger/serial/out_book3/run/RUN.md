@@ -2359,7 +2359,7 @@ Story time T5.2960.010 (provisional, not on the timeline). Cleared: not seen by 
 
 ## Move 23, villains: cleared, not ratified
 
-Story time T5.2960.020 (provisional, not on the timeline). Cleared: not seen by Joe yet, and not ratified. Nothing in it is Joe's words: everything is the players' picks, including that it's the same steps a few minutes later, that Bellatrix rings, that Kain owns up to it and isn't sorry, that he says it to Korede, and that Korede only says her name. It follows Joe's setting and ending for move 23, squad; about twenty past seven, the same morning.
+Story time T5.2960.020 (provisional, not on the timeline). Cleared: UNDER REVISION: this half is being reworked because Joe questioned the phone call, which is likely to come out, so nothing below is settled. Not ratified. Nothing in it is Joe's words: everything is the players' picks, including that it's the same steps a few minutes later, that Bellatrix rings, that Kain owns up to it and isn't sorry, that he says it to Korede, and that Korede only says her name. It follows Joe's setting and ending for move 23, squad; about twenty past seven, the same morning.
 
 1. Webb goes off in the ambulance. Nobody's gone home, and nobody's making a sound. Kain's phone rings. He'd switched it off.
    Known by: Kain, Korede.

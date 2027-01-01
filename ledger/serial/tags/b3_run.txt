@@ -1362,7 +1362,7 @@ cleared 45 | T5.2960.010 | not seen by Joe yet, and not ratified. What Joe ruled
 45.14 ruth act | "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." (Joe's words, B-0969) | kain
 45.14 ruth act | walks away with her middle finger up over her shoulder (B-0969) | kain
 45.14 squad on | he calls her one of them, and gives no proof | kain
-cleared 46 | T5.2960.020 | not seen by Joe yet, and not ratified. Nothing in it is Joe's words: everything is the players' picks, including that it's the same steps a few minutes later, that Bellatrix rings, that Kain owns up to it and isn't sorry, that he says it to Korede, and that Korede only says her name. It follows Joe's setting and ending for move 23, squad; about twenty past seven, the same morning
+cleared 46 | T5.2960.020 | UNDER REVISION: this half is being reworked because Joe questioned the phone call, which is likely to come out, so nothing below is settled. Not ratified. Nothing in it is Joe's words: everything is the players' picks, including that it's the same steps a few minutes later, that Bellatrix rings, that Kain owns up to it and isn't sorry, that he says it to Korede, and that Korede only says her name. It follows Joe's setting and ending for move 23, squad; about twenty past seven, the same morning
 46.1 webb act | goes off in the ambulance | kain
 46.1 kainphone on | rings, though he'd switched it off | kain
 46.2 bellatrix act | "You are hiding, Mr. Kain. They will stand there until one of you says it." | kain
