@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 219 in force, filed under Book 3. 2 replaced.
+- Rulings coded: 220 in force, filed under Book 3. 2 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -19,9 +19,9 @@
 | 100-16 | Ben Bukowski | 13 | 1 |  |
 | 100-19 | Tess Whitford | 51 | 2 | 6 |
 | 100-20 | Victor Hernandez | 15 | 3 | 1 |
-| 100-21 | Leah Turner | 12 | 4 | 3 |
+| 100-21 | Leah Turner | 13 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 26 | 2 | 13 |
+| 100-23 | Harding Kain | 27 | 2 | 13 |
 | 100-32 | Chief John Whitford | 10 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 12 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
@@ -39,7 +39,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 19 | 1 | 5 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 3 |  | 3 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 4 |  | 3 |
 | 180-5 | Regular police officers | 7 |  |  |
 | 180-12 | Cosmic beings | 3 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
@@ -135,6 +135,12 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 440-P4 | The clone lab, Kain's clone factory | 1 |  |  |
+
+## 450 Places: Kain's sites
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 450-13 | Kain's mansion | 1 |  |  |
 
 ## 460 Places: outside Caledonia
 
@@ -425,6 +431,7 @@
 - B-0902 (changed in part by B-0903): Involve the NPC officers too (asked Joe: CADENS's, like Mack?)
 - B-0903: The NPC officers to involve are CADENS's, like Mack. Joe answered 'yes' to: The NPC officers are CADENS's, like Mack?
 - B-0905: Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalist (one: Ahdia). He doesn't know what to make of it immediately. Joe edited 'temporalists' to 'temporalist'
+- B-0907: Probably. Asked: would this Kain know Leah's face from the mansion in Book 1; Joe: probably. Whether and when he sees her is not set
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

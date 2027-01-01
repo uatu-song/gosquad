@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (12)
+## Rulings (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-21.3.r00.900.010 | B-0871, changed in part by B-0872 | Ruled | Setting for move 10, squad (10 gxf4): Victor comes to the penthouse looking for Leah and finds Korede. Victor feels bad about lying to him (move 3, squad: that he missed the vigil) and wants to make up for it. What they do about what was taken at the courthouse steps is not yet said. | Victor Hernandez, Korede Owolowo, Ahdia's penthouse, The courthouse, The vigil outside the courthouse |
 | 100-21.3.r00.900.011 | B-0891, changed in part by B-0892 | Ruled | Same event. Leta dies first; Leah's sacrifice to save Tess comes after. Leta's death is before move 18's blow, not on it | Leta Owolowo, Tess Whitford, Leah sacrifices herself for Tess, Webb kills Leta |
 | 100-21.3.r00.900.012 | B-0893 | Ruled | SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it) | Leta Owolowo, Officer Webb, Tess Whitford, Leah sacrifices herself for Tess, Webb kills Leta |
+| 100-21.3.r00.900.013 | B-0907, holding idea | Ruled | Probably. Asked: would this Kain know Leah's face from the mansion in Book 1; Joe: probably. Whether and when he sees her is not set | Harding Kain, Kain's mansion |
 
 ## Filed elsewhere and naming Book 3 (4, not counted here)
 

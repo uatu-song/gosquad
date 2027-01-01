@@ -506,3 +506,4 @@ B-0905 AHDIA KAIN >3 | To him she is the temporalist.
 B-0905 KAIN WHITFORD >3 | Whitford is his stooge, whose daughter he tried to kill.
 B-0905 AHDIA TESS >3 | Kain has seen them together.
 B-0906 KAIN TESS >3 | He thinks she is a stripper, like the rest of the world does.
+B-0907 KAIN LEAH >3 | Probably: he would know her face from the mansion in Book 1.

@@ -45,3 +45,7 @@ On record between the two themselves: 3 lines from Book 1's pages, 2 from Joe's 
 - T5.2050.020 Kain names the Go Squad terrorists at a rally; the squad watches from the roofs (Book 2, M12:2-3)
 - T5.2050.030 Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine (Book 2, M12:4-5)
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] B-0907 (holding idea): Probably: he would know her face from the mansion in Book 1. Joe answered "probably" to wording put to him.
+

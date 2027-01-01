@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (26)
+## Rulings (27)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -31,7 +31,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-23.3.r00.900.023 | B-0898 | Ruled | Coming off Kain's destruction of the church. Ahdia gets a call from Tess: meet at the church, something terrible happened. They get there; Leta is beside herself. Kain is there and confronts Ahdia; he recognizes her and says something about their confrontation in Book 1 | Ahdia Bacchus, Tess Whitford, Leta Owolowo, The church hall where Leta thanks the marchers, Kain buys Leta's church hall and has it knocked down |
 | 100-23.3.r00.900.024 | B-0900 | Ruled | Kain tries to confront Bourn about her assassination attempt. Ryu was ready for Kain, using tech to determine that he is another clone; Bourn authorized him to test out some weapons she had previously not allowed for how weird they are | Director Harriet Bourn, Dr. Ryu Matsuda, The weird CADENS weapons Ryu gets to test, Bourn kills Kain up close, and it's a clone |
 | 100-23.3.r00.900.025 | B-0905 | Ruled | Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalist (one: Ahdia). He doesn't know what to make of it immediately. Joe edited 'temporalists' to 'temporalist' | Tess Whitford, Ahdia Bacchus, Chief John Whitford |
-| 100-23.3.r00.900.026 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
+| 100-23.3.r00.900.026 | B-0907, holding idea | Ruled | Probably. Asked: would this Kain know Leah's face from the mansion in Book 1; Joe: probably. Whether and when he sees her is not set | Leah Turner, Kain's mansion |
+| 100-23.3.r00.900.027 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 
