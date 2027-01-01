@@ -1433,3 +1433,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ahdia facilitating the Tess and Leta reconciliation has to be better set up in previous scenes somehow. Open: which scenes, and how
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA
+
+## 2026-12-31: move 14, squad: setting (B-0898)
+
+**Joe, verbatim:** "So they're coming off of Kain's destruction of the church. Add a note, add or swap out some previous locations for this church so that it's destruction feels more impactful. Ahdia gets a call from Tess saying meet at the church something terrible happened. They get there, Leta is beside herself. Kain is there and confronts Ahdia. Recognizes her and says something about their confrontation in book 1."
+
+**Ruled:** Coming off Kain's destruction of the church. Ahdia gets a call from Tess: meet at the church, something terrible happened. They get there; Leta is beside herself. Kain is there and confronts Ahdia; he recognizes her and says something about their confrontation in Book 1
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA, ARCS:CHR-KAIN
+
+## 2026-12-31: note: the church in earlier scenes (B-0899)
+
+**Joe, verbatim:** "Add a note, add or swap out some previous locations for this church so that it's destruction feels more impactful."
+
+**Ruled:** Add or swap out some previous locations for the church so that its destruction feels more impactful. Open: which earlier scenes
+
+**Filed:** book-level
