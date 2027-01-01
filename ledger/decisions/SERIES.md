@@ -854,8 +854,16 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 
 ## 2027-01-01: books 1, 2 and 3 as moves 1, 2 and 3 of the 17-move series game (B-1060)
 
-**Joe, verbatim:** "Do the 3 books metaphorically fit, say, the first 3 moves? [after the codex thread's answer] That's good, because that was the assumption I was operating under after we discussed it way back when, a couple days ago or something. So book 4, following the end of book 3 as you know it, and looking at the plans for book 4 as they currently are, can you imagine them fitting well as well?"
+**Joe, verbatim:** "Do the 3 books metaphorically fit, say, the first 3 moves? [after the coordinator's answer] That's good, because that was the assumption I was operating under after we discussed it way back when, a couple days ago or something. So book 4, following the end of book 3 as you know it, and looking at the plans for book 4 as they currently are, can you imagine them fitting well as well?"
 
-**Ruled:** Joe's working ASSUMPTION, in his word, not a cemented rule: Books 1, 2 and 3 metaphorically fit the first three moves of the 17-move series game (B-0077). He asked the codex thread whether they fit, and on its answer said 'That's good, because that was the assumption I was operating under'. A QUESTION ONLY, not ruled: whether Book 4, following Book 3's ending and Book 4's current plans, fits as well (move 4). Not in this ruling: which color the squad is in the series game; these messages don't say.
+**Ruled:** Joe's working ASSUMPTION, in his word, not a cemented rule: Books 1, 2 and 3 metaphorically fit the first three moves of the 17-move series game (B-0077). He asked the coordinator, in the project chat, whether they fit, and on its answer said 'That's good, because that was the assumption I was operating under'. A QUESTION ONLY, not ruled: whether Book 4, following Book 3's ending and Book 4's current plans, fits as well (move 4). Not in this ruling: which color the squad is in the series game; these messages don't say.
+
+**Filed:** book-level; amends B-0077
+
+## 2026-12-29: series game: the protagonist is the winning side (Joe's Dec 29 idea) (B-1061)
+
+**Joe, verbatim:** "Okay, that's good. But. I'm thinking we can use this match, not for a single book, but the whole arc and have the protagonist the winning side."
+
+**Ruled:** Joe's IDEA of Dec 29 2026, 12:43 AM, in 'Lay out Book 3 story', filed Jan 1 2027; not confirmed since. The 17-move match is used for the whole arc with the protagonist as the winning side. Joe did not say 'White'; White is the side that wins that game. Per the codex thread, Claude then asked whether the squad is White and Joe did not answer that; he later confirmed the series game (B-0077), not the color.
 
 **Filed:** book-level; amends B-0077
