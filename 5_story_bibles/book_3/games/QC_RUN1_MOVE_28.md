@@ -24,7 +24,7 @@ On what Ryu and Bourn lose: "SecDef's good graces. That little demonstration cos
   1. Late afternoon, in Kain's office. The phone with no line in it rings. "CADENS is four hundred feet below a government office building. I will give you the door." He writes it down and doesn't ask her how she knows. He's in the car before she's rung off.
   2. The cameras have his cars three blocks out. Bourn has brought two coffees down to the garage. She gives Mack one. "The dressing room," she says. "It was me." He drinks some. "Next time, ma'am, I drive."
   3. Ryu is putting tape down on the floor. He hasn't slept in three nights. "It's loud, but only to your bones," he tells the officers, and Mack gets them behind the line.
-  4. Kain walks in with three guards, through an arch that wasn't there last week. Ryu's screen gives everybody's age, from their bones. Thirty-four. Forty-one. Twenty-nine. Eleven weeks. "Right where she said," Kain tells nobody in particular.
+  4. Kain walks in with three guards, through an arch that wasn't there last week. Ryu's screen gives everybody's age, from their bones. Thirty-four. Forty-one. Twenty-nine. Eleven weeks. Kain has the door written on a slip of paper. He looks at it, looks at the arch, and puts the slip back in his pocket.
   5. "Director. You called on me, so I'm calling on you." "Mr. Kain. You were on television at the time. I watched."
   6. "One shot, between the eyes, and you took the casing home with you," he says. "That's a professional. I'd like to hear you say it." "Which of you is asking?"
   7. "He's another one," says Ryu. "He's eleven weeks old." Bourn doesn't look round. "The locked cabinet, doctor. All of it." She's refused him three times.
@@ -41,9 +41,9 @@ On what Ryu and Bourn lose: "SecDef's good graces. That little demonstration cos
 
 **How the dice read (Kain)**
 - **Cost, very low:** there are more of him.
-- **Trust in Bellatrix, very high, and rising:** she gave him the door, and he goes on her word. She was right about the door, and he says so out loud.
+- **Trust in Bellatrix, very high, and rising:** she gave him the door, and he goes on her word. She was right about the door, and he keeps the slip.
 - **Insight, low:** he thinks a professional will want to talk terms.
-- **Skill, low:** he walks through the arch without looking at it.
+- **Skill, low:** he sees the arch and doesn't ask what it's for.
 - **Nerve, high:** this body comes knowing what it is, and asks what the third one does.
 - **Trust in Bourn, high, and rising:** he trusts her to hear him out before she does anything. She does.
 - **Regard for Bourn, even:** it's business.
