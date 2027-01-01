@@ -1060,4 +1060,4 @@ J B-0889 "Ahdia facilitates a reconciliation between Tess and Leta"
 S* B-0847@3 thinks Tess is avoiding her
 P* B-0889@3 Ahdia facilitates a reconciliation between Tess and Leta
 P* B-0890@3 when Tess and Leta kiss and make up, they clap and some cry
-N Move 13, at the strip club. Leta dies at move 18 (B-0893).
+N SETUP STILL NEEDS WORK in earlier scenes. Joe, 2026-12-31, 9:33 PM: "add a note, Ahdia facilitating this has to be better setup in previous scenes somehow". No scene is named. The ruling number is not in the ledger yet. Move 13, at the strip club; Leta dies at move 18 (B-0893).
