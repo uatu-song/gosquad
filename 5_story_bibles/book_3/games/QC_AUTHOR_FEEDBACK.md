@@ -511,3 +511,5 @@ Per the coordinator (card in the project chat, Jan 1, 12:45 PM, B-1036): Joe thr
 Joe, in the treatment thread (Jan 1, 1:11 PM): "One plot hole that needs covering. Ahdia burning out in book 1 and book 2 need to match. She doesn't collapse, she transcends. This is an opportunity for Bellatrix to make another brief experience but it can't just be the same thing again. Something more has to happen this time."
 
 Joe, in the treatment thread (Jan 1, 1:19 PM): "Ahdia burning out is EXACTLY what Bellatrix has been plotting/pushing for the whole trilogy."
+
+Joe, in the treatment thread (Jan 1, 1:21 PM, B-1040): "We need to seed something here. I meant to add this somewhere, but it's a play on book 1. She has another auto injector but it's not CR-7. It's Ryu's improvement on it, CR-8 (a play on the word create). And instead of self-sacrifice, she actually injects herself and saves herself. Let's say, right before she transcends, so she does go through the process again, comes face to face with Bellatrix again, but inexplicably gets pulled back to Earth because the CR-8 takes a minute."
