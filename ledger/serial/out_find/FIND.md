@@ -125,7 +125,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ahdia's errands for the dictators, said as if they're nothing | translocate dvd's | 750-P17 | book3/things/750-P17_Ahdia_s_errands_for_the_dictators_said_as_if_they_.md; book3/run/RUN.md |
 | Ahdia's front door key |  | 330-7 | book1/things/330-7_Ahdia_s_front_door_key.md |
 | Ahdia's guest bedroom |  | 420-6 | book1/things/420-6_Ahdia_s_guest_bedroom.md |
-| Ahdia's hoodie |  | 340-41 | book1/things/340-41_Ahdia_s_hoodie.md |
+| Ahdia's hoodie |  | 340-41 | book1/things/340-41_Ahdia_s_hoodie.md; book2/things/340-41_Ahdia_s_hoodie.md |
 | Ahdia's hospital-room machines |  | 230-20 | book1/things/230-20_Ahdia_s_hospital_room_machines.md |
 | Ahdia's ibuprofen |  | 350-66 | book1/things/350-66_Ahdia_s_ibuprofen.md |
 | Ahdia's kitchen |  | 420-8 | book1/things/420-8_Ahdia_s_kitchen.md; book2/things/420-8_Ahdia_s_kitchen.md |

@@ -298,11 +298,12 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 |---|---|---|---|---|---|---|---|---|
 | 340-1 | Firas's ski mask |  |  | 3 |  |  |  |  |
 | 340-5 | The squad's masks | debate 2 | 5 |  |  |  | 1 | 4 |
-| 340-16 | Tess's hood | debate 3 | 3 | 1 |  |  | 3 |  |
+| 340-16 | Tess's hood | debate 3 | 1 |  |  |  | 1 |  |
 | 340-19 | Ahdia's pajamas |  |  | 1 |  |  |  |  |
 | 340-27 | Ryu's badge |  |  | 1 |  |  |  |  |
 | 340-31 | Leah's red dress | Ruth and Tess confrontation 6 | 1 |  |  |  |  | 1 |
 | 340-39 | Leah's boots with derby laces | debate 3 | 2 |  |  |  | 1 | 1 |
+| 340-41 | Ahdia's hoodie | speech and 1 | 2 | 1 |  |  | 2 |  |
 | 340-45 | Ryu's tie | treatment 6 | 2 |  |  |  | 2 |  |
 | 340-46 | Ben's old vest | debate 3 | 1 |  |  |  |  | 1 |
 | 340-47 | Leah's skating pads | debate 3 | 1 |  |  |  |  | 1 |
@@ -1173,7 +1174,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 ## In Book 1 and not in Book 2 so far
 
-1000 of the 1217 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
+999 of the 1217 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
 
 | Shelf | Things in Book 1 not here yet |
 |---|---|
@@ -1193,7 +1194,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 314 Props, weapons: grenades and smoke | 3 |
 | 320 Props: artifacts | 7 |
 | 330 Props: phones, drives, documents | 28 |
-| 340 Props: clothing and worn items | 39 |
+| 340 Props: clothing and worn items | 38 |
 | 350 Props: personal and household | 121 |
 | 360 Props: restraints and fixtures | 22 |
 | 410 Places: city and public | 45 |
