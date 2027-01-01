@@ -2406,6 +2406,39 @@
   "open": [],
   "later": []
  },
+ "_next": {
+  "title": "move 14, squad",
+  "rows": [
+   [
+    "Who",
+    "Ahdia, Tess and Leta, the same piece as the club."
+   ],
+   [
+    "What the move is for",
+    "Their piece takes a second step forward, still on the far side from Kain's trouble. It is now right up against the Secretary and Eidolon's piece, and on the next move it takes it. A good move for the squad."
+   ],
+   [
+    "Hanging from the last scene",
+    "Kain has just had Leta's church hall knocked down in daylight. Tess and Leta are home together for the first time since the truck night, and Tess said \"It's not just you\" about Isaiah and stopped there. Leah's text to Tess is unread."
+   ],
+   [
+    "Where each was last",
+    [
+     "Tess: home with Leta. She knows Kain's foundation had Isaiah followed and hasn't told Leta. She and Ben agreed Ruth hears it first.",
+     "Leta: home with Tess, then her hall is gone.",
+     "Ahdia: left the club door once they kissed. She thinks it went perfectly."
+    ]
+   ],
+   [
+    "Who doesn't know what",
+    "Tess doesn't know she was shot at, or that Bourn shot Kain's clone over it. Ahdia hasn't been told that Leta knows who they are. Leta doesn't know what Tess and Ben found."
+   ],
+   [
+    "The other side right now",
+    "Kain is in Whitford's cell with police outside. Straight after this move Kain's piece takes again, this time Ryu and Bourn's piece, and the game scores that as a mistake for the villains."
+   ]
+  ]
+ },
  "21": {
   "fixed": "The piece that came out at move 8 steps in front of the piece Kain's side is aimed at. Their best move so far. Nothing is taken. A nimble move.",
   "beat": [
@@ -2742,37 +2775,84 @@
   "open": [],
   "later": []
  },
- "_next": {
-  "title": "move 14, squad",
-  "rows": [
+ "26": {
+  "fixed": "The piece Kain and Bellatrix share takes the one Leah, Leta and Korede share. It was left standing for two turns. A gain, and still a mistake: a bigger piece was there to take. A taking move.",
+  "beat": [
    [
-    "Who",
-    "Ahdia, Tess and Leta, the same piece as the club."
-   ],
-   [
-    "What the move is for",
-    "Their piece takes a second step forward, still on the far side from Kain's trouble. It is now right up against the Secretary and Eidolon's piece, and on the next move it takes it. A good move for the squad."
-   ],
-   [
-    "Hanging from the last scene",
-    "Kain has just had Leta's church hall knocked down in daylight. Tess and Leta are home together for the first time since the truck night, and Tess said \"It's not just you\" about Isaiah and stopped there. Leah's text to Tess is unread."
-   ],
-   [
-    "Where each was last",
+    "The morning after Tess and Leta make up. Before breakfast Kain pays the owner of the church hall three times what it's worth. In his office, the phone with no line in it rings. \"You lost a vessel. You are still here.\" The machine's already on the road. \"The marchers will have no rest. That is correct. Do not stop at one.\"",
+    "Bellatrix's nerve and charisma very high. Timing low: the deal's done before she rings.",
     [
-     "Tess: home with Leta. She knows Kain's foundation had Isaiah followed and hasn't told Leta. She and Ben agreed Ruth hears it first.",
-     "Leta: home with Tess, then her hall is gone.",
-     "Ahdia: left the club door once they kissed. She thinks it went perfectly."
+     "Kain",
+     "Bellatrix"
     ]
    ],
    [
-    "Who doesn't know what",
-    "Tess doesn't know she was shot at, or that Bourn shot Kain's clone over it. Ahdia hasn't been told that Leta knows who they are. Leta doesn't know what Tess and Ben found."
+    "Late morning. Leah is pouring coffee in the hall. Reed knocks, one hand bandaged. \"Mr. Kain owns the building now. Would you all step outside, please?\" They have until noon. \"Go home, or come stand with me,\" says Leta. Reed thanks each of them at the door. Two police cars sit at the end of the street, and nobody gets out.",
+    "Joe: \"that's a good idea. It's appalling.\"",
+    [
+     "Kain",
+     "Leta",
+     "Korede",
+     "Leah"
+    ]
    ],
    [
-    "The other side right now",
-    "Kain is in Whitford's cell with police outside. Straight after this move Kain's piece takes again, this time Ryu and Bourn's piece, and the game scores that as a mistake for the villains."
+    "Korede goes back in for the chairs. Kain watches from an armored car. \"The boy can carry out some chairs. I'm not an animal.\" Leah goes in after him. \"Leave the chairs, Korede.\" The lights are still on. Nobody has shut anything off, so he goes to the fuse box at the back.",
+    "Skill low: nobody checked the building, so nobody checked for people.",
+    [
+     "Kain",
+     "Korede",
+     "Leah"
+    ]
+   ],
+   [
+    "On the sidewalk Leta counts heads. She's two short. She goes in.",
+    "She leads them, so she counts them.",
+    [
+     "Leta"
+    ]
+   ],
+   [
+    "\"There's people in here!\" Noon. The machine goes through the front wall. Leta has Korede by the jacket at the back door, and she puts her back to the brick. Leah is short of the door, and it gets her in the shoulder. Korede gets an arm round her and turns sideways, the way Victor showed him with a rice sack.",
+    "The board: the piece is taken. All three lose health and heart. Nobody dies.",
+    [
+     "Leta",
+     "Korede",
+     "Leah"
+    ]
+   ],
+   [
+    "Out on the sidewalk Leta goes round everybody, one at a time. \"Who's missing?\" \"I'm fine,\" says Leah. \"Count everybody.\" Korede opens his hand. He's got the main fuse in it. \"I turned it off. I left the chairs.\"",
+    "Insight low: Bellatrix thinks that if you break the room you break the people.",
+    [
+     "Leta",
+     "Korede",
+     "Leah"
+    ]
+   ],
+   [
+    "\"Now it's a lot,\" Kain says. \"They can go home.\"",
+    "Joe: \"Kain retaliates in turn and that's the taking of the piece.\"",
+    [
+     "Kain"
+    ]
    ]
-  ]
+  ],
+  "rests_on": "The double shot in a shut room. Whitford saying his people are right behind him. The hall where Leta thanked everybody.",
+  "rests_why": "Move 12, squad; move 11, villains; move 4, squad.",
+  "honors_to": "\"Do not stop at one.\"",
+  "honors_to_why": "The board: the same piece takes again next turn.",
+  "present": [
+   "Reed",
+   "Kain's guards",
+   "The marchers",
+   "Police in two cars"
+  ],
+  "rulings": [
+   "\"Kain retaliates in turn and that's the taking of the piece.\"",
+   "\"that's a good idea. It's appalling. tell them good job\""
+  ],
+  "open": [],
+  "later": []
  }
 }
