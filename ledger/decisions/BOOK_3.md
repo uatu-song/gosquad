@@ -2659,3 +2659,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Joe's reason for the line 'By what divination?': it is perplexing and more regal sounding and still works. 'By what future?' is really accurate to how Bellatrix perceives time. Per the coordinator the line itself stays 'By what divination?'.
 
 **Filed:** ARCS:CHR-BELLATRIX; amends B-1051
+
+## 2027-01-01: Bellatrix is fully aware of the timelines; the line foreshadows them (B-1053)
+
+**Joe, verbatim:** "On the treatment thread's 'I'm reading that as keeping "By what divination?", with "By what future?" as what it means underneath, so the line stays as it is.': Exactly. And it kinda foreshadows the Ahdia timelines that she keeps experiencing. Diana may be branching new timelines but Bellatrix, being who and what she is, is fully aware of it."
+
+**Ruled:** Series note. The line stays 'By what divination?' with 'By what future?' as what it means underneath ('Exactly'). It foreshadows the Ahdia timelines that Bellatrix keeps experiencing. Diana may be branching new timelines (Joe's 'may be'), but Bellatrix, being who and what she is, is fully aware of it.
+
+**Filed:** ARCS:CHR-BELLATRIX; amends B-1052
