@@ -2491,3 +2491,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** The Brutes are just genetically modified, with steroids and untold unethical short-term-gain methods. No Heart piece.
 
 **Filed:** ARCS:CHR-KAIN; amends B-1022
+
+## 2027-01-01: the Brutes and the head Kain (B-1024)
+
+**Joe, verbatim:** "So the "head Kain" is also a brute, but just with his mental faculties, unlike the Brutes he sends as foot soldiers."
+
+**Ruled:** The head Kain, the clone standing at the courthouse, is also a Brute, but with his mental faculties, unlike the Brutes he sends as foot soldiers. So the Brutes are Kain's own clones.
+
+**Filed:** ARCS:CHR-KAIN; amends B-1023

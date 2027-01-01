@@ -475,3 +475,6 @@ On the Brute as taken. Joe (Jan 1, 12:21 PM, B-1022): "No heart piece"
 Learn: the Hearts stay out of Book 3's Brutes.
 
 On what makes a Brute. Joe (Jan 1, 12:22 PM, B-1023): "Just genetically modified. Steroids. Untold unethical short term gain methods"
+
+Joe (Jan 1, 12:22 PM, B-1024): "So the "head Kain" is also a brute, but just with his mental faculties, unlike the Brutes he sends as foot soldiers."
+Learn: the Brutes are Kain's clones; the one in charge is the same make with a mind.
