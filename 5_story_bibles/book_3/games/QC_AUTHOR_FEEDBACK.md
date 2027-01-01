@@ -491,3 +491,9 @@ Joe (Jan 1, 12:28 PM, B-1028, standing): "let me just reiterate endlessly here. 
 Learn: codex first, by what the thing is and by every name it might have; pages second; tell the codex thread when a look-up misses.
 
 Move 25, both sides (packets/move_25_answer.md). Joe (Jan 1, 12:28 PM, card, B-1029): "Take it"
+
+Told moves 1 to 14 hadn't had his yes. Joe (Jan 1, 12:31 PM, B-1030): "yes to everything. We move on to treatment polish, shutdown and archive the story engine, have an agent generate a log based on notes, using timestamps, on the development, for the purpose of recounting in a non-fiction book separately that describes the method and challenges of writing books this way."
+
+Card "Finish moves 26 to 28 with the engine before shutting it down?" Joe (Jan 1, 12:31 PM): "Finish 26 to 28 first"
+
+Move 26, both sides (packets/move_26_answer.md). Joe (Jan 1, 12:34 PM, card, B-1031): "Take it"
