@@ -2034,3 +2034,11 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** At the end of whatever Kain is doing, it turns out to be a recording on a YouTube stream with the view counter climbing. It cuts to Korede's face on his own channel; he looks like he's been crying. People tune in because he caught Go Squad on video at the start of Book 2. The chat says his sister was the one Webb killed. After a long silence he says one thing, "Leta Owolowo.", and kills the stream.
 
 **Filed:** ARCS:CHR-KOREDE, ARCS:CHR-KAIN
+
+## 2027-01-01: move 23, villains: after Korede kills the stream (B-0974)
+
+**Joe, verbatim:** "Cut to the city marching in force, holding signs that say Leta Owolowo next to signs holding the name Isaiah Bennett"
+
+**Ruled:** After Korede says "Leta Owolowo." and kills the stream, cut to the city marching in force, with signs that say Leta Owolowo next to signs with the name Isaiah Bennett. Placed by the thread straight after the stream, since Joe sent it one minute after that note.
+
+**Filed:** ARCS:CHR-KOREDE, ARCS:CHR-LETA; amends B-0973
