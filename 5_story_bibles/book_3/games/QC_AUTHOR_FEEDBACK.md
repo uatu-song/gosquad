@@ -187,3 +187,5 @@ Learn: the book keeps weighing what Ahdia did, but not by having every character
 Learn: Joe's line. The judgement on Ahdia is said plainly and lightly, and he still wants to watch.
 Joe (10:15 PM, B-0917): "Ahdia should casually say stuff like, I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing.""
 Learn: Ahdia treats running the island as a chore she's behind on, out loud, in the middle of other things. Rewards for good behavior, by translocating. "[dictator]" is Joe's blank: which one is not set.
+Joe (10:16 PM, B-0918): "This is utterly hilarious" / "and weirdly, peppered into the most terrifying villains"
+Learn: the island bit is funny and sits right in among the book's most frightening villains. Both stay at full strength; the joke doesn't soften Eidolon or Kain.
