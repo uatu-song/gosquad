@@ -1305,3 +1305,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** something like a hitman, a sniper bullet that mysteriously disappears (Diana)
 
 **Filed:** ARCS:CHR-DIANA, ARCS:CHR-KAIN
+
+## 2026-12-31: move 11, squad: setting (B-0882)
+
+**Joe, verbatim:** "I don't know man. Her computer in her apartment? She's blocking Kain from digitally being able to trace Ben. Kain putting a hit on Tess is also antagonizing whitford"
+
+**Ruled:** Tess's computer in her apartment; she is blocking Kain from digitally being able to trace Ben; Kain putting a hit on Tess is also antagonizing Whitford
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-KAIN, ARCS:CHR-WHITFORD, ARCS:CHR-BEN

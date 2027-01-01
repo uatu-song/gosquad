@@ -87,3 +87,7 @@ Learn: Kain's line at Tess with Ben behind her = Tess's tech cover over Ben's in
 ## Move 11, squad (Joe, Dec 31 2026, 8:06 PM)
 "Okay. I guess it can be something like a hitman, a sniper bullet that mysteriously disappears (Diana)."
 Learn: Diana's hidden moment at move 11 is the bullet vanishing. Nobody sees her or knows. Target and place asked, not yet answered.
+
+## Move 11, squad, setting (Joe, Dec 31 2026, 8:07 PM)
+"I don't know man. Her computer in her apartment? She's blocking Kain from digitally being able to trace Ben. Kain putting a hit on Tess is also antagonizing whitford"
+Learn: the setting is Tess at her computer at home. The Whitford line is Joe's observation about consequence; carry it into move 11, villains, don't resolve it for him.
