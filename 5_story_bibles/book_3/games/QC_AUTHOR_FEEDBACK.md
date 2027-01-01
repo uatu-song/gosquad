@@ -483,3 +483,6 @@ On move 24, villains (the woman as Bellatrix's vessel). Joe (Jan 1, 12:25 PM, B-
 Learn: don't solve access with a power that would then be usable everywhere; people appearing from nowhere has to be rare.
 
 Move 24, villains, six beats (packets/move_24_villains_answer.md). Joe (Jan 1, 12:26 PM, card, B-1026): "Take it"
+
+Joe (Jan 1, 12:26 PM, B-1027, a working rule): "Perhaps the rule is that there is really only one consciousness, not split. So when Kain creates a clone, only one of them has his consciousness. The brutes have his genetics, but are fairly brainless. That limits it pretty logically. The rule's slightly different for extra-dimensional beings like Bellatrix, because we've seen her being conscious at the end of book 1. So I don't know. We'll have to constantly monitor this, tweak it, come up with rules that work for us, and then cement it. And that goes for translocating and Ahdia's time powers."
+Learn: keep a running page of power limits; check each new half against it.

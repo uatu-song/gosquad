@@ -2515,3 +2515,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Joe takes move 24, villains as six beats: Kain asks for a hat; the courthouse doors open on five Brutes with his face; he sends them in a straight line at the march, through his own people; Reed's 'Those are our voters, sir'; they pass through the squad, Ben can't stop one; they come out on the road facing the march. The woman is not in it.
 
 **Filed:** book-level; amends B-1024
+
+## 2027-01-01: clones and consciousness: working rule, not cemented (B-1027)
+
+**Joe, verbatim:** "Perhaps the rule is that there is really only one consciousness, not split. So when Kain creates a clone, only one of them has his consciousness. The brutes have his genetics, but are fairly brainless. That limits it pretty logically. The rule's slightly different for extra-dimensional beings like Bellatrix, because we've seen her being conscious at the end of book 1. So I don't know. We'll have to constantly monitor this, tweak it, come up with rules that work for us, and then cement it. And that goes for translocating and Ahdia's time powers."
+
+**Ruled:** Working rule, a perhaps: there is only one consciousness, not split. When Kain creates a clone, only one of them has his consciousness; the Brutes have his genetics but are fairly brainless. The rule is slightly different for extra-dimensional beings like Bellatrix. Not cemented: this, translocating and Ahdia's time powers are to be monitored, tweaked, and then cemented.
+
+**Filed:** book-level; amends B-1025
