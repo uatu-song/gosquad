@@ -29,22 +29,24 @@ On the whole of it, beats 1 to 6: "Take it"
   6. The leader looks up the road and down it, and steps back out into the middle. So does everybody else. Nobody's got off.
 
 **How the dice read.** The dice are Ryu's, and he isn't in it. He's with Leah. So they're read as how it goes for the march.
-- **Timing, very low:** there's hardly any time. The Brutes are already out of the smoke when anybody says a word.
+- **Timing, very low:** the whole road's been able to see them coming, and nobody says a word till Ruth does. It's that late.
 - **Insight, low:** nobody in that road knows what just went past them, or what it means that it all had the same face.
 - **Charisma, high:** one word, and thousands of people do it, and Kain's front rows do it with them.
-- **Cost, high:** nobody's hurt. What it uses up is the road. They're all packed along two curbs, and that only works once.
+- **Cost, high:** nobody in the march is hurt. It gets paid for in the next half: they're all in one place, and it only works on something that can't turn. And there are people down in the smoke who do need an ambulance. The five of them have come past them to get here.
 - **Notice, a little high:** everybody sees Kain's face go by.
 - **Skill, a little high:** they've had practice.
 - **Nerve, a little high:** they keep walking while they do it.
 - **Luck, even:** there isn't any in it.
-- **Ryu's morale, down three, and his speed, down one:** he's where he's been since move 19, in a chair next to Leah, and it's going on without him. It isn't shown.
+- **Ryu's morale, down three, and his speed, down one:** Kain's still got the one in gray, and it's Ryu's own plate he talks through. Ryu told Ahdia he'd be her guy in the chair. He's in a chair tonight, next to Leah, and it's the wrong one. It isn't shown.
 
-- **The board in the story:** something comes at them from a long way off, and they take one step to the side, and it misses. Nobody saves them. Ruth gives them the word, and the march does it. It's small, and it's the first time all night that the people who are being protected look after themselves.
+- **The board in the story:** something comes at them from a long way off, and they take one step to the side, and it misses. Nobody saves them. Ruth gives them the word, and the march does it. It's small. The squad have more left than Kain has, by a long way, and this didn't use any of it. It's the first time all night that the people who are being protected look after themselves.
 - **What the reader sees:** the worst thing Kain's got, running up an empty road, and then out of sight.
 - **Who knows what:** the whole march has seen five of him. Korede has too. He doesn't know who's in the masks, except for Gloom Girl. Ruth's voice is one of a lot of voices, and nobody knows whose it was.
-- **Where the rest are:** the Brutes are still running, and nobody's following them. Kain and Reed are on the steps, and Kain's crowd's in the smoke. His front rows are at the curb with the march. Leah's at CADENS, and Ryu's with her. Whitford's at home. Eidolon's under TRIOMF. Nobody translocates, and no time's stopped.
-- **Rests on:** "Nobody leaves," at move 23, villains; the night of the hall, when everybody was stopped at the bottom of the hill behind a police car, at moves 15 to 18; "You see somebody go down, you get them up," in the MCC; "Leta Owolowo," and that's all he said, at move 23, villains.
-- **Leads to:** Kain's watched them miss. The march has stepped back out into the middle of the road, and everybody's in one place. He's got one thing left, and it's on his finger.
+- **Where the rest are:** the Brutes have gone up the road the march came down, out of sight. They stop when they stop, and they're still his. So the march can't go back the way it came. The five of them have run up behind, and they're on the road between the smoke and the march. Ben knows how many people he came past, and nobody's gone back for them yet. Kain and Reed are on the steps, and Kain's crowd's in the smoke, and some of them are hurt. His front rows are at the curb with the march. Leah's at CADENS, and Ryu's with her. Whitford's at home. Eidolon's under TRIOMF. Nobody translocates, and no time's stopped.
+- **Rests on:** "Nobody leaves," at move 23, villains; the night of the hall, when the ambulances were stopped at the bottom of the hill behind a police car, at move 17, squad; the one that got waved over the bridge, at move 21, squad; "You see somebody go down, you get them up," in the MCC; "Leta Owolowo," and that's all he said, at move 23, villains.
+- **Leads to:** Kain's watched them miss. And everybody's stepped back out into the middle of the road, into one place, because they're brave.
 - **Takes away:** he can't scare them off the road with something they can see coming.
 - **Invented for this half:** "Ambulance!", and everybody pulling over; that Kain's front rows do it too; the signs leaning in the wind; Korede's corner, and the side street; the leader stepping back out.
-- **Picked, not settled by the author:** that the Brutes run on till they drop, and they don't come back. That the night of the hall is why the march moves so fast.
+- **Picked, not settled by the author:** that the Brutes stop somewhere up that road, out of sight. That the five of them had to leave the people in the smoke to get to the march. That the night of the hall is why the march moves so fast.
+
+**Corrected once after rating, under the beats only:** the timing; what it costs, and when that's paid; Ryu; where the Brutes are, and the five of them, and the people hurt in the smoke; which move the ambulances were; what it leads to. Raters: theme 9, originality 8.9, character 8, continuity 7.5, board 7, dice 7. Average 7.9, before the corrections.
