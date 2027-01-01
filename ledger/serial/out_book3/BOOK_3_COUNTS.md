@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 228 in force, filed under Book 3. 2 replaced.
+- Rulings coded: 230 in force, filed under Book 3. 2 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,10 +15,10 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 18 | 6 | 9 |
-| 100-12 | Ahdia Bacchus | 50 | 8 | 49 |
+| 100-12 | Ahdia Bacchus | 52 | 8 | 49 |
 | 100-16 | Ben Bukowski | 13 | 1 |  |
 | 100-19 | Tess Whitford | 53 | 2 | 6 |
-| 100-20 | Victor Hernandez | 15 | 3 | 1 |
+| 100-20 | Victor Hernandez | 16 | 3 | 1 |
 | 100-21 | Leah Turner | 13 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 28 | 2 | 13 |
@@ -149,7 +149,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 460-P1 | Exile Island | 16 |  | 7 |
+| 460-P1 | Exile Island | 18 |  | 7 |
 
 ## 510 Organizations: squad and community
 
@@ -167,6 +167,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 610-5 | Translocation (FAERIS) | 1 |  | 13 |
 | 610-P2 | FAERIS's field adaptive abilities (limited range) | 1 |  | 3 |
 
 ## 710 Story: setups and payoffs
@@ -213,7 +214,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 730-P2 | Eidolon's fear amplification |  | 1 | 1 |
-| 730-P3 | The disappearing dictators | 2 |  | 3 |
+| 730-P3 | The disappearing dictators | 3 |  | 3 |
 | 730-P9 | Time travel and timeline erasure |  | 2 | 7 |
 | 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 3 |  |  |
 
@@ -226,6 +227,13 @@
 | 740-P4 | Saddam Hussein | 1 |  |  |
 | 740-P5 | Page Six | 1 |  |  |
 | 740-P6 | Chainsaw Man | 1 |  |  |
+| 740-P7 | Arby's | 1 |  |  |
+
+## 750 Story: small callbacks and returning lines
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 750-P17 | Ahdia's errands for the dictators, said as if they're nothing | 1 |  |  |
 
 ## 810 Themes
 
@@ -446,6 +454,8 @@
 - B-0913 (changed in part by B-0914): Asked whether the squad retreats to the island in this run, Joe: idk; the point is the island is not being used. The retreat is not set. The island should be in use in the halves.
 - B-0914: A point of discussion and a recurring bit. Maybe the world is actually happier; but power vacuums form even bigger problems.
 - B-0915: Constantly passed, but not judgementally from everyone; carried in the messaging of the scenes and themes themselves.
+- B-0916: You're still morally dubious. Turn it up. (replaces the steward's: I'm still mad at you. Turn it up.)
+- B-0917: Ahdia casually says things like: I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

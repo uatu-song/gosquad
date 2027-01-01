@@ -734,7 +734,7 @@ cleared 30 | T5.2920.112 | shown to Joe, who has not ratified it; all of it is t
 30.5 leta bond | takes a second to close her own hand | tess
 30.6 whitford act | opens his mouth to say the name, alone, and doesn't | isaiah
 30.6 bullhorn on | on his knees, still switched on; his own breath comes out of it | whitford
-cleared 31 | T5.2920.120 | shown to Joe, who has not ratified it. What Joe ruled: the docks (B-0911), Exile Island as a recurring point of discussion, with power vacuums making bigger problems (B-0912 to B-0914), judgement on Ahdia carried by the scenes (B-0915). The players' picks: the night, all six going, Kain growing copies there, the tanks being Bellatrix's, the lost proof, and every particular use of the island; the night after the sound cannon
+cleared 31 | T5.2920.120 | shown to Joe, who has not ratified it. What Joe ruled: the docks (B-0911), Exile Island as a recurring point of discussion, with power vacuums making bigger problems (B-0912 to B-0914), judgement on Ahdia carried by the scenes (B-0915), Victor's line to Ahdia at the TV (B-0916). The players' picks: the night, all six going, Kain growing copies there, the tanks being Bellatrix's, the lost proof, and every other particular use of the island; the night after the sound cannon
 31.1 penthouse on | the island show is on
 31.1 exile on | on TV, and argued over; nobody settles it | ahdia
 31.1 victor act | "You're still morally dubious. Turn it up." (Joe's line) | ahdia
@@ -780,3 +780,32 @@ cleared 31 | T5.2920.120 | shown to Joe, who has not ratified it. What Joe ruled
 31.9 kain act | looks at the phone with no line in it | credphone
 31.9 credphone on | doesn't ring | kain
 31.9 bellatrix bond | lets him be frightened and doesn't ring | kain
+31.8 squadvan3 on | the squad ride home in it | squad
+cleared 32 | T5.2920.122 | shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, straight after the docks
+32.1 whitford act | sees the lights on Kain's lot and has the bridge shut, no lights and no sirens | ccpd
+32.1 docks on | every light on Kain's lot is on
+32.1 squadvan3 on | waits behind a wall two streets off till the police have gone by | squad
+32.2 dockkain act | "Cut me loose, John." Then, when Kain rings: "Don't tell him I'm here." | whitford
+32.2 dockkain feel | afraid of the Kain on the phone | kain
+32.2 whitford know | there are two Kains, and they grow them | kainclones
+32.2 palletstrap on | still round the one he finds | dockkain
+32.3 kain act | rings to have the bridge shut and his people kept off the lot | whitford
+32.3 whitford act | "Yes, sir." Doesn't say who he's standing with | kain
+32.3 whitford bond | keeps from him that he knows there are two | kain
+32.3 gunmancasing on | in his pocket, his hand on it | whitford
+32.3 whitford act | starts to ask "Which one of you" and stops | dockkain
+32.3 whitford act | leaves him tied, with one officer, and goes after the masks | dockkain
+32.3 lotofficer on | left on the lot | dockkain
+32.4 bridge on | the van is halfway over when both ends light up | squad
+32.4 ahdia act | is turned round watching the lights on the lot where they left him | dockkain
+32.4 whitford act | "That's both ends," through the bullhorn, a long way off | squad
+32.4 bullhorn use | Tess knows it: "That's Leta's." | tess
+32.4 ruth act | has Leah kill the lights, and counts six of them by touch | leah
+32.4 ruth act | "Nobody's out of this van till I say. We're still walking out." | squad
+32.4 tess act | says whose bullhorn it is and not whose voice | whitford
+32.5 palletstrap on | cut, with nobody in it | lotofficer
+32.5 dockkain fact | loose; who cut him free isn't shown
+32.5 lotofficer act | is watching the bridge and misses it | bridge
+32.6 tess act | puts her finger up, down by her knee, where only Leah can see; nothing happens | leah
+32.6 gloomjump on | this is the bridge she went off in Book 1 | tess
+32.6 squad setup | on the bridge with both ends shut; how they get off isn't written yet | whitford

@@ -510,3 +510,4 @@ B-0907 KAIN LEAH >3 | Probably: he would know her face from the mansion in Book 
 B-0909 EIDOLON SECDEF >3 | The Secretary was using something to shackle him.
 B-0909 SECDEF SQUAD >3 | At move 15 they take whatever he was using to shackle Eidolon.
 B-0910 EIDOLON SECDEF >3 | From move 15 he is out of the Secretary's hands.
+B-0916 VICTOR AHDIA >3 | he tells her she's still morally dubious, and to turn the show up

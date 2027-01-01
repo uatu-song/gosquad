@@ -61,3 +61,6 @@ B-0909 secdef
 B-0911 docks warehouse -ahdia
 B-0914 exile dictators powervacuums
 B-0915 ahdiajudged exile
+B-0917 exile dictators islanderrands arbys translocation
+B-0916 exile
+B-0917 -teleport

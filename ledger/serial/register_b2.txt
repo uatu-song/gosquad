@@ -477,3 +477,7 @@ dockcontainers|450|The shipping containers that hold Kain's tanks||
 dockcamera|250|The camera Tess films the tanks with||
 palletstrap|350|The pallet strapping that ties Kain at the docks||
 earprotectors|350|The machine driver's ear protectors||
+squadvan3|240|The van the squad take to the docks||
+lotofficer|100|The officer Whitford leaves on Kain's lot||
+islanderrands|750|Ahdia's errands for the dictators, said as if they're nothing||translocate dvd's
+arbys|740|Arby's||arby's

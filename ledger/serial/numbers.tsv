@@ -190,6 +190,7 @@
 100	P55	bottleman		The man in the plain coat who opens the bottle on the crowd
 100	P56	limpingman		The marcher who goes home limping
 100	P57	dockkain		The Kain sitting with the tanks at the docks
+100	P58	lotofficer		The officer Whitford leaves on Kain's lot
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -382,6 +383,7 @@
 240	P7	beetle		Leah's old Beetle
 240	P8	fencevan		The van parked in the gap in the fence
 240	P9	hallmachine		The machine that goes through the church hall's wall
+240	P10	squadvan3		The van the squad take to the docks
 250	1	phoneclips		Phone footage and posts about the Go Squad
 250	2	scanner	ITM-FIRAS-POLICE-SCANNER	Police scanner
 250	3	radio	ITM-HAM-RADIOS ITM-RUTH-RADIO	The squad's ham radios
@@ -1571,6 +1573,7 @@
 740	P4	saddam		Saddam Hussein
 740	P5	pagesix		Page Six
 740	P6	chainsaw		Chainsaw Man
+740	P7	arbys		Arby's
 750	1	tucker		Carl Tucker Tonight
 750	2	gowhen		"They GO when nobody else will"
 750	3	galename		Nightingale is Ruth
@@ -1689,6 +1692,7 @@
 750	P14	bournknows		"And tell Ms. Whitford I say hello"
 750	P15	tuckerback		The Carl Tucker show opens Book 1 and can come back in Book 2
 750	P16	outfitjoke		Ahdia brings the squad a change of outfits, and it's pajamas
+750	P17	islanderrands		Ahdia's errands for the dictators, said as if they're nothing
 810	1	ordinary	THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT	Ordinary people choosing to act
 810	2	instfail	THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE	Institutions fail the people they serve
 810	3	hope	THM-HOPE-AND-WHAT-SUSTAINS-IT	Hope and what sustains it

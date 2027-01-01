@@ -1336,9 +1336,9 @@ Story time T5.2920.112 (provisional, not on the timeline). Cleared: shown to Joe
 
 ## Move 16, squad: cleared, not ratified
 
-Story time T5.2920.120 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: the docks (B-0911), Exile Island as a recurring point of discussion, with power vacuums making bigger problems (B-0912 to B-0914), judgement on Ahdia carried by the scenes (B-0915). The players' picks: the night, all six going, Kain growing copies there, the tanks being Bellatrix's, the lost proof, and every particular use of the island; the night after the sound cannon.
+Story time T5.2920.120 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it. What Joe ruled: the docks (B-0911), Exile Island as a recurring point of discussion, with power vacuums making bigger problems (B-0912 to B-0914), judgement on Ahdia carried by the scenes (B-0915), Victor's line to Ahdia at the TV (B-0916). The players' picks: the night, all six going, Kain growing copies there, the tanks being Bellatrix's, the lost proof, and every other particular use of the island; the night after the sound cannon.
 
-1. The penthouse, Ahdia's show on. "I'm still mad at you," says Victor. "Turn it up." Then the news: people dancing in the street where one of them used to rule. "See? Happy," says Ahdia. "Guy at the center danced when his general went missing," says Victor. "Now he's got three generals, and he can't get his mother on the phone." "You took it out," says Ruth. "Nobody closed. I don't know that I'd put him back." Ahdia turns the TV off. It's never off.
+1. The penthouse, Ahdia's show on. Victor: "You're still morally dubious. Turn it up." Then the news: people dancing in the street where one of them used to rule. "See? Happy," says Ahdia. "Guy at the center danced when his general went missing," says Victor. "Now he's got three generals, and he can't get his mother on the phone." "You took it out," says Ruth. "Nobody closed. I don't know that I'd put him back." Ahdia turns the TV off. It's never off.
    Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
 2. "Kain came to where Leta's people live and knocked it down. Let's go to his." Ruth's rubbing her wrist. "Yes." All six go. "If something old starts hurting, say it out loud. Don't be brave at me." She hears herself. "I've got one too," she tells Tess. "After."
    Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
@@ -1361,7 +1361,7 @@ Story time T5.2920.120 (provisional, not on the timeline). Cleared: shown to Joe
 |---|---|---|---|---|
 | 420-2.3.p16.100.002 | Ahdia's penthouse | On the page | the island show is on |  |
 | 460-P1.3.p16.100.001 | Exile Island | On the page | on TV, and argued over; nobody settles it | 100-12 Ahdia Bacchus |
-| 100-20.3.p16.600.017 | Victor Hernandez | Acts | "I'm still mad at you. Turn it up." | 100-12 Ahdia Bacchus |
+| 100-20.3.p16.600.017 | Victor Hernandez | Acts | "You're still morally dubious. Turn it up." (Joe's line) | 100-12 Ahdia Bacchus |
 | 100-12.3.p16.600.024 | Ahdia Bacchus | Acts | on people dancing where a dictator ruled: "See? Happy." Turns the TV off | 100-20 Victor Hernandez |
 | 710-P165.3.p16.100.001 | The power vacuums left by the missing dictators | On the page | one missing general has become three, says Victor | 100-20 Victor Hernandez |
 | 100-2.3.p16.600.018 | Ruth Carter | Acts | "You took it out. Nobody closed." | 100-12 Ahdia Bacchus |
@@ -1404,7 +1404,54 @@ Story time T5.2920.120 (provisional, not on the timeline). Cleared: shown to Joe
 | 100-23.3.p16.600.021 | Harding Kain | Acts | looks at the phone with no line in it | 330-18 Kain's credenza phone |
 | 330-18.3.p16.100.003 | Kain's credenza phone | On the page | doesn't ring | 100-23 Harding Kain |
 | 195-8.3.p16.500.002 | Bellatrix | Relationship | lets him be frightened and doesn't ring | 100-23 Harding Kain |
+| 240-P10.3.p16.100.001 | The van the squad take to the docks | On the page | the squad ride home in it | 510-1 The Go Squad |
+
+## Move 16, villains: cleared, not ratified
+
+Story time T5.2920.122 (provisional, not on the timeline). Cleared: shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, straight after the docks.
+
+1. From across the river Whitford sees every light on Kain's lot come on. "Shut the bridge. Nobody puts a light on. Nobody touches a siren." Two streets off, the squad's van waits behind a wall till the police have gone by.
+   Known by: Whitford.
+2. The containers are flat. Kain's sitting in the water, tied up. "Cut me loose, John." Whitford's phone rings. It's Kain. The one in the strapping stops pulling. "Don't tell him I'm here," he says.
+   Known by: Whitford, Kain.
+3. "Masks, at the docks. Shut the bridge, John. And keep your people off my lot." Whitford has already shut it. "Yes, sir," he says. His hand's in his pocket, on the casing. "Which one of you," he says to the one in the strapping, and stops. If he's told, he'll have to do something about it. He doesn't cut the strapping. He leaves one officer, and goes after the masks.
+   Known by: Whitford.
+4. The van's halfway over the Frederick Douglass Bridge, with Ahdia turned round watching the lights on the lot where they left him, when both ends light up. "That's both ends," says a voice, a long way off, through a bullhorn. "Lights off, Leah," says Ruth. "Don't brake hard." She counts six of them by touch. "Nobody's out of this van till I say. We're still walking out." "That's Leta's," says Tess. She means the bullhorn.
+   Known by: Ruth, Ben, Victor, Ahdia, Tess, Leah.
+5. At the lot, the officer's watching the lights on the bridge. Behind him there's wet concrete, and some cut strapping, and nobody in it.
+   Known by: .
+6. This is the bridge Tess went off. Down by her knee, where only Leah can see it, her finger comes up. Nothing happens. She leaves it up.
+   Known by: Tess, Leah.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-32.3.p16.600.025 | Chief John Whitford | Acts | sees the lights on Kain's lot and has the bridge shut, no lights and no sirens | 520-1 Caledonia Police (CCPD) |
+| 410-16.3.p16.100.002 | The docks, Caledonia Harbor | On the page | every light on Kain's lot is on |  |
+| 240-P10.3.p16.100.002 | The van the squad take to the docks | On the page | waits behind a wall two streets off till the police have gone by | 510-1 The Go Squad |
+| 100-P57.3.p16.600.002 | The Kain sitting with the tanks at the docks | Acts | "Cut me loose, John." Then, when Kain rings: "Don't tell him I'm here." | 100-32 Chief John Whitford |
+| 100-P57.3.p16.240.001 | The Kain sitting with the tanks at the docks | Mind | afraid of the Kain on the phone | 100-23 Harding Kain |
+| 100-32.3.p16.620.028 | Chief John Whitford | Knows | there are two Kains, and they grow them | 720-27 Kain has copies of himself |
+| 350-P31.3.p16.100.002 | The pallet strapping that ties Kain at the docks | On the page | still round the one he finds | 100-P57 The Kain sitting with the tanks at the docks |
+| 100-23.3.p16.600.022 | Harding Kain | Acts | rings to have the bridge shut and his people kept off the lot | 100-32 Chief John Whitford |
+| 100-32.3.p16.600.026 | Chief John Whitford | Acts | "Yes, sir." Doesn't say who he's standing with | 100-23 Harding Kain |
+| 100-32.3.p16.500.011 | Chief John Whitford | Relationship | keeps from him that he knows there are two | 100-23 Harding Kain |
+| 311-P3.3.p16.100.002 | The casing from the shot at Tess's window | On the page | in his pocket, his hand on it | 100-32 Chief John Whitford |
+| 100-32.3.p16.600.027 | Chief John Whitford | Acts | starts to ask "Which one of you" and stops | 100-P57 The Kain sitting with the tanks at the docks |
+| 100-32.3.p16.600.028 | Chief John Whitford | Acts | leaves him tied, with one officer, and goes after the masks | 100-P57 The Kain sitting with the tanks at the docks |
+| 100-P58.3.p16.100.001 | The officer Whitford leaves on Kain's lot | On the page | left on the lot | 100-P57 The Kain sitting with the tanks at the docks |
+| 410-24.3.p16.100.001 | Frederick Douglass Bridge | On the page | the van is halfway over when both ends light up | 510-1 The Go Squad |
+| 100-12.3.p16.600.027 | Ahdia Bacchus | Acts | is turned round watching the lights on the lot where they left him | 100-P57 The Kain sitting with the tanks at the docks |
+| 100-32.3.p16.600.029 | Chief John Whitford | Acts | "That's both ends," through the bullhorn, a long way off | 510-1 The Go Squad |
+| 250-P8.3.p16.610.001 | Leta's bullhorn | Used | Tess knows it: "That's Leta's." | 100-19 Tess Whitford |
+| 100-2.3.p16.600.027 | Ruth Carter | Acts | has Leah kill the lights, and counts six of them by touch | 100-21 Leah Turner |
+| 100-2.3.p16.600.028 | Ruth Carter | Acts | "Nobody's out of this van till I say. We're still walking out." | 510-1 The Go Squad |
+| 100-19.3.p16.600.031 | Tess Whitford | Acts | says whose bullhorn it is and not whose voice | 100-32 Chief John Whitford |
+| 350-P31.3.p16.100.003 | The pallet strapping that ties Kain at the docks | On the page | cut, with nobody in it | 100-P58 The officer Whitford leaves on Kain's lot |
+| 100-P57.3.p16.200.002 | The Kain sitting with the tanks at the docks | Fact | loose; who cut him free isn't shown |  |
+| 100-P58.3.p16.600.001 | The officer Whitford leaves on Kain's lot | Acts | is watching the bridge and misses it | 410-24 Frederick Douglass Bridge |
+| 100-19.3.p16.600.032 | Tess Whitford | Acts | puts her finger up, down by her knee, where only Leah can see; nothing happens | 100-21 Leah Turner |
+| 710-25.3.p16.100.001 | Gloom Girl jumps off the bridge | On the page | this is the bridge she went off in Book 1 | 100-19 Tess Whitford |
+| 510-1.3.p16.630.001 | The Go Squad | Setup planted | on the bridge with both ends shut; how they get off isn't written yet | 100-32 Chief John Whitford |
 
 ## Not coded
 
-- Move 16, villains: written, not coded yet (coded when the Book 3 thread sends it).

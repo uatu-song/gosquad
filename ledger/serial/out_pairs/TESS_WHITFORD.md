@@ -77,6 +77,7 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 - (not ratified) RUN move 15, villains, sentence 4: Chief John Whitford "I called you." "Keep your blinds shut."
 - (not ratified) RUN move 15, villains, sentence 4: Tess Whitford "I know." Stares at him so he won't look at what Ahdia has in her lap
 - (not ratified) RUN move 15, villains, sentence 4: Chief John Whitford thinks her look is for him
+- (not ratified) RUN move 16, villains, sentence 4: Tess Whitford says whose bullhorn it is and not whose voice
 
 ## The Book 3 test run only. NOT the book, not counted
 

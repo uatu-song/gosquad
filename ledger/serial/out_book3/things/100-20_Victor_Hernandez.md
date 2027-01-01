@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (15)
+## Rulings (16)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-20.3.r00.900.013 | B-0872, changed in part by B-0874 | Ruled | Move 10, squad: to make up for lying to him, Victor takes Korede on a mission: kid friendly, a little risky, an act of revenge (for what was taken at the courthouse steps) but also fun. | Korede Owolowo, The courthouse |
 | 100-20.3.r00.900.014 | B-0874 | Ruled | Asked whether Victor takes Korede on the mission as himself, with Korede still not knowing he is Go Squad: as himself, not as Sable. | Korede Owolowo, The Go Squad |
 | 100-20.3.r00.900.015 | B-0875, changed in part by B-0877 | Ruled | The Secretary of Defense does the thing that worked in Book 2, 'the liquid thing' (Claude's reading: what Victor's vapor plan did at move 27 of Book 2). They extract Eidolon that way, bottled in liquid form, and take it with them to a secret government science facility. Whether this is the move 10, villains scene or a later move is being asked. | Eidolon, The Secretary of Defense, Eidolon as a mist, what FAERIS can detect, The bottle Eidolon is held in, as liquid, The secret government science facility |
+| 100-20.3.r00.900.016 | B-0916 | Ruled | You're still morally dubious. Turn it up. (replaces the steward's: I'm still mad at you. Turn it up.) | Ahdia Bacchus, Exile Island |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 

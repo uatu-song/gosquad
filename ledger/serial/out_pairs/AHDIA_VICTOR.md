@@ -87,6 +87,7 @@ On record between the two themselves: 4 lines from Book 1's pages, 0 from Joe's 
 - [Book 3] [the squad] B-0824 (changed in part by B-0825): They confront her about the absurdity of it; that is the focus of the penthouse meeting. Joe: "We're still on move 2 with that? The focus is the confrontation with Ahdia about the absurdity. Why is that agent doing too much?"
 - [Book 3] B-0825: He berates her at the penthouse meeting. Joe: "He's there, he's berating Ahdia. That's all that's needed."
 - [Book 3] [the squad] B-0843 (changed in part by B-0844): A maybe: they finally talk about the truck night and how they all suddenly got their powers back. Joe: "move 8--the question is to justify Diana in this scene and the trick being she's not mentioned in the narrative. Maybe they're finally talking about the truck night and how they all suddenly got their powers back. So in ..."
+- [Book 3] B-0916: he tells her she's still morally dubious, and to turn the show up Joe: ""I'm still mad at you. Turn it up." change it to "You're still morally dubious. Turn it up.""
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
@@ -96,7 +97,7 @@ On record between the two themselves: 4 lines from Book 1's pages, 0 from Joe's 
 - (not ratified) RUN move 2, squad, sentence 6: Victor Hernandez takes her answer for one more lie
 - (not ratified) RUN move 8, squad, sentence 9: Victor Hernandez leaves a hand on her shoulder a second longer than he needs
 - (not ratified) RUN move 8, squad, sentence 9: Victor Hernandez still doesn't believe her, and leaves the hand there
-- (not ratified) RUN move 16, squad, sentence 1: Victor Hernandez "I'm still mad at you. Turn it up."
+- (not ratified) RUN move 16, squad, sentence 1: Victor Hernandez "You're still morally dubious. Turn it up." (Joe's line)
 - (not ratified) RUN move 16, squad, sentence 1: Ahdia Bacchus on people dancing where a dictator ruled: "See? Happy." Turns the TV off
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them

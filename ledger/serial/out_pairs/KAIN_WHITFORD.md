@@ -81,6 +81,9 @@ On record between the two themselves: 8 lines from Book 1's pages, 5 from Joe's 
 - (not ratified) RUN move 12, villains, sentence 4: Chief John Whitford locks him in, clips the only key to his belt and sits down against the door
 - (not ratified) RUN move 12, villains, sentence 4: Chief John Whitford afraid to be in the room with the man who had his daughter shot at, and guards him
 - (not ratified) RUN move 13, villains, sentence 1: Chief John Whitford lets him out of the cell in the morning
+- (not ratified) RUN move 16, villains, sentence 3: Harding Kain rings to have the bridge shut and his people kept off the lot
+- (not ratified) RUN move 16, villains, sentence 3: Chief John Whitford "Yes, sir." Doesn't say who he's standing with
+- (not ratified) RUN move 16, villains, sentence 3: Chief John Whitford keeps from him that he knows there are two
 
 ## The Book 3 test run only. NOT the book, not counted
 
