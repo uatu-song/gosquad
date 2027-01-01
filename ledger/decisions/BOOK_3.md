@@ -2603,3 +2603,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Ahdia burning out is exactly what Bellatrix has been plotting and pushing for through the whole trilogy.
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-BELLATRIX
+
+## 2027-01-01: the CR-8 scene is meant for Book 3 (B-1045)
+
+**Joe, verbatim:** "Card 'Is the CR-8 scene, where Ahdia transcends and faces Bellatrix again, meant for Book 3?' (Nothing gets written yet. You'll be shown where it could go in Book 3 first.): Yes, Book 3"
+
+**Ruled:** The CR-8 scene, where Ahdia transcends and faces Bellatrix again, is meant for Book 3. Where in Book 3 is not set; nothing is written yet, and Joe is to be shown where it could go first. Joe's own words on the scene are B-1040, B-1042 and B-1043 (filed under Book 2 before B-1044 took it out of Book 2).
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-BELLATRIX; amends B-1044
