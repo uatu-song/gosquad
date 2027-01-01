@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 261 in force, filed under Book 3. 4 replaced.
+- Rulings coded: 261 in force, filed under Book 3. 5 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -18,7 +18,7 @@
 | 100-12 | Ahdia Bacchus | 64 | 8 | 49 |
 | 100-16 | Ben Bukowski | 14 | 1 |  |
 | 100-19 | Tess Whitford | 63 | 2 | 6 |
-| 100-20 | Victor Hernandez | 17 | 3 | 1 |
+| 100-20 | Victor Hernandez | 18 | 3 | 1 |
 | 100-21 | Leah Turner | 18 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 28 | 2 | 13 |
@@ -184,7 +184,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 26 | 3 | 10 |
+| 510-1 | The Go Squad | 27 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -217,6 +217,7 @@
 | 710-7 | Freezing time costs Ahdia something | 1 |  |  |
 | 710-13 | Kain collects artifacts | 1 |  |  |
 | 710-26 | Victor and Leah | 2 | 1 |  |
+| 710-P1 | The march | 1 |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1 |  |  |
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
@@ -228,6 +229,7 @@
 | 710-P53 | Ahdia tries to take Kain and gets a decoy | 3 | 1 |  |
 | 710-P54 | Kain suddenly escalates |  | 1 |  |
 | 710-P72 | Leah is rounded up and held | 1 |  |  |
+| 710-P78 | Leah's knee puts her out | 1 |  |  |
 | 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 |  | 1 |
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
 | 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 3 |  |  |
@@ -243,7 +245,7 @@
 | 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 1 |  |  |
 | 710-P169 | Eidolon speaks, through Ryu's interface | 2 |  |  |
 | 710-P170 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | 1 |  |  |
-| 710-P172 | Go Squad arrive at the march in style | 3 |  |  |
+| 710-P172 | Go Squad arrive at the march in style | 4 |  |  |
 | 710-P173 | Moves 15 to 18 run as one unbroken night | 6 |  |  |
 
 ## 720 Story: secrets
@@ -535,7 +537,7 @@
 - B-0947 (changed in part by B-0948): At move 16 the Go Squad arrive at the march, in style: a dramatic superhero entrance. Replaces the docks as the setting for move 16, squad.
 - B-0948: Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant.
 - B-0949: Joe took the line for the night: after the squad's entrance at move 16, Whitford turns on them and shuts the bridge; they get out under it and leave the marchers behind; Eidolon's mist finds them on the bank; Ahdia stops it and they head back; then the hall. Everything after 16 up to 18 happens in rapid succession, not over hours. The docks and tanks scene and the Academy stop drop out.
-- B-0950: Asked 'Is Leah masked at the hall?': no. Leah is injured, a non-combatant.
+- B-0951: Leah is suited up with the squad that night. She is a tough as nails derby girl; she is limping, but that is not enough to sideline her, despite how much Victor wishes she would sit out. Replaces 'injured, non-combatant' (B-0950) and changes 'out of costume' at the hall (B-0926).
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -654,3 +656,4 @@ About method, tone or the book as a whole.
 - B-0904: Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalists. He doesn't know what to make of it immediately (replaced by B-0905)
 - B-0911: The docks (Kain's lot where the warehouse burned down), as Ahdia's steward answered when Joe said 'ask ahdia where the location is'. Joe took the docks; the night, the masks and the machine being kept there are the steward's, not ruled. (replaced by B-0947)
 - B-0928: Not an actual bottle. Joe meant the verb 'to bottle'. Something less weird: a canister, some kind of gas container. (replaced by B-0938)
+- B-0950: Asked 'Is Leah masked at the hall?': no. Leah is injured, a non-combatant. (replaced by B-0951)
