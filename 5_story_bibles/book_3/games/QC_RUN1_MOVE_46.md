@@ -2,8 +2,6 @@
 
 File numbers count halves. Earlier: `QC_RUN1_MOVE_45.md` is move 23, squad (the same steps, a few minutes before); `QC_RUN1_MOVE_44.md` is move 22, villains ("I let you be told that nobody fired").
 
-**DRAFT. The author's still adding to it. Not for the raters or the codex yet.**
-
 **When:** a few minutes later. Then Korede's stream, and the march.
 
 ## The board
