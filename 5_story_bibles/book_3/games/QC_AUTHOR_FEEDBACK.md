@@ -262,3 +262,5 @@ Told that what the shackle is wasn't given. Joe (Jan 1, 12:02 AM, B-0940): "Some
 Learn: the shackle is a remote regulator on the body. It is what the three take.
 Asked: in Book 2 you had him in a body with the mist still coming off him ("He can still possess the mist as a sentient invisible vessel that emanates from him."). Does that still hold in Book 3? Joe (Jan 1, 12:03 AM, B-0941): "yes iyes"
 Learn: body and mist both. The fog in moves 16 to 18 can stay as what comes off him; the body has to be somewhere in each of those scenes or accounted for.
+Joe (Jan 1, 12:04 AM, B-0942): "the logic can be that "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled." The logic is that if they just do what they did last time, he'll chill out. This is not the same entity. This one has tasted fire and pain."
+Learn: the squad's mistake is mercy built on Book 2's ending. They free him expecting the one who let go. The line in quotes is Joe's.

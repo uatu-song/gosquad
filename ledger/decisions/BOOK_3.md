@@ -1777,3 +1777,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked whether Book 2's ruling still holds in Book 3 ('He can still possess the mist as a sentient invisible vessel that emanates from him.'): yes. He is embodied and the mist still comes off him.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0933
+
+## 2027-01-01: move 15, squad: why they take the regulator (B-0942)
+
+**Joe, verbatim:** "the logic can be that "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled." The logic is that if they just do what they did last time, he'll chill out. This is not the same entity. This one has tasted fire and pain."
+
+**Ruled:** Their logic: he is not bad, he is being controlled; if they do what they did last time he will calm down. They are wrong: this is not the same entity, this one has tasted fire and pain.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA; amends B-0939
