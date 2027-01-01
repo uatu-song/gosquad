@@ -1543,7 +1543,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Tess Whitford | Tess, Gloom Girl, Gloomy, Glooms | 100-19 | book1/things/100-19_Tess_Whitford.md; book2/things/100-19_Tess_Whitford.md; book3/things/100-19_Tess_Whitford.md; book3/run/RUN.md |
 | Tess's armor |  | 220-11 | book1/things/220-11_Tess_s_armor.md; book2/things/220-11_Tess_s_armor.md |
 | Tess's bad exit plan |  | 750-81 | book1/things/750-81_Tess_s_bad_exit_plan.md |
-| Tess's blunder, out of rage and grief |  | 710-P190 | book3/things/710-P190_Tess_s_blunder_out_of_rage_and_grief.md; book3/run/RUN.md |
+| Tess's blunder, out of rage and grief |  | 710-P190 | book3/things/710-P190_Tess_s_blunder_out_of_rage_and_grief.md |
 | Tess's CADENS belt of smoke and flash |  | 314-5 | book1/things/314-5_Tess_s_CADENS_belt_of_smoke_and_flash.md |
 | Tess's camera at the stop |  | 750-29 | book1/things/750-29_Tess_s_camera_at_the_stop.md |
 | Tess's depression and medication |  | 750-17 | book1/things/750-17_Tess_s_depression_and_medication.md |

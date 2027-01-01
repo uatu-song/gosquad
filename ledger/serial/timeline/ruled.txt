@@ -273,7 +273,7 @@ e r_b3m50 T5.2970.040 ruled | Kain strikes the ring, Eidolon blankets the city, 
  b B-1029 B-1006 B-0985 B-0986 B-0992
  w kain,eidolon,ruth,ahdia,tess,ben,victor
 e r_b3m51 T5.2970.050 ruled | The suits come back for about a minute; Tess could take Kain's ring, and hits Kain first | Book 3, move 26, squad; ratified
- b B-1031 B-0990
+ b B-1031
  w ruth,ahdia,tess,ben,victor,kain,eidolon
 e r_b3final T5.2980.010 ruled | The final confrontation: Gloom Girl unmasks to her father, and the people are saved | moves 24 to 28 are the confrontation (B-1004), moves 24 to 26 are taken, and this moment has no move set; Caledonia knows what happened, the rest of the country gets Kain's version (B-1000)
  b B-0993 B-0994 B-0995 B-0996 B-0999 B-1000 B-1004

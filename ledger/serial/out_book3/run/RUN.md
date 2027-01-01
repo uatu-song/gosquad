@@ -2689,7 +2689,7 @@ Story time T5.2970.040 (on the timeline). Ratified By Joe on 2027-01-01, beats 1
 
 ## Move 26, squad: ratified
 
-Story time T5.2970.050 (on the timeline). Ratified By Joe on 2027-01-01, the whole half with "Take it" (B-1031). What Joe ruled: Diana acts here without anyone knowing (B-0793, B-0992); she winds the five suits back about a minute, suits only, no people; Ruth, Ahdia and Tess go for Kain; Tess could take the ring and hits him first; the suits stop (B-1031); Tess's blunder is out of rage and grief (B-0990). Diana's part is a planning note and never on the page. The players' picks, which Joe accepted with the whole: what's said; who goes and who stays; the rail; the hooked elbow; the swing; his hand over the ring; and that nobody had worked out what the ring did before this. About a minute after the suits give out.
+Story time T5.2970.050 (on the timeline). Ratified By Joe on 2027-01-01, the whole half with "Take it" (B-1031). What Joe ruled: Diana acts here without anyone knowing (B-0793, B-0992); she winds the five suits back about a minute, suits only, no people; Ruth, Ahdia and Tess go for Kain; Tess could take the ring and hits him first; the suits stop (B-1031). Diana's part is a planning note and never on the page. The players' picks, which Joe accepted with the whole: what's said; who goes and who stays; the rail; the hooked elbow; the swing; his hand over the ring; and that nobody had worked out what the ring did before this. About a minute after the suits give out.
 
 1. The suits come back on, one at a time, and not evenly. Somebody gets a breath, and then a knee under them. "About time," Victor tells his.
    Known by: Ahdia, Ruth, Tess, Ben, Victor.
@@ -2734,7 +2734,7 @@ Story time T5.2970.050 (on the timeline). Ratified By Joe on 2027-01-01, the who
 | 340-10.3.b26.100.006 | Kain's rings | On the page | at his side; all she has to do is take it | 100-19 Tess Whitford |
 | 100-23.3.b26.240.008 | Harding Kain | Mind | nothing in his face, watching a whole street go quiet | 190-P1 The marchers |
 | 100-19.3.b26.600.074 | Tess Whitford | Acts | hits him first, one swing with a hand that won't close, hardly a slap | 100-23 Harding Kain |
-| 710-P190.3.b26.100.001 | Tess's blunder, out of rage and grief | On the page | she hits him and doesn't take the ring | 340-10 Kain's rings |
+| 100-19.3.b26.200.010 | Tess Whitford | Fact | the ring was there to take, and she doesn't take it. The half quotes Joe's "rage and grief" line here; B-0990 puts Tess's blunder at move 28, squad | 340-10 Kain's rings |
 | 100-23.3.b26.600.057 | Harding Kain | Acts | puts his other hand over the ring | 100-19 Tess Whitford |
 | 100-23.3.b26.620.081 | Harding Kain | Knows | the ring is what they want | 340-10 Kain's rings |
 | 220-P12.3.b26.100.005 | The squad's basic protections against Eidolon's fear and pain, none of them impervious | On the page | the suits stop | 510-1 The Go Squad |

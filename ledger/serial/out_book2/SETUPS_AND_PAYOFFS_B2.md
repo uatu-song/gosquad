@@ -6,9 +6,9 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
-| No payoff yet | 20 |  | 7 | 27 |
+| No payoff yet | 21 |  | 7 | 28 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
-| Pays off in a later book | 63 |  | 1 | 64 |
+| Pays off in a later book | 62 |  | 1 | 63 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -21,7 +21,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 
 ## Joe's own (162)
 
-### No payoff yet (20)
+### No payoff yet (21)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -43,6 +43,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P183 The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | "Ben started it with who's your sergeant, son?" (B-0977)<br>"I know what it's like. To be used as a weapon." (B-0984)<br>"This isn't effective enough, just another drop in the bucket of appeal." (B-0987) | **ruling B-0977** "Ben started it" [Book 3] [reader's pick] | **ruling B-0984** "you still always have a choice" [Book 3] [reader's pick] | open | Joe's idea, worded as one ("If anything", "could"). Any humanity in that body is the soldier's, never Eidolon's. Ben asks it at move 17, villains, once: Joe says not to repeat it (B-0982). The plan Joe took (B-0983) had the soldier show twice, both times because of Ben; as written he shows once, at move 17, villains, and the second time nothing comes back. Ben's second try is Joe's line (B-0984), at move 22, squad; the Book 3 thread placed it there. He says it and it doesn't get through; it's one of several appeals (B-0987). |
 | 710-P185 Eidolon becomes more and more articulate across the books | "Eidolon will become more and more articulate" (B-0979) | **ruling B-0979** "more and more articulate" |  | open | For the whole series, across several books of growth, ending in "the eloquence from extradimensional awareness and wisdom". For now, in Book 3, Ryu's interface is what lets him communicate (B-0981). Joe's sentence says "they"; the codex keeps "he", per Joe's own later ruling on the body. |
 | 720-P46 How Bellatrix has access to Kain | "Bellatrix's access to Kain needs to be explained here." (B-0989) | **ruling B-0603** "She gives him a tool" [reader's pick] |  | open | For move 24, villains. Joe points at the woman in the Book 1 epilogue as a maybe ("Maybe there's something there"); not settled. |
+| 710-P190 Tess's blunder, out of rage and grief | "Whatever it is, it's out of rage and grief." (B-0990) | **ruling B-0783** "Webb kills Leta" [Book 3] | **ruling B-1031** "Tess could take the ring and hits him first" [Book 3] [reader's pick] | open | B-0990 puts the blunder at move 28, squad. At move 26, squad Tess hits Kain and doesn't take the ring, and that half quotes the same words of Joe's. Whether that's the blunder, or move 28 is, isn't settled. |
 | 710-P191 The protesters stand as the squad's king in the final confrontation | "center the protesters as the pressure point" (B-0993) | **ruling B-0975** "nobody leaves" [Book 3] [reader's pick] |  | open | Joe's "at least for this purpose". Moves 24 to 28; no scene is placed yet. |
 | 720-P47 Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version | "the rest of the country are subject to Kain's propaganda about what happened" (B-1000) | **ruling B-0976** "anti Go Squad propaganda" [Book 3]<br>**ruling B-0999** "The whole country was watching Caledonia" [Book 3] |  | open | Joe's words. No scene shows it yet, and how Kain's version differs isn't said. |
 
@@ -91,7 +92,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P146 The squad's powers come back at the truck, and they think it is Ahdia | "they suddenly have all their powers and they say "Ahdia, it's her, she's back!"" (B-0660) | **ruling B-0660** "the squad's powers depending on Ahdia"<br>**ruling B-0660** "Ruth's realization that together they are unbeatable" | **ruling B-0843** "the squad are finally talking about the truck night" [Book 3] | **ruling B-0660** "the coordinated stop"<br>**ruling B-0660** "the joy that turns when Ruth finds Ahdia out cold in front of the island show" | No beat. It is Ahdia Prime, and nobody sees her. |
 | 710-P147 Korede's stream is why Tess kills the cameras | "no videos. Tess kills every camera" (B-0669)<br>Joe's answer: "agree" (B-0671) | **ruling B-0671** "Korede's million views" | **ruling B-0669** "Tess cuts the cameras at the arena"<br>**ruling B-0808** "Tess reminds them she blinded all the cameras" [Book 3] | **ruling B-0669** "the unmasking at 31 to 32 leaves no record" | Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking. |
 
-### Pays off in a later book (63)
+### Pays off in a later book (62)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -141,7 +142,6 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P187 Eidolon's final rage fear, on the march that persists | "The march that persists, they're the ones who are the victims of Eidolon's final rage fear" (B-0985) | **ruling B-0975** "nobody leaves" [Book 3] |  | **ruling B-0985** "victims of Eidolon's final rage fear" [Book 3] | The march at the end of move 23, villains is the setup. It threatens to kill everyone or leave them as zombie husks. It comes at move 25, villains (B-1029). The Exile Island stream on every screen is what ends Eidolon as a weapon (B-0168, B-0980). |
 | 710-P188 Kain changes from killing the voters he can't convert to making them mindless | "Can they still vote? Yeah? Then they leave me no choice." (B-0620)<br>"he changes his approach to make them mindless" (B-0986) | **ruling B-0618** "Kain wants to kill the protesters" |  | **ruling B-0986** "he has Eidolon make them mindless" [Book 3] | Set up in Book 2, where he wants them dead because they can still vote (B-0618, B-0620); in Book 3 he changes his approach. It's what Eidolon's final rage fear is for (B-0985). No move set. |
 | 710-P189 Tess takes Kain's hair in front of the cameras (move 24, squad) | "I think it has to be something else of Kain's." (B-1005)<br>"Behind him, Gloom Girl does the thing to steal his hair." (B-1010) | **Book 1 5:30** "fake hair" [reader's pick]<br>**Book 1 7:42** "least convincing hair-hat" [reader's pick]<br>**ruling B-0888** "it is a clone" [Book 3] |  | **ruling B-1009** "hooks Kain's fake hair off with two fingers, on camera" [Book 3]<br>**ruling B-1010** "Gloom Girl steals his hair" [Book 3] | On the page of move 24, squad. Kain's double sits without hair at move 12, squad ("Hair?"). Joe first suggested the ring (B-0988, replaced by B-1005). Joe has taken the whole of move 24, squad (B-1020). |
-| 710-P190 Tess's blunder, out of rage and grief | "Whatever it is, it's out of rage and grief." (B-0990) | **ruling B-0783** "Webb kills Leta" [Book 3] |  | **ruling B-1031** "Tess could take the ring and hits him first" [Book 3] | At move 26, squad. Joe took the whole half (B-1031). |
 | 710-P192 The whole squad nearly wiped out, where Diana acts | "then the whole team wipeout threat should happen then" (B-0992) | **ruling B-0793** "on its last move, 26" [Book 3] [reader's pick] | **ruling B-1029** "the five go down or nearly" [Book 3] [reader's pick] | **ruling B-1031** "winding the five suits back about a minute" [Book 3] | Joe took both moves as shown (B-1029, B-1031). Diana isn't seen, and nobody knows. Shown at move 25, villains and move 26, squad. |
 | 710-P193 Gloom Girl unmasks to her father: "look around. . . dad." | "We can, sure. But look around. . . dad." (B-0994) | **ruling B-0666** "Kain, Whitford and the Secretary do not know who the squad are" |  | **ruling B-0994** "She unmasks to him" [Book 3] | Joe's own exchange. That it's Whitford who speaks, and to Gloom Girl, is "maybe" and "probably". A dramatic thing follows and isn't said. No move set. |
 | 710-P194 Whitford comes with cops, the National Guard, the crowd weapons and jets | "jets flying overhead loudly" (B-0995) | **ruling B-0619** "Whitford agrees to crowd weapons" |  | **ruling B-0995** "unethical weapons the Secretary of Defense has authorized" [Book 3] | Joe's words, for the final confrontation. No move set. |

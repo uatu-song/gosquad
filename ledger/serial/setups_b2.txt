@@ -1218,8 +1218,8 @@ N For move 24, villains. Joe points at the woman in the Book 1 epilogue as a may
 = tessblunder|710|Tess's blunder, out of rage and grief
 J B-0990 "Whatever it is, it's out of rage and grief."
 S* B-0783@3 Webb kills Leta
-P* B-1031@3 Tess could take the ring and hits him first
-N At move 26, squad. Joe took the whole half (B-1031).
+R B-1031@3 Tess could take the ring and hits him first
+N B-0990 puts the blunder at move 28, squad. At move 26, squad Tess hits Kain and doesn't take the ring, and that half quotes the same words of Joe's. Whether that's the blunder, or move 28 is, isn't settled.
 = squadking
 J B-0993 "center the protesters as the pressure point"
 S B-0975@3 nobody leaves

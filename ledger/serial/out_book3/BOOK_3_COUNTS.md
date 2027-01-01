@@ -459,7 +459,7 @@
 | 920-P256 | Event: Kain opens the courthouse doors on five Brutes with Kain's face and sends them at the march | 6 |  |  |
 | 920-P257 | Event: Ruth yells "Ambulance!", the march pulls over, and the Brutes run up an empty road | 3 |  |  |
 | 920-P258 | Event: Kain strikes the ring, Eidolon blankets the city, and the five go down with everybody else | 5 |  |  |
-| 920-P259 | Event: The suits come back for about a minute; Tess could take Kain's ring, and hits Kain first | 2 |  |  |
+| 920-P259 | Event: The suits come back for about a minute; Tess could take Kain's ring, and hits Kain first | 1 |  |  |
 
 ## Every ruling filed under Book 3
 

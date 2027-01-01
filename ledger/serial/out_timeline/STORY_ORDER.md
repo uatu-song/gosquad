@@ -2262,7 +2262,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2970.050** The suits come back for about a minute; Tess could take Kain's ring, and hits Kain first (920-P259; ruled)
 - Placed by: Book 3, move 26, squad; ratified
-- Rulings: B-1031, B-0990
+- Rulings: B-1031
 - Part of it, off the page: Ruth Carter, Ahdia Bacchus, Tess Whitford, Ben Bukowski, Victor Hernandez, Harding Kain, Eidolon
 
 ## T5.2980
