@@ -2219,8 +2219,8 @@
   "fixed": "A long-range piece that has sat at home all book comes out for the first time and points at the squad's strongest piece. A mistake: there was something stronger to do, and the squad are let off. A thinking move.",
   "beat": [
    [
-    "A few nights after the fence, late, in the burned lab under the TRIOMF building. The Secretary has worked out whom to ask. Every week the city got worse, Kain did better.",
-    "The board: Kain's first move in the book. Timing a little high: the same week the heart starts. Notice low: nobody upstairs knows there's a light on.",
+    "A few nights after the fence, late, in the burned lab under the TRIOMF building. The Secretary has worked out whom to ask. Every week the city got worse, Kain did better. Kain makes him ask twice. The Secretary comes down carrying a fire extinguisher, and stands it by the elevator. Nobody mentions it.",
+    "The board: Kain's first move in the book. Timing a little high. Notice low: nobody upstairs sees them.",
     [
      "Kain",
      "Secretary of Defense"
@@ -2228,15 +2228,15 @@
    ],
    [
     "The Secretary lays down his page of emergency calls. They climb all day, drop once in the evening, climb again, and late that night they stop. Kain lays his poll numbers beside it. They go flat the same night. \"It was a gift,\" Kain says. \"It broke.\" He doesn't say who gave it.",
-    "Joe: \"maybe because the poll numbers aren't climbing like they used to.\" Charisma high. Regard for Bellatrix low, and it drops 1.",
+    "Joe: \"maybe because the poll numbers aren't climbing like they used to.\" Regard for Bellatrix low, and it drops 1.",
     [
      "Kain",
      "Secretary of Defense"
     ]
    ],
    [
-    "One tank is lit. In it is a man's shape, burned black. The eyelids are gone, so the eyes are always open. The scientists have its heart going, but it won't wake. What did it live on? the Secretary asks. Fear, Kain says. Nobody has fed it.",
-    "Joe: \"the body burned.\" Skill high: they got a heart beating in that. Luck high: this one tank held.",
+    "There's a tank with a man's shape in it, burned black. There's still what looks like smoke from the fire, along the floor at the back. Kain moves two fingers. Reed, his aide, comes smiling and puts his hand on the tank's rail. Everybody watches the body. Behind them the smoke comes across the floor, against the fans, and goes up Reed's sleeve.",
+    "Joe: \"The body is not Eidolon. The \"vapor\" is.\" Skill high: Kain wakes it by calling over the one man in the room who's afraid.",
     [
      "Kain",
      "Secretary of Defense",
@@ -2245,8 +2245,8 @@
     ]
    ],
    [
-    "Reed, Kain's aide, has stayed by the elevator since they came down. Kain moves two fingers. Reed comes, smiling, and puts his hand on the tank's rail. The eyes move to Reed.",
-    "Nerve high. Book 1: the two fingers that called the four officers.",
+    "Reed goes down on his knees. He says his hand is burning. Each time he cries out, there's more of it, up to Kain's belt. Kain doesn't step back. He's delighted. Then, \"Enough.\" He raps the tank with his ring. He's talking to the body.",
+    "Joe: \"Eidolon understands pain in addition to fear and now he wants both.\" \"he doesn't control it.\" Nerve high. Insight a little low.",
     [
      "Kain",
      "Secretary of Defense",
@@ -2255,8 +2255,8 @@
     ]
    ],
    [
-    "Reed goes down on his knees, holding his wrist. He says his hand is burning. Each time he cries out, the water in the tank climbs, until it comes over the rim and onto Kain's shoes. The shape is taking up more room than it did.",
-    "Joe: \"Eidolon understands pain in addition to fear and now he wants both.\" Cost a little low: an aide's hand and a pair of shoes, for now.",
+    "The Secretary lets off the extinguisher into the smoke. It flinches, and comes down on the concrete as black water. The water runs to Reed. They hold a glass bottle in the way until the floor is dry.",
+    "Joe: \"Secdef does the thing that worked in book 2, the liquid thing. They extract eidolon that way, bottled in liquid form\". Luck high: the one man who could stop it is in the room.",
     [
      "Kain",
      "Secretary of Defense",
@@ -2265,34 +2265,35 @@
     ]
    ],
    [
-    "Kain is delighted. Then, \"Enough.\" He raps the glass with his ring. The eyes stay on Reed.",
-    "Joe: \"what revives is something else, something worse, and he doesn't control it.\" Insight a little low: he thinks the rail was hot. Trust in Bellatrix high: he's sure it will do what it's for.",
+    "Kain asks where he got that. Whitford's people saw it done, in the street, the night of the march. A man in a mask. They both know that means the Go Squad, and neither knows who. Kain knows there were masks in this room that same night. He doesn't mention it.",
+    "The board: a mistake. There was something stronger to do, and the squad are let off.",
     [
      "Kain",
-     "Secretary of Defense",
-     "Reed",
-     "Two scientists"
-    ]
-   ],
-   [
-    "The Secretary puts his own hand on the rail. It's cold. He doesn't say so.",
-    "He has a hand in this, and he's the one who notices.",
-    [
      "Secretary of Defense"
     ]
    ],
    [
-    "In the elevator, going up, Reed opens his hand. There isn't a mark on it. It's still burning.",
-    "Joe: \"The fear centers of the brain can now also impact the pain centers.\"",
+    "The Secretary doesn't ask if he can take it. Kain looks at the bottle, and at the burned room he'd have to keep it in. He turns his ring half a turn. \"Go ahead,\" he says, pleasantly. When the Secretary reaches for the empty extinguisher, Kain's hand is already on it. \"Leave that.\"",
+    "Joe: \"This gives SecDef an edge over Kain but Kain only bears it to bide his time.\" Charisma high: he's so pleasant about it that the Secretary thinks he doesn't mind much. Trust in Bellatrix high: he's sure the thing is worth waiting for.",
     [
+     "Kain",
+     "Secretary of Defense",
      "Reed",
      "Two scientists"
+    ]
+   ],
+   [
+    "The bottle is the size of a wine bottle, and Reed needs both arms. In the car the road is flat, and the water stands higher on the side by his bad hand. The Secretary asks Reed if he could march on a foot that felt like that. No, Reed says. They stop at a gate with no sign on it, and somebody takes it inside. Reed unwraps his hand. There isn't a mark on it. It's still burning.",
+    "Joe: \"take it with them to secret government science facility.\" \"The fear centers of the brain can now also impact the pain centers.\" Cost a little low: an aide's hand, and the bottle, for now.",
+    [
+     "Secretary of Defense",
+     "Reed"
     ]
    ]
   ],
   "rests_on": "The page of emergency calls, what the Secretary wanted after the fence, and Eidolon letting the city go before the lab burned.",
   "rests_why": "Moves 6 and 9, villains, and the end of Book 2.",
-  "honors_to": "Eidolon is awake, he's bigger than he was, and he didn't stop when Kain told him to.",
+  "honors_to": "Eidolon is awake, and he's in the Secretary's hands, in a place nobody names. He isn't calm or any smaller. The Secretary has the edge over Kain, and Kain is waiting.",
   "honors_to_why": "The board: this piece does great damage at 13 and 14, then is lost.",
   "present": [
    "Secretary of Defense",
@@ -2302,7 +2303,105 @@
   ],
   "rulings": [
    "\"I'm just imagining that Kain got his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to. But what revives is something else, something worse, and he doesn't control it.\"",
-   "\"Can we edit the SecDef to be part of reviving Eidolon. He sees the benefit of weaponizing fear. He's Donald Rumsfeld.\""
+   "\"Can we edit the SecDef to be part of reviving Eidolon. He sees the benefit of weaponizing fear. He's Donald Rumsfeld.\"",
+   "\"The body is not Eidolon. The \"vapor\" is.\"",
+   "\"Secdef does the thing that worked in book 2, the liquid thing. They extract eidolon that way, bottled in liquid form, take it with them to secret government science facility.\"",
+   "\"This gives SecDef an edge over Kain but Kain only bears it to bide his time.\""
+  ],
+  "open": [],
+  "later": []
+ },
+ "19": {
+  "fixed": "The squad take back on the square where they lost one last turn, and the count is even. A mistake: done this way, it strips cover from in front of their own home side for the rest of the game. A fighting move.",
+  "beat": [
+   [
+    "Victor comes to the penthouse looking for Leah, and finds Korede eating over the sink. The box from the steps is on Korede and Leta's kitchen table, and nobody eats there. He's been drying out the candles, and one stub is in his pocket. \"They ran out of fence, though. They had to park a van.\" \"What kind of van?\" \"Vans have a door on both sides.\"",
+    "Joe: \"Victor comes to the penthouse looking for Leah, finds Korede.\" Victor can't give him the truth, so he wants to give him a good night.",
+    [
+     "Korede",
+     "Victor"
+    ]
+   ],
+   [
+    "\"If you have to be somewhere, say now.\" \"I'm all yours.\" Victor hurries him out. \"Boss gets the doors.\"",
+    "Trust in Victor low: he told Korede he missed the vigil, so Korede half expects him to have somewhere else to be.",
+    [
+     "Korede",
+     "Victor"
+    ]
+   ],
+   [
+    "Korede stops to admire the fence. \"Somebody good did this.\" The clamps face inward, where hands can't get at them.",
+    "Regard for whoever built it high. Trust low, and it drops 1.",
+    [
+     "Korede",
+     "Victor",
+     "Two guards",
+     "People in the square"
+    ]
+   ],
+   [
+    "Victor asks the guard the way to the lot. The guard gets it wrong, and Victor, who has walked it, has to stand there and agree. Nobody has locked the van. Korede slides the near door open, then the far one, and the roof light comes on with him under it. There's a lit doorway in the middle of the fence. Everybody turns round.",
+    "Notice very high, the one big result. Luck a little high: it's unlocked. Insight a little low: he takes Victor's ribs for cold feet.",
+    [
+     "Korede",
+     "Victor",
+     "Two guards",
+     "People in the square"
+    ]
+   ],
+   [
+    "He takes out the last four screws with everybody watching, so neither door will shut. \"It's open.\" Nobody moves. He puts the stub on the top step himself and asks if anybody has a light.",
+    "Skill and nerve a little high. Charisma a little low. Timing a little low: the light came on before he was done.",
+    [
+     "Korede",
+     "Victor",
+     "Two guards",
+     "People in the square"
+    ]
+   ],
+   [
+    "The old man Victor walked to the lot has a light. He climbs through. \"Mind your step, sir,\" says the guard, before he can stop himself. Then they all come, one at a time. Somebody thanks the guard.",
+    "The board: they take back what was taken at move 9. The Secretary loses 2 of morale and 2 of health.",
+    [
+     "Korede",
+     "Victor",
+     "Two guards",
+     "People in the square"
+    ]
+   ],
+   [
+    "On the steps Korede is laughing. \"He missed the vigil,\" he tells the old man, about Victor. \"He's here now.\" This is the square where Victor was beaten. \"Yeah,\" Victor says.",
+    "Regard for Victor high. Victor's morale drops 1: he came to pay off the lie, and the kid has just vouched for it.",
+    [
+     "Korede",
+     "Victor",
+     "Two guards",
+     "People in the square"
+    ]
+   ],
+   [
+    "They walk back. The penthouse door is open a hand's width, with the key still in it and the lights on. Nobody's there, and nothing's been touched. \"I locked it,\" Korede says. He hadn't.",
+    "The board: their own side stands open from here on. Cost a little low, for now. Korede's morale and confidence drop 1: he kept track of four screws and forgot the key.",
+    [
+     "Korede",
+     "Victor"
+    ]
+   ]
+  ],
+  "rests_on": "Victor's lie about the vigil, Leah's key, and the fence that came up a section short.",
+  "rests_why": "Moves 3, 4 and 7, squad, and move 9, villains.",
+  "honors_to": "There are candles on the steps again, and their own door stood open all evening.",
+  "honors_to_why": "The board: the count is even, and the way in to the squad's own side stands open from here on.",
+  "present": [
+   "Two guards",
+   "The old man",
+   "People in the square"
+  ],
+  "rulings": [
+   "\"Victor comes to the penthouse looking for Leah, finds Korede. Victor feels bad about lying to him, wants to make up for it.\"",
+   "\"So to make up for lying to him, he takes Korede on a mission, kid friendly, a little risky, as an act of revenge but also fun.\"",
+   "\"As himself, yeah, not as sable\""
   ],
   "open": [],
   "later": []
