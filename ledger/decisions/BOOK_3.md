@@ -1897,3 +1897,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked in the treatment thread 'Is that your yes on 15 to 18?': yes. Moves 15 to 18, both halves, as rewritten for one night (with Leta's last words, B-0953 to B-0955), are Joe's yes.
 
 **Filed:** book-level; amends B-0949
+
+## 2027-01-01: move 19, squad: Tess's answer taken, provisionally (B-0957)
+
+**Joe, verbatim:** "provisionally, yes"
+
+**Ruled:** Provisional yes to Tess's steward's answer: at first light Tess goes back up as herself and sits with Korede; when Leta is taken they walk to the courthouse, people joining; she tells Ruth on the way 'I told them to switch it off. I was sure.'; on the steps where Webb was let off, Korede says who shot her; Tess says 'Her name's Leta Owolowo. I'm Tess. She's my girlfriend.' and then Isaiah Bennett's name. The words are the steward's, not Joe's.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-KOREDE, ARCS:CHR-RUTH
