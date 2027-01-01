@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 2 so far
 
-173 setups. Joe's own: 139. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
+174 setups. Joe's own: 140. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
@@ -8,7 +8,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 |---|---|---|---|---|
 | No payoff yet | 17 |  | 7 | 24 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
-| Pays off in a later book | 43 |  | 1 | 44 |
+| Pays off in a later book | 44 |  | 1 | 45 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -19,7 +19,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (139)
+## Joe's own (140)
 
 ### No payoff yet (17)
 
@@ -88,7 +88,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P146 The squad's powers come back at the truck, and they think it is Ahdia | "they suddenly have all their powers and they say "Ahdia, it's her, she's back!"" (B-0660) | **ruling B-0660** "the squad's powers depending on Ahdia"<br>**ruling B-0660** "Ruth's realization that together they are unbeatable" | **ruling B-0843** "the squad are finally talking about the truck night" [Book 3] | **ruling B-0660** "the coordinated stop"<br>**ruling B-0660** "the joy that turns when Ruth finds Ahdia out cold in front of the island show" | No beat. It is Ahdia Prime, and nobody sees her. |
 | 710-P147 Korede's stream is why Tess kills the cameras | "no videos. Tess kills every camera" (B-0669)<br>Joe's answer: "agree" (B-0671) | **ruling B-0671** "Korede's million views" | **ruling B-0669** "Tess cuts the cameras at the arena"<br>**ruling B-0808** "Tess reminds them she blinded all the cameras" [Book 3] | **ruling B-0669** "the unmasking at 31 to 32 leaves no record" | Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking. |
 
-### Pays off in a later book (43)
+### Pays off in a later book (44)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -135,6 +135,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P181 Korede's stream after Kain on the steps: "Leta Owolowo." | "He's the one that caught Go Squad on video at the beginning of book 2 so people are tuning in." (B-0973)<br>"Cut to the city marching in force" (B-0974)<br>"Unlike book 1, nobody leaves." (B-0975) | nothing planted yet |  | **ruling B-0973** "kills the stream" [Book 3] [reader's pick] | Move 23, villains, at its end; the new version isn't written yet. Joe ties it back to the video Korede took at the start of Book 2. Then the city marches, with signs for Leta Owolowo next to signs for Isaiah Bennett (B-0974), and a new leader, a random unnamed citizen, stops them and offers the chance to get off, and nobody leaves (B-0975). The Book 3 thread placed the march straight after the stream. |
 | 710-P186 The Exile Island show streamed on every screen, which neutralizes Eidolon | "Last minute idea in a desperate moment." (B-0980) | **ruling B-0980** "a last minute idea in a desperate moment" [Book 3] [reader's pick] |  | **ruling B-0168** "dictator show airing on all screens" [Book 3] | Joe's "I imagine" and "maybe", not settled: that the stream is Ryu's idea, maybe under Jericho's influence, maybe with Bourn's enabling (B-0980). No scene yet. |
 | 720-P45 Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift | "other than that, yes" (B-0983) | **ruling B-0983** "came with Bellatrix's gift in Book 2" [Book 3] |  | **ruling B-0983** "Kain controls Eidolon by his ring" [Book 3] [reader's pick] | New for Book 2, taken by Joe on 2027-01-01. The players' proposal, and Joe's yes to the plan; the words aren't Joe's. She gave Kain Eidolon in Book 2 (B-0602, B-0603) and the ring came with it. No Book 2 shot shows it yet. Which of his rings it is isn't said. Book 1 already has Kain's rings on the page. |
+| 710-P187 Eidolon's final rage fear, on the march that persists | "The march that persists, they're the ones who are the victims of Eidolon's final rage fear" (B-0985) | **ruling B-0975** "nobody leaves" [Book 3] |  | **ruling B-0985** "victims of Eidolon's final rage fear" [Book 3] | The march at the end of move 23, villains is the setup. It threatens to kill everyone or leave them as zombie husks. It isn't placed on a move yet. The Exile Island stream on every screen is what ends Eidolon as a weapon (B-0168, B-0980). |
 
 ### Pays off in a first-draft beat that was only holding a place (5)
 

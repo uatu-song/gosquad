@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (40)
+## Rulings (41)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -46,6 +46,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 195-P4.3.r00.900.038 | B-0982, changed in part by B-0984 | Ruled | Said of "Who's your sergeant, son?": don't repeat it. When Ben reaches the soldier again he does it another way; there are plenty of ways for Ben to try to relate to a fellow soldier. | Ben Bukowski, The soldier whose body Eidolon is put in, a dispensable grunt, The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession |
 | 195-P4.3.r00.900.039 | B-0983 | Ruled | Joe takes the Eidolon plan in notes/EIDOLON_HUMANIZED_BEATS.md as shown to him at 10:17 AM, other than Ben repeating his line (B-0982): Kain controls Eidolon by his ring, which came with Bellatrix's gift in Book 2 (new for Book 2); Eidolon destroys the regulator himself at move 15, squad; under TRIOMF he is Kain's guard and the squad must get past him at move 22, with Ruth holding Kain's ring hand; the soldier shows twice, both from Ben, never speaks, and it doesn't grow; his lines run 'Where does it hurt?', 'There.', 'The one who shot her wasn't afraid.' The taken halves from move 15 on are to be rewritten on it. | Harding Kain, Ben Bukowski, Ruth Carter, The Go Squad, TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything, Kain's rings, Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift, The remote regulator that shackles Eidolon, The soldier whose body Eidolon is put in, a dispensable grunt, The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession, Eidolon is not to be humanized: not brooding, not standing idle, Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan |
 | 195-P4.3.r00.900.040 | B-0984 | Ruled | Joe's own line for Ben, said to Eidolon: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." Placed by the thread as Ben's second reach to the soldier, at move 22, squad, in place of the repeated "son"; Joe did not name the move. | Ben Bukowski, The soldier whose body Eidolon is put in, a dispensable grunt, The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession |
+| 195-P4.3.r00.900.041 | B-0985 | Ruled | The marchers who don't leave (B-0975) are the victims of Eidolon's final rage fear, which threatens to kill everyone or leave them as zombie husks. Kain thinks that will help his polling numbers. Which moves this falls on is not said; the Exile Island stream is what ends Eidolon as a weapon (B-0168, B-0980). | Harding Kain, The marchers, Korede's phone and stream, Exile Island, The city marches in force with Leta's name and Isaiah Bennett's, Eidolon's final rage fear, on the march that persists, The Exile Island show streamed on every screen, which neutralizes Eidolon |
 
 ## Filed elsewhere and naming Book 3 (8, not counted here)
 

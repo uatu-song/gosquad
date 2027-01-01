@@ -26,6 +26,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 9 from Joe's 
 - [Book 3] B-0978 (changed in part by B-0983, still being workshopped): Kain has a way to recall and control him. Still being workshopped. Joe: "The regulator has been destroyed but Kain has a way to recall and control eidolon thanks to Bellatrix. Do with that what you can. We'll keep workshopping it."
 - [Book 3] B-0980 (whose idea it is a maybe): He's Kain's biggest weapon until the Exile Island stream on every screen. Joe: "And remember, he's Kain's biggest weapon until the Exile Island all-screens stream. Ryu's idea, I imagine. Maybe Jericho's influence. Maybe with Bourn's enabling. Last minute idea in a desperate moment."
 - [Book 3] B-0983: Kain controls him by his ring. Under TRIOMF he is Kain's guard. Joe: "other than that, yes"
+- [Book 3] B-0985: Kain thinks Eidolon's final rage fear, on the marchers who don't leave, will help his polling numbers. Joe: "The march that persists, they're the ones who are the victims of Eidolon's final rage fear that threatens to kill everyone or leave them as zombie husks that Kain thinks will help his polling numbers"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

@@ -560,3 +560,4 @@ kaincampaign|710|Kain politicking, with Reed as his campaign manager (for the tr
 eidolonspeech|710|Eidolon becomes more and more articulate across the books||
 allscreens|710|The Exile Island show streamed on every screen, which neutralizes Eidolon||
 ringcontrol|720|Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift||
+finalfear|710|Eidolon's final rage fear, on the march that persists||

@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (41)
+## Rulings (42)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -46,7 +46,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-23.3.r00.900.038 | B-0978, changed in part by B-0983, still being workshopped | Ruled | The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped. Changes the part of B-0865 and B-0867 that says Kain doesn't control what was revived: he didn't at the revival, and now has a way. | Eidolon, Bellatrix, Kain has his scientists revive Eidolon, and what revives is worse, The remote regulator that shackles Eidolon, Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan |
 | 100-23.3.r00.900.039 | B-0980, whose idea it is a maybe | Ruled | Eidolon is Kain's biggest weapon until the Exile Island all-screens stream (B-0168). Joe imagines the stream as Ryu's idea, maybe with Jericho's influence, maybe with Bourn's enabling: a last minute idea in a desperate moment. The three names are Joe's 'I imagine' and 'maybe', not settled. | Eidolon, Dr. Jericho, Director Harriet Bourn, Dr. Ryu Matsuda, Exile Island, The Exile Island show streamed on every screen, which neutralizes Eidolon |
 | 100-23.3.r00.900.040 | B-0983 | Ruled | Joe takes the Eidolon plan in notes/EIDOLON_HUMANIZED_BEATS.md as shown to him at 10:17 AM, other than Ben repeating his line (B-0982): Kain controls Eidolon by his ring, which came with Bellatrix's gift in Book 2 (new for Book 2); Eidolon destroys the regulator himself at move 15, squad; under TRIOMF he is Kain's guard and the squad must get past him at move 22, with Ruth holding Kain's ring hand; the soldier shows twice, both from Ben, never speaks, and it doesn't grow; his lines run 'Where does it hurt?', 'There.', 'The one who shot her wasn't afraid.' The taken halves from move 15 on are to be rewritten on it. | Eidolon, Ben Bukowski, Ruth Carter, The Go Squad, TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything, Kain's rings, Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift, The remote regulator that shackles Eidolon, The soldier whose body Eidolon is put in, a dispensable grunt, The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession, Eidolon is not to be humanized: not brooding, not standing idle, Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan |
-| 100-23.3.r00.900.041 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
+| 100-23.3.r00.900.041 | B-0985 | Ruled | The marchers who don't leave (B-0975) are the victims of Eidolon's final rage fear, which threatens to kill everyone or leave them as zombie husks. Kain thinks that will help his polling numbers. Which moves this falls on is not said; the Exile Island stream is what ends Eidolon as a weapon (B-0168, B-0980). | Eidolon, The marchers, Korede's phone and stream, Exile Island, The city marches in force with Leta's name and Isaiah Bennett's, Eidolon's final rage fear, on the march that persists, The Exile Island show streamed on every screen, which neutralizes Eidolon |
+| 100-23.3.r00.900.042 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 
