@@ -3138,8 +3138,8 @@
   "fixed": "The squad itself moves, for the first time, and takes the piece Kain and Bellatrix share. It's the right move and it comes out about even. From here on the squad is out in the open. A taking move.",
   "beat": [
    [
-    "Ruth has the bottle on the table. \"It's empty. It's been opened before this. And somebody measured it.\" Ahdia: \"He came to where Leta's people live and knocked it down. Let's go to his.\" Ruth's rubbing her wrist. \"Yes. He did all that in one day. He thinks we're home icing it.\" All six go. \"We walk in, and we all walk out. No better place.\"",
-    "Joe: \"ask ahdia where the location is\" and \"ok the docks it is\". Nerve a little low: the wrist.",
+    "The penthouse, Ahdia's show on. \"I'm still mad at you,\" says Victor. \"Turn it up.\" Then the news: people dancing in the street where one of them used to rule. \"See? Happy,\" says Ahdia. Then two generals shelling each other over his chair. She turns the TV off. It's never off.",
+    "Joe: \"it should be a point of discussion, recurring bit, maybe the world is actually happier, but there are also power vacuums that form even bigger problems\".",
     [
      "Ruth",
      "Ben",
@@ -3150,7 +3150,19 @@
     ]
    ],
    [
-    "Kain's lot, where the warehouse burned down. Shipping containers with green light in the seams, and the machine that knocked down the hall. Ruth, to the guards: \"You're cold, and he's paying you to get hurt over warm water. Go home. I haven't looked at your faces.\" They go.",
+    "\"Kain came to where Leta's people live and knocked it down. Let's go to his.\" Ruth's rubbing her wrist. \"Yes.\" All six go. \"If something old starts hurting, say it out loud. Don't be brave at me.\" She hears herself. \"I've got one too,\" she tells Tess. \"After.\"",
+    "Joe: \"ok the docks it is\". Nerve a little low.",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "Kain's lot, where the warehouse burned down. Shipping containers with green light in the seams, and the machine that knocked down the hall. \"You're cold, and he's paying you to get hurt over warm water. Go home. I haven't looked at your faces.\" The guards go.",
     "Charisma high.",
     [
      "Ruth",
@@ -3162,7 +3174,7 @@
     ]
    ],
    [
-    "Tanks the size of a man, full and warm, with nobody in them. They're beds, made up for the morning. Kain's sitting with them. \"You're the one they all look at. What do you want for it? Everybody wants something.\" \"There was a hall. Put it back.\" He doesn't know her voice. Ahdia, low: \"I don't think that's the one from the church.\"",
+    "Tanks the size of a man, full and warm, with nobody in them. They're beds, made up for the morning. \"You're the one they all look at,\" says Kain. \"What do you want for it? Everybody wants something.\" \"There was a hall. Put it back.\" He doesn't know her voice.",
     "Insight and timing high. Regard for Kain low.",
     [
      "Ruth",
@@ -3175,8 +3187,8 @@
     ]
    ],
    [
-    "Ruth gives Tess two minutes to film it. Ben ties Kain too tight, and Victor puts a hand on his shoulder. Ruth shuts off the pumps, and it's the wrong valve. The water takes Tess's feet and the camera, and every floodlight on the lot comes on. \"That's twice,\" says Tess.",
-    "Skill and luck low: the proof's gone again.",
+    "Ruth puts her hand in every tank, to be sure nobody's in there. The last one finds her pulse and thinks somebody's arrived. Every lid comes down, and every light on the lot comes on. Tess grabs for her, and a lid shuts on the camera. \"Leave it,\" says Ruth, and nods to Leah.",
+    "Skill and luck low. By morning there'd be somebody in those beds, so she gives up the proof.",
     [
      "Ruth",
      "Ben",
@@ -3188,7 +3200,7 @@
     ]
    ],
    [
-    "Leah comes past, limping. Victor laces his hands and she goes up into Kain's machine. \"Bring it back with a full tank.\" She leaves the ear protectors hanging. \"Anybody in there?\" She waits for an answer. Nobody waited at the hall. Then she lets out the yell she swallowed, and puts it through all of it.",
+    "Victor laces his hands and Leah goes up into Kain's machine. \"Bring it back with a full tank.\" She leaves the ear protectors hanging. \"Anybody in there?\" She waits for an answer. Nobody waited at the hall. Then she lets out the yell she swallowed, and puts it through all of it.",
     "Their piece is taken. Kain and Bellatrix both lose by it.",
     [
      "Ruth",
@@ -3201,8 +3213,8 @@
     ]
    ],
    [
-    "\"You've no idea what that cost,\" says Kain. Ruth checks the strap on his wrist isn't too tight. Nobody checked hers. They're in the middle of the lot with every light on them. She counts out loud. \"Here,\" says Ahdia. \"Six,\" says Ruth.",
-    "Notice a little high. Cost even: they're out in the open.",
+    "Ruth checks the strap on Kain's wrist isn't too tight. Nobody checked hers. They're in the middle of the lot with every light on them. She counts out loud. \"Here,\" says Ahdia. \"Six,\" says Ruth.",
+    "Notice a little high. Cost even.",
     [
      "Ruth",
      "Ben",
@@ -3214,11 +3226,15 @@
     ]
    ],
    [
-    "\"I've got something for you,\" Ben tells Ruth, on the way out. \"Tonight.\"",
-    "Move 11, squad: what he found about Isaiah Bennett.",
+    "In the car. \"That wasn't the one from the church,\" says Ahdia. \"I still say yours are getting off easy,\" says Ben. \"It's the empty chairs I don't like. Somebody always sits down.\" Then, to Ruth, \"I've got something for you. Tonight.\"",
+    "Exile Island, from Ben's side of it. And what he found about Isaiah Bennett at move 11.",
     [
+     "Ruth",
      "Ben",
-     "Ruth"
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
     ]
    ],
    [
@@ -3239,7 +3255,9 @@
   ],
   "rulings": [
    "\"ask ahdia where the location is\"",
-   "\"ok the docks it is\""
+   "\"ok the docks it is\"",
+   "\"my point is it's not being used\"",
+   "\"it should be a point of discussion, recurring bit, maybe the world is actually happier, but there are also power vacuums that form even bigger problems\""
   ],
   "open": [],
   "later": []
