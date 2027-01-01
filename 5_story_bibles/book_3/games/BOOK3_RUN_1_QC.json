@@ -1477,7 +1477,8 @@
   "25",
   "26",
   "27",
-  "28"
+  "28",
+  "29"
  ],
  "26": {
   "Theme": [
@@ -1634,6 +1635,26 @@
    {
     "score": 8.0,
     "reasons": "1. Trust in Bellatrix (+8, up 2) is an act now: he writes the door down without asking how she knows and is in the car before she rings off (beat 1), and the rise has its cause in \"Right where she said\" (beat 4). 2. The health loss happens inside the half: the hum goes through Ryu and Bourn (beat 9). Their morale lands at beats 15 and 17. 3. Bellatrix's morale loss is read, with a reason, and Kain's three drops are named together. 4. Small, still list only: Kain being \"less sure of himself\" (this body is gone by beat 13 and the one at dinner isn't shown), and regard for Ryu, -5. 5. Ryu's morale loss leans on his copy of himself. That is on record (AR-Ryu, Book 1, per his dossier), but it is in no beat and not under \"Rests on.\""
+   }
+  ]
+ },
+ "29": {
+  "Theme": [
+   {
+    "score": 9.0,
+    "reasons": "1. Pain as something the powerful use is in beats 1 to 3, with a polite man, a tap and a count (B-0863, B-0864, B-0870), and in beat 12's \"Then it wasn't.\" 2. Beats 4 to 7 answer it with no powers and nobody alone: Ahdia puts her hand on it beside his, Tess has the crowd without being looked at, and Leta says \"Hold on to somebody.\" 3. Beats 8, 9 and 13 have the win be the loss, with him going home with the ones who hurt, which is the shape Joe gave the game (B-0690). 4. Beat 10 closes what Leta said at move 14, squad (\"I don't know where to tell them to go\"): they stay because they choose to. 5. Held down by beat 11: Tess has seen this before and says only that it shouldn't stay in the street. Her secret now keeps a warning from hundreds of people, and that this is why she holds back is said only in \"Who knows what.\""
+   }
+  ],
+  "Originality": [
+   {
+    "score": 8.1,
+    "reasons": "1. Beat 3: everybody takes hold of the place that was already sore. Crowd weapons are usually shown as gas, noise or panic. This one shows a street what each person was carrying. 2. Beat 7 takes the weapon without a fight. She puts her hand next to his, hurts with him, and asks what happens at sixty. He doesn't know. 3. Beat 8: heroes letting the monster out by mistake is an old turn. Doing it by turning a tap the wrong way while trying to shut it, and then feeling better and calling it done (beat 9), makes the relief the bad sign. 4. Beat 13, the water leaving at the feet of the ones who hurt, is a new way for a threat to spread, and beat 11's wet shoes set it up in plain sight. 5. Familiar: walking against a fleeing crowd (beat 4), and a burning hand without a mark (beat 12), which is Reed's from move 10, beat 14. On the Secretary it's earned, because he's the one who kept asking what …"
+   }
+  ],
+  "Fits the board": [
+   {
+    "score": 8.0,
+    "reasons": "1. The right piece goes, and all three who hold the taking pawn do the taking: Ahdia at the handle, Tess with the crowd, Leta in front of them (beats 4 to 7). 2. It finishes the chain it began: pushed at from move 5, cornered by the crowd at move 14, taken here. Beat 1 opens on that crowd. 3. It costs the two who hold the piece what it should: the Secretary loses the bottle, and Eidolon \"comes out thinner than he went in\". 4. Wrong fact in \"The board\": \"the first thing they've taken from that side.\" 10 gxf4 took the Secretary's pawn (the courthouse steps, QC_RUN1_MOVE_19.md). This is the first of their strong pieces to go. 5. \"The piece that got them there has nothing covering it\" is right: after the capture nothing of the squad's guards b6, and two pawns can take on it. It is only in the note; the page shows them safe, apart from a man who \"can say three women\". 6. Short of higher: on t…"
    }
   ]
  }
