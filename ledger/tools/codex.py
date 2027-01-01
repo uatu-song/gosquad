@@ -287,7 +287,19 @@ def do_find(codes, q):
             print(f"    {c(v['code'].ljust(26), 'cyan')} {str(v.get('name',''))[:48]}")
     else:
         print(c(f"  {q!r} is filed under NO code.", "yel"))
-        print(c("    If it matters, it needs one. If it doesn't, it shouldn't be in the prose.", "dim"))
+        print(c("    If it matters and isn't in the numbered codex below either, it needs one.", "dim"))
+
+    # the numbered codex, every book, with the everyday words for each thing (ledger/serial/find.py)
+    import os
+    fp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "serial", "out_find", "FIND.md")
+    rows = [l for l in open(fp, encoding="utf-8") if l.startswith("| ") and ql in l.rsplit("|", 2)[0].lower()] if os.path.exists(fp) else []
+    print()
+    print(c(f"  IN THE NUMBERED CODEX   {len(rows)} things", "bold"))
+    for l in rows[:20]:
+        nm, _, num, pages = [x.strip() for x in l.strip().strip("|").split("|")]
+        print(f"    {c(num.ljust(11), 'cyan')} {nm[:90]}  {c('/mnt/project-files/codex/' + pages.split(';')[0], 'dim')}")
+    if len(rows) > 20:
+        print(c(f"    … {len(rows) - 20} more in {os.path.normpath(fp)}", "dim"))
 
     sites = prose_sites([norm(q)])
     print()
