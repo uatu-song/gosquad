@@ -1537,3 +1537,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The docks (Kain's lot where the warehouse burned down), as Ahdia's steward answered when Joe said 'ask ahdia where the location is'. Joe took the docks; the night, the masks and the machine being kept there are the steward's, not ruled.
 
 **Filed:** book-level
+
+## 2026-12-31: Exile Island dropped after the penthouse: a real gap (B-0912)
+
+**Joe, verbatim:** "That's a real gap. The dictator island thing is real. In previous drafts, the squad gets pushed to brink to the point of retreating to exile Island."
+
+**Ruled:** Joe confirms the gap: the island is in no half after move 2, squad. Joe's note on earlier drafts: the squad is pushed to the brink and retreats to Exile Island. Not yet placed in this run; asked.
+
+**Filed:** book-level
+
+## 2026-12-31: Exile Island is not being used (B-0913)
+
+**Joe, verbatim:** "idk, my point is it's not being used"
+
+**Ruled:** Asked whether the squad retreats to the island in this run, Joe: idk; the point is the island is not being used. The retreat is not set. The island should be in use in the halves.
+
+**Filed:** book-level; amends B-0912
