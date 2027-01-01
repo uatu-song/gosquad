@@ -1,12 +1,12 @@
 # Setups and payoffs, Book 2 so far
 
-170 setups. Joe's own: 136. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
+171 setups. Joe's own: 137. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
-| No payoff yet | 16 |  | 7 | 23 |
+| No payoff yet | 17 |  | 7 | 24 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
 | Pays off in a later book | 41 |  | 1 | 42 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
@@ -19,9 +19,9 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (136)
+## Joe's own (137)
 
-### No payoff yet (16)
+### No payoff yet (17)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -41,6 +41,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P165 The power vacuums left by the missing dictators | "maybe the world is actually happier, but there are also power vacuums that form even bigger problems" (B-0914) | **ruling B-0914** "power vacuums form even bigger problems" [Book 3] |  | open | In no half of the run yet: the old move 16, squad that used it was rewritten and it's out. The world being happier is a maybe of Joe's. What the bigger problems are is not set. |
 | 710-P180 Kain puts Webb at the top of the courthouse steps to say it himself | "Kain chooses next" (B-0965)<br>"No, just make it so reed first alerts kain that Webb woke" (B-0966)<br>"she brutalized him. She's done. Maybe Ruth as her champion" (B-0967)<br>"She goes not in costume." (B-0968)<br>"But I will tell you where you can go squat." (B-0969)<br>"Kain" (B-0970) | **ruling B-0966** "put in a wheelchair at the top of the courthouse steps" [Book 3] [reader's pick] |  | open | Move 23, squad; written, cleared and not ratified. Only Reed first alerting Kain that Webb woke is Joe's own. The rest is Kain's steward's ten lines, which the Book 3 thread read Joe's message as taking. Tess doesn't go; Ruth goes up the steps for her, as herself, not in costume, and nothing in the scene plays on anyone recognizing her (B-0967, B-0968). It ends with Kain shouting after her and her answer, in Joe's words (B-0969, B-0970); the lines don't say Kain has proof. What Webb says is for Webb's steward. Ruth taking his pulse and her four questions are the players' picks; the Book 3 thread reads Joe's no to the costume as leaving them standing. |
 | 710-P183 The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession | "Ben started it with who's your sergeant, son?" (B-0977) | **ruling B-0977** "Ben started it" [Book 3] [reader's pick] |  | open | Joe's idea, worded as one ("If anything", "could"). Any humanity in that body is the soldier's, never Eidolon's. Ben asks it at move 17, villains. No payoff named. The ratified halves that play it otherwise, 29 to 44, stay coded as they are until they're rewritten. |
+| 710-P185 Eidolon becomes more and more articulate across the books | "Eidolon will become more and more articulate" (B-0979) | **ruling B-0979** "more and more articulate" |  | open | For the whole series, across several books of growth, ending in "the eloquence from extradimensional awareness and wisdom". In Book 3 he first speaks through Ryu's interface. Joe's sentence says "they"; the codex keeps "he", per Joe's own later ruling on the body. |
 
 ### Payoff ruled, no beat yet (40)
 

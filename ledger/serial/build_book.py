@@ -174,6 +174,7 @@ def gather(N):
     for r in J('BOOKS'):
         if r.get('source')!='ruling':continue
         b=re.match(r'BK-(\d+)',r['code']);bk,lb=bookof(r['id'],b[1]) if b else ('','')
+        if bk=='series':b=None;bk=''   # a whole-series ruling filed under one book (books.txt)
         if bk!=str(N) and (bk or N!=2):other+=1;continue
         ids.add(r['id'])
         if r.get('superseded_by'):gone.append(r);continue

@@ -42,7 +42,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 195-P4.3.r00.900.034 | B-0977, part of it a maybe | Ruled | Any humanity in that body is the soldier's, the one they did this to, never Eidolon's. Ben started it with "Who's your sergeant, son?" (move 17, villains), and that could cause the slightest crack in the Eidolon possession. | Ben Bukowski, The soldier whose body Eidolon is put in, a dispensable grunt, Eidolon is not to be humanized: not brooding, not standing idle, The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession |
 | 195-P4.3.r00.900.035 | B-0978, still being workshopped | Ruled | The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped. | Harding Kain, Bellatrix, The remote regulator that shackles Eidolon, Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan |
 
-## Filed elsewhere and naming Book 3 (7, not counted here)
+## Filed elsewhere and naming Book 3 (8, not counted here)
 
 - B-0168: Eidolon is not removed in Book 2; his presence lingers. He is only neutralized by Ahdia's dictator show airing on all screens during the climax of Book 3.
 - B-0189: Move 21, Eidolon's bait: Victor saves Leah by going through citizens. It is a cost the community director pays to prove to Leah that they won't lose each other. It eats him up afterwards and can follow him into Book 3.
@@ -51,5 +51,6 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 - B-0859: The problem behind the Book 3 Eidolon misreading: nobody knows what Ruth said to make Eidolon let go at the lab at the end of Book 2. It is to be written now. Joe asked for the Ruth player to say what she thinks she said. Nothing is decided yet.
 - B-0873: The body is not Eidolon. The vapor (the mist) is. Said of move 10, villains of the Book 3 run, where the players had a burned body in a tank as the thing that wakes and hurts.
 - B-0876: Asked whether 'the liquid thing' is what Victor's vapor plan did to Eidolon in Book 2: yes, that's the liquid thing. So the Book 2 plan that worked on the vapor turns it to liquid, and the Secretary uses the same method in Book 3 to extract and bottle Eidolon (B-0875).
+- B-0979 (filed as Book 3, for the whole series): Series arc, stated during Book 3: Eidolon becomes more and more articulate over several books, until he speaks with the eloquence of extradimensional awareness and wisdom. (Joe wrote 'they' here; B-0511-era ruling has Eidolon as he.)
 
-24 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
+25 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

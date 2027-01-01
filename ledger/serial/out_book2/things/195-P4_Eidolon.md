@@ -45,7 +45,7 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.880.003 | ruling B-0138 | Holds piece | third piece | Book 2: Black's a-pawn |
 | 195-P4.2.r00.640.002 | ruling B-0168 | Pays off | "neutralized by Ahdia's dictator show" (named by Joe) (happens in Book 3) |  |
 
-## Rulings (114)
+## Rulings (115)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -163,6 +163,7 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.900.112 | B-0860 | Ruled | The Ruth player's answer on what she said to make Eidolon let go ('They're not in here.'; she gives him Firas and the place where he isn't; 'The one you're missing isn't there. Let go of them.') is 'kinda beautiful' and has to be saved for when prose writing starts. Saved at ledger/drafts/RUTH_ON_WHAT_SHE_SAID_TO_EIDOLON.md. Not prose, not ratified wording. | Ruth Carter, Firas Bacchus |
 | 195-P4.2.r00.900.113 | B-0873, series | Ruled | The body is not Eidolon. The vapor (the mist) is. Said of move 10, villains of the Book 3 run, where the players had a burned body in a tank as the thing that wakes and hurts. | Eidolon as a mist, what FAERIS can detect, Eidolon's human body |
 | 195-P4.2.r00.900.114 | B-0876 | Ruled | Asked whether 'the liquid thing' is what Victor's vapor plan did to Eidolon in Book 2: yes, that's the liquid thing. So the Book 2 plan that worked on the vapor turns it to liquid, and the Secretary uses the same method in Book 3 to extract and bottle Eidolon (B-0875). | Victor Hernandez, Eidolon as a mist, what FAERIS can detect, The Secretary of Defense |
+| 195-P4.2.r00.900.115 | B-0979, series, filed as Book 3, for the whole series | Ruled | Series arc, stated during Book 3: Eidolon becomes more and more articulate over several books, until he speaks with the eloquence of extradimensional awareness and wisdom. (Joe wrote 'they' here; B-0511-era ruling has Eidolon as he.) | Eidolon becomes more and more articulate across the books, Eidolon speaks, through Ryu's interface |
 
 ## First draft, only holding a place, counted apart (5)
 

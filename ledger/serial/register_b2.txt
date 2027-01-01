@@ -558,3 +558,4 @@ letamarch|710|The city marches in force with Leta's name and Isaiah Bennett's||
 namesigns|350|The signs with Leta Owolowo's and Isaiah Bennett's names||
 newleader|100|The new leader of the movement, an unnamed citizen||
 kaincampaign|710|Kain politicking, with Reed as his campaign manager (for the treatment polish)||
+eidolonspeech|710|Eidolon becomes more and more articulate across the books||

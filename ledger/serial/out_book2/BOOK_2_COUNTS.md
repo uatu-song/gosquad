@@ -4,7 +4,7 @@
 - First-draft shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 829 in force (563 for Book 2, 266 for the series). 30 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 830 in force (563 for Book 2, 267 for the series). 30 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 357 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -156,7 +156,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 195-P1 | The whole being Eidolon is torn from | move 19 9 | 6 | 3 |  |  | 1 | 1 | 1 |  | 1 |  | 1 | 2 | 1 |  |  |  | 1 |
 | 195-P2 | The other colours, scattered when fear is torn out | tearing 6 | 2 |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |
 | 195-P3 | The city's dogs | move 13 6 | 2 |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |
-| 195-P4 | Eidolon | hall afterward 1 | 19 | 114 | 3 |  | 2 |  |  |  |  | 1 | 2 | 7 | 6 | 5 | 2 | 1 | 3 |
+| 195-P4 | Eidolon | hall afterward 1 | 19 | 115 | 3 |  | 2 |  |  |  |  | 1 | 2 | 7 | 6 | 5 | 2 | 1 | 3 |
 | 195-P5 | The Helminth |  |  | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect |  |  | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
@@ -701,9 +701,10 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-P147 | Korede's stream is why Tess kills the cameras |  |  |  |  |  |  |  |  |  |  |
 | 710-P153 | Webb kills Leta |  |  | 1 |  |  |  |  |  |  |  |
 | 710-P164 | Exile Island is set up early in Book 3 and has to come back through the book |  |  |  |  |  |  |  |  |  |  |
-| 710-P169 | Eidolon speaks, through Ryu's interface |  |  |  |  |  |  |  |  |  |  |
+| 710-P169 | Eidolon speaks, through Ryu's interface |  |  | 1 |  |  |  |  |  |  |  |
 | 710-P171 | They think Eidolon will let go the way he did last time, and he isn't the same |  |  |  |  |  |  |  |  |  |  |
 | 710-P174 | Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky |  |  |  |  |  |  |  |  |  |  |
+| 710-P185 | Eidolon becomes more and more articulate across the books |  |  | 1 |  |  |  |  |  |  |  |
 
 ## 720 Story: secrets
 

@@ -23,3 +23,4 @@
 = AR-0812|6|7|filed as Book 6 before the split
 = AR-0813|6|7|filed as Book 6 before the split
 = RL-0199|6|7|filed as Book 6 before the split
+= B-0979|3|series|filed as Book 3, for the whole series

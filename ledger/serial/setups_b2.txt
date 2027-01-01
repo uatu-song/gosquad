@@ -1168,3 +1168,7 @@ N Move 23, villains, at its end; the new version isn't written yet. Joe ties it 
 J B-0977 "Ben started it with who's your sergeant, son?"
 S B-0977@3 Ben started it
 N Joe's idea, worded as one ("If anything", "could"). Any humanity in that body is the soldier's, never Eidolon's. Ben asks it at move 17, villains. No payoff named. The ratified halves that play it otherwise, 29 to 44, stay coded as they are until they're rewritten.
+= eidolonspeech
+J B-0979 "Eidolon will become more and more articulate"
+S* B-0979 more and more articulate
+N For the whole series, across several books of growth, ending in "the eloquence from extradimensional awareness and wisdom". In Book 3 he first speaks through Ryu's interface. Joe's sentence says "they"; the codex keeps "he", per Joe's own later ruling on the body.
