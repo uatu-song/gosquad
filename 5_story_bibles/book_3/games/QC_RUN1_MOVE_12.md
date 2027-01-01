@@ -9,7 +9,7 @@ Black's f8 bishop, chased a second time, steps back from a5 to b6 and settles. T
 Cost high (+5). Notice low (-5). Insight low (-4). Luck low (-4). Skill a little high (+3). Nerve a little high (+3). Charisma a little low (-1). Timing even. The dice between Eidolon and him, and the changes to Eidolon's numbers that came with them, aren't read, because Eidolon is gone until Kain brings him back.
 
 ## The story reading
-- **Want:** the Secretary wants to stop losing to Bourn, to wait out his last weeks where nobody can push him, and to have a look at the steps.
+- **Want:** the Secretary wants to stop losing to Bourn, to wait out the rest of his time where nobody can push him, and to have a look at the steps.
 - **Where and when:** his oversight office inside police headquarters in Caledonia, after hours, a few nights after Bourn's call. He's in town for golf.
 - **Does:**
   1. His guard on the door lets him in and doesn't say anything. Only the lieutenant is still at his desk.
