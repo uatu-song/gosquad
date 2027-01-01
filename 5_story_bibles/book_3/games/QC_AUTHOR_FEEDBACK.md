@@ -423,3 +423,6 @@ Asked whether Tess takes Kain's ring at move 24, squad. Joe (Jan 1, 11:21 AM, B-
 Learn: a capture on the board doesn't have to be an object changing hands; it can be a man's attention.
 
 Joe (Jan 1, 11:23 AM, B-1006): "The fear and pain that Eidolon blankets the city in. Kain feels it too, bleeding from his nose and eyes, but standing unperturbed, because he's a clone and this clone he made specifically without pain receptors."
+
+Joe (Jan 1, 11:23 AM, B-1007): "The team game planned for this, but could only manage basic protections, nothing that's impervious. Lots of moving parts here we need to keep track of."
+Learn: keep one page of every moving part of the ending, in his words, with what's unset marked.
