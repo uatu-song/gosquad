@@ -1177,3 +1177,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** What brings Eidolon back: his body burned in the lab fire at the end of Book 2 (Kain's burn). Eidolon now understands pain in addition to fear, and he wants both.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0861
+
+## 2026-12-31: Eidolon tweaked for Book 3: he feeds on pain (B-0863)
+
+**Joe, verbatim:** "I think, let's tweak him for this book. I guess he feeds on fear, which isn't something I made up but since it's all over the words, we'll keep it. Now he feeds on pain, which is a terrifying concept. Not to kill people but to inflict pain and whatever that emits from people, it's feeding him and turning him into some horrible entity that's growing and needs more. By the end of the book, everybody in Caledonia is experiencing excruciating pain until the Exile Island streaming"
+
+**Ruled:** Eidolon is tweaked for Book 3. That he feeds on fear is not something Joe made up, but since it is all over the words it is kept. Now he also feeds on pain: not to kill people but to inflict pain, and whatever that emits from people feeds him and turns him into a horrible entity that is growing and needs more. By the end of the book everybody in Caledonia is experiencing excruciating pain, until the Exile Island streaming (which is what undercuts him, B-0168, B-0349).
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0862
