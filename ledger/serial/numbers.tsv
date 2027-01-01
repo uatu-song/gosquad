@@ -262,6 +262,7 @@
 190	P29	drycustomers		The customers at the dry cleaner's
 190	P30	courtguards		The oversight office's guards at the courthouse
 190	P31	marchers3		The people Leta brings to the courthouse steps
+190	P32	kainscientists		Kain's scientists
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -1290,6 +1291,7 @@
 710	P147	killcameras		Korede's stream is why Tess kills the cameras
 710	P148	dinnertext		Tess leaves her father's dinner text unanswered
 710	P149	eidolonfury		Eidolon comes back with a fury, wanting pain as well as fear
+710	P150	eidolonrevive		Kain has his scientists revive Eidolon, and what revives is worse
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

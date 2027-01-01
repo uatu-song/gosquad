@@ -390,31 +390,21 @@ Story time T5.2910.040 (provisional, not on the timeline). Cleared: passed the b
 | 100-19.3.p05.600.009 | Tess Whitford | Acts | puts her palm over the lens of a customer filming Ahdia's slippers, and asks for ID | 100-12 Ahdia Bacchus |
 | 100-19.3.p05.500.010 | Tess Whitford | Relationship | covers the lens for her | 100-12 Ahdia Bacchus |
 
-## Move 5, villains: cleared, not ratified
+## Move 5, villains: thrown out by Joe, to be rewritten
 
 Story time T5.2910.045 (provisional, not on the timeline). Cleared: rewritten after Joe threw out the first version (B-0856); passed the board, Joe has not read it, not ratified; closing time, the same night as Tess and Ahdia at the club door.
 
-1. Closing time at the club door. Something with no body comes up the street. The last customers stiffen as it goes by. It closes on Tess's back, fast. She turns round and sees a street.
-   Known by: Eidolon, Tess.
-2. She looks at Leta's name on her phone. That's the fear, and her hand starts to shake. Then one of the dancers wants walking to her car. Tess puts the phone and the hand in her pocket and goes to work, and his hold goes down with it.
-   Known by: Eidolon, Tess.
-3. So he picks the dancer. She knows the steps behind her are Tess's, and she walks faster anyway. She gets in and locks the car, and won't look at Tess through the glass.
-   Known by: Eidolon, Tess, The dancer.
-4. Tess bolts the club door, then checks the bolt. He's across the street, facing it.
-   Known by: Eidolon.
+1. ~~Closing time at the club door. Something with no body comes up the street. The last customers stiffen as it goes by. It closes on Tess's back, fast. She turns round and sees a street.~~
+   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+2. ~~She looks at Leta's name on her phone. That's the fear. Her hand starts to shake, and then it burns, as if she'd picked up a hot pan. Then one of the dancers wants walking to her car. The burning stops at once. There's no mark. Tess puts the phone and the hand in her pocket and goes to work.~~
+   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+3. ~~So he picks the dancer, and goes straight for the hurt. There's a pain between her shoulder blades, like a point being pushed in. She knows the steps behind her are Tess's, and she walks faster anyway. She gets in and locks the car, and won't look at Tess through the glass.~~
+   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+4. ~~Tess bolts the club door, then checks the bolt. He's across the street, facing it, and a little higher off the ground than when he came.~~
+   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 195-P4.3.p05.600.001 | Eidolon | Acts | with no body, closes fast on Tess's back at closing time | 100-19 Tess Whitford |
-| 100-19.3.p05.600.010 | Tess Whitford | Acts | turns round and sees a street | 195-P4 Eidolon |
-| 410-P27.3.p05.100.001 | The strip club where Tess works | On the page | the last customers stiffen as he goes by | 195-P4 Eidolon |
-| 100-19.3.p05.240.005 | Tess Whitford | Mind | looks at Leta's name on her phone; that is the fear, and her hand starts to shake | 100-P2 Leta Owolowo |
-| 100-19.3.p05.600.011 | Tess Whitford | Acts | puts the phone and the hand in her pocket and walks a dancer to her car | 100-P41 The dancer Tess walks to her car |
-| 195-P4.3.p05.200.001 | Eidolon | Fact | only gets the hand; his hold goes down when she goes to work | 100-19 Tess Whitford |
-| 195-P4.3.p05.600.002 | Eidolon | Acts | drops Tess and picks the dancer | 100-P41 The dancer Tess walks to her car |
-| 100-P41.3.p05.600.001 | The dancer Tess walks to her car | Acts | walks faster though she knows the steps are Tess's; locks the car and won't look at her | 100-19 Tess Whitford |
-| 100-19.3.p05.600.012 | Tess Whitford | Acts | bolts the club door, then checks the bolt | 410-P27 The strip club where Tess works |
-| 195-P4.3.p05.100.001 | Eidolon | On the page | across the street, facing the door | 410-P27 The strip club where Tess works |
 
 ## Move 6, squad: cleared, not ratified
 
@@ -455,35 +445,23 @@ Story time T5.2910.035 (provisional, not on the timeline). Cleared: passed the b
 | 100-P9.3.p06.500.001 | Diana (Ahdia Prime) | Relationship | helps her in secret | 100-21 Leah Turner |
 | 100-21.3.p06.600.011 | Leah Turner | Acts | finds the phone still in her shoe and leaves it there | 330-21 Leah's phone |
 
-## Move 6, villains: cleared, not ratified
+## Move 6, villains: thrown out by Joe, to be rewritten
 
 Story time T5.2920.040 (provisional, not on the timeline). Cleared: rewritten after Joe threw out the first version (B-0856); passed the board, Joe has not read it, not ratified; after Leah's evening in the Beetle, the day isn't stated.
 
-1. Leah's derby team at practice. She's in shoes, walking the others through a drill. The pack closes round her and she drops. She can't get a breath. Her fear is being held down with nobody coming.
-   Known by: Eidolon, Leah, The team.
-2. A teammate reaches down for her, and he takes her too. Her fear is that she has just wrecked Leah's knee again. She pulls her hand back. So now nobody is coming.
-   Known by: Eidolon.
-3. One song ends, and another plays all the way through. The rest stay where they are, waiting for the one who's nearest.
-   Known by: The team.
-4. Leah gets up in stages, alone. He puts everything into her and it isn't enough. The teammate still can't touch her. She pushes Leah's bag across to her with a skate.
-   Known by: Leah, The team.
-5. He sinks in under the benches, and waits.
-   Known by: Eidolon.
+1. ~~Leah's derby team at practice. She's in shoes, walking the others through a drill. The pack closes round her and she drops. Her fear is being held down with nobody coming. Her knee hurts the way it did the day it was wrecked, and her ribs hurt as if somebody were standing on them.~~
+   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+2. ~~A teammate reaches down for her, and he takes her too. Her fear is that she has just wrecked Leah's knee again. The nearer her hand gets to Leah, the more it hurts. She pulls it back. So now nobody is coming.~~
+   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+3. ~~One song ends, and another plays all the way through. The rest stay where they are, waiting for the one who's nearest.~~
+   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+4. ~~Leah gets up in stages, alone. He puts everything into her and it isn't enough, and the pain stops. The teammate still can't touch her. She pushes Leah's bag across to her with a skate.~~
+   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+5. ~~He sinks in under the benches, and fills the whole length of them. He waits. Nobody sits there to unlace.~~
+   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-21.3.p06.100.005 | Leah Turner | On the page | at practice, in shoes, walking her derby team through a drill | 510-3 Caledonia Roller Derby team |
-| 100-21.3.p06.230.002 | Leah Turner | Body | drops and can't get a breath when the pack closes round her |  |
-| 100-21.3.p06.240.003 | Leah Turner | Mind | her fear is being held down with nobody coming | 195-P4 Eidolon |
-| 195-P4.3.p06.600.003 | Eidolon | Acts | turns her fear up and wants her on the floor | 100-21 Leah Turner |
-| 100-P42.3.p06.240.001 | The derby teammate who can't touch Leah | Mind | afraid she has just wrecked Leah's knee again; pulls her hand back | 100-21 Leah Turner |
-| 195-P4.3.p06.600.004 | Eidolon | Acts | takes the teammate too, so nobody is coming | 100-P42 The derby teammate who can't touch Leah |
-| 195-P4.3.p06.200.002 | Eidolon | Fact | thinks, wrongly, that being left alone will finish her | 100-21 Leah Turner |
-| 510-3.3.p06.600.001 | Caledonia Roller Derby team | Acts | stay where they are for more than a song, waiting for the one who's nearest | 100-21 Leah Turner |
-| 100-21.3.p06.600.012 | Leah Turner | Acts | gets up in stages, alone, though he puts everything into her |  |
-| 100-21.3.p06.620.027 | Leah Turner | Knows | knows what this is and takes it for the arena | 195-P4 Eidolon |
-| 100-P42.3.p06.600.001 | The derby teammate who can't touch Leah | Acts | still can't touch her; pushes her bag across with a skate | 100-21 Leah Turner |
-| 195-P4.3.p06.600.005 | Eidolon | Acts | sinks in under the benches, and waits | 510-3 Caledonia Roller Derby team |
 
 ## Move 7, squad: cleared, not ratified
 
@@ -623,33 +601,21 @@ Story time T5.2910.050 (provisional, not on the timeline). Cleared: passed the b
 | 100-2.3.p08.600.010 | Ruth Carter | Acts | is the last to turn up: "Four. I came out here to be by myself." | 510-1 The Go Squad |
 | 100-2.3.p08.600.011 | Ruth Carter | Acts | "Let's go." Nobody has an answer | 510-1 The Go Squad |
 
-## Move 8, villains: cleared, not ratified
+## Move 8, villains: thrown out by Joe, to be rewritten
 
 Story time T5.2920.050 (provisional, not on the timeline). Cleared: rewritten after Joe threw out the first version (B-0856); passed the board, Joe has not read it, not ratified; eleven at night until light, which night isn't stated.
 
-1. A ground-floor apartment, eleven at night. A father locks up and turns away. Something is already inside, behind him. He checks the lock again, then the windows, then the lock. Every night he's afraid somebody will get in and get at his girl.
-   Known by: Eidolon, The father.
-2. By three the father's hands are shaking. He gets a hammer and searches the rooms. He goes back to look at his daughter once more, and her bed is empty. There's a step behind him. He swings round with the hammer up.
-   Known by: Eidolon, The father.
-3. It's her, with a glass of water. "Dad?" The arm stops. Nobody is touched. She runs to the bathroom and locks it.
-   Known by: The father, His daughter.
-4. He puts the hammer down in the hall and shuts himself in his room, away from her. Now he's afraid of himself, and she's afraid of him. Neither was there at eleven. Eidolon feeds on both until it gets light. Neither door opens.
-   Known by: Eidolon.
+1. ~~A ground-floor apartment, eleven at night. A father locks up and turns away. Something is already inside, behind him. He checks the lock again, then the windows, then the lock. In between he stands and listens, and his ears begin to ache. Every night he's afraid somebody will get in and get at his girl.~~
+   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+2. ~~By three the father's hands are shaking, and every small sound hurts. He gets a hammer and searches the rooms. He goes back to look at his daughter once more, and her bed is empty. There's a step behind him. He swings round with the hammer up.~~
+   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+3. ~~It's her, with a glass of water. "Dad?" The arm stops. Nobody is touched. She runs to the bathroom and locks it.~~
+   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+4. ~~He puts the hammer down in the hall and shuts himself in his room, away from her. Now he's afraid of himself, and she's afraid of him. Neither was there at eleven. The arm that held the hammer hurts from the shoulder to the fingers. Her head is sore, where nothing touched her. Eidolon feeds on both until it gets light. Neither door opens.~~
+   WITHDRAWN: Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-P44.3.p08.240.001 | The father who keeps checking the lock | Mind | afraid every night that somebody will get in and get at his girl | 100-P43 The daughter of the father who keeps checking the lock |
-| 100-P44.3.p08.600.001 | The father who keeps checking the lock | Acts | checks the lock, the windows, then the lock again | 195-P4 Eidolon |
-| 195-P4.3.p08.100.002 | Eidolon | On the page | already inside the apartment, behind him, starving | 100-P44 The father who keeps checking the lock |
-| 100-P44.3.p08.230.001 | The father who keeps checking the lock | Body | his hands are shaking by three |  |
-| 100-P44.3.p08.600.002 | The father who keeps checking the lock | Acts | searches the rooms with a hammer, finds her bed empty, and swings round with it raised | 100-P43 The daughter of the father who keeps checking the lock |
-| 313-P2.3.p08.100.001 | The father's hammer | On the page | raised in the father's hand | 100-P44 The father who keeps checking the lock |
-| 100-P43.3.p08.600.001 | The daughter of the father who keeps checking the lock | Acts | "Dad?", with a glass of water; runs and locks herself in the bathroom | 100-P44 The father who keeps checking the lock |
-| 100-P44.3.p08.600.003 | The father who keeps checking the lock | Acts | the arm stops; nobody is touched | 100-P43 The daughter of the father who keeps checking the lock |
-| 100-P44.3.p08.240.002 | The father who keeps checking the lock | Mind | now afraid of himself; shuts himself away from her | 100-P43 The daughter of the father who keeps checking the lock |
-| 100-P43.3.p08.240.001 | The daughter of the father who keeps checking the lock | Mind | now afraid of him | 100-P44 The father who keeps checking the lock |
-| 195-P4.3.p08.600.006 | Eidolon | Acts | feeds on both until it gets light | 100-P44 The father who keeps checking the lock |
-| 195-P4.3.p08.200.003 | Eidolon | Fact | can't make a fear; a man he was holding made two |  |
 
 ## Move 9, squad: cleared, not ratified
 
@@ -696,7 +662,7 @@ Story time T5.2910.060 (provisional, not on the timeline). Cleared: passed the b
 | 100-P2.3.p09.600.011 | Leta Owolowo | Acts | sinks the eight, the white follows it in, and she loses |  |
 | 100-P2.3.p09.600.012 | Leta Owolowo | Acts | "I need you more than ever. I hate that." All she asks is that they don't stop | 510-1 The Go Squad |
 | 100-P2.3.p09.500.005 | Leta Owolowo | Relationship | needs them more than ever, and hates it | 510-1 The Go Squad |
-| 100-21.3.p09.600.013 | Leah Turner | Acts | "I knew. Since the church." (the players' line) | 100-2 Ruth Carter |
+| 100-21.3.p09.600.012 | Leah Turner | Acts | "I knew. Since the church." (the players' line) | 100-2 Ruth Carter |
 | 100-21.3.p09.500.007 | Leah Turner | Relationship | owns up that she knew and hadn't said | 100-2 Ruth Carter |
 | 100-P2.3.p09.600.013 | Leta Owolowo | Acts | "Has anybody seen Tess?" | 100-19 Tess Whitford |
 | 100-P2.3.p09.240.002 | Leta Owolowo | Mind | "The shower's wet when I get home. That's what I get." | 100-19 Tess Whitford |
@@ -737,12 +703,12 @@ Story time T5.2920.060 (provisional, not on the timeline). Cleared: passed the b
 | 190-P30.3.p09.600.001 | The oversight office's guards at the courthouse | Acts | politely point them to a lot past the docks, two miles off | 100-P2 Leta Owolowo |
 | 330-P22.3.p09.100.001 | Isaiah Bennett's photograph from the courthouse steps | On the page | already boxed up | 100-P3 Isaiah Bennett |
 | 330-P21.3.p09.100.001 | The box of candles and Isaiah's photograph | On the page | a guard hands it to Leta | 100-P2 Leta Owolowo |
-| 100-21.3.p09.600.014 | Leah Turner | Acts | shakes the fence until her palms split | 350-P26 The fence around the courthouse square |
-| 100-21.3.p09.230.003 | Leah Turner | Body | her palms split |  |
+| 100-21.3.p09.600.013 | Leah Turner | Acts | shakes the fence until her palms split | 350-P26 The fence around the courthouse square |
+| 100-21.3.p09.230.002 | Leah Turner | Body | her palms split |  |
 | 100-P2.3.p09.600.016 | Leta Owolowo | Acts | carries the box the two miles and hears the crowd peel away behind her | 330-P21 The box of candles and Isaiah's photograph |
 | 100-20.3.p09.600.012 | Victor Hernandez | Acts | gives an old man his shoulder, on ribs that haven't healed | 100-P40 The old man Victor helps on the walk to the docks |
 | 100-2.3.p09.230.001 | Ruth Carter | Body | warms other people's hands until her own won't close |  |
-| 100-21.3.p09.230.004 | Leah Turner | Body | limps the whole way |  |
+| 100-21.3.p09.230.003 | Leah Turner | Body | limps the whole way |  |
 | 410-P32.3.p09.100.001 | The lot past the docks | On the page | no cameras, and nobody walks past | 100-P2 Leta Owolowo |
 | 510-1.3.p09.200.002 | The Go Squad | Fact | they all blame Whitford; nobody asks whose guards they are | 100-32 Chief John Whitford |
 | 100-P2.3.p09.200.001 | Leta Owolowo | Fact | blames Whitford; doesn't know it was the Secretary | 100-76 The Secretary of Defense |

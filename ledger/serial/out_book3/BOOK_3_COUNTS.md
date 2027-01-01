@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 183 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 185 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 24, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -21,7 +21,7 @@
 | 100-20 | Victor Hernandez | 11 | 2 | 1 |
 | 100-21 | Leah Turner | 9 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 11 | 2 | 12 |
+| 100-23 | Harding Kain | 13 | 2 | 12 |
 | 100-32 | Chief John Whitford | 8 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 3 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda | 7 | 1 | 8 |
@@ -48,13 +48,14 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 190-9 | The people of Caledonia | 1 |  |  |
+| 190-P32 | Kain's scientists | 2 |  |  |
 
 ## 195 Beings that are not people
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 3 |  | 41 |
-| 195-P4 | Eidolon | 8 | 5 | 23 |
+| 195-P4 | Eidolon | 10 | 5 | 23 |
 
 ## 210 Tech: FAERIS and its parts
 
@@ -160,6 +161,7 @@
 | 710-P54 | Kain suddenly escalates |  | 1 |  |
 | 710-P72 | Leah is rounded up and held | 1 |  |  |
 | 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 |  | 1 |
+| 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 2 |  |  |
 
 ## 720 Story: secrets
 
@@ -357,10 +359,12 @@
 - B-0854: In B-0853, 'the man himself' who commissioned the hit on Isaiah Bennett is Kain, Bellatrix's stooge.
 - B-0856 (changed in part by B-0858): Asked whether the villains' halves at moves 5, 6 and 8 (Eidolon backing off, fasting, the fitted sheet) should be thrown out, Joe: yes. They are out of the run and to be rewritten with him as the scariest thing in the series. The dice and the board for those halves stand; only the reading changes (B-0746).
 - B-0858 (changed in part by B-0861): Eidolon is still a terrifying concept. In Book 3 he is supposed to return with a fury and be the biggest threat in the book, which is necessary for the ending planned.
-- B-0861 (changed in part by B-0862): Open question for Book 3: what brings Eidolon back with a fury. Joe thinks it has to be something that Kain does. What it is is not decided.
+- B-0861 (changed in part by B-0865): Open question for Book 3: what brings Eidolon back with a fury. Joe thinks it has to be something that Kain does. What it is is not decided.
 - B-0862 (changed in part by B-0863): What brings Eidolon back: his body burned in the lab fire at the end of Book 2 (Kain's burn). Eidolon now understands pain in addition to fear, and he wants both.
 - B-0863 (changed in part by B-0864): Eidolon is tweaked for Book 3. That he feeds on fear is not something Joe made up, but since it is all over the words it is kept. Now he also feeds on pain: not to kill people but to inflict pain, and whatever that emits from people feeds him and turns him into a horrible entity that is growing and needs more. By the end of the book everybody in Caledonia is experiencing excruciating pain, until the Exile Island streaming (which is what undercuts him, B-0168, B-0349).
 - B-0864: Asked whether Eidolon turns up pain already there or can put pain into someone who has none: it doesn't matter, whatever mechanism is ratified will be worked with. The mechanism: the fear centers of the brain can now also impact the pain centers.
+- B-0865 (changed in part by B-0866): Joe imagining ('I'm just imagining'): Kain got his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to. But what revives is something else, something worse, and Kain doesn't control it. This is the something Kain does (B-0861). When in the game it happens, and whether Eidolon is absent before it, is being asked.
+- B-0866: Asked whether Eidolon is gone, hunting nobody, from the lab fire until Kain's scientists bring him back: yes, start over with him. So he is not in the Book 3 run before the revival. The villains' halves at moves 5, 6 and 8 that had him hunting (club door, derby rink, father and hammer, with or without pain) are out; other villains who share those pieces take those moves. The dice and board stand (B-0746). When the revival falls is not yet said.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

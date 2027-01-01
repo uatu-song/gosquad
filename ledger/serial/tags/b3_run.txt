@@ -389,3 +389,16 @@ cleared 18 | T5.2920.060 | passed the board (B-0834), not ratified; the night af
 18.6 docklot on | no cameras, and nobody walks past | leta
 18.6 squad fact | they all blame Whitford; nobody asks whose guards they are | whitford
 18.6 leta fact | blames Whitford; doesn't know it was the Secretary | secdef
+withdrawn 10.1 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+withdrawn 10.2 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+withdrawn 10.3 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+withdrawn 10.4 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+withdrawn 12.1 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+withdrawn 12.2 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+withdrawn 12.3 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+withdrawn 12.4 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+withdrawn 12.5 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+withdrawn 16.1 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+withdrawn 16.2 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+withdrawn 16.3 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else
+withdrawn 16.4 | Joe is starting over with Eidolon: "yes, just start over with him" (B-0866). He is gone until Kain's scientists revive him (B-0865). This half is to be rewritten for someone else

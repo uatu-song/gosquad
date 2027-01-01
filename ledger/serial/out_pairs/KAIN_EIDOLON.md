@@ -16,8 +16,10 @@ On record between the two themselves: 0 lines from Book 1's pages, 9 from Joe's 
 
 ## Later books, NOT yet true at the end of Book 2
 
-- [Book 3] B-0861 (changed in part by B-0862): What brings him back with a fury is something Kain does. Joe: "what bring Eidolon back with a fury? I think it has to be something that Kain does"
+- [Book 3] B-0861 (changed in part by B-0865): What brings him back with a fury is something Kain does. Joe: "what bring Eidolon back with a fury? I think it has to be something that Kain does"
 - [Book 3] B-0862 (changed in part by B-0863): His body burned in the lab fire Kain set; now he wants pain as well as fear. Joe: "the body burned. Eidolon understands pain in addition to fear and now he wants both."
+- [Book 3] B-0865 (changed in part by B-0866): His scientists revive him, maybe over flat poll numbers; what revives is worse, and Kain doesn't control it. Joe: "I'm just imagining that Kain got his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to. But what revives is something else, something worse, and he doesn't control it."
+- [Book 3] B-0866: Gone, hunting nobody, until Kain's scientists bring him back. Joe: "yes, just start over with him"
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

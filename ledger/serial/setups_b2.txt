@@ -1015,13 +1015,17 @@ N An idea of Joe's, not locked. On the surface it is to counter the renewable fu
 = eidolonfury|710|Eidolon comes back with a fury, wanting pain as well as fear
 J B-0862 "the body burned. Eidolon understands pain in addition to fear and now he wants both"
 J B-0861 "I think it has to be something that Kain does"
+J B-0865 "what revives is something else, something worse, and he doesn't control it"
 J B-0863 "By the end of the book, everybody in Caledonia is experiencing excruciating pain until the Exile Island streaming"
 S* B-0862@3 his body burned in the lab fire at the end of Book 2
 S* B-0864@3 the fear centers of the brain can now also impact the pain centers
+S* B-0865@3 Kain got his scientists to revive Eidolon
+R* B-0866@3 Eidolon is gone, hunting nobody, from the lab fire until Kain's scientists bring him back
+P* B-0865@3 something worse, and Kain doesn't control it
 P* B-0858@3 return with a fury and be the biggest threat in the book
 P* B-0863@3 everybody in Caledonia is experiencing excruciating pain
 P* B-0863@3 until the Exile Island streaming
-N The fire is the one Kain sets at the end of Book 2. Joe's tweak is for Book 3. He inflicts pain and does not kill.
+N The fire is the one Kain sets at the end of Book 2. Joe was imagining the revival aloud, then said to start over with him (B-0866). When it happens isn't said. Joe's tweak is for Book 3. He inflicts pain and does not kill.
 = ruthwords|720|What Ruth said to make Eidolon let go
 J B-0860 "that has to be saved for when we start writing prose"
 S* B-0859 what Ruth said to make Eidolon let go

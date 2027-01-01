@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (11)
+## Rulings (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,9 +14,11 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-23.3.r00.900.006 | B-0779 | Ruled | In the actual run Whitford holds the queen that delivers the win to Kain. Joe's reason: it maximizes Tess's pain. (Joe was answering: does Whitford stay on the queen that wins it?) | Chief John Whitford, Tess Whitford |
 | 100-23.3.r00.900.007 | B-0853, changed in part by B-0854, holding idea | Ruled | Isaiah Bennett's tie to the mini sun may need seeding a bit harder in Book 2. Book 3 can bring Ben some much needed heft: his investigation could show Bennett's death was a targeted hit commissioned by 'the man himself' (who that is is being confirmed), on the surface to counter the introduction of the renewable fuel, but actually doing Bellatrix's bidding, if indirectly, to create a dimensional rift that brings her to Earth and the third dimension. Joe's 'could': an idea, not locked. | Ben Bukowski, Bellatrix, Isaiah Bennett, The mini sun, Isaiah Bennett's death was a hit Kain commissioned (Joe's "could"), Webb's killing of Isaiah Bennett |
 | 100-23.3.r00.900.008 | B-0854 | Ruled | In B-0853, 'the man himself' who commissioned the hit on Isaiah Bennett is Kain, Bellatrix's stooge. | Ben Bukowski, Bellatrix, Isaiah Bennett, Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") |
-| 100-23.3.r00.900.009 | B-0861, changed in part by B-0862 | Ruled | Open question for Book 3: what brings Eidolon back with a fury. Joe thinks it has to be something that Kain does. What it is is not decided. | Eidolon |
+| 100-23.3.r00.900.009 | B-0861, changed in part by B-0865 | Ruled | Open question for Book 3: what brings Eidolon back with a fury. Joe thinks it has to be something that Kain does. What it is is not decided. | Eidolon |
 | 100-23.3.r00.900.010 | B-0862, changed in part by B-0863 | Ruled | What brings Eidolon back: his body burned in the lab fire at the end of Book 2 (Kain's burn). Eidolon now understands pain in addition to fear, and he wants both. | Eidolon, Eidolon feeds on pain as well as fear, and inflicts it, The clone lab, Kain's clone factory |
-| 100-23.3.r00.900.011 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
+| 100-23.3.r00.900.011 | B-0865, changed in part by B-0866 | Ruled | Joe imagining ('I'm just imagining'): Kain got his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to. But what revives is something else, something worse, and Kain doesn't control it. This is the something Kain does (B-0861). When in the game it happens, and whether Eidolon is absent before it, is being asked. | Eidolon, Kain's scientists, Kain has his scientists revive Eidolon, and what revives is worse |
+| 100-23.3.r00.900.012 | B-0866 | Ruled | Asked whether Eidolon is gone, hunting nobody, from the lab fire until Kain's scientists bring him back: yes, start over with him. So he is not in the Book 3 run before the revival. The villains' halves at moves 5, 6 and 8 that had him hunting (club door, derby rink, father and hammer, with or without pain) are out; other villains who share those pieces take those moves. The dice and board stand (B-0746). When the revival falls is not yet said. | Eidolon, Kain's scientists, Kain has his scientists revive Eidolon, and what revives is worse |
+| 100-23.3.r00.900.013 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Ahdia Bacchus, Ahdia tries to take Kain and gets a decoy |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 
