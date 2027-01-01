@@ -1,8 +1,8 @@
 # Book 3, actual run. Move 18, squad: 18. Ke2 (the whole squad, out of the fog; the dice are Ryu's)
 
-File numbers count halves. Earlier: `QC_RUN1_MOVE_34.md` is move 17, villains (the far bank); `QC_RUN1_MOVE_33.md` is move 17, squad (off the bridge); `QC_RUN1_MOVE_28.md` is the garage; `QC_RUN1_MOVE_15.md` is the truck spot and the compass.
+File numbers count halves. Earlier: `QC_RUN1_MOVE_34.md` is move 17, villains (the minute before); `QC_RUN1_MOVE_28.md` is move 14, villains (the interface, and what Ryu didn't tell them); `QC_RUN1_MOVE_15.md` is the truck spot and the compass.
 
-**When:** the same minute, which lasts most of an hour for the six of them. Then the Parkour Academy, a few hours before light.
+**When:** the same minute, which lasts long enough for five people to walk up a hill. Then the one after it.
 
 ## The board
 Two of the villains' pieces are on the squad's king, and it steps away again, from f2 to e2. Nothing is taken. It comes out even (+0.1 on a win-chance scale). While the king walks, Leah's pawn stands alone with nothing guarding it, as it has since move 13. Leads to: the villains move next. The move belongs to the whole squad; the dice are Ryu's.
@@ -11,54 +11,51 @@ Two of the villains' pieces are on the squad's king, and it steps away again, fr
 Notice very high (+8). Insight low (-7). Timing high (+5). Skill high (+4). Charisma high (+4). Luck low (-4). Nerve even. Cost even. Nobody's numbers change.
 
 ## The author's words
-On who sets it: "Ruth again". Ruth's steward: "She can't see me, so I say it. 'Ahdia. Yes.' I told her no on the bridge, and Leah and Victor paid for it. This time it's hers, and I trust her with it. Her hand closes and everything stops but us. The fog hangs there. My hands won't open, so we go by the elbows, all six in a line, up the bank and back over the bridge, right past her father and his cars. Nobody's looking for us going home. She holds it to the Academy door and then she's on the mats, grey, with blood on her lip. We're out. Behind us the houses start groaning again. We left them there." Asked if he takes it: "It's basically on autopilot now. Yes."
+On who sets it: "Ruth again". Ruth's steward: "'Ahdia. Yes.' I told her no on the bridge, and Leah and Victor paid for it. This time it's hers, and I trust her with it. Her hand closes and everything stops but us. The fog hangs there. My hands won't open, so we go by the elbows..." Asked if he takes it: "It's basically on autopilot now. Yes." (The Academy, which came after it, is gone.)
+"She can't sit and watch too long so she suits up and jumps off the roof."
+"the momentum should be kept up. the March was supposed to be the chaos that resulted in Leta's death."; "everything after 16 up to 18 happen in rapid succession. Not over the course of hours"
 
 ## The story reading
-- **Who and where:** all six, masked, on the bank, on the bridge and at the Academy. Whitford and his officers, stopped. Ryu, at the truck spot and then at the Academy.
-- **Want:** Ruth wants six people home. Ryu wants to know why a needle moved.
-- **Does:** Ruth says yes, Ahdia spends it, and they walk home past everybody.
+- **Who and where:** the five of them, from the bank up to within sight of the hall. Ryu, on foot. Leah, in the chair, and then not.
+- **Want:** Ruth wants them out of the fog. Tess wants the hall. Ryu wants to know why a needle moved.
+- **Does:** Ahdia stops it, and they walk. She can't hold it all the way.
 
 **How it lands**
-  1. The fog's up to their chests. Ruth can't see Ahdia, and Ahdia can't see her. Ruth knows what it takes off her, and she's the one telling her to spend it. "Ahdia," she says. "Yes."
+  1. Ruth can't see Ahdia, and Ahdia can't see her. Ruth knows what it takes off her, and she's the one telling her to spend it. "Ahdia," she says. "Yes."
   2. Ahdia's hand is closed before Ruth's finished the word. She's glad, and it frightens her how glad.
-  3. Everything stops but the six of them. The fog hangs there. Ruth's hands still won't open, so they go by the elbows, in a line, up out of it. Tess, Ruth, Ahdia, Leah, Victor, and Ben last.
-  4. Leah hops. "Sorry," she says, when she pulls. "Lean," says Victor. It's her bad knee against his good side, and if either of them stops they both go over, so neither does. "Three good legs," he says. "We've had worse."
-  5. The knee's only sore now, and she can hear it click. There's that, and six people breathing, and Ahdia. Leah's the loud one. She doesn't say another word till the Academy.
-  6. Ahdia's going over the general's order, out loud, to keep hold of it. "Two beef and cheddars. Curly fries. No horsey sauce, he's particular about it. And the DVD has to be widescreen." Once she loses her place, and something else comes out. "They had a parade when he disappeared. Now there's three of him." Nobody answers her. "Two beef and cheddars," she says. "Curly fries."
-  7. The bridge, and the line of cars. An officer's stopped halfway out of his, with the door open, in their way. They have to squeeze by. "Excuse us," says Victor.
-  8. Tess's father is at the wheel of the first car. She stops close enough to touch the glass. He looks as if he's waiting up for somebody. Leta's bullhorn is on the seat next to him. Tess wants it, and she leaves it where it is.
-  9. Nobody's asked her. She says it there, at his window, to whoever's got her elbow. "He walked over, and I let go of her hand. Sleeve. Whatever." Then she keeps walking.
-  10. It's Ruth who's got her elbow. Ruth hears it. She's watching Ahdia's lip. The blood starts about level with that window.
-  11. Past the cars Ahdia looks back, once. It's quiet over there. It's only quiet because she's holding it. "Two beef and cheddars," she says. Every one of the other five knows Leta knows who they are. They've had most of an hour. Nobody tells her. She'd lose her place.
-  12. On the home side Ben gets Leah up on his back. "My turn." His shoulders still hurt. Her weight's right on the place, and that helps. He takes Victor's elbow. Leah can see Ahdia from up there. She looks good at something. Leah looks like that on skates.
-  13. The Academy door. Ahdia lets go. She gets as far as the mats and goes down, grey, with blood on her lip. Leah's sorry she was glad for her.
-  14. Ruth's hands open, all at once, and it hurts. She's got two fingers on Ahdia's wrist before she notices that she can.
-  15. Across the river the houses start up again. It's faint from here. "I heard them before," says Victor, in the doorway. "I thought it was just the neighborhood." Nobody says anything. Ruth gets up and goes to the door, and they all think she's going to shut it. She looks round at the six of them. She doesn't go back out, and she leaves it open. Then she's down by Ahdia again. Ben folds his old vest and puts it under Ahdia's head. Then he goes and stands by the door, with the sound. Victor goes to find ice. Leah's on the bench along the far wall with her leg up, by herself.
-  16. In that same minute Ryu's in the road near city hall, on the spot where the truck stopped. He hasn't slept since the garage. He's got the cheap compass on the asphalt. It's said north every night since he bought it. It swings round, and it stays there. He picks it up and goes where it's pointing, on foot, the last of it running.
-  17. He comes in past Ben a few minutes after them, with no tie on. Nobody rang him. "Don't tell me she's sleepy," says Ruth. "Tell me her numbers." He tells her. She's still counting Ahdia's pulse. "It was Eidolon," she says. "He hurts people now. I tried what worked before, and it didn't." Ryu looks round at all of them.
-  18. He's good at this. Collar open, two fingers on the pulse, the blood off her lip with his sleeve. He carries one dose. His hands are steady, and Ruth's aren't. "You can't hold a needle," he says. "I can. Tell me if I do it wrong." She watches him do it. He doesn't do it wrong.
-  19. "Is it still north?" says Ahdia. He shows her. "It's not north. It's you." She looks at his collar. "No tie." "It's not a call," says Ryu. "I was going to call when it isn't—" The injector clicks.
-  20. Tess waits till Ahdia's had some water and kept it down. Then she goes home. She thinks Leta's there.
-  21. Ryu tips the compass one way and then the other. It's jammed. It'll point at that mat now whoever's on it. He thinks he's got his answer, all the same. It was her at the truck, too. She did it asleep. He writes it down, and he underlines it.
-  22. At CADENS a line's gone into the log by itself. A spike, and the minute. Nobody reads that log before he does. He hasn't decided what he'll put next to it.
+  3. Everything stops but the five of them. The fog hangs there. Ruth's hands still won't open, so they go by the elbows, in a line, with Victor over Ben's shoulder. They have to go past him. He's standing in the middle of it with his own hands shut on nothing, and for once somebody can look at him. He's younger than Firas was. He's got a shaving cut. His eyes have stopped on the place where Ruth was. Between his shoulders there's a steel plate, with a handle on it like a toolbox's.
+  4. Ahdia's going over the general's order, out loud, to keep hold of it. "Two beef and cheddars. Curly fries. No horsey sauce, he's particular about it." Halfway up the bank she loses her place. "He'd cut himself shaving," she says. Nobody answers her. "Two beef and cheddars," she says. "Curly fries."
+  5. The chief's car has just come off the bridge, with its nose up the hill. Tess stops close enough to touch the glass. He looks tired. Leta's bullhorn is on the seat next to him. Nobody's asked her. "He walked over, and I let go of her hand," she says, at his window, to whoever's got her elbow. "Sleeve. Whatever." It's Ruth who's got her elbow. Then she keeps walking.
+  6. Up the hill. Ahdia looks back, once. It's quiet down there. It's only quiet because she's holding it. The blood's over her lip, and then it's on her chin. They can see the lights, and the backs of the helmets. They can't see in.
+  7. She goes down in the road, a street short of it, and everything starts.
+  8. Ryu's been in the road by city hall, where the truck stopped, with a cheap compass on the asphalt. It swung round a while ago, and it's been jumping about ever since, and he's been walking where it points. He comes round a corner, and there's nobody there. Then there's five of them. He gets to her as she drops, and he's got her head before it hits the road. The compass is still in his hand.
+  9. Tess doesn't slow down. She's over a wall, and up, and gone. "Ben, go with her!" says Ruth.
+  10. "It talked, Ryu," she says. Her hands have come open, and she's got two fingers on Ahdia's neck. "He's in a soldier. There's a plate on his back, with a handle." Ryu doesn't look up. "That's mine," he says. "It isn't broken. It was only the drones that burned." Then, "It goes both ways." He knew that this evening. Ruth looks at him.
+  11. He puts his jacket under Ahdia's head, and a tissue to her lip, and he counts out loud, so she's got something to follow. "Is it still north?" she says. "It's not north. It's you." "No tie," she says. "I was going to call when it isn't—" says Ryu. There's what looks like a radio, sticking out of her suit. "Good," he says. "You've called somebody."
+  12. At the river he's standing in his own fog, with nobody in it. He turns round. He goes up the middle of the road, past the last few people who are lying in it, and they're sorry he came. He doesn't stop for them. There's a long line of men up there, packed close together and frightened.
+  13. Ben's got as far as the corner, with Victor. He's the one who said half of them stayed, and he kept walking. "Leah?" says Victor. "What've we got?" There's nothing. "It's the radio," he tells Ben. "The stop knocks it out." He gets Ben's arm off him. "Go on." Ben goes. Victor follows along the wall, with one hand on it. "Battlea," he says. "Say something."
+  14. Leah had them on the bank, and then she hadn't got them, and then there was Ahdia, down in the road. There's nobody on Tess's screen but Tess. Leah looks for whoever's nearest to her. Ben's a street behind her, with Victor on his arm. There isn't anybody. There's half a line of police in front of that hall, and the other half coming up the hill behind her. She can't make the drone carry anybody. She can carry herself.
+  15. The boot takes two goes. She straps the skating pad down over the knee as tight as it'll pull, and it holds the knee together. "Leah? What've we got?" says Victor, in her ear. She's got her thumb on the switch. "Tess is on her own," she says. She doesn't press it. He'd ask her nicely. She takes her mask off the hook.
+  16. The ledge. Last time there were five of them. She stands there and counts four, as if somebody's just gone ahead of her. Then she goes off it.
+  17. The chair's still turning. By the elbow of it the general's looking at the door.
 
 **How the dice read (Ryu)**
-- **Notice, very high:** everybody in the room turns round when he comes in, and Ahdia sees there's no tie. And he's the one who notices: a stop nobody else felt turns his needle, and leaves a line in a log only he reads. Whitford, ten feet away, gets nothing.
-- **Insight, low:** he solves the truck night, and he's wrong.
-- **Timing, high:** he's on the one spot in town where he'd see it, on the one night it moves.
-- **Skill, high:** the needle goes in right the first time.
-- **Charisma, high:** Ruth lets him do it, and Ahdia's asking about his compass.
-- **Luck, low:** it jams. He can't check it.
-- **Nerve, even, and cost, even:** his hands are steady because he's done this before, and he's out one dose. What it costs Ahdia is the author's, and it's on the mats. It isn't this roll's.
+- **Notice, very high:** he knows it's his from a plate and a handle. He's got her head before it hits the road.
+- **Timing, high:** he comes round that corner at the only second it would have helped.
+- **Skill, high:** he hasn't got a dose, or anything else, and he keeps her awake with a tissue and counting.
+- **Charisma, high:** "It's not north. It's you."
+- **Insight, low:** there's a radio on her, so he thinks somebody's been called. It's the remote. Nobody has.
+- **Luck, low:** his phone's on his bench.
+- **Nerve, even, and cost, even:** he tells Ruth he knew. He doesn't tell her he kept it from Bourn. She can hear it.
+- **Nobody's numbers change:** he gets there, and it doesn't change anything.
 
-- **The board in the story:** they get out from between the two of them, and nobody's taken. They're no better off and no worse. Everything that was after them is still there, and now it's somebody else's turn.
-- **On Ahdia, without anybody saying it:** she walks six people past a whole street in pain, reciting a prisoner's sandwich order, and the pain's only stopped for as long as she's the one holding it.
-- **What the reader sees:** last time Ruth said no, and two people paid. This time she says yes, and it's one person, and a street.
-- **Who knows what:** Whitford and his officers have an empty van, and nothing else. They were all stopped. Ruth has heard what Tess let go of at the march, and hasn't answered. Ryu knows Ahdia stopped something big, that all of them were hurt, and that it was Eidolon, because Ruth's told him. Nobody's told him it was Ahdia who let him out. He's sure she gave them their powers back at the truck in her sleep, and he hasn't said so. Bourn hasn't been rung, and the log's sitting there. Still nobody's told Ahdia that Leta knows. They had an hour to.
-- **Rests on:** "No. Climb." at move 17; the fog, and her hand up, at move 17, villains; the general's Arby's, at move 17, squad; Leta's bullhorn, and her sleeve, at move 15, villains; the compass, the spot and the unfinished sentence at move 8; "I was asleep" at move 8; the garage at move 14; Ahdia grey on the floor, Book 2; Main Street, Book 1; Firas's Academy.
-- **Leads to:** the squad's home, and split up, and tired out. Their best way out has just been used. Eidolon's still in those houses. Tess is on her way home, and Leah's sitting on her own.
-- **Takes away:** all six get home, and Ruth's found out she can say yes.
-- **Invented for this half:** the order of the line, the officer in the car door, the needle swinging, the vest, the log, all the lines except the author's.
-- **Picked, not settled by the author:** everything Ruth's answer doesn't say is the stewards' choice. The ones that matter later: that Ryu turns up at all (the game master's, because the dice are his); that her stop shows on a compass and in a log at CADENS; what he decides about the truck night; that he uses his one dose; that Tess says it at her father's window, and only Ruth hears; that Tess goes home tonight; that Ruth tells Ryu about Eidolon; the three generals being the same country Victor talked about at move 16; Leah on her own at the end (the game master's, for the board); what the general eats.
+- **The board in the story:** they get out from between the two of them, and nobody's taken. They're a street short, and the piece that's been standing alone since move 13 is still alone. She isn't standing any more.
+- **What the reader sees:** Ruth said yes, and it was right, and it wasn't enough. And the only one who can get there is the one they left at home.
+- **Who knows what:** nobody knows Leah's gone. Victor thinks it's the radio. Tess thinks Leah's in the chair. Leah knows Tess is going in there alone, with police on both sides. She doesn't know anything else. Leta's alive, and talking. Ruth knows now that it's Ryu's machine Eidolon talks through, and that Ryu knew it worked. Whitford's been walked past.
+- **Rests on:** "No. Climb."; Ahdia's hand up, in the fog; Ryu's two things he didn't tell them, and the plate, at move 14, villains; the compass and the sentence he didn't finish, at move 8; the sleeve, at move 15; the chair, and "He asks nicely," at move 16; five of them going off that roof, Book 1.
+- **Leads to:** the chief, the line, Eidolon and Tess all get to the hall together. Leah's in the air.
+- **Invented for this half:** the shaving cut, the tissue, the skating pad on the knee, the switch, the chair turning, all the lines.
+- **Picked, not settled by the author:** that Ahdia goes down a street short; that Ryu turns up, and what he tells Ruth; that Leah doesn't tell Victor; that what gets her up is Tess being by herself.
+- **Cut from the old version:** the Academy, the bench, the ice, and Ryu's dose.
 
-**Corrected once after rating:** the generals; nobody telling Ahdia; Ruth at the open door; Ruth tells Ryu what it was; where Leah is at the end; Tess goes home without knowing if Leta's there. The rest is notes.
+**Done over** at the author's word. There's no stop on the way.
