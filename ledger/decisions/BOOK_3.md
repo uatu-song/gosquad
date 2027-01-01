@@ -2058,3 +2058,11 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** For the treatment polish stage, not now: one or two scenes of Kain politicking, with Reed as his campaign manager, set around campaigning and anti Go Squad propaganda, maybe suggesting he's been in and out of Caledonia because the race is national.
 
 **Filed:** ARCS:CHR-KAIN
+
+## 2027-01-01: Eidolon and the soldier: whose humanity (B-0977)
+
+**Joe, verbatim:** "If anything, we can keep his humanity characterized not by Eidolon, but by the soldier they did this to. Ben started it with who's your sergeant, son? And that could cause the slightest crack in the eidolon possession"
+
+**Ruled:** Any humanity in that body is the soldier's, the one they did this to, never Eidolon's. Ben started it with "Who's your sergeant, son?" (move 17, villains), and that could cause the slightest crack in the Eidolon possession.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BEN; amends B-0971

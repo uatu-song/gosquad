@@ -330,3 +330,6 @@ Continuing the march. Joe (Jan 1, 10:06 AM, B-0975): "The new leader of the move
 Learn: the movement goes on without a named leader; the payoff is a rhyme with an earlier book, turned over.
 
 Unprompted, for later. Joe (Jan 1, 10:08 AM, B-0976): "While they're working, we need to add in the polish stage, scenes of Kain doing politickin', more scenes with Reed as his campaign manager, just one or two scenes that are set around campaigning and anti go squad propaganda, maybe suggesting he's been in and out of Caledonia, just because it's a national thing, so he can't just stay in Caledonia the whole time. Nothing to do now, this is to plan in during treatment polish"
+
+Shown the players' list of 14 beats that humanize Eidolon, with each changed so he is always already at someone. Joe (Jan 1, 10:11 AM, B-0977): "If anything, we can keep his humanity characterized not by Eidolon, but by the soldier they did this to. Ben started it with who's your sergeant, son? And that could cause the slightest crack in the eidolon possession"
+Learn: two things are in that body. Eidolon is never human. The soldier is, and a human beat is allowed only when it is plainly the soldier coming through, by the slightest crack.
