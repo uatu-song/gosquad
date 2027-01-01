@@ -28,6 +28,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 9 from Joe's 
 - [Book 3] B-0983 (changed in part by B-0991): Kain controls him by his ring. Under TRIOMF he is Kain's guard. Joe: "other than that, yes"
 - [Book 3] B-0985 (changed in part by B-0993): Kain thinks Eidolon's final rage fear, on the marchers who don't leave, will help his polling numbers. Joe: "The march that persists, they're the ones who are the victims of Eidolon's final rage fear that threatens to kill everyone or leave them as zombie husks that Kain thinks will help his polling numbers"
 - [Book 3] B-0986: He means to have Eidolon make the voters he can't convert mindless, not dead. Joe: "Instead of killing the non-convertible voters like he wanted to in book 2, he changes his approach to make them mindless."
+- [Book 3] B-1006: In the final confrontation Kain stands unperturbed in Eidolon's fear and pain, bleeding from the nose and eyes, in a clone made without pain receptors. Joe: "The fear and pain that Eidolon blankets the city in. Kain feels it too, bleeding from his nose and eyes, but standing unperturbed, because he's a clone and this clone he made specifically without pain receptors."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 312 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 313 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -21,7 +21,7 @@
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 22 | 4 | 3 |
 | 100-22 | Dr. Jericho | 2 |  | 20 |
-| 100-23 | Harding Kain | 49 | 2 | 13 |
+| 100-23 | Harding Kain | 50 | 2 | 13 |
 | 100-32 | Chief John Whitford | 20 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 16 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
@@ -44,10 +44,10 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 41 | 1 | 5 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 9 |  | 3 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 10 |  | 3 |
 | 180-5 | Regular police officers | 21 |  |  |
 | 180-12 | Cosmic beings | 8 |  |  |
-| 180-13 | Kain's copies | 3 |  |  |
+| 180-13 | Kain's copies | 4 |  |  |
 
 ## 190 Groups with no countable members (crowds, squads of police)
 
@@ -62,13 +62,14 @@
 | 190-P33 | The strippers at Tess's club, all friends of Tess and Leta | 1 |  |  |
 | 190-P43 | The two men Kain puts outside Webb's door | 1 |  |  |
 | 190-P45 | Kain's followers on the courthouse steps | 1 |  |  |
+| 190-P46 | The Kain clone made without pain receptors | 1 |  |  |
 
 ## 195 Beings that are not people
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 8 |  | 41 |
-| 195-P4 | Eidolon | 44 | 8 | 25 |
+| 195-P4 | Eidolon | 45 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -293,7 +294,7 @@
 | 710-P184 | Kain politicking, with Reed as his campaign manager (for the treatment polish) | 1 |  |  |
 | 710-P185 | Eidolon becomes more and more articulate across the books | 1 |  | 1 |
 | 710-P186 | The Exile Island show streamed on every screen, which neutralizes Eidolon | 2 |  | 1 |
-| 710-P187 | Eidolon's final rage fear, on the march that persists | 3 |  |  |
+| 710-P187 | Eidolon's final rage fear, on the march that persists | 4 |  |  |
 | 710-P188 | Kain changes from killing the voters he can't convert to making them mindless | 1 |  |  |
 | 710-P189 | Tess takes something of Kain's that isn't the ring (move 24, squad) | 1 |  |  |
 | 710-P190 | Tess's blunder, out of rage and grief | 1 |  |  |
@@ -304,13 +305,14 @@
 | 710-P195 | Kain wins the election: the loss in Book 3 | 5 |  |  |
 | 710-P196 | The weapons and riot gear swapped into the protesters' hands, who put them down (an idea) | 1 |  |  |
 | 710-P197 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb | 2 |  |  |
-| 710-P198 | The final confrontation: moves 24 to 28, at the march | 6 |  |  |
+| 710-P198 | The final confrontation: moves 24 to 28, at the march | 7 |  |  |
+| 710-P199 | Eidolon blankets the city in fear and pain | 1 |  |  |
 
 ## 720 Story: secrets
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 720-27 | Kain has copies of himself | 3 |  | 4 |
+| 720-27 | Kain has copies of himself | 4 |  | 4 |
 | 720-P5 | Ahdia secret campaign | 1 |  |  |
 | 720-P11 | Ahdia prime exists | 2 |  |  |
 | 720-P42 | Isaiah Bennett's death was a hit Kain commissioned (Joe's "could") | 2 |  |  |
@@ -326,7 +328,7 @@
 | 730-P2 | Eidolon's fear amplification |  | 1 | 1 |
 | 730-P3 | The disappearing dictators | 3 |  | 3 |
 | 730-P9 | Time travel and timeline erasure |  | 2 | 7 |
-| 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 3 |  |  |
+| 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 4 |  |  |
 | 730-P18 | Webb is without empathy | 1 |  |  |
 | 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 7 |  |  |
 | 730-P20 | Eidolon is not to be humanized: not brooding, not standing idle | 3 |  |  |
@@ -680,6 +682,7 @@
 - B-1003: Election day is a few months after the last confrontation. The exact length doesn't matter.
 - B-1004: Asked whether they are still in the final confrontation at move 24, squad: it's all part of the final confrontation, just the start of it. So moves 24 to 28 are one confrontation, at the march, and move 24, squad opens it.
 - B-1005: Not the ring. At move 24, squad Tess takes something else of Kain's; it can even be his attention, or something to distract him. Kain keeps the ring.
+- B-1006: In the final confrontation Eidolon blankets the city in fear and pain. Kain is in it too, bleeding from his nose and eyes, but standing unperturbed, because he is a clone, and this clone he made specifically without pain receptors.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

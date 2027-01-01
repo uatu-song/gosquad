@@ -1261,3 +1261,14 @@ J B-1004 "it's all part of the final confrontation, just the start of it"
 S* B-0975@3 nobody leaves
 P* B-1004@3 moves 24 to 28 are one confrontation, at the march
 N Move 24, squad opens it. The moment Gloom Girl unmasks still has no move of its own.
+= citywidefear
+J B-1006 "The fear and pain that Eidolon blankets the city in."
+S* B-0985@3 victims of Eidolon's final rage fear
+P* B-1006@3 Eidolon blankets the city in fear and pain
+N In the final confrontation. No move set.
+= kainnopain
+J B-1006 "this clone he made specifically without pain receptors"
+S* B-0888@3 it is a clone
+S* B-0900@3 another clone
+P* B-1006@3 standing unperturbed, because he is a clone
+N Joe's words. No half has shown Kain making this clone, and no move is set.
