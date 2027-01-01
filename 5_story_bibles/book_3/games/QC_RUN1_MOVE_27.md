@@ -13,6 +13,7 @@ Skill high (+7). Insight high (+4). Cost high (+4). Luck a little high (+2). Not
 ## The author's words
 "So they're coming off of Kain's destruction of the church."
 "Ahdia gets a call from Tess saying meet at the church something terrible happened. They get there, Leta is beside herself. Kain is there and confronts Ahdia. Recognizes her and says something about their confrontation in book 1."
+On whether Kain now suspects Tess and Leta: "he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalist. Doesn't know what to make of it immediately."
 
 ## The story reading
 - **Who and where:** Tess, Ahdia, Leta and Korede, in what's left of the church. Kain and his guards. The marchers and the street.
@@ -31,7 +32,7 @@ Skill high (+7). Insight high (+4). Cost high (+4). Luck a little high (+2). Not
   9. "You're the girl who should be dead," he says, low. "I get that a lot." "You were barefoot." She doesn't answer that.
   10. Then he says it loud and pleasant, for the street. "That wasn't me downtown, of course. I've said so." Nobody had asked.
   11. Low again. "I had you in my hand. I asked you twice what you are." "Thought that wasn't you," says Ahdia.
-  12. The phones are coming in close. "Thank you for coming," he tells her. He turns his back, and the guards fill the car round him. This time he lets the driver go.
+  12. The phones are coming in close. "Thank you for coming," he tells her. As he turns he sees who's standing a few steps off. It's John's daughter. He looks from her to Ahdia, and says nothing. Then the guards fill the car round him. This time he lets the driver go.
   13. Ahdia has gone white. Her hands are in her pockets. Low on the left, the rib he cracked hurts like it's new, and she can't get a whole breath. "He thinks I'm somebody," she tells Leta.
   14. A few steps off, Tess says, "He knew you. I rang you. I put you right in front of him." "That was him. He knew me." "Are you okay?" Ahdia doesn't say "Fine." She says, "No."
   15. "I don't know where to tell them to go," says Leta. She still has the key. Tess sits down in the bricks next to her, and doesn't go anywhere.
@@ -53,11 +54,10 @@ Skill high (+7). Insight high (+4). Cost high (+4). Luck a little high (+2). Not
 
 - **The board in the story:** the piece that's cornered is the one the Secretary shares with Eidolon. He put up the fence, sent the marchers two miles off, and counted on them going home. Kain has just knocked down the last place they had to go home from, and they've come back in hundreds. There's nowhere left to send them. The squad don't know that's what they've done.
 - **What the reader sees:** he did this to Leta, and he walked past her to get to somebody else.
-- **Who knows what:** Kain has had a file on the girl since Book 1, and he knows she was with the Go Squad downtown. He thinks she came for him. He doesn't know who any of the squad are, and he doesn't tie her to Tess, to Leta, or to whoever shot the double. Leah isn't there when he crosses over. Tess and Ahdia know he knows her face. Ahdia knows the one who held her died downtown, and this one remembers it. Leta heard the loud part, saw Ahdia go white, and takes it that Ahdia was downtown that day. She goes no further than that, and she doesn't ask. Nobody on the street heard the low parts. Ahdia and Tess don't know that anybody shot a double, or shot at Tess. Ahdia still hasn't been told that Leta knows who the squad are.
+- **Who knows what:** Kain has had a file on the girl since Book 1, and he knows she was with the Go Squad downtown. He thinks she came for him. He doesn't know who any of the squad are, and he doesn't tie her to Leta or to whoever shot the double. He notes that Whitford's daughter, the one he paid to have shot, is standing with her. He doesn't know what to make of it yet. Leah isn't there when he crosses over. Tess and Ahdia know he knows her face. Ahdia knows the one who held her died downtown, and this one remembers it. Leta heard the loud part, saw Ahdia go white, and takes it that Ahdia was downtown that day. She goes no further than that, and she doesn't ask. Nobody on the street heard the low parts. Ahdia and Tess don't know that anybody shot a double, or shot at Tess. Ahdia still hasn't been told that Leta knows who the squad are.
 - **Rests on:** the hall at move 13, villains; Main Street in Book 1, where he called her the girl who should be dead, asked her twice what she was, and had her in his fist; his saying on television that it wasn't him; the double that melted, Book 2; "Fine" at move 5, and her hands; Ahdia turning up at the club with Leta at move 13.
 - **Leads to:** the Secretary's fence, with more people than it was built for and nowhere to point them. The squad are one step from taking that piece. And Kain has seen Ahdia, and still doesn't have his answer.
 - **Takes away:** Ahdia said "No" when somebody asked. Leta has a key and no door.
 - **Invented for this half:** the key, the latecomer, the bricks, Leah driving people home, the street filling up, the rib hurting again, all the lines except the ones from Book 1 ("the girl who should be dead", "What are you?").
 - **Picked, not settled by the author:** which moment Kain brings up, and his words (his steward's). That he walks past Leta. That Leta guesses Ahdia was downtown that day. That Ahdia says "No." That Tess blames herself. That the crowd comes back (the game master's, for the board).
 - **Open, for Joe:** how much of Book 1 does this Kain remember? He remembers Ahdia, by Joe's words. The same night, before that, he met Leah without a mask. Nothing on record says whether he'd know her, so nothing here or at move 13, villains has him look at her.
-- **A note for Joe from Kain's steward, not on the page:** in Book 1 he saw the squad's speed come from her, so finding her next to these two he'd plausibly wonder about them. It's been kept out.
