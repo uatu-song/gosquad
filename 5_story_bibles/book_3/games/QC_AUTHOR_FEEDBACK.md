@@ -148,5 +148,5 @@ Asked what Ryu and Bourn lose: "SecDef's good graces. That little demonstration 
 Learn: the loss is standing with the Secretary, said as a bill. X is Joe's placeholder; leave the figure as X or mark a pick. "NPC officers" read as CADENS's, like Mack; asked, not confirmed.
 
 ## What Kain takes from seeing Ahdia with Tess (Joe, Dec 31 2026, 9:44 PM)
-Asked whether Kain suspects Tess and Leta: "he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalists. Doesn't know what to make of it immediately."
-Learn: he notes it and is puzzled; he concludes nothing yet. This is Joe's own turn on a squad member's exposure: write exactly this much. Nothing about Leta was said.
+Asked whether Kain suspects Tess and Leta: "he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalist. Doesn't know what to make of it immediately."
+Learn (Joe edited "temporalists" to "temporalist": one, Ahdia): he notes it and is puzzled; he concludes nothing yet. This is Joe's own turn on a squad member's exposure: write exactly this much. Nothing about Leta was said.

@@ -1489,3 +1489,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalists. He doesn't know what to make of it immediately
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-TESS, ARCS:CHR-AHDIA
+
+## 2026-12-31: move 14, squad: what Kain takes from seeing them together (B-0905)
+
+**Joe, verbatim:** "he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalist. Doesn't know what to make of it immediately."
+
+**Ruled:** Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalist (one: Ahdia). He doesn't know what to make of it immediately. Joe edited 'temporalists' to 'temporalist'
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-TESS, ARCS:CHR-AHDIA; replaces B-0904
