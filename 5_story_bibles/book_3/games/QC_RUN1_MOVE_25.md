@@ -2,7 +2,7 @@
 
 File numbers count halves. Earlier: `QC_RUN1_MOVE_9.md` is move 5, squad (Tess and Ahdia at this door, about Leta); `QC_RUN1_MOVE_17.md` is move 9, squad (Leta at the pool hall); `QC_RUN1_MOVE_21.md` is move 11, squad (the wet shower and nobody home).
 
-**When:** a slow weeknight, about two weeks after Tess's call with Ben.
+**When:** a slow weeknight, a week or so after Tess's call with Ben, and after move 12.
 
 ## The board
 White's a2 pawn takes one step, a3 to a4, on the quiet side, away from the trouble. A small gain (+3.0 on a win-chance scale), though the engine wanted the piece Leah, Leta and Korede share brought back to safety, and counts this a serious mistake for leaving it. In stepping up it stops standing beside Leah's own piece, which it had been covering. Leads to: the same piece moves again at 14 and takes the Secretary and Eidolon's piece at 15. A thinking move. Tess acts; Leta and Ahdia share the piece.
