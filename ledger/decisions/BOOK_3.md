@@ -1937,3 +1937,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked whether Leah talking to them and calling the holds on the night of the march comes out: no. Joe was only saying that calling it from the MCC is not what Leah normally does (Ahdia typically called it). The night as written stands.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0960
+
+## 2027-01-01: move 22, villains: how the run ends (B-0962)
+
+**Joe, verbatim:** "yes, but question: how did go squad neutralize eidolon this time?"
+
+**Ruled:** Yes to the players' pick: the same night Webb is found, Whitford stands up alone, without Kain, and says an officer fired and it was Webb. It comes an hour after the picture of Webb's face; Kain holds the picture up ('Look what they do'). Tess has spoiled the one thing the squad won.
+
+**Filed:** ARCS:CHR-WHITFORD, ARCS:CHR-WEBB, ARCS:CHR-TESS

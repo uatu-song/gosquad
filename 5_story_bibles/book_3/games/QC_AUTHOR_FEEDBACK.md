@@ -300,3 +300,5 @@ Shown Ruth's steward's answer for moves 20 to 22 and asked "Do you take it?" Joe
 Learn: nobody in the chair for the sweep; Victor goes. The ambush of Webb follows Kain, at the end of move 22, bare hands. And Leah only watched on the night of the march: the written halves have her talking in their ears and calling holds, which Joe is being asked about.
 Asked whether Leah calling the holds under the bridge comes out. Joe (Jan 1, 1:23 AM, B-0961): "no, i'm just saying that's not what she normally does like you were alluding"
 Learn: the night stands. Calling it from the chair is not Leah's usual job; it was Ahdia's. Don't write it as her habit.
+Shown the players' pick for move 22, villains (Whitford says it, an hour too late; Kain holds up the picture) and asked "Do you take it?" Joe (Jan 1, 1:29 AM, B-0962): "yes, but question: how did go squad neutralize eidolon this time?"
+Answered: they didn't neutralize him. He is loose. Ahdia's stop got them past him on the bank; since the hall he has stood across from the hospital where the forty were taken, and the plan for moves 19 to 22 leaves him there.
