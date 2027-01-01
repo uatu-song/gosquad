@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 2 so far
 
-181 setups. Joe's own: 147. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
+182 setups. Joe's own: 148. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
@@ -8,7 +8,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 |---|---|---|---|---|
 | No payoff yet | 22 |  | 7 | 29 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
-| Pays off in a later book | 46 |  | 1 | 47 |
+| Pays off in a later book | 47 |  | 1 | 48 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
 | Pays off in a first-draft beat | 34 | 1 | 16 | 51 |
 
@@ -19,7 +19,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (147)
+## Joe's own (148)
 
 ### No payoff yet (22)
 
@@ -93,7 +93,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P146 The squad's powers come back at the truck, and they think it is Ahdia | "they suddenly have all their powers and they say "Ahdia, it's her, she's back!"" (B-0660) | **ruling B-0660** "the squad's powers depending on Ahdia"<br>**ruling B-0660** "Ruth's realization that together they are unbeatable" | **ruling B-0843** "the squad are finally talking about the truck night" [Book 3] | **ruling B-0660** "the coordinated stop"<br>**ruling B-0660** "the joy that turns when Ruth finds Ahdia out cold in front of the island show" | No beat. It is Ahdia Prime, and nobody sees her. |
 | 710-P147 Korede's stream is why Tess kills the cameras | "no videos. Tess kills every camera" (B-0669)<br>Joe's answer: "agree" (B-0671) | **ruling B-0671** "Korede's million views" | **ruling B-0669** "Tess cuts the cameras at the arena"<br>**ruling B-0808** "Tess reminds them she blinded all the cameras" [Book 3] | **ruling B-0669** "the unmasking at 31 to 32 leaves no record" | Killing them first is hedging, and Joe is fine with that (B-0670). No beat for the unmasking. |
 
-### Pays off in a later book (46)
+### Pays off in a later book (47)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -143,6 +143,7 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P187 Eidolon's final rage fear, on the march that persists | "The march that persists, they're the ones who are the victims of Eidolon's final rage fear" (B-0985) | **ruling B-0975** "nobody leaves" [Book 3] |  | **ruling B-0985** "victims of Eidolon's final rage fear" [Book 3] | The march at the end of move 23, villains is the setup. It threatens to kill everyone or leave them as zombie husks. It isn't placed on a move yet. The Exile Island stream on every screen is what ends Eidolon as a weapon (B-0168, B-0980). |
 | 710-P188 Kain changes from killing the voters he can't convert to making them mindless | "Can they still vote? Yeah? Then they leave me no choice." (B-0620)<br>"he changes his approach to make them mindless" (B-0986) | **ruling B-0618** "Kain wants to kill the protesters" |  | **ruling B-0986** "he has Eidolon make them mindless" [Book 3] | Set up in Book 2, where he wants them dead because they can still vote (B-0618, B-0620); in Book 3 he changes his approach. It's what Eidolon's final rage fear is for (B-0985). No move set. |
 | 710-P193 Gloom Girl unmasks to her father: "look around. . . dad." | "We can, sure. But look around. . . dad." (B-0994) | **ruling B-0666** "Kain, Whitford and the Secretary do not know who the squad are" |  | **ruling B-0994** "She unmasks to him" [Book 3] | Joe's own exchange. That it's Whitford who speaks, and to Gloom Girl, is "maybe" and "probably". A dramatic thing follows and isn't said. No move set. |
+| 710-P194 Whitford comes with cops, the National Guard, the crowd weapons and jets | "jets flying overhead loudly" (B-0995) | **ruling B-0619** "Whitford agrees to crowd weapons" |  | **ruling B-0995** "unethical weapons the Secretary of Defense has authorized" [Book 3] | Joe's words, for the final confrontation. No move set. |
 
 ### Pays off in a first-draft beat that was only holding a place (5)
 

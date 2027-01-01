@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (35)
+## Rulings (36)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -39,8 +39,9 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 180-1.3.r00.900.031 | B-0966 | Ruled | Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick. | Officer Webb, Regular police officers |
 | 180-1.3.r00.900.032 | B-0967, its maybe taken by Joe in B-0968 | Ruled | Tess does not go to Webb as herself: she brutalized him, she's done. Joe's idea, given as a maybe: Ruth as her champion. The thread's answer to the maybe: it works (the piece stays Tess's, Ruth acts for her; it follows Ruth's 'Get out from in front of Webb'). | Officer Webb, Regular police officers |
 | 180-1.3.r00.900.033 | B-0973, changed in part by B-0974 | Ruled | At the end of whatever Kain is doing, it turns out to be a recording on a YouTube stream with the view counter climbing. It cuts to Korede's face on his own channel; he looks like he's been crying. People tune in because he caught Go Squad on video at the start of Book 2. The chat says his sister was the one Webb killed. After a long silence he says one thing, "Leta Owolowo.", and kills the stream. | Officer Webb, Regular police officers |
-| 180-1.3.r00.900.034 | B-0994, who says the first speech a maybe | Ruled | Joe's own exchange for the final confrontation. One of the villains, maybe Whitford, says, probably to Gloom Girl, masked: "Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl: "We can, sure. But look around. . . dad." She unmasks to him. "There's no place than here. No better time than now." A dramatic thing follows. The unmasking is Joe's to introduce and he has. Which move it falls on is not said. | Chief John Whitford |
-| 180-1.3.r00.900.035 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.034 | B-0994, changed in part by B-0995, who says the first speech a maybe | Ruled | Joe's own exchange for the final confrontation. One of the villains, maybe Whitford, says, probably to Gloom Girl, masked: "Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!" Gloom Girl: "We can, sure. But look around. . . dad." She unmasks to him. "There's no place than here. No better time than now." A dramatic thing follows. The unmasking is Joe's to introduce and he has. Which move it falls on is not said. | Chief John Whitford |
+| 180-1.3.r00.900.035 | B-0995 | Ruled | Whitford's appearance in the final confrontation is with force: Caledonia cops and the national guard, all the unethical weapons the Secretary of Defense has authorized for use against the civilian population, jets flying overhead loudly. | Chief John Whitford, Caledonia, The Secretary of Defense, Caledonia Police (CCPD), The National Guard, The marchers, Whitford comes with cops, the National Guard, the crowd weapons and jets, The jets flying over the final confrontation, Gloom Girl unmasks to her father: "look around. . . dad.", The protesters stand as the squad's king in the final confrontation |
+| 180-1.3.r00.900.036 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

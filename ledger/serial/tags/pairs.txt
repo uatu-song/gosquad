@@ -571,3 +571,4 @@ B-0987 BEN EIDOLON >3 | Ben says it, and it doesn't get through: one more drop i
 B-0988 TESS KAIN >3 | Joe's suggestion: at move 24 she takes his Eidolon ring, or whatever matters more to him.
 B-0989 KAIN BELLATRIX >3 | Her access to him has to be explained at move 24, villains.
 B-0994 TESS WHITFORD >3 | In the final confrontation she says "We can, sure. But look around. . . dad." and unmasks to him. That he's the one who speaks first is Joe's maybe.
+B-0995 WHITFORD SECDEF >3 | Whitford arrives with the unethical weapons the Secretary authorized for use on civilians.

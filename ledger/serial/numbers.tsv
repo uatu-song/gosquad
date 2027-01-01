@@ -412,6 +412,7 @@
 240	P14	bridgeambulance		The ambulance that comes over the bridge
 240	P15	whitfordcar		Whitford's car
 240	P16	webbwheelchair		The wheelchair Kain puts Webb in
+240	P17	jets		The jets flying over the final confrontation
 250	1	phoneclips		Phone footage and posts about the Go Squad
 250	2	scanner	ITM-FIRAS-POLICE-SCANNER	Police scanner
 250	3	radio	ITM-HAM-RADIOS ITM-RUTH-RADIO	The squad's ham radios
@@ -1466,6 +1467,7 @@
 710	P191	squadking		The protesters stand as the squad's king in the final confrontation
 710	P192	wipeout		The whole squad nearly wiped out, where Diana acts
 710	P193	dadunmask		Gloom Girl unmasks to her father: "look around. . . dad."
+710	P194	forcearrives		Whitford comes with cops, the National Guard, the crowd weapons and jets
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

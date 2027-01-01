@@ -1224,3 +1224,8 @@ J B-0994 "We can, sure. But look around. . . dad."
 S* B-0666 Kain, Whitford and the Secretary do not know who the squad are
 P* B-0994@3 She unmasks to him
 N Joe's own exchange. That it's Whitford who speaks, and to Gloom Girl, is "maybe" and "probably". A dramatic thing follows and isn't said. No move set.
+= forcearrives
+J B-0995 "jets flying overhead loudly"
+S* B-0619 Whitford agrees to crowd weapons
+P* B-0995@3 unethical weapons the Secretary of Defense has authorized
+N Joe's words, for the final confrontation. No move set.

@@ -564,3 +564,5 @@ mindless|710|Kain changes from killing the voters he can't convert to making the
 squadking|710|The protesters stand as the squad's king in the final confrontation||
 wipeout|710|The whole squad nearly wiped out, where Diana acts||
 dadunmask|710|Gloom Girl unmasks to her father: "look around. . . dad."||
+forcearrives|710|Whitford comes with cops, the National Guard, the crowd weapons and jets||
+jets|240|The jets flying over the final confrontation||
