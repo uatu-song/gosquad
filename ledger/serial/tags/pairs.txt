@@ -580,3 +580,5 @@ B-1009 TESS KAIN >3 | She hooks his hair off with two fingers, on camera.
 B-1010 TESS KAIN >3 | She steals his hair from behind him.
 B-1010 AHDIA KAIN >3 | She appears in front of the camera and only stares while he tries to egg her on.
 B-1010 AHDIA TESS >3 | Ahdia holds his attention while Tess takes the hair, and they both blink out.
+B-1015 TESS BEN >3 | She turns on him mid-beating, expecting him to tell her to stop. Neither says anything, and she goes back to it. He witnesses.
+B-1015 TESS WEBB >3 | Ben's arrival doesn't stop her; she goes back to pummeling him.

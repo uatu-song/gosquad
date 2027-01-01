@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (41)
+## Rulings (42)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -46,7 +46,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 180-1.3.r00.900.038 | B-0999, changed in part by B-1000 | Ruled | The people are saved. What it cost: all those cops and Kain followers still don't learn their lesson despite the eminent grace and empathy they were shown. They still vote in numbers for Kain. The whole country was watching Caledonia. | Caledonia, Harding Kain, Event: The final confrontation: Gloom Girl unmasks to her father, and the people are saved, Event: The election: Kain wins it, Kain's run for president, Kain wins the election: the loss in Book 3, Caledonia Police (CCPD), Kain's followers on the courthouse steps, The marchers |
 | 180-1.3.r00.900.039 | B-1001, changed in part by B-1002 | Ruled | A news item after Tess unmasks: "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer [first name] Webb", with smaller text "Daughter of Caledonia Police Chief John Whitford". It shows how the press is biased against minorities and women; it can be made worse. The Page Six picture of Tess is reused, while a family photo of Webb is used. Webb's first name per the files is Marcus. Which move or where after the game it falls is not said. | Tess Whitford, Officer Webb, Chief John Whitford, Caledonia Police (CCPD), Caledonia, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Page Six, Event: The news says Tess faces charges for assaulting Webb, The headline that calls Tess an exotic dancer facing charges for assaulting Webb, The Page Six picture of Tess, used again in the news, The family photo of Webb in the news, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
 | 180-1.3.r00.900.040 | B-1002 | Ruled | In the same news item as the Tess headline, the press uses an unflattering image of Leta (beside Tess's reused Page Six picture and Webb's family photo). | Officer Webb, Regular police officers |
-| 180-1.3.r00.900.041 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.041 | B-1015 | Ruled | In the middle of the beating Tess senses someone behind her and turns ready to defend herself. It's Ben. She's about to yell, expecting him to tell her to stop. He says nothing, she says nothing, and she goes back to pummeling Webb. Ben does not tell her to stop; he witnesses. Changes the taken half (move 22, squad) where Ben stops her. What ends the beating is not said here. | Officer Webb, Regular police officers |
+| 180-1.3.r00.900.042 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb, Regular police officers |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

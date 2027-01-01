@@ -1106,7 +1106,8 @@ S* B-0783@3 Webb kills Leta
 J B-0960 "Follow up the visit to Kain with Tess stalking Webb."
 P* B-0923@3 beats him nearly to death; only stopped by Ben
 P* B-0960@3 beating him with her bare hands
-N Move 22, squad, straight after the visit to Kain (B-0960); written and ratified (B-0964).
+P* B-1015@3 she goes back to pummeling Webb
+N Move 22, squad, straight after the visit to Kain (B-0960); written and ratified (B-0964). B-1015 changes it: Ben says nothing and witnesses. What ends the beating isn't said there, and whether Ben still stops her at the end (B-0923) is being asked.
 = eidolonspeaks
 J B-0935 "The interface Ryu invented also being used so that Eidolon now speaks"
 J B-0936 "no, make it happen"

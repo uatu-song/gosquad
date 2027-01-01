@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (86)
+## Rulings (87)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -91,7 +91,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-19.3.r00.900.083 | B-1009, changed in part by B-1010 | Ruled | Gloom Girl hooks Kain's fake hair off with two fingers, on camera. Joe's answer to that beat of the stewards' version. He has not yet said yes to the rest of move 24, squad. | Harding Kain, Kain's hair, which comes off, Tess takes Kain's hair in front of the cameras (move 24, squad), The final confrontation: moves 24 to 28, at the march |
 | 100-19.3.r00.900.084 | B-1010 | Ruled | Ahdia appears in front of the camera, using her powers. She says nothing and lets Kain go on and on trying to egg her on; she just stares. Behind him, Gloom Girl steals his hair. They both blink out of sight. Replaces the stewards' beats 2 and 3 (Tess alone, gone by herself). | Ahdia Bacchus, Harding Kain, Kain's hair, which comes off, Tess takes Kain's hair in front of the cameras (move 24, squad), Ahdia stands in front of Kain's cameras and says nothing, The press cameras, The final confrontation: moves 24 to 28, at the march |
 | 100-19.3.r00.900.085 | B-1013 | Ruled | The squad's smoke-ring arrival comes after Ahdia and Tess blink out with Kain's hair, not before. | Ahdia Bacchus, The Go Squad, Harding Kain, The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose, Kain's hair, which comes off, The final confrontation: moves 24 to 28, at the march |
-| 100-19.3.r00.900.086 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.086 | B-1015 | Ruled | In the middle of the beating Tess senses someone behind her and turns ready to defend herself. It's Ben. She's about to yell, expecting him to tell her to stop. He says nothing, she says nothing, and she goes back to pummeling Webb. Ben does not tell her to stop; he witnesses. Changes the taken half (move 22, squad) where Ben stops her. What ends the beating is not said here. | Ben Bukowski, Officer Webb, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her, Ben watches Tess beat Webb and says nothing |
+| 100-19.3.r00.900.087 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 
