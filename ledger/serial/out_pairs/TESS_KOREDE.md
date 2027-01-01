@@ -49,6 +49,11 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - [Book 3] B-0922 (changed in part by B-0927): He sees that it's Tess when she takes off her mask. Joe: "It has to be an army of cops, in riot gear / no, not alone, he's one of many, it's meant to be cruel irony, the man that wasn't indicted killing Leta. Korede was also meant to be there. Her death is when Tess removes her..."
 - [Book 3] B-0924: Only Korede sees her face when she takes the mask off. Joe answered "only korede" to wording put to him.
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 18, villains, sentence 7: Korede Owolowo pulls the mask down over her face and holds it there
+- (not ratified) RUN move 18, villains, sentence 7: Korede Owolowo covers her up
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/arcs/Korede_Arc_Tracker.md:461: RL-0345, Korede Owolowo's side: Shared loss connects them

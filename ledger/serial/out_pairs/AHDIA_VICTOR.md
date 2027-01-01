@@ -97,8 +97,6 @@ On record between the two themselves: 4 lines from Book 1's pages, 0 from Joe's 
 - (not ratified) RUN move 2, squad, sentence 6: Victor Hernandez takes her answer for one more lie
 - (not ratified) RUN move 8, squad, sentence 9: Victor Hernandez leaves a hand on her shoulder a second longer than he needs
 - (not ratified) RUN move 8, squad, sentence 9: Victor Hernandez still doesn't believe her, and leaves the hand there
-- (not ratified) RUN move 16, squad, sentence 1: Victor Hernandez "You're still morally dubious. Turn it up." (Joe's line)
-- (not ratified) RUN move 16, squad, sentence 1: Ahdia Bacchus on people dancing where a dictator ruled: "See? Happy." Turns the TV off
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

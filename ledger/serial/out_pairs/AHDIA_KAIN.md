@@ -51,7 +51,6 @@ On record between the two themselves: 6 lines from Book 1's pages, 4 from Joe's 
 - (not ratified) RUN move 14, squad, sentence 4: Harding Kain confronts her: "You're the girl who should be dead." "You were barefoot."
 - (not ratified) RUN move 14, squad, sentence 4: Ahdia Bacchus "I get that a lot." "Thought that wasn't you."
 - (not ratified) RUN move 14, squad, sentence 4: Ahdia Bacchus answers him back
-- (not ratified) RUN move 16, squad, sentence 2: Ahdia Bacchus "Let's go to his."
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

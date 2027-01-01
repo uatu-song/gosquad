@@ -32,7 +32,6 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 - (not ratified) RUN move 10, villains, sentence 6: Harding Kain keeps that from him
 - (not ratified) RUN move 10, villains, sentence 7: Harding Kain "Go ahead," pleasantly, and lets him take the canister; keeps the empty extinguisher: "Leave that."
 - (not ratified) RUN move 10, villains, sentence 7: The Secretary of Defense thinks Kain doesn't mind much
-- (not ratified) RUN move 15, squad, sentence 10: The Secretary of Defense "Well, it's Kain's lot."
 
 ## The Book 3 test run only. NOT the book, not counted
 

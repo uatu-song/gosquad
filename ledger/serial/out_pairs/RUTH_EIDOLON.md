@@ -31,7 +31,6 @@ On record between the two themselves: 0 lines from Book 1's pages, 12 from Joe's
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
-- (not ratified) RUN move 17, villains, sentence 6: Ruth Carter calls him by name and tells him what she told him last time
-- (not ratified) RUN move 17, villains, sentence 6: Eidolon comes in closer, as if she'd lied to him
-- (not ratified) RUN move 17, villains, sentence 6: Eidolon what worked between them once doesn't work now
+- (not ratified) RUN move 17, villains, sentence 5: Ruth Carter calls him by name
+- (not ratified) RUN move 17, villains, sentence 5: Eidolon what worked between them once doesn't work now
 

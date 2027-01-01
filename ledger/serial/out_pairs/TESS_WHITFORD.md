@@ -74,11 +74,9 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 - (not ratified) RUN move 2, squad, sentence 10: Tess Whitford not answering him, on dinner or the board seat
 - (not ratified) RUN move 2, villains, sentence 8: Chief John Whitford would pay the price for her yes
 - (not ratified) RUN move 11, squad, sentence 4: Tess Whitford "Webb works for my dad."
-- (not ratified) RUN move 15, villains, sentence 4: Chief John Whitford "I called you." "Keep your blinds shut."
-- (not ratified) RUN move 15, villains, sentence 4: Tess Whitford "I know." Stares at him so he won't look at what Ahdia has in her lap
-- (not ratified) RUN move 15, villains, sentence 4: Chief John Whitford thinks her look is for him
-- (not ratified) RUN move 16, villains, sentence 4: Tess Whitford says whose bullhorn it is and not whose voice
-- (not ratified) RUN move 18, squad, sentence 3: Tess Whitford stops at his window
+- (not ratified) RUN move 15, villains, sentence 4: Tess Whitford hides the two of them from her father
+- (not ratified) RUN move 16, villains, sentence 5: Tess Whitford "He did this to the street."
+- (not ratified) RUN move 18, squad, sentence 3: Tess Whitford says it at her father's window
 
 ## The Book 3 test run only. NOT the book, not counted
 

@@ -131,8 +131,7 @@ On record between the two themselves: 12 lines from Book 1's pages, 6 from Joe's
 
 - (not ratified) RUN move 2, squad, sentence 10: Leah Turner turns off the news about the police board
 - (not ratified) RUN move 13, squad, sentence 6: Tess Whitford pockets a call or text from Leah unanswered
-- (not ratified) RUN move 16, villains, sentence 6: Tess Whitford puts her finger up, down by her knee, where only Leah can see; nothing happens
-- (not ratified) RUN move 17, squad, sentence 6: Tess Whitford gives her the cup
+- (not ratified) RUN move 18, villains, sentence 7: Tess Whitford "She's at home. She's at home."
 
 ## The Book 3 test run only. NOT the book, not counted
 

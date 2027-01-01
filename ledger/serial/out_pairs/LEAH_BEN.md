@@ -97,6 +97,10 @@ On record between the two themselves: 5 lines from Book 1's pages, 3 from Joe's 
 - T5.2090.030 On the kerb Leah shows Ben that he is already a clip (Book 2, M16:7)
 - T5.2110.052 Tess brings Victor and Ben home bloody, and Ruth cannot help them (Book 2, M22:5-9)
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 18, villains, sentence 8: Ben Bukowski puts his palm over the hole
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - canon/characters/Ben_Bukowski.md:52: RL-0017, Ben Bukowski's side: The rail-and-whip (ch22);

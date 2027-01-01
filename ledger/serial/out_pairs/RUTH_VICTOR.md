@@ -105,10 +105,6 @@ On record between the two themselves: 6 lines from Book 1's pages, 4 from Joe's 
 
 - [Book 3] [the squad] B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
 
-## Book 3, the actual run so far. Not counted until Book 3 is laid out
-
-- (not ratified) RUN move 17, squad, sentence 5: Ruth Carter does his ribs
-
 ## The old 19-chapter Book 2 draft, since set aside
 
 - 12:329: RL-0193, Ruth Carter's side: He stays after the others to tell her the calls mattered.

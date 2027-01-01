@@ -138,7 +138,6 @@ On record between the two themselves: 8 lines from Book 1's pages, 3 from Joe's 
 - (not ratified) RUN move 14, squad, sentence 5: Ahdia Bacchus tells her the truth about how she is
 - (not ratified) RUN move 15, squad, sentence 5: Tess Whitford "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled." (Joe's line)
 - (not ratified) RUN move 15, squad, sentence 5: Ahdia Bacchus takes her word for it
-- (not ratified) RUN move 18, squad, sentence 9: Tess Whitford waits till she has kept water down, then goes home
 
 ## The Book 3 test run only. NOT the book, not counted
 
