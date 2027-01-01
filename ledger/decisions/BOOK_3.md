@@ -1993,3 +1993,12 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-TESS
+
+## 2027-01-01: move 23, squad: the moment as she walks away (B-0969)
+
+**Joe, verbatim:** "A moment as she's walking away. "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!"
+She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." She walks away with her middle finger up over her shoulder."
+
+**Ruled:** Joe's own lines, added to the end of move 23, squad at the courthouse steps, as she walks away. Read by the thread as Ruth (she is the one on the steps); who shouts is not said.
+
+**Filed:** ARCS:CHR-RUTH

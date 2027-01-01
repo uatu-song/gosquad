@@ -313,3 +313,8 @@ Asked whether Tess goes up the courthouse steps as herself to question Webb. Joe
 Learn: once Tess has beaten Webb she has nothing more to do with him; don't send her back to him. Someone else can act for her on her piece.
 Shown the players' pick that Ruth goes up the steps in costume to question Webb as a patient. Joe (Jan 1, 9:33 AM, B-0968): "No. She goes not in costume. Stop trying to out everyone"
 Learn: a mask in daylight in front of cameras, or a scene built on whether a voice or a face is known, is an outing risk to Joe. Ruth is a doctor and goes as one. Nothing in the scene plays on recognition, not even to say nobody recognizes her.
+
+Shown move 23, squad (half 45) with "Do you take it?". Joe (Jan 1, 9:39 AM, B-0969):
+A moment as she's walking away. "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!"
+She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." She walks away with her middle finger up over her shoulder.
+Learn: Joe's own answer to an accusation of being Go Squad is a shrug and a joke from the character, in the open; she neither denies nor confirms.
