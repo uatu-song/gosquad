@@ -343,3 +343,10 @@ Joe (Jan 1, 10:15 AM, B-0980): "And remember, he's Kain's biggest weapon until t
 Learn: nothing before the stream may weaken Eidolon as Kain's weapon; the soldier's crack and Kain's ring must not make him safer.
 
 Joe (Jan 1, 10:17 AM, B-0981): "For now, the interface allows Eidolon to communicate"
+
+On the plan's second soldier beat, where Ben says "son" again at move 22. Joe (Jan 1, 10:19 AM, B-0982), quoting "Who's your sergeant, son?": "Don't repeat this. There's plenty of ways for Ben to try to relate to a fellow soldier."
+Learn: don't make a callback by repeating a line or a word of it. Each time, a fresh thing a soldier would do or say to another soldier.
+
+Asked "Do you take this plan?" of the Eidolon plan (ring, regulator destroyed at move 15, guard under TRIOMF, the soldier twice through Ben). Joe (Jan 1, 10:19 AM, B-0983), after saying not to repeat Ben's line: "other than that, yes"
+
+After saying Ben's sergeant line shouldn't repeat. Joe (Jan 1, 10:20 AM, B-0984): For Ben to Eidolon: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice."

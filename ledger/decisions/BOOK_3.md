@@ -2098,3 +2098,27 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** For now, Ryu's interface is what allows Eidolon to communicate (B-0935). 'For now' sits against B-0979: later in the series he grows articulate.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0979
+
+## 2027-01-01: Ben and the soldier: no repeated line (B-0982)
+
+**Joe, verbatim:** "Don't repeat this. There's plenty of ways for Ben to try to relate to a fellow soldier."
+
+**Ruled:** Said of "Who's your sergeant, son?": don't repeat it. When Ben reaches the soldier again he does it another way; there are plenty of ways for Ben to try to relate to a fellow soldier.
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-EIDOLON; amends B-0977
+
+## 2027-01-01: the Eidolon plan: taken (B-0983)
+
+**Joe, verbatim:** "other than that, yes"
+
+**Ruled:** Joe takes the Eidolon plan in notes/EIDOLON_HUMANIZED_BEATS.md as shown to him at 10:17 AM, other than Ben repeating his line (B-0982): Kain controls Eidolon by his ring, which came with Bellatrix's gift in Book 2 (new for Book 2); Eidolon destroys the regulator himself at move 15, squad; under TRIOMF he is Kain's guard and the squad must get past him at move 22, with Ruth holding Kain's ring hand; the soldier shows twice, both from Ben, never speaks, and it doesn't grow; his lines run 'Where does it hurt?', 'There.', 'The one who shot her wasn't afraid.' The taken halves from move 15 on are to be rewritten on it.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN, ARCS:CHR-BEN; amends B-0978
+
+## 2027-01-01: Ben's line to Eidolon (B-0984)
+
+**Joe, verbatim:** "For Ben to Eidolon: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice.""
+
+**Ruled:** Joe's own line for Ben, said to Eidolon: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." Placed by the thread as Ben's second reach to the soldier, at move 22, squad, in place of the repeated "son"; Joe did not name the move.
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-EIDOLON; amends B-0982
