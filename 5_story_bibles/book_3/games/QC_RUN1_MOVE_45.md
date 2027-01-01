@@ -15,7 +15,7 @@ On where this happens: "Kain chooses next"
 On Kain's steward's answer, which has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, to say it himself: "No, just make it so reed first alerts kain that Webb woke"
 On Tess going up there: "No, she brutalized him. She's done. Maybe Ruth as her champion"
 On Ruth: "She goes not in costume."
-On how it ends, as she's walking away: "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" / "She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. 'You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat.' She walks away with her middle finger up over her shoulder."
+On how it ends, as she's walking away, and it's Kain who shouts ("Kain"): "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!" / "She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. 'You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat.' She walks away with her middle finger up over her shoulder."
 On Webb: "Webb is without empathy. don't humanize him."
 
 ## The story reading
@@ -49,7 +49,7 @@ On Webb: "Webb is without empathy. don't humanize him."
   23. In the room over the office the phone's leaning on an old energy-drink can. Tess isn't looking at Webb. She's watching the faces behind him, one at a time, when it gets to them. She'd hit him till he couldn't talk, and he never said it. Somebody asks him, and he just says it. "Huh," says Tess. Ben's sitting between her and the door. He knows that voice. It's how you give a report. There isn't anything under it.
   24. Ruth looks in the other eye again. She's forgotten what she saw. "Keep your head still for me," she says. She folds up her coat and puts it behind his neck. She rings for an ambulance, from the top step, and tells them what she's got: a head injury, and moved against advice. "He needs to be lying down," she says, and it's to Kain, because he's who's standing there.
   25. "There's a uniform at the cleaner's," says Webb. She's the one in front of him, so he asks her. "Can somebody get it?"
-  26. She's walking away. **(The author's own words, all of this beat and the next. Who shouts is open.)** "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!"
+  26. **(The author's own words, in this beat and the next. It's Kain who shouts; the author: "Kain".)** She's walking away. Kain: "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!"
   27. She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." She walks away with her middle finger up over her shoulder.
 
 **How the dice read (Tess)**
@@ -75,8 +75,7 @@ On Webb: "Webb is without empathy. don't humanize him."
 - **Takes away:** nobody has to shout it at him now. He'll say it to anybody. And nobody on those steps says Leta's name. He says "she," and nobody tells him who she was.
 - **Invented for this half:** how Reed gets him out; the strips and the hoodie; the blanket; the woman in the hat; the light; all the questions, and all the answers; "That's enough, now"; Korede and the old man; the energy-drink can; "Huh"; the coat; the cleaner's. Beats 26 and 27 are the author's.
 - **Picked, not settled by the author:** that Tess's move is telling Ruth, and that Ruth does it as a doctor, by asking. That Webb says Isaiah's name when he's asked what she was saying. That Korede's there. That Ben stays with Tess. Kain's steward's picks, as the author took them: the hour, the crowd, the chair, and that there aren't any police.
-- **Open:** who shouts it, in beat 26.
 
 **Corrected once after rating:** Kain tries to stop it; why he lets the doctor through; Webb knows he could be in trouble; Ruth's arm; who'd been on the steps; what the skill and the charisma are; what the check is on, and who's guarding her; Leta's name.
 
-**Added at the author's word, after that:** beats 26 and 27, and the hoodie under Ruth's coat.
+**Added at the author's word, after that:** beats 26 and 27, that it's Kain who shouts, and the hoodie under Ruth's coat.
