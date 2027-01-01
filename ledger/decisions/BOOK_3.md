@@ -1369,3 +1369,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ahdia facilitates a reconciliation between Tess and Leta
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA
+
+## 2026-12-31: move 13, squad: setting (B-0890)
+
+**Joe, verbatim:** "the strip club again, why not. Ahdia brings Leta there. The strippers are all friends of theirs, so they all support it too, when they kiss and make up, they clap and some cry"
+
+**Ruled:** The strip club again; Ahdia brings Leta there; the strippers are all friends of theirs and support it; when Tess and Leta kiss and make up, they clap and some cry
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-LETA

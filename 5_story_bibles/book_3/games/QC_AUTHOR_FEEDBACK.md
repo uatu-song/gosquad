@@ -116,3 +116,7 @@ Learn: Bourn does her own work, in person. Move 13, villains (Kain's piece takes
 ## Move 13, squad (Joe, Dec 31 2026, 8:45 PM)
 "move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta"
 Learn: Ahdia is the one who brings them together. Place asked, not yet answered.
+
+## Move 13, squad, setting (Joe, Dec 31 2026, 8:47 PM)
+"the strip club again, why not. Ahdia brings Leta there. The strippers are all friends of theirs, so they all support it too, when they kiss and make up, they clap and some cry"
+Learn: warm, public, funny, with an audience that loves them. Tess is the bouncer there (B-0829), not a dancer.
