@@ -2571,3 +2571,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Joe takes move 28, both sides as shown, with Ryu's drones taking the weapons and gear off the police and giving them to the people; every drone burns out doing it, the island goes off the screens, and the squad has no drones and no translocating after. Squad: Joe's lines, Tess unmasks to her father, the people put the weapons down. Villains: Kain's picture for the country, the headline, then Joe's ending. Whether no translocating holds for good or only to the end of this book is not said.
 
 **Filed:** book-level; amends B-1032
+
+## 2027-01-01: the ending: Diana's line (B-1034)
+
+**Joe, verbatim:** "Card 'Is the line Diana says at the very end "Don't do that. Trust."?': Yes, that line"
+
+**Ruled:** The line Diana says at the very end of Book 3 is "Don't do that. Trust.", the first line of Joe's draft monologue, and nothing more.
+
+**Filed:** book-level; amends B-1019
