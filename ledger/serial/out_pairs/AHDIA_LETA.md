@@ -12,6 +12,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 - [Book 3] [the squad] B-0851: She invites them to a pool hall. Joe: "idk. she invites them to a pool hall"
 - [Book 3] B-0889: She brings Leta and Tess back together. Joe: "move 13 squad, Ahdia facilitates a reconciliation between Tess and Leta"
 - [Book 3] B-0890: She brings Leta to the strip club. Joe: "the strip club again, why not. Ahdia brings Leta there. The strippers are all friends of theirs, so they all support it too, when they kiss and make up, they clap and some cry"
+- [Book 3] B-0897: Ahdia bringing her and Tess back together needs better setup in earlier scenes. Joe: "add a note, Ahdia facilitating this has to be better setup in previous scenes somehow"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

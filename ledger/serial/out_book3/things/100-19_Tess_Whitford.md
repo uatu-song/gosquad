@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (48)
+## Rulings (49)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -53,7 +53,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-19.3.r00.900.045 | B-0890 | Ruled | The strip club again; Ahdia brings Leta there; the strippers are all friends of theirs and support it; when Tess and Leta kiss and make up, they clap and some cry | Ahdia Bacchus, Leta Owolowo, The strip club where Tess works, The strippers at Tess's club, all friends of Tess and Leta, Ahdia brings Tess and Leta back together |
 | 100-19.3.r00.900.046 | B-0891, changed in part by B-0892 | Ruled | Same event. Leta dies first; Leah's sacrifice to save Tess comes after. Leta's death is before move 18's blow, not on it | Leta Owolowo, Leah Turner, Leah sacrifices herself for Tess, Webb kills Leta |
 | 100-19.3.r00.900.047 | B-0893 | Ruled | SET, do not ask again: move 18, villains. Webb kills Leta, then Leah sacrifices herself for Tess, in the same event. Follows from Joe's rulings (Webb kills Leta; Leah's sacrifice is the piece taken at 18; Webb's piece takes it) | Leta Owolowo, Officer Webb, Leah Turner, Leah sacrifices herself for Tess, Webb kills Leta |
-| 100-19.3.r00.900.048 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.048 | B-0897 | Ruled | Ahdia facilitating the Tess and Leta reconciliation has to be better set up in previous scenes somehow. Open: which scenes, and how | Ahdia Bacchus, Leta Owolowo, Ahdia brings Tess and Leta back together |
+| 100-19.3.r00.900.049 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

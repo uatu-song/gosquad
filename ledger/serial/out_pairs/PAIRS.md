@@ -11,7 +11,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 - Ruth and Korede: 4 said of the whole squad, 2 Book 2 draft scenes together, 2 for later books, 4 old-file lines
 - Ruth and SecDef: nothing anywhere
 - Ruth and Bellatrix: nothing anywhere
-- Ahdia and Leta: 1 said of the whole squad, 4 for later books
+- Ahdia and Leta: 1 said of the whole squad, 5 for later books
 - Ahdia and Whitford: 1 said of the whole squad, 5 old-file lines
 - Ahdia and SecDef: nothing anywhere
 - Ahdia and Jericho: 1 said of the whole squad, 7 old-file lines
@@ -113,13 +113,13 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Ruth and Eidolon](RUTH_EIDOLON.md) | 0 | 12 | 1 | 1 | 0 | 1 | 0 | 0 |
 | [Ruth and Bellatrix](RUTH_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Ruth and Jericho](RUTH_JERICHO.md) | 1 | 6 | 1 | 3 | 2 | 2 | 0 | 7 |
-| [Ahdia and Tess](AHDIA_TESS.md) | 8 | 3 | 41 | 0 | 18 | 3 | 13 | 9 |
+| [Ahdia and Tess](AHDIA_TESS.md) | 8 | 3 | 41 | 0 | 18 | 3 | 14 | 9 |
 | [Ahdia and Leah](AHDIA_LEAH.md) | 4 | 9 | 37 | 4 | 19 | 4 | 6 | 6 |
 | [Ahdia and Victor](AHDIA_VICTOR.md) | 4 | 0 | 37 | 0 | 19 | 1 | 7 | 7 |
 | [Ahdia and Ben](AHDIA_BEN.md) | 3 | 0 | 40 | 0 | 19 | 5 | 7 | 14 |
 | [Ahdia and Ryu](AHDIA_RYU.md) | 35 | 15 | 1 | 5 | 22 | 7 | 7 | 28 |
 | [Ahdia and Diana](AHDIA_DIANA.md) | 0 | 6 | 3 | 0 | 0 | 0 | 6 | 4 |
-| [Ahdia and Leta](AHDIA_LETA.md) | 0 | 0 | 1 | 0 | 0 | 0 | 4 | 0 |
+| [Ahdia and Leta](AHDIA_LETA.md) | 0 | 0 | 1 | 0 | 0 | 0 | 5 | 0 |
 | [Ahdia and Korede](AHDIA_KOREDE.md) | 0 | 1 | 4 | 0 | 0 | 1 | 3 | 3 |
 | [Ahdia and Bourn](AHDIA_BOURN.md) | 30 | 2 | 1 | 0 | 6 | 2 | 0 | 16 |
 | [Ahdia and Kain](AHDIA_KAIN.md) | 6 | 4 | 2 | 0 | 10 | 0 | 2 | 15 |

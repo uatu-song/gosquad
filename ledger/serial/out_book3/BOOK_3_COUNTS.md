@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 211 in force, filed under Book 3. 1 replaced.
+- Rulings coded: 212 in force, filed under Book 3. 1 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,9 +15,9 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 18 | 6 | 9 |
-| 100-12 | Ahdia Bacchus | 44 | 8 | 49 |
+| 100-12 | Ahdia Bacchus | 45 | 8 | 49 |
 | 100-16 | Ben Bukowski | 13 | 1 |  |
-| 100-19 | Tess Whitford | 48 | 2 | 5 |
+| 100-19 | Tess Whitford | 49 | 2 | 5 |
 | 100-20 | Victor Hernandez | 15 | 3 | 1 |
 | 100-21 | Leah Turner | 12 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -27,7 +27,7 @@
 | 100-66 | Dr. Ryu Matsuda | 7 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 12 |  | 1 |
 | 100-P1 | Korede Owolowo | 13 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 21 | 7 | 4 |
+| 100-P2 | Leta Owolowo | 22 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 4 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 7 |  |  |
@@ -177,7 +177,7 @@
 | 710-P156 | Leah sacrifices herself for Tess | 5 |  |  |
 | 710-P157 | Kain puts a hit on Tess, and the bullet disappears | 4 |  |  |
 | 710-P158 | Bourn kills Kain up close, and it's a clone | 2 |  |  |
-| 710-P159 | Ahdia brings Tess and Leta back together | 2 |  |  |
+| 710-P159 | Ahdia brings Tess and Leta back together | 3 |  |  |
 | 710-P160 | Kain buys Leta's church hall and has it knocked down | 1 |  |  |
 
 ## 720 Story: secrets
@@ -409,6 +409,7 @@
 - B-0894: Raters reinstated, as lasting independent threads instead of ephemeral agents
 - B-0895: Each character's steward is to be its own individual lasting thread, not a throwaway agent; this is what Joe meant from the start
 - B-0896: Kain's answer to Bourn is the Kain steward's idea, taken by Joe: he buys Leta's church hall before breakfast and has a machine through its front wall by noon, in daylight, after his man asks everyone to step outside; nobody is hurt
+- B-0897: Ahdia facilitating the Tess and Leta reconciliation has to be better set up in previous scenes somehow. Open: which scenes, and how
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
