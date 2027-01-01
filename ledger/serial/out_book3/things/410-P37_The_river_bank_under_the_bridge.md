@@ -1,4 +1,4 @@
-# 410-P37 The far bank of the river, under the bridge: Book 3 so far
+# 410-P37 The river bank under the bridge: Book 3 so far
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 

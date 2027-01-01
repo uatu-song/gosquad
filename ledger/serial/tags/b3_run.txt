@@ -693,7 +693,7 @@ cleared 28 | T5.2920.105 | shown to Joe, who has not ratified it. What Joe ruled
 28.11 ryu know | the interface isn't broken, and needs a drone at each end | ryuinterface
 28.11 ryu bond | keeps two things from her: it still works, and who "an operator" was | bourn
 28.11 ryu setup | nobody else knows the interface still works, or that it needs a drone at each end; not picked up yet | ryuinterface
-cleared 29 | T5.2920.110 | done over and shown to Joe, who has not ratified it. What Joe ruled: the same location (B-0908), he's in a body made of tech and a living soldier and speaks through Ryu's interface (B-0933 to B-0937), he appears out of an airdropped vessel (B-0938), Ahdia, Tess and Leta take the remote regulator that shackles him and it's their strategic error (B-0939, B-0940), the mist still comes off him (B-0941), why they take it (B-0942), that Tess is the most likely one to say the line (B-0943), and that he's loose from here (B-0910). The players' picks: that he was injected, the regulator looking like a radio and the woman holding it, the Secretary's people thinking he'd fall down without it, "Where does it hurt?", that switching it back on doesn't hold him, and where he goes; that night, past midnight, still at the church. Its last sentences may change a little to join the next half
+cleared 29 | T5.2920.110 | done over and shown to Joe, who has not ratified it. What Joe ruled: the same location (B-0908), he's in a body made of tech and a living soldier and speaks through Ryu's interface (B-0933 to B-0937), he appears out of an airdropped vessel (B-0938), Ahdia, Tess and Leta take the remote regulator that shackles him and it's their strategic error (B-0939, B-0940), the mist still comes off him (B-0941), why they take it (B-0942), that Tess is the most likely one to say the line (B-0943), and that he's loose from here (B-0910). The players' picks: that he was injected, the regulator looking like a radio and the woman holding it, the Secretary's people thinking he'd fall down without it, "Where does it hurt?", that switching it back on doesn't hold him, that he goes down the street after the runners, the shields at both ends and the call to Ruth; that night, past midnight, still at the church.
 29.1 gruntsoldier on | a private who volunteered for a medical study | sciencefacility
 29.1 medicalhold on | his form | gruntsoldier
 29.1 eidolon on | the black water, put into the private's arm | gruntsoldier
@@ -728,242 +728,264 @@ cleared 29 | T5.2920.110 | done over and shown to Joe, who has not ratified it. 
 29.7 ahdia fact | takes it for relief when his eyes stop asking | eidolon
 29.7 eidolon act | takes the fourth row, where Leta had put them | marchers3
 29.7 eidolonloose on | the three of them did it | ahdia
-29.8 leta act | "Go! Don't stay together!" | marchers3
 29.8 ahdia act | switches it back on; it doesn't hold him any more | shackle
 29.8 tess act | tells him he can let go | eidolon
 29.8 wherehurt on | he asks Tess, and waits | tess
-29.8 eidolon act | steps out of the pod and goes up the street | public
 29.8 ahdia act | "There was somebody in there. He was asking us." | gruntsoldier
-29.9 marchers3 act | forty or fifty come back for the ones on the ground | churchhall
-29.9 ahdia act | asks him his name | thereman
-29.9 leta act | stands in the bricks with her brother and counts who stayed | korede
-29.10 secdef know | a girl switched it off and he didn't fall down | eidolon
-29.10 secdef act | "Well, it's Kain's lot." | kain
-29.10 kainaskpage on | put in the drawer | secdef
-29.10 secdef fact | has lost what he had over Kain | kain
-cleared 30 | T5.2920.112 | WAITING ON A REWRITE, so this version will change: moves 15 to 18 are one unbroken night in rapid succession (B-0944 to B-0949). The old version was shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, past midnight, at the rubble of the church hall
-30.1 whitford act | has the sound cannon used on the last few dozen, from the back of a police car: "Short." | marchers3
-30.1 soundcannon use | one blast puts everybody in the street on the ground | marchers3
-30.1 churchhall on | rubble
-30.1 whitford fact | gives the order before he sees his daughter is there | tess
-30.2 tess act | sees who's coming and lets go of her sleeve | leta
-30.2 tess bond | hides the two of them from her father | leta
-30.2 leta bond | feels her let go, and doesn't look round so he won't either | tess
-30.3 whitford act | holds out his hand for the bullhorn and tells her to stop this: "Next time it won't be my people who come." | leta
-30.3 leta act | "Say his name, and you can have it." | whitford
-30.3 whitford act | won't say the name: "Go home, Ms. Owolowo." | leta
-30.3 isaiah on | his name is asked for and not said | whitford
-30.3 leta act | sends them home: "You stayed, and I saw you." | marchers3
-30.3 whitford bond | trusts her to send them home | leta
-30.3 bullhorn on | she sets it down on the bricks and he picks it up | whitford
-30.4 whitford act | "I called you." "Keep your blinds shut." | tess
-30.4 tess act | "I know." Stares at him so he won't look at what Ahdia has in her lap | whitford
-30.4 eidolonbottle on | in Ahdia's lap, and he doesn't ask about it | ahdia
-30.4 whitford bond | thinks her look is for him | tess
-30.4 whitford act | "You stay away from her." | ahdia
-30.4 ahdia act | "She called me," too loud | whitford
-30.4 ahdia body | her ears are hurt by the blast | soundcannon
-30.5 tess act | takes her hand when the car has gone | leta
-30.5 leta bond | takes a second to close her own hand | tess
-30.6 whitford act | opens his mouth to say the name, alone, and doesn't | isaiah
-30.6 bullhorn on | on his knees, still switched on; his own breath comes out of it | whitford
-cleared 31 | T5.2920.120 | WAITING ON A REWRITE, so this version will change: moves 15 to 18 are one unbroken night in rapid succession (B-0944 to B-0949). The docks and the tanks are out: Go Squad arrive at the march here, in style (B-0947, B-0948). The old version was shown to Joe, who has not ratified it. What Joe ruled: the docks (B-0911), Exile Island as a recurring point of discussion, with power vacuums making bigger problems (B-0912 to B-0914), judgement on Ahdia carried by the scenes (B-0915), Victor's line to Ahdia at the TV (B-0916). The players' picks: the night, all six going, Kain growing copies there, the tanks being Bellatrix's, the lost proof, and every other particular use of the island; the night after the sound cannon
-31.1 penthouse on | the island show is on
-31.1 exile on | on TV, and argued over; nobody settles it | ahdia
-31.1 victor act | "You're still morally dubious. Turn it up." (Joe's line) | ahdia
-31.1 ahdia act | on people dancing where a dictator ruled: "See? Happy." Turns the TV off | victor
-31.1 powervacuums on | one missing general has become three, says Victor | victor
-31.1 ruth act | "You took it out. Nobody closed." | ahdia
-31.1 ruth bond | doesn't scold her, and doesn't know that she'd put him back | ahdia
-31.1 ahdiajudged on | the news answers her, and nobody lectures | ahdia
-31.2 ahdia act | "Let's go to his." | kain
-31.2 ruth act | says yes, rubbing her wrist; all six go | squad
-31.2 ruth act | tells them to say it out loud if something old starts hurting | squad
-31.2 ruth setup | tells Tess she's got one too, "After"; said at move 17, squad | tess
-31.3 docks on | Kain's lot, where the warehouse burned down in Book 1 | warehouse
-31.3 dockcontainers on | green light in the seams
-31.3 hallmachine on | parked on the lot | churchhall
-31.3 ruth act | talks the guards into going home: "I haven't looked at your faces." | dockguards
-31.4 docktanks on | the size of a man, full and warm, nobody in them | kainclones
-31.4 dockkain act | asks what she wants for it: "Everybody wants something." | ruth
-31.4 ruth act | "There was a hall. Put it back." | dockkain
-31.4 dockkain fact | doesn't know her voice | ruth
-31.5 ruth act | puts her hand in every tank, and leaves it too long in the last one | docktanks
-31.5 docktanks act | the last one finds her pulse; every lid comes down and every light comes on | ruth
-31.5 tess act | grabs for her and loses the camera | ruth
-31.5 dockcamera on | a lid shuts on it | docktanks
-31.5 ruth act | "Leave it." Gives up the proof, and nods to Leah | leah
-31.6 victor act | laces his hands and puts her up into the machine: "Bring it back with a full tank." | leah
-31.6 leah bond | goes up by his hands | victor
-31.6 earprotectors on | she leaves them hanging | leah
-31.6 leah act | asks if anybody is in there, and waits for an answer | dockcontainers
-31.6 leah pay | lets out the yell she swallowed at the hall (move 13, villains; the players' link) | churchhall
-31.6 leah act | puts the machine through all of it | docktanks
-31.6 hallmachine use | Kain's own machine destroys his tanks | docktanks
-31.6 kain fact | loses the tanks for his next bodies | docktanks
-31.7 palletstrap on | round his wrist | dockkain
-31.7 ruth act | checks it isn't too tight; nobody checked hers | dockkain
-31.7 ahdia act | watches her do it, and then looks somewhere else | ruth
-31.7 ahdiajudged on | it's shown and nobody says it | ahdia
-31.7 ruth act | counts out loud: "Six." | squad
-31.8 ahdia know | the one they tied up isn't the one from the church | dockkain
-31.8 ben act | "It's the empty chairs I don't like. Somebody always sits down." | exile
-31.8 powervacuums on | the empty chairs, from Ben | ben
-31.8 ben setup | "I've got something for you. Tonight." Said at move 17, squad; what he found about Isaiah Bennett at move 11 | ruth
-31.9 kain act | looks at the phone with no line in it | credphone
-31.9 credphone on | doesn't ring | kain
-31.9 bellatrix bond | lets him be frightened and doesn't ring | kain
-31.8 squadvan3 on | the squad ride home in it | squad
-cleared 32 | T5.2920.122 | WAITING ON A REWRITE, so this version will change: moves 15 to 18 are one unbroken night in rapid succession (B-0944 to B-0949). The old version was shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; the same night, straight after the docks
-32.1 whitford act | sees the lights on Kain's lot and has the bridge shut, no lights and no sirens | ccpd
-32.1 docks on | every light on Kain's lot is on
-32.1 squadvan3 on | waits behind a wall two streets off till the police have gone by | squad
-32.2 dockkain act | "Cut me loose, John." Then, when Kain rings: "Don't tell him I'm here." | whitford
-32.2 dockkain feel | afraid of the Kain on the phone | kain
-32.2 whitford know | there are two Kains, and they grow them | kainclones
-32.2 palletstrap on | still round the one he finds | dockkain
-32.3 kain act | rings to have the bridge shut and his people kept off the lot | whitford
-32.3 whitford act | "Yes, sir." Doesn't say who he's standing with | kain
-32.3 whitford bond | keeps from him that he knows there are two | kain
-32.3 gunmancasing on | in his pocket, his hand on it | whitford
-32.3 whitford act | starts to ask "Which one of you" and stops | dockkain
-32.3 whitford act | leaves him tied, with one officer, and goes after the masks | dockkain
-32.3 lotofficer on | left on the lot | dockkain
-32.4 bridge on | the van is halfway over when both ends light up | squad
-32.4 ahdia act | is turned round watching the lights on the lot where they left him | dockkain
-32.4 whitford act | "That's both ends," through the bullhorn, a long way off | squad
-32.4 bullhorn use | Tess knows it: "That's Leta's." | tess
-32.4 ruth act | has Leah kill the lights, and counts six of them by touch | leah
-32.4 ruth act | "Nobody's out of this van till I say. We're still walking out." | squad
-32.4 tess act | says whose bullhorn it is and not whose voice | whitford
-32.5 palletstrap on | cut, with nobody in it | lotofficer
-32.5 dockkain fact | loose; who cut him free isn't shown
-32.5 lotofficer act | is watching the bridge and misses it | bridge
-32.6 tess act | puts her finger up, down by her knee, where only Leah can see; nothing happens | leah
-32.6 gloomjump on | this is the bridge she went off in Book 1 | tess
-32.6 squad setup | on the bridge with both ends shut; they get off at move 17, squad | whitford
-cleared 33 | T5.2920.124 | WAITING ON A REWRITE, so this version will change: moves 15 to 18 are one unbroken night in rapid succession (B-0944 to B-0949). The old version was shown to Joe, who has not ratified it. What Joe ruled: Ruth's way off the bridge, taken whole (B-0919): the climb under the deck, "No. Climb.", Leah's knee going, Victor carrying her on his ribs, all six down, the van left; and the DVDs and Arby's line (B-0917). The players' picks: Ruth telling Tess that Leta knows, Ben telling Ruth about Kain and Isaiah Bennett, "the general," Ahdia's drone being on the island, Ahdia not being told either thing, and the rest; the same minute on the bridge, then the bank
-33.1 squadvan3 on | dark, in the middle of the bridge | bridge
-33.1 ahdia act | has a hand up and waits for Ruth's word; she could stop the whole bridge | ruth
+29.8 leta act | "Go! Don't stay together! Any street, go!" | marchers3
+29.8 eidolon act | steps out of the pod and goes down the street after the ones who ran | marchers3
+29.9 secdef know | a girl switched it off and he didn't fall down | eidolon
+29.9 secdef act | "Put him back in the box." Then: "Well, it's Kain's lot." | eidolon
+29.9 kainaskpage on | put in the drawer | secdef
+29.9 secdef fact | has lost what he had over Kain | kain
+29.10 marchers3 act | forty or fifty turn round for the ones on the ground | churchhall
+29.10 tess act | rings her: "It's Eidolon. I should've rung you first." | ruth
+29.10 ruth act | "We saw the box come down. Stay there." | tess
+29.10 riotshields on | across the bottom of the street and across the top | marchers3
+29.10 ccpd act | both ends are shut | marchers3
+29.10 leta fact | had told them any street | marchers3
+cleared 30 | T5.2920.112 | done over and shown to Joe, who has not ratified it. What Joe ruled: the night runs on without a break and the march is the chaos that results in Leta's death (B-0944 to B-0949), and the police shut the bridge later the same night. The players' picks: that Whitford shuts both ends of the street and why, Eidolon leaving because the noise breaks up the black, the way he goes, forty people carried into the hall, Tess letting go of Leta in front of her father, and all the lines; the same minute, from behind the shields
+30.1 whitford act | shuts the street at both ends, to keep it off the city | marchers3
+30.1 whitford act | "One blast." | soundcannon
+30.1 soundcannon use | everybody in the street goes down and doesn't get up | marchers3
+30.1 eidolonpain on | the marchers run at his line with nothing wrong with them that he can see | marchers3
+30.1 whitford fact | his daughter is one of the people on the ground | tess
+30.1 onenight on | straight on from the half before
+30.2 soundcannon use | shakes the black to pieces | eidolonmist
+30.2 eidolon act | walks out down the middle of the street, past the police | ccpd
+30.2 eidolonpain on | the officers on either side of him fold up | ccpd
+30.2 whitford fact | takes him, wrongly, for one of Kain's | eidolon
+30.2 whitford act | "Let him by." | eidolon
+30.3 whitford act | opens the bottom end: "That way's open. Walk." | marchers3
+30.3 marchers3 body | about forty can't get up
+30.3 ambulances3 on | nobody has called one | marchers3
+30.4 letasleeve on | Tess has hold of it, and lets go | tess
+30.4 tess act | sees who's coming up the hill and lets go of her | leta
+30.4 tess bond | hides the two of them from her father | whitford
+30.4 leta bond | feels her let go | tess
+30.5 whitford act | "You stopped a stampede. Stop this. Next time it won't be my people who come." | leta
+30.5 leta act | "Say his name, and you can have it." | whitford
+30.5 isaiah on | his name is asked for and not said | whitford
+30.5 whitford act | looks at the bricks: "Go home, Ms. Owolowo." | leta
+30.5 leta act | "Go together! You stayed, and I saw you." | marchers3
+30.5 bullhorn on | she sets it down, and he has to bend for it | whitford
+30.6 leta act | "You left some chairs in there." "Go home." | korede
+30.6 korede act | "Which end?" and picks up his side | leta
+30.6 hallchairs use | the people who can't walk are carried in them | marchers3
+30.6 churchhall on | what's left of it; why Leta and Korede are there at the end of the night | leta
+30.6 kaintruck on | headlights, coming in by the way Whitford opened | whitford
+cleared 31 | T5.2920.114 | done over and shown to Joe, who has not ratified it. What Joe ruled: Go Squad arrive in style, dramatic superheroes (B-0947), with smoke bombs and the instant change into costume by Ahdia's powers once Ruth arrives (B-0948), and Leah is sidelined because of Victor, alone at the penthouse in the MCC, watching through FAERIS feeds (B-0952). The players' picks: Kain sending a truck for Eidolon and using hurt people to bring him, how Victor asks Leah, Leta working out Tess and Ahdia here, Leah's feeds coming from Ahdia's own drone; starts two minutes earlier, on the penthouse roof, then the street
+31.1 penthouse on | the roof, two minutes ago | squad
+31.1 wingsuits wear | Ruth, Ben and Victor have theirs on, on the ledge | squad
+31.1 wingsuits on | Leah's is still on its hook | leah
+31.1 victor act | carries her across the roof to the command center | leah
+31.1 taxiline on | "You called a taxi, señorita?" | leah
+31.1 mcc on | Leah is put in Ahdia's chair | leah
+31.1 victor act | "Be my eyes? Please." | leah
+31.1 leah act | "Fine. But I'm going to be so annoying." | victor
+31.1 leahknee on | why she's the one left behind | victor
+31.1 victor act | "Tell me if I look good," and goes off the edge | leah
+31.1 leah bond | stays because he asks | victor
+31.1 leah setup | her suit is on its hook and she's alone on the roof; she takes it at move 18, squad | wingsuits
+31.2 kaintruck on | loading hurt people | marchers3
+31.2 truckmen act | "Mr. Kain's sent a truck. We'll get you looked at." | marchers3
+31.2 trucktank on | empty, in the back, the size of a man | eidolon
+31.2 kain act | wants him back, and uses hurt people to bring him | eidolon
+31.2 eidolonpain on | he goes where people hurt | kain
+31.3 squadarrives on | out of the sky, in smoke | squad
+31.3 smokesight use | smoke all up the street | squad
+31.3 motto on | "No better place!" "No better time!" | squad
+31.3 victor act | comes down on the roof of the truck | kaintruck
+31.3 wingsuits use | his wings snap shut | victor
+31.3 ben act | caves in the cab and takes the keys | kaintruck
+31.4 ruth act | lands in the smoke beside the two of them with a bag | tess
+31.4 timepower use | everything stops while they get changed | ahdia
+31.4 instantchange on | when the smoke moves there are five of them | squad
+31.4 leah act | "Do it again. I blinked." | squad
+31.5 korede act | "There's six." Nobody is listening | squad
+31.5 leta know | there were two people next to the box; sure now that they're Tess and Ahdia | tess
+31.5 leta act | doesn't say anything | korede
+31.6 squad act | get the people off the truck first | marchers3
+31.6 truckkain act | "You're the one they all look at. What do you want for it?" | ruth
+31.6 ruth act | is busy, and doesn't answer him | truckkain
+31.6 ben act | ties him up with Victor | truckkain
+31.6 victor act | ties him up with Ben | truckkain
+31.7 ruth act | puts her hand in to be sure nobody's in there | trucktank
+31.7 trucktank act | finds her pulse; an alarm goes off and every light on the truck comes on | ruth
+31.7 ben act | tips it off into the road, and it breaks | trucktank
+31.7 kain fact | loses the tank he wanted Eidolon back in | trucktank
+31.8 ruth act | "Where is he?" "How did he get loose?" | tess
+31.8 tess act | points down the hill, looks at Ahdia, and doesn't say | ruth
+31.8 eidolonloose on | the two who know whose doing it was don't tell her | ruth
+31.8 ccpd act | a long line of them has turned round | squad
+31.8 squad fact | out in the open, with every light on them | ccpd
+cleared 32 | T5.2920.116 | done over and shown to Joe, who has not ratified it. What Joe ruled: the night runs on from here to move 18 in rapid succession (B-0949); asked if Whitford turns on them and shuts the bridge, Joe said "Yeah". The players' picks: why the squad go onto the bridge, half the line staying at the hall with Webb in it (the sentence doesn't name him), the tied-up Kain getting loose, and all the lines; the same minute
+32.1 whitford act | "Shut the bridge. Keep it dark." Opens his line in the middle | squad
+32.1 bridge on | the way down from the hall goes over it | squad
+32.1 ruth act | "They want us. So we go, and they leave the hall alone." | squad
+32.1 squad act | go down the hill at a run, on foot | bridge
+32.2 whitford act | takes every other man and leaves the rest: "Nobody goes in." | churchhall
+32.2 riotpolice act | close up across the front of the hall | churchhall
+32.2 webb act | the one who unwraps a stick of gum; the sentence doesn't name him | webbgum
+32.2 webbgum on | unwrapped in the line | webb
+32.2 whitford fact | thinks, wrongly, that his daughter has gone home | tess
+32.3 truckkain act | "Cut me loose, John." "Don't tell him I'm here." | whitford
+32.3 truckkain feel | afraid of the Kain on the phone | kain
+32.3 whitford know | there are two Kains | kainclones
+32.3 gunmancasing on | he could ask about it, and doesn't | whitford
+32.3 whitford act | "Yes, sir," and goes after the masks | kain
+32.4 bridge on | they look over the rail for Eidolon | squad
+32.4 leah act | "Ruth. Half of them never left." | ruth
+32.4 tess act | "She's still up there." | leta
+32.5 whitford act | both ends light up at once: "That's both ends." | squad
+32.5 bullhorn use | Whitford's voice; "That's Leta's," says Tess | whitford
+32.5 tess act | "He did this to the street." | whitford
+32.5 squad setup | on the bridge with both ends shut; they get off at move 17, squad | whitford
+cleared 33 | T5.2920.118 | done over and shown to Joe, who has not ratified it. What Joe ruled: Ruth's way off the bridge, "No. Climb." (B-0919), though in Joe's later ruling Leah is at the penthouse and not on the climb (B-0952); and the DVDs and Arby's line (B-0917). The players' picks: telling it from Leah's chair, Victor being the one who gets stuck, Ruth telling Tess here that Leta knows, and that the FAERIS drone is on the island, can look from there, and has to be there to carry anybody or keep Eidolon off them (a pick, NOT a rule of the book; no ruling of Joe's says it); the same minute, in the command center and under the bridge
+33.1 mcc on | Leah in Ahdia's chair, the bridge on one screen and the hall on another | leah
+33.1 ahdia act | her hand is up; she waits for Ruth's word | ruth
 33.1 ruth act | "No. Climb." | ahdia
-33.1 ruth bond | would rather have her than anything she can do | ahdia
-33.1 ahdia feel | relieved, and ashamed that she is | ruth
-33.2 bridgesteel on | all the way to the bank | bridge
-33.2 ruth act | goes first and calls every hold | squad
-33.2 callouts use | every hold on the climb | squad
-33.2 tess act | wipes the van down and takes the cup with Leah's name on it | squadvan3
-33.2 leahcup on | taken out of the van | tess
-33.2 whitford act | talks through the bullhorn to an empty van | squad
-33.2 bullhorn use | Whitford talks through it | whitford
-33.3 leah body | her good foot slips and the bad knee folds
-33.3 ahdia act | feels it start in her chest, lets it go, and holds Leah's boot on the steel | leah
-33.3 timepower on | starts by itself, and she doesn't use it | ahdia
-33.3 victor act | "You called a taxi, señorita?" Carries her | leah
-33.3 victor body | carries her on his hurt ribs | leah
-33.3 leah body | can't get her hands to open | victor
-33.4 leah know | saw Ahdia look as if she'd been told she was no use; knows the look as her own | ahdia
-33.5 riverbank on | the far side from home | squad
-33.5 ruth act | does Leah's knee by feel | leah
-33.5 ruth act | does his ribs | victor
-33.5 ruth act | counts six: "That was my call." | squad
-33.5 ahdia act | "I have to get DVDs and Arby's to the general tonight." (Joe's line, B-0917) | leah
+33.1 ruth bond | would rather have her than what she can do | ahdia
+33.1 drone on | on the island, minding the general | thegeneral
+33.1 dronefar on | the players' pick: it can look from there and can't carry them | drone
+33.1 exile on | where the drone is | thegeneral
+33.2 bridgesteel on | they go over the rail and down it | squad
+33.2 leah act | calls every hold: "Pipe, left hand. Next one's wet, skip it." | squad
+33.2 leah know | can see the steel when they can't | bridgesteel
+33.3 leah know | the line at the hall has turned to face it | riotpolice
+33.3 leah act | "They've turned round. Now they're facing in." Tells only Ruth | ruth
+33.3 ruth know | the line at the hall is facing in | riotpolice
+33.3 ambulances3 on | four, stopped at the bottom of the hill by a police car | ccpd
+33.4 victor body | both arms over his head on cracked ribs, and he can't get them back | bridgesteel
+33.4 victor act | "How do I look?" | leah
+33.4 leah act | "I'm looking right at you. Ben's under your boots. Open your hands." | victor
+33.4 victor pay | "Tell me if I look good" (move 16, squad) | leah
+33.4 ben act | takes him on his back | victor
+33.4 taxiline on | "You called a taxi?" says Ben | victor
+33.5 riverbank on | nobody sits down | squad
+33.5 ahdia act | "I have to get DVDs and Arby's to the general tonight." (Joe's line, B-0917) | squad
 33.5 islanderrands on | DVDs and Arby's, for good behavior | thegeneral
 33.5 arbys on | for the general | thegeneral
-33.5 exile on | the recurring bit, on the river bank | ahdia
-33.5 ahdiajudged on | she keeps her word to a general on the night two people were carried; nobody says it | ahdia
-33.5 leah act | laughs, and it hurts | ahdia
-33.6 tess act | "It's after." | ruth
-33.6 ruth pay | tells her Leta knows; she should have weeks ago (kept since move 9; "After" at move 16, squad) | tess
-33.6 ruth act | won't look at her while she says it | tess
-33.6 tess know | Leta knows about Ruth, Victor and Leah, and probably her | leta
-33.6 tess act | gives her the cup | leah
-33.7 ben pay | tells her Kain's foundation had Isaiah Bennett followed, and the men were pulled off the day before Webb killed him (found at move 11; "Tonight" at move 16, squad) | ruth
-33.7 ruth know | Kain's foundation had Isaiah Bennett followed | isaiah
-33.7 victor know | Kain's foundation had Isaiah Bennett followed | isaiah
-33.7 leah know | Kain's foundation had Isaiah Bennett followed | isaiah
-33.7 isaiahtails on | pulled off the day before | isaiah
-33.7 tess bond | keeps it from her still | leta
-33.7 ahdia fact | comes back to a silence, and nobody tells her either thing | squad
-33.8 whitford act | opens the van door himself and finds it empty | squadvan3
-cleared 34 | T5.2920.126 | WAITING ON A REWRITE, so this version will change: moves 15 to 18 are one unbroken night in rapid succession (B-0944 to B-0949). Eidolon is in a body, with the mist coming off him (B-0933 to B-0941). The old version was shown to Joe, who has not ratified it; all of it is the players' picks, nothing in it set by Joe; minutes after the climb, on the far bank under the bridge
-34.1 bankhouses on | nobody on the street has slept in two nights | eidolon
-34.1 wristwoman body | a wrist that healed twenty years ago feels as if it broke tonight | eidolonpain
-34.1 eidolon act | has been in these houses since the street let go | bankhouses
-34.2 bellatrix act | sends him: "They are hurt. She is among them." | eidolon
-34.2 bellatrix know | one word from Ruth took Ahdia's hand down | ahdia
-34.2 eidolon act | goes to the first half of it, whoever is hurt | squad
-34.2 eidolon bond | does only half of what she sends him for | bellatrix
-34.3 eidolonfog on | comes down the bank against the wind | riverbank
-34.3 eidolon act | comes at the squad, Leah first | leah
-34.3 eidolonpain on | turns up old hurts in each of them | squad
-34.3 leah body | her knee feels as if it's breaking again; she says it out loud | eidolonpain
-34.3 victor body | an arm that healed long ago hurts again | eidolonpain
-34.3 victor act | closes her hand on his collar: "Hang on to that." | leah
-34.4 ahdia body | her rib | eidolonpain
-34.4 ahdia act | "It's the thing from the street. I let it out." | squad
-34.4 ahdia fact | doesn't say what is under the rib: it broke minutes before Firas died in place of her | firas
-34.4 ben body | his shoulders: "It's the convention." | genevashot
-34.4 tess body | under her breastbone: "I let go of her." Nobody asks who | leta
-34.4 tess know | sure now that it's him | eidolon
-34.5 citydogs on | every dog along the river starts barking, all at once, and then stops | bellatrix
-34.5 bellatrix fact | doesn't know why the dogs barked, and doesn't understand Ben's grief | ben
-34.6 ruth body | her hands have shut and won't open | eidolonpain
-34.6 ruth act | sorts them by voice: loud is breathing | squad
-34.6 ruth act | calls him by name and tells him what she told him last time | eidolon
-34.6 ruthwords on | what she said in the lab, said again; it doesn't work, and the words are not given | eidolon
-34.6 eidolon act | comes in closer, as if she'd lied to him | ruth
-34.6 eidolon bond | what worked between them once doesn't work now | ruth
-34.7 ruth act | "Keep talking. All of you." | squad
-34.7 whitford act | up on the bridge, his cars are turning round | bridge
-34.7 ahdia act | her hand is up, and she looks for Ruth's face and can't find it | ruth
-34.7 ahdia setup | her hand is up and nobody can see to tell her no; at move 18, squad Ruth says yes | eidolon
-cleared 35 | T5.2920.128 | WAITING ON A REWRITE, so this version will change: moves 15 to 18 are one unbroken night in rapid succession (B-0944 to B-0949). The Academy and Ryu's dose are out (B-0949). The old version was shown to Joe, who has not ratified it. What Joe ruled: Ruth's steward's answer, taken whole (B-0920): "Ahdia. Yes.", everything stops but the six, by the elbows in a line, over the bridge past Tess's father and his cars, held to the Academy door, grey on the mats with blood on her lip, the houses groaning again. The players' picks: Ryu at the Academy, the dose, his wrong guess about the powers, the CADENS log, and the rest; the same minute, most of an hour for the six, then the Academy a few hours before light
+33.5 exile on | the recurring bit | ahdia
+33.5 thegeneral act | waits at an empty table in a clean shirt, looking at the door | ahdia
+33.6 ruth pay | "Leta knows, Tess." Kept since move 9 | tess
+33.6 tess know | Leta knows about the squad | leta
+33.6 tess act | "She said 'when you're ready.'" "I'm going back up." | leta
+33.7 leah act | "Somebody's on the bank. No flashlight. Not a cop." | ruth
+33.7 eidolon on | the one on the bank; the sentence doesn't name him | riverbank
+cleared 34 | T5.2920.120 | done over and shown to Joe, who has not ratified it. What Joe ruled: he's embodied, with the mist coming off him (B-0933 to B-0941), he wants pain as well as fear (B-0873), and "This is not the same entity" (B-0942). The players' picks: that what Ruth did in the lab doesn't work twice and that he answers her, what he turns up in each of them, the private still being in there, Bellatrix wanting Ahdia, and there being no drone over them because it's on the island and has to be there to keep him off (a pick, NOT a rule of the book); the same minute, on the near bank under the first arch
+34.1 riverbank on | the near bank, under the first arch | squad
+34.1 eidolon act | is already standing there | squad
+34.1 bellatrix act | sends him: "They are hurt. She is among them." | eidolon
+34.1 eidolonfog on | black, along the bank, against the wind | riverbank
+34.2 eidolonpain on | turns up a hurt in each of them | squad
+34.2 victor body | his arm | eidolonpain
+34.2 victor act | "Keep talking to me." | leah
+34.2 leah act | "I'm here. Say it out loud. It helps." | victor
+34.2 leahknee on | she says it's hurting, to keep them talking | squad
+34.2 ahdia body | her rib | eidolonpain
+34.2 ben body | his shoulders | eidolonpain
+34.3 ben act | "Who's your sergeant, son?" | gruntsoldier
+34.3 gruntsoldier act | his eyes come round to him; still in there | ben
+34.4 tess know | it's him | eidolon
+34.4 tess body | "Here. It's old." | eidolonpain
+34.4 letasleeve on | "I let go of her." Nobody asks who | leta
+34.5 ruth act | calls him by name | eidolon
+34.5 wherehurt on | he asks Ruth | ruth
+34.5 eidolonspeaks on | "Where does it hurt?" "There." | ruth
+34.5 ruthwords on | what she told him last time, said again; it doesn't work, and the words are not given | eidolon
+34.5 ruth body | he takes hold of her hands; they shut and won't open | eidolon
+34.5 eidolon bond | what worked between them once doesn't work now | ruth
+34.6 eidolonfog on | up to their chests; they can't see each other | squad
+34.6 whitford know | there's nobody on the bridge | squad
+34.6 whitford act | leaves his cars along the top of the bank and goes back to the hall | churchhall
+34.6 ahdia act | her hand is up, and she looks for Ruth's face and can't find it | ruth
+34.6 ahdia setup | nobody can see to tell her no; at move 18, squad Ruth says yes | ruth
+cleared 35 | T5.2920.122 | done over and shown to Joe, who has not ratified it. What Joe ruled: "Ahdia. Yes.", everything stops but the squad, by the elbows in a line (B-0920; the Academy that came after it is out, B-0949), and Leah can't sit and watch for long, suits up and jumps off the roof (B-0952). The players' picks: Ahdia going down a street short of the hall, Ryu turning up and what he tells Ruth, Leah not telling Victor, and what gets her up being Tess by herself; the same minute, held long enough for five people to walk up a hill, and the one after it
 35.1 ruth act | "Ahdia. Yes." | ahdia
-35.1 ruth bond | trusts her with it, knowing what it takes off her | ahdia
-35.1 ahdia act | closes her hand before Ruth has finished the word; everything stops but the six | squad
-35.1 timepower use | stops everything but the six of them | ahdia
-35.1 ahdia feel | glad, and frightened by how glad
-35.2 eidolonfog on | hangs still while they walk out of it | squad
-35.2 victor act | "Three good legs. We've had worse." | leah
-35.2 leah bond | hops with her bad knee against his good side | victor
-35.2 ahdia act | says the general's order out loud to keep hold of the stop | thegeneral
-35.2 generalorder on | recited on the walk | ahdia
-35.2 islanderrands on | the general's Arby's | thegeneral
-35.2 arbys on | two beef and cheddars, curly fries | thegeneral
-35.2 exile on | the recurring bit | ahdia
-35.2 powervacuums on | "Now there's three of him." | ahdia
-35.3 bridge on | they walk back over it past the stopped cars | ccpd
-35.3 victor act | "Excuse us," to an officer stopped halfway out of a car | ccpd
-35.3 whitford on | stopped, in his car, as if he's waiting up for somebody | tess
-35.3 tess act | stops at his window | whitford
-35.3 bullhorn on | on the seat next to him; she leaves it there | tess
-35.3 tess act | "I let go of her hand. Sleeve. Whatever." | leta
-35.3 ruth know | Tess let go of Leta when her father walked over | tess
-35.3 ahdia body | the blood starts on her lip
-35.4 ahdia act | looks back at the quiet, which lasts only as long as she holds it | bankhouses
-35.4 squad fact | nobody tells her that Leta knows who they are | ahdia
-35.4 ahdiajudged on | nobody says it | ahdia
-35.5 academymats on | she goes down on them | ahdia
-35.5 ahdia body | grey, with blood on her lip
-35.5 powercost on | she goes down when she lets go | ahdia
-35.5 ruth body | her hands open, all at once
-35.5 bankhouses on | the groaning starts up again across the river | eidolon
-35.5 ruth act | goes to the door and leaves it open | bankhouses
-35.6 ryucompass use | swings round and stays | ahdia
-35.6 ryu act | follows it on foot from the spot where the truck stopped | ahdia
-35.7 ruth act | "Don't tell me she's sleepy. Tell me her numbers." | ryu
-35.7 ryu act | tells her | ruth
-35.7 ryu know | it was Eidolon, and he hurts people now | eidolon
-35.7 ryu act | "You can't hold a needle. I can. Tell me if I do it wrong." | ruth
-35.7 ruth bond | lets him do it, and watches | ryu
-35.7 ryudose use | his one dose | ahdia
-35.8 ahdia act | "Is it still north?" "No tie." | ryu
-35.8 ryu act | "It's not north. It's you." Starts the same sentence again and doesn't finish it | ahdia
-35.8 ryu bond | the sentence from move 8, still not finished | ahdia
-35.9 tess act | waits till she has kept water down, then goes home | ahdia
-35.9 tess fact | thinks Leta is at home | leta
-35.9 leah on | on the bench along the far wall with her leg up, by herself | academy
-35.10 ryucompass on | jammed, so he can't check it | ryu
-35.10 ryu fact | decides, wrongly, that Ahdia gave them their powers back at the truck in her sleep | ahdia
-35.10 cadenslog on | a line goes in by itself | cadens
-35.10 ryu setup | hasn't decided what he'll write next to the line in the log; not settled yet | cadenslog
+35.1 ruth bond | trusts her with it | ahdia
+35.1 timepower use | stops everything but the five of them | ahdia
+35.1 ruth pay | told her no on the bridge (move 17, squad); this time it's yes | ahdia
+35.2 squad act | go by the elbows, past him | eidolon
+35.2 eidolonfog on | his own fog, and he's stopped in it | eidolon
+35.2 gruntsoldier fact | younger than Firas was; he'd cut himself shaving | firas
+35.2 generalorder on | said on the walk: "Two beef and cheddars. Curly fries." | ahdia
+35.2 arbys on | the general's order | thegeneral
+35.3 whitford on | stopped, at his window | tess
+35.3 tess act | says it at her father's window | whitford
+35.3 letasleeve on | "I let go of her hand. Sleeve. Whatever." | tess
+35.3 ruth on | has her elbow; the sentence doesn't name her | tess
+35.4 ahdia body | goes down a street short of the hall
+35.4 powercost on | she goes down and everything starts | ahdia
+35.4 ryu act | gets her head before it hits the road | ahdia
+35.4 ryucompass use | he comes round the corner with it | ryu
+35.4 ahdia act | "Is it still north?" | ryu
+35.4 ryu act | "It's not north. It's you." | ahdia
+35.4 tess act | doesn't slow down | churchhall
+35.5 ruth act | "There's a plate on his back, with a handle." | ryu
+35.5 ryuinterface on | the plate on his back: "That's mine. It isn't broken." | eidolon
+35.5 ryu pay | tells her it still works; he knew that evening (move 14, villains) | ruth
+35.5 ruth know | the machine on Eidolon is Ryu's | ryuinterface
+35.6 victor act | "Leah? What've we got?" There's nothing | leah
+35.6 victor fact | thinks, wrongly, that it's the radio | leah
+35.6 victor act | sends him on after Tess and follows along the wall | ben
+35.7 leah know | nobody is near Tess | tess
+35.7 leahpads wear | strapped over her knee; it holds | leah
+35.7 leahknee on | the pad holds it together | leah
+35.7 leah act | "Tess is on her own." Doesn't press the switch | victor
+35.7 squadmasks on | she takes hers off the hook | leah
+35.7 leahflies on | counts four on the ledge and goes off it | leah
+35.7 penthouse on | the ledge | leah
+cleared 36 | T5.2920.124 | shown to Joe, who has not ratified it. What Joe ruled: an army of police in riot gear, "No live ammunition," Webb as one of many, without empathy, kills Leta with Korede there, the cruel irony of it, Tess takes off her mask to hold Leta and wails, and only Korede sees (B-0921 to B-0927), and Leah seems to fly out of the sky and takes the hit for Tess (B-0893, B-0952). The players' picks: Whitford sending the police in to keep Kain's men out, Webb keeping his live rounds, the black hiding Tess's face, Leta's last words being about Isaiah, Korede putting the mask back on Tess, Ben and Victor getting there just too late, Korede staying, and Webb never knowing what he hit; the same minute, at the hall
+36.1 kain act | "I'm sending my own." | whitford
+36.1 whitford act | "No, sir. Mine." | kain
+36.1 whitford act | "Shields and hands. Walk them out. No live ammunition." (the last is Joe's line) | riotpolice
+36.1 riotpolice on | an army of them, in riot gear | churchhall
+36.1 ammobag on | goes along the line for the magazines | riotpolice
+36.1 webb act | hands it on, and nothing goes in; the sentence doesn't name him | ammobag
+36.2 leta act | "The back door's open. If you can carry somebody, take them now." | marchers3
+36.2 leta act | tells him to go too | korede
+36.2 korede act | unfolds another chair | hallchairs
+36.2 hallchairs on | Korede is still setting them out | korede
+36.3 eidolon act | stands behind the police in gray and breathes out | riotpolice
+36.3 eidolonmist on | goes down the line man by man, then into the hall | churchhall
+36.3 webbempathy on | there's hardly anything in him, and it goes round him | eidolon
+36.3 webbgum on | how the sentence marks him | webb
+36.4 webbvest on | WEBB, on the vest in front of her | leta
+36.4 leta act | gets up with nothing in her hands, between him and Korede | webb
+36.4 isaiah on | "Isaiah Bennett. Say his" | leta
+36.4 webb act | draws, and shoots her, once | leta
+36.4 webbgun use | one shot | leta
+36.4 letadies on | shot by Webb in front of the whole line | webb
+36.4 webbirony on | the man who wasn't indicted, asked for the name | isaiah
+36.4 webb act | "Close it up." They close it up | riotpolice
+36.5 eidolonmist on | as high as the roof | churchhall
+36.5 tess act | gets her into her arms | leta
+36.5 tessunmasks on | so that Leta can see her: "It's me, hon." | leta
+36.5 squadmasks on | Tess pulls hers off | tess
+36.5 tess feel | wails | leta
+36.5 korede know | Gloom Girl is Tess: "Tess?" | tess
+36.6 webb act | walks toward the noise and levels the gun at the middle of it | tess
+36.6 leahflies on | down out of the sky with her wings wide open | tess
+36.6 wingsuits use | wings wide open | leah
+36.6 leahsaves on | hits Tess from the side, and the shot is hers | tess
+36.6 webbgun use | the second shot, into her back | leah
+36.6 leah body | shot in the back, breathing, not waking up | webb
+36.7 leahpads on | under Tess's hand | tess
+36.7 tess act | "She's at home. She's at home." | leah
+36.7 korede act | pulls the mask down over her face and holds it there | tess
+36.7 squadmasks on | Korede puts Tess's back on her | korede
+36.7 korede bond | covers her up | tess
+36.8 ben act | puts his palm over the hole | leah
+36.8 ben act | "Gloomy. I need your hands. Here." | tess
+36.8 tess act | has to let go of her to do it, the second time tonight | leta
+36.8 korede act | shakes his head when he's asked to come with them | ben
+36.9 victor act | "Battlea. Say something." | leah
+36.9 victor know | it wasn't the radio | leah
+36.9 victor act | picks her up and carries her out, and doesn't say anything | leah
+36.9 victor pay | "Be my eyes? Please" (move 16, squad) | leah
+36.9 leahheadset on | his own voice comes back out of it, in the bricks | victor
+36.9 ruth know | who it is that he's carrying | leah
+36.10 korede act | has put his coat over her, as if she might be cold; his hands are where the police can see them | leta
+36.10 koredecoat on | over Leta | korede
+36.10 squad fact | nobody in a mask is there when the police can see | riotpolice

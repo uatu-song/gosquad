@@ -94,7 +94,7 @@
 |---|---|---|---|---|
 | 240-P6 | The truck full of ordnance | 6 |  |  |
 | 240-P7 | Leah's old Beetle | 2 |  |  |
-| 240-P10 | The van the squad take to the docks | 1 |  |  |
+| 240-P10 | The van the squad left on the bridge (the first version of moves 16 and 17; in the new version they have no vehicle) | 1 |  |  |
 | 240-P11 | The airdropped vessel Eidolon appears out of | 1 |  |  |
 
 ## 250 Tech: surveillance and communications
@@ -149,7 +149,7 @@
 | 410-P28 | The pool hall | 1 |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 8 |  |  |
 | 410-P34 | The secret government science facility | 2 |  |  |
-| 410-P37 | The far bank of the river, under the bridge | 2 |  |  |
+| 410-P37 | The river bank under the bridge | 2 |  |  |
 | 410-P38 | The houses above the river bank | 1 |  |  |
 
 ## 420 Places: homes

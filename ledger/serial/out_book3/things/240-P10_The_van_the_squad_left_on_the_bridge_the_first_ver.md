@@ -1,4 +1,4 @@
-# 240-P10 The van the squad take to the docks: Book 3 so far
+# 240-P10 The van the squad left on the bridge (the first version of moves 16 and 17; in the new version they have no vehicle): Book 3 so far
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 

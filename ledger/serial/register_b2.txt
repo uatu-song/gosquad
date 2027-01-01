@@ -468,28 +468,15 @@ doorslip|330|Kain's slip of paper with the CADENS door on it||
 bottleman|100|The man in the plain coat who opens the canister on the crowd||
 powervacuums|710|The power vacuums left by the missing dictators||power vacuums
 ahdiajudged|810|Judgement on Ahdia, passed by the scenes and not by everyone in them||
-docktanks|250|The tanks for Kain's next bodies, at the docks||
-dockkain|100|The Kain sitting with the tanks at the docks||
-dockguards|190|The guards on Kain's lot at the docks||
-dockcontainers|450|The shipping containers that hold Kain's tanks||
-dockcamera|250|The camera Tess films the tanks with||
-palletstrap|350|The pallet strapping that ties Kain at the docks||
-earprotectors|350|The machine driver's ear protectors||
-squadvan3|240|The van the squad take to the docks||
-lotofficer|100|The officer Whitford leaves on Kain's lot||
+squadvan3|240|The van the squad left on the bridge (the first version of moves 16 and 17; in the new version they have no vehicle)||
 islanderrands|750|Ahdia's errands for the dictators, said as if they're nothing||translocate dvd's
 arbys|740|Arby's||arby's
-leahcup|350|The coffee cup with LEAH on it in marker||
 bridgesteel|450|The steel under the deck of the bridge||
 thegeneral|100|The general on Exile Island, the one who gets the Arby's||
-riverbank|410|The far bank of the river, under the bridge||
+riverbank|410|The river bank under the bridge||
 bankhouses|410|The houses above the river bank||
-wristwoman|100|The woman whose healed wrist hurts again||
 eidolonfog|195|Eidolon as fog coming down the bank||
-ryudose|230|The one dose Ryu carries for Ahdia||
 generalorder|350|The general's order: two beef and cheddars, curly fries, no horsey sauce, a widescreen DVD||
-cadenslog|330|The log at CADENS that only Ryu reads||
-academymats|430|The mats at the Academy||
 webbgun|311|Officer Webb's gun||
 hallchairs|350|Korede's chairs from the church hall||
 hallbroom|350|The broom Leta sweeps the hall with||
@@ -519,3 +506,15 @@ instantchange|620|The instant change into costume, by Ahdia's powers||instantly 
 squadarrives|710|Go Squad arrive at the march in style||Go Squad arrive
 onenight|710|Moves 15 to 18 run as one unbroken night||
 leahflies|710|Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky||appearing to fly out of the sky
+kaintruck|240|The truck Kain sends to the street for Eidolon||
+truckmen|190|Kain's men with the truck||
+trucktank|250|The empty tank in Kain's truck, the size of a man||
+truckkain|100|The Kain who comes with the truck||
+ambulances3|240|The ambulances on the night of the march||
+taxiline|750|"You called a taxi?"||
+dronefar|610|FAERIS's drone watches from far off but has to be there to carry or protect (the players' pick, not a rule)||
+webbgum|350|Webb's chewing gum||
+ammobag|350|The bag for the live magazines||
+webbvest|340|The vest with WEBB on it||
+leahheadset|250|The headset Victor gives Leah||
+koredecoat|340|The coat Korede puts over Leta||
