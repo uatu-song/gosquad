@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (14)
+## Rulings (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-16.3.r00.900.012 | B-0883 | Ruled | Tess is on the phone with Ben, who is on his own computer getting tech support from her; she teases him on his poor cybersecurity | Tess Whitford |
 | 100-16.3.r00.900.013 | B-0884 | Ruled | Ben takes the teasing while he explains what he was trying to do and what he has found out in his search | Tess Whitford |
 | 100-16.3.r00.900.014 | B-0923 | Ruled | Webb is without empathy; don't humanize him. A few nights after Leta's death, Tess stalks him as Gloom Girl, ambushes him and beats him nearly to death; only stopped by Ben, who was trailing her, knowing what she was getting into. | Officer Webb, Tess Whitford, Leta Owolowo, Webb kills Leta, Webb is without empathy, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her |
+| 100-16.3.r00.900.015 | B-0960, changed in part by B-0961 | Ruled | Yes to Ruth's steward's answer (20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks), with changes: Leah didn't call it on the night, she was just watching from the MCC; Ahdia was the one who typically called it. Victor is on the field. Nobody needs to be in the MCC to call it, because it is so well planned and they are all so motivated. The visit to Kain is followed by Tess stalking Webb and beating him with her bare hands (with B-0923: stopped by Ben). | Ruth Carter, Victor Hernandez, Tess Whitford, Leah Turner, Officer Webb, Ahdia Bacchus, Harding Kain, Chief John Whitford, The MCC, The Secretary of Defense, The Go Squad, The compound the squad hit, a few days after Leta's death, Frederick Douglass Bridge, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her, The squad answer Leta's death: a message to each of them, and nobody shot |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

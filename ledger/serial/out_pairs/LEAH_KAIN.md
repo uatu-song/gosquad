@@ -48,5 +48,6 @@ On record between the two themselves: 3 lines from Book 1's pages, 2 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] B-0907 (holding idea): Probably: he would know her face from the mansion in Book 1. Joe answered "probably" to wording put to him.
-- [Book 3] [the squad] B-0959 (part of it a maybe): Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message. Joe: "Ask Ruth what they target to respond to the death of Leta."
+- [Book 3] [the squad] B-0959 (changed in part by B-0960, its maybe taken by Joe in B-0960): They answer Leta's death with a message, where he's most vulnerable. Joe's maybe; yes to it in B-0960. Joe: "Ask Ruth what they target to respond to the death of Leta."
+- [Book 3] [the squad] B-0960 (changed in part by B-0961): Move 22, squad: they reach him beside his tanks. Joe: "Yes but Leah didn't call it. She was just watching from the MCC. Ahdia was the one who typically called it. Victor is on the field. No one needs to be in the MCC to call it, because it's so well planned and they're all s..."
 

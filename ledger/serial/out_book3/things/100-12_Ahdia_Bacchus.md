@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (64)
+## Rulings (66)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -57,19 +57,21 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-12.3.r00.900.049 | B-0943 | Ruled | Tess is the most likely one to say "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled.", because Ahdia wasn't there at the end of Book 2. | Tess Whitford, Eidolon |
 | 100-12.3.r00.900.050 | B-0948 | Ruled | Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant. | Tess Whitford, Ruth Carter, The Go Squad, Smoke grenades, The instant change into costume, by Ahdia's powers, Event: Go Squad arrive out of the sky, and there are five of them when the smoke moves; Leah stays in the command center, Go Squad arrive at the march in style, Smoke and infrared, the trademark move, Time power |
 | 100-12.3.r00.900.051 | B-0949, changed in part by B-0956 | Ruled | Joe took the line for the night: after the squad's entrance at move 16, Whitford turns on them and shuts the bridge; they get out under it and leave the marchers behind; Eidolon's mist finds them on the bank; Ahdia stops it and they head back; then the hall. Everything after 16 up to 18 happens in rapid succession, not over hours. The docks and tanks scene and the Academy stop drop out. | The Go Squad, The parkour school (the Academy), The docks, Caledonia Harbor, Chief John Whitford, Eidolon, The marchers, Event: Whitford draws the squad onto the bridge and shuts both ends; half his line stays at the hall, Moves 15 to 18 run as one unbroken night, Go Squad arrive at the march in style, Frederick Douglass Bridge, Eidolon as a mist, what FAERIS can detect, The river bank under the bridge, The church hall where Leta thanks the marchers, The people Leta brings to the courthouse steps |
-| 100-12.3.r00.900.052 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Exile Island |
-| 100-12.3.r00.900.053 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Harding Kain, Ahdia tries to take Kain and gets a decoy |
-| 100-12.3.r00.900.054 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Diana (Ahdia Prime) |
-| 100-12.3.r00.900.055 | AR-0807 | Ruled | Time travel is hinted and warned against through the book; she cannot stop thinking about it. |  |
-| 100-12.3.r00.900.056 | AR-0808 | Ruled | The middle of her Book 3 is left open on purpose: shape only, to be built from the other threads. |  |
-| 100-12.3.r00.900.057 | HL-0003 | Ruled | End of Book 3: distraught, desperate; can't stop thinking about time travel. |  |
-| 100-12.3.r00.900.058 | HL-0004 | Ruled | Book 3: fixated on time travel after being warned off it. |  |
-| 100-12.3.r00.900.059 | K-0503 | Ruled | CHR-AHDIA: learns. At the end of Book 3. | Ahdia prime exists |
-| 100-12.3.r00.900.060 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Kain has copies of himself, Exile Island |
-| 100-12.3.r00.900.061 | T-0628 | Ruled | Book 3 retells the Book 2 period from Ahdia's side, with tasteful ties back to Book 2. | Ahdia secret campaign |
-| 100-12.3.r00.900.062 | T-0638 | Ruled | How the child Ahdia coped with her parents' disappearance. A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it. | The parents' disappearance in Montana |
-| 100-12.3.r00.900.063 | Y-0076 | Ruled | Book 3 covers the same period as Book 2, from Ahdia's side |  |
-| 100-12.3.r00.900.064 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Diana (Ahdia Prime), Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down |
+| 100-12.3.r00.900.052 | B-0960, changed in part by B-0961 | Ruled | Yes to Ruth's steward's answer (20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks), with changes: Leah didn't call it on the night, she was just watching from the MCC; Ahdia was the one who typically called it. Victor is on the field. Nobody needs to be in the MCC to call it, because it is so well planned and they are all so motivated. The visit to Kain is followed by Tess stalking Webb and beating him with her bare hands (with B-0923: stopped by Ben). | Ruth Carter, Victor Hernandez, Tess Whitford, Leah Turner, Officer Webb, Ben Bukowski, Harding Kain, Chief John Whitford, The MCC, The Secretary of Defense, The Go Squad, The compound the squad hit, a few days after Leta's death, Frederick Douglass Bridge, Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her, The squad answer Leta's death: a message to each of them, and nobody shot |
+| 100-12.3.r00.900.053 | B-0961 | Ruled | Asked whether Leah talking to them and calling the holds on the night of the march comes out: no. Joe was only saying that calling it from the MCC is not what Leah normally does (Ahdia typically called it). The night as written stands. | Leah Turner, The MCC, The Go Squad, Moves 15 to 18 run as one unbroken night |
+| 100-12.3.r00.900.054 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Exile Island |
+| 100-12.3.r00.900.055 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Harding Kain, Ahdia tries to take Kain and gets a decoy |
+| 100-12.3.r00.900.056 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Diana (Ahdia Prime) |
+| 100-12.3.r00.900.057 | AR-0807 | Ruled | Time travel is hinted and warned against through the book; she cannot stop thinking about it. |  |
+| 100-12.3.r00.900.058 | AR-0808 | Ruled | The middle of her Book 3 is left open on purpose: shape only, to be built from the other threads. |  |
+| 100-12.3.r00.900.059 | HL-0003 | Ruled | End of Book 3: distraught, desperate; can't stop thinking about time travel. |  |
+| 100-12.3.r00.900.060 | HL-0004 | Ruled | Book 3: fixated on time travel after being warned off it. |  |
+| 100-12.3.r00.900.061 | K-0503 | Ruled | CHR-AHDIA: learns. At the end of Book 3. | Ahdia prime exists |
+| 100-12.3.r00.900.062 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Kain has copies of himself, Exile Island |
+| 100-12.3.r00.900.063 | T-0628 | Ruled | Book 3 retells the Book 2 period from Ahdia's side, with tasteful ties back to Book 2. | Ahdia secret campaign |
+| 100-12.3.r00.900.064 | T-0638 | Ruled | How the child Ahdia coped with her parents' disappearance. A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it. | The parents' disappearance in Montana |
+| 100-12.3.r00.900.065 | Y-0076 | Ruled | Book 3 covers the same period as Book 2, from Ahdia's side |  |
+| 100-12.3.r00.900.066 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Diana (Ahdia Prime), Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down |
 
 ## Filed elsewhere and naming Book 3 (8, not counted here)
 

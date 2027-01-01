@@ -534,6 +534,10 @@ B-0955 LETA LEAH >3 | Leta tells her she wants Tess to be the one to say it.
 B-0957 TESS LETA >3 | The steward's words: on the courthouse steps Tess says "She's my girlfriend."
 B-0957 TESS KOREDE >3 | She goes back up as herself and sits with him.
 B-0957 TESS RUTH >3 | The steward's words: "I told them to switch it off. I was sure."
-B-0959 SQUAD SECDEF >3 | Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message.
-B-0959 SQUAD WHITFORD >3 | Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message.
-B-0959 SQUAD KAIN >3 | Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message.
+B-0959 SQUAD SECDEF >3 | They answer Leta's death with a message, where he's most vulnerable. Joe's maybe; yes to it in B-0960.
+B-0959 SQUAD WHITFORD >3 | They answer Leta's death with a message, where he's most vulnerable. Joe's maybe; yes to it in B-0960.
+B-0959 SQUAD KAIN >3 | They answer Leta's death with a message, where he's most vulnerable. Joe's maybe; yes to it in B-0960.
+B-0960 SQUAD SECDEF >3 | Move 20, squad: they reach him at his compound.
+B-0960 SQUAD WHITFORD >3 | Move 21, squad: they reach him on the bridge.
+B-0960 SQUAD KAIN >3 | Move 22, squad: they reach him beside his tanks.
+B-0960 TESS WEBB >3 | Straight after the visit to Kain she stalks him and beats him with her bare hands.

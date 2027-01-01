@@ -1101,8 +1101,10 @@ N In no half of the run yet: the old move 16, squad that used it was rewritten a
 = webbambush
 J B-0923 "a few nights later, Tess stalks him as Gloom Girl and ambushes him, beats him nearly to death"
 S* B-0783@3 Webb kills Leta
+J B-0960 "Follow up the visit to Kain with Tess stalking Webb."
 P* B-0923@3 beats him nearly to death; only stopped by Ben
-N A few nights after move 18, villains. Joe has not named the move. The Book 3 thread says the board has a place for it at move 22, squad; that is not ruled.
+P* B-0960@3 beating him with her bare hands
+N Move 22, squad, straight after the visit to Kain (B-0960). No beats yet.
 = eidolonspeaks
 J B-0935 "The interface Ryu invented also being used so that Eidolon now speaks"
 J B-0936 "no, make it happen"
@@ -1135,4 +1137,5 @@ N Asked at move 9, squad (that place is the players' pick), at the strip club at
 J B-0959 "Ask Ruth what they target to respond to the death of Leta."
 S* B-0783@3 Webb kills Leta
 P* B-0959@3 each is just given a message
-N Moves 20 to 22, squad, after an "A few days later..." card; no beats yet. What they take and their goals aren't set. The Secretary of Defense, Whitford and Kain are a maybe of Joe's.
+P* B-0960@3 20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks
+N Moves 20 to 22, squad, after an "A few days later..." card; no beats yet. Joe said yes to the three targets and the order (B-0960). The details are Ruth's steward's picks, taken by Joe with the answer: the Secretary wakes to guards tied and sitting up and the parachute on his bed, and she wants the soldier's name; Whitford's radio is dead and both ends of the bridge go dark, and she wants him to say an officer fired; Kain wakes with two fingers on his wrist, and she wants him out from in front of Webb. Ahdia gets one stop, to get them out. Nobody is in the MCC; Victor is on the field.

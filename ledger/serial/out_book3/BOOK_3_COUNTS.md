@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 268 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 270 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,24 +14,24 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 24 | 6 | 9 |
-| 100-12 | Ahdia Bacchus | 64 | 8 | 49 |
-| 100-16 | Ben Bukowski | 14 | 1 |  |
-| 100-19 | Tess Whitford | 69 | 2 | 6 |
-| 100-20 | Victor Hernandez | 18 | 3 | 1 |
-| 100-21 | Leah Turner | 19 | 4 | 3 |
+| 100-2 | Ruth Carter | 25 | 6 | 9 |
+| 100-12 | Ahdia Bacchus | 66 | 8 | 49 |
+| 100-16 | Ben Bukowski | 15 | 1 |  |
+| 100-19 | Tess Whitford | 70 | 2 | 6 |
+| 100-20 | Victor Hernandez | 19 | 3 | 1 |
+| 100-21 | Leah Turner | 21 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 29 | 2 | 13 |
-| 100-32 | Chief John Whitford | 14 | 1 | 1 |
+| 100-23 | Harding Kain | 30 | 2 | 13 |
+| 100-32 | Chief John Whitford | 15 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 15 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 12 | 1 | 8 |
-| 100-76 | The Secretary of Defense | 18 |  | 1 |
+| 100-76 | The Secretary of Defense | 19 |  | 1 |
 | 100-P1 | Korede Owolowo | 17 | 4 | 6 |
 | 100-P2 | Leta Owolowo | 39 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 5 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
-| 100-P8 | Officer Webb | 11 |  |  |
+| 100-P8 | Officer Webb | 12 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 14 |  | 19 |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
 | 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 1 |  |  |
@@ -40,9 +40,9 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 28 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 29 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 4 |  | 3 |
-| 180-5 | Regular police officers | 12 |  |  |
+| 180-5 | Regular police officers | 13 |  |  |
 | 180-12 | Cosmic beings | 5 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
 
@@ -141,7 +141,7 @@
 |---|---|---|---|---|
 | 410-1 | Caledonia | 2 | 1 |  |
 | 410-16 | The docks, Caledonia Harbor | 2 |  |  |
-| 410-24 | Frederick Douglass Bridge | 3 |  |  |
+| 410-24 | Frederick Douglass Bridge | 4 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
 | 410-P25 | The courthouse | 7 |  |  |
@@ -151,7 +151,7 @@
 | 410-P34 | The secret government science facility | 2 |  |  |
 | 410-P37 | The river bank under the bridge | 2 |  |  |
 | 410-P38 | The houses above the river bank | 1 |  |  |
-| 410-P40 | The compound the squad hit, a few days after Leta's death | 1 |  |  |
+| 410-P40 | The compound the squad hit, a few days after Leta's death | 2 |  |  |
 
 ## 420 Places: homes
 
@@ -169,7 +169,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 440-P1 | The MCC | 1 |  | 3 |
+| 440-P1 | The MCC | 3 |  | 3 |
 | 440-P4 | The clone lab, Kain's clone factory | 1 |  |  |
 
 ## 450 Places: Kain's sites
@@ -188,7 +188,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 29 | 3 | 10 |
+| 510-1 | The Go Squad | 31 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -246,12 +246,13 @@
 | 710-P163 | Eidolon is loose | 4 |  |  |
 | 710-P165 | The power vacuums left by the missing dictators | 1 |  |  |
 | 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 4 |  |  |
-| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 1 |  |  |
+| 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 2 |  |  |
 | 710-P169 | Eidolon speaks, through Ryu's interface | 2 |  |  |
 | 710-P170 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | 1 |  |  |
 | 710-P172 | Go Squad arrive at the march in style | 3 |  |  |
-| 710-P173 | Moves 15 to 18 run as one unbroken night | 7 |  |  |
+| 710-P173 | Moves 15 to 18 run as one unbroken night | 8 |  |  |
 | 710-P174 | Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky | 1 |  |  |
+| 710-P177 | The squad answer Leta's death: a message to each of them, and nobody shot | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -563,7 +564,9 @@
 - B-0956: Asked in the treatment thread 'Is that your yes on 15 to 18?': yes. Moves 15 to 18, both halves, as rewritten for one night (with Leta's last words, B-0953 to B-0955), are Joe's yes.
 - B-0957 (changed in part by B-0958): Provisional yes to Tess's steward's answer: at first light Tess goes back up as herself and sits with Korede; when Leta is taken they walk to the courthouse, people joining; she tells Ruth on the way 'I told them to switch it off. I was sure.'; on the steps where Webb was let off, Korede says who shot her; Tess says 'Her name's Leta Owolowo. I'm Tess. She's my girlfriend.' and then Isaiah Bennett's name. The words are the steward's, not Joe's.
 - B-0958: Joe takes move 19, squad as written (half 37).
-- B-0959: After a 'A few days later...' card, open on the quiet of a compound. Go Squad fierce, terrifying, dead-eyed in their focus: a wave of ninjas sweeping away guards, obstacles and heads of organizations with frightening skill, efficiency and ingenuity. The reader is never in the room for the planning, only a witness to the execution. What they take and their goals are NOT set: ask Ruth what they target in response to Leta's death. Maybe the Secretary of Defense, Chief Whitford, or both, and Kain; all three, each at the specific nerve, pressure point or leverage, at their most vulnerable. Like the end of The Godfather, but nobody is shot: each is just given a message.
+- B-0959 (changed in part by B-0960): After a 'A few days later...' card, open on the quiet of a compound. Go Squad fierce, terrifying, dead-eyed in their focus: a wave of ninjas sweeping away guards, obstacles and heads of organizations with frightening skill, efficiency and ingenuity. The reader is never in the room for the planning, only a witness to the execution. What they take and their goals are NOT set: ask Ruth what they target in response to Leta's death. Maybe the Secretary of Defense, Chief Whitford, or both, and Kain; all three, each at the specific nerve, pressure point or leverage, at their most vulnerable. Like the end of The Godfather, but nobody is shot: each is just given a message.
+- B-0960 (changed in part by B-0961): Yes to Ruth's steward's answer (20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks), with changes: Leah didn't call it on the night, she was just watching from the MCC; Ahdia was the one who typically called it. Victor is on the field. Nobody needs to be in the MCC to call it, because it is so well planned and they are all so motivated. The visit to Kain is followed by Tess stalking Webb and beating him with her bare hands (with B-0923: stopped by Ben).
+- B-0961: Asked whether Leah talking to them and calling the holds on the night of the march comes out: no. Joe was only saying that calling it from the MCC is not what Leah normally does (Ahdia typically called it). The night as written stands.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

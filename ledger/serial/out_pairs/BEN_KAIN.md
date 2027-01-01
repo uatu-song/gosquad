@@ -52,7 +52,8 @@ On record between the two themselves: 2 lines from Book 1's pages, 3 from Joe's 
 
 - [Book 3] B-0854: An idea: his investigation could show Kain commissioned the hit on Isaiah Bennett. Joe: "yes, bellatrix's stooge"
 - [Book 3] B-0880: He uncovers the link between Kain and Bennett. Joe: "Ben's running an investigation, right? Well, he's no tech whiz, but Tess is, so she's the one somehow blocking Kain from seeing what Ben's doing--he uncovers the link to Kain and bennett"
-- [Book 3] [the squad] B-0959 (part of it a maybe): Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message. Joe: "Ask Ruth what they target to respond to the death of Leta."
+- [Book 3] [the squad] B-0959 (changed in part by B-0960, its maybe taken by Joe in B-0960): They answer Leta's death with a message, where he's most vulnerable. Joe's maybe; yes to it in B-0960. Joe: "Ask Ruth what they target to respond to the death of Leta."
+- [Book 3] [the squad] B-0960 (changed in part by B-0961): Move 22, squad: they reach him beside his tanks. Joe: "Yes but Leah didn't call it. She was just watching from the MCC. Ahdia was the one who typically called it. Victor is on the field. No one needs to be in the MCC to call it, because it's so well planned and they're all s..."
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

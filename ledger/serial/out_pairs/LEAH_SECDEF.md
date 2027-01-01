@@ -5,7 +5,8 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] [the squad] B-0909: At move 15 they take whatever he was using to shackle Eidolon. Joe: "whatever he was using to shackle eidolon"
-- [Book 3] [the squad] B-0959 (part of it a maybe): Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message. Joe: "Ask Ruth what they target to respond to the death of Leta."
+- [Book 3] [the squad] B-0959 (changed in part by B-0960, its maybe taken by Joe in B-0960): They answer Leta's death with a message, where he's most vulnerable. Joe's maybe; yes to it in B-0960. Joe: "Ask Ruth what they target to respond to the death of Leta."
+- [Book 3] [the squad] B-0960 (changed in part by B-0961): Move 20, squad: they reach him at his compound. Joe: "Yes but Leah didn't call it. She was just watching from the MCC. Ahdia was the one who typically called it. Victor is on the field. No one needs to be in the MCC to call it, because it's so well planned and they're all s..."
 
 ## The Book 3 test run only. NOT the book, not counted
 
