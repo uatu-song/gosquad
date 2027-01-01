@@ -307,3 +307,5 @@ Learn: he doesn't loiter. Kain calls him in and he flies to TRIOMF. Kain meant t
 Asked whether Joe takes the run through move 22, villains, along with the recall and the two scenes shown before. Joe (Jan 1, 8:33 AM, B-0964): "Yes to all pending"
 Asked where and when move 23, squad is. Joe (Jan 1, 8:35 AM, B-0965): "Kain chooses next". Asked "Do you mean Kain's steward picks what Kain does next, and that sets where Tess's move 23 happens?" Joe (8:49 AM): "Yes"
 Learn: a squad half's setting can come from what the other side's man does next; ask his steward, not the squad's.
+Shown Kain's steward's answer for what Kain does next (Webb taken to the courthouse steps), with line 8 changed so that Webb isn't awake and Kain talks for him. Joe (Jan 1, 8:53 AM, B-0966): "No, just make it so reed first alerts kain that Webb woke"
+Learn: when a line clashes with an earlier half, the fix Joe wanted was one small beat that makes the line possible, not a rewrite that takes the line away.

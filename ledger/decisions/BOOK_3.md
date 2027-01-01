@@ -1969,3 +1969,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Kain's steward picks what Kain does next, and that sets where Tess's move 23 happens. Joe confirmed that reading with "Yes" (8:49 AM).
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-TESS
+
+## 2027-01-01: move 23, squad: setting (B-0966)
+
+**Joe, verbatim:** "No, just make it so reed first alerts kain that Webb woke"
+
+**Ruled:** Kain's steward's answer, with Joe's change: Webb wakes, and Reed first alerts Kain that Webb woke. Then Kain has Webb taken out of the hospital and put in a wheelchair at the top of the courthouse steps at seven, in daylight with followers and cameras, to say it himself. Joe said no to the version where Webb isn't awake and Kain talks for him. Everything else in the answer is the steward's pick.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-WEBB, ARCS:CHR-TESS
