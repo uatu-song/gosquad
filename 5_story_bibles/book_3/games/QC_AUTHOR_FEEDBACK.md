@@ -447,3 +447,6 @@ Learn: the prank comes first, the full entrance second.
 
 Joe (Jan 1, 11:32 AM, B-1014): "Does the team have a last minute exchange before they go to execute their plan? A captain America style motivational speech? From Ben?" Asked if he wants it on the roof before the jump: "Not on the roof. In the MCC, dark, intimate."
 Learn: a quiet beat of the team together belongs before the spectacle, indoors.
+
+Joe (Jan 1, 11:34 AM, B-1015): "The scene where Tess is brutalizing Webb. In the middle of it, she senses someone behind her. She reacts ready to defend herself. It's Ben. She's about to yell in protest anticipating him to tell her to stop. But he doesn't say anything. She doesn't say anything. And she goes back to pummeling him. The cliche is that he would tell her not to kill him, it's not going to solve anything. He doesn't. He witnesses."
+Learn: avoid the cliche of the friend who says stop; a silent witness is stronger.

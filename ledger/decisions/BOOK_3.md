@@ -2419,3 +2419,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Before they go to execute their plan the team has a last-minute exchange in the MCC, dark and intimate, not on the roof. Joe raised it as a Captain America style motivational speech from Ben.
 
 **Filed:** ARCS:CHR-BEN; amends B-1007
+
+## 2027-01-01: move 22, squad: Ben at Tess's beating of Webb (B-1015)
+
+**Joe, verbatim:** "The scene where Tess is brutalizing Webb. In the middle of it, she senses someone behind her. She reacts ready to defend herself. It's Ben. She's about to yell in protest anticipating him to tell her to stop. But he doesn't say anything. She doesn't say anything. And she goes back to pummeling him. The cliche is that he would tell her not to kill him, it's not going to solve anything. He doesn't. He witnesses."
+
+**Ruled:** In the middle of the beating Tess senses someone behind her and turns ready to defend herself. It's Ben. She's about to yell, expecting him to tell her to stop. He says nothing, she says nothing, and she goes back to pummeling Webb. Ben does not tell her to stop; he witnesses. Changes the taken half (move 22, squad) where Ben stops her. What ends the beating is not said here.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-BEN, ARCS:CHR-WEBB
