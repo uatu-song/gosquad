@@ -1483,3 +1483,55 @@ ratified 47 | T5.2970.010 | By Joe on 2027-01-01, the whole half with "yes" (B-1
 47.15 kainsupporters on | some are laughing at him, and the rest can't see their hands | kain
 47.15 kain feel | laughed at by his own people | kainsupporters
 47.15 rings setup | the cameras are off, and he's got the ring | eidolon
+
+ratified 48 | T5.2970.020 | By Joe on 2027-01-01, the six beats with "Take it" (B-1026). What Joe ruled: Kain sends Brutes, no Heart piece, "Just genetically modified. Steroids. Untold unethical short term gain methods" (B-1021 to B-1023); the Kain on the steps is one too, with his mental faculties (B-1024); one consciousness, not split, a working rule (B-1027). The players' picks, which Joe accepted with the whole: the hat; that there are five, and that they're all that lived; that they were behind the courthouse doors; the straight line and no sound; that nobody warns Kain's own people; what's said; and Ben's shoulder. Straight after the landing
+48.1 kainhair on | gone; one hand flat on his head | kain
+48.1 reedhat on | "Hat." Reed finds him one of his own | kain
+48.1 reed act | gives him a hat | kain
+48.1 kainsupporters on | somebody in the smoke is still laughing | kain
+48.2 courthouse on | the doors open behind him | brutes
+48.2 brutes on | five of them, and they have to duck; they've all got his face | kain
+48.2 brutemaking on | pumped full of steroids, and a lot worse, and burning out already | brutes
+48.2 kainnopain on | they can't feel it, and neither can he | brutes
+48.2 headkain on | the one on the steps | brutes
+48.2 kainclones on | five with his face | kain
+48.2 brutes fact | five's every one that lived | kain
+48.3 kain act | "Go ahead." Sends them down the road | marchers
+48.3 brutes act | run in a dead straight line without a sound, only their feet | marchers
+48.3 brutes setup | they only go in a straight line; they can't turn (move 25, squad) | ambulancecall
+48.4 kainsupporters body | in the way, in the smoke, and nobody tells them | brutes
+48.4 smokesight on | his own people can't see through it | kainsupporters
+48.4 reed act | "Those are our voters, sir." | kain
+48.4 kain act | "Who else are they going to vote for?" | reed
+48.4 kain bond | sends them through his own people | kainsupporters
+48.4 kainrun on | his voters | kain
+48.5 brutes act | come through the clear middle and past the five | squad
+48.5 victor act | "That's a lot of Kain." | brutes
+48.5 ben act | gets his shoulder into the first one, goes back twenty feet on his heels, and rolls out from under | brutes
+48.5 battlesuits use | everything the suit's got, and it doesn't stop one | ben
+48.6 brutes act | out on the open road, coming at the front row | marchers
+48.6 marchers on | the front row sees him coming, five times | brutes
+48.6 namesigns on | Leta's name and Isaiah's | marchers
+48.6 squadking on | the march is what they're sent at | marchers
+
+ratified 49 | T5.2970.030 | By Joe on 2027-01-01, the six beats with "Take it" (B-1029). What Joe ruled: the squad stepping out of the threat is less dramatic than the wipeout that comes where Diana acts (B-0992); the march is the squad's "king" here (B-0993); "Unlike book 1, nobody leaves" (B-0975). The players' picks, which Joe accepted with the whole: "Ambulance!" and everybody pulling over, Kain's front rows too; the signs leaning in the wind; Korede's corner and the side street; and the leader stepping back out. Straight after the Brutes come out of the smoke
+49.1 brutes on | out on the road, and nobody on two feet will catch them | squad
+49.1 ruth act | "Ambulance!" | marchers
+49.1 ambulancecall on | Ruth starts it | ruth
+49.2 ambulancecall on | the other four pick it up: "Ambulance! Let it through!" | squad
+49.2 ahdia act | takes up the shout | marchers
+49.2 tess act | takes up the shout | marchers
+49.2 ben act | takes up the shout | marchers
+49.2 victor act | takes up the shout | marchers
+49.3 marchers act | pull over to both curbs, and keep walking | brutes
+49.3 marchers pay | the night of the hall, stopped at the bottom of the hill behind a police car (moves 15 to 18) | churchhall
+49.3 kainsupporters act | his own front rows pull over with them | marchers
+49.4 brutes act | run up the middle of an empty road; they can't turn, and can't pick anybody out | marchers
+49.4 namesigns on | the signs lean over in the wind off them | brutes
+49.5 koredecorner on | near the back; the side street goes all the way through | korede
+49.5 korede act | has kept the side street clear all night | marchers
+49.5 korede know | has seen Kain's face go by five times | brutes
+49.5 brutes fact | still running when Korede can't see them any more | korede
+49.6 newleader act | looks up the road and down it, and steps back out into the middle | marchers
+49.6 marchers act | step back out; nobody's got off | newleader
+49.6 squadking on | the march steps to the side and back | marchers

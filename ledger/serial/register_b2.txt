@@ -598,3 +598,6 @@ camerasoff|710|Kain has the cameras turned off, so the country stops seeing||
 powerlimits|720|The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md)||
 oneconsciousness|720|One consciousness, not split: only one Kain clone has Kain's mind (working rule, not cemented)||
 citybroken|710|Kain strikes the ring and Eidolon blankets the city (move 25, villains)||
+reedhat|340|Reed's hat, which Kain puts on||
+ambulancecall|710|"Ambulance! Let it through!": the march gets out of the Brutes' way||Let it through
+koredecorner|420|Korede's corner and the side street that goes all the way through||

@@ -14303,6 +14303,51 @@
 "seen": []
 },
 {
+"code": "920-P256",
+"at": "T5.2970.020",
+"how": "ruled",
+"title": "Kain opens the courthouse doors on five Brutes with Kain's face and sends them at the march",
+"why": "Book 3, move 24, villains; ratified",
+"by": [
+"B-1026",
+"B-1021",
+"B-1022",
+"B-1023",
+"B-1024",
+"B-1027"
+],
+"part": [
+"100-23",
+"100-16",
+"100-20",
+"100-12",
+"100-2",
+"100-19"
+],
+"seen": []
+},
+{
+"code": "920-P257",
+"at": "T5.2970.030",
+"how": "ruled",
+"title": "Ruth yells \"Ambulance!\", the march pulls over, and the Brutes run up an empty road",
+"why": "Book 3, move 25, squad; ratified",
+"by": [
+"B-1029",
+"B-0992",
+"B-0993"
+],
+"part": [
+"100-2",
+"100-12",
+"100-19",
+"100-16",
+"100-20",
+"100-P1"
+],
+"seen": []
+},
+{
 "code": "920-P224",
 "at": "T5.2980.010",
 "how": "ruled",

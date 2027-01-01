@@ -692,6 +692,7 @@
 340	P21	wristhairtie		The hair tie on Tess's wrist, not hers
 340	P22	kainhair		Kain's fake hair
 340	P23	tessgloves		Tess's gloves, which she can't do up herself
+340	P24	reedhat		Reed's hat, which Kain puts on
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags
@@ -1002,6 +1003,7 @@
 420	P3	letaplace		Leta and Korede's place
 420	P4	penthouseroof		The roof of Ahdia's penthouse
 420	P5	acrossroof		The tallest roof across the road from the courthouse
+420	P6	koredecorner		Korede's corner and the side street that goes all the way through
 430	1	academy	LOC-ACADEMY ITM-ACADEMY	The parkour school (the Academy)
 430	2	academyoffice		Firas's office at the Academy
 430	3	climbwall		The Academy climbing wall
@@ -1498,6 +1500,7 @@
 710	P207	camerasoff		Kain has the cameras turned off, so the country stops seeing
 710	P208	countsix		Ruth counts the squad: "Six," with Leah counted
 710	P209	citybroken		Kain strikes the ring and Eidolon blankets the city (move 25, villains)
+710	P210	ambulancecall		"Ambulance! Let it through!": the march gets out of the Brutes' way
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2467,6 +2470,8 @@
 920	P253	r_b3m26		Event: Kain buys the church hall and knocks it down
 920	P254	r_b3m27		Event: Kain recognizes Ahdia at the wrecked hall
 920	P255	r_b3m28		Event: Kain goes to CADENS and dies there, a clone, and it costs CADENS the interface
+920	P256	r_b3m48		Event: Kain opens the courthouse doors on five Brutes with Kain's face and sends them at the march
+920	P257	r_b3m49		Event: Ruth yells "Ambulance!", the march pulls over, and the Brutes run up an empty road
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

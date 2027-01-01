@@ -1322,4 +1322,4 @@ S* B-0888@3 it is a clone
 R B-1006@3 made specifically without pain receptors
 P* B-1021@3 Kain sends Brutes
 P* B-1024@3 The head Kain, the clone standing at the courthouse, is also a Brute
-N Kain sends them at the march at move 24, villains, which isn't written yet. "No heart piece" (B-1022), so they aren't the Tanks of Book 1, who carried pieces of the Heart. That they're oversized and can't feel pain is Claude's description, taken by Joe (B-1021).
+N Kain sends them at the march at move 24, villains. At move 25, squad the march pulls over and they run on past. "No heart piece" (B-1022), so they aren't the Tanks of Book 1, who carried pieces of the Heart. That they're oversized and can't feel pain is Claude's description, taken by Joe (B-1021).

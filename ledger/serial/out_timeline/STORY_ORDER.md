@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 37 | 64 | 101 |
+| ruling only |  |  | 37 | 66 | 103 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2244,6 +2244,16 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: Book 3, move 24, squad; ratified; the evening of the same day as move 23
 - Rulings: B-1020, B-1004, B-1008, B-1009, B-1010, B-1011, B-1012, B-1013, B-1014
 - Part of it, off the page: Ahdia Bacchus, Ruth Carter, Tess Whitford, Ben Bukowski, Victor Hernandez, Harding Kain
+
+**T5.2970.020** Kain opens the courthouse doors on five Brutes with Kain's face and sends them at the march (920-P256; ruled)
+- Placed by: Book 3, move 24, villains; ratified
+- Rulings: B-1026, B-1021, B-1022, B-1023, B-1024, B-1027
+- Part of it, off the page: Harding Kain, Ben Bukowski, Victor Hernandez, Ahdia Bacchus, Ruth Carter, Tess Whitford
+
+**T5.2970.030** Ruth yells "Ambulance!", the march pulls over, and the Brutes run up an empty road (920-P257; ruled)
+- Placed by: Book 3, move 25, squad; ratified
+- Rulings: B-1029, B-0992, B-0993
+- Part of it, off the page: Ruth Carter, Ahdia Bacchus, Tess Whitford, Ben Bukowski, Victor Hernandez, Korede Owolowo
 
 ## T5.2980
 

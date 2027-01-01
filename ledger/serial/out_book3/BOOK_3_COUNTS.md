@@ -454,6 +454,8 @@
 | 920-P253 | Event: Kain buys the church hall and knocks it down | 1 |  |  |
 | 920-P254 | Event: Kain recognizes Ahdia at the wrecked hall | 1 |  |  |
 | 920-P255 | Event: Kain goes to CADENS and dies there, a clone, and it costs CADENS the interface | 1 |  |  |
+| 920-P256 | Event: Kain opens the courthouse doors on five Brutes with Kain's face and sends them at the march | 6 |  |  |
+| 920-P257 | Event: Ruth yells "Ambulance!", the march pulls over, and the Brutes run up an empty road | 3 |  |  |
 
 ## Every ruling filed under Book 3
 

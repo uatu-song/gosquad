@@ -1,12 +1,13 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2391 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2396 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
 |---|---|---|---|
 | "A really bad fifteen seconds" |  | 750-92 | book1/things/750-92_A_really_bad_fifteen_seconds.md |
 | "Already dead inside" |  | 710-17 | book1/things/710-17_Already_dead_inside.md |
+| "Ambulance! Let it through!": the march gets out of the Brutes' way | Let it through | 710-P210 | book3/run/RUN.md |
 | "An asset or a threat" |  | 750-52 | book1/things/750-52_An_asset_or_a_threat.md |
 | "And tell Ms. Whitford I say hello" |  | 750-P14 | book2/things/750-P14_And_tell_Ms_Whitford_I_say_hello.md |
 | "Bellatrix doesn't act. She arranges." |  | 720-33 | book1/things/720-33_Bellatrix_doesn_t_act_She_arranges.md |
@@ -259,7 +260,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Bourn's pistol and silencer |  | 311-P5 | book3/run/RUN.md |
 | Break-ins and infiltration |  | 850-12 | book1/things/850-12_Break_ins_and_infiltration.md; book2/things/850-12_Break_ins_and_infiltration.md |
 | Breaking Bad |  | 740-21 | book1/things/740-21_Breaking_Bad.md |
-| Brutes, Kain's oversized clones (not the Tanks of Book 1) | Brute, Brutes, giant clones, big Kains, super soldiers | 190-P48 | book3/things/190-P48_Brutes_Kain_s_oversized_clones_not_the_Tanks_of_Bo.md |
+| Brutes, Kain's oversized clones (not the Tanks of Book 1) | Brute, Brutes, giant clones, big Kains, super soldiers | 190-P48 | book3/things/190-P48_Brutes_Kain_s_oversized_clones_not_the_Tanks_of_Bo.md; book3/run/RUN.md |
 | Building gadgets |  | 620-16 | book1/things/620-16_Building_gadgets.md |
 | Burger King |  | 740-11 | book1/things/740-11_Burger_King.md |
 | Bystanders on Ahdia's run home |  | 190-17 | book1/things/190-17_Bystanders_on_Ahdia_s_run_home.md |
@@ -577,6 +578,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Kain holds up the picture of Webb's face, and an hour later Whitford says alone that it was Webb |  | 920-P221 | book3/things/920-P221_Event_Kain_holds_up_the_picture_of_Webb_s_face_and.md |
 | Event: Kain is in the TRIOMF building all through the march |  | 920-P204 | book2/things/920-P204_Event_Kain_is_in_the_TRIOMF_building_all_through_t.md |
 | Event: Kain names the Go Squad terrorists at a rally; the squad watches from the roofs |  | 920-P75 | book2/things/920-P75_Event_Kain_names_the_Go_Squad_terrorists_at_a_rall.md |
+| Event: Kain opens the courthouse doors on five Brutes with Kain's face and sends them at the march |  | 920-P256 | book3/things/920-P256_Event_Kain_opens_the_courthouse_doors_on_five_Brut.md |
 | Event: Kain owns up that Webb shot Leta; Korede says her name on his stream; the city marches and nobody leaves |  | 920-P223 | book3/things/920-P223_Event_Kain_owns_up_that_Webb_shot_Leta_Korede_says.md |
 | Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all |  | 920-P222 | book3/things/920-P222_Event_Kain_puts_Webb_on_the_courthouse_steps_to_sa.md |
 | Event: Kain questions and strikes Ruth; Ahdia lies on the floor |  | 920-52 | book1/things/920-52_Event_Kain_questions_and_strikes_Ruth_Ahdia_lies_o.md |
@@ -678,6 +680,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Ruth trains at the Academy and joins the patrols |  | 920-38 | book1/things/920-38_Event_Ruth_trains_at_the_Academy_and_joins_the_pat.md |
 | Event: Ruth walks in with Leah, who is limping, and gets on her knees and treats Victor |  | 920-P160 | book2/things/920-P160_Event_Ruth_walks_in_with_Leah_who_is_limping_and_g.md |
 | Event: Ruth watches the march close on Victor and Ben on live television and does not move |  | 920-P183 | book2/things/920-P183_Event_Ruth_watches_the_march_close_on_Victor_and_B.md |
+| Event: Ruth yells "Ambulance!", the march pulls over, and the Brutes run up an empty road |  | 920-P257 | book3/things/920-P257_Event_Ruth_yells_Ambulance_the_march_pulls_over_an.md |
 | Event: Ruth's callouts seem to move the team early, over four sessions |  | 920-112 | book1/things/920-112_Event_Ruth_s_callouts_seem_to_move_the_team_early_.md |
 | Event: Ruth's first day inside CADENS, knowing why |  | 920-P69 | book2/things/920-P69_Event_Ruth_s_first_day_inside_CADENS_knowing_why.md |
 | Event: Ruth, Leah and Tess on a quiet roof; the race to the Junctions |  | 920-60 | book1/things/920-60_Event_Ruth_Leah_and_Tess_on_a_quiet_roof_the_race_.md |
@@ -970,7 +973,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | How Bellatrix has access to Kain |  | 720-P46 | book2/things/720-P46_How_Bellatrix_has_access_to_Kain.md; book3/things/720-P46_How_Bellatrix_has_access_to_Kain.md |
 | How Caledonia is policed |  | 730-1 | book1/things/730-1_How_Caledonia_is_policed.md |
 | How Jericho knows about Eidolon | for how he knows | 720-P24 | book2/things/720-P24_How_Jericho_knows_about_Eidolon.md |
-| How the Brutes are made: genetic modification, steroids, short-term gain |  | 610-P6 | book3/things/610-P6_How_the_Brutes_are_made_genetic_modification_stero.md |
+| How the Brutes are made: genetic modification, steroids, short-term gain |  | 610-P6 | book3/things/610-P6_How_the_Brutes_are_made_genetic_modification_stero.md; book3/run/RUN.md |
 | How the Kain fortune was made |  | 730-10 | book1/things/730-10_How_the_Kain_fortune_was_made.md |
 | How the police found the squad |  | 710-23 | book1/things/710-23_How_the_police_found_the_squad.md |
 | How the squad survived the rocket |  | 710-20 | book1/things/710-20_How_the_squad_survived_the_rocket.md |
@@ -1085,7 +1088,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Kain's rings |  | 750-25 | book1/things/750-25_Kain_s_rings.md |
 | Kain's rings | Kain's ring, jewelry | 340-10 | book1/things/340-10_Kain_s_rings.md; book3/things/340-10_Kain_s_rings.md; book3/run/RUN.md |
 | Kain's rocket launcher | rocket launcher, RPG | 311-5 | book1/things/311-5_Kain_s_rocket_launcher.md |
-| Kain's run for president | presidential run, presidential race, simply announcing, announces, runs | 710-P20 | book2/things/710-P20_Kain_s_run_for_president.md; book3/things/710-P20_Kain_s_run_for_president.md |
+| Kain's run for president | presidential run, presidential race, simply announcing, announces, runs | 710-P20 | book2/things/710-P20_Kain_s_run_for_president.md; book3/things/710-P20_Kain_s_run_for_president.md; book3/run/RUN.md |
 | Kain's scientists | his scientists | 190-P32 | book3/things/190-P32_Kain_s_scientists.md; book3/run/RUN.md |
 | Kain's security takes over from the police |  | 710-P82 | book2/things/710-P82_Kain_s_security_takes_over_from_the_police.md |
 | Kain's shoe |  | 340-35 | book1/things/340-35_Kain_s_shoe.md |
@@ -1104,6 +1107,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Korede goes to the ball as Tess's date | I'll go, her date | 710-P63 | book2/things/710-P63_Korede_goes_to_the_ball_as_Tess_s_date.md |
 | Korede Owolowo | Korede | 100-P1 | book2/things/100-P1_Korede_Owolowo.md; book3/things/100-P1_Korede_Owolowo.md; book6/things/100-P1_Korede_Owolowo.md; book7/things/100-P1_Korede_Owolowo.md; book3/run/RUN.md |
 | Korede's chairs from the church hall |  | 350-P35 | book3/run/RUN.md |
+| Korede's corner and the side street that goes all the way through |  | 420-P6 | book3/run/RUN.md |
 | Korede's note about the TV call |  | 330-P20 | book3/run/RUN.md |
 | Korede's part in Book 2 ends after the ball | taken out of the fight, leaves the board, his story ends | 710-P73 | book2/things/710-P73_Korede_s_part_in_Book_2_ends_after_the_ball.md |
 | Korede's phone and stream | stream | 330-P1 | book2/things/330-P1_Korede_s_phone_and_stream.md; book3/things/330-P1_Korede_s_phone_and_stream.md; book3/run/RUN.md |
@@ -1289,6 +1293,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Reads as Krav Maga: close defense against a gun (Claude's reading) |  | 640-10 | book1/things/640-10_Reads_as_Krav_Maga_close_defense_against_a_gun_Cla.md |
 | Recurring number: forty-seven | 47, Forty-seven, forty-seven | 830-21 | book1/things/830-21_Recurring_number_forty_seven.md |
 | Red light, green light (the game) |  | 740-14 | book1/things/740-14_Red_light_green_light_the_game.md |
+| Reed's hat, which Kain puts on |  | 340-P24 | book3/run/RUN.md |
 | Reed, Kain's aide | Reed | 100-73 | book1/things/100-73_Reed_Kain_s_aide.md; book3/things/100-73_Reed_Kain_s_aide.md; book3/run/RUN.md |
 | Refusing to kill |  | 810-14 | book1/things/810-14_Refusing_to_kill.md; book3/things/810-14_Refusing_to_kill.md |
 | Regular police officers |  | 180-5 | book1/things/180-5_Regular_police_officers.md; book2/things/180-5_Regular_police_officers.md; book3/things/180-5_Regular_police_officers.md |
@@ -1846,7 +1851,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The hallway of doors, and the other lives |  | 710-6 | book1/things/710-6_The_hallway_of_doors_and_the_other_lives.md |
 | The hard case of vials | hard case | 350-87 | book1/things/350-87_The_hard_case_of_vials.md |
 | The haze of what the city feels |  | 730-P1 | book2/things/730-P1_The_haze_of_what_the_city_feels.md |
-| The head Kain at the courthouse: a Brute with his mental faculties | head Kain | 190-P49 | book3/things/190-P49_The_head_Kain_at_the_courthouse_a_Brute_with_his_m.md |
+| The head Kain at the courthouse: a Brute with his mental faculties | head Kain | 190-P49 | book3/things/190-P49_The_head_Kain_at_the_courthouse_a_Brute_with_his_m.md; book3/run/RUN.md |
 | The head of state who has missed three events |  | 100-P16 | book2/things/100-P16_The_head_of_state_who_has_missed_three_events.md |
 | The head table at the ball |  | 350-P17 | book2/things/350-P17_The_head_table_at_the_ball.md |
 | The headline that calls Tess an exotic dancer facing charges for assaulting Webb |  | 710-P197 | book3/things/710-P197_The_headline_that_calls_Tess_an_exotic_dancer_faci.md |
@@ -1885,7 +1890,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The janitor's mop cart | mop cart | 350-47 | book1/things/350-47_The_janitor_s_mop_cart.md |
 | The jets flying over the final confrontation |  | 240-P17 | book3/things/240-P17_The_jets_flying_over_the_final_confrontation.md |
 | The Junctions | Junctions | 410-19 | book1/things/410-19_The_Junctions.md |
-| The Kain clone made without pain receptors |  | 190-P46 | book3/things/190-P46_The_Kain_clone_made_without_pain_receptors.md |
+| The Kain clone made without pain receptors |  | 190-P46 | book3/things/190-P46_The_Kain_clone_made_without_pain_receptors.md; book3/run/RUN.md |
 | The Kain copy Bourn shoots |  | 100-P49 | book3/run/RUN.md |
 | The Kain copy, eleven weeks old, who goes to CADENS |  | 100-P54 | book3/run/RUN.md |
 | The Kain family's diamonds |  | 350-21 | book1/things/350-21_The_Kain_family_s_diamonds.md |
@@ -2067,7 +2072,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The prom night pictures |  | 330-P12 | book2/things/330-P12_The_prom_night_pictures.md |
 | The proof against the police |  | 710-67 | book1/things/710-67_The_proof_against_the_police.md |
 | The protesters are in harm's way, and the squad go because of it |  | 710-P128 | book2/things/710-P128_The_protesters_are_in_harm_s_way_and_the_squad_go_.md |
-| The protesters stand as the squad's king in the final confrontation |  | 710-P191 | book3/things/710-P191_The_protesters_stand_as_the_squad_s_king_in_the_fi.md |
+| The protesters stand as the squad's king in the final confrontation |  | 710-P191 | book3/things/710-P191_The_protesters_stand_as_the_squad_s_king_in_the_fi.md; book3/run/RUN.md |
 | The punch Victor answers | punched in the face | 710-P79 | book2/things/710-P79_The_punch_Victor_answers.md |
 | The raid paperwork |  | 330-10 | book1/things/330-10_The_raid_paperwork.md |
 | The reader gets to see the villains' side | villain problem, villain's story, villains' story, villain scene | 710-P130 | book2/things/710-P130_The_reader_gets_to_see_the_villains_side.md |

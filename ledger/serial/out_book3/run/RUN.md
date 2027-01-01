@@ -2533,7 +2533,93 @@ Story time T5.2970.010 (on the timeline). Ratified By Joe on 2027-01-01, the who
 | 100-23.3.b24.240.007 | Harding Kain | Mind | laughed at by his own people | 190-P47 Kain's supporters from across the country |
 | 340-10.3.b24.630.001 | Kain's rings | Setup planted | the cameras are off, and he's got the ring | 195-P4 Eidolon |
 
+## Move 24, villains: ratified
+
+Story time T5.2970.020 (on the timeline). Ratified By Joe on 2027-01-01, the six beats with "Take it" (B-1026). What Joe ruled: Kain sends Brutes, no Heart piece, "Just genetically modified. Steroids. Untold unethical short term gain methods" (B-1021 to B-1023); the Kain on the steps is one too, with his mental faculties (B-1024); one consciousness, not split, a working rule (B-1027). The players' picks, which Joe accepted with the whole: the hat; that there are five, and that they're all that lived; that they were behind the courthouse doors; the straight line and no sound; that nobody warns Kain's own people; what's said; and Ben's shoulder. Straight after the landing.
+
+1. Kain's at the top of the steps with one hand flat on his head. Down in the smoke, somebody's still laughing. "Hat," he says. Reed finds him one of his own.
+   Known by: Kain.
+2. "Open them," says Kain. The courthouse doors open behind him. There are five of them, and they have to duck. They've all got his face. They've been pumped full of steroids, and a lot worse, and they're burning out already. They can't feel it. Neither can he. Five's every one that lived.
+   Known by: Kain.
+3. He points down the road. "Go ahead," he says, pleasantly. They run. They go in a dead straight line, and they don't make a sound, only their feet.
+   Known by: Kain.
+4. His own people are in the way. They can't see through the smoke, and nobody tells them. You can hear where the line's got to. "Those are our voters, sir," says Reed. "Who else are they going to vote for?" says Kain.
+   Known by: Kain.
+5. They come through into the clear middle, where the five of them have just landed. "That's a lot of Kain," says Victor. Ben gets his shoulder into the first one, with everything the suit's got. It doesn't hit him. It doesn't look at him. He goes backward on his heels for twenty feet, and rolls out from under it. They weren't sent for him.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor.
+6. They come out of the other side of the smoke, and it's just road. At the end of it there's the front row of the march, with Leta's name and Isaiah's. They can see him coming, five times.
+   Known by: Kain, Ahdia, Ruth, Tess, Ben, Victor, everyone (public).
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 340-P22.3.b24.100.006 | Kain's fake hair | On the page | gone; one hand flat on his head | 100-23 Harding Kain |
+| 340-P24.3.b24.100.001 | Reed's hat, which Kain puts on | On the page | "Hat." Reed finds him one of his own | 100-23 Harding Kain |
+| 100-73.3.b24.600.006 | Reed, Kain's aide | Acts | gives him a hat | 100-23 Harding Kain |
+| 190-P47.3.b24.100.003 | Kain's supporters from across the country | On the page | somebody in the smoke is still laughing | 100-23 Harding Kain |
+| 410-P25.3.b24.100.007 | The courthouse | On the page | the doors open behind him | 190-P48 Brutes, Kain's oversized clones (not the Tanks of Book 1) |
+| 190-P48.3.b24.100.001 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | On the page | five of them, and they have to duck; they've all got his face | 100-23 Harding Kain |
+| 610-P6.3.b24.100.001 | How the Brutes are made: genetic modification, steroids, short-term gain | On the page | pumped full of steroids, and a lot worse, and burning out already | 190-P48 Brutes, Kain's oversized clones (not the Tanks of Book 1) |
+| 190-P46.3.b24.100.001 | The Kain clone made without pain receptors | On the page | they can't feel it, and neither can he | 190-P48 Brutes, Kain's oversized clones (not the Tanks of Book 1) |
+| 190-P49.3.b24.100.001 | The head Kain at the courthouse: a Brute with his mental faculties | On the page | the one on the steps | 190-P48 Brutes, Kain's oversized clones (not the Tanks of Book 1) |
+| 720-27.3.b24.100.001 | Kain has copies of himself | On the page | five with his face | 100-23 Harding Kain |
+| 190-P48.3.b24.200.001 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | Fact | five's every one that lived | 100-23 Harding Kain |
+| 100-23.3.b24.600.052 | Harding Kain | Acts | "Go ahead." Sends them down the road | 190-P1 The marchers |
+| 190-P48.3.b24.600.001 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | Acts | run in a dead straight line without a sound, only their feet | 190-P1 The marchers |
+| 190-P48.3.b24.630.001 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | Setup planted | they only go in a straight line; they can't turn (move 25, squad) | 710-P210 "Ambulance! Let it through!": the march gets out of the Brutes' way |
+| 190-P47.3.b24.230.001 | Kain's supporters from across the country | Body | in the way, in the smoke, and nobody tells them | 190-P48 Brutes, Kain's oversized clones (not the Tanks of Book 1) |
+| 620-P1.3.b24.100.001 | Smoke and infrared, the trademark move | On the page | his own people can't see through it | 190-P47 Kain's supporters from across the country |
+| 100-73.3.b24.600.007 | Reed, Kain's aide | Acts | "Those are our voters, sir." | 100-23 Harding Kain |
+| 100-23.3.b24.600.053 | Harding Kain | Acts | "Who else are they going to vote for?" | 100-73 Reed, Kain's aide |
+| 100-23.3.b24.500.012 | Harding Kain | Relationship | sends them through his own people | 190-P47 Kain's supporters from across the country |
+| 710-P20.3.b24.100.001 | Kain's run for president | On the page | his voters | 100-23 Harding Kain |
+| 190-P48.3.b24.600.002 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | Acts | come through the clear middle and past the five | 510-1 The Go Squad |
+| 100-20.3.b24.600.036 | Victor Hernandez | Acts | "That's a lot of Kain." | 190-P48 Brutes, Kain's oversized clones (not the Tanks of Book 1) |
+| 100-16.3.b24.600.042 | Ben Bukowski | Acts | gets his shoulder into the first one, goes back twenty feet on his heels, and rolls out from under | 190-P48 Brutes, Kain's oversized clones (not the Tanks of Book 1) |
+| 220-P2.3.b24.610.001 | The squad's battle suits | Used | everything the suit's got, and it doesn't stop one | 100-16 Ben Bukowski |
+| 190-P48.3.b24.600.003 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | Acts | out on the open road, coming at the front row | 190-P1 The marchers |
+| 190-P1.3.b24.100.001 | The marchers | On the page | the front row sees him coming, five times | 190-P48 Brutes, Kain's oversized clones (not the Tanks of Book 1) |
+| 350-P41.3.b24.100.002 | The signs with Leta Owolowo's and Isaiah Bennett's names | On the page | Leta's name and Isaiah's | 190-P1 The marchers |
+| 710-P191.3.b24.100.001 | The protesters stand as the squad's king in the final confrontation | On the page | the march is what they're sent at | 190-P1 The marchers |
+
+## Move 25, squad: ratified
+
+Story time T5.2970.030 (on the timeline). Ratified By Joe on 2027-01-01, the six beats with "Take it" (B-1029). What Joe ruled: the squad stepping out of the threat is less dramatic than the wipeout that comes where Diana acts (B-0992); the march is the squad's "king" here (B-0993); "Unlike book 1, nobody leaves" (B-0975). The players' picks, which Joe accepted with the whole: "Ambulance!" and everybody pulling over, Kain's front rows too; the signs leaning in the wind; Korede's corner and the side street; and the leader stepping back out. Straight after the Brutes come out of the smoke.
+
+1. The five Brutes are out of the smoke and on the road, and nobody on two feet is going to catch them. "Ambulance!" yells Ruth.
+   Known by: Ruth, Ahdia, Tess, Ben, Victor, everyone (public).
+2. There isn't one. The other four pick it up. "Ambulance! Let it through!"
+   Known by: Ahdia, Ruth, Tess, Ben, Victor, everyone (public).
+3. On the night of the hall they were all stopped at the bottom of the hill, behind a police car. Nobody here's stopping one. They pull over to both curbs, all the way back, and they keep walking. Kain's own front rows pull over with them.
+   Known by: everyone (public).
+4. The Brutes go up the middle of an empty road. They can't turn, and they can't pick anybody out. There's the sound of their feet, and the signs lean over in the wind off them, and that's all.
+   Known by: everyone (public).
+5. Korede's near the back, on a corner, in front of a side street that goes all the way through. He's been keeping it clear all night. Kain's face goes by him, five times. They're still running when he can't see them any more.
+   Known by: Korede, everyone (public).
+6. The leader looks up the road and down it, and steps back out into the middle. So does everybody else. Nobody's got off.
+   Known by: everyone (public).
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 190-P48.3.b25.100.002 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | On the page | out on the road, and nobody on two feet will catch them | 510-1 The Go Squad |
+| 100-2.3.b25.600.056 | Ruth Carter | Acts | "Ambulance!" | 190-P1 The marchers |
+| 710-P210.3.b25.100.001 | "Ambulance! Let it through!": the march gets out of the Brutes' way | On the page | Ruth starts it | 100-2 Ruth Carter |
+| 710-P210.3.b25.100.002 | "Ambulance! Let it through!": the march gets out of the Brutes' way | On the page | the other four pick it up: "Ambulance! Let it through!" | 510-1 The Go Squad |
+| 100-12.3.b25.600.035 | Ahdia Bacchus | Acts | takes up the shout | 190-P1 The marchers |
+| 100-19.3.b25.600.070 | Tess Whitford | Acts | takes up the shout | 190-P1 The marchers |
+| 100-16.3.b25.600.043 | Ben Bukowski | Acts | takes up the shout | 190-P1 The marchers |
+| 100-20.3.b25.600.037 | Victor Hernandez | Acts | takes up the shout | 190-P1 The marchers |
+| 190-P1.3.b25.600.002 | The marchers | Acts | pull over to both curbs, and keep walking | 190-P48 Brutes, Kain's oversized clones (not the Tanks of Book 1) |
+| 190-P1.3.b25.640.002 | The marchers | Pays off | the night of the hall, stopped at the bottom of the hill behind a police car (moves 15 to 18) | 410-P29 The church hall where Leta thanks the marchers |
+| 190-P47.3.b25.600.002 | Kain's supporters from across the country | Acts | his own front rows pull over with them | 190-P1 The marchers |
+| 190-P48.3.b25.600.004 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | Acts | run up the middle of an empty road; they can't turn, and can't pick anybody out | 190-P1 The marchers |
+| 350-P41.3.b25.100.003 | The signs with Leta Owolowo's and Isaiah Bennett's names | On the page | the signs lean over in the wind off them | 190-P48 Brutes, Kain's oversized clones (not the Tanks of Book 1) |
+| 420-P6.3.b25.100.001 | Korede's corner and the side street that goes all the way through | On the page | near the back; the side street goes all the way through | 100-P1 Korede Owolowo |
+| 100-P1.3.b25.600.042 | Korede Owolowo | Acts | has kept the side street clear all night | 190-P1 The marchers |
+| 100-P1.3.b25.620.065 | Korede Owolowo | Knows | has seen Kain's face go by five times | 190-P48 Brutes, Kain's oversized clones (not the Tanks of Book 1) |
+| 190-P48.3.b25.200.002 | Brutes, Kain's oversized clones (not the Tanks of Book 1) | Fact | still running when Korede can't see them any more | 100-P1 Korede Owolowo |
+| 100-P70.3.b25.600.002 | The new leader of the movement, an unnamed citizen | Acts | looks up the road and down it, and steps back out into the middle | 190-P1 The marchers |
+| 190-P1.3.b25.600.003 | The marchers | Acts | step back out; nobody's got off | 100-P70 The new leader of the movement, an unnamed citizen |
+| 710-P191.3.b25.100.002 | The protesters stand as the squad's king in the final confrontation | On the page | the march steps to the side and back | 190-P1 The marchers |
+
 ## Not coded
 
-- Move 24, villains: written, not coded yet (coded when the Book 3 thread sends it).
-- Move 25, squad: written, not coded yet (coded when the Book 3 thread sends it).
