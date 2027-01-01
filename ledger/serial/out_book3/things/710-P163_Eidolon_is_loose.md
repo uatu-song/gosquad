@@ -2,10 +2,11 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (3)
+## Rulings (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P163.3.r00.900.001 | B-0910 | Ruled | Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not | Eidolon |
+| 710-P163.3.r00.900.001 | B-0910, changed in part by B-0940 | Ruled | Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not | Eidolon |
 | 710-P163.3.r00.900.002 | B-0932 | Ruled | A man counting to sixty with the canister is not technical nor realistic. Out. The release has to be technical and realistic. Joe does not want to have to supply the nitty gritty himself. | The gas canister Eidolon is held in, The man in the plain coat who opens the canister on the crowd |
 | 710-P163.3.r00.900.003 | B-0938 | Ruled | No canister of gas. An airdropped vessel that Eidolon, embodied, appears out of. Very dramatic. | Eidolon, The airdropped vessel Eidolon appears out of, Eidolon's new body in Book 3, a Frankenstein of tech and biology |
+| 710-P163.3.r00.900.004 | B-0939 | Ruled | Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose. | Ahdia Bacchus, Tess Whitford, Leta Owolowo, Eidolon, The remote regulator that shackles Eidolon |

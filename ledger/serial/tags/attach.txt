@@ -85,3 +85,6 @@ B-0935 eidolonspeaks eidolonbody3 ryuinterface eidolon secdef ryu
 B-0936 interfacelost ryuinterface eidolonspeaks ryu bourn secdef eidolon
 B-0937 gruntsoldier eidolonbody3 eidolon
 B-0938 airdropvessel eidolonbody3 eidolon eidolonloose
+B-0939 shackle eidolonloose ahdia tess leta
+B-0940 shackle eidolon ahdia tess leta
+B-0941 eidolonmist eidolonbody3 eidolon -eidolonbody

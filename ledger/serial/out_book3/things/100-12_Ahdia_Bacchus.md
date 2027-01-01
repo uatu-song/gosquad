@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (58)
+## Rulings (60)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-12.3.r00.900.033 | B-0898 | Ruled | Coming off Kain's destruction of the church. Ahdia gets a call from Tess: meet at the church, something terrible happened. They get there; Leta is beside herself. Kain is there and confronts Ahdia; he recognizes her and says something about their confrontation in Book 1 | Tess Whitford, Leta Owolowo, Harding Kain, The church hall where Leta thanks the marchers, Kain buys Leta's church hall and has it knocked down |
 | 100-12.3.r00.900.034 | B-0905 | Ruled | Kain probably makes note that the daughter of his stooge Whitford, whom he recently tried to kill, is hanging with the temporalist (one: Ahdia). He doesn't know what to make of it immediately. Joe edited 'temporalists' to 'temporalist' | Harding Kain, Tess Whitford, Chief John Whitford |
 | 100-12.3.r00.900.035 | B-0908 | Ruled | Joe assumes the same location as move 14, squad: the knocked-down church | Tess Whitford, Leta Owolowo, The church hall where Leta thanks the marchers |
-| 100-12.3.r00.900.036 | B-0909 | Ruled | Whatever the Secretary was using to shackle Eidolon | Tess Whitford, Leta Owolowo, Eidolon, The gas canister Eidolon is held in, The Secretary of Defense |
+| 100-12.3.r00.900.036 | B-0909 | Ruled | Whatever the Secretary was using to shackle Eidolon | Tess Whitford, Leta Owolowo, Eidolon, The remote regulator that shackles Eidolon, The Secretary of Defense |
 | 100-12.3.r00.900.037 | B-0915 | Ruled | Constantly passed, but not judgementally from everyone; carried in the messaging of the scenes and themes themselves. | Exile Island, Judgement on Ahdia, passed by the scenes and not by everyone in them |
 | 100-12.3.r00.900.038 | B-0916 | Ruled | You're still morally dubious. Turn it up. (replaces the steward's: I'm still mad at you. Turn it up.) | Victor Hernandez, Exile Island |
 | 100-12.3.r00.900.039 | B-0917 | Ruled | Ahdia casually says things like: I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing. | Exile Island, Ahdia's errands for the dictators, said as if they're nothing, Arby's, The disappearing dictators, Translocation (FAERIS) |
@@ -50,20 +50,22 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-12.3.r00.900.042 | B-0920 | Ruled | Ruth's steward's answer, taken by Joe: Ruth says 'Ahdia. Yes.'; Ahdia's hand closes and everything stops but the six; they go by the elbows in a line up the bank and back over the bridge past Whitford and his cars; she holds it to the Academy door, then is on the mats, grey, blood on her lip; the houses start groaning again behind them. Same night, a few hours before light. Ruth doesn't ring Bourn. | Ruth Carter, The parkour school (the Academy), Chief John Whitford, Director Harriet Bourn, Frederick Douglass Bridge, The Go Squad, Time power, Freezing time costs Ahdia something, The houses above the river bank, Eidolon as fog coming down the bank, The far bank of the river, under the bridge |
 | 100-12.3.r00.900.043 | B-0929, changed in part by B-0930 | Ruled | Ahdia turning the valve the wrong way and emptying it is too incompetent; it needs to be different. What replaces it is not set. | The gas canister Eidolon is held in |
 | 100-12.3.r00.900.044 | B-0930, changed in part by B-0931 | Ruled | She can fumble, just not because she doesn't know righty tighty lefty loosey. | The gas canister Eidolon is held in |
-| 100-12.3.r00.900.045 | B-0931, changed in part by B-0932 | Ruled | Emptying it on purpose is worse. The fumble should be something non-mechanical: a fumble in strategy. | The gas canister Eidolon is held in |
-| 100-12.3.r00.900.046 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Exile Island |
-| 100-12.3.r00.900.047 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Harding Kain, Ahdia tries to take Kain and gets a decoy |
-| 100-12.3.r00.900.048 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Diana (Ahdia Prime) |
-| 100-12.3.r00.900.049 | AR-0807 | Ruled | Time travel is hinted and warned against through the book; she cannot stop thinking about it. |  |
-| 100-12.3.r00.900.050 | AR-0808 | Ruled | The middle of her Book 3 is left open on purpose: shape only, to be built from the other threads. |  |
-| 100-12.3.r00.900.051 | HL-0003 | Ruled | End of Book 3: distraught, desperate; can't stop thinking about time travel. |  |
-| 100-12.3.r00.900.052 | HL-0004 | Ruled | Book 3: fixated on time travel after being warned off it. |  |
-| 100-12.3.r00.900.053 | K-0503 | Ruled | CHR-AHDIA: learns. At the end of Book 3. | Ahdia prime exists |
-| 100-12.3.r00.900.054 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Kain has copies of himself, Exile Island |
-| 100-12.3.r00.900.055 | T-0628 | Ruled | Book 3 retells the Book 2 period from Ahdia's side, with tasteful ties back to Book 2. | Ahdia secret campaign |
-| 100-12.3.r00.900.056 | T-0638 | Ruled | How the child Ahdia coped with her parents' disappearance. A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it. | The parents' disappearance in Montana |
-| 100-12.3.r00.900.057 | Y-0076 | Ruled | Book 3 covers the same period as Book 2, from Ahdia's side |  |
-| 100-12.3.r00.900.058 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Diana (Ahdia Prime), Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down |
+| 100-12.3.r00.900.045 | B-0931, changed in part by B-0939 | Ruled | Emptying it on purpose is worse. The fumble should be something non-mechanical: a fumble in strategy. | The gas canister Eidolon is held in |
+| 100-12.3.r00.900.046 | B-0939 | Ruled | Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose. | Tess Whitford, Leta Owolowo, Eidolon, The remote regulator that shackles Eidolon, Eidolon is loose |
+| 100-12.3.r00.900.047 | B-0940 | Ruled | What shackles him, and what Ahdia, Tess and Leta take: some kind of remote device, a regulator of some kind. | Eidolon, Tess Whitford, Leta Owolowo, The remote regulator that shackles Eidolon |
+| 100-12.3.r00.900.048 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Exile Island |
+| 100-12.3.r00.900.049 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Harding Kain, Ahdia tries to take Kain and gets a decoy |
+| 100-12.3.r00.900.050 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Diana (Ahdia Prime) |
+| 100-12.3.r00.900.051 | AR-0807 | Ruled | Time travel is hinted and warned against through the book; she cannot stop thinking about it. |  |
+| 100-12.3.r00.900.052 | AR-0808 | Ruled | The middle of her Book 3 is left open on purpose: shape only, to be built from the other threads. |  |
+| 100-12.3.r00.900.053 | HL-0003 | Ruled | End of Book 3: distraught, desperate; can't stop thinking about time travel. |  |
+| 100-12.3.r00.900.054 | HL-0004 | Ruled | Book 3: fixated on time travel after being warned off it. |  |
+| 100-12.3.r00.900.055 | K-0503 | Ruled | CHR-AHDIA: learns. At the end of Book 3. | Ahdia prime exists |
+| 100-12.3.r00.900.056 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Kain has copies of himself, Exile Island |
+| 100-12.3.r00.900.057 | T-0628 | Ruled | Book 3 retells the Book 2 period from Ahdia's side, with tasteful ties back to Book 2. | Ahdia secret campaign |
+| 100-12.3.r00.900.058 | T-0638 | Ruled | How the child Ahdia coped with her parents' disappearance. A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it. | The parents' disappearance in Montana |
+| 100-12.3.r00.900.059 | Y-0076 | Ruled | Book 3 covers the same period as Book 2, from Ahdia's side |  |
+| 100-12.3.r00.900.060 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Diana (Ahdia Prime), Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down |
 
 ## Filed elsewhere and naming Book 3 (8, not counted here)
 

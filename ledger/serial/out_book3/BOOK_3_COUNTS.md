@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 250 in force, filed under Book 3. 3 replaced.
+- Rulings coded: 253 in force, filed under Book 3. 3 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,9 +15,9 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 20 | 6 | 9 |
-| 100-12 | Ahdia Bacchus | 58 | 8 | 49 |
+| 100-12 | Ahdia Bacchus | 60 | 8 | 49 |
 | 100-16 | Ben Bukowski | 14 | 1 |  |
-| 100-19 | Tess Whitford | 58 | 2 | 6 |
+| 100-19 | Tess Whitford | 60 | 2 | 6 |
 | 100-20 | Victor Hernandez | 17 | 3 | 1 |
 | 100-21 | Leah Turner | 17 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
@@ -28,7 +28,7 @@
 | 100-66 | Dr. Ryu Matsuda | 12 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 17 |  | 1 |
 | 100-P1 | Korede Owolowo | 15 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 29 | 7 | 4 |
+| 100-P2 | Leta Owolowo | 31 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 4 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 10 |  |  |
@@ -63,8 +63,8 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 5 |  | 41 |
-| 195-P4 | Eidolon | 24 | 7 | 24 |
-| 195-P6 | Eidolon as a mist, what FAERIS can detect | 2 | 2 | 1 |
+| 195-P4 | Eidolon | 27 | 7 | 24 |
+| 195-P6 | Eidolon as a mist, what FAERIS can detect | 3 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
 ## 210 Tech: FAERIS and its parts
@@ -101,6 +101,7 @@
 |---|---|---|---|---|
 | 250-P4 | The penthouse TV | 1 |  |  |
 | 250-P15 | The interface Ryu builds to Eidolon (held) | 2 |  |  |
+| 250-P16 | The remote regulator that shackles Eidolon | 3 |  |  |
 
 ## 260 Tech: other devices
 
@@ -124,7 +125,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 350-P27 | The gas canister Eidolon is held in | 8 |  |  |
+| 350-P27 | The gas canister Eidolon is held in | 7 |  |  |
 
 ## 410 Places: city and public
 
@@ -224,7 +225,7 @@
 | 710-P158 | Bourn kills Kain up close, and it's a clone | 3 |  |  |
 | 710-P159 | Ahdia brings Tess and Leta back together | 3 |  |  |
 | 710-P160 | Kain buys Leta's church hall and has it knocked down | 3 |  |  |
-| 710-P163 | Eidolon is loose | 3 |  |  |
+| 710-P163 | Eidolon is loose | 4 |  |  |
 | 710-P165 | The power vacuums left by the missing dictators | 1 |  |  |
 | 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 3 |  |  |
 | 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 1 |  |  |
@@ -249,7 +250,7 @@
 | 730-P9 | Time travel and timeline erasure |  | 2 | 7 |
 | 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 3 |  |  |
 | 730-P18 | Webb is without empathy | 1 |  |  |
-| 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 5 |  |  |
+| 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 6 |  |  |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
@@ -482,7 +483,7 @@
 - B-0907: Probably. Asked: would this Kain know Leah's face from the mansion in Book 1; Joe: probably. Whether and when he sees her is not set
 - B-0908: Joe assumes the same location as move 14, squad: the knocked-down church
 - B-0909: Whatever the Secretary was using to shackle Eidolon
-- B-0910: Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not
+- B-0910 (changed in part by B-0940): Eidolon is loose from move 15, squad on. Asked 'So Eidolon is loose from this move on?', Joe: why not
 - B-0911: The docks (Kain's lot where the warehouse burned down), as Ahdia's steward answered when Joe said 'ask ahdia where the location is'. Joe took the docks; the night, the masks and the machine being kept there are the steward's, not ruled.
 - B-0912 (changed in part by B-0913): Joe confirms the gap: the island is in no half after move 2, squad. Joe's note on earlier drafts: the squad is pushed to the brink and retreats to Exile Island. Not yet placed in this run; asked.
 - B-0913 (changed in part by B-0914): Asked whether the squad retreats to the island in this run, Joe: idk; the point is the island is not being used. The retreat is not set. The island should be in use in the halves.
@@ -502,14 +503,17 @@
 - B-0927: Whitford orders: No live ammunition. (replaces the stewards' 'Nobody fires.')
 - B-0929 (changed in part by B-0930): Ahdia turning the valve the wrong way and emptying it is too incompetent; it needs to be different. What replaces it is not set.
 - B-0930 (changed in part by B-0931): She can fumble, just not because she doesn't know righty tighty lefty loosey.
-- B-0931 (changed in part by B-0932): Emptying it on purpose is worse. The fumble should be something non-mechanical: a fumble in strategy.
+- B-0931 (changed in part by B-0939): Emptying it on purpose is worse. The fumble should be something non-mechanical: a fumble in strategy.
 - B-0932: A man counting to sixty with the canister is not technical nor realistic. Out. The release has to be technical and realistic. Joe does not want to have to supply the nitty gritty himself.
-- B-0933 (changed in part by B-0934): Eidolon as a gas entity does not work. He has to be embodied. How is NOT chosen; Joe named three ways: Kain builds another clone (only Kain has that tech, from Bellatrix; the US government does not); the Secretary uses the tech the government does have ('robocop him, or something'); or a soldier is forced to ingest or inject the liquid and becomes a husk Eidolon inhabits.
+- B-0933 (changed in part by B-0941): Eidolon as a gas entity does not work. He has to be embodied. How is NOT chosen; Joe named three ways: Kain builds another clone (only Kain has that tech, from Bellatrix; the US government does not); the Secretary uses the tech the government does have ('robocop him, or something'); or a soldier is forced to ingest or inject the liquid and becomes a husk Eidolon inhabits.
 - B-0934 (changed in part by B-0937): Some kind of Frankenstein of tech and biology. Whose biology is not said.
 - B-0935 (changed in part by B-0936): The interface Ryu invented (Book 2) is part of Eidolon's new body, so he now speaks. It is shocking, not least that the Secretary of Defense got the tech. IDEA, 'maybe': the interface is what Ryu and Bourn lose (their piece is taken at move 14, villains), and that results in this.
 - B-0936: SET: what Ryu and Bourn lose at move 14, villains is Ryu's interface. The Secretary of Defense gets the tech, and it is used so that Eidolon speaks. Also Joe on his own 'maybe': he is asking whether it works; answer that.
 - B-0937: Asked 'Is the biology a living soldier they put him into?': yes for now, a dispensable grunt. May be retconned if needed.
 - B-0938: No canister of gas. An airdropped vessel that Eidolon, embodied, appears out of. Very dramatic.
+- B-0939: Asked 'Do Ahdia, Tess and Leta still take what shackles him at the church?': yes. And taking what shackles him could be the strategic error itself (B-0931): the wrong call is theirs to take it, and it leaves him loose.
+- B-0940: What shackles him, and what Ahdia, Tess and Leta take: some kind of remote device, a regulator of some kind.
+- B-0941: Asked whether Book 2's ruling still holds in Book 3 ('He can still possess the mist as a sentient invisible vessel that emanates from him.'): yes. He is embodied and the mist still comes off him.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
