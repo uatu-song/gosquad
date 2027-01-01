@@ -217,6 +217,8 @@ for i,(id,ch,scope,v,ks,am,lb) in enumerate(rul):
     if id in('B-0532','B-0533'):hold=', chosen by Joe in B-0535'
     if id in('B-0530',):hold=', set aside by B-0535'
     if id in('B-0644','B-0817','B-0853','B-0885','B-0886','B-0907') or v.startswith(('An idea of Joe\'s, not yet a decision','A maybe of Joe\'s')):hold=', holding idea'
+    if id=='B-1060':hold=', Joe\'s working assumption'
+    if id=='B-1061':hold=', holding idea'
     if id=='B-0959':hold=', its maybe taken by Joe in B-0960'
     if id=='B-0967':hold=', its maybe taken by Joe in B-0968'
     if id=='B-0980':hold=', whose idea it is a maybe'
