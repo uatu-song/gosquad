@@ -234,3 +234,9 @@ Learn: a rest in the middle of a running night needs a story reason. As written,
 ## The bottle (Joe, Dec 31 2026, 11:42 PM, B-0928)
 "Change bottle to something less weird. I meant the verb to bottle, not in an actual bottle. Canister? some kind of gas container."
 Learn: "bottled" was a verb. The players built a literal bottle of black water with a tap and a steel sleeve. It becomes a canister, some kind of gas container. "Canister?" carries Joe's question mark.
+
+## Move 15, squad, how Eidolon gets out (Joe, Dec 31 2026, 11:43 PM, B-0929)
+""goes to shut it, turns it the wrong way, and empties it." This is too incompetent, needs to be different"
+Learn: a slightly low skill die is not Ahdia fumbling a valve. A low roll on the lead never makes her a klutz. Eidolon still gets out at this move ("why not"), and they still take "whatever he was using to shackle eidolon"; the how has to be one that doesn't make her incompetent.
+Joe (11:44 PM, B-0930): "She can fumble, just not because she doesn't know righty tighty lefty loosely."
+Learn: a fumble is allowed. The wrong-way valve is what's out.
