@@ -275,3 +275,5 @@ Shown one line for the night (Claude's order). Joe (Jan 1, 12:11 AM, B-0947): "H
 Learn: move 16, squad is an entrance, and a proud one. Not a stealth job at the docks.
 Asked "Do they slip away and come back masked with the rest for the entrance?" Joe (Jan 1, 12:13 AM, B-0948): "No, they don't slip away. What's Go Squad's signature move? Smoke bombs. Once Ruth arrives, they instantly change costumes because Ahdia's powers allows them to seem like that."
 Learn: smoke bombs are the squad's signature. Ahdia and Tess change on the spot under the smoke when Ruth arrives; Ahdia's powers make it look instant.
+Asked whether the rest of the night runs: Whitford turns on them and shuts the bridge, they get out under it and leave the marchers behind, his mist finds them on the bank, Ahdia stops it and they head back, then the hall. Joe (Jan 1, 12:14 AM, B-0949): "Yeah, and everything after 16 up to 18 happen in rapid succession. Not over the course of hours"
+Learn: minutes, not hours. No "most of an hour" in the fog, no "a few hours before light", no stop anywhere.

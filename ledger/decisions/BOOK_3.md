@@ -1833,3 +1833,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant.
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-TESS, ARCS:CHR-RUTH; amends B-0947
+
+## 2027-01-01: moves 15 to 18: the run of the night (B-0949)
+
+**Joe, verbatim:** "Yeah, and everything after 16 up to 18 happen in rapid succession. Not over the course of hours"
+
+**Ruled:** Joe took the line for the night: after the squad's entrance at move 16, Whitford turns on them and shuts the bridge; they get out under it and leave the marchers behind; Eidolon's mist finds them on the bank; Ahdia stops it and they head back; then the hall. Everything after 16 up to 18 happens in rapid succession, not over hours. The docks and tanks scene and the Academy stop drop out.
+
+**Filed:** book-level; amends B-0946
