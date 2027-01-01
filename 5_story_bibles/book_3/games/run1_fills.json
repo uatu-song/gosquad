@@ -4988,5 +4988,577 @@
    "What using her powers twice in a day costs Ahdia.",
    "Why everybody in the MCC was counting Leah."
   ]
+ },
+ "48": {
+  "fixed": "Their last big piece moves for the first time. It goes in one straight line at the march, from as far back as it can, and it looks as bad as anything they've done. It's a mistake, because the march can step out of the way.",
+  "beat": [
+   [
+    "Kain's at the top of the steps with one hand flat on his head. Down in the smoke, somebody's still laughing. \"Hat,\" he says. Reed finds him one of his own.",
+    "A pick. He's still got nothing on his head.",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "\"Open them,\" says Kain. The courthouse doors open behind him. There are five of them, and they have to duck. They've all got his face. They've been pumped full of steroids, and a lot worse, and they're burning out already. They can't feel it. Neither can he. Five's every one that lived.",
+    "Joe: \"Just genetically modified. Steroids. Untold unethical short term gain methods\" \"So the \"head Kain\" is also a brute\"",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "He points down the road. \"Go ahead,\" he says, pleasantly. They run. They go in a dead straight line, and they don't make a sound, only their feet.",
+    "Nerve very high.",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "His own people are in the way. They can't see through the smoke, and nobody tells them. You can hear where the line's got to. \"Those are our voters, sir,\" says Reed. \"Who else are they going to vote for?\" says Kain.",
+    "Cost a little high. Charisma high.",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "They come through into the clear middle, where the five of them have just landed. \"That's a lot of Kain,\" says Victor. Ben gets his shoulder into the first one, with everything the suit's got. It doesn't hit him. It doesn't look at him. He goes backward on his heels for twenty feet, and rolls out from under it. They weren't sent for him.",
+    "It isn't aimed at the squad. Skill a little high.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "They come out of the other side of the smoke, and it's just road. At the end of it there's the front row of the march, with Leta's name and Isaiah's. They can see him coming, five times.",
+    "The board: it's check, from right across the board, and the king is the march. Timing very low.",
+    [
+     "Kain",
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor",
+     "everyone (public)"
+    ]
+   ]
+  ],
+  "rests_on": "The hair, and \"He's got the ring.\" The tanks with his face in them. \"So what?\"",
+  "rests_why": "Book 1, and moves 22 to 24.",
+  "honors_to": "They can't turn.",
+  "honors_to_why": "The board: the king takes one step to the side next.",
+  "present": [
+   "Kain's followers",
+   "the front of the march"
+  ],
+  "rulings": [
+   "\"No heart piece\" \"Just genetically modified. Steroids. Untold unethical short term gain methods\"",
+   "\"So the \"head Kain\" is also a brute, but just with his mental faculties, unlike the Brutes he sends as foot soldiers.\"",
+   "Joe took the six beats: \"Take it\""
+  ],
+  "open": [
+   "How Bellatrix reaches Kain."
+  ],
+  "later": [
+   "What it does to him that the city's seen five of his face."
+  ]
+ },
+ "49": {
+  "fixed": "The march is in the way of something, and it takes one step to the side. It's as small as a move gets, and it's the best there is.",
+  "beat": [
+   [
+    "The five Brutes are out of the smoke and on the road, and nobody on two feet is going to catch them. \"Ambulance!\" yells Ruth.",
+    "Timing very low.",
+    [
+     "Ruth",
+     "Ahdia",
+     "Tess",
+     "Ben",
+     "Victor",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "There isn't one. The other four pick it up. \"Ambulance! Let it through!\"",
+    "Charisma high.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "On the night of the hall they were all stopped at the bottom of the hill, behind a police car. Nobody here's stopping one. They pull over to both curbs, all the way back, and they keep walking. Kain's own front rows pull over with them.",
+    "The night of the hall, at moves 15 to 18. Skill a little high.",
+    [
+     "everyone (public)"
+    ]
+   ],
+   [
+    "The Brutes go up the middle of an empty road. They can't turn, and they can't pick anybody out. There's the sound of their feet, and the signs lean over in the wind off them, and that's all.",
+    "They can only go straight. Notice a little high.",
+    [
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Korede's near the back, on a corner, in front of a side street that goes all the way through. He's been keeping it clear all night. Kain's face goes by him, five times. They're still running when he can't see them any more.",
+    "Korede's steward's. Joe had him out of the crowd on the steps, and this is the march.",
+    [
+     "Korede",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "The leader looks up the road and down it, and steps back out into the middle. So does everybody else. Nobody's got off.",
+    "Joe: \"Unlike book 1, nobody leaves.\" The board: one step to the side.",
+    [
+     "everyone (public)"
+    ]
+   ]
+  ],
+  "rests_on": "\"Nobody leaves.\" The night of the hall. \"You see somebody go down, you get them up.\"",
+  "rests_why": "Moves 15 to 18, 23 and 24.",
+  "honors_to": "Kain's watched them miss. Everybody's back in the middle of the road, in one place, because they're brave.",
+  "honors_to_why": "The board: the knight lands right beside the king next.",
+  "present": [
+   "the march",
+   "Kain's front rows",
+   "the leader of the march"
+  ],
+  "rulings": [
+   "\"This \"stepping out of the threat\" has to be something less dramatic than that.\"",
+   "\"center the protesters as the pressure point, the \"king\" for the squad at least for this purpose.\"",
+   "Joe took move 25, both sides: \"Take it\""
+  ],
+  "open": [],
+  "later": [
+   "Korede's side street, which goes all the way through."
+  ]
+ },
+ "50": {
+  "fixed": "It jumps in close to the march, and goes for the five who are guarding it at the same time. It's the most frightening move they've made, and it leaves everything they've got out in the open.",
+  "beat": [
+   [
+    "Kain watches them come on. He looks at his hand. He brings the ring down on the microphone stand, once.",
+    "How he's given the order each time: with the ring.",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "They hear it before they see it. It's screaming, a long way off. Then it's closer, one neighborhood at a time, in a straight line.",
+    "Notice high.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "He comes in low and fast, black, and it pours down off him onto every street he crosses. He hits the road right beside the march. It goes out from him in every direction till there isn't any sky. Indoors is no better.",
+    "Joe: \"The fear and pain that Eidolon blankets the city in.\" The board: he lands close to the king.",
+    [
+     "Eidolon",
+     "Kain",
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Whatever you're afraid of, your body feels it. If it's the police, you feel the clubs. If it's the fire, you burn. There isn't a mark on anybody.",
+    "Eidolon's steward's. Joe: he feeds on fear and pain.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "The suits hold for about a minute. The five of them have got to the march. Ben gets somebody up, and then the next one. Victor walks a man to a doorway and goes back. Tess can't grip, so she hooks people together by the elbows, and puts herself on the end, on his side. Ahdia's in front of all of them, and she closes her hand. Nothing happens. She does it again. She doesn't tell them.",
+    "Joe: \"basic protections, nothing that's impervious.\"",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "Then the suits stop helping. Ruth counts, and gets four. She counts again, and it's three. They're all right there. Ben's on his knees over a man who's breathing. He checks. He checks again. People are going down on both sides of him. \"She can't say it,\" says Victor. He leaves the line, and gets three steps toward CADENS, and his legs go. Tess's arm comes open. The woman on the end of it slides out. Tess pushes her arm up the woman's sleeve to the elbow, and lies down on it. Somebody reaches for Ahdia. \"Don't touch my hands,\" she says, and she backs away from all of them.",
+    "Each steward's own.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "In the front row there's a woman looking at the sign she's carrying. She can't think whose name it is.",
+    "Joe: \"make them mindless.\"",
+    [
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Kain's own people are down, all over the steps, and Reed's down with them. Kain's on his feet, in his hat. There's blood coming out of his nose and both his eyes, and he hasn't noticed. \"They can still vote,\" he says.",
+    "Joe: \"bleeding from his nose and eyes, but standing unperturbed\". Insight a little low.",
+    [
+     "Kain"
+    ]
+   ],
+   [
+    "Street by street, they're stopping screaming. Their eyes are open. \"More,\" says Eidolon.",
+    "Joe: \"zombie husks\". Nothing human in him.",
+    [
+     "Eidolon",
+     "Kain",
+     "everyone (public)"
+    ]
+   ]
+  ],
+  "rests_on": "\"He's got the ring.\" \"Basic protections.\" \"You see somebody go down, you get them up.\" Leta's sleeve.",
+  "rests_why": "Moves 15, 19, 23 and 24.",
+  "honors_to": "All five of them are down, and everybody they came for is going quiet.",
+  "honors_to_why": "The board: on paper the squad can win from here. They move next.",
+  "present": [
+   "the march",
+   "Kain's followers",
+   "Reed",
+   "the city"
+  ],
+  "rulings": [
+   "\"The fear and pain that Eidolon blankets the city in. Kain feels it too, bleeding from his nose and eyes, but standing unperturbed, because he's a clone and this clone he made specifically without pain receptors.\"",
+   "\"Instead of killing the non-convertible voters like he wanted to in book 2, he changes his approach to make them mindless.\"",
+   "Joe took move 25, both sides: \"Take it\""
+  ],
+  "open": [
+   "How far past the city it goes."
+  ],
+  "later": [
+   "Whether the ones who've gone quiet come back."
+  ]
+ },
+ "51": {
+  "fixed": "The piece that Ahdia, Ruth, Tess, Ben and Diana share goes straight at the other side's king. It's the obvious thing to do. There was something better, and they don't see it.",
+  "beat": [
+   [
+    "The suits come back on, one at a time, and not evenly. Somebody gets a breath, and then a knee under them. \"About time,\" Victor tells his.",
+    "Joe: \"basic protections, nothing that's impervious.\" What Diana does here is a planning note, and never on the page.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "It only helps them stand up. It still hurts. Ruth's hands come open, and she lets go of the two she's got. \"Get hold of whoever's next to you!\" she yells, at everybody on that road. Some of them can. A hand goes out, and then the next one.",
+    "Ruth's steward's. Charisma high.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Kain's the only one still standing up. \"Him,\" says Ruth. She looks round for five, and she gets three. Ben's turning people on their sides so they can breathe, and some of them are Kain's. Victor's getting somebody up against a wall. She goes without them.",
+    "She counts, and it comes to three. Ben said he isn't walking past anybody.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "Ahdia gets there first, up the steps on her hands and feet. She never looks round to see who's with her. Kain waits till she's close enough for him to see how hard it is. \"That's far enough,\" he says, and he brings the ring down on the rail. In the road, Eidolon turns round. She goes down on the steps, and so does Ruth, right behind her.",
+    "The ring, the way he's always used it. The board: it's check.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Kain",
+     "Eidolon"
+    ]
+   ],
+   [
+    "Tess is late. She stopped to hook the woman's elbow through the elbow of the man lying next to her, and to check that it held. She comes up the side, low, over his own people. She's seen what the ring does.",
+    "She let go of the woman at move 25, villains.",
+    [
+     "Tess"
+    ]
+   ],
+   [
+    "He hasn't seen her. The hand with the ring's hanging at his side, and all she has to do is take it. He's watching a whole street go quiet, and there's nothing in his face.",
+    "The board: they could have won it from here.",
+    [
+     "Tess"
+    ]
+   ],
+   [
+    "She hits him first. It's one swing, with a hand that won't close, and it's hardly a slap. He looks down. He puts his other hand over the ring.",
+    "Joe: \"Whatever it is, it's out of rage and grief.\"",
+    [
+     "Tess",
+     "Kain"
+    ]
+   ],
+   [
+    "The suits stop. She goes down at his feet. From there she can see the woman, and the elbow's still hooked.",
+    "A minute's all the suits had.",
+    [
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor"
+    ]
+   ]
+  ],
+  "rests_on": "\"More.\" \"You see somebody go down, you get them up.\" \"Six.\" Webb's face.",
+  "rests_why": "Moves 22, 24 and 25.",
+  "honors_to": "Three of them are at his feet, and he's got his hand over the ring. He's feeling good about it.",
+  "honors_to_why": "The board: their king comes forward and takes something itself.",
+  "present": [
+   "the march",
+   "Kain's followers",
+   "Reed"
+  ],
+  "rulings": [
+   "\"If Diana is set for later, then the whole team wipeout threat should happen then.\"",
+   "\"I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.\"",
+   "Joe took move 26, both sides, with Diana winding the suits back."
+  ],
+  "open": [
+   "What winding the suits back costs Diana."
+  ],
+  "later": [
+   "Who hit whom first, and that Tess knows she could have had it."
+  ]
+ },
+ "52": {
+  "fixed": "Their king takes something itself. It comes another step forward, into the squad's half, and takes the small piece that Victor and Korede share. It looks like winning, and it leaves him out in the open.",
+  "beat": [
+   [
+    "All down the road, the ones who've gone quiet have started breathing together. It's thousands of people, in and out, at the same time.",
+    "They're on his breath. Nothing human in it.",
+    [
+     "Eidolon",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Kain comes down the steps into the middle of it. He goes round the three of them, so he doesn't tread on anybody.",
+    "The board: their king comes forward again. Nerve very high.",
+    [
+     "Kain",
+     "Ahdia",
+     "Ruth",
+     "Tess"
+    ]
+   ],
+   [
+    "Korede's on his corner. He's gone down across the mouth of the side street, and he's dragged himself over to one side of it, so it's still open. Nobody can get up to use it.",
+    "He's kept it clear all night.",
+    [
+     "Korede"
+    ]
+   ],
+   [
+    "Kain stops over him. Across the road, Victor's suit's quit, and he's crawling. He isn't going to get there.",
+    "The board: it's the piece the two of them share.",
+    [
+     "Victor",
+     "Kain",
+     "Korede"
+    ]
+   ],
+   [
+    "\"You're the boy with the chairs,\" says Kain. Korede's got his fist shut on something. \"What's that?\"",
+    "He watched him go back in for them, at move 13, villains. Notice a little high.",
+    [
+     "Kain",
+     "Korede"
+    ]
+   ],
+   [
+    "It's the main fuse out of the church hall. \"I turned it off,\" says Korede.",
+    "Word for word what he said on the sidewalk, with the same fuse.",
+    [
+     "Korede",
+     "Kain"
+    ]
+   ],
+   [
+    "\"I bought that hall.\" Kain bends down, and opens his fingers one at a time, and takes it. It isn't any use to him. He puts it in his pocket.",
+    "He did. Skill a little low.",
+    [
+     "Kain",
+     "Korede"
+    ]
+   ],
+   [
+    "Korede's looking up at his face. \"You're bleeding,\" he says. Kain doesn't put a hand up to check.",
+    "Joe: \"bleeding from his nose and eyes, but standing unperturbed\".",
+    [
+     "Korede",
+     "Kain"
+    ]
+   ],
+   [
+    "He stands there, with his hat on, in the middle of the road. He's the only one on his feet, and the hand with the ring's hanging where anybody on the ground could reach it.",
+    "The board: it's out in the open, a long way from home.",
+    [
+     "Kain"
+    ]
+   ]
+  ],
+  "rests_on": "\"I turned it off. I left the chairs.\" The corner. \"Leta Owolowo.\"",
+  "rests_why": "Moves 3, 13, 23 and 25.",
+  "honors_to": "He's the only one on his feet, and nobody on that road can get up.",
+  "honors_to_why": "The board: the squad can win from here, again. Ben's piece moves next, for the first time.",
+  "present": [
+   "the march",
+   "Ahdia, Ruth and Tess, down on the steps"
+  ],
+  "rulings": [
+   "\"Kain feels it too, bleeding from his nose and eyes, but standing unperturbed\"",
+   "Joe took move 26, both sides: \"Take it\""
+  ],
+  "open": [
+   "What becomes of the fuse in Kain's pocket."
+  ],
+  "later": [
+   "That it was Victor crawling."
+  ]
+ },
+ "53": {
+  "fixed": "Ben's piece moves for the first time in the whole game. It goes one step. It's strong, and there was a way to finish it, and they miss it again.",
+  "beat": [
+   [
+    "CADENS. Ryu's on the floor by Leah's bed, and her monitor's racing, like everybody's. The set next to her comes on. It's the island. Her pulse drops, for a second or two.",
+    "Joe: \"Maybe Jericho's influence.\" That it's Jericho is a planning note, and never on the page.",
+    [
+     "Ryu"
+    ]
+   ],
+   [
+    "He watches the number. There's a general in a clean shirt at an empty table, and nobody's brought him his curly fries, and he's crying about it. It drops again. Ryu's own chest lets go for a second, too.",
+    "The general's order is from moves 17 and 18. It never got there.",
+    [
+     "Ryu"
+    ]
+   ],
+   [
+    "He drags the keyboard down onto the floor. His hands shake, so he says the keys out loud. It stops at a lock. Bourn's on the floor in the doorway. \"Are we cleared for this?\" \"You have my authorization, doctor,\" she says, and she reads him her code. \"There isn't time for anybody else's.\"",
+    "Joe: \"Ryu's idea, I imagine.\" \"Maybe with Bourn's enabling.\"",
+    [
+     "Ryu",
+     "Bourn"
+    ]
+   ],
+   [
+    "The road. Ben's just turned a woman on her side, and the phone in her hand lights up. So does everybody else's, and so does the big screen on the courthouse. Her eyes had stopped. They move.",
+    "Joe: \"airing on all screens\". Timing high.",
+    [
+     "Ben",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "She breathes out through her nose. It's nearly a laugh, and it isn't in time with the rest of them. Right over her there's a hole in the black.",
+    "A laugh's out of time with the rest of it.",
+    [
+     "Ben"
+    ]
+   ],
+   [
+    "Ben props the phone up where she can see it, and he goes on to the next one. He's turning them to face a screen now. He doesn't watch it. He's going by their eyes. Kain's got his back to him, close enough to reach, with the ring on, and Ben goes round him to get to somebody.",
+    "Skill high. Notice a little low. The board: they miss the finish again.",
+    [
+     "Ben"
+    ]
+   ],
+   [
+    "Ruth's got her hand flat on a man's back. \"Do that again,\" she says. He does. Then there's another one, and then you can hear it going up the hill. The holes are running together, and the streetlights are coming back through.",
+    "Ruth's steward's. You can't laugh without breathing out.",
+    [
+     "Ruth",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Kain brings the ring down. The one in gray snaps round to face them all, and nothing comes off him. He brings it down again. He takes one step, and locks. \"What's funny?\" says Kain. His own people are laughing. He puts a hand up to his hat.",
+    "The ring only ever worked the body.",
+    [
+     "Kain",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Then all of it comes down at once, over the whole city, as black rain. It runs off down the drains. There's a gray body standing in the road, in the middle of a step. Its breath shows, and it's white.",
+    "Joe: \"He only gets neutralized as a result of Ahdia's dictator show\". The white breath's the soldier's.",
+    [
+     "Kain",
+     "Ahdia",
+     "Ruth",
+     "Tess",
+     "Ben",
+     "Victor",
+     "everyone (public)"
+    ]
+   ],
+   [
+    "Ahdia's still on the steps with her cheek on the stone. She's laughing with her mouth shut, and she's crying, and she can't tell which one started.",
+    "She's never told the street it's hers, and nobody asks.",
+    [
+     "Ahdia"
+    ]
+   ]
+  ],
+  "rests_on": "The show. \"Two beef and cheddars. Curly fries.\" \"You see somebody go down, you get them up.\" The breathing.",
+  "rests_why": "Moves 2, 17, 18, 24 and 26.",
+  "honors_to": "People can stand up, and somebody's going to want the street cleared.",
+  "honors_to_why": "The board: Whitford's queen moves next, close to the king.",
+  "present": [
+   "the march",
+   "Kain's followers",
+   "Leah"
+  ],
+  "rulings": [
+   "\"He only gets neutralized as a result of Ahdia's dictator show airing on all screens during the climax of book 3.\"",
+   "\"Ryu's idea, I imagine. Maybe Jericho's influence. Maybe with Bourn's enabling. Last minute idea in a desperate moment.\"",
+   "Joe took move 27, both sides: \"Take it\""
+  ],
+  "open": [
+   "What becomes of the soldier."
+  ],
+  "later": [
+   "That what's left of Eidolon is in the drains."
+  ]
  }
 }
