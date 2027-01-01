@@ -1880,7 +1880,7 @@
    "TRIOMF is on every corner, and none of them are at the courthouse."
   ]
  },
- "10": {
+ "10_hunt_out": {
   "fixed": "The piece that was just chased steps back one square and keeps watching. About even.",
   "beat": [
    [
@@ -1936,7 +1936,7 @@
    "Where he has been, and what became of his body, isn't said."
   ]
  },
- "12": {
+ "12_hunt_out": {
   "fixed": "The piece that was just chased a second time steps back out of reach and settles there for a long time. Their best move.",
   "beat": [
    [
@@ -1998,7 +1998,7 @@
    "He's bigger here while his power drops, so size and power have to be read as two things."
   ]
  },
- "16": {
+ "16_hunt_out": {
   "fixed": "A piece that hasn't moved yet comes out for the first time. A fine move. Eight moves in, nothing has been taken by either side.",
   "beat": [
    [
@@ -2052,6 +2052,139 @@
    "Her sore head is where the hammer would have landed. Nothing says so. It's the one line to cut if it's too much.",
    "He feeds all night and nobody's numbers change, so whether he got strength back isn't said.",
    "Who he hunts from here is new, and later halves have to keep to it."
+  ]
+ },
+ "10": {
+  "fixed": "The piece that was just chased steps back one square and keeps watching. About even.",
+  "beat": [
+   [
+    "Bourn rings him back on the direct line. Will he put it in writing? He won't. He says there's no hurry, and lets his deadline go.",
+    "The board: chased back one step, without letting go. Nerve a little low.",
+    [
+     "Secretary of Defense",
+     "Bourn"
+    ]
+   ],
+   [
+    "To get off the subject, he tells her how many were hurt at the march. She says he has the wrong crowd. The worst of it was at the vigil, and most of those went down on the courthouse steps, packed in, with no way out.",
+    "Skill and charisma a little low. Luck high: she's only correcting him, and it's the most useful thing anybody has told him.",
+    [
+     "Secretary of Defense",
+     "Bourn"
+    ]
+   ],
+   [
+    "He writes down one word. Steps.",
+    "Insight a little low: she means people needed looking after. He hears that they shouldn't be standing there.",
+    [
+     "Secretary of Defense"
+    ]
+   ]
+  ],
+  "rests_on": "His call to Bourn, where she asked for it in writing and asked how many were hurt, and the vigil outside the courthouse.",
+  "rests_why": "Move 4, villains, and Book 2.",
+  "honors_to": "CADENS is safe for now. He has no plan for the steps, only the word.",
+  "honors_to_why": "The board: this piece is chased once more at 6, settles, waits a long time, and is taken at 15.",
+  "present": [
+   "Bourn, on the phone"
+  ],
+  "rulings": [
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+  ],
+  "open": [],
+  "later": [
+   "Same two people on the same line as move 4.",
+   "Bourn hands him a detail he didn't ask for."
+  ]
+ },
+ "12": {
+  "fixed": "The piece that was just chased a second time steps back out of reach and settles there for a long time. Their best move.",
+  "beat": [
+   [
+    "After hours, in his office at police headquarters. Only the lieutenant is still at his desk. The Secretary sits down at an empty one and phones his aide. If Bourn rings the direct line, let it ring. Until he says.",
+    "The board: chased a second time, he steps out of reach and settles. Cost high: that line is the one thing he has that nobody else does.",
+    [
+     "Secretary of Defense",
+     "The lieutenant",
+     "The aide"
+    ]
+   ],
+   [
+    "He stays there in the dark in his overcoat. The heat is off. Down the street a few people are minding candles and Isaiah Bennett's photograph on the courthouse steps. He watches them for a long time. He thinks they look cold.",
+    "Insight low: they chose to be there. He sees people nobody has sent home. Notice low: nobody upstairs knows he's in the building.",
+    [
+     "Secretary of Defense"
+    ]
+   ]
+  ],
+  "rests_on": "Both calls with Bourn, the office, the lieutenant, and what she told him about the steps.",
+  "rests_why": "Moves 2 to 5, villains.",
+  "honors_to": "CADENS is left alone. He's behind his own guards, looking at the steps, and he has no plan.",
+  "honors_to_why": "The board: he sits there a long time. His other piece takes the steps at 9.",
+  "present": [
+   "The lieutenant",
+   "A guard",
+   "The aide, on the phone"
+  ],
+  "rulings": [
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+  ],
+  "open": [],
+  "later": [
+   "Nobody pushes him in this half.",
+   "Being able to see the courthouse steps from police headquarters is new.",
+   "High cost is paid with something he'd half given up already."
+  ]
+ },
+ "16": {
+  "fixed": "A piece that hasn't moved yet comes out for the first time. A fine move. Eight moves in, nothing has been taken by either side.",
+  "beat": [
+   [
+    "The street near city hall, minutes after the squad walk off. A girl comes out of a corner shop on her own with a carton of milk. The dead payphone outside starts to ring. She answers it.",
+    "Bellatrix came to see Ahdia, and Ahdia has just left. Timing low.",
+    [
+     "The girl"
+    ]
+   ],
+   [
+    "A flat voice tells her that her mother has gone. No, the girl says, she's across the road. She's letting me do it by myself.",
+    "Insight low: she took her for a child who has been left. Luck high: the girl answers.",
+    [
+     "The girl"
+    ]
+   ],
+   [
+    "\"She should stand farther away.\" Then there's nothing on the line.",
+    "The mother is watching every second. All the voice takes from it is the distance.",
+    [
+     "The girl"
+    ]
+   ],
+   [
+    "Her mother crosses over and sees that the cord is cut. She takes the girl's hand, and doesn't let go of it.",
+    "Skill low. Cost a little high: she has lost Ahdia for the night.",
+    [
+     "The girl",
+     "Her mother"
+    ]
+   ]
+  ],
+  "rests_on": "The phone with no wire that rang for Kain, the flat voice on it, and Naima telling Ahdia to let people struggle a little.",
+  "rests_why": "Book 1.",
+  "honors_to": "She believes a mother's love is standing back to see how much the child can bear.",
+  "honors_to_why": "The board: this piece gives check at 17, drops in beside the flag at 25, and covers an escape square at the end.",
+  "present": [
+   "The girl",
+   "Her mother"
+  ],
+  "rulings": [
+   "\"Bellatrix wants to understand parenting love, really just struggling with a lack of emotional intelligence burdened with cosmic abilities\""
+  ],
+  "open": [],
+  "later": [
+   "A dead phone ringing for a child is known from The Black Phone.",
+   "The reader isn't told whose voice it is.",
+   "Two strangers in a small shop, one half after Webb's dry cleaner's."
   ]
  }
 }
