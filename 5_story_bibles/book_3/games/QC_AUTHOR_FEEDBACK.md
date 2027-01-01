@@ -383,3 +383,9 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 Learn: a bare board step ("their piece moves", "steps out of the threat") is unhelpful; say what the threat is, whether it's deadly, and how. Never give him a step without its meaning.
 
 Asked "Do you take both: the Eidolon rewrites, and move 23 on both sides?" Joe (Jan 1, 10:32 AM, B-0991): "yes"
+
+On move 25, squad. Joe (Jan 1, 10:33 AM, B-0992): "If Diana is set for later, then the whole team wipeout threat should happen then. This "stepping out of the threat" has to be something less dramatic than that."
+Learn: save the biggest danger for the move where the hidden help is; don't spend it a move early.
+
+Joe (Jan 1, 10:34 AM, B-0993): "This final confrontation, center the protesters as the pressure point, the "king" for the squad at least for this purpose."
+Learn: the flag can be given a body for a stretch of the game when Joe says so; here the thing the squad can't lose is the people who stayed on the march.
