@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (17)
+## Rulings (18)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,7 +22,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-21.3.r00.900.014 | B-0919 | Ruled | Ruth's steward's answer, taken by Joe: over the side and under the deck along the steel to the bank, Ruth first calling every hold; Ahdia could stop the whole bridge and Ruth tells her 'No. Climb.'; Leah climbs on her knee and when it goes Victor carries her on his ribs; all six get down; the van is left behind. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Frederick Douglass Bridge, The Go Squad, Ruth's callouts, The van the squad take to the docks |
 | 100-21.3.r00.900.015 | B-0921 | Ruled | Bellatrix's steward's answer, taken by Joe: the church hall with no front wall, the last hour before light; marchers came back and are standing in it, Leta with them; those who love her go where she is; Eidolon is hungry and they are all in one place. Bellatrix only watches. | Leta Owolowo, Tess Whitford, Officer Webb, Bellatrix, Eidolon, The marchers, The church hall where Leta thanks the marchers, The people Leta brings to the courthouse steps, Leah sacrifices herself for Tess |
 | 100-21.3.r00.900.016 | B-0922, changed in part by B-0927 | Ruled | An army of cops in riot gear; Webb is one of many, not alone; cruel irony: the man who wasn't indicted kills Leta. Korede is there. At Leta's death Tess removes her mask and Korede sees it's Tess. Replaces the stewards' version (Webb alone on a night shift, Korede at home, Tess and Leah there as themselves). | Officer Webb, Leta Owolowo, Korede Owolowo, Tess Whitford, THE POLICE, everything, The riot police at the march, Webb kills Leta, Cruel irony: the man who wasn't indicted kills Leta, Tess takes off her mask when Leta dies, and Korede sees it's her, The squad's masks, The church hall where Leta thanks the marchers |
-| 100-21.3.r00.900.017 | B-0926 | Ruled | Leah is at the hall out of costume, as Leah Turner (Joe: I think it works). | The church hall where Leta thanks the marchers, The squad's masks, Leah sacrifices herself for Tess |
+| 100-21.3.r00.900.017 | B-0926, changed in part by B-0950 | Ruled | Leah is at the hall out of costume, as Leah Turner (Joe: I think it works). | The church hall where Leta thanks the marchers, The squad's masks, Leah sacrifices herself for Tess |
+| 100-21.3.r00.900.018 | B-0950 | Ruled | Asked 'Is Leah masked at the hall?': no. Leah is injured, a non-combatant. | The squad's masks, Leah sacrifices herself for Tess, Moves 15 to 18 run as one unbroken night |
 
 ## Filed elsewhere and naming Book 3 (4, not counted here)
 

@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 260 in force, filed under Book 3. 4 replaced.
+- Rulings coded: 261 in force, filed under Book 3. 4 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -19,7 +19,7 @@
 | 100-16 | Ben Bukowski | 14 | 1 |  |
 | 100-19 | Tess Whitford | 63 | 2 | 6 |
 | 100-20 | Victor Hernandez | 17 | 3 | 1 |
-| 100-21 | Leah Turner | 17 | 4 | 3 |
+| 100-21 | Leah Turner | 18 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 28 | 2 | 13 |
 | 100-32 | Chief John Whitford | 13 | 1 | 1 |
@@ -125,7 +125,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 340-5 | The squad's masks | 4 |  |  |
+| 340-5 | The squad's masks | 5 |  |  |
 
 ## 350 Props: personal and household
 
@@ -217,7 +217,6 @@
 | 710-7 | Freezing time costs Ahdia something | 1 |  |  |
 | 710-13 | Kain collects artifacts | 1 |  |  |
 | 710-26 | Victor and Leah | 2 | 1 |  |
-| 710-P1 | The march | 2 |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1 |  |  |
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
@@ -233,7 +232,7 @@
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
 | 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 3 |  |  |
 | 710-P153 | Webb kills Leta | 9 | 1 |  |
-| 710-P156 | Leah sacrifices herself for Tess | 7 |  |  |
+| 710-P156 | Leah sacrifices herself for Tess | 8 |  |  |
 | 710-P157 | Kain puts a hit on Tess, and the bullet disappears | 4 |  |  |
 | 710-P158 | Bourn kills Kain up close, and it's a clone | 3 |  |  |
 | 710-P159 | Ahdia brings Tess and Leta back together | 3 |  |  |
@@ -245,6 +244,7 @@
 | 710-P169 | Eidolon speaks, through Ryu's interface | 2 |  |  |
 | 710-P170 | The Secretary gets Ryu's interface, and Ryu and Bourn lose it | 1 |  |  |
 | 710-P172 | Go Squad arrive at the march in style | 3 |  |  |
+| 710-P173 | Moves 15 to 18 run as one unbroken night | 6 |  |  |
 
 ## 720 Story: secrets
 
@@ -299,7 +299,6 @@
 |---|---|---|---|---|
 | 920-P61 | Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down | 1 |  |  |
 | 920-P73 | Event: Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island | 1 |  |  |
-| 920-P206 | Moves 15 to 18 run as one unbroken night | 5 |  |  |
 
 ## Every ruling filed under Book 3
 
@@ -513,7 +512,7 @@
 - B-0923: Webb is without empathy; don't humanize him. A few nights after Leta's death, Tess stalks him as Gloom Girl, ambushes him and beats him nearly to death; only stopped by Ben, who was trailing her, knowing what she was getting into.
 - B-0924: Only Korede sees Tess's face when she takes the mask off; not the cops, not the marchers.
 - B-0925: She takes her mask off to hold Leta in her arms and wail in tears. (Filed as Tess: Joe's earlier words were 'Tess removes her mask'.)
-- B-0926: Leah is at the hall out of costume, as Leah Turner (Joe: I think it works).
+- B-0926 (changed in part by B-0950): Leah is at the hall out of costume, as Leah Turner (Joe: I think it works).
 - B-0927: Whitford orders: No live ammunition. (replaces the stewards' 'Nobody fires.')
 - B-0929 (changed in part by B-0930): Ahdia turning the valve the wrong way and emptying it is too incompetent; it needs to be different. What replaces it is not set.
 - B-0930 (changed in part by B-0931): She can fumble, just not because she doesn't know righty tighty lefty loosey.
@@ -536,6 +535,7 @@
 - B-0947 (changed in part by B-0948): At move 16 the Go Squad arrive at the march, in style: a dramatic superhero entrance. Replaces the docks as the setting for move 16, squad.
 - B-0948: Ahdia and Tess do not slip away. Go Squad's signature move is smoke bombs. Once Ruth arrives, they instantly change into costume, because Ahdia's powers allow it to seem instant.
 - B-0949: Joe took the line for the night: after the squad's entrance at move 16, Whitford turns on them and shuts the bridge; they get out under it and leave the marchers behind; Eidolon's mist finds them on the bank; Ahdia stops it and they head back; then the hall. Everything after 16 up to 18 happens in rapid succession, not over hours. The docks and tanks scene and the Academy stop drop out.
+- B-0950: Asked 'Is Leah masked at the hall?': no. Leah is injured, a non-combatant.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
