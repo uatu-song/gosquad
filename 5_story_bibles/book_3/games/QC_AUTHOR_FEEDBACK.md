@@ -218,3 +218,4 @@ Learn: the stewards made it small and accidental: one kind cop on a night shift,
 Joe (11:29 PM, B-0923): "Also, Webb is without empathy. don't humanize him. And later on, a few nights later, Tess stalks him as Gloom Girl and ambushes him, beats him nearly to death, only stopped by Ben who was trailing her, knowing what she was getting into."
 Learn: the stewards' Webb said good morning, meant it, and shot out of fear. That is out. No kindness, no fear to excuse him, no inner life that softens him. The beating is a later move, a few nights on: Tess as Gloom Girl, Ben trailing her and stopping her.
 Asked whether only Korede sees her face or the cops and marchers too (11:30 PM, B-0924): "only korede"
+Joe (11:31 PM, B-0925): "she takes her mask off to hold Leta in her arms and wail in tears" (read as Tess, from "Tess removes her mask").

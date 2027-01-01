@@ -1641,3 +1641,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Only Korede sees Tess's face when she takes the mask off; not the cops, not the marchers.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-KOREDE; amends B-0922
+
+## 2026-12-31: move 18, villains: why Tess takes her mask off (B-0925)
+
+**Joe, verbatim:** "she takes her mask off to hold Leta in her arms and wail in tears"
+
+**Ruled:** She takes her mask off to hold Leta in her arms and wail in tears. (Filed as Tess: Joe's earlier words were 'Tess removes her mask'.)
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-LETA; amends B-0922
