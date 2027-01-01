@@ -2499,3 +2499,27 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** The head Kain, the clone standing at the courthouse, is also a Brute, but with his mental faculties, unlike the Brutes he sends as foot soldiers. So the Brutes are Kain's own clones.
 
 **Filed:** ARCS:CHR-KAIN; amends B-1023
+
+## 2027-01-01: the woman in the Book 1 epilogue; using big powers judiciously (B-1025)
+
+**Joe, verbatim:** "I think alongside teleporting and stopping time, if we don't use it a little bit more judiciously, it becomes something of a question of why it's not used all the time. I think we've done a decent job of limiting, translocating, and Adia's time powers because these things can make one overpowered easily. The same goes for why Bellatrix just doesn't make a new clone. We'll have to come up with a rational reason for that. But for now, I think the mysterious woman who spoke with Cain in book 1 is Geneva."
+
+**Ruled:** For now, the mysterious woman who spoke with Kain in Book 1 is Geneva, not a body Bellatrix uses. Translocating, stopping time and making new clones must be used judiciously, or it becomes a question of why they aren't used all the time. Why Bellatrix doesn't just make a new clone needs a rational reason, not yet given.
+
+**Filed:** book-level; amends B-0989
+
+## 2027-01-01: move 24, villains: taken (B-1026)
+
+**Joe, verbatim:** "Card 'Take move 24, villains as these six beats?': Take it"
+
+**Ruled:** Joe takes move 24, villains as six beats: Kain asks for a hat; the courthouse doors open on five Brutes with his face; he sends them in a straight line at the march, through his own people; Reed's 'Those are our voters, sir'; they pass through the squad, Ben can't stop one; they come out on the road facing the march. The woman is not in it.
+
+**Filed:** book-level; amends B-1024
+
+## 2027-01-01: clones and consciousness: working rule, not cemented (B-1027)
+
+**Joe, verbatim:** "Perhaps the rule is that there is really only one consciousness, not split. So when Kain creates a clone, only one of them has his consciousness. The brutes have his genetics, but are fairly brainless. That limits it pretty logically. The rule's slightly different for extra-dimensional beings like Bellatrix, because we've seen her being conscious at the end of book 1. So I don't know. We'll have to constantly monitor this, tweak it, come up with rules that work for us, and then cement it. And that goes for translocating and Ahdia's time powers."
+
+**Ruled:** Working rule, a perhaps: there is only one consciousness, not split. When Kain creates a clone, only one of them has his consciousness; the Brutes have his genetics but are fairly brainless. The rule is slightly different for extra-dimensional beings like Bellatrix. Not cemented: this, translocating and Ahdia's time powers are to be monitored, tweaked, and then cemented.
+
+**Filed:** book-level; amends B-1025

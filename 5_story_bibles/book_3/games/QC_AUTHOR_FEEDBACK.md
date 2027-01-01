@@ -478,3 +478,11 @@ On what makes a Brute. Joe (Jan 1, 12:22 PM, B-1023): "Just genetically modified
 
 Joe (Jan 1, 12:22 PM, B-1024): "So the "head Kain" is also a brute, but just with his mental faculties, unlike the Brutes he sends as foot soldiers."
 Learn: the Brutes are Kain's clones; the one in charge is the same make with a mind.
+
+On move 24, villains (the woman as Bellatrix's vessel). Joe (Jan 1, 12:25 PM, B-1025): "I think alongside teleporting and stopping time, if we don't use it a little bit more judiciously, it becomes something of a question of why it's not used all the time. I think we've done a decent job of limiting, translocating, and Adia's time powers because these things can make one overpowered easily. The same goes for why Bellatrix just doesn't make a new clone. We'll have to come up with a rational reason for that. But for now, I think the mysterious woman who spoke with Cain in book 1 is Geneva."
+Learn: don't solve access with a power that would then be usable everywhere; people appearing from nowhere has to be rare.
+
+Move 24, villains, six beats (packets/move_24_villains_answer.md). Joe (Jan 1, 12:26 PM, card, B-1026): "Take it"
+
+Joe (Jan 1, 12:26 PM, B-1027, a working rule): "Perhaps the rule is that there is really only one consciousness, not split. So when Kain creates a clone, only one of them has his consciousness. The brutes have his genetics, but are fairly brainless. That limits it pretty logically. The rule's slightly different for extra-dimensional beings like Bellatrix, because we've seen her being conscious at the end of book 1. So I don't know. We'll have to constantly monitor this, tweak it, come up with rules that work for us, and then cement it. And that goes for translocating and Ahdia's time powers."
+Learn: keep a running page of power limits; check each new half against it.
