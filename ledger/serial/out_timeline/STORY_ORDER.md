@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 37 | 70 | 107 |
+| ruling only |  |  | 37 | 71 | 108 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -2274,6 +2274,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: Book 3, move 27, squad; ratified
 - Rulings: B-1032, B-0168, B-0980
 - Part of it, off the page: Dr. Ryu Matsuda, Director Harriet Bourn, Leah Turner, Ben Bukowski, Ruth Carter, Ahdia Bacchus, Harding Kain, Eidolon
+
+**T5.2970.080** Whitford comes with the police, the Guard, the weapons and jets, cuts the five off from the march, and tells Gloom Girl to go home (920-P262; ruled)
+- Placed by: Book 3, move 27, villains; ratified
+- Rulings: B-1032, B-0994, B-0995
+- Part of it, off the page: Chief John Whitford, Tess Whitford, Ahdia Bacchus, Ruth Carter, Ben Bukowski, Victor Hernandez, Harding Kain, Korede Owolowo, The Secretary of Defense
 
 ## T5.2980
 

@@ -177,8 +177,8 @@
 100	P42	derbymate		The derby teammate who can't touch Leah (scene thrown out by Joe; number retired)
 100	P43	lockdaughter		The daughter of the father who keeps checking the lock (scene thrown out by Joe; number retired)
 100	P44	lockfather		The father who keeps checking the lock (scene thrown out by Joe; number retired)
-100	P45	milkgirl		The girl who answers the dead payphone
-100	P46	milkmother		The mother of the girl who answers the dead payphone
+100	P45	milkgirl		The girl who answers the dead payphone (scene thrown out by Joe)
+100	P46	milkmother		The mother of the girl who answers the dead payphone (scene thrown out by Joe)
 100	P47	secdefaide		The Secretary of Defense's aide
 100	P48	roofgunman		The man on the roof who shoots at Tess
 100	P49	kaindouble		The Kain copy Bourn shoots
@@ -485,6 +485,7 @@
 250	P27	hospmics		The microphones in front of the hospital
 250	P28	courtscreen		The big screen on the courthouse
 250	P29	leahset		The set next to Leah's bed at CADENS
+250	P30	whitfordloudhailer		Whitford's loudhailer, left on
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
@@ -492,6 +493,8 @@
 260	5	emp	ITM-EMP	The EMP
 260	P1	miniSun	LOC-FUSION-REACTOR	The mini sun
 260	P2	soundcannon		The sound cannon (LRAD)
+260	P3	blindlight		The light that blinds you for an hour
+260	P4	heatdish		The dish that makes your skin feel like it's on fire
 311	1	shotgun		The trapdoor man's shotgun
 311	2	dockguns		The guns of Kain's men at the docks
 311	3	gun1	ITM-GUARD-HANDGUN	The warehouse guard's handgun
@@ -859,7 +862,7 @@
 350	P25	squadtowel		The towel Tess holds on Victor
 350	P26	courtfence		The fence around the courthouse square
 350	P27	eidolonbottle		The gas canister Eidolon is held in
-350	P28	deadpayphone		The dead payphone near city hall
+350	P28	deadpayphone		The dead payphone near city hall (scene thrown out by Joe)
 350	P29	extinguisher		The Secretary's fire extinguisher
 350	P30	earprotectors		The machine driver's ear protectors (half rewritten; number retired)
 350	P31	palletstrap		The pallet strapping that ties Kain at the docks (half rewritten; number retired)
@@ -1010,6 +1013,7 @@
 420	P4	penthouseroof		The roof of Ahdia's penthouse
 420	P5	acrossroof		The tallest roof across the road from the courthouse
 420	P6	koredecorner		Korede's corner and the side street that goes all the way through
+420	P7	onestreet		The one street Whitford leaves open behind the squad
 430	1	academy	LOC-ACADEMY ITM-ACADEMY	The parkour school (the Academy)
 430	2	academyoffice		Firas's office at the Academy
 430	3	climbwall		The Academy climbing wall
@@ -1512,6 +1516,7 @@
 710	P213	dianasline		Diana's line, the last of Book 3: "Don't do that. Trust."
 710	P214	breathingtogether		The people who've gone quiet breathe together, in and out
 710	P215	bournauth		Bourn gives Ryu authorization: "There isn't time for anybody else's."
+710	P216	lemmings		Whitford's speech to Gloom Girl: "You can go home. Right now!"
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2488,6 +2493,7 @@
 920	P259	r_b3m51		Event: The suits come back for about a minute; Tess could take Kain's ring, and hits Kain first
 920	P260	r_b3m52		Event: Kain walks down into the road and takes the church hall fuse out of Korede's hand
 920	P261	r_b3m53		Event: The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain
+920	P262	r_b3m54		Event: Whitford comes with the police, the Guard, the weapons and jets, cuts the five off from the march, and tells Gloom Girl to go home
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

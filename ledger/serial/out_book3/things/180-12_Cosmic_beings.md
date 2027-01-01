@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (10)
+## Rulings (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,3 +16,4 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 180-12.3.r00.900.008 | B-0989, changed in part by B-1025, the epilogue woman a maybe | Ruled | Bellatrix's access to Kain needs to be explained at move 24, villains. Joe points at the unnamed woman in the Book 1 epilogue as a maybe; not settled. | Bellatrix |
 | 180-12.3.r00.900.009 | B-1025, changed in part by B-1027 | Ruled | For now, the mysterious woman who spoke with Kain in Book 1 is Geneva, not a body Bellatrix uses. Translocating, stopping time and making new clones must be used judiciously, or it becomes a question of why they aren't used all the time. Why Bellatrix doesn't just make a new clone needs a rational reason, not yet given. | Bellatrix |
 | 180-12.3.r00.900.010 | B-1027 | Ruled | Working rule, a perhaps: there is only one consciousness, not split. When Kain creates a clone, only one of them has his consciousness; the Brutes have his genetics but are fairly brainless. The rule is slightly different for extra-dimensional beings like Bellatrix. Not cemented: this, translocating and Ahdia's time powers are to be monitored, tweaked, and then cemented. | Bellatrix |
+| 180-12.3.r00.900.011 | B-1036 | Ruled | The Bellatrix payphone scene at move 8, villains is thrown out. Recorded from the coordinator's report of Joe's card tap at 12:45 PM in the project chat; this thread did not see the card. | Bellatrix |

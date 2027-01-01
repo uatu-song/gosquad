@@ -615,28 +615,21 @@ Story time T5.2910.050 (on the timeline). Ratified By Joe on 2027-01-01, moves 1
 | 100-2.3.b08.600.010 | Ruth Carter | Acts | is the last to turn up: "Four. I came out here to be by myself." | 510-1 The Go Squad |
 | 100-2.3.b08.600.011 | Ruth Carter | Acts | "Let's go." Nobody has an answer | 510-1 The Go Squad |
 
-## Move 8, villains: cleared, not ratified
+## Move 8, villains: thrown out by Joe
 
-Story time T5.2910.051 (provisional, not on the timeline). Cleared: third version, for Bellatrix after Joe took Eidolon out (B-0866); passed the board, not ratified; minutes after the squad walk off from the truck spot. NOT covered by "yes to everything" (B-1030): the payphone scene is being asked about separately.
+Story time T5.2910.051 (provisional, not on the timeline). Cleared: THROWN OUT by Joe on 2027-01-01 (B-1036). Kept as a record only, and counted nowhere. It was the third version, for Bellatrix.
 
-1. The street near city hall, minutes after the squad walk off. A girl comes out of a corner shop on her own with a carton of milk. The dead payphone outside starts to ring. She answers it.
-   Known by: The girl.
-2. A flat voice tells her that her mother has gone. No, the girl says, she's across the road. She's letting me do it by myself.
-   Known by: The girl.
-3. "She should stand farther away." Then there's nothing on the line.
-   Known by: The girl.
-4. Her mother crosses over and sees that the cord is cut. She takes the girl's hand, and doesn't let go of it.
-   Known by: The girl, Her mother.
+1. ~~The street near city hall, minutes after the squad walk off. A girl comes out of a corner shop on her own with a carton of milk. The dead payphone outside starts to ring. She answers it.~~
+   WITHDRAWN: Joe threw out the payphone scene on 2027-01-01 (B-1036)
+2. ~~A flat voice tells her that her mother has gone. No, the girl says, she's across the road. She's letting me do it by myself.~~
+   WITHDRAWN: Joe threw out the payphone scene on 2027-01-01 (B-1036)
+3. ~~"She should stand farther away." Then there's nothing on the line.~~
+   WITHDRAWN: Joe threw out the payphone scene on 2027-01-01 (B-1036)
+4. ~~Her mother crosses over and sees that the cord is cut. She takes the girl's hand, and doesn't let go of it.~~
+   WITHDRAWN: Joe threw out the payphone scene on 2027-01-01 (B-1036)
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-P45.3.p08.600.001 | The girl who answers the dead payphone | Acts | answers a dead payphone that rings outside a corner shop | 350-P28 The dead payphone near city hall |
-| 350-P28.3.p08.100.001 | The dead payphone near city hall | On the page | near city hall; its cord is cut | 410-P26 City hall |
-| 195-8.3.p08.100.001 | Bellatrix | On the page | the voice on the line; came to see Ahdia, who has just left; the page doesn't say whose voice it is | 100-12 Ahdia Bacchus |
-| 195-8.3.p08.600.001 | Bellatrix | Acts | tells her, wrongly, that her mother has gone | 100-P45 The girl who answers the dead payphone |
-| 100-P45.3.p08.600.002 | The girl who answers the dead payphone | Acts | says she's across the road, letting her do it by herself | 100-P46 The mother of the girl who answers the dead payphone |
-| 195-8.3.p08.600.002 | Bellatrix | Acts | "She should stand farther away." | 100-P45 The girl who answers the dead payphone |
-| 100-P46.3.p08.600.001 | The mother of the girl who answers the dead payphone | Acts | sees the cord is cut, takes the girl's hand and doesn't let go | 100-P45 The girl who answers the dead payphone |
 
 ## Move 9, squad: ratified
 
@@ -1112,7 +1105,7 @@ Story time T5.2920.099 (on the timeline). Ratified By Joe on 2027-01-01, moves 1
 | 100-32.3.b13.600.018 | Chief John Whitford | Acts | lets him out of the cell in the morning | 100-23 Harding Kain |
 | 100-23.3.b13.600.012 | Harding Kain | Acts | pays the hall's owner three times what it's worth, before breakfast | 410-P29 The church hall where Leta thanks the marchers |
 | 330-18.3.b13.100.001 | Kain's credenza phone | On the page | rings with no line in it | 195-8 Bellatrix |
-| 195-8.3.b13.600.003 | Bellatrix | Acts | calls: "You lost a vessel. You are still here." Says the one who calms the crowd is no use. "Do not stop at one." | 100-23 Harding Kain |
+| 195-8.3.b13.600.001 | Bellatrix | Acts | calls: "You lost a vessel. You are still here." Says the one who calms the crowd is no use. "Do not stop at one." | 100-23 Harding Kain |
 | 195-8.3.b13.500.001 | Bellatrix | Relationship | gives him orders, and calls him a vessel | 100-23 Harding Kain |
 | 100-23.3.b13.600.013 | Harding Kain | Acts | "One's plenty." | 195-8 Bellatrix |
 | 100-23.3.b13.500.006 | Harding Kain | Relationship | pushes back that one is plenty | 195-8 Bellatrix |
@@ -1225,7 +1218,7 @@ Story time T5.2920.105 (on the timeline). Ratified By Joe on 2027-01-01, moves 1
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
 | 330-18.3.b14.100.002 | Kain's credenza phone | On the page | rings with no line in it | 195-8 Bellatrix |
-| 195-8.3.b14.600.004 | Bellatrix | Acts | gives him the door to CADENS | 100-23 Harding Kain |
+| 195-8.3.b14.600.002 | Bellatrix | Acts | gives him the door to CADENS | 100-23 Harding Kain |
 | 100-23.3.b14.620.027 | Harding Kain | Knows | where CADENS is: four hundred feet below a government office building | 440-2 The CADENS facility as a whole |
 | 100-23.3.b14.500.008 | Harding Kain | Relationship | goes on her word and doesn't ask how she knows | 195-8 Bellatrix |
 | 100-55.3.b14.600.009 | Director Harriet Bourn | Acts | gives him a coffee and owns up: "The dressing room. It was me." | 100-56 Colonel Bentley Mack |
@@ -1587,7 +1580,7 @@ Story time T5.2920.120 (on the timeline). Ratified The Eidolon rewrites, on the 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
 | 410-P37.3.b17.100.002 | The river bank under the bridge | On the page | the near bank, under the first arch | 510-1 The Go Squad |
-| 195-8.3.b17.600.005 | Bellatrix | Acts | sends him: "They are hurt. She is among them." | 195-P4 Eidolon |
+| 195-8.3.b17.600.003 | Bellatrix | Acts | sends him: "They are hurt. She is among them." | 195-P4 Eidolon |
 | 195-P8.3.b17.100.001 | Eidolon as fog coming down the bank | On the page | black, along the bank, against the wind | 410-P37 The river bank under the bridge |
 | 730-P17.3.b17.100.006 | Eidolon feeds on pain as well as fear, and inflicts it | On the page | turns up a hurt in each of them | 510-1 The Go Squad |
 | 100-20.3.b17.230.006 | Victor Hernandez | Body | his arm | 730-P17 Eidolon feeds on pain as well as fear, and inflicts it |
@@ -2852,6 +2845,60 @@ Story time T5.2970.070 (on the timeline). Ratified By Joe on 2027-01-01, beats 1
 | 710-P186.3.b27.640.001 | The Exile Island show streamed on every screen, which neutralizes Eidolon | Pays off | the show neutralizes Eidolon | 195-P4 Eidolon |
 | 100-12.3.b27.600.039 | Ahdia Bacchus | Acts | laughing with her mouth shut, and crying, and can't tell which one started | 460-P1 Exile Island |
 | 460-P1.3.b27.640.001 | Exile Island | Pays off | the thing the squad were angry with her about (move 2, squad) is what works; nobody tells her so | 100-12 Ahdia Bacchus |
+
+## Move 27, villains: ratified
+
+Story time T5.2970.080 (on the timeline). Ratified By Joe on 2027-01-01, beats 1 to 8 with "Take it" (B-1032). What Joe ruled: Whitford comes with force, the Caledonia police, the National Guard, the weapons the Secretary authorized, and jets (B-0995); the speech to Gloom Girl, word for word (B-0994); that the Secretary signs for it, the five are cut off from the march, and the loudhailer's left on (B-1032). The players' picks, which Joe accepted with the whole: the Secretary's call; what's on the trucks; "You took your time, John," and Kain standing behind the line; "I've got nothing"; Ahdia's hand, and who takes it; the one open street; and that the cameras come back with the guard. The same night, once people are getting up.
+
+1. Whitford's ringing Tess. She doesn't pick up. The next one that rings is the Secretary. "Kain's men have bullets, John. Would you rather he cleared the street? Nobody dies with these." He's signing for it while he talks.
+   Known by: Whitford.
+2. People are getting each other up. Korede's sending them down his side street, the ones with kids first. Then the jets come over, low, and it's so loud that everybody who'd got up goes down again.
+   Known by: Korede, everyone (public).
+3. It's the Caledonia police and the National Guard, out of every street but one. On the trucks there's a dish that makes your skin feel like it's on fire, and a light that blinds you for an hour, and gas, and the sound cannon.
+   Known by: everyone (public).
+4. "You took your time, John," says Kain. He points at the people on the ground. "There they are." Then he goes and stands behind John's line.
+   Known by: Kain, Whitford.
+5. "I've got nothing," Ahdia tells the other four. "I haven't had anything all night." This time she looks round for them. She holds out her hand, and Ruth takes it. The five of them go and stand in front of the march.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor.
+6. The trucks and the shields come through between, and cut them off from it. He's left them one street, behind them. It's open, and he means it.
+   Known by: Ahdia, Ruth, Tess, Ben, Victor, Whitford, everyone (public).
+7. Four of them stay where they are. Gloom Girl keeps turning round and going back, at the shields. He goes over to her himself. He's got one hand pointing down the open street, and a loudhailer in the other, held low. He hasn't noticed it's still on.
+   Known by: Whitford, Tess.
+8. "Why are you so concerned with these political terrorists? It's like saving lemmings, hell bent on killing themselves, throwing themselves into the chipper! They all can just go home at any time. You can go home. Right now!"
+   Known by: Whitford, Tess, everyone (public).
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-32.3.b27.600.051 | Chief John Whitford | Acts | rings her, and she doesn't pick up | 100-19 Tess Whitford |
+| 100-76.3.b27.600.034 | The Secretary of Defense | Acts | "Nobody dies with these." Signs for the weapons while he talks | 100-32 Chief John Whitford |
+| 100-76.3.b27.500.011 | The Secretary of Defense | Relationship | says Kain's men have bullets, and would he rather Kain cleared the street | 100-32 Chief John Whitford |
+| 100-P1.3.b27.600.046 | Korede Owolowo | Acts | sends people down the side street, the ones with kids first | 190-P1 The marchers |
+| 420-P6.3.b27.100.003 | Korede's corner and the side street that goes all the way through | On the page | people are getting out by it | 190-P1 The marchers |
+| 240-P17.3.b27.100.001 | The jets flying over the final confrontation | On the page | low, and so loud that everybody who'd got up goes down again | 190-P1 The marchers |
+| 710-P194.3.b27.100.001 | Whitford comes with cops, the National Guard, the crowd weapons and jets | On the page | out of every street but one | 190-P1 The marchers |
+| 520-1.3.b27.100.002 | Caledonia Police (CCPD) | On the page | with the Guard | 100-32 Chief John Whitford |
+| 520-10.3.b27.100.001 | The National Guard | On the page | with the police | 100-32 Chief John Whitford |
+| 260-P4.3.b27.100.001 | The dish that makes your skin feel like it's on fire | On the page | on the trucks | 190-P1 The marchers |
+| 260-P3.3.b27.100.001 | The light that blinds you for an hour | On the page | on the trucks | 190-P1 The marchers |
+| 314-P1.3.b27.100.001 | Tear gas | On the page | the gas on the trucks | 190-P1 The marchers |
+| 260-P2.3.b27.100.001 | The sound cannon (LRAD) | On the page | on the trucks | 190-P1 The marchers |
+| 100-23.3.b27.600.063 | Harding Kain | Acts | "You took your time, John." Points at the people, and goes and stands behind his line | 100-32 Chief John Whitford |
+| 100-12.3.b27.600.040 | Ahdia Bacchus | Acts | "I've got nothing. I haven't had anything all night." Holds out her hand | 510-1 The Go Squad |
+| 720-P48.3.b27.100.001 | The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md) | On the page | she tells them her powers are gone for the night | 100-12 Ahdia Bacchus |
+| 100-12.3.b27.640.002 | Ahdia Bacchus | Pays off | "Don't touch my hands" (move 25, villains) | 100-2 Ruth Carter |
+| 100-2.3.b27.600.061 | Ruth Carter | Acts | takes her hand | 100-12 Ahdia Bacchus |
+| 510-1.3.b27.600.007 | The Go Squad | Acts | go and stand in front of the march | 190-P1 The marchers |
+| 710-P191.3.b27.100.003 | The protesters stand as the squad's king in the final confrontation | On the page | the five stand in front of it | 190-P1 The marchers |
+| 100-32.3.b27.600.052 | Chief John Whitford | Acts | drives the trucks and shields in between, and cuts them off from the march | 510-1 The Go Squad |
+| 420-P7.3.b27.100.001 | The one street Whitford leaves open behind the squad | On the page | behind the five; it's open, and he means it | 100-32 Chief John Whitford |
+| 100-19.3.b27.600.075 | Tess Whitford | Acts | keeps turning round and going back, at the shields | 190-P1 The marchers |
+| 100-32.3.b27.600.053 | Chief John Whitford | Acts | goes over to her himself | 100-19 Tess Whitford |
+| 100-32.3.b27.200.008 | Chief John Whitford | Fact | doesn't know who's in the mask | 100-19 Tess Whitford |
+| 250-P30.3.b27.100.001 | Whitford's loudhailer, left on | On the page | held low, and he hasn't noticed it's still on | 100-32 Chief John Whitford |
+| 250-P30.3.b27.630.001 | Whitford's loudhailer, left on | Setup planted | everybody hears what's said next | 710-P193 Gloom Girl unmasks to her father: "look around. . . dad." |
+| 710-P216.3.b27.100.001 | Whitford's speech to Gloom Girl: "You can go home. Right now!" | On the page | Joe's, word for word | 100-19 Tess Whitford |
+| 100-32.3.b27.600.054 | Chief John Whitford | Acts | "They all can just go home at any time. You can go home. Right now!" | 100-19 Tess Whitford |
+| 710-P193.3.b27.630.001 | Gloom Girl unmasks to her father: "look around. . . dad." | Setup planted | he tells his own daughter she can go home | 100-32 Chief John Whitford |
 
 ## Not coded
 

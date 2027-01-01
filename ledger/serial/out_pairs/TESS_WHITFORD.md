@@ -90,6 +90,9 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 - RUN move 21, squad, sentence 4: Chief John Whitford "There were two." He's forgotten he's holding the radio
 - RUN move 22, squad, sentence 7: Tess Whitford nearly says what the rest was, and doesn't
 - RUN move 22, villains, sentence 12: Tess Whitford "I knew he was going to."
+- RUN move 27, villains, sentence 1: Chief John Whitford rings her, and she doesn't pick up
+- RUN move 27, villains, sentence 7: Chief John Whitford goes over to her himself
+- RUN move 27, villains, sentence 8: Chief John Whitford "They all can just go home at any time. You can go home. Right now!"
 
 ## The Book 3 test run only. NOT the book, not counted
 

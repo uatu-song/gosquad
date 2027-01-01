@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 342 in force, filed under Book 3. 7 replaced.
+- Rulings coded: 343 in force, filed under Book 3. 7 replaced.
 - Filed elsewhere and naming Book 3: 27, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -36,6 +36,8 @@
 | 100-P6 | Geneva Windrow | 3 | 1 | 25 |
 | 100-P8 | Officer Webb | 23 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 19 |  | 19 |
+| 100-P45 | The girl who answers the dead payphone (scene thrown out by Joe) | 1 |  |  |
+| 100-P46 | The mother of the girl who answers the dead payphone (scene thrown out by Joe) | 1 |  |  |
 | 100-P55 | The man in the plain coat who opens the canister on the crowd | 1 |  |  |
 | 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 6 |  |  |
 | 100-P70 | The new leader of the movement, an unnamed citizen | 1 |  |  |
@@ -48,7 +50,7 @@
 | 180-4 | TRIOMF and what Kain runs through it, everything | 16 |  | 3 |
 | 180-5 | Regular police officers | 25 |  |  |
 | 180-10 | Tanks (the four enhanced officers; for the Brutes, see Book 3, a different make) | 1 |  |  |
-| 180-12 | Cosmic beings | 10 |  |  |
+| 180-12 | Cosmic beings | 11 |  |  |
 | 180-13 | Kain's copies | 9 |  |  |
 
 ## 190 Groups with no countable members (crowds, squads of police)
@@ -73,7 +75,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-8 | Bellatrix | 10 |  | 41 |
+| 195-8 | Bellatrix | 11 |  | 41 |
 | 195-P4 | Eidolon | 49 | 8 | 25 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
@@ -170,6 +172,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 350-P27 | The gas canister Eidolon is held in | 7 |  |  |
+| 350-P28 | The dead payphone near city hall (scene thrown out by Joe) | 1 |  |  |
 | 350-P41 | The signs with Leta Owolowo's and Isaiah Bennett's names | 1 |  |  |
 
 ## 410 Places: city and public
@@ -340,6 +343,7 @@
 | 710-P211 | Diana, unseen, winds the five suits back about a minute (move 26, squad); nobody knows | 1 |  |  |
 | 710-P212 | Ryu's drones take the weapons and give them to the people, and every one burns out: no drones and no translocating after | 1 |  |  |
 | 710-P213 | Diana's line, the last of Book 3: "Don't do that. Trust." | 1 |  |  |
+| 710-P216 | Whitford's speech to Gloom Girl: "You can go home. Right now!" | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -466,6 +470,7 @@
 | 920-P259 | Event: The suits come back for about a minute; Tess could take Kain's ring, and hits Kain first | 1 |  |  |
 | 920-P260 | Event: Kain walks down into the road and takes the church hall fuse out of Korede's hand | 1 |  |  |
 | 920-P261 | Event: The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain | 2 |  | 1 |
+| 920-P262 | Event: Whitford comes with the police, the Guard, the weapons and jets, cuts the five off from the march, and tells Gloom Girl to go home | 3 |  |  |
 
 ## Every ruling filed under Book 3
 
@@ -784,6 +789,7 @@
 - B-1033: Joe takes move 28, both sides as shown, with Ryu's drones taking the weapons and gear off the police and giving them to the people; every drone burns out doing it, the island goes off the screens, and the squad has no drones and no translocating after. Squad: Joe's lines, Tess unmasks to her father, the people put the weapons down. Villains: Kain's picture for the country, the headline, then Joe's ending. Whether no translocating holds for good or only to the end of this book is not said.
 - B-1034: The line Diana says at the very end of Book 3 is "Don't do that. Trust.", the first line of Joe's draft monologue, and nothing more.
 - B-1035: Tess says the squad's call to her father: "No better place than here. No better time than now." Corrects the line as first typed ("There's no place than here.").
+- B-1036: The Bellatrix payphone scene at move 8, villains is thrown out. Recorded from the coordinator's report of Joe's card tap at 12:45 PM in the project chat; this thread did not see the card.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

@@ -318,14 +318,19 @@ ratified 15 | T5.2910.050 | By Joe on 2027-01-01, moves 1 to 14 together, "yes t
 15.9 diana fact | she is the cause they talk around: not named, and she does nothing (B-0843); nobody there knows
 15.5 ruth act | is the last to turn up: "Four. I came out here to be by myself." | squad
 15.10 ruth act | "Let's go." Nobody has an answer | squad
-cleared 16 | T5.2910.051 | third version, for Bellatrix after Joe took Eidolon out (B-0866); passed the board, not ratified; minutes after the squad walk off from the truck spot. NOT covered by "yes to everything" (B-1030): the payphone scene is being asked about separately
-16.1 milkgirl act | answers a dead payphone that rings outside a corner shop | deadpayphone
-16.1 deadpayphone on | near city hall; its cord is cut | cityhall
-16.1 bellatrix on | the voice on the line; came to see Ahdia, who has just left; the page doesn't say whose voice it is | ahdia
-16.2 bellatrix act | tells her, wrongly, that her mother has gone | milkgirl
-16.2 milkgirl act | says she's across the road, letting her do it by herself | milkmother
-16.3 bellatrix act | "She should stand farther away." | milkgirl
-16.4 milkmother act | sees the cord is cut, takes the girl's hand and doesn't let go | milkgirl
+cleared 16 | T5.2910.051 | THROWN OUT by Joe on 2027-01-01 (B-1036). Kept as a record only, and counted nowhere. It was the third version, for Bellatrix
+withdrawn 16.1 | Joe threw out the payphone scene on 2027-01-01 (B-1036)
+withdrawn 16.2 | Joe threw out the payphone scene on 2027-01-01 (B-1036)
+withdrawn 16.3 | Joe threw out the payphone scene on 2027-01-01 (B-1036)
+withdrawn 16.4 | Joe threw out the payphone scene on 2027-01-01 (B-1036)
+# What was coded from it before it was thrown out:
+# 16.1 milkgirl act | answers a dead payphone that rings outside a corner shop | deadpayphone
+# 16.1 deadpayphone on | near city hall; its cord is cut | cityhall
+# 16.1 bellatrix on | the voice on the line; came to see Ahdia, who has just left; the page doesn't say whose voice it is | ahdia
+# 16.2 bellatrix act | tells her, wrongly, that her mother has gone | milkgirl
+# 16.2 milkgirl act | says she's across the road, letting her do it by herself | milkmother
+# 16.3 bellatrix act | "She should stand farther away." | milkgirl
+# 16.4 milkmother act | sees the cord is cut, takes the girl's hand and doesn't let go | milkgirl
 ratified 17 | T5.2910.060 | By Joe on 2027-01-01, moves 1 to 14 together, "yes to everything" (B-1030). Joe didn't go through this half line by line then. On record from before: passed the board (B-0834); the night before the courthouse steps are closed, the exact day isn't stated. One line changed since: Joe's "I want her to tell me," to Leah and Ruth (B-0955); that it's said here is the players' pick
 17.1 leta act | asks them out to an old pool hall | squad
 17.1 poolhall on | half empty, with coin tables | leta
@@ -1671,3 +1676,35 @@ ratified 53 | T5.2970.070 | By Joe on 2027-01-01, beats 1 to 10 with "Take it" (
 53.9 allscreens pay | the show neutralizes Eidolon | eidolon
 53.10 ahdia act | laughing with her mouth shut, and crying, and can't tell which one started | exile
 53.10 exile pay | the thing the squad were angry with her about (move 2, squad) is what works; nobody tells her so | ahdia
+
+ratified 54 | T5.2970.080 | By Joe on 2027-01-01, beats 1 to 8 with "Take it" (B-1032). What Joe ruled: Whitford comes with force, the Caledonia police, the National Guard, the weapons the Secretary authorized, and jets (B-0995); the speech to Gloom Girl, word for word (B-0994); that the Secretary signs for it, the five are cut off from the march, and the loudhailer's left on (B-1032). The players' picks, which Joe accepted with the whole: the Secretary's call; what's on the trucks; "You took your time, John," and Kain standing behind the line; "I've got nothing"; Ahdia's hand, and who takes it; the one open street; and that the cameras come back with the guard. The same night, once people are getting up
+54.1 whitford act | rings her, and she doesn't pick up | tess
+54.1 secdef act | "Nobody dies with these." Signs for the weapons while he talks | whitford
+54.1 secdef bond | says Kain's men have bullets, and would he rather Kain cleared the street | whitford
+54.2 korede act | sends people down the side street, the ones with kids first | marchers
+54.2 koredecorner on | people are getting out by it | marchers
+54.2 jets on | low, and so loud that everybody who'd got up goes down again | marchers
+54.3 forcearrives on | out of every street but one | marchers
+54.3 ccpd on | with the Guard | whitford
+54.3 nationalguard on | with the police | whitford
+54.3 heatdish on | on the trucks | marchers
+54.3 blindlight on | on the trucks | marchers
+54.3 teargas on | the gas on the trucks | marchers
+54.3 soundcannon on | on the trucks | marchers
+54.4 kain act | "You took your time, John." Points at the people, and goes and stands behind his line | whitford
+54.5 ahdia act | "I've got nothing. I haven't had anything all night." Holds out her hand | squad
+54.5 powerlimits on | she tells them her powers are gone for the night | ahdia
+54.5 ahdia pay | "Don't touch my hands" (move 25, villains) | ruth
+54.5 ruth act | takes her hand | ahdia
+54.5 squad act | go and stand in front of the march | marchers
+54.5 squadking on | the five stand in front of it | marchers
+54.6 whitford act | drives the trucks and shields in between, and cuts them off from the march | squad
+54.6 onestreet on | behind the five; it's open, and he means it | whitford
+54.7 tess act | keeps turning round and going back, at the shields | marchers
+54.7 whitford act | goes over to her himself | tess
+54.7 whitford fact | doesn't know who's in the mask | tess
+54.7 whitfordloudhailer on | held low, and he hasn't noticed it's still on | whitford
+54.7 whitfordloudhailer setup | everybody hears what's said next | dadunmask
+54.8 lemmings on | Joe's, word for word | tess
+54.8 whitford act | "They all can just go home at any time. You can go home. Right now!" | tess
+54.8 dadunmask setup | he tells his own daughter she can go home | whitford

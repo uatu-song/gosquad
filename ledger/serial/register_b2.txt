@@ -416,10 +416,10 @@ eidolonpain|730|Eidolon feeds on pain as well as fear, and inflicts it||feeds on
 kainscientists|190|Kain's scientists||his scientists/Kain's scientists
 eidolonrevive|710|Kain has his scientists revive Eidolon, and what revives is worse||revive Eidolon/revives him/the revival
 secdefaide|100|The Secretary of Defense's aide||
-milkgirl|100|The girl who answers the dead payphone||
-milkmother|100|The mother of the girl who answers the dead payphone||
+milkgirl|100|The girl who answers the dead payphone (scene thrown out by Joe)||
+milkmother|100|The mother of the girl who answers the dead payphone (scene thrown out by Joe)||
 callspage|330|The Secretary's page of emergency calls||
-deadpayphone|350|The dead payphone near city hall||
+deadpayphone|350|The dead payphone near city hall (scene thrown out by Joe)||
 fencevan|240|The van parked in the gap in the fence||
 extinguisher|350|The Secretary's fire extinguisher||
 eidolonbottle|350|The gas canister Eidolon is held in||bottled/some kind of gas container
@@ -613,3 +613,8 @@ phonewoman|100|The woman Ben turns on her side, whose phone lights up with the i
 courtscreen|250|The big screen on the courthouse||
 leahset|250|The set next to Leah's bed at CADENS||
 bournauth|710|Bourn gives Ryu authorization: "There isn't time for anybody else's."||
+heatdish|260|The dish that makes your skin feel like it's on fire||
+blindlight|260|The light that blinds you for an hour||
+whitfordloudhailer|250|Whitford's loudhailer, left on||
+lemmings|710|Whitford's speech to Gloom Girl: "You can go home. Right now!"||lemmings
+onestreet|420|The one street Whitford leaves open behind the squad||

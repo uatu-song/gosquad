@@ -26,3 +26,7 @@ letamarch | protest, march for Leta
 ccpd | police, cops
 faeris | drone, drones
 mcc | command center, control room, Ahdia's chair
+heatdish | heat ray, microwave weapon, active denial
+blindlight | dazzler, laser
+whitfordloudhailer | megaphone, bullhorn
+soundcannon | LRAD, sonic weapon

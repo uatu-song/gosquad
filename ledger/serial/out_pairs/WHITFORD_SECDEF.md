@@ -46,6 +46,8 @@ On record between the two themselves: 1 lines from Book 1's pages, 4 from Joe's 
 - RUN move 20, villains, sentence 4: The Secretary of Defense asks if his people have picked up a big man, hurt, who might not talk
 - RUN move 20, villains, sentence 4: Chief John Whitford "One of yours?" He gets no answer
 - RUN move 22, villains, sentence 10: The Secretary of Defense John's always rung first, and this time he didn't
+- RUN move 27, villains, sentence 1: The Secretary of Defense "Nobody dies with these." Signs for the weapons while he talks
+- RUN move 27, villains, sentence 1: The Secretary of Defense says Kain's men have bullets, and would he rather Kain cleared the street
 
 ## The Book 3 test run only. NOT the book, not counted
 

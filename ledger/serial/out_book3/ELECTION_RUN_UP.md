@@ -7,7 +7,7 @@ Moves 1 to 27 as written so far, then the rulings that aren't in a written half 
 - **The result:** Kain wins. Carl Tucker reports it at the start of the last scene (B-1019).
 - **When the election is:** a few months after the last confrontation. Joe: "A few months later. It doesn't matter." (B-1003) No date is ruled, and none is needed.
 - **How long until election day:** no half says. It falls after the last move; moves 24 to 28 are the last confrontation (B-1004).
-- **Of the 53 halves:** 5 name the run or the poll numbers, 4 only look ahead to the present administration ending or Kain taking over, without saying how soon, 8 show Kain in public without the election coming up, and 36 have nothing.
+- **Of the 54 halves:** 5 name the run or the poll numbers, 4 only look ahead to the present administration ending or Kain taking over, without saying how soon, 8 show Kain in public without the election coming up, and 37 have nothing.
 
 ## What Book 2 leaves
 
@@ -86,6 +86,7 @@ Moves 1 to 27 as written so far, then the rulings that aren't in a written half 
 | Move 26, squad | straight after. "More." | Nothing |  |  | ratified |
 | Move 26, villains | straight after. Three of them are at his feet, and the suits have stopped. | Nothing |  |  | ratified |
 | Move 27, squad | straight after. Kain's standing in the road. | Kain in public | The island's on every screen, and Kain's own people laugh in front of Kain. What the country sees is the island, not Kain. "His own people are laughing." | B-1032 | ratified |
+| Move 27, villains | a little while later, the same night. People are only just on their feet. | Nothing |  |  | ratified |
 
 ## Ruled, not in a written half yet
 

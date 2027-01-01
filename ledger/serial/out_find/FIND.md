@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2412 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2418 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -858,6 +858,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Victor, already beaten that morning, goes down in the street after his strike on Eidolon, and Whitford's side closes in |  | 920-P200 | book2/things/920-P200_Event_Victor_already_beaten_that_morning_goes_down.md |
 | Event: Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess |  | 920-P213 | book3/things/920-P213_Event_Webb_kills_Leta_Tess_takes_off_her_mask_Leah.md |
 | Event: Webb picks up the uniform from the dry cleaner's |  | 920-P242 | book3/things/920-P242_Event_Webb_picks_up_the_uniform_from_the_dry_clean.md |
+| Event: Whitford comes with the police, the Guard, the weapons and jets, cuts the five off from the march, and tells Gloom Girl to go home |  | 920-P262 | book3/things/920-P262_Event_Whitford_comes_with_the_police_the_Guard_the.md |
 | Event: Whitford draws the squad onto the bridge and shuts both ends; half his line stays at the hall |  | 920-P209 | book3/things/920-P209_Event_Whitford_draws_the_squad_onto_the_bridge_and.md |
 | Event: Whitford faces the cameras; Kain puts two men and a lawyer on Webb, and calls Eidolon down under TRIOMF |  | 920-P215 | book3/things/920-P215_Event_Whitford_faces_the_cameras_Kain_puts_two_men.md |
 | Event: Whitford gets federal money for a police board and offers Tess a seat |  | 920-P230 | book3/things/920-P230_Event_Whitford_gets_federal_money_for_a_police_boa.md |
@@ -949,7 +950,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Glacier National Park, Montana | Montana, Glacial National Park | 460-2 | book1/things/460-2_Glacier_National_Park_Montana.md; book2/things/460-2_Glacier_National_Park_Montana.md |
 | Glide on the wings |  | 630-21 | book1/things/630-21_Glide_on_the_wings.md |
 | Gloom Girl jumps off the bridge |  | 710-25 | book1/things/710-25_Gloom_Girl_jumps_off_the_bridge.md |
-| Gloom Girl unmasks to her father: "look around. . . dad." |  | 710-P193 | book2/things/710-P193_Gloom_Girl_unmasks_to_her_father_look_around_dad.md; book3/things/710-P193_Gloom_Girl_unmasks_to_her_father_look_around_dad.md |
+| Gloom Girl unmasks to her father: "look around. . . dad." |  | 710-P193 | book2/things/710-P193_Gloom_Girl_unmasks_to_her_father_look_around_dad.md; book3/things/710-P193_Gloom_Girl_unmasks_to_her_father_look_around_dad.md; book3/run/RUN.md |
 | Gloom Girl's binoculars |  | 250-6 | book1/things/250-6_Gloom_Girl_s_binoculars.md |
 | Gloom Girl's medication |  | 350-30 | book1/things/350-30_Gloom_Girl_s_medication.md |
 | Go Squad arrive at the march in style | Go Squad arrive | 710-P172 | book3/things/710-P172_Go_Squad_arrive_at_the_march_in_style.md; book3/run/RUN.md |
@@ -1527,7 +1528,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Tarzan |  | 740-16 | book1/things/740-16_Tarzan.md |
 | Taxi driver slumped at the wheel |  | 100-61 | book1/things/100-61_Taxi_driver_slumped_at_the_wheel.md |
 | Team and chosen family |  | 810-13 | book1/things/810-13_Team_and_chosen_family.md; book2/things/810-13_Team_and_chosen_family.md; book3/things/810-13_Team_and_chosen_family.md |
-| Tear gas |  | 314-P1 | book2/things/314-P1_Tear_gas.md |
+| Tear gas |  | 314-P1 | book2/things/314-P1_Tear_gas.md; book3/run/RUN.md |
 | Television networks |  | 740-84 | book1/things/740-84_Television_networks.md |
 | Temporalists stuck in "The Unmoving" |  | 710-38 | book1/things/710-38_Temporalists_stuck_in_The_Unmoving.md |
 | Temporary Quarters 7 |  | 440-12 | book1/things/440-12_Temporary_Quarters_7.md |
@@ -1743,7 +1744,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The crowd at Kain's town hall |  | 190-P17 | book2/things/190-P17_The_crowd_at_Kain_s_town_hall.md |
 | The customers at the dry cleaner's |  | 190-P29 | book3/run/RUN.md |
 | The dagger on Firas's filing cabinet | dagger | 350-134 | book1/things/350-134_The_dagger_on_Firas_s_filing_cabinet.md; book2/things/350-134_The_dagger_on_Firas_s_filing_cabinet.md |
-| The dead payphone near city hall |  | 350-P28 | book3/run/RUN.md |
+| The dead payphone near city hall (scene thrown out by Joe) |  | 350-P28 | book3/things/350-P28_The_dead_payphone_near_city_hall_scene_thrown_out_.md |
 | The depot clerk behind the glass |  | 100-P21 | book2/things/100-P21_The_depot_clerk_behind_the_glass.md |
 | The depot's job board |  | 350-P15 | book2/things/350-P15_The_depot_s_job_board.md |
 | The desk kept ready for Ruth |  | 350-85 | book1/things/350-85_The_desk_kept_ready_for_Ruth.md |
@@ -1753,6 +1754,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The dinner Firas misses |  | 750-8 | book1/things/750-8_The_dinner_Firas_misses.md |
 | The dinner restaurant |  | 410-8 | book1/things/410-8_The_dinner_restaurant.md |
 | The disappearing dictators | dictators, despots | 730-P3 | book2/things/730-P3_The_disappearing_dictators.md; book3/things/730-P3_The_disappearing_dictators.md; book3/run/RUN.md |
+| The dish that makes your skin feel like it's on fire | heat ray, microwave weapon, active denial | 260-P4 | book3/run/RUN.md |
 | The District 7 warehouse | District 7 | 450-10 | book1/things/450-10_The_District_7_warehouse.md |
 | The docks, Caledonia Harbor | docks, Caledonia Harbor | 410-16 | book1/things/410-16_The_docks_Caledonia_Harbor.md; book3/things/410-16_The_docks_Caledonia_Harbor.md |
 | The dockside warehouse catwalk |  | 450-3 | book1/things/450-3_The_dockside_warehouse_catwalk.md |
@@ -1825,7 +1827,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The general's order: two beef and cheddars, curly fries, no horsey sauce, a widescreen DVD |  | 350-P33 | book3/run/RUN.md |
 | The Geneva banners |  | 350-P4 | book2/things/350-P4_The_Geneva_banners.md |
 | The giant (Kain changed by the Heart) | kaiju, monster | 180-11 | book1/things/180-11_The_giant_Kain_changed_by_the_Heart.md |
-| The girl who answers the dead payphone |  | 100-P45 | book3/run/RUN.md |
+| The girl who answers the dead payphone (scene thrown out by Joe) |  | 100-P45 | book3/things/100-P45_The_girl_who_answers_the_dead_payphone_scene_throw.md |
 | The glass in front of Kain's podium |  | 350-P11 | book2/things/350-P11_The_glass_in_front_of_Kain_s_podium.md |
 | The glass-sided lab where Jericho works |  | 440-P2 | book2/things/440-P2_The_glass_sided_lab_where_Jericho_works.md |
 | The Go Squad | Go Squad, GoSquad | 510-1 | book1/things/510-1_The_Go_Squad.md; book2/things/510-1_The_Go_Squad.md; book3/things/510-1_The_Go_Squad.md; book4/things/510-1_The_Go_Squad.md; book3/run/RUN.md |
@@ -1898,7 +1900,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The isotope libraries | isotope, isotopes | 230-17 | book1/things/230-17_The_isotope_libraries.md |
 | The jacket Firas puts on Jericho |  | 340-37 | book1/things/340-37_The_jacket_Firas_puts_on_Jericho.md |
 | The janitor's mop cart | mop cart | 350-47 | book1/things/350-47_The_janitor_s_mop_cart.md |
-| The jets flying over the final confrontation |  | 240-P17 | book3/things/240-P17_The_jets_flying_over_the_final_confrontation.md |
+| The jets flying over the final confrontation |  | 240-P17 | book3/things/240-P17_The_jets_flying_over_the_final_confrontation.md; book3/run/RUN.md |
 | The Junctions | Junctions | 410-19 | book1/things/410-19_The_Junctions.md |
 | The Kain clone made without pain receptors |  | 190-P46 | book3/things/190-P46_The_Kain_clone_made_without_pain_receptors.md; book3/run/RUN.md |
 | The Kain copy Bourn shoots |  | 100-P49 | book3/run/RUN.md |
@@ -1918,6 +1920,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The legal-aid lawyer |  | 100-P18 | book2/things/100-P18_The_legal_aid_lawyer.md |
 | The light over the crate |  | 360-5 | book1/things/360-5_The_light_over_the_crate.md |
 | The light pole on Main Street |  | 360-23 | book1/things/360-23_The_light_pole_on_Main_Street.md |
+| The light that blinds you for an hour | dazzler, laser | 260-P3 | book3/run/RUN.md |
 | The lighting rig and catwalk |  | 410-P9 | book2/things/410-P9_The_lighting_rig_and_catwalk.md |
 | The line Tess overhears that sounds like nonsense | sounds like nonsense, overheard line | 720-P20 | book2/things/720-P20_The_line_Tess_overhears_that_sounds_like_nonsense.md |
 | The linen closet | linen closet | 450-20 | book1/things/450-20_The_linen_closet.md |
@@ -1984,11 +1987,11 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The minivan officers' flashlights |  | 350-31 | book1/things/350-31_The_minivan_officers_flashlights.md |
 | The minivan stop |  | 710-22 | book1/things/710-22_The_minivan_stop.md |
 | The Montana campground |  | 460-5 | book1/things/460-5_The_Montana_campground.md |
-| The mother of the girl who answers the dead payphone |  | 100-P46 | book3/run/RUN.md |
+| The mother of the girl who answers the dead payphone (scene thrown out by Joe) |  | 100-P46 | book3/things/100-P46_The_mother_of_the_girl_who_answers_the_dead_paypho.md |
 | The mugged woman |  | 100-5 | book1/things/100-5_The_mugged_woman.md |
 | The muscle heads who wheel in the box |  | 190-8 | book1/things/190-8_The_muscle_heads_who_wheel_in_the_box.md |
 | The narration, as a joke teller |  | 840-3 | book1/things/840-3_The_narration_as_a_joke_teller.md; book2/things/840-3_The_narration_as_a_joke_teller.md |
-| The National Guard | National Guard | 520-10 | book1/things/520-10_The_National_Guard.md; book3/things/520-10_The_National_Guard.md |
+| The National Guard | National Guard | 520-10 | book1/things/520-10_The_National_Guard.md; book3/things/520-10_The_National_Guard.md; book3/run/RUN.md |
 | The New England Journal of Medicine |  | 740-73 | book1/things/740-73_The_New_England_Journal_of_Medicine.md |
 | The new leader of the movement, an unnamed citizen |  | 100-P70 | book3/things/100-P70_The_new_leader_of_the_movement_an_unnamed_citizen.md; book3/run/RUN.md |
 | The news broadcast playing in Firas's office | hears a news broadcast | 250-P5 | book2/things/250-P5_The_news_broadcast_playing_in_Firas_s_office.md |
@@ -2008,6 +2011,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The old man Victor helps on the walk to the docks |  | 100-P40 | book3/run/RUN.md |
 | The old, curious thing in the dream hallway |  | 195-6 | book1/things/195-6_The_old_curious_thing_in_the_dream_hallway.md |
 | The one march to TRIOMF headquarters | the one march, One march, one march | 710-P123 | book2/things/710-P123_The_one_march_to_TRIOMF_headquarters.md |
+| The one street Whitford leaves open behind the squad |  | 420-P7 | book3/run/RUN.md |
 | The ongoing Webb trial, the day of waiting, and the ruling |  | 710-P121 | book2/things/710-P121_The_ongoing_Webb_trial_the_day_of_waiting_and_the_.md |
 | The operative who shouts "Singularity!" |  | 100-126 | book1/things/100-126_The_operative_who_shouts_Singularity.md |
 | The operative's forearm display |  | 250-32 | book1/things/250-32_The_operative_s_forearm_display.md |
@@ -2147,7 +2151,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The soldier whose body Eidolon is put in, a dispensable grunt | dispensable grunt | 100-P61 | book3/things/100-P61_The_soldier_whose_body_Eidolon_is_put_in_a_dispens.md; book3/run/RUN.md |
 | The soldier's "medical hold" form |  | 330-P38 | book3/run/RUN.md |
 | The soldier's boots, with a number and no name |  | 340-P18 | book3/run/RUN.md |
-| The sound cannon (LRAD) | sound cannon, sonic device, LRAD | 260-P2 | book2/things/260-P2_The_sound_cannon_LRAD.md; book3/run/RUN.md |
+| The sound cannon (LRAD) | sound cannon, sonic device, LRAD, sonic weapon | 260-P2 | book2/things/260-P2_The_sound_cannon_LRAD.md; book3/run/RUN.md |
 | The sous chef |  | 100-96 | book1/things/100-96_The_sous_chef.md |
 | The spare FAERIS Ryu smuggled to Ahdia | spare FAERIS | 210-P5 | book3/things/210-P5_The_spare_FAERIS_Ryu_smuggled_to_Ahdia.md; book3/run/RUN.md |
 | The spotlights at the rally |  | 250-P6 | book2/things/250-P6_The_spotlights_at_the_rally.md |
@@ -2314,7 +2318,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The woman's bathrobe and slippers |  | 340-36 | book1/things/340-36_The_woman_s_bathrobe_and_slippers.md |
 | The wooden plank |  | 750-22 | book1/things/750-22_The_wooden_plank.md |
 | The workbench at the construction site |  | 350-34 | book1/things/350-34_The_workbench_at_the_construction_site.md |
-| The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md) | power rules, overpowered, why don't they just use it | 720-P48 | book2/things/720-P48_The_working_rules_for_power_limits_clones_transloc.md; book3/things/720-P48_The_working_rules_for_power_limits_clones_transloc.md |
+| The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md) | power rules, overpowered, why don't they just use it | 720-P48 | book2/things/720-P48_The_working_rules_for_power_limits_clones_transloc.md; book3/things/720-P48_The_working_rules_for_power_limits_clones_transloc.md; book3/run/RUN.md |
 | The wrench | wrench | 313-6 | book1/things/313-6_The_wrench.md |
 | The X-Files |  | 740-66 | book1/things/740-66_The_X_Files.md |
 | The X-Men |  | 740-70 | book1/things/740-70_The_X_Men.md |
@@ -2390,13 +2394,15 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Where Ahdia went after downtown |  | 750-99 | book1/things/750-99_Where_Ahdia_went_after_downtown.md |
 | Whether the Go Squad goes on |  | 710-80 | book1/things/710-80_Whether_the_Go_Squad_goes_on.md |
 | Whitford comes for the squad and can't find them, because they unmasked |  | 710-P125 | book2/things/710-P125_Whitford_comes_for_the_squad_and_can_t_find_them_b.md |
-| Whitford comes with cops, the National Guard, the crowd weapons and jets |  | 710-P194 | book2/things/710-P194_Whitford_comes_with_cops_the_National_Guard_the_cr.md; book3/things/710-P194_Whitford_comes_with_cops_the_National_Guard_the_cr.md |
+| Whitford comes with cops, the National Guard, the crowd weapons and jets |  | 710-P194 | book2/things/710-P194_Whitford_comes_with_cops_the_National_Guard_the_cr.md; book3/things/710-P194_Whitford_comes_with_cops_the_National_Guard_the_cr.md; book3/run/RUN.md |
 | Whitford is on Kain's payroll |  | 720-17 | book1/things/720-17_Whitford_is_on_Kain_s_payroll.md; book2/things/720-17_Whitford_is_on_Kain_s_payroll.md |
 | Whitford says yes, and the reader doesn't hear to what |  | 710-P137 | book2/things/710-P137_Whitford_says_yes_and_the_reader_doesn_t_hear_to_w.md |
 | Whitford's car |  | 240-P15 | book3/run/RUN.md |
 | Whitford's list of who was in the line |  | 330-P41 | book3/run/RUN.md |
+| Whitford's loudhailer, left on | megaphone, bullhorn | 250-P30 | book3/run/RUN.md |
 | Whitford's police radio |  | 250-P25 | book3/run/RUN.md |
 | Whitford's scotch | scotch | 350-80 | book1/things/350-80_Whitford_s_scotch.md |
+| Whitford's speech to Gloom Girl: "You can go home. Right now!" | lemmings | 710-P216 | book3/things/710-P216_Whitford_s_speech_to_Gloom_Girl_You_can_go_home_Ri.md; book3/run/RUN.md |
 | Who has access to CADENS tech and resources | access to CADENS tech | 720-P14 | book2/things/720-P14_Who_has_access_to_CADENS_tech_and_resources.md |
 | Who held back the authorization |  | 720-30 | book1/things/720-30_Who_held_back_the_authorization.md |
 | Who is contacting Tess: her father | Tess is hiding something, Tess's phone rings, thing Tess hides | 720-P17 | book2/things/720-P17_Who_is_contacting_Tess_her_father.md |
