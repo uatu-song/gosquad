@@ -23,6 +23,9 @@ Moves 24 to 28, one confrontation at the march. Joe's words are in quotes. "Not 
 | **The headline** | "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer [Marcus] Webb," "Daughter of Caledonia Police Chief John Whitford," Page Six picture, Webb's family photo, "Unflattering image of Leta." | Where it falls |
 | **Already ruled for the end** | Ahdia ends desperate, trying to outrun light, knocked down by herself; Prime is revealed. Victor quits by the end. Whitford delivers the win. | |
 
+## The ending (Joe, 11:40 AM)
+"No dialogue, no jokes. Title card, a few months later, opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a coma, Leah's hand moves in the other room. It's night. It's on the roof. Raining. She breaks down in a silent scream. And then remembers Geneva. And then remembers briefly turning back time. She tries to do it again. Diana knocks her down. Stands over her. Says the line. The End."
+
 ## Not set, and nobody has asked Joe
 - Leah: in a coma at CADENS, inside whatever Eidolon covers.
 - Korede: he ended his stream; nothing says where he is.

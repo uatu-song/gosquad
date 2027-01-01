@@ -2451,3 +2451,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Joe takes the redone Webb scene from where Ben comes in (beats 29 to 35): Ben comes across, she turns with fists up, nobody speaks, she goes back to it, her fist doesn't come down, she walks away past him, he rolls Webb over, rings the ambulance and follows her. The line about Ben's swelling arm goes from move 22, villains.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-BEN; amends B-1017
+
+## 2027-01-01: the ending of Book 3 (B-1019)
+
+**Joe, verbatim:** "The ending. No dialogue, no jokes. Title card, a few months later, opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a coma, Leah's hand moves in the other room. It's night. It's on the roof. Raining. She breaks down in a silent scream. And then remembers Geneva. And then remembers briefly turning back time. She tries to do it again. Diana knocks her down. Stands over her. Says the line. The End."
+
+**Ruled:** No dialogue, no jokes. Title card, a few months later. Opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a coma, Leah's hand moves in the other room. Night, the roof, raining. Ahdia breaks down in a silent scream, remembers Geneva, remembers briefly turning back time, and tries to do it again. Diana knocks her down, stands over her, and says the line. The End.
+
+**Filed:** book-level

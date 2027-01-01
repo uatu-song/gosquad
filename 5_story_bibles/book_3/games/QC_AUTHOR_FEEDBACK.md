@@ -458,3 +458,6 @@ Joe (Jan 1, 11:36 AM, B-1017), after the ending of Tess and Ben at Webb: "Wordle
 Learn: no line between them, start to finish.
 
 Shown the redone Webb scene, beats 29 to 35. Joe (Jan 1, 11:37 AM, B-1018): "take it"
+
+Joe (Jan 1, 11:40 AM, B-1019): "The ending. No dialogue, no jokes. Title card, a few months later, opens with Carl Tucker joyfully reporting Kain's win. The team sits in the living room of the penthouse, Korede present. Ahdia leaves quietly. Still in a coma, Leah's hand moves in the other room. It's night. It's on the roof. Raining. She breaks down in a silent scream. And then remembers Geneva. And then remembers briefly turning back time. She tries to do it again. Diana knocks her down. Stands over her. Says the line. The End."
+Learn: the last scene is silent until Diana's one line.
