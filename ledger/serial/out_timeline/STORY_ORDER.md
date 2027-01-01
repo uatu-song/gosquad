@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
 | Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
 | Book 2 first draft, only proposed |  | 1 |  |  | 1 |
-| ruling only |  |  | 38 | 72 | 110 |
+| ruling only |  |  | 39 | 72 | 111 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1454,6 +1454,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2010.100** The shooter's view goes out; nobody climbs down (920-P49; before/after only; Book 2 first draft, not ratified)
 - Placed by: A 5 "a moment earlier": the same moment as the shot
 - Shown: Book 2 hall afterward 5 (The shooter, no face shown)
+
+**T5.2010.101~2010.109** Ahdia transcends at Geneva's shooting, as at the end of Book 1, and doesn't collapse (920-P265; somewhere between)
+- Placed by: after the second shot is the codex's placing; what more happens with Bellatrix is open
+- Rulings: B-1037, B-1038
+- Part of it, off the page: Ahdia Bacchus
 
 **T5.2010.110** The stampede; Ben calls a sniper; the rig is empty (920-P48; before/after only; Book 2 first draft, not ratified)
 - Placed by: A 1 to 4

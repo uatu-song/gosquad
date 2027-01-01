@@ -1523,6 +1523,7 @@
 710	P216	lemmings		Whitford's speech to Gloom Girl: "You can go home. Right now!"
 710	P217	policekneel		The police on their knees, and nobody's told them to
 710	P218	kainpicture		Kain's picture for the country: the police on their knees and the crowd with the guns, cut a minute before they're put down
+710	P219	transcend2		Ahdia transcends at Geneva's shooting, as in Book 1, and doesn't collapse
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1605,6 +1606,7 @@
 720	P47	whoknowsfinal		Caledonia knows what happened in the final confrontation; the rest of the country gets Kain's version
 720	P48	powerlimits		The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md)
 720	P49	oneconsciousness		One consciousness, not split: only one Kain clone has Kain's mind (working rule, not cemented)
+720	P50	bellatrixplot		Ahdia burning out is what Bellatrix has been pushing for the whole trilogy
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend
@@ -2502,6 +2504,7 @@
 920	P262	r_b3m54		Event: Whitford comes with the police, the Guard, the weapons and jets, cuts the five off from the march, and tells Gloom Girl to go home
 920	P263	r_b3m55		Event: Tess unmasks to her father; Ryu's drones take the weapons off the police and burn out, and the people lay them down
 920	P264	r_b3m56		Event: Kain shows the country the police on their knees, cut a minute before the guns go down
+920	P265	r_transcend2		Event: Ahdia transcends at Geneva's shooting, as at the end of Book 1, and doesn't collapse
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

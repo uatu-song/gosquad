@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (11)
+## Rulings (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,5 +17,10 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 195-8.3.r00.900.009 | B-1025, changed in part by B-1027 | Ruled | For now, the mysterious woman who spoke with Kain in Book 1 is Geneva, not a body Bellatrix uses. Translocating, stopping time and making new clones must be used judiciously, or it becomes a question of why they aren't used all the time. Why Bellatrix doesn't just make a new clone needs a rational reason, not yet given. | Harding Kain, Tess's translocation (by FAERIS), Geneva Windrow, The Intermediary (the woman on Kain's phone; the woman in the white coat), How Bellatrix has access to Kain, The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md), Translocation (FAERIS), Time power, Kain has copies of himself |
 | 195-8.3.r00.900.010 | B-1027 | Ruled | Working rule, a perhaps: there is only one consciousness, not split. When Kain creates a clone, only one of them has his consciousness; the Brutes have his genetics but are fairly brainless. The rule is slightly different for extra-dimensional beings like Bellatrix. Not cemented: this, translocating and Ahdia's time powers are to be monitored, tweaked, and then cemented. | Ahdia Bacchus, Harding Kain, Tess's translocation (by FAERIS), Brutes, Kain's oversized clones (not the Tanks of Book 1), Event: Kain opens the courthouse doors on five Brutes with Kain's face and sends them at the march, The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md), One consciousness, not split: only one Kain clone has Kain's mind (working rule, not cemented), Kain has copies of himself, Translocation (FAERIS), Time power |
 | 195-8.3.r00.900.011 | B-1036 | Ruled | The Bellatrix payphone scene at move 8, villains is thrown out. Recorded from the coordinator's report of Joe's card tap at 12:45 PM in the project chat; this thread did not see the card. | The girl who answers the dead payphone (scene thrown out by Joe), The mother of the girl who answers the dead payphone (scene thrown out by Joe), The dead payphone near city hall (scene thrown out by Joe) |
+| 195-8.3.r00.900.012 | B-1039 | Ruled | Ahdia burning out is exactly what Bellatrix has been plotting and pushing for through the whole trilogy. | Ahdia Bacchus, Ahdia outside her body, in the hallway of doors, Ahdia burning out is what Bellatrix has been pushing for the whole trilogy |
+
+## Filed elsewhere and naming Book 3 (1, not counted here)
+
+- B-1037: Ahdia burning out in Book 1 and Book 2 need to match: she doesn't collapse, she transcends. It is an opportunity for Bellatrix to appear briefly again, but it can't be the same thing again; something more has to happen this time. What that is, is not set. Said in the Book 3 treatment thread.
 
 41 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

@@ -5,7 +5,7 @@
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
 - Rulings coded: 832 in force (565 for Book 2, 267 for the series). 30 replaced rulings are left out of the counts and listed at the end. 17 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
-- Not here: 414 rulings filed under another book.
+- Not here: 415 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
 - Setups and payoffs, side by side: SETUPS_AND_PAYOFFS_B2.md.
@@ -496,6 +496,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 2.5 | 1 |  |  |  | 1 |  |  |
 | 610-13 | Ruth's callouts | 2.7 | 1 |  |  |  | 1 |  |  |
 | 610-17 | Kain's growth and strength | debate 9 | 1 |  |  |  |  |  | 1 |
+| 610-21 | Ahdia outside her body, in the hallway of doors |  |  | 2 |  |  |  |  |  |
 | 610-P1 | Rewinding time | rewind 2 | 3 | 3 | 1 |  |  |  | 3 |
 | 610-P2 | FAERIS's field adaptive abilities (limited range) | move 19 4 | 4 | 4 | 1 |  | 1 | 3 |  |
 | 610-P3 | FAERIS can detect Eidolon | move 19 4 | 2 | 2 |  |  |  |  | 2 |
@@ -565,7 +566,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-P4 | The million views | 1.5 | 7 | 5 |  |  |  | 2 | 1 | 4 | 1 |
 | 710-P5 | Firas's line on fear | 3.5 | 1 | 3 | 1 | 1 |  |  | 1 |  |  |
 | 710-P6 | The tearing: Eidolon's origin | move 19 9 | 11 | 9 |  |  |  | 11 |  |  |  |
-| 710-P7 | Geneva's assassination | convention 2 | 21 | 32 | 5 |  |  | 16 | 3 | 2 | 1 |
+| 710-P7 | Geneva's assassination | convention 2 | 21 | 34 | 5 |  |  | 16 | 3 | 2 | 1 |
 | 710-P8 | The convention and Geneva's speech | treatment 8 | 15 | 10 | 2 |  |  | 15 |  |  |  |
 | 710-P9 | Suspicion falls on Tess |  |  | 6 | 4 |  |  |  |  |  |  |
 | 710-P10 | The policeman's ball | Ruth and Tess confrontation 5 | 6 | 24 |  |  |  | 6 |  |  |  |
@@ -575,7 +576,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-P14 | Jericho's helpful act | move 19 9 | 2 | 1 | 2 |  |  |  |  | 2 |  |
 | 710-P15 | The election | backstage scene 5 | 1 | 3 | 1 |  |  | 1 |  |  |  |
 | 710-P16 | Geneva and Bourn's friendship | backstage scene 2 | 5 | 1 |  |  |  | 5 |  |  |  |
-| 710-P17 | Ahdia's sidelining | rewind 4 | 5 | 1 | 3 |  |  | 2 | 2 | 2 |  |
+| 710-P17 | Ahdia's sidelining | rewind 4 | 5 | 3 | 3 |  |  | 2 | 2 | 2 |  |
 | 710-P18 | Ruth investigates inside CADENS | hall afterward 7 | 4 | 1 | 12 |  |  | 2 | 1 | 1 |  |
 | 710-P19 | Ahdia and Ryu's crush | treatment 2 | 7 | 3 |  |  |  | 7 | 2 | 2 |  |
 | 710-P20 | Kain's run for president | move 21 2 | 1 | 2 | 1 |  |  | 1 |  |  |  |
@@ -715,6 +716,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-P200 | Kain calls supporters in from across the country and incites a riot |  |  |  |  |  |  |  |  |  |  |
 | 710-P202 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose |  |  |  |  |  |  |  |  |  |  |
 | 710-P205 | The ending of Book 3: Kain's win on TV, and Ahdia on the roof |  |  |  |  |  |  |  |  |  |  |
+| 710-P219 | Ahdia transcends at Geneva's shooting, as in Book 1, and doesn't collapse |  |  |  |  |  |  |  |  |  |  |
 
 ## 720 Story: secrets
 
@@ -773,6 +775,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 720-P43 | What Ruth said to make Eidolon let go |  |  |  |  |  |  |  |  |  |  |
 | 720-P46 | How Bellatrix has access to Kain |  |  |  |  |  |  |  |  |  |  |
 | 720-P48 | The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md) |  |  | 7 |  |  |  |  |  |  |  |
+| 720-P50 | Ahdia burning out is what Bellatrix has been pushing for the whole trilogy |  |  |  |  |  |  |  |  |  |  |
 
 ## 730 Story: lore and world history
 
@@ -1126,6 +1129,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 920-P204 | Event: Kain is in the TRIOMF building all through the march |  |  | 1 |  |  |  |  |  |  |
 | 920-P205 | Event: Police come to the march with Whitford, looking for the Go Squad, and never pick them out of the crowd |  |  | 3 |  |  |  |  |  |  |
 | 920-P261 | Event: The Exile Island show comes up on every screen, people laugh, and Eidolon's black comes down as rain |  |  | 1 |  |  |  |  |  |  |
+| 920-P265 | Event: Ahdia transcends at Geneva's shooting, as at the end of Book 1, and doesn't collapse |  |  | 2 |  |  |  |  |  |  |
 
 ## 930 Chess: the pieces of each book's game
 
@@ -1166,7 +1170,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 ## In Book 1 and not in Book 2 so far
 
-1002 of the 1217 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
+1001 of the 1217 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
 
 | Shelf | Things in Book 1 not here yet |
 |---|---|
@@ -1201,7 +1205,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 530 Organizations: business, politics, crime | 1 |
 | 540 Organizations: media | 1 |
 | 550 Organizations: schools and research | 2 |
-| 610 Abilities: powers | 15 |
+| 610 Abilities: powers | 14 |
 | 620 Abilities: trained skills | 11 |
 | 630 Abilities: parkour and freerunning moves | 10 |
 | 640 Abilities: hand-to-hand moves | 18 |

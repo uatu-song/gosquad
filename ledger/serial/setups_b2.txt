@@ -254,6 +254,7 @@ R M8:6 She cannot use any of it for the time being
 R M12:1 worse than a day of rest should leave her
 R M18:7 looking exhausted
 P* B-0131@3 she was more motivated than ever after it
+N Joe has changed shot 9 of the second try (move 7): Ahdia transcends there and doesn't collapse (B-1038). The draft shots aren't rewritten.
 = ahdiaaway
 J LOG "Ruth stumbles upon her secret when she unexpectedly pays Ahdia a visit one night"
 S M12:1 You look like you ran a marathon
@@ -1329,9 +1330,17 @@ R B-1006@3 made specifically without pain receptors
 P* B-1021@3 Kain sends Brutes
 P* B-1024@3 The head Kain, the clone standing at the courthouse, is also a Brute
 N Kain sends them at the march at move 24, villains. At move 25, squad the march pulls over and they run on past. "No heart piece" (B-1022), so they aren't the Tanks of Book 1, who carried pieces of the Heart. That they're oversized and can't feel pain is Claude's description, taken by Joe (B-1021).
+= bellatrixplot|720|Ahdia burning out is what Bellatrix has been pushing for the whole trilogy
+J B-1039 "EXACTLY what Bellatrix has been plotting"
+S* B-0256 She wanted Ahdia to transcend
+R* B-1038 collapse becomes a transcendence
+P* B-1039@3 exactly what Bellatrix has been plotting
+N No sentence of Book 3 says it. At move 17, villains, Bellatrix sends Eidolon at the five and says "She is among them."
 = transcend2|710|Ahdia transcends at Geneva's shooting, as in Book 1, and doesn't collapse
 J B-1037 "She doesn't collapse, she transcends."
 J B-1038 "Yes, in Book 2"
-S* 1:29:117 TBD
+S 1:29:113 every one of them was lit a different color
+S 1:29:121 Something turned its attention on her.
+R 1:30:425 She transcended. Briefly.
 P* B-1038 collapse becomes a transcendence, like the one in Book 1
 N What more happens with Bellatrix this time is open; Joe says it can't be the same thing again (B-1037). The first-draft shots still have Ahdia go down in the aisle (shot 9 of the second try, move 7) and in bed afterward (move 8), and neither is changed yet.

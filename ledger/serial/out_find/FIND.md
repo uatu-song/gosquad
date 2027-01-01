@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2426 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2429 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -69,6 +69,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ahdia and time travel |  | 710-P46 | book3/things/710-P46_Ahdia_and_time_travel.md |
 | Ahdia Bacchus | Ahdia, Ahdi, Ms. Bacchus, Auerbach | 100-12 | book1/things/100-12_Ahdia_Bacchus.md; book2/things/100-12_Ahdia_Bacchus.md; book3/things/100-12_Ahdia_Bacchus.md; book4/things/100-12_Ahdia_Bacchus.md; book5/things/100-12_Ahdia_Bacchus.md; book6/things/100-12_Ahdia_Bacchus.md; book7/things/100-12_Ahdia_Bacchus.md; book3/run/RUN.md |
 | Ahdia brings Tess and Leta back together | reconciliation, kiss and make up | 710-P159 | book3/things/710-P159_Ahdia_brings_Tess_and_Leta_back_together.md |
+| Ahdia burning out is what Bellatrix has been pushing for the whole trilogy | Bellatrix's plan, Bellatrix's plot, Bellatrix's scheme, burnout, burning out | 720-P50 | book2/things/720-P50_Ahdia_burning_out_is_what_Bellatrix_has_been_pushi.md; book3/things/720-P50_Ahdia_burning_out_is_what_Bellatrix_has_been_pushi.md |
 | Ahdia caused the squad's "powers" |  | 720-8 | book1/things/720-8_Ahdia_caused_the_squad_s_powers.md; book2/things/720-8_Ahdia_caused_the_squad_s_powers.md |
 | Ahdia drains whether or not she turns time back | drains regardless | 730-P5 | book2/things/730-P5_Ahdia_drains_whether_or_not_she_turns_time_back.md |
 | Ahdia fixes things for people without being seen |  | 710-5 | book1/things/710-5_Ahdia_fixes_things_for_people_without_being_seen.md |
@@ -86,7 +87,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ahdia lied about the eighth dose |  | 720-26 | book1/things/720-26_Ahdia_lied_about_the_eighth_dose.md |
 | Ahdia looks like they messed up; it was a sacrifice play |  | 710-P99 | book2/things/710-P99_Ahdia_looks_like_they_messed_up_it_was_a_sacrifice.md |
 | Ahdia matters more than Kain thought |  | 710-83 | book1/things/710-83_Ahdia_matters_more_than_Kain_thought.md |
-| Ahdia outside her body, in the hallway of doors |  | 610-21 | book1/things/610-21_Ahdia_outside_her_body_in_the_hallway_of_doors.md |
+| Ahdia outside her body, in the hallway of doors | transcendence, transcends, transcending, higher dimension, ascends, burns out, Ahdia collapses | 610-21 | book1/things/610-21_Ahdia_outside_her_body_in_the_hallway_of_doors.md; book2/things/610-21_Ahdia_outside_her_body_in_the_hallway_of_doors.md; book3/things/610-21_Ahdia_outside_her_body_in_the_hallway_of_doors.md |
 | Ahdia power is live |  | 720-P6 | book2/things/720-P6_Ahdia_power_is_live.md |
 | Ahdia Prime exists |  | 720-P37 | book2/things/720-P37_Ahdia_Prime_exists.md; book3/things/720-P37_Ahdia_Prime_exists.md |
 | Ahdia prime exists |  | 720-P11 | book2/things/720-P11_Ahdia_prime_exists.md; book3/things/720-P11_Ahdia_prime_exists.md |
@@ -100,6 +101,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ahdia teleports in from the MCC |  | 720-P7 | book2/things/720-P7_Ahdia_teleports_in_from_the_MCC.md |
 | Ahdia thinks it is a prank |  | 750-21 | book1/things/750-21_Ahdia_thinks_it_is_a_prank.md |
 | Ahdia took CADENS gear at the end of Book 1 | CADENS gear | 710-P29 | book2/things/710-P29_Ahdia_took_CADENS_gear_at_the_end_of_Book_1.md |
+| Ahdia transcends at Geneva's shooting, as in Book 1, and doesn't collapse | transcendence in Book 2, Ahdia's collapse at the convention, burnout | 710-P219 | book2/things/710-P219_Ahdia_transcends_at_Geneva_s_shooting_as_in_Book_1.md |
 | Ahdia tries to take Kain and gets a decoy | tried to take Kain, kidnap Kain, attempt to take Kain, Kain decoy | 710-P53 | book2/things/710-P53_Ahdia_tries_to_take_Kain_and_gets_a_decoy.md; book3/things/710-P53_Ahdia_tries_to_take_Kain_and_gets_a_decoy.md; book3/run/RUN.md |
 | Ahdia walked with no heartbeat |  | 710-35 | book1/things/710-35_Ahdia_walked_with_no_heartbeat.md |
 | Ahdia's alarm |  | 350-7 | book1/things/350-7_Ahdia_s_alarm.md |
@@ -457,6 +459,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Ahdia takes a first-aid course as a teenager |  | 920-24 | book1/things/920-24_Event_Ahdia_takes_a_first_aid_course_as_a_teenager.md |
 | Event: Ahdia takes the machine out of a hangar |  | 920-221 | book1/things/920-221_Event_Ahdia_takes_the_machine_out_of_a_hangar.md; book2/things/920-221_Event_Ahdia_takes_the_machine_out_of_a_hangar.md |
 | Event: Ahdia thanks Tess at the strip club, and they talk about Leta |  | 920-P237 | book3/things/920-P237_Event_Ahdia_thanks_Tess_at_the_strip_club_and_they.md |
+| Event: Ahdia transcends at Geneva's shooting, as at the end of Book 1, and doesn't collapse |  | 920-P265 | book2/things/920-P265_Event_Ahdia_transcends_at_Geneva_s_shooting_as_at_.md |
 | Event: Ahdia tries to freeze a mug |  | 920-91 | book1/things/920-91_Event_Ahdia_tries_to_freeze_a_mug.md |
 | Event: Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island |  | 920-P73 | book2/things/920-P73_Event_Ahdia_tries_to_take_Kain_and_gets_a_decoy_wh.md; book3/things/920-P73_Event_Ahdia_tries_to_take_Kain_and_gets_a_decoy_wh.md |
 | Event: Ahdia turns the hall back and has nothing left |  | 920-P45 | book2/things/920-P45_Event_Ahdia_turns_the_hall_back_and_has_nothing_le.md |

@@ -72,6 +72,9 @@ e r_enemysplit T5.2110.121~2899.931 span | The Secretary of Defense and Whitford
  b B-0528 B-0596 B-0618 B-0619 B-0620
 e r_primehelps T5.2110.2135~2899.9924 span | The squad suddenly have all their powers at the truck and stop it together; they think Ahdia is back, and it is Ahdia Prime, whom nobody sees | after the run; our Ahdia never got out of bed; no beats yet
  b B-0532 B-0533 B-0535 B-0536 B-0659 B-0660 B-0663
+e r_transcend2 T5.2010.101~2010.109 span | Ahdia transcends at Geneva's shooting, as at the end of Book 1, and doesn't collapse | after the second shot is the codex's placing; what more happens with Bellatrix is open
+ b B-1037 B-1038
+ w ahdia
 e r_primeatshooting T5.2010.061~2010.099 span | Ahdia Prime is present where Geneva is shot | no ratified beat shows her there
  b B-0536
 e r_ruthfrees T5.2110.122~2899.932 span | Ruth breaks Eidolon's hold on herself, through will and the memory of Firas, and is left with the injector in her hand | move 25; the squad do not know; no beats yet
