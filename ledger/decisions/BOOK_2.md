@@ -2794,3 +2794,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Ahdia burning out in Book 1 and Book 2 need to match: she doesn't collapse, she transcends. It is an opportunity for Bellatrix to appear briefly again, but it can't be the same thing again; something more has to happen this time. What that is, is not set. Said in the Book 3 treatment thread.
 
 **Filed:** ARCS:CHR-AHDIA
+
+## 2027-01-01: Ahdia at Geneva's shooting: transcends, not collapses (B-1038)
+
+**Joe, verbatim:** "Card 'Did you mean she transcends in Book 2, just as in Book 1?' (beside it: 'Her collapse at Geneva's shooting in Book 2 becomes a transcendence, like the one in Book 1.'): Yes, in Book 2"
+
+**Ruled:** In Book 2, at Geneva's shooting, Ahdia's collapse becomes a transcendence, like the one in Book 1. What more happens with Bellatrix this time is still open.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-1037
