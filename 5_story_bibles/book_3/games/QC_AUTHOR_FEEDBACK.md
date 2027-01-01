@@ -509,3 +509,5 @@ Card: is Tess's line "No better place than here"? Joe (Jan 1, 12:43 PM, B-1035):
 Per the coordinator (card in the project chat, Jan 1, 12:45 PM, B-1036): Joe threw out the payphone scene, move 8, villains.
 
 Joe, in the treatment thread (Jan 1, 1:11 PM): "One plot hole that needs covering. Ahdia burning out in book 1 and book 2 need to match. She doesn't collapse, she transcends. This is an opportunity for Bellatrix to make another brief experience but it can't just be the same thing again. Something more has to happen this time."
+
+Joe, in the treatment thread (Jan 1, 1:19 PM): "Ahdia burning out is EXACTLY what Bellatrix has been plotting/pushing for the whole trilogy."

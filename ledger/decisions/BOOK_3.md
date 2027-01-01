@@ -2595,3 +2595,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** The Bellatrix payphone scene at move 8, villains is thrown out. Recorded from the coordinator's report of Joe's card tap at 12:45 PM in the project chat; this thread did not see the card.
 
 **Filed:** book-level
+
+## 2027-01-01: Bellatrix's aim across Books 1 to 3 (B-1039)
+
+**Joe, verbatim:** "Ahdia burning out is EXACTLY what Bellatrix has been plotting/pushing for the whole trilogy."
+
+**Ruled:** Ahdia burning out is exactly what Bellatrix has been plotting and pushing for through the whole trilogy.
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-BELLATRIX
