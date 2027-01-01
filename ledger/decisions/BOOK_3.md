@@ -2307,3 +2307,27 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Caledonia knows what happened. The rest of the country are subject to Kain's propaganda about what happened.
 
 **Filed:** book-level; amends B-0999
+
+## 2027-01-01: after the unmasking: the headline on Tess (B-1001)
+
+**Joe, verbatim:** ""Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer [first name I don't remember] Webb" Smaller text  "Daughter of Caledonia Police Chief John Whitford" The way the press are biased against minorities and women in the news. Feel free to make it worse if you can. Picture of Tess on Page Six reused, while a family photo of Webb is used."
+
+**Ruled:** A news item after Tess unmasks: "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer [first name] Webb", with smaller text "Daughter of Caledonia Police Chief John Whitford". It shows how the press is biased against minorities and women; it can be made worse. The Page Six picture of Tess is reused, while a family photo of Webb is used. Webb's first name per the files is Marcus. Which move or where after the game it falls is not said.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-WEBB, ARCS:CHR-WHITFORD; amends B-0998
+
+## 2027-01-01: the headline on Tess: the picture of Leta (B-1002)
+
+**Joe, verbatim:** "Unflattering image of Leta"
+
+**Ruled:** In the same news item as the Tess headline, the press uses an unflattering image of Leta (beside Tess's reused Page Six picture and Webb's family photo).
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-1001
+
+## 2027-01-01: when election day is (B-1003)
+
+**Joe, verbatim:** "A few months later. It doesn't matter."
+
+**Ruled:** Election day is a few months after the last confrontation. The exact length doesn't matter.
+
+**Filed:** book-level; amends B-0998

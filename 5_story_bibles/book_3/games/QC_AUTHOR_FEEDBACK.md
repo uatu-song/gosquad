@@ -408,3 +408,11 @@ Joe (Jan 1, 10:48 AM, B-0999): "The people are saved but what it cost are all th
 Learn: the ending's loss is moral and national: mercy is shown on camera and it changes no votes.
 
 Joe (Jan 1, 10:48 AM, B-1000): "Caledonia knows, but the rest of the country are subject to Kain's propaganda about what happened."
+
+Joe (Jan 1, 10:52 AM, B-1001): "Exotic Dancer Tess Whitford is facing charges for ambushing and assaulting Officer [first name I don't remember] Webb" Smaller text  "Daughter of Caledonia Police Chief John Whitford" The way the press are biased against minorities and women in the news. Feel free to make it worse if you can. Picture of Tess on Page Six reused, while a family photo of Webb is used.
+Learn: the cost of the unmasking is shown through how the press frames her against him, not through a scene of her being caught.
+
+Adding to the headline. Joe (Jan 1, 10:52 AM, B-1002): "Unflattering image of Leta"
+
+Asked "How long after the last confrontation is election day?" Joe (Jan 1, 10:53 AM, B-1003): "A few months later. It doesn't matter."
+Learn: don't ask Joe for dates; give the order and a loose distance and move on.
