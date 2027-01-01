@@ -2002,3 +2002,11 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** Joe's own lines, added to the end of move 23, squad at the courthouse steps, as she walks away. Read by the thread as Ruth (she is the one on the steps); who shouts is not said.
 
 **Filed:** ARCS:CHR-RUTH
+
+## 2027-01-01: move 23, squad: who shouts as she walks away (B-0970)
+
+**Joe, verbatim:** "Kain"
+
+**Ruled:** Kain is the one who shouts "That's right, run home to your little gang, the go squad..." at her as she walks away from the steps.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-RUTH; amends B-0969

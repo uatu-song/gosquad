@@ -318,3 +318,4 @@ Shown move 23, squad (half 45) with "Do you take it?". Joe (Jan 1, 9:39 AM, B-09
 A moment as she's walking away. "That's right, run home to your little gang, the go squad. We know you're a vigilante! criminal! Thug! Hoodlum!"
 She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." She walks away with her middle finger up over her shoulder.
 Learn: Joe's own answer to an accusation of being Go Squad is a shrug and a joke from the character, in the open; she neither denies nor confirms.
+Asked who shouts it, Kain or somebody in his crowd. Joe (Jan 1, 9:39 AM, B-0970): "Kain"
