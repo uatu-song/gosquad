@@ -2106,3 +2106,11 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** Said of "Who's your sergeant, son?": don't repeat it. When Ben reaches the soldier again he does it another way; there are plenty of ways for Ben to try to relate to a fellow soldier.
 
 **Filed:** ARCS:CHR-BEN, ARCS:CHR-EIDOLON; amends B-0977
+
+## 2027-01-01: the Eidolon plan: taken (B-0983)
+
+**Joe, verbatim:** "other than that, yes"
+
+**Ruled:** Joe takes the Eidolon plan in notes/EIDOLON_HUMANIZED_BEATS.md as shown to him at 10:17 AM, other than Ben repeating his line (B-0982): Kain controls Eidolon by his ring, which came with Bellatrix's gift in Book 2 (new for Book 2); Eidolon destroys the regulator himself at move 15, squad; under TRIOMF he is Kain's guard and the squad must get past him at move 22, with Ruth holding Kain's ring hand; the soldier shows twice, both from Ben, never speaks, and it doesn't grow; his lines run 'Where does it hurt?', 'There.', 'The one who shot her wasn't afraid.' The taken halves from move 15 on are to be rewritten on it.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN, ARCS:CHR-BEN; amends B-0978
