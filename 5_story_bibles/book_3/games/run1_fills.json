@@ -3526,5 +3526,131 @@
    "What Ahdia does."
   ],
   "later": []
+ },
+ "35": {
+  "fixed": "Two of the other side's pieces are on the squad, and the squad steps away again. Nothing is taken. It comes out even.",
+  "beat": [
+   [
+    "Ruth can't see Ahdia in the fog. She knows what it takes off her. \"Ahdia. Yes.\" Ahdia's hand is closed before Ruth's finished the word. She's glad, and it frightens her how glad. Everything stops but the six of them.",
+    "Joe: \"Ruth again\". Shown Ruth's answer and asked if he takes it: \"It's basically on autopilot now. Yes.\"",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "They go by the elbows, in a line, up out of the fog. Leah hops, with her bad knee against Victor's good side. \"Three good legs,\" he says. \"We've had worse.\" Ahdia goes over the general's order out loud, to keep hold of it. \"Two beef and cheddars. Curly fries. No horsey sauce, he's particular about it. And the DVD has to be widescreen.\"",
+    "Ruth's answer, and Joe's line about the general. What's in the order is the steward's.",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "The bridge. An officer's stopped halfway out of his car, in their way. \"Excuse us,\" says Victor. Tess stops at her father's window. He looks as if he's waiting up for somebody. Leta's bullhorn is on the seat next to him, and she leaves it there. \"He walked over, and I let go of her hand. Sleeve. Whatever.\" Ruth hears it. She's watching Ahdia's lip, where the blood's just started.",
+    "\"right past her father and his cars\"",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "Past the cars Ahdia looks back, once. It's quiet over there. It's only quiet because she's holding it. \"Two beef and cheddars,\" she says.",
+    "Nobody passes judgement on her. The scene does.",
+    [
+     "Ahdia"
+    ]
+   ],
+   [
+    "The Academy. Ahdia lets go, and goes down on the mats, grey, with blood on her lip. Ruth's hands open, all at once. Across the river the houses start up again. \"I heard them before,\" says Victor. \"I thought it was just the neighborhood.\" Nobody says anything.",
+    "\"Behind us the houses start groaning again. We left them there.\"",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah"
+    ]
+   ],
+   [
+    "In that same minute Ryu's at the spot where the truck stopped, with his compass. It's said north every night. It swings round and stays there. He goes where it's pointing.",
+    "Notice very high, timing high. Ryu being here is the game master's pick, because the dice are his.",
+    [
+     "Ryu"
+    ]
+   ],
+   [
+    "He comes in a few minutes after them. \"Don't tell me she's sleepy,\" says Ruth. \"Tell me her numbers.\" He tells her. He carries one dose. \"You can't hold a needle. I can. Tell me if I do it wrong.\" She watches him do it. He doesn't do it wrong.",
+    "Skill and charisma high.",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah",
+     "Ryu"
+    ]
+   ],
+   [
+    "\"Is it still north?\" says Ahdia. \"It's not north. It's you.\" She looks at his collar. \"No tie.\" \"It's not a call. I was going to call when it isn't—\" The injector clicks.",
+    "The sentence from move 8, still not finished.",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah",
+     "Ryu"
+    ]
+   ],
+   [
+    "Tess waits till Ahdia's had some water and kept it down. Then she goes home to Leta.",
+    "Her steward's pick.",
+    [
+     "Ruth",
+     "Ben",
+     "Victor",
+     "Ahdia",
+     "Tess",
+     "Leah",
+     "Ryu"
+    ]
+   ],
+   [
+    "The compass has jammed. Ryu thinks he's got his answer: it was Ahdia at the truck, too, asleep. He writes it down, and underlines it. At CADENS a line's gone into the log by itself. Nobody reads it before he does. He hasn't decided what he'll put next to it.",
+    "Insight low: he's wrong. Luck low: he can't check it.",
+    [
+     "Ryu"
+    ]
+   ]
+  ],
+  "rests_on": "\"No. Climb.\" The fog, and her hand up. The general's Arby's. Leta's bullhorn. The compass and the sentence he didn't finish.",
+  "rests_why": "Moves 8, 14, 15 and 17.",
+  "honors_to": "The squad's home, tired out and split up. What was after them is still there.",
+  "honors_to_why": "The board: nothing was taken, it came out even, and it's the villains' move.",
+  "present": [
+   "Whitford and his officers, stopped"
+  ],
+  "rulings": [
+   "\"Ruth again\"",
+   "\"It's basically on autopilot now. Yes.\""
+  ],
+  "open": [],
+  "later": []
  }
 }

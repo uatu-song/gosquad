@@ -1609,3 +1609,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ruth's steward's answer, taken by Joe: Ruth says 'Ahdia. Yes.'; Ahdia's hand closes and everything stops but the six; they go by the elbows in a line up the bank and back over the bridge past Whitford and his cars; she holds it to the Academy door, then is on the mats, grey, blood on her lip; the houses start groaning again behind them. Same night, a few hours before light. Ruth doesn't ring Bourn.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-AHDIA
+
+## 2026-12-31: move 18, villains: where and when (B-0921)
+
+**Joe, verbatim:** "Yes"
+
+**Ruled:** Bellatrix's steward's answer, taken by Joe: the church hall with no front wall, the last hour before light; marchers came back and are standing in it, Leta with them; those who love her go where she is; Eidolon is hungry and they are all in one place. Bellatrix only watches.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-LEAH, ARCS:CHR-TESS, ARCS:CHR-WEBB
