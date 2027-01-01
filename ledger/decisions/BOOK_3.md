@@ -1561,3 +1561,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** A point of discussion and a recurring bit. Maybe the world is actually happier; but power vacuums form even bigger problems.
 
 **Filed:** book-level; amends B-0913
+
+## 2026-12-31: Judgement on Ahdia over Exile Island (B-0915)
+
+**Joe, verbatim:** "Judgement on Ahdia should constantly be passed but not judgementally from everyone, just in messaging of the scenes and themes itself"
+
+**Ruled:** Constantly passed, but not judgementally from everyone; carried in the messaging of the scenes and themes themselves.
+
+**Filed:** ARCS:CHR-AHDIA
