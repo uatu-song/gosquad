@@ -2858,3 +2858,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The one CR-8 plant in Book 2 (Joe's own proposal, picked on a card): in 'No more buttons', right after Ryu tells Ruth about the Geneva rewind ('It was going anyway. Isn't that strange?'), he makes a distracted note on his tablet about slowing the uptake down, with no name on it. The CR-8 is not named and nobody picks up on it. Joe's other proposed plant, the unlabeled injector in 'u up?', is NOT used. Everything else in Book 2 stays reverted (B-1044).
 
 **Filed:** ARCS:CHR-AHDIA; amends B-1044
+
+## 2027-01-01: the first plant, in 'u up?': the problem mentioned in natural conversation (B-1056)
+
+**Joe, verbatim:** "But for the first one, just make it something that even mentions the problem at all within natural conversation. That's enough for me"
+
+**Ruled:** For the first plant (the 'u up?' scene, where Ryu lines up the CR-7 injectors): something that even mentions the problem at all within natural conversation is enough. The coordinator's reading, not Joe's words: no unlabeled injector is shown. Joe did not spell out 'the problem' here; his proposal called the other plant 'the exact moment he realizes CR-7 isn't enough'.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-1054
