@@ -47,6 +47,7 @@ On record between the two themselves: 1 lines from Book 1's pages, 2 from Joe's 
 - [Book 3] B-0882: He puts a hit on her. Joe: "I don't know man. Her computer in her apartment? She's blocking Kain from digitally being able to trace Ben. Kain putting a hit on Tess is also antagonizing whitford"
 - [Book 3] B-0905: He probably makes note that she, whom he tried to kill, is hanging with the temporalist, Ahdia. He doesn't know what to make of it. Joe: "he probably makes note of the fact that daughter of his stooge Whitford who he recently tried to kill is hanging with the temporalist. Doesn't know what to make of it immediately."
 - [Book 3] B-0906 (series): He thinks she is a stripper, like the rest of the world does. Joe: "Kain like the rest of the world thinks Tess is a stripper"
+- [Book 3] [the squad] B-0959 (part of it a maybe): Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message. Joe: "Ask Ruth what they target to respond to the death of Leta."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

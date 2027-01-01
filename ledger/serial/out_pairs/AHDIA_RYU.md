@@ -138,6 +138,7 @@ On record between the two themselves: 35 lines from Book 1's pages, 15 from Joe'
 - RUN move 18, squad, sentence 4: Dr. Ryu Matsuda gets her head before it hits the road
 - RUN move 18, squad, sentence 4: Ahdia Bacchus "Is it still north?"
 - RUN move 18, squad, sentence 4: Dr. Ryu Matsuda "It's not north. It's you."
+- RUN move 19, squad, sentence 1: Dr. Ryu Matsuda does up her shoes
 
 ## The old 19-chapter Book 2 draft, since set aside
 

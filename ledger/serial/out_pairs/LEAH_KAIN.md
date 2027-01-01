@@ -48,4 +48,5 @@ On record between the two themselves: 3 lines from Book 1's pages, 2 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] B-0907 (holding idea): Probably: he would know her face from the mansion in Book 1. Joe answered "probably" to wording put to him.
+- [Book 3] [the squad] B-0959 (part of it a maybe): Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message. Joe: "Ask Ruth what they target to respond to the death of Leta."
 

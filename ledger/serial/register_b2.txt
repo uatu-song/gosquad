@@ -524,3 +524,6 @@ walkwomen|190|The two women who walk Ahdia back up to Ruth||
 hospital3|410|The hospital where the forty from the hall were taken||
 citywalk|710|The walk behind Leta across the city to the courthouse||
 policeword|710|The police say no officer fired||
+compound|410|The compound the squad hit, a few days after Leta's death||quiet of a compound
+fewdays|750|The "A few days later..." card||A few days later
+noplanning|750|The reader is never in the room for the planning, only a witness||never in the room for the planning

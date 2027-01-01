@@ -52,6 +52,7 @@ On record between the two themselves: 2 lines from Book 1's pages, 3 from Joe's 
 
 - [Book 3] B-0854: An idea: his investigation could show Kain commissioned the hit on Isaiah Bennett. Joe: "yes, bellatrix's stooge"
 - [Book 3] B-0880: He uncovers the link between Kain and Bennett. Joe: "Ben's running an investigation, right? Well, he's no tech whiz, but Tess is, so she's the one somehow blocking Kain from seeing what Ben's doing--he uncovers the link to Kain and bennett"
+- [Book 3] [the squad] B-0959 (part of it a maybe): Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message. Joe: "Ask Ruth what they target to respond to the death of Leta."
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

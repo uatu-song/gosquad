@@ -531,6 +531,9 @@ B-0954 LETA TESS >3 | They make up, and Tess doesn't admit it: "Is there somethi
 B-0955 LETA TESS >3 | "I want her to tell me."
 B-0955 LETA RUTH >3 | Leta tells her she wants Tess to be the one to say it.
 B-0955 LETA LEAH >3 | Leta tells her she wants Tess to be the one to say it.
-B-0957 TESS LETA >3 | Provisional, the steward's words: on the courthouse steps Tess says "She's my girlfriend."
-B-0957 TESS KOREDE >3 | Provisional: she goes back up as herself and sits with him.
-B-0957 TESS RUTH >3 | Provisional, the steward's words: "I told them to switch it off. I was sure."
+B-0957 TESS LETA >3 | The steward's words: on the courthouse steps Tess says "She's my girlfriend."
+B-0957 TESS KOREDE >3 | She goes back up as herself and sits with him.
+B-0957 TESS RUTH >3 | The steward's words: "I told them to switch it off. I was sure."
+B-0959 SQUAD SECDEF >3 | Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message.
+B-0959 SQUAD WHITFORD >3 | Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message.
+B-0959 SQUAD KAIN >3 | Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message.

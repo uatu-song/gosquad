@@ -58,7 +58,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - [Book 3] B-0953: "I know. I've always known you..." Her last words, to Tess with the mask off. Joe: "I know. I've always known you..."
 - [Book 3] B-0954 (changed in part by B-0955): They make up, and Tess doesn't admit it: "Is there something you want to tell me?" "I... I'm... sorry I haven't been home." Joe: "But she doesn't admit it."
 - [Book 3] B-0955: "I want her to tell me." Joe: ""I want her to tell me," Leta tells Leah and Ruth."
-- [Book 3] B-0957 (provisional): Provisional, the steward's words: on the courthouse steps Tess says "She's my girlfriend." Joe: "provisionally, yes"
+- [Book 3] B-0957 (changed in part by B-0958): The steward's words: on the courthouse steps Tess says "She's my girlfriend." Joe: "provisionally, yes"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
@@ -96,6 +96,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - RUN move 18, villains, sentence 5: Tess Whitford gets her into her arms
 - RUN move 18, villains, sentence 5: Leta Owolowo trying to smile through the gagging breaths: "I know. I've always known you..." (Joe's line, B-0953)
 - RUN move 18, villains, sentence 8: Tess Whitford has to let go of her to do it, the second time tonight
+- RUN move 19, squad, sentence 10: Tess Whitford "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." (the steward's words)
 
 ## The Book 3 test run only. NOT the book, not counted
 

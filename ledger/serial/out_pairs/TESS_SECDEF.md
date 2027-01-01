@@ -14,6 +14,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 1 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] [the squad] B-0909: At move 15 they take whatever he was using to shackle Eidolon. Joe: "whatever he was using to shackle eidolon"
+- [Book 3] [the squad] B-0959 (part of it a maybe): Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message. Joe: "Ask Ruth what they target to respond to the death of Leta."
 
 ## The Book 3 test run only. NOT the book, not counted
 

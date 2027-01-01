@@ -14,3 +14,7 @@ On record between the two themselves: 1 lines from Book 1's pages, 0 from Joe's 
 
 - T5.2030.020 The chief takes the hall; Ruth sees it on the screens, Tess through a window (Book 2, M10:4-5)
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] [the squad] B-0959 (part of it a maybe): Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message. Joe: "Ask Ruth what they target to respond to the death of Leta."
+

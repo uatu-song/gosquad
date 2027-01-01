@@ -59,6 +59,7 @@ On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's 
 - [Book 3] B-0800: His dinner text doesn't touch what she watched him do hours earlier, directing the police. Joe: "She unmasked near Leta that night. Does she wonder what Leta saw? / She watched her father direct the police a few hours earlier, and his dinner text doesn't touch that. / These are good. It hints at the events of the pr..."
 - [Book 3] B-0823 (changed in part by B-0824): She is not going to dinner or answering him; she wants nothing to do with him, and only gathers intel from him, unwillingly. Joe: "They are backing Tess by virtue of being the family she wants not the family she has. Also, Tess is not going to dinner, not even answering him. She wants nothing to do with him and the only thing that she does do with h..."
 - [Book 3] B-0830: Her dancing was just for Page Six, for him. Joe: ""I thought you were a dancer." "That was just for Page Six, for dad.""
+- [Book 3] [the squad] B-0959 (part of it a maybe): Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message. Joe: "Ask Ruth what they target to respond to the death of Leta."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

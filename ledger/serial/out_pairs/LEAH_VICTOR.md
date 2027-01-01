@@ -165,6 +165,7 @@ On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe'
 - RUN move 18, squad, sentence 7: Leah Turner "Tess is on her own." Doesn't press the switch
 - RUN move 18, villains, sentence 9: Victor Hernandez "Battlea. Say something."
 - RUN move 18, villains, sentence 9: Victor Hernandez picks her up and carries her out, and doesn't say anything
+- RUN move 19, squad, sentence 1: Victor Hernandez won't leave her
 
 ## The old 19-chapter Book 2 draft, since set aside
 

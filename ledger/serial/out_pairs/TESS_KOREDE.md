@@ -48,12 +48,16 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - [Book 3] [the squad] B-0842: The TV call keeps seeding his joining the squad, not in this book, longer down the line. Joe: "How about: Korede needs a place to stay (no parents, it's just the two of them). Leah, who lives at the penthouse, invites him to come over whenever he wants when they're last together, he's welcome. He takes her up on i..."
 - [Book 3] B-0922 (changed in part by B-0927): He sees that it's Tess when she takes off her mask. Joe: "It has to be an army of cops, in riot gear / no, not alone, he's one of many, it's meant to be cruel irony, the man that wasn't indicted killing Leta. Korede was also meant to be there. Her death is when Tess removes her..."
 - [Book 3] B-0924: Only Korede sees her face when she takes the mask off. Joe answered "only korede" to wording put to him.
-- [Book 3] B-0957 (provisional): Provisional: she goes back up as herself and sits with him. Joe: "provisionally, yes"
+- [Book 3] B-0957 (changed in part by B-0958): She goes back up as herself and sits with him. Joe: "provisionally, yes"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - RUN move 18, villains, sentence 7: Korede Owolowo pulls the mask down over her face and holds it there
 - RUN move 18, villains, sentence 7: Korede Owolowo covers her up
+- RUN move 19, squad, sentence 2: Tess Whitford comes up the street as herself, with her hair wet
+- RUN move 19, squad, sentence 2: Korede Owolowo shifts over so that she's the one next to Leta
+- RUN move 19, squad, sentence 2: Korede Owolowo makes room for her
+- RUN move 19, squad, sentence 9: Korede Owolowo keeps Tess out of it
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

@@ -98,6 +98,8 @@ On record between the two themselves: 3 lines from Book 1's pages, 0 from Joe's 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - (not ratified) RUN move 8, squad, sentence 3: Ben Bukowski interrupts: "You lost, man?"
+- RUN move 19, squad, sentence 4: Ben Bukowski "Go back." Offers his arm
+- RUN move 19, squad, sentence 4: Ahdia Bacchus pulls away from him
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

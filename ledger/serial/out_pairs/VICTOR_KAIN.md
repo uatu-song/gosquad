@@ -36,3 +36,7 @@ On record between the two themselves: 4 lines from Book 1's pages, 0 from Joe's 
 - T5.2050.020 Kain names the Go Squad terrorists at a rally; the squad watches from the roofs (Book 2, M12:2-3)
 - T5.2050.030 Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine (Book 2, M12:4-5)
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] [the squad] B-0959 (part of it a maybe): Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message. Joe: "Ask Ruth what they target to respond to the death of Leta."
+

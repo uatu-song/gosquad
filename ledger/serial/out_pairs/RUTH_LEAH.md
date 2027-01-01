@@ -136,6 +136,7 @@ On record between the two themselves: 16 lines from Book 1's pages, 9 from Joe's
 - RUN move 16, villains, sentence 4: Leah Turner "Ruth. Half of them never left."
 - RUN move 17, squad, sentence 3: Leah Turner "They've turned round. Now they're facing in." Tells only Ruth
 - RUN move 17, squad, sentence 7: Leah Turner "Somebody's on the bank. No flashlight. Not a cop."
+- RUN move 19, squad, sentence 1: Ruth Carter got the bullet out
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

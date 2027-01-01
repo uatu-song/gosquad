@@ -24,6 +24,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
 - RUN move 18, villains, sentence 8: Korede Owolowo shakes his head when he's asked to come with them
+- RUN move 19, squad, sentence 3: Ben Bukowski has stood at the bottom of the street since two, where Korede could see him
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

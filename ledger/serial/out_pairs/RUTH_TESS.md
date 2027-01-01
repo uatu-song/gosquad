@@ -151,7 +151,7 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 - [Book 3] [the squad] B-0804 (changed in part by B-0823): The squad supports her at the penthouse meeting. It was to be the focus; B-0824 makes the confrontation with Ahdia the focus. Joe: "Give the notes that the squad supporting Tess is the focus of this move. They're at the penthouse right? They can mention the police board because the reader side won't see that scene."
 - [Book 3] B-0812: Tess says she got Ruth hurt; Ruth probably counters with how the two differ. Joe: "6. One second thought, in principle it's the same, right? I think it's murky enough to bring up but I can't imagine anyone bringing it up besides Tess to come to Ahdia's defense a little, being like, hey I did the same t..."
 - [Book 3] [the squad] B-0823 (changed in part by B-0824): They back her by being the family she wants, not the family she has. Joe: "They are backing Tess by virtue of being the family she wants not the family she has. Also, Tess is not going to dinner, not even answering him. She wants nothing to do with him and the only thing that she does do with h..."
-- [Book 3] B-0957 (provisional): Provisional, the steward's words: "I told them to switch it off. I was sure." Joe: "provisionally, yes"
+- [Book 3] B-0957 (changed in part by B-0958): The steward's words: "I told them to switch it off. I was sure." Joe: "provisionally, yes"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 
@@ -168,6 +168,10 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 - RUN move 16, squad, sentence 8: Ruth Carter "Where is he?" "How did he get loose?"
 - RUN move 16, squad, sentence 8: Tess Whitford points down the hill, looks at Ahdia, and doesn't say
 - RUN move 17, squad, sentence 6: Ruth Carter doesn't say anything: "I want her to tell me," Leta said
+- RUN move 19, squad, sentence 5: Ruth Carter "No. She's breathing."
+- RUN move 19, squad, sentence 5: Tess Whitford "I told them to switch it off. I was sure." (the steward's words)
+- RUN move 19, squad, sentence 5: Ruth Carter "So was I."
+- RUN move 19, squad, sentence 7: Tess Whitford "Say it again." Gets hold of her sleeve
 
 ## The Book 3 test run only. NOT the book, not counted
 

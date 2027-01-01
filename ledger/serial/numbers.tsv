@@ -942,6 +942,7 @@
 410	P37	riverbank		The river bank under the bridge
 410	P38	bankhouses		The houses above the river bank
 410	P39	hospital3		The hospital where the forty from the hall were taken
+410	P40	compound		The compound the squad hit, a few days after Leta's death
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -1417,6 +1418,7 @@
 710	P174	leahflies		Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky
 710	P175	citywalk		The walk behind Leta across the city to the courthouse
 710	P176	policeword		The police say no officer fired
+710	P177	squadmessage		The squad answer Leta's death: a message to each of them, and nobody shot
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1754,6 +1756,8 @@
 750	P18	webbirony		Cruel irony: the man who wasn't indicted kills Leta
 750	P19	wherehurt		"Where does it hurt?"
 750	P20	taxiline		"You called a taxi?"
+750	P21	fewdays		The "A few days later..." card
+750	P22	noplanning		The reader is never in the room for the planning, only a witness
 810	1	ordinary	THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT	Ordinary people choosing to act
 810	2	instfail	THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE	Institutions fail the people they serve
 810	3	hope	THM-HOPE-AND-WHAT-SUSTAINS-IT	Hope and what sustains it
@@ -2336,6 +2340,7 @@
 920	P211	r_b3m34		Event: Eidolon finds the squad on the river bank, and what Ruth did last time doesn't work
 920	P212	r_b3m35		Event: Ahdia stops everything and they walk up the hill; she goes down a street short, and Leah jumps off the roof
 920	P213	r_b3m36		Event: Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess
+920	P214	r_b3m37		Event: Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta
 930	P1	pc_w_dpawn		Book 2: White's d-pawn
 930	P2	pc_b_darkbishop		Book 2: Black's dark bishop
 930	P3	pc_b_g8knight		Book 2: Black's g8 knight

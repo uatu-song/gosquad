@@ -6,6 +6,10 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 - B-0666 (changed in part by B-0672): He walks into the march looking for them and can't find them. Joe: "Why is it even a thing? I thought it happened after leta stops the crowd of racists among them. The police arrive? Whitford among them, looking for Go Squad but can't find them because the team stripped off their gear."
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] [the squad] B-0959 (part of it a maybe): Maybe: they answer Leta's death by reaching him where he's most vulnerable, with a message. Joe: "Ask Ruth what they target to respond to the death of Leta."
+
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 
 - 7_characters/profiles/Chief_John_Whitford_EXTENDED.md:269: RL-0778, Chief John Whitford's side: Temporal manipulator

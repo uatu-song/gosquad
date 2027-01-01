@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (17)
+## Rulings (18)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,5 +23,6 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-76.3.r00.900.015 | B-0933, changed in part by B-0941 | Ruled | Eidolon as a gas entity does not work. He has to be embodied. How is NOT chosen; Joe named three ways: Kain builds another clone (only Kain has that tech, from Bellatrix; the US government does not); the Secretary uses the tech the government does have ('robocop him, or something'); or a soldier is forced to ingest or inject the liquid and becomes a husk Eidolon inhabits. | Eidolon, Harding Kain, Bellatrix, Eidolon's new body in Book 3, a Frankenstein of tech and biology |
 | 100-76.3.r00.900.016 | B-0935, changed in part by B-0936 | Ruled | The interface Ryu invented (Book 2) is part of Eidolon's new body, so he now speaks. It is shocking, not least that the Secretary of Defense got the tech. IDEA, 'maybe': the interface is what Ryu and Bourn lose (their piece is taken at move 14, villains), and that results in this. | Eidolon, Director Harriet Bourn, Dr. Ryu Matsuda, The interface Ryu builds to Eidolon (held), Eidolon speaks, through Ryu's interface, Eidolon's new body in Book 3, a Frankenstein of tech and biology |
 | 100-76.3.r00.900.017 | B-0936 | Ruled | SET: what Ryu and Bourn lose at move 14, villains is Ryu's interface. The Secretary of Defense gets the tech, and it is used so that Eidolon speaks. Also Joe on his own 'maybe': he is asking whether it works; answer that. | Eidolon, Director Harriet Bourn, Dr. Ryu Matsuda, The Secretary gets Ryu's interface, and Ryu and Bourn lose it, Eidolon speaks, through Ryu's interface, The interface Ryu builds to Eidolon (held) |
+| 100-76.3.r00.900.018 | B-0959, part of it a maybe | Ruled | After a 'A few days later...' card, open on the quiet of a compound. Go Squad fierce, terrifying, dead-eyed in their focus: a wave of ninjas sweeping away guards, obstacles and heads of organizations with frightening skill, efficiency and ingenuity. The reader is never in the room for the planning, only a witness to the execution. What they take and their goals are NOT set: ask Ruth what they target in response to Leta's death. Maybe the Secretary of Defense, Chief Whitford, or both, and Kain; all three, each at the specific nerve, pressure point or leverage, at their most vulnerable. Like the end of The Godfather, but nobody is shot: each is just given a message. | Ruth Carter, The Go Squad, Harding Kain, Chief John Whitford, Leta Owolowo, Webb kills Leta, The compound the squad hit, a few days after Leta's death, The "A few days later..." card, The reader is never in the room for the planning, only a witness, The Godfather, Refusing to kill |
 
 1 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

@@ -13624,6 +13624,27 @@
 "seen": []
 },
 {
+"code": "920-P214",
+"at": "T5.2930.010",
+"how": "ruled",
+"title": "Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta",
+"why": "Book 3, move 19, squad; ratified; first light after the hall",
+"by": [
+"B-0957",
+"B-0958"
+],
+"part": [
+"100-P1",
+"100-19",
+"100-P2",
+"100-2",
+"100-12",
+"100-16",
+"195-P4"
+],
+"seen": []
+},
+{
 "code": "920-P61",
 "at": "T5.2990.010",
 "how": "ruled",

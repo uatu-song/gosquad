@@ -256,6 +256,9 @@ On record between the two themselves: 85 lines from Book 1's pages, 11 from Joe'
 - RUN move 17, villains, sentence 6: Ahdia Bacchus her hand is up, and she looks for Ruth's face and can't find it
 - RUN move 18, squad, sentence 1: Ruth Carter "Ahdia. Yes."
 - RUN move 18, squad, sentence 1: Ruth Carter trusts her with it
+- RUN move 19, squad, sentence 5: Ahdia Bacchus wipes Leah's blood off her neck
+- RUN move 19, squad, sentence 5: Ahdia Bacchus "My thumb."
+- RUN move 19, squad, sentence 5: Ahdia Bacchus owns up without being caught
 
 ## The old 19-chapter Book 2 draft, since set aside
 

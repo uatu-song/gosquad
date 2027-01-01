@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (16)
+## Rulings (17)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -21,7 +21,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-P1.3.r00.900.013 | B-0874 | Ruled | Asked whether Victor takes Korede on the mission as himself, with Korede still not knowing he is Go Squad: as himself, not as Sable. | Victor Hernandez, The Go Squad |
 | 100-P1.3.r00.900.014 | B-0922, changed in part by B-0927 | Ruled | An army of cops in riot gear; Webb is one of many, not alone; cruel irony: the man who wasn't indicted kills Leta. Korede is there. At Leta's death Tess removes her mask and Korede sees it's Tess. Replaces the stewards' version (Webb alone on a night shift, Korede at home, Tess and Leah there as themselves). | Officer Webb, Leta Owolowo, Tess Whitford, Leah Turner, THE POLICE, everything, The riot police at the march, Webb kills Leta, Cruel irony: the man who wasn't indicted kills Leta, Tess takes off her mask when Leta dies, and Korede sees it's her, The squad's masks, The church hall where Leta thanks the marchers |
 | 100-P1.3.r00.900.015 | B-0924 | Ruled | Only Korede sees Tess's face when she takes the mask off; not the cops, not the marchers. | Tess Whitford, THE POLICE, everything, The marchers, Tess takes off her mask when Leta dies, and Korede sees it's her, The squad's masks |
-| 100-P1.3.r00.900.016 | B-0957, provisional | Ruled | Provisional yes to Tess's steward's answer: at first light Tess goes back up as herself and sits with Korede; when Leta is taken they walk to the courthouse, people joining; she tells Ruth on the way 'I told them to switch it off. I was sure.'; on the steps where Webb was let off, Korede says who shot her; Tess says 'Her name's Leta Owolowo. I'm Tess. She's my girlfriend.' and then Isaiah Bennett's name. The words are the steward's, not Joe's. | Tess Whitford, Ruth Carter, Leta Owolowo, Officer Webb, Isaiah Bennett, The courthouse, The remote regulator that shackles Eidolon |
+| 100-P1.3.r00.900.016 | B-0957, changed in part by B-0958 | Ruled | Provisional yes to Tess's steward's answer: at first light Tess goes back up as herself and sits with Korede; when Leta is taken they walk to the courthouse, people joining; she tells Ruth on the way 'I told them to switch it off. I was sure.'; on the steps where Webb was let off, Korede says who shot her; Tess says 'Her name's Leta Owolowo. I'm Tess. She's my girlfriend.' and then Isaiah Bennett's name. The words are the steward's, not Joe's. | Tess Whitford, Ruth Carter, Leta Owolowo, Officer Webb, Isaiah Bennett, The courthouse, Event: Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta, The remote regulator that shackles Eidolon |
+| 100-P1.3.r00.900.017 | B-0958 | Ruled | Joe takes move 19, squad as written (half 37). | Event: Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta, Tess Whitford, The courthouse |
 
 ## Filed elsewhere and naming Book 3 (4, not counted here)
 

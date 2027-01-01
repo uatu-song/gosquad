@@ -1,6 +1,6 @@
 # Book 3: counts from the moves Joe has ratified
 
-- Ratified: move 15, squad; move 15, villains; move 16, squad; move 16, villains; move 17, squad; move 17, villains; move 18, squad; move 18, villains.
+- Ratified: move 15, squad; move 15, villains; move 16, squad; move 16, villains; move 17, squad; move 17, villains; move 18, squad; move 18, villains; move 19, squad.
 - Counted from the sentences of those halves, not from finished pages. Every other half is in no total here.
 - "Knows" counts the sentences a person has been shown, plus what they are tagged as learning.
 - The rows behind each number are in RUN.tsv: search the code and `.3.b`.
@@ -9,22 +9,22 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 100-2 | Ruth Carter | 44 | 1 |  | 3 | 11 |  | 27 |  | 1 |  | 1 |
-| 100-12 | Ahdia Bacchus | 36 |  |  | 1 | 8 |  | 23 | 1 |  | 1 | 2 |
-| 100-16 | Ben Bukowski | 27 |  |  |  | 7 |  | 19 |  |  |  | 1 |
-| 100-19 | Tess Whitford | 53 |  | 1 | 1 | 15 |  | 34 |  |  | 1 | 1 |
-| 100-20 | Victor Hernandez | 34 |  |  |  | 11 |  | 18 |  | 2 | 1 | 2 |
-| 100-21 | Leah Turner | 31 |  |  | 1 | 9 |  | 19 | 1 |  |  | 1 |
+| 100-2 | Ruth Carter | 53 | 1 |  | 3 | 14 |  | 32 |  | 2 |  | 1 |
+| 100-12 | Ahdia Bacchus | 47 |  |  | 2 | 11 |  | 27 | 1 |  | 1 | 5 |
+| 100-16 | Ben Bukowski | 32 |  |  |  | 9 |  | 22 |  |  |  | 1 |
+| 100-19 | Tess Whitford | 67 |  | 1 | 1 | 22 |  | 40 |  | 1 | 1 | 1 |
+| 100-20 | Victor Hernandez | 36 |  |  |  | 12 |  | 19 |  | 2 | 1 | 2 |
+| 100-21 | Leah Turner | 34 | 1 |  | 1 | 9 |  | 20 | 1 |  |  | 2 |
 | 100-23 | Harding Kain | 8 |  |  |  | 2 |  | 5 |  |  | 1 |  |
 | 100-32 | Chief John Whitford | 31 | 1 |  |  | 13 |  | 14 |  |  | 3 |  |
-| 100-66 | Dr. Ryu Matsuda | 5 |  |  |  | 2 |  | 2 |  | 1 |  |  |
+| 100-66 | Dr. Ryu Matsuda | 7 |  |  |  | 3 |  | 3 |  | 1 |  |  |
 | 100-76 | The Secretary of Defense | 4 |  |  |  | 1 |  | 2 |  |  | 1 |  |
-| 100-P1 | Korede Owolowo | 24 |  |  | 1 | 6 |  | 17 |  |  |  |  |
+| 100-P1 | Korede Owolowo | 39 |  |  | 3 | 12 |  | 23 |  | 1 |  |  |
 | 100-P2 | Leta Owolowo | 31 |  |  | 1 | 11 |  | 17 |  | 1 | 1 |  |
-| 100-P3 | Isaiah Bennett | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 100-P3 | Isaiah Bennett | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | 100-P8 | Officer Webb | 11 |  |  |  | 5 |  | 6 |  |  |  |  |
 | 100-P59 | The general on Exile Island, the one who gets the Arby's | 1 |  |  |  | 1 |  |  |  |  |  |  |
-| 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 3 | 1 |  |  | 1 |  |  |  |  | 1 |  |
+| 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 4 | 2 |  |  | 1 |  |  |  |  | 1 |  |
 | 100-P62 | The doctor who asks the soldier where it hurts | 1 |  |  |  | 1 |  |  |  |  |  |  |
 | 100-P63 | The marcher who answers Eidolon: "There" | 1 |  |  |  | 1 |  |  |  |  |  |  |
 | 100-P64 | The man dressed as a night watchman who comes out to the vessel with her | 1 |  |  |  | 1 |  |  |  |  |  |  |
@@ -36,16 +36,18 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 190-P2 | The riot police at the march | 2 | 1 |  |  | 1 |  |  |  |  |  |  |
-| 190-P31 | The people Leta brings to the courthouse steps | 2 |  |  |  | 1 |  |  |  |  |  | 1 |
+| 190-P31 | The people Leta brings to the courthouse steps | 4 |  |  |  | 2 |  |  |  |  | 1 | 1 |
 | 190-P39 | Kain's men with the truck | 1 |  |  |  | 1 |  |  |  |  |  |  |
+| 190-P40 | The medical examiner's people | 1 |  |  |  | 1 |  |  |  |  |  |  |
+| 190-P41 | The two women who walk Ahdia back up to Ruth | 1 |  |  |  | 1 |  |  |  |  |  |  |
 
 ## 195
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 195-8 | Bellatrix | 3 |  |  |  | 1 |  | 2 |  |  |  |  |
-| 195-P4 | Eidolon | 21 | 2 |  | 1 | 7 |  | 11 |  |  |  |  |
-| 195-P6 | Eidolon as a mist, what FAERIS can detect | 3 | 3 |  |  |  |  |  |  |  |  |  |
+| 195-P4 | Eidolon | 23 | 2 |  | 1 | 8 |  | 12 |  |  |  |  |
+| 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | 195-P8 | Eidolon as fog coming down the bank | 3 | 3 |  |  |  |  |  |  |  |  |  |
 
 ## 210
@@ -64,6 +66,7 @@
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 240-P8 | The van parked in the gap in the fence | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 240-P11 | The airdropped vessel Eidolon appears out of | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 240-P12 | The ambulances on the night of the march | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 240-P13 | The truck Kain sends to the street for Eidolon | 2 | 2 |  |  |  |  |  |  |  |  |  |
@@ -74,7 +77,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 250-P8 | Leta's bullhorn | 2 | 1 |  |  |  | 1 |  |  |  |  |  |
 | 250-P15 | The interface Ryu builds to Eidolon (held) | 2 | 1 |  |  |  | 1 |  |  |  |  |  |
-| 250-P16 | The remote regulator that shackles Eidolon | 2 | 1 |  |  |  | 1 |  |  |  |  |  |
+| 250-P16 | The remote regulator that shackles Eidolon | 3 | 2 |  |  |  | 1 |  |  |  |  |  |
 | 250-P20 | The headset Victor gives Leah | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 250-P21 | The empty tank in Kain's truck, the size of a man | 2 | 1 |  |  | 1 |  |  |  |  |  |  |
 
@@ -98,6 +101,7 @@
 | 330-P19 | Ryu's compass | 1 |  |  |  |  | 1 |  |  |  |  |  |
 | 330-P37 | The Secretary's page of what he was going to ask Kain for | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 330-P38 | The soldier's "medical hold" form | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 330-P39 | Leta's phone | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 340
 
@@ -129,8 +133,10 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 410-24 | Frederick Douglass Bridge | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 410-P25 | The courthouse | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 410-P37 | The river bank under the bridge | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 410-P39 | The hospital where the forty from the hall were taken | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 420
 
@@ -197,13 +203,16 @@
 | 710-P172 | Go Squad arrive at the march in style | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P173 | Moves 15 to 18 run as one unbroken night | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 710-P174 | Leah jumps off the penthouse roof in her wing suit and seems to fly out of the sky | 2 | 2 |  |  |  |  |  |  |  |  |  |
+| 710-P175 | The walk behind Leta across the city to the courthouse | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 710-P176 | The police say no officer fired | 2 | 2 |  |  |  |  |  |  |  |  |  |
 
 ## 720
 
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 720-P18 | Tess and Leta are together, and her father doesn't know | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 720-P43 | What Ruth said to make Eidolon let go | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 720-P44 | Leta has always known who Tess is | 3 | 3 |  |  |  |  |  |  |  |  |  |
+| 720-P44 | Leta has always known who Tess is | 4 | 4 |  |  |  |  |  |  |  |  |  |
 
 ## 730
 
@@ -224,6 +233,6 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 750-P17 | Ahdia's errands for the dictators, said as if they're nothing | 1 | 1 |  |  |  |  |  |  |  |  |  |
-| 750-P18 | Cruel irony: the man who wasn't indicted kills Leta | 1 | 1 |  |  |  |  |  |  |  |  |  |
+| 750-P18 | Cruel irony: the man who wasn't indicted kills Leta | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 750-P19 | "Where does it hurt?" | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | 750-P20 | "You called a taxi?" | 2 | 2 |  |  |  |  |  |  |  |  |  |

@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 266 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 268 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,21 +14,21 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 23 | 6 | 9 |
+| 100-2 | Ruth Carter | 24 | 6 | 9 |
 | 100-12 | Ahdia Bacchus | 64 | 8 | 49 |
 | 100-16 | Ben Bukowski | 14 | 1 |  |
-| 100-19 | Tess Whitford | 68 | 2 | 6 |
+| 100-19 | Tess Whitford | 69 | 2 | 6 |
 | 100-20 | Victor Hernandez | 18 | 3 | 1 |
 | 100-21 | Leah Turner | 19 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 28 | 2 | 13 |
-| 100-32 | Chief John Whitford | 13 | 1 | 1 |
+| 100-23 | Harding Kain | 29 | 2 | 13 |
+| 100-32 | Chief John Whitford | 14 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 15 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 12 | 1 | 8 |
-| 100-76 | The Secretary of Defense | 17 |  | 1 |
-| 100-P1 | Korede Owolowo | 16 | 4 | 6 |
-| 100-P2 | Leta Owolowo | 38 | 7 | 4 |
+| 100-76 | The Secretary of Defense | 18 |  | 1 |
+| 100-P1 | Korede Owolowo | 17 | 4 | 6 |
+| 100-P2 | Leta Owolowo | 39 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 5 |  | 1 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 11 |  |  |
@@ -40,7 +40,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 27 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 28 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 4 |  | 3 |
 | 180-5 | Regular police officers | 12 |  |  |
 | 180-12 | Cosmic beings | 5 |  |  |
@@ -144,13 +144,14 @@
 | 410-24 | Frederick Douglass Bridge | 3 |  |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
-| 410-P25 | The courthouse | 6 |  |  |
+| 410-P25 | The courthouse | 7 |  |  |
 | 410-P27 | The strip club where Tess works | 5 |  | 1 |
 | 410-P28 | The pool hall | 2 |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 9 |  |  |
 | 410-P34 | The secret government science facility | 2 |  |  |
 | 410-P37 | The river bank under the bridge | 2 |  |  |
 | 410-P38 | The houses above the river bank | 1 |  |  |
+| 410-P40 | The compound the squad hit, a few days after Leta's death | 1 |  |  |
 
 ## 420 Places: homes
 
@@ -187,7 +188,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 28 | 3 | 10 |
+| 510-1 | The Go Squad | 29 | 3 | 10 |
 
 ## 520 Organizations: police, military, government
 
@@ -236,7 +237,7 @@
 | 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 |  | 1 |
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
 | 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 3 |  |  |
-| 710-P153 | Webb kills Leta | 10 | 1 |  |
+| 710-P153 | Webb kills Leta | 11 | 1 |  |
 | 710-P156 | Leah sacrifices herself for Tess | 8 |  |  |
 | 710-P157 | Kain puts a hit on Tess, and the bullet disappears | 4 |  |  |
 | 710-P158 | Bourn kills Kain up close, and it's a clone | 3 |  |  |
@@ -277,6 +278,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
+| 740-29 | The Godfather | 1 |  |  |
 | 740-P2 | Nick Fury (Bourn as the stand-in) | 1 |  | 1 |
 | 740-P3 | Yasser Arafat | 1 |  |  |
 | 740-P4 | Saddam Hussein | 1 |  |  |
@@ -290,12 +292,15 @@
 |---|---|---|---|---|
 | 750-P17 | Ahdia's errands for the dictators, said as if they're nothing | 2 |  |  |
 | 750-P18 | Cruel irony: the man who wasn't indicted kills Leta | 1 |  |  |
+| 750-P21 | The "A few days later..." card | 1 |  |  |
+| 750-P22 | The reader is never in the room for the planning, only a witness | 1 |  |  |
 
 ## 810 Themes
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 810-13 | Team and chosen family | 1 |  |  |
+| 810-14 | Refusing to kill | 1 |  |  |
 | 810-16 | What if | 2 |  | 1 |
 | 810-P2 | What makes for good leadership |  | 1 |  |
 | 810-P5 | Judgement on Ahdia, passed by the scenes and not by everyone in them | 1 |  |  |
@@ -314,6 +319,7 @@
 | 920-P211 | Event: Eidolon finds the squad on the river bank, and what Ruth did last time doesn't work | 2 |  |  |
 | 920-P212 | Event: Ahdia stops everything and they walk up the hill; she goes down a street short, and Leah jumps off the roof | 3 |  |  |
 | 920-P213 | Event: Webb kills Leta; Tess takes off her mask; Leah takes the shot meant for Tess | 5 |  |  |
+| 920-P214 | Event: Korede and Tess walk behind Leta across the city, and on the courthouse steps Korede names Webb and Tess names Leta | 2 |  |  |
 
 ## Every ruling filed under Book 3
 
@@ -555,7 +561,9 @@
 - B-0954 (changed in part by B-0955): Asked whether the strip club reconciliation comes out: no. They make up there; Joe doesn't want to lose the scene. But Tess doesn't admit she's in the squad. Leta: "Is there something you want to tell me?" Tess: "I... I'm... sorry I haven't been home."
 - B-0955: Leta tells Leah and Ruth: "I want her to tell me." Where it is said is not given by Joe (players' pick: the pool hall, move 9, squad).
 - B-0956: Asked in the treatment thread 'Is that your yes on 15 to 18?': yes. Moves 15 to 18, both halves, as rewritten for one night (with Leta's last words, B-0953 to B-0955), are Joe's yes.
-- B-0957: Provisional yes to Tess's steward's answer: at first light Tess goes back up as herself and sits with Korede; when Leta is taken they walk to the courthouse, people joining; she tells Ruth on the way 'I told them to switch it off. I was sure.'; on the steps where Webb was let off, Korede says who shot her; Tess says 'Her name's Leta Owolowo. I'm Tess. She's my girlfriend.' and then Isaiah Bennett's name. The words are the steward's, not Joe's.
+- B-0957 (changed in part by B-0958): Provisional yes to Tess's steward's answer: at first light Tess goes back up as herself and sits with Korede; when Leta is taken they walk to the courthouse, people joining; she tells Ruth on the way 'I told them to switch it off. I was sure.'; on the steps where Webb was let off, Korede says who shot her; Tess says 'Her name's Leta Owolowo. I'm Tess. She's my girlfriend.' and then Isaiah Bennett's name. The words are the steward's, not Joe's.
+- B-0958: Joe takes move 19, squad as written (half 37).
+- B-0959: After a 'A few days later...' card, open on the quiet of a compound. Go Squad fierce, terrifying, dead-eyed in their focus: a wave of ninjas sweeping away guards, obstacles and heads of organizations with frightening skill, efficiency and ingenuity. The reader is never in the room for the planning, only a witness to the execution. What they take and their goals are NOT set: ask Ruth what they target in response to Leta's death. Maybe the Secretary of Defense, Chief Whitford, or both, and Kain; all three, each at the specific nerve, pressure point or leverage, at their most vulnerable. Like the end of The Godfather, but nobody is shot: each is just given a message.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
