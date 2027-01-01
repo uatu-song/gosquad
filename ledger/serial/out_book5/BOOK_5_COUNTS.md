@@ -39,9 +39,9 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 930-P33 | The 17-move game, the chess game for the whole series |  | 1 | 2 |
+| 930-P33 | The 17-move game, the chess game for the whole series |  | 1 | 3 |
 | 930-P34 | The 36-move game, Book 2's chess game |  | 1 | 2 |
-| 930-P35 | The 28-move game, Book 3's chess game |  | 1 | 2 |
+| 930-P35 | The 28-move game, Book 3's chess game |  | 1 | 1 |
 
 ## Every ruling filed under Book 5
 

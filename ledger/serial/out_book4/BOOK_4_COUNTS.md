@@ -2,7 +2,7 @@
 
 - No pages and no beats of Book 4 exist, so nothing here is a page count or a shot count.
 - Rulings coded: 7 in force, filed under Book 4. 0 replaced.
-- Filed elsewhere and naming Book 4: 6, listed below and not counted.
+- Filed elsewhere and naming Book 4: 7, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
 - Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -46,7 +46,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 1 |  | 10 |
+| 510-1 | The Go Squad | 1 | 1 | 11 |
 
 ## 530 Organizations: business, politics, crime
 
@@ -64,9 +64,9 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 930-P33 | The 17-move game, the chess game for the whole series |  | 1 | 2 |
+| 930-P33 | The 17-move game, the chess game for the whole series |  | 2 | 3 |
 | 930-P34 | The 36-move game, Book 2's chess game |  | 1 | 2 |
-| 930-P35 | The 28-move game, Book 3's chess game |  | 1 | 2 |
+| 930-P35 | The 28-move game, Book 3's chess game |  | 1 | 1 |
 
 ## Every ruling filed under Book 4
 
@@ -83,6 +83,7 @@
 - B-0339: The most important thing to foster up to the Book 4 cliffhanger where Ahdia is lost is a will-they-won't-they dynamic between Ahdia and Ryu. (Reading: 'that plotline' and 'that point' are the losing of Ahdia that ends the first half of Book 4, so this covers Books 2, 3 and the first half of Book 4.)
 - B-0340: Joe is pretty sure Book 4 (originally Book 3, before Book 2 was split) will need to be split in two, as Book 2 was. (Reading: this makes Books 4 and 5 and moves every later book up one.)
 - B-0341: Joe counts five planned books, with basic architecture for four of them in the chess games (PGNs). He did not name which games or which four. (The coordinator's reading, not Joe's words: Book 2 on the 36-move game, Book 3 on the 28-move game, Books 4 and 5 sharing the 67-move game broken at move 16; candidate PGNs in /mnt/project-files/story_engine/book3_book4_candidates/. Book 1 also has a game, so which four he means is not settled by his words.)
+- B-1060: Joe's working ASSUMPTION, in his word, not a cemented rule: Books 1, 2 and 3 metaphorically fit the first three moves of the 17-move series game (B-0077). He asked the codex thread whether they fit, and on its answer said 'That's good, because that was the assumption I was operating under'. A QUESTION ONLY, not ruled: whether Book 4, following Book 3's ending and Book 4's current plans, fits as well (move 4). Not in this ruling: which color the squad is in the series game; these messages don't say.
 - MC-0040: Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.
 - OG-0010: Funds the mini-sun behind the Book 4 rift.
 - LC-0017: Ahdia is stranded here by the end of Book 4 (Joe, as a question).
