@@ -2611,3 +2611,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** The CR-8 scene, where Ahdia transcends and faces Bellatrix again, is meant for Book 3. Where in Book 3 is not set; nothing is written yet, and Joe is to be shown where it could go first. Joe's own words on the scene are B-1040, B-1042 and B-1043 (filed under Book 2 before B-1044 took it out of Book 2).
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-BELLATRIX; amends B-1044
+
+## 2027-01-01: Ahdia burns out in Book 3 (B-1047)
+
+**Joe, verbatim:** "She burns out in book 3 and collapses. I thought I said this"
+
+**Ruled:** The burnout is in Book 3: she burns out in Book 3 and collapses. Filed as said. Which scene it is, and how it sits with Joe's earlier 'She doesn't collapse, she transcends' (B-1037), is not settled; the treatment thread is settling the scene with Joe. The coordinator's reading (not Joe's words): it is the Book 3 burnout where she collapses now, the night Leta dies.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-1045
