@@ -1553,3 +1553,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked whether the squad retreats to the island in this run, Joe: idk; the point is the island is not being used. The retreat is not set. The island should be in use in the halves.
 
 **Filed:** book-level; amends B-0912
+
+## 2026-12-31: Exile Island: how it is used through the book (B-0914)
+
+**Joe, verbatim:** "it should be a point of discussion, recurring bit, maybe the world is actually happier, but there are also power vacuums that form even bigger problems"
+
+**Ruled:** A point of discussion and a recurring bit. Maybe the world is actually happier; but power vacuums form even bigger problems.
+
+**Filed:** book-level; amends B-0913
