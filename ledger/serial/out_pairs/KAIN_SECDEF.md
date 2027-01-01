@@ -20,6 +20,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 
 - [Book 3] B-0877 (changed in part by B-0878): They have Eidolon extracted together. Joe: "I don't know make it the scene, does that break anything"
 - [Book 3] B-0878 (changed in part by B-0928): The bottled Eidolon gives the Secretary an edge; Kain bears it only to bide his time. Joe: "This gives SecDef an edge over Kain but Kain only bears it to bide his time."
+- [Book 3] B-0963: Kain's plan was to get the Secretary to do the expensive revival of Eidolon for him. Joe: "he is recalled by Kain"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

@@ -544,3 +544,5 @@ B-0960 TESS WEBB >3 | Straight after the visit to Kain she stalks him and beats 
 B-0962 WHITFORD WEBB >3 | The same night, alone, Whitford says an officer fired and it was Webb.
 B-0962 KAIN WHITFORD >3 | Whitford stands up without him.
 B-0962 TESS WEBB >3 | Kain holds up the picture of his face: "Look what they do."
+B-0963 KAIN EIDOLON >3 | Kain recalls him, and he stops attacking everyone and flies to TRIOMF.
+B-0963 KAIN SECDEF >3 | Kain's plan was to get the Secretary to do the expensive revival of Eidolon for him.

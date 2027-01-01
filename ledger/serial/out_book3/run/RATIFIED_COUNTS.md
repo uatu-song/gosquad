@@ -24,7 +24,7 @@
 | 100-P3 | Isaiah Bennett | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | 100-P8 | Officer Webb | 11 |  |  |  | 5 |  | 6 |  |  |  |  |
 | 100-P59 | The general on Exile Island, the one who gets the Arby's | 1 |  |  |  | 1 |  |  |  |  |  |  |
-| 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 4 | 2 |  |  | 1 |  |  |  |  | 1 |  |
+| 100-P61 | The soldier whose body Eidolon is put in, a dispensable grunt | 3 | 1 |  |  | 1 |  |  |  |  | 1 |  |
 | 100-P62 | The doctor who asks the soldier where it hurts | 1 |  |  |  | 1 |  |  |  |  |  |  |
 | 100-P63 | The marcher who answers Eidolon: "There" | 1 |  |  |  | 1 |  |  |  |  |  |  |
 | 100-P64 | The man dressed as a night watchman who comes out to the vessel with her | 1 |  |  |  | 1 |  |  |  |  |  |  |
@@ -46,8 +46,8 @@
 | Code | Name | Total | On the page | Mind | Relationship | Acts | Used | Knows | Setup planted | Pays off | Fact | Body |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 195-8 | Bellatrix | 3 |  |  |  | 1 |  | 2 |  |  |  |  |
-| 195-P4 | Eidolon | 23 | 2 |  | 1 | 8 |  | 12 |  |  |  |  |
-| 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 4 |  |  |  |  |  |  |  |  |  |
+| 195-P4 | Eidolon | 21 | 2 |  | 1 | 7 |  | 11 |  |  |  |  |
+| 195-P6 | Eidolon as a mist, what FAERIS can detect | 3 | 3 |  |  |  |  |  |  |  |  |  |
 | 195-P8 | Eidolon as fog coming down the bank | 3 | 3 |  |  |  |  |  |  |  |  |  |
 
 ## 210
@@ -136,7 +136,6 @@
 | 410-P25 | The courthouse | 2 | 2 |  |  |  |  |  |  |  |  |  |
 | 410-P29 | The church hall where Leta thanks the marchers | 1 | 1 |  |  |  |  |  |  |  |  |  |
 | 410-P37 | The river bank under the bridge | 2 | 2 |  |  |  |  |  |  |  |  |  |
-| 410-P39 | The hospital where the forty from the hall were taken | 1 | 1 |  |  |  |  |  |  |  |  |  |
 
 ## 420
 

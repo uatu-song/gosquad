@@ -1665,7 +1665,7 @@ Story time T5.2920.122 (on the timeline). Ratified by Joe on 2027-01-01, moves 1
 
 ## Move 18, villains: ratified
 
-Story time T5.2920.124 (on the timeline). Ratified by Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: an army of police in riot gear, "No live ammunition," Webb as one of many, without empathy, kills Leta with Korede there, the cruel irony of it, Tess takes off her mask to hold Leta and wails, and only Korede sees (B-0921 to B-0927), Leta's last words to Tess (B-0953), and Leah seems to fly out of the sky and takes the hit for Tess (B-0893, B-0952). The players' picks, which Joe accepted with the whole: Whitford sending the police in to keep Kain's men out, Webb keeping his live rounds, the black hiding Tess's face, Leta saying Isaiah's name when Webb shoots her, Korede putting the mask back on Tess, Ben and Victor getting there just too late, Korede staying, and Webb never knowing what he hit; the same minute, at the hall.
+Story time T5.2920.124 (on the timeline). Ratified WAITING ON A CHANGE: Joe has ruled that Kain recalls Eidolon, who flies to TRIOMF (B-0963), so a few sentences are being rewritten on Joe's word. By Joe on 2027-01-01, moves 15 to 18 together (B-0956). What Joe ruled: an army of police in riot gear, "No live ammunition," Webb as one of many, without empathy, kills Leta with Korede there, the cruel irony of it, Tess takes off her mask to hold Leta and wails, and only Korede sees (B-0921 to B-0927), Leta's last words to Tess (B-0953), and Leah seems to fly out of the sky and takes the hit for Tess (B-0893, B-0952). The players' picks, which Joe accepted with the whole: Whitford sending the police in to keep Kain's men out, Webb keeping his live rounds, the black hiding Tess's face, Leta saying Isaiah's name when Webb shoots her, Korede putting the mask back on Tess, Ben and Victor getting there just too late, Korede staying, and Webb never knowing what he hit; the same minute, at the hall.
 
 1. Whitford's back behind the line. "I'm sending my own," says Kain. "No, sir. Mine." "Shields and hands," he tells them. "Walk them out. No live ammunition." A bag goes along the line for the magazines. One of them hands it on, and nothing goes in.
    Known by: Whitford, Kain, Webb.
@@ -1750,7 +1750,7 @@ Story time T5.2920.124 (on the timeline). Ratified by Joe on 2027-01-01, moves 1
 
 ## Move 19, squad: ratified
 
-Story time T5.2930.010 (on the timeline). Ratified by Joe on 2027-01-01 (B-0958, "Yes take it."); Joe was shown it before the small fixes after rating. What Joe took first, as the setting (B-0957): Tess's steward's answer: Tess going back up as herself and sitting with Korede, the walk to the courthouse, "I told them to switch it off. I was sure.", Korede saying who shot Leta, and "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." and then Isaiah Bennett's name; the words are the steward's. "I want her to tell me" is Joe's line (B-0955). The players' picks, which Joe accepted with the whole: Leah being at CADENS with CR-7 used on her and not waking, the examiner's building being on the square, where Eidolon goes, that Ruth tells Tess and when, Ahdia owning up with Tess and Ruth holding the remote now, Ben waiting at the bottom of the street, Korede keeping the masks out of it, everybody thinking Tess went down the hill with the rest, the van in the fence still being unlocked, and the department denying that any officer fired; first light, the same morning, five or six hours after the hall.
+Story time T5.2930.010 (on the timeline). Ratified WAITING ON A CHANGE: Joe has ruled that Kain recalls Eidolon, who flies to TRIOMF (B-0963), so sentence 6, Eidolon outside the hospital, is out and being rewritten. By Joe on 2027-01-01 (B-0958, "Yes take it."); Joe was shown it before the small fixes after rating. What Joe took first, as the setting (B-0957): Tess's steward's answer: Tess going back up as herself and sitting with Korede, the walk to the courthouse, "I told them to switch it off. I was sure.", Korede saying who shot Leta, and "Her name's Leta Owolowo. I'm Tess. She's my girlfriend." and then Isaiah Bennett's name; the words are the steward's. "I want her to tell me" is Joe's line (B-0955). The players' picks, which Joe accepted with the whole: Leah being at CADENS with CR-7 used on her and not waking, the examiner's building being on the square, where Eidolon goes, that Ruth tells Tess and when, Ahdia owning up with Tess and Ruth holding the remote now, Ben waiting at the bottom of the street, Korede keeping the masks out of it, everybody thinking Tess went down the hill with the rest, the van in the fence still being unlocked, and the department denying that any officer fired; first light, the same morning, five or six hours after the hall.
 
 1. First light. Korede's been with Leta all night, with her phone. She'd told everybody to let her know when they got in, and it keeps lighting up. "Home safe." Leah's at CADENS. Ruth got the bullet out, and she isn't waking up, and Victor won't leave her. Ryu does up Ahdia's shoes, because her hands won't.
    Known by: Korede, Ryu, Ahdia, Leah, Victor.
@@ -1762,8 +1762,8 @@ Story time T5.2930.010 (on the timeline). Ratified by Joe on 2027-01-01 (B-0958,
    Known by: Ahdia, Ben.
 5. Ahdia wipes some blood off Ruth's neck. It's Leah's. "Is she awake?" says Tess. "No. She's breathing." Then, "I told them to switch it off. I was sure." "So was I," says Ruth. Ahdia puts the remote in Ruth's hand. "My thumb."
    Known by: Tess, Ruth, Ahdia.
-6. Across the road from the hospital where they took the forty, the private's standing dead still, breathing out, and looking at the doors.
-   Known by: Eidolon.
+6. ~~Across the road from the hospital where they took the forty, the private's standing dead still, breathing out, and looking at the doors.~~
+   WITHDRAWN: Joe replaced it: Kain recalls him and he flies to TRIOMF (B-0963); being rewritten
 7. A side door shuts behind Leta, and there's nowhere left to walk to. "'I want her to tell me,'" says Ruth, in Tess's ear. "She said that, about you. I've had it since the pool hall." "Say it again," says Tess. She gets hold of Ruth's sleeve.
    Known by: Ruth, Tess.
 8. There's still a van parked in the gap in the fence. Korede tries the door, and it slides. He took the screws out of it himself. They all go through after him. Ahdia gets as far as the bottom step, and sits down. Her legs have finished.
@@ -1807,10 +1807,6 @@ Story time T5.2930.010 (on the timeline). Ratified by Joe on 2027-01-01 (B-0958,
 | 250-P16.3.b19.100.002 | The remote regulator that shackles Eidolon | On the page | Ahdia puts it in Ruth's hand | 100-2 Ruth Carter |
 | 100-12.3.b19.600.028 | Ahdia Bacchus | Acts | "My thumb." | 100-2 Ruth Carter |
 | 100-12.3.b19.500.010 | Ahdia Bacchus | Relationship | owns up without being caught | 100-2 Ruth Carter |
-| 195-P4.3.b19.600.010 | Eidolon | Acts | stands across the road, breathing out, looking at the doors | 410-P39 The hospital where the forty from the hall were taken |
-| 100-P61.3.b19.100.002 | The soldier whose body Eidolon is put in, a dispensable grunt | On the page | the body, standing dead still | 195-P4 Eidolon |
-| 195-P6.3.b19.100.005 | Eidolon as a mist, what FAERIS can detect | On the page | breathed out | 410-P39 The hospital where the forty from the hall were taken |
-| 410-P39.3.b19.100.001 | The hospital where the forty from the hall were taken | On the page | where the forty are | 190-P31 The people Leta brings to the courthouse steps |
 | 410-P25.3.b19.100.003 | The courthouse | On the page | a side door shuts behind Leta | 100-P2 Leta Owolowo |
 | 100-2.3.b19.640.003 | Ruth Carter | Pays off | tells Tess what Leta said: "'I want her to tell me.'" Kept since move 9 | 100-19 Tess Whitford |
 | 720-P44.3.b19.100.006 | Leta has always known who Tess is | On the page | Tess hears that Leta wanted it from her | 100-19 Tess Whitford |

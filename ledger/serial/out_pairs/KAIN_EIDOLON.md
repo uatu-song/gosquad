@@ -22,6 +22,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 9 from Joe's 
 - [Book 3] B-0866 (changed in part by B-0867): Gone, hunting nobody, until Kain's scientists bring him back. Joe: "yes, just start over with him"
 - [Book 3] B-0867 (changed in part by B-0870): At move 10, villains, Kain has him revived; what revives is worse, and Kain doesn't control it. Joe answered "sure" to wording put to him.
 - [Book 3] B-0877 (changed in part by B-0878): What comes back is something worse that Kain doesn't control. Joe: "I don't know make it the scene, does that break anything"
+- [Book 3] B-0963: Kain recalls him, and he stops attacking everyone and flies to TRIOMF. Joe: "he is recalled by Kain"
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

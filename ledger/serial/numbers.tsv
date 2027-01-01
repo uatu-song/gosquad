@@ -1421,6 +1421,7 @@
 710	P176	policeword		The police say no officer fired
 710	P177	squadmessage		The squad answer Leta's death: a message to each of them, and nobody shot
 710	P178	webbspoils		Beating Webb spoils the one thing the squad won
+710	P179	eidolonrecall		Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

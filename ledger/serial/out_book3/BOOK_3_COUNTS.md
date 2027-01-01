@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages of Book 3 exist. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md; what is counted here is rulings.
-- Rulings coded: 271 in force, filed under Book 3. 6 replaced.
+- Rulings coded: 272 in force, filed under Book 3. 6 replaced.
 - Filed elsewhere and naming Book 3: 26, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -21,12 +21,12 @@
 | 100-20 | Victor Hernandez | 19 | 3 | 1 |
 | 100-21 | Leah Turner | 21 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 31 | 2 | 13 |
+| 100-23 | Harding Kain | 32 | 2 | 13 |
 | 100-32 | Chief John Whitford | 16 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 15 |  | 2 |
 | 100-56 | Colonel Bentley Mack | 2 |  |  |
 | 100-66 | Dr. Ryu Matsuda | 12 | 1 | 8 |
-| 100-76 | The Secretary of Defense | 19 |  | 1 |
+| 100-76 | The Secretary of Defense | 20 |  | 1 |
 | 100-P1 | Korede Owolowo | 17 | 4 | 6 |
 | 100-P2 | Leta Owolowo | 39 | 7 | 4 |
 | 100-P3 | Isaiah Bennett | 5 |  | 1 |
@@ -41,7 +41,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 30 | 1 | 5 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 4 |  | 3 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 5 |  | 3 |
 | 180-5 | Regular police officers | 14 |  |  |
 | 180-12 | Cosmic beings | 5 |  |  |
 | 180-13 | Kain's copies | 3 |  |  |
@@ -63,7 +63,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 5 |  | 41 |
-| 195-P4 | Eidolon | 30 | 7 | 24 |
+| 195-P4 | Eidolon | 31 | 7 | 24 |
 | 195-P6 | Eidolon as a mist, what FAERIS can detect | 4 | 2 | 1 |
 | 195-P8 | Eidolon as fog coming down the bank | 1 |  |  |
 
@@ -183,6 +183,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 450-13 | Kain's mansion | 1 |  |  |
+| 450-P2 | TRIOMF headquarters, the tower at the end of the street | 1 |  |  |
 
 ## 460 Places: outside Caledonia
 
@@ -202,6 +203,12 @@
 |---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | 1 |  |  |
 | 520-5 | CADENS | 6 |  | 20 |
+
+## 530 Organizations: business, politics, crime
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 530-2 | TRIOMF | 1 |  | 4 |
 
 ## 610 Abilities: powers
 
@@ -242,14 +249,14 @@
 | 710-P78 | Leah's knee puts her out | 1 |  |  |
 | 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 |  | 1 |
 | 710-P139 | The vigil outside the courthouse | 1 |  | 1 |
-| 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 3 |  |  |
+| 710-P150 | Kain has his scientists revive Eidolon, and what revives is worse | 4 |  |  |
 | 710-P153 | Webb kills Leta | 11 | 1 |  |
 | 710-P156 | Leah sacrifices herself for Tess | 8 |  |  |
 | 710-P157 | Kain puts a hit on Tess, and the bullet disappears | 4 |  |  |
 | 710-P158 | Bourn kills Kain up close, and it's a clone | 3 |  |  |
 | 710-P159 | Ahdia brings Tess and Leta back together | 5 |  |  |
 | 710-P160 | Kain buys Leta's church hall and has it knocked down | 3 |  |  |
-| 710-P163 | Eidolon is loose | 4 |  |  |
+| 710-P163 | Eidolon is loose | 5 |  |  |
 | 710-P165 | The power vacuums left by the missing dictators | 1 |  |  |
 | 710-P167 | Tess takes off her mask when Leta dies, and Korede sees it's her | 4 |  |  |
 | 710-P168 | Tess stalks Webb as Gloom Girl and beats him nearly to death, and Ben stops her | 3 |  |  |
@@ -261,6 +268,7 @@
 | 710-P176 | The police say no officer fired | 1 |  |  |
 | 710-P177 | The squad answer Leta's death: a message to each of them, and nobody shot | 1 |  |  |
 | 710-P178 | Beating Webb spoils the one thing the squad won | 1 |  |  |
+| 710-P179 | Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan | 1 |  |  |
 
 ## 720 Story: secrets
 
@@ -281,7 +289,7 @@
 | 730-P9 | Time travel and timeline erasure |  | 2 | 7 |
 | 730-P17 | Eidolon feeds on pain as well as fear, and inflicts it | 3 |  |  |
 | 730-P18 | Webb is without empathy | 1 |  |  |
-| 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 6 |  |  |
+| 730-P19 | Eidolon's new body in Book 3, a Frankenstein of tech and biology | 7 |  |  |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
@@ -576,6 +584,7 @@
 - B-0960 (changed in part by B-0961): Yes to Ruth's steward's answer (20 the Secretary at his compound; 21 Whitford on the bridge; 22 Kain beside his tanks), with changes: Leah didn't call it on the night, she was just watching from the MCC; Ahdia was the one who typically called it. Victor is on the field. Nobody needs to be in the MCC to call it, because it is so well planned and they are all so motivated. The visit to Kain is followed by Tess stalking Webb and beating him with her bare hands (with B-0923: stopped by Ben).
 - B-0961: Asked whether Leah talking to them and calling the holds on the night of the march comes out: no. Joe was only saying that calling it from the MCC is not what Leah normally does (Ahdia typically called it). The night as written stands.
 - B-0962: Yes to the players' pick: the same night Webb is found, Whitford stands up alone, without Kain, and says an officer fired and it was Webb. It comes an hour after the picture of Webb's face; Kain holds the picture up ('Look what they do'). Tess has spoiled the one thing the squad won.
+- B-0963: Eidolon standing outside the hospital is out. Instead he is recalled by Kain: he inexplicably stops attacking everyone and flies (he is a machine with that capability) to TRIOMF. This was part of Kain's plan: get the Secretary of Defense to do the expensive revival of Eidolon for him. When he is recalled is not given.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
