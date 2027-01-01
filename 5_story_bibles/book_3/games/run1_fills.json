@@ -3138,8 +3138,8 @@
   "fixed": "The squad itself moves, for the first time, and takes the piece Kain and Bellatrix share. It's the right move and it comes out about even. From here on the squad is out in the open. A taking move.",
   "beat": [
    [
-    "The penthouse, Ahdia's show on. \"I'm still mad at you,\" says Victor. \"Turn it up.\" Then the news: people dancing in the street where one of them used to rule. \"See? Happy,\" says Ahdia. \"Guy at the center danced when his general went missing,\" says Victor. \"Now he's got three generals, and he can't get his mother on the phone.\" \"You took it out,\" says Ruth. \"Nobody closed. I don't know that I'd put him back.\" Ahdia turns the TV off. It's never off.",
-    "Joe: \"it should be a point of discussion, recurring bit, maybe the world is actually happier, but there are also power vacuums that form even bigger problems\".",
+    "The penthouse, Ahdia's show on. Victor: \"You're still morally dubious. Turn it up.\" Then the news: people dancing in the street where one of them used to rule. \"See? Happy,\" says Ahdia. \"Guy at the center danced when his general went missing,\" says Victor. \"Now he's got three generals, and he can't get his mother on the phone.\" \"You took it out,\" says Ruth. \"Nobody closed. I don't know that I'd put him back.\" Ahdia turns the TV off. It's never off.",
+    "Joe: \"it should be a point of discussion, recurring bit, maybe the world is actually happier, but there are also power vacuums that form even bigger problems\". Victor's line is Joe's.",
     [
      "Ruth",
      "Ben",
@@ -3257,7 +3257,8 @@
    "\"ask ahdia where the location is\"",
    "\"ok the docks it is\"",
    "\"my point is it's not being used\"",
-   "\"it should be a point of discussion, recurring bit, maybe the world is actually happier, but there are also power vacuums that form even bigger problems\""
+   "\"it should be a point of discussion, recurring bit, maybe the world is actually happier, but there are also power vacuums that form even bigger problems\"",
+   "\"You're still morally dubious. Turn it up.\""
   ],
   "open": [],
   "later": []
@@ -3281,14 +3282,14 @@
     ]
    ],
    [
-    "\"Masks, at the docks. Shut the bridge, John. And keep your people off my lot.\" Whitford has already shut it. \"Yes, sir,\" he says. He doesn't say who he's standing with. He doesn't cut the strapping. He leaves one officer, and goes after the masks.",
+    "\"Masks, at the docks. Shut the bridge, John. And keep your people off my lot.\" Whitford has already shut it. \"Yes, sir,\" he says. His hand's in his pocket, on the casing. \"Which one of you,\" he says to the one in the strapping, and stops. If he's told, he'll have to do something about it. He doesn't cut the strapping. He leaves one officer, and goes after the masks.",
     "Insight a little low: he decides which one is real, and it's a guess. The slip: he walks away from the one who'd have talked.",
     [
      "Whitford"
     ]
    ],
    [
-    "The van's halfway over the Frederick Douglass Bridge when both ends light up. \"That's both ends,\" says a voice, a long way off, through a bullhorn. \"Lights off, Leah,\" says Ruth. \"Don't brake hard.\" She counts six of them by touch. \"Nobody's out of this van till I say. We're still walking out.\" \"That's Leta's,\" says Tess. She means the bullhorn.",
+    "The van's halfway over the Frederick Douglass Bridge, with Ahdia turned round watching the lights on the lot where they left him, when both ends light up. \"That's both ends,\" says a voice, a long way off, through a bullhorn. \"Lights off, Leah,\" says Ruth. \"Don't brake hard.\" She counts six of them by touch. \"Nobody's out of this van till I say. We're still walking out.\" \"That's Leta's,\" says Tess. She means the bullhorn.",
     "Luck high. The board: it lands right beside them.",
     [
      "Ruth",
@@ -3337,7 +3338,7 @@
    ],
    [
     "What the move is for",
-    "Whitford's piece is right on top of the flag and the squad must answer it before anything else. The flag steps away. It is a bad move for the squad (-10.6), their worst so far. Right after, Bellatrix and Eidolon's piece comes at the flag too, and that one is strong for the villains."
+    "Whitford's piece is right on top of the flag and the squad must answer it before anything else. The flag steps away. It is a bad move for the squad (-10.6), their worst so far. Right after, Bellatrix and Eidolon's piece comes at the flag too, and that one is strong for the villains. At move 15 Ahdia could have stopped the whole street and didn't, because of the phones, so this half has to say what she does on the bridge."
    ],
    [
     "Where each was last",

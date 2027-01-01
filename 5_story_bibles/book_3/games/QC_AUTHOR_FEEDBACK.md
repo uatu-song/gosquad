@@ -181,3 +181,9 @@ Joe (10:10 PM, B-0914): "it should be a point of discussion, recurring bit, mayb
 Learn: the island comes back as talk, again and again, and it cuts both ways: "maybe" a happier world, and power vacuums with "even bigger problems". Characters argue it; nobody settles it.
 Joe (10:11 PM, B-0915): "Judgement on Ahdia should constantly be passed but not judgementally from everyone, just in messaging of the scenes and themes itself"
 Learn: the book keeps weighing what Ahdia did, but not by having every character tell her off. The scenes and what they are about carry it.
+
+## Move 16, squad, Victor's line (Joe, Dec 31 2026, 10:14 PM, B-0916)
+"I'm still mad at you. Turn it up." change it to "You're still morally dubious. Turn it up."
+Learn: Joe's line. The judgement on Ahdia is said plainly and lightly, and he still wants to watch.
+Joe (10:15 PM, B-0917): "Ahdia should casually say stuff like, I'll be right back, I have to translocate dvd's and arby's to [dictator]. good behavior, I can't let him down. it's a whole thing.""
+Learn: Ahdia treats running the island as a chore she's behind on, out loud, in the middle of other things. Rewards for good behavior, by translocating. "[dictator]" is Joe's blank: which one is not set.
