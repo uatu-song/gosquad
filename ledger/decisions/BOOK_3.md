@@ -2395,3 +2395,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** The squad wear CADENS battle suits and arrive in formation by wingsuit. Joe has not said at which point of move 24 they arrive.
 
 **Filed:** book-level; amends B-1007
+
+## 2027-01-01: the final confrontation: the squad's arrival (B-1012)
+
+**Joe, verbatim:** "Their arrival--crop dusting the crowd with smoke, their signature, in a circle that obscures everyone in a donut, finishing with the team landing coordinated, hero pose in the center, ready to go."
+
+**Ruled:** The squad crop-dust the crowd with smoke, their signature, in a circle that obscures everyone in a donut, and finish by landing coordinated in a hero pose in the center, ready to go.
+
+**Filed:** book-level; amends B-1011

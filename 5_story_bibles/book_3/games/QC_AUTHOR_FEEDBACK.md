@@ -438,3 +438,6 @@ Learn: the squad works in pairs; a silent stare in front while the move happens 
 
 On move 24, squad. Joe (Jan 1, 11:29 AM, B-1011): "CADENS battle suits. They arrive in formation by wingsuit."
 Learn: the squad's entrances are staged and uniform; ask when, not how.
+
+Joe (Jan 1, 11:30 AM, B-1012): "Their arrival--crop dusting the crowd with smoke, their signature, in a circle that obscures everyone in a donut, finishing with the team landing coordinated, hero pose in the center, ready to go."
+Learn: the smoke is the squad's signature; the arrival is a staged picture.
