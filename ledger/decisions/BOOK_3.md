@@ -1209,3 +1209,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Asked whether Eidolon is gone, hunting nobody, from the lab fire until Kain's scientists bring him back: yes, start over with him. So he is not in the Book 3 run before the revival. The villains' halves at moves 5, 6 and 8 that had him hunting (club door, derby rink, father and hammer, with or without pain) are out; other villains who share those pieces take those moves. The dice and board stand (B-0746). When the revival falls is not yet said.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0865
+
+## 2026-12-31: Move 10, villains: Kain has Eidolon revived (B-0867)
+
+**Joe, verbatim:** "sure"
+
+**Ruled:** Asked whether having Eidolon revived is what Kain does at move 10, villains (10...Bg4, Kain's first move in the book): sure. So move 10, villains is Kain getting his scientists to revive Eidolon, maybe because the poll numbers aren't climbing like they used to; what revives is something else, something worse, and he doesn't control it (B-0865).
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-EIDOLON; amends B-0866
