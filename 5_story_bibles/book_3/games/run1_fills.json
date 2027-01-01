@@ -3682,9 +3682,10 @@
     ]
    ],
    [
-    "There's a skating pad under Tess's hand. \"She's at home,\" says Tess. \"She's at home.\" The black's getting thinner. Korede finds the mask and pulls it down over Tess's face, and holds it there.",
-    "Korede knows who Tess is, and covers her up.",
+    "There's a skating pad under Tess's hand. \"She's at home,\" says Tess. \"She's at home.\" Out behind the police the one in gray shuts his mouth, and goes straight up, with his face still turned to the hall. The black's getting thinner. Korede finds the mask and pulls it down over Tess's face, and holds it there.",
+    "Joe: \"Eidolon inexplicably stops attacking everyone and flies\". Korede knows who Tess is, and covers her up.",
     [
+     "Eidolon",
      "Tess",
      "Korede"
     ]
@@ -3790,10 +3791,10 @@
     ]
    ],
    [
-    "Across the road from the hospital where they took the forty, the private's standing dead still, breathing out, and looking at the doors.",
-    "He goes where people hurt.",
+    "Ruth's watching the crowd for anybody who flinches. Nobody does. He isn't here. The old man saw something go straight up last night, he says, like a firework, and it didn't go off.",
+    "Joe: \"Eidolon inexplicably stops attacking everyone and flies\".",
     [
-     "Eidolon"
+     "Ruth"
     ]
    ],
    [
@@ -3897,16 +3898,17 @@
     ]
    ],
    [
-    "Everybody's looking at the chief, so nobody's looking at the Secretary. He sends back the car to the airport. Two people in hard hats collect the pod off the lot. The parachute isn't on their list.",
+    "Everybody's looking at the chief, so nobody's looking at the Secretary. He sends back the car to the airport. His soldier's gone, and he doesn't know who's got him. Two people in hard hats collect the pod off the lot. The parachute isn't on their list.",
     "Notice a little low.",
     [
      "Secretary of Defense"
     ]
    ],
    [
-    "There's a young man outside the hospital, with a blanket round him that covers the machinery, and people take him for a soldier who's been posted there. By evening he hasn't moved his feet. What comes off him has got so thin that nobody can see it, and it's going in under the doors.",
-    "The players' pick.",
+    "Under TRIOMF there's a young man in gray, with machinery in him and a plate on his back. Kain raps a radio with his ring. \"Enough.\" He only had to do it once. \"I told him go ahead,\" he tells Reed. \"Look what he bought me.\" He points at the far room. The young man goes when he feels like it.",
+    "Joe: \"this was part of Kain's plan: to get SecDef do the expensive revival of Eidolon for him\".",
     [
+     "Kain",
      "Eidolon"
     ]
    ],
@@ -3923,8 +3925,8 @@
     []
    ]
   ],
-  "rests_on": "Tess on the steps. The list, and \"No live ammunition.\" The pod. The hospital.",
-  "rests_why": "Moves 11, 15 and 18, villains' side and squad's; move 19, squad.",
+  "rests_on": "Tess on the steps. The list, and \"No live ammunition.\" The pod. \"Enough,\" and \"Go ahead.\"",
+  "rests_why": "Moves 10, 15, 18 and 19.",
   "honors_to": "All three men are still in town, and somebody's got the parachute.",
   "honors_to_why": "The board: the king has stepped into line with the squad's piece.",
   "present": [
@@ -3933,7 +3935,9 @@
    "the lawyer",
    "the two in hard hats"
   ],
-  "rulings": [],
+  "rulings": [
+   "\"he is recalled by Kain\""
+  ],
   "open": [],
   "later": []
  },
@@ -3973,11 +3977,10 @@
     ]
    ],
    [
-    "One guard's in the laundry doorway, on the phone to his wife. She's a nurse at the hospital. Nothing they give anybody's working, and people who come to visit end up in a bed, and there's a soldier outside. Ben knows who that is. He lets them finish.",
-    "Timing low. Nobody's dealt with Eidolon.",
+    "One guard's in the laundry doorway, on the phone to his wife. She's just got up. Ben stands in the dark behind him and lets them finish.",
+    "Timing low. Nerve a little high.",
     [
-     "Ben",
-     "Eidolon"
+     "Ben"
     ]
    ],
    [
@@ -4013,11 +4016,12 @@
     ]
    ],
    [
-    "Going home over the roofs, Ben tells Ruth about the hospital. She stops. Then she goes on, the way they were going.",
-    "The players' pick.",
+    "Going home over the roofs, Ben gets level with Ruth, and looks at her. \"Later,\" he says. Tess is out in front by herself, going very fast.",
+    "Regard for Tess low.",
     [
      "Ben",
-     "Ruth"
+     "Ruth",
+     "Tess"
     ]
    ]
   ],
