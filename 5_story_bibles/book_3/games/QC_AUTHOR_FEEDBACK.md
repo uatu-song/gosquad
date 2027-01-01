@@ -319,3 +319,32 @@ A moment as she's walking away. "That's right, run home to your little gang, the
 She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "You think I'm Go Squad? If you say so. What I say won't matter if you believe that. But I will tell you where you can go squat." She walks away with her middle finger up over her shoulder.
 Learn: Joe's own answer to an accusation of being Go Squad is a shrug and a joke from the character, in the open; she neither denies nor confirms.
 Asked who shouts it, Kain or somebody in his crowd. Joe (Jan 1, 9:39 AM, B-0970): "Kain"
+
+Shown move 23, villains with Bellatrix coming close to Korede on the steps in place of her phone call. Joe (Jan 1, 10:04 AM, B-0971 to B-0973):
+less is more for this: 1) before I forget, Stop humanizing Eidolon. He's not brooding, he's not standing idle. He's not fucking folding laundry. Do better. 2) Korede is not there. He wouldn't stand in the middle of a hostile crowd at this time. Ruth is different. 3) At the end of whatever Kain's doing, transition to a YouTube stream, view counter climbing. It's a recording. then it cuts and it's Korede's face. It's his channel. He looks like he's been crying. He's the one that caught Go Squad on video at the beginning of book 2 so people are tuning in. The chat window is going nuts, people are saying his sister was the one Webb killed. After being silent for an uncomfortable amount of time. He says one thing. "Leta Owolowo." Then kills the stream.
+Learn: Eidolon is never shown idle, brooding or domestic; every beat of his is him doing what he is. Korede doesn't put himself in a hostile crowd days after his sister was killed; his place is his channel. Less is more.
+
+Straight after the note on Korede's stream. Joe (Jan 1, 10:05 AM, B-0974): "Cut to the city marching in force, holding signs that say Leta Owolowo next to signs holding the name Isaiah Bennett"
+
+Continuing the march. Joe (Jan 1, 10:06 AM, B-0975): "The new leader of the movement, random unnamed citizen, stops the march, tells them this is the time to get off the march because anyone going forward will likely be arrested, risk injury, maybe death. Unlike book 1, nobody leaves."
+Learn: the movement goes on without a named leader; the payoff is a rhyme with an earlier book, turned over.
+
+Unprompted, for later. Joe (Jan 1, 10:08 AM, B-0976): "While they're working, we need to add in the polish stage, scenes of Kain doing politickin', more scenes with Reed as his campaign manager, just one or two scenes that are set around campaigning and anti go squad propaganda, maybe suggesting he's been in and out of Caledonia, just because it's a national thing, so he can't just stay in Caledonia the whole time. Nothing to do now, this is to plan in during treatment polish"
+
+Shown the players' list of 14 beats that humanize Eidolon, with each changed so he is always already at someone. Joe (Jan 1, 10:11 AM, B-0977): "If anything, we can keep his humanity characterized not by Eidolon, but by the soldier they did this to. Ben started it with who's your sergeant, son? And that could cause the slightest crack in the eidolon possession"
+Learn: two things are in that body. Eidolon is never human. The soldier is, and a human beat is allowed only when it is plainly the soldier coming through, by the slightest crack.
+
+While the Eidolon list is redone. Joe (Jan 1, 10:12 AM, B-0978): "The regulator has been destroyed but Kain has a way to recall and control eidolon thanks to Bellatrix. Do with that what you can. We'll keep workshopping it."
+
+Joe (Jan 1, 10:13 AM, B-0979): "Eidolon will become more and more articulate, until they speak with the eloquence from extradimensional awareness and wisdom across several books of growth."
+Learn: his few words now are the low end of a climb that takes several books; don't make him eloquent early.
+
+Joe (Jan 1, 10:15 AM, B-0980): "And remember, he's Kain's biggest weapon until the Exile Island all-screens stream. Ryu's idea, I imagine. Maybe Jericho's influence. Maybe with Bourn's enabling. Last minute idea in a desperate moment."
+Learn: nothing before the stream may weaken Eidolon as Kain's weapon; the soldier's crack and Kain's ring must not make him safer.
+
+Joe (Jan 1, 10:17 AM, B-0981): "For now, the interface allows Eidolon to communicate"
+
+On the plan's second soldier beat, where Ben says "son" again at move 22. Joe (Jan 1, 10:19 AM, B-0982), quoting "Who's your sergeant, son?": "Don't repeat this. There's plenty of ways for Ben to try to relate to a fellow soldier."
+Learn: don't make a callback by repeating a line or a word of it. Each time, a fresh thing a soldier would do or say to another soldier.
+
+Asked "Do you take this plan?" of the Eidolon plan (ring, regulator destroyed at move 15, guard under TRIOMF, the soldier twice through Ben). Joe (Jan 1, 10:19 AM, B-0983), after saying not to repeat Ben's line: "other than that, yes"

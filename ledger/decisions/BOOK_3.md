@@ -2010,3 +2010,107 @@ She turns around, hands in her hoodie pockets, Clicks her teeth and chuckles. "Y
 **Ruled:** Kain is the one who shouts "That's right, run home to your little gang, the go squad..." at her as she walks away from the steps.
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-RUTH; amends B-0969
+
+## 2027-01-01: Eidolon: how he is shown (B-0971)
+
+**Joe, verbatim:** "less is more for this: 1) before I forget, Stop humanizing Eidolon. He's not brooding, he's not standing idle. He's not fucking folding laundry. Do better."
+
+**Ruled:** Stop humanizing Eidolon. He is not brooding, not standing idle, not doing household things. Applies to every half.
+
+**Filed:** ARCS:CHR-EIDOLON
+
+## 2027-01-01: move 23: Korede at the courthouse steps (B-0972)
+
+**Joe, verbatim:** "2) Korede is not there. He wouldn't stand in the middle of a hostile crowd at this time. Ruth is different."
+
+**Ruled:** Korede is not at the courthouse steps at move 23, either half. He wouldn't stand in the middle of a hostile crowd at this time. Ruth being there is different.
+
+**Filed:** ARCS:CHR-KOREDE, ARCS:CHR-RUTH
+
+## 2027-01-01: move 23, villains: the ending (B-0973)
+
+**Joe, verbatim:** "3) At the end of whatever Kain's doing, transition to a YouTube stream, view counter climbing. It's a recording. then it cuts and it's Korede's face. It's his channel. He looks like he's been crying. He's the one that caught Go Squad on video at the beginning of book 2 so people are tuning in. The chat window is going nuts, people are saying his sister was the one Webb killed. After being silent for an uncomfortable amount of time. He says one thing. "Leta Owolowo." Then kills the stream."
+
+**Ruled:** At the end of whatever Kain is doing, it turns out to be a recording on a YouTube stream with the view counter climbing. It cuts to Korede's face on his own channel; he looks like he's been crying. People tune in because he caught Go Squad on video at the start of Book 2. The chat says his sister was the one Webb killed. After a long silence he says one thing, "Leta Owolowo.", and kills the stream.
+
+**Filed:** ARCS:CHR-KOREDE, ARCS:CHR-KAIN
+
+## 2027-01-01: move 23, villains: after Korede kills the stream (B-0974)
+
+**Joe, verbatim:** "Cut to the city marching in force, holding signs that say Leta Owolowo next to signs holding the name Isaiah Bennett"
+
+**Ruled:** After Korede says "Leta Owolowo." and kills the stream, cut to the city marching in force, with signs that say Leta Owolowo next to signs with the name Isaiah Bennett. Placed by the thread straight after the stream, since Joe sent it one minute after that note.
+
+**Filed:** ARCS:CHR-KOREDE, ARCS:CHR-LETA; amends B-0973
+
+## 2027-01-01: the march after Korede's stream: nobody leaves (B-0975)
+
+**Joe, verbatim:** "The new leader of the movement, random unnamed citizen, stops the march, tells them this is the time to get off the march because anyone going forward will likely be arrested, risk injury, maybe death. Unlike book 1, nobody leaves."
+
+**Ruled:** On the march with the two names, the new leader of the movement, a random unnamed citizen, stops it and says this is the time to get off, because anyone going forward will likely be arrested, risk injury, maybe death. Unlike Book 1, nobody leaves.
+
+**Filed:** ARCS:CHR-LETA; amends B-0974
+
+## 2027-01-01: treatment polish: Kain campaigning (B-0976)
+
+**Joe, verbatim:** "While they're working, we need to add in the polish stage, scenes of Kain doing politickin', more scenes with Reed as his campaign manager, just one or two scenes that are set around campaigning and anti go squad propaganda, maybe suggesting he's been in and out of Caledonia, just because it's a national thing, so he can't just stay in Caledonia the whole time. Nothing to do now, this is to plan in during treatment polish"
+
+**Ruled:** For the treatment polish stage, not now: one or two scenes of Kain politicking, with Reed as his campaign manager, set around campaigning and anti Go Squad propaganda, maybe suggesting he's been in and out of Caledonia because the race is national.
+
+**Filed:** ARCS:CHR-KAIN
+
+## 2027-01-01: Eidolon and the soldier: whose humanity (B-0977)
+
+**Joe, verbatim:** "If anything, we can keep his humanity characterized not by Eidolon, but by the soldier they did this to. Ben started it with who's your sergeant, son? And that could cause the slightest crack in the eidolon possession"
+
+**Ruled:** Any humanity in that body is the soldier's, the one they did this to, never Eidolon's. Ben started it with "Who's your sergeant, son?" (move 17, villains), and that could cause the slightest crack in the Eidolon possession.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BEN; amends B-0971
+
+## 2027-01-01: Eidolon: the regulator, and Kain's hold on him (B-0978)
+
+**Joe, verbatim:** "The regulator has been destroyed but Kain has a way to recall and control eidolon thanks to Bellatrix. Do with that what you can. We'll keep workshopping it."
+
+**Ruled:** The regulator has been destroyed. Kain has a way to recall and control Eidolon, thanks to Bellatrix. Still being workshopped.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN; amends B-0963
+
+## 2027-01-01: Eidolon: speech across the series (B-0979)
+
+**Joe, verbatim:** "Eidolon will become more and more articulate, until they speak with the eloquence from extradimensional awareness and wisdom across several books of growth."
+
+**Ruled:** Series arc, stated during Book 3: Eidolon becomes more and more articulate over several books, until he speaks with the eloquence of extradimensional awareness and wisdom. (Joe wrote 'they' here; B-0511-era ruling has Eidolon as he.)
+
+**Filed:** ARCS:CHR-EIDOLON
+
+## 2027-01-01: Eidolon is Kain's biggest weapon until the Exile Island stream (B-0980)
+
+**Joe, verbatim:** "And remember, he's Kain's biggest weapon until the Exile Island all-screens stream. Ryu's idea, I imagine. Maybe Jericho's influence. Maybe with Bourn's enabling. Last minute idea in a desperate moment."
+
+**Ruled:** Eidolon is Kain's biggest weapon until the Exile Island all-screens stream (B-0168). Joe imagines the stream as Ryu's idea, maybe with Jericho's influence, maybe with Bourn's enabling: a last minute idea in a desperate moment. The three names are Joe's 'I imagine' and 'maybe', not settled.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN
+
+## 2027-01-01: Eidolon: how he communicates for now (B-0981)
+
+**Joe, verbatim:** "For now, the interface allows Eidolon to communicate"
+
+**Ruled:** For now, Ryu's interface is what allows Eidolon to communicate (B-0935). 'For now' sits against B-0979: later in the series he grows articulate.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0979
+
+## 2027-01-01: Ben and the soldier: no repeated line (B-0982)
+
+**Joe, verbatim:** "Don't repeat this. There's plenty of ways for Ben to try to relate to a fellow soldier."
+
+**Ruled:** Said of "Who's your sergeant, son?": don't repeat it. When Ben reaches the soldier again he does it another way; there are plenty of ways for Ben to try to relate to a fellow soldier.
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-EIDOLON; amends B-0977
+
+## 2027-01-01: the Eidolon plan: taken (B-0983)
+
+**Joe, verbatim:** "other than that, yes"
+
+**Ruled:** Joe takes the Eidolon plan in notes/EIDOLON_HUMANIZED_BEATS.md as shown to him at 10:17 AM, other than Ben repeating his line (B-0982): Kain controls Eidolon by his ring, which came with Bellatrix's gift in Book 2 (new for Book 2); Eidolon destroys the regulator himself at move 15, squad; under TRIOMF he is Kain's guard and the squad must get past him at move 22, with Ruth holding Kain's ring hand; the soldier shows twice, both from Ben, never speaks, and it doesn't grow; his lines run 'Where does it hurt?', 'There.', 'The one who shot her wasn't afraid.' The taken halves from move 15 on are to be rewritten on it.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-KAIN, ARCS:CHR-BEN; amends B-0978
