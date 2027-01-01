@@ -31,7 +31,7 @@ On record between the two themselves: 3 lines from Book 1's pages, 7 from Joe's 
 - [Book 3] B-1039: Ahdia burning out is exactly what Bellatrix has been plotting and pushing for the whole trilogy. Joe: "Ahdia burning out is EXACTLY what Bellatrix has been plotting/pushing for the whole trilogy."
 - [Book 2] B-1040 (changed in part by B-1041): She comes face to face with Bellatrix again when she transcends, and the CR-8 pulls her back to Earth. Joe: "We need to seed something here. I meant to add this somewhere, but it's a play on book 1. She has another auto injector but it's not CR-7. It's Ryu's improvement on it, CR-8 (a play on the word create). And instead of se..."
 - [Book 2] B-1041 (changed in part by B-1042): Bellatrix has been waiting for her, and the doors shut until the only way left is toward her; Bellatrix reaches for her and misses (the treatment thread's words, taken by Joe). Joe answered "Put it in" to wording put to him.
-- [Book 2] B-1042: When Ahdia is pulled back, Bellatrix is confused. Joe: "I assume you mean Bellatrix is confused. The reader should be as well, and only get reminded by the reveal of the auto-injector in the leg. Also, Ahdia should be wearing her brother's battlesuit like she was at the end o..."
+- [Book 2] B-1042 (changed in part by B-1043): When Ahdia is pulled back, Bellatrix is confused. Joe: "I assume you mean Bellatrix is confused. The reader should be as well, and only get reminded by the reveal of the auto-injector in the leg. Also, Ahdia should be wearing her brother's battlesuit like she was at the end o..."
 
 ## The old 19-chapter Book 2 draft, since set aside
 

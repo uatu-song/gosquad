@@ -1440,7 +1440,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2010.085** Ahdia injects CR-8, transcends, comes face to face with Bellatrix and is pulled back to the hall floor (920-P265; ruled)
 - Placed by: after the rewind and before the shot that holds (B-1041), which is the treatment thread's order, taken by Joe; it takes a minute; not in the draft shots
-- Rulings: B-1037, B-1038, B-1040, B-1041, B-1042
+- Rulings: B-1037, B-1038, B-1040, B-1041, B-1042, B-1043
 - Part of it, off the page: Ahdia Bacchus, Bellatrix
 
 **T5.2010.090** She runs for the stage; Ben turns to the noise (920-P46; before/after only; Book 2 first draft, not ratified)

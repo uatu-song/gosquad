@@ -73,7 +73,7 @@ e r_enemysplit T5.2110.121~2899.931 span | The Secretary of Defense and Whitford
 e r_primehelps T5.2110.2135~2899.9924 span | The squad suddenly have all their powers at the truck and stop it together; they think Ahdia is back, and it is Ahdia Prime, whom nobody sees | after the run; our Ahdia never got out of bed; no beats yet
  b B-0532 B-0533 B-0535 B-0536 B-0659 B-0660 B-0663
 e r_transcend2 T5.2010.085 ruled | Ahdia injects CR-8, transcends, comes face to face with Bellatrix and is pulled back to the hall floor | after the rewind and before the shot that holds (B-1041), which is the treatment thread's order, taken by Joe; it takes a minute; not in the draft shots
- b B-1037 B-1038 B-1040 B-1041 B-1042
+ b B-1037 B-1038 B-1040 B-1041 B-1042 B-1043
  w ahdia,bellatrix
 e r_primeatshooting T5.2010.061~2010.099 span | Ahdia Prime is present where Geneva is shot | no ratified beat shows her there
  b B-0536

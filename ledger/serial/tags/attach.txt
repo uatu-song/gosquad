@@ -197,3 +197,4 @@ B-1039 transcend ahdia bellatrix bellatrixplot
 B-1040 cr8 cr8saves transcend transcend2 cr7 ahdia ryu bellatrix genevashot
 B-1041 cr8 cr8saves transcend transcend2 ahdia ryu bellatrix genevashot rewind treatment penthouse
 B-1042 cr8 cr8saves transcend transcend2 ahdia bellatrix armor1 firas -battlesuits
+B-1043 armor1 hoodie ahdia firas transcend2 -battlesuits
