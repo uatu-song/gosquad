@@ -1,8 +1,8 @@
 # Book 3, actual run. Move 15, squad: 15. axb6 (Ahdia, with Tess and Leta; they take the Secretary and Eidolon's piece)
 
-File numbers count halves. Earlier: `QC_RUN1_MOVE_27.md` is move 14, squad (the church, that afternoon); `QC_RUN1_MOVE_28.md` is move 14, villains (the Secretary's call to Bourn); `QC_RUN1_MOVE_20.md` is move 10, villains (the canister); `QC_RUN1_MOVE_18.md` is move 9, villains (the fence).
+File numbers count halves. Earlier: `QC_RUN1_MOVE_27.md` is move 14, squad (the church, that afternoon); `QC_RUN1_MOVE_28.md` is move 14, villains (the Secretary gets Ryu's interface, that same evening); `QC_RUN1_MOVE_20.md` is move 10, villains (he's carried off as a liquid); `QC_RUN1_MOVE_18.md` is move 9, villains (the fence).
 
-**When:** that night, still at the church.
+**When:** that night, past midnight, still at the church.
 
 ## The board
 White's a2 pawn takes the black f8 bishop on b6. That's the piece the Secretary and Eidolon share, chased since move 5 and cornered since move 14. It's the best move on the board, the squad's best single gain so far (+13.4 on a win-chance scale), and the first thing bigger than a pawn they've taken from that side. A taking move. Leads to: the piece that took it is taken straight back, next half. Ahdia acts; the dice are hers.
@@ -13,58 +13,69 @@ Nerve very high (+10). Luck high (+4). Skill a little low (-3). Charisma a littl
 ## The author's words
 "Ahdia Tess and Leta are on a streak together seemingly"
 "okay so I assume it's the same location"
-Asked what they take from the Secretary: "whatever he was using to shackle eidolon"
-Asked "So Eidolon is loose from this move on?": "why not"
+What they take from the Secretary: "whatever he was using to shackle eidolon". Is he loose from here on: "why not"
+"Eidolon didn't work as a gas entity before. He won't work now, either. He has to be embodied."
+"I think some kind of Frankenstein of tech and biology". A living soldier: "Yeah, I think so... for now, just a grunt dispensible."
+"The interface Ryu invented also being used so that Eidolon now speaks. It's shocking, not least of which SecDef was able to get his hands on the tech."
+"instead of canister of gas, an airdropped vessel that eidolon appears out of. very dramatic."
+The shackle: "Some kind of remote device, regulator of some kind"
+The mistake: "the fumble should something non-mechanical, but in strategy."
+"the logic can be that "It's Eidolon. He's not... this isn't really him. He's not bad, he's being controlled." The logic is that if they just do what they did last time, he'll chill out. This is not the same entity. This one has tasted fire and pain."
+Who says it: "Tess is the most likely one because Ahdia wasn't there"
 
 ## The story reading
-- **Who and where:** Ahdia, Tess, Leta, Korede, and hundreds of marchers in the street in front of the church. A guard from the Secretary's fence, in a plain coat. Then the Secretary, at his window at police headquarters.
-- **Want:** the Secretary wants the street empty. Ahdia wants whatever that man is doing to stop.
-- **Does:** she walks up to him and takes it out of his hand.
+- **Who and where:** first, a room behind the gate with no sign. Then Ahdia, Tess, Leta, Korede and hundreds of marchers in the street in front of the church hall. Two of the Secretary's people, dressed as night watchmen. Eidolon, in a soldier. Last, the Secretary.
+- **Want:** the Secretary wants the street empty. Tess and Ahdia want to get somebody off a leash.
+- **Does:** they take the leash away.
 
 **How it lands**
-  1. Hundreds of people, and nobody going home. The ones who'd been at the courthouse fence have been walking over since dark. A polite man in a plain coat walks out to the middle of the street. He's one of the guards from the courthouse fence. He's carrying the canister by a handle. It's steel, with a valve and a gauge on top, and the closer he gets to the crowd the higher the needle goes.
-  2. He opens the valve, and starts counting under his breath. What comes out is black, and thin as smoke, and it goes along the ground. He's been told sixty, and not to let go whatever his hand feels like. It feels like it's burning.
-  3. The woman nearest him grabs her wrist. Then the man behind her grabs his back. Then the next one, and the next. Everybody's taking hold of the place that was already sore. Then they start to run.
-  4. Ahdia's rib has her bent over on the bricks. She could stop the whole street. There are phones everywhere. She gets up and walks, against everybody leaving. "Get them back," she says to Tess, without looking round. Tess is already doing it. "Stay there," she tells Leta.
-  5. Leta goes the other way, into the people running. This afternoon she didn't know where to tell them to go. She gets out in front of them and walks, so they have to slow down. "Walk. Don't run, walk. Up on the curb. Hold on to somebody." Her hands are skinned from the bricks, and they're on fire.
-  6. Tess sends Korede ahead with the kids, and takes the rest up the side street at her own pace. A man's holding a knee that nobody touched. She's seen this before. At the march it was fear. It turned up what people already had.
-  7. Ahdia puts her hand on the handle, next to the man's hand. She doesn't pull. It hurts, and she stays. "What happens at sixty?" He's at forty-one. He doesn't know. "Then give it to me." He lets go.
-  8. She turns the valve to shut it, and she turns it the wrong way. It opens all the way. By the time she's got it back, the needle's lying on zero.
-  9. Her rib stops hurting, all at once. All round her people are still bent over, and she's looking at the gauge. She gets a whole breath, the first one since this afternoon. "It's empty," she says. "It's done." The phones are only now coming back up. Everybody who'd been filming had a hand that hurt.
-  10. "I don't do 'stay there,'" says Leta. The man has gone, with nothing in his hands, and they're all still here. She puts the key in her pocket.
-  11. Tess drops her hoodie over the thing before the phones get close. She wants Ruth to look at it tonight. All she says in front of Leta is that it shouldn't stay in the street. She's looking at people's feet. There's the last of something black round their shoes, and then she can't see it. "Where'd it go?" Nobody answers her. Once Leta's over with Korede, she says it low. "That was like the march. I'm not sure. I'm telling you anyway." "It stopped," says Ahdia. "I felt it stop."
-  12. At police headquarters the Secretary stands at a dark window with the phone. "Did it work?" That's before he asks who took it. Three women, the man thinks. "Does anybody know it was ours? No. Then it wasn't." He puts the phone down. He had one thing over Kain this morning. He's still at the window when it gets light.
-  13. It's late when the street lets go. Some of them have a long walk. It's been lying low among their feet all this time, too thin to see, and when they leave, it leaves with them. A man who was only ever frightened is limping, and he can't say when he hurt his leg.
+  1. A private volunteered for a medical study, and they put the black water into his arm. By morning he'd stopped answering to his name. The form says "medical hold." Machines built into him keep him going, and somebody asks him the same question every day. Tonight they bolt a steel plate between his shoulders. It has two glass discs on it, and a toolbox handle. It's meant to have a drone at each end, and they haven't got one. It turns out the machines in the private will do. "Where does it hurt?" says the doctor. "Where does it hurt?" says the private. It's his own voice. His mouth's a little behind it.
+  2. Past midnight there are hundreds of people in the street in front of the hall, and both ends are blocked with them. The ones who'd been at the courthouse fence have been walking over since dark. Something comes down out of the dark with no engine and no lights. It's a parachute. Under it there's a steel pod the size of a small car, and it lands in the bricks by the loose wall, on the one patch of ground that's empty. Tess emptied it this afternoon. Two people in hard hats and watchmen's jackets walk out to it, a woman and a man, as if they'd been waiting.
+  3. It opens. There's a young man standing in it, in gray, with machinery built into him. He doesn't move. His eyes go from face to face, asking. Everybody's got a phone up. Somebody in the front says, "Are you all right, son?"
+  4. He breathes out, and it's black. It doesn't rise. It pours down him and along the ground, and it gets too thin to see, and it keeps going. The first three rows grab wherever they're already sore. The fourth row feels nothing. You could draw a line between them.
+  5. He looks at the man who spoke. "Where does it hurt?" It's a nice voice. The man's hand goes to his side. "There," he says. He's actually telling him. All the black on the ground goes to the man's side.
+  6. Leta gets the man by the coat and hands him back, and then the next one. She's seen where it stops. "It stops there! Get behind it!" She packs them in behind the third row, as many as she can reach. Her hands are raw from the bricks, and they're on fire.
+  7. He tries for the fourth row. He jerks, as if something burned him. He tries again. Every time it burns him, and every time he tries again. The woman in the hard hat has what looks like a site radio. She isn't talking into it. Her thumb's white. She's got it turned down as far as it goes, and she's had it there since he opened his mouth.
+  8. The whole street's looking at him. The woman's looking at her own hand, and Tess sees that. She sees the thumb go, and she sees him jerk. His eyes come round to her, and he's a kid on a leash. She sends Korede to the back. "It's Eidolon," she says to Ahdia, low. "He's not... this isn't really him. He's not bad, he's being controlled."
+  9. Ahdia slept through the last time. "You're sure?" "I was there. Nobody fought him, and he let go. Get that off him, and he'll chill out." It was Ruth he let go for. "I should ring her," says Tess. They both look at the third row, and some of them are on their knees. She doesn't ring. The thumb moves, and he jerks. Ahdia sees it now too. She could stop the whole street. There are phones everywhere, and this afternoon Kain reminded her that he's asked her twice what she is. She gets up and walks.
+  10. "Sir, I need you on the curb." Tess has her hand flat on the other watchman's chest, and she uses the voice from the door. She walks him backward. On film it's a girl asking a man to move.
+  11. Leta's heard "he's being controlled," and it fits what she saw. She walks out of the row toward him, with her palms up. "Hey. Look at me. It hurts here." "Leta, don't," says Ahdia. He looks. So does the woman.
+  12. Ahdia comes up bent over her rib, and she isn't acting. It's thirty feet, and it takes her too long. She puts a hand out. The woman's dressed as a watchman, so she has to take it. Ahdia closes both of hers round the radio. "They're all filming you," she says, low. The woman looks at the switch. They tried him twice tonight. Both times they switched it off, and both times he fell down. She lets go.
+  13. Ahdia switches it off. It takes her one second. "Hey," she tells him. "I've got it. It's off. You can let go now."
+  14. He stops jerking, and his eyes stop asking. "That's it," says Ahdia. "You're okay." Tess lets her breath out. The woman in the hard hat's waiting for him to fall down.
+  15. Nothing burns. He takes the fourth row.
+  16. It's where Leta put them. They've been frightened since the pod opened, and now it hurts as well. They all go down together. Then he looks up, at the rest of the street.
+  17. "Go!" Leta's voice cracks. "Don't stay together! Any street, go!" She's never told them that before. She's the last one off the bricks. She's looking for Korede.
+  18. Ahdia switches it back on. The little light comes up, so it's working. He jerks. Then he steps out of the pod, and that's the first step anybody's seen him take. It must be burning him the whole time. He walks past her, and past Tess, near enough to touch. "You can let go," Tess tells him. Last time he did. He stops. "Where does it hurt?" he asks her. He waits to see if she'll say. Then he goes up the street, the way most of them went, no faster than a man going home. "There was somebody in there," says Ahdia. "Before. He was asking us." She doesn't know his name.
+  19. They don't all go. Forty or fifty of them turn round and come back for the ones on the ground. Nobody told them to. Tess has a woman's arm over her shoulder. Ahdia has the man who said "There," and she's asking him his name. Leta stands in the bricks with her brother and counts who stayed.
+  20. The Secretary, at his window at police headquarters. He'd picked that lot because it's Kain's. "Is the street empty?" "No, sir. They're carrying each other." "Put him back in the box." Nobody says anything on the other end. "Who switched it off?" "A girl, sir. He didn't fall down." He thinks about that. "Well, it's Kain's lot," he says, and he puts the phone down. There's a page on his desk of what he was going to ask Kain for, starting in the morning. Bourn's agency is at the top. He can't ask for any of it now. He puts it in the drawer. He's still at the window when it gets light.
 
 **How the dice read (Ahdia)**
-- **Nerve, very high:** no power, no mask, a hurt rib, and she walks straight at the worst of it and puts her hand on it.
-- **Trust in Tess, high:** she gives her several hundred people without turning her head.
-- **Regard for Tess, a little high:** three words, and they're enough.
-- **Luck, high:** nobody could hold a phone up for the part that mattered.
-- **Skill, a little low:** she turns the valve the wrong way.
-- **Regard for what's in it, low:** to her it's some kind of gas somebody made to clear a street.
-- **Trust in what's in it, a little high:** it stops hurting her, so she believes it's gone. He's only dropped her. She's one cracked rib, and there are hundreds behind her.
-- **Insight, a little low:** "It's done."
-- **Charisma, a little high:** he lets go because she asks him, and because she's holding it too.
-- **Trust in Leta and regard for her, a little low:** "Stay there." Leta doesn't, and it bothers her a little.
-- **Timing, a little high:** she gets there before sixty.
-- **Notice, a little high:** the man saw her up close, and he can say three women.
-- **Cost, a little low:** some pain, and none of it leaves a mark.
-- **Morale, nerve and confidence, up:** that afternoon she kept her hands in her pockets. This time she used them, in front of people, with no power.
-- **Tess, up one:** that afternoon she put Ahdia there. This time Ahdia walked there herself and left everybody else to her. She's more frightened for her than sorry.
-- **Leta, up one:** he came to send her people home, and they didn't go.
-- **The Secretary, lower in morale and health:** the canister was all he had over Kain, and he's up all night with it.
-- **Eidolon, lower in morale and health:** the canister starved him. He comes out raw and ravenous, and no smaller. By the end of the night he's got more of them than he started with.
+- **Nerve, very high:** no mask and a cracked rib, and she walks up to the worst thing any of them has seen and tells him he can let go.
+- **Trust in Tess, high:** Tess says she was there, and that's enough.
+- **Regard for Tess, a little high:** "You're sure?" is all she asks.
+- **Luck, high:** the woman's dressed as a watchman, so she has to take a hurt girl's hand in front of all those phones. And she thinks switching it off is safe.
+- **Charisma, a little high:** four words, and a trained woman lets go.
+- **Skill, a little low:** she does it right, and she's slow getting there. Every step she takes, the third row's still down.
+- **Insight, a little low:** his eyes stop asking, and she takes it for relief.
+- **Regard for Eidolon, low, and trust, a little high:** she believes he wants to stop. She doesn't look at him hard enough to see that he doesn't.
+- **Trust in Leta and regard for her, a little low:** "Leta, don't." Leta does, and it bothers her.
+- **Timing, a little high:** she gets there before the woman's thumb gives out.
+- **Notice, a little high:** she's on a lot of phones, a hurt girl holding a watchman's hand.
+- **Cost, a little low:** the rib, and nothing new.
+- **Nerve and confidence, up, and morale, up one for all three:** that afternoon none of them could do anything. Tonight they walked at it, all three, and when it went wrong they stayed, and so did forty or fifty other people.
+- **The Secretary, lower in morale and health:** the one thing he had over Kain walked off up a street, and the page goes in the drawer. He's up all night.
+- **Eidolon, lower in morale and health:** he's burned all night, every time he reached, and he's in a body that was only ever kept going by machines. He isn't smaller.
 
-- **The board in the story:** the piece they've been pushing at since move 5 is off the board. It was cornered by a street full of people with nowhere to be sent, and it came out to get rid of them.
-- **What the reader sees:** they win, all three of them, and they've let him out. He's been awake in there the whole time, burning, pressed up against the side nearest to whoever hurt.
-- **Who knows what:** Ahdia thinks it was gas, and that it's finished. Tess is half sure it's like the march. The thing she saw let go that night was a mist that frightened people, and this came out of a canister and it hurts, so she doesn't say a name. She tells Ahdia, out of Leta's hearing, and Ahdia doesn't take it up. Leta guesses Kain sent the man. She noticed that this fright came in behind the hurt, where the vigil's came from nowhere. None of them saw it go. The Secretary knows he's lost it, and doesn't know whether it's loose. Kain hasn't been told. Nobody there learns anything about who the squad are. Ahdia still hasn't been told that Leta knows.
-- **Rests on:** the canister, and the needle, at move 10, villains, with Reed's hand; the fence and its polite guards at move 9, villains; the marchers coming back, and "I don't know where to tell them to go," at move 14, squad; the vigil and the march in Book 2, where the mist turned up fear people already had; her hands in her pockets, and Kain.
-- **Leads to:** he's loose, and he's gone home with them, and now it isn't only the ones who were already hurt. The Secretary has nothing over Kain any more. The three of them are out in front, and the piece that got them there has nothing covering it.
-- **Takes away:** Ahdia did something without any power and it worked. And it's what let him out.
-- **Invented for this half:** the man in the coat and his count; the gauge; the hoodie; the black round people's shoes; the man limping; the order of it; all the lines except the author's.
-- **Picked, not settled by the author:** that the Secretary had it brought to the church to send the crowd home (the game master's suggestion, and his steward kept it). That none of them means to let Eidolon out, or knows they have. That Ahdia opens the valve by mistake. That she doesn't know about the mist from the march. That Tess half recognizes it, and that she tells Ahdia. That the pain stops for Ahdia because he's left her for the crowd. That people who were only frightened start to hurt. That the phones were down for it.
+- **The board in the story:** the piece they've been pushing at since move 5 is off the board. It was cornered by a street full of people with nowhere to be sent, and it came out to get rid of them. They've taken it. Against the Secretary it was the best thing they could have done: he has nothing to send at them any more and nothing to hold over Kain, and the street he wanted empty isn't. About Eidolon it was wrong.
+- **What the reader sees, before any of them does:** nobody's making him do it. Somebody's holding him back, as hard as she can. He burns every time he reaches, and he reaches anyway.
+- **Who knows what:** Ahdia, Tess and Leta all know he's loose, and that they did it. Ahdia and Tess know he's Eidolon. Leta's heard that he was being controlled. Tess said the name and "last time" low, to Ahdia, and if Leta caught any of it she's let it go by. None of the three knows whose people those were. Tess and Ahdia saw a plate on his back when he walked off, and don't know it's Ryu's. Nobody knows who the private is. Everybody on the street saw a young man in gray in a steel box, and the phones have him, up until the filming stopped. Nobody's learned anything about who the squad are. The two in hard hats can say a girl took it, and Tess and Leta are only people in a crowd to them. The Secretary knows he's out, and doesn't know where. Kain hasn't been told. Ahdia still hasn't been told that Leta knows about the squad.
+- **Rests on:** the lab at the end of Book 2, where he let go for Ruth; the lab burning after; Reed's hand, and the black water, at move 10, villains; Ryu's plate with the toolbox handle, taken that same evening, at move 14, villains; the ground Tess cleared, and "What are you?", at move 14, squad.
+- **Leads to:** he's loose, in a body, in the city, and he can talk. The three of them know whose doing it was. The Secretary has nothing over Kain any more. And they're out in front, with nothing covering them.
+- **Takes away:** Tess was sure, and she didn't ring Ruth. Leta told them it was safe there. Ahdia has the thing in her hand, and it's switched on, and it doesn't matter.
+- **Invented for this half:** the private and his form; the doctor's question; the pod and the parachute; the two in hard hats; the radio; the three rows and the line; the man who answers him; all the lines except the author's.
+- **Picked, not settled by the author:** how he was put into the soldier (the author had raised "ingest or inject"). That the regulator looks like a radio and the one holding it is trained. That the Secretary's people thought he'd fall down without it, so they'd made the same mistake. "Where does it hurt?", and that it's the doctor's. That he's still asking Tess it after. That switching it back on doesn't hold him any more, and that he walks off up the street (both the game master's). Where he goes isn't said. Nobody's seen to die.
 
-**Corrected once after rating:** Eidolon isn't smaller for having been let out, and the pain stopping is his doing. Tess tells Ahdia what she half knows. The Secretary's hand doesn't hurt. The crowd is the one from the courthouse fence, walked over. They'd already taken a pawn of the Secretary's, at move 10.
+**Done over at the author's word:** he's in a body, and he speaks. The canister, the gas, the count and the valve are gone.
 
-**Changed at the author's word (B-0928):** the bottle is a steel gas canister, with a valve and a gauge. What comes out is vapor, so there's no black water and no wet shoes.
+**Corrected once after rating:** how the plate works without a drone; the crowd walking over from the fence; Ruth, and not ringing her; the Secretary picking Kain's lot on purpose, and what he's lost; the street isn't empty, because people come back for the hurt ones; somebody noticing there was a man in there. The rest is notes.
