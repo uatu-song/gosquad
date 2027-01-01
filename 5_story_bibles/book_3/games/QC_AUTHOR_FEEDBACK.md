@@ -252,3 +252,5 @@ Joe (11:53 PM, B-0935): "The interface Ryu invented also being used so that Eido
 Learn: Eidolon has a voice now, through Ryu's interface in the Secretary's hands. The loss of it as what Ryu and Bourn lose is a maybe. Their piece is taken at move 14, villains, where Joe earlier gave the loss as "SecDef's good graces".
 Joe (11:54 PM, B-0936): "no, make it happen. When I say maybe, I'm trying to get a sense of whether it works or not from you. Sounds like it does and it's better"
 Learn: it is set. And when Joe says "maybe", tell him plainly whether it works with what's written; don't just label it an idea.
+Asked "Is the biology a living soldier they put him into?" Joe (11:56 PM, B-0937): "Yeah, I think so. We can retcon if needed but for now, just a grunt dispensible."
+Learn: the flesh is a nobody, a soldier the Secretary can spend. No name or story for him unless Joe gives one.
