@@ -39,6 +39,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same number
 | ITM-CR-7 | 230-4 | CR-7 |
 | ITM-DAGGER | 350-134 | The dagger on Firas's filing cabinet |
 | ITM-FAERIS-DRONE | 210-1 | FAERIS drone (the unit that tracks Ahdia) |
+| ITM-FIRAS-ARMOR | 220-1 | Firas's black tactical body armor |
 | ITM-GO-SQUAD-MASKS-AND-GEAR | 340-1 | Firas's ski mask |
 | ITM-HYPER-SEED | 320-5 | The Hyper Seed |
 | ITM-INFRARED-GOGGLES | 220-3 | The squad's infrared goggles |

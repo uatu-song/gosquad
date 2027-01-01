@@ -1344,10 +1344,12 @@ S 1:29:121 Something turned its attention on her.
 R 1:30:425 She transcended. Briefly.
 P* B-1038 collapse becomes a transcendence, like the one in Book 1
 R* B-1040 comes face to face with Bellatrix again
-N Ahdia injects CR-8 right before, meets Bellatrix again, and is pulled back (B-1040). What happens between the two isn't set; Joe says it can't be the same thing again (B-1037). The first-draft shots still have Ahdia go down in the aisle (shot 9 of the second try, move 7) and in bed afterward (move 8), and neither is changed yet.
+N Ahdia injects CR-8 right before, meets Bellatrix again, and is pulled back (B-1040). What's different this time, in the treatment thread's words taken by Joe: Bellatrix has been waiting, the doors shut until the only way left is toward her, and she reaches for Ahdia and misses (B-1041). It falls after the rewind and before the shot that holds. The first-draft shots still have Ahdia go down in the aisle after it (shot 9 of the second try, move 7) and in bed afterward (move 8).
 = cr8saves|710|Ahdia injects herself with CR-8 before she transcends, and it pulls her back to Earth
 J B-1040 "We need to seed something here."
 J B-1040 "instead of self-sacrifice, she actually injects herself and saves herself"
 S* 1:29:141 The autoinjector stood against her with his thumb still on the plunger
+S B-1041 Ryu gives her the untested, slow CR-8 with her CR-7 at the penthouse
 P* B-1040 pulled back to Earth because the CR-8 takes a minute
-N SETUP STILL NEEDED: Joe says it needs seeding, and no scene is named. That CR-8 exists, that Ryu made it, and that Ahdia carries one aren't in any draft shot. The name is a play on the word create.
+P* B-1042 only reminded by the reveal of the auto-injector in her leg
+N Joe asked for it to be seeded (B-1040) and took the penthouse, when Ryu brings the CR-7 (B-1041). That place, and that it's untested and slow, are the treatment thread's words. The pull isn't explained when it happens: Bellatrix is confused and so is the reader, until the injector shows (B-1042). The draft shots aren't rewritten. The name is a play on the word create.

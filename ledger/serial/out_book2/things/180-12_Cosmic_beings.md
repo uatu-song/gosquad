@@ -12,7 +12,7 @@ Beats and rulings, not finished pages.
 | 180-12.2.b00.120.004 | tearing 8 | In this class |  | Bellatrix |
 | 180-12.2.b00.120.005 | tearing 9 | In this class |  | Bellatrix |
 
-## Rulings (64)
+## Rulings (66)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -47,36 +47,38 @@ Beats and rulings, not finished pages.
 | 180-12.2.r00.900.029 | B-0613, series, changed in part by B-0614, open, not chosen | Ruled | OPEN IDEA (Joe: 'I just had an idea... Make sense?'; not ratified): a reason for Montana and the answer to why the parents disappeared. They were always human avatars, not humans. Montana contained their secret human avatar cloning lab. Every few years their avatars need replacing because they melt after so long. This time their genetic materials (like their account) were missing: locked out, or deleted from the server. They came back as different human avatars, Bellatrix as Geneva. Not stated: who removed the material; who Faraz came back as. On file beside it: Naima 'recalled with no explanation to the children'; Montana as a CADENS cataclysm investigation (B-0269). | Bellatrix |
 | 180-12.2.r00.900.030 | B-1037, changed in part by B-1038 | Ruled | Ahdia burning out in Book 1 and Book 2 need to match: she doesn't collapse, she transcends. It is an opportunity for Bellatrix to appear briefly again, but it can't be the same thing again; something more has to happen this time. What that is, is not set. Said in the Book 3 treatment thread. | Bellatrix |
 | 180-12.2.r00.900.031 | B-1038, changed in part by B-1040 | Ruled | In Book 2, at Geneva's shooting, Ahdia's collapse becomes a transcendence, like the one in Book 1. What more happens with Bellatrix this time is still open. | Bellatrix |
-| 180-12.2.r00.900.032 | B-1040 | Ruled | A play on Book 1: Ahdia has another auto injector, not CR-7 but Ryu's improvement on it, CR-8 (a play on the word create). Instead of self-sacrifice she injects herself and saves herself, right before she transcends. She goes through the process again and comes face to face with Bellatrix again, but is inexplicably pulled back to Earth because the CR-8 takes a minute. It needs seeding. Said in the Book 3 treatment thread about the burnout scene; the coordinator places it at Geneva's shooting in Book 2. | Bellatrix |
-| 180-12.2.r00.900.033 | AR-0816, series | Ruled | Her core across the series: confusion, trauma and loss with no guidance. | Bellatrix |
-| 180-12.2.r00.900.034 | AR-0817, series | Ruled | Returns as Geneva to remake the world for her children, and fails with each utopia. | Bellatrix |
-| 180-12.2.r00.900.035 | CF-0755, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima). | Bellatrix |
-| 180-12.2.r00.900.036 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Bellatrix |
-| 180-12.2.r00.900.037 | CF-0758, series | Ruled | Bellatrix was Naima. Diana does not know. | Bellatrix |
-| 180-12.2.r00.900.038 | CF-0759, series | Ruled | Geneva Windrow is Bellatrix's second human avatar. | Bellatrix |
-| 180-12.2.r00.900.039 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
-| 180-12.2.r00.900.040 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
-| 180-12.2.r00.900.041 | CF-0762, series | Ruled | Deeply confused; making sense of trauma and loss with no guidance in human emotion. | Bellatrix |
-| 180-12.2.r00.900.042 | CF-0773, series | Ruled | Parenthood marked him too, differently from Bellatrix. | Bellatrix |
-| 180-12.2.r00.900.043 | MC-0017, series | Ruled | Bellatrix will not go back earlier than the recall, or the children would not be hers. | Bellatrix |
-| 180-12.2.r00.900.044 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Bellatrix |
-| 180-12.2.r00.900.045 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | Bellatrix |
-| 180-12.2.r00.900.046 | OG-0015, series | Ruled | Bellatrix wants the conditions for a Conclave to emerge on Earth. | Bellatrix |
-| 180-12.2.r00.900.047 | LC-0018, series | Ruled | The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun. | Bellatrix |
-| 180-12.2.r00.900.048 | PW-0007, series | Ruled | Will not go back earlier than the recall. | Bellatrix |
-| 180-12.2.r00.900.049 | PW-0008, series | Ruled | Can take a new human avatar (Geneva). | Bellatrix |
-| 180-12.2.r00.900.050 | RL-0203, series | Ruled | Her mother, which Diana does not know. | Bellatrix |
-| 180-12.2.r00.900.051 | RL-0205, series | Ruled | Marked by being her parent, in a different way than Bellatrix is. | Bellatrix |
-| 180-12.2.r00.900.052 | TM-0003, series | Ruled | Geneva's assassination was not Bellatrix's plan. | Bellatrix |
-| 180-12.2.r00.900.053 | TM-0004, series | Ruled | Bellatrix first returns as Geneva here, against the Conclave's wishes. | Bellatrix |
-| 180-12.2.r00.900.054 | TM-0008, series | Ruled | In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix. | Bellatrix |
-| 180-12.2.r00.900.055 | TM-0015, series | Ruled | Bellatrix's aim in each: reshape the world into one her children could enjoy. It fails each time. | Bellatrix |
-| 180-12.2.r00.900.056 | K-0510, series | Ruled | READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled. | Bellatrix |
-| 180-12.2.r00.900.057 | K-0511, series | Ruled | CHR-AHDIA-PRIME: does-not-know. When Bellatrix reveals herself as Geneva in the last utopia, she holds back that she was Naima | Bellatrix |
-| 180-12.2.r00.900.058 | T-0639, series | Ruled | Faraz and Naima are two superior beings sent to Earth by the conclave in human avatars. Naima is Bellatrix. | Bellatrix |
-| 180-12.2.r00.900.059 | T-0647, series | Ruled | The utopias are Bellatrix's attempts, as Geneva, at a world for her children. | Bellatrix |
-| 180-12.2.r00.900.060 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Bellatrix |
-| 180-12.2.r00.900.061 | T-0673, series | Ruled | Bellatrix can change anything after the recall, timeline to timeline. Events before the shooting are 'negotiable'. | Bellatrix |
-| 180-12.2.r00.900.062 | Y-0069, series | Ruled | The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to | Bellatrix |
-| 180-12.2.r00.900.063 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Bellatrix |
-| 180-12.2.r00.900.064 | Y-0071, series | Ruled | Between the recall and the shooting, Bellatrix can change events from one timeline to the next | Bellatrix |
+| 180-12.2.r00.900.032 | B-1040, changed in part by B-1041 | Ruled | A play on Book 1: Ahdia has another auto injector, not CR-7 but Ryu's improvement on it, CR-8 (a play on the word create). Instead of self-sacrifice she injects herself and saves herself, right before she transcends. She goes through the process again and comes face to face with Bellatrix again, but is inexplicably pulled back to Earth because the CR-8 takes a minute. It needs seeding. Said in the Book 3 treatment thread about the burnout scene; the coordinator places it at Geneva's shooting in Book 2. | Bellatrix |
+| 180-12.2.r00.900.033 | B-1041, changed in part by B-1042 | Ruled | Taken by Joe on a card. JOE'S OWN: the CR-8 as Ryu's improvement; she uses the injector on herself before she transcends; she transcends anyway and is face to face with Bellatrix again; she is inexplicably pulled back to Earth; it took a minute. THE TREATMENT THREAD'S, TAKEN BY JOE: Ryu gives her the untested, slow CR-8 with her CR-7 at the penthouse; at the convention Geneva is shot, Ahdia rewinds it and burns everything she has left; nothing happens at first when she injects; the corridor of doors, Bellatrix has been waiting, the doors shut until the only way left is toward her; Bellatrix reaches for her and misses; she wakes on the hall floor with the empty injector in her leg, has nothing left to stop time with, and the same shot happens. | Bellatrix |
+| 180-12.2.r00.900.034 | B-1042 | Ruled | When Ahdia is pulled back, Bellatrix is confused. The reader should be confused as well, and is only reminded by the reveal of the auto-injector in her leg. Ahdia is wearing her brother's battlesuit, as at the end of Book 1. | Bellatrix |
+| 180-12.2.r00.900.035 | AR-0816, series | Ruled | Her core across the series: confusion, trauma and loss with no guidance. | Bellatrix |
+| 180-12.2.r00.900.036 | AR-0817, series | Ruled | Returns as Geneva to remake the world for her children, and fails with each utopia. | Bellatrix |
+| 180-12.2.r00.900.037 | CF-0755, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima). | Bellatrix |
+| 180-12.2.r00.900.038 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Bellatrix |
+| 180-12.2.r00.900.039 | CF-0758, series | Ruled | Bellatrix was Naima. Diana does not know. | Bellatrix |
+| 180-12.2.r00.900.040 | CF-0759, series | Ruled | Geneva Windrow is Bellatrix's second human avatar. | Bellatrix |
+| 180-12.2.r00.900.041 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
+| 180-12.2.r00.900.042 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
+| 180-12.2.r00.900.043 | CF-0762, series | Ruled | Deeply confused; making sense of trauma and loss with no guidance in human emotion. | Bellatrix |
+| 180-12.2.r00.900.044 | CF-0773, series | Ruled | Parenthood marked him too, differently from Bellatrix. | Bellatrix |
+| 180-12.2.r00.900.045 | MC-0017, series | Ruled | Bellatrix will not go back earlier than the recall, or the children would not be hers. | Bellatrix |
+| 180-12.2.r00.900.046 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Bellatrix |
+| 180-12.2.r00.900.047 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | Bellatrix |
+| 180-12.2.r00.900.048 | OG-0015, series | Ruled | Bellatrix wants the conditions for a Conclave to emerge on Earth. | Bellatrix |
+| 180-12.2.r00.900.049 | LC-0018, series | Ruled | The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun. | Bellatrix |
+| 180-12.2.r00.900.050 | PW-0007, series | Ruled | Will not go back earlier than the recall. | Bellatrix |
+| 180-12.2.r00.900.051 | PW-0008, series | Ruled | Can take a new human avatar (Geneva). | Bellatrix |
+| 180-12.2.r00.900.052 | RL-0203, series | Ruled | Her mother, which Diana does not know. | Bellatrix |
+| 180-12.2.r00.900.053 | RL-0205, series | Ruled | Marked by being her parent, in a different way than Bellatrix is. | Bellatrix |
+| 180-12.2.r00.900.054 | TM-0003, series | Ruled | Geneva's assassination was not Bellatrix's plan. | Bellatrix |
+| 180-12.2.r00.900.055 | TM-0004, series | Ruled | Bellatrix first returns as Geneva here, against the Conclave's wishes. | Bellatrix |
+| 180-12.2.r00.900.056 | TM-0008, series | Ruled | In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix. | Bellatrix |
+| 180-12.2.r00.900.057 | TM-0015, series | Ruled | Bellatrix's aim in each: reshape the world into one her children could enjoy. It fails each time. | Bellatrix |
+| 180-12.2.r00.900.058 | K-0510, series | Ruled | READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled. | Bellatrix |
+| 180-12.2.r00.900.059 | K-0511, series | Ruled | CHR-AHDIA-PRIME: does-not-know. When Bellatrix reveals herself as Geneva in the last utopia, she holds back that she was Naima | Bellatrix |
+| 180-12.2.r00.900.060 | T-0639, series | Ruled | Faraz and Naima are two superior beings sent to Earth by the conclave in human avatars. Naima is Bellatrix. | Bellatrix |
+| 180-12.2.r00.900.061 | T-0647, series | Ruled | The utopias are Bellatrix's attempts, as Geneva, at a world for her children. | Bellatrix |
+| 180-12.2.r00.900.062 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Bellatrix |
+| 180-12.2.r00.900.063 | T-0673, series | Ruled | Bellatrix can change anything after the recall, timeline to timeline. Events before the shooting are 'negotiable'. | Bellatrix |
+| 180-12.2.r00.900.064 | Y-0069, series | Ruled | The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to | Bellatrix |
+| 180-12.2.r00.900.065 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Bellatrix |
+| 180-12.2.r00.900.066 | Y-0071, series | Ruled | Between the recall and the shooting, Bellatrix can change events from one timeline to the next | Bellatrix |

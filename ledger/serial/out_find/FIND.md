@@ -443,6 +443,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Ahdia dreams of the street running backward and the hallway of doors |  | 920-186 | book1/things/920-186_Event_Ahdia_dreams_of_the_street_running_backward_.md |
 | Event: Ahdia drops Ryu in a service corridor and does not go home |  | 920-P35 | book2/things/920-P35_Event_Ahdia_drops_Ryu_in_a_service_corridor_and_do.md |
 | Event: Ahdia finds Firas bleeding in her bathroom |  | 920-22 | book1/things/920-22_Event_Ahdia_finds_Firas_bleeding_in_her_bathroom.md |
+| Event: Ahdia injects CR-8, transcends, comes face to face with Bellatrix and is pulled back to the hall floor |  | 920-P265 | book2/things/920-P265_Event_Ahdia_injects_CR_8_transcends_comes_face_to_.md |
 | Event: Ahdia is not in her room |  | 920-P111 | book2/things/920-P111_Event_Ahdia_is_not_in_her_room.md |
 | Event: Ahdia on her floor texts "u up?" |  | 920-P32 | book2/things/920-P32_Event_Ahdia_on_her_floor_texts_u_up.md |
 | Event: Ahdia overhears Faraz on the phone with the person who sent them |  | 920-14 | book1/things/920-14_Event_Ahdia_overhears_Faraz_on_the_phone_with_the_.md |
@@ -461,7 +462,6 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Ahdia takes a first-aid course as a teenager |  | 920-24 | book1/things/920-24_Event_Ahdia_takes_a_first_aid_course_as_a_teenager.md |
 | Event: Ahdia takes the machine out of a hangar |  | 920-221 | book1/things/920-221_Event_Ahdia_takes_the_machine_out_of_a_hangar.md; book2/things/920-221_Event_Ahdia_takes_the_machine_out_of_a_hangar.md |
 | Event: Ahdia thanks Tess at the strip club, and they talk about Leta |  | 920-P237 | book3/things/920-P237_Event_Ahdia_thanks_Tess_at_the_strip_club_and_they.md |
-| Event: Ahdia transcends at Geneva's shooting, as at the end of Book 1, and doesn't collapse |  | 920-P265 | book2/things/920-P265_Event_Ahdia_transcends_at_Geneva_s_shooting_as_at_.md |
 | Event: Ahdia tries to freeze a mug |  | 920-91 | book1/things/920-91_Event_Ahdia_tries_to_freeze_a_mug.md |
 | Event: Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island |  | 920-P73 | book2/things/920-P73_Event_Ahdia_tries_to_take_Kain_and_gets_a_decoy_wh.md; book3/things/920-P73_Event_Ahdia_tries_to_take_Kain_and_gets_a_decoy_wh.md |
 | Event: Ahdia turns the hall back and has nothing left |  | 920-P45 | book2/things/920-P45_Event_Ahdia_turns_the_hall_back_and_has_nothing_le.md |
@@ -908,7 +908,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Firas's apartment |  | 420-3 | book1/things/420-3_Firas_s_apartment.md |
 | Firas's bandages |  | 230-21 | book1/things/230-21_Firas_s_bandages.md |
 | Firas's binoculars | binocs | 250-4 | book1/things/250-4_Firas_s_binoculars.md |
-| Firas's black tactical body armor |  | 220-1 | book1/things/220-1_Firas_s_black_tactical_body_armor.md |
+| Firas's black tactical body armor | Firas's battlesuit, her brother's battlesuit, Firas's suit, the suit Ahdia wears at the end of Book 1 | 220-1 | book1/things/220-1_Firas_s_black_tactical_body_armor.md; book2/things/220-1_Firas_s_black_tactical_body_armor.md |
 | Firas's filing cabinet |  | 350-39 | book1/things/350-39_Firas_s_filing_cabinet.md; book2/things/350-39_Firas_s_filing_cabinet.md |
 | Firas's gloves |  | 340-3 | book1/things/340-3_Firas_s_gloves.md |
 | Firas's go-bag |  | 350-126 | book1/things/350-126_Firas_s_go_bag.md |

@@ -20,7 +20,7 @@ Beats and rulings, not finished pages.
 | 100-1.2.b04.400.003 | treatment 1 | Speaks | "Oh hey, I knew you were in there somewhere." |  |
 | 100-1.2.b04.500.002 | treatment 1 | Relationship |  | Ahdia Bacchus |
 
-## Rulings (34)
+## Rulings (35)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -55,9 +55,10 @@ Beats and rulings, not finished pages.
 | 100-1.2.r00.900.029 | B-0606, series | Ruled | In Book 1 Bellatrix's plan almost succeeded (the Seed into Ahdia, Ahdia burning her life force; stopped when Firas injected her). In Book 2 she is trying something else to achieve the same goal: Eidolon as the hook (B-0604), given to Kain as backing (B-0603). SETUP: Book 1's near success. PAYOFF: Book 2's second attempt by other means. | Ahdia Bacchus, Harding Kain, The Hyper Seed, Life force and what the Seed replaced, Bellatrix, Eidolon |
 | 100-1.2.r00.900.030 | B-0640, changed in part by B-0645 | Ruled | Ruth saves herself, through will and Firas's memory (the flashback, B-0485, B-0501). Nobody pulls Eidolon off her: that part of the 25 to 26 holding place (B-0537, Ahdia-Prime drawing Eidolon off Ruth) no longer stands. After it, a gap in her appearances is needed to show time passing for the sake of Leah's recovery (CR-7, 'not an instant cure', B-0507). She and Leah return at 29 (B-0506). SETUP: the injection, off page; the gap. PAYOFF: Leah on her feet at 29. Not stated: what 26 is now (on the board Eidolon takes Ahdia's piece there). | Ruth Carter, Leah Turner, Ahdia Bacchus, CR-7, Diana (Ahdia Prime), Eidolon, Event: Ruth walks in with Leah, who is limping, and gets on her knees and treats Victor, Event: Ruth breaks Eidolon's hold on herself, through will and the memory of Firas, and is left with the injector in her hand |
 | 100-1.2.r00.900.031 | B-0860 | Ruled | The Ruth player's answer on what she said to make Eidolon let go ('They're not in here.'; she gives him Firas and the place where he isn't; 'The one you're missing isn't there. Let go of them.') is 'kinda beautiful' and has to be saved for when prose writing starts. Saved at ledger/drafts/RUTH_ON_WHAT_SHE_SAID_TO_EIDOLON.md. Not prose, not ratified wording. | Ruth Carter, Eidolon |
-| 100-1.2.r00.900.032 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Ahdia Bacchus, Bellatrix |
-| 100-1.2.r00.900.033 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
-| 100-1.2.r00.900.034 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |
+| 100-1.2.r00.900.032 | B-1042 | Ruled | When Ahdia is pulled back, Bellatrix is confused. The reader should be confused as well, and is only reminded by the reveal of the auto-injector in her leg. Ahdia is wearing her brother's battlesuit, as at the end of Book 1. | Ahdia Bacchus, Bellatrix, CR-8, Ryu's improvement on CR-7, Event: Ahdia injects CR-8, transcends, comes face to face with Bellatrix and is pulled back to the hall floor, Ahdia injects herself with CR-8 before she transcends, and it pulls her back to Earth, Ahdia outside her body, in the hallway of doors, Ahdia transcends at Geneva's shooting, as in Book 1, and doesn't collapse, Firas's black tactical body armor |
+| 100-1.2.r00.900.033 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Ahdia Bacchus, Bellatrix |
+| 100-1.2.r00.900.034 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
+| 100-1.2.r00.900.035 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |
 
 ## First draft, only holding a place, counted apart (10)
 
