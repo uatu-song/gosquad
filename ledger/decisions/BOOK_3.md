@@ -2555,3 +2555,11 @@ I thought 26 is where Tess blunders. Whatever it is, it's out of rage and grief.
 **Ruled:** Joe takes move 26, both sides as shown, with Diana, unseen, winding the five suits back about a minute (suits only, no people; nobody knows). Squad: suits return, Ruth, Ahdia and Tess go for Kain, he strikes the ring, Tess could take the ring and hits him first, the suits stop. Villains: Kain comes down into the road and takes the church hall fuse from Korede's hand; Victor can't reach them.
 
 **Filed:** book-level; amends B-1029
+
+## 2027-01-01: move 27, both sides: taken (B-1032)
+
+**Joe, verbatim:** "Card 'Take move 27, both sides, as shown?': Take it"
+
+**Ruled:** Joe takes move 27, both sides as shown. Squad: the Exile Island show comes up on every screen (Ryu, with Bourn's code; Jericho turns on the first set, off the page), people laugh, Eidolon's blanket comes down as black rain and he locks; Ben goes round Kain to reach somebody. Villains: the Secretary signs for it, Whitford arrives with the police, the Guard, jets and the weapons, cuts the five off from the march, and says Joe's speech to Gloom Girl over a loudhailer left on.
+
+**Filed:** book-level; amends B-1031
