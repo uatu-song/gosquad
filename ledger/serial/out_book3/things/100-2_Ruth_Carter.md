@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (31)
+## Rulings (32)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -34,9 +34,10 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-2.3.r00.900.026 | B-0970 | Ruled | Kain is the one who shouts "That's right, run home to your little gang, the go squad..." at her as she walks away from the steps. | Harding Kain, Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all, The Go Squad, Kain puts Webb at the top of the courthouse steps to say it himself |
 | 100-2.3.r00.900.027 | B-0972 | Ruled | Korede is not at the courthouse steps at move 23, either half. He wouldn't stand in the middle of a hostile crowd at this time. Ruth being there is different. | Korede Owolowo, The courthouse, Kain puts Webb at the top of the courthouse steps to say it himself |
 | 100-2.3.r00.900.028 | B-0983, changed in part by B-0991 | Ruled | Joe takes the Eidolon plan in notes/EIDOLON_HUMANIZED_BEATS.md as shown to him at 10:17 AM, other than Ben repeating his line (B-0982): Kain controls Eidolon by his ring, which came with Bellatrix's gift in Book 2 (new for Book 2); Eidolon destroys the regulator himself at move 15, squad; under TRIOMF he is Kain's guard and the squad must get past him at move 22, with Ruth holding Kain's ring hand; the soldier shows twice, both from Ben, never speaks, and it doesn't grow; his lines run 'Where does it hurt?', 'There.', 'The one who shot her wasn't afraid.' The taken halves from move 15 on are to be rewritten on it. | Eidolon, Harding Kain, Ben Bukowski, The Go Squad, TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything, Event: The Secretary sends for Whitford; Eidolon, put in with the tanks as a guard, feeds on Kain in his sleep, Kain's rings, Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift, The remote regulator that shackles Eidolon, The soldier whose body Eidolon is put in, a dispensable grunt, The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession, Eidolon is not to be humanized: not brooding, not standing idle, Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan |
-| 100-2.3.r00.900.029 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
-| 100-2.3.r00.900.030 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
-| 100-2.3.r00.900.031 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
+| 100-2.3.r00.900.029 | B-0992 | Ruled | The threat of the whole team being wiped out falls where Diana acts (move 26, squad, her fourth hidden moment, B-0793). The squad stepping out of the threat at move 25, squad has to be something less dramatic than that. | Ahdia Bacchus, Tess Whitford, Ben Bukowski, The Go Squad, Diana (Ahdia Prime), The whole squad nearly wiped out, where Diana acts |
+| 100-2.3.r00.900.030 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
+| 100-2.3.r00.900.031 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
+| 100-2.3.r00.900.032 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
 
 ## Filed elsewhere and naming Book 3 (6, not counted here)
 

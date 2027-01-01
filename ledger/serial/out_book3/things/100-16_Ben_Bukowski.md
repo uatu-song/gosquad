@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (20)
+## Rulings (21)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-16.3.r00.900.018 | B-0983, changed in part by B-0991 | Ruled | Joe takes the Eidolon plan in notes/EIDOLON_HUMANIZED_BEATS.md as shown to him at 10:17 AM, other than Ben repeating his line (B-0982): Kain controls Eidolon by his ring, which came with Bellatrix's gift in Book 2 (new for Book 2); Eidolon destroys the regulator himself at move 15, squad; under TRIOMF he is Kain's guard and the squad must get past him at move 22, with Ruth holding Kain's ring hand; the soldier shows twice, both from Ben, never speaks, and it doesn't grow; his lines run 'Where does it hurt?', 'There.', 'The one who shot her wasn't afraid.' The taken halves from move 15 on are to be rewritten on it. | Eidolon, Harding Kain, Ruth Carter, The Go Squad, TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything, Event: The Secretary sends for Whitford; Eidolon, put in with the tanks as a guard, feeds on Kain in his sleep, Kain's rings, Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift, The remote regulator that shackles Eidolon, The soldier whose body Eidolon is put in, a dispensable grunt, The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession, Eidolon is not to be humanized: not brooding, not standing idle, Kain recalls Eidolon to TRIOMF; the Secretary paying for the revival was Kain's plan |
 | 100-16.3.r00.900.019 | B-0984, changed in part by B-0987 | Ruled | Joe's own line for Ben, said to Eidolon: "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." Placed by the thread as Ben's second reach to the soldier, at move 22, squad, in place of the repeated "son"; Joe did not name the move. | Eidolon, The soldier whose body Eidolon is put in, a dispensable grunt, The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession |
 | 100-16.3.r00.900.020 | B-0987 | Ruled | Ben says "I know what it's like. To be used as a weapon. At the end of the day, you still always have a choice." and it doesn't get through: it isn't effective enough, just another drop in the bucket of appeal. Asked "Do you mean the line comes out, or that Ben says it and it doesn't get through?" Joe said: "the latter". | Eidolon, The soldier whose body Eidolon is put in, a dispensable grunt, The soldier under Eidolon: "Who's your sergeant, son?" could crack the possession |
+| 100-16.3.r00.900.021 | B-0992 | Ruled | The threat of the whole team being wiped out falls where Diana acts (move 26, squad, her fourth hidden moment, B-0793). The squad stepping out of the threat at move 25, squad has to be something less dramatic than that. | Ahdia Bacchus, Ruth Carter, Tess Whitford, The Go Squad, Diana (Ahdia Prime), The whole squad nearly wiped out, where Diana acts |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

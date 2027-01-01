@@ -1211,3 +1211,11 @@ N For move 24, villains. Joe points at the woman in the Book 1 epilogue as a may
 J B-0990 "Whatever it is, it's out of rage and grief."
 S* B-0783@3 Webb kills Leta
 N What it is isn't said. On the board it is move 28, squad, per the Book 3 thread.
+= squadking
+J B-0993 "center the protesters as the pressure point"
+S B-0975@3 nobody leaves
+N Joe's "at least for this purpose". Moves 24 to 28; no scene is placed yet.
+= wipeout
+J B-0992 "then the whole team wipeout threat should happen then"
+S B-0793@3 on its last move, 26
+N The threat falls where Diana acts, and the squad stepping out of the threat at move 25, squad has to be less dramatic than that (B-0992). No scene is placed yet.

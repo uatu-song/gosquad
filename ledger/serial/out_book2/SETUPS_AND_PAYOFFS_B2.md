@@ -1,12 +1,12 @@
 # Setups and payoffs, Book 2 so far
 
-178 setups. Joe's own: 144. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
+180 setups. Joe's own: 146. Worded by Claude and approved by Joe: 5. A reader's picks: 29. The three kinds are in separate parts of this page.
 
 The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe's words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
-| No payoff yet | 20 |  | 7 | 27 |
+| No payoff yet | 22 |  | 7 | 29 |
 | Payoff ruled, no beat yet | 40 | 4 | 1 | 45 |
 | Pays off in a later book | 45 |  | 1 | 46 |
 | Pays off in a first-draft beat that was only holding a place | 5 |  | 4 | 9 |
@@ -19,9 +19,9 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 - "Ruling" means Joe ruled it and no beat has it yet. "Draft" means a shot in the first draft of the moves, which no longer stands. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (144)
+## Joe's own (146)
 
-### No payoff yet (20)
+### No payoff yet (22)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -45,6 +45,8 @@ The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from
 | 710-P189 Tess takes Kain's Eidolon ring, or whatever matters more to Kain | "Tess is sharper, more proficient, more unpredictable than ever" (B-0988) | **ruling B-0983** "Kain controls Eidolon by his ring" [Book 3] [reader's pick] |  | open | Joe's suggestion for move 24, squad, "subject to change to whatever is more important than that to Kain". Not settled. |
 | 720-P46 How Bellatrix has access to Kain | "Bellatrix's access to Kain needs to be explained here." (B-0989) | **ruling B-0603** "She gives him a tool" [reader's pick] |  | open | For move 24, villains. Joe points at the woman in the Book 1 epilogue as a maybe ("Maybe there's something there"); not settled. |
 | 710-P190 Tess's blunder, out of rage and grief | "Whatever it is, it's out of rage and grief." (B-0990) | **ruling B-0783** "Webb kills Leta" [Book 3] |  | open | What it is isn't said. On the board it is move 28, squad, per the Book 3 thread. |
+| 710-P191 The protesters stand as the squad's king in the final confrontation | "center the protesters as the pressure point" (B-0993) | **ruling B-0975** "nobody leaves" [Book 3] [reader's pick] |  | open | Joe's "at least for this purpose". Moves 24 to 28; no scene is placed yet. |
+| 710-P192 The whole squad nearly wiped out, where Diana acts | "then the whole team wipeout threat should happen then" (B-0992) | **ruling B-0793** "on its last move, 26" [Book 3] [reader's pick] |  | open | The threat falls where Diana acts, and the squad stepping out of the threat at move 25, squad has to be less dramatic than that (B-0992). No scene is placed yet. |
 
 ### Payoff ruled, no beat yet (40)
 

@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (14)
+## Rulings (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,8 +17,9 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-P9.3.r00.900.009 | B-0843, changed in part by B-0844 | Ruled | For move 8, squad (8 Nd2), Joe's maybe: the squad are finally talking about the truck night and how they all suddenly got their powers back. Diana is in the scene only that way: she is what they are talking about without knowing it, she is not named in the narrative, and she does not do anything in this scene. Where, when and who is talking are not given yet. | The Go Squad, The truck full of ordnance |
 | 100-P9.3.r00.900.010 | B-0881 | Ruled | something like a hitman, a sniper bullet that mysteriously disappears (Diana) | Harding Kain, Kain puts a hit on Tess, and the bullet disappears, Tess Whitford |
 | 100-P9.3.r00.900.011 | B-0885, holding idea | Ruled | Bourn might know about Diana; who knows how; she is Nick Fury. A 'might', not a fact: B-0793 (nobody knows Diana's moments) stands until Joe says more | Director Harriet Bourn, Nick Fury (Bourn as the stand-in) |
-| 100-P9.3.r00.900.012 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Ahdia Bacchus |
-| 100-P9.3.r00.900.013 | T-0635 | Ruled | Prime's existence is revealed at the end of Book 3. | Ahdia iterations |
-| 100-P9.3.r00.900.014 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Ahdia Bacchus, Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down |
+| 100-P9.3.r00.900.012 | B-0992 | Ruled | The threat of the whole team being wiped out falls where Diana acts (move 26, squad, her fourth hidden moment, B-0793). The squad stepping out of the threat at move 25, squad has to be something less dramatic than that. | Ahdia Bacchus, Ruth Carter, Tess Whitford, Ben Bukowski, The Go Squad, The whole squad nearly wiped out, where Diana acts |
+| 100-P9.3.r00.900.013 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Ahdia Bacchus |
+| 100-P9.3.r00.900.014 | T-0635 | Ruled | Prime's existence is revealed at the end of Book 3. | Ahdia iterations |
+| 100-P9.3.r00.900.015 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Ahdia Bacchus, Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down |
 
 19 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

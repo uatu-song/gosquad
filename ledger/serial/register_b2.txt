@@ -561,3 +561,5 @@ allscreens|710|The Exile Island show streamed on every screen, which neutralizes
 ringcontrol|720|Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift||
 finalfear|710|Eidolon's final rage fear, on the march that persists||
 mindless|710|Kain changes from killing the voters he can't convert to making them mindless||
+squadking|710|The protesters stand as the squad's king in the final confrontation||
+wipeout|710|The whole squad nearly wiped out, where Diana acts||

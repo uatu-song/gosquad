@@ -2,7 +2,7 @@
 
 Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_COUNTS.md.
 
-## Rulings (77)
+## Rulings (78)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -82,7 +82,8 @@ Rulings only, not pages. The moves Joe has ratified are counted in run/RATIFIED_
 | 100-19.3.r00.900.074 | B-0968 | Ruled | Ruth goes up the courthouse steps not in costume, as herself. Nothing in the scene plays on anyone recognizing her or coming near who the squad are. | Ruth Carter, The Go Squad, The courthouse, Event: Kain puts Webb on the courthouse steps to say he did his duty, and Ruth, as a doctor, asks him and he says it all, Kain puts Webb at the top of the courthouse steps to say it himself |
 | 100-19.3.r00.900.075 | B-0988, Joe suggests it, subject to change | Ruled | Joe's suggestion, subject to change: at move 24, squad, Tess, sharper, more proficient and more unpredictable than ever, takes Kain's Eidolon ring, or whatever is more important than that to Kain. | Harding Kain, Eidolon, Kain's rings, Kain's ring is what he controls Eidolon with, and it came with Bellatrix's gift, Tess takes Kain's Eidolon ring, or whatever matters more to Kain |
 | 100-19.3.r00.900.076 | B-0990 | Ruled | Wherever Tess's blunder falls (on the board it is move 28, squad, the last squad move, not 26), whatever it is, it's out of rage and grief. | Grief and how to carry it, Tess's blunder, out of rage and grief, Leta Owolowo |
-| 100-19.3.r00.900.077 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.077 | B-0992 | Ruled | The threat of the whole team being wiped out falls where Diana acts (move 26, squad, her fourth hidden moment, B-0793). The squad stepping out of the threat at move 25, squad has to be something less dramatic than that. | Ahdia Bacchus, Ruth Carter, Ben Bukowski, The Go Squad, Diana (Ahdia Prime), The whole squad nearly wiped out, where Diana acts |
+| 100-19.3.r00.900.078 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

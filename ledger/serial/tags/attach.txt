@@ -138,3 +138,5 @@ B-0987 ben eidolon gruntsoldier soldiercrack
 B-0988 tess kain rings ringcontrol tessring eidolon
 B-0989 bellatrix kain caller bellatrixaccess
 B-0990 tess tessblunder leta
+B-0992 squad diana wipeout
+B-0993 marchers squad letamarch squadking finalfear -march
