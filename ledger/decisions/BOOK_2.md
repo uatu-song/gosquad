@@ -2954,3 +2954,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Told the march was about 2,150 words as chapter 1 and the rescue about 1,100 as chapter 2, Joe answered that it is one chapter. THE PROSE THREAD'S READING, not Joe's words: the march and the rescue are chapter 1, from the mirror to the million-view count, so the break between 'No better place!' and 'No better time!' is gone; the Firas flashback becomes chapter 2 and later Book 2 chapter numbers in the beats shift down one (its inference).
 
 **Filed:** book-level
+
+## 2027-01-02: the march and the rescue are chapter 1 (confirmed) (B-1073)
+
+**Joe, verbatim:** "Right. Make it 1. Make the note in the scaffold beats if needed"
+
+**Ruled:** Joe confirmed the prose thread's reading of B-1072: the march and the rescue are chapter 1, and a note goes in the scaffold beats if needed. Per the prose thread the note is in BEATS_FEAR_RESPONSE.md (commit 0abab636); the old headings keep their numbers and the note says what they map to in the prose.
+
+**Filed:** book-level; amends B-1072
