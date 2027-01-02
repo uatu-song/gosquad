@@ -314,4 +314,4 @@ Book 1 is coded from its pages, so a ruling about Book 1 gets no occurrence row 
 
 ## Book 2's chapter numbers
 
-The march and the rescue are one chapter: "That's one chapter" (B-1072). The first-draft shots keep the numbers they were given (b01 the march, b02 the rescue, b03 the Firas flashback), so a number in a beat or ruling code is the beat sheet's, not the finished book's. Older rulings that say chapter 2 or 3 use the old count too. That later chapters move down by one is the prose thread's reading. Pages get their own numbers when they're coded, from the approved chapter files.
+The march and the rescue are one chapter, chapter 1: "That's one chapter" (B-1072), "Right. Make it 1." (B-1073). The first-draft shots keep the numbers they were given (b01 the march, b02 the rescue, b03 the Firas flashback), so a number in a beat or ruling code is the beat sheet's, not the finished book's. Older rulings that say chapter 2 or 3 use the old count too. That later chapters move down by one is the prose thread's reading. Pages get their own numbers when they're coded, from the approved chapter files.

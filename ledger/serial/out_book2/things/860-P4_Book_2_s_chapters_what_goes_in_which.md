@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (15)
+## Rulings (16)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -20,4 +20,5 @@ Beats and rulings, not finished pages.
 | 860-P4.2.r03.900.012 | B-0234 | Ruled | Chapter 3 is a flashback that segues from the end of chapter 2 (Korede's million views). It is the one Firas flashback kept early (B-0214). | Firas Bacchus, Korede Owolowo, The million views |
 | 860-P4.2.r04.900.013 | B-0236 | Ruled | Chapter 4 comes back to the present day. |  |
 | 860-P4.2.r03.900.014 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Leah is rounded up and held, Leah goes from moderate to involved |
-| 860-P4.2.r00.900.015 | B-1072 | Ruled | Told the march was about 2,150 words as chapter 1 and the rescue about 1,100 as chapter 2, Joe answered that it is one chapter. THE PROSE THREAD'S READING, not Joe's words: the march and the rescue are chapter 1, from the mirror to the million-view count, so the break between 'No better place!' and 'No better time!' is gone; the Firas flashback becomes chapter 2 and later Book 2 chapter numbers in the beats shift down one (its inference). | Firas Bacchus, "No better place, no better time", The march, The bathroom mirror, The kettle and the pile, Korede Owolowo, The million views |
+| 860-P4.2.r00.900.015 | B-1072, changed in part by B-1073 | Ruled | Told the march was about 2,150 words as chapter 1 and the rescue about 1,100 as chapter 2, Joe answered that it is one chapter. THE PROSE THREAD'S READING, not Joe's words: the march and the rescue are chapter 1, from the mirror to the million-view count, so the break between 'No better place!' and 'No better time!' is gone; the Firas flashback becomes chapter 2 and later Book 2 chapter numbers in the beats shift down one (its inference). | Firas Bacchus, "No better place, no better time", The march, The bathroom mirror, The kettle and the pile, Korede Owolowo, The million views |
+| 860-P4.2.r00.900.016 | B-1073 | Ruled | Joe confirmed the prose thread's reading of B-1072: the march and the rescue are chapter 1, and a note goes in the scaffold beats if needed. Per the prose thread the note is in BEATS_FEAR_RESPONSE.md (commit 0abab636); the old headings keep their numbers and the note says what they map to in the prose. | The march, The kettle and the pile |
