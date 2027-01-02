@@ -165,7 +165,10 @@ for f in 'CHARACTER_ARCS CHARACTER_FACTS CHAPTERS MECHANICS ORGANIZATIONS LOCATI
 def codes(r):
     return [c for f in ('code','a','b','who','secret','mec','holder') for c in re.findall(r'\b(?:CHR|LOC|ORG|ITM|MEC|SEC|THR|THM)-[A-Z0-9-]*[A-Z0-9]',str(r.get(f) or ''))]
 def match(t):
-    t=norm(t);u=re.sub(r'Ahdia[- ]Prime',' ',t)
+    t=norm(t)
+    # the story treatments (the documents, and the threads that write them) are not Ahdia's CR-7 treatment
+    t=re.sub(r"(?i)\b(?:the |this )?(?:(?:book \d|story) treatments?|treatment(?= polish| threads?\b)|treatments?'s|(?<=both )treatments|(?<=sheets and )treatments|(?<=in )the treatment(?= only|\.))",' ',t)
+    u=re.sub(r'Ahdia[- ]Prime',' ',t)
     return [k for k,p in pat.items() if p.search(u if k=='ahdia' else '' if k=='parkstruct' and 'arena' in t.lower() or k=='pajamas' and 'joke' in t.lower() or k=='seed' and re.search('Seed the',t) and 'Hyper' not in t else t)]   # the arena's parking structure is not Book 1's
 def evs(id):return [e['key'] for e in BY[id]]
 def gather(N):

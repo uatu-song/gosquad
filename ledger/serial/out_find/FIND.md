@@ -117,7 +117,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ahdia's coat and socks |  | 340-44 | book1/things/340-44_Ahdia_s_coat_and_socks.md |
 | Ahdia's coffee mug |  | 350-44 | book1/things/350-44_Ahdia_s_coffee_mug.md |
 | Ahdia's couch |  | 350-15 | book1/things/350-15_Ahdia_s_couch.md; book2/things/350-15_Ahdia_s_couch.md |
-| Ahdia's CR-7 treatment with Ryu | the treatment, CR-7 treatment, CR-7 to do its job, showing up with the CR-7 | 710-P25 | book2/things/710-P25_Ahdia_s_CR_7_treatment_with_Ryu.md; book3/things/710-P25_Ahdia_s_CR_7_treatment_with_Ryu.md |
+| Ahdia's CR-7 treatment with Ryu | the treatment, CR-7 treatment, CR-7 to do its job, showing up with the CR-7 | 710-P25 | book2/things/710-P25_Ahdia_s_CR_7_treatment_with_Ryu.md |
 | Ahdia's dinner clothes |  | 340-7 | book1/things/340-7_Ahdia_s_dinner_clothes.md |
 | Ahdia's doorman |  | 100-62 | book1/things/100-62_Ahdia_s_doorman.md |
 | Ahdia's dream of her mother's kitchen |  | 470-1 | book1/things/470-1_Ahdia_s_dream_of_her_mother_s_kitchen.md |
@@ -1513,7 +1513,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Stealth and disappearing |  | 620-3 | book1/things/620-3_Stealth_and_disappearing.md; book2/things/620-3_Stealth_and_disappearing.md |
 | Story within the story |  | 830-17 | book1/things/830-17_Story_within_the_story.md |
 | Street criminals and gangs | muggers, mugger, gangs, gang, gangbangers, gangbanger, baddies, goon, goons | 180-2 | book1/things/180-2_Street_criminals_and_gangs.md |
-| Strict rule: codenames only, around civilians and in battle suits or disguise | codename, codenames, code names, real names, what to call them in costume, names on a mission, Gloom Girl, Battlea, Crimson Sable, Night Knight, writing style | 860-P3 | book2/things/860-P3_Strict_rule_codenames_only_around_civilians_and_in.md |
+| Strict rule: codenames only, around civilians and in battle suits or disguise | codename, Nightingale, codenames, code names, real names, what to call them in costume, names on a mission, Gloom Girl, Battlea, Crimson Sable, Night Knight, writing style | 860-P3 | book2/things/860-P3_Strict_rule_codenames_only_around_civilians_and_in.md |
 | Strike with something in the hand |  | 640-9 | book1/things/640-9_Strike_with_something_in_the_hand.md; book2/things/640-9_Strike_with_something_in_the_hand.md |
 | Subway (sandwiches) |  | 740-26 | book1/things/740-26_Subway_sandwiches.md |
 | Sudden strength on the rooftop |  | 710-28 | book1/things/710-28_Sudden_strength_on_the_rooftop.md |

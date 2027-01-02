@@ -66,4 +66,4 @@ suittess | sticker, stickers, raincloud, rain cloud, boot, suit design, Gloom Gi
 suitben | stencil, stenciled, horse, horse head, chess knight, white paint, suit design, Night Knight's suit, costume
 suitleah | etching, etched, tally, tally marks, scratches, shin guards, suit design, Battlea's suit, costume
 suitmarks | sticker, stencil, etching, raincloud, horse, tally, suit design, Ruth's suit, costume
-rulescodenames | codename, codenames, code names, real names, what to call them in costume, names on a mission, Gloom Girl, Battlea, Crimson Sable, Night Knight, writing style
+rulescodenames | codename, Nightingale, codenames, code names, real names, what to call them in costume, names on a mission, Gloom Girl, Battlea, Crimson Sable, Night Knight, writing style

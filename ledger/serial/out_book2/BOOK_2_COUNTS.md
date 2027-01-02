@@ -197,7 +197,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Fact | Ability limit | Used |
 |---|---|---|---|---|---|---|---|---|---|
-| 230-4 | CR-7 | treatment 2 | 8 | 21 |  |  | 1 | 1 | 7 |
+| 230-4 | CR-7 | treatment 2 | 8 | 20 |  |  | 1 | 1 | 7 |
 | 230-10 | Ahdia's biometrics on Ryu's screen | treatment 4 | 2 |  | 1 |  |  |  | 2 |
 | 230-22 | The eight autoinjectors | treatment 3 | 1 |  |  |  |  |  | 1 |
 | 230-P1 | The CR-7 auto injector Ruth takes | move 20 7 | 4 | 2 |  |  |  |  | 4 |
@@ -591,7 +591,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-P22 | Leah bails Victor out of holding | debate 11 | 3 | 2 | 1 |  |  | 3 |  |  |  |
 | 710-P23 | The Book 1 recap joke | debate 9 | 1 | 3 |  |  |  | 1 |  |  |  |
 | 710-P24 | The squad's days on protest watch | debate 4 | 1 | 1 |  |  |  | 1 |  |  |  |
-| 710-P25 | Ahdia's CR-7 treatment with Ryu | treatment 2 | 7 | 10 |  |  |  | 7 |  |  |  |
+| 710-P25 | Ahdia's CR-7 treatment with Ryu | treatment 2 | 7 | 9 |  |  |  | 7 |  |  |  |
 | 710-P26 | Ben's security job at the convention | convention 1 | 8 | 1 | 1 |  |  | 8 | 1 |  | 2 |
 | 710-P27 | Geneva and Bourn's scene before the speech | convention 6 | 9 | 2 | 1 |  |  | 9 |  |  |  |
 | 710-P28 | Ryu asks Ahdia for a lift | treatment 8 | 5 | 4 |  |  |  | 4 | 2 |  | 2 |

@@ -284,7 +284,6 @@
 | 710-P15 | The election | 3 |  |  |
 | 710-P19 | Ahdia and Ryu's crush | 1 |  |  |
 | 710-P20 | Kain's run for president | 7 |  |  |
-| 710-P25 | Ahdia's CR-7 treatment with Ryu | 7 |  |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
 | 710-P35 | Ahdia iterations | 2 |  | 8 |
 | 710-P46 | Ahdia and time travel | 4 |  |  |
