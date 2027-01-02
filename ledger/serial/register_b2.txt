@@ -639,3 +639,4 @@ suitmarks|220|What each wearer has put on a battle suit: stickers, stencils, etc
 suittess|220|Tess's battle suit: stickers up one boot, the last a raincloud||
 suitben|220|Ben's battle suit: a chess horse's head stenciled on the back||
 suitleah|220|Leah's battle suit: tally marks scratched into the shin guards||
+rulescodenames|860|Strict rule: codenames only, around civilians and in battle suits or disguise||

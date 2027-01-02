@@ -4,7 +4,7 @@
 - First-draft shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 846 in force (577 for Book 2, 269 for the series). 35 replaced rulings are left out of the counts and listed at the end. 19 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 847 in force (578 for Book 2, 269 for the series). 35 replaced rulings are left out of the counts and listed at the end. 19 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 427 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -181,7 +181,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 220-7 | HUD visor | move 18 3 | 3 | 3 | 1 |  |  |  | 3 |  |  |
 | 220-11 | Tess's armor | debate 3 | 1 |  |  |  |  |  | 1 |  |  |
 | 220-P1 | The battlesuit palm button | debate 8 | 1 | 2 | 2 |  |  |  | 1 |  |  |
-| 220-P2 | The squad's battle suits | 2.2 | 8 | 6 | 3 |  | 1 | 4 | 5 |  |  |
+| 220-P2 | The squad's battle suits | 2.2 | 8 | 7 | 3 |  | 1 | 4 | 5 |  |  |
 | 220-P3 | The suit stripes, one colour per member | 2.2 | 7 | 4 | 1 |  |  | 8 | 3 | 2 | 1 |
 | 220-P4 | The squad's original suits | move 12 2 | 4 | 1 | 3 |  |  | 4 |  |  |  |
 | 220-P5 | The squad's communicators | move 12 2 | 2 | 1 | 3 |  |  |  | 2 |  |  |
@@ -197,7 +197,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Fact | Ability limit | Used |
 |---|---|---|---|---|---|---|---|---|---|
-| 230-4 | CR-7 | treatment 2 | 8 | 20 |  |  | 1 | 1 | 7 |
+| 230-4 | CR-7 | treatment 2 | 8 | 21 |  |  | 1 | 1 | 7 |
 | 230-10 | Ahdia's biometrics on Ryu's screen | treatment 4 | 2 |  | 1 |  |  |  | 2 |
 | 230-22 | The eight autoinjectors | treatment 3 | 1 |  |  |  |  |  | 1 |
 | 230-P1 | The CR-7 auto injector Ruth takes | move 20 7 | 4 | 2 |  |  |  |  | 4 |
@@ -301,7 +301,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Wears | Used |
 |---|---|---|---|---|---|---|---|---|
 | 340-1 | Firas's ski mask |  |  | 3 |  |  |  |  |
-| 340-5 | The squad's masks | debate 2 | 5 |  |  |  | 1 | 4 |
+| 340-5 | The squad's masks | debate 2 | 5 | 1 |  |  | 1 | 4 |
 | 340-16 | Tess's hood | debate 3 | 1 |  |  |  | 1 |  |
 | 340-19 | Ahdia's pajamas |  |  | 1 |  |  |  |  |
 | 340-27 | Ryu's badge |  |  | 1 |  |  |  |  |
@@ -466,7 +466,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Wears | Mind | Uses ability | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 510-1 | The Go Squad | 1.5 | 33 | 128 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 11 | 6 | 11 |
+| 510-1 | The Go Squad | 1.5 | 33 | 129 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 11 | 6 | 11 |
 | 510-2 | Victor's non-profit | move 19 14 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |
 
 ## 520 Organizations: police, military, government
@@ -730,7 +730,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Acts | Used | Setup planted | Setup returns | Pays off |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 720-1 | The Go Squad's identities are secret | 1.6 | 11 | 4 |  |  |  | 11 |  |  |  |
+| 720-1 | The Go Squad's identities are secret | 1.6 | 11 | 5 |  |  |  | 11 |  |  |  |
 | 720-2 | Tess posts about the Go Squad | 3.9 | 1 |  |  |  | 1 |  |  |  |  |
 | 720-8 | Ahdia caused the squad's "powers" | 2.2 | 7 | 6 | 1 |  |  | 7 |  |  |  |
 | 720-9 | Tess is the Police Chief's daughter | debate 9 | 4 |  | 1 |  |  | 4 |  |  |  |
@@ -956,8 +956,9 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted |  |
 |---|---|---|---|---|---|---|
-| 860-P1 | How Joe wants narration and scenes written |  |  | 12 |  |  |  |
-| 860-P2 | How Joe wants dialogue written |  |  | 5 |  |  |  |
+| 860-P1 | How Joe wants narration and scenes written |  |  | 13 |  |  |  |
+| 860-P2 | How Joe wants dialogue written |  |  | 6 |  |  |  |
+| 860-P3 | Strict rule: codenames only, around civilians and in battle suits or disguise |  |  | 1 |  |  |  |
 
 ## 910 Time: the story clock
 

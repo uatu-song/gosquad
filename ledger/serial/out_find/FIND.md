@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2447 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2448 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -1513,6 +1513,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Stealth and disappearing |  | 620-3 | book1/things/620-3_Stealth_and_disappearing.md; book2/things/620-3_Stealth_and_disappearing.md |
 | Story within the story |  | 830-17 | book1/things/830-17_Story_within_the_story.md |
 | Street criminals and gangs | muggers, mugger, gangs, gang, gangbangers, gangbanger, baddies, goon, goons | 180-2 | book1/things/180-2_Street_criminals_and_gangs.md |
+| Strict rule: codenames only, around civilians and in battle suits or disguise | codename, codenames, code names, real names, what to call them in costume, names on a mission, Gloom Girl, Battlea, Crimson Sable, Night Knight, writing style | 860-P3 | book2/things/860-P3_Strict_rule_codenames_only_around_civilians_and_in.md |
 | Strike with something in the hand |  | 640-9 | book1/things/640-9_Strike_with_something_in_the_hand.md; book2/things/640-9_Strike_with_something_in_the_hand.md |
 | Subway (sandwiches) |  | 740-26 | book1/things/740-26_Subway_sandwiches.md |
 | Sudden strength on the rooftop |  | 710-28 | book1/things/710-28_Sudden_strength_on_the_rooftop.md |
