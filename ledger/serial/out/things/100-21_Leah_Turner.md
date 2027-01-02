@@ -160,7 +160,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-21.1.12.230.009 | 12:21 | sore left shoulder |  | T5.1140.010 |
 | 100-21.1.16.230.010 | 16:49 | elbow to the ear |  | T5.1230.010 |
 | 100-21.1.18.230.011 | 18:103 | thrown through a pallet |  | T5.1500.040 |
-| 100-21.1.18.230.012 | 18:111 | arm gone, status unknown, airway bruised | Victor Hernandez, Ben Bukowski | T5.1500.040 |
+| 100-21.1.18.230.012 | 18:111 | arm done, status unknown, airway bruised | Victor Hernandez, Ben Bukowski | T5.1500.040 |
 | 100-21.1.23.230.013 | 23:141 | still barefoot |  | T5.1510.230 |
 | 100-21.1.24.230.014 | 24:165 | pulled off the asphalt |  | T5.1510.290 |
 | 100-21.1.25.230.015 | 25:83 | holding her ribs |  | T5.1510.300 |

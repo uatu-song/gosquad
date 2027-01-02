@@ -227,7 +227,7 @@ Craft: literary devices.
 | 830-2.1.18.650.215 | 18:73 | Full charge, mid-sweep, dead glass |  | T5.1500.030 |
 | 830-2.1.18.650.216 | 18:95 | Enhanced. Real enhanced |  | T5.1500.040 |
 | 830-2.1.18.650.217 | 18:99 | elbow driven past its stop, shoulder rolling |  | T5.1500.040 |
-| 830-2.1.18.650.218 | 18:111 | Victor down, arm gone. Leah down |  | T5.1500.040 |
+| 830-2.1.18.650.218 | 18:111 | Victor down, arm done. Leah down |  | T5.1500.040 |
 | 830-2.1.18.650.219 | 18:119 | right and left and right |  | T5.1500.050 |
 | 830-2.1.18.650.220 | 18:157 | The kind that can’t be turned off |  | T5.1500.050 |
 | 830-2.1.18.650.221 | 18:161 | the man was certain |  | T5.1500.050 |

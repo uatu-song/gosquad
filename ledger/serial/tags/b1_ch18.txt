@@ -57,7 +57,7 @@ say 65 trapvoice
 105 philips,tankstrength able lifts Ben by the throat; ben body choked; ben,fighting able goes low
 107 ruth act comes down off her perch; ruth,ben bond
 109 philips act lets Ben go for her; ben body breathing; ruth act takes the trade
-111 ruth,medicine able triages; victor,leah,ben body arm gone, status unknown, airway bruised; ruth know only one answer
+111 ruth,medicine able triages; victor,leah,ben body arm done, status unknown, airway bruised; ruth know only one answer
 113 ruth act draws him off; ruth,squad bond; ruth,nofix use; teamfirst theme
 115 tess,ruth bond "Ruth, no"
 117 ruth act gives the order

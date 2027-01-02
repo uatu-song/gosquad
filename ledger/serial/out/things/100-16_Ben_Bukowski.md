@@ -136,7 +136,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-16.1.14b.230.003 | 14b:113 | moved two degrees in his leap |  | T5.1140.040 |
 | 100-16.1.18.230.004 | 18:105 | choked |  | T5.1500.040 |
 | 100-16.1.18.230.005 | 18:109 | breathing |  | T5.1500.040 |
-| 100-16.1.18.230.006 | 18:111 | arm gone, status unknown, airway bruised | Victor Hernandez, Leah Turner | T5.1500.040 |
+| 100-16.1.18.230.006 | 18:111 | arm done, status unknown, airway bruised | Victor Hernandez, Leah Turner | T5.1500.040 |
 | 100-16.1.19.230.007 | 19:113 | shoulder to set, bruised airway | Victor Hernandez | T5.1500.070 |
 | 100-16.1.22.230.008 | 22:75 | under the knife |  | T5.1510.150 |
 | 100-16.1.23.230.009 | 23:19 | color drains |  | T5.1510.210 |

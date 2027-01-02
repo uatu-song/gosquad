@@ -140,7 +140,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-20.1.11.230.002 | 11:43 | ears ringing |  | T5.1130.120 |
 | 100-20.1.14b.230.003 | 14b:143 | frozen | Firas Bacchus | T5.1140.040 |
 | 100-20.1.18.230.004 | 18:99 | elbow broken, shoulder out |  | T5.1500.040 |
-| 100-20.1.18.230.005 | 18:111 | arm gone, status unknown, airway bruised | Leah Turner, Ben Bukowski | T5.1500.040 |
+| 100-20.1.18.230.005 | 18:111 | arm done, status unknown, airway bruised | Leah Turner, Ben Bukowski | T5.1500.040 |
 | 100-20.1.19.230.006 | 19:113 | shoulder to set, bruised airway | Ben Bukowski | T5.1500.070 |
 | 100-20.1.22.230.007 | 22:65 | down on one knee |  | T5.1510.150 |
 | 100-20.1.22.230.008 | 22:75 | cornered |  | T5.1510.150 |
