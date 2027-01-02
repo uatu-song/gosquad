@@ -2,7 +2,7 @@
 
 Joe, January 2, 2027: “Fragments. The style should more closely match with the earlier chapters”
 
-**Text:** v1.5. Nothing has been changed. Each item shows the line now and a proposed line. The proposed words are Claude's.
+**Text:** v1.5. Nothing has been changed except one word in item 1, on Joe's mark. Each item shows the line now and a proposed line. The proposed words are Claude's.
 
 **To mark:** write on the MARK lines, or reply “take all”, “leave all”, “take all but 3, 9”, or your own wording for any number. 109 items: my guess is take on 99, unsure on 10.
 
@@ -27,11 +27,13 @@ A run of clipped entries becomes sentences.
 
 ## 1. Chapter 18, line 111
 
-**Now:** Victor down, arm gone. Leah down, status unknown. Ben down, airway bruised at minimum. Police tightening from three sides, and one enhanced problem standing in the middle of her wounded.
+**Now:** Victor down, arm done. Leah down, status unknown. Ben down, airway bruised at minimum. Police tightening from three sides, and one enhanced problem standing in the middle of her wounded.
 
-**Proposed:** Victor was down with his arm gone. Leah was down and her status was unknown. Ben was down with an airway that was bruised at minimum. The police were tightening from three sides, and one enhanced problem was standing in the middle of her wounded.
+**Proposed:** Victor was down, his arm done. Leah was down and her status was unknown. Ben was down with an airway that was bruised at minimum. The police were tightening from three sides, and one enhanced problem was standing in the middle of her wounded.
 
 **My guess:** Unsure: it is her triage voice at the chapter’s peak
+
+**Joe, January 2:** “Arm done” (was “arm gone”). Applied to the page; the rest of this item is unmarked.
 
 MARK:
 

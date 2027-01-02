@@ -129,7 +129,7 @@ WHEN("“Excellent. I will contact you in forty-eight hours.", "the caller gives
 ch("18")
 LC("LOC-DOCKS", "event", "District 7, near the docks.", "The tip that sets the trap: District 7, 2100 hours.")
 OG("ORG-CCPD", "event", "“This is CCPD. You are surrounded.", "The docks ambush.")
-HL("V", "injury", "Victor down, arm gone.", "Arm injured at the docks")
+HL("V", "injury", "Victor down, arm done.", "Arm injured at the docks")
 HL("B", "injury", "Ben down, airway bruised at minimum.", "Throat hurt at the docks")
 ch("19")
 MC("MEC-EMP", "what", "Tonight an EMP had gone off in that lot and taken four powers off the board inside one second", "An EMP kills the drones' help; the team's powers stop at once.")
