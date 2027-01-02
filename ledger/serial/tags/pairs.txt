@@ -619,3 +619,6 @@ B-1056 AHDIA RYU >2 | In the "u up?" scene the problem comes up between them in 
 B-1057 AHDIA RYU >2 | She flirts with him over the CR-7: "Maybe I just want you to visit more often." Joe's line.
 B-1064 KOREDE VICTOR | On the march Victor can't act as if the name means nothing: everyone knows the Go Squad. That narrows B-0096.
 B-1065 KOREDE VICTOR | A "could" of Joe's: Victor answers Korede with a dumb joke, "Ghosts? You mean like the Mystery Gang?"
+B-1066 KOREDE LETA | On the march she criticizes his posting about it: "It looks performative."
+B-1066 KOREDE VICTOR | He defends Korede's posting, and may just be doing it for the kid. Joe doesn't agree with him.
+B-1066 LETA VICTOR | She calls Korede's posting performative, and he tells her to leave Korede alone: "gets the word out."

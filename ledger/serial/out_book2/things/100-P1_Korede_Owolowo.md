@@ -84,7 +84,7 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: his sister; hers stands at the end, where Joe brings him back beside her. | Book 2: White's g-pawn |
 | 100-P1.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: Tess pulls him from the pile, and he is her date to the ball. (Corrected: the first pass has the ball at move 15, where this rook does not move; it takes the secret at 23, when the ball line clicks.) THIN. | Book 2: White's king's rook |
 
-## Rulings (55)
+## Rulings (56)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -141,5 +141,6 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r00.900.051 | B-0841, series | Ruled | Korede is a mechanic, or at least that is how Joe imagined him. The rest of the message (Ahdia needing mechanical help on the MCC, the trailer line) is Joe thinking aloud about move 7, squad, and Joe called it thin; not ruled. |  |
 | 100-P1.2.r00.900.052 | B-1064 | Ruled | Everyone knows the Go Squad. Said on a draft line in chapter 1 (Korede and Victor on the march) where Victor answered 'The Go Squad.' with 'Is that a band?'; that line does not stand. The prose thread's reading, not Joe's words: this narrows B-0096 (Victor acting as if he has no idea what Korede is talking about), and 'everyone' means everyone in Caledonia. | Victor Hernandez, The Go Squad, Caledonia, The march, Everyone knows the Go Squad, The Go Squad's identities are secret |
 | 100-P1.2.r00.900.053 | B-1065, holding idea | Ruled | A line for the page, offered as 'he could', not a firm ruling: since it's Victor, he makes a dumb joke, 'Ghosts? You mean like the Mystery Gang?' | Victor Hernandez, The Mystery Gang (Scooby-Doo), The Go Squad, The Go Squad's identities are secret, All jokes, Pop-culture jokes |
-| 100-P1.2.r00.900.054 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
-| 100-P1.2.r00.900.055 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |
+| 100-P1.2.r00.900.054 | B-1066 | Ruled | Chapter 1, on the march (per the prose thread, right after Korede's stream): Leta criticizes Korede for posting on social media about it: 'It looks performative.' Victor defends him: 'Aw, leave him alone. These days, performing it is better than not; gets the word out.' Joe's own view, for the record: he doesn't agree with Victor here, and even Victor may just be doing it for the kid. | Leta Owolowo, Victor Hernandez, The march, Korede's phone and stream, Leta calls Korede's posting performative, and Victor defends it |
+| 100-P1.2.r00.900.055 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
+| 100-P1.2.r00.900.056 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |

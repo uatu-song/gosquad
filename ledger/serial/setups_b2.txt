@@ -455,6 +455,7 @@ P* 2:1 No better time!
 = million
 J B-0230 "End on korede checking to see a million views on his stream"
 S 1:5 Korede films himself, streaming
+R B-1066 criticizes Korede for posting on social media
 P* 2:10 A million views
 R 3:1 The view counter on Korede's phone
 R D:5 reads him numbers off the stream

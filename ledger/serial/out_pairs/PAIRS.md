@@ -82,7 +82,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 - Leah and Diana: 1 on record; 3 said of the whole squad, 2 for later books
 - Leah and Eidolon: 1 on record; 1 said of the whole squad, 1 for later books
 - Leah and Jericho: 1 on record; 1 said of the whole squad, 3 Book 1 scenes together
-- Victor and Leta: 1 on record; 1 said of the whole squad, 3 Book 2 draft scenes together, 2 for later books, 6 old-file lines
+- Victor and Leta: 2 on record; 1 said of the whole squad, 3 Book 2 draft scenes together, 2 for later books, 6 old-file lines
 - Victor and Whitford: 1 on record; 1 said of the whole squad, 2 for later books
 - Victor and Jericho: 1 on record; 1 said of the whole squad, 4 Book 1 scenes together
 - Ben and Leta: 1 on record; 1 said of the whole squad, 2 Book 2 draft scenes together, 2 for later books
@@ -158,8 +158,8 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Victor and Ben](VICTOR_BEN.md) | 4 | 5 | 3 | 5 | 47 | 19 | 0 | 19 |
 | [Victor and Ryu](VICTOR_RYU.md) | 0 | 0 | 1 | 0 | 2 | 0 | 1 | 0 |
 | [Victor and Diana](VICTOR_DIANA.md) | 0 | 0 | 3 | 0 | 0 | 0 | 2 | 0 |
-| [Victor and Leta](VICTOR_LETA.md) | 0 | 1 | 1 | 0 | 0 | 3 | 2 | 6 |
-| [Victor and Korede](VICTOR_KOREDE.md) | 0 | 5 | 4 | 2 | 0 | 4 | 9 | 3 |
+| [Victor and Leta](VICTOR_LETA.md) | 0 | 2 | 1 | 0 | 0 | 3 | 2 | 6 |
+| [Victor and Korede](VICTOR_KOREDE.md) | 0 | 6 | 4 | 2 | 0 | 4 | 9 | 3 |
 | [Victor and Bourn](VICTOR_BOURN.md) | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 |
 | [Victor and Kain](VICTOR_KAIN.md) | 4 | 0 | 2 | 0 | 14 | 2 | 2 | 0 |
 | [Victor and Whitford](VICTOR_WHITFORD.md) | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 0 |
@@ -197,7 +197,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Diana and Eidolon](DIANA_EIDOLON.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Diana and Bellatrix](DIANA_BELLATRIX.md) | 0 | 4 | 0 | 0 | 0 | 0 | 1 | 4 |
 | [Diana and Jericho](DIANA_JERICHO.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Leta and Korede](LETA_KOREDE.md) | 0 | 6 | 0 | 4 | 0 | 8 | 4 | 10 |
+| [Leta and Korede](LETA_KOREDE.md) | 0 | 7 | 0 | 4 | 0 | 8 | 4 | 10 |
 | [Leta and Bourn](LETA_BOURN.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Leta and Kain](LETA_KAIN.md) | 0 | 3 | 0 | 0 | 0 | 0 | 2 | 0 |
 | [Leta and Whitford](LETA_WHITFORD.md) | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |

@@ -1,6 +1,6 @@
 # Victor Hernandez and Korede Owolowo
 
-On record between the two themselves: 0 lines from Book 1's pages, 5 from Joe's rulings, 2 from Book 2's first draft. Scenes together: 0 in Book 1, 4 in Book 2's first draft. Old files: 3.
+On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's rulings, 2 from Book 2's first draft. Scenes together: 0 in Book 1, 4 in Book 2's first draft. Old files: 3.
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 
@@ -9,6 +9,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 5 from Joe's 
 - B-0098: He talks one way on camera and another way to Victor. Joe: "The way he talks on camera is different than the way he talks to Victor."
 - B-1064: On the march Victor can't act as if the name means nothing: everyone knows the Go Squad. That narrows B-0096. Joe: "Everyone knows the Go Squad"
 - B-1065 (holding idea): A "could" of Joe's: Victor answers Korede with a dumb joke, "Ghosts? You mean like the Mystery Gang?" Joe: "Actually, since it's Victor, he could make a dumb joke, "Ghosts? You mean like the Mystery Gang?""
+- B-1066: He defends Korede's posting, and may just be doing it for the kid. Joe doesn't agree with him. Joe: "Leta should criticize him for posting on social media about this. "It looks performative." Victor defends him, "Aw, leave him alone. These days, performing it is better than not; gets the word out." For the record, I don..."
 
 ## Said of the whole squad, so true of these two only as part of it
 

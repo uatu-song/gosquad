@@ -4,7 +4,7 @@
 - First-draft shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 841 in force (572 for Book 2, 269 for the series). 35 replaced rulings are left out of the counts and listed at the end. 19 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 842 in force (573 for Book 2, 269 for the series). 35 replaced rulings are left out of the counts and listed at the end. 19 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 427 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -65,7 +65,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 100-12 | Ahdia Bacchus | 2.2 | 42 | 166 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 14 | 13 | 13 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 40 | 41 | 4 |  | 2 |  | 7 | 5 | 5 | 3 | 1 |  |  | 16 | 15 | 23 | 7 | 7 | 11 |  | 6 |  |
 | 100-19 | Tess Whitford | 1.11 | 72 | 101 | 7 |  | 3 |  | 7 | 4 | 7 | 13 | 3 | 8 | 1 | 19 | 42 | 47 | 13 | 12 | 24 | 1 | 6 |  |
-| 100-20 | Victor Hernandez | 1.6 | 28 | 61 | 5 |  | 3 | 1 | 2 | 4 | 2 | 1 | 1 |  | 2 | 7 | 15 | 16 | 7 | 3 | 6 |  | 3 |  |
+| 100-20 | Victor Hernandez | 1.6 | 28 | 62 | 5 |  | 3 | 1 | 2 | 4 | 2 | 1 | 1 |  | 2 | 7 | 15 | 16 | 7 | 3 | 6 |  | 3 |  |
 | 100-21 | Leah Turner | debate 3 | 41 | 88 | 4 | 1 | 2 |  | 6 | 9 | 2 | 2 | 2 | 4 |  | 13 | 20 | 23 | 10 | 4 | 11 |  | 5 |  |
 | 100-22 | Dr. Jericho | move 19 6 | 7 | 52 | 4 |  |  |  |  |  | 1 |  | 2 |  |  | 1 | 3 | 6 | 1 | 1 |  |  |  |  |
 | 100-23 | Harding Kain | debate 9 | 25 | 86 | 2 |  | 2 | 1 |  |  | 4 |  |  |  |  | 9 | 10 | 9 | 10 | 2 | 9 |  | 1 |  |
@@ -76,8 +76,8 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 100-132 | Howitzer, CADENS operative | treatment 8 | 1 | 4 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-133 | Greyhound, CADENS operative | treatment 8 | 1 | 5 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-134 | Mercury, CADENS operative |  |  | 3 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-P1 | Korede Owolowo | 1.1 | 29 | 55 |  |  | 2 |  | 3 | 3 | 4 |  |  |  |  | 5 | 10 | 21 | 5 |  | 12 | 2 | 2 |  |
-| 100-P2 | Leta Owolowo | 1.3 | 17 | 48 |  |  | 1 |  | 1 | 2 | 1 |  |  |  |  | 6 | 11 | 11 | 1 | 1 | 6 |  | 1 |  |
+| 100-P1 | Korede Owolowo | 1.1 | 29 | 56 |  |  | 2 |  | 3 | 3 | 4 |  |  |  |  | 5 | 10 | 21 | 5 |  | 12 | 2 | 2 |  |
+| 100-P2 | Leta Owolowo | 1.3 | 17 | 49 |  |  | 1 |  | 1 | 2 | 1 |  |  |  |  | 6 | 11 | 11 | 1 | 1 | 6 |  | 1 |  |
 | 100-P3 | Isaiah Bennett | 1.4 | 6 | 10 |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  | 6 |  | 1 |  |  |  |
 | 100-P4 | The riot cop kicked half a block | 2.6 | 1 |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-P5 | The person awake at the window | tearing 3 | 2 |  |  |  |  |  |  | 2 |  |  |  |  |  |  |  | 2 |  |  | 2 |  |  |  |
@@ -279,7 +279,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 330-9 | Ryu's presentation |  |  | 1 |  |  |  |  |  |  |  |
 | 330-20 | Tess's phone | debate 1 | 10 |  | 1 |  |  | 10 |  |  |  |
 | 330-21 | Leah's phone | debate 11 | 7 |  |  |  |  | 7 |  |  |  |
-| 330-P1 | Korede's phone and stream | 1.5 | 6 | 4 |  |  |  | 6 | 1 |  |  |
+| 330-P1 | Korede's phone and stream | 1.5 | 6 | 5 |  |  |  | 6 | 1 |  |  |
 | 330-P2 | Tess's phone, years ago | 3.1 | 5 |  |  |  | 1 | 5 |  |  |  |
 | 330-P3 | Leah's keys | station 6 | 1 |  |  |  |  | 1 |  |  |  |
 | 330-P4 | Geneva's printed speech | backstage scene 1 | 6 |  |  |  |  | 6 |  |  |  |
@@ -563,7 +563,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-48 | Eighteen months to live |  |  | 1 |  |  |  |  |  |  |  |
 | 710-59 | The squad fights without powers | rewind 5 | 4 |  | 8 |  |  | 4 |  |  |  |
 | 710-79 | The Seed has gone dormant |  |  | 2 |  |  |  |  |  |  |  |
-| 710-P1 | The march | 1.3 | 10 | 38 |  |  | 1 | 9 |  |  |  |
+| 710-P1 | The march | 1.3 | 10 | 39 |  |  | 1 | 9 |  |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1.4 | 4 | 3 |  |  |  | 4 | 2 | 1 |  |
 | 710-P3 | The kettle and the pile | 1.9 | 9 | 8 |  |  |  | 9 |  |  |  |
 | 710-P4 | The million views | 1.5 | 7 | 5 |  |  |  | 2 | 1 | 4 | 1 |
@@ -720,6 +720,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-P202 | The squad arrive at the final confrontation by wingsuit, with a ring of smoke and a hero pose |  |  |  |  |  |  |  |  |  |  |
 | 710-P205 | The ending of Book 3: Kain's win on TV, and Ahdia on the roof |  |  |  |  |  |  |  |  |  |  |
 | 710-P220 | The CR-8 scene: Ahdia injects herself, transcends again, faces Bellatrix and is pulled back (Book 3, the night Leta dies) |  |  | 9 |  |  |  |  |  |  |  |
+| 710-P221 | Leta calls Korede's posting performative, and Victor defends it |  |  | 1 |  |  |  |  |  |  |  |
 
 ## 720 Story: secrets
 

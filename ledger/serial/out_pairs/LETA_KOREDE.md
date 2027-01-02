@@ -1,6 +1,6 @@
 # Leta Owolowo and Korede Owolowo
 
-On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's rulings, 4 from Book 2's first draft. Scenes together: 0 in Book 1, 8 in Book 2's first draft. Old files: 10.
+On record between the two themselves: 0 lines from Book 1's pages, 7 from Joe's rulings, 4 from Book 2's first draft. Scenes together: 0 in Book 1, 8 in Book 2's first draft. Old files: 10.
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 
@@ -10,6 +10,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 - B-0218: Brother and sister, Black, of Nigerian descent. Joe: "Leta is also black. Nigerian descent."
 - B-0510: Both infected at the march. Joe: "Remember, we have lots of leeway here because the mob won't remember anything after they neutralize Eidolon at least for the conclusion of this book"
 - B-0525: Infected together: she is petrified, he cries hysterically. Joe: "Instead of attacking her, Leta is petrified and korede cries hysterically."
+- B-1066: On the march she criticizes his posting about it: "It looks performative." Joe: "Leta should criticize him for posting on social media about this. "It looks performative." Victor defends him, "Aw, leave him alone. These days, performing it is better than not; gets the word out." For the record, I don..."
 
 ## Book 2, first draft shots
 

@@ -56,3 +56,4 @@ gameb2 | 36 moves, Book 2 PGN, Book 2 game, which game is Book 2's, chess game, 
 gameb3 | 28 moves, Book 3 PGN, Book 3 game, which game is Book 3's, chess game, chess match
 mysterygang | Scooby, Scooby-Doo, Mystery Inc, ghosts, Victor's joke to Korede
 squadfame | famous, household name, have people heard of the Go Squad, is that a band, how well known is the squad, public knows the squad
+performative | performative activism, slacktivism, posting about the march, social media, clout, "gets the word out", performing it

@@ -1,10 +1,11 @@
 # Victor Hernandez and Leta Owolowo
 
-On record between the two themselves: 0 lines from Book 1's pages, 1 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 0 in Book 1, 3 in Book 2's first draft. Old files: 6.
+On record between the two themselves: 0 lines from Book 1's pages, 2 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 0 in Book 1, 3 in Book 2's first draft. Old files: 6.
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 
 - B-0495 (changed in part by B-0509, holding idea): He is overwatch for the march she organizes. Joe: "Let's say that Victor and Ben are serving as overwatch for another Isaiah Bennett march organized by Leta and Tess and Korede are by her side,. Does that track?"
+- B-1066: She calls Korede's posting performative, and he tells her to leave Korede alone: "gets the word out." Joe: "Leta should criticize him for posting on social media about this. "It looks performative." Victor defends him, "Aw, leave him alone. These days, performing it is better than not; gets the word out." For the record, I don..."
 
 ## Said of the whole squad, so true of these two only as part of it
 

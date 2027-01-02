@@ -88,7 +88,7 @@ Beats and rulings, not finished pages.
 | 100-20.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: his arc is the romance; it falls at 17 when Leah is rounded up. | Book 2: White's g1 knight |
 | 100-20.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: Korede will eventually join the squad; the opening puts Victor beside him. MEDIUM. | Book 2: White's d-pawn |
 
-## Rulings (61)
+## Rulings (62)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -152,7 +152,8 @@ Beats and rulings, not finished pages.
 | 100-20.2.r00.900.058 | B-0876 | Ruled | Asked whether 'the liquid thing' is what Victor's vapor plan did to Eidolon in Book 2: yes, that's the liquid thing. So the Book 2 plan that worked on the vapor turns it to liquid, and the Secretary uses the same method in Book 3 to extract and bottle Eidolon (B-0875). | Eidolon, Eidolon as a mist, what FAERIS can detect, The Secretary of Defense |
 | 100-20.2.r00.900.059 | B-1064 | Ruled | Everyone knows the Go Squad. Said on a draft line in chapter 1 (Korede and Victor on the march) where Victor answered 'The Go Squad.' with 'Is that a band?'; that line does not stand. The prose thread's reading, not Joe's words: this narrows B-0096 (Victor acting as if he has no idea what Korede is talking about), and 'everyone' means everyone in Caledonia. | Korede Owolowo, The Go Squad, Caledonia, The march, Everyone knows the Go Squad, The Go Squad's identities are secret |
 | 100-20.2.r00.900.060 | B-1065, holding idea | Ruled | A line for the page, offered as 'he could', not a firm ruling: since it's Victor, he makes a dumb joke, 'Ghosts? You mean like the Mystery Gang?' | The Mystery Gang (Scooby-Doo), Korede Owolowo, The Go Squad, The Go Squad's identities are secret, All jokes, Pop-culture jokes |
-| 100-20.2.r00.900.061 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
+| 100-20.2.r00.900.061 | B-1066 | Ruled | Chapter 1, on the march (per the prose thread, right after Korede's stream): Leta criticizes Korede for posting on social media about it: 'It looks performative.' Victor defends him: 'Aw, leave him alone. These days, performing it is better than not; gets the word out.' Joe's own view, for the record: he doesn't agree with Victor here, and even Victor may just be doing it for the kid. | Leta Owolowo, Korede Owolowo, The march, Korede's phone and stream, Leta calls Korede's posting performative, and Victor defends it |
+| 100-20.2.r00.900.062 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
 
 ## First draft, only holding a place, counted apart (19)
 

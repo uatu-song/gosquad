@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2439 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2440 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -1184,6 +1184,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Leap or jump |  | 630-7 | book1/things/630-7_Leap_or_jump.md; book2/things/630-7_Leap_or_jump.md |
 | Left mugger |  | 100-7 | book1/things/100-7_Left_mugger.md |
 | Leg lock on the head or neck |  | 640-13 | book1/things/640-13_Leg_lock_on_the_head_or_neck.md |
+| Leta calls Korede's posting performative, and Victor defends it | performative, performative activism, slacktivism, posting about the march, social media, clout, "gets the word out", performing it | 710-P221 | book2/things/710-P221_Leta_calls_Korede_s_posting_performative_and_Victo.md |
 | Leta has always known who Tess is |  | 720-P44 | book3/things/720-P44_Leta_has_always_known_who_Tess_is.md; book3/run/RUN.md |
 | Leta is petrified at the march, then steps in front of a mob |  | 710-P122 | book2/things/710-P122_Leta_is_petrified_at_the_march_then_steps_in_front.md |
 | Leta Owolowo | Leta | 100-P2 | book2/things/100-P2_Leta_Owolowo.md; book3/things/100-P2_Leta_Owolowo.md; book3/run/RUN.md |
