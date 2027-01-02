@@ -1,11 +1,12 @@
 # Rulings filed for Book 1, plot and writing style
 
-39 in force, 2 replaced, newest first. From ledger/BOOKS.jsonl, rows filed for Book 1 only. Rulings filed for the whole series are with Book 2's. A ruling here doesn't mean the pages have been changed; the row says so where that's known.
+40 in force, 2 replaced, newest first. From ledger/BOOKS.jsonl, rows filed for Book 1 only. Rulings filed for the whole series are with Book 2's. A ruling here doesn't mean the pages have been changed; the row says so where that's known.
 
 ## In force
 
 | Ruling | Date | About | What | Joe's words |
 |---|---|---|---|---|
+| B-1063 | 2027-01-02 | ch 18 wording: 'arm done', not 'arm gone' | Per the editing-suite thread: chapter 18, line 111, 'Victor down, arm gone' becomes 'Victor down, arm done'. That thread's reading, not Joe's words: Victor's arm is wrecked, still attached. On the page already per that thread (commit 21807df9 on claude/project-thread-wy2gdt); this thread did not see the exchange Joe was answering or check the page. | Arm done |
 | B-1062 | 2027-01-02 | style: fragments should match the earlier chapters | On the editing suite's fragments pass ('chapters 1-11 run in longer sentences than 12-30. You say whether that's intended before any fragment is touched.'): the style should more closely match the earlier chapters. The editing-suite thread's reading, not Joe's words: chapters 12-30 move toward the style of 1-11. No Book 1 pages have changed yet. | Fragments. The style should more closely match with the earlier chapters |
 | B-0291 | 2026-12-30 | leftover lines from the full read | Seven leftover fixes applied. Kain's PAC is a foundation (21:147, 30:153, 30:163). Ch17: 'something strong enough' and 'I'm going to profit on this' (139, 143). Epilogue: 'The plan was always to eliminate her once the Seed went dormant.' and 'Plans change.' cut; 'more important than you thought' (30:439). Ch9 host: 'Are statues next?' (9:14). | go with your recs |
 | B-0286 | 2026-12-30 | epilogue lines, final wording | Epilogue, the unnamed woman to Kain: 'Bellatrix doesn't act. She arranges.' (was 'doesn't interfere. She observes.') and 'Nothing is ever certain with the Seeds. They were pre-destined. Laid down before the world had cooled, for something that is still on its way.' (was 'scattered... to see what would happen'). Applied. | First, C. Second, b |
