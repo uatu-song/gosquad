@@ -2898,3 +2898,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** A line for the page, offered as 'he could', not a firm ruling: since it's Victor, he makes a dumb joke, 'Ghosts? You mean like the Mystery Gang?'
 
 **Filed:** ARCS:CHR-VICTOR; amends B-0096
+
+## 2027-01-02: ch 1 march: Leta criticizes Korede's posting, Victor defends him (B-1066)
+
+**Joe, verbatim:** "Leta should criticize him for posting on social media about this. "It looks performative." Victor defends him, "Aw, leave him alone. These days, performing it is better than not; gets the word out." For the record, I don't agree with Victor here, but even he may be just be doing it for the kid."
+
+**Ruled:** Chapter 1, on the march (per the prose thread, right after Korede's stream): Leta criticizes Korede for posting on social media about it: 'It looks performative.' Victor defends him: 'Aw, leave him alone. These days, performing it is better than not; gets the word out.' Joe's own view, for the record: he doesn't agree with Victor here, and even Victor may just be doing it for the kid.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-VICTOR, ARCS:CHR-KOREDE
