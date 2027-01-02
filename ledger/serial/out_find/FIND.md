@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2444 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2447 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -201,6 +201,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Ben follows the money | follows the money, following the money, follow the money | 710-P60 | book2/things/710-P60_Ben_follows_the_money.md |
 | Ben is held as a witness | held as a witness | 710-P43 | book2/things/710-P43_Ben_is_held_as_a_witness.md |
 | Ben watches Tess beat Webb and says nothing |  | 710-P204 | book3/things/710-P204_Ben_watches_Tess_beat_Webb_and_says_nothing.md; book3/run/RUN.md |
+| Ben's battle suit: a chess horse's head stenciled on the back | stencil, stenciled, horse, horse head, chess knight, white paint, suit design, Night Knight's suit, costume | 220-P15 | book2/things/220-P15_Ben_s_battle_suit_a_chess_horse_s_head_stenciled_o.md |
 | Ben's cheque from Kain's foundation |  | 330-P10 | book2/things/330-P10_Ben_s_cheque_from_Kain_s_foundation.md |
 | Ben's comms case |  | 250-23 | book1/things/250-23_Ben_s_comms_case.md |
 | Ben's computer |  | 330-P24 | book3/run/RUN.md |
@@ -1157,6 +1158,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Leah's apartment |  | 420-11 | book1/things/420-11_Leah_s_apartment.md |
 | Leah's bail money in singles |  | 350-P3 | book2/things/350-P3_Leah_s_bail_money_in_singles.md |
 | Leah's battle cry |  | 750-62 | book1/things/750-62_Leah_s_battle_cry.md |
+| Leah's battle suit: tally marks scratched into the shin guards | etching, etched, tally, tally marks, scratches, shin guards, suit design, Battlea's suit, costume | 220-P16 | book2/things/220-P16_Leah_s_battle_suit_tally_marks_scratched_into_the_.md |
 | Leah's boots with derby laces |  | 340-39 | book1/things/340-39_Leah_s_boots_with_derby_laces.md; book2/things/340-39_Leah_s_boots_with_derby_laces.md |
 | Leah's cardboard trays of coffee |  | 350-P14 | book2/things/350-P14_Leah_s_cardboard_trays_of_coffee.md |
 | Leah's cover as Sophie Clement |  | 750-73 | book1/things/750-73_Leah_s_cover_as_Sophie_Clement.md |
@@ -1564,6 +1566,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Tess Whitford | Tess, Gloom Girl, Gloomy, Glooms | 100-19 | book1/things/100-19_Tess_Whitford.md; book2/things/100-19_Tess_Whitford.md; book3/things/100-19_Tess_Whitford.md; book3/run/RUN.md |
 | Tess's armor |  | 220-11 | book1/things/220-11_Tess_s_armor.md; book2/things/220-11_Tess_s_armor.md |
 | Tess's bad exit plan |  | 750-81 | book1/things/750-81_Tess_s_bad_exit_plan.md |
+| Tess's battle suit: stickers up one boot, the last a raincloud | sticker, stickers, raincloud, rain cloud, boot, suit design, Gloom Girl's suit, costume | 220-P14 | book2/things/220-P14_Tess_s_battle_suit_stickers_up_one_boot_the_last_a.md |
 | Tess's blunder, out of rage and grief |  | 710-P190 | book3/things/710-P190_Tess_s_blunder_out_of_rage_and_grief.md; book3/run/RUN.md |
 | Tess's CADENS belt of smoke and flash |  | 314-5 | book1/things/314-5_Tess_s_CADENS_belt_of_smoke_and_flash.md |
 | Tess's camera at the stop |  | 750-29 | book1/things/750-29_Tess_s_camera_at_the_stop.md |
@@ -2406,7 +2409,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | What Ahdia saw in the hallway |  | 720-28 | book1/things/720-28_What_Ahdia_saw_in_the_hallway.md |
 | What Ahdia saw when she bonded |  | 710-36 | book1/things/710-36_What_Ahdia_saw_when_she_bonded.md |
 | What Ahdia wore to the warehouse |  | 750-23 | book1/things/750-23_What_Ahdia_wore_to_the_warehouse.md |
-| What each wearer has put on a battle suit: stickers, stencils, etchings | stickers, stencils, etchings, customized suits, decals, suit decorations, what the battle suits look like, color coded, colour coded, Power Rangers, raincloud, horse head, tally marks | 220-P13 | book2/things/220-P13_What_each_wearer_has_put_on_a_battle_suit_stickers.md |
+| What each wearer has put on a battle suit: stickers, stencils, etchings | stickers, stencils, etchings, customized suits, decals, suit decorations, what the battle suits look like, color coded, colour coded, Power Rangers, raincloud, horse head, tally marks, sticker, stencil, etching, horse, tally, suit design, Ruth's suit, costume | 220-P13 | book2/things/220-P13_What_each_wearer_has_put_on_a_battle_suit_stickers.md |
 | What Geneva was about to say to Bourn |  | 750-P6 | book2/things/750-P6_What_Geneva_was_about_to_say_to_Bourn.md |
 | What if |  | 810-16 | book1/things/810-16_What_if.md; book2/things/810-16_What_if.md; book3/things/810-16_What_if.md |
 | What Jericho told Ruth about Eidolon, and when the squad hears it |  | 720-P39 | book2/things/720-P39_What_Jericho_told_Ruth_about_Eidolon_and_when_the_.md |

@@ -62,3 +62,7 @@ rulesdialogue | style, writing style, dialogue, slang, dropped, crystal clarity,
 rulesnarration | style, writing style, prose rules, tone, show don't tell, cinematic, omniscient, no telegraphing, point of view rules
 suitmarks | customized suits, decals, suit decorations, what the battle suits look like, color coded, colour coded, Power Rangers, raincloud, horse head, tally marks
 stripes | suit colors, suit colours, purple stripe, Power Rangers
+suittess | sticker, stickers, raincloud, rain cloud, boot, suit design, Gloom Girl's suit, costume
+suitben | stencil, stenciled, horse, horse head, chess knight, white paint, suit design, Night Knight's suit, costume
+suitleah | etching, etched, tally, tally marks, scratches, shin guards, suit design, Battlea's suit, costume
+suitmarks | sticker, stencil, etching, raincloud, horse, tally, suit design, Ruth's suit, costume
