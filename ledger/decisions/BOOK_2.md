@@ -2922,3 +2922,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Crystal clarity is not wanted in dialogue. Said about Leta's line 'dropped Go Squad' in chapter 1 after the prose thread said 'dropped' could be misread: the line stands; 'dropped' here is as in dropping an album or a like. Joe did not say whether this covers the series or only Book 2; the prose thread reads it as a general rule for dialogue (its reading, not Joe's words).
 
 **Filed:** book-level
+
+## 2027-01-02: battle suits: black, customized by each wearer, not colour stripes (B-1069)
+
+**Joe, verbatim:** "They're not power rangers. Black battle suits. Each seemingly customized by the wearer with things like fading stickers, stencils, etchings."
+
+**Ruled:** The squad's battle suits are black, not colour-coded ('They're not power rangers'). Each is seemingly customized by the wearer with things like fading stickers, stencils, etchings. Said about the colour stripes in the Book 2 chapter 2 draft. NOT answered by Joe yet (the prose thread's reading, put to him): that this replaces the stripe rulings B-0344 and B-0346 (Tess purple) outright, and that the custom marks now do the job of matching what Korede sees to the suits coming off on the roof. THE PROSE THREAD'S PICKS, not Joe's: Tess, worn stickers on one boot, the last a raincloud; Ben, a chess horse's head stenciled on the back; Leah, tally marks scratched into the shin guards; Ruth not seen yet. The Book 2 treatment still has the stripes ('No better time', 'Previously, on Go Squad', 'Down the side of the building').
+
+**Filed:** book-level; amends B-0344, B-0346
