@@ -2906,3 +2906,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Chapter 1, on the march (per the prose thread, right after Korede's stream): Leta criticizes Korede for posting on social media about it: 'It looks performative.' Victor defends him: 'Aw, leave him alone. These days, performing it is better than not; gets the word out.' Joe's own view, for the record: he doesn't agree with Victor here, and even Victor may just be doing it for the kid.
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-VICTOR, ARCS:CHR-KOREDE
+
+## 2027-01-02: ch 1: Victor and Korede already know one another (B-1067)
+
+**Joe, verbatim:** "Comment on chapter_01.md lines 69-71 (Victor introducing himself to Korede): They should already know one another. Leta being Tess' girlfriend and he's also a community staple."
+
+**Ruled:** They should already know one another: Leta is Tess's girlfriend, and he (Victor) is a community staple. Said on the chapter 1 draft lines where Victor introduces himself to Korede, so no introduction. The prose thread's reading, not Joe's words: 'they' covers Korede, Leta and Victor. Not changed, per that thread: the Book 2 treatment's 'Prom night' scene still says Korede has met Victor at a march and doesn't know who Tess's friends are; not raised with Joe.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE, ARCS:CHR-LETA; amends B-0096
