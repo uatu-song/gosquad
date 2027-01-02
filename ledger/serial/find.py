@@ -37,6 +37,21 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Thing | Also called | Number | Pages |
 |---|---|---|---|
 '''+'\n'.join(r[1] for r in rows)+'\n')
+R=[json.loads(l) for l in open('../BOOKS.jsonl') if '"B-' in l[:12]]
+R=[r for r in R if r['code']=='BK-1' and r.get('source')=='ruling']
+cl=lambda x:str(x or '').replace('|','/').replace('\n',' ')
+tb=lambda q:'| Ruling | Date | About | What | Joe\'s words |\n|---|---|---|---|---|\n'+'\n'.join(f"| {r['id']}{', replaced by '+r['superseded_by'] if r.get('superseded_by') else ', changed in part by '+cl(r['amended_by']) if r.get('amended_by') else ''} | {r.get('date','')} | {cl(r.get('field'))} | {cl(r.get('value'))} | {cl(r.get('quote'))} |" for r in q)+'\n'
+on=[r for r in R if not r.get('superseded_by')];off=[r for r in R if r.get('superseded_by')]
+open('out/RULINGS_B1.md','w').write(f'''# Rulings filed for Book 1, plot and writing style
+
+{len(on)} in force, {len(off)} replaced, newest first. From ledger/BOOKS.jsonl, rows filed for Book 1 only. Rulings filed for the whole series are with Book 2's. A ruling here doesn't mean the pages have been changed; the row says so where that's known.
+
+## In force
+
+{tb(on[::-1])}'''+(f'''
+## Replaced
+
+{tb(off[::-1])}''' if off else ''))
 last=max(json.loads(l)['id'] for l in open('../BOOKS.jsonl') if '"B-' in l[:12])
 open('out_find/START_HERE.md','w').write(f'''# Look here first
 
@@ -50,7 +65,7 @@ Rulings are in through {last}.
 
 | You want | Look in |
 |---|---|
-| What Joe ruled | book2/BOOK_2_BEATS_AND_RULINGS.tsv, book3/BOOK_3_RULINGS.tsv |
+| What Joe ruled | book1/RULINGS_B1.md (writing style too), book2/BOOK_2_BEATS_AND_RULINGS.tsv, book3/BOOK_3_RULINGS.tsv |
 | Setups and payoffs | book1/SETUPS_AND_PAYOFFS.md, book2/SETUPS_AND_PAYOFFS_B2.md, book3/SETUPS_AND_PAYOFFS_B3.md (what's in and what isn't) |
 | Book 3's moves, sentence by sentence, with who knows each one | book3/run/RUN.md |
 | Who knows which secret when Book 3 ends | book3/WHO_KNOWS_AT_THE_END.md |

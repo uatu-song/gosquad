@@ -306,3 +306,7 @@ Joe: "check the codex first. And if it's not there, then you look at raw text or
 
 - `tags/setups_read_b3.txt` holds each Book 3 setup, whether it's in, in part, not in, or for a later book, with the sentences that show it. `setups3.py` checks every quote against its sentence and writes book3/SETUPS_AND_PAYOFFS_B3.md. When a sentence is reworded at the polish, it stops and names the quote.
 - `tags/who_knows_b3.md` is written by hand and copied to book3/WHO_KNOWS_AT_THE_END.md. Change it whenever a secret moves to somebody new.
+
+## Book 1's rulings
+
+Book 1 is coded from its pages, so a ruling about Book 1 gets no occurrence row until the pages change. `find.py` lists every ruling filed for Book 1, style rulings included, in `book1/RULINGS_B1.md`. Nothing to do by hand.
