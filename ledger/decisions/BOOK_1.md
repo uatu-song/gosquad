@@ -313,3 +313,11 @@ Answer to a post listing five recommended fixes (items 1 to 7 of ledger/rulings/
 **Ruled:** On the editing suite's fragments pass ('chapters 1-11 run in longer sentences than 12-30. You say whether that's intended before any fragment is touched.'): the style should more closely match the earlier chapters. The editing-suite thread's reading, not Joe's words: chapters 12-30 move toward the style of 1-11. No Book 1 pages have changed yet.
 
 **Filed:** book-level
+
+## 2027-01-02: ch 18 wording: 'arm done', not 'arm gone' (B-1063)
+
+**Joe, verbatim:** "Arm done"
+
+**Ruled:** Per the editing-suite thread: chapter 18, line 111, 'Victor down, arm gone' becomes 'Victor down, arm done'. That thread's reading, not Joe's words: Victor's arm is wrecked, still attached. On the page already per that thread (commit 21807df9 on claude/project-thread-wy2gdt); this thread did not see the exchange Joe was answering or check the page.
+
+**Filed:** ARCS:CHR-VICTOR
