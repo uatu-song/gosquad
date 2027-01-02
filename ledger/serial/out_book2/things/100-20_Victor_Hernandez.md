@@ -88,12 +88,12 @@ Beats and rulings, not finished pages.
 | 100-20.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: his arc is the romance; it falls at 17 when Leah is rounded up. | Book 2: White's g1 knight |
 | 100-20.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: Korede will eventually join the squad; the opening puts Victor beside him. MEDIUM. | Book 2: White's d-pawn |
 
-## Rulings (62)
+## Rulings (63)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-20.2.r00.900.001 | B-0082, changed in part by B-0209 | Ruled | Move 2 (c4, the c-pawn) is the march, with Victor in it as a civilian. He is not centered and not identified as Go Squad; he is described only as the community center director (or whatever his day role is) taking part in the protest. | The Go Squad, The community center, Old Caledonia, The march |
-| 100-20.2.r01.900.002 | B-0096, changed in part by B-1065 | Ruled | On the march Korede walks alongside Victor, who talks with him. Korede says things about the Go Squad; Victor acts as if he has no idea what he is talking about. | The Go Squad, Korede Owolowo, The march |
+| 100-20.2.r01.900.002 | B-0096, changed in part by B-1067 | Ruled | On the march Korede walks alongside Victor, who talks with him. Korede says things about the Go Squad; Victor acts as if he has no idea what he is talking about. | The Go Squad, Korede Owolowo, The march |
 | 100-20.2.r01.900.003 | B-0097 | Ruled | Never telegraph Victor's identity in chapter 1. For the reader he is just who he says he is, treated as any other bystander; only readers of Book 1 would know he is Crimson Sable. |  |
 | 100-20.2.r01.900.004 | B-0098 | Ruled | Korede talks one way on camera and a different way to Victor. | Korede Owolowo |
 | 100-20.2.r00.900.005 | B-0123 | Ruled | Victor and Leah: an established romance is their line in Book 2. | Leah Turner, Victor and Leah |
@@ -153,7 +153,8 @@ Beats and rulings, not finished pages.
 | 100-20.2.r00.900.059 | B-1064 | Ruled | Everyone knows the Go Squad. Said on a draft line in chapter 1 (Korede and Victor on the march) where Victor answered 'The Go Squad.' with 'Is that a band?'; that line does not stand. The prose thread's reading, not Joe's words: this narrows B-0096 (Victor acting as if he has no idea what Korede is talking about), and 'everyone' means everyone in Caledonia. | Korede Owolowo, The Go Squad, Caledonia, The march, Everyone knows the Go Squad, The Go Squad's identities are secret |
 | 100-20.2.r00.900.060 | B-1065, holding idea | Ruled | A line for the page, offered as 'he could', not a firm ruling: since it's Victor, he makes a dumb joke, 'Ghosts? You mean like the Mystery Gang?' | The Mystery Gang (Scooby-Doo), Korede Owolowo, The Go Squad, The Go Squad's identities are secret, All jokes, Pop-culture jokes |
 | 100-20.2.r00.900.061 | B-1066 | Ruled | Chapter 1, on the march (per the prose thread, right after Korede's stream): Leta criticizes Korede for posting on social media about it: 'It looks performative.' Victor defends him: 'Aw, leave him alone. These days, performing it is better than not; gets the word out.' Joe's own view, for the record: he doesn't agree with Victor here, and even Victor may just be doing it for the kid. | Leta Owolowo, Korede Owolowo, The march, Korede's phone and stream, Leta calls Korede's posting performative, and Victor defends it |
-| 100-20.2.r00.900.062 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
+| 100-20.2.r00.900.062 | B-1067 | Ruled | They should already know one another: Leta is Tess's girlfriend, and he (Victor) is a community staple. Said on the chapter 1 draft lines where Victor introduces himself to Korede, so no introduction. The prose thread's reading, not Joe's words: 'they' covers Korede, Leta and Victor. Not changed, per that thread: the Book 2 treatment's 'Prom night' scene still says Korede has met Victor at a march and doesn't know who Tess's friends are; not raised with Joe. | Korede Owolowo, Leta Owolowo, Tess Whitford, Victor and Korede already know one another before the march, Tess and Leta are together, and her father doesn't know, The march, The community center, Old Caledonia |
+| 100-20.2.r00.900.063 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
 
 ## First draft, only holding a place, counted apart (19)
 

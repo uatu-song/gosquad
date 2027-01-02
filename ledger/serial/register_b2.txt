@@ -632,3 +632,4 @@ gameb3|930|The 28-move game, Book 3's chess game||28-move game
 mysterygang|740|The Mystery Gang (Scooby-Doo)||Mystery Gang
 squadfame|720|Everyone knows the Go Squad||Everyone knows the Go Squad
 performative|710|Leta calls Korede's posting performative, and Victor defends it||performative
+knowvictor|720|Victor and Korede already know one another before the march||already know one another

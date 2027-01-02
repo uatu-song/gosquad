@@ -622,3 +622,5 @@ B-1065 KOREDE VICTOR | A "could" of Joe's: Victor answers Korede with a dumb jok
 B-1066 KOREDE LETA | On the march she criticizes his posting about it: "It looks performative."
 B-1066 KOREDE VICTOR | He defends Korede's posting, and may just be doing it for the kid. Joe doesn't agree with him.
 B-1066 LETA VICTOR | She calls Korede's posting performative, and he tells her to leave Korede alone: "gets the word out."
+B-1067 KOREDE VICTOR | They already know one another before the march: Leta is Tess's girlfriend and Victor is a community staple. No introduction.
+B-1067 LETA VICTOR | They already know one another, if "they" takes in Leta too (the prose thread's reading): she's Tess's girlfriend and he's a community staple.

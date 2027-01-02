@@ -2,7 +2,7 @@
 
 What is on record between each two people as of the end of Book 2, with where each fact comes from. One page a pair, named FIRST_SECOND.md in the order below. For anyone else in the codex: `python3 ledger/serial/pair.py NAME NAME`.
 
-17 people, 136 pairs: 55 with three or more facts, 21 thin (one or two), 60 with none. A fact here is a Book 1 page line or a ruling of Joe's about those two. Scenes together, things said of the whole squad, Book 2's draft shots, later books and old files are shown on each page and are not counted.
+17 people, 136 pairs: 56 with three or more facts, 20 thin (one or two), 60 with none. A fact here is a Book 1 page line or a ruling of Joe's about those two. Scenes together, things said of the whole squad, Book 2's draft shots, later books and old files are shown on each page and are not counted.
 
 A pair with none may be right: some never meet. Counts are how much is filed, not how close they are. Setting weights is not done here. The Book 1 lines and the one-line summaries of rulings are one reader's picks. Two notes on names: the cast list is the one in BOOK3_PAIR_SHEET.md plus the Secretary of Defense; Geneva Windrow and Naima were avatars of Bellatrix and have their own entries, not folded into this one.
 
@@ -82,7 +82,6 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 - Leah and Diana: 1 on record; 3 said of the whole squad, 2 for later books
 - Leah and Eidolon: 1 on record; 1 said of the whole squad, 1 for later books
 - Leah and Jericho: 1 on record; 1 said of the whole squad, 3 Book 1 scenes together
-- Victor and Leta: 2 on record; 1 said of the whole squad, 3 Book 2 draft scenes together, 2 for later books, 6 old-file lines
 - Victor and Whitford: 1 on record; 1 said of the whole squad, 2 for later books
 - Victor and Jericho: 1 on record; 1 said of the whole squad, 4 Book 1 scenes together
 - Ben and Leta: 1 on record; 1 said of the whole squad, 2 Book 2 draft scenes together, 2 for later books
@@ -158,8 +157,8 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Victor and Ben](VICTOR_BEN.md) | 4 | 5 | 3 | 5 | 47 | 19 | 0 | 19 |
 | [Victor and Ryu](VICTOR_RYU.md) | 0 | 0 | 1 | 0 | 2 | 0 | 1 | 0 |
 | [Victor and Diana](VICTOR_DIANA.md) | 0 | 0 | 3 | 0 | 0 | 0 | 2 | 0 |
-| [Victor and Leta](VICTOR_LETA.md) | 0 | 2 | 1 | 0 | 0 | 3 | 2 | 6 |
-| [Victor and Korede](VICTOR_KOREDE.md) | 0 | 6 | 4 | 2 | 0 | 4 | 9 | 3 |
+| [Victor and Leta](VICTOR_LETA.md) | 0 | 3 | 1 | 0 | 0 | 3 | 2 | 6 |
+| [Victor and Korede](VICTOR_KOREDE.md) | 0 | 7 | 4 | 2 | 0 | 4 | 9 | 3 |
 | [Victor and Bourn](VICTOR_BOURN.md) | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 |
 | [Victor and Kain](VICTOR_KAIN.md) | 4 | 0 | 2 | 0 | 14 | 2 | 2 | 0 |
 | [Victor and Whitford](VICTOR_WHITFORD.md) | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 0 |

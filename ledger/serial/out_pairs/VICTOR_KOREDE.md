@@ -1,15 +1,16 @@
 # Victor Hernandez and Korede Owolowo
 
-On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's rulings, 2 from Book 2's first draft. Scenes together: 0 in Book 1, 4 in Book 2's first draft. Old files: 3.
+On record between the two themselves: 0 lines from Book 1's pages, 7 from Joe's rulings, 2 from Book 2's first draft. Scenes together: 0 in Book 1, 4 in Book 2's first draft. Old files: 3.
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 
 - B-0394 (changed in part by B-0395): Victor lends him a tux. Joe: "Leah does say her line then. That doesn't commit Tess. Cut to her going home. Collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home, they have a touching intimate moment. "I ..."
-- B-0096 (changed in part by B-1065): They walk the march together; he talks about the Go Squad and Victor plays dumb. Joe: "He marches alongside Victor, though, before all that happens, who talks to him, and he says things about Go Squad, and Victor acts like he has no idea what he's talking about."
+- B-0096 (changed in part by B-1067): They walk the march together; he talks about the Go Squad and Victor plays dumb. Joe: "He marches alongside Victor, though, before all that happens, who talks to him, and he says things about Go Squad, and Victor acts like he has no idea what he's talking about."
 - B-0098: He talks one way on camera and another way to Victor. Joe: "The way he talks on camera is different than the way he talks to Victor."
 - B-1064: On the march Victor can't act as if the name means nothing: everyone knows the Go Squad. That narrows B-0096. Joe: "Everyone knows the Go Squad"
 - B-1065 (holding idea): A "could" of Joe's: Victor answers Korede with a dumb joke, "Ghosts? You mean like the Mystery Gang?" Joe: "Actually, since it's Victor, he could make a dumb joke, "Ghosts? You mean like the Mystery Gang?""
 - B-1066: He defends Korede's posting, and may just be doing it for the kid. Joe doesn't agree with him. Joe: "Leta should criticize him for posting on social media about this. "It looks performative." Victor defends him, "Aw, leave him alone. These days, performing it is better than not; gets the word out." For the record, I don..."
+- B-1067: They already know one another before the march: Leta is Tess's girlfriend and Victor is a community staple. No introduction. Joe: "They should already know one another. Leta being Tess' girlfriend and he's also a community staple."
 
 ## Said of the whole squad, so true of these two only as part of it
 

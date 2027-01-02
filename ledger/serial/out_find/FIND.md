@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2440 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2441 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -2375,6 +2375,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | USA Network |  | 740-20 | book1/things/740-20_USA_Network.md |
 | Utopia iterations |  | 710-P39 | book2/things/710-P39_Utopia_iterations.md |
 | Vault, kind not named |  | 630-P2 | book2/things/630-P2_Vault_kind_not_named.md |
+| Victor and Korede already know one another before the march | already know one another, how Korede knows Victor, when did Korede meet Victor, Victor introduces himself, first meeting, community staple, strangers, Leta knows Victor | 720-P54 | book2/things/720-P54_Victor_and_Korede_already_know_one_another_before_.md |
 | Victor and Leah |  | 710-26 | book1/things/710-26_Victor_and_Leah.md; book2/things/710-26_Victor_and_Leah.md; book3/things/710-26_Victor_and_Leah.md |
 | Victor Hernandez | Victor, Crimson Sable, Sable, Crimson, Hernandez | 100-20 | book1/things/100-20_Victor_Hernandez.md; book2/things/100-20_Victor_Hernandez.md; book3/things/100-20_Victor_Hernandez.md; book3/run/RUN.md |
 | Victor's black tactical gear |  | 220-5 | book1/things/220-5_Victor_s_black_tactical_gear.md |
