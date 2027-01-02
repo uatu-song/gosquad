@@ -63,6 +63,7 @@ occurrence is coded, so a count is a lookup.
 | 830 | Craft: literary devices |
 | 840 | Craft: point of view |
 | 850 | Craft: action scenes |
+| 860 | Craft: how Joe wants it written |
 | 910 | Time: the story clock |
 | 920 | Time: events, in story order |
 | 930 | Chess: the pieces of each book's game |

@@ -2024,6 +2024,8 @@
 850	P17	scene: Scene: Tess and her FAERIS follow Kain and her father through the garage		Scene: Tess and her FAERIS follow Kain and her father through the garage
 850	P18	scene: Scene: The march turns on Victor and Ben, who will not hit back		Scene: The march turns on Victor and Ben, who will not hit back
 850	P19	scene: Scene: Tess gets Victor and Ben out of the march		Scene: Tess gets Victor and Ben out of the march
+860	P1	rulesnarration		How Joe wants narration and scenes written
+860	P2	rulesdialogue		How Joe wants dialogue written
 910	1	clock	THR-TIMELINE-SINCE-THE-DOCKS	The story clock
 920	1	v_patrol		Event: Firas on patrol: the roof at State and Telegraph, the run to Little Poland
 920	2	v_named		Event: Shaky footage names them the Go Squad; Tess started the posts

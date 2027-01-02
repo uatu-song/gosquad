@@ -423,6 +423,12 @@
 |---|---|---|---|---|
 | 830-21 | Recurring number: forty-seven | 1 | 1 |  |
 
+## 860 Craft: how Joe wants it written
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 860-P1 | How Joe wants narration and scenes written | 1 |  | 4 |
+
 ## 920 Time: events, in story order
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
@@ -895,7 +901,6 @@
 About method, tone or the book as a whole.
 
 - B-0024: not complete; the middle is open
-- B-0133: Book 3 is almost like Deadpool.
 - B-0679 (changed in part by B-0704): Book 3 is approached differently from Book 2. The anchor moments stand. Until the first piece crosses the center, it is still exposition/introduction for both sides. For now this is story reporting, not storytelling. For every move a die is rolled and the roll determines what the move means, for genuine plot discovery. How the die is read is not chosen yet: he asked for proposals. For Book 3 this changes the Dec 29 rule that dice only set the condition characters arrive in.
 - B-0681: Tone is not one of the factors decided by dice. Humor/tone comes off the list of rolled factors. The rest of the factor list is still not chosen.
 - B-0683: IDEA, asked as a what-if, not ruled: the king (flag, B-0677) could mean a different thing for each character, to give stronger character motives, with each of their moves read as plus or minus to that flag. What each character's flag is has not been set.

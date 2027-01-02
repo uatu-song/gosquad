@@ -232,3 +232,20 @@ B-1064 squadfame victor korede squad secretid
 B-1065 mysterygang victor korede squad secretid alljokes j_pop
 B-1066 performative leta victor korede koredephone march
 B-1067 knowvictor victor korede leta tessleta march commcenter
+B-1068 rulesdialogue leta
+B-0084 rulesdialogue
+B-0343 rulesdialogue
+B-0098 rulesdialogue
+B-0327 rulesdialogue rulesnarration
+B-0238 rulesnarration
+B-0072 rulesnarration
+B-0097 rulesnarration
+B-0211 rulesnarration
+B-0326 rulesnarration
+B-0342 rulesnarration
+B-0345 rulesnarration
+B-0348 rulesnarration
+B-0358 rulesnarration
+B-0387 rulesnarration
+B-0132 rulesnarration
+B-0133 rulesnarration

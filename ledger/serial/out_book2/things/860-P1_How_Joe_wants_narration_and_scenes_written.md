@@ -1,0 +1,20 @@
+# 860-P1 How Joe wants narration and scenes written: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## Rulings (12)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 860-P1.2.r00.900.001 | B-0072 | Ruled | Book 2 is told cinematically (outside, on what happens and is seen), not from inside characters' heads. |  |
+| 860-P1.2.r01.900.002 | B-0097 | Ruled | Never telegraph Victor's identity in chapter 1. For the reader he is just who he says he is, treated as any other bystander; only readers of Book 1 would know he is Crimson Sable. | Victor Hernandez |
+| 860-P1.2.r00.900.003 | B-0132 | Ruled | Book 2 has to play like The Winter Soldier. |  |
+| 860-P1.2.r00.900.004 | B-0211 | Ruled | The conspiracy (Jericho, the Kains, SecDef, Whitford and the rest) is named for planning only. The narrative does not reveal the machinations; it shows the blindness of the characters being put through them. | Harding Kain, Dr. Jericho, Chief John Whitford, The Secretary of Defense |
+| 860-P1.2.r00.900.005 | B-0238 | Ruled | Ryu is on the spectrum. It is never stated in the narrative. | Dr. Ryu Matsuda |
+| 860-P1.2.r00.900.006 | B-0326, changed in part by B-0327 | Ruled | Book 2 is told in third person omniscient (Joe recalls ruling it early on; the log only shows a 2026-12-26 sample chapter edited to past tense, third person, omniscient at his direction, never filed as a ruling until now). So the narrator can show the brief Firas flashback when Ahdia slips away. | Firas Bacchus, Ahdia Bacchus, Narrator outside any one person, or moving between people |
+| 860-P1.2.r00.900.007 | B-0327 | Ruled | Ahdia's jokes come out of her mouth, not in the narration. The book stays out of her head for the most part, with slight bends such as the Firas flashback. | Ahdia Bacchus, Firas Bacchus, Narrator outside any one person, or moving between people, How Joe wants dialogue written |
+| 860-P1.2.r00.900.008 | B-0342, series, changed in part by B-0345 | Ruled | The series relies on show, don't tell more than most books. Context: said after Claude laid out moves 8 to 11 of Book 2 as 29 beats of people talking in rooms with no physical action, and Joe had to force parkour into them ('you still came up with beat of people talking in rooms. I've had to force you to add parkour'). Beats and scenes are to be checked for showing through movement and action before Joe sees them. | Parkour and freerunning |
+| 860-P1.2.r00.900.009 | B-0345, series | Ruled | In any scene, either the characters' bodies are moving, or the camera is, or both. Joe does not fully know how to define 'camera' in prose, but can feel it when reading and writing it. This is the working form of show, don't tell together with dialogue heavy. |  |
+| 860-P1.2.r00.900.010 | B-0348, series | Ruled | Series tone, in Joe's words: Book 1 set a 'whack a doodle' tone, the slacker who gets an ironic power set and uses it the way she does; it is unexpected. Without making it the point, the unexpected is something he takes seriously. The series actively uses familiar tropes, and when it is time to pull the rug he goes for broke every time, but not blindly or randomly. Exile Island is the example he is most excited about. | Exile Island |
+| 860-P1.2.r00.900.011 | B-0358, series | Ruled | The baseline language for describing parkour is set and written into 1_writing_guides/Parkour_Guide.md section 6a: verbs sorted by phase of a move, verbs to retire (performed, executed, did, proceeded to), four ways to chain clauses (trailing verbs, preposition chain, hand-off, the stop), and a worked passage from the first clip. Joe may spice it up with something clever later. Flips are allowed, as in the clip. | Parkour and freerunning |
+| 860-P1.2.r00.900.012 | B-0387 | Ruled | As in Book 1, where the perspective is Tess's the telling can take a different tone, like a livestreamer. Said about the ball thread (the confrontation, the dinner, the ball); which scenes exactly is not set. | Tess Whitford, The policeman's ball |

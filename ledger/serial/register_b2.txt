@@ -633,3 +633,5 @@ mysterygang|740|The Mystery Gang (Scooby-Doo)||Mystery Gang
 squadfame|720|Everyone knows the Go Squad||Everyone knows the Go Squad
 performative|710|Leta calls Korede's posting performative, and Victor defends it||performative
 knowvictor|720|Victor and Korede already know one another before the march||already know one another
+rulesdialogue|860|How Joe wants dialogue written||
+rulesnarration|860|How Joe wants narration and scenes written||

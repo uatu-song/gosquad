@@ -58,3 +58,5 @@ mysterygang | Scooby, Scooby-Doo, Mystery Inc, ghosts, Victor's joke to Korede
 squadfame | famous, household name, have people heard of the Go Squad, is that a band, how well known is the squad, public knows the squad
 performative | performative activism, slacktivism, posting about the march, social media, clout, "gets the word out", performing it
 knowvictor | how Korede knows Victor, when did Korede meet Victor, Victor introduces himself, first meeting, community staple, strangers, Leta knows Victor
+rulesdialogue | style, writing style, dialogue, slang, dropped, crystal clarity, exposition in dialogue, how characters talk, voice, prose rules
+rulesnarration | style, writing style, prose rules, tone, show don't tell, cinematic, omniscient, no telegraphing, point of view rules

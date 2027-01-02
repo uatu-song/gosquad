@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2441 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2443 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -992,6 +992,8 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | How Bellatrix perceives time: "By what future?" | sees the future, By what future, time perception, nonlinear time | 730-P22 | book3/things/730-P22_How_Bellatrix_perceives_time_By_what_future.md |
 | How Caledonia is policed |  | 730-1 | book1/things/730-1_How_Caledonia_is_policed.md |
 | How Jericho knows about Eidolon | for how he knows | 720-P24 | book2/things/720-P24_How_Jericho_knows_about_Eidolon.md |
+| How Joe wants dialogue written | style, writing style, dialogue, slang, dropped, crystal clarity, exposition in dialogue, how characters talk, voice, prose rules | 860-P2 | book2/things/860-P2_How_Joe_wants_dialogue_written.md |
+| How Joe wants narration and scenes written | style, writing style, prose rules, tone, show don't tell, cinematic, omniscient, no telegraphing, point of view rules | 860-P1 | book2/things/860-P1_How_Joe_wants_narration_and_scenes_written.md; book3/things/860-P1_How_Joe_wants_narration_and_scenes_written.md |
 | How the Brutes are made: genetic modification, steroids, short-term gain |  | 610-P6 | book3/things/610-P6_How_the_Brutes_are_made_genetic_modification_stero.md; book3/run/RUN.md |
 | How the Kain fortune was made |  | 730-10 | book1/things/730-10_How_the_Kain_fortune_was_made.md |
 | How the police found the squad |  | 710-23 | book1/things/710-23_How_the_police_found_the_squad.md |

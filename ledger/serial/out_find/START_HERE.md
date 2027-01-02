@@ -2,7 +2,7 @@
 
 Joe, Jan 1: "Anytime you have to look something up, make it a rule that you check the codex first. And if it's not there, then you look at raw text or source material." (B-1028)
 
-Rulings are in through B-1067.
+Rulings are in through B-1068.
 
 1. Search FIND.md for your word: `grep -i "teleport" /mnt/project-files/codex/FIND.md`. It lists every thing, the other words for it, and its pages.
 2. Nothing there? Search all the pages: `grep -ril "your word" /mnt/project-files/codex/book*`
@@ -11,6 +11,7 @@ Rulings are in through B-1067.
 | You want | Look in |
 |---|---|
 | What Joe ruled | book1/RULINGS_B1.md (writing style too), book2/BOOK_2_BEATS_AND_RULINGS.tsv, book3/BOOK_3_RULINGS.tsv |
+| How Joe wants it written | search FIND.md for "writing style" (two entries, dialogue and narration); Book 1's are in book1/RULINGS_B1.md |
 | Setups and payoffs | book1/SETUPS_AND_PAYOFFS.md, book2/SETUPS_AND_PAYOFFS_B2.md, book3/SETUPS_AND_PAYOFFS_B3.md (what's in and what isn't) |
 | Book 3's moves, sentence by sentence, with who knows each one | book3/run/RUN.md |
 | Who knows which secret when Book 3 ends | book3/WHO_KNOWS_AT_THE_END.md |

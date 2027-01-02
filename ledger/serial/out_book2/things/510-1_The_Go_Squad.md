@@ -75,7 +75,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.b00.610.011 | move 22 10 | Used | the last official cover is gone |  |
 | 510-1.2.b00.620.006 | move 22 10 | Knows | not that it has happened |  |
 
-## Rulings (126)
+## Rulings (127)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -198,13 +198,14 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.117 | B-1061, series, holding idea | Ruled | Joe's IDEA of Dec 29 2026, 12:43 AM, in 'Lay out Book 3 story', filed Jan 1 2027; not confirmed since. The 17-move match is used for the whole arc with the protagonist as the winning side. Joe did not say 'White'; White is the side that wins that game. Per the codex thread, Claude then asked whether the squad is White and Joe did not answer that; he later confirmed the series game (B-0077), not the color. | The 17-move game, the chess game for the whole series |
 | 510-1.2.r00.900.118 | B-1064 | Ruled | Everyone knows the Go Squad. Said on a draft line in chapter 1 (Korede and Victor on the march) where Victor answered 'The Go Squad.' with 'Is that a band?'; that line does not stand. The prose thread's reading, not Joe's words: this narrows B-0096 (Victor acting as if he has no idea what Korede is talking about), and 'everyone' means everyone in Caledonia. | Victor Hernandez, Korede Owolowo, Caledonia, The march, Everyone knows the Go Squad, The Go Squad's identities are secret |
 | 510-1.2.r00.900.119 | B-1065, holding idea | Ruled | A line for the page, offered as 'he could', not a firm ruling: since it's Victor, he makes a dumb joke, 'Ghosts? You mean like the Mystery Gang?' | Victor Hernandez, The Mystery Gang (Scooby-Doo), Korede Owolowo, The Go Squad's identities are secret, All jokes, Pop-culture jokes |
-| 510-1.2.r00.900.120 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.121 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.122 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.123 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.124 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.125 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.126 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r00.900.120 | B-1068 | Ruled | Crystal clarity is not wanted in dialogue. Said about Leta's line 'dropped Go Squad' in chapter 1 after the prose thread said 'dropped' could be misread: the line stands; 'dropped' here is as in dropping an album or a like. Joe did not say whether this covers the series or only Book 2; the prose thread reads it as a general rule for dialogue (its reading, not Joe's words). | Leta Owolowo, How Joe wants dialogue written |
+| 510-1.2.r00.900.121 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.122 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.123 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.124 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.125 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.126 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.127 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
 ## First draft, only holding a place, counted apart (22)
 

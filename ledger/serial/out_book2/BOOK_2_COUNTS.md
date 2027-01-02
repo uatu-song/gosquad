@@ -4,7 +4,7 @@
 - First-draft shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 843 in force (574 for Book 2, 269 for the series). 35 replaced rulings are left out of the counts and listed at the end. 19 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 844 in force (575 for Book 2, 269 for the series). 35 replaced rulings are left out of the counts and listed at the end. 19 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 427 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -77,7 +77,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 100-133 | Greyhound, CADENS operative | treatment 8 | 1 | 5 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-134 | Mercury, CADENS operative |  |  | 3 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-P1 | Korede Owolowo | 1.1 | 29 | 57 |  |  | 2 |  | 3 | 3 | 4 |  |  |  |  | 5 | 10 | 21 | 5 |  | 12 | 2 | 2 |  |
-| 100-P2 | Leta Owolowo | 1.3 | 17 | 50 |  |  | 1 |  | 1 | 2 | 1 |  |  |  |  | 6 | 11 | 11 | 1 | 1 | 6 |  | 1 |  |
+| 100-P2 | Leta Owolowo | 1.3 | 17 | 51 |  |  | 1 |  | 1 | 2 | 1 |  |  |  |  | 6 | 11 | 11 | 1 | 1 | 6 |  | 1 |  |
 | 100-P3 | Isaiah Bennett | 1.4 | 6 | 10 |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  | 6 |  | 1 |  |  |  |
 | 100-P4 | The riot cop kicked half a block | 2.6 | 1 |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-P5 | The person awake at the window | tearing 3 | 2 |  |  |  |  |  |  | 2 |  |  |  |  |  |  |  | 2 |  |  | 2 |  |  |  |
@@ -462,7 +462,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Wears | Mind | Uses ability | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 510-1 | The Go Squad | 1.5 | 33 | 126 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 11 | 6 | 11 |
+| 510-1 | The Go Squad | 1.5 | 33 | 127 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 11 | 6 | 11 |
 | 510-2 | Victor's non-profit | move 19 14 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |
 
 ## 520 Organizations: police, military, government
@@ -948,6 +948,13 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 850-P18 | Scene: The march turns on Victor and Ben, who will not hit back | move 21 5 | 1 |  |  |  | 1 |
 | 850-P19 | Scene: Tess gets Victor and Ben out of the march | move 21 10 | 1 |  |  |  | 1 |
 
+## 860 Craft: how Joe wants it written
+
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted |  |
+|---|---|---|---|---|---|---|
+| 860-P1 | How Joe wants narration and scenes written |  |  | 12 |  |  |  |
+| 860-P2 | How Joe wants dialogue written |  |  | 5 |  |  |  |
+
 ## 910 Time: the story clock
 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Time |
@@ -1242,22 +1249,17 @@ About method, tone or the book as a whole.
 - B-0056: What goes on the page is decided by what the reader should and should not know at that point in the story.
 - B-0057: Trial: Book 2 combines the existing draft's set pieces (riot opening, shooting, alley, patrol mob, protest night) with the campaign's events between and after them.
 - B-0070 (changed in part by B-0679): D&D play only determines the condition in which characters arrive at the next point on the move map. It does not generate plot.
-- B-0072: Book 2 is told cinematically (outside, on what happens and is seen), not from inside characters' heads.
-- B-0084: Exposition is delivered through natural dialogue, not narration. The craft is finding scenes and moments where a character would believably say the thing that gives the reader the context.
 - B-0087: Each character's arc is settled first; the arcs determine the anchor scenes.
 - B-0088: Each chapter contains a mini plot structure of its own.
 - B-0105: After the chapters for a move are laid out, refer to the move on the board and determine its importance and how it impacts the whole game. Key to the method.
 - B-0109: For every move, understand its impact so it can be represented by metaphor. The metaphor is unlimited in what it can be; it only has to carry the move's effect on the next move or the overall game (how an event later came back to bite them, or let an opportunity emerge).
 - B-0117: The moment where everyone's investigations and arcs merge is kept as an idea but is to be reimagined: as written in the draft (chapter 16) it tells instead of shows.
 - B-0120: Moves without a main-plot scene go to side characters as side missions, and each side mission must still matter to the whole (it has to bear on a later move or the overall game).
-- B-0132: Book 2 has to play like The Winter Soldier.
 - B-0210: The scenes on the move map may be told out of move order, the way Book 1 played with time (same events from different perspectives). Allowed, not required.
 - B-0223: The regenerated scaffold (working piece set B-0216, with rulings through B-0222) is the map to build from. Next stage is beat structures, chapter by chapter; the soft spots are answered as that work reaches them. The replay page is no longer updated.
 - B-0233: Codex design principle: each code has one document in which every occurrence is coded serially, in order. Any 'how many times' question is answered by counting entries in that one document, with almost no computation. If something happens 300 times, the code's document holds 300 entries.
 - B-0236: Chapter 4 comes back to the present day.
 - B-0340: Joe is pretty sure Book 4 (originally Book 3, before Book 2 was split) will need to be split in two, as Book 2 was. (Reading: this makes Books 4 and 5 and moves every later book up one.)
-- B-0343: Alongside show, don't tell, Joe prefers the series to be dialogue heavy too. The two hold together; one does not cancel the other.
-- B-0345: In any scene, either the characters' bodies are moving, or the camera is, or both. Joe does not fully know how to define 'camera' in prose, but can feel it when reading and writing it. This is the working form of show, don't tell together with dialogue heavy.
 - B-0350: The character stewards do not get to dictate the plot anymore; they are as bad at that as Claude is. They can be consulted for what their character would say. It is a limited, shackled prompt: method acting.
 - B-0351: The beat structure (built by Joe's rulings on the game) decides where the characters go in the story. The dice-roll aspect does not decide where they go; it decides in what condition they arrive at each point. Joe states this as his earlier ruling.
 - B-0352: Every beat structure that gets ratified requires a codex update automatically. Routine (the coordinator's, from Joe's rule): when Joe ratifies a section, take PROPOSED off its heading in the beats file, push, and message the codex thread at once with the commit and the sections; the same when he changes a beat already ratified. Praise or silence is not ratifying. The story thread still does no codex work itself.

@@ -57,7 +57,7 @@ Beats and rulings, not finished pages.
 | 100-P2.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: her brother. | Book 2: White's d-pawn |
 | 100-P2.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: her partner, from her side. | Book 2: White's king's rook |
 
-## Rulings (50)
+## Rulings (51)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -111,3 +111,4 @@ Beats and rulings, not finished pages.
 | 100-P2.2.r00.900.048 | B-0668 | Ruled | At the night march, after Leta turns the crowd back, it is the police who arrive with Whitford looking for the Go Squad (B-0666), not TRIOMF Security. | Chief John Whitford, The Go Squad, TRIOMF, THE POLICE, everything, TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires, Event: Police come to the march with Whitford, looking for the Go Squad, and never pick them out of the crowd |
 | 100-P2.2.r00.900.049 | B-1066 | Ruled | Chapter 1, on the march (per the prose thread, right after Korede's stream): Leta criticizes Korede for posting on social media about it: 'It looks performative.' Victor defends him: 'Aw, leave him alone. These days, performing it is better than not; gets the word out.' Joe's own view, for the record: he doesn't agree with Victor here, and even Victor may just be doing it for the kid. | Victor Hernandez, Korede Owolowo, The march, Korede's phone and stream, Leta calls Korede's posting performative, and Victor defends it |
 | 100-P2.2.r00.900.050 | B-1067 | Ruled | They should already know one another: Leta is Tess's girlfriend, and he (Victor) is a community staple. Said on the chapter 1 draft lines where Victor introduces himself to Korede, so no introduction. The prose thread's reading, not Joe's words: 'they' covers Korede, Leta and Victor. Not changed, per that thread: the Book 2 treatment's 'Prom night' scene still says Korede has met Victor at a march and doesn't know who Tess's friends are; not raised with Joe. | Victor Hernandez, Korede Owolowo, Tess Whitford, Victor and Korede already know one another before the march, Tess and Leta are together, and her father doesn't know, The march, The community center, Old Caledonia |
+| 100-P2.2.r00.900.051 | B-1068 | Ruled | Crystal clarity is not wanted in dialogue. Said about Leta's line 'dropped Go Squad' in chapter 1 after the prose thread said 'dropped' could be misread: the line stands; 'dropped' here is as in dropping an album or a like. Joe did not say whether this covers the series or only Book 2; the prose thread reads it as a general rule for dialogue (its reading, not Joe's words). | The Go Squad, How Joe wants dialogue written |

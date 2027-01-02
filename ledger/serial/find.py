@@ -66,6 +66,7 @@ Rulings are in through {last}.
 | You want | Look in |
 |---|---|
 | What Joe ruled | book1/RULINGS_B1.md (writing style too), book2/BOOK_2_BEATS_AND_RULINGS.tsv, book3/BOOK_3_RULINGS.tsv |
+| How Joe wants it written | search FIND.md for "writing style" (two entries, dialogue and narration); Book 1's are in book1/RULINGS_B1.md |
 | Setups and payoffs | book1/SETUPS_AND_PAYOFFS.md, book2/SETUPS_AND_PAYOFFS_B2.md, book3/SETUPS_AND_PAYOFFS_B3.md (what's in and what isn't) |
 | Book 3's moves, sentence by sentence, with who knows each one | book3/run/RUN.md |
 | Who knows which secret when Book 3 ends | book3/WHO_KNOWS_AT_THE_END.md |
