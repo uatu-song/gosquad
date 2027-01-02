@@ -2938,3 +2938,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The prose thread's designs (its wording), taken by Joe with 'codex those designs'. Tess: stickers up the side of one boot, rubbed down to glue, the last readable one a little raincloud. Ben: a chess horse's head stenciled across the back, white paint flaking. Leah: shin guards scratched top to bottom with tally marks. Ruth: seen only as a black shape on the roof edge, nothing designed yet. The prose thread's reading, not said by Joe in words: the colour stripes (B-0344, B-0346) are gone; it told Joe so and he did not object.
 
 **Filed:** FACTS:CHR-TESS, FACTS:CHR-BEN, FACTS:CHR-LEAH, FACTS:CHR-RUTH; amends B-1069
+
+## 2027-01-02: strict rule: codenames only around civilians and in battle suits or disguise (B-1071)
+
+**Joe, verbatim:** "The beat structures will likely not use their codenames enough. Make it a strict rule, when there are civilians around, and generally when they're in battle suits and in disguise, only use codenames"
+
+**Ruled:** A strict rule: when there are civilians around, and generally when the squad are in battle suits and in disguise, only codenames are used. The beat structures will likely not use the codenames enough. Said in the Book 2 prose thread; Joe named no book. THE PROSE THREAD'S READINGS, not Joe's words: it covers the whole series (filed under Book 2, where it was said, until Joe says); it covers the narration while a civilian is watching (put to Joe, unanswered). Beat sheets and treatments still use real names and are not being changed; the prose thread swaps the names when writing prose.
+
+**Filed:** book-level
