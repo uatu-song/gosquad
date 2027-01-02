@@ -305,3 +305,11 @@ Answer to a post listing five recommended fixes (items 1 to 7 of ledger/rulings/
 **Ruled:** Seven leftover fixes applied. Kain's PAC is a foundation (21:147, 30:153, 30:163). Ch17: 'something strong enough' and 'I'm going to profit on this' (139, 143). Epilogue: 'The plan was always to eliminate her once the Seed went dormant.' and 'Plans change.' cut; 'more important than you thought' (30:439). Ch9 host: 'Are statues next?' (9:14).
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-BELLATRIX, ORGS:ORG-KAIN-PAC
+
+## 2027-01-02: style: fragments should match the earlier chapters (B-1062)
+
+**Joe, verbatim:** "Fragments. The style should more closely match with the earlier chapters"
+
+**Ruled:** On the editing suite's fragments pass ('chapters 1-11 run in longer sentences than 12-30. You say whether that's intended before any fragment is touched.'): the style should more closely match the earlier chapters. The editing-suite thread's reading, not Joe's words: chapters 12-30 move toward the style of 1-11. No Book 1 pages have changed yet.
+
+**Filed:** book-level
