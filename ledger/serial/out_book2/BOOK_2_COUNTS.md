@@ -4,7 +4,7 @@
 - First-draft shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
 - First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 839 in force (570 for Book 2, 269 for the series). 35 replaced rulings are left out of the counts and listed at the end. 18 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 841 in force (572 for Book 2, 269 for the series). 35 replaced rulings are left out of the counts and listed at the end. 19 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 427 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -65,7 +65,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 100-12 | Ahdia Bacchus | 2.2 | 42 | 166 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 14 | 13 | 13 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 40 | 41 | 4 |  | 2 |  | 7 | 5 | 5 | 3 | 1 |  |  | 16 | 15 | 23 | 7 | 7 | 11 |  | 6 |  |
 | 100-19 | Tess Whitford | 1.11 | 72 | 101 | 7 |  | 3 |  | 7 | 4 | 7 | 13 | 3 | 8 | 1 | 19 | 42 | 47 | 13 | 12 | 24 | 1 | 6 |  |
-| 100-20 | Victor Hernandez | 1.6 | 28 | 59 | 5 |  | 3 | 1 | 2 | 4 | 2 | 1 | 1 |  | 2 | 7 | 15 | 16 | 7 | 3 | 6 |  | 3 |  |
+| 100-20 | Victor Hernandez | 1.6 | 28 | 61 | 5 |  | 3 | 1 | 2 | 4 | 2 | 1 | 1 |  | 2 | 7 | 15 | 16 | 7 | 3 | 6 |  | 3 |  |
 | 100-21 | Leah Turner | debate 3 | 41 | 88 | 4 | 1 | 2 |  | 6 | 9 | 2 | 2 | 2 | 4 |  | 13 | 20 | 23 | 10 | 4 | 11 |  | 5 |  |
 | 100-22 | Dr. Jericho | move 19 6 | 7 | 52 | 4 |  |  |  |  |  | 1 |  | 2 |  |  | 1 | 3 | 6 | 1 | 1 |  |  |  |  |
 | 100-23 | Harding Kain | debate 9 | 25 | 86 | 2 |  | 2 | 1 |  |  | 4 |  |  |  |  | 9 | 10 | 9 | 10 | 2 | 9 |  | 1 |  |
@@ -76,7 +76,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 100-132 | Howitzer, CADENS operative | treatment 8 | 1 | 4 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-133 | Greyhound, CADENS operative | treatment 8 | 1 | 5 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-134 | Mercury, CADENS operative |  |  | 3 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-P1 | Korede Owolowo | 1.1 | 29 | 53 |  |  | 2 |  | 3 | 3 | 4 |  |  |  |  | 5 | 10 | 21 | 5 |  | 12 | 2 | 2 |  |
+| 100-P1 | Korede Owolowo | 1.1 | 29 | 55 |  |  | 2 |  | 3 | 3 | 4 |  |  |  |  | 5 | 10 | 21 | 5 |  | 12 | 2 | 2 |  |
 | 100-P2 | Leta Owolowo | 1.3 | 17 | 48 |  |  | 1 |  | 1 | 2 | 1 |  |  |  |  | 6 | 11 | 11 | 1 | 1 | 6 |  | 1 |  |
 | 100-P3 | Isaiah Bennett | 1.4 | 6 | 10 |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  | 6 |  | 1 |  |  |  |
 | 100-P4 | The riot cop kicked half a block | 2.6 | 1 |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -376,7 +376,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Looks | Used | Theme |
 |---|---|---|---|---|---|---|---|---|---|
-| 410-1 | Caledonia | 1.7 | 7 | 5 | 3 |  | 2 | 5 | 1 |
+| 410-1 | Caledonia | 1.7 | 7 | 6 | 3 |  | 2 | 5 | 1 |
 | 410-10 | The hospital where Ruth works |  |  | 1 |  |  |  |  |  |
 | 410-26 | The Bean Post | debate 7 | 1 |  | 4 |  |  | 1 |  |
 | 410-27 | The community center, Old Caledonia | 1.6 | 1 | 1 | 1 |  |  | 1 |  |
@@ -462,7 +462,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Wears | Mind | Uses ability | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 510-1 | The Go Squad | 1.5 | 33 | 124 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 11 | 6 | 11 |
+| 510-1 | The Go Squad | 1.5 | 33 | 126 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 11 | 6 | 11 |
 | 510-2 | Victor's non-profit | move 19 14 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |
 
 ## 520 Organizations: police, military, government
@@ -563,7 +563,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 710-48 | Eighteen months to live |  |  | 1 |  |  |  |  |  |  |  |
 | 710-59 | The squad fights without powers | rewind 5 | 4 |  | 8 |  |  | 4 |  |  |  |
 | 710-79 | The Seed has gone dormant |  |  | 2 |  |  |  |  |  |  |  |
-| 710-P1 | The march | 1.3 | 10 | 37 |  |  | 1 | 9 |  |  |  |
+| 710-P1 | The march | 1.3 | 10 | 38 |  |  | 1 | 9 |  |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1.4 | 4 | 3 |  |  |  | 4 | 2 | 1 |  |
 | 710-P3 | The kettle and the pile | 1.9 | 9 | 8 |  |  |  | 9 |  |  |  |
 | 710-P4 | The million views | 1.5 | 7 | 5 |  |  |  | 2 | 1 | 4 | 1 |
@@ -725,7 +725,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Acts | Used | Setup planted | Setup returns | Pays off |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 720-1 | The Go Squad's identities are secret | 1.6 | 11 | 2 |  |  |  | 11 |  |  |  |
+| 720-1 | The Go Squad's identities are secret | 1.6 | 11 | 4 |  |  |  | 11 |  |  |  |
 | 720-2 | Tess posts about the Go Squad | 3.9 | 1 |  |  |  | 1 |  |  |  |  |
 | 720-8 | Ahdia caused the squad's "powers" | 2.2 | 7 | 6 | 1 |  |  | 7 |  |  |  |
 | 720-9 | Tess is the Police Chief's daughter | debate 9 | 4 |  | 1 |  |  | 4 |  |  |  |
@@ -778,6 +778,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 720-P43 | What Ruth said to make Eidolon let go |  |  |  |  |  |  |  |  |  |  |
 | 720-P46 | How Bellatrix has access to Kain |  |  |  |  |  |  |  |  |  |  |
 | 720-P48 | The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md) |  |  | 7 |  |  |  |  |  |  |  |
+| 720-P53 | Everyone knows the Go Squad, by name, not by face |  |  | 1 |  |  |  |  |  |  |  |
 
 ## 730 Story: lore and world history
 
@@ -812,6 +813,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 740-33 | Slurpee | late night with Leah and Ahdia 2 | 1 |  |  |  | 1 |  |
 | 740-P1 | Twizzlers | late night with Leah and Ahdia 2 | 1 | 1 |  |  | 1 |  |
 | 740-P2 | Nick Fury (Bourn as the stand-in) |  |  | 1 |  |  |  |  |
+| 740-P8 | The Mystery Gang (Scooby-Doo) |  |  | 1 |  |  |  |  |
 
 ## 750 Story: small callbacks and returning lines
 
@@ -868,13 +870,13 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 
 | Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Occurs |
 |---|---|---|---|---|---|---|---|
-| 820-1 | All jokes | 1.6 | 35 |  | 5 |  | 40 |
+| 820-1 | All jokes | 1.6 | 35 | 1 | 5 |  | 40 |
 | 820-2 | Satire (police, media, politics, bureaucracy) |  |  |  | 1 |  |  |
 | 820-3 | Comic irony | 1.6 | 7 |  |  |  | 7 |
 | 820-5 | Banter and teasing | 3.5 | 5 |  | 1 |  | 6 |
 | 820-6 | Self-deprecating | 3.9 | 6 |  |  |  | 6 |
 | 820-7 | Absurd image or comparison | dinner at Tess's 8 | 1 |  |  |  | 1 |
-| 820-8 | Pop-culture jokes | debate 9 | 1 |  |  |  | 1 |
+| 820-8 | Pop-culture jokes | debate 9 | 1 | 1 |  |  | 1 |
 | 820-10 | Awkwardness | treatment 5 | 6 |  | 1 |  | 6 |
 | 820-11 | Physical comedy | debate 3 | 1 |  |  |  | 1 |
 | 820-12 | Deadpan and dry wit | 3.5 | 15 |  | 3 |  | 17 |

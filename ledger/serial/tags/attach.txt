@@ -228,3 +228,5 @@ B-0050 gameseries
 B-0051 gameseries
 B-0582 -gameb3
 B-1061 gameseries
+B-1064 squadfame victor korede squad secretid
+B-1065 mysterygang victor korede squad secretid alljokes j_pop

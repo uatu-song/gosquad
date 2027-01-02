@@ -75,7 +75,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.b00.610.011 | move 22 10 | Used | the last official cover is gone |  |
 | 510-1.2.b00.620.006 | move 22 10 | Knows | not that it has happened |  |
 
-## Rulings (124)
+## Rulings (126)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -91,7 +91,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.010 | B-0082, changed in part by B-0209 | Ruled | Move 2 (c4, the c-pawn) is the march, with Victor in it as a civilian. He is not centered and not identified as Go Squad; he is described only as the community center director (or whatever his day role is) taking part in the protest. | Victor Hernandez, The community center, Old Caledonia, The march |
 | 510-1.2.r01.900.011 | B-0089 | Ruled | Chapter 1 is told from Korede's perspective. He is a fan of the Go Squad with no idea who they are (background only). It opens with him psyching himself up in the mirror, trying not to be scared about the march. | Korede Owolowo, The march, The bathroom mirror |
 | 510-1.2.r01.900.012 | B-0091 | Ruled | Chapter 1 ends with the Go Squad appearing at Korede's most dire moment: alone, attacked and nearly killed by police in riot gear. | THE POLICE, everything, Korede Owolowo, The riot police at the march |
-| 510-1.2.r01.900.013 | B-0096 | Ruled | On the march Korede walks alongside Victor, who talks with him. Korede says things about the Go Squad; Victor acts as if he has no idea what he is talking about. | Victor Hernandez, Korede Owolowo, The march |
+| 510-1.2.r01.900.013 | B-0096, changed in part by B-1065 | Ruled | On the march Korede walks alongside Victor, who talks with him. Korede says things about the Go Squad; Victor acts as if he has no idea what he is talking about. | Victor Hernandez, Korede Owolowo, The march |
 | 510-1.2.r02.900.014 | B-0102 | Ruled | Chapter 2 opens with the answer, "no better time" (the squad's battle cry from Book 1), then goes straight into the team's coordination and powers in use: the myth coming to life in front of Korede's eyes. | "No better place, no better time", Korede Owolowo |
 | 510-1.2.r02.900.015 | B-0103 | Ruled | Chapter 2 ends with the squad's work done and the squad leaving; the protesters are able to escape detainment by the police in riot gear. | THE POLICE, everything, The marchers, The riot police at the march |
 | 510-1.2.r01.900.016 | B-0104 | Ruled | Chapters 1 and 2 as Joe laid them out (Korede and the march; the squad in action) together count as move 1 of Book 2's game. One move can span more than one chapter. | Korede Owolowo, The march |
@@ -196,13 +196,15 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.115 | B-0674 | Ruled | Worded by Claude, approved by Joe ('yup'). The team can reach two drones: Tess's and Ryu's. Ahdia's is wherever she is, so the squad never have it. Tess's goes from Tess to Ruth (30) to Leah (34); from the command center Leah uses it to find Eidolon and send Ruth, Tess, Victor and Ben into the lab. Ryu's stays with him in his lab, where he builds the interface. The interface needs a drone at each end, his and the one in the lab with Ruth; reaching Eidolon burns out both. After the lab they have none: Leah is blind, Ryu is cut off, the squad run. Fixes the count asked for in B-0657 and B-0658 ('one drone'). | Translocation (FAERIS), Ruth Carter, Ahdia Bacchus, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, Eidolon, Event: The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns out both drones |
 | 510-1.2.r00.900.116 | B-1060, series, Joe's working assumption | Ruled | Joe's working ASSUMPTION, in his word, not a cemented rule: Books 1, 2 and 3 metaphorically fit the first three moves of the 17-move series game (B-0077). He asked the coordinator, in the project chat, whether they fit, and on its answer said 'That's good, because that was the assumption I was operating under'. A QUESTION ONLY, not ruled: whether Book 4, following Book 3's ending and Book 4's current plans, fits as well (move 4). Not in this ruling: which color the squad is in the series game; these messages don't say. | The 17-move game, the chess game for the whole series |
 | 510-1.2.r00.900.117 | B-1061, series, holding idea | Ruled | Joe's IDEA of Dec 29 2026, 12:43 AM, in 'Lay out Book 3 story', filed Jan 1 2027; not confirmed since. The 17-move match is used for the whole arc with the protagonist as the winning side. Joe did not say 'White'; White is the side that wins that game. Per the codex thread, Claude then asked whether the squad is White and Joe did not answer that; he later confirmed the series game (B-0077), not the color. | The 17-move game, the chess game for the whole series |
-| 510-1.2.r00.900.118 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.119 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.120 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.121 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.122 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.123 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.124 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r00.900.118 | B-1064 | Ruled | Everyone knows the Go Squad. Said on a draft line in chapter 1 (Korede and Victor on the march) where Victor answered 'The Go Squad.' with 'Is that a band?'; that line does not stand. The prose thread's reading, not Joe's words: this narrows B-0096 (Victor acting as if he has no idea what Korede is talking about), and 'everyone' means everyone in Caledonia. | Victor Hernandez, Korede Owolowo, Caledonia, The march, Everyone knows the Go Squad, by name, not by face, The Go Squad's identities are secret |
+| 510-1.2.r00.900.119 | B-1065, holding idea | Ruled | A line for the page, offered as 'he could', not a firm ruling: since it's Victor, he makes a dumb joke, 'Ghosts? You mean like the Mystery Gang?' | Victor Hernandez, The Mystery Gang (Scooby-Doo), Korede Owolowo, The Go Squad's identities are secret, All jokes, Pop-culture jokes |
+| 510-1.2.r00.900.120 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.121 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.122 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.123 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.124 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.125 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.126 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
 ## First draft, only holding a place, counted apart (22)
 

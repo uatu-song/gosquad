@@ -84,7 +84,7 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: his sister; hers stands at the end, where Joe brings him back beside her. | Book 2: White's g-pawn |
 | 100-P1.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: Tess pulls him from the pile, and he is her date to the ball. (Corrected: the first pass has the ball at move 15, where this rook does not move; it takes the secret at 23, when the ball line clicks.) THIN. | Book 2: White's king's rook |
 
-## Rulings (53)
+## Rulings (55)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -95,7 +95,7 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r01.900.005 | B-0092 | Ruled | Between the mirror and the attack, chapter 1 takes us through Korede's terror before the march: he negotiates with himself about not going (it is not his problem), then it comes out that his sister is organizing it, which is both exposition and his motivation. | The march, The bathroom mirror |
 | 100-P1.2.r01.900.006 | B-0093 | Ruled | Chapter 1 takes Korede through the actual march, hours long, from midday to evening, when the police confront them. | THE POLICE, everything |
 | 100-P1.2.r01.900.007 | B-0095 | Ruled | The police kettle the marchers. Korede ends up at the bottom of a pile of police and protesters; he can see the sky but cannot breathe (image: light at the end of a tunnel). He thinks he is about to die, and then someone saves him. | THE POLICE, everything, The marchers, The kettle and the pile |
-| 100-P1.2.r01.900.008 | B-0096 | Ruled | On the march Korede walks alongside Victor, who talks with him. Korede says things about the Go Squad; Victor acts as if he has no idea what he is talking about. | Victor Hernandez, The Go Squad, The march |
+| 100-P1.2.r01.900.008 | B-0096, changed in part by B-1065 | Ruled | On the march Korede walks alongside Victor, who talks with him. Korede says things about the Go Squad; Victor acts as if he has no idea what he is talking about. | Victor Hernandez, The Go Squad, The march |
 | 100-P1.2.r01.900.009 | B-0098 | Ruled | Korede talks one way on camera and a different way to Victor. | Victor Hernandez |
 | 100-P1.2.r01.900.010 | B-0099 | Ruled | The mirror is in the bathroom. When Korede comes out, Leta is waiting for him (ready to go, little brother), and the chapter cuts to the march. [reading of a voice-typed message] | Leta Owolowo, The march, The bathroom mirror |
 | 100-P1.2.r01.900.011 | B-0101 | Ruled | Chapter 1 ends with Korede pulled out of the pile, disoriented, hearing someone yell "No better place!" | "No better place, no better time", The kettle and the pile |
@@ -139,5 +139,7 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r00.900.049 | B-0671 | Ruled | Joe agrees with the reader's point 1: the book opens on a job Korede streams to a million people, and that stream is the cause; it is why Tess starts killing cameras. Gives Korede's stream a consequence. SETUP: Korede's million views (ch 2). PAYOFF: Tess cutting cameras at the arena (18) and before the unmasking (B-0669). | Tess Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Korede's phone and stream, The million views, The arena parking structure |
 | 100-P1.2.r00.900.050 | B-0676 | Ruled | Joe moves on to Book 3: Book 2 is in good enough shape. The scaffold (FEAR_RESPONSE_STORY.md) and the rulings through B-0675 stand as the working state. Left undecided by Joe at this point: Ben's late moment (Claude's lab suggestion, unanswered), Korede at the night march, the order of Ruth's freeing and giving, and the shots for 25 to 36. | Ruth Carter, Ben Bukowski |
 | 100-P1.2.r00.900.051 | B-0841, series | Ruled | Korede is a mechanic, or at least that is how Joe imagined him. The rest of the message (Ahdia needing mechanical help on the MCC, the trailer line) is Joe thinking aloud about move 7, squad, and Joe called it thin; not ruled. |  |
-| 100-P1.2.r00.900.052 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
-| 100-P1.2.r00.900.053 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |
+| 100-P1.2.r00.900.052 | B-1064 | Ruled | Everyone knows the Go Squad. Said on a draft line in chapter 1 (Korede and Victor on the march) where Victor answered 'The Go Squad.' with 'Is that a band?'; that line does not stand. The prose thread's reading, not Joe's words: this narrows B-0096 (Victor acting as if he has no idea what Korede is talking about), and 'everyone' means everyone in Caledonia. | Victor Hernandez, The Go Squad, Caledonia, The march, Everyone knows the Go Squad, by name, not by face, The Go Squad's identities are secret |
+| 100-P1.2.r00.900.053 | B-1065, holding idea | Ruled | A line for the page, offered as 'he could', not a firm ruling: since it's Victor, he makes a dumb joke, 'Ghosts? You mean like the Mystery Gang?' | Victor Hernandez, The Mystery Gang (Scooby-Doo), The Go Squad, The Go Squad's identities are secret, All jokes, Pop-culture jokes |
+| 100-P1.2.r00.900.054 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
+| 100-P1.2.r00.900.055 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |
