@@ -2914,3 +2914,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** They should already know one another: Leta is Tess's girlfriend, and he (Victor) is a community staple. Said on the chapter 1 draft lines where Victor introduces himself to Korede, so no introduction. The prose thread's reading, not Joe's words: 'they' covers Korede, Leta and Victor. Not changed, per that thread: the Book 2 treatment's 'Prom night' scene still says Korede has met Victor at a march and doesn't know who Tess's friends are; not raised with Joe.
 
 **Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE, ARCS:CHR-LETA; amends B-0096
+
+## 2027-01-02: dialogue craft: crystal clarity is not wanted in dialogue (B-1068)
+
+**Joe, verbatim:** "Dropped does not mean not mention when he clearly mentioned it and you drop an album, drop a like, drop is whatever and anyway, crystal clarity is not wanted in dialogue"
+
+**Ruled:** Crystal clarity is not wanted in dialogue. Said about Leta's line 'dropped Go Squad' in chapter 1 after the prose thread said 'dropped' could be misread: the line stands; 'dropped' here is as in dropping an album or a like. Joe did not say whether this covers the series or only Book 2; the prose thread reads it as a general rule for dialogue (its reading, not Joe's words).
+
+**Filed:** book-level
