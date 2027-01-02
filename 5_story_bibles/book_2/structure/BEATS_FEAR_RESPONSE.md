@@ -2,6 +2,8 @@
 
 Ratified by Joe chapter by chapter. Shots, not prose. Source rows in `ledger/BOOKS.jsonl`.
 
+> **ONE CHAPTER (Joe, 2027-01-02):** "That's one chapter." and "Right. Make it 1." Move 1 is a single chapter in the prose. The two sections below, "Chapter 1" and "Chapter 2", are both chapter 1, from the mirror to the million views, and "No better place!" runs straight into "No better time!" with no break. So the Firas flashback, headed "Chapter 3" below, is chapter 2 in the prose, and later chapter numbers drop by one. Headings here keep their old numbers so that existing references still find them.
+
 ## Chapter 1 (move 1, first half) — ratified 2026-12-29, B-0224
 
 1. Bathroom mirror, midday. Korede, close. He is talking himself up and it isn't working. He is trying not to be scared.
@@ -17,6 +19,8 @@ Ratified by Joe chapter by chapter. Shots, not prose. Source rows in `ledger/BOO
 11. A hand pulls him out (Tess). Disoriented. Someone yells, "No better place!" Cut.
 
 ## Chapter 2 (move 1, second half) — ratified 2026-12-29
+
+> Joined to chapter 1 by Joe, 2027-01-02. See the note at the top.
 
 Seen from Korede. He never sees Ahdia or any palm press; the squad simply has powers. Riot police carry shields and batons, no guns.
 
