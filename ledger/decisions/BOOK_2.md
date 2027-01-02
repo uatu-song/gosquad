@@ -2882,3 +2882,19 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Exile Island starts just under seven weeks before Book 3's chapter 2 (Day 47, Episode 47; Pak there since Episode One). In Book 2, 'since the spring' changes to something under seven weeks, such as 'since Labor Day' or 'for over a month'. Book 2 reads as weeks, not months, from Geneva's shooting to the end; the Book 3 'months' lines Joe listed change to 'weeks' (per the coordinator Joe took the 'weeks' way over stretching Book 2, and both treatments are changed; this thread did not see Joe's words choosing it). NOT Joe's words, the treatment threads' reading: Book 2 runs three to four weeks from Geneva's shooting, and the island starts a few weeks before the shooting.
 
 **Filed:** book-level
+
+## 2027-01-02: ch 1: everyone knows the Go Squad (B-1064)
+
+**Joe, verbatim:** "On the draft lines 'The Go Squad.' / 'Is that a band?': Everyone knows the Go Squad"
+
+**Ruled:** Everyone knows the Go Squad. Said on a draft line in chapter 1 (Korede and Victor on the march) where Victor answered 'The Go Squad.' with 'Is that a band?'; that line does not stand. The prose thread's reading, not Joe's words: this narrows B-0096 (Victor acting as if he has no idea what Korede is talking about), and 'everyone' means everyone in Caledonia.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE; amends B-0096
+
+## 2027-01-02: ch 1: Victor's dumb joke (a 'could') (B-1065)
+
+**Joe, verbatim:** "Actually, since it's Victor, he could make a dumb joke, "Ghosts? You mean like the Mystery Gang?""
+
+**Ruled:** A line for the page, offered as 'he could', not a firm ruling: since it's Victor, he makes a dumb joke, 'Ghosts? You mean like the Mystery Gang?'
+
+**Filed:** ARCS:CHR-VICTOR; amends B-0096
