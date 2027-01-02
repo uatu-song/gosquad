@@ -2946,3 +2946,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** A strict rule: when there are civilians around, and generally when the squad are in battle suits and in disguise, only codenames are used. The beat structures will likely not use the codenames enough. Said in the Book 2 prose thread; Joe named no book. THE PROSE THREAD'S READINGS, not Joe's words: it covers the whole series (filed under Book 2, where it was said, until Joe says); it covers the narration while a civilian is watching (put to Joe, unanswered). Beat sheets and treatments still use real names and are not being changed; the prose thread swaps the names when writing prose.
 
 **Filed:** book-level
+
+## 2027-01-02: the march and the rescue are one chapter (B-1072)
+
+**Joe, verbatim:** "On the march (about 2,150 words) as chapter 1 and the rescue (about 1,100) as chapter 2: That's one chapter"
+
+**Ruled:** Told the march was about 2,150 words as chapter 1 and the rescue about 1,100 as chapter 2, Joe answered that it is one chapter. THE PROSE THREAD'S READING, not Joe's words: the march and the rescue are chapter 1, from the mirror to the million-view count, so the break between 'No better place!' and 'No better time!' is gone; the Firas flashback becomes chapter 2 and later Book 2 chapter numbers in the beats shift down one (its inference).
+
+**Filed:** book-level
