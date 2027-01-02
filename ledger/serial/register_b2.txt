@@ -635,3 +635,4 @@ performative|710|Leta calls Korede's posting performative, and Victor defends it
 knowvictor|720|Victor and Korede already know one another before the march||already know one another
 rulesdialogue|860|How Joe wants dialogue written||
 rulesnarration|860|How Joe wants narration and scenes written||
+suitmarks|220|What each wearer has put on a battle suit: stickers, stencils, etchings||stickers/stencils/etchings

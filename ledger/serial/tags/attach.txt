@@ -249,3 +249,4 @@ B-0358 rulesnarration
 B-0387 rulesnarration
 B-0132 rulesnarration
 B-0133 rulesnarration
+B-1069 suitmarks battlesuits stripes squad

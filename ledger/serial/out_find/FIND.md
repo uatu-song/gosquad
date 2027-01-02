@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2443 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2444 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -2226,7 +2226,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | The strike that drops Kain |  | 311-14 | book1/things/311-14_The_strike_that_drops_Kain.md |
 | The strip club where Tess works | strip club | 410-P27 | book2/things/410-P27_The_strip_club_where_Tess_works.md; book3/things/410-P27_The_strip_club_where_Tess_works.md |
 | The strippers at Tess's club, all friends of Tess and Leta | strippers | 190-P33 | book3/things/190-P33_The_strippers_at_Tess_s_club_all_friends_of_Tess_a.md; book3/run/RUN.md |
-| The suit stripes, one colour per member | stripe, stripes | 220-P3 | book2/things/220-P3_The_suit_stripes_one_colour_per_member.md |
+| The suit stripes, one colour per member | stripe, stripes, suit colors, suit colours, purple stripe, Power Rangers | 220-P3 | book2/things/220-P3_The_suit_stripes_one_colour_per_member.md |
 | The surveillance bunker | bunker | 440-13 | book1/things/440-13_The_surveillance_bunker.md |
 | The suspended ball in the training room |  | 260-3 | book1/things/260-3_The_suspended_ball_in_the_training_room.md |
 | The SWAT guns do not fire |  | 710-27 | book1/things/710-27_The_SWAT_guns_do_not_fire.md |
@@ -2406,6 +2406,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | What Ahdia saw in the hallway |  | 720-28 | book1/things/720-28_What_Ahdia_saw_in_the_hallway.md |
 | What Ahdia saw when she bonded |  | 710-36 | book1/things/710-36_What_Ahdia_saw_when_she_bonded.md |
 | What Ahdia wore to the warehouse |  | 750-23 | book1/things/750-23_What_Ahdia_wore_to_the_warehouse.md |
+| What each wearer has put on a battle suit: stickers, stencils, etchings | stickers, stencils, etchings, customized suits, decals, suit decorations, what the battle suits look like, color coded, colour coded, Power Rangers, raincloud, horse head, tally marks | 220-P13 | book2/things/220-P13_What_each_wearer_has_put_on_a_battle_suit_stickers.md |
 | What Geneva was about to say to Bourn |  | 750-P6 | book2/things/750-P6_What_Geneva_was_about_to_say_to_Bourn.md |
 | What if |  | 810-16 | book1/things/810-16_What_if.md; book2/things/810-16_What_if.md; book3/things/810-16_What_if.md |
 | What Jericho told Ruth about Eidolon, and when the squad hears it |  | 720-P39 | book2/things/720-P39_What_Jericho_told_Ruth_about_Eidolon_and_when_the_.md |

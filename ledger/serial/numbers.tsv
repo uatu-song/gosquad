@@ -364,6 +364,7 @@
 220	P10	weaponlamp		The lamp that makes a body feel everything half a second late
 220	P11	weaponyears		The weapon that makes a body live the years it skipped
 220	P12	squadprotections		The squad's basic protections against Eidolon's fear and pain, none of them impervious
+220	P13	suitmarks		What each wearer has put on a battle suit: stickers, stencils, etchings
 230	1	medgloves		Ruth's medical gloves
 230	2	scissors		Ruth's scissors
 230	3	tweezers		Ruth's tweezers and bowl

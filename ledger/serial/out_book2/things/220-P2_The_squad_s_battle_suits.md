@@ -17,7 +17,7 @@ Beats and rulings, not finished pages.
 | 220-P2.2.b00.610.004 | move 12 1 | Used | Ruth's |  |
 | 220-P2.2.b00.610.005 | move 19 2 | Used | she pulls it on |  |
 
-## Rulings (4)
+## Rulings (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@ Beats and rulings, not finished pages.
 | 220-P2.2.r03.900.002 | B-0347 | Ruled | In the MCC, roof and penthouse scene after the rescue (the debate), Ahdia is wearing a bathrobe and slippers while the others come out of their battle suits. | Ahdia Bacchus, Ahdia's penthouse, The MCC, The squad's debate after the march, Ahdia's bathrobe and slippers |
 | 220-P2.2.r00.900.003 | B-0357 | Ruled | After Ruth's announcement and jump, what the squad is doing is simply training: they need to sharpen their skills without the battle suits. The team smirk and are excited about the fun. Then a description of each of them doing cool parkour stuff. They end up back at the Parkour Academy, which is shuttered and dusty. | Ruth Carter, The Go Squad, The parkour school (the Academy), Parkour and freerunning, The squad trains without the battle suits |
 | 220-P2.2.r00.900.004 | B-0371 | Ruled | Ruth's authorization inside CADENS needs little explaining: she is wearing the CADENS battle suit again. That signifies enough, and the circuitry embedded in the suit gives her authorization. This replaces Claude's cover of her coming in as Ahdia's physician. | Ruth Carter, Ahdia Bacchus, CADENS, The authorization circuitry in the CADENS battle suit |
+| 220-P2.2.r00.900.005 | B-1069 | Ruled | The squad's battle suits are black, not colour-coded ('They're not power rangers'). Each is seemingly customized by the wearer with things like fading stickers, stencils, etchings. Said about the colour stripes in the Book 2 chapter 2 draft. NOT answered by Joe yet (the prose thread's reading, put to him): that this replaces the stripe rulings B-0344 and B-0346 (Tess purple) outright, and that the custom marks now do the job of matching what Korede sees to the suits coming off on the roof. THE PROSE THREAD'S PICKS, not Joe's: Tess, worn stickers on one boot, the last a raincloud; Ben, a chess horse's head stenciled on the back; Leah, tally marks scratched into the shin guards; Ruth not seen yet. The Book 2 treatment still has the stripes ('No better time', 'Previously, on Go Squad', 'Down the side of the building'). | Ruth Carter, The Go Squad, "No better place, no better time", Ben Bukowski, Tess Whitford, Leah Turner, Korede Owolowo, The suit stripes, one colour per member, What each wearer has put on a battle suit: stickers, stencils, etchings |
 
 ## First draft, only holding a place, counted apart (3)
 
