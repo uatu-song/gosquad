@@ -2930,3 +2930,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The squad's battle suits are black, not colour-coded ('They're not power rangers'). Each is seemingly customized by the wearer with things like fading stickers, stencils, etchings. Said about the colour stripes in the Book 2 chapter 2 draft. NOT answered by Joe yet (the prose thread's reading, put to him): that this replaces the stripe rulings B-0344 and B-0346 (Tess purple) outright, and that the custom marks now do the job of matching what Korede sees to the suits coming off on the roof. THE PROSE THREAD'S PICKS, not Joe's: Tess, worn stickers on one boot, the last a raincloud; Ben, a chess horse's head stenciled on the back; Leah, tally marks scratched into the shin guards; Ruth not seen yet. The Book 2 treatment still has the stripes ('No better time', 'Previously, on Go Squad', 'Down the side of the building').
 
 **Filed:** book-level; amends B-0344, B-0346
+
+## 2027-01-02: battle suit designs, taken by Joe (B-1070)
+
+**Joe, verbatim:** "codex those designs"
+
+**Ruled:** The prose thread's designs (its wording), taken by Joe with 'codex those designs'. Tess: stickers up the side of one boot, rubbed down to glue, the last readable one a little raincloud. Ben: a chess horse's head stenciled across the back, white paint flaking. Leah: shin guards scratched top to bottom with tally marks. Ruth: seen only as a black shape on the roof edge, nothing designed yet. The prose thread's reading, not said by Joe in words: the colour stripes (B-0344, B-0346) are gone; it told Joe so and he did not object.
+
+**Filed:** FACTS:CHR-TESS, FACTS:CHR-BEN, FACTS:CHR-LEAH, FACTS:CHR-RUTH; amends B-1069
