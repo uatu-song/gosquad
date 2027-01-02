@@ -1,4 +1,4 @@
-# 720-P53 Everyone knows the Go Squad, by name, not by face: Book 2 so far
+# 720-P53 Everyone knows the Go Squad: Book 2 so far
 
 Beats and rulings, not finished pages.
 

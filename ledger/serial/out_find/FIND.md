@@ -876,7 +876,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Event: Whitford starts to say it, and Kain gets in front of him and takes the guard off Webb |  | 920-P219 | book3/things/920-P219_Event_Whitford_starts_to_say_it_and_Kain_gets_in_f.md |
 | Every dog barking |  | 750-P8 | book2/things/750-P8_Every_dog_barking.md |
 | Everyone credits Ruth, and Ruth doesn't believe it |  | 710-P107 | book2/things/710-P107_Everyone_credits_Ruth_and_Ruth_doesn_t_believe_it.md |
-| Everyone knows the Go Squad, by name, not by face | Everyone knows the Go Squad, famous, household name, have people heard of the Go Squad, is that a band, how well known is the squad, public knows the squad | 720-P53 | book2/things/720-P53_Everyone_knows_the_Go_Squad_by_name_not_by_face.md |
+| Everyone knows the Go Squad | famous, household name, have people heard of the Go Squad, is that a band, how well known is the squad, public knows the squad | 720-P53 | book2/things/720-P53_Everyone_knows_the_Go_Squad.md |
 | Everyone's separate investigations come together |  | 710-P100 | book2/things/710-P100_Everyone_s_separate_investigations_come_together.md |
 | Exaggeration |  | 820-13 | book1/things/820-13_Exaggeration.md |
 | Exile Island | the island, island show, Day 47, Episode 47, Episode One, how long the island has run, since the spring, since Labor Day, seven weeks | 460-P1 | book2/things/460-P1_Exile_Island.md; book3/things/460-P1_Exile_Island.md; book3/run/RUN.md |

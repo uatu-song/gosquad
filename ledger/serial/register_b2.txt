@@ -630,4 +630,4 @@ gameseries|930|The 17-move game, the chess game for the whole series||17-move ga
 gameb2|930|The 36-move game, Book 2's chess game||36-move game
 gameb3|930|The 28-move game, Book 3's chess game||28-move game
 mysterygang|740|The Mystery Gang (Scooby-Doo)||Mystery Gang
-squadfame|720|Everyone knows the Go Squad, by name, not by face||Everyone knows the Go Squad
+squadfame|720|Everyone knows the Go Squad||Everyone knows the Go Squad

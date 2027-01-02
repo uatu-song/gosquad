@@ -778,7 +778,7 @@ Laid out and not coded yet, because the shots were still changing: moves 23 and 
 | 720-P43 | What Ruth said to make Eidolon let go |  |  |  |  |  |  |  |  |  |  |
 | 720-P46 | How Bellatrix has access to Kain |  |  |  |  |  |  |  |  |  |  |
 | 720-P48 | The working rules for power limits: clones, translocating, and Ahdia's time powers (the page is book3/notes/POWER_LIMITS_WORKING.md) |  |  | 7 |  |  |  |  |  |  |  |
-| 720-P53 | Everyone knows the Go Squad, by name, not by face |  |  | 1 |  |  |  |  |  |  |  |
+| 720-P53 | Everyone knows the Go Squad |  |  | 1 |  |  |  |  |  |  |  |
 
 ## 730 Story: lore and world history
 

@@ -22,7 +22,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 720-1.2.r00.900.001 | B-1064 | Ruled | Everyone knows the Go Squad. Said on a draft line in chapter 1 (Korede and Victor on the march) where Victor answered 'The Go Squad.' with 'Is that a band?'; that line does not stand. The prose thread's reading, not Joe's words: this narrows B-0096 (Victor acting as if he has no idea what Korede is talking about), and 'everyone' means everyone in Caledonia. | Victor Hernandez, Korede Owolowo, The Go Squad, Caledonia, The march, Everyone knows the Go Squad, by name, not by face |
+| 720-1.2.r00.900.001 | B-1064 | Ruled | Everyone knows the Go Squad. Said on a draft line in chapter 1 (Korede and Victor on the march) where Victor answered 'The Go Squad.' with 'Is that a band?'; that line does not stand. The prose thread's reading, not Joe's words: this narrows B-0096 (Victor acting as if he has no idea what Korede is talking about), and 'everyone' means everyone in Caledonia. | Victor Hernandez, Korede Owolowo, The Go Squad, Caledonia, The march, Everyone knows the Go Squad |
 | 720-1.2.r00.900.002 | B-1065, holding idea | Ruled | A line for the page, offered as 'he could', not a firm ruling: since it's Victor, he makes a dumb joke, 'Ghosts? You mean like the Mystery Gang?' | Victor Hernandez, The Mystery Gang (Scooby-Doo), Korede Owolowo, The Go Squad, All jokes, Pop-culture jokes |
 | 720-1.2.r00.900.003 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad |
 | 720-1.2.r00.900.004 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | Harding Kain |
