@@ -1,6 +1,6 @@
 # Find: every thing in the codex, and the other words for it
 
-Search this page for your word, in any case. 2448 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
+Search this page for your word, in any case. 2449 things. The last column is where its pages are, one for each book it's in, under /mnt/project-files/codex/.
 If your word isn't here, tell the thread "Build the Go Squad codex" the word, and it gets added.
 
 | Thing | Also called | Number | Pages |
@@ -220,6 +220,7 @@ If your word isn't here, tell the thread "Build the Go Squad codex" the word, an
 | Benevolent racism at the ball | benevolent racism | 710-P66 | book2/things/710-P66_Benevolent_racism_at_the_ball.md |
 | Big Gulp |  | 740-28 | book1/things/740-28_Big_Gulp.md |
 | Block or parry |  | 640-5 | book1/things/640-5_Block_or_parry.md |
+| Book 2's chapters: what goes in which | chapter 1, chapter 2, chapter 3, chapter 4, chapter break, chapter numbers, renumbering, where chapters start and end, That's one chapter | 860-P4 | book2/things/860-P4_Book_2_s_chapters_what_goes_in_which.md |
 | Book 2: Black's a-pawn |  | 930-P4 | book2/things/930-P4_Book_2_Black_s_a_pawn.md |
 | Book 2: Black's a8 rook |  | 930-P19 | book2/things/930-P19_Book_2_Black_s_a8_rook.md |
 | Book 2: Black's b-pawn |  | 930-P6 | book2/things/930-P6_Book_2_Black_s_b_pawn.md |

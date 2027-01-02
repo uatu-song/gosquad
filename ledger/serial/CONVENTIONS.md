@@ -311,3 +311,7 @@ Joe: "check the codex first. And if it's not there, then you look at raw text or
 ## Book 1's rulings
 
 Book 1 is coded from its pages, so a ruling about Book 1 gets no occurrence row until the pages change. `find.py` lists every ruling filed for Book 1, style rulings included, in `book1/RULINGS_B1.md`. Nothing to do by hand.
+
+## Book 2's chapter numbers
+
+The march and the rescue are one chapter: "That's one chapter" (B-1072). The first-draft shots keep the numbers they were given (b01 the march, b02 the rescue, b03 the Firas flashback), so a number in a beat or ruling code is the beat sheet's, not the finished book's. Older rulings that say chapter 2 or 3 use the old count too. That later chapters move down by one is the prose thread's reading. Pages get their own numbers when they're coded, from the approved chapter files.

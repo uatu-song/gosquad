@@ -35,7 +35,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P7.2.r00.900.001 | B-0013 | Ruled | Ahdia keeps working in secret while the Squad and the reader think she is down after Geneva's assassination; ends when Ruth finds her asleep with the Exile Island show on TV | Ruth Carter, Ahdia Bacchus, Geneva Windrow, Exile Island |
 | 710-P7.2.r00.900.002 | B-0054 | Ruled | Nothing Ahdia's steward wrote after Geneva's assassination is used in Book 2. | Ahdia Bacchus, Geneva Windrow |
-| 710-P7.2.r00.900.003 | B-0111 | Ruled | Book 2 is partly a mystery box: the reader does not know who assassinated Geneva. So the assassination happens early: chapter 3, chapter 4 at the latest. | Geneva Windrow |
+| 710-P7.2.r00.900.003 | B-0111 | Ruled | Book 2 is partly a mystery box: the reader does not know who assassinated Geneva. So the assassination happens early: chapter 3, chapter 4 at the latest. | Geneva Windrow, Book 2's chapters: what goes in which |
 | 710-P7.2.r00.900.004 | B-0112 | Ruled | CADENS cannot investigate Geneva's assassination itself, because of the hint that FAERIS drones were used to teleport the shooter in and out of the scene. | Translocation (FAERIS), CADENS, FAERIS, Geneva Windrow, The shooter, no face shown, The hint that FAERIS drones were used |
 | 710-P7.2.r00.900.005 | B-0115 | Ruled | Ben's Book 2 storyline is the investigation of Geneva's assassination, through his own connections and methods. It leads him into situations where his political convictions are challenged. | Ben Bukowski, Geneva Windrow |
 | 710-P7.2.r00.900.006 | B-0116 | Ruled | Ben's part of the assassination investigation is following the money; the draft's direction for him tracks. | Ben Bukowski, Ben follows the money |

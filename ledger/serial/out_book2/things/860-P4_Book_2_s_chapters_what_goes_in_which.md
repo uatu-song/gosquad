@@ -1,0 +1,23 @@
+# 860-P4 Book 2's chapters: what goes in which: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## Rulings (15)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 860-P4.2.r00.900.001 | B-0088 | Ruled | Each chapter contains a mini plot structure of its own. |  |
+| 860-P4.2.r01.900.002 | B-0090 | Ruled | Chapter 1 is a vignette: a youth (Korede) forced to act for justice and rights, terrified, who should not even be in that position. | Korede Owolowo |
+| 860-P4.2.r01.900.003 | B-0091 | Ruled | Chapter 1 ends with the Go Squad appearing at Korede's most dire moment: alone, attacked and nearly killed by police in riot gear. | The Go Squad, THE POLICE, everything, Korede Owolowo, The riot police at the march |
+| 860-P4.2.r01.900.004 | B-0101 | Ruled | Chapter 1 ends with Korede pulled out of the pile, disoriented, hearing someone yell "No better place!" | "No better place, no better time", Korede Owolowo, The kettle and the pile |
+| 860-P4.2.r02.900.005 | B-0102 | Ruled | Chapter 2 opens with the answer, "no better time" (the squad's battle cry from Book 1), then goes straight into the team's coordination and powers in use: the myth coming to life in front of Korede's eyes. | The Go Squad, "No better place, no better time", Korede Owolowo |
+| 860-P4.2.r02.900.006 | B-0103 | Ruled | Chapter 2 ends with the squad's work done and the squad leaving; the protesters are able to escape detainment by the police in riot gear. | The Go Squad, THE POLICE, everything, The marchers, The riot police at the march |
+| 860-P4.2.r01.900.007 | B-0104 | Ruled | Chapters 1 and 2 as Joe laid them out (Korede and the march; the squad in action) together count as move 1 of Book 2's game. One move can span more than one chapter. | The Go Squad, Korede Owolowo, The march |
+| 860-P4.2.r00.900.008 | B-0111 | Ruled | Book 2 is partly a mystery box: the reader does not know who assassinated Geneva. So the assassination happens early: chapter 3, chapter 4 at the latest. | Geneva Windrow, Geneva's assassination |
+| 860-P4.2.r00.900.009 | B-0209, changed in part by B-0213 | Ruled | Moves 2, 3, 4 (placeholder): flashbacks to the Go Squad's origins under Firas, near chapter 2. Replaces the march moments placed there (B-0082, B-0083, B-0085), which live in move 1. | Firas Bacchus, The Go Squad, The march |
+| 860-P4.2.r00.900.010 | B-0214 | Ruled | One of the three Firas flashbacks (moves 2, 3, 4) stays early, near chapter 2. The other two are placed later at organic spots (B-0213). | Firas Bacchus |
+| 860-P4.2.r02.900.011 | B-0230 | Ruled | Chapter 2's last shot: Korede checks his stream and sees a million views. Comes after the squad has left and the marchers have got away (B-0103). | Korede Owolowo, The Go Squad, The marchers, Korede's phone and stream, The million views |
+| 860-P4.2.r03.900.012 | B-0234 | Ruled | Chapter 3 is a flashback that segues from the end of chapter 2 (Korede's million views). It is the one Firas flashback kept early (B-0214). | Firas Bacchus, Korede Owolowo, The million views |
+| 860-P4.2.r04.900.013 | B-0236 | Ruled | Chapter 4 comes back to the present day. |  |
+| 860-P4.2.r03.900.014 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Leah is rounded up and held, Leah goes from moderate to involved |
+| 860-P4.2.r00.900.015 | B-1072 | Ruled | Told the march was about 2,150 words as chapter 1 and the rescue about 1,100 as chapter 2, Joe answered that it is one chapter. THE PROSE THREAD'S READING, not Joe's words: the march and the rescue are chapter 1, from the mirror to the million-view count, so the break between 'No better place!' and 'No better time!' is gone; the Firas flashback becomes chapter 2 and later Book 2 chapter numbers in the beats shift down one (its inference). | Firas Bacchus, "No better place, no better time", The march, The bathroom mirror, The kettle and the pile, Korede Owolowo, The million views |

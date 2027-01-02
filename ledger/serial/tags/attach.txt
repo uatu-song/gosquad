@@ -252,3 +252,18 @@ B-0133 rulesnarration
 B-1069 suitmarks battlesuits stripes squad
 B-1070 suittess suitben suitleah suitmarks battlesuits stripes tess ben leah ruth
 B-1071 rulescodenames rulesdialogue rulesnarration secretid squadmasks battlesuits squad
+B-1072 chaptersb2 march kettle korede million motto
+B-0088 chaptersb2
+B-0090 chaptersb2
+B-0091 chaptersb2
+B-0101 chaptersb2
+B-0102 chaptersb2
+B-0103 chaptersb2
+B-0104 chaptersb2
+B-0111 chaptersb2
+B-0209 chaptersb2
+B-0214 chaptersb2
+B-0230 chaptersb2
+B-0234 chaptersb2
+B-0236 chaptersb2
+B-0292 chaptersb2

@@ -2031,6 +2031,7 @@
 860	P1	rulesnarration		How Joe wants narration and scenes written
 860	P2	rulesdialogue		How Joe wants dialogue written
 860	P3	rulescodenames		Strict rule: codenames only, around civilians and in battle suits or disguise
+860	P4	chaptersb2		Book 2's chapters: what goes in which
 910	1	clock	THR-TIMELINE-SINCE-THE-DOCKS	The story clock
 920	1	v_patrol		Event: Firas on patrol: the roof at State and Telegraph, the run to Little Poland
 920	2	v_named		Event: Shaky footage names them the Go Squad; Tess started the posts
